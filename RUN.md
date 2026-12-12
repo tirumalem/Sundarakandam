@@ -1,0 +1,92 @@
+# Sundarakandam: how each automatic run works
+
+Master rules: the "Sundarakandam format instructions" doc
+(https://claude.ai/artifact/9w1QsTGoXVtiyPmoWP7H3a). This file is the short working copy of those
+rules, so a run does not need to read the doc. If the two disagree, the doc wins.
+
+## Usage budget (check before and during the run)
+
+The owner uses the same Claude Pro plan for other work, so this project may use up to 80% of each 5-hour window (owner's choice, 11 Dec 2026) and keeps a weekly reserve.
+
+1. At the start, call the `get_usage` tool (mcp__ccd_session_mgmt__get_usage).
+   - If the **5-hour limit is 80% or more used**, or the **weekly limit is 60% or more used**,
+     stop at once with a one-line reply. Do not write a "skipped" line to `progress.md`:
+     the task runs every hour so it picks up soon after each reset, and skips are frequent.
+2. Work in batches of 10 verses. After every batch, save, then call `get_usage` again.
+   Stop when the 5-hour limit reaches 80% or the weekly limit reaches 60%.
+3. If `get_usage` is not available, do at most 20 verses and stop.
+3a. **One sarga per run (owner's rule, 11 Dec 2026):** when the sarga being worked on is complete,
+    run check and build, log it in `progress.md`, send a desktop notification with the
+    PushNotification tool (for example "Sundarakandam: Sarga 21 complete, 45 verses, 0 errors"),
+    and end the run, even if usage is under 80%. The next hourly run starts the next sarga.
+    If the run has to stop at 80% partway through a sarga, it does not notify.
+4. Keep the run lean: do not read the whole page or the font-filled HTML; read only this file,
+   `progress.md`, and the sarga file being worked on.
+
+## Which verses to do
+
+- Data lives in `data/sarga-NN.json` (two-digit sarga number). A sarga with `"complete": false`
+  is unfinished: continue it from the next verse. Otherwise start the next sarga number.
+- The Sundara Kanda (southern recension, as commented on by Govindaraja) has 68 sargas.
+  When a sarga is finished, set `"complete": true` and the total verse count.
+
+## Source text
+
+- Use the southern recension (dakshinatya patha), Govindaraja's text; reference edition
+  T. R. Krishnamacharya, Kumbakonam 1911.
+- Prefer a public online copy of the southern text (for example valmikiramayan.net, which gives
+  the Devanagari verses of each sarga). Copy the verses exactly; record the URL in `"source"`.
+- If no online text can be reached, write from knowledge and set `"source"` to
+  `"memory (unverified)"`. Never guess silently.
+
+## Fields for each verse (same as the page build spec)
+
+- `o`: original, the half-verse lines exactly as printed (usually 2), the last ending `॥ N ॥`.
+- `d`: chanting split in Devanagari, 2 padas per half-line (8 syllables each); every even pada
+  ends with ` ।` except the last, which ends with ` ॥`.
+- `e`: the same padas in exact IAST; `|` and `||` for the dandas.
+- `s`: sandhi vibhajanam, one line per half-line of `o`, Devanagari only, compounds joined by
+  hyphens, each line ending ` ।` and the last ` ॥`.
+
+### Verses that are not 4 padas
+
+Chant them as printed; never regroup or move half-lines between verses.
+
+- **3 half-lines (6 padas):** `o` has 3 lines, `d`/`e` have 6 padas (` ।` after padas 2 and 4,
+  ` ॥` after 6), `s` has 3 lines. Chanted straight through, with the long pause only at the end.
+- **1 half-line (2 padas):** `o` has 1 line ending `॥ N ॥`, `d`/`e` have 2 padas (the second
+  ends ` ॥`), `s` has 1 line. Chanted as one line, then on to the next verse.
+- Keep the grouping and numbering of the source edition. Editions group these floating
+  half-lines differently, so note every such verse in `progress.md` for checking against the
+  Kumbakonam text. `check.py` prints a warning for each one; that warning is expected.
+- `me`: short English meaning. `mk`: Kannada meaning, same sense, simple modern Kannada.
+- Kannada lines and simple English are made by the page itself: never write them.
+- Visarga (ः / `ḥ`) in simple English follows recitation practice. At the end of a pada,
+  where the chanter pauses, the vowel before it is echoed: aḥ → aha, āḥ → aaha, iḥ → ihi,
+  īḥ → eehi, uḥ → uhu, eḥ → ehe, oḥ → oho, aiḥ → aihi, auḥ → auhu (रामः → raamaha,
+  कपिः → kapihi). Inside a pada it stays a plain h (धीरः सलिल → dheerah salila). The page
+  does this itself from `e`; in `e` keep the plain IAST `ḥ`.
+- Retroflex letters in simple English are capitals, so they stay apart from the dental ones:
+  ट ठ ड ढ ण → T Th D Dh N, ष → Sh, while श → sh and त थ द ध न stay t th d dh n
+  (रावण → raavaNa, अन्वेष्टुं → anveShTum, शत्रु → shatru). ञ and ङ stay n, since they almost
+  always stand before their own class (काञ्चन → kaanchana, अङ्ग → anga). The page does this
+  itself from `e`.
+
+## Chanting split rules (letters are never changed, only spaces added)
+
+1. Break between members of a compound.
+2. A consonant joined by sandhi moves with the following vowel: पद मन्वेष्टुं, गवाम्पति रिवा बभौ.
+3. A merged long vowel stays on the first chunk: चारणा चरिते.
+4. A half-consonant before another consonant may end a chunk.
+5. Visarga or r inside a pada goes to the next chunk (विहितै श्चित्रैर्); at a pada end it stays.
+6. Each pada stays whole: chunks never cross a pada boundary.
+
+## After each batch
+
+1. `python3 tools/check.py data/sarga-NN.json` — fix every ERROR (changed letters, missing fields,
+   wrong line counts, misplaced dandas).
+   Metre warnings: re-read the pada; real 9-syllable padas exist, so leave a true one and note it.
+2. `python3 tools/build.py` — rebuilds `Sundarakandam.html` (the shareable offline file).
+3. Add a line to `progress.md`: date, sarga, verses done, source, usage at the end, any notes.
+
+Do not publish, share, email or upload anything. The owner reviews and publishes.

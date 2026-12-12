@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="sa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sundarakandam chanting sample</title>
+<meta name="claude:search" content="A large-print chanting page for the opening verses of the Sundara Kandam of Valmiki's Ramayana. Each verse shows the original printed text, then is laid out half-verse by half-verse in Devanagari, Kannada, exact IAST and simple English spelling, followed by the sandhi split and meanings in English and Kannada. Readers can enlarge the text, hide scripts they do not need, and download a sarga as a PDF or a print-ready page, or save an offline copy that opens in any web browser. Looks like a printed parayana book page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600&family=Noto+Serif:ital,wght@0,500;1,400&family=Noto+Serif+Devanagari:wght@500;600&family=Noto+Serif+Kannada:wght@500;600&family=Noto+Sans+Kannada:wght@400&display=swap" rel="stylesheet">
+<style>
+/* VOICE devotional and calm: a page to chant from, not a website
+   IDEA a printed parayana book, one verse per block, padas on their own lines
+   PICTURE the verses themselves, set very large in three scripts
+   COLOUR white page, near-black ink, kumkum red for numbers and the header band, turmeric hairlines
+   TYPE Noto Serif Devanagari / Kannada for verses, Noto Serif for IAST, Noto Sans for notes
+   LAYOUT header band with controls; verse number in a left gutter on wide screens, stacked on phones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141012);--ink:light-dark(#1b1513,#f1e9e4);--soft:light-dark(#5b4f4a,#c2b4ad);--red:light-dark(#a8141a,#ff7a6b);--band:light-dark(#8e1016,#3a0d10);--gold:light-dark(#e2a32a,#b98420);--panel:light-dark(#fbf4ea,#1f191b);--fs:1}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(22px,3.5vw,44px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+header{background:var(--band);color:#fff6ef}
+.hwrap{max-width:980px;margin:0 auto;display:flex;flex-wrap:wrap;gap:18px 32px;align-items:end;justify-content:space-between}
+h1{font:600 clamp(32px,5vw,48px)/1.05 "Noto Serif Devanagari","Noto Serif",serif;margin:0;letter-spacing:-.01em}
+h1 small{display:block;font:500 clamp(17px,2.2vw,21px)/1.4 "Noto Sans",sans-serif;margin-top:10px;opacity:.9}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.ctrl button{font:600 17px "Noto Sans",sans-serif;min-width:48px;height:44px;border-radius:22px;border:1.5px solid #fff6ef;background:transparent;color:#fff6ef;cursor:pointer}
+.ctrl button:hover{background:rgba(255,255,255,.14)}
+.ctrl button:focus-visible,.chips label:focus-within{outline:3px solid var(--gold);outline-offset:2px}
+.chips{max-width:980px;margin:18px auto 0;display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:20px;background:rgba(255,255,255,.12);font-size:15px;cursor:pointer;user-select:none}
+.chips input{width:18px;height:18px;accent-color:var(--gold);margin:0}
+main{max-width:980px;margin:0 auto}
+.note{font-size:15px;color:var(--soft);margin:0 0 8px;max-width:70ch}
+.verse{display:grid;grid-template-columns:72px minmax(0,1fr);gap:0 24px;padding:34px 0;border-top:1.5px solid var(--gold)}
+.num{font:600 calc(34px*var(--fs)) "Noto Serif Devanagari",serif;color:var(--red);line-height:1.2}
+.num span{display:block;font:500 13px "Noto Sans",sans-serif;color:var(--soft);margin-top:4px}
+.blk{margin:0 0 22px}
+.lbl{font:600 13px "Noto Sans",sans-serif;color:var(--soft);margin:0 0 4px}
+.pada{margin:0;padding-left:1.2em;text-indent:-1.2em}
+.pd{display:inline-block;max-width:100%;text-indent:0;vertical-align:top;word-spacing:.25em}
+.pd+.pd{margin-left:.5em}
+.dev .pada{font:500 calc(32px*var(--fs))/1.55 "Noto Serif Devanagari",serif}
+.kan .pada{font:500 calc(30px*var(--fs))/1.6 "Noto Serif Kannada","Noto Sans Kannada",serif}
+.eng .pada{font:italic 400 calc(24px*var(--fs))/1.5 "Noto Serif",Georgia,serif}
+.simp .pada{font:500 calc(23px*var(--fs))/1.5 "Noto Sans",system-ui,sans-serif;letter-spacing:.01em}
+.orig p:not(.lbl){margin:0;font:500 calc(27px*var(--fs))/1.6 "Noto Serif Devanagari",serif;color:var(--soft)}
+.vib{background:var(--panel);border-radius:10px;padding:14px 18px}
+.vib p{margin:0;font:500 calc(24px*var(--fs))/1.6 "Noto Serif Devanagari",serif}
+.mean p{margin:0 0 10px;font-size:calc(19px*var(--fs));line-height:1.6;max-width:62ch}
+.mean p.kn{font-family:"Noto Sans Kannada","Noto Sans",sans-serif;font-size:calc(20px*var(--fs))}
+.mean b{font-weight:600;color:var(--red);font-size:14px;margin-right:8px;white-space:nowrap}
+footer{max-width:980px;margin:0 auto;border-top:1.5px solid var(--gold);font-size:15px;color:var(--soft)}
+footer p{max-width:70ch;margin:0 0 10px}
+.save{display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:var(--panel);border-radius:12px;padding:14px 16px;margin:14px 0 8px}
+.save>label{font-size:16px;font-weight:600}
+.jump{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:8px max(5vw,16px);background:var(--bg);border-bottom:1.5px solid var(--gold)}
+.jump label{font-weight:600;font-size:15px}
+.jump .btn{height:40px}
+.sh{font:600 calc(28px*var(--fs))/1.2 "Noto Serif Devanagari",serif;color:var(--red);margin:22px 0 6px;scroll-margin-top:72px}
+.verse{scroll-margin-top:72px}
+.jump select,.save select{font:16px "Noto Sans",sans-serif;height:44px;border-radius:8px;border:1.5px solid var(--soft);background:var(--bg);color:var(--ink);padding:0 10px;max-width:100%}
+.btn{font:600 16px "Noto Sans",sans-serif;height:44px;padding:0 18px;border-radius:22px;border:0;background:var(--red);color:#fff;cursor:pointer}
+.btn.alt{background:transparent;color:var(--red);border:1.5px solid var(--red)}
+.btn:disabled{opacity:.55;cursor:progress}
+.btn:focus-visible,.save select:focus-visible,.jump select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+#saveMsg{font-size:14px;color:var(--soft);flex-basis:100%;margin:0}
+.print{position:fixed;left:-10000px;top:0;width:740px;padding:0 10px;background:#fff;color:#111;color-scheme:light;--bg:#fff;--ink:#111;--soft:#555;--red:#a8141a;--gold:#d99a22;--panel:#f6efe4}
+.print h2{font:600 30px/1.2 "Noto Serif Devanagari",serif;margin:0 0 4px;color:#8e1016}
+.print .sub{font-size:14px;color:#555;margin:0 0 6px}
+.print .verse{break-inside:avoid;page-break-inside:avoid;padding:20px 0;grid-template-columns:60px minmax(0,1fr)}
+body.no-orig .orig,body.no-dev .dev,body.no-kan .kan,body.no-eng .eng,body.no-simp .simp,body.no-vib .vib,body.no-mean .mean{display:none}
+[hidden]{display:none!important}
+@media print{header .ctrl,.chips,.save,.note,footer,.jump{display:none!important}header{background:#fff!important;color:#8e1016!important;padding:0 0 8px!important}:root{--bg:#fff;--ink:#111;--soft:#555;--red:#a8141a;--panel:#f6efe4}body{background:#fff;color:#111}.band{padding-left:0;padding-right:0}.verse{break-inside:avoid;page-break-inside:avoid}}
+@media(max-width:600px){.verse{grid-template-columns:minmax(0,1fr);padding:26px 0}.num{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="hwrap">
+    <h1>सुन्दरकाण्डम् · ಸುಂದರಕಾಂಡಮ್<small>Sarga 1, verses 1–5 · Anushtubh metre: 4 padas of 8 syllables</small></h1>
+    <div class="ctrl" role="group" aria-label="Text size">
+      <button id="smaller" aria-label="Smaller text">A−</button>
+      <button id="reset" aria-label="Default text size">A</button>
+      <button id="bigger" aria-label="Larger text">A+</button>
+    </div>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Show or hide"></div>
+</header>
+<nav class="jump" aria-label="Go to sarga">
+  <label for="goto">Go to sarga</label>
+  <select id="goto"></select>
+  <button class="btn alt" id="topBtn">Top</button>
+</nav>
+<main class="band">
+  <p class="note">Each line is half a verse: two padas of 8 syllables, split into chanting chunks without changing any sound. Take a short pause at the comma and a full breath at the end of the line. Sandhi vibhajanam is for understanding only; chant from the lines above it. Sample text, written from memory: check it against your parayana book.</p>
+  <div class="save" id="savePanel">
+    <label for="sarga">Save a sarga</label>
+    <select id="sarga"><option value="1">Sarga 1 (sample: verses 1–5)</option><option disabled>Sarga 2 (not added yet)</option><option disabled>Sarga 3 (not added yet)</option></select>
+    <select id="paper" aria-label="Paper size"><option value="a4">A4</option><option value="letter">Letter</option></select>
+    <button class="btn" id="pdfBtn">Download PDF</button>
+    <button class="btn alt" id="htmlBtn">Download print-ready page</button>
+    <button class="btn alt" id="offBtn">Download offline copy</button>
+    <button class="btn" id="printBtn" hidden>Print or save as PDF</button>
+    <p id="saveMsg">Saves the scripts and text size you have chosen above. The print-ready page gives the sharpest text: open it and use your browser's Print, then Save as PDF.</p>
+  </div>
+  <div id="verses"></div>
+</main>
+<footer class="band">
+  <p>Text follows the southern recension (dakshinatya patha) used in Srivaishnava parayana. Kannada lines are converted letter for letter from the Devanagari, so the sounds match exactly.</p>
+</footer>
+<script id="app">
+{
+const V=[
+{o:["ततो रावणनीतायाः सीतायाः शत्रुकर्शनः ।","इयेष पदमन्वेष्टुं चारणाचरिते पथि ॥ १ ॥"],
+ d:["ततो रावण नीतायाः","सीतायाः शत्रु कर्शनः ।","इयेष पद मन्वेष्टुं","चारणा चरिते पथि ॥"],
+ e:["tato rāvaṇa nītāyāḥ","sītāyāḥ śatru karśanaḥ |","iyeṣa pada manveṣṭuṃ","cāraṇā carite pathi ||"],
+ s:["ततः रावण-नीतायाः सीतायाः शत्रु-कर्शनः ।","इयेष पदम् अन्वेष्टुम् चारण-आचरिते पथि ॥"],
+ me:"Then Hanuman, destroyer of foes, resolved to trace Sita, carried off by Ravana, along the sky-path travelled by the Charanas.",
+ mk:"ಅನಂತರ ಶತ್ರುನಾಶಕನಾದ ಹನುಮಂತನು, ರಾವಣನಿಂದ ಅಪಹರಿಸಲ್ಪಟ್ಟ ಸೀತೆಯನ್ನು ಹುಡುಕಲು, ಚಾರಣರು ಸಂಚರಿಸುವ ಆಕಾಶಮಾರ್ಗದಲ್ಲಿ ಹೋಗಲು ಬಯಸಿದನು."},
+{o:["दुष्करं निष्प्रतिद्वन्द्वं चिकीर्षन्कर्म वानरः ।","समुदग्रशिरोग्रीवो गवाम्पतिरिवाबभौ ॥ २ ॥"],
+ d:["दुष्करं निष्प्रति द्वन्द्वं","चिकीर्षन् कर्म वानरः ।","समुदग्र शिरो ग्रीवो","गवाम्पति रिवा बभौ ॥"],
+ e:["duṣkaraṃ niṣprati dvandvaṃ","cikīrṣan karma vānaraḥ |","samudagra śiro grīvo","gavāmpati rivā babhau ||"],
+ s:["दुष्करम् निष्प्रतिद्वन्द्वम् चिकीर्षन् कर्म वानरः ।","समुदग्र-शिरः-ग्रीवः गवाम् पतिः इव आबभौ ॥"],
+ me:"Wishing to do a deed that was hard and unrivalled, the monkey stood with head and neck raised high, shining like a lordly bull.",
+ mk:"ಯಾರೂ ಸರಿಸಾಟಿಯಿಲ್ಲದ ಕಠಿಣ ಕಾರ್ಯವನ್ನು ಮಾಡಲು ಬಯಸಿದ ಆ ವಾನರನು, ತಲೆ ಮತ್ತು ಕುತ್ತಿಗೆಯನ್ನು ಎತ್ತಿ ಹಿಡಿದು, ಶ್ರೇಷ್ಠ ವೃಷಭದಂತೆ ಶೋಭಿಸಿದನು."},
+{o:["अथ वैदूर्यवर्णेषु शाद्वलेषु महाबलः ।","धीरः सलिलकल्पेषु विचचार यथासुखम् ॥ ३ ॥"],
+ d:["अथ वैदूर्य वर्णेषु","शाद्वलेषु महा बलः ।","धीरः सलिल कल्पेषु","विचचार यथा सुखम् ॥"],
+ e:["atha vaidūrya varṇeṣu","śādvaleṣu mahā balaḥ |","dhīraḥ salila kalpeṣu","vicacāra yathā sukham ||"],
+ s:["अथ वैदूर्य-वर्णेषु शाद्वलेषु महा-बलः ।","धीरः सलिल-कल्पेषु विचचार यथा-सुखम् ॥"],
+ me:"Then the mighty, steady one roamed at ease over grassy meadows, green as beryl and smooth as water.",
+ mk:"ಆಮೇಲೆ ಮಹಾಬಲಶಾಲಿಯೂ ಧೀರನೂ ಆದ ಅವನು, ವೈಡೂರ್ಯದ ಬಣ್ಣದ, ನೀರಿನಂತೆ ನಯವಾದ ಹುಲ್ಲುಗಾವಲುಗಳಲ್ಲಿ ಸುಖವಾಗಿ ಸಂಚರಿಸಿದನು."},
+{o:["द्विजान्वित्रासयन्धीमानुरसा पादपान्हरन् ।","मृगांश्च सुबहून्निघ्नन्प्रवृद्ध इव केसरी ॥ ४ ॥"],
+ d:["द्विजान् वित्रासयन् धीमान्","उरसा पादपान् हरन् ।","मृगांश्च सुबहून् निघ्नन्","प्रवृद्ध इव केसरी ॥"],
+ e:["dvijān vitrāsayan dhīmān","urasā pādapān haran |","mṛgāṃśca subahūn nighnan","pravṛddha iva kesarī ||"],
+ s:["द्विजान् वित्रासयन् धीमान् उरसा पादपान् हरन् ।","मृगान् च सु-बहून् निघ्नन् प्रवृद्धः इव केसरी ॥"],
+ me:"Startling the birds, sweeping trees aside with his chest and striking down many beasts, the wise one moved like a full-grown lion.",
+ mk:"ಪಕ್ಷಿಗಳನ್ನು ಬೆದರಿಸುತ್ತಾ, ಎದೆಯಿಂದ ಮರಗಳನ್ನು ಸರಿಸುತ್ತಾ, ಅನೇಕ ಮೃಗಗಳನ್ನು ಹೊಡೆಯುತ್ತಾ, ಆ ಬುದ್ಧಿವಂತನು ಬೆಳೆದ ಸಿಂಹದಂತೆ ಸಂಚರಿಸಿದನು."},
+{o:["नीललोहितमाञ्जिष्ठपद्मवर्णैः सितासितैः ।","स्वभावविहितैश्चित्रैर्धातुभिः समलङ्कृतम् ॥ ५ ॥"],
+ d:["नील लोहित माञ्जिष्ठ","पद्म वर्णैः सितासितैः ।","स्वभाव विहितै श्चित्रैर्","धातुभिः समलङ्कृतम् ॥"],
+ e:["nīla lohita māñjiṣṭha","padma varṇaiḥ sitāsitaiḥ |","svabhāva vihitai ścitrair","dhātubhiḥ samalaṅkṛtam ||"],
+ s:["नील-लोहित-माञ्जिष्ठ-पद्म-वर्णैः सित-असितैः ।","स्वभाव-विहितैः चित्रैः धातुभिः समलङ्कृतम् ॥"],
+ me:"The mountain was adorned with natural mineral veins of many colours: blue, red, madder, lotus-pink, white and dark.",
+ mk:"ಆ ಪರ್ವತವು ನೀಲಿ, ಕೆಂಪು, ಮಂಜಿಷ್ಠ, ಕಮಲದ ಬಣ್ಣ, ಬಿಳಿ ಮತ್ತು ಕಪ್ಪು ಬಣ್ಣಗಳ ಸ್ವಾಭಾವಿಕವಾದ ವಿಚಿತ್ರ ಧಾತುಗಳಿಂದ ಅಲಂಕೃತವಾಗಿತ್ತು."}
+];
+const kn=t=>[...t].map(c=>{const o=c.codePointAt(0);return (o>=0x0901&&o<=0x094D)||(o>=0x0966&&o<=0x096F)?String.fromCodePoint(o+0x380):c}).join('');
+const esc=t=>t.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const devNum=n=>String(n).replace(/\d/g,d=>String.fromCodePoint(0x0966+ +d));
+const padas=(arr,f)=>[0,2].map(i=>`<p class="pada"><span class="pd">${esc(f(arr[i]))},</span> <span class="pd">${esc(f(arr[i+1]))}</span></p>`).join('');
+const simple=t=>t.replace(/ch/g,'chh').replace(/c/g,'ch').replace(/ā/g,'aa').replace(/ī/g,'ee').replace(/ū/g,'oo').replace(/ṛ/g,'ru').replace(/[śṣ]/g,'sh').replace(/ṃ/g,'m').replace(/ḥ/g,'h').replace(/ṭ/g,'t').replace(/ḍ/g,'d').replace(/[ṇñṅ]/g,'n');
+const SARGAS=[{n:1,name:'सर्गः १',verses:V}];
+const verseHTML=(v,i,n)=>`
+<section class="verse" data-sarga="${n}" aria-label="Verse ${n}.${i+1}">
+  <div class="num">${devNum(i+1)}<span>Verse ${n}.${i+1}</span></div>
+  <div>
+    <div class="blk orig" lang="sa"><p class="lbl">Original (as printed)</p>${v.o.map(l=>`<p>${esc(l)}</p>`).join('')}</div>
+    <div class="blk dev" lang="sa"><p class="lbl">Devanagari (chanting split)</p>${padas(v.d,x=>x)}</div>
+    <div class="blk kan" lang="sa-Knda"><p class="lbl">Kannada (chanting split)</p>${padas(v.d,kn)}</div>
+    <div class="blk eng" lang="sa-Latn"><p class="lbl">English (IAST, exact)</p>${padas(v.e,x=>x)}</div>
+    <div class="blk simp" lang="sa-Latn"><p class="lbl">English (simple)</p>${padas(v.e,simple)}</div>
+    <div class="blk vib" lang="sa"><p class="lbl">Sandhi vibhajanam</p>${v.s.map(l=>`<p>${esc(l)}</p>`).join('')}</div>
+    <div class="blk mean"><p><b>English</b>${esc(v.me)}</p><p class="kn" lang="kn"><b>ಕನ್ನಡ</b>${esc(v.mk)}</p></div>
+  </div>
+</section>`;
+document.getElementById('verses').innerHTML=SARGAS.map(sg=>`<h2 class="sh" id="sarga-${sg.n}">${esc(sg.name)} · Sarga ${sg.n}</h2>`+sg.verses.map((v,i)=>verseHTML(v,i,sg.n)).join('')).join('');
+const go=document.getElementById('goto');
+go.innerHTML=SARGAS.map(sg=>`<option value="${sg.n}">Sarga ${sg.n} · ${sg.verses.length} verses</option>`).join('');
+const jump=n=>{const t=document.getElementById('sarga-'+n);if(t){t.scrollIntoView({block:'start'});try{history.replaceState(null,'','#sarga-'+n)}catch(e){}}};
+go.addEventListener('change',()=>jump(go.value));
+document.getElementById('topBtn').addEventListener('click',()=>window.scrollTo(0,0));
+const fromHash=()=>{const m=/^#sarga-(\d+)$/.exec(location.hash);if(m&&document.getElementById('sarga-'+m[1])){go.value=m[1];jump(m[1])}};
+window.addEventListener('hashchange',fromHash);fromHash();
+const opts=[["orig","Original"],["dev","Devanagari"],["kan","Kannada"],["eng","English (IAST)"],["simp","English (simple)"],["vib","Sandhi vibhajanam"],["mean","Meanings"]];
+let st={fs:1,hide:[]};
+try{st=Object.assign(st,JSON.parse(localStorage.getItem('sk-sample')||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem('sk-sample',JSON.stringify(st))}catch(e){}};
+const apply=()=>{document.documentElement.style.setProperty('--fs',st.fs);opts.forEach(([k])=>document.body.classList.toggle('no-'+k,st.hide.includes(k)))};
+const chips=document.getElementById('chips');
+chips.innerHTML=opts.map(([k,l])=>`<label><input type="checkbox" id="show-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
+opts.forEach(([k])=>document.getElementById('show-'+k).addEventListener('change',e=>{st.hide=st.hide.filter(x=>x!==k);if(!e.target.checked)st.hide.push(k);apply();save()}));
+const step=d=>{st.fs=Math.min(1.8,Math.max(0.7,Math.round((st.fs+d)*10)/10));apply();save()};
+document.getElementById('smaller').addEventListener('click',()=>step(-0.1));
+document.getElementById('bigger').addEventListener('click',()=>step(0.1));
+document.getElementById('reset').addEventListener('click',()=>{st.fs=1;apply();save()});
+apply();
+const SARGA={1:{title:"सुन्दरकाण्डम् · सर्गः १",sub:"Sundara Kandam, Sarga 1 · verses 1–5 (sample)"}};
+const msg=t=>{document.getElementById('saveMsg').textContent=t};
+const shown=()=>opts.filter(([k])=>!st.hide.includes(k)).map(([,l])=>l).join(', ');
+const buildPrint=n=>{
+  const box=document.createElement('div');box.className='print';
+  const h=document.createElement('h2');h.textContent=SARGA[n].title;
+  const sub=document.createElement('p');sub.className='sub';sub.textContent=SARGA[n].sub+' · '+shown();
+  const body=document.getElementById('verses').cloneNode(true);body.removeAttribute('id');
+  st.hide.forEach(k=>body.querySelectorAll('.'+k).forEach(el=>el.remove()));
+  box.append(h,sub,body);return box;
+};
+const fname=(n,ext)=>`Sundarakandam-Sarga-${String(n).padStart(2,'0')}.${ext}`;
+let lib=null;
+const loadLib=()=>lib||(lib=new Promise((res,rej)=>{const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js';sc.onload=()=>res(window.html2pdf);sc.onerror=()=>{lib=null;rej(new Error('load'))};document.head.appendChild(sc)}));
+const errText=e=>e&&e.code==='declined'?'Download cancelled.':e&&e.code==='rate_limited'?'A download is already waiting for your answer.':'This view cannot save files. Open the page on claude.ai in a browser to download.';
+let dl=null;
+const pdfBtn=document.getElementById('pdfBtn'),htmlBtn=document.getElementById('htmlBtn');
+pdfBtn.addEventListener('click',async()=>{
+  const n=document.getElementById('sarga').value,paper=document.getElementById('paper').value;
+  if(!dl){msg('Saving is not available in this view. Open the page on claude.ai in a browser.');return}
+  pdfBtn.disabled=true;msg('Preparing the PDF…');
+  let box=null;
+  try{
+    const h2p=await loadLib();await document.fonts.ready;
+    box=buildPrint(n);document.body.appendChild(box);
+    const blob=await h2p().set({margin:[12,12,14,12],image:{type:'jpeg',quality:0.95},html2canvas:{scale:2,backgroundColor:'#ffffff'},jsPDF:{unit:'mm',format:paper,orientation:'portrait'},pagebreak:{mode:['css'],avoid:'.verse'}}).from(box).outputPdf('blob');
+    msg('Confirm the download to save it.');
+    await dl.save({filename:fname(n,'pdf'),data:blob});
+    msg('PDF saved: '+fname(n,'pdf'));
+  }catch(e){msg(e&&e.message==='load'?'Could not load the PDF maker. Check your connection and try again.':errText(e))}
+  finally{if(box)box.remove();pdfBtn.disabled=false}
+});
+htmlBtn.addEventListener('click',async()=>{
+  const n=document.getElementById('sarga').value,paper=document.getElementById('paper').value;
+  if(!dl){msg('Saving is not available in this view. Open the page on claude.ai in a browser.');return}
+  const box=buildPrint(n);box.className='';
+  const css=document.querySelector('style').textContent;
+  const font=document.querySelector('link[href*="fonts.googleapis"]').outerHTML;
+  const doc=`<!DOCTYPE html><html lang="sa"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${fname(n,'html')}</title>${font}<style>${css}
+:root{color-scheme:light;--bg:#fff;--ink:#111;--soft:#555;--red:#a8141a;--gold:#d99a22;--panel:#f6efe4;--fs:${st.fs}}
+body{max-width:760px;margin:24px auto;padding:0 16px}
+h2{font:600 30px/1.2 "Noto Serif Devanagari",serif;margin:0 0 4px;color:#8e1016}
+.sub{font-size:14px;color:#555;margin:0 0 6px}
+.verse{break-inside:avoid;page-break-inside:avoid}
+@page{size:${paper==='a4'?'A4':'letter'};margin:14mm}
+@media print{body{margin:0;max-width:none}}
+</style></head><body>${box.innerHTML}</body></html>`;
+  htmlBtn.disabled=true;msg('Confirm the download to save it.');
+  try{await dl.save({filename:fname(n,'html'),data:doc});msg('Saved '+fname(n,'html')+'. Open it and choose Print, then Save as PDF.')}
+  catch(e){msg(errText(e))}
+  finally{htmlBtn.disabled=false}
+});
+const inClaude=!!(window.claude&&window.claude.use);
+const offBtn=document.getElementById('offBtn'),printBtn=document.getElementById('printBtn');
+const offlineFile=()=>{
+  const css=[...document.querySelectorAll('style')].find(x=>x.textContent.includes('VOICE')).textContent;
+  const font=document.querySelector('link[href*="fonts.googleapis"]').outerHTML;
+  const strip=el=>{const c=el.cloneNode(true);c.querySelectorAll('#chips,#verses,#goto').forEach(x=>x.innerHTML='');c.querySelectorAll('.print').forEach(x=>x.remove());return c.outerHTML};
+  const meta=document.querySelector('meta[name="claude:search"]');
+  return `<!DOCTYPE html>
+<html lang="sa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(document.title)}</title>
+${font}
+<style>${css}</style>
+</head>
+<body>
+${strip(document.querySelector('header'))}
+${strip(document.querySelector('nav.jump'))}
+${strip(document.querySelector('main'))}
+${strip(document.querySelector('footer'))}
+<script>${document.getElementById('app').textContent}<\/script>
+</body>
+</html>`;
+};
+offBtn.addEventListener('click',async()=>{
+  if(!dl){msg('Saving is not available in this view. Open the page on claude.ai in a browser.');return}
+  offBtn.disabled=true;msg('Confirm the download to save it.');
+  try{await dl.save({filename:'Sundarakandam-chanting.html',data:offlineFile()});msg('Saved Sundarakandam-chanting.html. Share this one file; anyone can open it in a web browser, no sign-in needed.')}
+  catch(e){msg(errText(e))}
+  finally{offBtn.disabled=false}
+});
+printBtn.addEventListener('click',()=>{
+  const n=document.getElementById('sarga').value;
+  const off=[...document.querySelectorAll('.verse,.sh')].filter(x=>(x.dataset.sarga||x.id.replace('sarga-',''))!==n);
+  off.forEach(x=>x.hidden=true);
+  const back=()=>{off.forEach(x=>x.hidden=false);window.removeEventListener('afterprint',back)};
+  window.addEventListener('afterprint',back);
+  window.print();
+  setTimeout(back,1500);
+});
+if(!inClaude){
+  ['pdfBtn','htmlBtn','offBtn','paper'].forEach(id=>document.getElementById(id).hidden=true);
+  printBtn.hidden=false;
+  msg('Choose the sarga and press Print. In the print window, choose Save as PDF to make a PDF. Prints the scripts and text size you have chosen above.');
+}else{
+  (async()=>{try{dl=await window.claude.use('downloads')}catch(e){dl=null}
+    if(!dl){msg('Downloads work when the page is opened on claude.ai by a signed-in viewer.')}})();
+}
+}
+</script>
+</body>
+</html>
