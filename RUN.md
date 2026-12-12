@@ -25,6 +25,9 @@ The owner uses the same Claude Pro plan for other work, so this project may use 
 
 ## Which verses to do
 
+- **All 68 sargas are complete (12 Dec 2026).** If every `data/sarga-NN.json` is `"complete": true`,
+  there is nothing to write: stop with a one-line reply, and never create `sarga-69.json`.
+  What remains is the owner's review listed at the end of `progress.md`.
 - Data lives in `data/sarga-NN.json` (two-digit sarga number). A sarga with `"complete": false`
   is unfinished: continue it from the next verse. Otherwise start the next sarga number.
 - The Sundara Kanda (southern recension, as commented on by Govindaraja) has 68 sargas.

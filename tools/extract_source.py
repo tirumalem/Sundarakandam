@@ -52,7 +52,13 @@ def main():
         start = m.end()
     m = re.search(re.escape(prefix + str(b).translate(DEV)) + r'(?![०-९])', text)
     end = m.end() if m else len(text)
-    print(text[start:end].strip())
+    out = text[start:end].strip()
+    if m and str(b).translate(DEV) == last[-1]:
+        # Some pages print a last half-line after the final marker: show it, without the colophon.
+        tail = re.split(r'\S*त्यार्षे', text[end:])[0].strip()
+        if tail:
+            out += '\n[after the last marker:] ' + tail
+    print(out)
 
 
 if __name__ == '__main__':
