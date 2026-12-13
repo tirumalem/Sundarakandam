@@ -1,6 +1,7 @@
 # Revising the Sundara Kandam to follow the prapatti.com text
 
 **Status (13 Dec 2026): planned, not started.** Read this file, then `RUN.md`, before doing any of it.
+One owner decision is still open: how to fix splits after a merger (see "Open decision" below).
 
 ## Why
 
@@ -38,29 +39,60 @@ and differs in wording. The owner chants from the prapatti.com text, so it becom
 .venv/bin/python tools/pdfcompare.py compare 56    # verses only in the PDF / only in ours (rough)
 ```
 
-## Plan (owner's choice: change only what differs)
+## Plan: copy each sarga from the PDF, keep work where a verse is unchanged
 
-Work one sarga at a time; finish a sarga before starting the next.
-
-1. **Missing and moved verses first** (about 120 verses): Sargas 56, 60, 63, 64, 67 and the 59/60 boundary,
-   then the other sargas whose counts differ.
-2. **Then word variants in every sarga**: read each page image and compare it verse by verse with `o`.
+The word differences turned out to be common (Sarga 56: 5 of the first 9 shared verses differ), and some
+sargas group verses differently. So do not patch verse by verse. Work one sarga at a time, in this order:
+first the sargas with missing or moved verses (56, 60, 63, 64, 67, the 59/60 boundary, then the others in
+the table below), then every other sarga.
 
 For each sarga:
 
-- Render its pages and read them. Make `o` match the PDF exactly, with the PDF's verse grouping and numbering.
-- For a changed or new verse, rewrite `d`, `e` (regenerate with `tools/iast.py`), `s`, `me`, `mk` under
-  the rules in `RUN.md` (chanting split rules 1–5, including the r/स्/श् rule). An unchanged verse keeps its fields.
-- Set `"source"` to `"https://www.prapatti.com/slokas/sanskrit/Raamaayanam/sundarakaandam.pdf (Sunder Kidambi), pages P–Q"`.
-- Run `python3 tools/check.py data/sarga-NN.json` (0 errors), then `python3 tools/build.py`.
-- Add a line to `progress.md`: sarga, what changed (added, removed, moved verses; each word variant), usage at the end.
+1. Render its pages (`tools/pdfcompare.py pages N`, then `render P Q`) and read them.
+2. Copy the whole sarga into `o` exactly as the PDF prints it, with the PDF's verse grouping and numbering.
+3. Compare the new `o` with the old one. **Where a verse is word for word the same, keep its `d`, `s`, `me`,
+   `mk`.** Write those fields fresh only for verses that are new or changed (`e` is regenerated with
+   `tools/iast.py`). Follow the chanting split rules in `RUN.md`, including the merger rule below once decided.
+4. Set `"source"` to `"https://www.prapatti.com/slokas/sanskrit/Raamaayanam/sundarakaandam.pdf (Sunder Kidambi), pages P–Q"`.
+5. Run `python3 tools/check.py data/sarga-NN.json` (0 errors), then `python3 tools/build.py`.
+6. Add a line to `progress.md`: sarga, verses added, removed or moved, each word variant, usage at the end.
+
+## Open decision: splits after a merger (ask the owner before changing these)
+
+The r and स्/श् splits are fixed (वाल्मीकिर् मुनि, रामस् तु). But in the Full split view about 1,150
+chunks still start with half a consonant after two words merge, which breaks a syllable the same way:
+
+| Kind | Count | Example now |
+|---|---|---|
+| Long vowel merger | ~820 | महा त्मनाम्, मारुता त्मजः, पवनाया त्म |
+| u/i turned into v/y | ~280 | राक्षसे ष्वभिगम्यते, बभूवा भ्युत्थितस्, घ्ना न्यपि |
+| r after a merger | 50 | महा र्हाणि, रामा र्थं, वानरा र्थं |
+
+Two ways to fix them; the owner has not chosen yet:
+
+- **Join them** (recommended): महात्मनाम्, मारुतात्मजः, राक्षसेष्वभिगम्यते, रामार्थं. The Full split then breaks
+  only at clean syllable boundaries (पुन रालक्ष्य). The Middle way view already joins these.
+- **Move the half consonant back**, like वाल्मीकिर् मुनि: महात् मनाम्, राक्षसेष् वभिगम्यते, रामार् थं.
+
+Once the owner decides, apply it with a script to every sarga (both texts), regenerate `e`, check and
+rebuild, and add the rule to `RUN.md` rule 5. Do it before step 3 above, so new verses follow the same rule.
+A chunk that starts with half a consonant is fine when the next word itself begins that way
+(विकृतैः स्वरैः, इव द्विपः); use the vibhajanam (`s`) to tell them apart.
+
+## Old files to ignore
+
+- `sundarakandam-sample.html` is an early trial page (11 Dec) and predates every fix; open
+  `sundarakandam.html` and `sankshepa-ramayanam.html` instead. It can be deleted once the owner agrees.
+- PDFs saved from the pages before 13 Dec afternoon predate the r and स्/श् fixes; save them again.
 
 ## Usage estimate
 
 Measured on the first build: Sargas 1–32 (about 1,500 verses) used about 38% of a weekly allowance.
 
-- Step 1 (missing and moved verses): about 5–8% of a week.
-- Step 2 (read all pages, fix word variants): about 15–25% of a week, depending on how many verses differ.
+- Reading and copying all 349 pages: about 15–20% of a week.
+- Writing fresh fields for new or changed verses: depends on how many differ; if about a third, the
+  whole revision is roughly 35–50% of a week.
+- The merger-split fix is a script: under 5% of a week.
 - Rebuilding everything instead would cost about 85–95% of a week.
 
 Respect the limits in `RUN.md` (stop at 80% of the 5-hour window and 60% of the week).

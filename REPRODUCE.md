@@ -11,6 +11,15 @@ This folder builds a large-print chanting page for the Sundara Kandam of Valmiki
 The result is one offline HTML file, `sundarakandam.html`, which also makes PDFs.
 This guide explains how to make the same thing, or continue it, from this folder.
 
+## 0. Open work (read first if you are picking this up)
+
+- **Revise the Sundara Kandam to follow the prapatti.com text.** Our text (from valmikiramayan.net) is
+  missing passages and differs in wording. The full plan, the PDF link and the tools are in
+  [`PDF-REVISION.md`](PDF-REVISION.md).
+- **Owner decision pending: splits after a merger** (महा त्मनाम्, राक्षसे ष्वभिगम्यते, रामा र्थं): join them,
+  or move the half consonant back. See "Open decision" in `PDF-REVISION.md`; ask the owner before changing them.
+- `sundarakandam-sample.html` is an old trial page; ignore it.
+
 ## 1. What you need
 
 - **Python 3.8 or later.** The tools use only the standard library; nothing to install.
