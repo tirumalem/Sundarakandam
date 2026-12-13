@@ -25,7 +25,7 @@ The owner uses the same Claude Pro plan for other work, so this project may use 
 
 ## Which verses to do
 
-- **All 68 sargas are complete (12 Dec 2026).** If every `data/sarga-NN.json` is `"complete": true`,
+- **All 68 sargas are complete (12 Dec 2026) and follow the prapatti.com PDF (13 Dec 2026).** If every `data/sarga-NN.json` is `"complete": true`,
   there is nothing to write: stop with a one-line reply, and never create `sarga-69.json`.
   What remains is the owner's review listed at the end of `progress.md`.
 - Data lives in `data/sarga-NN.json` (two-digit sarga number). A sarga with `"complete": false`
@@ -37,8 +37,11 @@ The owner uses the same Claude Pro plan for other work, so this project may use 
 
 - Use the southern recension (dakshinatya patha), Govindaraja's text; reference edition
   T. R. Krishnamacharya, Kumbakonam 1911.
-- Prefer a public online copy of the southern text (for example valmikiramayan.net, which gives
-  the Devanagari verses of each sarga). Copy the verses exactly; record the URL in `"source"`.
+- **The Sundara Kandam now follows the prapatti.com text** (Sunder Kidambi's Srivaishnava parayana
+  edition; see `PDF-REVISION.md`), which the owner chants from: copy verses from its page images, with its
+  grouping and numbering. All 68 sargas were revised to it on 13 Dec 2026.
+- For other texts, prefer a public online copy of the southern text (for example valmikiramayan.net, which
+  gives the Devanagari verses of each sarga). Copy the verses exactly; record the URL in `"source"`.
 - If no online text can be reached, write from knowledge and set `"source"` to
   `"memory (unverified)"`. Never guess silently.
 

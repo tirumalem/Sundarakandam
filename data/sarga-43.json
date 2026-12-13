@@ -1,28 +1,28 @@
 {
  "n": 43,
  "name": "सर्गः ४३",
- "source": "https://www.valmikiramayan.net/utf8/sundara/sarga43/sundarasans43.htm (split-word form there; continuous text rebuilt by re-joining sandhi; see progress.md)",
+ "source": "https://www.prapatti.com/slokas/sanskrit/Raamaayanam/sundarakaandam.pdf (Sunder Kidambi), pages 224–226",
  "complete": true,
  "verses": [
   {
    "o": [
-    "ततः स किंकरान् हत्वा हनूमान् ध्यानमास्थितः ।",
+    "ततः स किङ्करान् हत्वा हनूमान् ध्यानमास्थितः ।",
     "वनं भग्नं मया चैत्यप्रासादो न विनाशितः ॥ १ ॥"
    ],
    "d": [
-    "ततः स किंकरान् हत्वा",
+    "ततः स किङ्करान् हत्वा",
     "हनूमान् ध्यान मास्थितः ।",
     "वनं भग्नं मया चैत्य",
     "प्रासादो न विनाशितः ॥"
    ],
    "e": [
-    "tataḥ sa kiṃkarān hatvā",
+    "tataḥ sa kiṅkarān hatvā",
     "hanūmān dhyāna māsthitaḥ |",
     "vanaṃ bhagnaṃ mayā caitya",
     "prāsādo na vināśitaḥ ||"
    ],
    "s": [
-    "ततः सः किंकरान् हत्वा हनूमान् ध्यानम् आस्थितः ।",
+    "ततः सः किङ्करान् हत्वा हनूमान् ध्यानम् आस्थितः ।",
     "वनम् भग्नम् मया चैत्य-प्रासादः न विनाशितः ॥"
    ],
    "me": "Having killed the Kinkaras, Hanuman fell to thinking: I have wrecked the grove, but I have not destroyed the temple-palace.",
@@ -30,71 +30,71 @@
   },
   {
    "o": [
-    "तस्मात् प्रासादमप्येवमिमं विध्वंसयाम्यहम् ।",
-    "इति संचिन्त्य हनुमान् मनसा दर्शयन् बलम् ॥ २ ॥"
+    "तस्मात् प्रासादमद्यैवमिमं विध्वंसयाम्यहम् ।",
+    "इति सञ्चिन्त्य हनुमान् मनसादर्शयन् बलम् ॥ २ ॥"
    ],
    "d": [
-    "तस्मात् प्रासाद मप्येव",
+    "तस्मात् प्रासाद मद्यैव",
     "मिमं विध्वंसयाम्यहम् ।",
-    "इति संचिन्त्य हनुमान्",
+    "इति सञ्चिन्त्य हनुमान्",
     "मनसा दर्शयन् बलम् ॥"
    ],
    "e": [
-    "tasmāt prāsāda mapyeva",
+    "tasmāt prāsāda madyaiva",
     "mimaṃ vidhvaṃsayāmyaham |",
-    "iti saṃcintya hanumān",
+    "iti sañcintya hanumān",
     "manasā darśayan balam ||"
    ],
    "s": [
-    "तस्मात् प्रासादम् अपि एवम् इमम् विध्वंसयामि अहम् ।",
-    "इति संचिन्त्य हनुमान् मनसा दर्शयन् बलम् ॥"
+    "तस्मात् प्रासादम् अद्य एवम् इमम् विध्वंसयामि अहम् ।",
+    "इति सञ्चिन्त्य हनुमान् मनसा दर्शयन् बलम् ॥"
    ],
-   "me": "So I shall destroy this palace too in the same way. Thinking this over, Hanuman, showing the strength he had resolved on in his mind,",
-   "mk": "ಆದ್ದರಿಂದ ಈ ಪ್ರಾಸಾದವನ್ನೂ ಹೀಗೆಯೇ ಧ್ವಂಸಮಾಡುವೆನು. ಹೀಗೆ ಯೋಚಿಸಿ, ಮನಸ್ಸಿನಲ್ಲಿ ನಿಶ್ಚಯಿಸಿದ ತನ್ನ ಬಲವನ್ನು ತೋರಿಸುತ್ತಾ ಹನುಮಂತನು"
+   "me": "So today I shall destroy this palace in the same way. Thinking this over, Hanuman, showing the strength he had resolved on in his mind,",
+   "mk": "ಆದ್ದರಿಂದ ಇಂದು ಈ ಪ್ರಾಸಾದವನ್ನು ಹೀಗೆಯೇ ಧ್ವಂಸಮಾಡುವೆನು. ಹೀಗೆ ಯೋಚಿಸಿ, ಮನಸ್ಸಿನಲ್ಲಿ ನಿಶ್ಚಯಿಸಿದ ತನ್ನ ಬಲವನ್ನು ತೋರಿಸುತ್ತಾ ಹನುಮಂತನು"
   },
   {
    "o": [
-    "चैत्यप्रासादमाप्लुत्य मेरुशृङ्गमिवोन्नतम् ।",
+    "चैत्यप्रासादमुत्प्लुत्य मेरुशृङ्गमिवोन्नतम् ।",
     "आरुरोह हरिश्रेष्ठो हनूमान् मारुतात्मजः ॥ ३ ॥"
    ],
    "d": [
-    "चैत्यप्रासाद माप्लुत्य",
+    "चैत्यप्रासाद मुत्प्लुत्य",
     "मेरुशृङ्ग मिवोन्नतम् ।",
     "आरुरोह हरिश्रेष्ठो",
     "हनूमान् मारुतात्मजः ॥"
    ],
    "e": [
-    "caityaprāsāda māplutya",
+    "caityaprāsāda mutplutya",
     "meruśṛṅga mivonnatam |",
     "āruroha hariśreṣṭho",
     "hanūmān mārutātmajaḥ ||"
    ],
    "s": [
-    "चैत्य-प्रासादम् आप्लुत्य मेरु-शृङ्गम् इव उन्नतम् ।",
+    "चैत्य-प्रासादम् उत्प्लुत्य मेरु-शृङ्गम् इव उन्नतम् ।",
     "आरुरोह हरि-श्रेष्ठः हनूमान् मारुत-आत्मजः ॥"
    ],
-   "me": "leapt at the temple-palace, lofty as a peak of Meru; and Hanuman, son of the Wind, best of monkeys, climbed onto it.",
+   "me": "leapt up towards the temple-palace, lofty as a peak of Meru; and Hanuman, son of the Wind, best of monkeys, climbed onto it.",
    "mk": "ಮೇರುಶಿಖರದಂತೆ ಎತ್ತರವಾದ ಚೈತ್ಯಪ್ರಾಸಾದದ ಮೇಲೆ ಹಾರಿ, ಕಪಿಶ್ರೇಷ್ಠನಾದ ವಾಯುಪುತ್ರ ಹನುಮಂತನು ಅದನ್ನು ಏರಿದನು."
   },
   {
    "o": [
-    "आरुह्य गिरिसंकाशं प्रासादं हरियूथपः ।",
+    "आरुह्य गिरिसङ्काशं प्रासादं हरियूथपः ।",
     "बभौ स सुमहातेजाः प्रतिसूर्य इवोदितः ॥ ४ ॥"
    ],
    "d": [
-    "आरुह्य गिरिसंकाशं",
+    "आरुह्य गिरिसङ्काशं",
     "प्रासादं हरियूथपः ।",
     "बभौ स सुमहातेजाः",
     "प्रतिसूर्य इवोदितः ॥"
    ],
    "e": [
-    "āruhya girisaṃkāśaṃ",
+    "āruhya girisaṅkāśaṃ",
     "prāsādaṃ hariyūthapaḥ |",
     "babhau sa sumahātejāḥ",
     "pratisūrya ivoditaḥ ||"
    ],
    "s": [
-    "आरुह्य गिरि-संकाशम् प्रासादम् हरि-यूथपः ।",
+    "आरुह्य गिरि-सङ्काशम् प्रासादम् हरि-यूथपः ।",
     "बभौ सः सु-महा-तेजाः प्रतिसूर्यः इव उदितः ॥"
    ],
    "me": "Having climbed that mountain-like palace, the monkey chief, of great splendour, shone like a second sun newly risen.",
@@ -102,23 +102,23 @@
   },
   {
    "o": [
-    "संप्रधृष्य च दुर्धर्षश्चैत्यप्रासादमुन्नतम् ।",
-    "हनूमान् प्रज्वलँल्लक्ष्म्या पारियात्रोपमोऽभवत् ॥ ५ ॥"
+    "सम्प्रधृष्य तु दुर्धर्षश्चैत्यप्रासादमुन्नतम् ।",
+    "हनूमान् प्रज्वलन् लक्ष्म्या पारियात्रोपमोऽभवत् ॥ ५ ॥"
    ],
    "d": [
-    "संप्रधृष्य च दुर्धर्षश्",
+    "सम्प्रधृष्य तु दुर्धर्षश्",
     "चैत्यप्रासाद मुन्नतम् ।",
-    "हनूमान् प्रज्वलँल् लक्ष्म्या",
+    "हनूमान् प्रज्वलन् लक्ष्म्या",
     "पारियात्रोपमोऽभवत् ॥"
    ],
    "e": [
-    "saṃpradhṛṣya ca durdharṣaś",
+    "sampradhṛṣya tu durdharṣaś",
     "caityaprāsāda munnatam |",
-    "hanūmān prajvalam̐l lakṣmyā",
+    "hanūmān prajvalan lakṣmyā",
     "pāriyātropamo'bhavat ||"
    ],
    "s": [
-    "संप्रधृष्य च दुर्धर्षः चैत्य-प्रासादम् उन्नतम् ।",
+    "सम्प्रधृष्य तु दुर्धर्षः चैत्य-प्रासादम् उन्नतम् ।",
     "हनूमान् प्रज्वलन् लक्ष्म्या पारियात्र-उपमः अभवत् ॥"
    ],
    "me": "Overpowering the lofty temple-palace, the unassailable Hanuman, blazing with splendour, became like the Pariyatra mountain.",
@@ -126,27 +126,27 @@
   },
   {
    "o": [
-    "स भूत्वा तु महाकायो हनूमान् मारुतात्मजः ।",
+    "स भूत्वा सुमहाकायः प्रभावान् मारुतात्मजः ।",
     "धृष्टमास्फोटयामास लङ्कां शब्देन पूरयन् ॥ ६ ॥"
    ],
    "d": [
-    "स भूत्वा तु महाकायो",
-    "हनूमान् मारुतात्मजः ।",
+    "स भूत्वा सुमहाकायः",
+    "प्रभावान् मारुतात्मजः ।",
     "धृष्ट मास्फोटयामास",
     "लङ्कां शब्देन पूरयन् ॥"
    ],
    "e": [
-    "sa bhūtvā tu mahākāyo",
-    "hanūmān mārutātmajaḥ |",
+    "sa bhūtvā sumahākāyaḥ",
+    "prabhāvān mārutātmajaḥ |",
     "dhṛṣṭa māsphoṭayāmāsa",
     "laṅkāṃ śabdena pūrayan ||"
    ],
    "s": [
-    "सः भूत्वा तु महा-कायः हनूमान् मारुत-आत्मजः ।",
+    "सः भूत्वा सु-महा-कायः प्रभावान् मारुत-आत्मजः ।",
     "धृष्टम् आस्फोटयामास लङ्काम् शब्देन पूरयन् ॥"
    ],
-   "me": "Growing huge in body, Hanuman, son of the Wind, boldly slapped his arms, filling Lanka with the sound.",
-   "mk": "ಭಾರಿ ದೇಹವನ್ನು ತಾಳಿ ವಾಯುಪುತ್ರ ಹನುಮಂತನು ಧೈರ್ಯದಿಂದ ತೋಳುಗಳನ್ನು ತಟ್ಟಿ, ಆ ಶಬ್ದದಿಂದ ಲಂಕೆಯನ್ನು ತುಂಬಿದನು."
+   "me": "Growing enormous in body, the mighty son of the Wind boldly slapped his arms, filling Lanka with the sound.",
+   "mk": "ಅತಿ ದೊಡ್ಡ ದೇಹವನ್ನು ತಾಳಿ ಪ್ರಭಾವಶಾಲಿಯಾದ ವಾಯುಪುತ್ರನು ಧೈರ್ಯದಿಂದ ತೋಳುಗಳನ್ನು ತಟ್ಟಿ, ಆ ಶಬ್ದದಿಂದ ಲಂಕೆಯನ್ನು ತುಂಬಿದನು."
   },
   {
    "o": [
@@ -199,23 +199,23 @@
   {
    "o": [
     "दासोऽहं कोसलेन्द्रस्य रामस्याक्लिष्टकर्मणः ।",
-    "हनुमान् शत्रुसैन्यानां निहन्ता मारुतात्मजः ॥ ९ ॥"
+    "हनूमान् शत्रुसैन्यानां निहन्ता मारुतात्मजः ॥ ९ ॥"
    ],
    "d": [
     "दासोऽहं कोसलेन्द्रस्य",
     "रामस्याक्लिष्टकर्मणः ।",
-    "हनुमान् शत्रुसैन्यानां",
+    "हनूमान् शत्रुसैन्यानां",
     "निहन्ता मारुतात्मजः ॥"
    ],
    "e": [
     "dāso'haṃ kosalendrasya",
     "rāmasyākliṣṭakarmaṇaḥ |",
-    "hanumān śatrusainyānāṃ",
+    "hanūmān śatrusainyānāṃ",
     "nihantā mārutātmajaḥ ||"
    ],
    "s": [
     "दासः अहम् कोसल-इन्द्रस्य रामस्य अक्लिष्ट-कर्मणः ।",
-    "हनुमान् शत्रु-सैन्यानाम् निहन्ता मारुत-आत्मजः ॥"
+    "हनूमान् शत्रु-सैन्यानाम् निहन्ता मारुत-आत्मजः ॥"
    ],
    "me": "I am the servant of Rama, lord of Kosala, who achieves his deeds without strain. I am Hanuman, son of the Wind, slayer of enemy armies.",
    "mk": "ಶ್ರಮವಿಲ್ಲದೆ ಮಹಾಕಾರ್ಯಗಳನ್ನು ಸಾಧಿಸುವ ಕೋಸಲೇಂದ್ರ ರಾಮನ ದಾಸನು ನಾನು. ಶತ್ರುಸೈನ್ಯಗಳನ್ನು ಸಂಹರಿಸುವ ವಾಯುಪುತ್ರ ಹನುಮಂತನು ನಾನು."
@@ -223,98 +223,98 @@
   {
    "o": [
     "न रावणसहस्रं मे युद्धे प्रतिबलं भवेत् ।",
-    "शिलाभिस्तु प्रहरतः पादपैश्च सहस्रशः ॥ १० ॥"
+    "शिलाभिश्च प्रहरतः पादपैश्च सहस्रशः ॥ १० ॥"
    ],
    "d": [
     "न रावणसहस्रं मे",
     "युद्धे प्रतिबलं भवेत् ।",
-    "शिलाभिस् तु प्रहरतः",
+    "शिलाभिश् च प्रहरतः",
     "पादपैश् च सहस्रशः ॥"
    ],
    "e": [
     "na rāvaṇasahasraṃ me",
     "yuddhe pratibalaṃ bhavet |",
-    "śilābhis tu praharataḥ",
+    "śilābhiś ca praharataḥ",
     "pādapaiś ca sahasraśaḥ ||"
    ],
    "s": [
     "न रावण-सहस्रम् मे युद्धे प्रतिबलम् भवेत् ।",
-    "शिलाभिः तु प्रहरतः पादपैः च सहस्रशः ॥"
+    "शिलाभिः च प्रहरतः पादपैः च सहस्रशः ॥"
    ],
    "me": "Not even a thousand Ravanas could match me in battle, when I strike with rocks and trees by the thousand.",
    "mk": "ಸಾವಿರಾರು ಬಂಡೆಗಳಿಂದಲೂ ಮರಗಳಿಂದಲೂ ನಾನು ಹೊಡೆಯುವಾಗ ಸಾವಿರ ರಾವಣರೂ ಯುದ್ಧದಲ್ಲಿ ನನಗೆ ಸಮರಾಗಲಾರರು."
   },
   {
    "o": [
-    "अर्दयित्वा पुरीं लङ्कामभिवाद्य च मैथिलीम् ।",
+    "धर्षयित्वा पुरीं लङ्कामभिवाद्य च मैथिलीम् ।",
     "समृद्धार्थो गमिष्यामि मिषतां सर्वरक्षसाम् ॥ ११ ॥"
    ],
    "d": [
-    "अर्दयित्वा पुरीं लङ्का",
+    "धर्षयित्वा पुरीं लङ्का",
     "मभिवाद्य च मैथिलीम् ।",
     "समृद्धार्थो गमिष्यामि",
     "मिषतां सर्वरक्षसाम् ॥"
    ],
    "e": [
-    "ardayitvā purīṃ laṅkā",
+    "dharṣayitvā purīṃ laṅkā",
     "mabhivādya ca maithilīm |",
     "samṛddhārtho gamiṣyāmi",
     "miṣatāṃ sarvarakṣasām ||"
    ],
    "s": [
-    "अर्दयित्वा पुरीम् लङ्काम् अभिवाद्य च मैथिलीम् ।",
+    "धर्षयित्वा पुरीम् लङ्काम् अभिवाद्य च मैथिलीम् ।",
     "समृद्ध-अर्थः गमिष्यामि मिषताम् सर्व-रक्षसाम् ॥"
    ],
-   "me": "Having crushed the city of Lanka and saluted Maithili, I shall go, my purpose fulfilled, while all the rakshasas look on.",
-   "mk": "ಲಂಕಾನಗರವನ್ನು ಧ್ವಂಸಮಾಡಿ, ಮೈಥಿಲಿಗೆ ನಮಸ್ಕರಿಸಿ, ಎಲ್ಲ ರಾಕ್ಷಸರೂ ನೋಡುತ್ತಿರುವಂತೆಯೇ ಕಾರ್ಯಸಿದ್ಧಿ ಪಡೆದು ನಾನು ಹಿಂದಿರುಗುವೆನು."
+   "me": "Having overpowered the city of Lanka and saluted Maithili, I shall go, my purpose fulfilled, while all the rakshasas look on.",
+   "mk": "ಲಂಕಾನಗರವನ್ನು ಸೋಲಿಸಿ, ಮೈಥಿಲಿಗೆ ನಮಸ್ಕರಿಸಿ, ಎಲ್ಲ ರಾಕ್ಷಸರೂ ನೋಡುತ್ತಿರುವಂತೆಯೇ ಕಾರ್ಯಸಿದ್ಧಿ ಪಡೆದು ನಾನು ಹಿಂದಿರುಗುವೆನು."
   },
   {
    "o": [
-    "एवमुक्त्वा विमानस्थश्चैत्यस्थान् हरिपुंगवः ।",
-    "ननाद भीमनिर्ह्रादो रक्षसां जनयन् भयम् ॥ १२ ॥"
+    "एवमुक्त्वा महाकायश्चैत्यस्थो हरियूथपः ।",
+    "ननाद भीमनिर्ह्लादो रक्षसां जनयन् भयम् ॥ १२ ॥"
    ],
    "d": [
-    "एव मुक्त्वा विमानस्थश्",
-    "चैत्यस्थान् हरिपुंगवः ।",
-    "ननाद भीमनिर्ह्रादो",
+    "एव मुक्त्वा महाकायश्",
+    "चैत्यस्थो हरियूथपः ।",
+    "ननाद भीमनिर्ह्लादो",
     "रक्षसां जनयन् भयम् ॥"
    ],
    "e": [
-    "eva muktvā vimānasthaś",
-    "caityasthān haripuṃgavaḥ |",
-    "nanāda bhīmanirhrādo",
+    "eva muktvā mahākāyaś",
+    "caityastho hariyūthapaḥ |",
+    "nanāda bhīmanirhlādo",
     "rakṣasāṃ janayan bhayam ||"
    ],
    "s": [
-    "एवम् उक्त्वा विमान-स्थः चैत्य-स्थान् हरि-पुंगवः ।",
-    "ननाद भीम-निर्ह्रादः रक्षसाम् जनयन् भयम् ॥"
+    "एवम् उक्त्वा महा-कायः चैत्य-स्थः हरि-यूथपः ।",
+    "ननाद भीम-निर्ह्लादः रक्षसाम् जनयन् भयम् ॥"
    ],
-   "me": "Having said this, the foremost of monkeys, standing on the palace tower, roared at the temple guards with a terrible roar, striking fear into the rakshasas.",
-   "mk": "ಹೀಗೆ ಹೇಳಿ, ಪ್ರಾಸಾದದ ಮೇಲೆ ನಿಂತ ಕಪಿಶ್ರೇಷ್ಠನು ಚೈತ್ಯದಲ್ಲಿದ್ದವರನ್ನು ಕುರಿತು ಭಯಂಕರ ಧ್ವನಿಯಿಂದ ಗರ್ಜಿಸಿ ರಾಕ್ಷಸರಲ್ಲಿ ಭಯವನ್ನು ಹುಟ್ಟಿಸಿದನು."
+   "me": "Having said this, the huge monkey chief, standing on the temple, roared with a terrible roar, striking fear into the rakshasas.",
+   "mk": "ಹೀಗೆ ಹೇಳಿ, ಚೈತ್ಯದ ಮೇಲೆ ನಿಂತ ಭಾರಿ ದೇಹದ ಕಪಿನಾಯಕನು ಭಯಂಕರ ಧ್ವನಿಯಿಂದ ಗರ್ಜಿಸಿ ರಾಕ್ಷಸರಲ್ಲಿ ಭಯವನ್ನು ಹುಟ್ಟಿಸಿದನು."
   },
   {
    "o": [
-    "तेन शब्देन महता चैत्यपालाः शतं ययुः ।",
+    "तेन नादेन महता चैत्यपालाः शतं ययुः ।",
     "गृहीत्वा विविधानस्त्रान् प्रासान् खड्गान् परश्वधान् ॥ १३ ॥"
    ],
    "d": [
-    "तेन शब्देन महता",
+    "तेन नादेन महता",
     "चैत्यपालाः शतं ययुः ।",
     "गृहीत्वा विविधा नस्त्रान्",
     "प्रासान् खड्गान् परश्वधान् ॥"
    ],
    "e": [
-    "tena śabdena mahatā",
+    "tena nādena mahatā",
     "caityapālāḥ śataṃ yayuḥ |",
     "gṛhītvā vividhā nastrān",
     "prāsān khaḍgān paraśvadhān ||"
    ],
    "s": [
-    "तेन शब्देन महता चैत्य-पालाः शतम् ययुः ।",
+    "तेन नादेन महता चैत्य-पालाः शतम् ययुः ।",
     "गृहीत्वा विविधान् अस्त्रान् प्रासान् खड्गान् परश्वधान् ॥"
    ],
-   "me": "At that great sound a hundred temple guards came on, taking up weapons of many kinds: darts, swords and axes.",
-   "mk": "ಆ ಮಹಾಶಬ್ದಕ್ಕೆ ನೂರು ಮಂದಿ ಚೈತ್ಯಪಾಲಕರು ಪ್ರಾಸ, ಖಡ್ಗ, ಕೊಡಲಿ ಮೊದಲಾದ ನಾನಾ ಬಗೆಯ ಆಯುಧಗಳನ್ನು ಹಿಡಿದು ಬಂದರು."
+   "me": "At that great roar a hundred temple guards came on, taking up weapons of many kinds: darts, swords and axes.",
+   "mk": "ಆ ಮಹಾಗರ್ಜನೆಗೆ ನೂರು ಮಂದಿ ಚೈತ್ಯಪಾಲಕರು ಪ್ರಾಸ, ಖಡ್ಗ, ಕೊಡಲಿ ಮೊದಲಾದ ನಾನಾ ಬಗೆಯ ಆಯುಧಗಳನ್ನು ಹಿಡಿದು ಬಂದರು."
   },
   {
    "o": [
@@ -342,27 +342,27 @@
   },
   {
    "o": [
-    "आजघ्नुर्वानरश्रेष्ठं शरैश्चादित्यसंनिभैः ।",
+    "आजग्मुर्वानरश्रेष्ठं बाणैश्चादित्यसन्निभैः ।",
     "आवर्त इव गङ्गायास्तोयस्य विपुलो महान् ॥ १५ ॥"
    ],
    "d": [
-    "आजघ्नुर् वानरश्रेष्ठं",
-    "शरैश् चादित्यसंनिभैः ।",
+    "आजग्मुर् वानरश्रेष्ठं",
+    "बाणैश् चादित्यसन्निभैः ।",
     "आवर्त इव गङ्गायास्",
     "तोयस्य विपुलो महान् ॥"
    ],
    "e": [
-    "ājaghnur vānaraśreṣṭhaṃ",
-    "śaraiś cādityasaṃnibhaiḥ |",
+    "ājagmur vānaraśreṣṭhaṃ",
+    "bāṇaiś cādityasannibhaiḥ |",
     "āvarta iva gaṅgāyās",
     "toyasya vipulo mahān ||"
    ],
    "s": [
-    "आजघ्नुः वानर-श्रेष्ठम् शरैः च आदित्य-संनिभैः ।",
+    "आजग्मुः वानर-श्रेष्ठम् बाणैः च आदित्य-सन्निभैः ।",
     "आवर्तः इव गङ्गायाः तोयस्य विपुलः महान् ॥"
    ],
-   "me": "and with arrows bright as the sun they struck that best of monkeys. Like a vast, wide whirlpool in the waters of the Ganga,",
-   "mk": "ಸೂರ್ಯನಂತೆ ಹೊಳೆಯುವ ಬಾಣಗಳಿಂದಲೂ ಅವರು ಆ ವಾನರಶ್ರೇಷ್ಠನನ್ನು ಹೊಡೆದರು. ಗಂಗೆಯ ನೀರಿನಲ್ಲಿನ ವಿಶಾಲವಾದ ದೊಡ್ಡ ಸುಳಿಯಂತೆ"
+   "me": "and with arrows bright as the sun they came at that best of monkeys. Like a vast, wide whirlpool in the waters of the Ganga,",
+   "mk": "ಸೂರ್ಯನಂತೆ ಹೊಳೆಯುವ ಬಾಣಗಳನ್ನೂ ಹಿಡಿದು ಅವರು ಆ ವಾನರಶ್ರೇಷ್ಠನ ಮೇಲೆ ಎರಗಿದರು. ಗಂಗೆಯ ನೀರಿನಲ್ಲಿನ ವಿಶಾಲವಾದ ದೊಡ್ಡ ಸುಳಿಯಂತೆ"
   },
   {
    "o": [
@@ -510,18 +510,18 @@
   },
   {
    "o": [
-    "दशनागबलाः केचित् केचिद्दशगुणोत्तराः ।",
+    "दशनागबलाः केचित् केचिद् दशगुणोत्तराः ।",
     "केचिन्नागसहस्रस्य बभूवुस्तुल्यविक्रमाः ॥ २२ ॥"
    ],
    "d": [
     "दशनागबलाः केचित्",
-    "केचि द्दशगुणोत्तराः ।",
+    "केचिद् दशगुणोत्तराः ।",
     "केचि न्नागसहस्रस्य",
     "बभूवुस् तुल्यविक्रमाः ॥"
    ],
    "e": [
     "daśanāgabalāḥ kecit",
-    "keci ddaśaguṇottarāḥ |",
+    "kecid daśaguṇottarāḥ |",
     "keci nnāgasahasrasya",
     "babhūvus tulyavikramāḥ ||"
    ],
@@ -534,48 +534,48 @@
   },
   {
    "o": [
-    "सन्ति चौघबलाः केचित् केचिद्वायुबलोपमाः ।",
-    "अप्रमेयबलाश्चान्ये तत्रासन् हरियूथपाः ॥ २३ ॥"
+    "सन्ति चौघबलाः केचित् सन्ति वायुबलोपमाः ।",
+    "अप्रमेयबलाः केचित् तत्रासन् हरियूथपाः ॥ २३ ॥"
    ],
    "d": [
     "सन्ति चौघबलाः केचित्",
-    "केचि द्वायुबलोपमाः ।",
-    "अप्रमेयबलाश् चान्ये",
+    "सन्ति वायुबलोपमाः ।",
+    "अप्रमेयबलाः केचित्",
     "तत्रासन् हरियूथपाः ॥"
    ],
    "e": [
     "santi caughabalāḥ kecit",
-    "keci dvāyubalopamāḥ |",
-    "aprameyabalāś cānye",
+    "santi vāyubalopamāḥ |",
+    "aprameyabalāḥ kecit",
     "tatrāsan hariyūthapāḥ ||"
    ],
    "s": [
-    "सन्ति च ओघ-बलाः केचित् केचित् वायु-बल-उपमाः ।",
-    "अप्रमेय-बलाः च अन्ये तत्र आसन् हरि-यूथपाः ॥"
+    "सन्ति च ओघ-बलाः केचित् सन्ति वायु-बल-उपमाः ।",
+    "अप्रमेय-बलाः केचित् तत्र आसन् हरि-यूथपाः ॥"
    ],
-   "me": "Some have the strength of a flood, some strength like the wind's; and among them are other monkey chiefs of boundless strength.",
-   "mk": "ಕೆಲವರಿಗೆ ಪ್ರವಾಹದಷ್ಟು ಬಲವಿದೆ, ಕೆಲವರು ವಾಯುವಿನಂತಹ ಬಲವುಳ್ಳವರು; ಅಪಾರ ಬಲವುಳ್ಳ ಇತರ ಕಪಿನಾಯಕರೂ ಅವರಲ್ಲಿದ್ದಾರೆ."
+   "me": "There are some with the strength of a flood, and some with strength like the wind's; and some of the monkey chiefs there are of boundless strength.",
+   "mk": "ಕೆಲವರಿಗೆ ಪ್ರವಾಹದಷ್ಟು ಬಲವಿದೆ, ಕೆಲವರು ವಾಯುವಿನಂತಹ ಬಲವುಳ್ಳವರು; ಅಲ್ಲಿನ ಕೆಲವು ಕಪಿನಾಯಕರು ಅಪಾರ ಬಲವುಳ್ಳವರು."
   },
   {
    "o": [
     "ईदृग्विधैस्तु हरिभिर्वृतो दन्तनखायुधैः ।",
-    "शतैः शतसहस्रैश्च कोटीभिरयुतैरपि ॥ २४ ॥"
+    "शतैः शतसहस्रैश्च कोटिभिश्चायुतैरपि ॥ २४ ॥"
    ],
    "d": [
     "ईदृग्विधैस् तु हरिभिर्",
     "वृतो दन्तनखायुधैः ।",
     "शतैः शतसहस्रैश् च",
-    "कोटीभि रयुतै रपि ॥"
+    "कोटिभिश् चायुतै रपि ॥"
    ],
    "e": [
     "īdṛgvidhais tu haribhir",
     "vṛto dantanakhāyudhaiḥ |",
     "śataiḥ śatasahasraiś ca",
-    "koṭībhi rayutai rapi ||"
+    "koṭibhiś cāyutai rapi ||"
    ],
    "s": [
     "ईदृग्-विधैः तु हरिभिः वृतः दन्त-नख-आयुधैः ।",
-    "शतैः शत-सहस्रैः च कोटीभिः अयुतैः अपि ॥"
+    "शतैः शत-सहस्रैः च कोटिभिः च अयुतैः अपि ॥"
    ],
    "me": "Surrounded by such monkeys, whose weapons are teeth and claws, by hundreds and hundreds of thousands, by tens of thousands and by crores,",
    "mk": "ಹಲ್ಲು ಉಗುರುಗಳನ್ನೇ ಆಯುಧಗಳನ್ನಾಗಿ ಹೊಂದಿರುವ ಇಂತಹ ನೂರಾರು, ಲಕ್ಷಾಂತರ, ಹತ್ತು ಸಾವಿರಾರು, ಕೋಟ್ಯಂತರ ಕಪಿಗಳಿಂದ ಸುತ್ತುವರಿದು"
@@ -584,14 +584,14 @@
    "o": [
     "आगमिष्यति सुग्रीवः सर्वेषां वो निषूदनः ।",
     "नेयमस्ति पुरी लङ्का न यूयं न च रावणः ।",
-    "यस्मादिक्ष्वाकुनाथेन बद्धं वैरं महात्मना ॥ २५ ॥"
+    "यस्य त्विक्ष्वाकुवीरेण बद्धं वैरं महात्मना ॥ २५ ॥"
    ],
    "d": [
     "आगमिष्यति सुग्रीवः",
     "सर्वेषां वो निषूदनः ।",
     "नेय मस्ति पुरी लङ्का",
     "न यूयं न च रावणः ।",
-    "यस्मा दिक्ष्वाकुनाथेन",
+    "यस्य त्विक्ष्वाकुवीरेण",
     "बद्धं वैरं महात्मना ॥"
    ],
    "e": [
@@ -599,16 +599,16 @@
     "sarveṣāṃ vo niṣūdanaḥ |",
     "neya masti purī laṅkā",
     "na yūyaṃ na ca rāvaṇaḥ |",
-    "yasmā dikṣvākunāthena",
+    "yasya tvikṣvākuvīreṇa",
     "baddhaṃ vairaṃ mahātmanā ||"
    ],
    "s": [
     "आगमिष्यति सुग्रीवः सर्वेषाम् वः निषूदनः ।",
     "न इयम् अस्ति पुरी लङ्का न यूयम् न च रावणः ।",
-    "यस्मात् इक्ष्वाकु-नाथेन बद्धम् वैरम् महात्मना ॥"
+    "यस्य तु इक्ष्वाकु-वीरेण बद्धम् वैरम् महात्मना ॥"
    ],
-   "me": "Sugriva will come, the destroyer of you all. Neither this city of Lanka will remain, nor you, nor Ravana, since you have bound yourselves in enmity with the great-souled lord of the Ikshvakus.",
-   "mk": "ನಿಮ್ಮೆಲ್ಲರನ್ನೂ ಸಂಹರಿಸುವ ಸುಗ್ರೀವನು ಬರುವನು. ಮಹಾತ್ಮನಾದ ಇಕ್ಷ್ವಾಕುನಾಥನೊಡನೆ ವೈರ ಕಟ್ಟಿಕೊಂಡಿರುವುದರಿಂದ ಈ ಲಂಕಾನಗರವೂ ಉಳಿಯದು, ನೀವೂ ಉಳಿಯುವುದಿಲ್ಲ, ರಾವಣನೂ ಉಳಿಯುವುದಿಲ್ಲ."
+   "me": "Sugriva will come, the destroyer of you all. Neither this city of Lanka will remain, nor you, nor Ravana, with whom the great-souled hero of the Ikshvakus has bound himself in enmity.",
+   "mk": "ನಿಮ್ಮೆಲ್ಲರನ್ನೂ ಸಂಹರಿಸುವ ಸುಗ್ರೀವನು ಬರುವನು. ಮಹಾತ್ಮನಾದ ಇಕ್ಷ್ವಾಕುವೀರನು ಯಾರೊಡನೆ ವೈರ ಕಟ್ಟಿಕೊಂಡಿರುವನೋ ಆ ರಾವಣನೂ ಉಳಿಯುವುದಿಲ್ಲ, ಈ ಲಂಕಾನಗರವೂ ಉಳಿಯದು, ನೀವೂ ಉಳಿಯುವುದಿಲ್ಲ."
   }
  ],
  "total": 25

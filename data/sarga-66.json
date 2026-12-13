@@ -1,32 +1,33 @@
 {
  "n": 66,
  "name": "सर्गः ६६",
- "source": "https://www.valmikiramayan.net/utf8/sundara/sarga66/sundarasans66.htm (split-word form there; continuous text rebuilt; typing slips corrected, see progress.md)",
+ "source": "https://www.prapatti.com/slokas/sanskrit/Raamaayanam/sundarakaandam.pdf (Sunder Kidambi), pages 339–340",
  "complete": true,
+ "total": 15,
  "verses": [
   {
    "o": [
     "एवमुक्तो हनुमता रामो दशरथात्मजः ।",
-    "तं मणिं हृदये कृत्वा प्ररुरोद सलक्ष्मणः ॥ १ ॥"
+    "तं मणिं हृदये कृत्वा रुरोद सहलक्ष्मणः ॥ १ ॥"
    ],
    "d": [
     "एव मुक्तो हनुमता",
     "रामो दशरथात्मजः ।",
     "तं मणिं हृदये कृत्वा",
-    "प्ररुरोद सलक्ष्मणः ॥"
+    "रुरोद सहलक्ष्मणः ॥"
    ],
    "e": [
     "eva mukto hanumatā",
     "rāmo daśarathātmajaḥ |",
     "taṃ maṇiṃ hṛdaye kṛtvā",
-    "praruroda salakṣmaṇaḥ ||"
+    "ruroda sahalakṣmaṇaḥ ||"
    ],
    "s": [
     "एवम् उक्तः हनुमता रामः दशरथ-आत्मजः ।",
-    "तम् मणिम् हृदये कृत्वा प्ररुरोद स-लक्ष्मणः ॥"
+    "तम् मणिम् हृदये कृत्वा रुरोद सह-लक्ष्मणः ॥"
    ],
-   "me": "Thus addressed by Hanuman, Rama, son of Dasharatha, pressed the jewel to his heart and wept aloud, and Lakshmana with him.",
-   "mk": "ಹನುಮಂತನು ಹೀಗೆ ಹೇಳಲು, ದಶರಥನ ಮಗನಾದ ರಾಮನು ಆ ಮಣಿಯನ್ನು ಎದೆಗೆ ಒತ್ತಿಕೊಂಡು ಲಕ್ಷ್ಮಣನೊಡನೆ ಜೋರಾಗಿ ಅತ್ತನು."
+   "me": "Thus addressed by Hanuman, Rama, son of Dasharatha, pressed the jewel to his heart and wept, and Lakshmana with him.",
+   "mk": "ಹನುಮಂತನು ಹೀಗೆ ಹೇಳಲು, ದಶರಥನ ಮಗನಾದ ರಾಮನು ಆ ಮಣಿಯನ್ನು ಎದೆಗೆ ಒತ್ತಿಕೊಂಡು ಲಕ್ಷ್ಮಣನೊಡನೆ ಅತ್ತನು."
   },
   {
    "o": [
@@ -54,27 +55,27 @@
   },
   {
    "o": [
-    "यथैव धेनुः स्रवति स्नेहाद्वत्सस्य वत्सला ।",
-    "तथा ममापि हृदयं मणिरत्नस्य दर्शनात् ॥ ३ ॥"
+    "यथैव धेनुः स्रवति स्नेहाद् वत्सस्य वत्सला ।",
+    "तथा ममापि हृदयं मणिश्रेष्ठस्य दर्शनात् ॥ ३ ॥"
    ],
    "d": [
     "यथैव धेनुः स्रवति",
-    "स्नेहा द्वत्सस्य वत्सला ।",
+    "स्नेहाद् वत्सस्य वत्सला ।",
     "तथा ममापि हृदयं",
-    "मणिरत्नस्य दर्शनात् ॥"
+    "मणिश्रेष्ठस्य दर्शनात् ॥"
    ],
    "e": [
     "yathaiva dhenuḥ sravati",
-    "snehā dvatsasya vatsalā |",
+    "snehād vatsasya vatsalā |",
     "tathā mamāpi hṛdayaṃ",
-    "maṇiratnasya darśanāt ||"
+    "maṇiśreṣṭhasya darśanāt ||"
    ],
    "s": [
     "यथा एव धेनुः स्रवति स्नेहात् वत्सस्य वत्सला ।",
-    "तथा मम अपि हृदयम् मणि-रत्नस्य दर्शनात् ॥"
+    "तथा मम अपि हृदयम् मणि-श्रेष्ठस्य दर्शनात् ॥"
    ],
-   "me": "'Just as a loving cow lets her milk flow out of fondness for her calf, so too my heart melts at the sight of this precious jewel.",
-   "mk": "'ಕರುವಿನ ಮೇಲಿನ ಪ್ರೀತಿಯಿಂದ ವಾತ್ಸಲ್ಯವುಳ್ಳ ಹಸು ಹಾಲು ಸುರಿಸುವಂತೆ, ಈ ರತ್ನಮಣಿಯನ್ನು ಕಂಡು ನನ್ನ ಹೃದಯವೂ ಕರಗುತ್ತಿದೆ."
+   "me": "'Just as a loving cow lets her milk flow out of fondness for her calf, so too my heart melts at the sight of this finest of jewels.",
+   "mk": "'ಕರುವಿನ ಮೇಲಿನ ಪ್ರೀತಿಯಿಂದ ವಾತ್ಸಲ್ಯವುಳ್ಳ ಹಸು ಹಾಲು ಸುರಿಸುವಂತೆ, ಈ ಶ್ರೇಷ್ಠ ಮಣಿಯನ್ನು ಕಂಡು ನನ್ನ ಹೃದಯವೂ ಕರಗುತ್ತಿದೆ."
   },
   {
    "o": [
@@ -151,23 +152,23 @@
   {
    "o": [
     "अयं हि शोभते तस्याः प्रियाया मूर्ध्नि मे मणिः ।",
-    "अस्याद्य दर्शनेनाहं प्राप्तां तामिव चिन्तये ॥ ७ ॥"
+    "अद्यास्य दर्शनेनाहं प्राप्तां तामिव चिन्तये ॥ ७ ॥"
    ],
    "d": [
     "अयं हि शोभते तस्याः",
     "प्रियाया मूर्ध्नि मे मणिः ।",
-    "अस्याद्य दर्शनेनाहं",
+    "अद्यास्य दर्शनेनाहं",
     "प्राप्तां ता मिव चिन्तये ॥"
    ],
    "e": [
     "ayaṃ hi śobhate tasyāḥ",
     "priyāyā mūrdhni me maṇiḥ |",
-    "asyādya darśanenāhaṃ",
+    "adyāsya darśanenāhaṃ",
     "prāptāṃ tā miva cintaye ||"
    ],
    "s": [
     "अयम् हि शोभते तस्याः प्रियायाः मूर्ध्नि मे मणिः ।",
-    "अस्य अद्य दर्शनेन अहम् प्राप्ताम् ताम् इव चिन्तये ॥"
+    "अद्य अस्य दर्शनेन अहम् प्राप्ताम् ताम् इव चिन्तये ॥"
    ],
    "me": "This jewel used to shine on the head of my beloved. Seeing it now, I feel as if I have found her again.",
    "mk": "ಈ ಮಣಿ ನನ್ನ ಪ್ರಿಯೆಯ ತಲೆಯಲ್ಲಿ ಶೋಭಿಸುತ್ತಿತ್ತು. ಇಂದು ಇದನ್ನು ನೋಡಿ ಅವಳನ್ನೇ ಪಡೆದಂತೆ ನನಗೆ ಅನಿಸುತ್ತಿದೆ."
@@ -175,74 +176,74 @@
   {
    "o": [
     "किमाह सीता वैदेही ब्रूहि सौम्य पुनः पुनः ।",
-    "पिपासुमिव तोयेन सिञ्चन्ती वाक्यवारिणा ॥ ८ ॥"
+    "परासुमिव तोयेन सिञ्चन्ती वाक्यवारिणा ॥ ८ ॥"
    ],
    "d": [
     "कि माह सीता वैदेही",
     "ब्रूहि सौम्य पुनः पुनः ।",
-    "पिपासु मिव तोयेन",
+    "परासु मिव तोयेन",
     "सिञ्चन्ती वाक्यवारिणा ॥"
    ],
    "e": [
     "ki māha sītā vaidehī",
     "brūhi saumya punaḥ punaḥ |",
-    "pipāsu miva toyena",
+    "parāsu miva toyena",
     "siñcantī vākyavāriṇā ||"
    ],
    "s": [
     "किम् आह सीता वैदेही ब्रूहि सौम्य पुनः पुनः ।",
-    "पिपासुम् इव तोयेन सिञ्चन्ती वाक्य-वारिणा ॥"
+    "परासुम् इव तोयेन सिञ्चन्ती वाक्य-वारिणा ॥"
    ],
-   "me": "What did Sita of Videha say? Tell me again and again, gentle friend. She sprinkles me with the water of her words, as one revives a thirsty man with water.",
-   "mk": "ವೈದೇಹಿ ಸೀತೆ ಏನು ಹೇಳಿದಳು? ಸೌಮ್ಯನೇ, ಮತ್ತೆ ಮತ್ತೆ ಹೇಳು. ಬಾಯಾರಿದವನಿಗೆ ನೀರು ಚಿಮುಕಿಸುವಂತೆ ಅವಳು ತನ್ನ ಮಾತಿನ ನೀರಿನಿಂದ ನನ್ನನ್ನು ತಣಿಸುತ್ತಿದ್ದಾಳೆ."
+   "me": "What did Sita of Videha say? Tell me again and again, gentle friend. She sprinkles me with the water of her words, as one revives a man near death with water.",
+   "mk": "ವೈದೇಹಿ ಸೀತೆ ಏನು ಹೇಳಿದಳು? ಸೌಮ್ಯನೇ, ಮತ್ತೆ ಮತ್ತೆ ಹೇಳು. ಸಾಯುತ್ತಿರುವವನಿಗೆ ನೀರು ಚಿಮುಕಿಸಿ ಎಚ್ಚರಿಸುವಂತೆ ಅವಳು ತನ್ನ ಮಾತಿನ ನೀರಿನಿಂದ ನನ್ನನ್ನು ಬದುಕಿಸುತ್ತಿದ್ದಾಳೆ."
   },
   {
    "o": [
     "इतस्तु किं दुःखतरं यदिमं वारिसम्भवम् ।",
-    "मणिं पश्यामि सौमित्रे वैदेहीमागतं विना ॥ ९ ॥"
+    "मणिं पश्यामि सौमित्रे वैदेहीमागतां विना ॥ ९ ॥"
    ],
    "d": [
     "इतस् तु किं दुःखतरं",
     "य दिमं वारिसम्भवम् ।",
     "मणिं पश्यामि सौमित्रे",
-    "वैदेही मागतं विना ॥"
+    "वैदेही मागतां विना ॥"
    ],
    "e": [
     "itas tu kiṃ duḥkhataraṃ",
     "ya dimaṃ vārisambhavam |",
     "maṇiṃ paśyāmi saumitre",
-    "vaidehī māgataṃ vinā ||"
+    "vaidehī māgatāṃ vinā ||"
    ],
    "s": [
     "इतः तु किम् दुःखतरम् यत् इमम् वारि-सम्भवम् ।",
-    "मणिम् पश्यामि सौमित्रे वैदेहीम् आगतम् विना ॥"
+    "मणिम् पश्यामि सौमित्रे वैदेहीम् आगताम् विना ॥"
    ],
-   "me": "What could be more painful than this, Saumitri, that I see this water-born jewel come back without Vaidehi?",
-   "mk": "ಸೌಮಿತ್ರಿ, ನೀರಿನಲ್ಲಿ ಹುಟ್ಟಿದ ಈ ಮಣಿ ವೈದೇಹಿಯಿಲ್ಲದೆ ಬಂದುದನ್ನು ನಾನು ನೋಡುತ್ತಿದ್ದೇನೆ ಎಂಬುದಕ್ಕಿಂತ ಹೆಚ್ಚಿನ ದುಃಖ ಯಾವುದು?"
+   "me": "What could be more painful than this, Saumitri, that I see this water-born jewel without Vaidehi having come?",
+   "mk": "ಸೌಮಿತ್ರಿ, ವೈದೇಹಿ ಬಾರದೆ, ನೀರಿನಲ್ಲಿ ಹುಟ್ಟಿದ ಈ ಮಣಿಯನ್ನು ಮಾತ್ರ ನಾನು ನೋಡುತ್ತಿದ್ದೇನೆ ಎಂಬುದಕ್ಕಿಂತ ಹೆಚ್ಚಿನ ದುಃಖ ಯಾವುದು?"
   },
   {
    "o": [
     "चिरं जीवति वैदेही यदि मासं धरिष्यति ।",
-    "क्षणं सौम्य न जीवेयं विना तामसितेक्षणाम् ॥ १० ॥"
+    "क्षणं वीर न जीवेयं विना तामसितेक्षणाम् ॥ १० ॥"
    ],
    "d": [
     "चिरं जीवति वैदेही",
     "यदि मासं धरिष्यति ।",
-    "क्षणं सौम्य न जीवेयं",
+    "क्षणं वीर न जीवेयं",
     "विना ता मसितेक्षणाम् ॥"
    ],
    "e": [
     "ciraṃ jīvati vaidehī",
     "yadi māsaṃ dhariṣyati |",
-    "kṣaṇaṃ saumya na jīveyaṃ",
+    "kṣaṇaṃ vīra na jīveyaṃ",
     "vinā tā masitekṣaṇām ||"
    ],
    "s": [
     "चिरम् जीवति वैदेही यदि मासम् धरिष्यति ।",
-    "क्षणम् सौम्य न जीवेयम् विना ताम् असित-ईक्षणाम् ॥"
+    "क्षणम् वीर न जीवेयम् विना ताम् असित-ईक्षणाम् ॥"
    ],
-   "me": "If Vaidehi holds on for a month, she will have lived long indeed. But I, gentle friend, could not live a moment without that dark-eyed lady.",
-   "mk": "ವೈದೇಹಿ ಒಂದು ತಿಂಗಳು ಜೀವ ಹಿಡಿದುಕೊಂಡರೆ ಅದೇ ದೀರ್ಘಕಾಲ ಬದುಕಿದಂತೆ. ಸೌಮ್ಯನೇ, ಕಪ್ಪು ಕಣ್ಣುಗಳ ಅವಳಿಲ್ಲದೆ ನಾನು ಒಂದು ಕ್ಷಣವೂ ಬದುಕಲಾರೆ."
+   "me": "If Vaidehi holds on for a month, she will have lived long indeed. But I, hero, could not live a moment without that dark-eyed lady.",
+   "mk": "ವೈದೇಹಿ ಒಂದು ತಿಂಗಳು ಜೀವ ಹಿಡಿದುಕೊಂಡರೆ ಅದೇ ದೀರ್ಘಕಾಲ ಬದುಕಿದಂತೆ. ವೀರನೇ, ಕಪ್ಪು ಕಣ್ಣುಗಳ ಅವಳಿಲ್ಲದೆ ನಾನು ಒಂದು ಕ್ಷಣವೂ ಬದುಕಲಾರೆ."
   },
   {
    "o": [
@@ -270,23 +271,23 @@
   },
   {
    "o": [
-    "कथं सा मम सुश्रोणि भीरुभीरुः सती तदा ।",
+    "कथं सा मम सुश्रोणी भीरुभीरुः सती तदा ।",
     "भयावहानां घोराणां मध्ये तिष्ठति रक्षसाम् ॥ १२ ॥"
    ],
    "d": [
-    "कथं सा मम सुश्रोणि",
+    "कथं सा मम सुश्रोणी",
     "भीरुभीरुः सती तदा ।",
     "भयावहानां घोराणां",
     "मध्ये तिष्ठति रक्षसाम् ॥"
    ],
    "e": [
-    "kathaṃ sā mama suśroṇi",
+    "kathaṃ sā mama suśroṇī",
     "bhīrubhīruḥ satī tadā |",
     "bhayāvahānāṃ ghorāṇāṃ",
     "madhye tiṣṭhati rakṣasām ||"
    ],
    "s": [
-    "कथम् सा मम सुश्रोणि भीरु-भीरुः सती तदा ।",
+    "कथम् सा मम सुश्रोणी भीरु-भीरुः सती तदा ।",
     "भय-आवहानाम् घोराणाम् मध्ये तिष्ठति रक्षसाम् ॥"
    ],
    "me": "How does my lovely, chaste and most timid wife now live among those terrible rakshasas who strike fear into all?",
@@ -295,26 +296,26 @@
   {
    "o": [
     "शारदस्तिमिरोन्मुक्तो नूनं चन्द्र इवाम्बुदैः ।",
-    "आवृतं वदनं तस्या न विराजति राक्षसैः ॥ १३ ॥"
+    "आवृतो वदनं तस्या न विराजति साम्प्रतम् ॥ १३ ॥"
    ],
    "d": [
     "शारदस् तिमिरोन्मुक्तो",
     "नूनं चन्द्र इवाम्बुदैः ।",
-    "आवृतं वदनं तस्या",
-    "न विराजति राक्षसैः ॥"
+    "आवृतो वदनं तस्या",
+    "न विराजति साम्प्रतम् ॥"
    ],
    "e": [
     "śāradas timironmukto",
     "nūnaṃ candra ivāmbudaiḥ |",
-    "āvṛtaṃ vadanaṃ tasyā",
-    "na virājati rākṣasaiḥ ||"
+    "āvṛto vadanaṃ tasyā",
+    "na virājati sāmpratam ||"
    ],
    "s": [
     "शारदः तिमिर-उन्मुक्तः नूनम् चन्द्रः इव अम्बुदैः ।",
-    "आवृतम् वदनम् तस्याः न विराजति राक्षसैः ॥"
+    "आवृतः वदनम् तस्याः न विराजति साम्प्रतम् ॥"
    ],
-   "me": "Surely her face, hemmed in by rakshasas, does not shine, like the autumn moon, free of darkness, yet covered by clouds.",
-   "mk": "ಕತ್ತಲೆಯಿಂದ ಬಿಡುಗಡೆಯಾದರೂ ಮೋಡಗಳಿಂದ ಮುಚ್ಚಿದ ಶರತ್ಕಾಲದ ಚಂದ್ರನಂತೆ, ರಾಕ್ಷಸರಿಂದ ಸುತ್ತುವರಿದ ಅವಳ ಮುಖ ಖಂಡಿತ ಹೊಳೆಯುತ್ತಿಲ್ಲ."
+   "me": "Surely her face does not shine now, like the autumn moon that was free of darkness and is now covered by clouds.",
+   "mk": "ಕತ್ತಲೆಯಿಂದ ಬಿಡುಗಡೆಯಾಗಿದ್ದು ಈಗ ಮೋಡಗಳಿಂದ ಮುಚ್ಚಿದ ಶರತ್ಕಾಲದ ಚಂದ್ರನಂತೆ, ಈಗ ಅವಳ ಮುಖ ಖಂಡಿತ ಹೊಳೆಯುತ್ತಿಲ್ಲ."
   },
   {
    "o": [
@@ -343,27 +344,32 @@
   {
    "o": [
     "मधुरा मधुरालापा किमाह मम भामिनी ।",
-    "मद्विहीना वरारोहा हनुमन्कथयस्व मे ॥ १५ ॥"
+    "मद्विहीना वरारोहा हनुमन् कथयस्व मे ।",
+    "दुःखाद् दुःखतरं प्राप्य कथं जीवति जानकी ॥ १५ ॥"
    ],
    "d": [
     "मधुरा मधुरालापा",
     "कि माह मम भामिनी ।",
     "मद्विहीना वरारोहा",
-    "हनुमन् कथयस्व मे ॥"
+    "हनुमन् कथयस्व मे ।",
+    "दुःखाद् दुःखतरं प्राप्य",
+    "कथं जीवति जानकी ॥"
    ],
    "e": [
     "madhurā madhurālāpā",
     "ki māha mama bhāminī |",
     "madvihīnā varārohā",
-    "hanuman kathayasva me ||"
+    "hanuman kathayasva me |",
+    "duḥkhād duḥkhataraṃ prāpya",
+    "kathaṃ jīvati jānakī ||"
    ],
    "s": [
     "मधुरा मधुर-आलापा किम् आह मम भामिनी ।",
-    "मत्-विहीना वरारोहा हनुमन् कथयस्व मे ॥"
+    "मत्-विहीना वरारोहा हनुमन् कथयस्व मे ।",
+    "दुःखात् दुःखतरम् प्राप्य कथम् जीवति जानकी ॥"
    ],
-   "me": "What did my sweet and lovely lady, gentle of speech, fair of form, say while parted from me? Tell me, Hanuman.'",
-   "mk": "ನನ್ನಿಂದ ಅಗಲಿರುವ ಮಧುರಳಾದ, ಸಿಹಿಯಾಗಿ ಮಾತನಾಡುವ, ಸುಂದರಿಯಾದ ನನ್ನ ಪ್ರಿಯೆ ಏನು ಹೇಳಿದಳು? ಹನುಮಂತ, ನನಗೆ ಹೇಳು.'"
+   "me": "What did my sweet and lovely lady, gentle of speech, fair of form, say while parted from me? Tell me, Hanuman. Passing from sorrow to deeper sorrow, how does Janaki live?'",
+   "mk": "ನನ್ನಿಂದ ಅಗಲಿರುವ ಮಧುರಳಾದ, ಸಿಹಿಯಾಗಿ ಮಾತನಾಡುವ, ಸುಂದರಿಯಾದ ನನ್ನ ಪ್ರಿಯೆ ಏನು ಹೇಳಿದಳು? ಹನುಮಂತ, ನನಗೆ ಹೇಳು. ದುಃಖದ ಮೇಲೆ ಇನ್ನೂ ಹೆಚ್ಚಿನ ದುಃಖವನ್ನು ಅನುಭವಿಸುತ್ತಾ ಜಾನಕಿ ಹೇಗೆ ಬದುಕಿದ್ದಾಳೆ?'"
   }
- ],
- "total": 15
+ ]
 }

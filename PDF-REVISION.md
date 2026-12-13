@@ -1,6 +1,8 @@
 # Revising the Sundara Kandam to follow the prapatti.com text
 
-**Status (13 Dec 2026): planned, not started.** Read this file, then `RUN.md`, before doing any of it.
+**Status (13 Dec 2026): done.** All 68 sargas follow the PDF: 2,865 verses, every sarga's count matches
+(`tools/pdfcompare.py counts` shows no differences), check.py 0 errors. Each sarga's changes are logged in
+`progress.md`; readings marked **CHECK** there are for the owner to confirm against the page images.
 The merger-split decision is made (join them; see below).
 
 ## Why

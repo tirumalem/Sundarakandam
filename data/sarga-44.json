@@ -1,28 +1,28 @@
 {
  "n": 44,
  "name": "सर्गः ४४",
- "source": "https://www.valmikiramayan.net/utf8/sundara/sarga44/sundarasans44.htm (split-word form there; continuous text rebuilt by re-joining sandhi; see progress.md)",
+ "source": "https://www.prapatti.com/slokas/sanskrit/Raamaayanam/sundarakaandam.pdf (Sunder Kidambi), pages 227–229",
  "complete": true,
  "verses": [
   {
    "o": [
-    "संदिष्टो राक्षसेन्द्रेण प्रहस्तस्य सुतो बली ।",
+    "सन्दिष्टो राक्षसेन्द्रेण प्रहस्तस्य सुतो बली ।",
     "जम्बुमाली महादंष्ट्रो निर्जगाम धनुर्धरः ॥ १ ॥"
    ],
    "d": [
-    "संदिष्टो राक्षसेन्द्रेण",
+    "सन्दिष्टो राक्षसेन्द्रेण",
     "प्रहस्तस्य सुतो बली ।",
     "जम्बुमाली महादंष्ट्रो",
     "निर्जगाम धनुर्धरः ॥"
    ],
    "e": [
-    "saṃdiṣṭo rākṣasendreṇa",
+    "sandiṣṭo rākṣasendreṇa",
     "prahastasya suto balī |",
     "jambumālī mahādaṃṣṭro",
     "nirjagāma dhanurdharaḥ ||"
    ],
    "s": [
-    "संदिष्टः राक्षस-इन्द्रेण प्रहस्तस्य सुतः बली ।",
+    "सन्दिष्टः राक्षस-इन्द्रेण प्रहस्तस्य सुतः बली ।",
     "जम्बुमाली महा-दंष्ट्रः निर्जगाम धनुः-धरः ॥"
    ],
    "me": "Commanded by the lord of the rakshasas, Prahasta's mighty son Jambumali, with his huge fangs, went out bearing his bow.",
@@ -54,18 +54,18 @@
   },
   {
    "o": [
-    "धनुः शक्रधनुःप्रख्यं महद्रुचिरसायकम् ।",
+    "धनुः शक्रधनुः प्रख्यं महद् रुचिरसायकम् ।",
     "विस्फारयाणो वेगेन वज्राशनिसमस्वनम् ॥ ३ ॥"
    ],
    "d": [
-    "धनुः शक्रधनुःप्रख्यं",
-    "महद्रुचिरसायकम् ।",
+    "धनुः शक्रधनुः प्रख्यं",
+    "महद् रुचिरसायकम् ।",
     "विस्फारयाणो वेगेन",
     "वज्राशनिसमस्वनम् ॥"
    ],
    "e": [
-    "dhanuḥ śakradhanuḥprakhyaṃ",
-    "mahadrucirasāyakam |",
+    "dhanuḥ śakradhanuḥ prakhyaṃ",
+    "mahad rucirasāyakam |",
     "visphārayāṇo vegena",
     "vajrāśanisamasvanam ||"
    ],
@@ -103,23 +103,23 @@
   {
    "o": [
     "रथेन खरयुक्तेन तमागतमुदीक्ष्य सः ।",
-    "हनूमान् वेगसंपन्नो जहर्ष च ननाद च ॥ ५ ॥"
+    "हनूमान् वेगसम्पन्नो जहर्ष च ननाद च ॥ ५ ॥"
    ],
    "d": [
     "रथेन खरयुक्तेन",
     "त मागत मुदीक्ष्य सः ।",
-    "हनूमान् वेगसंपन्नो",
+    "हनूमान् वेगसम्पन्नो",
     "जहर्ष च ननाद च ॥"
    ],
    "e": [
     "rathena kharayuktena",
     "ta māgata mudīkṣya saḥ |",
-    "hanūmān vegasaṃpanno",
+    "hanūmān vegasampanno",
     "jaharṣa ca nanāda ca ||"
    ],
    "s": [
     "रथेन खर-युक्तेन तम् आगतम् उदीक्ष्य सः ।",
-    "हनूमान् वेग-संपन्नः जहर्ष च ननाद च ॥"
+    "हनूमान् वेग-सम्पन्नः जहर्ष च ननाद च ॥"
    ],
    "me": "Seeing him arrive in a chariot yoked with donkeys, the swift Hanuman rejoiced and roared.",
    "mk": "ಕತ್ತೆಗಳನ್ನು ಹೂಡಿದ ರಥದಲ್ಲಿ ಅವನು ಬಂದುದನ್ನು ಕಂಡು ವೇಗಶಾಲಿಯಾದ ಹನುಮಂತನು ಸಂತೋಷಪಟ್ಟು ಗರ್ಜಿಸಿದನು."
@@ -127,49 +127,49 @@
   {
    "o": [
     "तं तोरणविटङ्कस्थं हनूमन्तं महाकपिम् ।",
-    "जम्बुमाली महाबाहुर्विव्याध निशितैः शरैः ॥ ६ ॥"
+    "जम्बुमाली महातेजा विव्याध निशितैः शरैः ॥ ६ ॥"
    ],
    "d": [
     "तं तोरणविटङ्कस्थं",
     "हनूमन्तं महाकपिम् ।",
-    "जम्बुमाली महाबाहुर्",
+    "जम्बुमाली महातेजा",
     "विव्याध निशितैः शरैः ॥"
    ],
    "e": [
     "taṃ toraṇaviṭaṅkasthaṃ",
     "hanūmantaṃ mahākapim |",
-    "jambumālī mahābāhur",
+    "jambumālī mahātejā",
     "vivyādha niśitaiḥ śaraiḥ ||"
    ],
    "s": [
     "तम् तोरण-विटङ्क-स्थम् हनूमन्तम् महा-कपिम् ।",
-    "जम्बुमाली महा-बाहुः विव्याध निशितैः शरैः ॥"
+    "जम्बुमाली महा-तेजाः विव्याध निशितैः शरैः ॥"
    ],
-   "me": "The mighty-armed Jambumali pierced with sharp arrows the great monkey Hanuman, who stood on the top of the archway.",
-   "mk": "ತೋರಣದ ತುದಿಯಲ್ಲಿ ನಿಂತಿದ್ದ ಮಹಾಕಪಿ ಹನುಮಂತನನ್ನು ಮಹಾಬಾಹು ಜಂಬುಮಾಲಿ ಹರಿತವಾದ ಬಾಣಗಳಿಂದ ಚುಚ್ಚಿದನು."
+   "me": "The mighty Jambumali pierced with sharp arrows the great monkey Hanuman, who stood on the top of the archway.",
+   "mk": "ತೋರಣದ ತುದಿಯಲ್ಲಿ ನಿಂತಿದ್ದ ಮಹಾಕಪಿ ಹನುಮಂತನನ್ನು ಮಹಾತೇಜಸ್ವಿ ಜಂಬುಮಾಲಿ ಹರಿತವಾದ ಬಾಣಗಳಿಂದ ಚುಚ್ಚಿದನು."
   },
   {
    "o": [
     "अर्धचन्द्रेण वदने शिरस्येकेन कर्णिना ।",
-    "बाह्वोर्विव्याध नाराचैर्दशभिस्तं कपीश्वरम् ॥ ७ ॥"
+    "बाह्वोर्विव्याध नाराचैर्दशभिस्तु कपीश्वरम् ॥ ७ ॥"
    ],
    "d": [
     "अर्धचन्द्रेण वदने",
     "शिरस्येकेन कर्णिना ।",
     "बाह्वोर् विव्याध नाराचैर्",
-    "दशभिस् तं कपीश्वरम् ॥"
+    "दशभिस् तु कपीश्वरम् ॥"
    ],
    "e": [
     "ardhacandreṇa vadane",
     "śirasyekena karṇinā |",
     "bāhvor vivyādha nārācair",
-    "daśabhis taṃ kapīśvaram ||"
+    "daśabhis tu kapīśvaram ||"
    ],
    "s": [
     "अर्ध-चन्द्रेण वदने शिरसि एकेन कर्णिना ।",
-    "बाह्वोः विव्याध नाराचैः दशभिः तम् कपि-ईश्वरम् ॥"
+    "बाह्वोः विव्याध नाराचैः दशभिः तु कपि-ईश्वरम् ॥"
    ],
-   "me": "He pierced that lord of monkeys in the face with a crescent-headed arrow, in the head with a barbed one, and in the arms with ten iron shafts.",
+   "me": "He pierced the lord of monkeys in the face with a crescent-headed arrow, in the head with a barbed one, and in the arms with ten iron shafts.",
    "mk": "ಅರ್ಧಚಂದ್ರಾಕಾರದ ಬಾಣದಿಂದ ಮುಖಕ್ಕೂ, ಒಂದು ಕರ್ಣಿ ಬಾಣದಿಂದ ತಲೆಗೂ, ಹತ್ತು ನಾರಾಚಗಳಿಂದ ತೋಳುಗಳಿಗೂ ಅವನು ಆ ಕಪೀಶ್ವರನನ್ನು ಚುಚ್ಚಿದನು."
   },
   {
@@ -199,26 +199,26 @@
   {
    "o": [
     "तत्तस्य रक्तं रक्तेन रञ्जितं शुशुभे मुखम् ।",
-    "यथाकाशे महापद्मं सिक्तं चन्दनबिन्दुभिः ॥ ९ ॥"
+    "यथाऽऽकाशे महापद्मं सिक्तं काञ्चनबिन्दुभिः ॥ ९ ॥"
    ],
    "d": [
     "तत् तस्य रक्तं रक्तेन",
     "रञ्जितं शुशुभे मुखम् ।",
-    "यथाकाशे महापद्मं",
-    "सिक्तं चन्दनबिन्दुभिः ॥"
+    "यथाऽऽकाशे महापद्मं",
+    "सिक्तं काञ्चनबिन्दुभिः ॥"
    ],
    "e": [
     "tat tasya raktaṃ raktena",
     "rañjitaṃ śuśubhe mukham |",
-    "yathākāśe mahāpadmaṃ",
-    "siktaṃ candanabindubhiḥ ||"
+    "yathā''kāśe mahāpadmaṃ",
+    "siktaṃ kāñcanabindubhiḥ ||"
    ],
    "s": [
     "तत् तस्य रक्तम् रक्तेन रञ्जितम् शुशुभे मुखम् ।",
-    "यथा आकाशे महा-पद्मम् सिक्तम् चन्दन-बिन्दुभिः ॥"
+    "यथा आकाशे महा-पद्मम् सिक्तम् काञ्चन-बिन्दुभिः ॥"
    ],
-   "me": "That red face of his, reddened further with blood, shone like a great lotus in the sky sprinkled with drops of sandal paste.",
-   "mk": "ರಕ್ತದಿಂದ ಇನ್ನಷ್ಟು ಕೆಂಪಾದ ಅವನ ಆ ಕೆಂಪು ಮುಖ, ಆಕಾಶದಲ್ಲಿ ಚಂದನದ ಹನಿಗಳನ್ನು ಚಿಮುಕಿಸಿದ ಮಹಾಪದ್ಮದಂತೆ ಶೋಭಿಸಿತು."
+   "me": "That red face of his, reddened further with blood, shone like a great lotus in the sky sprinkled with drops of gold.",
+   "mk": "ರಕ್ತದಿಂದ ಇನ್ನಷ್ಟು ಕೆಂಪಾದ ಅವನ ಆ ಕೆಂಪು ಮುಖ, ಆಕಾಶದಲ್ಲಿ ಚಿನ್ನದ ಹನಿಗಳನ್ನು ಚಿಮುಕಿಸಿದ ಮಹಾಪದ್ಮದಂತೆ ಶೋಭಿಸಿತು."
   },
   {
    "o": [
@@ -246,41 +246,41 @@
   },
   {
    "o": [
-    "तरसा तां समुत्पाट्य चिक्षेप बलवद्बली ।",
+    "तरसा तां समुत्पाट्य चिक्षेप जववद् बली ।",
     "तां शरैर्दशभिः क्रुद्धस्ताडयामास राक्षसः ॥ ११ ॥"
    ],
    "d": [
     "तरसा तां समुत्पाट्य",
-    "चिक्षेप बलव द्बली ।",
+    "चिक्षेप जववद् बली ।",
     "तां शरैर् दशभिः क्रुद्धस्",
     "ताडयामास राक्षसः ॥"
    ],
    "e": [
     "tarasā tāṃ samutpāṭya",
-    "cikṣepa balava dbalī |",
+    "cikṣepa javavad balī |",
     "tāṃ śarair daśabhiḥ kruddhas",
     "tāḍayāmāsa rākṣasaḥ ||"
    ],
    "s": [
-    "तरसा ताम् समुत्पाट्य चिक्षेप बलवत् बली ।",
+    "तरसा ताम् समुत्पाट्य चिक्षेप जववत् बली ।",
     "ताम् शरैः दशभिः क्रुद्धः ताडयामास राक्षसः ॥"
    ],
-   "me": "The mighty one swiftly wrenched it up and hurled it hard; the enraged rakshasa struck it with ten arrows.",
-   "mk": "ಆ ಬಲಶಾಲಿ ಅದನ್ನು ವೇಗವಾಗಿ ಕಿತ್ತು ಬಲವಾಗಿ ಎಸೆದನು; ಕೋಪಗೊಂಡ ರಾಕ್ಷಸನು ಹತ್ತು ಬಾಣಗಳಿಂದ ಅದನ್ನು ಹೊಡೆದನು."
+   "me": "The mighty one swiftly wrenched it up and hurled it with great speed; the enraged rakshasa struck it with ten arrows.",
+   "mk": "ಆ ಬಲಶಾಲಿ ಅದನ್ನು ವೇಗವಾಗಿ ಕಿತ್ತು ರಭಸದಿಂದ ಎಸೆದನು; ಕೋಪಗೊಂಡ ರಾಕ್ಷಸನು ಹತ್ತು ಬಾಣಗಳಿಂದ ಅದನ್ನು ಹೊಡೆದನು."
   },
   {
    "o": [
-    "विपन्नं कर्म तद्दृष्ट्वा हनूमांश्चण्डविक्रमः ।",
+    "विपन्नं कर्म तद् दृष्ट्वा हनूमांश्चण्डविक्रमः ।",
     "सालं विपुलमुत्पाट्य भ्रामयामास वीर्यवान् ॥ १२ ॥"
    ],
    "d": [
-    "विपन्नं कर्म त द्दृष्ट्वा",
+    "विपन्नं कर्म तद् दृष्ट्वा",
     "हनूमांश् चण्डविक्रमः ।",
     "सालं विपुल मुत्पाट्य",
     "भ्रामयामास वीर्यवान् ॥"
    ],
    "e": [
-    "vipannaṃ karma ta ddṛṣṭvā",
+    "vipannaṃ karma tad dṛṣṭvā",
     "hanūmāṃś caṇḍavikramaḥ |",
     "sālaṃ vipula mutpāṭya",
     "bhrāmayāmāsa vīryavān ||"
@@ -390,23 +390,23 @@
   },
   {
    "o": [
-    "तस्य चैव शिरो नास्ति न बाहू न च जानुनी ।",
+    "तस्य चैव शिरो नास्ति न बाहू जानुनी न च ।",
     "न धनुर्न रथो नाश्वास्तत्रादृश्यन्त नेषवः ॥ १७ ॥"
    ],
    "d": [
     "तस्य चैव शिरो नास्ति",
-    "न बाहू न च जानुनी ।",
+    "न बाहू जानुनी न च ।",
     "न धनुर् न रथो नाश्वास्",
     "तत्रादृश्यन्त नेषवः ॥"
    ],
    "e": [
     "tasya caiva śiro nāsti",
-    "na bāhū na ca jānunī |",
+    "na bāhū jānunī na ca |",
     "na dhanur na ratho nāśvās",
     "tatrādṛśyanta neṣavaḥ ||"
    ],
    "s": [
-    "तस्य च एव शिरः न अस्ति न बाहू न च जानुनी ।",
+    "तस्य च एव शिरः न अस्ति न बाहू जानुनी न च ।",
     "न धनुः न रथः न अश्वाः तत्र अदृश्यन्त न इषवः ॥"
    ],
    "me": "No head of his was left, no arms, no knees; neither bow nor chariot nor steeds nor arrows could be seen there.",
@@ -415,50 +415,50 @@
   {
    "o": [
     "स हतस्तरसा तेन जम्बुमाली महारथः ।",
-    "पपात निहतो भूमौ चूर्णिताङ्गविभूषणः ॥ १८ ॥"
+    "पपात निहतो भूमौ चूर्णिताङ्ग इव द्रुमः ॥ १८ ॥"
    ],
    "d": [
     "स हतस् तरसा तेन",
     "जम्बुमाली महारथः ।",
     "पपात निहतो भूमौ",
-    "चूर्णिताङ्गविभूषणः ॥"
+    "चूर्णिताङ्ग इव द्रुमः ॥"
    ],
    "e": [
     "sa hatas tarasā tena",
     "jambumālī mahārathaḥ |",
     "papāta nihato bhūmau",
-    "cūrṇitāṅgavibhūṣaṇaḥ ||"
+    "cūrṇitāṅga iva drumaḥ ||"
    ],
    "s": [
     "सः हतः तरसा तेन जम्बुमाली महा-रथः ।",
-    "पपात निहतः भूमौ चूर्णित-अङ्ग-विभूषणः ॥"
+    "पपात निहतः भूमौ चूर्णित-अङ्गः इव द्रुमः ॥"
    ],
-   "me": "Struck down by him with such force, the great chariot-warrior Jambumali fell dead on the ground, his limbs and ornaments crushed.",
-   "mk": "ಅವನ ವೇಗದ ಹೊಡೆತಕ್ಕೆ ಸಿಕ್ಕ ಮಹಾರಥನಾದ ಜಂಬುಮಾಲಿ, ಅಂಗಗಳೂ ಆಭರಣಗಳೂ ಪುಡಿಯಾಗಿ, ಸತ್ತು ನೆಲಕ್ಕೆ ಬಿದ್ದನು."
+   "me": "Struck down by him with such force, the great chariot-warrior Jambumali fell dead on the ground, like a tree with its limbs shattered.",
+   "mk": "ಅವನ ವೇಗದ ಹೊಡೆತಕ್ಕೆ ಸಿಕ್ಕ ಮಹಾರಥನಾದ ಜಂಬುಮಾಲಿ, ಕೊಂಬೆಗಳು ಪುಡಿಯಾದ ಮರದಂತೆ ಸತ್ತು ನೆಲಕ್ಕೆ ಬಿದ್ದನು."
   },
   {
    "o": [
-    "जम्बुमालिं च निहतं किंकरांश्च महाबलान् ।",
-    "चुक्रोध रावणः श्रुत्वा कोपसंरक्तलोचनः ॥ १९ ॥"
+    "जम्बुमालिं सुनिहतं किङ्करांश्च महाबलान् ।",
+    "चुक्रोध रावणः श्रुत्वा क्रोधसंरक्तलोचनः ॥ १९ ॥"
    ],
    "d": [
-    "जम्बुमालिं च निहतं",
-    "किंकरांश् च महाबलान् ।",
+    "जम्बुमालिं सुनिहतं",
+    "किङ्करांश् च महाबलान् ।",
     "चुक्रोध रावणः श्रुत्वा",
-    "कोपसंरक्तलोचनः ॥"
+    "क्रोधसंरक्तलोचनः ॥"
    ],
    "e": [
-    "jambumāliṃ ca nihataṃ",
-    "kiṃkarāṃś ca mahābalān |",
+    "jambumāliṃ sunihataṃ",
+    "kiṅkarāṃś ca mahābalān |",
     "cukrodha rāvaṇaḥ śrutvā",
-    "kopasaṃraktalocanaḥ ||"
+    "krodhasaṃraktalocanaḥ ||"
    ],
    "s": [
-    "जम्बुमालिम् च निहतम् किंकरान् च महा-बलान् ।",
-    "चुक्रोध रावणः श्रुत्वा कोप-संरक्त-लोचनः ॥"
+    "जम्बुमालिम् सु-निहतम् किङ्करान् च महा-बलान् ।",
+    "चुक्रोध रावणः श्रुत्वा क्रोध-संरक्त-लोचनः ॥"
    ],
-   "me": "Hearing that Jambumali and the mighty Kinkaras had been killed, Ravana flew into a rage, his eyes red with anger.",
-   "mk": "ಜಂಬುಮಾಲಿಯೂ ಮಹಾಬಲಶಾಲಿಗಳಾದ ಕಿಂಕರರೂ ಹತರಾದುದನ್ನು ಕೇಳಿ, ಕೋಪದಿಂದ ಕೆಂಪಾದ ಕಣ್ಣುಗಳುಳ್ಳ ರಾವಣನು ಕೆರಳಿದನು."
+   "me": "Hearing that Jambumali had been utterly destroyed, and the mighty Kinkaras too, Ravana flew into a rage, his eyes red with anger.",
+   "mk": "ಜಂಬುಮಾಲಿಯು ಸಂಪೂರ್ಣವಾಗಿ ಹತನಾದುದನ್ನೂ ಮಹಾಬಲಶಾಲಿಗಳಾದ ಕಿಂಕರರು ಹತರಾದುದನ್ನೂ ಕೇಳಿ, ಕೋಪದಿಂದ ಕೆಂಪಾದ ಕಣ್ಣುಗಳುಳ್ಳ ರಾವಣನು ಕೆರಳಿದನು."
   },
   {
    "o": [
