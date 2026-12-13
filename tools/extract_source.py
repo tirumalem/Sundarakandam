@@ -34,7 +34,7 @@ def main():
     if len(sys.argv) not in (2, 4):
         sys.exit(__doc__)
     text = sanskrit_text(sys.argv[1])
-    marks = re.findall(r'५-[०-९]+-', text)
+    marks = re.findall(r'[०-९]+-[०-९]+-', text)
     if not marks:
         sys.exit('No verse markers found; is this a sarga page?')
     prefix = marks[0]

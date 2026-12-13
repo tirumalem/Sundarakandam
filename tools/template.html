@@ -107,15 +107,17 @@ header{background:var(--band);color:#fff6ef}
 .hwrap,.chips,main,footer>p{max-width:980px;margin-inline:auto}
 .hwrap{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:end;justify-content:space-between}
 h1{font:600 clamp(32px,5vw,48px)/1.05 "Noto Serif Devanagari","Noto Serif",serif;margin:0}
+.home{display:inline-block;margin-bottom:10px;color:#fff6ef;font:600 15px "Noto Sans",sans-serif;text-decoration:none;opacity:.85}.home:hover{opacity:1;text-decoration:underline}
+.mid .g{display:none}
 h1 small{display:block;font:500 clamp(17px,2.2vw,21px)/1.4 "Noto Sans",sans-serif;margin-top:10px;opacity:.9}
 .size{display:flex;gap:10px}
 .size button{font:600 17px "Noto Sans",sans-serif;min-width:48px;height:44px;border-radius:22px;border:1.5px solid #fff6ef;background:transparent;color:#fff6ef;cursor:pointer}
 .size button:hover{background:rgba(255,255,255,.14)}
 .tools{display:flex;flex-wrap:wrap;gap:10px 18px}
-.mode{display:flex;border:1.5px solid #fff6ef;border-radius:22px;overflow:hidden;height:44px}
-.mode button{font:600 15px "Noto Sans",sans-serif;min-width:64px;padding:0 12px;border:0;background:transparent;color:#fff6ef;cursor:pointer}
-.mode button+button{border-left:1.5px solid rgba(255,246,239,.5)}
-.mode button[aria-pressed=true]{background:#fff6ef;color:#8e1016}
+.mode,.seg{display:flex;border:1.5px solid #fff6ef;border-radius:22px;overflow:hidden;height:44px}
+.mode button,.seg button{font:600 15px "Noto Sans",sans-serif;min-width:64px;padding:0 12px;border:0;background:transparent;color:#fff6ef;cursor:pointer}
+.mode button+button,.seg button+button{border-left:1.5px solid rgba(255,246,239,.5)}
+.mode button[aria-pressed=true],.seg button[aria-pressed=true]{background:#fff6ef;color:#8e1016}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 .chips label{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:20px;background:rgba(255,255,255,.12);font-size:15px;cursor:pointer;user-select:none}
 .chips input{width:18px;height:18px;margin:0;accent-color:var(--gold)}
@@ -158,15 +160,19 @@ footer>p{margin-block:0 10px}
 .print .verse{grid-template-columns:60px minmax(0,1fr);padding:20px 0}
 .print .verse,.pdoc .verse{break-inside:avoid;page-break-inside:avoid}
 body.no-orig .orig,body.no-dev .dev,body.no-kan .kan,body.no-iast .iast,body.no-simp .simp,body.no-vib .vib,body.no-mean .mean{display:none}
-@media print{header .tools,.chips,.jump,.save,.note,footer{display:none!important}header{background:#fff!important;color:#8e1016!important;padding:0 0 8px!important}:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--panel:#f6efe4!important}body{background:#fff;color:#111}.band{padding-inline:0}.verse{break-inside:avoid;page-break-inside:avoid}}
+@media print{.home,header .tools,.chips,.jump,.save,.note,footer{display:none!important}header{background:#fff!important;color:#8e1016!important;padding:0 0 8px!important}:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--panel:#f6efe4!important}body{background:#fff;color:#111}.band{padding-inline:0}.verse{break-inside:avoid;page-break-inside:avoid}}
 @media(max-width:600px){.verse{grid-template-columns:minmax(0,1fr);padding:24px 0}.num{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}}
 </style>
 </head>
 <body>
 <header class="band">
   <div class="hwrap">
-    <h1>सुन्दरकाण्डम् · ಸುಂದರಕಾಂಡಮ್<small id="range"></small></h1>
+    <div><a class="home" href="index.html">← All texts</a><h1>सुन्दरकाण्डम् · ಸುಂದರಕಾಂಡಮ್<small id="range"></small></h1></div>
     <div class="tools">
+    <div class="seg" role="group" aria-label="Chanting split" title="Full split: every word and compound part apart. Middle way: words joined by sandhi stay together.">
+      <button data-s="full" aria-pressed="true">Full split</button>
+      <button data-s="mid" aria-pressed="false">Middle way</button>
+    </div>
     <div class="mode" role="group" aria-label="Colour mode">
       <button data-m="auto" aria-pressed="true">Auto</button>
       <button data-m="light" aria-pressed="false">Light</button>
@@ -212,18 +218,19 @@ const $=id=>document.getElementById(id);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const kn=t=>[...t].map(c=>{const o=c.codePointAt(0);return (o>=0x0901&&o<=0x094D)||(o>=0x0966&&o<=0x096F)?String.fromCodePoint(o+0x380):c}).join('');
 const ECHO={ai:'i',au:'u','ā':'a','ī':'i','ū':'u',a:'a',i:'i',u:'u',e:'e',o:'o','ṛ':'i'};
-const simple=t=>t.replace(/(ai|au|ā|ī|ū|a|i|u|e|o|ṛ)ḥ(\s*\|*\s*)$/,(m,v,s)=>v+'ḥ'+ECHO[v]+s).replace(/ch/g,'chh').replace(/c/g,'ch').replace(/ā/g,'aa').replace(/ī/g,'ee').replace(/ū/g,'oo').replace(/ṛ/g,'ru').replace(/ṣ/g,'Sh').replace(/ś/g,'sh').replace(/ṃ/g,'m').replace(/ḥ/g,'h').replace(/ṭ/g,'T').replace(/ḍ/g,'D').replace(/ṇ/g,'N').replace(/[ñṅ]/g,'n');
+const simple=t=>t.replace(/(ai|au|ā|ī|ū|a|i|u|e|o|ṛ)ḥ(\s*\|*\s*)$/,(m,v,s)=>v+'ḥ'+ECHO[v]+s).replace(/ch|c/g,m=>m==='ch'?'chh':'ch').replace(/ā/g,'aa').replace(/ī/g,'ee').replace(/ū/g,'oo').replace(/ṛ/g,'ru').replace(/ṣ/g,'Sh').replace(/ś/g,'sh').replace(/ṃ/g,'m').replace(/ḥ/g,'h').replace(/ṭ/g,'T').replace(/ḍ/g,'D').replace(/ṇ/g,'N').replace(/[ñṅ]/g,'n');
 const num=n=>String(n).replace(/\d/g,d=>String.fromCodePoint(0x0966+ +d));
-const lines=(p,f)=>Array.from({length:p.length>>1},(_,k)=>2*k).map(i=>`<p class="ln"><span class="pd">${esc(f(p[i]))},</span> <span class="pd">${esc(f(p[i+1]))}</span></p>`).join('');
+const pada=(t,m)=>{let j=0;return esc(t).split(' ').reduce((a,w,i)=>i?a+(m&&m[j++]==='0'?'<span class="g"> </span>':' ')+w:w,'')};
+const lines=(p,f,k)=>Array.from({length:p.length>>1},(_,x)=>2*x).map(i=>`<p class="ln"><span class="pd">${pada(f(p[i]),k&&k[i])},</span> <span class="pd">${pada(f(p[i+1]),k&&k[i+1])}</span></p>`).join('');
 const plain=(arr)=>arr.map(l=>`<p>${esc(l)}</p>`).join('');
 const verseHTML=(v,i,n)=>`<section class="verse" data-sarga="${n}" aria-label="Verse ${n}.${i+1}">
   <div class="num">${num(i+1)}<span>Verse ${n}.${i+1}${v.m?' · '+esc(v.m):''}</span></div>
   <div>
     <div class="blk orig" lang="sa"><p class="lbl">Original (as printed)</p>${plain(v.o)}</div>
-    <div class="blk dev" lang="sa"><p class="lbl">Devanagari (chanting split)</p>${lines(v.d,x=>x)}</div>
-    <div class="blk kan" lang="sa-Knda"><p class="lbl">Kannada (chanting split)</p>${lines(v.d,kn)}</div>
-    <div class="blk iast" lang="sa-Latn"><p class="lbl">English (IAST, exact)</p>${lines(v.e,x=>x)}</div>
-    <div class="blk simp" lang="sa-Latn"><p class="lbl">English (simple)</p>${lines(v.e,simple)}</div>
+    <div class="blk dev" lang="sa"><p class="lbl">Devanagari (chanting split)</p>${lines(v.d,x=>x,v.k)}</div>
+    <div class="blk kan" lang="sa-Knda"><p class="lbl">Kannada (chanting split)</p>${lines(v.d,kn,v.k)}</div>
+    <div class="blk iast" lang="sa-Latn"><p class="lbl">English (IAST, exact)</p>${lines(v.e,x=>x,v.k)}</div>
+    <div class="blk simp" lang="sa-Latn"><p class="lbl">English (simple)</p>${lines(v.e,simple,v.k)}</div>
     <div class="blk vib" lang="sa"><p class="lbl">Sandhi vibhajanam</p>${plain(v.s)}</div>
     <div class="blk mean"><p><b>English</b>${esc(v.me)}</p><p lang="kn"><b>ಕನ್ನಡ</b>${esc(v.mk)}</p></div>
   </div>
@@ -237,10 +244,10 @@ $('range').textContent=SARGAS.length===1?`Sarga ${SARGAS[0].n}, verses 1–${SAR
 
 /* settings */
 const BLOCKS=[["orig","Original"],["dev","Devanagari"],["kan","Kannada"],["iast","English (IAST)"],["simp","English (simple)"],["vib","Sandhi vibhajanam"],["mean","Meanings"]];
-let st={fs:1,hide:[],mode:"auto"};
+let st={fs:1,hide:[],mode:"auto",split:"full"};
 try{st=Object.assign(st,JSON.parse(localStorage.getItem('sk-settings')||'{}'))}catch(e){}
 const keep=()=>{try{localStorage.setItem('sk-settings',JSON.stringify(st))}catch(e){}};
-const apply=()=>{const r=document.documentElement;if(st.mode==='light'||st.mode==='dark')r.setAttribute('data-mode',st.mode);else r.removeAttribute('data-mode');document.querySelectorAll('.mode button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===(st.mode||'auto'))));r.style.setProperty('--fs',st.fs);BLOCKS.forEach(([k])=>document.body.classList.toggle('no-'+k,st.hide.includes(k)))};
+const apply=()=>{const r=document.documentElement;if(st.mode==='light'||st.mode==='dark')r.setAttribute('data-mode',st.mode);else r.removeAttribute('data-mode');document.querySelectorAll('.mode button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===(st.mode||'auto'))));r.style.setProperty('--fs',st.fs);document.body.classList.toggle('mid',st.split==='mid');document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.s===(st.split||'full'))));BLOCKS.forEach(([k])=>document.body.classList.toggle('no-'+k,st.hide.includes(k)))};
 $('chips').innerHTML=BLOCKS.map(([k,l])=>`<label><input type="checkbox" id="show-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
 BLOCKS.forEach(([k])=>$('show-'+k).addEventListener('change',e=>{st.hide=st.hide.filter(x=>x!==k);if(!e.target.checked)st.hide.push(k);apply();keep()}));
 const size=d=>{st.fs=Math.min(1.8,Math.max(0.7,Math.round((st.fs+d)*10)/10));apply();keep()};
@@ -248,6 +255,7 @@ $('smaller').addEventListener('click',()=>size(-0.1));
 $('bigger').addEventListener('click',()=>size(0.1));
 $('reset').addEventListener('click',()=>{st.fs=1;apply();keep()});
 document.querySelectorAll('.mode button').forEach(b=>b.addEventListener('click',()=>{st.mode=b.dataset.m;apply();keep()}));
+document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{st.split=b.dataset.s;apply();keep()}));
 apply();
 
 /* go to sarga */
@@ -266,6 +274,7 @@ const sargaBody=n=>{
   const wrap=document.createElement('div');
   wrap.innerHTML=`<h2>${esc(sg.name)} · Sarga ${sg.n}</h2><p class="sub">Sundara Kandam, Sarga ${sg.n} · verses 1–${sg.verses.length} · ${esc(shownList())}</p>`+sg.verses.map((v,i)=>verseHTML(v,i,sg.n)).join('');
   st.hide.forEach(k=>wrap.querySelectorAll('.'+k).forEach(el=>el.remove()));
+  if(st.split==='mid')wrap.querySelectorAll('.g').forEach(el=>el.remove());
   return wrap;
 };
 const errText=e=>e&&e.code==='declined'?'Download cancelled.':e&&e.code==='rate_limited'?'A download is already waiting for your answer.':'This view cannot save files. Open the page on claude.ai in a browser to download.';

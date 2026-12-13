@@ -8,7 +8,7 @@ This folder builds a large-print chanting page for the Sundara Kandam of Valmiki
 - a Sanskrit sandhi vibhajanam (word split),
 - a short meaning in English and in Kannada.
 
-The result is one offline HTML file, `Sundarakandam.html`, which also makes PDFs.
+The result is one offline HTML file, `sundarakandam.html`, which also makes PDFs.
 This guide explains how to make the same thing, or continue it, from this folder.
 
 ## 1. What you need
@@ -26,13 +26,18 @@ This guide explains how to make the same thing, or continue it, from this folder
 |---|---|
 | `RUN.md` | The working rules: fields, chanting split rules, checks, usage budget. **Read this first.** |
 | `REPRODUCE.md` | This guide. |
+| `PDF-REVISION.md` | Planned revision to follow the prapatti.com text: findings, plan, tools. |
+| `index.html` | Start page linking the two texts. |
+| `data/bala/sarga-01.json` | Sankshepa Ramayanam (Bala Kanda, Sarga 1), built into `sankshepa-ramayanam.html`. |
+| `tools/iast.py`, `tools/middle.py` | Devanagari→IAST, and the Middle way chanting split made at build time. |
+| `tools/pdfcompare.py` | Compares our data with the prapatti.com PDF (see PDF-REVISION.md). |
 | `progress.md` | Log of every run: sarga, verses, source URL, every correction and doubtful reading. |
 | `data/sarga-NN.json` | The verse data, one file per sarga (two-digit number). The only files you edit. |
 | `tools/template.html` | The page: styles, embedded fonts, script. The data is inserted at `/*SARGAS*/[]`. |
-| `tools/build.py` | Puts every `data/sarga-*.json` into the template and writes `Sundarakandam.html`. |
+| `tools/build.py` | Puts every `data/sarga-*.json` into the template and writes `sundarakandam.html` and `sankshepa-ramayanam.html`. |
 | `tools/check.py` | Checks the data (see step 5 below). |
 | `tools/extract_source.py` | Pulls the Sanskrit verses out of a saved valmikiramayan.net page. |
-| `Sundarakandam.html` | The built page (about 2.5 MB). Never edit it by hand; it is rebuilt each time. |
+| `sundarakandam.html` | The built page (about 2.5 MB). Never edit it by hand; it is rebuilt each time. |
 | `sundarakandam-sample.html` | The first design sample, kept for reference. |
 
 ## 3. The verse data

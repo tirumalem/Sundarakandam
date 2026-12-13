@@ -81,8 +81,26 @@ Chant them as printed; never regroup or move half-lines between verses.
 2. A consonant joined by sandhi moves with the following vowel: पद मन्वेष्टुं, गवाम्पति रिवा बभौ.
 3. A merged long vowel stays on the first chunk: चारणा चरिते.
 4. A half-consonant before another consonant may end a chunk.
-5. Visarga or r inside a pada goes to the next chunk (विहितै श्चित्रैर्); at a pada end it stays.
+5. An r that stands for a visarga (or ends a word, as in पुनर्) stays with its own word: वाल्मीकिर् मुनि
+   पुङ्गवम्, विहितैर् दिव्यैः, पुनर् लङ्कां (owner's rule, 12 Dec 2026: chant valmikir muni, never valmiki rmuni).
+   It never starts a chunk, and at a pada end it stays too. But an r that belongs to the next word after a
+   vowel merger stays with that word, per rule 3: महा र्णवः (arṇava), कार्या र्थं (artha), वानर र्षभः (ṛṣabha),
+   अथो र्ध्वं (ūrdhva), सागरस्यो र्मि (ūrmi).
+   The same holds for a visarga that became स्, श् or ष् before t, c or ṭ (owner's rule, 13 Dec 2026):
+   रामस् तु, ततस् तेनैव, विहितैश् चित्रैर्, सालाश् चान्ये. But a word that itself begins with the
+   sibilant keeps it: वर स्त्रियः, मणि स्तम्भैः, हि स्यात्, हरि श्रेष्ठ; and a merger keeps the split:
+   अतिमात्रा स्य (atimātra-āsya), सूर्यस्या स्तमयं (astamaya). Use the word split (`s`) to tell them apart:
+   move the sibilant only when the word before it ends in ः there.
 6. Each pada stays whole: chunks never cross a pada boundary.
+
+### Two chanting splits: Full and Middle way
+
+The page has a **Full split / Middle way** switch. Only the Full split is written in the data (`d`, `e`).
+The Middle way is made at build time by `tools/middle.py`: words joined by sandhi stay together
+(रामस्तु, पदमन्वेष्टुं, वाल्मीकिर्मुनि), while compound members that meet unchanged stay apart
+(शोक सन्तप्तो, पुष्प मयो, मुनि पुङ्गवम्). A gap is kept if the printed original has a space there, or if
+the vibhajanam shows the same letters on both sides of a hyphen or space; otherwise it is joined. So write
+`d` and `s` carefully and the Middle way follows; never write it by hand.
 
 ## After each batch
 

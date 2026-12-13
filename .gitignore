@@ -1,3 +1,10 @@
 .DS_Store
 __pycache__/
 *.pyc
+
+# third-party source PDF (download from prapatti.com; see PDF-REVISION.md)
+sundarakaandam-prap-sans.pdf
+pdfpages/
+.venv/
+# PDFs saved from the pages (rebuild them from the HTML)
+*chanting text.pdf
