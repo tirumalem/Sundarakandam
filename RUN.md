@@ -91,6 +91,12 @@ Chant them as printed; never regroup or move half-lines between verses.
    sibilant keeps it: वर स्त्रियः, मणि स्तम्भैः, हि स्यात्, हरि श्रेष्ठ; and a merger keeps the split:
    अतिमात्रा स्य (atimātra-āsya), सूर्यस्या स्तमयं (astamaya). Use the word split (`s`) to tell them apart:
    move the sibilant only when the word before it ends in ः there.
+   After a vowel merger, the half consonant joins the chunk before it (owner's decision, 13 Dec 2026):
+   महात्मनाम् (not महा त्मनाम्), मारुतात्मजः, राक्षसेष्वभिगम्यते, वदन्त्यन्ये, महार्हाणि, रामार्थं.
+   So a chunk never starts with half a consonant left by a merger; it may start that way only when
+   the next word itself begins so (विकृतैः स्वरैः, इव द्विपः). A word-final consonant carried over
+   (रावणा द्विनिवृत्त = रावणात् वि-, एत न्मे) is not a merger and is not covered by this rule.
+   `tools/joinmerger.py` applies it to existing data.
 6. Each pada stays whole: chunks never cross a pada boundary.
 
 ### Two chanting splits: Full and Middle way

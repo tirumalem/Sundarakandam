@@ -1,7 +1,7 @@
 # Revising the Sundara Kandam to follow the prapatti.com text
 
 **Status (13 Dec 2026): planned, not started.** Read this file, then `RUN.md`, before doing any of it.
-One owner decision is still open: how to fix splits after a merger (see "Open decision" below).
+The merger-split decision is made (join them; see below).
 
 ## Why
 
@@ -57,7 +57,14 @@ For each sarga:
 5. Run `python3 tools/check.py data/sarga-NN.json` (0 errors), then `python3 tools/build.py`.
 6. Add a line to `progress.md`: sarga, verses added, removed or moved, each word variant, usage at the end.
 
-## Open decision: splits after a merger (ask the owner before changing these)
+## Decided: splits after a merger are joined (13 Dec 2026)
+
+The owner chose **Join them**. `tools/joinmerger.py` joined 567 gaps in both texts (the vibhajanam
+confirms each as a vowel merger); RUN.md rule 5 now says so. About 520 other chunks that start with half
+a consonant are word-final consonants carried over (रावणा द्विनिवृत्त = रावणात् वि-, एत न्मे = एतत् मे),
+not mergers, and were left as they are. The original notes follow.
+
+### Original notes
 
 The r and स्/श् splits are fixed (वाल्मीकिर् मुनि, रामस् तु). But in the Full split view about 1,150
 chunks still start with half a consonant after two words merge, which breaks a syllable the same way:
