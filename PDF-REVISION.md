@@ -5,7 +5,7 @@
 ## Why
 
 The current text (`data/sarga-NN.json`) came from valmikiramayan.net. Compared with the Srivaishnava
-parayana text prepared by Sunder Kidambi (www.prapatti.com, "Sundarakandam", Sanskrit PDF), it is short
+parayana text prepared by Sunder Kidambi ([prapatti.com Sanskrit PDF](https://www.prapatti.com/slokas/sanskrit/Raamaayanam/sundarakaandam.pdf)), it is short
 and differs in wording. The owner chants from the prapatti.com text, so it becomes the reference.
 
 - The PDF has **2,865 verses**; ours has **2,808**. Counts differ in 32 of 68 sargas (table below).
@@ -20,7 +20,8 @@ and differs in wording. The owner chants from the prapatti.com text, so it becom
 
 ## The PDF
 
-- Download "Sundarakandam" (Sanskrit) from www.prapatti.com and save it in this folder as
+- Download it from https://www.prapatti.com/slokas/sanskrit/Raamaayanam/sundarakaandam.pdf
+  and save it in this folder as
   `sundarakaandam-prap-sans.pdf` (349 pages). It is **not kept in git**: it is the editor's work.
 - Each verse has its sarga number and a running number (1–2865) in the right margin.
 - **Its text layer is scrambled** (conjuncts copy out as stray symbols). Read the verses from the
@@ -50,7 +51,7 @@ For each sarga:
 - Render its pages and read them. Make `o` match the PDF exactly, with the PDF's verse grouping and numbering.
 - For a changed or new verse, rewrite `d`, `e` (regenerate with `tools/iast.py`), `s`, `me`, `mk` under
   the rules in `RUN.md` (chanting split rules 1–5, including the r/स्/श् rule). An unchanged verse keeps its fields.
-- Set `"source"` to `"prapatti.com Sundarakandam PDF (Sunder Kidambi), pages P–Q"`.
+- Set `"source"` to `"https://www.prapatti.com/slokas/sanskrit/Raamaayanam/sundarakaandam.pdf (Sunder Kidambi), pages P–Q"`.
 - Run `python3 tools/check.py data/sarga-NN.json` (0 errors), then `python3 tools/build.py`.
 - Add a line to `progress.md`: sarga, what changed (added, removed, moved verses; each word variant), usage at the end.
 

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Compare data/sarga-NN.json with the prapatti.com Sundara Kandam PDF
-(Sunder Kidambi, "sundarakaandam-prap-sans.pdf"; download it from www.prapatti.com
+(Sunder Kidambi, "sundarakaandam-prap-sans.pdf"; download it from
+https://www.prapatti.com/slokas/sanskrit/Raamaayanam/sundarakaandam.pdf
 and put it in the project folder; it is not kept in git).
 
 Needs PyMuPDF:  python3 -m venv .venv && .venv/bin/pip install pymupdf
