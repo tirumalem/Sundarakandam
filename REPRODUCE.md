@@ -36,7 +36,8 @@ This guide explains how to make the same thing, or continue it, from this folder
 | `RUN.md` | The working rules: fields, chanting split rules, checks, usage budget. **Read this first.** |
 | `REPRODUCE.md` | This guide. |
 | `PDF-REVISION.md` | Planned revision to follow the prapatti.com text: findings, plan, tools. |
-| `index.html` | Start page linking the two texts. |
+| `index.html` | Start page linking the texts. |
+| `tiruppaavai.html`, `TIRUPPAAVAI-RULES.md` | Thiruppaavai sample (pāsurams 1–3) in easy Kannada and English, and the rules for writing Tamil in Kannada letters. The page is edited by hand; it is not built by `tools/build.py`. |
 | `data/bala/sarga-01.json` | Sankshepa Ramayanam (Bala Kanda, Sarga 1), built into `sankshepa-ramayanam.html`. |
 | `tools/iast.py`, `tools/middle.py` | Devanagari→IAST, and the Middle way chanting split made at build time. |
 | `tools/pdfcompare.py` | Compares our data with the prapatti.com PDF (see PDF-REVISION.md). |
@@ -46,7 +47,7 @@ This guide explains how to make the same thing, or continue it, from this folder
 | `tools/build.py` | Puts every `data/sarga-*.json` into the template and writes `sundarakandam.html` and `sankshepa-ramayanam.html`. |
 | `tools/check.py` | Checks the data (see step 5 below). |
 | `tools/extract_source.py` | Pulls the Sanskrit verses out of a saved valmikiramayan.net page. |
-| `sundarakandam.html` | The built page (about 2.5 MB). Never edit it by hand; it is rebuilt each time. |
+| `sundarakandam.html` | The built page (about 4.8 MB). Never edit it by hand; it is rebuilt each time. |
 | `sundarakandam-sample.html` | The first design sample, kept for reference. |
 
 ## 3. The verse data
