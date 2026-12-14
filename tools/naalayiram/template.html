@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<style>
+/* The Sundarakandam page's look: header band, show/hide chips, one block per script, large print */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+:root{color-scheme:light;--bg:#ffffff;--ink:#1b1513;--soft:#5b4f4a;--red:#a8141a;--band:#8e1016;--gold:#e2a32a;--panel:#fbf4ea;--onred:#ffffff;--fs:1;
+  --zh:#c0392b;--r:#1f5fbf;--j:#1e8449;--alt:#c96a00;--rep:#8e44ad}
+:root[data-mode=dark]{color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--onred:#1b0e0e;
+  --zh:#ff7b6b;--r:#6fa8ff;--j:#5fd38d;--alt:#ffb04d;--rep:#d29cf0}
+@media(prefers-color-scheme:dark){:root:not([data-mode]){color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--onred:#1b0e0e;
+  --zh:#ff7b6b;--r:#6fa8ff;--j:#5fd38d;--alt:#ffb04d;--rep:#d29cf0}}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:22px 16px;padding:clamp(22px,3.5vw,44px) max(5vw,16px)}
+header{background:var(--band);color:#fff6ef}
+.hwrap,.chips,main>*,footer>p{max-width:980px;margin-left:auto;margin-right:auto}
+.hwrap{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:end;justify-content:space-between}
+h1{font:600 30px/1.1 "Noto Serif Tamil","Noto Serif Kannada","Noto Serif",serif;font:600 clamp(30px,4.6vw,44px)/1.1 "Noto Serif Tamil","Noto Serif Kannada","Noto Serif",serif;margin:0}
+h1 small{display:block;font:500 17px/1.4 "Noto Sans",sans-serif;font:500 clamp(17px,2.2vw,21px)/1.4 "Noto Sans",sans-serif;margin-top:10px;opacity:.9}
+.home{display:inline-block;margin-bottom:10px;color:#fff6ef;font:600 15px "Noto Sans",sans-serif;text-decoration:none;opacity:.85}.home:hover{opacity:1;text-decoration:underline}
+.tools{display:flex;flex-wrap:wrap;gap:10px 18px}
+.size{display:flex;gap:10px}
+.size button{font:600 17px "Noto Sans",sans-serif;min-width:48px;height:44px;border-radius:22px;border:1.5px solid #fff6ef;background:transparent;color:#fff6ef;cursor:pointer}
+.mode{display:flex;border:1.5px solid #fff6ef;border-radius:22px;overflow:hidden;height:44px}
+.mode button{font:600 15px "Noto Sans",sans-serif;min-width:64px;padding:0 12px;border:0;background:transparent;color:#fff6ef;cursor:pointer}
+.mode button+button{border-left:1.5px solid rgba(255,246,239,.5)}
+.mode button[aria-pressed=true]{background:#fff6ef;color:#8e1016}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chips label{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:20px;background:rgba(255,255,255,.12);font-size:15px;cursor:pointer;user-select:none}
+.chips input{width:18px;height:18px;margin:0;accent-color:var(--gold)}
+.jump{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:8px max(5vw,16px);background:var(--bg);border-bottom:1.5px solid var(--gold)}
+.jump label{font-weight:600;font-size:15px}
+select{font:16px "Noto Sans",sans-serif;height:44px;border-radius:8px;border:1.5px solid var(--soft);background:var(--bg);color:var(--ink);padding:0 10px;max-width:100%}
+.btn{font:600 16px/1.25 "Noto Sans",sans-serif;min-height:40px;padding:0 18px;border-radius:22px;border:0;background:var(--red);color:var(--onred);cursor:pointer}
+.btn.alt{background:transparent;color:var(--red);border:1.5px solid var(--red)}
+button:focus-visible,select:focus-visible,.chips label:focus-within{outline:3px solid var(--gold);outline-offset:2px}
+.note{font-size:15px;color:var(--soft);margin:0 0 8px;max-width:70ch}
+.legend{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px;color:var(--soft);margin:6px 0 10px}
+.sh{font:600 calc(26px*var(--fs))/1.2 "Noto Serif Tamil","Noto Serif Kannada","Noto Serif",serif;color:var(--red);margin:30px 0 6px;scroll-margin-top:72px}
+.verse{display:grid;grid-template-columns:72px minmax(0,1fr);gap:0 24px;padding:30px 0;border-top:1.5px solid var(--gold);scroll-margin-top:72px}
+.num{font:600 calc(34px*var(--fs))/1.2 "Noto Serif",serif;color:var(--red)}
+.num span{display:block;font:500 13px "Noto Sans",sans-serif;color:var(--soft);margin-top:4px}
+.blk{margin:0 0 20px}
+.lbl{font:600 13px "Noto Sans",sans-serif;color:var(--soft);margin:0 0 4px}
+.ln{margin:0;padding-left:1.2em;text-indent:-1.2em}
+.half{height:.7em}
+.dev .ln{font:500 calc(30px*var(--fs))/1.55 "Noto Serif Devanagari","Noto Serif",serif}
+.tam .ln{font:500 calc(27px*var(--fs))/1.6 "Noto Serif Tamil","Noto Sans Tamil","Noto Serif",serif}
+.kan .ln{font:500 calc(29px*var(--fs))/1.6 "Noto Serif Kannada","Noto Sans Kannada","Noto Serif",serif}
+.iast .ln{font:italic 400 calc(23px*var(--fs))/1.5 "Noto Serif",Georgia,serif}
+.simp .ln{font:500 calc(23px*var(--fs))/1.5 "Noto Sans",system-ui,sans-serif}
+.by{font:600 14px "Noto Sans",sans-serif;color:var(--soft);margin:0 0 10px}
+.rep{color:var(--rep);font-weight:700}
+.tw{color:var(--rep)!important}
+.alt{color:var(--alt)}
+.alt .or{font-size:.8em;font-weight:600}
+body:not(.no-colours) .zh{color:var(--zh);font-weight:700}
+body:not(.no-colours) .r{color:var(--r);font-weight:700}
+body:not(.no-colours) .j{color:var(--j);font-weight:700}
+body.no-colours .legend .c{display:none}
+footer{border-top:1.5px solid var(--gold);font-size:15px;color:var(--soft)}
+footer>p{margin-top:0;margin-bottom:10px}
+footer a{color:var(--red)}
+{{HIDE_CSS}}
+body.mid .sf,body:not(.mid) .sm{display:none}
+@media print{.home,header .tools,.chips,.jump,.note,footer{display:none!important}header{background:#fff!important;color:#8e1016!important;padding:0 0 8px!important}:root,:root[data-mode]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important}body{background:#fff;color:#111;-webkit-print-color-adjust:exact;print-color-adjust:exact}.band{padding-left:0;padding-right:0}.verse{break-inside:avoid;page-break-inside:avoid}}
+@media(max-width:600px){.jump{flex-wrap:nowrap;gap:8px}.jump label{font-size:14px;white-space:nowrap}.jump select{flex:1;min-width:0;width:auto}.jump .btn{padding:0 14px;flex:none}.verse{grid-template-columns:minmax(0,1fr);padding:24px 0}.num{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="hwrap">
+    <div><a class="home" href="index.html">← Naalaayiram index</a><h1>{{H1}}<small>{{SUB}}</small></h1></div>
+    <div class="tools">
+      <div class="mode split" role="group" aria-label="Chanting split" title="Full split: long words cut into chunks. Middle way: the words as written, joined sounds in green.">
+        <button data-s="full" aria-pressed="true">Full split</button><button data-s="mid" aria-pressed="false">Middle way</button>
+      </div>
+      <div class="mode theme" role="group" aria-label="Colour mode">
+        <button data-m="auto" aria-pressed="true">Auto</button><button data-m="light" aria-pressed="false">Light</button><button data-m="dark" aria-pressed="false">Dark</button>
+      </div>
+      <div class="size" role="group" aria-label="Text size">
+        <button id="smaller" aria-label="Smaller text">A−</button><button id="reset" aria-label="Default text size">A</button><button id="bigger" aria-label="Larger text">A+</button>
+      </div>
+    </div>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Show or hide"></div>
+</header>
+<nav class="jump" aria-label="Go to pāsuram">
+  <label for="goto">Go to</label>
+  <select id="goto">{{JUMP}}</select>
+  <button class="btn alt" id="topBtn">Top</button>
+  <button class="btn alt" id="printBtn">Print</button>
+  <button class="btn alt" id="dlBtn">Download page</button>
+</nav>
+<main class="band">
+  <p class="note">{{NOTE}}</p>
+  <div class="legend">
+    <span><span class="rep">**</span> chanted twice</span>
+    <span>gap = half-verse</span>
+    <span class="c"><span class="zh">ಯ · ऴ · zh</span> = ழ</span>
+    <span class="c"><span class="r">ರ · ऱ · r</span> = ற (strong r)</span>
+    <span class="c"><span class="j">green</span> = joined sound</span>
+    <span><span class="alt">orange</span> = two readings</span>
+  </div>
+{{BODY}}
+</main>
+<footer class="band">
+{{FOOTER}}
+</footer>
+<script>
+(function(){
+var ORIGINAL='<!DOCTYPE html>\n'+document.documentElement.outerHTML;
+var $=function(id){return document.getElementById(id)};
+var BLOCKS={{BLOCKS}};
+var KEY='{{STORE}}';
+var st={fs:1,hide:{{DEFAULT_HIDE}},mode:'auto',colours:true,split:'full'};
+try{var sv=JSON.parse(localStorage.getItem(KEY)||'{}');for(var k in sv)st[k]=sv[k]}catch(e){}
+function keep(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+function apply(){
+  var r=document.documentElement;
+  if(st.mode==='light'||st.mode==='dark')r.setAttribute('data-mode',st.mode);else r.removeAttribute('data-mode');
+  document.querySelectorAll('.theme button').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.m===st.mode))});
+  document.querySelectorAll('.split button').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.s===st.split))});
+  document.body.classList.toggle('mid',st.split==='mid');
+  r.style.setProperty('--fs',st.fs);
+  BLOCKS.forEach(function(b){document.body.classList.toggle('no-'+b[0],st.hide.indexOf(b[0])>=0)});
+  document.body.classList.toggle('no-colours',!st.colours);
+}
+$('chips').innerHTML=BLOCKS.map(function(b){return '<label><input type="checkbox" id="show-'+b[0]+'"'+(st.hide.indexOf(b[0])>=0?'':' checked')+'>'+b[1]+'</label>'}).join('')
+  +'<label><input type="checkbox" id="show-colours"'+(st.colours?' checked':'')+'>Colours</label>';
+BLOCKS.forEach(function(b){$('show-'+b[0]).addEventListener('change',function(e){st.hide=st.hide.filter(function(x){return x!==b[0]});if(!e.target.checked)st.hide.push(b[0]);apply();keep()})});
+$('show-colours').addEventListener('change',function(e){st.colours=e.target.checked;apply();keep()});
+function size(d){st.fs=Math.min(1.8,Math.max(0.7,Math.round((st.fs+d)*10)/10));apply();keep()}
+$('smaller').addEventListener('click',function(){size(-0.1)});
+$('bigger').addEventListener('click',function(){size(0.1)});
+$('reset').addEventListener('click',function(){st.fs=1;apply();keep()});
+document.querySelectorAll('.theme button').forEach(function(b){b.addEventListener('click',function(){st.mode=b.dataset.m;apply();keep()})});
+document.querySelectorAll('.split button').forEach(function(b){b.addEventListener('click',function(){st.split=b.dataset.s;apply();keep()})});
+$('goto').addEventListener('change',function(e){var t=$(e.target.value);if(t)t.scrollIntoView({block:'start'})});
+$('topBtn').addEventListener('click',function(){scrollTo(0,0)});
+$('printBtn').addEventListener('click',function(){print()});
+$('dlBtn').addEventListener('click',function(){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ORIGINAL],{type:'text/html;charset=utf-8'}));a.download='{{FILENAME}}';document.body.appendChild(a);a.click();a.remove()});
+apply();
+})();
+</script>
+</body>
+</html>

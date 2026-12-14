@@ -1,0 +1,309 @@
+#!/usr/bin/env python3
+"""Build the Naalaayiram pages from naalayiram/data/<work>.json.
+
+For each work with a data file, two pages in the Sundarakandam reading format:
+  naalayiram/<work>-acharya.html   acharya.org text: Devanagari, Kannada, IAST, simple English
+  naalayiram/<work>-prapatti.html  prapatti.com text: Tamil, Kannada, English (no Devanagari)
+and naalayiram/index.html, listing every work in naalayiram/works.json.
+
+Both pages use acharya.org's chanting lines (its * marks), half-verse gaps (its ** in the middle)
+and chanted-twice marks. Every script is made by the rules in convert.py; nothing is typed by hand
+except the two-readings list, naalayiram/variants.json.
+
+Usage: python3 tools/naalayiram/build.py [work ...]   (default: every work that has a data file)"""
+import html
+import json
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from convert import (devanagari, english, from_acharya, from_prapatti, full_split, iast, kannada, middle_acharya,
+                     sanskrit_devanagari, sanskrit_english, sanskrit_kannada, tamil_from_sound, tamil_join, tamil_split)
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+NDIR = os.path.join(ROOT, 'naalayiram')
+TPL = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'template.html'), encoding='utf-8').read()
+WORKS = json.load(open(os.path.join(NDIR, 'works.json'), encoding='utf-8'))
+VARIANTS = json.load(open(os.path.join(NDIR, 'variants.json'), encoding='utf-8'))
+
+DEV_DIGITS = str.maketrans('0123456789', '०१२३४५६७८९')
+KN_DIGITS = str.maketrans('0123456789', '೦೧೨೩೪೫೬೭೮೯')
+OR = {'dev': 'अथवा', 'kan': 'ಅಥವಾ', 'tam': 'அல்லது', 'iast': 'or', 'simp': 'or'}
+
+# For each version: the script blocks, and how one piece of its own text (and of the other site's
+# text, for two readings) is drawn in each block, in the Full split ('full') and Middle way ('mid').
+
+def _ac_sound(s, mode):
+    snd = from_acharya(s)
+    return (snd, False) if mode == 'full' else (middle_acharya(snd), True)
+
+
+def _pp_sound(s, mode, ac_line):
+    snd = from_prapatti(s)
+    return (full_split(snd, from_acharya(ac_line)), False) if mode == 'full' else (snd, True)
+
+
+SCRIPT = {'dev': devanagari, 'kan': kannada, 'iast': iast, 'simp': english}
+
+VERSIONS = {
+    'acharya': {
+        'src': 'ac', 'other': 'pp', 'lang': 'sa',
+        'blocks': [('dev', 'Devanagari'), ('kan', 'Kannada'), ('iast', 'English (IAST)'), ('simp', 'English (simple)')],
+        'hide': ['iast'],
+        'end': {'dev': lambda n: f' ॥ {str(n).translate(DEV_DIGITS)} ॥', 'kan': lambda n: f' ॥ {str(n).translate(KN_DIGITS)} ॥',
+                'iast': lambda n: f' || {n} ||', 'simp': lambda n: f' || {n} ||'},
+        'title': 'acharya.org text',
+        'note': ('Each line is one chanting part, as marked with * in the acharya.org text. Full split: the words '
+                 'as acharya.org writes them apart. Middle way: a doubled sound split across two words is joined '
+                 '(green). Take a breath at the end of each line; the small gap is the half-verse. Devanagari, '
+                 'Kannada and English are made from the acharya.org letters by fixed rules, so every script says '
+                 'the same sounds. Sample for checking: not yet compared with a printed book.'),
+    },
+    'prapatti': {
+        'src': 'pp', 'other': 'ac', 'lang': 'ta',
+        'blocks': [('tam', 'தமிழ் · Tamil'), ('kan', 'ಕನ್ನಡ · Kannada'), ('simp', 'English')],
+        'hide': [],
+        'end': {k: (lambda n: f' ‖ {n} ‖') for k in ('tam', 'kan', 'simp')},
+        'title': 'prapatti.com text',
+        'note': ('The prapatti.com text, cut into the same chanting lines as the acharya.org text (its * marks). '
+                 'Full split: long words are cut into chunks where acharya.org has a word break, without changing '
+                 'any letter (as on the Sundarakandam page). Middle way: the words as prapatti.com writes them, with '
+                 'a word that starts with a doubled sound joined to the word before (green). Take a breath at the '
+                 'end of each line; the small gap is the half-verse. Kannada and English follow TIRUPPAAVAI-RULES.md. '
+                 'Sample for checking: not yet compared with a printed book.'),
+    },
+}
+
+
+def piece(ver, key, text, ta, mode, ac_line):
+    """Draw a piece of this version's own text in one block and split mode."""
+    if ver == 'acharya':
+        snd, join = _ac_sound(text, mode)
+        return SCRIPT[key](snd, join)
+    if key == 'tam':
+        if mode == 'mid':
+            return tamil_join(ta)
+        snd, _ = _pp_sound(text, mode, ac_line)
+        t = tamil_split(snd, ta)
+        return html.escape(t) if t else tamil_join(ta, join=False)
+    snd, join = _pp_sound(text, mode, ac_line)
+    return SCRIPT[key](snd, join)
+
+
+def alt_piece(ver, key, text):
+    """Draw the other site's reading (two readings), as written, without split or join."""
+    if ver == 'acharya':
+        return SCRIPT[key](from_prapatti(text))
+    if key == 'tam':
+        return html.escape(tamil_from_sound(from_acharya(text)))
+    return SCRIPT[key](from_acharya(text))
+
+
+def line_mode(ver, key, p, k, mode):
+    V = VERSIONS[ver]
+    text, ta, ac_line = p[V['src']][k], p['ta'][k], p['ac'][k]
+    for v in p.get('variants', []):
+        if v['line'] != k + 1:
+            continue
+        i, it, ia = text.find(v[V['src']]), ta.find(v['ta']), ac_line.find(v['ac'])
+        assert i >= 0 and it >= 0 and ia >= 0, (p['n'], key, v)
+
+        def cut(s, j, w):
+            return [s[:j], w, s[j + len(w):]]
+        # Each of the three parts is split against the same part of the acharya.org line.
+        parts = zip(cut(text, i, v[V['src']]), cut(ta, it, v['ta']), cut(ac_line, ia, v['ac']))
+        out = []
+        for n, (tx, tt, ta_ac) in enumerate(parts):
+            if not tx.strip():
+                continue
+            h = piece(ver, key, tx.strip(), tt.strip(), mode, ta_ac.strip())
+            if n == 1:
+                h = f'<span class="alt">{h} <span class="or">{OR[key]}</span> {alt_piece(ver, key, v[V["other"]])}</span>'
+            out.append(h)
+        return ' '.join(out)
+    return piece(ver, key, text, ta, mode, ac_line)
+
+
+def line_html(ver, key, p, k):
+    full, mid = line_mode(ver, key, p, k, 'full'), line_mode(ver, key, p, k, 'mid')
+    if full == mid:
+        return full
+    return f'<span class="sf">{full}</span><span class="sm">{mid}</span>'
+
+
+def verse_html(ver, w, p):
+    V = VERSIONS[ver]
+    gnum = w['first_number'] + p['n'] - 1
+    blocks = []
+    for key, label in V['blocks']:
+        rows = []
+        n = len(p[V['src']])
+        for k in range(n):
+            h = line_html(ver, key, p, k)
+            if k == 0 and p['twice']:
+                h = '<span class="rep">**</span> ' + h
+            if k == n - 1:
+                h += V['end'][key](p['n'])
+            rows.append(f'<p class="ln">{h}</p>')
+            if p['half_after'] == k + 1:
+                rows.append('<div class="half"></div>')
+        blocks.append(f'<div class="blk {key}"><p class="lbl">{label}</p>{"".join(rows)}</div>')
+    tw = '<span class="tw">chanted twice</span>' if p['twice'] else ''
+    return (f'<section class="verse" id="p{p["n"]}"><div class="num">{p["n"]}<span>Naalaayiram {gnum}</span>{tw}</div>'
+            f'<div>{"".join(blocks)}</div></section>')
+
+
+def taniyan_html(ver, t, i):
+    V = VERSIONS[ver]
+    by = english(from_acharya(t['by']))
+    blocks = []
+    for key, label in V['blocks']:
+        if t['kind'] == 'sa':
+            lines = t['pp']
+            f = {'dev': sanskrit_devanagari, 'kan': sanskrit_kannada, 'iast': html.escape,
+                 'simp': sanskrit_english, 'tam': None}[key]
+            rows = [html.escape(x) for x in t['ta']] if key == 'tam' else [f(x) for x in lines]
+        else:
+            src = t['ac'] if V['src'] == 'ac' else t['pp']
+            ac_all = ' '.join(t['ac'])
+            rows = []
+            for x, ta in zip(src, t['ta'] if V['src'] == 'pp' else src):
+                f, m = (piece(ver, key, x, ta, mode, ac_all) for mode in ('full', 'mid'))
+                rows.append(f if f == m else f'<span class="sf">{f}</span><span class="sm">{m}</span>')
+        blocks.append(f'<div class="blk {key}"><p class="lbl">{label}</p>' +
+                      ''.join(f'<p class="ln">{r}</p>' for r in rows) + '</div>')
+    kind = 'Sanskrit' if t['kind'] == 'sa' else 'Tamil'
+    return (f'<section class="verse" id="t{i}"><div class="num">T{i}<span>taniyan · {kind}</span></div>'
+            f'<div><p class="by">{by}</p>{"".join(blocks)}</div></section>')
+
+
+def page(ver, w, d):
+    V = VERSIONS[ver]
+    other = 'prapatti' if ver == 'acharya' else 'acharya'
+    body = ['<h2 class="sh" id="taniyans">தனியன்கள் · ತನಿಯನ್ಗಳ್ · Taniyans</h2>']
+    body += [taniyan_html(ver, t, i + 1) for i, t in enumerate(d['taniyans'])]
+    body.append(f'<h2 class="sh" id="pasurams">{d["name_ta"]} · {d["name_kn"]} · {d["name_en"]}</h2>')
+    body += [verse_html(ver, w, p) for p in d['pasurams']]
+    jump = '<option value="taniyans">Taniyans</option>' + ''.join(
+        f'<option value="p{p["n"]}">Pāsuram {p["n"]}</option>' for p in d['pasurams'])
+    note = (html.escape(V['note']) + f' <a href="{w["work"]}-{other}.html">Open the '
+            f'{VERSIONS[other]["title"]} version</a>.')
+    s = w['sources']
+    if ver == 'acharya':
+        foot = (f'<p>Text and chanting marks: Nalayira DivyaPrabandham, Mudhal Ayiram, '
+                f'<a href="{s["acharya"]}">acharya.org</a> (TCA Venkatesan). Two readings in orange are from the '
+                f'prapatti.com text (Sunder Kidāmbi).</p>')
+    else:
+        foot = (f'<p>Text: <a href="{s["roman"]}">prapatti.com Roman</a> and <a href="{s["tamil"]}">Tamil</a> '
+                f'editions (Sunder Kidāmbi). Chanting lines and marks: <a href="{s["acharya"]}">acharya.org</a>. '
+                f'Two readings in orange: the second is the acharya.org reading.</p>')
+    foot += ('<p>Built by tools/naalayiram/build.py from naalayiram/data/'
+             f'{w["work"]}.json. Meanings will be added once all the works are converted.</p>')
+    hide_css = '\n'.join(f'body.no-{k} .{k}{{display:none}}' for k, _ in V['blocks'])
+    sub = f'{d["aazhvaar_en"]} · {V["title"]} · {len(d["pasurams"])} pāsurams'
+    h1 = f'{d["name_kn"]} · {d["name_ta"]}' if ver == 'prapatti' else f'{d["name_kn"]} · {d["name_en"]}'
+    fname = f'{w["work"]}-{ver}.html'
+    rep = {
+        '{{LANG}}': V['lang'], '{{TITLE}}': f'{d["name_en"]} — {V["title"]}', '{{H1}}': h1,
+        '{{SUB}}': html.escape(sub), '{{NOTE}}': note, '{{BODY}}': '\n'.join(body), '{{FOOTER}}': foot,
+        '{{JUMP}}': jump, '{{BLOCKS}}': json.dumps([[k, l] for k, l in V['blocks']], ensure_ascii=False),
+        '{{DEFAULT_HIDE}}': json.dumps(V['hide']), '{{STORE}}': f'naal-{ver}', '{{FILENAME}}': fname,
+        '{{HIDE_CSS}}': hide_css,
+    }
+    out = TPL
+    for k, v in rep.items():
+        assert out.count(k) >= 1, k
+        out = out.replace(k, v)
+    open(os.path.join(NDIR, fname), 'w', encoding='utf-8').write(out)
+    return fname
+
+
+def index(built):
+    rows = []
+    for w in WORKS:
+        if w['work'] in built:
+            links = (f'<a href="{w["work"]}-acharya.html">acharya.org text<small>Devanagari · Kannada · English</small></a>'
+                     f'<a href="{w["work"]}-prapatti.html">prapatti.com text<small>Tamil · Kannada · English</small></a>')
+        else:
+            links = '<span class="soon">Not converted yet</span>'
+        rows.append(f'<li><div class="nm"><b>{w["name_kn"]} · {w["name_ta"]}</b><span>{w["name_en"]} · '
+                    f'{w["aazhvaar_en"]} · {w["count"]} pāsurams</span></div><div class="ls">{links}</div></li>')
+    out = INDEX.replace('{{ROWS}}', '\n'.join(rows))
+    open(os.path.join(NDIR, 'index.html'), 'w', encoding='utf-8').write(out)
+
+
+INDEX = '''<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naalaayira Divya Prabandham — chanting pages</title>
+<style>
+:root{color-scheme:light;--bg:#ffffff;--ink:#1b1513;--soft:#5b4f4a;--red:#a8141a;--band:#8e1016;--gold:#e2a32a;--panel:#fbf4ea}
+:root[data-mode=dark]{color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b}
+@media(prefers-color-scheme:dark){:root:not([data-mode]){color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b}}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:18px/1.55 "Noto Sans",system-ui,sans-serif}
+header{background:var(--band);color:#fff6ef;padding:28px 16px;padding:clamp(28px,5vw,56px) max(5vw,16px)}
+.wrap{max-width:980px;margin:0 auto}
+.home{color:#fff6ef;opacity:.85;text-decoration:none;font-weight:600;font-size:15px}
+h1{font:600 clamp(30px,5vw,46px)/1.1 "Noto Serif Tamil","Noto Serif Kannada","Noto Serif",serif;margin:10px 0 0}
+header p{margin:12px 0 0;opacity:.9}
+main{padding:24px 16px;padding:clamp(24px,4vw,48px) max(5vw,16px)}
+h2{font:600 26px/1.2 "Noto Serif",serif;color:var(--red);margin:0 0 12px}
+ul{list-style:none;margin:0;padding:0}
+li{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center;padding:18px 0;border-top:1.5px solid var(--gold)}
+.nm b{display:block;font:600 24px/1.3 "Noto Serif Kannada","Noto Serif Tamil",serif;color:var(--red)}
+.nm span{color:var(--soft);font-size:16px}
+.ls{display:flex;flex-wrap:wrap;gap:10px}
+.ls a{display:block;padding:10px 16px;border-radius:12px;background:var(--panel);border:1.5px solid var(--gold);color:var(--ink);text-decoration:none;font-weight:600}
+.ls a:hover{border-color:var(--red)}
+.ls small{display:block;font-weight:400;color:var(--soft);font-size:14px}
+.soon{color:var(--soft);font-size:15px}
+.note{color:var(--soft);font-size:16px;max-width:70ch}
+footer{padding:0 16px 40px;padding:0 max(5vw,16px) 40px;color:var(--soft);font-size:15px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="home" href="../index.html">← All texts</a>
+<h1>நாலாயிர திவ்யப்ரபந்தம் · ನಾಲಾಯಿರ ದಿವ್ಯಪ್ರಬಂಧಮ್</h1>
+<p>Naalaayira Divya Prabandham, split for chanting, in two versions</p>
+</div></header>
+<main><div class="wrap">
+<p class="note"><b>acharya.org text</b>: acharya.org's words and chanting marks, in Devanagari, Kannada and English.
+<b>prapatti.com text</b>: prapatti.com's words, cut into the same chanting lines, in Tamil, Kannada and easy English.
+Both are made by rule from the source texts. The earlier hand-made Thiruppaavai sample is <a href="../tiruppaavai.html">here</a>.</p>
+<h2>முதலாயிரம் · Mudhal Aayiram</h2>
+<ul>
+{{ROWS}}
+</ul>
+</div></main>
+<footer><div class="wrap">Sources: acharya.org (TCA Venkatesan) and prapatti.com (Sunder Kidāmbi). The source PDFs are not kept here.</div></footer>
+<script>
+try{var m=JSON.parse(localStorage.getItem('naal-acharya')||'{}').mode;if(m==='light'||m==='dark')document.documentElement.dataset.mode=m}catch(e){}
+</script>
+</body>
+</html>
+'''
+
+
+def main(names):
+    built = []
+    for w in WORKS:
+        path = os.path.join(NDIR, 'data', w['work'] + '.json')
+        if (names and w['work'] not in names) or not os.path.exists(path):
+            continue
+        d = json.load(open(path, encoding='utf-8'))
+        for p in d['pasurams']:
+            p['variants'] = [v for v in VARIANTS if v['work'] == w['work'] and v['n'] == p['n']]
+        for ver in VERSIONS:
+            print('Built', page(ver, w, d))
+        built.append(w['work'])
+    all_built = [w['work'] for w in WORKS if os.path.exists(os.path.join(NDIR, w['work'] + '-acharya.html'))]
+    index(set(all_built))
+    print('Built index.html:', ', '.join(all_built))
+
+
+if __name__ == '__main__':
+    main(sys.argv[1:])

@@ -1,0 +1,414 @@
+{
+ "work": "tiruppalliyezhuchchi",
+ "name_en": "Thiruppalliyezhuchchi",
+ "name_kn": "ತಿರುಪ್ಪಳ್ಳಿಯೆಳುಚ್ಚಿ",
+ "name_ta": "திருப்பள்ளியெழுச்சி",
+ "aazhvaar_en": "Thondaradippodi Aazhvaar",
+ "aazhvaar_kn": "ತೊಂಡರಡಿಪ್ಪೊಡಿ ಆಳ್ವಾರ್",
+ "aazhvaar_ta": "தொண்டரடிப்பொடி ஆழ்வார்",
+ "aayiram": 1,
+ "sources": {
+  "acharya": "https://acharya.org/bk/eb/dp/dp1-gr-en.pdf",
+  "roman": "https://www.prapatti.com/slokas/english/naalaayiram/tondaradippodiyaazvaar/tiruppalliyezuchchi.pdf",
+  "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/tondaradippodiyaazvaar/tiruppalliyezuchchi.pdf"
+ },
+ "first_number": 917,
+ "taniyans": [
+  {
+   "kind": "sa",
+   "by": "thirumAlaiyANDAn aruLich cheydhadhu",
+   "ac": [
+    "tamEva matvA paravAsudEvam",
+    "ranggEshayam rAjavadarhaNIyam |",
+    "prAbOdhikIm yO-kruta sUktimAlAm",
+    "bhaktAngghrirENum bhagavantamIDE ||"
+   ],
+   "pp": [
+    "tamēvamatvā paravāsudēvam",
+    "raṅgēśayaṃ rājavadarhaṇīyam",
+    "prābōdhakīṃ yō’kṛta sūktimālām",
+    "bhaktāṅghrirēṇuṃ bhagavantamīḍē"
+   ],
+   "ta": [
+    "தமேவமத்வா பரவாஸுதே₃வம்",
+    "ரங்கே₃ஶயம் ராஜவத₃ர்ஹணீயம்",
+    "ப்ராபோ₃த₄கீம் யோಽக்ரு’த ஸூக்திமாலாம்",
+    "ப₄க்தாங்க்₄ரிரேணும் ப₄க₃வந்தமீடே₃"
+   ]
+  },
+  {
+   "kind": "ta",
+   "by": "thiruvaranggapperumAL araiyar aruLich cheydhadhu",
+   "ac": [
+    "maNDanggudi enbar mAmaRaiyOr manniya sIr *",
+    "thoNDaraDippoDi thonnagaram * - vaNDu",
+    "thiNarththa vayal thennaranggaththu ammAnaip * paLLi",
+    "uNarththum pirAn udhiththa Ur"
+   ],
+   "pp": [
+    "maṇḍaṅguḍiyenbar māmaṟaiyōr manniyaśīr",
+    "toṇḍaraḍippoḍi tonnagaram",
+    "vaṇḍu tiṇarttavayal tennaraṅgattammānai",
+    "paḻḻi uṇarttum pirānuditta vūr"
+   ],
+   "ta": [
+    "மண்டங்குடியென்பர் மாமறையோர் மன்னியசீர்த்",
+    "தொண்டரடிப்பொடி தொன்னகரம்",
+    "வண்டு திணர்த்தவயல் தென்னரங்கத்தம்மானைப்",
+    "பள்ளி உணர்த்தும் பிரானுதித்த வூர்"
+   ]
+  }
+ ],
+ "pasurams": [
+  {
+   "n": 1,
+   "twice": true,
+   "half_after": 4,
+   "ac": [
+    "kadhiravan guNa thisaich sigaram vandhu aNaindhAn",
+    "gana iruL aganRadhu kAlai ampozhudhAy",
+    "madhu virindhu ozhugina mAmalar ellAm",
+    "vAnavar arasargaL vandhu vandhu INDi",
+    "edhir thisai niRaindhanar ivaroDum pugundha",
+    "irungkaLiRRITTamum piDiyoDu murasum",
+    "adhirdhalil alai kaDal pOnRuLadhu enggum",
+    "aranggaththammA! paLLi ezhundharuLAyE"
+   ],
+   "pp": [
+    "kadiravan kuṇadiśai ccigaram vandaṇaindān",
+    "kanai iruḻ aganṟadu kālaiyam pozudāy",
+    "madu virindozugina māmalar ellām",
+    "vānavar araśargaḻ vandu vandīṇḍi",
+    "edirdiśai niṟaindanar ivaroḍum pugunda",
+    "iruṅgaḻiṭrīṭṭamum piḍiyoḍu muraśum",
+    "adirdalil alai kaḍal pōnṟuḻadeṅgum",
+    "araṅgattammā! paḻḻi ezundaruḻāyē"
+   ],
+   "ta": [
+    "கதிரவன் குணதிசைச் சிகரம் வந்தணைந்தான்",
+    "கனை இருள் அகன்றது காலையம் பொழுதாய்",
+    "மது விரிந்தொழுகின மாமலர் எல்லாம்",
+    "வானவர் அரசர்கள் வந்து வந்தீண்டி",
+    "எதிர்திசை நிறைந்தனர் இவரொடும் புகுந்த",
+    "இருங்களிற்றீட்டமும் பிடியொடு முரசும்",
+    "அதிர்தலில் அலை கடல் போன்றுளதெங்கும்",
+    "அரங்கத்தம்மா! பள்ளி எழுந்தருளாயே"
+   ]
+  },
+  {
+   "n": 2,
+   "twice": false,
+   "half_after": 4,
+   "ac": [
+    "kozhungkoDi mullaiyin kozhu malar aNavik",
+    "kUrndhadhu guNa thisai mArudham idhuvO",
+    "ezhundhana malar aNaip paLLi koL annam",
+    "Inpani nanaindha tham irunjchiRagu udhaRi",
+    "vizhunggiya mudhalaiyin pilam purai pEzh vAy",
+    "veLLeyiRu uRa adhan viDaththinukku anunggi",
+    "azhunggiya Anaiyin arunthuyar keDuththa",
+    "aranggaththammA! paLLi ezhundharuLAyE"
+   ],
+   "pp": [
+    "kozuṅgoḍi mullaiyin kozu malaraṇavi",
+    "kūrndadu kuṇa tiśai mārudam iduvō",
+    "ezundana malar aṇai ppaḻḻikoṇḍannam",
+    "īn pani nanainda tam iruñjiṟagudaṟi",
+    "vizuṅgiya mudalaiyin pilam purai pēzvāy",
+    "veḻḻeyiṟuṟa adan viḍattinukkanuṅgi",
+    "azuṅgiya ānaiyin arunduyar keḍutta",
+    "araṅgattammā! paḻḻi ezundaruḻāyē"
+   ],
+   "ta": [
+    "கொழுங்கொடி முல்லையின் கொழு மலரணவிக்",
+    "கூர்ந்தது குண திசை மாருதம் இதுவோ",
+    "எழுந்தன மலர் அணைப் பள்ளிகொண்டன்னம்",
+    "ஈன் பனி நனைந்த தம் இருஞ்சிறகுதறி",
+    "விழுங்கிய முதலையின் பிலம் புரை பேழ்வாய்",
+    "வெள்ளெயிறுற அதன் விடத்தினுக்கனுங்கி",
+    "அழுங்கிய ஆனையின் அருந்துயர் கெடுத்த",
+    "அரங்கத்தம்மா! பள்ளி எழுந்தருளாயே"
+   ]
+  },
+  {
+   "n": 3,
+   "twice": false,
+   "half_after": 4,
+   "ac": [
+    "suDar oLi parandhana sUzh thisai ellAm",
+    "thunniya thAragai minnoLi surunggi",
+    "paDar oLi pasuththanan pani madhi ivanO",
+    "pAy iRuL aganRadhu paimpozhil kamugin",
+    "maDal iDaik kIRi vaN pALaigaL nARa",
+    "vaigaRai kUrndhadhu mArudham idhuvO",
+    "aDal oLi thigazh tharu thigiri anthaDakkai",
+    "aranggaththammA! paLLi ezhundharuLAyE"
+   ],
+   "pp": [
+    "śuḍar oḻi parandana śūz tiśai ellām",
+    "tunniya tārakai minnoḻi śuruṅgi",
+    "paḍar oḻi paśuttanan pani madi ivanō",
+    "pāyiruḻ aganṟadu paim poziṟ kamugin",
+    "maḍaliḍai kkīṟi vaṇ pāḻaigaḻ nāṟa",
+    "vaigaṟai kūrndadu mārudam iduvō",
+    "aḍal oḻi tigaz taru tigiriyan taḍakkai",
+    "araṅgattammā! paḻḻi ezundaruḻāyē"
+   ],
+   "ta": [
+    "சுடர் ஒளி பரந்தன சூழ் திசை எல்லாம்",
+    "துன்னிய தாரகை மின்னொளி சுருங்கிப்",
+    "படர் ஒளி பசுத்தனன் பனி மதி இவனோ",
+    "பாயிருள் அகன்றது பைம் பொழிற் கமுகின்",
+    "மடலிடைக் கீறி வண் பாளைகள் நாற",
+    "வைகறை கூர்ந்தது மாருதம் இதுவோ",
+    "அடல் ஒளி திகழ் தரு திகிரியந் தடக்கை",
+    "அரங்கத்தம்மா! பள்ளி எழுந்தருளாயே"
+   ]
+  },
+  {
+   "n": 4,
+   "twice": false,
+   "half_after": 4,
+   "ac": [
+    "mETTiLa mEdhigaL thaLai viDum AyargaL",
+    "vEyngkuzhal Osaiyum viDai maNik kuralum",
+    "ITTiya isai thisai parandhana vayaluL",
+    "irindhana surumbinam ilanggaiyar kulaththai",
+    "vATTiya vari silai vAnavar ERE!",
+    "mAmuni vELviyaik kAththu",
+    "avapiradham ATTiya aDuthiRal ayOdhdhi em arasE!",
+    "aranggaththammA! paLLi ezhundharuLAyE"
+   ],
+   "pp": [
+    "mēṭṭiḻa mēdigaḻ taḻaiviḍum āyargaḻ",
+    "vēyṅguzal ōśaiyum viḍai maṇi kkuralum",
+    "īṭṭiya iśai tiśai parandana vayaluḻ",
+    "irindana śurumbinam ilaṅgaiyar kulattai",
+    "vāṭṭiya variśilai vānavarēṟē!",
+    "mā muni vēḻviyai kkāttu",
+    "avabiradam āṭṭiya aḍu tiṟal ayōtti em araśē!",
+    "araṅgattammā! paḻḻi ezundaruḻāyē"
+   ],
+   "ta": [
+    "மேட்டிள மேதிகள் தளைவிடும் ஆயர்கள்",
+    "வேய்ங்குழல் ஓசையும் விடை மணிக் குரலும்",
+    "ஈட்டிய இசை திசை பரந்தன வயலுள்",
+    "இரிந்தன சுரும்பினம் இலங்கையர் குலத்தை",
+    "வாட்டிய வரிசிலை வானவரேறே!",
+    "மா முனி வேள்வியைக் காத்து",
+    "அவபிரதம் ஆட்டிய அடு திறல் அயோத்தி எம் அரசே!",
+    "அரங்கத்தம்மா! பள்ளி எழுந்தருளாயே"
+   ]
+  },
+  {
+   "n": 5,
+   "twice": false,
+   "half_after": 4,
+   "ac": [
+    "pulambina puTkaLum pUmpozhilgaLin vAy",
+    "pOyiRRuk kanggul pugundhadhu pulari",
+    "kalandhadhu guNa thisai kanaikaDal aravam",
+    "kaLi vaNDu mizhaRRiya kalambagam punaindha",
+    "alanggal anthoDaiyal koNDu aDiyiNai paNivAn",
+    "amarargaL pugundhanar Adhalil ammA!",
+    "ilanggaiyar kOn vazhipADu sey kOyil",
+    "emperumAn! paLLi ezhundharuLAyE"
+   ],
+   "pp": [
+    "pulambina puṭkaḻum pūm pozilgaḻin vāy",
+    "pōyiṭru kkaṅgul pugundadu pulari",
+    "kalandadu kuṇadiśai kkanai kaḍal aravam",
+    "kaḻi vaṇḍu mizaṭriya kalambagam punainda",
+    "alaṅgalan toḍaiyal koṇḍaḍiyiṇai paṇivān",
+    "amarargaḻ pugundanar ādalil ammā",
+    "ilaṅgaiyar kōn vazipāḍu śey kōyil",
+    "emberumān! paḻḻi ezundaruḻāyē"
+   ],
+   "ta": [
+    "புலம்பின புட்களும் பூம் பொழில்களின் வாய்",
+    "போயிற்றுக் கங்குல் புகுந்தது புலரி",
+    "கலந்தது குணதிசைக் கனை கடல் அரவம்",
+    "களி வண்டு மிழற்றிய கலம்பகம் புனைந்த",
+    "அலங்கலந் தொடையல் கொண்டடியிணை பணிவான்",
+    "அமரர்கள் புகுந்தனர் ஆதலில் அம்மா",
+    "இலங்கையர் கோன் வழிபாடு செய் கோயில்",
+    "எம்பெருமான்! பள்ளி எழுந்தருளாயே"
+   ]
+  },
+  {
+   "n": 6,
+   "twice": false,
+   "half_after": 4,
+   "ac": [
+    "iraviyar maNi neDum thEroDum ivarO?",
+    "iRaiyavar padhinoru viDaiyarum ivarO?",
+    "maruviya mayilinan aRumugan ivanO?",
+    "marudharum vasukkaLum vandhu vandhu INDi",
+    "puraviyODu ADalum pADalum thErum",
+    "kumara thaNDam pugundhu INDiya veLLam",
+    "aruvarai anaiya nin kOyil mun ivarO?",
+    "aranggaththammA! paLLi ezhundharuLAyE"
+   ],
+   "pp": [
+    "iraviyar maṇi neḍum tēroḍum ivarō",
+    "iṟaiyavar padinoru viḍaiyarum ivarō",
+    "maruviya mayilinan aṟumugan ivanō",
+    "marudarum vaśukkaḻum vandu vandīṇḍi",
+    "puraviyōḍāḍalum pāḍalum tērum",
+    "kumara taṇḍam pugundīṇḍiya veḻḻam",
+    "aruvarai anaiyanin kōyil mun ivarō",
+    "araṅgattammā! paḻḻi ezundaruḻāyē"
+   ],
+   "ta": [
+    "இரவியர் மணி நெடும் தேரொடும் இவரோ",
+    "இறையவர் பதினொரு விடையரும் இவரோ",
+    "மருவிய மயிலினன் அறுமுகன் இவனோ",
+    "மருதரும் வசுக்களும் வந்து வந்தீண்டி",
+    "புரவியோடாடலும் பாடலும் தேரும்",
+    "குமர தண்டம் புகுந்தீண்டிய வெள்ளம்",
+    "அருவரை அனையநின் கோயில் முன் இவரோ",
+    "அரங்கத்தம்மா! பள்ளி எழுந்தருளாயே"
+   ]
+  },
+  {
+   "n": 7,
+   "twice": false,
+   "half_after": 4,
+   "ac": [
+    "andharaththu amarargaL kUTTanggaL ivaiyO?",
+    "arunthava munivarum marudharum ivarO?",
+    "indhiran Anaiyum thAnum vandhivanO?",
+    "emperumAn! un kOyilin vAsal",
+    "sundharar nerukka vichchAdharar nUkka",
+    "iyakkarum mayangginar thiruvaDith thozhuvAn",
+    "andharam pAr iDam illai maRRidhuvO?",
+    "aranggaththammA! paLLi ezhundharuLAyE"
+   ],
+   "pp": [
+    "andarattamarargaḻ kūṭṭaṅgaḻ ivaiyō",
+    "arundava munivarum marudarum ivarō",
+    "indiran ānaiyum tānum vandivanō",
+    "emberumān un kōyilin vāśal",
+    "śundarar nerukka viccādarar nūkka",
+    "iyakkarum mayaṅginar tiruvaḍi ttozuvān",
+    "andaram pāriḍam illai maṭriduvō",
+    "araṅgattammā! paḻḻi ezundaruḻāyē"
+   ],
+   "ta": [
+    "அந்தரத்தமரர்கள் கூட்டங்கள் இவையோ",
+    "அருந்தவ முனிவரும் மருதரும் இவரோ",
+    "இந்திரன் ஆனையும் தானும் வந்திவனோ",
+    "எம்பெருமான் உன் கோயிலின் வாசல்",
+    "சுந்தரர் நெருக்க விச்சாதரர் நூக்க",
+    "இயக்கரும் மயங்கினர் திருவடித் தொழுவான்",
+    "அந்தரம் பாரிடம் இல்லை மற்றிதுவோ",
+    "அரங்கத்தம்மா! பள்ளி எழுந்தருளாயே"
+   ]
+  },
+  {
+   "n": 8,
+   "twice": false,
+   "half_after": 4,
+   "ac": [
+    "vambavizh vAnavar vAyuRai vazhangga",
+    "mAnidhi kabilai oN kaNNADi mudhalA",
+    "emperumAn paDimaik kalam kANDaRku",
+    "ERpana Ayina koNDu nanmunivar",
+    "thumburu nAradhar pugundhanar ivarO?",
+    "thOnRinan iraviyum thulanggoLi parappi",
+    "ambara thalaththil ninRu agalginRadhu iruL pOy",
+    "aranggaththammA! paLLi ezhundharuLAyE"
+   ],
+   "pp": [
+    "vambaviz vānavar vāyuṟai vazaṅga",
+    "mānidi kapilai oṇ kaṇṇāḍi mudalā",
+    "emberumān paḍimakkalam kāṇḍaṟku",
+    "ēṟpana vāyina koṇḍu nan munivar",
+    "tumburu nāradar pugundanar ivarō",
+    "tōnṟinan iraviyum tulaṅgoḻi parappi",
+    "ambara talattil ninṟagalginṟadiruḻ pōy",
+    "araṅgattammā! paḻḻi ezundaruḻāyē"
+   ],
+   "ta": [
+    "வம்பவிழ் வானவர் வாயுறை வழங்க",
+    "மாநிதி கபிலை ஒண் கண்ணாடி முதலா",
+    "எம்பெருமான் படிமக்கலம் காண்டற்கு",
+    "ஏற்பன வாயின கொண்டு நன் முனிவர்",
+    "தும்புரு நாரதர் புகுந்தனர் இவரோ",
+    "தோன்றினன் இரவியும் துலங்கொளி பரப்பி",
+    "அம்பர தலத்தில் நின்றகல்கின்றதிருள் போய்",
+    "அரங்கத்தம்மா! பள்ளி எழுந்தருளாயே"
+   ]
+  },
+  {
+   "n": 9,
+   "twice": true,
+   "half_after": 4,
+   "ac": [
+    "Edhamil thaNNumai ekkam maththaLi",
+    "yAzh kuzhal muzhavamODu isai thisai kezhumi",
+    "gIthanggaL pADinar kinnarar keruDargaL",
+    "gandharuvar avar kangguluL ellAm",
+    "mAdhavar vAnavar sAraNar iyakkar",
+    "siththarum mayangginar thiruvaDith thozhuvAn",
+    "Adhalil avarkku nAL Olakkam aruLa",
+    "aranggaththammA! paLLi ezhundharuLAyE"
+   ],
+   "pp": [
+    "ēdamil taṇṇumai ekkam mattaḻi",
+    "yāz kuzal muzavamōḍiśai tiśai kezumi",
+    "kīdaṅgaḻ pāḍinar kinnarar keruḍargaḻ",
+    "kandaruvar avar kaṅguluḻ ellām",
+    "mādavar vānavar śāraṇar iyakkar",
+    "śittarum mayaṅginar tiruvaḍi ttozuvān",
+    "ādalil avarkku nāḻ ōlakkam aruḻa",
+    "araṅgattammā! paḻḻi ezundaruḻāyē"
+   ],
+   "ta": [
+    "ஏதமில் தண்ணுமை எக்கம் மத்தளி",
+    "யாழ் குழல் முழவமோடிசை திசை கெழுமி",
+    "கீதங்கள் பாடினர் கின்னரர் கெருடர்கள்",
+    "கந்தருவர் அவர் கங்குலுள் எல்லாம்",
+    "மாதவர் வானவர் சாரணர் இயக்கர்",
+    "சித்தரும் மயங்கினர் திருவடித் தொழுவான்",
+    "ஆதலில் அவர்க்கு நாள் ஓலக்கம் அருள",
+    "அரங்கத்தம்மா! பள்ளி எழுந்தருளாயே"
+   ]
+  },
+  {
+   "n": 10,
+   "twice": true,
+   "half_after": 4,
+   "ac": [
+    "kaDi malark kamalanggaL malarndhana ivaiyO?",
+    "kadhiravan kanaikaDal muLaiththanan ivanO?",
+    "thuDi iDaiyAr suri kuzhal pizhindhu udhaRith",
+    "thugil uDuththu ERinar sUzh punal aranggA!",
+    "thoDai oththa thuLavamum kUDaiyum polindhu",
+    "thOnRiya thOL thoNDaraDippoDi ennum aDiyanai",
+    "aLiyan enRu aruLi un aDiyArkku ATpaDuththAy!",
+    "paLLi ezhundharuLAyE!"
+   ],
+   "pp": [
+    "kaḍi malar kkamalaṅgaḻ malarndana ivaiyō",
+    "kadiravan kanai kaḍal muḻaittanan ivanō",
+    "tuḍiyiḍaiyār śuri kuzal pizindudaṟi",
+    "tugil uḍuttēṟinar śūz punal araṅgā",
+    "toḍai otta tuḻavamum kūḍaiyum polindu",
+    "tōnṟiya tōḻ toṇḍar aḍippoḍi ennum aḍiyanai",
+    "aḻiyan enṟaruḻi un aḍiyārkkāṭpaḍuttāy!",
+    "paḻḻi ezundaruḻāyē!"
+   ],
+   "ta": [
+    "கடி மலர்க் கமலங்கள் மலர்ந்தன இவையோ",
+    "கதிரவன் கனை கடல் முளைத்தனன் இவனோ",
+    "துடியிடையார் சுரி குழல் பிழிந்துதறித்",
+    "துகில் உடுத்தேறினர் சூழ் புனல் அரங்கா",
+    "தொடை ஒத்த துளவமும் கூடையும் பொலிந்து",
+    "தோன்றிய தோள் தொண்டர் அடிப்பொடி என்னும் அடியனை",
+    "அளியன் என்றருளி உன் அடியார்க்காட்படுத்தாய்!",
+    "பள்ளி எழுந்தருளாயே!"
+   ]
+  }
+ ]
+}
