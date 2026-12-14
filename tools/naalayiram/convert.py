@@ -3,7 +3,7 @@
 
 Everything goes through one "sound form": Roman letters, one letter per Tamil sound
 (ISO 15919 style):
-    ḻ = ழ   ḷ = ள   ṟ = ற   ṟṟ = ற்ற   e/ē, o/ō short/long   c = ச (said ch)   s = ச (said s)
+    ḻ = ழ   ḷ = ள   ṟ = ற   ṟṟ = ற்ற   ḵ = ஃ   e/ē, o/ō short/long   c = ச (said ch)   s = ச (said s)
 
 From the sound form, fixed tables give:
     devanagari()  Devanagari, with ऴ for ழ and ऱ for ற
@@ -13,7 +13,7 @@ From the sound form, fixed tables give:
     tamil_join()  the Tamil text of the prapatti.com PDF, with the same word joins
 
 Two readers turn the sources into the sound form:
-    from_acharya()   acharya.org letters: A I U E O long, zh L R T D N, th dh, ch s sh, ngg, nj
+    from_acharya()   acharya.org letters: A I U E O long, zh L R T D N, th dh, ch s sh, ngg, nj, q = ஃ
     from_prapatti()  prapatti.com IAST: z = ழ, ḻ = ள, ṟ = ற, ṭr = ற்ற
 
 Sanskrit taniyans use sanskrit_*() instead: IAST to Devanagari, then Kannada letter for letter.
@@ -28,7 +28,7 @@ VOW = ['ai', 'au', 'a', 'ā', 'i', 'ī', 'u', 'ū', 'e', 'ē', 'o', 'ō', 'ṛ',
 CON = ['kh', 'gh', 'ch', 'jh', 'ṭh', 'ḍh', 'th', 'dh', 'ph', 'bh',
        'k', 'g', 'ṅ', 'c', 'j', 'ñ', 'ṭ', 'ḍ', 'ṇ', 't', 'd', 'n', 'p', 'b', 'm',
        'y', 'r', 'l', 'v', 'ḻ', 'ḷ', 'ṟ', 'ś', 'ṣ', 's', 'h']
-MARK = ['ṃ', 'ḥ']
+MARK = ['ṃ', 'ḥ', 'ḵ']                  # ḵ = ஃ (aaytham): ಃ, ः, h
 _TOK = sorted(VOW + CON + MARK, key=len, reverse=True)
 
 
@@ -59,8 +59,10 @@ _AC = [('ngg', 'ṅg'), ('ngk', 'ṅk'), ('nj', 'ñ'), ('zh', 'ḻ'), ('Sh', '�
 def from_acharya(s):
     """acharya.org letters -> sound form. Break marks (* ** -) are dropped."""
     s = re.sub(r'(^|\s)(\*\*?|-)(?=\s|$)', ' ', s)
+    s = s.replace('(', '').replace(')', '')       # aNanggE(y): an optional y
     for a, b in _AC:
         s = s.replace(a, b)
+    s = s.replace('q', 'ḵ').replace('z', 'ḻ')      # q = ஃ; a lone z is a misprint of zh
     return ' '.join(s.split())
 
 
@@ -338,6 +340,8 @@ def tamil_from_sound(text):
                 s += 'ச' + ('' if nxt in TA_V_IND else '்')
             elif t in TA_C:
                 s += TA_C[t] + ('' if nxt in TA_V_IND else '்')
+            elif t == 'ḵ':
+                s += 'ஃ'
             else:
                 s += t
         out.append(s)

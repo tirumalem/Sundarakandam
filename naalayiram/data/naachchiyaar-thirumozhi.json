@@ -1,0 +1,5963 @@
+{
+ "work": "naachchiyaar-thirumozhi",
+ "name_en": "Naachchiyaar Thirumozhi",
+ "name_kn": "ನಾಚ್ಚಿಯಾರ್ ತಿರುಮೊಳಿ",
+ "name_ta": "நாச்சியார் திருமொழி",
+ "aazhvaar_en": "Aandaal",
+ "aazhvaar_kn": "ಆಂಡಾಳ್",
+ "aazhvaar_ta": "ஆண்டாள்",
+ "aayiram": 1,
+ "sources": {
+  "acharya": "https://acharya.org/bk/eb/dp/dp1-gr-en.pdf",
+  "roman": "https://www.prapatti.com/slokas/english/naalaayiram/aandaal/naachchiyaartirumozi.pdf",
+  "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/aandaal/naachchiyaartirumozi.pdf"
+ },
+ "first_number": 504,
+ "taniyans_ac": [
+  {
+   "kind": "ta",
+   "by": "thirukkaNNamanggaiyANDAn aruLich cheydhadhu",
+   "ac": [
+    "alli nAL thAmarai mEl AraNanggin inthuNaivi *",
+    "malli nADANDa maDamayil - melliyalAL *",
+    "Ayar kula vEndhan AgaththAL * then pudhuvai",
+    "vEyar payandha viLakku"
+   ],
+   "pp": 0
+  }
+ ],
+ "taniyans_pp": [
+  {
+   "kind": "ta",
+   "pp": [
+    "allināḻ tāmarai mēl āraṇaṅgin in tuṇaivi",
+    "mallināḍāṇḍa maḍamayil mel iyalāḻ",
+    "āyar kulavēndan āgattāḻ",
+    "ten puduvai vēyar payanda viḻakku"
+   ],
+   "ta": [
+    "அல்லிநாள் தாமரை மேல் ஆரணங்கின் இன் துணைவி",
+    "மல்லிநாடாண்ட மடமயில் மெல் இயலாள்",
+    "ஆயர் குலவேந்தன் ஆகத்தாள்",
+    "தென் புதுவை வேயர் பயந்த விளக்கு"
+   ]
+  }
+ ],
+ "decads": {
+  "1": {
+   "pp": "taiyoru tiṅgaḻ",
+   "ta": "தையொரு திங்கள்"
+  },
+  "2": {
+   "pp": "nāmamāyiram",
+   "ta": "நாமமாயிரம்"
+  },
+  "3": {
+   "pp": "kōziyazaippadan",
+   "ta": "கோழியழைப்பதன்"
+  },
+  "4": {
+   "pp": "teḻḻiyār palar",
+   "ta": "தெள்ளியார் பலர்"
+  },
+  "5": {
+   "pp": "mannu perumpugaz",
+   "ta": "மன்னு பெரும்புகழ்"
+  },
+  "6": {
+   "pp": "vāraṇamāyiram",
+   "ta": "வாரணமாயிரம்"
+  },
+  "7": {
+   "pp": "karuppūram nāṟumō",
+   "ta": "கருப்பூரம் நாறுமோ"
+  },
+  "8": {
+   "pp": "viṇṇīla mēlāppu",
+   "ta": "விண்ணீல மேலாப்பு"
+  },
+  "9": {
+   "pp": "śindura ccempoḍi",
+   "ta": "சிந்துரச் செம்பொடி"
+  },
+  "10": {
+   "pp": "kārkkōḍal pūkkāḻ",
+   "ta": "கார்க்கோடல் பூக்காள்"
+  },
+  "11": {
+   "pp": "tāmugakkum",
+   "ta": "தாமுகக்கும்"
+  },
+  "12": {
+   "pp": "maṭrirundīr",
+   "ta": "மற்றிருந்தீர்"
+  },
+  "13": {
+   "pp": "kaṇṇanennum",
+   "ta": "கண்ணனென்னும்"
+  },
+  "14": {
+   "pp": "paṭṭi mēyndu",
+   "ta": "பட்டி மேய்ந்து"
+  }
+ },
+ "pasurams": [
+  {
+   "n": 1,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "thaiyoru thinggaLum tharai viLakkith",
+    "thaN maNDalam iTTu mAsi munnAL",
+    "aiya nuNmaNaR koNDu theruvaNindhu",
+    "azhaginukku alangkariththu anangga dhEvA!",
+    "uyyavum AngkolO enRu solli",
+    "unnaiyum umbiyaiyum thozhudhEn",
+    "veyyadhOr thazhal umizh chakkarak kai",
+    "vEngkaDavaRku ennai vidhikkiRRiyE"
+   ],
+   "pp": [
+    "tai oru tiṅgaḻum tarai viḻakki",
+    "taṇ maṇḍalam iṭṭu māśi munnāḻ",
+    "aiya nuṇ maṇal koṇḍu teru aṇindu",
+    "azaginukkalaṅgarittanaṅgadēvā!",
+    "uyyavum āṅgolō enṟu śolli",
+    "unnaiyum umbiyaiyum tozudēn",
+    "veyyadōr tazal umiz śakkara kkai",
+    "vēṅgaḍavaṟkennai vidikkiṭriyē"
+   ],
+   "ta": [
+    "தை ஒரு திங்களும் தரை விளக்கித்",
+    "தண் மண்டலம் இட்டு மாசி முன்னாள்",
+    "ஐய நுண் மணல் கொண்டு தெரு அணிந்து",
+    "அழகினுக்கலங்கரித்தனங்கதேவா!",
+    "உய்யவும் ஆங்கொலோ என்று சொல்லி",
+    "உன்னையும் உம்பியையும் தொழுதேன்",
+    "வெய்யதோர் தழல் உமிழ் சக்கரக் கை",
+    "வேங்கடவற்கென்னை விதிக்கிற்றியே"
+   ],
+   "pp_id": "1.1",
+   "dec": [
+    1
+   ],
+   "dn": 1
+  },
+  {
+   "n": 2,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "veLLai nuNmaNaR koNDu theruvaNindhu",
+    "veLvaraippadhan munnam thuRai paDindhu",
+    "muLLum illAch chuLLi eri maDuththu",
+    "muyanRu unnai nORkinREn kAma dhEvA!",
+    "kaLLavizh pUngkaNai thoDuththuk koNDu",
+    "kaDalvaNNan enbadhOr pEr ezhudhi",
+    "puLLinai vAy piLandhAn enbadhOr",
+    "ilakkinil puga ennai eykiRRiyE"
+   ],
+   "pp": [
+    "veḻḻai nuṇ maṇal koṇḍu teru aṇindu",
+    "veḻvarai ppadan munnam tuṟai paḍindu",
+    "muḻḻum illā ccuḻḻi eri maḍuttu",
+    "muyanṟunnai nōṟkinṟēn kāmadēvā",
+    "kaḻ aviz pūṅgaṇai toḍuttukkoṇḍu",
+    "kaḍal vaṇṇan enbadōr pēr ezudi",
+    "puḻḻinai vāy piḻandān enbadōr",
+    "ilakkinil puga ennai eykiṭriyē"
+   ],
+   "ta": [
+    "வெள்ளை நுண் மணல் கொண்டு தெரு அணிந்து",
+    "வெள்வரைப் பதன் முன்னம் துறை படிந்து",
+    "முள்ளும் இல்லாச் சுள்ளி எரி மடுத்து",
+    "முயன்றுன்னை நோற்கின்றேன் காமதேவா",
+    "கள் அவிழ் பூங்கணை தொடுத்துக்கொண்டு",
+    "கடல் வண்ணன் என்பதோர் பேர் எழுதி",
+    "புள்ளினை வாய் பிளந்தான் என்பதோர்",
+    "இலக்கினில் புக என்னை எய்கிற்றியே"
+   ],
+   "pp_id": "1.2",
+   "dec": [
+    1
+   ],
+   "dn": 2
+  },
+  {
+   "n": 3,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "maththa nannaRumalar murukkamalar koNDu",
+    "muppOdhum unnaDi vaNanggi",
+    "thaththuvam ili enRu nenjchu erindhu",
+    "vAsagaththu azhiththu unnai vaidhiDAmE",
+    "koththalar pUngkaNai thoDuththuk koNDu",
+    "gOvindhan enbadhOr pEr ezhudhi",
+    "viththagan vEngkaDavANan ennum",
+    "viLakkinil puga ennai vidhikkiRRiyE"
+   ],
+   "pp": [
+    "matta nan naṟu malar murukka malar koṇḍu",
+    "muppōdum unnaḍi vaṇaṅgi",
+    "tattuvam ili enṟu neñjerindu",
+    "vāśagattazittunnai vaidiḍāmē",
+    "kottalar pūṅgaṇai toḍuttukkoṇḍu",
+    "kōvindan enbadōr pēr ezudi",
+    "vittagan vēṅgaḍa vāṇan ennum",
+    "viḻakkinil puga ennai vidikkiṭriyē"
+   ],
+   "ta": [
+    "மத்த நன் நறு மலர் முருக்க மலர் கொண்டு",
+    "முப்போதும் உன்னடி வணங்கி",
+    "தத்துவம் இலி என்று நெஞ்செரிந்து",
+    "வாசகத்தழித்துன்னை வைதிடாமே",
+    "கொத்தலர் பூங்கணை தொடுத்துக்கொண்டு",
+    "கோவிந்தன் என்பதோர் பேர் எழுதி",
+    "வித்தகன் வேங்கட வாணன் என்னும்",
+    "விளக்கினில் புக என்னை விதிக்கிற்றியே"
+   ],
+   "pp_id": "1.3",
+   "dec": [
+    1
+   ],
+   "dn": 3
+  },
+  {
+   "n": 4,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "suvaril purANa! nin pEr ezhudhich",
+    "suRava naRkoDikkaLum thurangganggaLum",
+    "kavarip piNAkkaLum karuppu villum",
+    "kATTith thandhEn kaNDAy kAma dhEvA!",
+    "avaraip pirAyam thoDanggi",
+    "enRum Adhariththu ezhundha en thaDamulaigaL",
+    "thuvaraip pirAnukkE sangkaRpiththuth",
+    "thozhudhu vaiththEn ollai vidhikkiRRiyE"
+   ],
+   "pp": [
+    "śuvaril purāṇa! nin pēr ezudi",
+    "śuṟava naṟ koḍikkaḻum turaṅgaṅgaḻum",
+    "kavari ppiṇākkaḻum karuppu villum",
+    "kāṭṭi ttandēn kaṇḍāy kāmadēvā",
+    "avarai ppirāyam toḍaṅgi",
+    "enṟum ādarittezunda en taḍa mulaigaḻ",
+    "tuvarai ppirānukkē śaṅgaṟpittu",
+    "tozudu vaittēn ollai vidikkiṭriyē"
+   ],
+   "ta": [
+    "சுவரில் புராண! நின் பேர் எழுதிச்",
+    "சுறவ நற் கொடிக்களும் துரங்கங்களும்",
+    "கவரிப் பிணாக்களும் கருப்பு வில்லும்",
+    "காட்டித் தந்தேன் கண்டாய் காமதேவா",
+    "அவரைப் பிராயம் தொடங்கி",
+    "என்றும் ஆதரித்தெழுந்த என் தட முலைகள்",
+    "துவரைப் பிரானுக்கே சங்கற்பித்துத்",
+    "தொழுது வைத்தேன் ஒல்லை விதிக்கிற்றியே"
+   ],
+   "pp_id": "1.4",
+   "dec": [
+    1
+   ],
+   "dn": 4
+  },
+  {
+   "n": 5,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "vAniDai vAzhum avvAnavarkku",
+    "maRaiyavar vELviyil vaguththa avi",
+    "kAniDaith thirivadhOr nari pugundhu",
+    "kaDappadhum mOppadhum seyvadhu oppa",
+    "UniDai Azhi sanggu uththamarkku enRu",
+    "unniththu ezhundha en thaDamulaigaL",
+    "mAniDavarkku enRu pEchchuppaDil",
+    "vAzhakillEn kaNDAy manmadhanE!"
+   ],
+   "pp": [
+    "vāniḍai vāzum avvānavarkku",
+    "maṟaiyavar vēḻviyil vagutta avi",
+    "kāniḍai ttirivadōr nari pugundu",
+    "kaḍappadum mōppadum śeyvadoppa",
+    "ūniḍai āzi śaṅguttamarkkenṟu",
+    "unnittezunda en taḍa mulaigaḻ",
+    "māniḍavarkkenṟu pēccu ppaḍil",
+    "vāzagillēn kaṇḍāy manmadanē!"
+   ],
+   "ta": [
+    "வானிடை வாழும் அவ்வானவர்க்கு",
+    "மறையவர் வேள்வியில் வகுத்த அவி",
+    "கானிடைத் திரிவதோர் நரி புகுந்து",
+    "கடப்பதும் மோப்பதும் செய்வதொப்ப",
+    "ஊனிடை ஆழி சங்குத்தமர்க்கென்று",
+    "உன்னித்தெழுந்த என் தட முலைகள்",
+    "மானிடவர்க்கென்று பேச்சுப் படில்",
+    "வாழகில்லேன் கண்டாய் மன்மதனே!"
+   ],
+   "pp_id": "1.5",
+   "dec": [
+    1
+   ],
+   "dn": 5
+  },
+  {
+   "n": 6,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "uruvuDaiyAr iLaiyArgaL nallAr",
+    "Oththu vallArgaLaik koNDu",
+    "vaigal theruviDai edhir koNDu pangguni nAL",
+    "thirundhavE nORkinREn kAma dhEvA!",
+    "karuvuDai mugilvaNNan kAyAvaNNan",
+    "karuviLai pOl vaNNan kamala vaNNath",
+    "thiruvuDai mugaththinil thirukkaNgaLAl",
+    "thirundhavE nOkkenakkaruL kaNDAy"
+   ],
+   "pp": [
+    "uru uḍaiyār iḻaiyārgaḻ nallār",
+    "ōttu vallārgaḻai kkoṇḍu",
+    "vaigal teruviḍai edir koṇḍu",
+    "paṅguni nāḻ tirundavē nōṟkinṟēn kāmadēvā",
+    "karu uḍai mugil vaṇṇan kāyā vaṇṇan",
+    "karuviḻai pōl vaṇṇan kamala vaṇṇa",
+    "tiru uḍai mugattinil tiru kkaṇgaḻāl",
+    "tirundavē nōkkenakkaruḻ kaṇḍāy"
+   ],
+   "ta": [
+    "உரு உடையார் இளையார்கள் நல்லார்",
+    "ஓத்து வல்லார்களைக் கொண்டு",
+    "வைகல் தெருவிடை எதிர் கொண்டு",
+    "பங்குனி நாள் திருந்தவே நோற்கின்றேன் காமதேவா",
+    "கரு உடை முகில் வண்ணன் காயா வண்ணன்",
+    "கருவிளை போல் வண்ணன் கமல வண்ணத்",
+    "திரு உடை முகத்தினில் திருக் கண்களால்",
+    "திருந்தவே நோக்கெனக்கருள் கண்டாய்"
+   ],
+   "pp_id": "1.6",
+   "dec": [
+    1
+   ],
+   "dn": 6
+  },
+  {
+   "n": 7,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "kAyuDai nelloDu karumbamaiththuk",
+    "kaTTi arisi aval amaiththu",
+    "vAyuDai maRaiyavar mandhiraththAl",
+    "manmadhanE! unnai vaNangguginREn",
+    "thEsa mun aLandhavan thirivikkiraman",
+    "thirukkaigaLAl ennaith thINDum vaNNam",
+    "sAyuDai vayiRum en thaDamulaiyum",
+    "tharaNiyil thalaippugazh tharak kiRRiyE"
+   ],
+   "pp": [
+    "kāy uḍai nelloḍu karumbamaittu",
+    "kaṭṭi ariśi aval amaittu",
+    "vāy uḍai maṟaiyavar mandirattāl",
+    "manmadanē! unnai vaṇaṅguginṟēn",
+    "tēśamun aḻandavan tirivikkiraman",
+    "tirukkaigaḻāl ennai ttīṇḍum vaṇṇam",
+    "śāy uḍai vayiṟum en taḍa mulaiyum",
+    "taraṇiyil talai ppugaz tarakkiṭriyē"
+   ],
+   "ta": [
+    "காய் உடை நெல்லொடு கரும்பமைத்துக்",
+    "கட்டி அரிசி அவல் அமைத்து",
+    "வாய் உடை மறையவர் மந்திரத்தால்",
+    "மன்மதனே! உன்னை வணங்குகின்றேன்",
+    "தேசமுன் அளந்தவன் திரிவிக்கிரமன்",
+    "திருக்கைகளால் என்னைத் தீண்டும் வண்ணம்",
+    "சாய் உடை வயிறும் என் தட முலையும்",
+    "தரணியில் தலைப் புகழ் தரக்கிற்றியே"
+   ],
+   "pp_id": "1.7",
+   "dec": [
+    1
+   ],
+   "dn": 7
+  },
+  {
+   "n": 8,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "mAsuDai uDamboDu thalai ulaRi",
+    "vAyppuRam veLuththu oru pOdhum uNDu",
+    "thEsuDaith thiRal uDaik kAma dhEvA!",
+    "nORkinRa nOnbinaik kuRikkoL kaNDAy",
+    "pEsuvadhu onRuNDu inggu emperumAn!",
+    "peNmaiyaith thalaiyuDaiththu Akkum vaNNam",
+    "kEsava nambiyaik kAl piDippAL ennum",
+    "ippERu enakkaruL kaNDAy"
+   ],
+   "pp": [
+    "māśuḍai uḍamboḍu talai ulaṟi",
+    "vāy ppuṟam veḻuttoru pōdum uṇḍu",
+    "tēśuḍai ttiṟal uḍai kkāmadēvā!",
+    "nōṟkinṟa nōnbinai kkuṟikkoḻ kaṇḍāy",
+    "pēśuvadonṟuṇḍiṅgem perumān",
+    "peṇmaiyai ttalai uḍaittākkum vaṇṇam",
+    "kēśava nambiyai kkāl piḍippāḻ ennum",
+    "ippēṟenakkaruḻ kaṇḍāy"
+   ],
+   "ta": [
+    "மாசுடை உடம்பொடு தலை உலறி",
+    "வாய்ப் புறம் வெளுத்தொரு போதும் உண்டு",
+    "தேசுடைத் திறல் உடைக் காமதேவா!",
+    "நோற்கின்ற நோன்பினைக் குறிக்கொள் கண்டாய்",
+    "பேசுவதொன்றுண்டிங்கெம் பெருமான்",
+    "பெண்மையைத் தலை உடைத்தாக்கும் வண்ணம்",
+    "கேசவ நம்பியைக் கால் பிடிப்பாள் என்னும்",
+    "இப்பேறெனக்கருள் கண்டாய்"
+   ],
+   "pp_id": "1.8",
+   "dec": [
+    1
+   ],
+   "dn": 8
+  },
+  {
+   "n": 9,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "thozhudhu muppOdhum unnaDi vaNanggith",
+    "thUmalar thUyth thozhudhu EththuginREn",
+    "pazhudhinRip pArkkaDal vaNNanukkE",
+    "paNi seydhu vAzhap peRAviDil nAn",
+    "azhudhazhudhu alamandhammA vazhangga",
+    "ARRavum adhu unakku uRaikkum kaNDAy",
+    "uzhuvadhOr eruththinai nukangkoDu pAyndhu",
+    "UTTam inRith thurandhAl okkumE"
+   ],
+   "pp": [
+    "tozudu muppōdum unnaḍi vaṇaṅgi",
+    "tū malar tūy ttozudēttuginṟēn",
+    "pazudinṟi ppār kkaḍal vaṇṇanukkē",
+    "paṇi śeydu vāza ppeṟāviḍil nān",
+    "azudazudalamandammā vazaṅga",
+    "āṭravum adu unakkuṟaikkum kaṇḍāy",
+    "uzuvadōr eruttinai nugaṅgoḍu pāyndu",
+    "ūṭṭam inṟi turandāl okkumē"
+   ],
+   "ta": [
+    "தொழுது முப்போதும் உன்னடி வணங்கி",
+    "தூ மலர் தூய்த் தொழுதேத்துகின்றேன்",
+    "பழுதின்றிப் பார்க் கடல் வண்ணனுக்கே",
+    "பணி செய்து வாழப் பெறாவிடில் நான்",
+    "அழுதழுதலமந்தம்மா வழங்க",
+    "ஆற்றவும் அது உனக்குறைக்கும் கண்டாய்",
+    "உழுவதோர் எருத்தினை நுகங்கொடு பாய்ந்து",
+    "ஊட்டம் இன்றி துரந்தால் ஒக்குமே"
+   ],
+   "pp_id": "1.9",
+   "dec": [
+    1
+   ],
+   "dn": 9
+  },
+  {
+   "n": 10,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "karuppu vil malark kaNaik kAma vELaik",
+    "kazhaliNai paNindhu anggOr kari alaRa",
+    "maruppinai osiththup puL vAy piLandha",
+    "maNivaNNaRku ennai vaguththiDu enRu",
+    "poruppanna mADam polindhu thOnRum",
+    "pudhuvaiyar kOn viTTuchiththan kOdhai",
+    "viruppuDai inthamizh mAlai vallAr",
+    "viNNavar kOn aDi naNNuvarE"
+   ],
+   "pp": [
+    "karuppu vil malar kkaṇai kkāma vēḻai",
+    "kazal iṇai paṇindaṅgōr kari alaṟa",
+    "maruppinai ośittu ppuḻ vāy piḻanda",
+    "maṇivaṇṇaṟkennai vaguttiḍenṟu",
+    "poruppanna māḍam polindu tōnṟum",
+    "puduvaiyar kōn viṭṭuśittan kōdai",
+    "viruppuḍai in tamiz mālai vallār",
+    "viṇṇavar kōn aḍi naṇṇuvarē"
+   ],
+   "ta": [
+    "கருப்பு வில் மலர்க் கணைக் காம வேளைக்",
+    "கழல் இணை பணிந்தங்கோர் கரி அலற",
+    "மருப்பினை ஒசித்துப் புள் வாய் பிளந்த",
+    "மணிவண்ணற்கென்னை வகுத்திடென்று",
+    "பொருப்பன்ன மாடம் பொலிந்து தோன்றும்",
+    "புதுவையர் கோன் விட்டுசித்தன் கோதை",
+    "விருப்புடை இன் தமிழ் மாலை வல்லார்",
+    "விண்ணவர் கோன் அடி நண்ணுவரே"
+   ],
+   "pp_id": "1.10",
+   "dec": [
+    1
+   ],
+   "dn": 10
+  },
+  {
+   "n": 11,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "nAmam Ayiram Eththa ninRa",
+    "nArAyaNA! naranE!",
+    "unnai mAmi than maganAgap peRRAl",
+    "emakku vAdhai thavirumE",
+    "kAman pOdharu kAlam enRu",
+    "pangguni nAL kaDai pAriththOm",
+    "thImai seyyum sirIdharA!",
+    "enggaL siRRil vandhu sidhaiyElE"
+   ],
+   "pp": [
+    "nāmam āyiram ētta ninṟa",
+    "nārāyaṇā! naranē!",
+    "unnai māmi tan magan āga ppeṭrāl",
+    "emakku vādai tavirumē",
+    "kāman pōdaru kālam enṟu",
+    "paṅguni nāḻ kaḍai pārittōm",
+    "tīmai śeyyum śirīdarā!",
+    "eṅgaḻ śiṭril vandu śidaiyēlē"
+   ],
+   "ta": [
+    "நாமம் ஆயிரம் ஏத்த நின்ற",
+    "நாராயணா! நரனே!",
+    "உன்னை மாமி தன் மகன் ஆகப் பெற்றால்",
+    "எமக்கு வாதை தவிருமே",
+    "காமன் போதரு காலம் என்று",
+    "பங்குனி நாள் கடை பாரித்தோம்",
+    "தீமை செய்யும் சிரீதரா!",
+    "எங்கள் சிற்றில் வந்து சிதையேலே"
+   ],
+   "pp_id": "2.1",
+   "dec": [
+    2
+   ],
+   "dn": 1
+  },
+  {
+   "n": 12,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "inRu muRRu mudhugu nOva",
+    "irundhu izhaiththa ichchiRRilai",
+    "nanRum kaNNuRa nOkki",
+    "nAngkoLum Arvam thannaith thaNigiDAy",
+    "anRu pAlagan Agi",
+    "Alilai mEl thuyinRa em AdhiyAy!",
+    "enRum unthanakku enggaL mEl",
+    "irakkam ezhAdhadhu em pAvamE"
+   ],
+   "pp": [
+    "inṟu muṭrum mudugu nōva",
+    "irundizaitta icciṭrilai",
+    "nanṟum kaṇṇuṟa nōkki",
+    "nāṅgoḻum ārvan tannai ttaṇi kiḍāy",
+    "anṟu pālakan āgi",
+    "ālilai mēl tuyinṟa em ādiyāy!",
+    "enṟum undanakkeṅgaḻ mēl",
+    "irakkam ezādadem pāvamē"
+   ],
+   "ta": [
+    "இன்று முற்றும் முதுகு நோவ",
+    "இருந்திழைத்த இச்சிற்றிலை",
+    "நன்றும் கண்ணுற நோக்கி",
+    "நாங்கொளும் ஆர்வந் தன்னைத் தணி கிடாய்",
+    "அன்று பாலகன் ஆகி",
+    "ஆலிலை மேல் துயின்ற எம் ஆதியாய்!",
+    "என்றும் உன்தனக்கெங்கள் மேல்",
+    "இரக்கம் எழாததெம் பாவமே"
+   ],
+   "pp_id": "2.2",
+   "dec": [
+    2
+   ],
+   "dn": 2
+  },
+  {
+   "n": 13,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "kuNDu nIr uRai kOLarI!",
+    "madha yAnai kOL viDuththAy",
+    "unnaik kaNDu mAl uRuvOnggaLaik",
+    "kaDaikkaNgaLAl iTTu vAdhiyEl",
+    "vaNDal nuNmaNal theLLi",
+    "yAm vaLaik kaigaLAl siramappaTTOm",
+    "theNthiraik kaDaR paLLiyAy!",
+    "enggaL siRRil vandhu sidhaiyElE"
+   ],
+   "pp": [
+    "kuṇḍu nīr uṟai kōḻarī!",
+    "mada yānai kōḻ viḍuttāy!",
+    "unnai kkaṇḍu māl uṟuvōṅgaḻai",
+    "kaḍai kkaṇgaḻāl iṭṭu vādiyēl",
+    "vaṇḍal nuṇ maṇal teḻḻi",
+    "yām vaḻai kkaigaḻāl śirama ppaṭṭōm",
+    "teṇ tirai kkaḍaṟ paḻḻiyāy!",
+    "eṅgaḻ śiṭril vandu śidaiyēlē"
+   ],
+   "ta": [
+    "குண்டு நீர் உறை கோளரீ!",
+    "மத யானை கோள் விடுத்தாய்!",
+    "உன்னைக் கண்டு மால் உறுவோங்களைக்",
+    "கடைக் கண்களால் இட்டு வாதியேல்",
+    "வண்டல் நுண் மணல் தெள்ளி",
+    "யாம் வளைக் கைகளால் சிரமப் பட்டோம்",
+    "தெண் திரைக் கடற் பள்ளியாய்!",
+    "எங்கள் சிற்றில் வந்து சிதையேலே"
+   ],
+   "pp_id": "2.3",
+   "dec": [
+    2
+   ],
+   "dn": 3
+  },
+  {
+   "n": 14,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "peyyu mAmugil pOl vaNNA!",
+    "undhan pEchchum seygaiyum",
+    "enggaLai maiyal ERRi mayakka",
+    "un mugam mAya mandhiram thAn kolO?",
+    "noyyar piLLaigaL enbadhaRku",
+    "unnai nOva nAnggaL uraikkilOm",
+    "seyya thAmaraik kaNNinAy!",
+    "enggaL siRRil vandhu sidhaiyElE"
+   ],
+   "pp": [
+    "peyyu mā mugil pōl vaṇṇā!",
+    "undan pēccum śeygaiyum",
+    "eṅgaḻai maiyal ēṭri mayakka",
+    "un mugam māya mandirandān kolō",
+    "noyyar piḻḻaigaḻ enbadaṟku",
+    "unnai nōva nāṅgaḻ uraikkilōm",
+    "śeyya tāmarai kkaṇṇināy!",
+    "eṅgaḻ śiṭril vandu śidaiyēlē"
+   ],
+   "ta": [
+    "பெய்யு மா முகில் போல் வண்ணா!",
+    "உன்தன் பேச்சும் செய்கையும்",
+    "எங்களை மையல் ஏற்றி மயக்க",
+    "உன் முகம் மாய மந்திரந்தான் கொலோ",
+    "நொய்யர் பிள்ளைகள் என்பதற்கு",
+    "உன்னை நோவ நாங்கள் உரைக்கிலோம்",
+    "செய்ய தாமரைக் கண்ணினாய்!",
+    "எங்கள் சிற்றில் வந்து சிதையேலே"
+   ],
+   "pp_id": "2.4",
+   "dec": [
+    2
+   ],
+   "dn": 4
+  },
+  {
+   "n": 15,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "veLLai nuNmaNaR koNDu",
+    "siRRil vichiththirappaDa",
+    "vIdhi vAyth theLLi nAnggaL izhaiththa kOlam",
+    "azhiththi Agilum undhan mEl",
+    "uLLam ODi urugal allAl",
+    "urODam onRum ilOm kaNDAy",
+    "kaLLa mAdhavA! kEsavA!",
+    "un mugaththana kaNgaL allavE"
+   ],
+   "pp": [
+    "veḻḻai nuṇ maṇal koṇḍu",
+    "śiṭril vicittira ppaḍa",
+    "vīdi vāy tteḻḻi nāṅgaḻ izaitta kōlam",
+    "azitti āgilum undan mēl",
+    "uḻḻam ōḍi urugal allāl",
+    "urōḍam onṟum ilōm kaṇḍāy",
+    "kaḻḻa mādavā! kēśavā!",
+    "un mugattana kaṇgaḻ allavē!"
+   ],
+   "ta": [
+    "வெள்ளை நுண் மணல் கொண்டு",
+    "சிற்றில் விசித்திரப் பட",
+    "வீதி வாய்த் தெள்ளி நாங்கள் இழைத்த கோலம்",
+    "அழித்தி ஆகிலும் உன்தன் மேல்",
+    "உள்ளம் ஓடி உருகல் அல்லால்",
+    "உரோடம் ஒன்றும் இலோம் கண்டாய்",
+    "கள்ள மாதவா! கேசவா!",
+    "உன் முகத்தன கண்கள் அல்லவே!"
+   ],
+   "pp_id": "2.5",
+   "dec": [
+    2
+   ],
+   "dn": 5
+  },
+  {
+   "n": 16,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "muRRilAdha piLLaigaLOm",
+    "mulai pOndhilAdhOmai",
+    "nAL thoRum siRRil mEl iTTuk koNDu",
+    "nI siRidhuNDu thiNNena nAm adhu kaRRilOm",
+    "kaDalai aDaiththu arakkar kulanggaLai",
+    "muRRavum seRRu",
+    "ilanggaiyaip pUsal Akkiya sEvagA!",
+    "emmai vAdhiyEl"
+   ],
+   "pp": [
+    "muṭrilāda piḻḻaigaḻōm",
+    "mulai pōndilā tōmai",
+    "nāḻdoṟum śiṭril mēl iṭṭu kkoṇḍu",
+    "nī śiṟiduṇḍu tiṇṇena nām adu kaṭrilōm",
+    "kaḍalai aḍaittarakkar kulaṅgaḻai",
+    "muṭravum śeṭru",
+    "ilaṅgaiyai ppūśal ākkiya śēvagā!",
+    "emmai vādiyēl"
+   ],
+   "ta": [
+    "முற்றிலாத பிள்ளைகளோம்",
+    "முலை போந்திலா தோமை",
+    "நாள்தொறும் சிற்றில் மேல் இட்டுக் கொண்டு",
+    "நீ சிறிதுண்டு திண்ணென நாம் அது கற்றிலோம்",
+    "கடலை அடைத்தரக்கர் குலங்களை",
+    "முற்றவும் செற்று",
+    "இலங்கையைப் பூசல் ஆக்கிய சேவகா!",
+    "எம்மை வாதியேல்"
+   ],
+   "pp_id": "2.6",
+   "dec": [
+    2
+   ],
+   "dn": 6
+  },
+  {
+   "n": 17,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "pEdham nanku aRivArgaLODu",
+    "ivai pEsinAl peridhu insuvai",
+    "yAdhum onRu aRiyAdha piLLaigaLOmai",
+    "nI nalindhu en payan?",
+    "Odha mAkaDal vaNNA!",
+    "un maNavATTimAroDu sUzhaRum",
+    "sEdhu bandham thiruththinAy!",
+    "enggaL siRRil vandhu sidhaiyElE"
+   ],
+   "pp": [
+    "pēdanangaṟivārgaḻōḍu",
+    "ivai pēśināl peridin śuvai",
+    "yādum onṟaṟiyāda piḻḻaigaḻōmai",
+    "nī nalinden payan",
+    "ōda mā kaḍal vaṇṇā!",
+    "un maṇavāṭṭi māroḍu śūzaṟum",
+    "śēdu pandam tiruttināy!",
+    "eṅgaḻ śiṭril vandu śidaiyēlē"
+   ],
+   "ta": [
+    "பேதநன்கறிவார்களோடு",
+    "இவை பேசினால் பெரிதின் சுவை",
+    "யாதும் ஒன்றறியாத பிள்ளைகளோமை",
+    "நீ நலிந்தென் பயன்",
+    "ஓத மா கடல் வண்ணா!",
+    "உன் மணவாட்டி மாரொடு சூழறும்",
+    "சேது பந்தம் திருத்தினாய்!",
+    "எங்கள் சிற்றில் வந்து சிதையேலே"
+   ],
+   "pp_id": "2.7",
+   "dec": [
+    2
+   ],
+   "dn": 7
+  },
+  {
+   "n": 18,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "vaTTa vAych siRu thUdhaiyODu",
+    "siRu suLagum maNalum koNDu",
+    "iTTamA viLaiyADuvOnggaLaich",
+    "siRRil IDazhiththu en payan?",
+    "thoTTudhaiththu naliyEl kaNDAy",
+    "suDarch chakkaram kaiyil EndhinAy!",
+    "kaTTiyum kaiththAl innAmai",
+    "aRidhiyE kaDal vaNNanE!"
+   ],
+   "pp": [
+    "vaṭṭa vāy cciṟu tūdaiyōḍu",
+    "śiṟu śuḻagum maṇalum koṇḍu",
+    "iṭṭamā viḻaiyāḍu vōṅgaḻai",
+    "śiṭril īḍazitten payan",
+    "toṭṭudaittu naliyēl kaṇḍāy",
+    "śuḍar ccakkaram kaiyil ēndināy",
+    "kaṭṭiyum kaittāl innāmai",
+    "aṟidiyē kaḍal vaṇṇanē!"
+   ],
+   "ta": [
+    "வட்ட வாய்ச் சிறு தூதையோடு",
+    "சிறு சுளகும் மணலும் கொண்டு",
+    "இட்டமா விளையாடு வோங்களைச்",
+    "சிற்றில் ஈடழித்தென் பயன்",
+    "தொட்டுதைத்து நலியேல் கண்டாய்",
+    "சுடர்ச் சக்கரம் கையில் ஏந்தினாய்",
+    "கட்டியும் கைத்தால் இன்னாமை",
+    "அறிதியே கடல் வண்ணனே!"
+   ],
+   "pp_id": "2.8",
+   "dec": [
+    2
+   ],
+   "dn": 8
+  },
+  {
+   "n": 19,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "muRRaththUDu pugundhu",
+    "nin mugam kATTip punmuRuval seydhu",
+    "siRRilODu enggaL sindhaiyum",
+    "sidhaikkak kaDavaiyO? gOvindhA!",
+    "muRRa maNNiDam thAvi",
+    "viNNuRa nINDu aLandhu koNDAy!",
+    "emmaip paRRi meyppiNakkiTTakkAl",
+    "indhap pakkam ninRavar en sollAr?"
+   ],
+   "pp": [
+    "muṭrattūḍu pugundu",
+    "nin mugam kāṭṭi ppun muṟuval śeydu",
+    "śiṭrilōḍeṅgaḻ śindaiyum",
+    "śidaikka kkaḍavaiyō kōvindā",
+    "muṭra maṇṇiḍam tāvi",
+    "viṇṇuṟa nīṇḍaḻandu koṇḍāy",
+    "emmai ppaṭri mey ppiṇakkiṭṭakkāl",
+    "inda ppakkam ninṟavar en śollār"
+   ],
+   "ta": [
+    "முற்றத்தூடு புகுந்து",
+    "நின் முகம் காட்டிப் புன் முறுவல் செய்து",
+    "சிற்றிலோடெங்கள் சிந்தையும்",
+    "சிதைக்கக் கடவையோ கோவிந்தா",
+    "முற்ற மண்ணிடம் தாவி",
+    "விண்ணுற நீண்டளந்து கொண்டாய்",
+    "எம்மைப் பற்றி மெய்ப் பிணக்கிட்டக்கால்",
+    "இந்தப் பக்கம் நின்றவர் என் சொல்லார்"
+   ],
+   "pp_id": "2.9",
+   "dec": [
+    2
+   ],
+   "dn": 9
+  },
+  {
+   "n": 20,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "sIdhai vAy amudham uNDAy!",
+    "enggaL siRRil nI sidhaiyEl enRu",
+    "vIdhi vAy viLaiyADum",
+    "Ayar siRumiyar mazhalaich chollai",
+    "vEdha vAyth thozhilArgaL vAzh",
+    "villipuththUr man viTTuchiththan than",
+    "kOdhai vAyth thamizh vallavar",
+    "kuRaivinRi vaikuntham sErvarE"
+   ],
+   "pp": [
+    "śīdai vāy amudam uṇḍāy!",
+    "eṅgaḻ śiṭril nī śidaiyēl enṟu",
+    "vīdivāy viḻaiyāḍum",
+    "āyar śiṟumiyar mazalai ccollai",
+    "vēda vāy ttozilārgaḻ vāz",
+    "villibuttūr man viṭṭuśittan tan",
+    "kōdai vāy ttamiz vallavar",
+    "kuṟaivinṟi vaigundam śēruvarē"
+   ],
+   "ta": [
+    "சீதை வாய் அமுதம் உண்டாய்!",
+    "எங்கள் சிற்றில் நீ சிதையேல் என்று",
+    "வீதிவாய் விளையாடும்",
+    "ஆயர் சிறுமியர் மழலைச் சொல்லை",
+    "வேத வாய்த் தொழிலார்கள் வாழ்",
+    "வில்லிபுத்தூர் மன் விட்டுசித்தன் தன்",
+    "கோதை வாய்த் தமிழ் வல்லவர்",
+    "குறைவின்றி வைகுந்தம் சேருவரே"
+   ],
+   "pp_id": "2.10",
+   "dec": [
+    2
+   ],
+   "dn": 10
+  },
+  {
+   "n": 21,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "kOzhi azhaippadhan munnam",
+    "kuDaindhu nIrADuvAn pOndhOm",
+    "Azhiyan selvan ezhundhAn",
+    "aravaNai mEl paLLi koNDAy!",
+    "Ezhaimai ARRavum paTTOm",
+    "ini enRum poygaikku vArOm",
+    "thOzhiyum nAnum thozhudhOm",
+    "thugilaip paNiththu aruLAyE"
+   ],
+   "pp": [
+    "kōzi azaippadan munnam",
+    "kuḍaindu nīrāḍuvān pōndōm",
+    "āziyañjelvan ezundān",
+    "aravaṇai mēl paḻḻi koṇḍāy",
+    "ēzaimai āṭravum paṭṭōm",
+    "ini enṟum poygaikku vārōm",
+    "tōziyum nānum tozudōm",
+    "tugilai ppaṇittaruḻāyē"
+   ],
+   "ta": [
+    "கோழி அழைப்பதன் முன்னம்",
+    "குடைந்து நீராடுவான் போந்தோம்",
+    "ஆழியஞ்செல்வன் எழுந்தான்",
+    "அரவணை மேல் பள்ளி கொண்டாய்",
+    "ஏழைமை ஆற்றவும் பட்டோம்",
+    "இனி என்றும் பொய்கைக்கு வாரோம்",
+    "தோழியும் நானும் தொழுதோம்",
+    "துகிலைப் பணித்தருளாயே"
+   ],
+   "pp_id": "3.1",
+   "dec": [
+    3
+   ],
+   "dn": 1
+  },
+  {
+   "n": 22,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "idhu en pugundhadhu inggandhO!",
+    "ippoygaikku evvARu vandhAy?",
+    "madhu inthuzhAy muDi mAlE!",
+    "mAyanE! enggaL amudhE!",
+    "vidhi inmaiyAl adhu mATTOm",
+    "viththagap piLLAy! viraiyEl",
+    "kudhi koNDu aravil naDiththAy!",
+    "kurundhiDaik kURai paNiyAy"
+   ],
+   "pp": [
+    "idu en pugundadiṅgandō!",
+    "ippoygaikkevvāṟu vandāy",
+    "madu in tuzāy muḍi mālē!",
+    "māyanē! eṅgaḻ amudē!",
+    "vidi inmaiyāl adu māṭṭōm",
+    "vittaga ppiḻḻāy! viraiyēl",
+    "kudi koṇḍaravil naḍittāy!",
+    "kurundiḍai kkūṟai paṇiyāy"
+   ],
+   "ta": [
+    "இது என் புகுந்ததிங்கந்தோ!",
+    "இப்பொய்கைக்கெவ்வாறு வந்தாய்",
+    "மது இன் துழாய் முடி மாலே!",
+    "மாயனே! எங்கள் அமுதே!",
+    "விதி இன்மையால் அது மாட்டோம்",
+    "வித்தகப் பிள்ளாய்! விரையேல்",
+    "குதி கொண்டரவில் நடித்தாய்!",
+    "குருந்திடைக் கூறை பணியாய்"
+   ],
+   "pp_id": "3.2",
+   "dec": [
+    3
+   ],
+   "dn": 2
+  },
+  {
+   "n": 23,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "ellE! Idhenna iLamai?",
+    "emmanaimAr kANil oTTAr",
+    "pollAnggu IdhenRu karudhAy",
+    "pUngkurundhu ERi iruththi",
+    "villAl ilanggai azhiththAy!",
+    "nI vENDiyadhu ellAm tharuvOm",
+    "pallArum kANAmE pOvOm",
+    "paTTaip paNiththu aruLAyE"
+   ],
+   "pp": [
+    "ellē! īdenna iḻamai",
+    "em anaimār kāṇil oṭṭār",
+    "pollāṅgīdenṟu karudāy",
+    "pūṅgurundēṟi irutti",
+    "villāl ilaṅgai azittāy!",
+    "nī vēṇḍiyadellām taruvōm",
+    "pal ārum kāṇāmē pōvōm",
+    "paṭṭai ppaṇittaruḻāyē"
+   ],
+   "ta": [
+    "எல்லே! ஈதென்ன இளமை",
+    "எம் அனைமார் காணில் ஒட்டார்",
+    "பொல்லாங்கீதென்று கருதாய்",
+    "பூங்குருந்தேறி இருத்தி",
+    "வில்லால் இலங்கை அழித்தாய்!",
+    "நீ வேண்டியதெல்லாம் தருவோம்",
+    "பல் ஆரும் காணாமே போவோம்",
+    "பட்டைப் பணித்தருளாயே"
+   ],
+   "pp_id": "3.3",
+   "dec": [
+    3
+   ],
+   "dn": 3
+  },
+  {
+   "n": 24,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "parakka vizhiththu enggum nOkkip",
+    "palar kuDaindhADum sunaiyil",
+    "arakka nillA kaNNa nIrgaL",
+    "alamaruginRavA pArAy",
+    "irakkamEl onRum ilAdhAy!",
+    "ilanggai azhiththa pirAnE!",
+    "kurakkarasu Avadhu aRindhOm",
+    "kurundhiDaik kURai paNiyAy"
+   ],
+   "pp": [
+    "parakka vizitteṅgum nōkki",
+    "palar kuḍaindāḍum śunaiyil",
+    "arakka nillā kaṇṇa nīrgaḻ",
+    "alamaruginṟavā pārāy",
+    "irakkamēl onṟum ilādāy!",
+    "ilaṅgai azitta pirānē",
+    "kurakkaraśāvadaṟindōm",
+    "kurundiḍai kkūṟai paṇiyāy"
+   ],
+   "ta": [
+    "பரக்க விழித்தெங்கும் நோக்கிப்",
+    "பலர் குடைந்தாடும் சுனையில்",
+    "அரக்க நில்லா கண்ண நீர்கள்",
+    "அலமருகின்றவா பாராய்",
+    "இரக்கமேல் ஒன்றும் இலாதாய்!",
+    "இலங்கை அழித்த பிரானே",
+    "குரக்கரசாவதறிந்தோம்",
+    "குருந்திடைக் கூறை பணியாய்"
+   ],
+   "pp_id": "3.4",
+   "dec": [
+    3
+   ],
+   "dn": 4
+  },
+  {
+   "n": 25,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "kAlaik kadhu viDuginRa",
+    "kayaloDu vALai viravi",
+    "vElaip piDiththu ennaimArgaL OTTil",
+    "enna viLaiyATTO?",
+    "kOlach chiRRADai palavum koNDu",
+    "nI ERi irAdhE",
+    "kOlam kariya pirAnE!",
+    "kurundhiDaik kURai paNiyAy"
+   ],
+   "pp": [
+    "kālai kkadu viḍuginṟa",
+    "kayaloḍu vāḻai viravi",
+    "vēlai ppiḍitten aimārgaḻ ōṭṭil",
+    "enna viḻaiyāṭṭō",
+    "kōla cciṭrāḍai palavum koṇḍu",
+    "nī ēṟi irādē",
+    "kōlam kariya pirānē!",
+    "kurundiḍai kkūṟai paṇiyāy"
+   ],
+   "ta": [
+    "காலைக் கது விடுகின்ற",
+    "கயலொடு வாளை விரவி",
+    "வேலைப் பிடித்தென் ஐமார்கள் ஓட்டில்",
+    "என்ன விளையாட்டோ",
+    "கோலச் சிற்றாடை பலவும் கொண்டு",
+    "நீ ஏறி இராதே",
+    "கோலம் கரிய பிரானே!",
+    "குருந்திடைக் கூறை பணியாய்"
+   ],
+   "pp_id": "3.5",
+   "dec": [
+    3
+   ],
+   "dn": 5
+  },
+  {
+   "n": 26,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "thaDaththavizh thAmaraip poygaith",
+    "thALgaL em kAlaik kadhuva",
+    "viDath thEL eRindhAlE pOla",
+    "vEdhanai ARRavum paTTOm",
+    "kuDaththai eDuththERa viTTuk",
+    "kUththADa valla em kOvE!",
+    "paDiRRai ellAm thavirndhu",
+    "enggaL paTTaip paNiththu aruLAyE"
+   ],
+   "pp": [
+    "taḍattaviz tāmarai ppoygai",
+    "tāḻgaḻ em kālai kkaduva",
+    "viḍa ttēḻ eṟindālē pōla",
+    "vēdanai āṭravum paṭṭōm",
+    "kuḍattai eḍuttēṟa viṭṭu",
+    "kūttāḍa valla eṅgōvē",
+    "paḍiṭrai ellām tavirndu",
+    "eṅgaḻ paṭṭai ppaṇittaruḻāyē"
+   ],
+   "ta": [
+    "தடத்தவிழ் தாமரைப் பொய்கைத்",
+    "தாள்கள் எம் காலைக் கதுவ",
+    "விடத் தேள் எறிந்தாலே போல",
+    "வேதனை ஆற்றவும் பட்டோம்",
+    "குடத்தை எடுத்தேற விட்டுக்",
+    "கூத்தாட வல்ல எங்கோவே",
+    "படிற்றை எல்லாம் தவிர்ந்து",
+    "எங்கள் பட்டைப் பணித்தருளாயே"
+   ],
+   "pp_id": "3.6",
+   "dec": [
+    3
+   ],
+   "dn": 6
+  },
+  {
+   "n": 27,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "nIrilE ninRu ayarkkinROm",
+    "nIdhi allAdhana seydhAy",
+    "Ur agam sAlavum sEyththAl",
+    "Uzhi ellAm uNarvAnE!",
+    "Arvam unakkE uDaiyOm",
+    "ammanaimAr kANil oTTAr",
+    "pOra viDAy enggaL paTTaip",
+    "pUngkurundhu ERi irAdhE"
+   ],
+   "pp": [
+    "nīrilē ninṟayarkkinṟōm",
+    "nīdi allādana śeydāy",
+    "ūragam śālavum śēyttāl",
+    "ūzi ellām uṇarvānē!",
+    "ārvam unakkē uḍaiyōm",
+    "ammanai mār kāṇil oṭṭār",
+    "pōra viḍāy eṅgaḻ paṭṭai",
+    "pūṅgurundēṟi irādē"
+   ],
+   "ta": [
+    "நீரிலே நின்றயர்க்கின்றோம்",
+    "நீதி அல்லாதன செய்தாய்",
+    "ஊரகம் சாலவும் சேய்த்தால்",
+    "ஊழி எல்லாம் உணர்வானே!",
+    "ஆர்வம் உனக்கே உடையோம்",
+    "அம்மனை மார் காணில் ஒட்டார்",
+    "போர விடாய் எங்கள் பட்டை",
+    "பூங்குருந்தேறி இராதே"
+   ],
+   "pp_id": "3.7",
+   "dec": [
+    3
+   ],
+   "dn": 7
+  },
+  {
+   "n": 28,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "mAmimAr makkaLE allOm",
+    "maRRum inggu ellArum pOndhAr",
+    "thUmalark kaNgaL vaLarath",
+    "thollai irAth thuyilvAnE!",
+    "sEmamEl anRidhu sAlach",
+    "chikkena nAm idhu sonnOm",
+    "kOmaLa Ayar kozhundhE!",
+    "kurundhiDaik kURai paNiyAy"
+   ],
+   "pp": [
+    "māmimār makkaḻē allōm",
+    "maṭrum iṅgellārum pōndār",
+    "tū malar kkaṇgaḻ vaḻara",
+    "tollai irā ttuyilvānē!",
+    "śēmamēl anṟidu śāla",
+    "śikkena nām idu śonnōm",
+    "kōmaḻa āyar kozundē!",
+    "kurundiḍai kkūṟai paṇiyāy"
+   ],
+   "ta": [
+    "மாமிமார் மக்களே அல்லோம்",
+    "மற்றும் இங்கெல்லாரும் போந்தார்",
+    "தூ மலர்க் கண்கள் வளரத்",
+    "தொல்லை இராத் துயில்வானே!",
+    "சேமமேல் அன்றிது சாலச்",
+    "சிக்கென நாம் இது சொன்னோம்",
+    "கோமள ஆயர் கொழுந்தே!",
+    "குருந்திடைக் கூறை பணியாய்"
+   ],
+   "pp_id": "3.8",
+   "dec": [
+    3
+   ],
+   "dn": 8
+  },
+  {
+   "n": 29,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "kanjchan valai vaiththa anRu",
+    "kAr iruL ellil pizhaiththu",
+    "nenjchu dhukkam seyyap pOndhAy",
+    "ninRa ikkanniyarOmai",
+    "anjcha urappAL asOdhai",
+    "ANADa viTTiTTu irukkum",
+    "vanjchagap pEychchi pAl uNDa",
+    "masimai ilI! kURai thArAy"
+   ],
+   "pp": [
+    "kañjan valai vaitta anṟu",
+    "kār iruḻ ellil pizaittu",
+    "neñju tukkam śeyya ppōndāy",
+    "ninṟa i kkanniyarōmai",
+    "añja urappāḻ aśōdai",
+    "āṇāḍa viṭṭiṭṭirukkum",
+    "vañjaga ppēycci pāl uṇḍa",
+    "magimai ilī! kūṟai tārāy"
+   ],
+   "ta": [
+    "கஞ்சன் வலை வைத்த அன்று",
+    "கார் இருள் எல்லில் பிழைத்து",
+    "நெஞ்சு துக்கம் செய்யப் போந்தாய்",
+    "நின்ற இக் கன்னியரோமை",
+    "அஞ்ச உரப்பாள் அசோதை",
+    "ஆணாட விட்டிட்டிருக்கும்",
+    "வஞ்சகப் பேய்ச்சி பால் உண்ட",
+    "மகிமை இலீ! கூறை தாராய்"
+   ],
+   "pp_id": "3.9",
+   "dec": [
+    3
+   ],
+   "dn": 9
+  },
+  {
+   "n": 30,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "kanniyarODu enggaL nambi",
+    "kariya pirAn viLaiyATTai",
+    "ponniyal mADanggaL sUzhndha",
+    "pudhuvaiyar kOn paTTan kOdhai",
+    "innisaiyAl sonna mAlai",
+    "Iraindhum vallavar thAm pOy",
+    "manniya mAdhavanODu",
+    "vaikuntham pukkiruppArE"
+   ],
+   "pp": [
+    "kanniyarōḍeṅgaḻ nambi",
+    "kariya pirān viḻaiyāṭṭai",
+    "pon iyal māḍaṅgaḻ śūznda",
+    "puduvaiyar kōn paṭṭan kōdai",
+    "in iśaiyāl śonna mālai",
+    "īr aindum vallavar tām pōy",
+    "manniya mādavanōḍu",
+    "vaigundam pukkiruppārē"
+   ],
+   "ta": [
+    "கன்னியரோடெங்கள் நம்பி",
+    "கரிய பிரான் விளையாட்டை",
+    "பொன் இயல் மாடங்கள் சூழ்ந்த",
+    "புதுவையர் கோன் பட்டன் கோதை",
+    "இன் இசையால் சொன்ன மாலை",
+    "ஈர் ஐந்தும் வல்லவர் தாம் போய்",
+    "மன்னிய மாதவனோடு",
+    "வைகுந்தம் புக்கிருப்பாரே"
+   ],
+   "pp_id": "3.10",
+   "dec": [
+    3
+   ],
+   "dn": 10
+  },
+  {
+   "n": 31,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "theLLiyAr",
+    "palar kai thozhum dhEvanAr",
+    "vaLLal",
+    "mAlirunjchOlai maNALanAr",
+    "paLLi koLLum iDaththu",
+    "aDi koTTiDa",
+    "koLLum Agil",
+    "nI kUDiDu kUDalE!"
+   ],
+   "pp": [
+    "teḻḻiyār",
+    "palar kai tozum tēvanār",
+    "vaḻḻal",
+    "māliruñjōlai maṇāḻanār",
+    "paḻḻi koḻḻum iḍattu",
+    "aḍi koṭṭiḍa",
+    "koḻḻu māgil",
+    "nī kūḍiḍu kūḍalē!"
+   ],
+   "ta": [
+    "தெள்ளியார்",
+    "பலர் கை தொழும் தேவனார்",
+    "வள்ளல்",
+    "மாலிருஞ்சோலை மணாளனார்",
+    "பள்ளி கொள்ளும் இடத்து",
+    "அடி கொட்டிடக்",
+    "கொள்ளு மாகில்",
+    "நீ கூடிடு கூடலே!"
+   ],
+   "pp_id": "4.1",
+   "dec": [
+    4
+   ],
+   "dn": 1
+  },
+  {
+   "n": 32,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "kATTil vEngkaDam",
+    "kaNNapura nagar",
+    "vATTam inRi",
+    "magizhndhuRai vAmanan",
+    "OTTarA vandhu",
+    "en kaip paRRi",
+    "thannoDum kUTTumAgil",
+    "nI kUDiDu kUDalE!"
+   ],
+   "pp": [
+    "kāṭṭil vēṅgaḍam",
+    "kaṇṇa pura nagar",
+    "vāṭṭam inṟi",
+    "magiznduṟai vāmanan",
+    "ōṭṭarā vandu",
+    "en kai ppaṭri",
+    "tannoḍum kūṭṭu māgil",
+    "nī kūḍiḍu kūḍalē!"
+   ],
+   "ta": [
+    "காட்டில் வேங்கடம்",
+    "கண்ண புர நகர்",
+    "வாட்டம் இன்றி",
+    "மகிழ்ந்துறை வாமனன்",
+    "ஓட்டரா வந்து",
+    "என் கைப் பற்றி",
+    "தன்னொடும் கூட்டு மாகில்",
+    "நீ கூடிடு கூடலே!"
+   ],
+   "pp_id": "4.2",
+   "dec": [
+    4
+   ],
+   "dn": 2
+  },
+  {
+   "n": 33,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "pUmagan pugazh vAnavar",
+    "pORRudhaRku Amagan",
+    "aNi vANudhal",
+    "dhEvaki mAmagan",
+    "migu sIr",
+    "vasudhEvar tham",
+    "kOmagan varil",
+    "kUDiDu kUDalE!"
+   ],
+   "pp": [
+    "pū magan pugaz vānavar",
+    "pōṭrudaṟkā magan",
+    "aṇi vāṇudal",
+    "tēvaki māmagan",
+    "migu śīr",
+    "vaśudēvar tam",
+    "kōmagan varil",
+    "kūḍiḍu kūḍalē!"
+   ],
+   "ta": [
+    "பூ மகன் புகழ் வானவர்",
+    "போற்றுதற்கா மகன்",
+    "அணி வாணுதல்",
+    "தேவகி மாமகன்",
+    "மிகு சீர்",
+    "வசுதேவர் தம்",
+    "கோமகன் வரில்",
+    "கூடிடு கூடலே!"
+   ],
+   "pp_id": "4.3",
+   "dec": [
+    4
+   ],
+   "dn": 3
+  },
+  {
+   "n": 34,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "AychchimArgaLum",
+    "Ayarum anjchiDa",
+    "pUththa nIL",
+    "kaDambu ERip pugap pAyndhu",
+    "vAyththa kALiyan mEl",
+    "naDam ADiya",
+    "kUththanAr varil",
+    "kUDiDu kUDalE!"
+   ],
+   "pp": [
+    "āycci mārgaḻum",
+    "āyarum añjiḍa",
+    "pūtta nīḻ",
+    "kaḍambēṟi ppuga ppāyndu",
+    "vāytta kāḻiyan mēl",
+    "naḍam āḍiya",
+    "kūttanār varil",
+    "kūḍiḍu kūḍalē!"
+   ],
+   "ta": [
+    "ஆய்ச்சி மார்களும்",
+    "ஆயரும் அஞ்சிட",
+    "பூத்த நீள்",
+    "கடம்பேறிப் புகப் பாய்ந்து",
+    "வாய்த்த காளியன் மேல்",
+    "நடம் ஆடிய",
+    "கூத்தனார் வரில்",
+    "கூடிடு கூடலே!"
+   ],
+   "pp_id": "4.4",
+   "dec": [
+    4
+   ],
+   "dn": 4
+  },
+  {
+   "n": 35,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "mADa mALigai sUzh",
+    "madhuraip padhi nADi",
+    "nam theruvin",
+    "naDuvE vandhiTTu",
+    "ODai mA",
+    "madha yAnai udhaiththavan",
+    "kUDum Agil",
+    "nI kUDiDu kUDalE!"
+   ],
+   "pp": [
+    "māḍa māḻigai śūz",
+    "madurai ppadi nāḍi",
+    "nan teruvin",
+    "naḍuvē vandiṭṭu",
+    "ōḍai mā mada yānai",
+    "udaittavan",
+    "kūḍum āgil",
+    "nī kūḍiḍu kūḍalē!"
+   ],
+   "ta": [
+    "மாட மாளிகை சூழ்",
+    "மதுரைப் பதி நாடி",
+    "நந் தெருவின்",
+    "நடுவே வந்திட்டு",
+    "ஓடை மா மத யானை",
+    "உதைத்தவன்",
+    "கூடு மாகில்",
+    "நீ கூடிடு கூடலே!"
+   ],
+   "pp_id": "4.5",
+   "dec": [
+    4
+   ],
+   "dn": 5
+  },
+  {
+   "n": 36,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "aRRavan",
+    "marudha muRiya naDai kaRRavan",
+    "kanjchanai",
+    "vanjchanaiyil seRRavan",
+    "thigazhum madhuraip padhi",
+    "koRRavan varil",
+    "kUDiDu kUDalE!"
+   ],
+   "pp": [
+    "aṭravan",
+    "marudam muṟiya naḍai kaṭravan",
+    "kañjanai",
+    "vañjanaiyil śeṭravan",
+    "tigazum madurai ppadi",
+    "koṭravan varil",
+    "kūḍiḍu kūḍalē!"
+   ],
+   "ta": [
+    "அற்றவன்",
+    "மருதம் முறிய நடை கற்றவன்",
+    "கஞ்சனை",
+    "வஞ்சனையில் செற்றவன்",
+    "திகழும் மதுரைப் பதி",
+    "கொற்றவன் வரில்",
+    "கூடிடு கூடலே!"
+   ],
+   "pp_id": "4.6",
+   "dec": [
+    4
+   ],
+   "dn": 6,
+   "pp_joined": [
+    5
+   ]
+  },
+  {
+   "n": 37,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "anRu innAdhana sey",
+    "sisupAlanum",
+    "ninRa nIL marudhum",
+    "erudhum puLLum",
+    "venRi vEl",
+    "viRal kanjchanum vIzha",
+    "mun konRavan varil",
+    "kUDiDu kUDalE!"
+   ],
+   "pp": [
+    "anṟinnādana śey",
+    "śiśubālanum",
+    "ninṟa nīḻ marudum",
+    "erudum puḻḻum",
+    "venṟi vēl viṟal",
+    "kañjanum vīza",
+    "mun konṟavan varil",
+    "kūḍiḍu kūḍalē!"
+   ],
+   "ta": [
+    "அன்றின்னாதன செய்",
+    "சிசுபாலனும்",
+    "நின்ற நீள் மருதும்",
+    "எருதும் புள்ளும்",
+    "வென்றி வேல் விறல்",
+    "கஞ்சனும் வீழ",
+    "முன் கொன்றவன் வரில்",
+    "கூடிடு கூடலே!"
+   ],
+   "pp_id": "4.7",
+   "dec": [
+    4
+   ],
+   "dn": 7
+  },
+  {
+   "n": 38,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "Aval anbuDaiyAr tham",
+    "manaththanRi mEvalan",
+    "virai sUzh",
+    "thuvarApadhik kAvalan",
+    "kanRu mEyththu viLaiyADum",
+    "kOvalan varil",
+    "kUDiDu kUDalE!"
+   ],
+   "pp": [
+    "āval anbuḍaiyār tam",
+    "manattanṟi mēvalan",
+    "virai śūz",
+    "tuvarā padi kkāvalan",
+    "kanṟu mēyttu viḻaiyāḍum",
+    "kōvalan varil",
+    "kūḍiḍu kūḍalē!"
+   ],
+   "ta": [
+    "ஆவல் அன்புடையார் தம்",
+    "மனத்தன்றி மேவலன்",
+    "விரை சூழ்",
+    "துவரா பதிக் காவலன்",
+    "கன்று மேய்த்து விளையாடும்",
+    "கோவலன் வரில்",
+    "கூடிடு கூடலே!"
+   ],
+   "pp_id": "4.8",
+   "dec": [
+    4
+   ],
+   "dn": 8,
+   "pp_joined": [
+    5
+   ]
+  },
+  {
+   "n": 39,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "koNDa kOlak",
+    "kuRaL uruvAych senRu",
+    "paNDu mAvali than",
+    "peru vELviyil",
+    "aNDamum nilanum",
+    "aDi onRinAl",
+    "koNDavan varil",
+    "kUDiDu kUDalE!"
+   ],
+   "pp": [
+    "koṇḍa kōla",
+    "kuṟaḻ uruvāy ccenṟu",
+    "paṇḍu māvali tan",
+    "peru vēḻviyil",
+    "aṇḍamum nilanum",
+    "aḍi onṟināl",
+    "koṇḍavan varil",
+    "kūḍiḍu kūḍalē!"
+   ],
+   "ta": [
+    "கொண்ட கோலக்",
+    "குறள் உருவாய்ச் சென்று",
+    "பண்டு மாவலி தன்",
+    "பெரு வேள்வியில்",
+    "அண்டமும் நிலனும்",
+    "அடி ஒன்றினால்",
+    "கொண்டவன் வரில்",
+    "கூடிடு கூடலே!"
+   ],
+   "pp_id": "4.9",
+   "dec": [
+    4
+   ],
+   "dn": 9
+  },
+  {
+   "n": 40,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 3,
+   "ac": [
+    "pazhagu nAnmaRaiyin poruLAy",
+    "madham ozhugu vAraNam",
+    "uyya aLiththa",
+    "em azhaganAr",
+    "aNi Aychchiyar sindhaiyuL",
+    "kuzhaganAr varil",
+    "kUDiDu kUDalE!"
+   ],
+   "pp": [
+    "pazagu nān maṟaiyin poruḻāy",
+    "madam ozugu vāraṇam",
+    "uyya aḻitta",
+    "em azaganār",
+    "aṇi āycciyar śindaiyuḻ",
+    "kuzaganār varil",
+    "kūḍiḍu kūḍalē!"
+   ],
+   "ta": [
+    "பழகு நான் மறையின் பொருளாய்",
+    "மதம் ஒழுகு வாரணம்",
+    "உய்ய அளித்த",
+    "எம் அழகனார்",
+    "அணி ஆய்ச்சியர் சிந்தையுள்",
+    "குழகனார் வரில்",
+    "கூடிடு கூடலே!"
+   ],
+   "pp_id": "4.10",
+   "dec": [
+    4
+   ],
+   "dn": 10,
+   "pp_joined": [
+    1
+   ]
+  },
+  {
+   "n": 41,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "UDal kUDal",
+    "uNardhal puNardhalai",
+    "nIDu ninRa",
+    "niRai pugazh Aychchiyar",
+    "kUDalaik",
+    "kuzhaR kOdhai mun kURiya",
+    "pADal paththum vallArkku",
+    "illai pAvamE"
+   ],
+   "pp": [
+    "ūḍal kūḍal",
+    "uṇardal puṇardalai",
+    "nīḍu ninṟa",
+    "niṟai pugaz āycciyar",
+    "kūḍalai",
+    "kuzaṟ kōdai mun kūṟiya",
+    "pāḍal pattum vallārkku",
+    "illai pāvamē"
+   ],
+   "ta": [
+    "ஊடல் கூடல்",
+    "உணர்தல் புணர்தலை",
+    "நீடு நின்ற",
+    "நிறை புகழ் ஆய்ச்சியர்",
+    "கூடலைக்",
+    "குழற் கோதை முன் கூறிய",
+    "பாடல் பத்தும் வல்லார்க்கு",
+    "இல்லை பாவமே"
+   ],
+   "pp_id": "4.11",
+   "dec": [
+    4
+   ],
+   "dn": 11
+  },
+  {
+   "n": 42,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "mannu perumpugazh mAdhavan",
+    "mAmaNi vaNNan maNimuDi maindhan thannai",
+    "ugandhadhu kAraNamAga",
+    "en sanggu izhakkum vazhakku uNDE?",
+    "punnai kurukkaththi njAzhal serundhip",
+    "podhumbinil vAzhum kuyilE!",
+    "panni eppOdhum irundhu viraindhu",
+    "en pavaLavAyan varak kUvAy"
+   ],
+   "pp": [
+    "mannu perum pugaz mādavan",
+    "mā maṇi vaṇṇan maṇimuḍi maindan tannai",
+    "ugandadu kāraṇam āga",
+    "en śaṅgizakkum vazakkuṇḍē",
+    "punnai kurukkatti ñāzal śerundi",
+    "podumbinil vāzum kuyilē!",
+    "panni eppōdum irundu viraindu",
+    "en pavaḻa vāyan vara kkūvāy"
+   ],
+   "ta": [
+    "மன்னு பெரும் புகழ் மாதவன்",
+    "மா மணி வண்ணன் மணிமுடி மைந்தன் தன்னை",
+    "உகந்தது காரணம் ஆக",
+    "என் சங்கிழக்கும் வழக்குண்டே",
+    "புன்னை குருக்கத்தி ஞாழல் செருந்திப்",
+    "பொதும்பினில் வாழும் குயிலே!",
+    "பன்னி எப்போதும் இருந்து விரைந்து",
+    "என் பவள வாயன் வரக் கூவாய்"
+   ],
+   "pp_id": "5.1",
+   "dec": [
+    5
+   ],
+   "dn": 1
+  },
+  {
+   "n": 43,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "veLLai viLi sanggu iDangkaiyil koNDa",
+    "vimalan enakku uruk kATTAn",
+    "uLLam pugundhu ennai naiviththu",
+    "nALum uyirppeydhu kUththATTuk kANum",
+    "kaLLavizh seNbagap pUmalar kOdhik",
+    "kaLiththu isai pADum kuyilE!",
+    "meLLa irundhu mizhaRRi mizhaRRAdhu",
+    "en vEngkaDavan varak kUvAy"
+   ],
+   "pp": [
+    "veḻḻai viḻiśaṅgiḍam kaiyil koṇḍa",
+    "vimalan enakkuru kkāṭṭān",
+    "uḻḻam pugundennai naivittu",
+    "nāḻum uyir peydu kūttāṭṭu kkāṇum",
+    "kaḻ aviz śeṇbaga ppū malar kōdi",
+    "kaḻittiśai pāḍum kuyilē",
+    "meḻḻa irundu mizaṭri mizaṭrādu",
+    "en vēṅgaḍavan vara kkūvāy"
+   ],
+   "ta": [
+    "வெள்ளை விளிசங்கிடம் கையில் கொண்ட",
+    "விமலன் எனக்குருக் காட்டான்",
+    "உள்ளம் புகுந்தென்னை நைவித்து",
+    "நாளும் உயிர் பெய்து கூத்தாட்டுக் காணும்",
+    "கள் அவிழ் செண்பகப் பூ மலர் கோதிக்",
+    "களித்திசை பாடும் குயிலே",
+    "மெள்ள இருந்து மிழற்றி மிழற்றாது",
+    "என் வேங்கடவன் வரக் கூவாய்"
+   ],
+   "pp_id": "5.2",
+   "dec": [
+    5
+   ],
+   "dn": 2
+  },
+  {
+   "n": 44,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "mAthali thEr munbu kOl koLLa",
+    "mAyan irAvaNan mEl",
+    "saramAri thAythalai aRRaRRu vIzhath",
+    "thoDuththa thalaivan vara enggum kANEn",
+    "pOdhalar kAvil pudhu maNam nARap",
+    "poRi vaNDin kAmaram kETTu",
+    "un kAdhaliyODu uDan vAzh kuyilE!",
+    "en karumANikkam varak kUvAy"
+   ],
+   "pp": [
+    "mādali tēr munbu kōl koḻḻa",
+    "māyan irāvaṇan mēl",
+    "śara māri tāy talai aṭraṭru vīza",
+    "toḍutta talaivan vara eṅgum kāṇēn",
+    "pōdalar kāvil pudu maṇam nāṟa",
+    "poṟi vaṇḍin kāmaram kēṭṭu",
+    "un kādaliyōḍuḍan vāz kuyilē!",
+    "en karu māṇikkam vara kkūvāy"
+   ],
+   "ta": [
+    "மாதலி தேர் முன்பு கோல் கொள்ள",
+    "மாயன் இராவணன் மேல்",
+    "சர மாரி தாய் தலை அற்றற்று வீழத்",
+    "தொடுத்த தலைவன் வர எங்கும் காணேன்",
+    "போதலர் காவில் புது மணம் நாறப்",
+    "பொறி வண்டின் காமரம் கேட்டு",
+    "உன் காதலியோடுடன் வாழ் குயிலே!",
+    "என் கரு மாணிக்கம் வரக் கூவாய்"
+   ],
+   "pp_id": "5.3",
+   "dec": [
+    5
+   ],
+   "dn": 3
+  },
+  {
+   "n": 45,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "enbu urugi inavEl neDungkaNgaL",
+    "imai porundhA pala nALum",
+    "thunbak kaDal pukku vaikunthan enbadhOr",
+    "thONi peRAdhu uzhalginREn",
+    "anbuDaiyAraip pirivuRu nOy",
+    "adhu nIyum aRidhi kuyilE!",
+    "ponpurai mEnik karuLak koDiyuDaip",
+    "puNNiyanai varak kUvAy"
+   ],
+   "pp": [
+    "enburugi ina vēl neḍuṅgaṇgaḻ",
+    "imai porundā pala nāḻum",
+    "tunba kkaḍal pukku vaigundan enbadōr",
+    "tōṇi peṟāduzalginṟēn",
+    "anbuḍaiyārai ppirivuṟu nōy",
+    "adu nīyum aṟidi kuyilē",
+    "pon purai mēni kkaruḻa kkoḍi uḍai",
+    "puṇṇiyanai vara kkūvāy"
+   ],
+   "ta": [
+    "என்புருகி இன வேல் நெடுங்கண்கள்",
+    "இமை பொருந்தா பல நாளும்",
+    "துன்பக் கடல் புக்கு வைகுந்தன் என்பதோர்",
+    "தோணி பெறாதுழல்கின்றேன்",
+    "அன்புடையாரைப் பிரிவுறு நோய்",
+    "அது நீயும் அறிதி குயிலே",
+    "பொன் புரை மேனிக் கருளக் கொடி உடை",
+    "புண்ணியனை வரக் கூவாய்"
+   ],
+   "pp_id": "5.4",
+   "dec": [
+    5
+   ],
+   "dn": 4
+  },
+  {
+   "n": 46,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "mennaDai annam parandhu viLaiyADum",
+    "villipuththUr uRaivAn than",
+    "ponnaDi kANbadhOr AsaiyinAl",
+    "en porukayaR kaNNiNai thunjchA",
+    "innaDisiloDu pAl amudhu UTTi",
+    "eDuththa en kOlak kiLiyai",
+    "unnoDu thOzhamai koLLuvan kuyilE!",
+    "ulagaLandhAn varak kUvAy"
+   ],
+   "pp": [
+    "mennaḍai annam parandu viḻaiyāḍum",
+    "villi puttūr uṟaivān tan",
+    "ponnaḍi kāṇbadōr āśaiyināl",
+    "en poru kayaṟ kaṇṇiṇai tuñjā",
+    "in aḍiśiloḍu pāl amudūṭṭi",
+    "eḍutta en kōla kkiḻiyai",
+    "unnoḍu tōzamai koḻḻuvan kuyilē!",
+    "ulagaḻandān vara kkūvāy"
+   ],
+   "ta": [
+    "மென்னடை அன்னம் பரந்து விளையாடும்",
+    "வில்லி புத்தூர் உறைவான் தன்",
+    "பொன்னடி காண்பதோர் ஆசையினால்",
+    "என் பொரு கயற் கண்ணிணை துஞ்சா",
+    "இன் அடிசிலொடு பால் அமுதூட்டி",
+    "எடுத்த என் கோலக் கிளியை",
+    "உன்னொடு தோழமை கொள்ளுவன் குயிலே!",
+    "உலகளந்தான் வரக் கூவாய்"
+   ],
+   "pp_id": "5.5",
+   "dec": [
+    5
+   ],
+   "dn": 5
+  },
+  {
+   "n": 47,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "eththisaiyum amarar paNindhu Eththum",
+    "iruDIkEsan vali seyya",
+    "muththanna veNmuRuval seyya vAyum",
+    "mulaiyum azhagu azhindhEn nAn",
+    "koththalar kAvil maNiththaDam",
+    "kaNpaDai koLLum iLangkuyilE!",
+    "en thaththuvanai varak kUgiRRi Agil",
+    "thalai allAl kaimmARilEnE"
+   ],
+   "pp": [
+    "ettiśaiyum amarar paṇindēttum",
+    "iruḍī kēśan vali śeyya",
+    "muttanna veṇ muṟuval śeyya vāyum",
+    "mulaiyum azagazindēn nān",
+    "kottalar kāvil maṇittaḍam",
+    "kaṇ paḍai koḻḻum iḻaṅguyilē!",
+    "en tattuvanai vara kkūgiṭri āgil",
+    "talai allāl kaimmāṟilēnē!"
+   ],
+   "ta": [
+    "எத்திசையும் அமரர் பணிந்தேத்தும்",
+    "இருடீ கேசன் வலி செய்ய",
+    "முத்தன்ன வெண் முறுவல் செய்ய வாயும்",
+    "முலையும் அழகழிந்தேன் நான்",
+    "கொத்தலர் காவில் மணித்தடம்",
+    "கண் படை கொள்ளும் இளங்குயிலே!",
+    "என் தத்துவனை வரக் கூகிற்றி ஆகில்",
+    "தலை அல்லால் கைம்மாறிலேனே!"
+   ],
+   "pp_id": "5.6",
+   "dec": [
+    5
+   ],
+   "dn": 6
+  },
+  {
+   "n": 48,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "ponggiya pARkaDal paLLi koLvAnaip",
+    "puNarvadhOr AsaiyinAl",
+    "en konggai kiLarndhu kumaiththuk kuthugaliththu",
+    "Aviyai Agulam seyyum angkuyilE!",
+    "unakku enna maRaindhu uRaivu?",
+    "Azhiyum sanggum oNthaNDum",
+    "thanggiya kaiyavanai varak kUvil nI",
+    "sAlath tharumam peRudhi"
+   ],
+   "pp": [
+    "poṅgiya pāṟ kaḍal paḻḻi koḻvānai",
+    "puṇarvadōr āśaiyināl",
+    "en koṅgai kiḻarndu kumaittu kkudugalittu",
+    "āviyai āgulam śeyyum aṅguyilē!",
+    "unakkenna maṟainduṟaivu",
+    "āziyum śaṅgum oṇ taṇḍum",
+    "taṅgiya kaiyavanai vara kkūvil",
+    "nī śāla ttarumam peṟudi"
+   ],
+   "ta": [
+    "பொங்கிய பாற் கடல் பள்ளி கொள்வானைப்",
+    "புணர்வதோர் ஆசையினால்",
+    "என் கொங்கை கிளர்ந்து குமைத்துக் குதுகலித்து",
+    "ஆவியை ஆகுலம் செய்யும் அங்குயிலே!",
+    "உனக்கென்ன மறைந்துறைவு",
+    "ஆழியும் சங்கும் ஒண் தண்டும்",
+    "தங்கிய கையவனை வரக் கூவில்",
+    "நீ சாலத் தருமம் பெறுதி"
+   ],
+   "pp_id": "5.7",
+   "dec": [
+    5
+   ],
+   "dn": 7
+  },
+  {
+   "n": 49,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "sArnggam vaLaiya valikkum",
+    "thaDakkaich sadhuran poruththam uDaiyan",
+    "nAnggaL emmil irundhu oTTiya kachchanggam",
+    "nAnum avanum aRidhum",
+    "thEngkani mAmpozhil senthaLir kOdhum",
+    "siRu kuyilE!",
+    "thirumAlai Anggu viraindhu ollai kUgiRRi Agil",
+    "avanai nAn seyvana kANE"
+   ],
+   "pp": [
+    "śārṅgam vaḻaiya valikkum",
+    "taḍa kkai ccaduran poruttam uḍaiyan",
+    "nāṅgaḻ emmil irundoṭṭiya kaccaṅgam",
+    "nānum avanum aṟidum",
+    "tēṅgani mām pozil śendaḻir kōdum",
+    "śiṟu kuyilē!",
+    "tirumālai āṅgu viraindollai kkūgiṭri āgil",
+    "avanai nān śeyvana kāṇē!"
+   ],
+   "ta": [
+    "சார்ங்கம் வளைய வலிக்கும்",
+    "தடக் கைச் சதுரன் பொருத்தம் உடையன்",
+    "நாங்கள் எம்மில் இருந்தொட்டிய கச்சங்கம்",
+    "நானும் அவனும் அறிதும்",
+    "தேங்கனி மாம் பொழில் செந்தளிர் கோதும்",
+    "சிறு குயிலே!",
+    "திருமாலை ஆங்கு விரைந்தொல்லைக் கூகிற்றி ஆகில்",
+    "அவனை நான் செய்வன காணே!"
+   ],
+   "pp_id": "5.8",
+   "dec": [
+    5
+   ],
+   "dn": 8
+  },
+  {
+   "n": 50,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "paingkiLi vaNNan sirIdharan enbadhOr",
+    "pAsaththu agappaTTu irundhEn",
+    "ponggoLi vaNDu iraikkum pozhil vAzh kuyilE!",
+    "kuRikkoNDu idhu nI kEL",
+    "sanggoDu chakkaraththAn varak kUvudhal",
+    "ponvaLai koNDu tharudhal",
+    "ingguLLa kAvinil vAzhak karudhil",
+    "iraNDaththu onREl thiNNam vENDum"
+   ],
+   "pp": [
+    "paiṅgiḻi vaṇṇan śirīdaran enbadōr",
+    "pāśattaga ppaṭṭirundēn",
+    "poṅgoḻi vaṇḍiraikkum pozil vāz kuyilē!",
+    "kuṟikkoṇḍidu nī kēḻ",
+    "śaṅgoḍu śakkarattān vara kkūvudal",
+    "pon vaḻai koṇḍu tarudal",
+    "iṅguḻḻa kāvinil vāza kkarudil",
+    "iraṇḍattonṟēl tiṇṇam vēṇḍum"
+   ],
+   "ta": [
+    "பைங்கிளி வண்ணன் சிரீதரன் என்பதோர்",
+    "பாசத்தகப் பட்டிருந்தேன்",
+    "பொங்கொளி வண்டிரைக்கும் பொழில் வாழ் குயிலே!",
+    "குறிக்கொண்டிது நீ கேள்",
+    "சங்கொடு சக்கரத்தான் வரக் கூவுதல்",
+    "பொன் வளை கொண்டு தருதல்",
+    "இங்குள்ள காவினில் வாழக் கருதில்",
+    "இரண்டத்தொன்றேல் திண்ணம் வேண்டும்"
+   ],
+   "pp_id": "5.9",
+   "dec": [
+    5
+   ],
+   "dn": 9
+  },
+  {
+   "n": 51,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "anRu ulagam aLandhAnai ugandhu",
+    "aDimaikkaN avan vali seyya",
+    "thenRalum thinggaLum UDaRuththu",
+    "ennai naliyum muRaimai aRiyEn",
+    "enRum ikkAvil irundhirundhu",
+    "ennaith thadharththAdhE nIyum kuyilE!",
+    "inRu nArAyaNanai varak kUvAyEl",
+    "ingguththai ninRum thurappan"
+   ],
+   "pp": [
+    "anṟulagam aḻandānai ugandu",
+    "aḍimaikkaṇ avan vali śeyya",
+    "tenṟalum tiṅgaḻum ūḍaṟuttu",
+    "ennai naliyum muṟaimai aṟiyēn",
+    "enṟum i kkāvil irundirundu",
+    "ennai tadarttādē nīyum kuyilē!",
+    "inṟu nārāyaṇanai vara kkūvāyēl",
+    "iṅguṭru ninṟum turappan"
+   ],
+   "ta": [
+    "அன்றுலகம் அளந்தானை உகந்து",
+    "அடிமைக்கண் அவன் வலி செய்ய",
+    "தென்றலும் திங்களும் ஊடறுத்து",
+    "என்னை நலியும் முறைமை அறியேன்",
+    "என்றும் இக் காவில் இருந்திருந்து",
+    "என்னை ததர்த்தாதே நீயும் குயிலே!",
+    "இன்று நாராயணனை வரக் கூவாயேல்",
+    "இங்குற்று நின்றும் துரப்பன்"
+   ],
+   "pp_id": "5.10",
+   "dec": [
+    5
+   ],
+   "dn": 10
+  },
+  {
+   "n": 52,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "viNNuRa nINDu aDi thAviya maindhanai",
+    "vERkaN maDandhai virumbi",
+    "kaNNuRa en kaDal vaNNanaik",
+    "kUvu karungkuyilE! enRa mARRam",
+    "paNNuRu nAnmaRaiyOr pudhuvai mannan",
+    "paTTarpirAn kOdhai sonna",
+    "naNNuRu vAsaga mAlai vallAr",
+    "namO nArAyaNAya enbArE"
+   ],
+   "pp": [
+    "viṇ uṟa nīṇḍaḍi tāviya maindanai",
+    "vēṟ kaṇ maḍandai virumbi",
+    "kaṇ uṟa en kaḍal vaṇṇanai kkūvu",
+    "karuṅguyilē! enṟa māṭram",
+    "paṇ uṟu nān maṟaiyōr puduvai mannan",
+    "paṭṭar pirān kōdai śonna",
+    "naṇ uṟu vāśaga mālai vallār",
+    "namō nārāyaṇāya enbārē!"
+   ],
+   "ta": [
+    "விண் உற நீண்டடி தாவிய மைந்தனை",
+    "வேற் கண் மடந்தை விரும்பி",
+    "கண் உற என் கடல் வண்ணனைக் கூவு",
+    "கருங்குயிலே! என்ற மாற்றம்",
+    "பண் உறு நான் மறையோர் புதுவை மன்னன்",
+    "பட்டர் பிரான் கோதை சொன்ன",
+    "நண் உறு வாசக மாலை வல்லார்",
+    "நமோ நாராயணாய என்பாரே!"
+   ],
+   "pp_id": "5.11",
+   "dec": [
+    5
+   ],
+   "dn": 11
+  },
+  {
+   "n": 53,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "vAraNam Ayiram",
+    "sUzha valam seydhu",
+    "nAraNa nambi",
+    "naDakkinRAn enRedhir",
+    "pUraNa poRkuDam",
+    "vaiththup puram enggum",
+    "thOraNam nATTak",
+    "kanAk kaNDEn thOzhI! nAn"
+   ],
+   "pp": [
+    "vāraṇam āyiram",
+    "śūza valañjeydu",
+    "nāraṇa nambi",
+    "naḍakkinṟān enṟedir",
+    "pūraṇa poṟkuḍam",
+    "vaittu ppuṟam eṅgum",
+    "tōraṇam nāṭṭa",
+    "kanā kkaṇḍēn tōzī! nān"
+   ],
+   "ta": [
+    "வாரணம் ஆயிரம்",
+    "சூழ வலஞ்செய்து",
+    "நாரண நம்பி",
+    "நடக்கின்றான் என்றெதிர்",
+    "பூரண பொற்குடம்",
+    "வைத்துப் புறம் எங்கும்",
+    "தோரணம் நாட்டக்",
+    "கனாக் கண்டேன் தோழீ! நான்"
+   ],
+   "pp_id": "6.1",
+   "dec": [
+    6
+   ],
+   "dn": 1
+  },
+  {
+   "n": 54,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "nALai vadhuvai",
+    "maNam enRu nAL iTTu",
+    "pALai kamugu",
+    "parisuDaip pandhaR kIzh",
+    "kOLari mAdhavan",
+    "gOvindhan enbAn Or",
+    "kALai pugudhak",
+    "kanAk kaNDEn thOzhI! nAn"
+   ],
+   "pp": [
+    "nāḻai vaduvai",
+    "maṇam enṟu nāḻ iṭṭu",
+    "pāḻai kamugu",
+    "pariśuḍai ppandaṟ kīz",
+    "kōḻari mādavan",
+    "kōvindan enbān ōr",
+    "kāḻai puguda",
+    "kanā kkaṇḍēn tōzī! nān"
+   ],
+   "ta": [
+    "நாளை வதுவை",
+    "மணம் என்று நாள் இட்டு",
+    "பாளை கமுகு",
+    "பரிசுடைப் பந்தற் கீழ்",
+    "கோளரி மாதவன்",
+    "கோவிந்தன் என்பான் ஓர்",
+    "காளை புகுதக்",
+    "கனாக் கண்டேன் தோழீ! நான்"
+   ],
+   "pp_id": "6.2",
+   "dec": [
+    6
+   ],
+   "dn": 2
+  },
+  {
+   "n": 55,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "indhiran uLLiTTa",
+    "dhEvar kuzhAm ellAm",
+    "vandhirundhu ennai",
+    "magaL pEsi mandhiriththu",
+    "mandhirak kODi uDuththi",
+    "maNa mAlai",
+    "andhari sUTTak",
+    "kanAk kaNDEn thOzhI! nAn"
+   ],
+   "pp": [
+    "indiran uḻḻiṭṭa",
+    "tēvar kuzām ellām",
+    "vandirundennai",
+    "magaḻ pēśi mandirittu",
+    "mandira kkōḍi uḍutti",
+    "maṇa mālai",
+    "andari śūṭṭa",
+    "kanā kkaṇḍēn tōzī! nān"
+   ],
+   "ta": [
+    "இந்திரன் உள்ளிட்ட",
+    "தேவர் குழாம் எல்லாம்",
+    "வந்திருந்தென்னை",
+    "மகள் பேசி மந்திரித்து",
+    "மந்திரக் கோடி உடுத்தி",
+    "மண மாலை",
+    "அந்தரி சூட்டக்",
+    "கனாக் கண்டேன் தோழீ! நான்"
+   ],
+   "pp_id": "6.3",
+   "dec": [
+    6
+   ],
+   "dn": 3
+  },
+  {
+   "n": 56,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "nAl thisaith thIrththam koNarndhu",
+    "nani nalgi",
+    "pArppanach chiTTargaL",
+    "pallAr eDuththu Eththi",
+    "pUppunai kaNNip",
+    "punidhanODu enthannai",
+    "kAppu nAN kaTTak",
+    "kanAk kaNDEn thOzhI! nAn"
+   ],
+   "pp": [
+    "nāl tiśai ttīrttam koṇarndu",
+    "nani nalgi",
+    "pārppana cciṭṭargaḻ",
+    "pallār eḍuttētti",
+    "pū ppunai kaṇṇi",
+    "punidanōḍen tannai",
+    "kāppu nāṇ kaṭṭa",
+    "kanā kkaṇḍēn tōzī! nān"
+   ],
+   "ta": [
+    "நால் திசைத் தீர்த்தம் கொணர்ந்து",
+    "நனி நல்கி",
+    "பார்ப்பனச் சிட்டர்கள்",
+    "பல்லார் எடுத்தேத்தி",
+    "பூப் புனை கண்ணிப்",
+    "புனிதனோடென் தன்னை",
+    "காப்பு நாண் கட்டக்",
+    "கனாக் கண்டேன் தோழீ! நான்"
+   ],
+   "pp_id": "6.4",
+   "dec": [
+    6
+   ],
+   "dn": 4
+  },
+  {
+   "n": 57,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "kadhiroLi dhIpam",
+    "kalasam uDan Endhi",
+    "sadhir iLamanggaiyar thAm",
+    "vandhu edhir koLLa",
+    "madhuraiyAr mannan",
+    "aDi nilai thoTTu enggum",
+    "adhirap pugudhak",
+    "kanAk kaNDEn thOzhI! nAn"
+   ],
+   "pp": [
+    "kadir oḻi tībam",
+    "kalaśam uḍan ēndi",
+    "śadir iḻa maṅgaiyar tām",
+    "vandedir koḻḻa",
+    "maduraiyār mannan",
+    "aḍi nilai toṭṭeṅgum",
+    "adira ppuguda",
+    "kanā kkaṇḍēn tōzī! nān"
+   ],
+   "ta": [
+    "கதிர் ஒளி தீபம்",
+    "கலசம் உடன் ஏந்தி",
+    "சதிர் இள மங்கையர் தாம்",
+    "வந்தெதிர் கொள்ள",
+    "மதுரையார் மன்னன்",
+    "அடி நிலை தொட்டெங்கும்",
+    "அதிரப் புகுதக்",
+    "கனாக் கண்டேன் தோழீ! நான்"
+   ],
+   "pp_id": "6.5",
+   "dec": [
+    6
+   ],
+   "dn": 5
+  },
+  {
+   "n": 58,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "maththaLam koTTa",
+    "vari sanggam ninRUdha",
+    "muththuDaith thAmam",
+    "niRai thAzhndha pandhaR kIzh",
+    "maiththunan nambi",
+    "madhusUdhan vandhu ennai",
+    "kaiththalam paRRak",
+    "kanAk kaNDEn thOzhI! nAn"
+   ],
+   "pp": [
+    "mattaḻam koṭṭa",
+    "vari śaṅgam ninṟūda",
+    "muttuḍai ttāmam",
+    "nirai tāznda pandaṟ kīz",
+    "maittunan nambi",
+    "maduśūdan vandennai",
+    "kaittalam paṭra",
+    "kanā kkaṇḍēn tōzī! nān"
+   ],
+   "ta": [
+    "மத்தளம் கொட்ட",
+    "வரி சங்கம் நின்றூத",
+    "முத்துடைத் தாமம்",
+    "நிரை தாழ்ந்த பந்தற் கீழ்",
+    "மைத்துனன் நம்பி",
+    "மதுசூதன் வந்தென்னைக்",
+    "கைத்தலம் பற்றக்",
+    "கனாக் கண்டேன் தோழீ! நான்"
+   ],
+   "pp_id": "6.6",
+   "dec": [
+    6
+   ],
+   "dn": 6
+  },
+  {
+   "n": 59,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "vAy nallAr",
+    "nalla maRai Odhi mandhiraththAl",
+    "pAsilai nANal paDuththup",
+    "paridhi vaiththu",
+    "kAy sina mA kaLiRu annAn",
+    "en kaip paRRi",
+    "thI valam seyyak",
+    "kanAk kaNDEn thOzhI! nAn"
+   ],
+   "pp": [
+    "vāy nallār",
+    "nalla maṟai ōdi mandirattāl",
+    "pāśilai nāṇal paḍuttu",
+    "paridi vaittu",
+    "kāy śina mā kaḻiṟannān",
+    "en kai ppaṭri",
+    "tī valañjeyya",
+    "kanā kkaṇḍēn tōzī! nān"
+   ],
+   "ta": [
+    "வாய் நல்லார்",
+    "நல்ல மறை ஓதி மந்திரத்தால்",
+    "பாசிலை நாணல் படுத்துப்",
+    "பரிதி வைத்து",
+    "காய் சின மா களிறன்னான்",
+    "என் கைப் பற்றி",
+    "தீ வலஞ்செய்யக்",
+    "கனாக் கண்டேன் தோழீ! நான்"
+   ],
+   "pp_id": "6.7",
+   "dec": [
+    6
+   ],
+   "dn": 7
+  },
+  {
+   "n": 60,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "immaikkum",
+    "Ezh Ezh piRavikkum paRRAvAn",
+    "nammai uDaiyavan",
+    "nArAyaNan nambi",
+    "semmai uDaiya",
+    "thirukkaiyAl thAL paRRi",
+    "ammi midhikkak",
+    "kanAk kaNDEn thOzhI! nAn"
+   ],
+   "pp": [
+    "immaikkum",
+    "ēzēz piṟavikkum paṭrāvān",
+    "nammai uḍaiyavan",
+    "nārāyaṇan nambi",
+    "śemmai uḍaiya",
+    "tiru kkaiyāl tāḻ paṭri",
+    "ammi midikka",
+    "kanā kkaṇḍēn tōzī! nān"
+   ],
+   "ta": [
+    "இம்மைக்கும்",
+    "ஏழேழ் பிறவிக்கும் பற்றாவான்",
+    "நம்மை உடையவன்",
+    "நாராயணன் நம்பி",
+    "செம்மை உடைய",
+    "திருக் கையால் தாள் பற்றி",
+    "அம்மி மிதிக்கக்",
+    "கனாக் கண்டேன் தோழீ! நான்"
+   ],
+   "pp_id": "6.8",
+   "dec": [
+    6
+   ],
+   "dn": 8
+  },
+  {
+   "n": 61,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "varisilai vAL mugaththu",
+    "ennaimAr thAm vandhiTTu",
+    "eri mugam pAriththu",
+    "ennai munnE niRuththi",
+    "ari mugan achchuthan",
+    "kaimmEl en kai vaiththu",
+    "pori mugandhu aTTak",
+    "kanAk kaNDEn thOzhI! nAn"
+   ],
+   "pp": [
+    "vari śilai vāḻ mugattu",
+    "en aimār tām vandiṭṭu",
+    "eri mugam pārittu",
+    "ennai munnē niṟutti",
+    "ari mugan accudan",
+    "kaimmēl en kai vaittu",
+    "pori mugandaṭṭa",
+    "kanā kkaṇḍēn tōzī! nān"
+   ],
+   "ta": [
+    "வரி சிலை வாள் முகத்து",
+    "என் ஐமார் தாம் வந்திட்டு",
+    "எரி முகம் பாரித்து",
+    "என்னை முன்னே நிறுத்தி",
+    "அரி முகன் அச்சுதன்",
+    "கைம்மேல் என் கை வைத்து",
+    "பொரி முகந்தட்டக்",
+    "கனாக் கண்டேன் தோழீ! நான்"
+   ],
+   "pp_id": "6.9",
+   "dec": [
+    6
+   ],
+   "dn": 9
+  },
+  {
+   "n": 62,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "kunggumam appik",
+    "kuLir sAndham maTTiththu",
+    "manggala vIdhi",
+    "valam seydhu maNa nIr",
+    "anggu avanODum",
+    "uDan senRu anggu Anai mEl",
+    "manjchanam ATTak",
+    "kanAk kaNDEn thOzhI! nAn"
+   ],
+   "pp": [
+    "kuṅgumam appi",
+    "kuḻir śāndam maṭṭittu",
+    "maṅgala vīdi",
+    "valañjeydu maṇa nīr",
+    "aṅgavanōḍum",
+    "uḍan śenṟaṅgānai mēl",
+    "mañjanam āṭṭa",
+    "kanā kkaṇḍēn tōzī! nān"
+   ],
+   "ta": [
+    "குங்குமம் அப்பிக்",
+    "குளிர் சாந்தம் மட்டித்து",
+    "மங்கல வீதி",
+    "வலஞ்செய்து மண நீர்",
+    "அங்கவனோடும்",
+    "உடன் சென்றங்கானை மேல்",
+    "மஞ்சனம் ஆட்டக்",
+    "கனாக் கண்டேன் தோழீ! நான்"
+   ],
+   "pp_id": "6.10",
+   "dec": [
+    6
+   ],
+   "dn": 10
+  },
+  {
+   "n": 63,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "AyanukkAgath",
+    "thAn kaNDa kanAvinai",
+    "vEyar pugazh",
+    "villipuththUrk kOn kOdhai sol",
+    "thUya thamizh mAlai",
+    "Iraindhum vallavar",
+    "vAyu nanmakkaLaip peRRu",
+    "magizhvarE"
+   ],
+   "pp": [
+    "āyanu kkāga",
+    "tān kaṇḍa kanāvinai",
+    "vēyar pugaz",
+    "villi puttūr kkōn kōdai śol",
+    "tūya tamiz mālai",
+    "īr aindum vallavar",
+    "vāyunan makkaḻai peṭru",
+    "magizvarē"
+   ],
+   "ta": [
+    "ஆயனுக் காகத்",
+    "தான் கண்ட கனாவினை",
+    "வேயர் புகழ்",
+    "வில்லி புத்தூர்க் கோன் கோதை சொல்",
+    "தூய தமிழ் மாலை",
+    "ஈர் ஐந்தும் வல்லவர்",
+    "வாயுநன் மக்களை பெற்று",
+    "மகிழ்வரே"
+   ],
+   "pp_id": "6.11",
+   "dec": [
+    6
+   ],
+   "dn": 11
+  },
+  {
+   "n": 64,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "karuppUram nARumO?",
+    "kamalappU nARumO?",
+    "thiruppavaLach chevvAy thAn",
+    "thiththiththu irukkumO?",
+    "marupposiththa mAdhavan than",
+    "vAych chuvaiyum nARRamum",
+    "viruppuRRuk kETkinREn",
+    "sol Azhi veNsanggE!"
+   ],
+   "pp": [
+    "karu ppūram nāṟumō",
+    "kamala ppū nāṟumō",
+    "tiru ppavaḻa ccevvāy tān",
+    "tittittirukkumō",
+    "maruppośitta mādavan tan",
+    "vāy ccuvaiyum nāṭramum",
+    "viruppuṭru kkēṭkinṟēn",
+    "śol āzi veṇ śaṅgē!"
+   ],
+   "ta": [
+    "கருப் பூரம் நாறுமோ",
+    "கமலப் பூ நாறுமோ",
+    "திருப் பவளச் செவ்வாய் தான்",
+    "தித்தித்திருக்குமோ",
+    "மருப்பொசித்த மாதவன் தன்",
+    "வாய்ச் சுவையும் நாற்றமும்",
+    "விருப்புற்றுக் கேட்கின்றேன்",
+    "சொல் ஆழி வெண் சங்கே!"
+   ],
+   "pp_id": "7.1",
+   "dec": [
+    7
+   ],
+   "dn": 1
+  },
+  {
+   "n": 65,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "kaDalil piRandhu",
+    "karudhAdhu",
+    "panjchasanan uDalil vaLarndhu pOy",
+    "UzhiyAn kaiththalath thiDaril",
+    "kuDi ERith",
+    "thIya asurar",
+    "naDalaip paDa muzhanggum",
+    "thORRaththAy naRchanggE!"
+   ],
+   "pp": [
+    "kaḍalil piṟandu",
+    "karudādu",
+    "pañcajanan uḍalil vaḻarndu pōy",
+    "ūziyān kai ttalattu",
+    "iḍaril kuḍi ēṟi",
+    "tīya aśurar",
+    "naḍalai ppaḍa muzaṅgum",
+    "tōṭrattāy naṟcaṅgē!"
+   ],
+   "ta": [
+    "கடலில் பிறந்து",
+    "கருதாது",
+    "பஞ்சசனன் உடலில் வளர்ந்து போய்",
+    "ஊழியான் கைத் தலத்து",
+    "இடரில் குடி ஏறி",
+    "தீய அசுரர்",
+    "நடலைப் பட முழங்கும்",
+    "தோற்றத்தாய் நற்சங்கே!"
+   ],
+   "pp_id": "7.2",
+   "dec": [
+    7
+   ],
+   "dn": 2
+  },
+  {
+   "n": 66,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "thaDa varaiyin mIdhE",
+    "saraRkAla chandhiran",
+    "iDaiyuvAvil vandhu",
+    "ezhundhAlE pOla",
+    "nIyum vaDamadhuraiyAr mannan",
+    "vAsudhEvan kaiyil",
+    "kuDi ERi vIRRirundhAy",
+    "kOlap perum sanggE!"
+   ],
+   "pp": [
+    "taḍa varaiyin mīdē",
+    "śarad kāla śandiran",
+    "iḍai uvāvil vandu",
+    "ezundālē pōla",
+    "nīyum vaḍa maduraiyār mannan",
+    "vāśudēvan kaiyil",
+    "kuḍi ēṟi vīṭrirundāy",
+    "kōla pperuñjaṅgē!"
+   ],
+   "ta": [
+    "தட வரையின் மீதே",
+    "சரத் கால சந்திரன்",
+    "இடை உவாவில் வந்து",
+    "எழுந்தாலே போல",
+    "நீயும் வட மதுரையார் மன்னன்",
+    "வாசுதேவன் கையில்",
+    "குடி ஏறி வீற்றிருந்தாய்",
+    "கோலப் பெருஞ்சங்கே!"
+   ],
+   "pp_id": "7.3",
+   "dec": [
+    7
+   ],
+   "dn": 3
+  },
+  {
+   "n": 67,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "chandhira maNDalam pOl",
+    "dhAmOdharan kaiyil",
+    "andharam onRinRi",
+    "ERi avan seviyil",
+    "mandhiram koLvAyE pOlum",
+    "valampuriyE!",
+    "indhiranum unnODu",
+    "selvaththukku ElAnE"
+   ],
+   "pp": [
+    "śandira maṇḍalam pōl",
+    "tāmōdaran kaiyil",
+    "andaram onṟinṟi",
+    "ēṟi avan śeviyil",
+    "mandiram koḻvāyē pōlum",
+    "valam puriyē",
+    "indiranum unnōḍu",
+    "śelvattukkēlānē"
+   ],
+   "ta": [
+    "சந்திர மண்டலம் போல்",
+    "தாமோதரன் கையில்",
+    "அந்தரம் ஒன்றின்றி",
+    "ஏறி அவன் செவியில்",
+    "மந்திரம் கொள்வாயே போலும்",
+    "வலம் புரியே",
+    "இந்திரனும் உன்னோடு",
+    "செல்வத்துக்கேலானே"
+   ],
+   "pp_id": "7.4",
+   "dec": [
+    7
+   ],
+   "dn": 4
+  },
+  {
+   "n": 68,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "unnODu uDanE",
+    "oru kaDalil vAzhvArai",
+    "innAr inaiyAr enRu",
+    "eNNuvAr illai kAN",
+    "man Agi ninRa",
+    "madhusUdhan vAy amudham",
+    "pannALum uNginRAy",
+    "pAnjchasanniyamE!"
+   ],
+   "pp": [
+    "unnōḍuḍanē",
+    "oru kaḍalil vāzvārai",
+    "innār inaiyār enṟu",
+    "eṇṇuvār illai kāṇ",
+    "mannāgi ninṟa",
+    "maduśūdan vāy amudam",
+    "pannāḻum uṇginṟāy",
+    "pāñcajanniyamē!"
+   ],
+   "ta": [
+    "உன்னோடுடனே",
+    "ஒரு கடலில் வாழ்வாரை",
+    "இன்னார் இனையார் என்று",
+    "எண்ணுவார் இல்லை காண்",
+    "மன்னாகி நின்ற",
+    "மதுசூதன் வாய் அமுதம்",
+    "பன்னாளும் உண்கின்றாய்",
+    "பாஞ்சசன்னியமே!"
+   ],
+   "pp_id": "7.5",
+   "dec": [
+    7
+   ],
+   "dn": 5
+  },
+  {
+   "n": 69,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "pOyth thIrththam ADAdhE",
+    "ninRa puNar marudham",
+    "sAyththu IrththAn kaiththalaththE",
+    "ERik kuDi koNDu",
+    "sEyth thIrththamAy ninRa",
+    "sengkaNmAl thannuDaiya",
+    "vAyth thIrththam pAyndhADa vallAy",
+    "valampuriyE!"
+   ],
+   "pp": [
+    "pōy ttīrttam āḍādē",
+    "ninṟa puṇar marudam",
+    "śāyttīrttān kai ttalattē",
+    "ēṟi kkuḍi koṇḍu",
+    "śēy ttīrttamāy ninṟa",
+    "śeṅgaṇ māl tannuḍaiya",
+    "vāy ttīrttam pāyndāḍa vallāy",
+    "valam puriyē!"
+   ],
+   "ta": [
+    "போய்த் தீர்த்தம் ஆடாதே",
+    "நின்ற புணர் மருதம்",
+    "சாய்த்தீர்த்தான் கைத் தலத்தே",
+    "ஏறிக் குடி கொண்டு",
+    "சேய்த் தீர்த்தமாய் நின்ற",
+    "செங்கண் மால் தன்னுடைய",
+    "வாய்த் தீர்த்தம் பாய்ந்தாட வல்லாய்",
+    "வலம் புரியே!"
+   ],
+   "pp_id": "7.6",
+   "dec": [
+    7
+   ],
+   "dn": 6
+  },
+  {
+   "n": 70,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "sengkamala nANmalar mEl",
+    "thEnugarum annam pOl",
+    "sengkaT karumEni",
+    "vAsudhEvanuDaiya",
+    "angkaith thalam ERi",
+    "anna vasam seyyum",
+    "sanggaraiyA! un selvam",
+    "sAla azhagiyadhE"
+   ],
+   "pp": [
+    "śeṅgamala nāṇ malar mēl",
+    "tēnugarum annam pōl",
+    "śeṅgaṇ karu mēni",
+    "vāśudēvanuḍaya",
+    "aṅgai ttalam ēṟi",
+    "anna vaśañjeyyum",
+    "śaṅgaraiyā! un śelvam",
+    "śāla azagiyadē!"
+   ],
+   "ta": [
+    "செங்கமல நாண் மலர் மேல்",
+    "தேனுகரும் அன்னம் போல்",
+    "செங்கண் கரு மேனி",
+    "வாசுதேவனுடய",
+    "அங்கைத் தலம் ஏறி",
+    "அன்ன வசஞ்செய்யும்",
+    "சங்கரையா! உன் செல்வம்",
+    "சால அழகியதே!"
+   ],
+   "pp_id": "7.7",
+   "dec": [
+    7
+   ],
+   "dn": 7
+  },
+  {
+   "n": 71,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "uNbadhu sollil",
+    "ulagaLandhAn vAy amudham",
+    "kaNpaDai koLLil",
+    "kaDalvaNNan kaiththalaththE",
+    "peNpaDaiyAr un mEl",
+    "perum pUsal sARRuginRAr",
+    "paNbala seyginRAy",
+    "pAnjchasanniyamE!"
+   ],
+   "pp": [
+    "uṇbadu śollil",
+    "ulagaḻandān vāy amudam",
+    "kaṇ paḍai koḻḻal",
+    "kaḍal vaṇṇan kai ttalattē",
+    "peṇ paḍaiyār un mēl",
+    "perum pūśal śāṭruginṟār",
+    "paṇbala śeyginṟāy",
+    "pāñcajanniyamē!"
+   ],
+   "ta": [
+    "உண்பது சொல்லில்",
+    "உலகளந்தான் வாய் அமுதம்",
+    "கண் படை கொள்ளல்",
+    "கடல் வண்ணன் கைத் தலத்தே",
+    "பெண் படையார் உன் மேல்",
+    "பெரும் பூசல் சாற்றுகின்றார்",
+    "பண்பல செய்கின்றாய்",
+    "பாஞ்சசன்னியமே!"
+   ],
+   "pp_id": "7.8",
+   "dec": [
+    7
+   ],
+   "dn": 8
+  },
+  {
+   "n": 72,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "padhinARAm Ayiravar",
+    "dhEvimAr pArththu iruppa",
+    "madhu vAyil koNDAR pOl",
+    "mAdhavan than vAy amudham",
+    "podhuvAga uNbadhanaip",
+    "pukku nI uNDakkAl",
+    "sidhaiyArO unnODu?",
+    "selvap perum sanggE!"
+   ],
+   "pp": [
+    "padināṟām āyiravar",
+    "tēvimār pārttiruppa",
+    "madu vāyil koṇḍāṟ pōl",
+    "mādavan tan vāy amudam",
+    "poduvāga uṇbadanai",
+    "pukku nī uṇḍakkāl",
+    "śidaiyārō unnōḍu",
+    "śelva pperuñjaṅgē!"
+   ],
+   "ta": [
+    "பதினாறாம் ஆயிரவர்",
+    "தேவிமார் பார்த்திருப்ப",
+    "மது வாயில் கொண்டாற் போல்",
+    "மாதவன் தன் வாய் அமுதம்",
+    "பொதுவாக உண்பதனைப்",
+    "புக்கு நீ உண்டக்கால்",
+    "சிதையாரோ உன்னோடு",
+    "செல்வப் பெருஞ்சங்கே!"
+   ],
+   "pp_id": "7.9",
+   "dec": [
+    7
+   ],
+   "dn": 9
+  },
+  {
+   "n": 73,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "pAnjchasanniyaththaip",
+    "paRpanAbanODum",
+    "vAyndha perum suRRam",
+    "Akkiya vaNpudhuvai",
+    "Eyndha pugazhp paTTarpirAn",
+    "kOdhai thamizh Iraindhum",
+    "Ayndhu Eththa vallAr",
+    "avarum aNukkarE"
+   ],
+   "pp": [
+    "pāñcajanniyattai",
+    "paṟpanābanōḍum",
+    "vāynda peruñjuṭram ākkiya",
+    "vaṇ puduvai",
+    "ēynda pugaz ppaṭṭar pirān",
+    "kōdai tamiz īr aindum",
+    "āyndētta vallār",
+    "avarum aṇukkarē"
+   ],
+   "ta": [
+    "பாஞ்சசன்னியத்தைப்",
+    "பற்பநாபனோடும்",
+    "வாய்ந்த பெருஞ்சுற்றம் ஆக்கிய",
+    "வண் புதுவை",
+    "ஏய்ந்த புகழ்ப் பட்டர் பிரான்",
+    "கோதை தமிழ் ஈர் ஐந்தும்",
+    "ஆய்ந்தேத்த வல்லார்",
+    "அவரும் அணுக்கரே"
+   ],
+   "pp_id": "7.10",
+   "dec": [
+    7
+   ],
+   "dn": 10
+  },
+  {
+   "n": 74,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "viNNIla mElAppu",
+    "viriththAR pOl mEganggAL!",
+    "theNNIr pAy vEngkaDaththu",
+    "en thirumAlum pOndhAnE?",
+    "kaNNIrgaL mulaikkuvaTTil",
+    "thuLi sOrach sOrvEnai",
+    "peNNIrmai IDazhikkum",
+    "idhu thamakkOr perumaiyE"
+   ],
+   "pp": [
+    "viṇṇīla mēlāppu",
+    "virittāṟ pōl mēgaṅgāḻ",
+    "teṇṇīr pāy vēṅgaḍattu",
+    "en tirumālum pōndānē",
+    "kaṇṇīrgaḻ mulai kkuvaṭṭil",
+    "tuḻi śōra ccōrvēnai",
+    "peṇṇīrmai īḍazikkum",
+    "idu tamakkōr perumaiyē"
+   ],
+   "ta": [
+    "விண்ணீல மேலாப்பு",
+    "விரித்தாற் போல் மேகங்காள்",
+    "தெண்ணீர் பாய் வேங்கடத்து",
+    "என் திருமாலும் போந்தானே",
+    "கண்ணீர்கள் முலைக் குவட்டில்",
+    "துளி சோரச் சோர்வேனை",
+    "பெண்ணீர்மை ஈடழிக்கும்",
+    "இது தமக்கோர் பெருமையே"
+   ],
+   "pp_id": "8.1",
+   "dec": [
+    8
+   ],
+   "dn": 1
+  },
+  {
+   "n": 75,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "mAmuththa nidhi soriyum",
+    "mAmugilgAL!",
+    "vEngkaDaththuch sAmaththin niRam koNDa",
+    "thADALan vArththai ennE!",
+    "kAmaththI uLpugundhu",
+    "kadhuvappaTTu iDaik kanggul",
+    "EmaththOr thenRalukku",
+    "inggu ilakkAy nAn iruppEnE"
+   ],
+   "pp": [
+    "mā mutta nidi śoriyum",
+    "mā mugilgāḻ",
+    "vēṅgaḍattu ccāmattin niṟaṅgoṇḍa",
+    "tāḻāḻan vārttai ennē",
+    "kāma ttī uḻ pugundu",
+    "kaduva ppaṭṭiḍai kkaṅgul",
+    "ēmattōr tenṟalukku",
+    "iṅgilakkāy nān iruppēnē"
+   ],
+   "ta": [
+    "மா முத்த நிதி சொரியும்",
+    "மா முகில்காள்",
+    "வேங்கடத்துச் சாமத்தின் நிறங்கொண்ட",
+    "தாளாளன் வார்த்தை என்னே",
+    "காமத் தீ உள் புகுந்து",
+    "கதுவப் பட்டிடைக் கங்குல்",
+    "ஏமத்தோர் தென்றலுக்கு",
+    "இங்கிலக்காய் நான் இருப்பேனே"
+   ],
+   "pp_id": "8.2",
+   "dec": [
+    8
+   ],
+   "dn": 2
+  },
+  {
+   "n": 76,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "oLi vaNNam vaLai sindhai",
+    "uRakkaththODu ivai ellAm",
+    "eLimaiyAl iTTu ennai",
+    "IDazhiyap pOyinavAl",
+    "kuLir aruvi vEngkaDaththu",
+    "en gOvindhan guNam pADi",
+    "aLiyaththa mEganggAL!",
+    "Avi kAththiruppEnE"
+   ],
+   "pp": [
+    "oḻi vaṇṇam vaḻai śindai",
+    "uṟakkattōḍivai ellām",
+    "eḻimaiyāl iṭṭennai",
+    "īḍaziya ppōyinavāl",
+    "kuḻir aruvi vēṅgaḍattu",
+    "en kōvindan kuṇam pāḍi",
+    "aḻi atta mēgaṅgāḻ!",
+    "āvi kāttiruppēnē"
+   ],
+   "ta": [
+    "ஒளி வண்ணம் வளை சிந்தை",
+    "உறக்கத்தோடிவை எல்லாம்",
+    "எளிமையால் இட்டென்னை",
+    "ஈடழியப் போயினவால்",
+    "குளிர் அருவி வேங்கடத்து",
+    "என் கோவிந்தன் குணம் பாடி",
+    "அளி அத்த மேகங்காள்!",
+    "ஆவி காத்திருப்பேனே"
+   ],
+   "pp_id": "8.3",
+   "dec": [
+    8
+   ],
+   "dn": 3
+  },
+  {
+   "n": 77,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "minnAgaththu ezhuginRa",
+    "mEganggAL!",
+    "vEngkaDaththuth thannAgath thirumanggai",
+    "thanggiya sIr mArvarkku",
+    "ennAgaththu iLangkonggai",
+    "virumbith thAm nALthORum",
+    "ponnAgam pulgudhaRku",
+    "en purivuDaimai seppuminE"
+   ],
+   "pp": [
+    "min āgattezuginṟa",
+    "mēgaṅgāḻ",
+    "vēṅgaḍattu ttan āga ttirumaṅgai",
+    "taṅgiya śīr mārvaṟku",
+    "en āgattiḻaṅgoṅgai",
+    "virumbi ttām nāḻ dōṟum",
+    "pon āgam pulgudaṟku",
+    "en purivuḍaimai śeppuminē"
+   ],
+   "ta": [
+    "மின் ஆகத்தெழுகின்ற",
+    "மேகங்காள்",
+    "வேங்கடத்துத் தன் ஆகத் திருமங்கை",
+    "தங்கிய சீர் மார்வற்கு",
+    "என் ஆகத்திளங்கொங்கை",
+    "விரும்பித் தாம் நாள் தோறும்",
+    "பொன் ஆகம் புல்குதற்கு",
+    "என் புரிவுடைமை செப்புமினே"
+   ],
+   "pp_id": "8.4",
+   "dec": [
+    8
+   ],
+   "dn": 4
+  },
+  {
+   "n": 78,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "vAn koNDu kiLarndhu ezhundha",
+    "mAmugilgAL!",
+    "vEngkaDaththuth thEn koNDa malar sidhaRath",
+    "thiraNDERip pozhivIrgAL!",
+    "Un koNDa vaLLugirAl",
+    "iraNiyanai uDal iDandhAn",
+    "thAn koNDa sarivaLaigaL",
+    "tharum Agil sARRuminE"
+   ],
+   "pp": [
+    "vān koṇḍu kiḻarndezunda",
+    "mā mugilgāḻ!",
+    "vēṅgaḍattu ttēn koṇḍa malar śidaṟa",
+    "tiraṇḍēṟi ppozivīrgāḻ",
+    "ūn koṇḍa vaḻ ugirāl",
+    "iraṇiyanai uḍal iḍandān",
+    "tān koṇḍa śari vaḻaigaḻ",
+    "tarumāgil śāṭruminē"
+   ],
+   "ta": [
+    "வான் கொண்டு கிளர்ந்தெழுந்த",
+    "மா முகில்காள்!",
+    "வேங்கடத்துத் தேன் கொண்ட மலர் சிதறத்",
+    "திரண்டேறிப் பொழிவீர்காள்",
+    "ஊன் கொண்ட வள் உகிரால்",
+    "இரணியனை உடல் இடந்தான்",
+    "தான் கொண்ட சரி வளைகள்",
+    "தருமாகில் சாற்றுமினே"
+   ],
+   "pp_id": "8.5",
+   "dec": [
+    8
+   ],
+   "dn": 5
+  },
+  {
+   "n": 79,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "salam koNDu kiLarndhu ezhundha",
+    "thaNmugilgAL!",
+    "mAvaliyai nilam koNDAn vEngkaDaththE",
+    "nirandhERip pozhivIrgAL!",
+    "ulangguNDa viLangkani pOl",
+    "uL meliyap pugundhu",
+    "ennai nalangkoNDa nAraNaRku",
+    "en naDalai nOy seppuminE"
+   ],
+   "pp": [
+    "śalaṅgoṇḍu kiḻarndezunda",
+    "taṇ mugilgāḻ!",
+    "mā valiyai nilaṅgoṇḍān vēṅgaḍattē",
+    "nirandēṟi ppozivīrgāḻ",
+    "ulaṅguṇḍa viḻaṅgani pōl",
+    "uḻ meliya ppugundu",
+    "ennai nalaṅgoṇḍa nāraṇaṟku",
+    "en naḍalai nōy śeppuminē"
+   ],
+   "ta": [
+    "சலங்கொண்டு கிளர்ந்தெழுந்த",
+    "தண் முகில்காள்!",
+    "மா வலியை நிலங்கொண்டான் வேங்கடத்தே",
+    "நிரந்தேறிப் பொழிவீர்காள்",
+    "உலங்குண்ட விளங்கனி போல்",
+    "உள் மெலியப் புகுந்து",
+    "என்னை நலங்கொண்ட நாரணற்கு",
+    "என் நடலை நோய் செப்புமினே"
+   ],
+   "pp_id": "8.6",
+   "dec": [
+    8
+   ],
+   "dn": 6
+  },
+  {
+   "n": 80,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "sanggamA kaDal kaDaindhAn",
+    "thaNmugilgAL!",
+    "vEngkaDaththuch sengkaNmAl sEvaDik kIzh",
+    "aDivIzhchchi viNNappam",
+    "konggai mEl kunggumaththin",
+    "kuzhambazhiyap pugundhu",
+    "oru nAL thanggumEl",
+    "en Avi thanggum enRuraiyIrE"
+   ],
+   "pp": [
+    "śaṅga mā kaḍal kaḍaindān",
+    "taṇ mugilgāḻ!",
+    "vēṅgaḍattu cceṅgaṇ māl śēvaḍi kkīz",
+    "aḍi vīzcci viṇṇappam",
+    "koṅgai mēl kuṅgumattin",
+    "kuzambaziya ppugundu",
+    "oru nāḻ taṅgumēl",
+    "en āvi taṅgumenṟuraiyīrē"
+   ],
+   "ta": [
+    "சங்க மா கடல் கடைந்தான்",
+    "தண் முகில்காள்!",
+    "வேங்கடத்துச் செங்கண் மால் சேவடிக் கீழ்",
+    "அடி வீழ்ச்சி விண்ணப்பம்",
+    "கொங்கை மேல் குங்குமத்தின்",
+    "குழம்பழியப் புகுந்து",
+    "ஒரு நாள் தங்குமேல்",
+    "என் ஆவி தங்குமென்றுரையீரே"
+   ],
+   "pp_id": "8.7",
+   "dec": [
+    8
+   ],
+   "dn": 7
+  },
+  {
+   "n": 81,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "kAr kAlaththu ezhuginRa",
+    "kArmugilgAL!",
+    "vEngkaDaththup pOr kAlaththu ezhundharuLip",
+    "porudhavanAr pEr solli",
+    "nIr kAlaththerukkil",
+    "ampazha ilai pOl vIzhvEnai",
+    "vAr kAlaththoru nAL",
+    "tham vAsagam thandharuLArE"
+   ],
+   "pp": [
+    "kār kālattezuginṟa",
+    "kārmugilgāḻ!",
+    "vēṅgaḍattu ppōr kālattezundaruḻi",
+    "porudavanār pēr śolli",
+    "nīr kāla tterukkil",
+    "am pazavilai pōl vīzvēnai",
+    "vār kālattoru nāḻ",
+    "tam vāśagam tandaruḻārē"
+   ],
+   "ta": [
+    "கார் காலத்தெழுகின்ற",
+    "கார்முகில்காள்!",
+    "வேங்கடத்துப் போர் காலத்தெழுந்தருளிப்",
+    "பொருதவனார் பேர் சொல்லி",
+    "நீர் காலத் தெருக்கில்",
+    "அம் பழவிலை போல் வீழ்வேனை",
+    "வார் காலத்தொரு நாள்",
+    "தம் வாசகம் தந்தருளாரே"
+   ],
+   "pp_id": "8.8",
+   "dec": [
+    8
+   ],
+   "dn": 8
+  },
+  {
+   "n": 82,
+   "twice": true,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "madha yAnai pOl ezhundha",
+    "mAmugilgAL!",
+    "vEngkaDaththaip padhiyAga vAzhvIrgAL!",
+    "pAmbaNaiyAn vArththai ennE!",
+    "kadhi enRum thAn AvAn",
+    "karudhAdhu",
+    "Or peN koDiyai vadhai seydhAn ennum sol",
+    "vaiyagaththAr madhiyArE"
+   ],
+   "pp": [
+    "mada yānai pōl ezunda",
+    "mā mugilgāḻ!",
+    "vēṅgaḍattai ppadiyāga vāzvīrgāḻ!",
+    "pāmbaṇaiyān vārttai ennē",
+    "kadi enṟum tān āvān",
+    "karudādu",
+    "ōr peṇ koḍiyai vadai śeydān ennum śol",
+    "vaiyagattār madiyārē"
+   ],
+   "ta": [
+    "மத யானை போல் எழுந்த",
+    "மா முகில்காள்!",
+    "வேங்கடத்தைப் பதியாக வாழ்வீர்காள்!",
+    "பாம்பணையான் வார்த்தை என்னே",
+    "கதி என்றும் தான் ஆவான்",
+    "கருதாது",
+    "ஓர் பெண் கொடியை வதை செய்தான் என்னும் சொல்",
+    "வையகத்தார் மதியாரே"
+   ],
+   "pp_id": "8.9",
+   "dec": [
+    8
+   ],
+   "dn": 9
+  },
+  {
+   "n": 83,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "nAgaththin aNaiyAnai",
+    "nannudhalAL nayandhurai sey",
+    "mEgaththai vEngkaDak kOn",
+    "viDu thUdhil viNNappam",
+    "bOgaththil vazhuvAdha",
+    "pudhuvaiyar kOn kOdhai thamizh",
+    "Agaththu vaiththu uraippAr",
+    "avar aDiyAr AguvarE"
+   ],
+   "pp": [
+    "nāgattin aṇaiyānai",
+    "nannudalāḻ nayandurai śey",
+    "mēgattai vēṅgaḍa kkōn",
+    "viḍu tūdil viṇṇappam",
+    "pōgattil vazuvāda",
+    "puduvaiyar kōn kōdai tamiz",
+    "āgattu vaitturaippār avar",
+    "aḍiyār āguvarē"
+   ],
+   "ta": [
+    "நாகத்தின் அணையானை",
+    "நன்னுதலாள் நயந்துரை செய்",
+    "மேகத்தை வேங்கடக் கோன்",
+    "விடு தூதில் விண்ணப்பம்",
+    "போகத்தில் வழுவாத",
+    "புதுவையர் கோன் கோதை தமிழ்",
+    "ஆகத்து வைத்துரைப்பார் அவர்",
+    "அடியார் ஆகுவரே"
+   ],
+   "pp_id": "8.10",
+   "dec": [
+    8
+   ],
+   "dn": 10
+  },
+  {
+   "n": 84,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "sindhurach sempoDip pOl",
+    "thirumAlirunjchOlai enggum",
+    "indhira kOpanggaLE",
+    "ezhundhum parandhiTTanavAl",
+    "mandharam nATTi anRu",
+    "madhurak kozhunjchARu koNDa",
+    "sundharath thOL uDaiyAn",
+    "suzhalaiyil ninRu uydhungkolO?"
+   ],
+   "pp": [
+    "śindura ccem poḍi ppōl",
+    "tirumāliruñjōlai eṅgum",
+    "indira kōbaṅgaḻē",
+    "ezundum parandiṭṭanavāl",
+    "mandaram nāṭṭi anṟu",
+    "madura kkozuñjāṟu koṇḍa",
+    "śundara ttōḻuḍaiyān",
+    "śuzalaiyil ninṟuyduṅgolō!"
+   ],
+   "ta": [
+    "சிந்துரச் செம் பொடிப் போல்",
+    "திருமாலிருஞ்சோலை எங்கும்",
+    "இந்திர கோபங்களே",
+    "எழுந்தும் பரந்திட்டனவால்",
+    "மந்தரம் நாட்டி அன்று",
+    "மதுரக் கொழுஞ்சாறு கொண்ட",
+    "சுந்தரத் தோளுடையான்",
+    "சுழலையில் நின்றுய்துங்கொலோ!"
+   ],
+   "pp_id": "9.1",
+   "dec": [
+    9
+   ],
+   "dn": 1
+  },
+  {
+   "n": 85,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "pOrk kaLiRu porum",
+    "mAlirunjchOlai ampUmpuRavil",
+    "thArkkoDi mullaigaLum",
+    "thavaLa nagai kATTuginRa",
+    "kArkkoL paDAkkaL ninRu",
+    "kazhaRich sirikkath thariyEn",
+    "ArkkiDugO? thOzhI!",
+    "avan thAr seydha pUsalaiyE"
+   ],
+   "pp": [
+    "pōrkkaḻiṟu porum",
+    "māliruñjōlai am pūm puṟavil",
+    "tār kkoḍi mullaigaḻum",
+    "tavaḻa nagai kāṭṭuginṟa",
+    "kārkkoḻ paḍākkaḻ ninṟu",
+    "kazaṟi ccirikka ttariyēn",
+    "ārkkiḍugō tōzī!",
+    "avan tār śeyda pūśalaiyē"
+   ],
+   "ta": [
+    "போர்க்களிறு பொரும்",
+    "மாலிருஞ்சோலை அம் பூம் புறவில்",
+    "தார்க் கொடி முல்லைகளும்",
+    "தவள நகை காட்டுகின்ற",
+    "கார்க்கொள் படாக்கள் நின்று",
+    "கழறிச் சிரிக்கத் தரியேன்",
+    "ஆர்க்கிடுகோ தோழீ!",
+    "அவன் தார் செய்த பூசலையே"
+   ],
+   "pp_id": "9.2",
+   "dec": [
+    9
+   ],
+   "dn": 2
+  },
+  {
+   "n": 86,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "karuviLai oNmalargAL!",
+    "kAyA malargAL!",
+    "thirumAl uruvoLi kATTuginRIr",
+    "enakku uyvazhakku onRu uraiyIr",
+    "thiru viLaiyADu thiN thOL",
+    "thirumAlirunjchOlai nambi",
+    "vari vaLaiyil pugundhu",
+    "vandhi paRRum vazhakku uLadhE"
+   ],
+   "pp": [
+    "karuviḻai oṇmalargāḻ!",
+    "kāyā malargāḻ",
+    "tirumāl uruvoḻi kāṭṭuginṟīr",
+    "enakkuy vazakkonṟuraiyīr",
+    "tiru viḻaiyāḍu tiṇ tōḻ",
+    "tirumāliruñjōlai nambi",
+    "varivaḻai il pugundu",
+    "vandi paṭrum vazakkuḻadē"
+   ],
+   "ta": [
+    "கருவிளை ஒண்மலர்காள்!",
+    "காயா மலர்காள்",
+    "திருமால் உருவொளி காட்டுகின்றீர்",
+    "எனக்குய் வழக்கொன்றுரையீர்",
+    "திரு விளையாடு திண் தோள்",
+    "திருமாலிருஞ்சோலை நம்பி",
+    "வரிவளை இல் புகுந்து",
+    "வந்தி பற்றும் வழக்குளதே"
+   ],
+   "pp_id": "9.3",
+   "dec": [
+    9
+   ],
+   "dn": 3
+  },
+  {
+   "n": 87,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "paimpozhil vAzh kuyilgAL! mayilgAL!",
+    "oNkaruviLaigAL!",
+    "vambak kaLangkanigAL!",
+    "vaNNap pUvai naRumalargAL!",
+    "aimperum pAdhagargAL!",
+    "aNi mAlirunjchOlai ninRa",
+    "emperumAnuDaiya niRam",
+    "unggaLukku en seyvadhE?"
+   ],
+   "pp": [
+    "paim pozil vāz kuyilgāḻ! mayilgāḻ!",
+    "oṇ karuviḻaigāḻ",
+    "vamba kkaḻaṅganigāḻ!",
+    "vaṇṇa ppūvai naṟu malargāḻ",
+    "aim perum pādagargāḻ!",
+    "aṇi māliruñjōlai ninṟa",
+    "em perumānuḍaiya niṟam",
+    "uṅgaḻukken śeyvadē"
+   ],
+   "ta": [
+    "பைம் பொழில் வாழ் குயில்காள்! மயில்காள்!",
+    "ஒண் கருவிளைகாள்",
+    "வம்பக் களங்கனிகாள்!",
+    "வண்ணப் பூவை நறு மலர்காள்",
+    "ஐம் பெரும் பாதகர்காள்!",
+    "அணி மாலிருஞ்சோலை நின்ற",
+    "எம் பெருமானுடைய நிறம்",
+    "உங்களுக்கென் செய்வதே"
+   ],
+   "pp_id": "9.4",
+   "dec": [
+    9
+   ],
+   "dn": 4
+  },
+  {
+   "n": 88,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "thungga malarp pozhil sUzh",
+    "thirumAlirunjchOlai ninRa",
+    "senggaT karumugilin",
+    "thiru urup pOl",
+    "malar mEl thonggiya vaNDinanggAL!",
+    "thogu pUnjchunaigAL!",
+    "sunaiyil thanggu senthAmaraigAL!",
+    "enakku Or saraN sARRuminE"
+   ],
+   "pp": [
+    "tuṅga malar ppozil śūz",
+    "tirumāliruñjōlai ninṟa",
+    "śeṅgaṇ karu mugilin",
+    "tiru uru ppōl",
+    "malar mēl toṅgiya vaṇḍinaṅgāḻ!",
+    "togu pūñjunaigāḻ!",
+    "śunaiyil taṅgu śendāmaraigāḻ!",
+    "enakkōr śaraṇ śāṭruminē"
+   ],
+   "ta": [
+    "துங்க மலர்ப் பொழில் சூழ்",
+    "திருமாலிருஞ்சோலை நின்ற",
+    "செங்கண் கரு முகிலின்",
+    "திரு உருப் போல்",
+    "மலர் மேல் தொங்கிய வண்டினங்காள்!",
+    "தொகு பூஞ்சுனைகாள்!",
+    "சுனையில் தங்கு செந்தாமரைகாள்!",
+    "எனக்கோர் சரண் சாற்றுமினே"
+   ],
+   "pp_id": "9.5",
+   "dec": [
+    9
+   ],
+   "dn": 5
+  },
+  {
+   "n": 89,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "nARu naRum pozhil",
+    "mAlirunjchOlai nambikku",
+    "nAn nURu thaDAvil veNNey",
+    "vAy nErndhu parAvi vaiththEn",
+    "nURu thaDA niRaindha",
+    "akkAra aDisil sonnEn",
+    "ERu thiru uDaiyAn",
+    "inRu vandhivai koLLungkolO?"
+   ],
+   "pp": [
+    "nāṟu naṟum pozil",
+    "māliruñjōlai nambikku",
+    "nān nūṟu taḍāvil veṇṇey",
+    "vāy nērndu parāvi vaittēn",
+    "nūṟu taḍā niṟainda",
+    "akkāra aḍiśil śonnēn",
+    "ēṟu tiru uḍaiyān",
+    "inṟu vandivai koḻḻuṅgolō!"
+   ],
+   "ta": [
+    "நாறு நறும் பொழில்",
+    "மாலிருஞ்சோலை நம்பிக்கு",
+    "நான் நூறு தடாவில் வெண்ணெய்",
+    "வாய் நேர்ந்து பராவி வைத்தேன்",
+    "நூறு தடா நிறைந்த",
+    "அக்கார அடிசில் சொன்னேன்",
+    "ஏறு திரு உடையான்",
+    "இன்று வந்திவை கொள்ளுங்கொலோ!"
+   ],
+   "pp_id": "9.6",
+   "dec": [
+    9
+   ],
+   "dn": 6
+  },
+  {
+   "n": 90,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "inRu vandhu iththanaiyum",
+    "amudhu seydhiDap peRil",
+    "nAn onRu nURu AyiramAk koDuththup",
+    "pinnum ALum seyvan",
+    "thenRal maNam kamazhum",
+    "thirumAlirunjchOlai thannuL ninRa pirAn",
+    "aDiyEn manaththE vandhu nEr paDilE"
+   ],
+   "pp": [
+    "inṟu vandittanaiyum",
+    "amudu śeydiḍa ppeṟil",
+    "nān onṟu nūṟāyiramā kkoḍuttu",
+    "pinnum āḻum śeyvan",
+    "tenṟal maṇaṅgamazum",
+    "tirumāliruñjōlai tannuḻ ninṟa pirān",
+    "aḍiyēn manattē vandu nēr paḍilē"
+   ],
+   "ta": [
+    "இன்று வந்தித்தனையும்",
+    "அமுது செய்திடப் பெறில்",
+    "நான் ஒன்று நூறாயிரமாக் கொடுத்து",
+    "பின்னும் ஆளும் செய்வன்",
+    "தென்றல் மணங்கமழும்",
+    "திருமாலிருஞ்சோலை தன்னுள் நின்ற பிரான்",
+    "அடியேன் மனத்தே வந்து நேர் படிலே"
+   ],
+   "pp_id": "9.7",
+   "dec": [
+    9
+   ],
+   "dn": 7,
+   "pp_joined": [
+    7
+   ]
+  },
+  {
+   "n": 91,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "kAlai ezhundhirundhu",
+    "kariya kuruvik kaNanggaL",
+    "mAlin varavu solli",
+    "maruL pADudhal meymmai kolO?",
+    "sOlai malaip perumAn",
+    "thuvarApadhi emperumAn",
+    "Alin ilaip perumAn",
+    "avan vArththai uraikkinRadhE"
+   ],
+   "pp": [
+    "kālai ezundirundu",
+    "kariya kuruvi kkaṇaṅgaḻ",
+    "mālin varavu śolli",
+    "maruḻ pāḍudal meymmai kolō",
+    "śōlai malai pperumān",
+    "tuvarābadi em perumān",
+    "ālin ilai pperumān",
+    "avan vārttai uraikkinṟadē"
+   ],
+   "ta": [
+    "காலை எழுந்திருந்து",
+    "கரிய குருவிக் கணங்கள்",
+    "மாலின் வரவு சொல்லி",
+    "மருள் பாடுதல் மெய்ம்மை கொலோ",
+    "சோலை மலைப் பெருமான்",
+    "துவராபதி எம் பெருமான்",
+    "ஆலின் இலைப் பெருமான்",
+    "அவன் வார்த்தை உரைக்கின்றதே"
+   ],
+   "pp_id": "9.8",
+   "dec": [
+    9
+   ],
+   "dn": 8
+  },
+  {
+   "n": 92,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "kOnggalarum pozhil",
+    "mAlirunjchOlaiyil konRaigaL mEl",
+    "thUnggu pon mAlaigaLODu",
+    "uDanAy ninRu thUngguginREn",
+    "pUngkoL thirumugaththu",
+    "maDuththUdhiya sanggoliyum",
+    "sArngga vil nAN oliyum",
+    "thalaippeyvadhu enjnjAnRu kolO"
+   ],
+   "pp": [
+    "kōṅgalarum pozil",
+    "māliruñjōlaiyil konṟaigaḻ mēl",
+    "tūṅgu pon mālaigaḻōḍu",
+    "uḍanāy ninṟu tūṅguginṟēn",
+    "pūṅgoḻ tirumugattu",
+    "maḍuttūdiya śaṅgoliyum",
+    "śārṅgavil nāṇ oliyum",
+    "talai ppeyvadeññānṟu kolō!"
+   ],
+   "ta": [
+    "கோங்கலரும் பொழில்",
+    "மாலிருஞ்சோலையில் கொன்றைகள் மேல்",
+    "தூங்கு பொன் மாலைகளோடு",
+    "உடனாய் நின்று தூங்குகின்றேன்",
+    "பூங்கொள் திருமுகத்து",
+    "மடுத்தூதிய சங்கொலியும்",
+    "சார்ங்கவில் நாண் ஒலியும்",
+    "தலைப் பெய்வதெஞ்ஞான்று கொலோ!"
+   ],
+   "pp_id": "9.9",
+   "dec": [
+    9
+   ],
+   "dn": 9
+  },
+  {
+   "n": 93,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "sandhoDu kAr agilum sumandhu",
+    "thaDanggaL porudhu",
+    "vandhizhiyum silambARuDai",
+    "mAlirunjchOlai ninRa sundharanai",
+    "surumbAr kuzhal",
+    "kOdhai thoguththu uraiththa",
+    "senthamizh paththum vallAr",
+    "thirumAl aDi sErvargaLE"
+   ],
+   "pp": [
+    "śandoḍu kār agilum śumandu",
+    "taḍaṅgaḻ porudu",
+    "vandiziyum śilambāṟuḍai",
+    "māliruñjōlai ninṟa śundaranai",
+    "śurumbār kuzal",
+    "kōdai togutturaitta",
+    "śen tamiz pattum vallār",
+    "tirumāl aḍi śērvargaḻē"
+   ],
+   "ta": [
+    "சந்தொடு கார் அகிலும் சுமந்து",
+    "தடங்கள் பொருது",
+    "வந்திழியும் சிலம்பாறுடை",
+    "மாலிருஞ்சோலை நின்ற சுந்தரனை",
+    "சுரும்பார் குழல்",
+    "கோதை தொகுத்துரைத்த",
+    "செந் தமிழ் பத்தும் வல்லார்",
+    "திருமால் அடி சேர்வர்களே"
+   ],
+   "pp_id": "9.10",
+   "dec": [
+    9
+   ],
+   "dn": 10
+  },
+  {
+   "n": 94,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "kArkkODal pUkkAL!",
+    "kArkkaDal vaNNan en mEl",
+    "ummaip pOrkkOlam seydhu",
+    "pOra viDuththavan engguRRAn?",
+    "ArkkO ini nAm",
+    "pUsal iDuvadhu?",
+    "aNi thuzhAyth thArkkODum nenjcham thannaip",
+    "paDaikka vallEn andhO!"
+   ],
+   "pp": [
+    "kār kkōḍal pūkkāḻ!",
+    "kār kkaḍal vaṇṇan en mēl",
+    "ummai ppōr kkōlam śeydu",
+    "pōra viḍuttavan eṅguṭrān",
+    "ārkkō ini nām",
+    "pūśal iḍuvadu",
+    "aṇi tuzāy ttārkkōḍum neñjan tannai",
+    "paḍaikka vallēn andō!"
+   ],
+   "ta": [
+    "கார்க் கோடல் பூக்காள்!",
+    "கார்க் கடல் வண்ணன் என் மேல்",
+    "உம்மைப் போர்க் கோலம் செய்து",
+    "போர விடுத்தவன் எங்குற்றான்",
+    "ஆர்க்கோ இனி நாம்",
+    "பூசல் இடுவது",
+    "அணி துழாய்த் தார்க்கோடும் நெஞ்சந் தன்னை",
+    "படைக்க வல்லேன் அந்தோ!"
+   ],
+   "pp_id": "10.1",
+   "dec": [
+    10
+   ],
+   "dn": 1
+  },
+  {
+   "n": 95,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "mEl thOnRip pUkkAL!",
+    "mEl ulaganggaLin mIdhu pOy",
+    "mEl thOnRum sOdhi",
+    "vEdha mudhalvar valangkaiyil",
+    "mEl thOnRum Azhiyin",
+    "venjchuDar pOlach suDAdhu",
+    "emmai mARROlaip paTTavar kUTTaththu",
+    "vaiththuk koLgiRRirE"
+   ],
+   "pp": [
+    "mēl tōnṟi ppūkkāḻ!",
+    "mēl ulagaṅgaḻin mīdu pōy",
+    "mēl tōnṟum śōdi",
+    "vēda mudalvar valaṅgaiyil",
+    "mēl tōnṟum āziyin",
+    "veñjuḍar pōla ccuḍādu",
+    "emmai māṭrōlai ppaṭṭavar",
+    "kūṭṭattu vaittu koḻgiṭrirē"
+   ],
+   "ta": [
+    "மேல் தோன்றிப் பூக்காள்!",
+    "மேல் உலகங்களின் மீது போய்",
+    "மேல் தோன்றும் சோதி",
+    "வேத முதல்வர் வலங்கையில்",
+    "மேல் தோன்றும் ஆழியின்",
+    "வெஞ்சுடர் போலச் சுடாது",
+    "எம்மை மாற்றோலைப் பட்டவர்",
+    "கூட்டத்து வைத்து கொள்கிற்றிரே"
+   ],
+   "pp_id": "10.2",
+   "dec": [
+    10
+   ],
+   "dn": 2
+  },
+  {
+   "n": 96,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "kOvai maNATTi!",
+    "nI un kozhungkani koNDu",
+    "emmai Avi tholaiviyEl",
+    "vAy azhagar thammai anjchudhum",
+    "pAviyEn thOnRip",
+    "pAmbaNaiyArkkum tham pAmbu pOl",
+    "nAvum iraNDu uLavAyththu",
+    "nAN iliyEnukkE"
+   ],
+   "pp": [
+    "kōvai maṇāṭṭi!",
+    "nī un kozuṅgani koṇḍu",
+    "emmai āvi tolaiviyēl",
+    "vāy azagar tammai añjudum",
+    "pāviyēn tōnṟi",
+    "pāmbaṇaiyārkkum tam pāmbu pōl",
+    "nāvum iraṇḍuḻa vāyttu",
+    "nāṇiliyēnukkē"
+   ],
+   "ta": [
+    "கோவை மணாட்டி!",
+    "நீ உன் கொழுங்கனி கொண்டு",
+    "எம்மை ஆவி தொலைவியேல்",
+    "வாய் அழகர் தம்மை அஞ்சுதும்",
+    "பாவியேன் தோன்றி",
+    "பாம்பணையார்க்கும் தம் பாம்பு போல்",
+    "நாவும் இரண்டுள வாய்த்து",
+    "நாணிலியேனுக்கே"
+   ],
+   "pp_id": "10.3",
+   "dec": [
+    10
+   ],
+   "dn": 3
+  },
+  {
+   "n": 97,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "mullaip pirATTi!",
+    "nI un muRuvalgaL koNDu",
+    "emmai allal viLaiviyEl",
+    "Azhi nanggAy! un aDaikkalam",
+    "kollai arakkiyai mUkku arindhiTTa",
+    "kumaranAr sollum poy AnAl",
+    "nAnum piRandhamai poy anRE"
+   ],
+   "pp": [
+    "mullai ppirāṭṭi!",
+    "nī un muṟuvalgaḻ koṇḍu",
+    "emmai allal viḻaiviyēl",
+    "āzi naṅgāy! un aḍaikkalam",
+    "kollai arakkiyai mūkkarindiṭṭa",
+    "kumaranār śollum poyyānāl",
+    "nānum piṟandamai poy anṟē"
+   ],
+   "ta": [
+    "முல்லைப் பிராட்டி!",
+    "நீ உன் முறுவல்கள் கொண்டு",
+    "எம்மை அல்லல் விளைவியேல்",
+    "ஆழி நங்காய்! உன் அடைக்கலம்",
+    "கொல்லை அரக்கியை மூக்கரிந்திட்ட",
+    "குமரனார் சொல்லும் பொய்யானால்",
+    "நானும் பிறந்தமை பொய் அன்றே"
+   ],
+   "pp_id": "10.4",
+   "dec": [
+    10
+   ],
+   "dn": 4
+  },
+  {
+   "n": 98,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "pADum kuyilgAL!",
+    "Idhenna pADal?",
+    "nal vEngkaDa nADar namakku oru vAzhvu thandhAl",
+    "vandhu pADumin",
+    "ADum karuLak koDi uDaiyAr",
+    "vandhu aruL seydhu",
+    "kUDuvar AyiDil",
+    "kUvi num pATTukkaL kETTumE"
+   ],
+   "pp": [
+    "pāḍum kuyilgāḻ!",
+    "īdenna pāḍal",
+    "nal vēṅgaḍa nāḍar namakkoru vāzvu tandāl",
+    "vandu pāḍumin",
+    "āḍum karuḻa kkoḍi uḍaiyār",
+    "vandaruḻ śeydu",
+    "kūḍuvar āyiḍil",
+    "kūvi num pāṭṭukkaḻ kēṭṭumē"
+   ],
+   "ta": [
+    "பாடும் குயில்காள்!",
+    "ஈதென்ன பாடல்",
+    "நல் வேங்கட நாடர் நமக்கொரு வாழ்வு தந்தால்",
+    "வந்து பாடுமின்",
+    "ஆடும் கருளக் கொடி உடையார்",
+    "வந்தருள் செய்து",
+    "கூடுவர் ஆயிடில்",
+    "கூவி நும் பாட்டுக்கள் கேட்டுமே"
+   ],
+   "pp_id": "10.5",
+   "dec": [
+    10
+   ],
+   "dn": 5
+  },
+  {
+   "n": 99,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "kaNa mA mayilgAL!",
+    "kaNNa pirAn thirukkOlam pOnRu",
+    "aNi mA naDam payinRu ADuginRIrkku",
+    "aDi vIzhginREn",
+    "paNam ADaravaNaip",
+    "paRpala kAlamum paLLi koL",
+    "maNavALar nammai vaiththa",
+    "parisu idhu kANminE"
+   ],
+   "pp": [
+    "kaṇa mā mayilgāḻ!",
+    "kaṇṇa pirān tiru kkōlam pōnṟu",
+    "aṇi mā naḍam payinṟāḍuginṟīrkku",
+    "aḍi vīzginṟēn",
+    "paṇam āḍaravaṇai",
+    "paṟpala kālamum paḻḻi koḻ",
+    "maṇavāḻar nammai vaitta",
+    "pariśidu kāṇminē"
+   ],
+   "ta": [
+    "கண மா மயில்காள்!",
+    "கண்ண பிரான் திருக் கோலம் போன்று",
+    "அணி மா நடம் பயின்றாடுகின்றீர்க்கு",
+    "அடி வீழ்கின்றேன்",
+    "பணம் ஆடரவணைப்",
+    "பற்பல காலமும் பள்ளி கொள்",
+    "மணவாளர் நம்மை வைத்த",
+    "பரிசிது காண்மினே"
+   ],
+   "pp_id": "10.6",
+   "dec": [
+    10
+   ],
+   "dn": 6
+  },
+  {
+   "n": 100,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "naDamADith thOgai virikkinRa",
+    "mA mayilgAL!",
+    "ummai naDamATTam kANap",
+    "pAviyEn nAn Or mudhalilEn",
+    "kuDamADu kUththan",
+    "gOvindhan kOmiRai seydhu",
+    "emmai uDaimADu koNDAn",
+    "unggaLukku ini onRu pOdhumE?"
+   ],
+   "pp": [
+    "naḍam āḍi ttōgai virikkinṟa",
+    "mā mayilgāḻ",
+    "ummai naḍam āṭṭam kāṇa",
+    "pāviyēn nān ōr mudal ilēn",
+    "kuḍam āḍu kūttan",
+    "kōvindan kōmiṟai śeydu",
+    "emmai uḍai māḍu koṇḍān",
+    "uṅgaḻukkini onṟu pōdumē"
+   ],
+   "ta": [
+    "நடம் ஆடித் தோகை விரிக்கின்ற",
+    "மா மயில்காள்",
+    "உம்மை நடம் ஆட்டம் காணப்",
+    "பாவியேன் நான் ஓர் முதல் இலேன்",
+    "குடம் ஆடு கூத்தன்",
+    "கோவிந்தன் கோமிறை செய்து",
+    "எம்மை உடை மாடு கொண்டான்",
+    "உங்களுக்கினி ஒன்று போதுமே"
+   ],
+   "pp_id": "10.7",
+   "dec": [
+    10
+   ],
+   "dn": 7
+  },
+  {
+   "n": 101,
+   "twice": true,
+   "twice_pp": false,
+   "half_after": 3,
+   "ac": [
+    "mazhaiyE! mazhaiyE! maN puRam pUsi",
+    "uLLAy ninRa mezhugu URRinAR pOl",
+    "URRu nal vEngkaDaththuL ninRa",
+    "azhagap pirAnAr thammai",
+    "en nenjchaththu agappaDath thazhuva ninRu",
+    "ennaith thadharththik koNDu",
+    "URRavum vallaiyE?"
+   ],
+   "pp": [
+    "mazaiyē! mazaiyē! maṇ puṟam pūśi",
+    "uḻḻāy ninṟu mezugūṭrināṟ pōl",
+    "ūṭrunal vēṅgaḍattuḻ ninṟa",
+    "azaga ppirānār tammai",
+    "en neñjattagappaḍattazuvi ninṟu",
+    "ennai ttadartti kkoṇḍu",
+    "ūṭravum vallaiyē"
+   ],
+   "ta": [
+    "மழையே! மழையே! மண் புறம் பூசி",
+    "உள்ளாய் நின்று மெழுகூற்றினாற் போல்",
+    "ஊற்றுநல் வேங்கடத்துள் நின்ற",
+    "அழகப் பிரானார் தம்மை",
+    "என் நெஞ்சத்தகப்படத்தழுவி நின்று",
+    "என்னைத் ததர்த்திக் கொண்டு",
+    "ஊற்றவும் வல்லையே"
+   ],
+   "pp_id": "10.8",
+   "dec": [
+    10
+   ],
+   "dn": 8,
+   "pp_joined": [
+    2
+   ]
+  },
+  {
+   "n": 102,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "kaDalE! kaDalE! unnaik kaDaindhu",
+    "kalakkuRuththu",
+    "uDaluL pugundhu ninRu",
+    "URal aRuththavaRku",
+    "ennaiyum uDaluL pugundhu ninRu",
+    "URal aRukkinRa mAyaRku",
+    "en naDalaigaL ellAm",
+    "nAgaNaikkE senRu uraiththiyE"
+   ],
+   "pp": [
+    "kaḍalē! kaḍalē! unnai kkaḍaindu",
+    "kalakkuṟuttu",
+    "uḍaluḻ pugundu ninṟu",
+    "ūṟal aṟuttavaṟku",
+    "ennaiyum uḍaluḻ pugundu ninṟu",
+    "ūṟal aṟukkinṟa māyaṟku",
+    "en naḍalaigaḻ ellām",
+    "nāgaṇaikkē śenṟuraittiyē"
+   ],
+   "ta": [
+    "கடலே! கடலே! உன்னைக் கடைந்து",
+    "கலக்குறுத்து",
+    "உடலுள் புகுந்து நின்று",
+    "ஊறல் அறுத்தவற்கு",
+    "என்னையும் உடலுள் புகுந்து நின்று",
+    "ஊறல் அறுக்கின்ற மாயற்கு",
+    "என் நடலைகள் எல்லாம்",
+    "நாகணைக்கே சென்றுரைத்தியே"
+   ],
+   "pp_id": "10.9",
+   "dec": [
+    10
+   ],
+   "dn": 9
+  },
+  {
+   "n": 103,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "nalla en thOzhi!",
+    "nAgaNai misai nam parar",
+    "selvar periyar",
+    "siRu mAniDavar nAm seyvadhu en?",
+    "villi pudhuvai",
+    "viTTuchiththar thanggaL dhEvarai",
+    "valla parisu varuvipparEl",
+    "adhu kANDumE"
+   ],
+   "pp": [
+    "nalla en tōzi!",
+    "nāgaṇai miśai nambarar",
+    "śelvar periyar",
+    "śiṟu māniḍavar nām śeyvaden",
+    "villi puduvai",
+    "viṭṭuśittar taṅgaḻ tēvarai",
+    "valla pariśu varuvipparēl",
+    "adu kāṇḍumē"
+   ],
+   "ta": [
+    "நல்ல என் தோழி!",
+    "நாகணை மிசை நம்பரர்",
+    "செல்வர் பெரியர்",
+    "சிறு மானிடவர் நாம் செய்வதென்",
+    "வில்லி புதுவை",
+    "விட்டுசித்தர் தங்கள் தேவரை",
+    "வல்ல பரிசு வருவிப்பரேல்",
+    "அது காண்டுமே"
+   ],
+   "pp_id": "10.10",
+   "dec": [
+    10
+   ],
+   "dn": 10
+  },
+  {
+   "n": 104,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "thAm ugakkum tham kaiyil",
+    "sanggamE pOlAvO?",
+    "yAm ugakkum en kaiyil",
+    "sanggamum EndhizhaiyIr!",
+    "thI mugaththu nAgaNai mEl",
+    "sErum thiruvaranggar",
+    "A!mugaththai nOkkArAl",
+    "ammanE! ammanE!"
+   ],
+   "pp": [
+    "tām ugakkum tam kaiyil",
+    "śaṅgamē pōlāvō",
+    "yām ugakkum eṅgaiyil",
+    "śaṅgamum ēndizaiyīr!",
+    "tī mugattu nāgaṇai mēl",
+    "śērum tiruvaraṅgar",
+    "ā! mugattai nōkkār āl",
+    "ammanē! ammanē!"
+   ],
+   "ta": [
+    "தாம் உகக்கும் தம் கையில்",
+    "சங்கமே போலாவோ",
+    "யாம் உகக்கும் எங்கையில்",
+    "சங்கமும் ஏந்திழையீர்!",
+    "தீ முகத்து நாகணை மேல்",
+    "சேரும் திருவரங்கர்",
+    "ஆ! முகத்தை நோக்கார் ஆல்",
+    "அம்மனே! அம்மனே!"
+   ],
+   "pp_id": "11.1",
+   "dec": [
+    11
+   ],
+   "dn": 1
+  },
+  {
+   "n": 105,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "ezhil uDaiya ammanaimIr!",
+    "en aranggaththu innamudhar",
+    "kuzhal azhagar vAy azhagar",
+    "kaN azhagar",
+    "koppUzhil ezhukamalap pUvazhagar",
+    "emmAnAr",
+    "ennuDaiya kazhal vaLaiyaith",
+    "thAmum kazhal vaLaiyE AkkinarE"
+   ],
+   "pp": [
+    "ezil uḍaiya ammanaimīr!",
+    "en araṅgattin amudar",
+    "kuzal azagar vāy azagar",
+    "kaṇ azagar",
+    "koppūzil ezu kamala ppū azagar",
+    "em mānār",
+    "ennuḍaiya kazal vaḻaiyai",
+    "tāmum kazal vaḻaiyē ākkinarē"
+   ],
+   "ta": [
+    "எழில் உடைய அம்மனைமீர்!",
+    "என் அரங்கத்தின் அமுதர்",
+    "குழல் அழகர் வாய் அழகர்",
+    "கண் அழகர்",
+    "கொப்பூழில் எழு கமலப் பூ அழகர்",
+    "எம் மானார்",
+    "என்னுடைய கழல் வளையைத்",
+    "தாமும் கழல் வளையே ஆக்கினரே"
+   ],
+   "pp_id": "11.2",
+   "dec": [
+    11
+   ],
+   "dn": 2
+  },
+  {
+   "n": 106,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "ponggOdham sUzhndha",
+    "buvaniyum viNNulagum",
+    "anggAdhum sOrAmE",
+    "ALginRa emperumAn",
+    "sengkOl uDaiya",
+    "thiruvaranggach selvanAr",
+    "engkOl vaLaiyAl",
+    "iDar thIrvar AgAdhE?"
+   ],
+   "pp": [
+    "poṅgōdam śūznda",
+    "puvaniyum viṇ ulagum",
+    "aṅgādum śōrāmē",
+    "āḻginṟa em perumān",
+    "śeṅgōl uḍaiya",
+    "tiruvaraṅga ccelvanār",
+    "eṅgōl vaḻaiyāl",
+    "iḍar tīrvar āgādē"
+   ],
+   "ta": [
+    "பொங்கோதம் சூழ்ந்த",
+    "புவனியும் விண் உலகும்",
+    "அங்காதும் சோராமே",
+    "ஆள்கின்ற எம் பெருமான்",
+    "செங்கோல் உடைய",
+    "திருவரங்கச் செல்வனார்",
+    "எங்கோல் வளையால்",
+    "இடர் தீர்வர் ஆகாதே"
+   ],
+   "pp_id": "11.3",
+   "dec": [
+    11
+   ],
+   "dn": 3
+  },
+  {
+   "n": 107,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "machchaNi mADa",
+    "madhiL aranggar vAmananAr",
+    "pachchaip pasundhEvar",
+    "thAm paNDu nIr ERRa",
+    "pichchaik kuRai Agi",
+    "ennuDaiya peyvaLai mEl",
+    "ichchai uDaiyarEl",
+    "iththeruvE pOdhArE?"
+   ],
+   "pp": [
+    "maccaṇi māḍa",
+    "madiḻ araṅgar vāmananār",
+    "paccai ppaśun tēvar",
+    "tām paṇḍu nīr ēṭra",
+    "piccai kkuṟai āgi",
+    "ennuḍaiya pey vaḻai mēl",
+    "iccai uḍaiyarēl",
+    "i tteruvē pōdārē"
+   ],
+   "ta": [
+    "மச்சணி மாட",
+    "மதிள் அரங்கர் வாமனனார்",
+    "பச்சைப் பசுந் தேவர்",
+    "தாம் பண்டு நீர் ஏற்ற",
+    "பிச்சைக் குறை ஆகி",
+    "என்னுடைய பெய் வளை மேல்",
+    "இச்சை உடையரேல்",
+    "இத் தெருவே போதாரே"
+   ],
+   "pp_id": "11.4",
+   "dec": [
+    11
+   ],
+   "dn": 4
+  },
+  {
+   "n": 108,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "pollAk kuRaL uruvAyp",
+    "poRkaiyil nIr ERRu",
+    "ellA ulagum",
+    "aLandhu koNDa emperumAn",
+    "nallArgaL vAzhum",
+    "naLir arangga nAgaNaiyAn",
+    "illAdhOm kaipporuLum",
+    "eydhuvAn oththuLanE"
+   ],
+   "pp": [
+    "pollā kkuṟaḻ uruvāy",
+    "poṟ kaiyil nīr ēṭru",
+    "ellā ulagum",
+    "aḻandu koṇḍa em perumān",
+    "nallārgaḻ vāzum",
+    "naḻir araṅga nāgaṇaiyān",
+    "illādōm kai pporuḻum",
+    "eyduvān ottuḻanē"
+   ],
+   "ta": [
+    "பொல்லாக் குறள் உருவாய்ப்",
+    "பொற் கையில் நீர் ஏற்று",
+    "எல்லா உலகும்",
+    "அளந்து கொண்ட எம் பெருமான்",
+    "நல்லார்கள் வாழும்",
+    "நளிர் அரங்க நாகணையான்",
+    "இல்லாதோம் கைப் பொருளும்",
+    "எய்துவான் ஒத்துளனே"
+   ],
+   "pp_id": "11.5",
+   "dec": [
+    11
+   ],
+   "dn": 5
+  },
+  {
+   "n": 109,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "kaipporuLgaL munnamE",
+    "kaikkoNDAr",
+    "kAviri nIr seyp puraLa ODum",
+    "thiruvaranggach selvanAr",
+    "epporuTkum ninRArkkum",
+    "eydhAdhu",
+    "nAnmaRaiyin soRporuLAy ninRAr",
+    "en meypporuLum koNDArE"
+   ],
+   "pp": [
+    "kai pporuḻgaḻ munnamē",
+    "kai kkoṇḍār",
+    "kāviri nīr śey ppuraḻa ōḍum",
+    "tiruvaraṅga ccelvanār",
+    "epporuṭkum ninṟu",
+    "ārkkum eydādu",
+    "nān maṟaiyin śoṟ poruḻāy ninṟār",
+    "en mey pporuḻum koṇḍārē"
+   ],
+   "ta": [
+    "கைப் பொருள்கள் முன்னமே",
+    "கைக் கொண்டார்",
+    "காவிரி நீர் செய்ப் புரள ஓடும்",
+    "திருவரங்கச் செல்வனார்",
+    "எப்பொருட்கும் நின்று",
+    "ஆர்க்கும் எய்தாது",
+    "நான் மறையின் சொற் பொருளாய் நின்றார்",
+    "என் மெய்ப் பொருளும் கொண்டாரே"
+   ],
+   "pp_id": "11.6",
+   "dec": [
+    11
+   ],
+   "dn": 6
+  },
+  {
+   "n": 110,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "uNNAdhu uRanggAdhu",
+    "oli kaDalai UDaRuththu",
+    "peN Akkai AppuNDu",
+    "thAm uRRa pEdhellAm",
+    "thiNNAr madhiL sUzh",
+    "thiruvaranggach selvanAr",
+    "eNNAdhE thammuDaiya",
+    "nanmaigaLE eNNuvarE"
+   ],
+   "pp": [
+    "uṇṇāduṟaṅgādu",
+    "oli kaḍalai ūḍaṟuttu",
+    "peṇ ākkai āppuṇḍu",
+    "tām uṭra pēdellām",
+    "tiṇṇār madiḻ śūz",
+    "tiruvaraṅga ccelvanār",
+    "eṇṇādē tammuḍaiya",
+    "nanmaigaḻē eṇṇuvarē"
+   ],
+   "ta": [
+    "உண்ணாதுறங்காது",
+    "ஒலி கடலை ஊடறுத்துப்",
+    "பெண் ஆக்கை ஆப்புண்டு",
+    "தாம் உற்ற பேதெல்லாம்",
+    "திண்ணார் மதிள் சூழ்",
+    "திருவரங்கச் செல்வனார்",
+    "எண்ணாதே தம்முடைய",
+    "நன்மைகளே எண்ணுவரே"
+   ],
+   "pp_id": "11.7",
+   "dec": [
+    11
+   ],
+   "dn": 7
+  },
+  {
+   "n": 111,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "pAsi thUrththuk kiDandha",
+    "pAr magaTku",
+    "paNDoru nAL mAsuDambil nIr vArA",
+    "mAnam ilAp panRiyAm",
+    "thEsuDaiya dhEvar",
+    "thiruvaranggach selvanAr",
+    "pEsi iruppanagaL",
+    "pErkkavum pErAvE"
+   ],
+   "pp": [
+    "pāśi tūrttu kkiḍanda",
+    "pār magaṭku",
+    "paṇḍorunāḻ māśuḍambil nīr vārā",
+    "mānam ilā ppanṟiyām",
+    "tēśuḍaiya tēvar",
+    "tiruvaraṅga ccelvanār",
+    "pēśi iruppanagaḻ",
+    "pērkkavum pērāvē"
+   ],
+   "ta": [
+    "பாசி தூர்த்துக் கிடந்த",
+    "பார் மகட்குப்",
+    "பண்டொருநாள் மாசுடம்பில் நீர் வாரா",
+    "மானம் இலாப் பன்றியாம்",
+    "தேசுடைய தேவர்",
+    "திருவரங்கச் செல்வனார்",
+    "பேசி இருப்பனகள்",
+    "பேர்க்கவும் பேராவே"
+   ],
+   "pp_id": "11.8",
+   "dec": [
+    11
+   ],
+   "dn": 8
+  },
+  {
+   "n": 112,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "kaNNAlam kODiththuk",
+    "kanni thannaik kaippiDippAn",
+    "thiNNArndhu irundha",
+    "sisupAlan thEsu azhindhu",
+    "aNNAndhu irukkavE",
+    "Anggu avaLaik kaippiDiththa",
+    "peNNALan pENum Ur",
+    "pErum aranggamE"
+   ],
+   "pp": [
+    "kaṇṇālam kōḍittu",
+    "kanni tannai kkai ppiḍippān",
+    "tiṇ ārndirunda",
+    "śiśubālan tēśazindu",
+    "aṇṇāndirukkavē",
+    "āṅgavaḻai kkai ppiḍitta",
+    "peṇṇāḻan pēṇum ūr",
+    "pērum araṅgamē"
+   ],
+   "ta": [
+    "கண்ணாலம் கோடித்துக்",
+    "கன்னி தன்னைக் கைப் பிடிப்பான்",
+    "திண் ஆர்ந்திருந்த",
+    "சிசுபாலன் தேசழிந்து",
+    "அண்ணாந்திருக்கவே",
+    "ஆங்கவளைக் கைப் பிடித்த",
+    "பெண்ணாளன் பேணும் ஊர்",
+    "பேரும் அரங்கமே"
+   ],
+   "pp_id": "11.9",
+   "dec": [
+    11
+   ],
+   "dn": 9
+  },
+  {
+   "n": 113,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "semmai uDaiya",
+    "thiruvaranggar thAm paNiththa",
+    "meymmaip peru vArththai",
+    "viTTuchiththar kETTu iruppar",
+    "thammai ugappAraith",
+    "thAm ugappar ennum sol",
+    "thammiDaiyE poyyAnAl",
+    "sAdhippAr Ar iniyE?"
+   ],
+   "pp": [
+    "śemmai uḍaiya",
+    "tiruvaraṅgar tām paṇitta",
+    "meymmai pperu vārttai",
+    "viṭṭuśittar kēṭṭiruppar",
+    "tammai ugappārai",
+    "tām ugappar ennum śol",
+    "tam iḍaiyē poyyānāl",
+    "śādippār ār iniyē!"
+   ],
+   "ta": [
+    "செம்மை உடைய",
+    "திருவரங்கர் தாம் பணித்த",
+    "மெய்ம்மைப் பெரு வார்த்தை",
+    "விட்டுசித்தர் கேட்டிருப்பர்",
+    "தம்மை உகப்பாரைத்",
+    "தாம் உகப்பர் என்னும் சொல்",
+    "தம் இடையே பொய்யானால்",
+    "சாதிப்பார் ஆர் இனியே!"
+   ],
+   "pp_id": "11.10",
+   "dec": [
+    11
+   ],
+   "dn": 10
+  },
+  {
+   "n": 114,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "maRRirundhIrgaTku aRiyal AgA",
+    "mAdhavan enbadhOr anbu thannai",
+    "uRRirundhEnukku uraippadhu ellAm",
+    "UmaiyarODu seviDar vArththai",
+    "peRRirundhALai ozhiyavE pOyp",
+    "pErththoru thAy il vaLarndha nambi",
+    "maRporundhAmaR kaLam aDaindha",
+    "madhuraip puRaththu ennai uyththiDumin"
+   ],
+   "pp": [
+    "maṭrirundīrgaṭkaṟiyalāgā",
+    "mādavan enbadōr anbu tannai",
+    "uṭrirundēnukkuraippadellām",
+    "ūmaiyarōḍu śeviḍar vārttai",
+    "peṭrirundāḻai oziyavē pōy",
+    "pērttoru tāyil vaḻarnda nambi",
+    "maṟ porundāmaṟ kaḻam aḍainda",
+    "madurai ppuṟattennai uyttiḍumin"
+   ],
+   "ta": [
+    "மற்றிருந்தீர்கட்கறியலாகா",
+    "மாதவன் என்பதோர் அன்பு தன்னை",
+    "உற்றிருந்தேனுக்குரைப்பதெல்லாம்",
+    "ஊமையரோடு செவிடர் வார்த்தை",
+    "பெற்றிருந்தாளை ஒழியவே போய்ப்",
+    "பேர்த்தொரு தாயில் வளர்ந்த நம்பி",
+    "மற் பொருந்தாமற் களம் அடைந்த",
+    "மதுரைப் புறத்தென்னை உய்த்திடுமின்"
+   ],
+   "pp_id": "12.1",
+   "dec": [
+    12
+   ],
+   "dn": 1
+  },
+  {
+   "n": 115,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "nANi ini Or karumam illai",
+    "nAl ayalArum aRindhu ozhindhAr",
+    "pANiyAdhu ennai marundhu seydhu",
+    "paNDu paNDAkka uRudhir Agil",
+    "mANi uruvAy ulagaLandha",
+    "mAyanaik kANil thalai maRiyum",
+    "ANaiyAl nIr ennaik kAkka vENDil",
+    "AyppADikkE ennai uyththiDumin"
+   ],
+   "pp": [
+    "nāṇi ini ōr karumam illai",
+    "nāl ayalārum aṟindozindār",
+    "pāṇiyādennai marundu śeydu",
+    "paṇḍu paṇḍākka uṟudir āgil",
+    "māṇi uruvāy ulagaḻanda",
+    "māyanai kkāṇil talai maṟiyum",
+    "āṇaiyāl nīr ennai kkākka vēṇḍil",
+    "āyppāḍikkē ennai uyttiḍumin"
+   ],
+   "ta": [
+    "நாணி இனி ஓர் கருமம் இல்லை",
+    "நால் அயலாரும் அறிந்தொழிந்தார்",
+    "பாணியாதென்னை மருந்து செய்து",
+    "பண்டு பண்டாக்க உறுதிர் ஆகில்",
+    "மாணி உருவாய் உலகளந்த",
+    "மாயனைக் காணில் தலை மறியும்",
+    "ஆணையால் நீர் என்னைக் காக்க வேண்டில்",
+    "ஆய்ப்பாடிக்கே என்னை உய்த்திடுமின்"
+   ],
+   "pp_id": "12.2",
+   "dec": [
+    12
+   ],
+   "dn": 2
+  },
+  {
+   "n": 116,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "thandhaiyum thAyum uRRArum niRkath",
+    "thani vazhi pOyinAL ennum sollu",
+    "vandha pinnaip pazhi kApparidhu",
+    "mAyavan vandhu uruk kATTuginRAn",
+    "kondhaLam Akkip parakkazhiththuk",
+    "kuRumbu seyvAn Or maganaip peRRa",
+    "nandhagOpAlan kaDaiththalaikkE",
+    "naLLiruTkaN ennai uyththiDumin"
+   ],
+   "pp": [
+    "tandaiyum tāyum uṭrārum niṟka",
+    "tani vazi pōyināḻ! ennum śollu",
+    "vanda pinnai ppazi kāpparidu",
+    "māyavan vanduru kkāṭṭuginṟān",
+    "kondaḻam ākki pparakkazittu",
+    "kuṟumbu śeyvān ōr maganai ppeṭra",
+    "nandagōbālan kaḍai ttalaikkē",
+    "naḻ iruṭkaṇ ennai uyttiḍumin"
+   ],
+   "ta": [
+    "தந்தையும் தாயும் உற்றாரும் நிற்க",
+    "தனி வழி போயினாள்! என்னும் சொல்லு",
+    "வந்த பின்னைப் பழி காப்பரிது",
+    "மாயவன் வந்துருக் காட்டுகின்றான்",
+    "கொந்தளம் ஆக்கிப் பரக்கழித்துக்",
+    "குறும்பு செய்வான் ஓர் மகனைப் பெற்ற",
+    "நந்தகோபாலன் கடைத் தலைக்கே",
+    "நள் இருட்கண் என்னை உய்த்திடுமின்"
+   ],
+   "pp_id": "12.3",
+   "dec": [
+    12
+   ],
+   "dn": 3
+  },
+  {
+   "n": 117,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "anggaith thalaththiDai Azhi koNDAn",
+    "avan mugaththanRi vizhiyEn enRu",
+    "sengkachchuk koNDu kaNNADai Arththuch",
+    "siRu mAniDavaraik kANil nANum",
+    "konggaith thalam ivai nOkkik kANIr",
+    "gOvindhanukku allAl vAyil pOgA",
+    "ingguththai vAzhvai ozhiyavE pOy",
+    "yamunaik karaikkennai uyththiDumin"
+   ],
+   "pp": [
+    "aṅgai ttalattiḍai āzi koṇḍān",
+    "avan mugattanṟi viziyēn enṟu",
+    "śeṅgaccu kkoṇḍu kaṇ āḍai ārttu",
+    "śiṟu māniḍavarai kkāṇil nāṇum",
+    "koṅgai ttalam ivai nōkki kkāṇīr",
+    "kōvindanukkallāl vāyil pōgā",
+    "iṅguttai vāzvai oziyavē pōy",
+    "yamunai kkaraikkennai uyttiḍumin"
+   ],
+   "ta": [
+    "அங்கைத் தலத்திடை ஆழி கொண்டான்",
+    "அவன் முகத்தன்றி விழியேன் என்று",
+    "செங்கச்சுக் கொண்டு கண் ஆடை ஆர்த்துச்",
+    "சிறு மானிடவரைக் காணில் நாணும்",
+    "கொங்கைத் தலம் இவை நோக்கிக் காணீர்",
+    "கோவிந்தனுக்கல்லால் வாயில் போகா",
+    "இங்குத்தை வாழ்வை ஒழியவே போய்",
+    "யமுனைக் கரைக்கென்னை உய்த்திடுமின்"
+   ],
+   "pp_id": "12.4",
+   "dec": [
+    12
+   ],
+   "dn": 4
+  },
+  {
+   "n": 118,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "Arkkum en nOy idhu aRiyal AgAdhu",
+    "ammanaimIr! thuzhadhip paDAdhE",
+    "kArkkaDal vaNNan enbAn oruvan",
+    "kai kaNDa yOgam thaDavath thIrum",
+    "nIrkkarai ninRa kaDambai ERik",
+    "kALiyan uchchiyil naTTam pAyndhu",
+    "pOrkkaLamAga niruththam seydha",
+    "poygaik karaikku ennai uyththiDumin"
+   ],
+   "pp": [
+    "ārkkum ennōy idaṟiyalāgādu",
+    "ammanaimīr! tuzadi ppaḍādē",
+    "kār kkaḍal vaṇṇan enbān oruvan",
+    "kai kaṇḍa yōgam taḍava ttīrum",
+    "nīr kkarai ninṟa kaḍambai ēṟi",
+    "kāḻiyan ucciyil naṭṭam pāyndu",
+    "pōr kkaḻamāga niruttam śeyda",
+    "poygai kkaraikkennai uyttiḍumin"
+   ],
+   "ta": [
+    "ஆர்க்கும் என்னோய் இதறியலாகாது",
+    "அம்மனைமீர்! துழதிப் படாதே",
+    "கார்க் கடல் வண்ணன் என்பான் ஒருவன்",
+    "கை கண்ட யோகம் தடவத் தீரும்",
+    "நீர்க் கரை நின்ற கடம்பை ஏறிக்",
+    "காளியன் உச்சியில் நட்டம் பாய்ந்து",
+    "போர்க் களமாக நிருத்தம் செய்த",
+    "பொய்கைக் கரைக்கென்னை உய்த்திடுமின்"
+   ],
+   "pp_id": "12.5",
+   "dec": [
+    12
+   ],
+   "dn": 5
+  },
+  {
+   "n": 119,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "kArth thaNmugilum karuviLaiyum",
+    "kAyA malarum kamalap pUvum",
+    "IrththiDuginRana ennai vandhiTTu",
+    "iruDIkEsan pakkal pOgE enRu",
+    "vErththup pasiththu vayiRasaindhu",
+    "vENDaDisil uNNum pOdhu",
+    "IdhenRu pArththu irundhu neDunOkkuk koLLum",
+    "paththavilOsanaththu uyththiDumin"
+   ],
+   "pp": [
+    "kār ttaṇ mugilum karuviḻaiyum",
+    "kāyā malarum kamala ppūvum",
+    "īrttiḍuginṟana ennai vandiṭṭu",
+    "iruḍī kēśan pakkal pōgē enṟu",
+    "vērttu ppaśittu vayiṟaśaindu",
+    "vēṇḍaḍiśil uṇṇum pōdu",
+    "īdenṟu pārttirundu neḍu nōkku kkoḻḻum",
+    "patta vilōśanattuyttiḍumin"
+   ],
+   "ta": [
+    "கார்த் தண் முகிலும் கருவிளையும்",
+    "காயா மலரும் கமலப் பூவும்",
+    "ஈர்த்திடுகின்றன என்னை வந்திட்டு",
+    "இருடீ கேசன் பக்கல் போகே என்று",
+    "வேர்த்துப் பசித்து வயிறசைந்து",
+    "வேண்டடிசில் உண்ணும் போது",
+    "ஈதென்று பார்த்திருந்து நெடு நோக்குக் கொள்ளும்",
+    "பத்த விலோசனத்துய்த்திடுமின்"
+   ],
+   "pp_id": "12.6",
+   "dec": [
+    12
+   ],
+   "dn": 6
+  },
+  {
+   "n": 120,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "vaNNam thirivum manam kuzhaivum",
+    "mAnam ilAmaiyum vAy veLuppum",
+    "uNNal uRAmaiyum uL melivum",
+    "OdhanIr vaNNan enbAn oruvan",
+    "thaNNanthuzhAy ennum mAlai koNDu",
+    "sUTTath thaNiyum pilamban thannai",
+    "paNNazhiyap baladhEvan venRa",
+    "pANDi vaDaththu ennai uyththiDumin"
+   ],
+   "pp": [
+    "vaṇṇan tirivum manaṅguzaivum",
+    "mānam ilāmaiyum vāy veḻuppum",
+    "uṇṇal uṟāmaiyum uḻ melivum",
+    "ōda nīr vaṇṇan enbān oruvan",
+    "taṇṇan tuzāy ennum mālai koṇḍu",
+    "śūṭṭa ttaṇiyum",
+    "pilamban tannai ppaṇ aziya ppaladēvan venṟa",
+    "pāṇḍi vaḍattennai uyttiḍumin"
+   ],
+   "ta": [
+    "வண்ணந் திரிவும் மனங்குழைவும்",
+    "மானம் இலாமையும் வாய் வெளுப்பும்",
+    "உண்ணல் உறாமையும் உள் மெலிவும்",
+    "ஓத நீர் வண்ணன் என்பான் ஒருவன்",
+    "தண்ணந் துழாய் என்னும் மாலை கொண்டு",
+    "சூட்டத் தணியும்",
+    "பிலம்பன் தன்னைப் பண் அழியப் பலதேவன் வென்ற",
+    "பாண்டி வடத்தென்னை உய்த்திடுமின்"
+   ],
+   "pp_id": "12.7",
+   "dec": [
+    12
+   ],
+   "dn": 7
+  },
+  {
+   "n": 121,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "kaRRinam mEykkalum mEykkap peRRAn",
+    "kADu vAzh sAdhiyum Agap peRRAn",
+    "paRRi uraliDai Appum uNDAn",
+    "pAvigAL! unggaLukku Echchuk kolO?",
+    "kaRRana pEsi vasavuNAdhE",
+    "kAligaL uyya mazhai thaDuththu",
+    "koRRak kuDaiyAga Endhi ninRa",
+    "gOvarththanaththu ennai uyththiDumin"
+   ],
+   "pp": [
+    "kaṭrinam mēykkilum mēykka ppeṭrān",
+    "kāḍu vāz śādiyum āga ppeṭrān",
+    "paṭri uraliḍai āppum uṇḍān",
+    "pāvigāḻ! uṅgaḻukkēccu kkolō",
+    "kaṭrana pēśi vaśavuṇādē",
+    "kāligaḻ uyya mazai taḍuttu",
+    "koṭra kkuḍai āga ēndi ninṟa",
+    "kōvarttanattennai uyttiḍumin"
+   ],
+   "ta": [
+    "கற்றினம் மேய்க்கிலும் மேய்க்கப் பெற்றான்",
+    "காடு வாழ் சாதியும் ஆகப் பெற்றான்",
+    "பற்றி உரலிடை ஆப்பும் உண்டான்",
+    "பாவிகாள்! உங்களுக்கேச்சுக் கொலோ",
+    "கற்றன பேசி வசவுணாதே",
+    "காலிகள் உய்ய மழை தடுத்துக்",
+    "கொற்றக் குடை ஆக ஏந்தி நின்ற",
+    "கோவர்த்தனத்தென்னை உய்த்திடுமின்"
+   ],
+   "pp_id": "12.8",
+   "dec": [
+    12
+   ],
+   "dn": 8
+  },
+  {
+   "n": 122,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "kUTTil irundhu kiLi eppOdhum",
+    "gOvindhA! gOvindhA! enRu azhaikkum",
+    "UTTuk koDAdhu seRuppan Agil",
+    "ulagaLandhAn enRu uyarak kUvum",
+    "nATTil thalaip pazhi eydhi",
+    "unggaL nanmai izhandhu thalai iDAdhE",
+    "sUTTuyar mADanggaL sUzhndhu thOnRum",
+    "thuvarApadhikku ennai uyththiDumin"
+   ],
+   "pp": [
+    "kūṭṭil irundu kiḻi eppōdum",
+    "kōvindā! kōvindā! enṟazaikkum",
+    "ūṭṭa kkoḍādu śeṟuppan āgil",
+    "ulagaḻandān! enṟuyara kkūvum",
+    "nāṭṭil talai ppazi eydi",
+    "uṅgaḻ nanmai izandu talai iḍādē",
+    "śūṭṭuyar māḍaṅgaḻ śūzndu tōnṟum",
+    "tuvarābadikkennai uyttiḍumin"
+   ],
+   "ta": [
+    "கூட்டில் இருந்து கிளி எப்போதும்",
+    "கோவிந்தா! கோவிந்தா! என்றழைக்கும்",
+    "ஊட்டக் கொடாது செறுப்பன் ஆகில்",
+    "உலகளந்தான்! என்றுயரக் கூவும்",
+    "நாட்டில் தலைப் பழி எய்தி",
+    "உங்கள் நன்மை இழந்து தலை இடாதே",
+    "சூட்டுயர் மாடங்கள் சூழ்ந்து தோன்றும்",
+    "துவராபதிக்கென்னை உய்த்திடுமின்"
+   ],
+   "pp_id": "12.9",
+   "dec": [
+    12
+   ],
+   "dn": 9
+  },
+  {
+   "n": 123,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "mannu madhurai thoDakkamAga",
+    "vaNthuvarApadhi than aLavum",
+    "thannaith thamar uyththup peyya vENDith",
+    "thAzhkuzhalAL thuNindha thuNivai",
+    "ponniyal mADam polindhu thOnRum",
+    "pudhuvaiyar kOn viTTuchiththan kOdhai",
+    "innisaiyAl sonna senjchol mAlai",
+    "Eththa vallArkku iDam vaikunthamE"
+   ],
+   "pp": [
+    "mannu madurai toḍakkam āga",
+    "vaṇ tuvarābadi tan aḻavum",
+    "tannai ttamar uyttu ppeyya vēṇḍi",
+    "tāz kuzalāḻ tuṇinda tuṇivai",
+    "pon iyal māḍam polindu tōnṟum",
+    "puduvaiyar kōn viṭṭuśittan kōdai",
+    "in iśaiyāl śonna śeñjol mālai",
+    "ētta vallārkkiḍam vaigundamē"
+   ],
+   "ta": [
+    "மன்னு மதுரை தொடக்கம் ஆக",
+    "வண் துவராபதி தன் அளவும்",
+    "தன்னைத் தமர் உய்த்துப் பெய்ய வேண்டித்",
+    "தாழ் குழலாள் துணிந்த துணிவை",
+    "பொன் இயல் மாடம் பொலிந்து தோன்றும்",
+    "புதுவையர் கோன் விட்டுசித்தன் கோதை",
+    "இன் இசையால் சொன்ன செஞ்சொல் மாலை",
+    "ஏத்த வல்லார்க்கிடம் வைகுந்தமே"
+   ],
+   "pp_id": "12.10",
+   "dec": [
+    12
+   ],
+   "dn": 10
+  },
+  {
+   "n": 124,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "kaNNan ennum karundheyvam",
+    "kATchi pazhagik kiDappEnai",
+    "puNNil puLip peydhAR pOlap",
+    "puRa ninRu azhagu pEsAdhE",
+    "peNNin varuththam aRiyAdha",
+    "perumAn araiyil pIthaga vaNNa ADai koNDu",
+    "ennai vATTam thaNiya vIsIrE"
+   ],
+   "pp": [
+    "kaṇṇan ennum karundeyvam",
+    "kāṭci ppazagi kkiḍappēnai",
+    "puṇṇil puḻi ppeydāṟ pōla",
+    "puṟam ninṟazagu pēśādē",
+    "peṇṇin varuttam aṟiyāda",
+    "perumān araiyil pīdaga vaṇṇa āḍai koṇḍu",
+    "ennai vāṭṭam taṇiya vīśīrē"
+   ],
+   "ta": [
+    "கண்ணன் என்னும் கருந்தெய்வம்",
+    "காட்சிப் பழகிக் கிடப்பேனை",
+    "புண்ணில் புளிப் பெய்தாற் போலப்",
+    "புறம் நின்றழகு பேசாதே",
+    "பெண்ணின் வருத்தம் அறியாத",
+    "பெருமான் அரையில் பீதக வண்ண ஆடை கொண்டு",
+    "என்னை வாட்டம் தணிய வீசீரே"
+   ],
+   "pp_id": "13.1",
+   "dec": [
+    13
+   ],
+   "dn": 1
+  },
+  {
+   "n": 125,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "pAl Alilaiyil thuyil koNDa",
+    "paraman valaippaTTu irundhEnai",
+    "vElAl thunnam peythAR pOl",
+    "vENDiRRu ellAm pEsAdhE",
+    "kOlAl nirai mEyththu AyanAyk",
+    "kuDandhaik kiDandha kuDamADi",
+    "nIlAr thaNNanthuzhAy koNDu",
+    "en neRimen kuzhal mEl sUTTIrE"
+   ],
+   "pp": [
+    "pāl ālilaiyil tuyil koṇḍa",
+    "paraman valai ppaṭṭirundēnai",
+    "vēlāl tunnam peydāṟ pōl",
+    "vēṇḍiṭrellām pēśādē",
+    "kōlāl nirai mēyttāyanāy",
+    "kuḍandai kkiḍanda kuḍam āḍi",
+    "nīlār taṇṇan tuzāy koṇḍu",
+    "en neṟi men kuzal mēl śūṭṭīrē"
+   ],
+   "ta": [
+    "பால் ஆலிலையில் துயில் கொண்ட",
+    "பரமன் வலைப் பட்டிருந்தேனை",
+    "வேலால் துன்னம் பெய்தாற் போல்",
+    "வேண்டிற்றெல்லாம் பேசாதே",
+    "கோலால் நிரை மேய்த்தாயனாய்க்",
+    "குடந்தைக் கிடந்த குடம் ஆடி",
+    "நீலார் தண்ணந் துழாய் கொண்டு",
+    "என் நெறி மென் குழல் மேல் சூட்டீரே"
+   ],
+   "pp_id": "13.2",
+   "dec": [
+    13
+   ],
+   "dn": 2
+  },
+  {
+   "n": 126,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "kanjchaik kAyndha karuvilli",
+    "kaDaikkaN ennum siRaik kOlAl",
+    "nenjchu UDuruva vEvuNDu",
+    "nilaiyum thaLarndhu naivEnai",
+    "anjchEl ennAn avan oruvan",
+    "avan mArvaNindha vanamAlai",
+    "vanjchiyAdhE tharumAgil",
+    "mArvil koNarndhu puraTTIrE"
+   ],
+   "pp": [
+    "kañjai kkāynda karu villi",
+    "kaḍai kkaṇ ennum śiṟai kkōlāl",
+    "neñjūḍuruva vēvuṇḍu",
+    "nilaiyum taḻarndu naivēnai",
+    "añjēl ennān avan oruvan",
+    "avan mārbaṇinda vanamālai",
+    "vañjiyādē tarumāgil",
+    "mārbil koṇarndu puraṭṭīrē"
+   ],
+   "ta": [
+    "கஞ்சைக் காய்ந்த கரு வில்லி",
+    "கடைக் கண் என்னும் சிறைக் கோலால்",
+    "நெஞ்சூடுருவ வேவுண்டு",
+    "நிலையும் தளர்ந்து நைவேனை",
+    "அஞ்சேல் என்னான் அவன் ஒருவன்",
+    "அவன் மார்பணிந்த வனமாலை",
+    "வஞ்சியாதே தருமாகில்",
+    "மார்பில் கொணர்ந்து புரட்டீரே"
+   ],
+   "pp_id": "13.3",
+   "dec": [
+    13
+   ],
+   "dn": 3
+  },
+  {
+   "n": 127,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "ArE ulagaththu ARRuvAr?",
+    "AyarpADi kavarndhu uNNum",
+    "kArERu uzhakka uzhakkuNDu",
+    "thaLarndhum muRindhum kiDappEnai",
+    "ArAvamudham anaiyAn than",
+    "amudha vAyil URiya",
+    "nIr thAn koNarndhu pularAmE",
+    "parukki iLaippai nIkkIrE"
+   ],
+   "pp": [
+    "ārē ulagattāṭruvār",
+    "āyar pāḍi kavarnduṇṇum",
+    "kārēṟuzakka uzakkuṇḍu",
+    "taḻarndum muṟindum kiḍappēnai",
+    "ārāvamudam anaiyān tan",
+    "amuda vāyil ūṟiya",
+    "nīr tān koṇarndu pularāmē",
+    "parukki iḻaippai nīkkīrē"
+   ],
+   "ta": [
+    "ஆரே உலகத்தாற்றுவார்",
+    "ஆயர் பாடி கவர்ந்துண்ணும்",
+    "காரேறுழக்க உழக்குண்டு",
+    "தளர்ந்தும் முறிந்தும் கிடப்பேனை",
+    "ஆராவமுதம் அனையான் தன்",
+    "அமுத வாயில் ஊறிய",
+    "நீர் தான் கொணர்ந்து புலராமே",
+    "பருக்கி இளைப்பை நீக்கீரே"
+   ],
+   "pp_id": "13.4",
+   "dec": [
+    13
+   ],
+   "dn": 4
+  },
+  {
+   "n": 128,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "azhilum thozhilum uruk kATTAn",
+    "anjchEl ennAn avan oruvan",
+    "thazhuvi muzhusip pugundhu ennaich",
+    "suRRich suzhanRu pOgAnAl",
+    "thazhaiyin pozhil vAy niraip pinnE",
+    "neDumAl Udhi varuginRa",
+    "kuzhalin thoLai vAy nIr koNDu",
+    "kuLira mugaththuth thaDavIrE"
+   ],
+   "pp": [
+    "azilum tozilum uru kkāṭṭān",
+    "añjēl ennān avan oruvan",
+    "tazuvi muzugi ppugundennai",
+    "śuṭri ccuzanṟu pōgānāl",
+    "tazaiyin pozilvāy nirai ppinnē",
+    "neḍumāl ūdi varuginṟa",
+    "kuzalin toḻaivāy nīr konḍu",
+    "kuḻira mugattu ttaḍavīrē"
+   ],
+   "ta": [
+    "அழிலும் தொழிலும் உருக் காட்டான்",
+    "அஞ்சேல் என்னான் அவன் ஒருவன்",
+    "தழுவி முழுகிப் புகுந்தென்னைச்",
+    "சுற்றிச் சுழன்று போகானால்",
+    "தழையின் பொழில்வாய் நிரைப் பின்னே",
+    "நெடுமால் ஊதி வருகின்ற",
+    "குழலின் தொளைவாய் நீர் கொன்டு",
+    "குளிர முகத்துத் தடவீரே"
+   ],
+   "pp_id": "13.5",
+   "dec": [
+    13
+   ],
+   "dn": 5
+  },
+  {
+   "n": 129,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "naDai onRu illA ulagaththu",
+    "nandhagOpan magan ennum",
+    "koDiya kaDiya thirumAlAl",
+    "kuLappukkURu koLappaTTu",
+    "puDaiyum peyarakillEn nAn",
+    "pOTkan midhiththa aDippATTil",
+    "poDith thAn koNarndhu pUsIrgaL",
+    "pOgA uyir en uDambaiyE"
+   ],
+   "pp": [
+    "naḍai onṟillā ulagattu",
+    "nandagōban magan ennum",
+    "koḍiya kaḍiya tirumālāl",
+    "kuḻappu kkūṟu koḻappaṭṭu",
+    "puḍaiyum peyaragillēn nān",
+    "pōṭkan miditta aḍippāṭṭil",
+    "poḍi ttān koṇarndu pūśīrgaḻ",
+    "pōgā uyir en uḍambaiyē"
+   ],
+   "ta": [
+    "நடை ஒன்றில்லா உலகத்து",
+    "நந்தகோபன் மகன் என்னும்",
+    "கொடிய கடிய திருமாலால்",
+    "குளப்புக் கூறு கொளப்பட்டு",
+    "புடையும் பெயரகில்லேன் நான்",
+    "போட்கன் மிதித்த அடிப்பாட்டில்",
+    "பொடித் தான் கொணர்ந்து பூசீர்கள்",
+    "போகா உயிர் என் உடம்பையே"
+   ],
+   "pp_id": "13.6",
+   "dec": [
+    13
+   ],
+   "dn": 6
+  },
+  {
+   "n": 130,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "veRRik karuLak koDiyAn than",
+    "mImIdhADA ulagaththu",
+    "veRRa veRidhE peRRa thAy",
+    "vEmbEyAga vaLarththALE",
+    "kuRRam aRRa mulai thannaik",
+    "kumaran kOlap paNaith thOLODu",
+    "aRRa kuRRam avai thIra",
+    "aNaiya amukkik kaTTIrE"
+   ],
+   "pp": [
+    "veṭri kkaruḻa kkoḍiyān tan",
+    "mī mīdāḍā ulagattu",
+    "veṭra veṟidē peṭra tāy",
+    "vēmbē āga vaḻarttāḻē",
+    "kuṭram aṭra mulai tannai",
+    "kumaran kōla ppaṇai ttōḻōḍu",
+    "aṭra kuṭram avai tīra",
+    "aṇaiya amukki kkaṭṭīrē"
+   ],
+   "ta": [
+    "வெற்றிக் கருளக் கொடியான் தன்",
+    "மீ மீதாடா உலகத்து",
+    "வெற்ற வெறிதே பெற்ற தாய்",
+    "வேம்பே ஆக வளர்த்தாளே",
+    "குற்றம் அற்ற முலை தன்னைக்",
+    "குமரன் கோலப் பணைத் தோளோடு",
+    "அற்ற குற்றம் அவை தீர",
+    "அணைய அமுக்கிக் கட்டீரே"
+   ],
+   "pp_id": "13.7",
+   "dec": [
+    13
+   ],
+   "dn": 7
+  },
+  {
+   "n": 131,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "uLLE urugi naivEnai",
+    "uLaLO ilaLO ennAdha",
+    "koLLai koLLik kuRumbanaik",
+    "gOvarththananaik kaNDakkAl",
+    "koLLum payan onRu illAdha",
+    "konggai thannaik kizhanggODum",
+    "aLLip paRiththiTTu avan mArvil eRindhu",
+    "en azhalai thIrvEnE"
+   ],
+   "pp": [
+    "uḻḻē urugi naivēnai",
+    "uḻaḻō ilaḻō ennāda",
+    "koḻḻai koḻḻi kkuṟumbanai",
+    "kōvarttananai kkaṇḍakkāl",
+    "koḻḻum payan onṟillāda",
+    "koṅgai tannai kkizaṅgōḍum",
+    "aḻḻi ppaṟittiṭṭavan mārbil eṟindu",
+    "en azalai tīrvēnē"
+   ],
+   "ta": [
+    "உள்ளே உருகி நைவேனை",
+    "உளளோ இலளோ என்னாத",
+    "கொள்ளை கொள்ளிக் குறும்பனைக்",
+    "கோவர்த்தனனைக் கண்டக்கால்",
+    "கொள்ளும் பயன் ஒன்றில்லாத",
+    "கொங்கை தன்னைக் கிழங்கோடும்",
+    "அள்ளிப் பறித்திட்டவன் மார்பில் எறிந்து",
+    "என் அழலை தீர்வேனே"
+   ],
+   "pp_id": "13.8",
+   "dec": [
+    13
+   ],
+   "dn": 8
+  },
+  {
+   "n": 132,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "kommai mulaigaL iDar thIrak",
+    "gOvindhaRku Or kuRREval",
+    "immaip piRavi seyyAdhE",
+    "inip pOych seyyum thavam thAn en?",
+    "semmai uDaiya thirumArvil",
+    "sErththAnElum oru nAnRu",
+    "meymmai solli mugam nOkki",
+    "viDai thAn tharumEl miga nanRE"
+   ],
+   "pp": [
+    "kommai mulaigaḻ iḍar tīra",
+    "kōvindaṟkōr kuṭrēval",
+    "immai ppiṟavi śeyyādē",
+    "ini ppōy cceyyum tavandān en",
+    "śemmai uḍaiya tirumārbil",
+    "śērttānēlum oru ñānṟu",
+    "meymmai śolli mugam nōkki",
+    "viḍai tān tarumēl miga nanṟē"
+   ],
+   "ta": [
+    "கொம்மை முலைகள் இடர் தீரக்",
+    "கோவிந்தற்கோர் குற்றேவல்",
+    "இம்மைப் பிறவி செய்யாதே",
+    "இனிப் போய்ச் செய்யும் தவந்தான் என்",
+    "செம்மை உடைய திருமார்பில்",
+    "சேர்த்தானேலும் ஒரு ஞான்று",
+    "மெய்ம்மை சொல்லி முகம் நோக்கி",
+    "விடை தான் தருமேல் மிக நன்றே"
+   ],
+   "pp_id": "13.9",
+   "dec": [
+    13
+   ],
+   "dn": 9
+  },
+  {
+   "n": 133,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "allal viLaiththa perumAnai",
+    "AyarpADikku aNiviLakkai",
+    "villi pudhuvai nagar nambi",
+    "viTTuchiththan viyan kOdhai",
+    "villaith tholaiththa puruvaththAL",
+    "vETkai uRRu miga virumbum",
+    "sollaith thudhikka vallArgaL",
+    "thunbak kaDaluL thuvaLArE"
+   ],
+   "pp": [
+    "allal viḻaitta perumānai",
+    "āyar pāḍikkaṇi viḻakkai",
+    "villi puduvai nagar nambi",
+    "viṭṭuśittan viyan kōdai",
+    "villai ttolaitta puruvattāḻ",
+    "vēṭkai uṭru miga virumbum",
+    "śollai ttudikka vallārgaḻ",
+    "tunba kkaḍaluḻ tuvaḻārē"
+   ],
+   "ta": [
+    "அல்லல் விளைத்த பெருமானை",
+    "ஆயர் பாடிக்கணி விளக்கை",
+    "வில்லி புதுவை நகர் நம்பி",
+    "விட்டுசித்தன் வியன் கோதை",
+    "வில்லைத் தொலைத்த புருவத்தாள்",
+    "வேட்கை உற்று மிக விரும்பும்",
+    "சொல்லைத் துதிக்க வல்லார்கள்",
+    "துன்பக் கடலுள் துவளாரே"
+   ],
+   "pp_id": "13.10",
+   "dec": [
+    13
+   ],
+   "dn": 10
+  },
+  {
+   "n": 134,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "paTTi mEyndhOr kAr ERu",
+    "paladhEvaRku Or kIzhk kanRAy",
+    "iTTIRiTTu viLaiyADi",
+    "inggE pOdhak kaNDIrE?",
+    "iTTamAna pasukkaLai",
+    "inidhu maRiththu nIrUTTi",
+    "viTTuk koNDu viLaiyADa",
+    "virundhAvanaththE kaNDOmE"
+   ],
+   "pp": [
+    "paṭṭi mēyndōr kārēṟu",
+    "paladēvaṟkōr kīz kkanṟāy",
+    "iṭṭīṟiṭṭu viḻaiyāḍi",
+    "iṅgē pōda kkaṇḍīrē",
+    "iṭṭa māna paśukkaḻai",
+    "inidu maṟittu nīr ūṭṭi",
+    "viṭṭu kkoṇḍu viḻaiyāḍa",
+    "virundā vanattē kaṇḍōmē"
+   ],
+   "ta": [
+    "பட்டி மேய்ந்தோர் காரேறு",
+    "பலதேவற்கோர் கீழ்க் கன்றாய்",
+    "இட்டீறிட்டு விளையாடி",
+    "இங்கே போதக் கண்டீரே",
+    "இட்ட மான பசுக்களை",
+    "இனிது மறித்து நீர் ஊட்டி",
+    "விட்டுக் கொண்டு விளையாட",
+    "விருந்தா வனத்தே கண்டோமே"
+   ],
+   "pp_id": "14.1",
+   "dec": [
+    14
+   ],
+   "dn": 1
+  },
+  {
+   "n": 135,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "anungga ennaip pirivu seydhu",
+    "AyarpADi kavarndhu uNNum",
+    "kuNunggu nARik kuTTERRaik",
+    "gOvardhdhananaik kaNDIrE?",
+    "kaNanggaLODu min mEgam",
+    "kalandhAR pOl vanamAlai",
+    "minungga ninRu viLaiyADa",
+    "virundhAvanaththE kaNDOmE"
+   ],
+   "pp": [
+    "anuṅga ennai ppirivu śeydu",
+    "āyar pāḍi kavarnduṇṇum",
+    "kuṇuṅgu nāṟi kkuṭṭēṭrai",
+    "kōvarttananai kkaṇḍīrē",
+    "kaṇaṅgaḻōḍu min mēgam",
+    "kalandāṟ pōl vanamālai",
+    "minuṅga ninṟu viḻaiyāḍa",
+    "virundā vanattē kaṇḍōmē"
+   ],
+   "ta": [
+    "அனுங்க என்னைப் பிரிவு செய்து",
+    "ஆயர் பாடி கவர்ந்துண்ணும்",
+    "குணுங்கு நாறிக் குட்டேற்றைக்",
+    "கோவர்த்தனனைக் கண்டீரே",
+    "கணங்களோடு மின் மேகம்",
+    "கலந்தாற் போல் வனமாலை",
+    "மினுங்க நின்று விளையாட",
+    "விருந்தா வனத்தே கண்டோமே"
+   ],
+   "pp_id": "14.2",
+   "dec": [
+    14
+   ],
+   "dn": 2
+  },
+  {
+   "n": 136,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "mAlAyp piRandha nambiyai",
+    "mAlE seyyum maNALanai",
+    "ElAp poygaL uraippAnai",
+    "inggE pOdhak kaNDIrE?",
+    "mElAl parandha veyil kAppAn",
+    "vinathai siRuvan siRagu ennum",
+    "mElAppin kIzh varuvAnai",
+    "virundhAvanaththE kaNDOmE"
+   ],
+   "pp": [
+    "mālāy ppiṟanda nambiyai",
+    "mālē śeyyum maṇāḻanai",
+    "ēlā ppoygaḻ uraippānai",
+    "iṅgē pōda kkaṇḍīrē",
+    "mēlāl paranda veyil kāppān",
+    "vinadai śiṟuvan śiṟagennum",
+    "mēlāppin kīz varuvānai",
+    "virundā vanattē kaṇḍōmē"
+   ],
+   "ta": [
+    "மாலாய்ப் பிறந்த நம்பியை",
+    "மாலே செய்யும் மணாளனை",
+    "ஏலாப் பொய்கள் உரைப்பானை",
+    "இங்கே போதக் கண்டீரே",
+    "மேலால் பரந்த வெயில் காப்பான்",
+    "வினதை சிறுவன் சிறகென்னும்",
+    "மேலாப்பின் கீழ் வருவானை",
+    "விருந்தா வனத்தே கண்டோமே"
+   ],
+   "pp_id": "14.3",
+   "dec": [
+    14
+   ],
+   "dn": 3
+  },
+  {
+   "n": 137,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "kArth thaN kamalak kaN ennum",
+    "neDungkayiRu paDuththu",
+    "ennai Irththuk koNDu viLaiyADum",
+    "Isan thannaik kaNDIrE?",
+    "pOrththa muththin kuppAyap",
+    "pugar mAl yAnaik kanRE pOl",
+    "vErththu ninRu viLaiyADa",
+    "virundhAvanaththE kaNDOmE"
+   ],
+   "pp": [
+    "kār ttaṇ kamala kkaṇ ennum",
+    "neḍuṅgayiṟu paḍutti",
+    "ennai īrttu kkoṇḍu viḻaiyāḍum",
+    "īśan tannai kkaṇḍīrē",
+    "pōrtta muttin kuppāya",
+    "pugar māl yānai kkanṟē pōl",
+    "vērttu ninṟu viḻaiyāḍa",
+    "virundā vanattē kaṇḍōmē"
+   ],
+   "ta": [
+    "கார்த் தண் கமலக் கண் என்னும்",
+    "நெடுங்கயிறு படுத்தி",
+    "என்னை ஈர்த்துக் கொண்டு விளையாடும்",
+    "ஈசன் தன்னைக் கண்டீரே",
+    "போர்த்த முத்தின் குப்பாயப்",
+    "புகர் மால் யானைக் கன்றே போல்",
+    "வேர்த்து நின்று விளையாட",
+    "விருந்தா வனத்தே கண்டோமே"
+   ],
+   "pp_id": "14.4",
+   "dec": [
+    14
+   ],
+   "dn": 4
+  },
+  {
+   "n": 138,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "mAdhavan en maNiyinai",
+    "valaiyil pizhaiththa panRi pOl",
+    "Edhum onRum koLath thArA",
+    "Isan thannaik kaNDIrE?",
+    "pIdhaga ADai uDai thAzhap",
+    "perungkAr mEgak kanRE pOl",
+    "vIdhi Ara varuvAnai",
+    "virundhAvanaththE kaNDOmE"
+   ],
+   "pp": [
+    "mādavan en maṇiyinai",
+    "valaiyil pizaitta panṟi pōl",
+    "ēdum onṟum koḻa ttārā",
+    "īśan tannai kkaṇḍīrē",
+    "pīdaga āḍai uḍai tāza",
+    "peruṅgār mēga kkanṟē pōl",
+    "vīdi āra varuvānai",
+    "virundā vanattē kaṇḍōmē"
+   ],
+   "ta": [
+    "மாதவன் என் மணியினை",
+    "வலையில் பிழைத்த பன்றி போல்",
+    "ஏதும் ஒன்றும் கொளத் தாரா",
+    "ஈசன் தன்னைக் கண்டீரே",
+    "பீதக ஆடை உடை தாழப்",
+    "பெருங்கார் மேகக் கன்றே போல்",
+    "வீதி ஆர வருவானை",
+    "விருந்தா வனத்தே கண்டோமே"
+   ],
+   "pp_id": "14.5",
+   "dec": [
+    14
+   ],
+   "dn": 5
+  },
+  {
+   "n": 139,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "dharumam aRiyAk kuRumbanaith",
+    "than kaich sArnggam adhuvE pOl",
+    "puruva vaTTam azhagiya",
+    "poruththam iliyaik kaNDIrE?",
+    "uruvu karidhAy mugam seydhAy",
+    "udhayap paruppadhaththin mEl",
+    "viriyum kadhirE pOlvAnai",
+    "virundhAvanaththE kaNDOmE"
+   ],
+   "pp": [
+    "tarumam aṟiyā kkuṟumbanai",
+    "tan kai ccārṅgam aduvē pōl",
+    "puruva vaṭṭam azagiya",
+    "poruttam iliyai kkaṇḍīrē",
+    "uruvu karidāy mugam śeydāy",
+    "udaya pparuppadattin mēl",
+    "viriyum kadirē pōl vānai",
+    "virundā vanattē kaṇḍōmē"
+   ],
+   "ta": [
+    "தருமம் அறியாக் குறும்பனைத்",
+    "தன் கைச் சார்ங்கம் அதுவே போல்",
+    "புருவ வட்டம் அழகிய",
+    "பொருத்தம் இலியைக் கண்டீரே",
+    "உருவு கரிதாய் முகம் செய்தாய்",
+    "உதயப் பருப்பதத்தின் மேல்",
+    "விரியும் கதிரே போல் வானை",
+    "விருந்தா வனத்தே கண்டோமே"
+   ],
+   "pp_id": "14.6",
+   "dec": [
+    14
+   ],
+   "dn": 6
+  },
+  {
+   "n": 140,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "poruththam uDaiya nambiyaip",
+    "puRam pOl uLLum kariyAnai",
+    "karuththaip pizhaiththu ninRa",
+    "akkaru mAmugilaik kaNDIrE?",
+    "aruththith thArA kaNanggaLAl",
+    "Arap perugu vAnam pOl",
+    "viruththam peridhAy varuvAnai",
+    "virundhAvanaththE kaNDOmE"
+   ],
+   "pp": [
+    "poruttam uḍaiya nambiyai",
+    "puṟam pōl uḻḻum kariyānai",
+    "karuttai ppizaittu ninṟa",
+    "akkaru mā mugilai kkaṇḍīrē",
+    "arutti ttārā kaṇaṅgaḻāl",
+    "āra pperugu vānam pōl",
+    "viruttam peridāy varuvānai",
+    "virundā vanattē kaṇḍōmē"
+   ],
+   "ta": [
+    "பொருத்தம் உடைய நம்பியைப்",
+    "புறம் போல் உள்ளும் கரியானை",
+    "கருத்தைப் பிழைத்து நின்ற",
+    "அக்கரு மா முகிலைக் கண்டீரே",
+    "அருத்தித் தாரா கணங்களால்",
+    "ஆரப் பெருகு வானம் போல்",
+    "விருத்தம் பெரிதாய் வருவானை",
+    "விருந்தா வனத்தே கண்டோமே"
+   ],
+   "pp_id": "14.7",
+   "dec": [
+    14
+   ],
+   "dn": 7
+  },
+  {
+   "n": 141,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "veLiya sanggu onRu uDaiyAnaip",
+    "pIdhaga ADai uDaiyAnai",
+    "aLi nankuDaiya thirumAlai",
+    "AzhiyAnaik kaNDIrE?",
+    "kaLi vaNDu enggum kalandhAR pOl",
+    "kamazh pUngkuzhalgaL thaDanthOL mEl",
+    "miLira ninRu viLaiyADa",
+    "virundhAvanaththE kaNDOmE"
+   ],
+   "pp": [
+    "veḻiya śaṅgonṟuḍaiyānai",
+    "pīdaga āḍai uḍaiyānai",
+    "aḻi nanguḍaiya tirumālai",
+    "āziyānai kkaṇḍīrē",
+    "kaḻi vaṇḍeṅgum kalandāṟ pōl",
+    "kamaz pūṅguzalgaḻ taḍan tōḻ mēl",
+    "miḻira ninṟu viḻaiyāḍa",
+    "virundā vanattē kaṇḍōmē"
+   ],
+   "ta": [
+    "வெளிய சங்கொன்றுடையானைப்",
+    "பீதக ஆடை உடையானை",
+    "அளி நன்குடைய திருமாலை",
+    "ஆழியானைக் கண்டீரே",
+    "களி வண்டெங்கும் கலந்தாற் போல்",
+    "கமழ் பூங்குழல்கள் தடந் தோள் மேல்",
+    "மிளிர நின்று விளையாட",
+    "விருந்தா வனத்தே கண்டோமே"
+   ],
+   "pp_id": "14.8",
+   "dec": [
+    14
+   ],
+   "dn": 8
+  },
+  {
+   "n": 142,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "nATTaip paDai enRu ayan mudhalAth thandha",
+    "naLir mAmalar undhi",
+    "vITTaip paNNi viLaiyADum",
+    "vimalan thannaik kaNDIrE?",
+    "kATTai nADith thEnuganum",
+    "kaLiRum puLLum uDan maDiya",
+    "vETTai ADi varuvAnai",
+    "virundhAvanaththE kaNDOmE"
+   ],
+   "pp": [
+    "nāṭṭai ppaḍai enṟayan mudalā ttanda",
+    "naḻir mā malar undi",
+    "vīṭṭai ppaṇṇi viḻaiyāḍum",
+    "vimalan tannai kkaṇḍīrē",
+    "kāṭṭai nāḍi ttēnuganum",
+    "kaḻiṟum puḻḻum uḍan maḍiya",
+    "vēṭṭai āḍi varuvānai",
+    "virundā vanattē kaṇḍōmē"
+   ],
+   "ta": [
+    "நாட்டைப் படை என்றயன் முதலாத் தந்த",
+    "நளிர் மா மலர் உந்தி",
+    "வீட்டைப் பண்ணி விளையாடும்",
+    "விமலன் தன்னைக் கண்டீரே",
+    "காட்டை நாடித் தேனுகனும்",
+    "களிறும் புள்ளும் உடன் மடிய",
+    "வேட்டை ஆடி வருவானை",
+    "விருந்தா வனத்தே கண்டோமே"
+   ],
+   "pp_id": "14.9",
+   "dec": [
+    14
+   ],
+   "dn": 9
+  },
+  {
+   "n": 143,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "parunthAL kaLiRRukku aruL seydha",
+    "paraman thannai",
+    "pArin mEl virundhAvanaththE kaNDamai",
+    "viTTuchiththan kOdhai sol",
+    "marundhAm enRu tham manaththE",
+    "vaiththuk koNDu vAzhvArgaL",
+    "perunthAL uDaiya pirAn aDik kIzhp",
+    "piriyAdhu enRum iruppArE"
+   ],
+   "pp": [
+    "parun tāḻ kaḻiṭrukkaruḻ śeyda",
+    "paraman tannai",
+    "pārin mēl virundā vanattē kaṇḍamai",
+    "viṭṭuśittan kōdai śol",
+    "marundām enṟu tam manattē",
+    "vaittu kkoṇḍu vāzvārgaḻ",
+    "perun tāḻ uḍaiya pirān aḍikkīz",
+    "piriyādenṟum iruppārē"
+   ],
+   "ta": [
+    "பருந் தாள் களிற்றுக்கருள் செய்த",
+    "பரமன் தன்னை",
+    "பாரின் மேல் விருந்தா வனத்தே கண்டமை",
+    "விட்டுசித்தன் கோதை சொல்",
+    "மருந்தாம் என்று தம் மனத்தே",
+    "வைத்துக் கொண்டு வாழ்வார்கள்",
+    "பெருந் தாள் உடைய பிரான் அடிக்கீழ்",
+    "பிரியாதென்றும் இருப்பாரே"
+   ],
+   "pp_id": "14.10",
+   "dec": [
+    14
+   ],
+   "dn": 10
+  }
+ ]
+}

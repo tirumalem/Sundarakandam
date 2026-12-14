@@ -69,7 +69,8 @@ VERSIONS = {
                  'Full split: long words are cut into chunks where acharya.org has a word break, without changing '
                  'any letter (as on the Sundarakandam page). Middle way: the words as prapatti.com writes them, with '
                  'a word that starts with a doubled sound joined to the word before (green). Take a breath at the '
-                 'end of each line; the small gap is the half-verse. Kannada and English follow TIRUPPAAVAI-RULES.md. '
+                 'end of each line; the small gap is the half-verse. The chanted-twice marks are prapatti.com\'s own. '
+                 'Kannada and English follow TIRUPPAAVAI-RULES.md. '
                  'Sample for checking: not yet compared with a printed book.'),
     },
 }
@@ -131,82 +132,161 @@ def line_html(ver, key, p, k):
     return f'<span class="sf">{full}</span><span class="sm">{mid}</span>'
 
 
+def twice(ver, p):
+    return p['twice'] if ver == 'acharya' else p.get('twice_pp', p['twice'])
+
+
+def label(p):
+    """The pāsuram's number as people use it: 1.1.1 in works with decads, else 1."""
+    return '.'.join(map(str, p['dec'] + [p['dn']])) if 'dec' in p else str(p['n'])
+
+
 def verse_html(ver, w, p):
     V = VERSIONS[ver]
     gnum = w['first_number'] + p['n'] - 1
+    tw2 = twice(ver, p)
     blocks = []
-    for key, label in V['blocks']:
+    for key, lbl in V['blocks']:
         rows = []
         n = len(p[V['src']])
         for k in range(n):
             h = line_html(ver, key, p, k)
-            if k == 0 and p['twice']:
+            if k == 0 and tw2:
                 h = '<span class="rep">**</span> ' + h
             if k == n - 1:
-                h += ' <span class="vend">' + V['end'][key](p['n']).strip() + '</span>'
+                h += ' <span class="vend">' + V['end'][key](p['dn'] if 'dn' in p else p['n']).strip() + '</span>'
             rows.append(f'<p class="ln">{h}</p>')
             if p['half_after'] == k + 1:
                 rows.append('<div class="half"></div>')
-        blocks.append(f'<div class="blk {key}"><p class="lbl">{label}</p>{"".join(rows)}</div>')
-    tw = '<span class="tw">chanted twice</span>' if p['twice'] else ''
-    return (f'<section class="verse" id="p{p["n"]}"><div class="num">{p["n"]}<span>Naalaayiram {gnum}</span>{tw}</div>'
+        blocks.append(f'<div class="blk {key}"><p class="lbl">{lbl}</p>{"".join(rows)}</div>')
+    tw = '<span class="tw">chanted twice</span>' if tw2 else ''
+    return (f'<section class="verse" id="p{p["n"]}"><div class="num">{label(p)}<span>Naalaayiram {gnum}</span>{tw}</div>'
             f'<div>{"".join(blocks)}</div></section>')
 
 
-def taniyan_html(ver, t, i):
+def decad_html(ver, d, p):
+    """The heading before the first pāsuram of a decad: its number and name in each script."""
+    key = '.'.join(map(str, p['dec']))
+    nm = d.get('decads', {}).get(key, {})
+    snd = from_prapatti(nm.get('pp', ''))
+    names = [x for x in (nm.get('ta', ''), _plain(kannada(snd)), _plain(english(snd))) if x]
+    return f'<h3 class="dh" id="d{key}">{key} · {" · ".join(html.escape(x) for x in names)}</h3>'
+
+
+def _plain(h):
+    import re
+    return re.sub(r'<[^>]+>', '', h)
+
+
+def taniyan_html(ver, d, t, i):
+    """A taniyan as its own site gives it. Sanskrit taniyans are written from prapatti.com's IAST
+    (acharya.org's English letters lose the Sanskrit sounds) when the same taniyan is there."""
     V = VERSIONS[ver]
-    by = english(from_acharya(t['by']))
+    pp_t = d['taniyans_pp']
+    if ver == 'acharya':
+        by = english(from_acharya(t['by'])) if t.get('by') else ''
+        twin = pp_t[t['pp']] if 'pp' in t else None
+        ac_lines = t['ac']
+    else:
+        mine = [a for a in d['taniyans_ac'] if a.get('pp') == i - 1]
+        by = english(from_acharya(mine[0]['by'])) if mine and mine[0].get('by') else ''
+        twin = t
+        ac_lines = mine[0]['ac'] if mine else None
     blocks = []
-    for key, label in V['blocks']:
-        if t['kind'] == 'sa':
-            lines = t['pp']
+    for key, lbl in V['blocks']:
+        if t['kind'] == 'sa' and twin:
             f = {'dev': sanskrit_devanagari, 'kan': sanskrit_kannada, 'iast': html.escape,
                  'simp': sanskrit_english, 'tam': None}[key]
-            rows = [html.escape(x) for x in t['ta']] if key == 'tam' else [f(x) for x in lines]
-        else:
-            src = t['ac'] if V['src'] == 'ac' else t['pp']
-            ac_all = ' '.join(t['ac'])
+            rows = [html.escape(x) for x in twin['ta']] if key == 'tam' else [f(x) for x in twin['pp']]
+        elif t['kind'] == 'sa':
+            rows = [SCRIPT.get(key, kannada)(from_acharya(x)) for x in t['ac']]
+        elif ver == 'acharya':
             rows = []
-            for x, ta in zip(src, t['ta'] if V['src'] == 'pp' else src):
-                f, m = (piece(ver, key, x, ta, mode, ac_all) for mode in ('full', 'mid'))
+            for x in t['ac']:
+                f, m = (piece(ver, key, x, '', mode, '') for mode in ('full', 'mid'))
                 rows.append(f if f == m else f'<span class="sf">{f}</span><span class="sm">{m}</span>')
-        blocks.append(f'<div class="blk {key}"><p class="lbl">{label}</p>' +
+        else:
+            ac_all = ' '.join(ac_lines) if ac_lines else None
+            rows = []
+            for x, ta in zip(t['pp'], t['ta']):
+                if ac_all:
+                    f, m = (piece(ver, key, x, ta, mode, ac_all) for mode in ('full', 'mid'))
+                else:
+                    f = m = piece(ver, key, x, ta, 'mid', '')
+                rows.append(f if f == m else f'<span class="sf">{f}</span><span class="sm">{m}</span>')
+        blocks.append(f'<div class="blk {key}"><p class="lbl">{lbl}</p>' +
                       ''.join(f'<p class="ln">{r}</p>' for r in rows) + '</div>')
     kind = 'Sanskrit' if t['kind'] == 'sa' else 'Tamil'
+    by_html = f'<p class="by">{by}</p>' if by else ''
     return (f'<section class="verse" id="t{i}"><div class="num">T{i}<span>taniyan · {kind}</span></div>'
-            f'<div><p class="by">{by}</p>{"".join(blocks)}</div></section>')
+            f'<div>{by_html}{"".join(blocks)}</div></section>')
 
 
-def page(ver, w, d):
+BOOK = {1: 'Mudhal Ayiram', 2: 'Irandam Ayiram', 3: 'Moondram Ayiram', 4: 'Nangam Ayiram'}
+
+
+def parts_of(w, d):
+    """The pages of a work: one, or one per paththu for the big works."""
+    if w.get('pages') != 'paththu':
+        return [(None, d['pasurams'])]
+    out = {}
+    for p in d['pasurams']:
+        out.setdefault(p['dec'][0], []).append(p)
+    return sorted(out.items())
+
+
+def fname_of(w, ver, part):
+    return f'{w["work"]}-{ver}.html' if part is None else f'{w["work"]}-{ver}-{part}.html'
+
+
+def page(ver, w, d, part, pas, nparts):
     V = VERSIONS[ver]
     other = 'prapatti' if ver == 'acharya' else 'acharya'
-    body = ['<h2 class="sh" id="taniyans">தனியன்கள் · ತನಿಯನ್ಗಳ್ · Taniyans</h2>']
-    body += [taniyan_html(ver, t, i + 1) for i, t in enumerate(d['taniyans'])]
-    body.append(f'<h2 class="sh" id="pasurams">{d["name_ta"]} · {d["name_kn"]} · {d["name_en"]}</h2>')
-    body += [verse_html(ver, w, p) for p in d['pasurams']]
-    jump = '<option value="taniyans">Taniyans</option>' + ''.join(
-        f'<option value="p{p["n"]}">Pāsuram {p["n"]}</option>' for p in d['pasurams'])
-    note = (html.escape(V['note']) + f' <a href="{w["work"]}-{other}.html">Open the '
+    body, jump = [], []
+    if nparts > 1:
+        links = ' '.join(f'<a href="{fname_of(w, ver, k)}"{" aria-current=page" if k == part else ""}>{k}</a>'
+                         for k in range(1, nparts + 1))
+        body.append(f'<nav class="parts" aria-label="Paththu">Paththu {links}</nav>')
+    tans = d['taniyans_ac'] if ver == 'acharya' else d['taniyans_pp']
+    if tans and part in (None, 1):
+        body.append('<h2 class="sh" id="taniyans">தனியன்கள் · ತನಿಯನ್ಗಳ್ · Taniyans</h2>')
+        body += [taniyan_html(ver, d, t, i + 1) for i, t in enumerate(tans)]
+        jump.append('<option value="taniyans">Taniyans</option>')
+    head = f'{d["name_ta"]} · {d["name_kn"]} · {d["name_en"]}' + (f' · {part}' if part else '')
+    body.append(f'<h2 class="sh" id="pasurams">{head}</h2>')
+    last = None
+    for p in pas:
+        if 'dec' in p and p['dec'] != last:
+            last = p['dec']
+            body.append(decad_html(ver, d, p))
+            key = '.'.join(map(str, p['dec']))
+            jump.append(f'<option value="d{key}">{key}</option>')
+        body.append(verse_html(ver, w, p))
+    if 'dec' not in pas[0]:
+        jump += [f'<option value="p{p["n"]}">Pāsuram {p["n"]}</option>' for p in pas]
+    fname = fname_of(w, ver, part)
+    note = (html.escape(V['note']) + f' <a href="{fname_of(w, other, part)}">Open the '
             f'{VERSIONS[other]["title"]} version</a>.')
     s = w['sources']
     if ver == 'acharya':
-        foot = (f'<p>Text and chanting marks: Nalayira DivyaPrabandham, Mudhal Ayiram, '
+        foot = (f'<p>Text and chanting marks: Nalayira DivyaPrabandham, {BOOK[w["ac_book"]]}, '
                 f'<a href="{s["acharya"]}">acharya.org</a> (TCA Venkatesan). Two readings in orange are from the '
                 f'prapatti.com text (Sunder Kidāmbi).</p>')
     else:
         foot = (f'<p>Text: <a href="{s["roman"]}">prapatti.com Roman</a> and <a href="{s["tamil"]}">Tamil</a> '
-                f'editions (Sunder Kidāmbi). Chanting lines and marks: <a href="{s["acharya"]}">acharya.org</a>. '
+                f'editions (Sunder Kidāmbi). Chanting lines: <a href="{s["acharya"]}">acharya.org</a>. '
                 f'Two readings in orange: the second is the acharya.org reading.</p>')
     foot += ('<p>Built by tools/naalayiram/build.py from naalayiram/data/'
              f'{w["work"]}.json. Meanings will be added once all the works are converted.</p>')
     hide_css = '\n'.join(f'body.no-{k} .{k}{{display:none}}' for k, _ in V['blocks'])
-    sub = f'{d["aazhvaar_en"]} · {V["title"]} · {len(d["pasurams"])} pāsurams'
+    sub = f'{d["aazhvaar_en"]} · {V["title"]} · ' + (
+        f'Paththu {part} of {nparts} · {len(pas)} of {len(d["pasurams"])} pāsurams' if part else f'{len(pas)} pāsurams')
     h1 = f'{d["name_kn"]} · {d["name_ta"]}' if ver == 'prapatti' else f'{d["name_kn"]} · {d["name_en"]}'
-    fname = f'{w["work"]}-{ver}.html'
+    title = f'{d["name_en"]}' + (f' {part}' if part else '') + f' — {V["title"]}'
     rep = {
-        '{{LANG}}': V['lang'], '{{TITLE}}': f'{d["name_en"]} — {V["title"]}', '{{H1}}': h1,
+        '{{LANG}}': V['lang'], '{{TITLE}}': title, '{{H1}}': h1,
         '{{SUB}}': html.escape(sub), '{{NOTE}}': note, '{{BODY}}': '\n'.join(body), '{{FOOTER}}': foot,
-        '{{JUMP}}': jump, '{{BLOCKS}}': json.dumps([[k, l] for k, l in V['blocks']], ensure_ascii=False),
+        '{{JUMP}}': ''.join(jump), '{{BLOCKS}}': json.dumps([[k, l] for k, l in V['blocks']], ensure_ascii=False),
         '{{DEFAULT_HIDE}}': json.dumps(V['hide']), '{{STORE}}': f'naal-{ver}', '{{FILENAME}}': fname,
         '{{HIDE_CSS}}': hide_css,
     }
@@ -218,16 +298,38 @@ def page(ver, w, d):
     return fname
 
 
+AAYIRAM = {1: 'முதலாயிரம் · ಮುದಲಾಯಿರಂ · Mudhal Aayiram', 2: 'இரண்டாமாயிரம் · ಇರಂಡಾಮಾಯಿರಂ · Irandaam Aayiram',
+           3: 'மூன்றாமாயிரம் (இயற்பா) · ಮೂನ್ರಾಮಾಯಿರಂ (ಇಯರ್ಪಾ) · Moonraam Aayiram (Iyarpaa)',
+           4: 'நான்காமாயிரம் · ನಾನ್ಕಾಮಾಯಿರಂ · Naangaam Aayiram'}
+
+
 def index(built):
-    rows = []
+    rows, cur = [], None
     for w in WORKS:
+        if w['aayiram'] != cur:
+            if cur is not None:
+                rows.append('</ul>')
+            cur = w['aayiram']
+            rows.append(f'<h2>{AAYIRAM[cur]}</h2><ul>')
+        last = w['first_number'] + w['count'] - 1
+        nums = f'{w["first_number"]}' + (f'–{last}' if last != w['first_number'] else '')
         if w['work'] in built:
-            links = (f'<a href="{w["work"]}-acharya.html">acharya.org text<small>Devanagari · Kannada · English</small></a>'
-                     f'<a href="{w["work"]}-prapatti.html">prapatti.com text<small>Tamil · Kannada · English</small></a>')
+            if w.get('pages') == 'paththu':
+                n = len(built[w['work']])
+                links = ''.join(
+                    f'<div class="pt"><b>{t}</b>' + ''.join(
+                        f'<a href="{fname_of(w, ver, k)}">{k}</a>' for k in range(1, n + 1)) + '</div>'
+                    for ver, t in (('acharya', 'acharya.org text'), ('prapatti', 'prapatti.com text')))
+                links = f'<div class="parts">{links}</div>'
+            else:
+                links = (f'<a href="{w["work"]}-acharya.html">acharya.org text<small>Devanagari · Kannada · English</small></a>'
+                         f'<a href="{w["work"]}-prapatti.html">prapatti.com text<small>Tamil · Kannada · English</small></a>')
         else:
             links = '<span class="soon">Not converted yet</span>'
+        count = f'{w["count"]} pāsurams' if w['count'] > 1 else 'one long pāsuram'
         rows.append(f'<li><div class="nm"><b>{w["name_kn"]} · {w["name_ta"]}</b><span>{w["name_en"]} · '
-                    f'{w["aazhvaar_en"]} · {w["count"]} pāsurams</span></div><div class="ls">{links}</div></li>')
+                    f'{w["aazhvaar_en"]} · {count} · {nums}</span></div><div class="ls">{links}</div></li>')
+    rows.append('</ul>')
     out = INDEX.replace('{{ROWS}}', '\n'.join(rows))
     open(os.path.join(NDIR, 'index.html'), 'w', encoding='utf-8').write(out)
 
@@ -260,6 +362,9 @@ li{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align
 .ls a:hover{border-color:var(--red)}
 .ls small{display:block;font-weight:400;color:var(--soft);font-size:14px}
 .soon{color:var(--soft);font-size:15px}
+h2{margin-top:36px}
+.parts{display:grid;gap:8px}.pt{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.pt b{font-size:15px;min-width:140px}
+.pt a{padding:4px 12px;border-radius:8px;background:var(--panel);border:1.5px solid var(--gold);color:var(--ink);text-decoration:none;font-weight:600}
 .note{color:var(--soft);font-size:16px;max-width:70ch}
 footer{padding:0 16px 40px;padding:0 max(5vw,16px) 40px;color:var(--soft);font-size:15px}
 </style>
@@ -274,10 +379,7 @@ footer{padding:0 16px 40px;padding:0 max(5vw,16px) 40px;color:var(--soft);font-s
 <p class="note"><b>acharya.org text</b>: acharya.org's words and chanting marks, in Devanagari, Kannada and English.
 <b>prapatti.com text</b>: prapatti.com's words, cut into the same chanting lines, in Tamil, Kannada and easy English.
 Both are made by rule from the source texts. The earlier hand-made Thiruppaavai sample is <a href="../tiruppaavai.html">here</a>.</p>
-<h2>முதலாயிரம் · Mudhal Aayiram</h2>
-<ul>
 {{ROWS}}
-</ul>
 </div></main>
 <footer><div class="wrap">Sources: acharya.org (TCA Venkatesan) and prapatti.com (Sunder Kidāmbi). The source PDFs are not kept here.</div></footer>
 <script>
@@ -289,7 +391,6 @@ try{var m=JSON.parse(localStorage.getItem('naal-acharya')||'{}').mode;if(m==='li
 
 
 def main(names):
-    built = []
     for w in WORKS:
         path = os.path.join(NDIR, 'data', w['work'] + '.json')
         if (names and w['work'] not in names) or not os.path.exists(path):
@@ -297,12 +398,18 @@ def main(names):
         d = json.load(open(path, encoding='utf-8'))
         for p in d['pasurams']:
             p['variants'] = [v for v in VARIANTS if v['work'] == w['work'] and v['n'] == p['n']]
+        P = parts_of(w, d)
         for ver in VERSIONS:
-            print('Built', page(ver, w, d))
-        built.append(w['work'])
-    all_built = [w['work'] for w in WORKS if os.path.exists(os.path.join(NDIR, w['work'] + '-acharya.html'))]
-    index(set(all_built))
-    print('Built index.html:', ', '.join(all_built))
+            for part, pas in P:
+                page(ver, w, d, part, pas, len(P))
+        print(f'Built {w["work"]}: {len(P)} page(s) per version')
+    built = {}
+    for w in WORKS:
+        path = os.path.join(NDIR, 'data', w['work'] + '.json')
+        if os.path.exists(path):
+            built[w['work']] = [k for k, _ in parts_of(w, json.load(open(path, encoding='utf-8')))]
+    index(built)
+    print(f'Built index.html: {len(built)} works')
 
 
 if __name__ == '__main__':

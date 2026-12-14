@@ -29,3 +29,28 @@ def ac_skel(s):
 
 def pp_skel(s):
     return skel(s, PP)
+
+
+TA_C = dict(zip('கஙசஞடணதநபமயரலவழளறனஜஷஸஹஶ', ['k', 'n', 's', 'n', 't', 'n', 't', 'n', 'p', 'm', 'y', 'r', 'l', 'v', 'z',
+                                              'l', 'r', 'n', 's', 's', 's', '', 's']))
+TA_V = dict(zip('அஆஇஈஉஊஎஏஐஒஓஔ', ['a', 'a', 'i', 'i', 'u', 'u', 'e', 'e', 'ay', 'o', 'o', 'av']))
+TA_S = dict(zip('ாிீுூெேைொோௌ', ['a', 'i', 'i', 'u', 'u', 'e', 'e', 'ay', 'o', 'o', 'av']))
+
+
+def ta_letters(s):
+    """Tamil text as a list of (skeleton letters, index in s), one per Tamil letter."""
+    out = []
+    for i, ch in enumerate(s):
+        if ch in TA_C:
+            out.append([TA_C[ch] + 'a', i])
+        elif ch in TA_V:
+            out.append([TA_V[ch], i])
+        elif ch in TA_S and out:
+            out[-1][0] = out[-1][0][:-1] + TA_S[ch]
+        elif ch == '்' and out:
+            out[-1][0] = out[-1][0][:-1]
+    return out
+
+
+def ta_skel(s):
+    return re.sub(r'(.)\1+', r'\1', ''.join(x for x, _ in ta_letters(s)))
