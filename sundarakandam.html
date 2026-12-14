@@ -230,7 +230,7 @@ const plain=(arr)=>arr.map(l=>`<p>${nb(esc(l))}</p>`).join('');
 const verseHTML=(v,i,n)=>`<section class="verse" data-sarga="${n}" aria-label="Verse ${n}.${i+1}">
   <div class="num">${num(i+1)}<span>Verse ${n}.${i+1}${v.m?' · '+esc(v.m):''}</span></div>
   <div>
-    <div class="blk orig" lang="sa"><p class="lbl">Original (as printed)</p>${plain(v.o)}</div>
+    <div class="blk orig" lang="sa"><p class="lbl">Devanagari (as printed)</p>${plain(v.o)}</div>
     <div class="blk dev" lang="sa"><p class="lbl">Devanagari (chanting split)</p>${lines(v.d,x=>x,v.k)}</div>
     <div class="blk kan" lang="sa-Knda"><p class="lbl">Kannada (chanting split)</p>${lines(v.d,kn,v.k)}</div>
     <div class="blk iast" lang="sa-Latn"><p class="lbl">English (IAST, exact)</p>${lines(v.e,x=>x,v.k)}</div>
@@ -247,9 +247,10 @@ $('goto').innerHTML=opt;$('sarga').innerHTML=opt;
 $('range').textContent=SARGAS.length===1?`Sarga ${SARGAS[0].n}, verses 1–${SARGAS[0].verses.length} · Anushtubh metre: 4 padas of 8 syllables`:`Sargas ${SARGAS[0].n}–${SARGAS[SARGAS.length-1].n} · Anushtubh metre: 4 padas of 8 syllables`;
 
 /* settings */
-const BLOCKS=[["orig","Original"],["dev","Devanagari"],["kan","Kannada"],["iast","English (IAST)"],["simp","English (simple)"],["vib","Sandhi vibhajanam"],["me","English meaning"],["mk","Kannada meaning"]];
-let st={fs:1,hide:[],mode:"auto",split:"full"};
-try{st=Object.assign(st,JSON.parse(localStorage.getItem('sk-settings')||'{}'))}catch(e){}
+const BLOCKS=[["orig","Devanagari"],["dev","Devanagari split"],["kan","Kannada split"],["iast","English split (IAST)"],["simp","English split (simple)"],["vib","Sandhi vibhajanam"],["me","English meaning"],["mk","Kannada meaning"]];
+const DEF_HIDE=["dev","kan","iast","simp","vib","mk"];
+let st={fs:1,hide:DEF_HIDE.slice(),mode:"auto",split:"full",v:2};
+try{const sv=JSON.parse(localStorage.getItem('sk-settings')||'{}');if(sv.v!==2){sv.hide=DEF_HIDE.slice();sv.v=2}st=Object.assign(st,sv)}catch(e){}
 if(st.hide.includes('mean'))st.hide=st.hide.filter(x=>x!=='mean').concat(['me','mk']);
 const keep=()=>{try{localStorage.setItem('sk-settings',JSON.stringify(st))}catch(e){}};
 const apply=()=>{const r=document.documentElement;if(st.mode==='light'||st.mode==='dark')r.setAttribute('data-mode',st.mode);else r.removeAttribute('data-mode');document.querySelectorAll('.mode button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===(st.mode||'auto'))));r.style.setProperty('--fs',st.fs);document.body.classList.toggle('mid',st.split==='mid');document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.s===(st.split||'full'))));BLOCKS.forEach(([k])=>document.body.classList.toggle('no-'+k,st.hide.includes(k)))};

@@ -167,8 +167,10 @@ hour by a scheduled task and stopped by a usage budget (see `RUN.md`). To do the
 
 ## 7. How the page shows the text
 
-- **Show/hide** buttons for Original, Devanagari, Kannada, English (IAST), English (simple),
-  Sandhi vibhajanam, English meaning and Kannada meaning (each on its own); text size A− / A / A+; light and dark themes; Go to sarga.
+- **Show/hide** checkboxes for Devanagari (the verse as printed), Devanagari split, Kannada split,
+  English split (IAST), English split (simple), Sandhi vibhajanam, English meaning and Kannada meaning.
+  New visitors see Devanagari and English meaning only; each reader's choice is remembered.
+  Text size A− / A / A+; light and dark themes; Go to sarga.
 - **Print or save as PDF** with the browser's print window, for one sarga or the whole text; both follow
   the scripts, meanings, split and text size chosen on the page, and each sarga starts on a new page.
   On claude.ai the page can also download a sarga PDF directly and save an offline copy. PDFs use html2pdf.js,
