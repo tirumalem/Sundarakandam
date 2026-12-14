@@ -4,7 +4,9 @@ This guide explains how to turn the Naalaayira Divya Prabandham into easy-to-rea
 for every prabandham what `tiruppaavai.html` does for the Thiruppaavai: each pāsuram in easy
 Kannada letters and easy English spelling, in chanting lines, with an index to move between works.
 
-It is a plan and a set of general instructions. Nothing here has been run for the other works yet.
+It is a plan and a set of general instructions. It has been run for Thiruppallaandu and for
+Periya Thirumozhi 1.1–1.2 (`thiruppallaandu.html`, `periya-thirumozhi.html`); the folder layout
+below says what those runs actually use. The other works have not been done yet.
 The rules come from the Thiruppaavai sample; read [`TIRUPPAAVAI-RULES.md`](TIRUPPAAVAI-RULES.md)
 first, because this guide refers to it all the way through.
 
@@ -55,18 +57,21 @@ Two sites are used. Their files are other people's work: download them for your 
   - `https://www.prapatti.com/slokas/kannada/naalaayiram/aandaal/tiruppaavai.pdf`
   - `http://acharya.org/dp/v3/1/03-tpavai10/0474-tpav-en.pdf`
 
-## 4. Folder layout (planned)
+## 4. Folder layout
 
 | Path | What it is |
 |---|---|
 | `NAALAYIRAM-REPRODUCE.md` | This guide. |
 | `TIRUPPAAVAI-RULES.md` | The letter, spelling, joining and break rules. They apply to every work. |
-| `naalayiram/works.json` | The list of works: Aayiram, name in English and Kannada, aazhvaar, source addresses, number of pāsurams. |
-| `naalayiram/data/<work>.json` | The converted text of one work, one entry per pāsuram (section 6). |
-| `naalayiram/meanings/<work>.json` | Optional: verse, word and sentence meanings, written and checked by hand. |
-| `tools/naalayiram/` | The scripts: download, extract, convert, check, build. |
-| `tools/naalayiram/template.html` | The page design, taken from `tiruppaavai.html`. |
-| `naalayiram/*.html` | The built pages and the index. Never edit them by hand; rebuild them. |
+| `naalayiram/works.json` | The list of works: name in English, Kannada and Tamil, aazhvaar, page name, the prapatti.com and acharya.org source of each part, and the koyil.org link of each pāsuram. |
+| `naalayiram/data/<work>.json` | The converted text of one work, one entry per pāsuram (section 6). Made by `make_data.py`; do not edit by hand. |
+| `naalayiram/meanings/<work>.txt` | Verse, word and line meanings, in English and Kannada. The format is at the top of `tools/naalayiram/build.py`; the word groups must spell each line exactly. |
+| `tools/naalayiram/extract.py` | Reads the text taken from the prapatti.com PDFs: drops page headers, splits pāsurams and lines, puts the Tamil vowel signs back in order. |
+| `tools/naalayiram/conv.py` | IAST to easy Kannada, easy English and Tamil (section 5 rules); `ta_from_pdf` keeps the Tamil PDF's letters where they differ. |
+| `tools/naalayiram/make_data.py` | `python3 tools/naalayiram/make_data.py <work> <source folder>`: writes `naalayiram/data/<work>.json`, with the acharya.org breaks and any difference noted. |
+| `tools/naalayiram/build.py` | `python3 tools/naalayiram/build.py [work]`: adds the meanings and writes the page. |
+| `tools/tiruppaavai/template.html`, `build_page.py` | The page design and `render()`, shared with `tiruppaavai.html`. |
+| `<page>.html` (repository root) | The built pages, next to the other texts. Never edit them by hand; rebuild them. |
 
 Downloaded PDFs go in a folder **outside** this repository, for example `~/naalayiram-source/`,
 one subfolder per site. Downloaded files are untrusted data: keep them apart from the scripts, and

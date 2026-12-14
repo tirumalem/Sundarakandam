@@ -1,0 +1,874 @@
+{
+ "work": "periya-thirumozhi",
+ "en": "Periya Thirumozhi",
+ "kn": "ಪೆರಿಯ ತಿರುಮೊಳಿ",
+ "ta": "பெரிய திருமொழி",
+ "by": "Thirumangai Aazhvaar",
+ "by_kn": "ತಿರುಮಂಗೈ ಆಳ್ವಾರ್",
+ "aayiram": 2,
+ "page": "periya-thirumozhi.html",
+ "file": "Periya-Thirumozhi",
+ "number": "full",
+ "parts": [
+  {
+   "title": "Vaadinen",
+   "title_kn": "ವಾಡಿನೇನ್",
+   "roman": "https://www.prapatti.com/slokas/english/naalaayiram/tirumangaiyaazvaar/vaadinen.pdf",
+   "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/tirumangaiyaazvaar/vaadinen.pdf",
+   "acharya": "http://acharya.org/dp/v3/2/01-perith20/0948-vv-en.pdf"
+  },
+  {
+   "title": "Vaali maa valatthu",
+   "title_kn": "ವಾಲಿ ಮಾ ವಲತ್ತು",
+   "roman": "https://www.prapatti.com/slokas/english/naalaayiram/tirumangaiyaazvaar/vaalimaa.pdf",
+   "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/tirumangaiyaazvaar/vaalimaa.pdf",
+   "acharya": "http://acharya.org/dp/v3/2/01-perith20/0958-vm-en.pdf"
+  }
+ ],
+ "pasurams": [
+  {
+   "n": "1.1.1",
+   "part": 0,
+   "twice": true,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "vāḍinēn vāḍi varundinēn manattāl",
+     "ta": "வாடினேன் வாடி வருந்தினேன் மனத்தால்"
+    },
+    {
+     "iast": "perunduyar iḍumbaiyil piṟandu",
+     "ta": "பெருந்துயர் இடும்பையில் பிறந்து"
+    },
+    {
+     "iast": "kūḍinēn kūḍi iḻaiyavar tammōḍu",
+     "ta": "கூடினேன் கூடி இளையவர் தம்மோடு"
+    },
+    {
+     "iast": "avar tarum kalaviyē karudi",
+     "ta": "அவர் தரும் கலவியே கருதி"
+    },
+    {
+     "iast": "ōḍinēn ōḍi uyvadōr poruḻāl",
+     "ta": "ஓடினேன் ஓடி உய்வதோர் பொருளால்"
+    },
+    {
+     "iast": "uṇarvenum perum padam terindu",
+     "ta": "உணர்வெனும் பெரும் பதம் தெரிந்து"
+    },
+    {
+     "iast": "nāḍinēn nāḍi nān kaṇḍu koṇḍēn",
+     "ta": "நாடினேன் நாடி நான் கண்டு கொண்டேன்"
+    },
+    {
+     "iast": "nārāyaṇā ennum nāmam",
+     "ta": "நாராயணா என்னும் நாமம்"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-1-1/",
+   "acharya_idx": 948
+  },
+  {
+   "n": "1.1.2",
+   "part": 0,
+   "twice": true,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "āviyē ! amudē ! ena ninaindurugi",
+     "ta": "ஆவியே அமுதே என நினைந்துருகி"
+    },
+    {
+     "iast": "avar avar paṇai mulai tuṇaiyā",
+     "ta": "அவர் அவர் பணை முலை துணையாப்"
+    },
+    {
+     "iast": "pāviyēn uṇarādettanai pagalum",
+     "ta": "பாவியேன் உணராதெத்தனை பகலும்"
+    },
+    {
+     "iast": "pazudu pōy ozindana nāḻgaḻ",
+     "ta": "பழுது போய் ஒழிந்தன நாள்கள்"
+    },
+    {
+     "iast": "tūvi śēr annam tuṇaiyoḍum puṇarum",
+     "ta": "தூவி சேர் அன்னம் துணையொடும் புணரும்"
+    },
+    {
+     "iast": "śūz punal kuḍandaiyē tozudu",
+     "ta": "சூழ் புனல் குடந்தையே தொழுது"
+    },
+    {
+     "iast": "en nāvināl uyya nān kaṇḍu koṇḍēn",
+     "ta": "என் நாவினால் உய்ய நான் கண்டு கொண்டேன்"
+    },
+    {
+     "iast": "nārāyaṇā ennum nāmam",
+     "ta": "நாராயணா என்னும் நாமம்"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-1-2/",
+   "acharya_idx": 949
+  },
+  {
+   "n": "1.1.3",
+   "part": 0,
+   "twice": false,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "śēmamē vēṇḍi ttī vinai perukki",
+     "ta": "சேமமே வேண்டித் தீ வினை பெருக்கித்"
+    },
+    {
+     "iast": "terivaimār uruvamē maruvi",
+     "ta": "தெரிவைமார் உருவமே மருவி"
+    },
+    {
+     "iast": "ūmanār kaṇḍa kanavilum pazudāy",
+     "ta": "ஊமனார் கண்ட கனவிலும் பழுதாய்"
+    },
+    {
+     "iast": "ozindana kazinda annāḻgaḻ",
+     "ta": "ஒழிந்தன கழிந்த அந்நாள்கள்"
+    },
+    {
+     "iast": "kāmanār tādai nammuḍai aḍigaḻ",
+     "ta": "காமனார் தாதை நம்முடை அடிகள்"
+    },
+    {
+     "iast": "tam aḍaindār manattiruppār",
+     "ta": "தம் அடைந்தார் மனத்திருப்பார்"
+    },
+    {
+     "iast": "nāmam nān uyya nān kaṇḍu koṇḍēn",
+     "ta": "நாமம் நான் உய்ய நான் கண்டு கொண்டேன்"
+    },
+    {
+     "iast": "nārāyaṇā ennum nāmam",
+     "ta": "நாராயணா என்னும் நாமம்"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-1-3/",
+   "acharya_idx": 950
+  },
+  {
+   "n": "1.1.4",
+   "part": 0,
+   "twice": false,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "venṟiyē vēṇḍi vīz poruṭkiraṅgi",
+     "ta": "வென்றியே வேண்டி வீழ் பொருட்கிரங்கி"
+    },
+    {
+     "iast": "vēṟkaṇār kalaviyē karudi",
+     "ta": "வேற்கணார் கலவியே கருதி"
+    },
+    {
+     "iast": "ninṟavā nillā neñjinai uḍaiyēn",
+     "ta": "நின்றவா நில்லா நெஞ்சினை உடையேன்"
+    },
+    {
+     "iast": "en śeygēn neḍu viśumbaṇavum",
+     "ta": "என் செய்கேன் நெடு விசும்பணவும்"
+    },
+    {
+     "iast": "panṟiyāy anṟu pāragam kīṇḍa",
+     "ta": "பன்றியாய் அன்று பாரகம் கீண்ட"
+    },
+    {
+     "iast": "pāziyān āziyān aruḻē",
+     "ta": "பாழியான் ஆழியான் அருளே"
+    },
+    {
+     "iast": "nanṟu nān uyya nān kaṇḍu koṇḍēn",
+     "ta": "நன்று நான் உய்ய நான் கண்டு கொண்டேன்"
+    },
+    {
+     "iast": "nārāyaṇā ennum nāmam",
+     "ta": "நாராயணா என்னும் நாமம்"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-1-4/",
+   "acharya_idx": 951
+  },
+  {
+   "n": "1.1.5",
+   "part": 0,
+   "twice": false,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "kaḻvanēn ānēn paḍiṟu śeydiruppēn",
+     "ta": "கள்வனேன் ஆனேன் படிறு செய்திருப்பேன்"
+    },
+    {
+     "iast": "kaṇḍavā tiri tandēn ēlum",
+     "ta": "கண்டவா திரி தந்தேன் ஏலும்"
+    },
+    {
+     "iast": "teḻḻiyēn ānēn śel kadikkamaindēn",
+     "ta": "தெள்ளியேன் ஆனேன் செல் கதிக்கமைந்தேன்"
+    },
+    {
+     "iast": "śikkena ttiruvaruḻ peṭrēn",
+     "ta": "சிக்கெனத் திருவருள் பெற்றேன்"
+    },
+    {
+     "iast": "uḻ elām urugi kkural tazuttozindēn",
+     "ta": "உள் எலாம் உருகிக் குரல் தழுத்தொழிந்தேன்"
+    },
+    {
+     "iast": "uḍambelām kaṇṇa nīr śōra",
+     "ta": "உடம்பெலாம் கண்ண நீர் சோர"
+    },
+    {
+     "iast": "naḻ iruḻ aḻavum pagalum nān azaippan",
+     "ta": "நள் இருள் அளவும் பகலும் நான் அழைப்பன்"
+    },
+    {
+     "iast": "nārāyaṇā ennum nāmam",
+     "ta": "நாராயணா என்னும் நாமம்"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-1-5/",
+   "acharya_idx": 952
+  },
+  {
+   "n": "1.1.6",
+   "part": 0,
+   "twice": true,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "em pirān endai ennuḍai ccuṭram",
+     "ta": "எம் பிரான் எந்தை என்னுடைச் சுற்றம்"
+    },
+    {
+     "iast": "enakkaraśennuḍai vāṇāḻ",
+     "ta": "எனக்கரசென்னுடை வாணாள்"
+    },
+    {
+     "iast": "ambināl arakkar verukkoḻa nerukki",
+     "ta": "அம்பினால் அரக்கர் வெருக்கொள நெருக்கி"
+    },
+    {
+     "iast": "avar uyir śegutta em aṇṇal",
+     "ta": "அவர் உயிர் செகுத்த எம் அண்ணல்"
+    },
+    {
+     "iast": "vambulām śōlai mā madiḻ",
+     "ta": "வம்புலாம் சோலை மா மதிள்"
+    },
+    {
+     "iast": "tañjai mā maṇi kkōyilē vaṇaṅgi",
+     "ta": "தஞ்சை மா மணிக் கோயிலே வணங்கி"
+    },
+    {
+     "iast": "nambigāḻ ! uyya nān kaṇḍu koṇḍēn",
+     "ta": "நம்பிகாள் உய்ய நான் கண்டு கொண்டேன்"
+    },
+    {
+     "iast": "nārāyaṇā ennum nāmam",
+     "ta": "நாராயணா என்னும் நாமம்"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-1-6/",
+   "acharya_idx": 953
+  },
+  {
+   "n": "1.1.7",
+   "part": 0,
+   "twice": false,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "iṟpiṟappaṟiyīr ivar avar ennīr",
+     "ta": "இற்பிறப்பறியீர் இவர் அவர் என்னீர்"
+    },
+    {
+     "iast": "innadōr tanmai enṟuṇarīr",
+     "ta": "இன்னதோர் தன்மை என்றுணரீர்"
+    },
+    {
+     "iast": "kaṟpagam pulavar kaḻaigaṇ enṟulagil",
+     "ta": "கற்பகம் புலவர் களைகண் என்றுலகில்"
+    },
+    {
+     "iast": "kaṇḍavā toṇḍarai ppāḍum",
+     "ta": "கண்டவா தொண்டரைப் பாடும்"
+    },
+    {
+     "iast": "śoṟporuḻ āḻīr śollugēn vammin",
+     "ta": "சொற்பொருள் ஆளீர் சொல்லுகேன் வம்மின்"
+    },
+    {
+     "iast": "śūz punal kuḍandaiyē tozumin",
+     "ta": "சூழ் புனல் குடந்தையே தொழுமின்"
+    },
+    {
+     "iast": "naṟporuḻ kāṇmin pāḍi nīr uymin",
+     "ta": "நற்பொருள் காண்மின் பாடி நீர் உய்மின்"
+    },
+    {
+     "iast": "nārāyaṇā ennum nāmam",
+     "ta": "நாராயணா என்னும் நாமம்"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-1-7/",
+   "acharya_idx": 954
+  },
+  {
+   "n": "1.1.8",
+   "part": 0,
+   "twice": false,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "kaṭrilēn kalaigaḻ aim pulan karudum",
+     "ta": "கற்றிலேன் கலைகள் ஐம் புலன் கருதும்"
+    },
+    {
+     "iast": "karuttuḻē tiruttinēn manattai",
+     "ta": "கருத்துளே திருத்தினேன் மனத்தை"
+    },
+    {
+     "iast": "peṭrilēn adanāl pēdaiyēn nanmai",
+     "ta": "பெற்றிலேன் அதனால் பேதையேன் நன்மை"
+    },
+    {
+     "iast": "peru nilattār uyirkkellām",
+     "ta": "பெரு நிலத்தார் உயிர்க்கெல்லாம்"
+    },
+    {
+     "iast": "śeṭramē vēṇḍi ttiri taruvēn tavirndēn",
+     "ta": "செற்றமே வேண்டித் திரி தருவேன் தவிர்ந்தேன்"
+    },
+    {
+     "iast": "śel kadikkuyyum āṟeṇṇi",
+     "ta": "செல் கதிக்குய்யும் ஆறெண்ணி"
+    },
+    {
+     "iast": "naṭruṇai āga ppaṭrinēn aḍiyēn",
+     "ta": "நற்றுணை ஆகப் பற்றினேன் அடியேன்"
+    },
+    {
+     "iast": "nārāyaṇā ennum nāmam",
+     "ta": "நாராயணா என்னும் நாமம்"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-1-8/",
+   "acharya_idx": 955
+  },
+  {
+   "n": "1.1.9",
+   "part": 0,
+   "twice": true,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "kulam tarum śelvam tandiḍum",
+     "ta": "குலம் தரும் செல்வம் தந்திடும்"
+    },
+    {
+     "iast": "aḍiyār paḍu tuyar āyina ellām",
+     "ta": "அடியார் படு துயர் ஆயின எல்லாம்"
+    },
+    {
+     "iast": "nilam taram śeyyum nīḻ viśumbaruḻum",
+     "ta": "நிலம் தரம் செய்யும் நீள் விசும்பருளும்"
+    },
+    {
+     "iast": "aruḻoḍu peru nilam aḻikkum",
+     "ta": "அருளொடு பெரு நிலம் அளிக்கும்"
+    },
+    {
+     "iast": "valam tarum maṭrum tandiḍum",
+     "ta": "வலம் தரும் மற்றும் தந்திடும்"
+    },
+    {
+     "iast": "peṭra tāyinum āyina śeyyum",
+     "ta": "பெற்ற தாயினும் ஆயின செய்யும்"
+    },
+    {
+     "iast": "nalam tarum śollai nān kaṇḍu koṇḍēn",
+     "ta": "நலம் தரும் சொல்லை நான் கண்டு கொண்டேன்"
+    },
+    {
+     "iast": "nārāyaṇā ennum nāmam",
+     "ta": "நாராயணா என்னும் நாமம்"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-1-9/",
+   "acharya_idx": 956
+  },
+  {
+   "n": "1.1.10",
+   "part": 0,
+   "twice": true,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "mañjulām śōlai vaṇḍaṟai mānīr",
+     "ta": "மஞ்சுலாம் சோலை வண்டறை மாநீர்"
+    },
+    {
+     "iast": "maṅgaiyār vāḻ kaliganṟi",
+     "ta": "மங்கையார் வாள் கலிகன்றி"
+    },
+    {
+     "iast": "śem śolāl eḍutta teyva nan mālai",
+     "ta": "செம் சொலால் எடுத்த தெய்வ நன் மாலை"
+    },
+    {
+     "iast": "ivai koṇḍu śikkena ttoṇḍīr !",
+     "ta": "இவை கொண்டு சிக்கெனத் தொண்டீர்"
+    },
+    {
+     "iast": "tuñjum pōdazaimin tuyar varil ninaimin",
+     "ta": "துஞ்சும் போதழைமின் துயர் வரில் நினைமின்"
+    },
+    {
+     "iast": "tuyar ilīr śollilum nanṟām",
+     "ta": "துயர் இலீர் சொல்லிலும் நன்றாம்"
+    },
+    {
+     "iast": "nañju tān kaṇḍīr nammuḍai vinaikku",
+     "ta": "நஞ்சு தான் கண்டீர் நம்முடை வினைக்கு"
+    },
+    {
+     "iast": "nārāyaṇā ennum nāmam",
+     "ta": "நாராயணா என்னும் நாமம்"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-1-10/",
+   "acharya_idx": 957
+  },
+  {
+   "n": "1.2.1",
+   "part": 1,
+   "twice": true,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "vāli mā valattoruvanaduḍal keḍa",
+     "ta": "வாலி மா வலத்தொருவனதுடல் கெட"
+    },
+    {
+     "iast": "vari śilai vaḻaivittu",
+     "ta": "வரி சிலை வளைவித்து"
+    },
+    {
+     "iast": "anṟu ēlam nāṟu taṇ taḍam pozil iḍam peṟa",
+     "ta": "அன்று ஏலம் நாறு தண் தடம் பொழில் இடம் பெற"
+    },
+    {
+     "iast": "irunda nal imayattuḻ",
+     "ta": "இருந்த நல் இமயத்துள்"
+    },
+    {
+     "iast": "āli mā mugil adir tara aru varai",
+     "ta": "ஆலி மா முகில் அதிர் தர அரு வரை"
+    },
+    {
+     "iast": "agaḍuṟa mugaḍēṟi",
+     "ta": "அகடுற முகடேறி"
+    },
+    {
+     "iast": "pīli mā mayil naḍam śeyum taḍam śunai",
+     "ta": "பீலி மா மயில் நடம் செயும் தடம் சுனைப்"
+    },
+    {
+     "iast": "pirudi śenṟaḍai neñjē",
+     "ta": "பிருதி சென்றடை நெஞ்சே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-2-1/",
+   "acharya_idx": 958
+  },
+  {
+   "n": "1.2.2",
+   "part": 1,
+   "twice": false,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "kalaṅga mā kkaḍal ari kulam paṇi śeyya",
+     "ta": "கலங்க மாக் கடல் அரி குலம் பணி செய்ய"
+    },
+    {
+     "iast": "aru varai aṇai kaṭṭi",
+     "ta": "அரு வரை அணை கட்டி"
+    },
+    {
+     "iast": "ilaṅgai mā nagar poḍi śeyda aḍigaḻ tām",
+     "ta": "இலங்கை மா நகர் பொடி செய்த அடிகள் தாம்"
+    },
+    {
+     "iast": "irunda nal imayattu",
+     "ta": "இருந்த நல் இமயத்து"
+    },
+    {
+     "iast": "vilaṅgal pōlvana viṟal irum śinattana",
+     "ta": "விலங்கல் போல்வன விறல் இரும் சினத்தன"
+    },
+    {
+     "iast": "vēzaṅgaḻ tuyar kūra",
+     "ta": "வேழங்கள் துயர் கூர"
+    },
+    {
+     "iast": "pilam koḻ vāḻ eyiṭrari avai tiridaru",
+     "ta": "பிலம் கொள் வாள் எயிற்றரி அவை திரிதரு"
+    },
+    {
+     "iast": "pirudi śenṟaḍai neñjē",
+     "ta": "பிருதி சென்றடை நெஞ்சே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2021/01/periya-thirumozhi-1-2-2/",
+   "acharya_idx": 959
+  },
+  {
+   "n": "1.2.3",
+   "part": 1,
+   "twice": false,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "tuḍi koḻ nuṇ iḍai ccuri kuzal",
+     "ta": "துடி கொள் நுண் இடைச் சுரி குழல்"
+    },
+    {
+     "iast": "tuḻaṅgeyiṭriḻam koḍi tiṟattu",
+     "ta": "துளங்கெயிற்றிளம் கொடி திறத்து"
+    },
+    {
+     "iast": "āyar iḍi koḻ vem kural inaviḍai aḍarttavan",
+     "ta": "ஆயர் இடி கொள் வெம் குரல் இனவிடை அடர்த்தவன்"
+    },
+    {
+     "iast": "irunda nal imayattu",
+     "ta": "இருந்த நல் இமயத்து"
+    },
+    {
+     "iast": "kaḍi koḻ vēṅgaiyin naṟu malar amaḻiyin",
+     "ta": "கடி கொள் வேங்கையின் நறு மலர் அமளியின்"
+    },
+    {
+     "iast": "maṇi aṟai miśai vēzam",
+     "ta": "மணி அறை மிசை வேழம்"
+    },
+    {
+     "iast": "piḍiyinōḍu vaṇḍiśai śola ttuyil koḻum",
+     "ta": "பிடியினோடு வண்டிசை சொலத் துயில் கொளும்"
+    },
+    {
+     "iast": "pirudi śenṟaḍai neñjē",
+     "ta": "பிருதி சென்றடை நெஞ்சே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2021/01/periya-thirumozhi-1-2-3/",
+   "acharya_idx": 960
+  },
+  {
+   "n": "1.2.4",
+   "part": 1,
+   "twice": false,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "maṟam koḻ āḻ ari uru ena veruvara",
+     "ta": "மறம் கொள் ஆள் அரி உரு என வெருவர"
+    },
+    {
+     "iast": "oruvanadagal mārvam tiṟandu",
+     "ta": "ஒருவனதகல் மார்வம் திறந்து"
+    },
+    {
+     "iast": "vānavar maṇi muḍi paṇidara",
+     "ta": "வானவர் மணி முடி பணிதர"
+    },
+    {
+     "iast": "irunda nal imayattuḻ",
+     "ta": "இருந்த நல் இமயத்துள்"
+    },
+    {
+     "iast": "iṟaṅgi ēnaṅgaḻ vaḻai maruppiḍandiḍa",
+     "ta": "இறங்கி ஏனங்கள் வளை மருப்பிடந்திடக்"
+    },
+    {
+     "iast": "kiḍandarugeri vīśum",
+     "ta": "கிடந்தருகெரி வீசும்"
+    },
+    {
+     "iast": "piṟaṅgu mā maṇi aruviyoḍizidaru",
+     "ta": "பிறங்கு மா மணி அருவியொடிழிதரு"
+    },
+    {
+     "iast": "pirudi śenṟaḍai neñjē",
+     "ta": "பிருதி சென்றடை நெஞ்சே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2021/01/periya-thirumozhi-1-2-4/",
+   "acharya_idx": 961
+  },
+  {
+   "n": "1.2.5",
+   "part": 1,
+   "twice": false,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "karai śey mā kkaḍal kiḍandavan",
+     "ta": "கரை செய் மாக் கடல் கிடந்தவன்"
+    },
+    {
+     "iast": "kanai kazal amarargaḻ tozudētta",
+     "ta": "கனை கழல் அமரர்கள் தொழுதேத்த"
+    },
+    {
+     "iast": "arai śey mēgalai alarmagaḻ avaḻoḍum",
+     "ta": "அரை செய் மேகலை அலர்மகள் அவளொடும்"
+    },
+    {
+     "iast": "amarnda nal imayattu",
+     "ta": "அமர்ந்த நல் இமயத்து"
+    },
+    {
+     "iast": "varai śey mā kkaḻiṟiḻa vedir vaḻar muḻai",
+     "ta": "வரை செய் மாக் களிறிள வெதிர் வளர் முளை"
+    },
+    {
+     "iast": "aḻai migu tēn tōyttu",
+     "ta": "அளை மிகு தேன் தோய்த்து"
+    },
+    {
+     "iast": "piraśa vāri tan iḻam piḍikkaruḻ śeyum",
+     "ta": "பிரச வாரி தன் இளம் பிடிக்கருள் செயும்"
+    },
+    {
+     "iast": "pirudi śenṟaḍai neñjē",
+     "ta": "பிருதி சென்றடை நெஞ்சே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2021/01/periya-thirumozhi-1-2-5/",
+   "acharya_idx": 962
+  },
+  {
+   "n": "1.2.6",
+   "part": 1,
+   "twice": false,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "paṇaṅgaḻ āyiram uḍaiya nal aravaṇai",
+     "ta": "பணங்கள் ஆயிரம் உடைய நல் அரவணைப்"
+    },
+    {
+     "iast": "paḻḻi koḻ paramā enṟu",
+     "ta": "பள்ளி கொள் பரமா என்று"
+    },
+    {
+     "iast": "iṇaṅgi vānavar maṇi muḍi paṇidara",
+     "ta": "இணங்கி வானவர் மணி முடி பணிதர"
+    },
+    {
+     "iast": "irunda nal imayattu",
+     "ta": "இருந்த நல் இமயத்து"
+    },
+    {
+     "iast": "maṇam koḻ mādavi neḍum koḍi viśumbuṟa",
+     "ta": "மணம் கொள் மாதவி நெடும் கொடி விசும்புற"
+    },
+    {
+     "iast": "nimirndavai mugil paṭri",
+     "ta": "நிமிர்ந்தவை முகில் பற்றி"
+    },
+    {
+     "iast": "piṇaṅgu pūm pozil nuzaindu vaṇḍiśai śolum",
+     "ta": "பிணங்கு பூம் பொழில் நுழைந்து வண்டிசை சொலும்"
+    },
+    {
+     "iast": "pirudi śenṟaḍai neñjē",
+     "ta": "பிருதி சென்றடை நெஞ்சே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2021/02/periya-thirumozhi-1-2-6/",
+   "acharya_idx": 963,
+   "notes": [
+    "prapatti.com breaks the line after \"…alaravanai\", acharya.org does not",
+    "acharya.org breaks after \"…aipallikol\", prapatti.com does not"
+   ]
+  },
+  {
+   "n": "1.2.7",
+   "part": 1,
+   "twice": false,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "kār koḻ vēṅgaigaḻ kanavarai tazuviya",
+     "ta": "கார் கொள் வேங்கைகள் கனவரை தழுவிய"
+    },
+    {
+     "iast": "kaṟi vaḻar koḍi tunni",
+     "ta": "கறி வளர் கொடி துன்னிப்"
+    },
+    {
+     "iast": "pōr koḻ vēṅgaigaḻ punavarai tazuviya",
+     "ta": "போர் கொள் வேங்கைகள் புனவரை தழுவிய"
+    },
+    {
+     "iast": "pūm pozil imayattuḻ",
+     "ta": "பூம் பொழில் இமயத்துள்"
+    },
+    {
+     "iast": "ēr koḻ pūñjunai ttaḍam paḍindu",
+     "ta": "ஏர் கொள் பூஞ்சுனைத் தடம் படிந்து"
+    },
+    {
+     "iast": "ina malar eṭṭum iṭṭimaiyōrgaḻ",
+     "ta": "இன மலர் எட்டும் இட்டிமையோர்கள்"
+    },
+    {
+     "iast": "pērgaḻ āyiram paravi ninṟaḍi tozum",
+     "ta": "பேர்கள் ஆயிரம் பரவி நின்றடி தொழும்"
+    },
+    {
+     "iast": "pirudi śenṟaḍai neñjē",
+     "ta": "பிருதி சென்றடை நெஞ்சே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2021/02/periya-thirumozhi-1-2-7/",
+   "acharya_idx": 964
+  },
+  {
+   "n": "1.2.8",
+   "part": 1,
+   "twice": false,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "iravu kūrndiruḻ perugiya varai muzai",
+     "ta": "இரவு கூர்ந்திருள் பெருகிய வரை முழை"
+    },
+    {
+     "iast": "irum paśi adu kūra",
+     "ta": "இரும் பசி அது கூர"
+    },
+    {
+     "iast": "aravam āvikkum agan pozil tazuviya",
+     "ta": "அரவம் ஆவிக்கும் அகன் பொழில் தழுவிய"
+    },
+    {
+     "iast": "aru varai imayattu",
+     "ta": "அரு வரை இமயத்து"
+    },
+    {
+     "iast": "paraman ādi em pani mugil vaṇṇan enṟu",
+     "ta": "பரமன் ஆதி எம் பனி முகில் வண்ணன் என்று"
+    },
+    {
+     "iast": "eṇṇi ninṟimaiyōrgaḻ",
+     "ta": "எண்ணி நின்றிமையோர்கள்"
+    },
+    {
+     "iast": "piramanōḍu śenṟaḍi tozum perum tagai",
+     "ta": "பிரமனோடு சென்றடி தொழும் பெரும் தகைப்"
+    },
+    {
+     "iast": "pirudi śenṟaḍai neñjē",
+     "ta": "பிருதி சென்றடை நெஞ்சே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2021/02/periya-thirumozhi-1-2-8/",
+   "acharya_idx": 965
+  },
+  {
+   "n": "1.2.9",
+   "part": 1,
+   "twice": false,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "ōdi āyira nāmaṅgaḻ uṇarndavarkku",
+     "ta": "ஓதி ஆயிர நாமங்கள் உணர்ந்தவர்க்கு"
+    },
+    {
+     "iast": "uṟu tuyar aḍaiyāmal",
+     "ta": "உறு துயர் அடையாமல்"
+    },
+    {
+     "iast": "ēdam inṟi ninṟaruḻum nam perum tagai",
+     "ta": "ஏதம் இன்றி நின்றருளும் நம் பெரும் தகை"
+    },
+    {
+     "iast": "irunda nal imayattu",
+     "ta": "இருந்த நல் இமயத்து"
+    },
+    {
+     "iast": "tādu malgiya piṇḍi viṇḍalarginṟa",
+     "ta": "தாது மல்கிய பிண்டி விண்டலர்கின்ற"
+    },
+    {
+     "iast": "tazal purai ezil nōkki",
+     "ta": "தழல் புரை எழில் நோக்கி"
+    },
+    {
+     "iast": "pēdai vaṇḍugaḻ eri ena veruvaru",
+     "ta": "பேதை வண்டுகள் எரி என வெருவரு"
+    },
+    {
+     "iast": "pirudi śenṟaḍai neñjē",
+     "ta": "பிருதி சென்றடை நெஞ்சே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2021/02/periya-thirumozhi-1-2-9-odhi-ayira/",
+   "acharya_idx": 966
+  },
+  {
+   "n": "1.2.10",
+   "part": 1,
+   "twice": true,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "kariya mā mugil paḍalaṅgaḻ kiḍandu",
+     "ta": "கரிய மா முகில் படலங்கள் கிடந்து"
+    },
+    {
+     "iast": "avai muzaṅgiḍa",
+     "ta": "அவை முழங்கிட"
+    },
+    {
+     "iast": "kaḻiṟenṟu periya māśuṇam varai ena ppeyar taru",
+     "ta": "களிறென்று பெரிய மாசுணம் வரை எனப் பெயர் தரு"
+    },
+    {
+     "iast": "pirudi em perumānai",
+     "ta": "பிருதி எம் பெருமானை"
+    },
+    {
+     "iast": "vari koḻ vaṇḍaṟai paim pozil maṅgaiyar",
+     "ta": "வரி கொள் வண்டறை பைம் பொழில் மங்கையர்"
+    },
+    {
+     "iast": "kaliyanadoli mālai",
+     "ta": "கலியனதொலி மாலை"
+    },
+    {
+     "iast": "ariya in iśai pāḍum nal aḍiyavarkku",
+     "ta": "அரிய இன் இசை பாடும் நல் அடியவர்க்கு"
+    },
+    {
+     "iast": "aru vinai aḍaiyāvē",
+     "ta": "அரு வினை அடையாவே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2021/02/periya-thirumozhi-1-2-10/",
+   "acharya_idx": 967
+  }
+ ]
+}

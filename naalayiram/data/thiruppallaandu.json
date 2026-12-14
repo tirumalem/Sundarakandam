@@ -1,0 +1,505 @@
+{
+ "work": "thiruppallaandu",
+ "en": "Thiruppallaandu",
+ "kn": "ತಿರುಪ್ಪಲ್ಲಾಂಡು",
+ "ta": "திருப்பல்லாண்டு",
+ "by": "Periyaazhvaar",
+ "by_kn": "ಪೆರಿಯಾಳ್ವಾರ್",
+ "aayiram": 1,
+ "page": "thiruppallaandu.html",
+ "file": "Thiruppallaandu",
+ "number": "last",
+ "parts": [
+  {
+   "roman": "https://www.prapatti.com/slokas/english/naalaayiram/periyaazvaar/tiruppallaandu.pdf",
+   "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/periyaazvaar/tiruppallaandu.pdf",
+   "acharya": "http://acharya.org/dp/v3/1/01-tpallan10/0001-tpal-en.pdf"
+  }
+ ],
+ "pasurams": [
+  {
+   "n": "1",
+   "part": 0,
+   "twice": true,
+   "half": 0,
+   "lines": [
+    {
+     "iast": "pallāṇḍu pallāṇḍu pallāyirattāṇḍu",
+     "ta": "பல்லாண்டு பல்லாண்டு பல்லாயிரத்தாண்டு"
+    },
+    {
+     "iast": "pala kōḍi nūṟāyiram",
+     "ta": "பல கோடி நூறாயிரம்"
+    },
+    {
+     "iast": "mallāṇḍa tiṇdōḻ maṇivaṇṇā !",
+     "ta": "மல்லாண்ட திண்தோள் மணிவண்ணா"
+    },
+    {
+     "iast": "un śēvaḍi śevvi tirukkāppu",
+     "ta": "உன் சேவடி செவ்வி திருக்காப்பு"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2015/06/thiruppallandu-1-pallandu/",
+   "acharya_idx": 1
+  },
+  {
+   "n": "2",
+   "part": 0,
+   "twice": true,
+   "half": 0,
+   "lines": [
+    {
+     "iast": "aḍiyōmōḍum ninnōḍum",
+     "ta": "அடியோமோடும் நின்னோடும்"
+    },
+    {
+     "iast": "pirivinṟi āyiram pallāṇḍu",
+     "ta": "பிரிவின்றி ஆயிரம் பல்லாண்டு"
+    },
+    {
+     "iast": "vaḍivāy nin vala mārbinil",
+     "ta": "வடிவாய் நின் வல மார்பினில்"
+    },
+    {
+     "iast": "vāzginṟa maṅgaiyum pallāṇḍu",
+     "ta": "வாழ்கின்ற மங்கையும் பல்லாண்டு"
+    },
+    {
+     "iast": "vaḍivār śōdi valattuṟaiyum",
+     "ta": "வடிவார் சோதி வலத்துறையும்"
+    },
+    {
+     "iast": "śuḍarāziyum pallāṇḍu",
+     "ta": "சுடராழியும் பல்லாண்டு"
+    },
+    {
+     "iast": "paḍai pōr pukku muzaṅgum",
+     "ta": "படை போர் புக்கு முழங்கும்"
+    },
+    {
+     "iast": "appāñcaśanniyamum pallāṇḍē",
+     "ta": "அப்பாஞ்சசன்னியமும் பல்லாண்டே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2015/06/thiruppallandu-2-adiyomodum/",
+   "acharya_idx": 2
+  },
+  {
+   "n": "3",
+   "part": 0,
+   "twice": false,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "vāzāṭ paṭṭu ninṟīr uḻḻīrēl",
+     "ta": "வாழாட் பட்டு நின்றீர் உள்ளீரேல்"
+    },
+    {
+     "iast": "vandu maṇṇum maṇamum koṇmin",
+     "ta": "வந்து மண்ணும் மணமும் கொண்மின்"
+    },
+    {
+     "iast": "kūzāṭ paṭṭu ninṟīrgaḻai",
+     "ta": "கூழாட் பட்டு நின்றீர்களை"
+    },
+    {
+     "iast": "eṅgaḻ kuzuvinil pugudaloṭṭōm",
+     "ta": "எங்கள் குழுவினில் புகுதலொட்டோம்"
+    },
+    {
+     "iast": "ēzāṭ kālum pazippilōm nāṅgaḻ",
+     "ta": "ஏழாட் காலும் பழிப்பிலோம் நாங்கள்"
+    },
+    {
+     "iast": "irākkadar vāz",
+     "ta": "இராக்கதர் வாழ்"
+    },
+    {
+     "iast": "ilaṅgai pāzāḻāga ppaḍai porudānukku",
+     "ta": "இலங்கை பாழாளாகப் படை பொருதானுக்குப்"
+    },
+    {
+     "iast": "pallāṇḍu kūṟudumē",
+     "ta": "பல்லாண்டு கூறுதுமே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2015/06/thiruppallandu-3-vazhatpattu/",
+   "acharya_idx": 3
+  },
+  {
+   "n": "4",
+   "part": 0,
+   "twice": false,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "ēḍu nilattil iḍuvadan munnam vandu",
+     "ta": "ஏடு நிலத்தில் இடுவதன் முன்னம் வந்து"
+    },
+    {
+     "iast": "eṅgaḻ kuzām pugundu",
+     "ta": "எங்கள் குழாம் புகுந்து"
+    },
+    {
+     "iast": "kūḍu manam uḍaiyīrgaḻ varambozi",
+     "ta": "கூடு மனம் உடையீர்கள் வரம்பொழி"
+    },
+    {
+     "iast": "vandollai kkūḍuminō",
+     "ta": "வந்தொல்லைக் கூடுமினோ"
+    },
+    {
+     "iast": "nāḍu nagaramum nangaṟiya",
+     "ta": "நாடு நகரமும் நன்கறிய"
+    },
+    {
+     "iast": "namō nārāyaṇāyavenṟu",
+     "ta": "நமோ நாராயணாயவென்று"
+    },
+    {
+     "iast": "pāḍu manam uḍai ppattar uḻḻīr !",
+     "ta": "பாடு மனம் உடைப் பத்தர் உள்ளீர்"
+    },
+    {
+     "iast": "vandu pallāṇḍu kūṟuminē",
+     "ta": "வந்து பல்லாண்டு கூறுமினே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2015/06/thiruppallandu-4-edunilam/",
+   "acharya_idx": 4
+  },
+  {
+   "n": "5",
+   "part": 0,
+   "twice": false,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "aṇḍakkulattukkadibadi āgi",
+     "ta": "அண்டக்குலத்துக்கதிபதி ஆகி"
+    },
+    {
+     "iast": "aśurar irākkadarai",
+     "ta": "அசுரர் இராக்கதரை"
+    },
+    {
+     "iast": "iṇḍai kkulattai eḍuttu kkaḻainda",
+     "ta": "இண்டைக் குலத்தை எடுத்துக் களைந்த"
+    },
+    {
+     "iast": "iruḍīgēśan tanakku",
+     "ta": "இருடீகேசன் தனக்கு"
+    },
+    {
+     "iast": "toṇḍa kkulattil uḻḻīr ! vandaḍi tozudu",
+     "ta": "தொண்டக் குலத்தில் உள்ளீர் வந்தடி தொழுது"
+    },
+    {
+     "iast": "āyira nāmam śolli",
+     "ta": "ஆயிர நாமம் சொல்லி"
+    },
+    {
+     "iast": "paṇḍai kkulattai ttavirndu",
+     "ta": "பண்டைக் குலத்தைத் தவிர்ந்து"
+    },
+    {
+     "iast": "pallāṇḍu pallāyirattāṇḍenminē",
+     "ta": "பல்லாண்டு பல்லாயிரத்தாண்டென்மினே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2015/06/thiruppallandu-5-andakkulam/",
+   "acharya_idx": 5
+  },
+  {
+   "n": "6",
+   "part": 0,
+   "twice": false,
+   "half": 3,
+   "lines": [
+    {
+     "iast": "endai tandai tandai tandai tam mūttappan",
+     "ta": "எந்தை தந்தை தந்தை தந்தை தம் மூத்தப்பன்"
+    },
+    {
+     "iast": "ēz paḍi kāl toḍaṅgi",
+     "ta": "ஏழ் படி கால் தொடங்கி"
+    },
+    {
+     "iast": "vandu vazivazi āṭceyginṟōm",
+     "ta": "வந்து வழிவழி ஆட்செய்கின்றோம்"
+    },
+    {
+     "iast": "tiruvōṇa ttiruvizavil andiyam pōdil ari uruvāgi",
+     "ta": "திருவோணத் திருவிழவில் அந்தியம் போதில் அரி உருவாகி"
+    },
+    {
+     "iast": "ariyai azittavanai",
+     "ta": "அரியை அழித்தவனை"
+    },
+    {
+     "iast": "pandanai tīra ppallāṇḍu",
+     "ta": "பந்தனை தீரப் பல்லாண்டு"
+    },
+    {
+     "iast": "pallāyirattāṇḍenṟu pāḍudumē",
+     "ta": "பல்லாயிரத்தாண்டென்று பாடுதுமே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2015/10/thiruppallandu-6-enthai-thanthai/",
+   "acharya_idx": 6
+  },
+  {
+   "n": "7",
+   "part": 0,
+   "twice": false,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "tīyiṟ poliginṟa śeñjuḍar āzi",
+     "ta": "தீயிற் பொலிகின்ற செஞ்சுடர் ஆழி"
+    },
+    {
+     "iast": "tigaz tiruccakkarattin",
+     "ta": "திகழ் திருச்சக்கரத்தின்"
+    },
+    {
+     "iast": "kōyiṟpoṟiyālē oṭruṇḍu ninṟu",
+     "ta": "கோயிற்பொறியாலே ஒற்றுண்டு நின்று"
+    },
+    {
+     "iast": "kuḍikuḍi āṭceyginṟōm",
+     "ta": "குடிகுடி ஆட்செய்கின்றோம்"
+    },
+    {
+     "iast": "māya pporupaḍai vāṇanai",
+     "ta": "மாயப் பொருபடை வாணனை"
+    },
+    {
+     "iast": "āyiran tōḻum pozi kurudi pāya",
+     "ta": "ஆயிரந் தோளும் பொழி குருதி பாய"
+    },
+    {
+     "iast": "śuzaṭriya āzi vallānukku",
+     "ta": "சுழற்றிய ஆழி வல்லானுக்குப்"
+    },
+    {
+     "iast": "pallāṇḍu kūṟudumē",
+     "ta": "பல்லாண்டு கூறுதுமே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2015/11/thiruppallandu-7-thiyil-poliginra/",
+   "acharya_idx": 7
+  },
+  {
+   "n": "8",
+   "part": 0,
+   "twice": false,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "neyyiḍai nalladōr śōṟum",
+     "ta": "நெய்யிடை நல்லதோர் சோறும்"
+    },
+    {
+     "iast": "niyatamum attāṇi ccēvakamum",
+     "ta": "நியதமும் அத்தாணிச் சேவகமும்"
+    },
+    {
+     "iast": "kaiyaḍai kkāyum kazuttukku ppūṇoḍu",
+     "ta": "கையடைக் காயும் கழுத்துக்குப் பூணொடு"
+    },
+    {
+     "iast": "kādukku kkuṇḍalamum",
+     "ta": "காதுக்குக் குண்டலமும்"
+    },
+    {
+     "iast": "meyyiḍa nalladōr śāndamum tandu",
+     "ta": "மெய்யிட நல்லதோர் சாந்தமும் தந்து"
+    },
+    {
+     "iast": "ennai veḻḻuyir ākka valla",
+     "ta": "என்னை வெள்ளுயிர் ஆக்க வல்ல"
+    },
+    {
+     "iast": "paiyuḍai nāga ppagaikkoḍiyānukku",
+     "ta": "பையுடை நாகப் பகைக்கொடியானுக்குப்"
+    },
+    {
+     "iast": "pallāṇḍu kūṟuvanē",
+     "ta": "பல்லாண்டு கூறுவனே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2015/11/thiruppallandu-8-neyyidai-nallathor/",
+   "acharya_idx": 8
+  },
+  {
+   "n": "9",
+   "part": 0,
+   "twice": false,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "uḍuttu kkaḻainda nin pīdagavāḍai uḍuttu",
+     "ta": "உடுத்துக் களைந்த நின் பீதகவாடை உடுத்துக்"
+    },
+    {
+     "iast": "kalattaduṇḍu",
+     "ta": "கலத்ததுண்டு"
+    },
+    {
+     "iast": "toḍutta tuzāymalar śūḍi kkaḻaindana",
+     "ta": "தொடுத்த துழாய்மலர் சூடிக் களைந்தன"
+    },
+    {
+     "iast": "śūḍumittoṇḍargaḻōm",
+     "ta": "சூடுமித்தொண்டர்களோம்"
+    },
+    {
+     "iast": "viḍutta tiśai kkarumam tirutti",
+     "ta": "விடுத்த திசைக் கருமம் திருத்தித்"
+    },
+    {
+     "iast": "tiruvōṇa ttiruvizavil",
+     "ta": "திருவோணத் திருவிழவில்"
+    },
+    {
+     "iast": "paḍutta painnāgaṇai ppaḻḻikoṇḍānukku",
+     "ta": "படுத்த பைந்நாகணைப் பள்ளிகொண்டானுக்குப்"
+    },
+    {
+     "iast": "pallāṇḍu kūṟudumē",
+     "ta": "பல்லாண்டு கூறுதுமே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2015/11/thiruppallandu-9-uduththuk-kalaintha/",
+   "acharya_idx": 9
+  },
+  {
+   "n": "10",
+   "part": 0,
+   "twice": false,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "ennāḻ emberumān",
+     "ta": "எந்நாள் எம்பெருமான்"
+    },
+    {
+     "iast": "undanakkaḍiyōm enṟezuttuppaṭṭa annāḻē",
+     "ta": "உன்தனக்கடியோம் என்றெழுத்துப்பட்ட அந்நாளே"
+    },
+    {
+     "iast": "aḍiyōṅgaḻ aḍikkuḍil",
+     "ta": "அடியோங்கள் அடிக்குடில்"
+    },
+    {
+     "iast": "vīḍu peṭruyndadu kāṇ",
+     "ta": "வீடு பெற்றுய்ந்தது காண்"
+    },
+    {
+     "iast": "śennāḻ tōṭri",
+     "ta": "செந்நாள் தோற்றித்"
+    },
+    {
+     "iast": "tirumaduraiyuḻ śilaikunittu",
+     "ta": "திருமதுரையுள் சிலைகுனித்து"
+    },
+    {
+     "iast": "aindalaiya painnāga ttalai pāyndavanē !",
+     "ta": "ஐந்தலைய பைந்நாகத் தலை பாய்ந்தவனே"
+    },
+    {
+     "iast": "unnai ppallāṇḍu kūṟudumē",
+     "ta": "உன்னைப் பல்லாண்டு கூறுதுமே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2015/11/thiruppallandu-10-ennal-emperuman/",
+   "acharya_idx": 10
+  },
+  {
+   "n": "11",
+   "part": 0,
+   "twice": true,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "alvazakkonṟum illā",
+     "ta": "அல்வழக்கொன்றும் இல்லா"
+    },
+    {
+     "iast": "aṇi kōṭṭiyar kōn",
+     "ta": "அணி கோட்டியர் கோன்"
+    },
+    {
+     "iast": "abimāna tuṅgan śelvanaippōla",
+     "ta": "அபிமான துங்கன் செல்வனைப்போலத்"
+    },
+    {
+     "iast": "tirumālē ! nānum unakku ppazavaḍiyēn",
+     "ta": "திருமாலே நானும் உனக்குப் பழவடியேன்"
+    },
+    {
+     "iast": "nalvagaiyāl namō nārāyaṇāvenṟu",
+     "ta": "நல்வகையால் நமோ நாராயணாவென்று"
+    },
+    {
+     "iast": "nāmam pala paravi",
+     "ta": "நாமம் பல பரவி"
+    },
+    {
+     "iast": "palvagaiyālum pavittiranē !",
+     "ta": "பல்வகையாலும் பவித்திரனே"
+    },
+    {
+     "iast": "unnai ppallāṇḍu kūṟuvanē",
+     "ta": "உன்னைப் பல்லாண்டு கூறுவனே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2015/11/thiruppallandu-11-al-vazhakku/",
+   "acharya_idx": 11
+  },
+  {
+   "n": "12",
+   "part": 0,
+   "twice": true,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "pallāṇḍenṟu pavittiranai",
+     "ta": "பல்லாண்டென்று பவித்திரனைப்"
+    },
+    {
+     "iast": "paramēṭṭiyai",
+     "ta": "பரமேட்டியை"
+    },
+    {
+     "iast": "śārṅgam ennum villāṇḍān tannai",
+     "ta": "சார்ங்கம் என்னும் வில்லாண்டான் தன்னை"
+    },
+    {
+     "iast": "villiputtūr viṭṭuśittan virumbiya śol",
+     "ta": "வில்லிபுத்தூர் விட்டுசித்தன் விரும்பிய சொல்"
+    },
+    {
+     "iast": "nallāṇḍenṟu navinṟuraippār",
+     "ta": "நல்லாண்டென்று நவின்றுரைப்பார்"
+    },
+    {
+     "iast": "namō nārāyaṇāyavenṟu",
+     "ta": "நமோ நாராயணாயவென்று"
+    },
+    {
+     "iast": "pallāṇḍum paramātmanai",
+     "ta": "பல்லாண்டும் பரமாத்மனைச்"
+    },
+    {
+     "iast": "śūzndirundēttuvar pallāṇḍē",
+     "ta": "சூழ்ந்திருந்தேத்துவர் பல்லாண்டே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2015/11/thiruppallandu-12-pallandu-enru/",
+   "acharya_idx": 12
+  }
+ ]
+}

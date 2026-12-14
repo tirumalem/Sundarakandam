@@ -1,0 +1,83 @@
+{
+ "thiruppallaandu": {
+  "en": "Thiruppallaandu",
+  "kn": "ತಿರುಪ್ಪಲ್ಲಾಂಡು",
+  "ta": "திருப்பல்லாண்டு",
+  "by": "Periyaazhvaar",
+  "by_kn": "ಪೆರಿಯಾಳ್ವಾರ್",
+  "aayiram": 1,
+  "page": "thiruppallaandu.html",
+  "file": "Thiruppallaandu",
+  "number": "last",
+  "parts": [
+   {
+    "prapatti": "periyaazvaar/tiruppallaandu",
+    "acharya": "http://acharya.org/dp/v3/1/01-tpallan10/0001-tpal-en.pdf",
+    "acharya_idx": 1
+   }
+  ],
+  "koyil": {
+   "1": "https://divyaprabandham.koyil.org/index.php/2015/06/thiruppallandu-1-pallandu/",
+   "2": "https://divyaprabandham.koyil.org/index.php/2015/06/thiruppallandu-2-adiyomodum/",
+   "3": "https://divyaprabandham.koyil.org/index.php/2015/06/thiruppallandu-3-vazhatpattu/",
+   "4": "https://divyaprabandham.koyil.org/index.php/2015/06/thiruppallandu-4-edunilam/",
+   "5": "https://divyaprabandham.koyil.org/index.php/2015/06/thiruppallandu-5-andakkulam/",
+   "6": "https://divyaprabandham.koyil.org/index.php/2015/10/thiruppallandu-6-enthai-thanthai/",
+   "7": "https://divyaprabandham.koyil.org/index.php/2015/11/thiruppallandu-7-thiyil-poliginra/",
+   "8": "https://divyaprabandham.koyil.org/index.php/2015/11/thiruppallandu-8-neyyidai-nallathor/",
+   "9": "https://divyaprabandham.koyil.org/index.php/2015/11/thiruppallandu-9-uduththuk-kalaintha/",
+   "10": "https://divyaprabandham.koyil.org/index.php/2015/11/thiruppallandu-10-ennal-emperuman/",
+   "11": "https://divyaprabandham.koyil.org/index.php/2015/11/thiruppallandu-11-al-vazhakku/",
+   "12": "https://divyaprabandham.koyil.org/index.php/2015/11/thiruppallandu-12-pallandu-enru/"
+  }
+ },
+ "periya-thirumozhi": {
+  "en": "Periya Thirumozhi",
+  "kn": "ಪೆರಿಯ ತಿರುಮೊಳಿ",
+  "ta": "பெரிய திருமொழி",
+  "by": "Thirumangai Aazhvaar",
+  "by_kn": "ತಿರುಮಂಗೈ ಆಳ್ವಾರ್",
+  "aayiram": 2,
+  "page": "periya-thirumozhi.html",
+  "file": "Periya-Thirumozhi",
+  "number": "full",
+  "parts": [
+   {
+    "prapatti": "tirumangaiyaazvaar/vaadinen",
+    "title": "Vaadinen",
+    "title_kn": "ವಾಡಿನೇನ್",
+    "acharya": "http://acharya.org/dp/v3/2/01-perith20/0948-vv-en.pdf",
+    "acharya_idx": 948
+   },
+   {
+    "prapatti": "tirumangaiyaazvaar/vaalimaa",
+    "title": "Vaali maa valatthu",
+    "title_kn": "ವಾಲಿ ಮಾ ವಲತ್ತು",
+    "acharya": "http://acharya.org/dp/v3/2/01-perith20/0958-vm-en.pdf",
+    "acharya_idx": 958
+   }
+  ],
+  "koyil": {
+   "1.1.1": "https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-1-1/",
+   "1.1.2": "https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-1-2/",
+   "1.1.3": "https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-1-3/",
+   "1.1.4": "https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-1-4/",
+   "1.1.5": "https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-1-5/",
+   "1.1.6": "https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-1-6/",
+   "1.1.7": "https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-1-7/",
+   "1.1.8": "https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-1-8/",
+   "1.1.9": "https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-1-9/",
+   "1.1.10": "https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-1-10/",
+   "1.2.1": "https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-2-1/",
+   "1.2.2": "https://divyaprabandham.koyil.org/index.php/2021/01/periya-thirumozhi-1-2-2/",
+   "1.2.3": "https://divyaprabandham.koyil.org/index.php/2021/01/periya-thirumozhi-1-2-3/",
+   "1.2.4": "https://divyaprabandham.koyil.org/index.php/2021/01/periya-thirumozhi-1-2-4/",
+   "1.2.5": "https://divyaprabandham.koyil.org/index.php/2021/01/periya-thirumozhi-1-2-5/",
+   "1.2.6": "https://divyaprabandham.koyil.org/index.php/2021/02/periya-thirumozhi-1-2-6/",
+   "1.2.7": "https://divyaprabandham.koyil.org/index.php/2021/02/periya-thirumozhi-1-2-7/",
+   "1.2.8": "https://divyaprabandham.koyil.org/index.php/2021/02/periya-thirumozhi-1-2-8/",
+   "1.2.9": "https://divyaprabandham.koyil.org/index.php/2021/02/periya-thirumozhi-1-2-9-odhi-ayira/",
+   "1.2.10": "https://divyaprabandham.koyil.org/index.php/2021/02/periya-thirumozhi-1-2-10/"
+  }
+ }
+}

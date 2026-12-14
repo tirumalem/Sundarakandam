@@ -1,0 +1,152 @@
+"""Build the Naalaayiram pages (other than the Thiruppaavai sample) in the Thiruppaavai design.
+
+    python3 tools/naalayiram/build.py              all works in naalayiram/works.json that have data
+    python3 tools/naalayiram/build.py <work>
+
+Inputs
+  naalayiram/data/<work>.json       the text (from make_data.py): Roman lines as printed, Tamil lines
+  naalayiram/meanings/<work>.txt    the meanings, written by hand (format below)
+  tools/tiruppaavai/template.html   the page, shared with tiruppaavai.html
+
+Meanings file
+  @ 1                  a pāsuram (its number as on the page)
+  me: ...              verse meaning, English
+  mk: ...              verse meaning, Kannada
+  1: words = gloss = ಗ್ಲಾಸ್ ; words = gloss = ಗ್ಲಾಸ್     line 1, word by word
+  le: ...              line 1 meaning, English
+  lk: ...              line 1 meaning, Kannada
+  2: ...
+
+The word groups of a line, in order, must spell the printed line exactly (` !` left out).
+A "-" inside a word group marks where a long word is split for chanting.
+"""
+import json, os, re, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(os.path.dirname(HERE))
+sys.path.insert(0, HERE)
+sys.path.insert(0, os.path.join(ROOT, 'tools', 'tiruppaavai'))
+import conv
+import build_page
+
+plain = lambda h: re.sub(r'<[^>]+>', '', h)
+DOUBLE = conv.DOUBLE_JOIN
+
+
+def read_meanings(path):
+    M, cur = {}, None
+    for raw in open(path, encoding='utf-8'):
+        ln = raw.rstrip('\n')
+        if not ln.strip() or ln.startswith('#'):
+            continue
+        m = re.match(r'@ (\S+)$', ln)
+        if m:
+            cur = M.setdefault(m.group(1), {'lines': {}}); last = None; continue
+        k, _, v = ln.partition(':')
+        k, v = k.strip(), v.strip()
+        if k in ('me', 'mk'):
+            cur[k] = v
+        elif k.isdigit():
+            last = cur['lines'].setdefault(int(k), {})
+            last['w'] = [[x.strip() for x in g.split(' = ')] for g in v.split(' ; ')]
+            for g in last['w']:
+                assert len(g) == 3, (path, ln, g)
+        elif k in ('le', 'lk'):
+            last[k] = v
+        else:
+            raise ValueError(f'{path}: cannot read line: {ln}')
+    return M
+
+
+def marked(iast, groups, where):
+    """The printed line with the "-" split marks of the word groups put in."""
+    keys = ' '.join(groups)
+    bare = iast.replace(' !', '')
+    if keys.replace('-', '') != bare:
+        raise ValueError(f'{where}: word groups do not spell the line\n  line:   {bare}\n  groups: {keys.replace("-", "")}')
+    out, i, j = [], 0, 0
+    while i < len(iast):
+        if iast.startswith(' !', i):
+            out.append(' !'); i += 2; continue
+        while j < len(keys) and keys[j] == '-':
+            out.append('-'); j += 1
+        assert keys[j] == iast[i], (where, keys[j], iast[i])
+        out.append(iast[i]); i += 1; j += 1
+    return ''.join(out)
+
+
+def word_form(key):
+    k = key.replace('-', '')
+    if k[:2] in DOUBLE:
+        k = k[1:]
+    return plain(conv.en(k)), plain(conv.kn(k))
+
+
+def build(work):
+    data = json.load(open(os.path.join(ROOT, 'naalayiram', 'data', work + '.json'), encoding='utf-8'))
+    mpath = os.path.join(ROOT, 'naalayiram', 'meanings', work + '.txt')
+    M = read_meanings(mpath) if os.path.exists(mpath) else {}
+    missing, errors = [], []
+    P = []
+    for p in data['pasurams']:
+        mp = M.get(p['n'], {'lines': {}})
+        lines = []
+        for i, l in enumerate(p['lines'], 1):
+            ml = mp['lines'].get(i)
+            line = l['iast']
+            if ml:
+                try:
+                    line = marked(l['iast'], [g[0] for g in ml['w']], f'{work} {p["n"]} line {i}')
+                except ValueError as e:
+                    errors.append(str(e)); ml = None
+            row = {'kn': conv.kn(line), 'en': conv.en(line), 'iast': l['iast'], 'ta': l['ta']}
+            if ml:
+                row['w'] = [[*word_form(k), ge, gk] for k, ge, gk in ml['w']]
+                row['le'], row['lk'] = ml.get('le', ''), ml.get('lk', '')
+            else:
+                missing.append(f'{p["n"]}.{i}')
+            lines.append(row)
+        P.append({'n': p['n'], 'part': p['part'], 'twice': p['twice'], 'half': p['half'], 'lines': lines,
+                  'me': mp.get('me', ''), 'mk': mp.get('mk', ''), 'koyil': p['koyil'], 'acharya_idx': p['acharya_idx']})
+    yt = data['en'].replace('aa', 'a')
+    vol = data['aayiram']
+    work_js = {
+        'en': data['en'], 'ta': data['ta'], 'kn': data['kn'], 'by': data['by'], 'file': data['file'],
+        'key': f'nl-{work}-settings',
+        'links': [
+            ['Text', 'Commentary on this pāsuram (English, from vyākhyānams and upanyāsams)', 'divyaprabandham.koyil.org', 'koyil'],
+            ['Text', 'This pāsuram at acharya.org: text, commentary and upanyāsam links', 'acharya.org',
+             f'http://acharya.org/dp/index.php?dp={vol}&Idx={{i}}.0&Comm=y'],
+            ['Video', 'Velukkudi Krishnan upanyāsam, pāsuram {n} (Tamil)', 'YouTube search, not one checked video',
+             f'yt:Velukkudi Krishnan {yt} pasuram {{n}}'],
+            ['Video', 'Dushyanth Sridhar upanyāsam, pāsuram {n}', 'YouTube search, not one checked video',
+             f'yt:Dushyanth Sridhar {yt} pasuram {{n}}'],
+        ],
+        'parts': [{'head': f"{'1.' + str(i + 1) + ' · ' if len(data['parts']) > 1 else ''}{pt.get('title', data['en'])} · {pt.get('title_kn', data['kn'])}"}
+                  for i, pt in enumerate(data['parts'])] if len(data['parts']) > 1 else None,
+    }
+    notes = [f'{p["n"]}: {n}' for p in data['pasurams'] for n in p.get('notes', [])]
+    heads = {
+        'TITLE': f'{data["en"]} chanting text',
+        'META': f'A large-print chanting page for {data["by"]}\'s {data["en"]}. Each pasuram shows the original Tamil, '
+                'then lines split for chanting in Kannada and simple English, with word, line and verse meanings and upanyasam links.',
+        'H1': f'{data["ta"]} · {data["kn"]}',
+        'FOOT': (f'Text: {data["by"]}\'s {data["en"]} as given by prapatti.com (Sunder Kidāmbi), with line breaks and the '
+                 'chanted-twice marks checked against acharya.org. The Tamil lines take their letters from the prapatti.com '
+                 'Tamil text and their word spaces from the Roman text; please check them against a printed Tamil book. '
+                 'Kannada uses ಯ for ೞ (red) and ರ for ಱ (blue); see TIRUPPAAVAI-RULES.md.'
+                 + (' Where the two sites break a line differently: ' + '; '.join(notes) + '. The page follows prapatti.com.' if notes else '')),
+    }
+    if errors:
+        raise SystemExit('\n'.join(errors))
+    out = {'work': work_js, 'pasurams': P}
+    build_page.render(out, heads, data['page'], need_meanings=False)
+    if missing:
+        print(f'  {work}: no meanings yet for {len(missing)} lines (first: {missing[0]})')
+
+
+if __name__ == '__main__':
+    works = json.load(open(os.path.join(ROOT, 'naalayiram', 'works.json'), encoding='utf-8'))
+    todo = sys.argv[1:] or [w for w in works if os.path.exists(os.path.join(ROOT, 'naalayiram', 'data', w + '.json'))]
+    for w in todo:
+        build(w)
