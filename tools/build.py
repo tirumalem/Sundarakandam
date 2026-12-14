@@ -3,9 +3,11 @@
 
   data/sarga-NN.json       -> sundarakandam.html        (Sundara Kanda)
   data/bala/sarga-NN.json  -> sankshepa-ramayanam.html  (Bala Kanda, Sarga 1)
+  data/parayana/part-NN.json -> ramayana-parayana-slokas.html (made by tools/stotra.py)
+  data/vsn/part-NN.json    -> vishnu-sahasranamam.html  (made by tools/stotra.py)
 
 Usage: python3 tools/build.py"""
-import json, glob, os, sys
+import json, glob, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from middle import middle
 
@@ -26,6 +28,32 @@ def mask(full, mid):
     return out
 
 
+def stotra_page(data, out, title, file, h1, what, rng, src):
+    """A page for a text from prapatti.com, made with tools/stotra.py. Parts instead of sargas."""
+    return {'data': data, 'out': out, 'swap': [
+        ('<title>Sundarakandam chanting text</title>', f'<title>{title} chanting text</title>'),
+        ("A large-print chanting page for the Sundara Kandam of Valmiki's Ramayana.",
+         f'A large-print chanting page for {what}.'),
+        ('<h1>सुन्दरकाण्डम् · ಸುಂದರಕಾಂಡಮ್', f'<h1>{h1}'),
+        ('re:\\$\\(\'range\'\\)\\.textContent=[^\\n]*', f"$('range').textContent={json.dumps(rng)};"),
+        ('· Sarga ${sg.n}</h2>', '· ${esc(sg.t)}</h2>'),
+        ('<option value="${sg.n}">Sarga ${sg.n} · ${sg.verses.length} verses</option>',
+         '<option value="${sg.n}">${sg.n}. ${esc(sg.t)} · ${(c=>c?c+\' verses\':sg.verses.length+\' lines\')(sg.verses.filter(v=>v.vn!==\'\').length)}</option>'),
+        ('Sundara Kandam, Sarga ${sg.n} · verses 1–${sg.verses.length}',
+         f'{title}, part ${{sg.n}} · ${{(c=>c?c+\' verses\':sg.verses.length+\' lines\')(sg.verses.filter(v=>v.vn!==\'\').length)}}'),
+        ('Go to sarga', 'Go to part'), ('Print or save a sarga', 'Print or save a part'),
+        ('this sarga', 'this part'),
+        ('Sundarakandam-Sarga-', f'{file}-Part-'),
+        ('Sundarakandam-chanting.html', f'{file}-chanting.html'),
+        ('re:<p class="note">.*?</p>',
+         '<p class="note">Each line is half a verse (two padas), split into chanting chunks without changing any sound. '
+         'Take a short pause at the comma and a full breath at the end of the line. Sandhi vibhajanam is for understanding only; '
+         'chant from the lines above it. The text follows the prapatti.com edition; the meanings are not yet reviewed by a scholar.</p>'),
+        ('Text follows the southern recension (dakshinatya patha) used in Srivaishnava parayana.',
+         f'Text from prapatti.com ({src}), prepared by Sunder Kidambi.'),
+    ]}
+
+
 PAGES = [
     {'data': 'data/sarga-*.json', 'out': 'sundarakandam.html', 'swap': []},
     {'data': 'data/bala/sarga-*.json', 'out': 'sankshepa-ramayanam.html', 'swap': [
@@ -39,6 +67,20 @@ PAGES = [
         ('Sundarakandam-Sarga-', 'Sankshepa-Ramayanam-Sarga-'),
         ('Sundarakandam-chanting.html', 'Sankshepa-Ramayanam-chanting.html'),
     ]},
+    stotra_page('data/parayana/part-*.json', 'ramayana-parayana-slokas.html',
+                'Ramayana Parayana slokas',
+                'Ramayana-Parayana',
+                'श्रीमद्रामायण पारायण श्लोकाः · ಶ್ರೀಮದ್ರಾಮಾಯಣ ಪಾರಾಯಣ ಶ್ಲೋಕಾಃ',
+                "the slokas recited before and after Ramayana parayana (upakrama and samapana)",
+                '2 parts: before the parayana (upakrama) and after it (samapana)',
+                'https://www.prapatti.com/slokas/english/sk_dhyaanaslokaa.pdf and sk_mangalaslokaa.pdf'),
+    stotra_page('data/vsn/part-*.json', 'vishnu-sahasranamam.html',
+                'Vishnu Sahasranamam',
+                'Vishnu-Sahasranamam',
+                'श्रीविष्णुसहस्रनामस्तोत्रम् · ಶ್ರೀವಿಷ್ಣುಸಹಸ್ರನಾಮಸ್ತೋತ್ರಮ್',
+                "the Vishnu Sahasranama Stotram (from the Mahabharata, Anushasana Parva, as taught by Bhishma)",
+                'Opening verses, the thousand names (107 verses), and the phalashruti',
+                'https://www.prapatti.com/slokas/english/vishnusahasranaamam.pdf'),
 ]
 
 for pg in PAGES:
@@ -50,13 +92,16 @@ for pg in PAGES:
                 # k: per pada, one digit per gap in the full split; 0 = the Middle way joins it
                 v['k'] = [''.join('1' if c == ' ' else '0' for c in mask(full, mid))
                           for full, mid in zip(v['d'], middle(v))]
-            sargas.append({k: sg[k] for k in ('n', 'name', 'verses')})
+            sargas.append({k: sg[k] for k in ('n', 'name', 't', 'verses') if k in sg})
     sargas.sort(key=lambda s: s['n'])
     tpl = TPL
     for old, new in pg['swap']:
-        n = tpl.count(old)
+        if old.startswith('re:'):
+            tpl, n = re.subn(old[3:], lambda m: new, tpl, flags=re.S)
+        else:
+            n = tpl.count(old)
+            tpl = tpl.replace(old, new)
         assert n >= 1, f'{pg["out"]}: template text not found: {old}'
-        tpl = tpl.replace(old, new)
     data = json.dumps(sargas, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     assert tpl.count('/*SARGAS*/[]') == 1
     out = os.path.join(ROOT, pg['out'])

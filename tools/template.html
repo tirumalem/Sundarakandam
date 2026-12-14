@@ -139,6 +139,7 @@ button:focus-visible,select:focus-visible,.chips label:focus-within{outline:3px 
 .num span{display:block;font:500 13px "Noto Sans",sans-serif;color:var(--soft);margin-top:4px}
 .blk{margin:0 0 20px}
 .lbl{font:600 13px "Noto Sans",sans-serif;color:var(--soft);margin:0 0 4px}
+.spk{margin:0 0 10px;font:600 calc(20px*var(--fs))/1.4 "Noto Serif Devanagari","Noto Serif Kannada","Noto Serif",serif;color:var(--red)}
 .orig p:not(.lbl){margin:0;font:500 calc(27px*var(--fs))/1.6 "Noto Serif Devanagari","Noto Serif",serif;color:var(--soft)}
 .ln{margin:0;padding-left:1.2em;text-indent:-1.2em}
 .pd{display:inline-block;max-width:100%;text-indent:0;vertical-align:top;word-spacing:.25em}
@@ -227,9 +228,10 @@ const nb=s=>s.replace(/ ([।॥|]+)/g,'\u00a0$1').replace(/([॥|]+) ([०-९0
 const pada=(t,m)=>{let j=0;return nb(esc(t).split(' ').reduce((a,w,i)=>i?a+(m&&m[j++]==='0'?'<span class="g"> </span>':' ')+w:w,''))};
 const lines=(p,f,k)=>Array.from({length:p.length>>1},(_,x)=>2*x).map(i=>`<p class="ln"><span class="pd">${pada(f(p[i]),k&&k[i])},</span> <span class="pd">${pada(f(p[i+1]),k&&k[i+1])}</span></p>`).join('');
 const plain=(arr)=>arr.map(l=>`<p>${nb(esc(l))}</p>`).join('');
-const verseHTML=(v,i,n)=>`<section class="verse" data-sarga="${n}" aria-label="Verse ${n}.${i+1}">
-  <div class="num">${num(i+1)}<span>Verse ${n}.${i+1}${v.m?' · '+esc(v.m):''}</span></div>
+const verseHTML=(v,i,n,k=v.vn===undefined?i+1:v.vn)=>`<section class="verse" data-sarga="${n}" aria-label="${k===''?`Part ${n}, unnumbered line`:`Verse ${n}.${k}`}">
+  <div class="num">${k===''?'':num(k)}<span>${k===''?`Part ${n}`:`Verse ${n}.${k}`}${v.m?' · '+esc(v.m):''}</span></div>
   <div>
+    ${v.h?`<p class="spk" lang="sa">${esc(v.h)} · <span lang="sa-Knda">${kn(v.h)}</span></p>`:''}
     <div class="blk orig" lang="sa"><p class="lbl">Devanagari (as printed)</p>${plain(v.o)}</div>
     <div class="blk dev" lang="sa"><p class="lbl">Devanagari (chanting split)</p>${lines(v.d,x=>x,v.k)}</div>
     <div class="blk kan" lang="sa-Knda"><p class="lbl">Kannada (chanting split)</p>${lines(v.d,kn,v.k)}</div>

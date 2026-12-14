@@ -36,6 +36,7 @@ def check(path):
     for k in ('n', 'name', 'verses'):
         if k not in sg:
             err.append(f'missing "{k}"')
+    numbered = 0  # stotra parts carry unnumbered lines (refrains); count only numbered verses
     for i, v in enumerate(sg.get('verses', []), 1):
         tag = f'{sg.get("n")}.{i}'
         # A verse has 1, 2 or 3 half-lines as printed (2, 4 or 6 padas); 2 is the usual.
@@ -64,7 +65,8 @@ def check(path):
         m = re.search(r'॥\s*([०-९0-9]+)\s*॥', v['o'][-1])
         if m:
             num = int(m.group(1).translate(str.maketrans('०१२३४५६७८९', '0123456789')))
-            if num != i:
+            numbered += 1
+            if num != numbered:
                 err.append(f'{tag}: original carries verse number {num}')
         for p, pada in enumerate(v['d'], 1):
             s = syllables(pada)
