@@ -159,8 +159,8 @@ footer>p{margin-block:0 10px}
 .print .sub,.pdoc .sub{font-size:14px;color:#555;margin:0 0 6px}
 .print .verse{grid-template-columns:60px minmax(0,1fr);padding:20px 0}
 .print .verse,.pdoc .verse{break-inside:avoid;page-break-inside:avoid}
-body.no-orig .orig,body.no-dev .dev,body.no-kan .kan,body.no-iast .iast,body.no-simp .simp,body.no-vib .vib,body.no-mean .mean{display:none}
-@media print{.home,header .tools,.chips,.jump,.save,.note,footer{display:none!important}header{background:#fff!important;color:#8e1016!important;padding:0 0 8px!important}:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--panel:#f6efe4!important}body{background:#fff;color:#111}.band{padding-inline:0}.verse{break-inside:avoid;page-break-inside:avoid}}
+body.no-orig .orig,body.no-dev .dev,body.no-kan .kan,body.no-iast .iast,body.no-simp .simp,body.no-vib .vib,body.no-me .me,body.no-mk .mk,body.no-me.no-mk .mean{display:none}
+@media print{.home,header .tools,.chips,.jump,.save,.note,footer{display:none!important}header{background:#fff!important;color:#8e1016!important;padding:0 0 8px!important}:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--panel:#f6efe4!important}body{background:#fff;color:#111}.band{padding-inline:0}.sh{break-before:page;page-break-before:always}.sh:first-child{break-before:auto;page-break-before:auto}.verse{break-inside:avoid;page-break-inside:avoid}}
 @media(max-width:600px){.verse{grid-template-columns:minmax(0,1fr);padding:24px 0}.num{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}}
 </style>
 </head>
@@ -195,14 +195,15 @@ body.no-orig .orig,body.no-dev .dev,body.no-kan .kan,body.no-iast .iast,body.no-
 <main class="band">
   <p class="note">Each line is half a verse: two padas of 8 syllables, split into chanting chunks without changing any sound. Take a short pause at the comma and a full breath at the end of the line. Sandhi vibhajanam is for understanding only; chant from the lines above it. Sample text, not yet checked against a printed edition.</p>
   <div class="save">
-    <label for="sarga">Save a sarga</label>
+    <label for="sarga">Print or save a sarga</label>
     <select id="sarga"></select>
     <select id="paper" aria-label="Paper size"><option value="a4">A4</option><option value="letter">Letter</option></select>
     <button class="btn" id="pdfBtn">Download PDF</button>
     <button class="btn alt" id="htmlBtn">Download print-ready page</button>
     <button class="btn alt" id="offBtn">Download offline copy</button>
-    <button class="btn" id="printBtn" hidden>Print or save as PDF</button>
-    <p id="saveMsg">Saves the scripts and text size you have chosen above.</p>
+    <button class="btn" id="printBtn">Print or save this sarga as PDF</button>
+    <button class="btn alt" id="printAllBtn">Print or save the whole text as PDF</button>
+    <p id="saveMsg">Prints the scripts, meanings, split and text size you have chosen above. In the print window, choose Save as PDF to make a PDF.</p>
   </div>
   <div id="verses"></div>
 </main>
@@ -232,7 +233,7 @@ const verseHTML=(v,i,n)=>`<section class="verse" data-sarga="${n}" aria-label="V
     <div class="blk iast" lang="sa-Latn"><p class="lbl">English (IAST, exact)</p>${lines(v.e,x=>x,v.k)}</div>
     <div class="blk simp" lang="sa-Latn"><p class="lbl">English (simple)</p>${lines(v.e,simple,v.k)}</div>
     <div class="blk vib" lang="sa"><p class="lbl">Sandhi vibhajanam</p>${plain(v.s)}</div>
-    <div class="blk mean"><p><b>English</b>${esc(v.me)}</p><p lang="kn"><b>ಕನ್ನಡ</b>${esc(v.mk)}</p></div>
+    <div class="blk mean"><p class="me"><b>English</b>${esc(v.me)}</p><p class="mk" lang="kn"><b>ಕನ್ನಡ</b>${esc(v.mk)}</p></div>
   </div>
 </section>`;
 
@@ -243,9 +244,10 @@ $('goto').innerHTML=opt;$('sarga').innerHTML=opt;
 $('range').textContent=SARGAS.length===1?`Sarga ${SARGAS[0].n}, verses 1–${SARGAS[0].verses.length} · Anushtubh metre: 4 padas of 8 syllables`:`Sargas ${SARGAS[0].n}–${SARGAS[SARGAS.length-1].n} · Anushtubh metre: 4 padas of 8 syllables`;
 
 /* settings */
-const BLOCKS=[["orig","Original"],["dev","Devanagari"],["kan","Kannada"],["iast","English (IAST)"],["simp","English (simple)"],["vib","Sandhi vibhajanam"],["mean","Meanings"]];
+const BLOCKS=[["orig","Original"],["dev","Devanagari"],["kan","Kannada"],["iast","English (IAST)"],["simp","English (simple)"],["vib","Sandhi vibhajanam"],["me","English meaning"],["mk","Kannada meaning"]];
 let st={fs:1,hide:[],mode:"auto",split:"full"};
 try{st=Object.assign(st,JSON.parse(localStorage.getItem('sk-settings')||'{}'))}catch(e){}
+if(st.hide.includes('mean'))st.hide=st.hide.filter(x=>x!=='mean').concat(['me','mk']);
 const keep=()=>{try{localStorage.setItem('sk-settings',JSON.stringify(st))}catch(e){}};
 const apply=()=>{const r=document.documentElement;if(st.mode==='light'||st.mode==='dark')r.setAttribute('data-mode',st.mode);else r.removeAttribute('data-mode');document.querySelectorAll('.mode button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===(st.mode||'auto'))));r.style.setProperty('--fs',st.fs);document.body.classList.toggle('mid',st.split==='mid');document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.s===(st.split||'full'))));BLOCKS.forEach(([k])=>document.body.classList.toggle('no-'+k,st.hide.includes(k)))};
 $('chips').innerHTML=BLOCKS.map(([k,l])=>`<label><input type="checkbox" id="show-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
@@ -274,6 +276,7 @@ const sargaBody=n=>{
   const wrap=document.createElement('div');
   wrap.innerHTML=`<h2>${esc(sg.name)} · Sarga ${sg.n}</h2><p class="sub">Sundara Kandam, Sarga ${sg.n} · verses 1–${sg.verses.length} · ${esc(shownList())}</p>`+sg.verses.map((v,i)=>verseHTML(v,i,sg.n)).join('');
   st.hide.forEach(k=>wrap.querySelectorAll('.'+k).forEach(el=>el.remove()));
+  wrap.querySelectorAll('.mean').forEach(el=>{if(!el.children.length)el.remove()});
   if(st.split==='mid')wrap.querySelectorAll('.g').forEach(el=>el.remove());
   return wrap;
 };
@@ -335,20 +338,18 @@ ${strip('footer')}
   msg('Saved Sundarakandam-chanting.html. Share this one file; anyone can open it in a web browser, no sign-in needed.');
 }));
 
-$('printBtn').addEventListener('click',()=>{
-  const n=$('sarga').value;
-  const off=[...document.querySelectorAll('.verse,.sh')].filter(x=>(x.dataset.sarga||x.id.replace('sarga-',''))!==n);
-  off.forEach(x=>x.hidden=true);
-  const back=()=>{off.forEach(x=>x.hidden=false);window.removeEventListener('afterprint',back)};
-  window.addEventListener('afterprint',back);
-  window.print();
-  setTimeout(back,1500);
+const only=n=>{let s=$('printOnly');if(!s){s=document.createElement('style');s.id='printOnly';document.head.appendChild(s)}
+  s.textContent=n?`@media print{.verse:not([data-sarga="${n}"]),.sh:not(#sarga-${n}){display:none!important}#sarga-${n}{break-before:auto!important;page-break-before:auto!important}}`:''};
+window.addEventListener('afterprint',()=>only(''));
+$('printBtn').addEventListener('click',()=>{only($('sarga').value);window.print()});
+$('printAllBtn').addEventListener('click',()=>{
+  const n=SARGAS.reduce((a,s)=>a+s.verses.length,0);
+  if(n>300&&!confirm(`The whole text is ${n} verses, so the PDF will be very long. To make it shorter, untick the scripts you don't need first. Continue?`))return;
+  only('');window.print();
 });
 
 if(!(window.claude&&window.claude.use)){
   ['pdfBtn','htmlBtn','offBtn','paper'].forEach(id=>$(id).hidden=true);
-  $('printBtn').hidden=false;
-  msg('Choose the sarga and press Print. In the print window, choose Save as PDF to make a PDF. Prints the scripts and text size you have chosen above.');
 }else{
   (async()=>{try{dl=await window.claude.use('downloads')}catch(e){dl=null}
     if(!dl)msg('Downloads work when the page is opened on claude.ai by a signed-in viewer.')})();
