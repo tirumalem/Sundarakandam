@@ -35,6 +35,8 @@ h1 small{display:block;font:500 17px/1.4 "Noto Sans",sans-serif;font:500 clamp(1
 .chips input{width:18px;height:18px;margin:0;accent-color:var(--gold)}
 .jump{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:8px max(5vw,16px);background:var(--bg);border-bottom:1.5px solid var(--gold)}
 .jump label{font-weight:600;font-size:15px}
+.vend{white-space:nowrap}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 18px}
 select{font:16px "Noto Sans",sans-serif;height:44px;border-radius:8px;border:1.5px solid var(--soft);background:var(--bg);color:var(--ink);padding:0 10px;max-width:100%}
 .btn{font:600 16px/1.25 "Noto Sans",sans-serif;min-height:40px;padding:0 18px;border-radius:22px;border:0;background:var(--red);color:var(--onred);cursor:pointer}
 .btn.alt{background:transparent;color:var(--red);border:1.5px solid var(--red)}
@@ -94,11 +96,10 @@ body.mid .sf,body:not(.mid) .sm{display:none}
   <label for="goto">Go to</label>
   <select id="goto">{{JUMP}}</select>
   <button class="btn alt" id="topBtn">Top</button>
-  <button class="btn alt" id="printBtn">Print</button>
-  <button class="btn alt" id="dlBtn">Download page</button>
 </nav>
 <main class="band">
   <p class="note">{{NOTE}}</p>
+  <div class="tools"><button class="btn alt" id="printBtn">Print</button> <button class="btn alt" id="dlBtn">Download page</button></div>
   <div class="legend">
     <span><span class="rep">**</span> chanted twice</span>
     <span>gap = half-verse</span>

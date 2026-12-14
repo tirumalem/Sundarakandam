@@ -143,7 +143,7 @@ def verse_html(ver, w, p):
             if k == 0 and p['twice']:
                 h = '<span class="rep">**</span> ' + h
             if k == n - 1:
-                h += V['end'][key](p['n'])
+                h += ' <span class="vend">' + V['end'][key](p['n']).strip() + '</span>'
             rows.append(f'<p class="ln">{h}</p>')
             if p['half_after'] == k + 1:
                 rows.append('<div class="half"></div>')

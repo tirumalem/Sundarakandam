@@ -1,0 +1,493 @@
+{
+ "work": "tiruppallaandu",
+ "name_en": "Thiruppallaandu",
+ "name_kn": "ತಿರುಪ್ಪಲ್ಲಾಂಡು",
+ "name_ta": "திருப்பல்லாண்டு",
+ "aazhvaar_en": "Periyaazhvaar",
+ "aazhvaar_kn": "ಪೆರಿಯಾಳ್ವಾರ್",
+ "aazhvaar_ta": "பெரியாழ்வார்",
+ "aayiram": 1,
+ "sources": {
+  "acharya": "https://acharya.org/bk/eb/dp/dp1-gr-en.pdf",
+  "roman": "https://www.prapatti.com/slokas/english/naalaayiram/periyaazvaar/tiruppallaandu.pdf",
+  "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/periyaazvaar/tiruppallaandu.pdf",
+  "taniyan_roman": "https://www.prapatti.com/slokas/english/naalaayiram/periyaazvaar/periyaazvaartaniyan.pdf",
+  "taniyan_tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/periyaazvaar/periyaazvaartaniyan.pdf"
+ },
+ "first_number": 1,
+ "taniyans": [
+  {
+   "kind": "sa",
+   "by": "nAthamunigaL aruLich cheydhadhu",
+   "ac": [
+    "gurumukham anadhItya prAha vEdAn ashEShAn",
+    "narapati parikluptam shulkam AdAtukAma: |",
+    "shvaShuram amaravandyam rangganAthasya sAkShAt",
+    "dvijakula tilakam tam viShNuchittam namAmi ||"
+   ],
+   "pp": [
+    "gurumukhamanadhītya prāha vēdānaśēṣān",
+    "narapatiparikḷptaṃ śulkamādātukāmaḥ",
+    "śvaśuramamaravandyaṃ raṅganāthasya sākṣāt",
+    "dvijakulatilakaṃ taṃ viṣṇucittaṃ namāmi"
+   ],
+   "ta": [
+    "கு₃ருமுக₂மநதீ₄த்ய ப்ராஹ வேதா₃நஶேஷாந்",
+    "நரபதிபரிக்லு’ப்தம் ஶுல்கமாதா₃துகாம:",
+    "ஶ்வஶுரமமரவந்த்₃யம் ரங்க₃நாத₂ஸ்ய ஸாக்ஷாத்",
+    "த்₃விஜகுலதிலகம் தம் விஷ்ணுசித்தம் நமாமி"
+   ]
+  },
+  {
+   "kind": "ta",
+   "by": "pANDiya baTTar aruLich cheydhavai",
+   "ac": [
+    "minnAr thaDamadhiL sUzh * villipuththUr enRu orukAl *",
+    "sonnAr kazhaRkamalam sUDinOm * - munnAL",
+    "kizhi aRuththAn enRu uraiththOm * kIzhmaiyinil sErum",
+    "vazhi aRuththOm nenjchamE! vandhu"
+   ],
+   "pp": [
+    "minnār taḍa madiḻ śūz villibuttūr enṟoru kāl",
+    "śonnār kazaṟkamalam śūḍinōm",
+    "munnāḻ kizi aṟuttān enṟuraittōm",
+    "kīzmaiyiniṟ śērum vazi aṟuttōm neñjamē! vandu"
+   ],
+   "ta": [
+    "மின்னார் தட மதிள் சூழ் வில்லிபுத்தூர் என்றொரு கால்",
+    "சொன்னார் கழற்கமலம் சூடினோம்",
+    "முன்னாள் கிழி அறுத்தான் என்றுரைத்தோம்",
+    "கீழ்மையினிற் சேரும் வழி அறுத்தோம் நெஞ்சமே! வந்து"
+   ]
+  },
+  {
+   "kind": "ta",
+   "by": "pANDiya baTTar aruLich cheydhavai",
+   "ac": [
+    "pANDiyan koNDADap paTTarpirAn vandhAn enRu *",
+    "INDiya sanggam eDuththUdha * - vENDiya",
+    "vEdhanggaL Odhi viraindhu kizhi aRuththAn *",
+    "pAdhanggaL yAmuDaiya paRRu"
+   ],
+   "pp": [
+    "pāṇḍiyan koṇḍāḍa ppaṭṭarbirān vandān enṟu",
+    "īṇḍiya śaṅgam eḍuttūda",
+    "vēṇḍiya vēdaṅgaḻōdi viraindu kizi aṟuttān",
+    "pādaṅgaḻ yāmuḍaiya paṭru"
+   ],
+   "ta": [
+    "பாண்டியன் கொண்டாடப் பட்டர்பிரான் வந்தான் என்று",
+    "ஈண்டிய சங்கம் எடுத்தூத",
+    "வேண்டிய வேதங்களோதி விரைந்து கிழி அறுத்தான்",
+    "பாதங்கள் யாமுடைய பற்று"
+   ]
+  }
+ ],
+ "pasurams": [
+  {
+   "n": 1,
+   "twice": true,
+   "half_after": null,
+   "ac": [
+    "pallANDu pallANDu pallAyiraththANDu",
+    "pala kODi nURAyiram",
+    "mallANDa thiNthOL maNivaNNA!",
+    "un sEvaDi sevvi thirukkAppu"
+   ],
+   "pp": [
+    "pallāṇḍu pallāṇḍu pallāyirattāṇḍu",
+    "pala kōḍi nūṟāyiram",
+    "mallāṇḍa tiṇdōḻ maṇivaṇṇā!",
+    "un śēvaḍi śevvi tirukkāppu"
+   ],
+   "ta": [
+    "பல்லாண்டு பல்லாண்டு பல்லாயிரத்தாண்டு",
+    "பல கோடி நூறாயிரம்",
+    "மல்லாண்ட திண்தோள் மணிவண்ணா!",
+    "உன் சேவடி செவ்வி திருக்காப்பு"
+   ]
+  },
+  {
+   "n": 2,
+   "twice": true,
+   "half_after": null,
+   "ac": [
+    "aDiyOmODum ninnODum",
+    "pirivinRi Ayiram pallANDu",
+    "vaDivAy nin vala mArbinil",
+    "vAzhginRa manggaiyum pallANDu",
+    "vaDivAr sOdhi valaththuRaiyum",
+    "suDar Azhiyum pallANDu",
+    "paDai pOr pukku muzhanggum",
+    "appAnjchasanniyamum pallANDE"
+   ],
+   "pp": [
+    "aḍiyōmōḍum ninnōḍum",
+    "pirivinṟi āyiram pallāṇḍu",
+    "vaḍivāy nin vala mārbinil",
+    "vāzginṟa maṅgaiyum pallāṇḍu",
+    "vaḍivār śōdi valattuṟaiyum",
+    "śuḍarāziyum pallāṇḍu",
+    "paḍai pōr pukku muzaṅgum",
+    "appāñcaśanniyamum pallāṇḍē"
+   ],
+   "ta": [
+    "அடியோமோடும் நின்னோடும்",
+    "பிரிவின்றி ஆயிரம் பல்லாண்டு",
+    "வடிவாய் நின் வல மார்பினில்",
+    "வாழ்கின்ற மங்கையும் பல்லாண்டு",
+    "வடிவார் சோதி வலத்துறையும்",
+    "சுடராழியும் பல்லாண்டு",
+    "படை போர் புக்கு முழங்கும்",
+    "அப்பாஞ்சசன்னியமும் பல்லாண்டே"
+   ]
+  },
+  {
+   "n": 3,
+   "twice": false,
+   "half_after": 4,
+   "ac": [
+    "vAzhATpaTTu ninRIr uLLIrEl",
+    "vandhu maNNum maNamum koNmin",
+    "kUzhATpaTTu ninRIrgaLai",
+    "enggaL kuzhuvinil pugudhal oTTOm",
+    "EzhATkAlum pazhippilOm nAnggaL",
+    "irAkkadhar vAzh",
+    "ilanggai pAzhALAgap paDai porudhAnukkup",
+    "pallANDu kURudhumE"
+   ],
+   "pp": [
+    "vāzāṭ paṭṭu ninṟīr uḻḻīrēl",
+    "vandu maṇṇum maṇamum koṇmin",
+    "kūzāṭ paṭṭu ninṟīrgaḻai",
+    "eṅgaḻ kuzuvinil pugudaloṭṭōm",
+    "ēzāṭ kālum pazippilōm nāṅgaḻ",
+    "irākkadar vāz",
+    "ilaṅgai pāzāḻāga ppaḍai porudānukku",
+    "pallāṇḍu kūṟudumē"
+   ],
+   "ta": [
+    "வாழாட் பட்டு நின்றீர் உள்ளீரேல்",
+    "வந்து மண்ணும் மணமும் கொண்மின்",
+    "கூழாட் பட்டு நின்றீர்களை",
+    "எங்கள் குழுவினில் புகுதலொட்டோம்",
+    "ஏழாட் காலும் பழிப்பிலோம் நாங்கள்",
+    "இராக்கதர் வாழ்",
+    "இலங்கை பாழாளாகப் படை பொருதானுக்குப்",
+    "பல்லாண்டு கூறுதுமே"
+   ]
+  },
+  {
+   "n": 4,
+   "twice": false,
+   "half_after": 4,
+   "ac": [
+    "EDu nilaththil iDuvadhan munnam vandhu",
+    "enggaL kuzhAm pugundhu",
+    "kUDu manam uDaiyIrgaL varambozhi",
+    "vandhollaik kUDuminO",
+    "nADu nagaramum nangaRiya",
+    "namO nArAyaNAya enRu",
+    "pADu manamuDaip paththar uLLIr!",
+    "vandhu pallANDu kURuminE"
+   ],
+   "pp": [
+    "ēḍu nilattil iḍuvadan munnam vandu",
+    "eṅgaḻ kuzām pugundu",
+    "kūḍu manam uḍaiyīrgaḻ varambozi",
+    "vandollai kkūḍuminō",
+    "nāḍu nagaramum nangaṟiya",
+    "namō nārāyaṇāyavenṟu",
+    "pāḍu manam uḍai ppattar uḻḻīr!",
+    "vandu pallāṇḍu kūṟuminē"
+   ],
+   "ta": [
+    "ஏடு நிலத்தில் இடுவதன் முன்னம் வந்து",
+    "எங்கள் குழாம் புகுந்து",
+    "கூடு மனம் உடையீர்கள் வரம்பொழி",
+    "வந்தொல்லைக் கூடுமினோ",
+    "நாடு நகரமும் நன்கறிய",
+    "நமோ நாராயணாயவென்று",
+    "பாடு மனம் உடைப் பத்தர் உள்ளீர்!",
+    "வந்து பல்லாண்டு கூறுமினே"
+   ]
+  },
+  {
+   "n": 5,
+   "twice": false,
+   "half_after": 4,
+   "ac": [
+    "aNDak kulaththukku adhipadhi Agi",
+    "asurar irAkkadharai",
+    "iNDaik kulaththai eDuththuk kaLaindha",
+    "iruDIkEsan thanakku",
+    "thoNDak kulaththil uLLIr! vandhaDi thozhudhu",
+    "Ayira nAmam solli",
+    "paNDaik kulaththaith thavirndhu",
+    "pallANDu pallAyiraththANDu enminE"
+   ],
+   "pp": [
+    "aṇḍakkulattukkadibadi āgi",
+    "aśurar irākkadarai",
+    "iṇḍai kkulattai eḍuttu kkaḻainda",
+    "iruḍīgēśan tanakku",
+    "toṇḍa kkulattil uḻḻīr! vandaḍi tozudu",
+    "āyira nāmam śolli",
+    "paṇḍai kkulattai ttavirndu",
+    "pallāṇḍu pallāyirattāṇḍenminē"
+   ],
+   "ta": [
+    "அண்டக்குலத்துக்கதிபதி ஆகி",
+    "அசுரர் இராக்கதரை",
+    "இண்டைக் குலத்தை எடுத்துக் களைந்த",
+    "இருடீகேசன் தனக்கு",
+    "தொண்டக் குலத்தில் உள்ளீர்! வந்தடி தொழுது",
+    "ஆயிர நாமம் சொல்லி",
+    "பண்டைக் குலத்தைத் தவிர்ந்து",
+    "பல்லாண்டு பல்லாயிரத்தாண்டென்மினே"
+   ]
+  },
+  {
+   "n": 6,
+   "twice": false,
+   "half_after": 3,
+   "ac": [
+    "endhai thandhai thandhai thandhai tham mUththappan",
+    "EzhpaDikAl thoDanggi",
+    "vandhu vazhi vazhi ATcheyginROm",
+    "thiruvONath thiruvizhavil andhi ampOdhil ari uruvAgi",
+    "ariyai azhiththavanai",
+    "pandhanai thIrap pallANDu",
+    "pallAyiraththANDu enRu pADudhumE"
+   ],
+   "pp": [
+    "endai tandai tandai tandai tam mūttappan",
+    "ēz paḍi kāl toḍaṅgi",
+    "vandu vazivazi āṭceyginṟōm",
+    "tiruvōṇa ttiruvizavil andiyam pōdil ari uruvāgi",
+    "ariyai azittavanai",
+    "pandanai tīra ppallāṇḍu",
+    "pallāyirattāṇḍenṟu pāḍudumē"
+   ],
+   "ta": [
+    "எந்தை தந்தை தந்தை தந்தை தம் மூத்தப்பன்",
+    "ஏழ் படி கால் தொடங்கி",
+    "வந்து வழிவழி ஆட்செய்கின்றோம்",
+    "திருவோணத் திருவிழவில் அந்தியம் போதில் அரி உருவாகி",
+    "அரியை அழித்தவனை",
+    "பந்தனை தீரப் பல்லாண்டு",
+    "பல்லாயிரத்தாண்டென்று பாடுதுமே"
+   ]
+  },
+  {
+   "n": 7,
+   "twice": false,
+   "half_after": 4,
+   "ac": [
+    "thIyil poliginRa senjchuDar Azhi",
+    "thigazh thiruchchakkaraththin",
+    "kOyil poRiyAlE oRRuNDu ninRu",
+    "kuDi kuDi ATcheyginROm",
+    "mAyap porupaDai vANanai",
+    "Ayiram thOLum pozhi kurudhi pAya",
+    "suzhaRRiya Azhi vallAnukkup",
+    "pallANDu kURudhumE"
+   ],
+   "pp": [
+    "tīyiṟ poliginṟa śeñjuḍar āzi",
+    "tigaz tiruccakkarattin",
+    "kōyiṟpoṟiyālē oṭruṇḍu ninṟu",
+    "kuḍikuḍi āṭceyginṟōm",
+    "māya pporupaḍai vāṇanai",
+    "āyiran tōḻum pozi kurudi pāya",
+    "śuzaṭriya āzi vallānukku",
+    "pallāṇḍu kūṟudumē"
+   ],
+   "ta": [
+    "தீயிற் பொலிகின்ற செஞ்சுடர் ஆழி",
+    "திகழ் திருச்சக்கரத்தின்",
+    "கோயிற்பொறியாலே ஒற்றுண்டு நின்று",
+    "குடிகுடி ஆட்செய்கின்றோம்",
+    "மாயப் பொருபடை வாணனை",
+    "ஆயிரந் தோளும் பொழி குருதி பாய",
+    "சுழற்றிய ஆழி வல்லானுக்குப்",
+    "பல்லாண்டு கூறுதுமே"
+   ]
+  },
+  {
+   "n": 8,
+   "twice": false,
+   "half_after": 4,
+   "ac": [
+    "neyyiDai nalladhOr sORum",
+    "niyathamum aththANich sEvagamum",
+    "kai aDaikkAyum kazhuththukkup pUNoDu",
+    "kAdhukkuk kuNDalamum",
+    "meyyiDa nalladhOr sAndhamum thandhu",
+    "ennai veLLuyir Akka valla",
+    "paiyuDai nAgap pagaik koDiyAnukkup",
+    "pallANDu kURuvanE"
+   ],
+   "pp": [
+    "neyyiḍai nalladōr śōṟum",
+    "niyatamum attāṇi ccēvakamum",
+    "kaiyaḍai kkāyum kazuttukku ppūṇoḍu",
+    "kādukku kkuṇḍalamum",
+    "meyyiḍa nalladōr śāndamum tandu",
+    "ennai veḻḻuyir ākka valla",
+    "paiyuḍai nāga ppagaikkoḍiyānukku",
+    "pallāṇḍu kūṟuvanē"
+   ],
+   "ta": [
+    "நெய்யிடை நல்லதோர் சோறும்",
+    "நியதமும் அத்தாணிச் சேவகமும்",
+    "கையடைக் காயும் கழுத்துக்குப் பூணொடு",
+    "காதுக்குக் குண்டலமும்",
+    "மெய்யிட நல்லதோர் சாந்தமும் தந்து",
+    "என்னை வெள்ளுயிர் ஆக்க வல்ல",
+    "பையுடை நாகப் பகைக்கொடியானுக்குப்",
+    "பல்லாண்டு கூறுவனே"
+   ]
+  },
+  {
+   "n": 9,
+   "twice": false,
+   "half_after": 4,
+   "ac": [
+    "uDuththuk kaLaindha nin pIdhaga ADai uDuththuk",
+    "kalaththadhuNDu",
+    "thoDuththa thuzhAy malar sUDik kaLaindhana",
+    "sUDum iththoNDargaLOm",
+    "viDuththa thisaik karumam thiruththith",
+    "thiruvONath thiruvizhavil",
+    "paDuththa painnAgaNaip paLLi koNDAnukkup",
+    "pallANDu kURudhumE"
+   ],
+   "pp": [
+    "uḍuttu kkaḻainda nin pīdagavāḍai uḍuttu",
+    "kalattaduṇḍu",
+    "toḍutta tuzāymalar śūḍi kkaḻaindana",
+    "śūḍumittoṇḍargaḻōm",
+    "viḍutta tiśai kkarumam tirutti",
+    "tiruvōṇa ttiruvizavil",
+    "paḍutta painnāgaṇai ppaḻḻikoṇḍānukku",
+    "pallāṇḍu kūṟudumē"
+   ],
+   "ta": [
+    "உடுத்துக் களைந்த நின் பீதகவாடை உடுத்துக்",
+    "கலத்ததுண்டு",
+    "தொடுத்த துழாய்மலர் சூடிக் களைந்தன",
+    "சூடுமித்தொண்டர்களோம்",
+    "விடுத்த திசைக் கருமம் திருத்தித்",
+    "திருவோணத் திருவிழவில்",
+    "படுத்த பைந்நாகணைப் பள்ளிகொண்டானுக்குப்",
+    "பல்லாண்டு கூறுதுமே"
+   ]
+  },
+  {
+   "n": 10,
+   "twice": false,
+   "half_after": 4,
+   "ac": [
+    "ennAL emperumAn",
+    "unthanakku aDiyOm enRu ezhuththuppaTTa annALE",
+    "aDiyOnggaL aDikkuDil",
+    "vIDu peRRu uyndhadhu kAN",
+    "sennAL thORRith",
+    "thirumadhuraiyuL silai kuniththu",
+    "ainthalaiya painnAgaththalaip pAyndhavanE!",
+    "unnaip pallANDu kURudhumE"
+   ],
+   "pp": [
+    "ennāḻ emberumān",
+    "undanakkaḍiyōm enṟezuttuppaṭṭa annāḻē",
+    "aḍiyōṅgaḻ aḍikkuḍil",
+    "vīḍu peṭruyndadu kāṇ",
+    "śennāḻ tōṭri",
+    "tirumaduraiyuḻ śilaikunittu",
+    "aindalaiya painnāga ttalai pāyndavanē!",
+    "unnai ppallāṇḍu kūṟudumē"
+   ],
+   "ta": [
+    "எந்நாள் எம்பெருமான்",
+    "உன்தனக்கடியோம் என்றெழுத்துப்பட்ட அந்நாளே",
+    "அடியோங்கள் அடிக்குடில்",
+    "வீடு பெற்றுய்ந்தது காண்",
+    "செந்நாள் தோற்றித்",
+    "திருமதுரையுள் சிலைகுனித்து",
+    "ஐந்தலைய பைந்நாகத் தலை பாய்ந்தவனே!",
+    "உன்னைப் பல்லாண்டு கூறுதுமே"
+   ]
+  },
+  {
+   "n": 11,
+   "twice": true,
+   "half_after": 4,
+   "ac": [
+    "alvazhakku onRum illA",
+    "aNikOTTiyar kOn",
+    "abimAnathunggan selvanaip pOlath",
+    "thirumAlE! nAnum unakkup pazhavaDiyEn",
+    "nal vagaiyAl namO nArAyaNA enRu",
+    "nAmam pala paravi",
+    "pal vagaiyAlum paviththiranE!",
+    "unnaip pallANDu kURuvanE"
+   ],
+   "pp": [
+    "alvazakkonṟum illā",
+    "aṇi kōṭṭiyar kōn",
+    "abimāna tuṅgan śelvanaippōla",
+    "tirumālē! nānum unakku ppazavaḍiyēn",
+    "nalvagaiyāl namō nārāyaṇāvenṟu",
+    "nāmam pala paravi",
+    "palvagaiyālum pavittiranē!",
+    "unnai ppallāṇḍu kūṟuvanē"
+   ],
+   "ta": [
+    "அல்வழக்கொன்றும் இல்லா",
+    "அணி கோட்டியர் கோன்",
+    "அபிமான துங்கன் செல்வனைப்போலத்",
+    "திருமாலே! நானும் உனக்குப் பழவடியேன்",
+    "நல்வகையால் நமோ நாராயணாவென்று",
+    "நாமம் பல பரவி",
+    "பல்வகையாலும் பவித்திரனே!",
+    "உன்னைப் பல்லாண்டு கூறுவனே"
+   ]
+  },
+  {
+   "n": 12,
+   "twice": true,
+   "half_after": 4,
+   "ac": [
+    "pallANDenRu paviththiranaip",
+    "paramETTiyai",
+    "sArnggam ennum villANDAn thannai",
+    "villipuththUr viTTuchiththan virumbiya sol",
+    "nallANDenRu navinRuraippAr",
+    "namO nArAyaNAya enRu",
+    "pallANDum paramAthmanaich",
+    "sUzhndhirundhu Eththuvar pallANDE"
+   ],
+   "pp": [
+    "pallāṇḍenṟu pavittiranai",
+    "paramēṭṭiyai",
+    "śārṅgam ennum villāṇḍān tannai",
+    "villiputtūr viṭṭuśittan virumbiya śol",
+    "nallāṇḍenṟu navinṟuraippār",
+    "namō nārāyaṇāyavenṟu",
+    "pallāṇḍum paramātmanai",
+    "śūzndirundēttuvar pallāṇḍē"
+   ],
+   "ta": [
+    "பல்லாண்டென்று பவித்திரனைப்",
+    "பரமேட்டியை",
+    "சார்ங்கம் என்னும் வில்லாண்டான் தன்னை",
+    "வில்லிபுத்தூர் விட்டுசித்தன் விரும்பிய சொல்",
+    "நல்லாண்டென்று நவின்றுரைப்பார்",
+    "நமோ நாராயணாயவென்று",
+    "பல்லாண்டும் பரமாத்மனைச்",
+    "சூழ்ந்திருந்தேத்துவர் பல்லாண்டே"
+   ]
+  }
+ ]
+}
