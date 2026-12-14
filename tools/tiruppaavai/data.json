@@ -1,0 +1,832 @@
+{
+ "pasurams": [
+  {
+   "n": 1,
+   "twice": true,
+   "half": 4,
+   "lines": [
+    {
+     "kn": "ಮಾರ್ಗ<span class=\"zh\">ಯಿ</span><span class=\"sp\">-</span><span class=\"j\">ತ್ತಿಂ</span>ಗಳ್ ಮದಿ ನಿ<span class=\"r\">ರೈಂ</span>ದ ನನ್<span class=\"sp\">-</span>ನಾಳಾಲ್",
+     "en": "maarga<span class=\"zh\">zh</span>i<span class=\"sp\">-</span><span class=\"j\">tth</span>ingal madhi ni<span class=\"r\">r</span>aindha nan<span class=\"sp\">-</span>naalaal",
+     "iast": "mārgazi ttiṅgaḻ madi niṟainda nannāḻāl",
+     "ta": "மார்கழித் திங்கள் மதி நிறைந்த நன்னாளால்",
+     "w": [
+      [
+       "maargazhi",
+       "ಮಾರ್ಗಯಿ",
+       "month of Mārgazhi",
+       "ಮಾರ್ಗಶಿರ ಮಾಸ"
+      ],
+      [
+       "thingal",
+       "ತಿಂಗಳ್",
+       "month",
+       "ತಿಂಗಳು"
+      ],
+      [
+       "madhi",
+       "ಮದಿ",
+       "moon",
+       "ಚಂದ್ರ"
+      ],
+      [
+       "niraindha",
+       "ನಿರೈಂದ",
+       "full",
+       "ತುಂಬಿದ"
+      ],
+      [
+       "nannaalaal",
+       "ನನ್ನಾಳಾಲ್",
+       "on this good day",
+       "ಈ ಶುಭ ದಿನದಂದು"
+      ]
+     ],
+     "le": "In the month of Mārgazhi, on this good day when the moon is full —",
+     "lk": "ಮಾರ್ಗಶಿರ ಮಾಸದಲ್ಲಿ, ಚಂದ್ರ ಪೂರ್ಣನಾಗಿರುವ ಈ ಶುಭ ದಿನದಂದು —"
+    },
+    {
+     "kn": "ನೀರಾಡ<span class=\"sp\">-</span><span class=\"j\">ಪ್ಪೋ</span>ದುವೀರ್ ಪೋದುಮಿನೋ ನೇರ್ ಇ<span class=\"zh\">ಯೈ</span>ಯೀರ್",
+     "en": "neeraada<span class=\"sp\">-</span><span class=\"j\">pp</span>odhuveer podhumino ner i<span class=\"zh\">zh</span>aiyeer",
+     "iast": "nīrāḍa ppōduvīr pōduminō nēr izaiyīr",
+     "ta": "நீராடப் போதுவீர் போதுமினோ நேர் இழையீர்",
+     "w": [
+      [
+       "neeraada",
+       "ನೀರಾಡ",
+       "to bathe",
+       "ಸ್ನಾನ ಮಾಡಲು"
+      ],
+      [
+       "podhuveer",
+       "ಪೋದುವೀರ್",
+       "you who wish to go",
+       "ಹೋಗಬಯಸುವವರೇ"
+      ],
+      [
+       "podhumino",
+       "ಪೋದುಮಿನೋ",
+       "come along",
+       "ಬನ್ನಿ"
+      ],
+      [
+       "ner izhaiyeer",
+       "ನೇರ್ ಇಯೈಯೀರ್",
+       "girls with fine jewels",
+       "ಸುಂದರ ಆಭರಣ ತೊಟ್ಟವರೇ"
+      ]
+     ],
+     "le": "you girls in fine jewels who wish to go and bathe, come along!",
+     "lk": "ಸ್ನಾನಕ್ಕೆ ಹೋಗಬಯಸುವ ಸುಂದರ ಆಭರಣ ತೊಟ್ಟ ಹುಡುಗಿಯರೇ, ಬನ್ನಿ!"
+    },
+    {
+     "kn": "ಶೀರ್ ಮಲ್ಗುಂ ಆಯ್<span class=\"sp\">-</span>ಪ್ಪಾಡಿ<span class=\"sp\">-</span><span class=\"j\">ಚ್ಚೆ</span>ಲ್ವ<span class=\"sp\">-</span><span class=\"j\">ಚ್ಚಿ</span><span class=\"r\">ರು</span><span class=\"sp\">-</span>ಮೀರ್ಗಾಳ್",
+     "en": "seer malgum aay<span class=\"sp\">-</span>ppaadi<span class=\"sp\">-</span><span class=\"j\">cch</span>elva<span class=\"sp\">-</span><span class=\"j\">cch</span>i<span class=\"r\">r</span>u<span class=\"sp\">-</span>meergaal",
+     "iast": "śīr malgum āyppāḍi ccelva cciṟumīrgāḻ",
+     "ta": "சீர் மல்கும் ஆய்ப்பாடிச் செல்வச் சிறுமீர்காள்",
+     "w": [
+      [
+       "seer malgum",
+       "ಶೀರ್ ಮಲ್ಗುಂ",
+       "full of wealth",
+       "ಸಂಪತ್ತು ತುಂಬಿದ"
+      ],
+      [
+       "aayppaadi",
+       "ಆಯ್ಪ್ಪಾಡಿ",
+       "cowherd village (Gokulam)",
+       "ಗೋಕುಲ"
+      ],
+      [
+       "chelva",
+       "ಚೆಲ್ವ",
+       "fortunate",
+       "ಭಾಗ್ಯಶಾಲಿ"
+      ],
+      [
+       "chirumeergaal",
+       "ಚಿರುಮೀರ್ಗಾಳ್",
+       "young girls",
+       "ಹುಡುಗಿಯರೇ"
+      ]
+     ],
+     "le": "Fortunate young girls of the wealthy cowherd village!",
+     "lk": "ಸಂಪತ್ತು ತುಂಬಿದ ಗೋಕುಲದ ಭಾಗ್ಯಶಾಲಿ ಹುಡುಗಿಯರೇ!"
+    },
+    {
+     "kn": "ಕೂರ್ ವೇಲ್ ಕೊಡುನ್ ತೊ<span class=\"zh\">ಯಿ</span>ಲನ್ ನಂದ<span class=\"sp\">-</span>ಗೋಬನ್ ಕುಮರನ್",
+     "en": "koor vel kodun tho<span class=\"zh\">zh</span>ilan nandha<span class=\"sp\">-</span>goban kumaran",
+     "iast": "kūr vēl koḍun tozilan nandagōban kumaran",
+     "ta": "கூர் வேல் கொடுந் தொழிலன் நந்தகோபன் குமரன்",
+     "w": [
+      [
+       "koor vel",
+       "ಕೂರ್ ವೇಲ್",
+       "sharp spear",
+       "ಹರಿತ ಈಟಿ"
+      ],
+      [
+       "kodun thozhilan",
+       "ಕೊಡುನ್ ತೊಯಿಲನ್",
+       "fierce in deeds (to enemies)",
+       "(ಶತ್ರುಗಳಿಗೆ) ಉಗ್ರನಾದವನು"
+      ],
+      [
+       "nandhagoban kumaran",
+       "ನಂದಗೋಬನ್ ಕುಮರನ್",
+       "son of Nandagopa",
+       "ನಂದಗೋಪನ ಮಗ"
+      ]
+     ],
+     "le": "The son of Nandagopa, whose sharp spear is fierce to enemies,",
+     "lk": "ಹರಿತ ಈಟಿಯಿಂದ ಶತ್ರುಗಳಿಗೆ ಉಗ್ರನಾದ ನಂದಗೋಪನ ಮಗ,"
+    },
+    {
+     "kn": "ಏರಾರ್ಂದ ಕಣ್ಣಿ ಯಶೋದೈ ಇಳಂ ಶಿಂಗಂ",
+     "en": "eraarndha kanni yasodhai ilam singam",
+     "iast": "ērārnda kaṇṇi yaśōdai iḻam śiṅgam",
+     "ta": "ஏரார்ந்த கண்ணி யசோதை இளம் சிங்கம்",
+     "w": [
+      [
+       "eraarndha kanni",
+       "ಏರಾರ್ಂದ ಕಣ್ಣಿ",
+       "she of beautiful eyes",
+       "ಸುಂದರ ಕಣ್ಣುಳ್ಳವಳು"
+      ],
+      [
+       "yasodhai",
+       "ಯಶೋದೈ",
+       "Yashoda",
+       "ಯಶೋದೆ"
+      ],
+      [
+       "ilam singam",
+       "ಇಳಂ ಶಿಂಗಂ",
+       "young lion",
+       "ಸಿಂಹದ ಮರಿ"
+      ]
+     ],
+     "le": "the young lion of Yashoda of the beautiful eyes,",
+     "lk": "ಸುಂದರ ಕಣ್ಣುಗಳ ಯಶೋದೆಯ ಸಿಂಹದ ಮರಿ,"
+    },
+    {
+     "kn": "ಕಾರ್<span class=\"sp\">-</span>ಮೇನಿ<span class=\"sp\">-</span><span class=\"j\">ಚ್ಚೆಂ</span>ಗಣ್ ಕದಿರ್<span class=\"sp\">-</span>ಮದಿಯಂ ಪೋಲ್ ಮುಗತ್ತಾನ್",
+     "en": "kaar<span class=\"sp\">-</span>meni<span class=\"sp\">-</span><span class=\"j\">cch</span>engan kadhir<span class=\"sp\">-</span>madhiyam pol mugatthaan",
+     "iast": "kārmēni cceṅgaṇ kadirmadiyam pōl mugattān",
+     "ta": "கார்மேனிச் செங்கண் கதிர்மதியம் போல் முகத்தான்",
+     "w": [
+      [
+       "kaarmeni",
+       "ಕಾರ್ಮೇನಿ",
+       "body dark as a rain cloud",
+       "ಮಳೆಮೋಡದಂತೆ ಕಪ್ಪು ಮೈ"
+      ],
+      [
+       "chengan",
+       "ಚೆಂಗಣ್",
+       "red (lotus) eyes",
+       "ಕೆಂದಾವರೆ ಕಣ್ಣು"
+      ],
+      [
+       "kadhir madhiyam pol",
+       "ಕದಿರ್ಮದಿಯಂ ಪೋಲ್",
+       "like the sun and moon",
+       "ಸೂರ್ಯ-ಚಂದ್ರರಂತೆ"
+      ],
+      [
+       "mugatthaan",
+       "ಮುಗತ್ತಾನ್",
+       "he whose face is so",
+       "ಅಂತಹ ಮುಖವುಳ್ಳವನು"
+      ]
+     ],
+     "le": "dark as a rain cloud, lotus-eyed, with a face like the sun and moon —",
+     "lk": "ಮಳೆಮೋಡದಂತೆ ಕಪ್ಪು ಮೈ, ಕೆಂದಾವರೆ ಕಣ್ಣು, ಸೂರ್ಯ-ಚಂದ್ರರಂತಹ ಮುಖವುಳ್ಳವನು —"
+    },
+    {
+     "kn": "ನಾರಾಯಣನೇ ನಮಕ್ಕೇ ಪ<span class=\"r\">ರೈ</span> ತರುವಾನ್",
+     "en": "naaraayanane namakke pa<span class=\"r\">r</span>ai tharuvaan",
+     "iast": "nārāyaṇanē namakkē paṟai taruvān",
+     "ta": "நாராயணனே நமக்கே பறை தருவான்",
+     "w": [
+      [
+       "naaraayanane",
+       "ನಾರಾಯಣನೇ",
+       "Nārāyaṇa himself",
+       "ನಾರಾಯಣನೇ"
+      ],
+      [
+       "namakke",
+       "ನಮಕ್ಕೇ",
+       "to us alone",
+       "ನಮಗೇ"
+      ],
+      [
+       "parai",
+       "ಪರೈ",
+       "\"parai\": what we seek (service)",
+       "\"ಪರೈ\": ನಾವು ಬೇಡುವುದು (ಕೈಂಕರ್ಯ)"
+      ],
+      [
+       "tharuvaan",
+       "ತರುವಾನ್",
+       "will give",
+       "ಕೊಡುವನು"
+      ]
+     ],
+     "le": "Nārāyaṇa himself will give us what we seek.",
+     "lk": "ನಾರಾಯಣನೇ ನಮಗೆ ಬೇಕಾದುದನ್ನು ಕೊಡುವನು."
+    },
+    {
+     "kn": "ಪಾರೋರ್ ಪುಗ<span class=\"zh\">ಯ</span><span class=\"sp\">-</span><span class=\"j\">ಪ್ಪ</span>ಡಿಂದೇಲೋರ್ ಎಂ ಪಾವಾಯ್",
+     "en": "paaror puga<span class=\"zh\">zh</span>a<span class=\"sp\">-</span><span class=\"j\">pp</span>adindhelor em paavaay",
+     "iast": "pārōr pugaza ppaḍindēlōr em pāvāy",
+     "ta": "பாரோர் புகழப் படிந்தேலோர் எம் பாவாய்",
+     "w": [
+      [
+       "paaror",
+       "ಪಾರೋರ್",
+       "people of the world",
+       "ಲೋಕದ ಜನರು"
+      ],
+      [
+       "pugazha",
+       "ಪುಗಯ",
+       "to praise (us)",
+       "ಹೊಗಳುವಂತೆ"
+      ],
+      [
+       "padindhu",
+       "ಪಡಿಂದು",
+       "immerse, bathe",
+       "ಮುಳುಗಿ ಸ್ನಾನ ಮಾಡಿ"
+      ],
+      [
+       "elor empaavaay",
+       "ಏಲೋರ್ ಎಂ ಪಾವಾಯ್",
+       "refrain: \"come, our vow\"",
+       "ಪಲ್ಲವಿ: \"ಬನ್ನಿ, ನಮ್ಮ ವ್ರತ\""
+      ]
+     ],
+     "le": "Let us bathe, so the world will praise us — come, our vow!",
+     "lk": "ಲೋಕವೆಲ್ಲ ಹೊಗಳುವಂತೆ ಸ್ನಾನ ಮಾಡೋಣ — ಬನ್ನಿ, ನಮ್ಮ ವ್ರತ!"
+    }
+   ],
+   "me": "It is the month of Mārgazhi, and the moon is full — a blessed day! Girls in lovely jewels, all who wish to bathe, come now! You fortunate girls of the prosperous cowherd village: Nandagopa's son, whose sharp spear is fierce to enemies, Yashoda's lion cub with the beautiful eyes, dark as a rain cloud, with lotus-red eyes and a face bright as the sun and moon — Nārāyaṇa himself will give us what we seek. So come, let us bathe and keep our vow, and the whole world will praise us.",
+   "mk": "ಮಾರ್ಗಶಿರ ಮಾಸ, ಹುಣ್ಣಿಮೆಯ ಶುಭ ದಿನ! ಸುಂದರ ಆಭರಣ ತೊಟ್ಟ ಹುಡುಗಿಯರೇ, ಸ್ನಾನಕ್ಕೆ ಬರಬೇಕೆನ್ನುವವರೆಲ್ಲ ಬನ್ನಿ! ಐಶ್ವರ್ಯ ತುಂಬಿದ ಗೋಕುಲದ ಭಾಗ್ಯಶಾಲಿ ಹುಡುಗಿಯರೇ! ಹರಿತವಾದ ಈಟಿ ಹಿಡಿದು ಶತ್ರುಗಳಿಗೆ ಉಗ್ರನಾದ ನಂದಗೋಪನ ಮಗ, ಸುಂದರ ಕಣ್ಣುಗಳ ಯಶೋದೆಯ ಸಿಂಹದ ಮರಿ, ಮಳೆಮೋಡದಂತೆ ಕಪ್ಪು ಮೈ, ಕೆಂದಾವರೆಯಂತಹ ಕಣ್ಣು, ಸೂರ್ಯ-ಚಂದ್ರರಂತೆ ಹೊಳೆಯುವ ಮುಖ ಉಳ್ಳ ನಾರಾಯಣನೇ ನಾವು ಬೇಡುವುದನ್ನು ನಮಗೆ ಕೊಡುವನು. ಲೋಕವೆಲ್ಲ ಹೊಗಳುವಂತೆ ಬನ್ನಿ, ಸ್ನಾನ ಮಾಡಿ ವ್ರತವನ್ನು ಆಚರಿಸೋಣ.",
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2014/12/thiruppavai-01-margazhi-thingal/"
+  },
+  {
+   "n": 2,
+   "twice": false,
+   "half": 4,
+   "lines": [
+    {
+     "kn": "ವೈಯತ್ತು ವಾ<span class=\"zh\">ಯ್ವೀ</span>ರ್ಗಾಳ್, ನಾಮುಂ ನಂ ಪಾವೈಕ್ಕು",
+     "en": "vaiyatthu vaa<span class=\"zh\">zh</span>veergaal, naamum nam paavaikku",
+     "iast": "vaiyattu vāzvīrgāḻ ! nāmum nam pāvaikku",
+     "ta": "வையத்து வாழ்வீர்காள் நாமும் நம் பாவைக்கு",
+     "w": [
+      [
+       "vaiyatthu",
+       "ವೈಯತ್ತು",
+       "in the world",
+       "ಲೋಕದಲ್ಲಿ"
+      ],
+      [
+       "vaazhveergaal",
+       "ವಾಯ್ವೀರ್ಗಾಳ್",
+       "you who live",
+       "ಬಾಳುವವರೇ"
+      ],
+      [
+       "naamum",
+       "ನಾಮುಂ",
+       "we too",
+       "ನಾವೂ"
+      ],
+      [
+       "nam paavaikku",
+       "ನಂ ಪಾವೈಕ್ಕು",
+       "for our vow",
+       "ನಮ್ಮ ವ್ರತಕ್ಕಾಗಿ"
+      ]
+     ],
+     "le": "You who live in this world! For our vow, we too —",
+     "lk": "ಲೋಕದಲ್ಲಿ ಬಾಳುವವರೇ! ನಮ್ಮ ವ್ರತಕ್ಕಾಗಿ ನಾವೂ —"
+    },
+    {
+     "kn": "ಶೆಯ್ಯುಂ ಕಿರಿಶೈಗಳ್ ಕೇಳೀರೋ",
+     "en": "seyyum kirisaigal keleero",
+     "iast": "śeyyum kiriśaigaḻ kēḻīrō",
+     "ta": "செய்யும் கிரிசைகள் கேளீரோ",
+     "w": [
+      [
+       "seyyum",
+       "ಶೆಯ್ಯುಂ",
+       "that we do",
+       "ಮಾಡುವ"
+      ],
+      [
+       "kirisaigal",
+       "ಕಿರಿಶೈಗಳ್",
+       "practices, rules",
+       "ಆಚರಣೆಗಳು"
+      ],
+      [
+       "keleero",
+       "ಕೇಳೀರೋ",
+       "please listen",
+       "ಕೇಳಿರಿ"
+      ]
+     ],
+     "le": "listen to the practices we will follow:",
+     "lk": "ಮಾಡುವ ಆಚರಣೆಗಳನ್ನು ಕೇಳಿರಿ:"
+    },
+    {
+     "kn": "ಪಾ<span class=\"r\">ರ್</span><span class=\"sp\">-</span>ಕಡಲುಳ್ ಪೈಯ<span class=\"sp\">-</span><span class=\"j\">ತ್ತು</span>ಯಿ<span class=\"r\">ನ್ರ</span> ಪರಮನ್ ಅಡಿ ಪಾಡಿ",
+     "en": "paa<span class=\"r\">r</span><span class=\"sp\">-</span>kadalul paiya<span class=\"sp\">-</span><span class=\"j\">tth</span>uyin<span class=\"r\">r</span>a paraman adi paadi",
+     "iast": "pāṟkaḍaluḻ paiya ttuyinṟa paraman aḍi pāḍi",
+     "ta": "பாற்கடலுள் பையத் துயின்ற பரமன் அடி பாடி",
+     "w": [
+      [
+       "paarkadalul",
+       "ಪಾರ್ಕಡಲುಳ್",
+       "in the ocean of milk",
+       "ಹಾಲ್ಗಡಲಿನಲ್ಲಿ"
+      ],
+      [
+       "paiya",
+       "ಪೈಯ",
+       "gently",
+       "ಮೆಲ್ಲನೆ"
+      ],
+      [
+       "thuyinra",
+       "ತುಯಿನ್ರ",
+       "who sleeps",
+       "ಮಲಗಿರುವ"
+      ],
+      [
+       "paraman",
+       "ಪರಮನ್",
+       "the Supreme Lord",
+       "ಪರಮಪುರುಷ"
+      ],
+      [
+       "adi paadi",
+       "ಅಡಿ ಪಾಡಿ",
+       "singing of his feet",
+       "ಪಾದಗಳನ್ನು ಹಾಡಿ"
+      ]
+     ],
+     "le": "we will sing of the feet of the Supreme Lord who sleeps gently on the milk ocean;",
+     "lk": "ಹಾಲ್ಗಡಲಲ್ಲಿ ಮೆಲ್ಲನೆ ಮಲಗಿರುವ ಪರಮಪುರುಷನ ಪಾದಗಳನ್ನು ಹಾಡುತ್ತೇವೆ;"
+    },
+    {
+     "kn": "ನೆಯ್ ಉಣ್ಣೋಂ ಪಾಲ್ ಉಣ್ಣೋಂ ನಾಟ್<span class=\"sp\">-</span>ಕಾಲೇ ನೀರ್ ಆಡಿ",
+     "en": "ney unnom paal unnom naat<span class=\"sp\">-</span>kaale neer aadi",
+     "iast": "ney uṇṇōm pāl uṇṇōm nāṭkālē nīr āḍi",
+     "ta": "நெய் உண்ணோம் பால் உண்ணோம் நாட்காலே நீர் ஆடி",
+     "w": [
+      [
+       "ney unnom",
+       "ನೆಯ್ ಉಣ್ಣೋಂ",
+       "we won't eat ghee",
+       "ತುಪ್ಪ ತಿನ್ನೆವು"
+      ],
+      [
+       "paal unnom",
+       "ಪಾಲ್ ಉಣ್ಣೋಂ",
+       "we won't drink milk",
+       "ಹಾಲು ಕುಡಿಯೆವು"
+      ],
+      [
+       "naatkaale",
+       "ನಾಟ್ಕಾಲೇ",
+       "early at dawn",
+       "ಮುಂಜಾನೆಯೇ"
+      ],
+      [
+       "neer aadi",
+       "ನೀರ್ ಆಡಿ",
+       "bathing",
+       "ಸ್ನಾನ ಮಾಡಿ"
+      ]
+     ],
+     "le": "we will not eat ghee or drink milk; we will bathe at dawn;",
+     "lk": "ತುಪ್ಪ ತಿನ್ನೆವು, ಹಾಲು ಕುಡಿಯೆವು; ಮುಂಜಾನೆಯೇ ಸ್ನಾನ ಮಾಡುತ್ತೇವೆ;"
+    },
+    {
+     "kn": "ಮೈಯಿ<span class=\"sp\">-</span>ಟ್ಟೆ<span class=\"zh\">ಯು</span>ದೋಂ ಮಲರಿಟ್ಟು ನಾಂ ಮುಡಿಯೋಂ",
+     "en": "maiyi<span class=\"sp\">-</span>tte<span class=\"zh\">zh</span>udhom malarittu naam mudiyom",
+     "iast": "maiyiṭṭezudōm malariṭṭu nām muḍiyōm",
+     "ta": "மையிட்டெழுதோம் மலரிட்டு நாம் முடியோம்",
+     "w": [
+      [
+       "maiyittu ezhudhom",
+       "ಮೈಯಿಟ್ಟೆಯುದೋಂ",
+       "we won't line our eyes with kohl",
+       "ಕಾಡಿಗೆ ಹಚ್ಚೆವು"
+      ],
+      [
+       "malarittu",
+       "ಮಲರಿಟ್ಟು",
+       "placing flowers",
+       "ಹೂ ಇಟ್ಟು"
+      ],
+      [
+       "naam mudiyom",
+       "ನಾಂ ಮುಡಿಯೋಂ",
+       "we won't tie (them) in our hair",
+       "ನಾವು ಮುಡಿಯೆವು"
+      ]
+     ],
+     "le": "we will not line our eyes with kohl, nor put flowers in our hair;",
+     "lk": "ಕಣ್ಣಿಗೆ ಕಾಡಿಗೆ ಹಚ್ಚೆವು, ತಲೆಗೆ ಹೂ ಮುಡಿಯೆವು;"
+    },
+    {
+     "kn": "ಶೆಯ್ಯಾದನ ಶೆಯ್ಯೋಂ ತೀ<span class=\"sp\">-</span>ಕ್ಕು<span class=\"r\">ರ</span>ಳೈ ಶೆ<span class=\"r\">ನ್ರೋ</span>ದೋಂ",
+     "en": "seyyaadhana seyyom thee<span class=\"sp\">-</span>kku<span class=\"r\">r</span>alai sen<span class=\"r\">r</span>odhom",
+     "iast": "śeyyādana śeyyōm tīkkuṟaḻai śenṟōdōm",
+     "ta": "செய்யாதன செய்யோம் தீக்குறளை சென்றோதோம்",
+     "w": [
+      [
+       "seyyaadhana",
+       "ಶೆಯ್ಯಾದನ",
+       "what (elders) never did",
+       "(ಹಿರಿಯರು) ಮಾಡದ್ದನ್ನು"
+      ],
+      [
+       "seyyom",
+       "ಶೆಯ್ಯೋಂ",
+       "we won't do",
+       "ಮಾಡೆವು"
+      ],
+      [
+       "theekkuralai",
+       "ತೀಕ್ಕುರಳೈ",
+       "hurtful words",
+       "ಕೆಟ್ಟ ಮಾತು"
+      ],
+      [
+       "senru odhom",
+       "ಶೆನ್ರೋದೋಂ",
+       "we won't go and tell",
+       "ಹೋಗಿ ಹೇಳೆವು"
+      ]
+     ],
+     "le": "we will not do what our elders never did, nor go and speak hurtful words;",
+     "lk": "ಹಿರಿಯರು ಮಾಡದ್ದನ್ನು ಮಾಡೆವು, ಕೆಟ್ಟ ಮಾತನ್ನು ಹೋಗಿ ಹೇಳೆವು;"
+    },
+    {
+     "kn": "ಐಯಮುಂ ಪಿಚ್ಚೈಯುಂ ಆಂದನೈಯುಂ ಕೈ ಕಾಟ್ಟಿ",
+     "en": "aiyamum picchaiyum aandhanaiyum kai kaatti",
+     "iast": "aiyamum piccaiyum āndanaiyum kai kāṭṭi",
+     "ta": "ஐயமும் பிச்சையும் ஆந்தனையும் கை காட்டி",
+     "w": [
+      [
+       "aiyamum",
+       "ಐಯಮುಂ",
+       "gifts to the worthy",
+       "ಯೋಗ್ಯರಿಗೆ ದಾನ"
+      ],
+      [
+       "pichaiyum",
+       "ಪಿಚ್ಚೈಯುಂ",
+       "alms to those in need",
+       "ಬೇಡುವವರಿಗೆ ಭಿಕ್ಷೆ"
+      ],
+      [
+       "aandhanaiyum",
+       "ಆಂದನೈಯುಂ",
+       "as much as we can",
+       "ಸಾಧ್ಯವಾದಷ್ಟು"
+      ],
+      [
+       "kai kaatti",
+       "ಕೈ ಕಾಟ್ಟಿ",
+       "giving with our hands",
+       "ಕೈಯಾರೆ ಕೊಟ್ಟು"
+      ]
+     ],
+     "le": "we will give gifts and alms with our own hands, as much as we can;",
+     "lk": "ಯೋಗ್ಯರಿಗೆ ದಾನ, ಬೇಡುವವರಿಗೆ ಭಿಕ್ಷೆ — ಸಾಧ್ಯವಾದಷ್ಟು ಕೈಯಾರೆ ಕೊಡುತ್ತೇವೆ;"
+    },
+    {
+     "kn": "ಉಯ್ಯುಮಾ<span class=\"r\">ರೆ</span>ಣ್ಣಿ ಉಗಂದೇಲೋರ್ ಎಂ ಪಾವಾಯ್",
+     "en": "uyyumaa<span class=\"r\">r</span>enni ugandhelor em paavaay",
+     "iast": "uyyumāṟeṇṇi ugandēlōr em pāvāy",
+     "ta": "உய்யுமாறெண்ணி உகந்தேலோர் எம் பாவாய்",
+     "w": [
+      [
+       "uyyum aaru",
+       "ಉಯ್ಯುಮಾರು",
+       "the way to be saved",
+       "ಉದ್ಧಾರದ ದಾರಿ"
+      ],
+      [
+       "enni",
+       "ಎಣ್ಣಿ",
+       "thinking of",
+       "ಯೋಚಿಸಿ"
+      ],
+      [
+       "ugandhu",
+       "ಉಗಂದು",
+       "joyfully",
+       "ಸಂತೋಷದಿಂದ"
+      ],
+      [
+       "elor empaavaay",
+       "ಏಲೋರ್ ಎಂ ಪಾವಾಯ್",
+       "refrain: \"come, our vow\"",
+       "ಪಲ್ಲವಿ: \"ಬನ್ನಿ, ನಮ್ಮ ವ್ರತ\""
+      ]
+     ],
+     "le": "and thinking of the way to be saved, we will rejoice — come, our vow!",
+     "lk": "ಉದ್ಧಾರದ ದಾರಿಯನ್ನು ಯೋಚಿಸುತ್ತಾ ಸಂತೋಷಪಡುತ್ತೇವೆ — ಬನ್ನಿ, ನಮ್ಮ ವ್ರತ!"
+    }
+   ],
+   "me": "People of the world, hear what we will do for our vow. We will sing of the feet of the Supreme Lord who sleeps gently on the ocean of milk. We will not eat ghee or drink milk; we will bathe early at dawn. We will not line our eyes with kohl or wear flowers in our hair. We will not do what our elders never did, and we will not carry hurtful gossip to anyone. We will give generously to the worthy and to those in need, as much as we can. Thinking only of how to be saved, we will rejoice.",
+   "mk": "ಲೋಕದಲ್ಲಿ ಬಾಳುವವರೇ! ನಮ್ಮ ವ್ರತಕ್ಕಾಗಿ ನಾವು ಮಾಡುವುದನ್ನು ಕೇಳಿ. ಹಾಲ್ಗಡಲಿನಲ್ಲಿ ಮೆಲ್ಲನೆ ಮಲಗಿರುವ ಪರಮಪುರುಷನ ಪಾದಗಳನ್ನು ಹಾಡುತ್ತೇವೆ. ತುಪ್ಪ ತಿನ್ನುವುದಿಲ್ಲ, ಹಾಲು ಕುಡಿಯುವುದಿಲ್ಲ; ಬೆಳಗಿನ ಜಾವದಲ್ಲೇ ಸ್ನಾನ ಮಾಡುತ್ತೇವೆ. ಕಣ್ಣಿಗೆ ಕಾಡಿಗೆ ಹಚ್ಚುವುದಿಲ್ಲ, ತಲೆಗೆ ಹೂ ಮುಡಿಯುವುದಿಲ್ಲ. ಹಿರಿಯರು ಮಾಡದಿದ್ದುದನ್ನು ಮಾಡುವುದಿಲ್ಲ; ಯಾರ ಬಗ್ಗೆಯೂ ಕೆಟ್ಟ ಮಾತನ್ನು ಹೋಗಿ ಹೇಳುವುದಿಲ್ಲ. ಯೋಗ್ಯರಿಗೂ ಬೇಡುವವರಿಗೂ ಸಾಧ್ಯವಾದಷ್ಟು ದಾನ ಮಾಡುತ್ತೇವೆ. ಉದ್ಧಾರವಾಗುವ ದಾರಿಯನ್ನೇ ಯೋಚಿಸುತ್ತಾ ಸಂತೋಷದಿಂದ ಇರುತ್ತೇವೆ.",
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2014/12/thiruppavai-02-vaiyaththu/"
+  },
+  {
+   "n": 3,
+   "twice": true,
+   "half": 4,
+   "lines": [
+    {
+     "kn": "ಓಂಗಿ ಉಲಗಳಂದ ಉತ್ತಮನ್ ಪೇರ್ ಪಾಡಿ",
+     "en": "ongi ulagalandha utthaman per paadi",
+     "iast": "ōṅgi ulagaḻanda uttaman pēr pāḍi",
+     "ta": "ஓங்கி உலகளந்த உத்தமன் பேர் பாடி",
+     "w": [
+      [
+       "ongi",
+       "ಓಂಗಿ",
+       "growing tall",
+       "ಎತ್ತರವಾಗಿ ಬೆಳೆದು"
+      ],
+      [
+       "ulagalandha",
+       "ಉಲಗಳಂದ",
+       "who measured the worlds",
+       "ಲೋಕಗಳನ್ನು ಅಳೆದ"
+      ],
+      [
+       "utthaman",
+       "ಉತ್ತಮನ್",
+       "the Supreme One",
+       "ಉತ್ತಮನು"
+      ],
+      [
+       "per paadi",
+       "ಪೇರ್ ಪಾಡಿ",
+       "singing his name",
+       "ಹೆಸರನ್ನು ಹಾಡಿ"
+      ]
+     ],
+     "le": "Singing the name of the Supreme One who grew tall and measured the worlds,",
+     "lk": "ಎತ್ತರವಾಗಿ ಬೆಳೆದು ಲೋಕಗಳನ್ನು ಅಳೆದ ಉತ್ತಮನ ಹೆಸರನ್ನು ಹಾಡಿ,"
+    },
+    {
+     "kn": "ನಾಂಗಳ್ ನಂ ಪಾವೈಕ್ಕು<span class=\"sp\">-</span><span class=\"j\">ಚ್ಚಾ</span>ಟ್ರಿ ನೀರ್ ಆಡಿನಾಲ್",
+     "en": "naangal nam paavaikku<span class=\"sp\">-</span><span class=\"j\">cch</span>aatri neer aadinaal",
+     "iast": "nāṅgaḻ nam pāvaikku ccāṭri nīr āḍināl",
+     "ta": "நாங்கள் நம் பாவைக்குச் சாற்றி நீர் ஆடினால்",
+     "w": [
+      [
+       "naangal",
+       "ನಾಂಗಳ್",
+       "we",
+       "ನಾವು"
+      ],
+      [
+       "nam paavaikku",
+       "ನಂ ಪಾವೈಕ್ಕು",
+       "for our vow",
+       "ನಮ್ಮ ವ್ರತಕ್ಕೆ"
+      ],
+      [
+       "chaatri",
+       "ಚಾಟ್ರಿ",
+       "having declared it",
+       "ಸಂಕಲ್ಪಿಸಿ"
+      ],
+      [
+       "neer aadinaal",
+       "ನೀರ್ ಆಡಿನಾಲ್",
+       "if we bathe",
+       "ಸ್ನಾನ ಮಾಡಿದರೆ"
+      ]
+     ],
+     "le": "if we declare our vow and bathe,",
+     "lk": "ನಮ್ಮ ವ್ರತವನ್ನು ಸಂಕಲ್ಪಿಸಿ ಸ್ನಾನ ಮಾಡಿದರೆ,"
+    },
+    {
+     "kn": "ತೀಂಗಿ<span class=\"r\">ನ್ರಿ</span> ನಾಡೆಲ್ಲಾಂ ತಿಂಗಳ್ ಮುಮ್<span class=\"sp\">-</span>ಮಾರಿ ಪೆಯ್ದು",
+     "en": "theengin<span class=\"r\">r</span>i naadellaam thingal mum<span class=\"sp\">-</span>maari peydhu",
+     "iast": "tīṅginṟi nāḍellām tiṅgaḻ mummāri peydu",
+     "ta": "தீங்கின்றி நாடெல்லாம் திங்கள் மும்மாரி பெய்து",
+     "w": [
+      [
+       "theengu inri",
+       "ತೀಂಗಿನ್ರಿ",
+       "without harm",
+       "ಕೇಡಿಲ್ಲದೆ"
+      ],
+      [
+       "naadellaam",
+       "ನಾಡೆಲ್ಲಾಂ",
+       "all the land",
+       "ನಾಡೆಲ್ಲ"
+      ],
+      [
+       "thingal",
+       "ತಿಂಗಳ್",
+       "every month",
+       "ತಿಂಗಳಿಗೆ"
+      ],
+      [
+       "mummaari peydhu",
+       "ಮುಮ್ಮಾರಿ ಪೆಯ್ದು",
+       "three rains falling",
+       "ಮೂರು ಮಳೆ ಸುರಿದು"
+      ]
+     ],
+     "le": "the whole land will be free of harm, with three rains every month;",
+     "lk": "ನಾಡೆಲ್ಲ ಕೇಡಿಲ್ಲದೆ, ತಿಂಗಳಿಗೆ ಮೂರು ಮಳೆ ಸುರಿಯುವುದು;"
+    },
+    {
+     "kn": "ಓಂಗು ಪೆ<span class=\"r\">ರುಂ</span><span class=\"sp\">-</span>ಜೆನ್ನೆಲ್ ಊಡು ಕಯಲ್ ಉಗಳ",
+     "en": "ongu pe<span class=\"r\">r</span>un<span class=\"sp\">-</span>jennel oodu kayal ugala",
+     "iast": "ōṅgu peṟuñjennel ūḍu kayal ugaḻa",
+     "ta": "ஓங்கு பெருஞ்செந்நெல் ஊடு கயல் உகள",
+     "w": [
+      [
+       "ongu",
+       "ಓಂಗು",
+       "tall",
+       "ಎತ್ತರದ"
+      ],
+      [
+       "perum sennel",
+       "ಪೆರುಂಜೆನ್ನೆಲ್",
+       "fine red paddy",
+       "ಉತ್ತಮ ಭತ್ತ"
+      ],
+      [
+       "oodu",
+       "ಊಡು",
+       "in between",
+       "ನಡುವೆ"
+      ],
+      [
+       "kayal ugala",
+       "ಕಯಲ್ ಉಗಳ",
+       "fish leaping",
+       "ಮೀನುಗಳು ನೆಗೆಯಲು"
+      ]
+     ],
+     "le": "fish will leap among the tall, fine paddy;",
+     "lk": "ಎತ್ತರದ ಉತ್ತಮ ಭತ್ತದ ನಡುವೆ ಮೀನುಗಳು ನೆಗೆಯುವವು;"
+    },
+    {
+     "kn": "ಪೂಂ<span class=\"sp\">-</span>ಗುವಳೈ<span class=\"sp\">-</span><span class=\"j\">ಪ್ಪೋ</span>ದಿಲ್ ಪೊ<span class=\"r\">ರಿ</span><span class=\"sp\">-</span>ವಂಡು ಕಣ್ ಪಡುಪ್ಪ",
+     "en": "poon<span class=\"sp\">-</span>guvalai<span class=\"sp\">-</span><span class=\"j\">pp</span>odhil po<span class=\"r\">r</span>i<span class=\"sp\">-</span>vandu kan paduppa",
+     "iast": "pūṅguvaḻai ppōdil poṟivaṇḍu kaṇ paḍuppa",
+     "ta": "பூங்குவளைப் போதில் பொறிவண்டு கண் படுப்ப",
+     "w": [
+      [
+       "poonguvalai",
+       "ಪೂಂಗುವಳೈ",
+       "lovely blue lily",
+       "ಸುಂದರ ನೀಲಿ ನೈದಿಲೆ"
+      ],
+      [
+       "podhil",
+       "ಪೋದಿಲ್",
+       "in the blossom",
+       "ಹೂವಿನಲ್ಲಿ"
+      ],
+      [
+       "pori vandu",
+       "ಪೊರಿವಂಡು",
+       "spotted bee",
+       "ಚುಕ್ಕೆ ದುಂಬಿ"
+      ],
+      [
+       "kan paduppa",
+       "ಕಣ್ ಪಡುಪ್ಪ",
+       "falling asleep",
+       "ನಿದ್ರಿಸಲು"
+      ]
+     ],
+     "le": "spotted bees will sleep in the blossoms of the lovely blue lily;",
+     "lk": "ಸುಂದರ ನೀಲಿ ನೈದಿಲೆ ಹೂಗಳಲ್ಲಿ ಚುಕ್ಕೆ ದುಂಬಿಗಳು ನಿದ್ರಿಸುವವು;"
+    },
+    {
+     "kn": "ತೇಂಗಾದೇ ಪುಕ್ಕಿರುಂದು ಶೀರ್ತ್ತ ಮುಲೈ ಪಟ್ರಿ ವಾಂಗ",
+     "en": "thengaadhe pukkirundhu seerttha mulai patri vaanga",
+     "iast": "tēṅgādē pukkirundu śīrtta mulai paṭri vāṅga",
+     "ta": "தேங்காதே புக்கிருந்து சீர்த்த முலை பற்றி வாங்க",
+     "w": [
+      [
+       "thengaadhe",
+       "ತೇಂಗಾದೇ",
+       "without hesitating",
+       "ಹಿಂಜರಿಯದೆ"
+      ],
+      [
+       "pukkirundhu",
+       "ಪುಕ್ಕಿರುಂದು",
+       "going in and sitting",
+       "ಒಳಹೊಕ್ಕು ಕುಳಿತು"
+      ],
+      [
+       "seerttha mulai",
+       "ಶೀರ್ತ್ತ ಮುಲೈ",
+       "full udders",
+       "ತುಂಬಿದ ಕೆಚ್ಚಲು"
+      ],
+      [
+       "patri vaanga",
+       "ಪಟ್ರಿ ವಾಂಗ",
+       "holding and milking",
+       "ಹಿಡಿದು ಕರೆಯಲು"
+      ]
+     ],
+     "le": "when one goes in without hesitating, sits, and holds the full udders,",
+     "lk": "ಹಿಂಜರಿಯದೆ ಒಳಹೊಕ್ಕು ಕುಳಿತು ತುಂಬಿದ ಕೆಚ್ಚಲನ್ನು ಹಿಡಿದು ಕರೆದರೆ,"
+    },
+    {
+     "kn": "ಕುಡಂ ನಿ<span class=\"r\">ರೈ</span>ಕ್ಕುಂ ವಳ್ಳಲ್ ಪೆರುಂ ಪಶುಕ್ಕಳ್",
+     "en": "kudam ni<span class=\"r\">r</span>aikkum vallal perum pasukkal",
+     "iast": "kuḍam niṟaikkum vaḻḻal perum paśukkaḻ",
+     "ta": "குடம் நிறைக்கும் வள்ளல் பெரும் பசுக்கள்",
+     "w": [
+      [
+       "kudam niraikkum",
+       "ಕುಡಂ ನಿರೈಕ್ಕುಂ",
+       "that fill the pots",
+       "ಕೊಡಗಳನ್ನು ತುಂಬಿಸುವ"
+      ],
+      [
+       "vallal",
+       "ವಳ್ಳಲ್",
+       "generous",
+       "ಉದಾರ"
+      ],
+      [
+       "perum pasukkal",
+       "ಪೆರುಂ ಪಶುಕ್ಕಳ್",
+       "big cows",
+       "ದೊಡ್ಡ ಹಸುಗಳು"
+      ]
+     ],
+     "le": "the big, generous cows will fill the pots;",
+     "lk": "ಉದಾರವಾದ ದೊಡ್ಡ ಹಸುಗಳು ಕೊಡಗಳನ್ನು ತುಂಬಿಸುವವು;"
+    },
+    {
+     "kn": "ನೀಂಗಾದ ಶೆಲ್ವಂ ನಿ<span class=\"r\">ರೈಂ</span>ದೇಲೋರ್ ಎಂ ಪಾವಾಯ್",
+     "en": "neengaadha selvam ni<span class=\"r\">r</span>aindhelor em paavaay",
+     "iast": "nīṅgāda śelvam niṟaindēlōr em pāvāy",
+     "ta": "நீங்காத செல்வம் நிறைந்தேலோர் எம் பாவாய்",
+     "w": [
+      [
+       "neengaadha",
+       "ನೀಂಗಾದ",
+       "never leaving",
+       "ಎಂದೂ ಬಿಡದ"
+      ],
+      [
+       "selvam",
+       "ಶೆಲ್ವಂ",
+       "wealth",
+       "ಸಂಪತ್ತು"
+      ],
+      [
+       "niraindhu",
+       "ನಿರೈಂದು",
+       "filling",
+       "ತುಂಬಿ"
+      ],
+      [
+       "elor empaavaay",
+       "ಏಲೋರ್ ಎಂ ಪಾವಾಯ್",
+       "refrain: \"come, our vow\"",
+       "ಪಲ್ಲವಿ: \"ಬನ್ನಿ, ನಮ್ಮ ವ್ರತ\""
+      ]
+     ],
+     "le": "and wealth that never leaves will fill the land — come, our vow!",
+     "lk": "ಎಂದೂ ಬಿಡದ ಸಂಪತ್ತು ನಾಡನ್ನು ತುಂಬುವುದು — ಬನ್ನಿ, ನಮ್ಮ ವ್ರತ!"
+    }
+   ],
+   "me": "Let us sing the name of the Supreme One who grew tall and measured all the worlds (Trivikrama). If we bathe for our vow, the whole land will be free of trouble and rain will fall three times a month. The rice will grow tall and fish will leap between the stalks. Spotted bees will sleep inside the blue lily flowers. When the milker sits down without fear and holds the udders, the big, generous cows will fill pot after pot with milk. Wealth that never leaves will fill the land.",
+   "mk": "ಎತ್ತರವಾಗಿ ಬೆಳೆದು ಲೋಕಗಳನ್ನೆಲ್ಲ ಅಳೆದ ಉತ್ತಮನ (ತ್ರಿವಿಕ್ರಮನ) ಹೆಸರನ್ನು ಹಾಡಿ, ನಮ್ಮ ವ್ರತಕ್ಕಾಗಿ ಸ್ನಾನ ಮಾಡಿದರೆ — ನಾಡಿನಲ್ಲಿ ಯಾವ ಕೇಡೂ ಇಲ್ಲದೆ ತಿಂಗಳಿಗೆ ಮೂರು ಮಳೆ ಸುರಿಯುವುದು. ಎತ್ತರವಾಗಿ ಬೆಳೆದ ಭತ್ತದ ಪೈರಿನ ನಡುವೆ ಮೀನುಗಳು ನೆಗೆಯುವವು. ನೀಲಿ ನೈದಿಲೆ ಹೂಗಳಲ್ಲಿ ಚುಕ್ಕೆ ದುಂಬಿಗಳು ನಿದ್ರಿಸುವವು. ಹಾಲು ಕರೆಯುವವರು ಹೆದರದೆ ಕುಳಿತು ಕೆಚ್ಚಲು ಹಿಡಿದರೆ, ಉದಾರವಾದ ದೊಡ್ಡ ಹಸುಗಳು ಕೊಡಗಳನ್ನು ತುಂಬಿಸುವವು. ಎಂದೂ ಕುಂದದ ಸಂಪತ್ತು ನಾಡನ್ನು ತುಂಬುವುದು.",
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2014/12/thiruppavai-03-ongi-ulagalandha/"
+  }
+ ]
+}

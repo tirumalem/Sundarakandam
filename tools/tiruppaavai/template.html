@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title><!--TITLE--></title>
+<meta name="claude:search" content="<!--META-->">
+<!--FONTS-->
+<style>
+<!--BASECSS-->
+/* Thiruppaavai additions */
+.orig.tam p:not(.lbl){font:500 calc(26px*var(--fs))/1.65 "Noto Serif Tamil","Tamil Sangam MN","Latha","Nirmala UI",serif;color:var(--ink)}
+.korig p:not(.lbl){margin:0;padding-left:1.2em;text-indent:-1.2em;font:500 calc(28px*var(--fs))/1.6 "Noto Serif Kannada","Noto Sans Kannada","Noto Serif",serif}
+.iast .ln,.iast p:not(.lbl){font:italic 400 calc(22px*var(--fs))/1.5 "Noto Serif",Georgia,serif;margin:0}
+.end{white-space:nowrap}
+.rep{color:var(--red);font-weight:700;margin-right:.25em}
+.star{color:var(--soft);font-weight:400;margin-left:.2em}
+.half{height:.5em;border-left:3px solid var(--gold);margin:.15em 0 .45em 2px}
+.pp{display:none}
+body.brk-pp .pp{display:inline}body.brk-pp .ac,body.brk-pp .half{display:none}
+body:not(.brk-pp) p.ev{margin-left:1.2em}
+.sp{color:var(--soft);font-weight:400;padding:0 .04em}
+body.joined .sp{display:none}
+.zh{color:#c0261c;font-weight:700}.r{color:#1f57c3;font-weight:700}.j{color:#1a7f37;font-weight:700}
+:root[data-mode=dark] .zh{color:#ff8a7a}:root[data-mode=dark] .r{color:#8db4ff}:root[data-mode=dark] .j{color:#6fd68a}
+@media(prefers-color-scheme:dark){:root:not([data-mode]) .zh{color:#ff8a7a}:root:not([data-mode]) .r{color:#8db4ff}:root:not([data-mode]) .j{color:#6fd68a}}
+body.plain .zh,body.plain .r,body.plain .j{color:inherit;font-weight:inherit}
+body.plain .key .c{display:none}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;color:var(--soft);margin:0 0 14px}
+.key b{font-weight:700}
+.wm .row{display:grid;grid-template-columns:2em minmax(0,1fr);gap:0 8px;padding:8px 0;border-top:1px solid var(--panel)}
+.wm .row:first-of-type{border-top:0}
+.wm .n,.lm .n{font-weight:600;color:var(--red);font-size:15px;padding-top:3px}
+.w{display:inline-block;vertical-align:top;margin:0 18px 8px 0;line-height:1.35}
+.w .k{display:block;font:600 calc(21px*var(--fs))/1.4 "Noto Serif Kannada","Noto Sans Kannada",serif}
+.w .e{display:block;font:italic 400 calc(16px*var(--fs))/1.3 "Noto Serif",Georgia,serif;color:var(--soft)}
+.w .ge,.w .gk{display:block;font-size:calc(16px*var(--fs))}
+.w .gk,.lm .lk{font-family:"Noto Sans Kannada","Noto Sans",sans-serif}
+.lm .row{display:grid;grid-template-columns:2em minmax(0,1fr);gap:0 8px;margin:0 0 8px}
+.lm .le,.lm .lk{display:block;font-size:calc(18px*var(--fs));line-height:1.55}
+.lm .lk{font-size:calc(19px*var(--fs))}
+.upa ul{margin:0;padding-left:1.2em}
+.upa li{margin:0 0 6px;font-size:16px}
+.upa a{color:var(--red);font-weight:600}
+.upa .src{display:block;font-size:14px;color:var(--soft)}
+.upa .typ{display:inline-block;font-size:12px;font-weight:600;border:1px solid var(--soft);color:var(--soft);border-radius:8px;padding:0 6px;margin-right:6px;vertical-align:1px}
+body.no-tam .tam,body.no-korig .korig,body.no-kan .kan,body.no-simp .simp,body.no-iast .iast,body.no-wm .wm,body.no-lm .lm,body.no-vm .vm,body.no-upa .upa{display:none}
+body.no-me .ge,body.no-me .le,body.no-me .me,body.no-mk .gk,body.no-mk .lk,body.no-mk .mk{display:none}
+body.no-me.no-mk .wm .ge,body.no-me.no-mk .lm,body.no-me.no-mk .vm{display:none}
+@media print{.upa{display:none!important}.zh,.r,.j{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="hwrap">
+    <div><a class="home" href="index.html">← All texts</a><h1><!--H1--><small id="range"></small></h1></div>
+    <div class="tools">
+    <div class="seg" id="splitSeg" role="group" aria-label="Chanting split" title="Split: long words broken at their joins with a faint hyphen. Joined: words as printed.">
+      <button data-s="split" aria-pressed="true">Split words</button>
+      <button data-s="joined" aria-pressed="false">Joined</button>
+    </div>
+    <div class="seg" id="brkSeg" role="group" aria-label="Break marks" title="acharya.org: ** twice, * line end, ** half-verse, alternate lines indented. prapatti.com: ‡ twice, ⋆ line end, ‖ n ‖ at the end.">
+      <button data-b="ac" aria-pressed="true">acharya.org breaks</button>
+      <button data-b="pp" aria-pressed="false">prapatti.com breaks</button>
+    </div>
+    <div class="seg" id="colSeg" role="group" aria-label="Colours" title="Colours mark the changed letters and the joined sounds">
+      <button data-c="on" aria-pressed="true">Colours</button>
+      <button data-c="off" aria-pressed="false">Plain</button>
+    </div>
+    <div class="mode" role="group" aria-label="Colour mode">
+      <button data-m="auto" aria-pressed="true">Auto</button>
+      <button data-m="light" aria-pressed="false">Light</button>
+      <button data-m="dark" aria-pressed="false">Dark</button>
+    </div>
+    <div class="size" role="group" aria-label="Text size">
+      <button id="smaller" aria-label="Smaller text">A−</button>
+      <button id="reset" aria-label="Default text size">A</button>
+      <button id="bigger" aria-label="Larger text">A+</button>
+    </div>
+    </div>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Show or hide"></div>
+</header>
+<nav class="jump" aria-label="Go to pasuram">
+  <label for="goto">Go to pāsuram</label>
+  <select id="goto"></select>
+  <button class="btn alt" id="topBtn">Top</button>
+</nav>
+<main class="band">
+  <p class="note"><span class="ac">Breaks as in acharya.org: each line ends at a <b>*</b>, the <b>**</b> and small gap after line 4 mark the half-verse, and every second line is indented. <b>**</b> before a pāsuram means it is chanted twice.</span><span class="pp">Breaks as in prapatti.com: each line ends at a <b>⋆</b>, and the pāsuram ends with <b>‖ n ‖</b>. <b>‡</b> before a pāsuram means it is chanted twice.</span> In the split lines a faint <b>-</b> only shows where a long word is joined: chant it joined, with no pause.</p>
+  <div class="key"><span class="c"><span class="zh">ಯ / zh</span> = ழ</span><span class="c"><span class="r">ರ / r</span> = ற</span><span class="c"><span class="j">green</span> = joined sound</span><span class="ac"><b>**</b> chanted twice · <b>*</b> line break · <b>**</b> half-verse</span><span class="pp"><b>‡</b> chanted twice · <b>⋆</b> line break</span></div>
+  <div class="save">
+    <label for="pick">Print or save a pāsuram</label>
+    <select id="pick"></select>
+    <select id="paper" aria-label="Paper size"><option value="a4">A4</option><option value="letter">Letter</option></select>
+    <button class="btn" id="pdfBtn">Download PDF</button>
+    <button class="btn alt" id="htmlBtn">Download print-ready page</button>
+    <button class="btn alt" id="offBtn">Download offline copy</button>
+    <button class="btn" id="printBtn">Print or save this pāsuram as PDF</button>
+    <button class="btn alt" id="printAllBtn">Print or save all as PDF</button>
+    <p id="saveMsg">Prints the scripts, meanings, split, colours and text size you have chosen above. In the print window, choose Save as PDF to make a PDF.</p>
+  </div>
+  <div id="verses"></div>
+</main>
+<footer class="band">
+  <p><!--FOOT--></p>
+  <p>Meanings are short helps for chanting, not a commentary. For the full meaning, follow the upanyāsam links with each pāsuram.</p>
+</footer>
+<script id="app">
+{
+const DATA=/*DATA*/;
+/* generators */
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const knum=n=>String(n).replace(/\d/g,d=>String.fromCodePoint(0x0CE6+ +d));
+const yt=s=>'https://www.youtube.com/results?search_query='+encodeURIComponent(s).replace(/%20/g,'+');
+const W=Object.assign({en:'Thiruppaavai',ta:'திருப்பாவை',kn:'ತಿರುಪ್ಪಾವೈ',by:'Āṇḍāḷ',file:'Thiruppaavai',key:'tpv2-settings',links:null,parts:null},DATA.work||{});
+/* a work's own links: [type, label, source, url]; {n} is the pāsuram, url "koyil" is its koyil.org page, "yt:..." a YouTube search */
+const fill=(t,p)=>String(t).replace(/\{n\}/g,p.n).replace(/\{i\}/g,p.acharya_idx);
+const UPA=p=>W.links?W.links.map(([t,l,s,u])=>[t,fill(l,p),s,u==='koyil'?p.koyil:u.startsWith('yt:')?yt(fill(u.slice(3),p)):fill(u,p)]):[
+  ['Text','Commentary on this pāsuram (English, from vyākhyānams and upanyāsams)','Raghuram Srinivasa Dāsan · divyaprabandham.koyil.org',p.koyil],
+  ['PDF',`Thiruppāvai commentary by Poundarikapuram Srīmad Āṇḍavan (whole book; find pāsuram ${p.n} in its contents)`,'English by Sri C.G. Balaji · sadagopan.org','https://www.sadagopan.org/ebook/pdf/Thiruppavai%20-%20CGB.pdf'],
+  ['PDF',`Thiruppāvai lectures by Sri U.Ve. Anbil Rāmaswāmy (whole book; find pāsuram ${p.n} in its contents)`,'sadagopan.org','https://sadagopan.org/ebook/pdf/Thiruppavai%20-%20AR%20Swamy.pdf'],
+  ['Video',`Velukkudi Krishnan upanyāsam, pāsuram ${p.n} (Tamil)`,'YouTube search, not one checked video',yt(`Velukkudi Krishnan Thiruppavai pasuram ${p.n}`)],
+  ['Video',`Dushyanth Sridhar upanyāsam, pāsuram ${p.n}`,'YouTube search, not one checked video',yt(`Dushyanth Sridhar Thiruppavai pasuram ${p.n}`)]];
+/* chanting lines: html already holds the coloured spans; add ** , * , ‖ n ‖ and the half-verse gap */
+/* break marks: both styles are written, CSS shows one (acharya.org .ac or prapatti.com .pp) */
+const mk=(a,b)=>`<span class="ac">${a}</span><span class="pp">${b}</span>`;
+const marked=(p,cls,text)=>p.lines.map((l,i)=>{
+  const last=i===p.lines.length-1,half=i+1===p.half;
+  const start=i===0&&p.twice?`<span class="rep">${mk('**','‡')}</span>`:'';
+  const end=last?` <span class="end">${mk(String(p.n),`‖ ${p.n} ‖`)}</span>`:` <span class="star">${half?mk('**','⋆'):mk('*','⋆')}</span>`;
+  return `<p class="${cls}${i%2?' ev':''}">${start}${text(l)}${end}</p>`+(half?'<div class="half"></div>':'');
+}).join('');
+const chant=(p,key)=>marked(p,'ln',l=>l[key].trim());
+const plain=(p,key)=>marked(p,'pl',l=>esc(l[key]));
+const wordRows=p=>!p.lines[0].w?'':p.lines.map((l,i)=>`<div class="row"><span class="n">${i+1}</span><div>${l.w.map(([e,k,ge,gk])=>`<span class="w"><span class="k">${esc(k)}</span><span class="e">${esc(e)}</span><span class="ge">${esc(ge)}</span><span class="gk">${esc(gk)}</span></span>`).join('')}</div></div>`).join('');
+const lineRows=p=>!p.lines[0].le?'':p.lines.map((l,i)=>`<div class="row"><span class="n">${i+1}</span><div><span class="le">${esc(l.le)}</span><span class="lk" lang="kn">${esc(l.lk)}</span></div></div>`).join('');
+const partHead=(p,i)=>W.parts&&(i===0||P[i-1].part!==p.part)?`<h2 class="sh" id="part-${p.part}">${esc(W.parts[p.part].head)}</h2>`:'';
+const verseHTML=p=>`<section class="verse" data-p="${p.n}" id="p-${p.n}" aria-label="Pasuram ${p.n}">
+  <div class="num">${knum(p.n)}<span>Pāsuram ${p.n}${p.twice?' · chanted twice':''}</span></div>
+  <div>
+    <div class="blk orig tam" lang="ta"><p class="lbl">Tamil (original)</p>${plain(p,'ta')}</div>
+    <div class="blk korig" lang="kn"><p class="lbl">Kannada (original, as printed)</p>${plain(p,'ko')}</div>
+    <div class="blk kan" lang="kn"><p class="lbl">Kannada (chanting split)</p>${chant(p,'kn')}</div>
+    <div class="blk simp" lang="ta-Latn"><p class="lbl">English (chanting split)</p>${chant(p,'en')}</div>
+    <div class="blk iast" lang="ta-Latn"><p class="lbl">English (IAST, as printed)</p>${plain(p,'iast')}</div>
+    <div class="blk wm"><p class="lbl">Word by word meaning</p>${wordRows(p)}</div>
+    <div class="blk lm"><p class="lbl">Line by line meaning</p>${lineRows(p)}</div>
+    <div class="blk mean vm"><p class="lbl">Verse meaning</p><p class="me"><b>English</b>${esc(p.me)}</p><p class="mk" lang="kn"><b>ಕನ್ನಡ</b>${esc(p.mk)}</p></div>
+    <div class="blk upa"><p class="lbl">Upanyāsam</p><ul>${UPA(p).map(([t,l,s,u])=>`<li><span class="typ">${t}</span><a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a><span class="src">${esc(s)}</span></li>`).join('')}</ul></div>
+  </div>
+</section>`;
+const P=DATA.pasurams;
+/* render */
+$('verses').innerHTML=P.map((p,i)=>partHead(p,i)+verseHTML(p)).join('');
+const opt=P.map(p=>`<option value="${p.n}">Pāsuram ${p.n}</option>`).join('');
+$('goto').innerHTML=opt;$('pick').innerHTML=opt;
+$('range').textContent=`${W.by} · Pāsurams ${P[0].n}–${P[P.length-1].n} · Kannada and simple English for chanting`;
+/* settings */
+const BLOCKS=[["tam","Tamil"],["korig","Kannada (original)"],["kan","Kannada split"],["simp","English split"],["iast","English (IAST)"],["wm","Word meaning"],["lm","Line meaning"],["vm","Verse meaning"],["me","Meaning in English"],["mk","Meaning in Kannada"],["upa","Upanyāsam"]];
+const DEF_HIDE=["iast","wm","lm","mk"];
+let st={fs:1,hide:DEF_HIDE.slice(),mode:"auto",split:"split",col:"on",brk:"ac",v:1};
+try{const sv=JSON.parse(localStorage.getItem(W.key)||'{}');if(sv.v!==1)sv.hide=DEF_HIDE.slice();st=Object.assign(st,sv,{v:1})}catch(e){}
+const keep=()=>{try{localStorage.setItem(W.key,JSON.stringify(st))}catch(e){}};
+const apply=()=>{const r=document.documentElement;if(st.mode==='light'||st.mode==='dark')r.setAttribute('data-mode',st.mode);else r.removeAttribute('data-mode');
+  document.querySelectorAll('.mode button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===(st.mode||'auto'))));
+  r.style.setProperty('--fs',st.fs);
+  document.body.classList.toggle('joined',st.split==='joined');document.body.classList.toggle('plain',st.col==='off');document.body.classList.toggle('brk-pp',st.brk==='pp');
+  document.querySelectorAll('#brkSeg button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.b===st.brk)));
+  document.querySelectorAll('#splitSeg button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.s===st.split)));
+  document.querySelectorAll('#colSeg button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.c===st.col)));
+  BLOCKS.forEach(([k])=>document.body.classList.toggle('no-'+k,st.hide.includes(k)))};
+$('chips').innerHTML=BLOCKS.map(([k,l])=>`<label><input type="checkbox" id="show-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
+BLOCKS.forEach(([k])=>$('show-'+k).addEventListener('change',e=>{st.hide=st.hide.filter(x=>x!==k);if(!e.target.checked)st.hide.push(k);apply();keep()}));
+const size=d=>{st.fs=Math.min(1.8,Math.max(0.7,Math.round((st.fs+d)*10)/10));apply();keep()};
+$('smaller').addEventListener('click',()=>size(-0.1));
+$('bigger').addEventListener('click',()=>size(0.1));
+$('reset').addEventListener('click',()=>{st.fs=1;apply();keep()});
+document.querySelectorAll('.mode button').forEach(b=>b.addEventListener('click',()=>{st.mode=b.dataset.m;apply();keep()}));
+document.querySelectorAll('#splitSeg button').forEach(b=>b.addEventListener('click',()=>{st.split=b.dataset.s;apply();keep()}));
+document.querySelectorAll('#colSeg button').forEach(b=>b.addEventListener('click',()=>{st.col=b.dataset.c;apply();keep()}));
+document.querySelectorAll('#brkSeg button').forEach(b=>b.addEventListener('click',()=>{st.brk=b.dataset.b;apply();keep()}));
+apply();
+
+/* go to pasuram */
+const jump=n=>{const t=$('p-'+n);if(!t)return;t.scrollIntoView({block:'start'});try{history.replaceState(null,'','#p-'+n)}catch(e){}};
+$('goto').addEventListener('change',()=>jump($('goto').value));
+$('topBtn').addEventListener('click',()=>window.scrollTo(0,0));
+const fromHash=()=>{const m=/^#p-([\d.]+)$/.exec(location.hash);if(m&&$('p-'+m[1])){$('goto').value=m[1];jump(m[1])}};
+window.addEventListener('hashchange',fromHash);fromHash();
+
+/* saving */
+const msg=t=>{$('saveMsg').textContent=t};
+const shownList=()=>BLOCKS.filter(([k])=>!st.hide.includes(k)&&k!=='upa').map(([,l])=>l).join(', ');
+const fname=(n,ext)=>`${W.file}-Pasuram-${String(n).padStart(2,'0')}.${ext}`;
+const oneBody=n=>{
+  const p=P.find(x=>String(x.n)===String(n));
+  const wrap=document.createElement('div');
+  wrap.innerHTML=`<h2>${W.ta} · ${W.kn}</h2><p class="sub">${W.en}, pāsuram ${p.n} · ${esc(shownList())}</p>`+verseHTML(p);
+  st.hide.concat(['upa']).forEach(k=>wrap.querySelectorAll('.'+k).forEach(el=>el.remove()));
+  if(st.hide.includes('me')&&st.hide.includes('mk'))wrap.querySelectorAll('.wm .ge,.lm,.vm').forEach(el=>el.remove());
+  if(st.split==='joined')wrap.querySelectorAll('.sp').forEach(el=>el.remove());
+  wrap.querySelectorAll(st.brk==='pp'?'.ac,.half':'.pp').forEach(el=>el.remove());
+  if(st.brk!=='pp')wrap.querySelectorAll('p.ev').forEach(el=>el.style.marginLeft='1.2em');
+  if(st.col==='off')wrap.querySelectorAll('.zh,.r,.j').forEach(el=>el.replaceWith(...el.childNodes));
+  return wrap;
+};
+const errText=e=>e&&e.code==='declined'?'Download cancelled.':e&&e.code==='rate_limited'?'A download is already waiting for your answer.':'This view cannot save files. Open the page on claude.ai in a browser to download.';
+let dl=null,lib=null;
+const loadLib=()=>lib||(lib=new Promise((res,rej)=>{const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js';sc.onload=()=>res(window.html2pdf);sc.onerror=()=>{lib=null;rej(new Error('load'))};document.head.appendChild(sc)}));
+const busy=async(btn,fn)=>{btn.disabled=true;try{await fn()}catch(e){msg(e&&e.message==='load'?'Could not load the PDF maker. Check your connection and try again.':errText(e))}finally{btn.disabled=false}};
+const save=async(filename,data,type)=>{
+  if(dl){msg('Confirm the download to save it.');await dl.save({filename,data});return}
+  const a=document.createElement('a');a.href=URL.createObjectURL(data instanceof Blob?data:new Blob([data],{type}));a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+const css=()=>[...document.querySelectorAll('style:not(#fonts)')].find(x=>x.textContent.includes('VOICE')).textContent;
+const fontLink=()=>`<style id="fonts">${$('fonts').textContent}</style>`;
+const bodyClass=()=>document.body.className;
+
+$('pdfBtn').addEventListener('click',()=>busy($('pdfBtn'),async()=>{
+  const n=$('pick').value,paper=$('paper').value;
+  msg('Preparing the PDF…');
+  const h2p=await loadLib();await document.fonts.ready;
+  const box=oneBody(n);box.className='print';
+  const stage=document.createElement('div');stage.className='offstage';stage.appendChild(box);document.body.appendChild(stage);
+  try{
+    const blob=await h2p().set({margin:[12,12,14,12],image:{type:'jpeg',quality:0.95},html2canvas:{scale:2,backgroundColor:'#ffffff',scrollX:0,scrollY:0,windowWidth:800},jsPDF:{unit:'mm',format:paper,orientation:'portrait'},pagebreak:{mode:['css'],avoid:'.verse'}}).from(box).outputPdf('blob');
+    await save(fname(n,'pdf'),blob,'application/pdf');
+    msg('PDF saved: '+fname(n,'pdf'));
+  }finally{stage.remove()}
+}));
+
+$('htmlBtn').addEventListener('click',()=>busy($('htmlBtn'),async()=>{
+  const n=$('pick').value,paper=$('paper').value;
+  const doc=`<!DOCTYPE html><html lang="kn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${fname(n,'html')}</title>${fontLink()}<style>${css()}
+:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--gold:#d99a22!important;--panel:#f6efe4!important;--fs:${st.fs}}
+body{max-width:760px;margin:24px auto;padding:0 16px}
+@page{size:${paper==='a4'?'A4':'letter'};margin:14mm}
+@media print{body{margin:0;max-width:none}}
+</style></head><body class="pdoc">${oneBody(n).innerHTML}</body></html>`;
+  await save(fname(n,'html'),doc,'text/html;charset=utf-8');
+  msg('Saved '+fname(n,'html')+'. Open it and choose Print, then Save as PDF.');
+}));
+
+$('offBtn').addEventListener('click',()=>busy($('offBtn'),async()=>{
+  const strip=sel=>{const c=document.querySelector(sel).cloneNode(true);c.querySelectorAll('#chips,#verses,#goto,#pick,#range').forEach(x=>x.innerHTML='');return c.outerHTML};
+  const doc=`<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(document.title)}</title>
+${fontLink()}
+${[...document.querySelectorAll('style:not(#fonts):not(#printOnly)')].map(s=>`<style>${s.textContent}</style>`).join('\n')}
+</head>
+<body>
+${strip('header')}
+${strip('nav.jump')}
+${strip('main')}
+${strip('footer')}
+<script>${$('app').textContent}<\/script>
+</body>
+</html>`;
+  await save(`${W.file}-chanting.html`,doc,'text/html;charset=utf-8');
+  msg(`Saved ${W.file}-chanting.html. Share this one file; anyone can open it in a web browser, no sign-in needed.`);
+}));
+
+const only=n=>{let s=$('printOnly');if(!s){s=document.createElement('style');s.id='printOnly';document.head.appendChild(s)}
+  s.textContent=n?`@media print{.verse:not([data-p="${n}"]){display:none!important}}`:''};
+window.addEventListener('afterprint',()=>only(''));
+$('printBtn').addEventListener('click',()=>{only($('pick').value);window.print()});
+$('printAllBtn').addEventListener('click',()=>{only('');window.print()});
+
+if(!(window.claude&&window.claude.use)){
+  ['pdfBtn','htmlBtn','paper'].forEach(id=>$(id).hidden=true);
+}else{
+  (async()=>{try{dl=await window.claude.use('downloads')}catch(e){dl=null}})();
+}
+}
+</script>
+</body>
+</html>

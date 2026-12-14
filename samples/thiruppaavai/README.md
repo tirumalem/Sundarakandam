@@ -11,3 +11,4 @@ sample is [`tiruppaavai.html`](../../tiruppaavai.html) at the top of the reposit
 | `tiruppaavai-kannada-easy-sample.html` | Pāsurams 1, 2 and 14 with every change in colour, the `*` and `**` marks from the acharya.org PDF, and both readings in pāsuram 14. |
 | `tiruppaavai-side-by-side-sample.html` | Pāsuram 1 with Kannada and English side by side. Dropped because the lines did not fit, in favour of one below the other. |
 | `thiruppaavai-kannada-english.html` | The reading page before it was moved to the top of the repository as `tiruppaavai.html`. It has no link back to the start page. |
+| `tiruppaavai-previous-layout.html` | The reading page with its first set of options (segment buttons for view, word meaning and meaning language), including the split words. Replaced by the Sundarakandam-style layout in `tiruppaavai.html`. |
