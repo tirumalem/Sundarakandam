@@ -1,0 +1,197 @@
+# How to reproduce the Naalaayiram reading pages
+
+This guide explains how to turn the Naalaayira Divya Prabandham into easy-to-read pages. It does
+for every prabandham what `tiruppaavai.html` does for the Thiruppaavai: each pāsuram in easy
+Kannada letters and easy English spelling, in chanting lines, with an index to move between works.
+
+It is a plan and a set of general instructions. Nothing here has been run for the other works yet.
+The rules come from the Thiruppaavai sample; read [`TIRUPPAAVAI-RULES.md`](TIRUPPAAVAI-RULES.md)
+first, because this guide refers to it all the way through.
+
+## 1. What you get
+
+- **One page per prabandham** (for example `naalayiram/tiruppaavai.html`), with the same controls as
+  the Thiruppaavai sample:
+  - Show: Kannada and English line by line, or by pāsuram, Kannada only, or English only.
+  - Verse meaning, word meaning (by line, by pāsuram, or as a sentence), and the language of the
+    meanings, where meanings exist.
+  - Text size, light or dark, colours on or off, upanyāsam links, Print, Download HTML.
+- **An index page** (`naalayiram/index.html`) listing the four Aayirams and the works in each,
+  with the number of pāsurams and a link to each page.
+- **A link from the start page** (`index.html`) to the Naalaayiram index.
+
+## 2. What you need
+
+- **Python 3.8 or later.** The PDF text is read with the `pypdf` package, which is the only thing
+  to install, in a virtual environment (step 4).
+- **A web browser** to view and print the pages.
+- **Internet access** once, to download the source PDFs.
+- **A reader who knows Tamil and Kannada** to check the Kannada lines and any meanings before the
+  pages are shared. The Thiruppaavai sample was written by Claude in Claude Code; section 9 shows
+  how to work the same way.
+
+## 3. Sources
+
+Two sites are used. Their files are other people's work: download them for your own use and
+**never commit them to this repository**. Keep only the pages built from them.
+
+| Site | What is used | Address pattern |
+|---|---|---|
+| prapatti.com | The text in Roman letters (IAST), the base for both Kannada and English | `https://www.prapatti.com/slokas/english/naalaayiram/<aazhvaar>/<work>.pdf` |
+| prapatti.com | The text in Kannada letters, to compare against | `https://www.prapatti.com/slokas/kannada/naalaayiram/<aazhvaar>/<work>.pdf` |
+| acharya.org | The English text with the `*` and `**` break marks | `http://acharya.org/dp/v3/<volume>/<folder>/<number>-<code>-en.pdf` |
+| acharya.org | A commentary page and an upanyāsam page for each pāsuram | `http://acharya.org/dp/index.php?dp=<volume>&Idx=<number>.0&Comm=y` (and `&Upan=y`) |
+
+- **Works list.** The table at `https://www.prapatti.com/categories/divyaprabandham` lists the
+  taniyans and the 24 works, grouped by Aayiram, with a link for each language. Take the exact
+  address of each PDF from that table; don't guess the names.
+- **Five large works** (Periyaazhvaar Thirumozhi, Naachchiyaar Thirumozhi, Perumaal Thirumozhi,
+  Periya Thirumozhi and Thiruvaaymozhi) are on a separate web page each instead of a single PDF.
+  Open that page and collect the PDFs it links to, one per part.
+- **acharya.org** has four volumes, `index.php?dp=1` to `dp=4` (Mudhal, Irandaam, Moonraam and
+  Naangaam Aayiram). Each work's text page links to its English PDF. Take the address from there.
+- **Example (Thiruppaavai):**
+  - `https://www.prapatti.com/slokas/english/naalaayiram/aandaal/tiruppaavai.pdf`
+  - `https://www.prapatti.com/slokas/kannada/naalaayiram/aandaal/tiruppaavai.pdf`
+  - `http://acharya.org/dp/v3/1/03-tpavai10/0474-tpav-en.pdf`
+
+## 4. Folder layout (planned)
+
+| Path | What it is |
+|---|---|
+| `NAALAYIRAM-REPRODUCE.md` | This guide. |
+| `TIRUPPAAVAI-RULES.md` | The letter, spelling, joining and break rules. They apply to every work. |
+| `naalayiram/works.json` | The list of works: Aayiram, name in English and Kannada, aazhvaar, source addresses, number of pāsurams. |
+| `naalayiram/data/<work>.json` | The converted text of one work, one entry per pāsuram (section 6). |
+| `naalayiram/meanings/<work>.json` | Optional: verse, word and sentence meanings, written and checked by hand. |
+| `tools/naalayiram/` | The scripts: download, extract, convert, check, build. |
+| `tools/naalayiram/template.html` | The page design, taken from `tiruppaavai.html`. |
+| `naalayiram/*.html` | The built pages and the index. Never edit them by hand; rebuild them. |
+
+Downloaded PDFs go in a folder **outside** this repository, for example `~/naalayiram-source/`,
+one subfolder per site. Downloaded files are untrusted data: keep them apart from the scripts, and
+run Python with `-I` when it reads them.
+
+## 5. The steps
+
+1. **Make the works list.** Write `naalayiram/works.json` from the prapatti.com table and the four
+   acharya.org volume pages: one entry per work with its three source addresses.
+2. **Download** each work's Roman and Kannada PDFs from prapatti.com and its English PDF from
+   acharya.org into `~/naalayiram-source/`. Wait a second or two between files so the sites aren't
+   loaded heavily.
+3. **Set up Python** once:
+   ```bash
+   python3 -m venv ~/naalayiram-source/.venv
+   ~/naalayiram-source/.venv/bin/pip install pypdf
+   ```
+4. **Extract the Roman text** of each work. In the prapatti.com PDFs:
+   - each line of a pāsuram ends with `⋆`, and a pāsuram ends with its number between backquotes,
+     like `` ` ` 1 ` ` ``;
+   - `‡` at the start marks a pāsuram that is chanted twice;
+   - page headers (the work's name, `www.prapatti.com`, page numbers) must be removed.
+5. **Convert** each line to easy English and easy Kannada by the rules in `TIRUPPAAVAI-RULES.md`:
+   - **Joining:** a word that starts with a doubled consonant (`pp`, `tt`, `cc`, `kk`) is joined to
+     the word before, and the joined letters are marked green: `mārgazi ttiṅgaḻ` →
+     maargazhi**tth**ingal, ಮಾರ್ಗಯಿ**ತ್ತಿಂ**ಗಳ್.
+   - **Easy English:** ā ī ū → aa ee oo; ē ō → e o; soft t d → th dh; hard ṭ ḍ → t d; c → ch
+     (cc → cch); ś → s; ṅ ñ ṇ → n; ḻ → l; z (ழ) → **zh** in red; ṟ (ற) → **r** in blue;
+     ṭr stays tr.
+   - **Easy Kannada:** made from the same Roman letters, so it matches the English exactly. ழ is
+     written **ಯ** in red, ற as **ರ** in blue (ன்ற as **ನ್ರ**), and ங்க as ಂಗ. Plain ள stays ಳ.
+     Build the Kannada from the Roman text, not the Kannada PDF: the Kannada PDFs copy out with
+     scrambled letters.
+6. **Compare with the other two PDFs:**
+   - **Breaks:** the `⋆` breaks in the prapatti.com text should fall after the same word as the `*`
+     breaks in the acharya.org English. For the Thiruppaavai they matched in all 30 pāsurams. List
+     any pāsuram where they don't, and follow acharya.org.
+   - **Half-verse:** the acharya.org `**` in the middle of a pāsuram becomes the small gap.
+   - **Chanted twice:** `**` at the start (acharya.org) or `‡` (prapatti.com). They should agree.
+   - **Two readings:** where the words differ (Thiruppaavai 14: pōdandār or pOginRAr), keep both,
+     joined by ಅಥವಾ ("or") in orange, and note which site each came from.
+   - **Kannada:** spot-check a few pāsurams of each work against the Kannada PDF's printed page.
+7. **Save** the result in `naalayiram/data/<work>.json` (section 6).
+8. **Check** every work (section 7), then **build** the pages and the index from the template.
+9. **Review** before sharing (section 8), and record what was checked in a log.
+
+## 6. The data for one work
+
+```json
+{
+ "work": "tiruppaavai",
+ "name_en": "Thiruppaavai",
+ "name_kn": "ತಿರುಪ್ಪಾವೈ",
+ "aazhvaar": "Aandaal",
+ "aayiram": 1,
+ "sources": {
+  "roman": "https://www.prapatti.com/slokas/english/naalaayiram/aandaal/tiruppaavai.pdf",
+  "kannada": "https://www.prapatti.com/slokas/kannada/naalaayiram/aandaal/tiruppaavai.pdf",
+  "english": "http://acharya.org/dp/v3/1/03-tpavai10/0474-tpav-en.pdf"
+ },
+ "pasurams": [
+  {
+   "n": 1,
+   "twice": true,
+   "iast": ["mārgazi ttiṅgaḻ madi niṟainda nannāḻāl", "..."],
+   "half_after": 4,
+   "variants": [],
+   "acharya_idx": 474
+  }
+ ]
+}
+```
+
+- `iast` is the Roman text exactly as in the prapatti.com PDF, one entry per line. The easy English
+  and easy Kannada are **always made from it by the converter**, never stored, so a rule change
+  needs only a rebuild.
+- `half_after` is the line after which the half-verse gap goes (4 in an eight-line pāsuram).
+- `variants` lists two readings: line number, the prapatti.com word, the acharya.org word.
+- `acharya_idx` is the pāsuram's number on acharya.org, for the commentary and upanyāsam links.
+
+## 7. Checks
+
+A check script should report, for each work:
+
+- the number of pāsurams, compared with the expected count (the works list, and the running
+  numbers on acharya.org);
+- pāsurams whose number of lines differs from the work's usual shape;
+- breaks that don't match between the two sites;
+- "chanted twice" marks that don't agree;
+- any letter left over after conversion that isn't plain English or Kannada (a missed rule);
+- words that differ between the sites, so they can be kept as two readings.
+
+Fix every mismatch, or record why it is kept, before building.
+
+## 8. Meanings and upanyāsam
+
+- **The text pages don't need meanings.** For every pāsuram, the page can link to acharya.org's
+  commentary page and upanyāsam page (`&Comm=y` and `&Upan=y`).
+- **Meanings written for this project** (verse, word-by-word and sentence, in English and Kannada)
+  exist only for Thiruppaavai pāsurams 1–3. They are simple renderings, not taken from a
+  vyākhyānam. Add more only work by work, each checked by a reader, in `naalayiram/meanings/`.
+- **Don't copy** meanings or commentary text from the source sites into this repository: link
+  to them.
+- Upanyāsam links used in the sample: the koyil.org commentary for each pāsuram, the
+  sadagopan.org ebooks (Sri C.G. Balaji, Sri U.Ve. Anbil Rāmaswāmy), and YouTube searches for
+  Velukkudi Krishnan and Dushyanth Sridhar. Check each link before adding it, and label a search
+  as a search, not a video.
+
+## 9. Doing it with Claude Code
+
+1. Open this folder in Claude Code.
+2. Ask for one work at a time, for example:
+
+   > Read NAALAYIRAM-REPRODUCE.md and TIRUPPAAVAI-RULES.md. Download the three source PDFs for
+   > <work> into ~/naalayiram-source/<work>/ (not into this repository). Extract the Roman text,
+   > convert it by the rules, compare the breaks and marks with the acharya.org PDF, and save
+   > naalayiram/data/<work>.json. Run the checks, build the page and the index, and list every
+   > mismatch and doubtful reading. Don't commit the PDFs, and don't publish anything without asking.
+
+3. Start with the short works (Thiruppallaandu, Amalanaadhipiraan, Kanninun Siruththaambu), then
+   the longer ones. Thiruvaaymozhi (1,102 pāsurams) and Periya Thirumozhi (1,084) take the longest.
+
+## 10. Before you share
+
+- Have a reader compare the Kannada of a few pāsurams in each work with the printed Kannada text.
+- Look at every pāsuram listed by the checks: break mismatches, two readings, count differences.
+- This repository is public. Build pages only from text you are allowed to share, credit the
+  sources on each page (prapatti.com, Sunder Kidāmbi; acharya.org), and keep the source PDFs out.

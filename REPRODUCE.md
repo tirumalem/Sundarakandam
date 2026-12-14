@@ -37,6 +37,7 @@ This guide explains how to make the same thing, or continue it, from this folder
 | `REPRODUCE.md` | This guide. |
 | `PDF-REVISION.md` | Planned revision to follow the prapatti.com text: findings, plan, tools. |
 | `index.html` | Start page linking the texts. |
+| `NAALAYIRAM-REPRODUCE.md` | General instructions for building the same kind of page for every Naalaayiram work, with an index. Not run yet. |
 | `tiruppaavai.html`, `TIRUPPAAVAI-RULES.md` | Thiruppaavai sample (pāsurams 1–3) in easy Kannada and English, and the rules for writing Tamil in Kannada letters. The page is edited by hand; it is not built by `tools/build.py`. |
 | `data/bala/sarga-01.json` | Sankshepa Ramayanam (Bala Kanda, Sarga 1), built into `sankshepa-ramayanam.html`. |
 | `tools/iast.py`, `tools/middle.py` | Devanagari→IAST, and the Middle way chanting split made at build time. |
