@@ -3,7 +3,9 @@
 
   data/sarga-NN.json       -> sundarakandam.html        (Sundara Kanda)
   data/bala/sarga-NN.json  -> sankshepa-ramayanam.html  (Bala Kanda, Sarga 1)
-  data/parayana/part-NN.json -> ramayana-parayana-slokas.html (made by tools/stotra.py)
+  data/parayana/upakrama.json -> ramayana-parayana-slokas.html   (made by tools/stotra.py)
+  data/parayana/samapana.json -> ramayana-parayana-samapana.html (made by tools/stotra.py)
+  data/pattabhisheka/sarga-128.json -> rama-pattabhishekam.html (made by tools/stotra.py)
   data/vsn/part-NN.json    -> vishnu-sahasranamam.html  (made by tools/stotra.py)
 
 Usage: python3 tools/build.py"""
@@ -28,9 +30,10 @@ def mask(full, mid):
     return out
 
 
-def stotra_page(data, out, title, file, h1, what, rng, src):
-    """A page for a text from prapatti.com, made with tools/stotra.py. Parts instead of sargas."""
-    return {'data': data, 'out': out, 'swap': [
+def stotra_page(data, out, title, file, h1, what, rng, src, single=False, also=''):
+    """A page for a text from prapatti.com, made with tools/stotra.py. Parts instead of sargas.
+    single: the text has one part, so part numbers are left out. also: added after the source."""
+    pg = {'data': data, 'out': out, 'swap': [
         ('<title>Sundarakandam chanting text</title>', f'<title>{title} chanting text</title>'),
         ("A large-print chanting page for the Sundara Kandam of Valmiki's Ramayana.",
          f'A large-print chanting page for {what}.'),
@@ -50,8 +53,16 @@ def stotra_page(data, out, title, file, h1, what, rng, src):
          'Take a short pause at the comma and a full breath at the end of the line. Sandhi vibhajanam is for understanding only; '
          'chant from the lines above it. The text follows the prapatti.com edition; the meanings are not yet reviewed by a scholar.</p>'),
         ('Text follows the southern recension (dakshinatya patha) used in Srivaishnava parayana.',
-         f'Text from prapatti.com ({src}), prepared by Sunder Kidambi.'),
+         f'Text from prapatti.com ({src}), prepared by Sunder Kidambi.{also}'),
     ]}
+    if single:
+        pg['swap'] += [('value="${sg.n}">${sg.n}. ${esc(sg.t)}', 'value="${sg.n}">${esc(sg.t)}'),
+                       (f'{title}, part ${{sg.n}} ·', f'{title} ·'),
+                       (f"{file}-Part-${{String(n).padStart(2,'0')}}.", f'{file}.'),
+                       ('`Part ${n}, unnumbered line`', "'Unnumbered line'"),
+                       ('<span>${k===\'\'?`Part ${n}`:', "<span>${k===''?'':"),
+                       ('`Verse ${n}.${k}`', '`Verse ${k}`')]
+    return pg
 
 
 PAGES = [
@@ -67,13 +78,28 @@ PAGES = [
         ('Sundarakandam-Sarga-', 'Sankshepa-Ramayanam-Sarga-'),
         ('Sundarakandam-chanting.html', 'Sankshepa-Ramayanam-chanting.html'),
     ]},
-    stotra_page('data/parayana/part-*.json', 'ramayana-parayana-slokas.html',
-                'Ramayana Parayana slokas',
-                'Ramayana-Parayana',
-                'श्रीमद्रामायण पारायण श्लोकाः · ಶ್ರೀಮದ್ರಾಮಾಯಣ ಪಾರಾಯಣ ಶ್ಲೋಕಾಃ',
-                "the slokas recited before and after Ramayana parayana (upakrama and samapana)",
-                '2 parts: before the parayana (upakrama) and after it (samapana)',
-                'https://www.prapatti.com/slokas/english/sk_dhyaanaslokaa.pdf and sk_mangalaslokaa.pdf'),
+    stotra_page('data/parayana/upakrama.json', 'ramayana-parayana-slokas.html',
+                'Ramayana Parayana upakrama slokas',
+                'Ramayana-Parayana-Upakrama',
+                'रामायण पारायण उपक्रम श्लोकाः · ರಾಮಾಯಣ ಪಾರಾಯಣ ಉಪಕ್ರಮ ಶ್ಲೋಕಾಃ',
+                'the slokas recited before Ramayana parayana (upakrama)',
+                'Slokas to be recited before Ramayana parayana',
+                'https://www.prapatti.com/slokas/english/sk_dhyaanaslokaa.pdf', single=True,
+                also=' The unnumbered sloka after 18, on remembering Hanuman, is added from another source.'),
+    stotra_page('data/parayana/samapana.json', 'ramayana-parayana-samapana.html',
+                'Ramayana Parayana samapana slokas',
+                'Ramayana-Parayana-Samapana',
+                'रामायण पारायण समापन श्लोकाः · ರಾಮಾಯಣ ಪಾರಾಯಣ ಸಮಾಪನ ಶ್ಲೋಕಾಃ',
+                'the slokas recited after Ramayana parayana (samapana)',
+                'Slokas to be recited after Ramayana parayana',
+                'https://www.prapatti.com/slokas/english/sk_mangalaslokaa.pdf', single=True),
+    stotra_page('data/pattabhisheka/sarga-*.json', 'rama-pattabhishekam.html',
+                'Rama Pattabhishekam',
+                'Rama-Pattabhishekam',
+                'श्रीराम पट्टाभिषेकः · ಶ್ರೀರಾಮ ಪಟ್ಟಾಭಿಷೇಕಃ',
+                "the Rama Pattabhishekam, the coronation of Rama (Yuddha Kanda, Sarga 128 of Valmiki's Ramayana)",
+                "Valmiki Ramayana, Yuddha Kanda, Sarga 128 · the coronation of Rama",
+                'https://www.prapatti.com/slokas/english/Raamaayanam/yuddhakaandam.pdf', single=True),
     stotra_page('data/vsn/part-*.json', 'vishnu-sahasranamam.html',
                 'Vishnu Sahasranamam',
                 'Vishnu-Sahasranamam',

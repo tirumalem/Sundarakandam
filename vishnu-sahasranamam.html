@@ -128,19 +128,24 @@ select{font:16px "Noto Sans",sans-serif;height:44px;border-radius:8px;border:1.5
 .btn{font:600 16px/1.25 "Noto Sans",sans-serif;min-height:44px;padding:8px 18px;border-radius:22px;border:0;background:var(--red);color:var(--onred);cursor:pointer}
 .btn.alt{background:transparent;color:var(--red);border:1.5px solid var(--red)}
 .jump .btn{min-height:40px;padding-top:0;padding-bottom:0}
+.qs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:15px}
+.qs span{font-weight:600}
+.jump .qs label{display:flex;align-items:center;gap:7px;height:40px;padding:0 12px;border-radius:20px;background:var(--panel);font-weight:500;cursor:pointer;user-select:none}
+.qs input{width:18px;height:18px;margin:0;accent-color:var(--gold)}
 .btn:disabled{opacity:.55;cursor:progress}
-button:focus-visible,select:focus-visible,.chips label:focus-within{outline:3px solid var(--gold);outline-offset:2px}
+button:focus-visible,select:focus-visible,.chips label:focus-within,.qs label:focus-within{outline:3px solid var(--gold);outline-offset:2px}
 .note{font-size:15px;color:var(--soft);margin:0 0 8px;max-width:70ch}
 .save{display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:var(--panel);border-radius:12px;padding:14px 16px;margin:14px 0 8px}
+header .save{max-width:980px;margin:18px auto 0;color:var(--ink)}
 #saveMsg{flex-basis:100%;margin:0;font-size:14px;color:var(--soft)}
-.sh{font:600 calc(28px*var(--fs))/1.2 "Noto Serif Devanagari","Noto Serif",serif;color:var(--red);margin:26px 0 6px;scroll-margin-top:72px}
-.verse{display:grid;grid-template-columns:72px minmax(0,1fr);gap:0 24px;padding:30px 0;border-top:1.5px solid var(--gold);scroll-margin-top:72px}
+.sh{font:600 calc(28px*var(--fs))/1.2 "Noto Serif Devanagari","Noto Serif",serif;color:var(--red);margin:26px 0 6px;scroll-margin-top:calc(var(--nav,64px) + 8px)}
+.verse{display:grid;grid-template-columns:72px minmax(0,1fr);gap:0 24px;padding:30px 0;border-top:1.5px solid var(--gold);scroll-margin-top:calc(var(--nav,64px) + 8px)}
 .num{font:600 calc(34px*var(--fs))/1.2 "Noto Serif Devanagari","Noto Serif",serif;color:var(--red)}
 .num span{display:block;font:500 13px "Noto Sans",sans-serif;color:var(--soft);margin-top:4px}
 .blk{margin:0 0 20px}
 .lbl{font:600 13px "Noto Sans",sans-serif;color:var(--soft);margin:0 0 4px}
 .spk{margin:0 0 10px;font:600 calc(20px*var(--fs))/1.4 "Noto Serif Devanagari","Noto Serif Kannada","Noto Serif",serif;color:var(--red)}
-.orig p:not(.lbl){margin:0;font:500 calc(27px*var(--fs))/1.6 "Noto Serif Devanagari","Noto Serif",serif;color:var(--soft)}
+.orig p:not(.lbl){overflow-wrap:break-word;margin:0;font:500 calc(27px*var(--fs))/1.6 "Noto Serif Devanagari","Noto Serif",serif;color:var(--soft)}
 .ln{margin:0;padding-left:1.2em;text-indent:-1.2em}
 .pd{display:inline-block;max-width:100%;text-indent:0;vertical-align:top;word-spacing:.25em}
 .pd+.pd{margin-left:.5em}
@@ -154,7 +159,7 @@ button:focus-visible,select:focus-visible,.chips label:focus-within{outline:3px 
 .mean p[lang=kn]{font-family:"Noto Sans Kannada","Noto Sans",sans-serif;font-size:calc(20px*var(--fs))}
 .mean b{font-size:14px;font-weight:600;color:var(--red);margin-right:8px;white-space:nowrap}
 footer{border-top:1.5px solid var(--gold);font-size:15px;color:var(--soft)}
-footer>p{margin-top:0;margin-bottom:10px}
+footer>p{overflow-wrap:anywhere;margin-top:0;margin-bottom:10px}
 .offstage{position:fixed;left:-10000px;top:0;width:760px;overflow:hidden}
 .print{width:740px;padding:0 10px;background:#fff;color:#111;--bg:#fff;--ink:#111;--soft:#555;--red:#a8141a;--gold:#d99a22;--panel:#f6efe4}
 .print h2,.pdoc h2{font:600 30px/1.2 "Noto Serif Devanagari","Noto Serif",serif;margin:0 0 4px;color:#8e1016}
@@ -164,7 +169,7 @@ footer>p{margin-top:0;margin-bottom:10px}
 body.no-orig .orig,body.no-dev .dev,body.no-kan .kan,body.no-iast .iast,body.no-simp .simp,body.no-vib .vib,body.no-me .me,body.no-mk .mk,body.no-me.no-mk .mean{display:none}
 @media print{.home,header .tools,.chips,.jump,.save,.note,footer{display:none!important}header{background:#fff!important;color:#8e1016!important;padding:0 0 8px!important}:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--panel:#f6efe4!important}body{background:#fff;color:#111}.band{padding-left:0;padding-right:0}.sh{break-before:page;page-break-before:always}.sh:first-child{break-before:auto;page-break-before:auto}.verse{break-inside:avoid;page-break-inside:avoid}}
 @media screen{.verse{content-visibility:auto;contain-intrinsic-size:auto var(--vh,1000px)}}
-@media(max-width:600px){.jump{flex-wrap:nowrap;gap:8px}.jump label{font-size:14px;white-space:nowrap}.jump select{flex:1;min-width:0;width:auto}.jump .btn{padding:0 14px;flex:none}.verse{grid-template-columns:minmax(0,1fr);padding:24px 0}.num{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}}
+@media(max-width:600px){.jump{gap:8px}.jump>label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.jump select{flex:1 1 0;min-width:0;width:auto}.qs{flex:1 0 100%;gap:5px;font-size:13px}.jump .qs label{height:36px;padding:0 8px;gap:5px;font-size:13px}.qs input{width:16px;height:16px}.jump .btn{padding:0 14px;flex:none}.verse{grid-template-columns:minmax(0,1fr);padding:24px 0}.num{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}}
 </style>
 </head>
 <body>
@@ -188,15 +193,6 @@ body.no-orig .orig,body.no-dev .dev,body.no-kan .kan,body.no-iast .iast,body.no-
     </div>
     </div>
   </div>
-  <div class="chips" id="chips" role="group" aria-label="Show or hide"></div>
-</header>
-<nav class="jump" aria-label="Go to part">
-  <label for="goto">Go to part</label>
-  <select id="goto"></select>
-  <button class="btn alt" id="topBtn">Top</button>
-</nav>
-<main class="band">
-  <p class="note">Each line is half a verse (two padas), split into chanting chunks without changing any sound. Take a short pause at the comma and a full breath at the end of the line. Sandhi vibhajanam is for understanding only; chant from the lines above it. The text follows the prapatti.com edition; the meanings are not yet reviewed by a scholar.</p>
   <div class="save">
     <label for="sarga">Print or save a part</label>
     <select id="sarga"></select>
@@ -206,8 +202,19 @@ body.no-orig .orig,body.no-dev .dev,body.no-kan .kan,body.no-iast .iast,body.no-
     <button class="btn alt" id="offBtn">Download offline copy</button>
     <button class="btn" id="printBtn">Print or save this part as PDF</button>
     <button class="btn alt" id="printAllBtn">Print or save the whole text as PDF</button>
-    <p id="saveMsg">Prints the scripts, meanings, split and text size you have chosen above. In the print window, choose Save as PDF to make a PDF.</p>
+    <p id="saveMsg">Prints the scripts, meanings, split and text size chosen on this page. In the print window, choose Save as PDF to make a PDF.</p>
   </div>
+  <div class="chips" id="chips" role="group" aria-label="Show or hide"></div>
+</header>
+<nav class="jump" aria-label="Go to part">
+  <label for="goto">Go to part</label>
+  <select id="goto"></select>
+  <button class="btn" id="goBtn">Go</button>
+  <button class="btn alt" id="topBtn">Top</button>
+  <div class="qs" id="qs" role="group" aria-label="Chanting split: show or hide"></div>
+</nav>
+<main class="band">
+  <p class="note">Each line is half a verse (two padas), split into chanting chunks without changing any sound. Take a short pause at the comma and a full breath at the end of the line. Sandhi vibhajanam is for understanding only; chant from the lines above it. The text follows the prapatti.com edition; the meanings are not yet reviewed by a scholar.</p>
   <div id="verses"></div>
 </main>
 <footer class="band">
@@ -257,7 +264,25 @@ if(st.hide.includes('mean'))st.hide=st.hide.filter(x=>x!=='mean').concat(['me','
 const keep=()=>{try{localStorage.setItem('sk-settings',JSON.stringify(st))}catch(e){}};
 const apply=()=>{const r=document.documentElement;if(st.mode==='light'||st.mode==='dark')r.setAttribute('data-mode',st.mode);else r.removeAttribute('data-mode');document.querySelectorAll('.mode button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===(st.mode||'auto'))));r.style.setProperty('--fs',st.fs);document.body.classList.toggle('mid',st.split==='mid');document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.s===(st.split||'full'))));BLOCKS.forEach(([k])=>document.body.classList.toggle('no-'+k,st.hide.includes(k)))};
 $('chips').innerHTML=BLOCKS.map(([k,l])=>`<label><input type="checkbox" id="show-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
-BLOCKS.forEach(([k])=>$('show-'+k).addEventListener('change',e=>{st.hide=st.hide.filter(x=>x!==k);if(!e.target.checked)st.hide.push(k);apply();keep()}));
+/* the same three split scripts again in the sticky bar, so they can be switched while reading */
+const QS=[["dev","Devanagari"],["kan","Kannada"],["simp","English"]];
+$('qs').innerHTML='<span>Split</span>'+QS.map(([k,l])=>`<label><input type="checkbox" id="qs-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
+const navH=()=>document.querySelector('.jump').offsetHeight;
+/* hold an element at a height while verses above and around it take their real size (content-visibility, fonts) */
+let holdId=0;
+const hold=(el,y)=>{const id=++holdId;let ok=0,k=0;const step=()=>{if(id!==holdId)return;const d=el.getBoundingClientRect().top-y();if(Math.abs(d)>1){window.scrollBy(0,d);ok=0}else ok++;if(ok<10&&k++<120)requestAnimationFrame(step)};step()};
+['wheel','touchstart','mousedown','keydown'].forEach(ev=>window.addEventListener(ev,()=>{holdId++},{passive:true}));
+const show=(k,on)=>{
+  const stuck=document.querySelector('.jump').getBoundingClientRect().top<=0;
+  const at=stuck&&[...document.querySelectorAll('.verse')].find(v=>v.getBoundingClientRect().bottom>navH()+40);
+  const y=at&&at.getBoundingClientRect().top;
+  st.hide=st.hide.filter(x=>x!==k);if(!on)st.hide.push(k);
+  ['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=on});
+  apply();keep();
+  if(at)hold(at,()=>Math.max(y,navH()+8-at.offsetHeight/2));
+};
+BLOCKS.forEach(([k])=>$('show-'+k).addEventListener('change',e=>show(k,e.target.checked)));
+QS.forEach(([k])=>$('qs-'+k).addEventListener('change',e=>show(k,e.target.checked)));
 const size=d=>{st.fs=Math.min(1.8,Math.max(0.7,Math.round((st.fs+d)*10)/10));apply();keep()};
 $('smaller').addEventListener('click',()=>size(-0.1));
 $('bigger').addEventListener('click',()=>size(0.1));
@@ -269,12 +294,15 @@ apply();
 const est=()=>{const H=innerHeight,vs=[...document.querySelectorAll('.verse')].map(v=>v.getBoundingClientRect()).filter(r=>r.bottom>-H&&r.top<4*H&&r.height>50).map(r=>r.height);if(vs.length)document.documentElement.style.setProperty('--vh',Math.round(vs.reduce((a,b)=>a+b,0)/vs.length)+'px')};
 const est2=()=>requestAnimationFrame(est);
 est2();let rt;window.addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(est2,300)});
-document.querySelectorAll('.tools button,#chips input').forEach(x=>x.addEventListener(x.tagName==='INPUT'?'change':'click',est2));
+document.querySelectorAll('.tools button,#chips input,#qs input').forEach(x=>x.addEventListener(x.tagName==='INPUT'?'change':'click',est2));
 
 /* go to sarga */
-const jump=n=>{const t=$('sarga-'+n);if(!t)return;t.scrollIntoView({block:'start'});try{history.replaceState(null,'','#sarga-'+n)}catch(e){}};
+const jump=n=>{const t=$('sarga-'+n);if(!t)return;$('goto').value=String(n);hold(t,()=>navH()+8);try{history.replaceState(null,'','#sarga-'+n)}catch(e){}};
+const bar=()=>document.documentElement.style.setProperty('--nav',navH()+'px');
+bar();window.addEventListener('resize',bar);
 $('goto').addEventListener('change',()=>jump($('goto').value));
-$('topBtn').addEventListener('click',()=>window.scrollTo(0,0));
+$('goBtn').addEventListener('click',()=>jump($('goto').value));
+$('topBtn').addEventListener('click',()=>{holdId++;window.scrollTo(0,0)});
 const fromHash=()=>{const m=/^#sarga-(\d+)$/.exec(location.hash);if(m&&$('sarga-'+m[1])){$('goto').value=m[1];jump(m[1])}};
 window.addEventListener('hashchange',fromHash);fromHash();
 
@@ -326,7 +354,7 @@ body{max-width:760px;margin:24px auto;padding:0 16px}
 }));
 
 $('offBtn').addEventListener('click',()=>busy($('offBtn'),async()=>{
-  const strip=sel=>{const c=document.querySelector(sel).cloneNode(true);c.querySelectorAll('#chips,#verses,#goto,#sarga,#range').forEach(x=>x.innerHTML='');return c.outerHTML};
+  const strip=sel=>{const c=document.querySelector(sel).cloneNode(true);c.querySelectorAll('#chips,#qs,#verses,#goto,#sarga,#range').forEach(x=>x.innerHTML='');return c.outerHTML};
   const doc=`<!DOCTYPE html>
 <html lang="sa">
 <head>
