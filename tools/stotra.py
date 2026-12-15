@@ -27,6 +27,11 @@ Inside a pada, a space is a printed space and "_" is a chanting break inside a p
 Two padas make one printed line of the original (o); the dandas are added here.
 "s:" is the sandhi vibhajanam, one printed line per "//". Long vowels e/o may be written e or ē, o or ō;
 ḻ (as prapatti.com prints it) and ḷ both give ळ; ' or ’ is the avagraha.
+
+Header "lang: awadhi" (Hanuman Chalisa): a vowel + U+0310 is a nasal vowel (tihu̐, mohi̐), ḍ̣ and ḍ̣h
+are ड़ and ढ़, and "·" keeps two vowels apart (barana·u̐, बरनउँ). The Devanagari follows the
+prapatti.com Devanagari PDF (अंजनि, संत, मोहिं) and the English follows its IAST PDF (añjani, santa,
+mohi̐). "s:" may be left out; it is then made from the padas.
 """
 import json, os, re, sys
 
@@ -36,12 +41,12 @@ from iast import iast
 VOW = [('ai', 'ऐ', 'ै'), ('au', 'औ', 'ौ'), ('ā', 'आ', 'ा'), ('ī', 'ई', 'ी'), ('ū', 'ऊ', 'ू'),
        ('ṝ', 'ॠ', 'ॄ'), ('ṛ', 'ऋ', 'ृ'), ('ē', 'ए', 'े'), ('ō', 'ओ', 'ो'), ('e', 'ए', 'े'),
        ('o', 'ओ', 'ो'), ('a', 'अ', ''), ('i', 'इ', 'ि'), ('u', 'उ', 'ु')]
-CON = [('kh', 'ख'), ('gh', 'घ'), ('ch', 'छ'), ('jh', 'झ'), ('ṭh', 'ठ'), ('ḍh', 'ढ'), ('th', 'थ'),
+CON = [('ḍ̣h', 'ढ़'), ('ḍ̣', 'ड़'), ('kh', 'ख'), ('gh', 'घ'), ('ch', 'छ'), ('jh', 'झ'), ('ṭh', 'ठ'), ('ḍh', 'ढ'), ('th', 'थ'),
        ('dh', 'ध'), ('ph', 'फ'), ('bh', 'भ'), ('k', 'क'), ('g', 'ग'), ('ṅ', 'ङ'), ('c', 'च'),
        ('j', 'ज'), ('ñ', 'ञ'), ('ṭ', 'ट'), ('ḍ', 'ड'), ('ṇ', 'ण'), ('t', 'त'), ('d', 'द'),
        ('n', 'न'), ('p', 'प'), ('b', 'ब'), ('m', 'म'), ('y', 'य'), ('r', 'र'), ('l', 'ल'),
        ('v', 'व'), ('ś', 'श'), ('ṣ', 'ष'), ('s', 'स'), ('h', 'ह'), ('ḻ', 'ळ')]
-OTHER = {'ṃ': 'ं', 'ṁ': 'ं', 'ḥ': 'ः', "'": 'ऽ', '’': 'ऽ', '-': '-', '_': '_'}
+OTHER = {'ṃ': 'ं', 'ṁ': 'ं', 'ḥ': 'ः', "'": 'ऽ', '’': 'ऽ', '-': '-', '_': '_', '̐': 'ँ', '·': ''}
 
 
 def deva(t):
@@ -72,6 +77,13 @@ def deva(t):
     return ''.join(out)
 
 
+def awadhi(t):
+    """Nasals the way the Devanagari PDF prints them: a class nasal is an anusvara (except ण्),
+    and a candrabindu over a vowel sign that rises above the line is printed as an anusvara."""
+    t = re.sub('[ङञ]्(?=[क-ञ])|न्(?=[त-ध])', 'ं', t)
+    return re.sub('(?<=[िीेैोौई])ँ', 'ं', t)
+
+
 DIG = str.maketrans('0123456789', '०१२३४५६७८९')
 
 
@@ -98,8 +110,9 @@ def parse(path):
     return head, verses
 
 
-def build_verse(v, path):
+def build_verse(v, path, lang=''):
     raw = v['p']
+    dv = (lambda t: awadhi(deva(t))) if lang == 'awadhi' else deva
     padas, joins = [], []
     for m in re.finditer(r'([^/]+)(/|$)', raw):
         txt = m.group(1)
@@ -112,7 +125,7 @@ def build_verse(v, path):
     o, d, e = [], [], []
     for k in range(h):
         a, b = padas[2 * k], padas[2 * k + 1]
-        line = deva(a.replace('_', '') + (' ' if joins[2 * k] else '') + b.replace('_', ''))
+        line = dv(a.replace('_', '') + (' ' if joins[2 * k] else '') + b.replace('_', ''))
         last = k == h - 1
         if last:
             line += ' ॥' + (f' {v["num"].translate(DIG)} ॥' if v['num'] != '-' else '')
@@ -120,14 +133,17 @@ def build_verse(v, path):
             line += ' ।'
         o.append(line)
         for j, p in enumerate((a, b)):
-            chunk = deva(p.replace('_', ' '))
+            chunk = dv(p.replace('_', ' '))
             end = '' if j == 0 else (' ॥' if last else ' ।')
             d.append(chunk + end)
-            e.append(iast(chunk) + end.replace('॥', '||').replace('।', '|'))
+            lat = p.replace('_', ' ').replace('·', '') if lang == 'awadhi' else iast(chunk)
+            e.append(lat + end.replace('॥', '||').replace('।', '|'))
+    if lang == 'awadhi' and 's' not in v:
+        v['s'] = ' // '.join(f'{padas[2 * k]} {padas[2 * k + 1]}'.replace('_', '-') for k in range(h))
     sl = [x.strip() for x in v.get('s', '').split('//')]
     if len(sl) != h:
         raise ValueError(f'{path} verse {v["num"]}: "s" has {len(sl)} lines, padas make {h}')
-    s = [deva(x) + (' ॥' if k == h - 1 else ' ।') for k, x in enumerate(sl)]
+    s = [dv(x) + (' ॥' if k == h - 1 else ' ।') for k, x in enumerate(sl)]
     out = {'o': o, 'd': d, 'e': e, 's': s, 'me': v.get('me', ''), 'mk': v.get('mk', '')}
     # vn: the number the page shows, as printed; "" for a line the source leaves unnumbered.
     out['vn'] = int(v['num']) if v['num'] != '-' else ''
@@ -142,7 +158,7 @@ def convert(path):
     head, verses = parse(path)
     part = {'n': int(head['n']), 'name': deva(head['name']), 't': head.get('t', ''),
             'source': head.get('source', ''), 'complete': True,
-            'verses': [build_verse(v, path) for v in verses]}
+            'verses': [build_verse(v, path, head.get('lang', '')) for v in verses]}
     part['total'] = len(part['verses'])
     out = path[:-4] + '.json'
     with open(out, 'w', encoding='utf-8') as f:

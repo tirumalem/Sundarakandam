@@ -6,6 +6,7 @@
   data/parayana/upakrama.json -> ramayana-parayana-slokas.html   (made by tools/stotra.py)
   data/parayana/samapana.json -> ramayana-parayana-samapana.html (made by tools/stotra.py)
   data/pattabhisheka/sarga-128.json -> rama-pattabhishekam.html (made by tools/stotra.py)
+  data/stotras/NAME.json   -> NAME.html: hanuman-chalisa, hayagriva-stotram, sudarshanashtakam, aditya-hridayam
   data/vsn/part-NN.json    -> vishnu-sahasranamam.html  (made by tools/stotra.py)
 
 Usage: python3 tools/build.py"""
@@ -30,9 +31,10 @@ def mask(full, mid):
     return out
 
 
-def stotra_page(data, out, title, file, h1, what, rng, src, single=False, also=''):
+def stotra_page(data, out, title, file, h1, what, rng, src, single=False, also='', note='', swap=()):
     """A page for a text from prapatti.com, made with tools/stotra.py. Parts instead of sargas.
-    single: the text has one part, so part numbers are left out. also: added after the source."""
+    single: the text has one part, so part numbers are left out. also: added after the source.
+    note: replaces how the lines are explained at the top. swap: more template changes for this page."""
     pg = {'data': data, 'out': out, 'swap': [
         ('<title>Sundarakandam chanting text</title>', f'<title>{title} chanting text</title>'),
         ("A large-print chanting page for the Sundara Kandam of Valmiki's Ramayana.",
@@ -49,7 +51,7 @@ def stotra_page(data, out, title, file, h1, what, rng, src, single=False, also='
         ('Sundarakandam-Sarga-', f'{file}-Part-'),
         ('Sundarakandam-chanting.html', f'{file}-chanting.html'),
         ('re:<p class="note">.*?</p>',
-         '<p class="note">Each line is half a verse (two padas), split into chanting chunks without changing any sound. '
+         '<p class="note">' + (note or 'Each line is half a verse (two padas), split into chanting chunks without changing any sound.') + ' '
          'Take a short pause at the comma and a full breath at the end of the line. Sandhi vibhajanam is for understanding only; '
          'chant from the lines above it. The text follows the prapatti.com edition; the meanings are not yet reviewed by a scholar.</p>'),
         ('Text follows the southern recension (dakshinatya patha) used in Srivaishnava parayana.',
@@ -62,6 +64,7 @@ def stotra_page(data, out, title, file, h1, what, rng, src, single=False, also='
                        ('`Part ${n}, unnumbered line`', "'Unnumbered line'"),
                        ('<span>${k===\'\'?`Part ${n}`:', "<span>${k===''?'':"),
                        ('`Verse ${n}.${k}`', '`Verse ${k}`')]
+    pg['swap'] += list(swap)
     return pg
 
 
@@ -101,6 +104,35 @@ PAGES = [
                 "the Rama Pattabhishekam, the coronation of Rama (Yuddha Kanda, Sarga 128 of Valmiki's Ramayana)",
                 "Valmiki Ramayana, Yuddha Kanda, Sarga 128 · the coronation of Rama",
                 'https://www.prapatti.com/slokas/english/Raamaayanam/yuddhakaandam.pdf', single=True),
+    stotra_page('data/stotras/hanuman-chalisa.json', 'hanuman-chalisa.html',
+                'Hanuman Chalisa', 'Hanuman-Chalisa',
+                'श्री हनुमान चालीसा · ಶ್ರೀ ಹನುಮಾನ ಚಾಲೀಸಾ',
+                "the Hanuman Chalisa of Goswami Tulasidasa",
+                'By Goswami Tulasidasa · 2 dohas, 40 chaupais and a closing doha',
+                'https://www.prapatti.com/slokas/english/hanumaanachaaliisaa.pdf', single=True,
+                note='The Hanuman Chalisa is in Awadhi, an old form of Hindi. Each line is half a verse. '
+                     'In the English lines a small sign over a vowel (or an n after it, in the simple lines) means the vowel is said through the nose.',
+                swap=[  # nasal vowels: the Devanagari prints मोहिं, तीनों; the Kannada PDF prints ಁ there
+                    ('const kn=t=>[...t]', "const kn=t=>[...t.replace(/([िीेैोौई])ं(?=[\\s,]|$)/g,'$1ँ')]"),
+                    (".replace(/ḍ/g,'D')", ".replace(/ḍ\u0323?/g,'D').replace(/\u0310/g,'n')")]),
+    stotra_page('data/stotras/hayagriva-stotram.json', 'hayagriva-stotram.html',
+                'Hayagriva Stotram', 'Hayagriva-Stotram',
+                'श्रीहयग्रीवस्तोत्रम् · ಶ್ರೀಹಯಗ್ರೀವಸ್ತೋತ್ರಮ್',
+                "the Hayagriva Stotram of Swami Vedanta Desika",
+                'By Swami Vedanta Desika · 33 verses',
+                'https://www.prapatti.com/slokas/english/desika-stotramaala/hayagriivastotram.pdf', single=True),
+    stotra_page('data/stotras/sudarshanashtakam.json', 'sudarshanashtakam.html',
+                'Sudarshanashtakam', 'Sudarshanashtakam',
+                'श्रीसुदर्शनाष्टकम् · ಶ್ರೀಸುದರ್ಶನಾಷ್ಟಕಮ್',
+                "the Sudarshanashtakam of Swami Vedanta Desika",
+                'By Swami Vedanta Desika · 8 verses and a phalashruti',
+                'https://www.prapatti.com/slokas/english/desika-stotramaala/sudarshanaashtakam.pdf', single=True),
+    stotra_page('data/stotras/aditya-hridayam.json', 'aditya-hridayam.html',
+                'Aditya Hridayam', 'Aditya-Hridayam',
+                'आदित्यहृदयम् · ಆದಿತ್ಯಹೃದಯಮ್',
+                "the Aditya Hridayam, the hymn to the Sun that sage Agastya taught Rama",
+                'Taught to Rama by sage Agastya on the battlefield · 31 verses',
+                'https://www.prapatti.com/slokas/english/aadityahrudayam.pdf', single=True),
     stotra_page('data/vsn/part-*.json', 'vishnu-sahasranamam.html',
                 'Vishnu Sahasranamam',
                 'Vishnu-Sahasranamam',
