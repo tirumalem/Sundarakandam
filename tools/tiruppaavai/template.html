@@ -82,8 +82,10 @@ body.no-me.no-mk .wm .ge,body.no-me.no-mk .lm,body.no-me.no-mk .vm{display:none}
   <div class="chips" id="chips" role="group" aria-label="Show or hide"></div>
 </header>
 <nav class="jump" aria-label="Go to pasuram">
+  <a class="all" href="index.html" aria-label="All texts">← All<span> texts</span></a>
   <label for="goto">Go to pāsuram</label>
   <select id="goto"></select>
+  <button class="btn" id="goBtn">Go</button>
   <button class="btn alt" id="topBtn">Top</button>
 </nav>
 <main class="band">
@@ -184,9 +186,17 @@ document.querySelectorAll('#brkSeg button').forEach(b=>b.addEventListener('click
 apply();
 
 /* go to pasuram */
-const jump=n=>{const t=$('p-'+n);if(!t)return;t.scrollIntoView({block:'start'});try{history.replaceState(null,'','#p-'+n)}catch(e){}};
+const navH=()=>document.querySelector('.jump').offsetHeight;
+/* hold the pasuram just below the bar until everything around it has its real size */
+let holdId=0;
+const hold=(el,y)=>{const id=++holdId;let ok=0,k=0;const step=()=>{if(id!==holdId)return;const d=el.getBoundingClientRect().top-y();if(Math.abs(d)>1){window.scrollBy(0,d);ok=0}else ok++;if(ok<10&&k++<120)requestAnimationFrame(step)};step()};
+['wheel','touchstart','mousedown','keydown'].forEach(ev=>window.addEventListener(ev,()=>{holdId++},{passive:true}));
+const bar=()=>document.documentElement.style.setProperty('--nav',navH()+'px');
+bar();window.addEventListener('resize',bar);
+const jump=n=>{const t=$('p-'+n);if(!t)return;$('goto').value=String(n);hold(t,()=>navH()+8);try{history.replaceState(null,'','#p-'+n)}catch(e){}};
 $('goto').addEventListener('change',()=>jump($('goto').value));
-$('topBtn').addEventListener('click',()=>window.scrollTo(0,0));
+$('goBtn').addEventListener('click',()=>jump($('goto').value));
+$('topBtn').addEventListener('click',()=>{holdId++;window.scrollTo(0,0)});
 const fromHash=()=>{const m=/^#p-([\d.]+)$/.exec(location.hash);if(m&&$('p-'+m[1])){$('goto').value=m[1];jump(m[1])}};
 window.addEventListener('hashchange',fromHash);fromHash();
 
