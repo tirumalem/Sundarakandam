@@ -301,8 +301,10 @@ const marked=(p,cls,text)=>p.lines.map((l,i)=>{
 }).join('');
 const chant=(p,key)=>marked(p,'ln',l=>l[key].trim());
 const plain=(p,key)=>marked(p,'pl',l=>esc(l[key]));
-const wordRows=p=>!p.lines[0].w?'':p.lines.map((l,i)=>`<div class="row"><span class="n">${i+1}</span><div>${l.w.map(([e,k,ge,gk])=>`<span class="w"><span class="k">${esc(k)}</span><span class="e">${esc(e)}</span><span class="ge">${esc(ge)}</span><span class="gk">${esc(gk)}</span></span>`).join('')}</div></div>`).join('');
-const lineRows=p=>!p.lines[0].le?'':p.lines.map((l,i)=>`<div class="row"><span class="n">${i+1}</span><div><span class="le">${esc(l.le)}</span><span class="lk" lang="kn">${esc(l.lk)}</span></div></div>`).join('');
+/* a work can be put up before all its word and line meanings are written */
+const none='<p class="src">Not written yet for this pāsuram. See the verse meaning and the links below.</p>';
+const wordRows=p=>!p.lines[0].w?none:p.lines.map((l,i)=>`<div class="row"><span class="n">${i+1}</span><div>${l.w.map(([e,k,ge,gk])=>`<span class="w"><span class="k">${esc(k)}</span><span class="e">${esc(e)}</span><span class="ge">${esc(ge)}</span><span class="gk">${esc(gk)}</span></span>`).join('')}</div></div>`).join('');
+const lineRows=p=>!p.lines[0].le?none:p.lines.map((l,i)=>`<div class="row"><span class="n">${i+1}</span><div><span class="le">${esc(l.le)}</span><span class="lk" lang="kn">${esc(l.lk)}</span></div></div>`).join('');
 const partHead=(p,i)=>W.parts&&(i===0||P[i-1].part!==p.part)?`<h2 class="sh" id="part-${p.part}">${esc(W.parts[p.part].head)}</h2>`:'';
 const verseHTML=p=>`<section class="verse" data-p="${p.n}" id="p-${p.n}" aria-label="Pasuram ${p.n}">
   <div class="num">${knum(p.n)}<span>Pāsuram ${p.n}${p.twice?' · chanted twice':''}</span></div>
@@ -321,9 +323,10 @@ const verseHTML=p=>`<section class="verse" data-p="${p.n}" id="p-${p.n}" aria-la
 const P=DATA.pasurams;
 /* render */
 $('verses').innerHTML=P.map((p,i)=>partHead(p,i)+verseHTML(p)).join('');
-const opt=P.map(p=>`<option value="${p.n}">Pāsuram ${p.n}</option>`).join('');
+const opts=l=>l.map(p=>`<option value="${p.n}">Pāsuram ${p.n}</option>`).join('');
+const opt=W.parts?W.parts.map((t,i)=>`<optgroup label="${esc(t.head)}">${opts(P.filter(p=>p.part===i))}</optgroup>`).join(''):opts(P);
 $('goto').innerHTML=opt;$('pick').innerHTML=opt;
-$('range').textContent=`${W.by} · Pāsurams ${P[0].n}–${P[P.length-1].n} · Kannada and simple English for chanting`;
+$('range').textContent=`${W.by} · Pāsurams ${W.range||P[0].n+'–'+P[P.length-1].n} · Kannada and simple English for chanting`;
 /* settings */
 const BLOCKS=[["tam","Tamil"],["korig","Kannada (original)"],["kan","Kannada split"],["simp","English split"],["iast","English (IAST)"],["wm","Word meaning"],["lm","Line meaning"],["vm","Verse meaning"],["me","Meaning in English"],["mk","Meaning in Kannada"],["upa","Upanyāsam"]];
 const DEF_HIDE=["iast","wm","lm","mk"];

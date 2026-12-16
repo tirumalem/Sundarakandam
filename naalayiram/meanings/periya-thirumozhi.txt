@@ -1,6 +1,9 @@
-# Periya Thirumozhi (Thirumangai Aazhvaar), decads 1.1 and 1.2: meanings for the chanting page.
-# Format: see tools/naalayiram/build.py. Written by Claude as simple helps for chanting, not from a
-# vyaakhyaanam; to be read by someone who knows the text, the Kannada especially.
+# Periya Thirumozhi (Thirumangai Aazhvaar), decads 1.1, 1.2, 3.1-3.10 and 4.1-4.10: meanings for the
+# chanting page. Format: see tools/naalayiram/build.py. Written by Claude as simple helps for chanting,
+# not from a vyaakhyaanam; to be read by someone who knows the text, the Kannada especially.
+# 1.1 and 1.2 have verse, line and word meanings. 3.1-4.10 have only the verse meaning so far (its sense
+# was checked against the English explanations at divyaprabandham.koyil.org); to add word and line
+# meanings, put the 1: / le: / lk: lines under the pasuram as in 1.1.1.
 
 @ 1.1.1
 me: I withered and suffered in my mind, born into great sorrow and pain. I mixed with young women, thinking only of the pleasure they gave. Then I ran, and in running I found the great goal called true knowledge, by which one is saved. I searched, and in searching I found it for myself: the name "Naaraayana".
@@ -561,3 +564,843 @@ lk: ಇದನ್ನು ಅಪರೂಪದ ಸಿಹಿ ರಾಗದಲ್ಲಿ 
 8: aru vinai = hard karma = ಕಠಿಣ ಕರ್ಮಗಳು ; aḍaiyāvē = will not reach = ಸೇರುವುದಿಲ್ಲ
 le: hard karma will not come near.
 lk: ಕಠಿಣ ಕರ್ಮಗಳು ಸೇರುವುದಿಲ್ಲ.
+
+# ---- 3.1 Irundan: Thiruvahindrapuram ----
+
+@ 3.1.1
+me: He became a boar, lifted the cool, wide earth on his curved tusk, and sleeps on the great dark ocean. His home is Thiruvahindrapuram, where swarms of bees drink the honey of the lotus, hum sweetly, wander through the lovely groves and settle on the fresh serundi flowers.
+mk: ವರಾಹನಾಗಿ ತಂಪಾದ ವಿಶಾಲ ಭೂಮಿಯನ್ನು ಬಾಗಿದ ಕೋರೆಯ ಮೇಲೆ ಎತ್ತಿ, ಕಪ್ಪಾದ ಮಹಾಸಾಗರದಲ್ಲಿ ಯೋಗನಿದ್ರೆ ಮಾಡುವವನ ಸ್ಥಳ ತಿರುವಹೀಂದ್ರಪುರ. ಅಲ್ಲಿ ದುಂಬಿಗಳ ಗುಂಪು ತಾವರೆಯ ಜೇನು ಕುಡಿದು, ಇಂಪಾಗಿ ಹಾಡಿ, ತೋಪುಗಳಲ್ಲಿ ಸುತ್ತಿ, ಹೊಸ ಶೆರುಂದಿ ಹೂಗಳನ್ನು ಸೇರುತ್ತವೆ.
+
+@ 3.1.2
+me: He holds the flashing discus in his beautiful hand, and the goddess of the red lotus lives on his chest. He is the meaning of the four Vedas, the Supreme One. His home is Thiruvahindrapuram, where on the hill slopes bees hum "tenna, tenna" to their mates in the madhavi bowers and the opening lotuses.
+mk: ಸುಂದರ ಕೈಯಲ್ಲಿ ಹೊಳೆಯುವ ಚಕ್ರವನ್ನು ಹಿಡಿದವನು, ಎದೆಯಲ್ಲಿ ಲಕ್ಷ್ಮಿಯನ್ನು ಧರಿಸಿದವನು, ನಾಲ್ಕು ವೇದಗಳ ಅರ್ಥವಾದ ಪರಮಾತ್ಮನು ಇರುವ ಸ್ಥಳ ತಿರುವಹೀಂದ್ರಪುರ. ಅಲ್ಲಿ ಬೆಟ್ಟದ ಇಳಿಜಾರಿನ ಮಾಧವಿ ಚಪ್ಪರಗಳಲ್ಲಿ, ಅರಳುವ ತಾವರೆಗಳಲ್ಲಿ ದುಂಬಿಗಳು ಹೆಣ್ಣು ದುಂಬಿಗಳಿಗಾಗಿ "ತೆನ್ನ ತೆನ್ನ" ಎಂದು ಹಾಡುತ್ತವೆ.
+
+@ 3.1.3
+me: The wonderful Lord swallowed the seven worlds and lay on a banyan leaf. He is Deivanayagan, the Lord of gods, who is always true to his devotees. His home is Thiruvahindrapuram, where on the slopes madhavi twines with champaka, jasmine creepers sway, and red lotuses shine in the rich fields.
+mk: ಏಳು ಲೋಕಗಳನ್ನು ನುಂಗಿ ಆಲದೆಲೆಯ ಮೇಲೆ ಮಲಗಿದ ಮಾಯಾವಿ, ಭಕ್ತರಿಗೆ ಸತ್ಯವಂತನಾದ ದೈವನಾಯಕನ ಸ್ಥಳ ತಿರುವಹೀಂದ್ರಪುರ. ಅಲ್ಲಿ ಬೆಟ್ಟದ ಇಳಿಜಾರಿನಲ್ಲಿ ಮಾಧವಿಯು ಸಂಪಿಗೆಯನ್ನು ಅಪ್ಪಿದೆ, ಮಲ್ಲಿಗೆ ಬಳ್ಳಿಗಳು ತೂಗುತ್ತವೆ, ಸಮೃದ್ಧ ಹೊಲಗಳಲ್ಲಿ ಕೆಂದಾವರೆಗಳು ಹೊಳೆಯುತ್ತವೆ.
+
+@ 3.1.4
+me: He split in two the chest of the mighty demon Hiranya, who came against him in rage, and gave his sweet grace to the demon's good son, Prahlada. His home is Thiruvahindrapuram, where juicy young sugarcane grows so thick and tall that it touches the sky, and its shade falls on cool, muddy fields.
+mk: ಹಗೆಯಿಂದ ಕೋಪಗೊಂಡು ಎದುರಾದ ಬಲಶಾಲಿ ಹಿರಣ್ಯನ ಎದೆಯನ್ನು ಎರಡಾಗಿ ಸೀಳಿ, ಅವನ ಮಗ ಪ್ರಹ್ಲಾದನಿಗೆ ಕೃಪೆ ತೋರಿದವನ ಸ್ಥಳ ತಿರುವಹೀಂದ್ರಪುರ. ಅಲ್ಲಿ ರಸ ತುಂಬಿದ ಎಳೆಯ ಕಬ್ಬು ಆಕಾಶವನ್ನು ಮುಟ್ಟುವಂತೆ ದಟ್ಟವಾಗಿ ಬೆಳೆದು, ತಂಪಾದ ಕೆಸರು ಹೊಲಗಳಿಗೆ ನೆರಳು ಕೊಡುತ್ತದೆ.
+
+@ 3.1.5
+me: He went to Mahabali's sacrifice, begged for land and measured the wide earth. For the cowherds' flower-like girl, Nappinnai, he fought the bulls. His home is Thiruvahindrapuram, where monkeys leap along the golden blossoms of vengai, kongu and champaka trees, run about noisily and feast on cool jackfruit full of honey.
+mk: ಮಹಾಬಲಿಯ ಯಜ್ಞಕ್ಕೆ ಹೋಗಿ ಬೇಡಿ ವಿಶಾಲ ಭೂಮಿಯನ್ನು ಅಳೆದವನು, ಗೊಲ್ಲರ ಹೂಬಳ್ಳಿಯಂಥ ನಪ್ಪಿನ್ನೈಗಾಗಿ ಎತ್ತುಗಳೊಡನೆ ಹೋರಾಡಿದವನು ಇರುವ ಸ್ಥಳ ತಿರುವಹೀಂದ್ರಪುರ. ಅಲ್ಲಿ ಚಿನ್ನದಂಥ ಹೂಗಳ ವೇಂಗೈ, ಕೋಂಗು, ಸಂಪಿಗೆ ಕೊಂಬೆಗಳಲ್ಲಿ ಕೋತಿಗಳು ನೆಗೆದು, ಗದ್ದಲ ಮಾಡಿ ಓಡಿ, ಜೇನು ತುಂಬಿದ ತಂಪು ಹಲಸನ್ನು ತಿನ್ನುತ್ತವೆ.
+
+@ 3.1.6
+me: Because of the hunchbacked woman's cruel words, he walked the forest with his young, creeper-like wife, he whose colour is a dark cloud's. His home is Thiruvahindrapuram, where the moon crosses a lovely sky above the great hills, high walls stand all around, and honeyed, fertile groves embrace the town.
+mk: ಗೂನಿಯ ಕಠೋರ ಮಾತಿನಿಂದ ಎಳೆಬಳ್ಳಿಯಂಥ ಸೀತೆಯೊಡನೆ ಕಾಡಿನಲ್ಲಿ ಸಂಚರಿಸಿದ, ಕಾರ್ಮೋಡದ ಬಣ್ಣದವನ ಸ್ಥಳ ತಿರುವಹೀಂದ್ರಪುರ. ಅಲ್ಲಿ ಸುಂದರ ಆಕಾಶದ ಚಂದ್ರನು ದೊಡ್ಡ ಬೆಟ್ಟಗಳ ಮೇಲೆ ಸಾಗುತ್ತಾನೆ; ಎತ್ತರದ ಕೋಟೆಗೋಡೆಗಳೂ ಜೇನು ತುಂಬಿದ ತೋಪುಗಳೂ ಊರನ್ನು ಸುತ್ತುವರಿದಿವೆ.
+
+@ 3.1.7
+me: For Sita, her waist slender as lightning, the strong prince turned the tall crowns of Lanka's king on the hill to dust. His home is cool Thiruvahindrapuram, where in the shade of a gem-like hill swans rest sweetly with their mates on beds of large lotuses, fanned by ears of red paddy.
+mk: ಮಿಂಚಿನಂಥ ಸಣ್ಣ ನಡುವಿನ ಸೀತೆಗಾಗಿ, ಬೆಟ್ಟದ ಮೇಲಿನ ಲಂಕೆಯ ರಾಜನ ಎತ್ತರದ ಕಿರೀಟಗಳನ್ನು ಪುಡಿಮಾಡಿದ ವೀರನ ಸ್ಥಳ ತಂಪಾದ ತಿರುವಹೀಂದ್ರಪುರ. ಅಲ್ಲಿ ರತ್ನದಂಥ ಬೆಟ್ಟದ ನೆರಳಿನಲ್ಲಿ ಹಂಸಗಳು ತಾವರೆಯ ಹಾಸಿಗೆಯ ಮೇಲೆ ಜೊತೆಗಾತಿಯರೊಡನೆ ವಿಶ್ರಮಿಸುತ್ತವೆ; ಕೆಂಪು ಭತ್ತದ ತೆನೆಗಳು ಚಾಮರ ಬೀಸುತ್ತವೆ.
+
+@ 3.1.8
+me: He broke the bow for Sita of the soft, fragrant dark hair, and held up a hill as an umbrella when fierce rain troubled the cattle. He stays in Thiruvahindrapuram, where the river's waves carry elephant tusks and the hills' rich agil wood down into the fields.
+mk: ಪರಿಮಳದ ಮೃದು ಕಪ್ಪು ಕೂದಲಿನ ಸೀತೆಗಾಗಿ ಬಿಲ್ಲನ್ನು ಮುರಿದವನು, ಘೋರ ಮಳೆಗೆ ಹಸುಗಳು ಕಂಗೆಟ್ಟಾಗ ಬೆಟ್ಟವನ್ನು ಕೊಡೆಯಾಗಿ ಎತ್ತಿದವನು ನೆಲೆಸಿದ ಸ್ಥಳ ತಿರುವಹೀಂದ್ರಪುರ. ಅಲ್ಲಿ ನದಿಯ ಅಲೆಗಳು ಆನೆಯ ದಂತಗಳನ್ನೂ ಬೆಟ್ಟದ ಅಗಿಲು ಮರವನ್ನೂ ಹೊತ್ತು ತಂದು ಹೊಲಗಳಿಗೆ ಹರಿಯುತ್ತವೆ.
+
+@ 3.1.9
+me: In the terrible war of the spear-bearing kings, our Lord stood for Arjuna with the driver's stick in his hand on the jewelled chariot. His home is Thiruvahindrapuram, where betel creepers climb on the cool slopes, young areca blossoms scent the air, and the river, full of leaping fish, flows into the fields.
+mk: ಈಟಿ ಹಿಡಿದ ರಾಜರ ಘೋರ ಯುದ್ಧದಲ್ಲಿ, ಅರ್ಜುನನಿಗಾಗಿ ರತ್ನರಥದ ಮೇಲೆ ಚಾಟಿಕೋಲನ್ನು ಹಿಡಿದು ನಿಂತ ನಮ್ಮ ಸ್ವಾಮಿಯ ಸ್ಥಳ ತಿರುವಹೀಂದ್ರಪುರ. ಅಲ್ಲಿ ತಂಪಾದ ಇಳಿಜಾರಿನಲ್ಲಿ ವೀಳ್ಯದ ಬಳ್ಳಿಗಳು ಹಬ್ಬುತ್ತವೆ, ಅಡಕೆಯ ಹೊಂಬಾಳೆಗಳು ಕಂಪು ಬೀರುತ್ತವೆ, ಮೀನುಗಳು ನೆಗೆಯುವ ನದಿ ಹೊಲಗಳಿಗೆ ಹರಿಯುತ್ತದೆ.
+
+@ 3.1.10
+me: He is the One who became the three; he swallowed, brought out and measured the three worlds. Gods and demons come again and again to bow to him, the light that lives in cool Thiruvahindrapuram. Sing these ten Tamil songs by Kaliyan, master of the spear, and sins will not stay with you.
+mk: ತ್ರಿಮೂರ್ತಿಗಳಾದ ಒಬ್ಬನೇ ಪರಮಾತ್ಮ, ಮೂರು ಲೋಕಗಳನ್ನು ನುಂಗಿ, ಹೊರತಂದು, ಅಳೆದವನು; ದೇವ ದಾನವರು ಮತ್ತೆ ಮತ್ತೆ ಬಂದು ನಮಿಸುವ ತಂಪಾದ ತಿರುವಹೀಂದ್ರಪುರದ ಜ್ಯೋತಿ. ಈಟಿಯ ನಿಪುಣನಾದ ಕಲಿಯನ್ ಹಾಡಿದ ಈ ಹತ್ತು ತಮಿಳು ಪಾಶುರಗಳನ್ನು ಹಾಡಿದರೆ ಪಾಪಗಳು ನಿಲ್ಲುವುದಿಲ್ಲ.
+
+# ---- 3.2 Oonvaada: Thillai Thiruchitrakoodam ----
+
+@ 3.2.1
+me: You who wish to rule the world of the gods as your own, there is no need to starve the flesh, hold back the breath, torture the five senses and waste away in penance. Go to Chitrakoodam in Thillai, where peacocks dance in the woods, fish play in the canals, bees hum in the fields, and flags wave on the mansions.
+mk: ದೇವಲೋಕವನ್ನು ನಿಮ್ಮದಾಗಿ ಆಳಬಯಸುವವರೇ, ಉಣ್ಣದೆ ದೇಹವನ್ನು ಒಣಗಿಸಿ, ಉಸಿರನ್ನು ಬಂಧಿಸಿ, ಐದು ಇಂದ್ರಿಯಗಳನ್ನು ನೋಯಿಸಿ ತಪಸ್ಸು ಮಾಡಬೇಕಾಗಿಲ್ಲ. ಕಾಡಿನಲ್ಲಿ ನವಿಲುಗಳು ಕುಣಿಯುವ, ಕಾಲುವೆಗಳಲ್ಲಿ ಮೀನುಗಳು ಆಡುವ, ದುಂಬಿಗಳು ಹಾರುವ, ಮಾಳಿಗೆಗಳ ಮೇಲೆ ಧ್ವಜಗಳು ಆಡುವ ತಿಲ್ಲೈ ತಿರುಚಿತ್ರಕೂಟಕ್ಕೆ ಹೋಗಿ ಸೇರಿರಿ.
+
+@ 3.2.2
+me: You who want to keep in your heart the Lord on whose chest Lakshmi lives, there is no need to live on raw and withered fruit and wind, or to stand for years amid five fires. Go to Chitrakoodam in Thillai, where Brahmins of ancient fame chant the Vedas and tend the fires daily, and the town's glory rises with the flames.
+mk: ಲಕ್ಷ್ಮಿಯನ್ನು ಎದೆಯಲ್ಲಿ ಧರಿಸಿದವನನ್ನು ಮನಸ್ಸಿನಲ್ಲಿಡಬೇಕೆನ್ನುವವರೇ, ಕಾಯಿ ಹಣ್ಣುಗಳನ್ನು ತಿಂದು, ಗಾಳಿಯನ್ನು ಸೇವಿಸಿ, ಬಹುಕಾಲ ಪಂಚಾಗ್ನಿಯ ನಡುವೆ ನಿಂತು ತಪಸ್ಸು ಮಾಡಬೇಕಾಗಿಲ್ಲ. ವೇದವನ್ನು ಪಠಿಸುವ ಪ್ರಸಿದ್ಧ ಬ್ರಾಹ್ಮಣರು ದಿನವೂ ವಿಧಿಯಂತೆ ಅಗ್ನಿಯನ್ನು ಬೆಳೆಸುವ, ಅಗ್ನಿಯೊಡನೆ ಕೀರ್ತಿಯೂ ಏರುವ ತಿಲ್ಲೈ ತಿರುಚಿತ್ರಕೂಟಕ್ಕೆ ಹೋಗಿ ಸೇರಿರಿ.
+
+@ 3.2.3
+me: You who live longing for the feet of the one who, as a fierce wild boar, plunged into the ancient flood and raised up the drowned earth with its groves: go to Chitrakoodam in Thillai, ringed by mansions of gold and gems, where the Pallava king came with his army, bringing gold, pearls and jewels, and bowed.
+mk: ಕೋಪದ ಕಾಡುಹಂದಿಯಾಗಿ ಪ್ರಳಯಜಲದಲ್ಲಿ ಹೊಕ್ಕು, ಮುಳುಗಿದ ಭೂಮಿಯನ್ನು ಎತ್ತಿದವನ ಪಾದಕಮಲವನ್ನು ಸೇರಬಯಸುವವರೇ, ಪಲ್ಲವ ರಾಜನು ಸೈನ್ಯದೊಡನೆ ಚಿನ್ನ, ಮುತ್ತು, ರತ್ನಗಳನ್ನು ತಂದು ನಮಿಸಿದ, ಚಿನ್ನ ರತ್ನಗಳ ಮಾಳಿಗೆಗಳಿಂದ ಸುತ್ತುವರಿದ ತಿಲ್ಲೈ ತಿರುಚಿತ್ರಕೂಟಕ್ಕೆ ಹೋಗಿ ಸೇರಿರಿ.
+
+@ 3.2.4
+me: You who call out the names of the Lord who became a dwarf and begged at the demon's great sacrifice to measure the wide earth, and who say, "Let the sorrow of our births end": go to Chitrakoodam in Thillai, where Thirumaal, who lay in the dark ocean, rests happily with Lakshmi on the fork-tongued serpent's bed.
+mk: ವಿಶಾಲ ಭೂಮಿಯನ್ನು ಅಳೆಯಲು ವಾಮನನಾಗಿ ಬಲಿಯ ಮಹಾಯಜ್ಞಕ್ಕೆ ಹೋಗಿ ಬೇಡಿದ ಸ್ವಾಮಿಯ ನಾಮವನ್ನು ಹಾಡುತ್ತಾ "ನಮ್ಮ ಜನ್ಮದುಃಖ ನೀಗಲಿ" ಎನ್ನುವವರೇ, ಕಪ್ಪು ಸಾಗರದಲ್ಲಿ ಮಲಗಿದ ತಿರುಮಾಲನು ಸೀಳು ನಾಲಿಗೆಯ ಸರ್ಪಶಯ್ಯೆಯ ಮೇಲೆ ಲಕ್ಷ್ಮಿಯೊಡನೆ ಆನಂದಿಸುವ ತಿಲ್ಲೈ ತಿರುಚಿತ್ರಕೂಟಕ್ಕೆ ಹೋಗಿ ಸೇರಿರಿ.
+
+@ 3.2.5
+me: You who wish to make your own the great sage Parashurama, who took up his axe, cut down the warring kings and won, so that the ocean-girt world might live: go to Chitrakoodam in Thillai, amid lush flowering groves, where Lakshmi, the Earth goddess and the goddess of Fame all shine.
+mk: ಸಾಗರ ಸುತ್ತಿದ ಲೋಕ ಉದ್ಧಾರವಾಗಲೆಂದು ಕೊಡಲಿಯಿಂದ ರಾಜರನ್ನು ಕತ್ತರಿಸಿ ಯುದ್ಧದಲ್ಲಿ ಗೆದ್ದ ಮಹಾತಪಸ್ವಿ ಪರಶುರಾಮನನ್ನು ನಿಮ್ಮವನಾಗಿಸಿಕೊಳ್ಳಬಯಸುವವರೇ, ಲಕ್ಷ್ಮಿ, ಭೂದೇವಿ, ಕೀರ್ತಿದೇವಿಯರು ನೆಲೆಸಿ ಬೆಳಗುವ, ಹಸಿರು ಹೂದೋಟಗಳಿಂದ ಸುತ್ತುವರಿದ ತಿಲ್ಲೈ ತಿರುಚಿತ್ರಕೂಟಕ್ಕೆ ಹೋಗಿ ಸೇರಿರಿ.
+
+@ 3.2.6
+me: He subdued the ocean with sharp, fiery arrows. You who would live keeping that jewelled, sapphire-coloured Lord in your heart: go to Chitrakoodam in Thillai, where the red-beaked parrots, hearing young girls recite, sing the four deep Vedas so sweetly that they enter the hearts of the Brahmins.
+mk: ಬೆಂಕಿಯಂಥ ಹರಿತ ಬಾಣಗಳಿಂದ ಸಾಗರವನ್ನು ಅಡಗಿಸಿದ, ಆಭರಣಗಳಿಂದ ಹೊಳೆಯುವ ನೀಲಮಣಿ ವರ್ಣದವನನ್ನು ಮನಸ್ಸಿನಲ್ಲಿಟ್ಟು ಬಾಳಬಯಸುವವರೇ, ಎಳೆಯ ಹುಡುಗಿಯರು ಹೇಳುವುದನ್ನು ಕೇಳಿ ಕೆಂಪು ಕೊಕ್ಕಿನ ಗಿಳಿಗಳು ಬ್ರಾಹ್ಮಣರ ಮನಸ್ಸನ್ನು ಸೇರುವಂತೆ ನಾಲ್ಕು ವೇದಗಳನ್ನು ಹಾಡುವ ತಿಲ್ಲೈ ತಿರುಚಿತ್ರಕೂಟಕ್ಕೆ ಹೋಗಿ ಸೇರಿರಿ.
+
+@ 3.2.7
+me: He embraced the soft shoulders of Nappinnai, jasmine in her hair, and on his chest lives Lakshmi, born of the churning ocean. You who want him in your heart: go to Chitrakoodam in Thillai, made beautiful by the sacred river that brings down elephant tusks and fragrant sandalwood from the hills.
+mk: ಮಲ್ಲಿಗೆ ಮುಡಿದ ನಪ್ಪಿನ್ನೈಯ ಮೃದು ತೋಳುಗಳನ್ನು ಅಪ್ಪಿದವನು, ಸುಳಿಯುವ ಸಾಗರದಲ್ಲಿ ಹುಟ್ಟಿದ ಲಕ್ಷ್ಮಿಯನ್ನು ಎದೆಯಲ್ಲಿ ಧರಿಸಿದವನು; ಅವನನ್ನು ಮನಸ್ಸಿನಲ್ಲಿಡಬಯಸುವವರೇ, ಬೆಟ್ಟದಿಂದ ಆನೆಯ ದಂತಗಳನ್ನೂ ಪರಿಮಳದ ಶ್ರೀಗಂಧವನ್ನೂ ತರುವ ದಿವ್ಯ ವೆಳ್ಳಾರು ನದಿ ಸುತ್ತುವ ಸುಂದರ ತಿಲ್ಲೈ ತಿರುಚಿತ್ರಕೂಟಕ್ಕೆ ಹೋಗಿ ಸೇರಿರಿ.
+
+@ 3.2.8
+me: He tore open the horse-demon Kesi, raised the great old hill against the rain, grazed the cows as the cowherds' chief, and held the worlds within himself. You who long for his ringing anklets: go to Chitrakoodam in Thillai, where the God of gods shines while three thousand Vedic scholars worship him daily in the proper way.
+mk: ಕುದುರೆ ರೂಪದ ಕೇಶಿಯನ್ನು ಸೀಳಿ, ಮಳೆಗೆ ಹಳೆಯ ಬೆಟ್ಟವನ್ನು ಎತ್ತಿ, ಗೊಲ್ಲರ ಒಡೆಯನಾಗಿ ಹಸುಗಳನ್ನು ಮೇಯಿಸಿ, ಲೋಕವನ್ನು ನುಂಗಿದ ಮಾಯಾವಿಯ ಗೆಜ್ಜೆಯ ಪಾದಗಳನ್ನು ಸೇರಬಯಸುವವರೇ, ಮೂರು ಸಾವಿರ ವೇದವಿದರು ದಿನವೂ ವಿಧಿಯಂತೆ ವಂದಿಸುವ ದೇವಾಧಿದೇವನು ಬೆಳಗುವ ತಿಲ್ಲೈ ತಿರುಚಿತ್ರಕೂಟಕ್ಕೆ ಹೋಗಿ ಸೇರಿರಿ.
+
+@ 3.2.9
+me: You who wish to be free of the stubborn sin that grows in the mind from desire for women with spear-like eyes and from anger, and to reach the heaven even the famous gods cannot gain: go to Chitrakoodam in Thillai, where the Vellaru strews pearls over the fields, fish leap, and blue lilies shine.
+mk: ಈಟಿಯಂಥ ಕಣ್ಣಿನ ಹೆಂಗಸರ ಮೋಹದಿಂದಲೂ ಕೋಪದಿಂದಲೂ ಮನಸ್ಸಿನಲ್ಲಿ ಬೆಳೆಯುವ ಕಡು ಪಾಪವನ್ನು ನೀಗಿಸಿ, ದೇವತೆಗಳಿಗೂ ಸಿಗದ ಪರಮಪದವನ್ನು ಸೇರಬಯಸುವವರೇ, ವೆಳ್ಳಾರು ನದಿ ಮುತ್ತುಗಳನ್ನು ತಂದು ಹೊಲಗಳಲ್ಲಿ ಬಿತ್ತುವ, ಮೀನುಗಳು ನೆಗೆಯುವ, ನೀಲಿ ನೈದಿಲೆಗಳು ಬೆಳಗುವ ತಿಲ್ಲೈ ತಿರುಚಿತ್ರಕೂಟಕ್ಕೆ ಹೋಗಿ ಸೇರಿರಿ.
+
+@ 3.2.10
+me: On the red-eyed Lord of Chitrakoodam in lovely Thillai, Kaliyan, generous as a rain cloud and full of grace for the sea-girt world, sang this sweet garland of ten to delight devotees whose love is never sated. Those who master it will live forever beneath the feet that measured the worlds.
+mk: ಸುಂದರ ತೋಪುಗಳ ತಿಲ್ಲೈ ತಿರುಚಿತ್ರಕೂಟದ ಕೆಂಗಣ್ಣಿನ ತಿರುಮಾಲನ ಬಗ್ಗೆ, ತೃಪ್ತಿಯಾಗದ ಭಕ್ತರು ಕೇಳಿ ಸಂತೋಷಪಡಲೆಂದು, ಮಳೆಮೋಡದಂತೆ ಉದಾರನಾಗಿ ಲೋಕಕ್ಕೆ ಕೃಪೆ ತೋರುವ ಕಲಿಯನ್ ಹಾಡಿದ ಈ ಹತ್ತು ಪಾಶುರಗಳ ಮಾಲೆಯನ್ನು ಬಲ್ಲವರು ಲೋಕವನ್ನು ಅಳೆದವನ ಪಾದಗಳ ಕೆಳಗೆ ಬಹುಕಾಲ ಬಾಳುತ್ತಾರೆ.
+
+# ---- 3.3 Vaada marudhidai: Thillai Thiruchitrakoodam ----
+
+@ 3.3.1
+me: He crawled between the two marudha trees and felled them, killed the wrestlers, brought down the prancing horse Kesi, and kept the great rain off the cowherds' cattle. He comes like a dancer, the Lord who lives in Chitrakoodam in Thillai of the tall flowering groves.
+mk: ಎರಡು ಮತ್ತಿ ಮರಗಳ ನಡುವೆ ಹೋಗಿ ಅವನ್ನು ಬೀಳಿಸಿ, ಮಲ್ಲರನ್ನು ಕೊಂದು, ಕುಣಿಯುವ ಕುದುರೆ ಕೇಶಿಯನ್ನು ವಧಿಸಿ, ಗೊಲ್ಲರ ಹಸುಗಳ ಕಷ್ಟ ತೀರಿಸಲು ಮಹಾಮಳೆಯನ್ನು ತಡೆದ ನಟನಂತೆ ಬರುತ್ತಾನೆ, ಎತ್ತರದ ಹೂದೋಟಗಳ ತಿಲ್ಲೈ ಚಿತ್ರಕೂಟದಲ್ಲಿ ನೆಲೆಸಿದವನು.
+
+@ 3.3.2
+me: "If this child drank poison at the demoness's breast, what wonder is he!" sang the lovely cowherd girls. "He is the husband of the wide Earth, the Lord of the goddess in the bee-filled lotus." He comes as they shower honeyed flowers on him, the one who lives in Chitrakoodam.
+mk: "ಪೂತನಿಯ ಸ್ತನದ ವಿಷವನ್ನು ಕುಡಿದ ಈ ಮಗುವಿನ ಸ್ವಭಾವ ಎಂಥದು! ಇವನು ವಿಶಾಲ ಭೂದೇವಿಯ ಪತಿ, ದುಂಬಿಗಳು ಸೇರುವ ತಾವರೆಯ ಲಕ್ಷ್ಮಿಯ ನಾಯಕ" ಎಂದು ಸುಂದರ ಗೋಪಿಯರು ಹಾಡಿ ಜೇನು ತುಂಬಿದ ಹೂಗಳನ್ನು ಸುರಿಸುತ್ತಿರಲು ಬರುತ್ತಾನೆ, ಚಿತ್ರಕೂಟದಲ್ಲಿ ನೆಲೆಸಿದವನು.
+
+@ 3.3.3
+me: The cowherd women gathered and scolded, "Long ago he stole and ate the butter!" Yet people of all eight directions bowed as he crawled between the twin marudha trees, and those on earth and in heaven sang his strength with his thousand names. So he comes, the one who lives in Chitrakoodam.
+mk: "ಹಿಂದೆ ಇವನು ಬೆಣ್ಣೆ ಕದ್ದು ತಿಂದ" ಎಂದು ಗೋಪಿಯರು ಸೇರಿ ಬೈಯುತ್ತಿದ್ದರೂ, ಎಂಟು ದಿಕ್ಕಿನವರೂ ವಂದಿಸುವಂತೆ ಜೋಡಿ ಮತ್ತಿ ಮರಗಳ ನಡುವೆ ನಡೆದವನು; ಭೂಮಿಯವರೂ ಸ್ವರ್ಗದವರೂ ಸಾವಿರ ನಾಮಗಳಿಂದ ಅವನ ಬಲವನ್ನು ಹಾಡಲು ಬರುತ್ತಾನೆ, ಚಿತ್ರಕೂಟದಲ್ಲಿ ನೆಲೆಸಿದವನು.
+
+@ 3.3.4
+me: While the long-eyed, bangled cowherd women cried out in fear, he entered the cool pool of blooming lotuses. With the cowherds looking on, he stood on the head of the fanged, fire-spitting snake Kaliya and danced till it weakened. So he comes in play, the one who lives in Chitrakoodam.
+mk: ಬಳೆ ತೊಟ್ಟ ಉದ್ದ ಕಣ್ಣಿನ ಗೋಪಿಯರು ಹೆದರಿ ಕೂಗುತ್ತಿರಲು, ತಾವರೆಗಳು ಅರಳಿದ ತಂಪು ಕೊಳವನ್ನು ಹೊಕ್ಕು, ಗೊಲ್ಲರು ನೋಡುತ್ತಿರಲು, ಕೋರೆಹಲ್ಲಿನ ಬೆಂಕಿಯುಗುಳುವ ಕಾಳಿಯ ಸರ್ಪದ ತಲೆಯ ಮೇಲೆ ನಿಂತು ಅದು ಬಳಲುವಂತೆ ಕುಣಿದು ಆಟವಾಡಿ ಬರುತ್ತಾನೆ, ಚಿತ್ರಕೂಟದಲ್ಲಿ ನೆಲೆಸಿದವನು.
+
+@ 3.3.5
+me: He is like the dark cloud of the rainy season, like the great ocean of pearls, like a thousand golden hills bright with waterfalls. For the lovely dark-haired cowherd girl he destroyed the herd of great bulls. He comes playing down the street, the one who lives in Chitrakoodam.
+mk: ಮಳೆಗಾಲದ ಕಾರ್ಮೋಡದಂತೆ, ಮುತ್ತು ತುಂಬಿದ ಮಹಾಸಾಗರದಂತೆ, ಜಲಪಾತಗಳು ಹೊಳೆಯುವ ಸಾವಿರ ಹೊನ್ನಿನ ಬೆಟ್ಟಗಳಂತೆ ಇರುವವನು; ಕಪ್ಪು ಕೂದಲಿನ ಸುಂದರ ಗೋಪಿಗಾಗಿ ದೊಡ್ಡ ಎತ್ತುಗಳನ್ನು ಅಡಗಿಸಿ, ಬೀದಿಯಲ್ಲಿ ಆಟವಾಡುತ್ತಾ ಬರುತ್ತಾನೆ, ಚಿತ್ರಕೂಟದಲ್ಲಿ ನೆಲೆಸಿದವನು.
+
+@ 3.3.6
+me: "His arrow ruined Lanka; he held up a great hill to save the cattle from the coming rain," people say in praise, and everyone on earth bows. Like a huge, awesome mountain, he comes riding the divine bird Garuda, the one who lives in Chitrakoodam.
+mk: "ಬಾಣದಿಂದ ಲಂಕೆಯನ್ನು ನಾಶಮಾಡಿದನು; ಮಳೆಯಿಂದ ರಕ್ಷಿಸಲು ದೊಡ್ಡ ಬೆಟ್ಟವನ್ನು ಎತ್ತಿ ಹಸುಗಳನ್ನು ಕಾಪಾಡಿದನು" ಎಂದು ಸ್ತುತಿಸಿ ಭೂಮಿಯ ಎಲ್ಲರೂ ವಂದಿಸಲು, ದಿವ್ಯವಾದ ಮಹಾಪರ್ವತದಂತೆ ಗರುಡನನ್ನು ಏರಿ ಬರುತ್ತಾನೆ, ಚಿತ್ರಕೂಟದಲ್ಲಿ ನೆಲೆಸಿದವನು.
+
+@ 3.3.7
+me: Who else could do such deeds? Angered, he brought down the fierce elephant that was like a great mountain of kohl, and then walked down the street as women with long, lily-like eyes joined their hands. He lives in Chitrakoodam in cool Thillai, where the gods bow.
+mk: ಇಂಥ ಕಾರ್ಯಗಳನ್ನು ಬೇರೆ ಯಾರು ಮಾಡಬಲ್ಲರು? ಕಾಡಿಗೆಯ ದೊಡ್ಡ ಬೆಟ್ಟದಂತಿದ್ದ ಕೋಪದ ಆನೆಯನ್ನು ಸಿಟ್ಟಿನಿಂದ ಬೀಳಿಸಿ, ನೈದಿಲೆಯಂಥ ಉದ್ದ ಕಣ್ಣಿನ ಹೆಂಗಸರು ಕೈಮುಗಿಯಲು ಬೀದಿಯಲ್ಲಿ ಬರುತ್ತಾನೆ, ದೇವತೆಗಳು ವಂದಿಸುವ ತಂಪಾದ ತಿಲ್ಲೈ ಚಿತ್ರಕೂಟದಲ್ಲಿ ನೆಲೆಸಿದವನು.
+
+@ 3.3.8
+me: Once, in battle, he swelled up to terrify Hiranya, whose name means gold, and tore open his body, a thousand arms rising in dance, two fierce eyes blazing fire, long fangs in a gaping mouth. He comes in that lion form, the one who lives in Chitrakoodam.
+mk: ಒಮ್ಮೆ ಯುದ್ಧದಲ್ಲಿ ಹಿರಣ್ಯನು ನಡುಗುವಂತೆ ಉಬ್ಬಿ ಎದ್ದು, ಅಲ್ಲೇ ಅವನ ದೇಹವನ್ನು ಸೀಳಿ, ಸಾವಿರ ತೋಳುಗಳು ಎದ್ದು ಕುಣಿಯಲು, ಎರಡು ಕಣ್ಣುಗಳು ಬೆಂಕಿ ಕಾರಲು, ಉದ್ದ ಕೋರೆಗಳ ದೊಡ್ಡ ಬಾಯಿಯ ಸಿಂಹ ರೂಪದಲ್ಲಿ ಬರುತ್ತಾನೆ, ಚಿತ್ರಕೂಟದಲ್ಲಿ ನೆಲೆಸಿದವನು.
+
+@ 3.3.9
+me: His body is like a dark cloud, and the discus and conch are in his hands. Mighty gods surround him and the seven worlds bow in praise. With the cowherd girl Nappinnai, the Earth goddess and Lakshmi he comes, the one who lives in Chitrakoodam.
+mk: ಕಾರ್ಮೋಡದಂಥ ದೇಹ, ಕೈಗಳಲ್ಲಿ ಚಕ್ರ ಶಂಖಗಳು; ಬಲಶಾಲಿ ದೇವತೆಗಳು ಸುತ್ತುವರಿಯಲು, ಏಳು ಲೋಕಗಳೂ ವಂದಿಸಿ ಸ್ತುತಿಸಲು, ಗೊಲ್ಲರ ಕನ್ಯೆ ನಪ್ಪಿನ್ನೈ, ಭೂದೇವಿ ಮತ್ತು ಲಕ್ಷ್ಮಿಯರೊಡನೆ ಬರುತ್ತಾನೆ, ಚಿತ್ರಕೂಟದಲ್ಲಿ ನೆಲೆಸಿದವನು.
+
+@ 3.3.10
+me: On the Lord of the immortals who lives in Chitrakoodam in Thillai of the honeyed groves, Kaliyan, king of Mangai, whose spear pierces his foes, sang these ten songs in bright Tamil. The fruits of evil deeds will not come near those who learn them well.
+mk: ಜೇನು ತುಂಬಿದ ಹೂದೋಟಗಳ ತಿಲ್ಲೈ ಚಿತ್ರಕೂಟದಲ್ಲಿ ನೆಲೆಸಿದ ನಿತ್ಯಸೂರಿಗಳ ಒಡೆಯನ ಬಗ್ಗೆ, ಶತ್ರುಗಳ ದೇಹವನ್ನು ಇರಿಯುವ ಈಟಿಯ ತಿರುಮಂಗೈ ರಾಜ ಕಲಿಯನ್ ಹಾಡಿದ ಈ ಹತ್ತು ತಮಿಳು ಪಾಶುರಗಳನ್ನು ಕಲಿತು ಬಲ್ಲವರ ಹತ್ತಿರ ದುಷ್ಕರ್ಮಫಲಗಳು ಸುಳಿಯುವುದಿಲ್ಲ.
+
+# ---- 3.4 Orukuralaay: Kaazhi Seeraama Vinnagaram (Sirkazhi) ----
+
+@ 3.4.1
+me: He came as a little dwarf, asked for three steps of land, covered all the worlds in two, and asking for the third put Mahabali in prison. You who would reach his feet: go to Seerama Vinnagaram in Kaazhi, where the four great Vedas, five sacrifices, six Vedangas and seven notes flourish, and the festive streets grow ever richer.
+mk: ವಾಮನನಾಗಿ ಮೂರು ಹೆಜ್ಜೆ ಭೂಮಿಯನ್ನು ಬೇಡಿ, ಎರಡು ಹೆಜ್ಜೆಗಳಲ್ಲಿ ಎಲ್ಲ ಲೋಕಗಳನ್ನು ಅಳೆದು, ಇನ್ನೊಂದನ್ನು ಕೇಳಿ ಮಹಾಬಲಿಯನ್ನು ಸೆರೆಯಲ್ಲಿಟ್ಟವನ ಪಾದಗಳನ್ನು ಸೇರಬಯಸುವವರೇ, ನಾಲ್ಕು ವೇದ, ಐದು ಯಜ್ಞ, ಆರು ವೇದಾಂಗ, ಏಳು ಸ್ವರಗಳು ಮೆರೆಯುವ, ಹಬ್ಬದ ಬೀದಿಗಳು ಬೆಳಗುವ ಕಾಳಿಯ ಶ್ರೀರಾಮ ವಿಣ್ಣಗರವನ್ನು ಸೇರಿರಿ.
+
+@ 3.4.2
+me: Through the sage Romasa, chanter of the Vedas, he humbled Brahma's pride in his long life, and he ended Shiva's begging from a skull. You who would reach his flower-bright feet: go to Seerama Vinnagaram in Kaazhi, where furrow conches shed pearls, herons circle over them thinking them eggs, and fish leap among honeyed lotuses.
+mk: ವೇದಪಾರಂಗತ ರೋಮಶ ಮುನಿಯ ಮೂಲಕ ಬ್ರಹ್ಮನ ದೀರ್ಘಾಯುಷ್ಯದ ಗರ್ವವನ್ನು ಅಡಗಿಸಿ, ಶಿವನು ತಲೆಬುರುಡೆಯಲ್ಲಿ ಭಿಕ್ಷೆ ಬೇಡುವುದನ್ನು ನಿಲ್ಲಿಸಿದ ಸ್ವಾಮಿಯ ಹೂಪಾದಗಳನ್ನು ಸೇರಬಯಸುವವರೇ, ಉಳುವ ಹೊಲದಲ್ಲಿ ಶಂಖಗಳು ಹೆತ್ತ ಮುತ್ತನ್ನು ತಮ್ಮ ಮೊಟ್ಟೆಯೆಂದು ಕೊಕ್ಕರೆಗಳು ಸುತ್ತುವ, ಜೇನು ಸೂಸುವ ತಾವರೆಗಳ ನಡುವೆ ಮೀನುಗಳು ನೆಗೆಯುವ ಕಾಳಿಯ ಶ್ರೀರಾಮ ವಿಣ್ಣಗರವನ್ನು ಸೇರಿರಿ.
+
+@ 3.4.3
+me: As a sharp-tusked boar he dug out and lifted the whole earth and played in delight; with his bright discus he cut off Bana's strong arms. You who would reach his feet: go to Seerama Vinnagaram in Kaazhi, where the women weeding the fields see lilies like their own eyes and mouths, and come away leaving the weeds unpulled.
+mk: ಹರಿತ ಕೋರೆಯ ವರಾಹನಾಗಿ ಇಡೀ ಭೂಮಿಯನ್ನು ಎತ್ತಿ ಸಂಭ್ರಮಿಸಿ, ಚಕ್ರದಿಂದ ಬಾಣಾಸುರನ ಬಲವಾದ ತೋಳುಗಳನ್ನು ಕತ್ತರಿಸಿದವನ ಪಾದಗಳನ್ನು ಸೇರಬಯಸುವವರೇ, ಕಳೆ ಕೀಳಲು ಹೋದ ಹೆಂಗಸರು ನೈದಿಲೆಗಳನ್ನು ತಮ್ಮ ಕಣ್ಣುಗಳೆಂದೂ ಕೆಂಪು ಆಂಬಲ್ ಹೂಗಳನ್ನು ತಮ್ಮ ಬಾಯಿಯೆಂದೂ ತಿಳಿದು ಕಳೆ ಕೀಳದೆ ಬರುವ ಕಾಳಿಯ ಶ್ರೀರಾಮ ವಿಣ್ಣಗರವನ್ನು ಸೇರಿರಿ.
+
+@ 3.4.4
+me: For Nappinnai of the cotton-soft feet he subdued seven leaping bulls, and with spear-like nails he tore Hiranya's jewelled chest till the blood ran. You who would reach the Pure One's feet: go to lovely Seerama Vinnagaram in Kaazhi, where sapphires deepen the evening dark, pearls give moonlight and corals give sunshine.
+mk: ಹತ್ತಿಯಂಥ ಮೃದುಪಾದದ ನಪ್ಪಿನ್ನೈಗಾಗಿ ಏಳು ಎತ್ತುಗಳನ್ನು ಅಡಗಿಸಿ, ಈಟಿಯಂಥ ಉಗುರುಗಳಿಂದ ಹಿರಣ್ಯನ ಆಭರಣದ ಎದೆಯನ್ನು ರಕ್ತ ಹರಿಯುವಂತೆ ಸೀಳಿದ ನಿರ್ಮಲನ ಪಾದಗಳನ್ನು ಸೇರಬಯಸುವವರೇ, ನೀಲಮಣಿಗಳು ಸಂಜೆಯ ಕತ್ತಲನ್ನು ಹೆಚ್ಚಿಸುವ, ಮುತ್ತುಗಳು ಬೆಳದಿಂಗಳನ್ನು ತೋರುವ, ಹವಳಗಳು ಬಿಸಿಲನ್ನು ಹರಡುವ ಸುಂದರ ಕಾಳಿಯ ಶ್ರೀರಾಮ ವಿಣ್ಣಗರವನ್ನು ಸೇರಿರಿ.
+
+@ 3.4.5
+me: He took the blood of hostile kings to satisfy the dead of his own line; he split the horse Kesi's cruel mouth and killed the elephant. You who would reach the feet of the Lord of the immortals: go to Seerama Vinnagaram in Kaazhi, ringed by fields where blue lilies show women's eyes, lotuses their faces, and red lilies their lips.
+mk: ಶತ್ರು ರಾಜರ ರಕ್ತದಿಂದ ತನ್ನ ವಂಶದಲ್ಲಿ ಮಡಿದವರಿಗೆ ತರ್ಪಣ ಕೊಟ್ಟು, ಕುದುರೆ ಕೇಶಿಯ ಕ್ರೂರ ಬಾಯನ್ನು ಸೀಳಿ, ಆನೆಯನ್ನು ಕೊಂದ ನಿತ್ಯಸೂರಿಗಳ ಒಡೆಯನ ಪಾದಗಳನ್ನು ಸೇರಬಯಸುವವರೇ, ಕುವಳೆ ಹೂಗಳು ಹೆಂಗಸರ ಕಣ್ಣುಗಳನ್ನೂ ತಾವರೆಗಳು ಮುಖವನ್ನೂ ಆಂಬಲ್ ಹೂಗಳು ಕೆಂದುಟಿಗಳನ್ನೂ ತೋರುವ ಹೊಲಗಳಿಂದ ಸುತ್ತುವರಿದ ಕಾಳಿಯ ಶ್ರೀರಾಮ ವಿಣ್ಣಗರವನ್ನು ಸೇರಿರಿ.
+
+@ 3.4.6
+me: He bent his bow to slay fierce, red-faced Vali, Kabandha of the wide forest, and strong-armed Viradha. You who would reach the feet of the Lord of the gods: go to beautiful Seerama Vinnagaram in Kaazhi, where slender-waisted women call to their friends from hill-like mansions, and the light of their lotus faces makes the moon's face weep dew.
+mk: ಕೋಪದ ಕೆಂಪು ಮುಖದ ವಾಲಿ, ವಿಶಾಲ ಕಾಡಿನ ಕಬಂಧ, ಕ್ರೂರ ಕಣ್ಣಿನ ಬಲಶಾಲಿ ವಿರಾಧ ಇವರನ್ನು ಬಿಲ್ಲು ಬಾಗಿಸಿ ಕೊಂದ ದೇವತೆಗಳ ಒಡೆಯನ ಪಾದಗಳನ್ನು ಸೇರಬಯಸುವವರೇ, ಬೆಟ್ಟದಂಥ ಮಾಳಿಗೆಗಳ ಮೇಲೆ ಗೆಳತಿಯರನ್ನು ಕರೆಯುವ ಸಣ್ಣ ನಡುವಿನ ಹೆಂಗಸರ ಮುಖಕಮಲದ ಕಾಂತಿಗೆ ಸೋತು ಚಂದ್ರನ ಮುಖ ಕಣ್ಣೀರಿಡುವ ಸುಂದರ ಕಾಳಿಯ ಶ್ರೀರಾಮ ವಿಣ್ಣಗರವನ್ನು ಸೇರಿರಿ.
+
+@ 3.4.7
+me: He scattered strong Ravana's ten matchless crowns on the ground like broken anthills, the king with the victorious bow and mountain-like shoulders. You who would be saved at his holy feet: go to Seerama Vinnagaram in Kaazhi, where conches come in from the sea through the screwpine marshes, enter the fields and channels, and bear pearls in the streets.
+mk: ಬಲಿಷ್ಠ ರಾವಣನ ಹತ್ತು ಅಸಮಾನ ಕಿರೀಟಗಳನ್ನು ಮುರಿದ ಹುತ್ತಗಳಂತೆ ನೆಲದ ಮೇಲೆ ಚೆಲ್ಲಿದ, ವಿಜಯಧನುಸ್ಸಿನ, ಬೆಟ್ಟದಂಥ ತೋಳಿನ ರಾಜನ ಶ್ರೀಪಾದಗಳನ್ನು ಸೇರಿ ಉದ್ಧಾರವಾಗಬಯಸುವವರೇ, ಕಡಲಿನಿಂದ ಬಂದ ಶಂಖಗಳು ಕೇದಗೆಯ ಉಪ್ಪಿನ ಕೊಳಗಳನ್ನು ದಾಟಿ, ಹೊಲ ಕಾಲುವೆಗಳ ಮೂಲಕ ಬೀದಿಗೆ ಬಂದು ಮುತ್ತುಗಳನ್ನು ಹೆರುವ ಕಾಳಿಯ ಶ್ರೀರಾಮ ವಿಣ್ಣಗರವನ್ನು ಸೇರಿರಿ.
+
+@ 3.4.8
+me: For Satyabhama, coral-lipped, doe-eyed, sweet of speech, with honeyed flowers in her hair, he brought the tree from the garden of the gods. You who would reach his feet: go to Seerama Vinnagaram in Kaazhi, where leaping squirrels knock down red areca nuts, and the nuts split the big jackfruit on the low boughs so that honey pours out.
+mk: ಹವಳದ ತುಟಿ, ಜಿಂಕೆಯ ಕಣ್ಣು, ಸಿಹಿ ಮಾತು, ಜೇನು ಸುರಿಯುವ ಹೂಮುಡಿಯ ಸತ್ಯಭಾಮೆಗಾಗಿ ದೇವತೆಗಳ ತೋಟದಿಂದ ಪಾರಿಜಾತ ಮರವನ್ನು ತಂದವನ ಪಾದಗಳನ್ನು ಸೇರಬಯಸುವವರೇ, ಅಳಿಲುಗಳು ನೆಗೆಯಲು ಕೆಂಪು ಅಡಕೆಗಳು ಬಿದ್ದು, ಬಾಗಿದ ಕೊಂಬೆಗಳ ದೊಡ್ಡ ಹಲಸಿನ ಹಣ್ಣುಗಳು ಒಡೆದು ಜೇನು ಸುರಿಸುವ ಕಾಳಿಯ ಶ್ರೀರಾಮ ವಿಣ್ಣಗರವನ್ನು ಸೇರಿರಿ.
+
+@ 3.4.9
+me: He keeps moon-crested Shiva at his right, brought Brahma forth from his navel, and holds spear-eyed Lakshmi on his chest. You who would reach his feet: go to Seerama Vinnagaram in Kaazhi, ringed by fields where winged bees meet in the red water-lilies, sleep in the lotuses, roll in screwpine pollen and sing with joy.
+mk: ಚಂದ್ರನನ್ನು ಜಟೆಯಲ್ಲಿ ಧರಿಸಿದ ಶಿವನನ್ನು ಬಲಭಾಗದಲ್ಲಿಟ್ಟು, ಬ್ರಹ್ಮನನ್ನು ನಾಭಿಯಲ್ಲಿ ಸೃಷ್ಟಿಸಿ, ಈಟಿಯಂಥ ಕಣ್ಣಿನ ಲಕ್ಷ್ಮಿಯನ್ನು ಎದೆಯಲ್ಲಿ ಧರಿಸಿದವನ ಪಾದಗಳನ್ನು ಸೇರಬಯಸುವವರೇ, ದುಂಬಿಗಳು ಕೆಂಪು ನೈದಿಲೆಗಳಲ್ಲಿ ಕೂಡಿ, ತಾವರೆಗಳಲ್ಲಿ ಮಲಗಿ, ಕೇದಗೆಯ ಪರಾಗದಲ್ಲಿ ಹೊರಳಿ ಆನಂದದಿಂದ ಹಾಡುವ ಹೊಲಗಳಿಂದ ಸುತ್ತುವರಿದ ಕಾಳಿಯ ಶ್ರೀರಾಮ ವಿಣ್ಣಗರವನ್ನು ಸೇರಿರಿ.
+
+@ 3.4.10
+me: On the red-eyed Lord of Seerama Vinnagaram in Kaazhi, where Brahmins equal to lotus-born Brahma live, this garland of ten Tamil songs was sung by Kaliyan: lord of Aali, cloud of grace, lion to his foes, king of Mangai, bearer of the victorious spear. Those who master it will lead the ocean-girt world.
+mk: ಕಮಲಜ ಬ್ರಹ್ಮನಿಗೆ ಸಮಾನರಾದ ಬ್ರಾಹ್ಮಣರು ಬಾಳುವ ಕಾಳಿಯ ಶ್ರೀರಾಮ ವಿಣ್ಣಗರದ ಕೆಂಗಣ್ಣಿನ ತಿರುಮಾಲನ ಬಗ್ಗೆ, ಆಲಿ ನಾಡಿನ ಒಡೆಯ, ಕೃಪೆಯ ಮಳೆಮೋಡ, ಶತ್ರುಗಳಿಗೆ ಸಿಂಹ, ತಿರುಮಂಗೈ ರಾಜ, ವಿಜಯದ ಈಟಿಯ ಕಲಿಯನ್ ಹಾಡಿದ ಈ ಹತ್ತು ತಮಿಳು ಪಾಶುರಗಳ ಮಾಲೆಯನ್ನು ಬಲ್ಲವರು ಸಾಗರ ಸುತ್ತಿದ ಲೋಕಕ್ಕೆ ನಾಯಕರಾಗುತ್ತಾರೆ.
+
+# ---- 3.5 Vandhu: Thiruvaali ----
+
+@ 3.5.1
+me: You came and entered my heart, your servant's heart, and having entered you became sweet to the mind that bows to you. My treasure, my dear life! You are the Lord of Thiruvaali, where the young leaves of lovely ashoka trees glow everywhere like red flames.
+mk: ನೀನೇ ಬಂದು ಈ ದಾಸನ ಮನಸ್ಸನ್ನು ಹೊಕ್ಕೆ; ಹೊಕ್ಕ ಮೇಲೆ ನಿನ್ನನ್ನು ವಂದಿಸುವ ನನ್ನ ಚಿಂತನೆಗೆ ಸಿಹಿಯಾದೆ. ನನ್ನ ಸಿರಿಯೇ, ನನ್ನ ಪ್ರಾಣವೇ! ಸುಂದರ ಅಶೋಕದ ಎಳೆ ಚಿಗುರುಗಳು ಎಲ್ಲೆಲ್ಲೂ ಕೆಂಪು ಬೆಂಕಿಯಂತೆ ಹೊಳೆಯುವ ತಿರುವಾಲಿಯ ಒಡೆಯನೇ!
+
+@ 3.5.2
+me: Like a wide blue mountain with a great gem shining on it, you lay on the serpent in the ocean, and then you came to stay in my heart. You are the Lord of lovely Aali, where smoke from the sugarcane presses rises like rain clouds and spreads its scent, and flocks of peacocks dance in the groves.
+mk: ದೊಡ್ಡ ರತ್ನ ಹೊಳೆಯುವ ನೀಲಿ ಬೆಟ್ಟ ಮಲಗಿದಂತೆ ಸಾಗರದಲ್ಲಿ ಸರ್ಪಶಯ್ಯೆಯ ಮೇಲೆ ಮಲಗಿದವನೇ, ಈ ದಾಸನ ಮನಸ್ಸಿನಲ್ಲಿ ನೆಲೆಸಿದೆ. ಕಬ್ಬಿನ ಆಲೆಯ ಹೊಗೆ ಮಳೆಮೋಡದಂತೆ ಎದ್ದು ಎಲ್ಲೆಲ್ಲೂ ಕಂಪು ಬೀರಲು, ತೋಪುಗಳಲ್ಲಿ ನವಿಲುಗಳ ಗುಂಪು ಕುಣಿಯುವ ಸುಂದರ ಆಲಿಯ ಒಡೆಯನೇ!
+
+@ 3.5.3
+me: So that I need not think, "He left yesterday, he will come tomorrow," you entered my heart, and I knew you were here for good. You are the Lord of lovely Aali, where fish in the flooded fields leap up at the faces of the paddy reapers and slip away into the cane brakes.
+mk: "ನಿನ್ನೆ ಹೋದ, ನಾಳೆ ಬರುವ" ಎಂದು ಎಣಿಸುತ್ತಾ ಇರಬೇಕಾಗದಂತೆ ನೀನು ನನ್ನ ಮನಸ್ಸನ್ನು ಹೊಕ್ಕೆ; ಇನ್ನು ಎಂದೆಂದಿಗೂ ಇಲ್ಲೇ ಇರುವೆ ಎಂದುಕೊಂಡೆ. ನೀರು ತುಂಬಿದ ಹೊಲಗಳಲ್ಲಿ ಭತ್ತ ಕೊಯ್ಯುವವರ ಮುಖಕ್ಕೆ ನೆಗೆದ ವಾಳೆ ಮೀನುಗಳು ಕಬ್ಬಿನ ಕಾಡನ್ನು ಸೇರುವ ಸುಂದರ ಆಲಿಯ ಒಡೆಯನೇ!
+
+@ 3.5.4
+me: You made me forget my longing for women with lightning-slender waists, come to you, and never forget your lasting, lovely feet. You are the Lord of lovely Aali, where punnai and serundi trees stand in rich groves and swans live in every field and pond.
+mk: ಮಿಂಚಿನಂಥ ಸಣ್ಣ ನಡುವಿನ ಹೆಂಗಸರ ಚಿಂತೆಯನ್ನು ಮರೆತು ನಿನ್ನ ಬಳಿ ಬಂದು, ನಿನ್ನ ಶಾಶ್ವತವಾದ ಕೆಂಪು ಪಾದಗಳನ್ನು ಮರೆಯದಂತೆ ಮಾಡಿದೆ. ಪುನ್ನೈ, ಶೆರುಂದಿ ಮರಗಳ ಸೊಂಪಾದ ತೋಪುಗಳ ಕೆರೆಗಳಲ್ಲಿಯೂ ಹೊಲಗಳಲ್ಲಿಯೂ ಎಲ್ಲೆಲ್ಲೂ ಹಂಸಗಳು ನೆಲೆಸಿರುವ ಸುಂದರ ಆಲಿಯ ಒಡೆಯನೇ!
+
+@ 3.5.5
+me: My mind has long offered you garlands of many flowers, bowed at your two feet and praised you. Do not think of letting it wither, great sage who shot through the trees! You are the Lord of lovely Aali, where the sounds of song, conch, many instruments and dancing never stop.
+mk: ಬಗೆಬಗೆಯ ಹೂಮಾಲೆಗಳನ್ನು ಅರ್ಪಿಸಿ, ನಿನ್ನ ಎರಡು ಪಾದಗಳನ್ನು ವಂದಿಸಿ ಸ್ತುತಿಸುವ ನನ್ನ ಮನಸ್ಸು ಬಾಡುವಂತೆ ನೀನು ಎಣಿಸಬೇಡ, ಮರಗಳನ್ನು ಬಾಣದಿಂದ ಸೀಳಿದ ಮಹಾಮುನಿಯೇ! ಹಾಡಿನ ದನಿ, ಶಂಖನಾದ, ಹಲವು ವಾದ್ಯಗಳ ಸದ್ದು, ಕುಣಿತದ ಸದ್ದು ಎಂದೂ ನಿಲ್ಲದ ಸುಂದರ ಆಲಿಯ ಒಡೆಯನೇ!
+
+@ 3.5.6
+me: I offer the eight fragrant flowers, bow with joined hands at your lovely feet and rise. You have entered my devoted heart, and I will not let you go. You are the Lord of lovely Aali, where Brahmins never cease their daily rites and sacrifices, learning and teaching the four Vedas.
+mk: ಎಂಟು ಬಗೆಯ ಪರಿಮಳದ ಹೂಗಳನ್ನು ಅರ್ಪಿಸಿ, ನಿನ್ನ ಸುಂದರ ಪಾದಗಳಿಗೆ ಕೈಮುಗಿದು ಏಳುವ ನನ್ನ ಮನಸ್ಸನ್ನು ಹೊಕ್ಕಿರುವೆ; ನಿನ್ನನ್ನು ಹೋಗಲು ಬಿಡೆನು. ಸಂಧ್ಯಾವಂದನೆ, ಯಜ್ಞ, ಕರ್ಮಗಳನ್ನು ಮಾಡುತ್ತಾ ನಾಲ್ಕು ವೇದಗಳನ್ನು ಕಲಿತು ಕಲಿಸುವ ಬ್ರಾಹ್ಮಣರು ಎಂದೂ ಅಗಲದ ಸುಂದರ ಆಲಿಯ ಒಡೆಯನೇ!
+
+@ 3.5.7
+me: You left your rest on the rolling ocean, came and entered your servant's heart, wise one, holy one! Now that you are in, I will not let you go. You are the Lord of lovely Aali, where in the shade of blossoming punnai trees plump crabs sleep on cool lotus flowers.
+mk: ಅಲೆಗಳ ಕಡಲಿನಲ್ಲಿ ಮಲಗಿದ್ದವನು ಬಂದು ಈ ದಾಸನ ಮನಸ್ಸನ್ನು ಹೊಕ್ಕ ಜ್ಞಾನಿಯೇ, ಪುಣ್ಯನೇ! ಹೊಕ್ಕ ನಿನ್ನನ್ನು ಹೋಗಲು ಬಿಡೆನು. ಅರಳಿದ ಪುನ್ನೈ ಮರಗಳ ನೆರಳಿನಲ್ಲಿ ತಂಪಾದ ತಾವರೆ ಹೂವಿನ ಮೇಲೆ ಕೊಬ್ಬಿದ ಏಡಿಗಳು ನಿದ್ರಿಸುವ ಸುಂದರ ಆಲಿಯ ಒಡೆಯನೇ!
+
+@ 3.5.8
+me: You who lay in the wide conch-filled ocean and at seaside Mallai, you were gracious and came into me here. If you can leave now, I dare you to! You are the Lord of Thiruvaali, where young bees embrace the fragrant champaka and jasmine, then fly to the tender coconut palms and stir their blossoms.
+mk: ಶಂಖಗಳು ತುಂಬಿದ ವಿಶಾಲ ಸಾಗರದಲ್ಲಿಯೂ ಕಡಲ್ಮಲ್ಲೈಯಲ್ಲಿಯೂ ಮಲಗಿದವನೇ, ಕೃಪೆಯಿಂದ ಇಲ್ಲಿ ನನ್ನೊಳಗೆ ಹೊಕ್ಕೆ; ಇನ್ನು ನೀನು ಹೋಗಬಲ್ಲೆಯಾದರೆ ಅದು ನಿನ್ನ ಗೆಲುವೇ ಸರಿ! ಎಳೆಯ ದುಂಬಿಗಳು ಪರಿಮಳದ ಸಂಪಿಗೆ ಮಲ್ಲಿಗೆಗಳನ್ನು ಅಪ್ಪಿ, ಎಳೆ ತೆಂಗಿನ ಹೊಂಬಾಳೆಗಳನ್ನು ಕದಡುವ ತಿರುವಾಲಿಯ ಒಡೆಯನೇ!
+
+@ 3.5.9
+me: I have recited your thousand names, bowed, praised you and come to you. Lord of the Vedas, King, my Father, speak one word that gives me the goal! You are the first cause revealed by the great sages of the just Vedas, the Lord of lovely Aali.
+mk: ನಿನ್ನ ಸಾವಿರ ನಾಮಗಳನ್ನು ಹೇಳಿ, ವಂದಿಸಿ, ಸ್ತುತಿಸಿ ನಿನ್ನನ್ನು ಸೇರಿದ ನನಗೆ ಪುರುಷಾರ್ಥವನ್ನು ಕೊಡುವ ಒಂದು ಮಾತನ್ನು ಹೇಳು, ವೇದಸ್ವರೂಪನೇ, ರಾಜನೇ, ನನ್ನ ತಂದೆಯೇ! ಧರ್ಮವನ್ನು ಹೇಳುವ ವೇದದ ಮಹಾಮುನಿಗಳಿಂದ ಹಿಡಿದು ಎಲ್ಲರ ಹುಟ್ಟಿಗೂ ಮೂಲವಾದವನೇ, ಸುಂದರ ಆಲಿಯ ಒಡೆಯನೇ!
+
+@ 3.5.10
+me: On the wonderful Lord of lovely Aali, ringed by groves where bees embrace and hum, Kaliyan of the rock-firm shoulders sang this sweet garland of ten. For those who can recite it and reflect on it, the high heaven itself will be their home.
+mk: ದುಂಬಿಗಳು ಅಪ್ಪಿ ಝೇಂಕರಿಸುವ ತೋಪುಗಳಿಂದ ಸುತ್ತುವರಿದ ಸುಂದರ ಆಲಿಯ ಮಾಯಾವಿಯ ಬಗ್ಗೆ, ಬಂಡೆಯಂಥ ದೃಢ ತೋಳಿನ ಕಲಿಯನ್ ಹಾಡಿದ ಈ ಹತ್ತು ಇಂಪಾದ ಪಾಶುರಗಳ ಮಾಲೆಯನ್ನು ಹಾಡಿ ಚಿಂತಿಸಬಲ್ಲವರಿಗೆ ಪರಮಪದವೇ ವಾಸಸ್ಥಾನವಾಗುತ್ತದೆ.
+
+# ---- 3.6 Thooviriya: Thiruvaali, message through a bee ----
+
+@ 3.6.1
+me: Little bee with dots and stripes, you tread the opening flowers and drink fresh honey, never parted from your mate. Thiruvaali belongs to famous men who tend the fires of the Vedas. Go to its Lord, who holds the arrow and the fierce bow, and tell him how I am.
+mk: ಅರಳುವ ಹೂಗಳನ್ನು ತುಳಿದು, ಜೊತೆಗಾತಿಯನ್ನು ಅಗಲದೆ ಹೊಸ ಜೇನನ್ನು ಕುಡಿಯುವ, ಚುಕ್ಕೆ ಗೆರೆಗಳ ಪುಟ್ಟ ದುಂಬಿಯೇ! ವೇದಾಗ್ನಿಯನ್ನು ಬೆಳೆಸುವ ಕೀರ್ತಿವಂತರ ತಿರುವಾಲಿಯಲ್ಲಿರುವ, ಬಾಣ ಮತ್ತು ಘೋರ ಬಿಲ್ಲನ್ನು ಹಿಡಿದವನಿಗೆ ನನ್ನ ಸ್ಥಿತಿಯನ್ನು ಹೇಳು.
+
+@ 3.6.2
+me: Little six-legged bee, with your mate you part the fragrant blue lilies as they open and drink the honey on the lovely flowers. I do not know the ways of the bridegroom of Aali, whose fields are ringed with red water-lilies. Go and tell him of the love-pallor that ails me.
+mk: ಅರಳುವ ಪರಿಮಳದ ನೀಲಿ ಹೂಗಳನ್ನು ಬಿಡಿಸಿ ಜೊತೆಗಾತಿಯೊಡನೆ ಜೇನು ಕುಡಿಯುವ ಆರು ಕಾಲಿನ ಪುಟ್ಟ ದುಂಬಿಯೇ! ಸುತ್ತಲೂ ಕೆಂಪು ನೈದಿಲೆಗಳು ಅರಳುವ ಹೊಲಗಳ ಆಲಿಯ ಮದುಮಗನ ರೀತಿ ನನಗೆ ತಿಳಿಯದು; ನೀನು ಹೋಗಿ ನನ್ನ ವಿರಹದ ಬಿಳುಪು ರೋಗವನ್ನು ಅವನಿಗೆ ತಿಳಿಸು.
+
+@ 3.6.3
+me: He is the great Lord who is water, sky, earth, fire and wind, yet he will not give me, who deserves better, the fragrant tulasi from his garland. Little sharp-beaked heron living in the fields of Thiruvaali amid its rich, growing groves, find the right moment and speak to him.
+mk: ನೀರು, ಆಕಾಶ, ಭೂಮಿ, ಅಗ್ನಿ, ಗಾಳಿಯಾಗಿ ನಿಂತ ಮಹಾಪ್ರಭುವು ತನ್ನ ಮಾಲೆಯ ಪರಿಮಳದ ತುಳಸಿಯನ್ನು ನನಗೆ ಕೊಡುತ್ತಿಲ್ಲ. ಸೊಂಪಾದ ತೋಪುಗಳು ಸುತ್ತಿದ ತಿರುವಾಲಿಯ ಹೊಲದಲ್ಲಿ ಬಾಳುವ ಚೂಪು ಕೊಕ್ಕಿನ ಪುಟ್ಟ ಕೊಕ್ಕರೆಯೇ! ಅವನ ಮನಸ್ಸನ್ನು ತಿಳಿದು ಸಮಯ ನೋಡಿ ಹೇಳು.
+
+@ 3.6.4
+me: If he does not think of me by himself, must I, who pine thinking of him, grow weak under the torment of the god of love with his fish banner? Sweet-voiced striped bee, go to my cowherd who rules Thiruvaali and let him know my sickness.
+mk: ಅವನಾಗಿ ನನ್ನನ್ನು ನೆನೆಯದಿದ್ದರೂ, ಅವನನ್ನೇ ನೆನೆದು ಕೊರಗುವ ನಾನು ಮೀನಧ್ವಜದ ಮನ್ಮಥನ ಕಾಟಕ್ಕೆ ಸೊರಗಬೇಕೇ? ಇಂಪು ದನಿಯ ಗೆರೆಗಳ ದುಂಬಿಯೇ! ತಿರುವಾಲಿ ನಗರವನ್ನು ಆಳುವ ನನ್ನ ಗೋಪಾಲನಿಗೆ ನನ್ನ ರೋಗವನ್ನು ತಿಳಿಯುವಂತೆ ಹೋಗಿ ಹೇಳು.
+
+@ 3.6.5
+me: My sword-like eyes stream with tears, my breasts have turned pale as gold, and day after day I waste away thinking of you. You whose feet measured the earth, Lord of cool Kudandai, whose shoulders lifted the mountain, be my companion!
+mk: ಕತ್ತಿಯಂಥ ಕಣ್ಣುಗಳಲ್ಲಿ ನೀರು ಹರಿದು, ಎದೆ ವಿರಹದಿಂದ ಹೊನ್ನಿನಂತೆ ಬಿಳುಪೇರಿ, ದಿನದಿನವೂ ನಿನ್ನನ್ನೇ ನೆನೆದು ಕೊರಗುತ್ತಿರುವೆ. ಭೂಮಿಯನ್ನು ಅಳೆದ ಪಾದಗಳವನೇ, ತಂಪಾದ ಕುಡಂದೈಯ ಒಡೆಯನೇ, ಬೆಟ್ಟವನ್ನು ಎತ್ತಿದ ತೋಳಿನವನೇ! ನನಗೆ ಜೊತೆಯಾಗು.
+
+@ 3.6.6
+me: His broad chest wears a cool tulasi garland that bees have ploughed. He broke the war elephant's tusk, he rides the bird Garuda, he is my Lord. He rules Thiruvaali with its long chariot streets. Will that dark cowherd steal my golden bangles as well?
+mk: ದುಂಬಿಗಳು ಉಳುವ ತಂಪಾದ ತುಳಸಿಮಾಲೆಯ ವಿಶಾಲ ಎದೆಯವನು, ಯುದ್ಧದ ಆನೆಯ ದಂತವನ್ನು ಮುರಿದವನು, ಗರುಡವಾಹನನು, ನನ್ನ ಸ್ವಾಮಿ; ರಥಗಳ ಉದ್ದ ಬೀದಿಗಳ ತಿರುವಾಲಿ ನಗರವನ್ನು ಆಳುವ ಆ ಕರಿಯ ಗೋಪಾಲನು ನನ್ನ ಚಿನ್ನದ ಬಳೆಗಳನ್ನೂ ಕದಿಯುವನೇ?
+
+@ 3.6.7
+me: Long ago, like a great mountain on the roaring sea where winds drive the waves, you lay on the serpent bed, and you measured the earth, gracious one! Prince of Aali, amid fields and tall groves full of bees, you have already taken the sleep from my eyes. Must I lose my golden bangles too?
+mk: ಗಾಳಿಗೆ ಅಲೆಗಳು ಏಳುವ ಗರ್ಜಿಸುವ ಕಡಲಿನ ಮೇಲೆ ಕುಲಪರ್ವತದಂತೆ ಹಿಂದೆ ಸರ್ಪಶಯ್ಯೆಯಲ್ಲಿ ಮಲಗಿ, ಭೂಮಿಯನ್ನು ಅಳೆದ ಸುಗುಣನೇ! ದುಂಬಿಗಳು ತುಂಬಿದ ತೋಪುಗಳ ಹೊಲದ ಆಲಿಯ ಕುಮಾರನೇ! ನನ್ನ ಕಣ್ಣಿನ ನಿದ್ರೆಯನ್ನು ಕದ್ದ ನಿನಗೆ ನನ್ನ ಚಿನ್ನದ ಬಳೆಗಳನ್ನೂ ಕಳೆದುಕೊಳ್ಳಬೇಕೇ?
+
+@ 3.6.8
+me: You who danced with pots, who live in cool Kudandai amid tall groves where cuckoos sing, must I, with sleepless eyes, suffer thinking of you? I have already lost my bangles to the young moon with its leaping hare. And now, bridegroom of Aali of the fields, will you take my lovely colour too?
+mk: ಕೋಗಿಲೆಗಳು ಹಾಡುವ ಎತ್ತರದ ತೋಪುಗಳ ತಂಪು ಕುಡಂದೈಯಲ್ಲಿರುವ, ಕೊಡ ಕುಣಿತವಾಡಿದವನೇ! ನಿದ್ರೆಯಿಲ್ಲದ ಕಣ್ಣಿನ ನಾನು ನಿನ್ನನ್ನೇ ನೆನೆದು ದುಃಖಿಸಬೇಕೇ? ಮೊಲ ಆಡುವ ಎಳೆ ಚಂದ್ರನಿಂದಾಗಿ ಬಳೆಗಳನ್ನು ಆಗಲೇ ಕಳೆದುಕೊಂಡೆ; ಇದರ ನಡುವೆ ಹೊಲದ ಆಲಿಯ ಮದುಮಗನೇ, ನನ್ನ ಸುಂದರ ಬಣ್ಣವನ್ನೂ ಕಿತ್ತುಕೊಳ್ಳುವೆಯಾ?
+
+@ 3.6.9
+me: Constant one, even if you do not want my worship, take me to your broad chest for just one day. Wielder of the bow, strong one who shot through the trees, Lord of the Thirumeyyam hill! Once you are mine, will I not be able to keep my bangles on?
+mk: ಸ್ಥಿರನೇ! ನಾನು ನಿನ್ನನ್ನು ವಂದಿಸುವುದು ನಿನಗೆ ಬೇಡವಾದರೂ, ಒಂದು ದಿನವಾದರೂ ನಿನ್ನ ವಿಶಾಲ ಎದೆಗೆ ನನ್ನನ್ನು ಅಪ್ಪಿಕೋ. ಬಿಲ್ಲಿನ ಒಡೆಯನೇ, ಮರಗಳನ್ನು ಸೀಳಿದ ಬಲಶಾಲಿಯೇ, ತಿರುಮೆಯ್ಯಂ ಬೆಟ್ಟದ ಒಡೆಯನೇ! ನೀನು ನನ್ನನ್ನು ಸ್ವೀಕರಿಸಿದರೆ ನನ್ನ ಬಳೆಗಳು ನಿಲ್ಲಲಾರವೇ?
+
+@ 3.6.10
+me: On the great Lord who bears the keen, blazing discus in Aali, where kohl-dark lilies bloom all around the fields, Kaliyan of the gleaming spear sang this garland of ten Tamil songs from what he saw. Hard fates will not come near those who master it.
+mk: ಕಾಡಿಗೆಯಂಥ ಕಪ್ಪು ಕುವಳೆಗಳು ಸುತ್ತಲೂ ಅರಳುವ ಹೊಲದ ಆಲಿಯಲ್ಲಿ, ಹೊಳೆಯುವ ಚಕ್ರಾಯುಧವನ್ನು ಹಿಡಿದ ಮಹಾಪ್ರಭುವಿನ ಬಗ್ಗೆ, ಕೈಯಲ್ಲಿ ಹೊಳೆಯುವ ಈಟಿಯ ಕಲಿಯನ್ ಕಂಡು ಹಾಡಿದ ಈ ಹತ್ತು ತಮಿಳು ಪಾಶುರಗಳನ್ನು ಬಲ್ಲವರನ್ನು ಕಡು ಪಾಪಗಳು ಸೇರುವುದಿಲ್ಲ.
+
+# ---- 3.7 Kalvangol: Thiruvaali, the mother's words ----
+
+@ 3.7.1
+me: Is he a thief? I do not know. A dark young man came to my innocent, slender-waisted girl, said "Come," and took her hand with its silver bangles; and she left the mother who bore her. Will the two reach lovely Aali, where flowers fill the muddy fields?
+mk: ಅವನು ಕಳ್ಳನೋ? ನನಗೆ ತಿಳಿಯದು. ಕರಿಯ ಯುವಕನೊಬ್ಬ ಬಂದು, ಬಳ್ಳಿಯಂಥ ನಡುವಿನ ನನ್ನ ಮುಗ್ಧ ಮಗಳನ್ನು "ಬಾ" ಎಂದು ಕರೆದು, ಬೆಳ್ಳಿಬಳೆಯ ಕೈ ಹಿಡಿಯಲು, ಅವಳು ಹೆತ್ತ ತಾಯಿಯನ್ನು ಬಿಟ್ಟು ಹೊರಟಳು. ಕೆಸರಿನಲ್ಲಿ ಹೂಗಳು ಅರಳುವ ಹೊಲಗಳ ಸುಂದರ ಆಲಿಯನ್ನು ಅವರು ಸೇರುವರೇ?
+
+@ 3.7.2
+me: Friend, he was once a cowherd, a thief. He slipped in and tasted my daughter's red, fruit-like lips, and she, delighted, followed him, her lovely fish-like eyes flashing, prattling like a parrot. Will they reach Aali of the fields, rich in seaside groves full of bees?
+mk: ಗೆಳತಿ, ಅವನು ಹಿಂದೆ ಗೊಲ್ಲನಾಗಿದ್ದ ಕಳ್ಳ. ಒಳಗೆ ಹೊಕ್ಕು ನನ್ನ ಮಗಳ ತೊಂಡೆಹಣ್ಣಿನಂಥ ತುಟಿಯ ಸವಿಯನ್ನು ಸವಿದವನನ್ನು ಮೆಚ್ಚಿ, ಮೀನಿನಂಥ ಕಣ್ಣುಗಳು ಹೊಳೆಯಲು, ಗಿಳಿಯಂತೆ ಮಾತನಾಡುತ್ತಾ ಅವಳು ಅವನ ಹಿಂದೆ ನಡೆದಳು. ದುಂಬಿಗಳು ತುಂಬಿದ ಕಡಲತೋಪುಗಳ ಹೊಲದ ಆಲಿಯನ್ನು ಅವರು ಸೇರುವರೇ?
+
+@ 3.7.3
+me: Friend, the cruel story frightens me: this mighty one, in anger, cut off the nose of the demon clan's own darling. When I hear of his ways, my fear is real. My soft-footed, bamboo-shouldered girl has gone, careless of blame. Will they reach Aali of the fields, amid reeds and cool waters?
+mk: ಗೆಳತಿ, ಆ ಕ್ರೂರ ಮಾತಿಗೆ ಹೆದರುತ್ತೇನೆ: ರಾಕ್ಷಸ ಕುಲದ ಮುದ್ದಿನ ಹೆಣ್ಣಿನ ಮೂಗನ್ನು ಕೋಪದಿಂದ ಕತ್ತರಿಸಿದ ವೀರನ ಸಂಗತಿಯನ್ನು ಕೇಳಿದರೆ ಈಗಲೇ ಭಯವಾಗುತ್ತದೆ. ಹತ್ತಿಯಂಥ ಮೃದುಪಾದದ, ಬಿದಿರಿನಂಥ ತೋಳಿನ ನನ್ನ ಮಗಳು ನಿಂದೆಯನ್ನೂ ಲೆಕ್ಕಿಸದೆ ಹೊರಟಳು. ಬಳ್ಳಿಗಳೂ ತಂಪಾದ ನೀರೂ ಸುತ್ತಿದ ಹೊಲದ ಆಲಿಯನ್ನು ಅವರು ಸೇರುವರೇ?
+
+@ 3.7.4
+me: What was this young man's old birth? He blew the conch, he went as messenger to kings. You who can tell his birthplace, tell me, for I do not know. With Madhava as her companion she has walked away. Will they reach lovely watered Aali, where bees play on the blossoms of the ponds all around?
+mk: ಈ ಯುವಕನ ಹಳೆಯ ಹುಟ್ಟು ಯಾವುದು? ಶಂಖವನ್ನು ಊದಿದವನು, ರಾಜರಿಗೆ ದೂತನಾಗಿ ಹೋದವನು; ಅವನ ಊರನ್ನು ಹೇಳಬಲ್ಲವರೇ, ಹೇಳಿರಿ, ನನಗೆ ತಿಳಿಯದು. ಮಾಧವನನ್ನು ಜೊತೆ ಮಾಡಿಕೊಂಡು ಅವಳು ನಡೆದಳು. ಸುತ್ತಲಿನ ಕೊಳಗಳ ಹೂಗಳಲ್ಲಿ ದುಂಬಿಗಳು ಆಡುವ, ನೀರು ತುಂಬಿದ ಚಂದದ ಆಲಿಯನ್ನು ಅವರು ಸೇರುವರೇ?
+
+@ 3.7.5
+me: She did not pity me as her mother. Trusting the wonderful Madhava, a match for her own beauty, she left me. Swinging her bamboo-like arms and walking like a swan, my flower-creeper went away. Will they reach well-watered Aali?
+mk: ತಾಯಿಯೆಂದು ನನ್ನ ಮೇಲೆ ಕನಿಕರ ತೋರಲಿಲ್ಲ. ತನ್ನ ಚೆಲುವಿಗೆ ತಕ್ಕ ಮಾಯಾವಿ ಮಾಧವನನ್ನು ನಂಬಿ ನನ್ನನ್ನು ಅಗಲಿದಳು. ಬಿದಿರಿನಂಥ ತೋಳುಗಳನ್ನು ಬೀಸುತ್ತಾ, ಹೆಣ್ಣು ಹಂಸದಂತೆ ನಡೆದು ಹೋದ ಹೂಬಳ್ಳಿಯಂಥವಳು ನೀರು ತುಂಬಿದ ಆಲಿಯನ್ನು ಅವನೊಡನೆ ಸೇರುವಳೇ?
+
+@ 3.7.6
+me: I raised her as my own companion, yet she had no pity on me, nor on my loneliness. With her sweet companion, strong ally of the gods, who destroyed the power of the demon's boons and lives in Srirangam, she has gone. Will they reach beautiful Aali?
+mk: ನನ್ನ ಜೊತೆಯೆಂದು ಸಾಕಿದ ನನ್ನ ಮೇಲೆ ಸ್ವಲ್ಪವೂ ಕನಿಕರ ತೋರಲಿಲ್ಲ; ನನ್ನ ಒಂಟಿತನಕ್ಕೂ ಮರುಗಲಿಲ್ಲ. ದೇವತೆಗಳಿಗೆ ಬಲವಾದ ಆಸರೆಯಾಗಿ, ರಾಕ್ಷಸರ ವರಬಲವನ್ನು ಅಳಿಸಿ, ಶ್ರೀರಂಗದಲ್ಲಿ ನೆಲೆಸಿದ ಸಿಹಿ ಸಂಗಾತಿಯೊಡನೆ ಹೊರಟಳು. ಅವರು ಸುಂದರ ಆಲಿಯನ್ನು ಸೇರುವರೇ?
+
+@ 3.7.7
+me: She did not pity us, her own mother and father. She wanted the joy of the great shoulders of Nappinnai's beloved, and she walked away, her waist slimmer than lightning or a reed. Will they reach well-watered Aali, amid punnai trees and swans?
+mk: ತಾಯಿ ತಂದೆಯರೆಂದು ನಮ್ಮ ಮೇಲೆ ಕನಿಕರ ತೋರಲಿಲ್ಲ. ನಪ್ಪಿನ್ನೈಯ ಪ್ರಿಯನ ದೊಡ್ಡ ತೋಳುಗಳ ಸುಖವನ್ನು ಬಯಸಿ, ಮಿಂಚನ್ನೂ ಬಳ್ಳಿಯನ್ನೂ ಮೀರಿಸುವ ನಡುವಿನವಳು ನಡೆದು ಹೋದಳು. ಪುನ್ನೈ ಮರಗಳೂ ಹಂಸಗಳೂ ಸುತ್ತಿದ ನೀರಿನ ಆಲಿಯನ್ನು ಅವರು ಸೇರುವರೇ?
+
+@ 3.7.8
+me: She left her toy winnow, her green parrot, her ball, her swing and her talking myna in its little cage. My girl of the lovely garland and jewels is no longer mine. She followed the One who has no birth, while everyone else joined hands in worship. Will they reach Aali of the fields?
+mk: ಆಟದ ಮೊರ, ಹಸಿರು ಗಿಳಿ, ಚೆಂಡು, ಉಯ್ಯಾಲೆ, ಪುಟ್ಟ ಗೂಡಿನಲ್ಲಿ ಮಾತನಾಡುವ ಮೈನಾವನ್ನು ಬಿಟ್ಟು ಹೊರಟಳು. ಸುಂದರ ಮಾಲೆಯಂಥ, ಆಭರಣ ತೊಟ್ಟ ಮಗಳು ನನಗೆ ಇಲ್ಲದಾದಳು. ಎಲ್ಲರೂ ಕೈಮುಗಿಯಲು ಹುಟ್ಟಿಲ್ಲದವನ ಹಿಂದೆ ನಡೆದಳು. ಅವರು ಹೊಲದ ಆಲಿಯನ್ನು ಸೇರುವರೇ?
+
+@ 3.7.9
+me: If you consider her, my lily-eyed girl is the equal of Lakshmi on the fragrant lotus. But she was born to me, a sinner; careless of blame, my bamboo-shouldered girl with the walk of a swan has gone with the great Lord. Will they reach Aali of the fields, amid ponds and cool waters?
+mk: ಎಣಿಸಿ ನೋಡಿದರೆ ನೈದಿಲೆಯಂಥ ಕಣ್ಣಿನ ನನ್ನ ಮಗಳು ಪರಿಮಳದ ತಾವರೆಯ ಲಕ್ಷ್ಮಿಗೆ ಸಮಾನಳು. ಪಾಪಿಯಾದ ನಾನು ಹೆತ್ತದ್ದರಿಂದಲೋ ಏನೋ, ಬಿದಿರಿನಂಥ ತೋಳಿನ, ಹಂಸನಡೆಯವಳು ನಿಂದೆಯನ್ನೂ ಲೆಕ್ಕಿಸದೆ ಮಹಾಪ್ರಭುವಿನೊಡನೆ ಹೋದಳು. ಕೊಳಗಳೂ ತಂಪು ನೀರೂ ಸುತ್ತಿದ ಹೊಲದ ಆಲಿಯನ್ನು ಅವರು ಸೇರುವರೇ?
+
+@ 3.7.10
+me: A mother's heart stood grieving: "My flower-creeper has gone alone, with only the great Lord beside her; will they reach well-watered Aali?" In her words Kaliyan of the fierce spear sang this musical garland of ten. For those who hold it in their hearts, heaven is the refuge.
+mk: "ನನ್ನ ಹೂಬಳ್ಳಿಯಂಥ ಮಗಳು ಮಹಾಪ್ರಭುವನ್ನೇ ಜೊತೆ ಮಾಡಿಕೊಂಡು ಒಂಟಿಯಾಗಿ ಹೋದಳು; ನೀರು ತುಂಬಿದ ಆಲಿಯನ್ನು ಸೇರುವರೇ?" ಎಂದು ತಾಯಿಯ ಮನಸ್ಸು ಮರುಗುವುದನ್ನು ಕ್ರೂರ ಈಟಿಯ ಕಲಿಯನ್ ಹಾಡಿದ ಈ ಹತ್ತು ಇಂಪಾದ ತಮಿಳು ಪಾಶುರಗಳನ್ನು ಮನಸ್ಸಿನಲ್ಲಿಟ್ಟವರಿಗೆ ಪರಮಪದವೇ ಆಶ್ರಯ.
+
+# ---- 3.8 Nandhaavilakku: Thirunaangoor Manimaada Koyil ----
+
+@ 3.8.1
+me: "Undying lamp, you who cannot be measured, Nara and Narayana, Lord like a great dark cloud, be gracious to us!" So the gods stand and pray in Manimaada Koyil at Naangoor, where bees sing the gandhara melody all around, hum full of honey in the shade, and mandara flowers pour out their scent. Bow there, my heart.
+mk: "ಆರದ ದೀಪವೇ, ಅಳೆಯಲಾಗದವನೇ, ನರ ನಾರಾಯಣನೇ, ಕಾರ್ಮೋಡದಂಥ ಸ್ವಾಮಿಯೇ, ನಮಗೆ ಕೃಪೆ ಮಾಡು" ಎಂದು ದೇವತೆಗಳು ನಿಂತು ಸ್ತುತಿಸುವ ಸ್ಥಳ, ದುಂಬಿಗಳು ಎಲ್ಲೆಡೆ ಗಾಂಧಾರ ರಾಗವನ್ನು ಹಾಡಿ ಝೇಂಕರಿಸುವ, ಮಂದಾರ ಹೂಗಳು ಕಂಪು ಬೀರುವ ನಾಂಗೂರಿನ ಮಣಿಮಾಡ ದೇವಾಲಯ. ಮನವೇ, ಅಲ್ಲಿ ವಂದಿಸು.
+
+@ 3.8.2
+me: To end the crocodile's great strength and save the red-eyed elephant in the old pool, the Lord went there in its worst hour, helped it and ended its misery. His home is Manimaada Koyil at Naangoor, where on sky-high mansions pigeons with coral-red legs nestle with their gentle mates on the pillars. Bow there, my heart.
+mk: ಹಳೆಯ ಕೊಳದಲ್ಲಿ ಮೊಸಳೆಯ ಮಹಾಬಲವನ್ನು ಅಡಗಿಸಿ, ಕೆಂಗಣ್ಣಿನ ಆನೆಯನ್ನು ಉಳಿಸಲು ಕಷ್ಟಕಾಲದಲ್ಲಿ ಅಲ್ಲಿಗೇ ಹೋಗಿ ನೆರವಾಗಿ ಅದರ ದುಃಖವನ್ನು ತೀರಿಸಿದ ಸ್ವಾಮಿಯ ಸ್ಥಳ, ಮುಗಿಲೆತ್ತರದ ಮಾಳಿಗೆಗಳ ಕಂಬಗಳ ಮೇಲೆ ಹವಳದಂಥ ಕಾಲಿನ ಪಾರಿವಾಳಗಳು ಮೃದು ಹೆಣ್ಣು ಪಾರಿವಾಳಗಳೊಡನೆ ಕೂಡಿರುವ ನಾಂಗೂರಿನ ಮಣಿಮಾಡ ದೇವಾಲಯ. ಮನವೇ, ಅಲ್ಲಿ ವಂದಿಸು.
+
+@ 3.8.3
+me: To save the hill-like elephant with the goad-scarred head, he struck down the cruel, huge crocodile; and he lovingly embraces Lakshmi of the honeyed lotus. His home is Manimaada Koyil at Naangoor, where the Kaveri's waves bring down the hills' wealth: tusks of elephants killed by lions, agil wood, fine pearls and white yak-tails. Bow there, my heart.
+mk: ಅಂಕುಶದ ಗಾಯದ ತಲೆಯ ಬೆಟ್ಟದಂಥ ಆನೆ ಉಳಿಯಲೆಂದು ಕ್ರೂರವಾದ ದೊಡ್ಡ ಮೊಸಳೆಯನ್ನು ಸಂಹರಿಸಿ, ಜೇನು ತುಂಬಿದ ತಾವರೆಯ ಲಕ್ಷ್ಮಿಯನ್ನು ಪ್ರೀತಿಯಿಂದ ಅಪ್ಪುವ ಸ್ವಾಮಿಯ ಸ್ಥಳ, ಸಿಂಹಗಳು ಕೊಂದ ಆನೆಯ ದಂತ, ಅಗಿಲು, ಮುತ್ತು, ಬಿಳಿ ಚಾಮರ ಮುಂತಾದ ಬೆಟ್ಟದ ಸಂಪತ್ತನ್ನು ಕಾವೇರಿಯ ಅಲೆಗಳು ತರುವ ನಾಂಗೂರಿನ ಮಣಿಮಾಡ ದೇವಾಲಯ. ಮನವೇ, ಅಲ್ಲಿ ವಂದಿಸು.
+
+@ 3.8.4
+me: Riding the great-winged Garuda he came, the demons with their long stained spears scattered in all eight directions or fell in battle, and he conquered sea-girt Lanka. His home is Manimaada Koyil at Naangoor, famed for the Brahmins who worship there with three fires, four Vedas, five sacrifices, six Vedangas and seven notes. Bow there, my heart.
+mk: ದೊಡ್ಡ ರೆಕ್ಕೆಗಳ ಗರುಡನನ್ನು ಏರಿ, ರಕ್ತದ ಕಲೆಯ ಉದ್ದ ಈಟಿಯ ರಾಕ್ಷಸರು ಎಂಟು ದಿಕ್ಕಿಗೂ ಓಡಿ ಯುದ್ಧದಲ್ಲಿ ಮಡಿಯುವಂತೆ ಮಾಡಿ, ಕಡಲು ಸುತ್ತಿದ ಲಂಕೆಯನ್ನು ಗೆದ್ದವನ ಸ್ಥಳ, ಮೂರು ಅಗ್ನಿ, ನಾಲ್ಕು ವೇದ, ಐದು ಯಜ್ಞ, ಆರು ಅಂಗ, ಏಳು ಸ್ವರಗಳನ್ನು ಬಲ್ಲ ಬ್ರಾಹ್ಮಣರು ವಂದಿಸುವ ಕೀರ್ತಿಯ ನಾಂಗೂರಿನ ಮಣಿಮಾಡ ದೇವಾಲಯ. ಮನವೇ, ಅಲ್ಲಿ ವಂದಿಸು.
+
+@ 3.8.5
+me: He drank the poison at the demoness's jewelled breast, flung the calf at the wood-apple tree, broke the strong kurundu tree so that its leaves withered, and went into the wide lotus pool. His home is Manimaada Koyil at Naangoor, where creepers sway, cuckoos call, flags rise on the mansions, and peacocks dance in cloud-touched groves. Bow there, my heart.
+mk: ಆಭರಣ ಆಡುವ ಪೂತನಿಯ ಸ್ತನದ ವಿಷವನ್ನು ಕುಡಿದು, ಕರುವನ್ನು ಬೇಲದ ಮರಕ್ಕೆ ಎಸೆದು, ಎಲೆಗಳು ಬಾಡುವಂತೆ ಬಲವಾದ ಕುರುಂದ ಮರವನ್ನು ಮುರಿದು, ವಿಶಾಲ ತಾವರೆಕೊಳವನ್ನು ಹೊಕ್ಕವನ ಸ್ಥಳ, ಬಳ್ಳಿಗಳು ತೂಗುವ, ಕೋಗಿಲೆಗಳು ಕೂಗುವ, ಧ್ವಜದ ಮಾಳಿಗೆಗಳು ತುಂಬಿದ, ಮೋಡ ಮುಟ್ಟುವ ತೋಪುಗಳಲ್ಲಿ ನವಿಲುಗಳು ಕುಣಿಯುವ ನಾಂಗೂರಿನ ಮಣಿಮಾಡ ದೇವಾಲಯ. ಮನವೇ, ಅಲ್ಲಿ ವಂದಿಸು.
+
+@ 3.8.6
+me: While the sweet-voiced cowherd women trembled, he showed no mercy to the deceitful, wide-mouthed demoness, and sucked out her life together with the milk no one should drink. His home is Manimaada Koyil at Naangoor, where young buffaloes eat the tall sugarcane, plunge into the water and lie there with mud on their horns. Bow there, my heart.
+mk: ಹಾಡಿನಂಥ ಮಾತಿನ ಗೋಪಿಯರು ಹೆದರುತ್ತಿರಲು, ದೊಡ್ಡ ಬಾಯಿಯ ವಂಚಕಿ ಪೂತನಿಗೆ ಕರುಣೆ ತೋರದೆ, ಯಾರೂ ಕುಡಿಯಬಾರದ ಅವಳ ಹಾಲನ್ನು ಪ್ರಾಣದೊಡನೆ ಹೀರಿದವನ ಸ್ಥಳ, ಎಳೆಯ ಎಮ್ಮೆಗಳು ಎತ್ತರದ ಕಬ್ಬನ್ನು ತಿಂದು, ಕೊಳದ ನೀರಿನಲ್ಲಿ ಮುಳುಗಿ, ಕೊಂಬಿನಲ್ಲಿ ಮಣ್ಣು ಹೊತ್ತು ಮಲಗುವ ನಾಂಗೂರಿನ ಮಣಿಮಾಡ ದೇವಾಲಯ. ಮನವೇ, ಅಲ್ಲಿ ವಂದಿಸು.
+
+@ 3.8.7
+me: He entered the wide pool where lotuses open, played with the fierce, venom-spitting snake until it tired, and set his feet on its head. His home is Manimaada Koyil at Naangoor, where the moon touches the flagged mansions, and bangled fisher girls walk the streets to the courtyards, trading rich pearls for white paddy. Bow there, my heart.
+mk: ತಾವರೆಗಳು ಅರಳುವ ವಿಶಾಲ ಕೊಳವನ್ನು ಹೊಕ್ಕು, ವಿಷ ಕಾರುವ ಅಡಗದ ಸರ್ಪವು ಬಳಲುವಂತೆ ಆಡಿ, ಅದರ ತಲೆಯ ಮೇಲೆ ಪಾದಗಳನ್ನಿಟ್ಟ ಸ್ವಾಮಿಯ ಸ್ಥಳ, ಚಂದ್ರನು ಮುಟ್ಟುವ ಧ್ವಜದ ಮಾಳಿಗೆಗಳ ಬೀದಿಗಳಲ್ಲಿ, ಬಳೆ ತೊಟ್ಟ ಬೆಸ್ತರ ಹುಡುಗಿಯರು ಮುತ್ತು ಕೊಟ್ಟು ಬಿಳಿ ಭತ್ತವನ್ನು ಪಡೆಯಲು ಅಂಗಳಗಳಿಗೆ ಹೋಗುವ ನಾಂಗೂರಿನ ಮಣಿಮಾಡ ದೇವಾಲಯ. ಮನವೇ, ಅಲ್ಲಿ ವಂದಿಸು.
+
+@ 3.8.8
+me: He snatched the clothes of the cowherd girls with their soft, curling dark hair and broke their play-houses, and with such games raised a flood of love in those young girls. His home is Manimaada Koyil at Naangoor, where curved-beaked parrots listen to girls with bud-like teeth at their lessons and sing the Vedas in tender voices. Bow there, my heart.
+mk: ಕಪ್ಪು ಮೃದು ಕೂದಲಿನ ಗೋಪಿಯರ ಬಟ್ಟೆಗಳನ್ನು ಕದ್ದು, ಅವರ ಆಟದ ಮನೆಗಳನ್ನು ಕೆಡಿಸಿ, ಎಳೆಯ ಹುಡುಗಿಯರಲ್ಲಿ ಆಟದೊಡನೆ ಪ್ರೇಮಪ್ರವಾಹವನ್ನು ಹುಟ್ಟಿಸಿದ ಸ್ವಾಮಿಯ ಸ್ಥಳ, ಈಟಿಯಂಥ ಕಣ್ಣಿನ, ಮೊಗ್ಗಿನಂಥ ಹಲ್ಲಿನ ಹುಡುಗಿಯರು ಕಲಿಸುವುದನ್ನು ಕೇಳಿ ಬಾಗಿದ ಕೊಕ್ಕಿನ ಗಿಳಿಗಳು ಎಳೆ ಮಾತಿನಲ್ಲಿ ವೇದ ಹಾಡುವ ನಾಂಗೂರಿನ ಮಣಿಮಾಡ ದೇವಾಲಯ. ಮನವೇ, ಅಲ್ಲಿ ವಂದಿಸು.
+
+@ 3.8.9
+me: "Wonderful one who beat the bulls for the soft shoulders of the cowherd girl, you who hold the blazing discus and the conch!" So the gods stand and praise him in Manimaada Koyil at Naangoor, where red-footed swans and their mates tread the lotuses, and honey wells from the red water-lilies between them and runs in the channels. Bow there, my heart.
+mk: "ಎತ್ತುಗಳನ್ನು ಗೆದ್ದು ಗೋಪಿಯ ಮೃದು ತೋಳುಗಳನ್ನು ಬಯಸಿದ ಅದ್ಭುತನೇ! ಹೊಳೆಯುವ ಚಕ್ರವನ್ನೂ ಶಂಖವನ್ನೂ ಹಿಡಿದವನೇ!" ಎಂದು ದೇವತೆಗಳು ನಿಂತು ಸ್ತುತಿಸುವ ಸ್ಥಳ, ಕೆಂಪು ಕಾಲಿನ ಹಂಸಗಳು ಜೊತೆಗಾತಿಯರೊಡನೆ ತಾವರೆಗಳನ್ನು ತುಳಿಯಲು, ನಡುವಿನ ಕೆಂಪು ನೈದಿಲೆಗಳಿಂದ ಜೇನು ಉಕ್ಕಿ ಕಾಲುವೆಯಲ್ಲಿ ಹರಿಯುವ ನಾಂಗೂರಿನ ಮಣಿಮಾಡ ದೇವಾಲಯ. ಮನವೇ, ಅಲ್ಲಿ ವಂದಿಸು.
+
+@ 3.8.10
+me: Kaliyan, king of Mangai and servant for ever of the great Lord of Manimaada Koyil in lovely Naangoor amid bee-filled groves, sang these Tamil songs. Those who master them will ride proud elephants while onlookers bow, guard the sea-girt world beneath a white umbrella that touches the sky, and rule it in joy.
+mk: ದುಂಬಿಗಳು ತುಂಬಿದ ತೋಪುಗಳ ಸುಂದರ ನಾಂಗೂರಿನ ಮಣಿಮಾಡ ದೇವಾಲಯದ ಮಹಾಪ್ರಭುವಿಗೆ ಎಂದೆಂದಿಗೂ ದಾಸನಾದ ತಿರುಮಂಗೈ ರಾಜ ಕಲಿಯನ್ ಹಾಡಿದ ಈ ತಮಿಳು ಪಾಶುರಗಳನ್ನು ಬಲ್ಲವರು, ಕಂಡವರು ನಮಿಸಲು ಮದ್ದಾನೆಯ ಮೇಲೆ ಕುಳಿತು, ಮುಗಿಲು ಮುಟ್ಟುವ ಬಿಳಿ ಕೊಡೆಯ ನೆರಳಿನಲ್ಲಿ ಸಾಗರ ಸುತ್ತಿದ ಲೋಕವನ್ನು ಕಾಪಾಡಿ ಆಳಿ ಸಂತೋಷಪಡುತ್ತಾರೆ.
+
+# ---- 3.9 Salam konda: Thirunaangoor Vaikunda Vinnagaram ----
+
+@ 3.9.1
+me: He tore open angry Hiranya's broad chest; he churned the wide ocean, brought out the nectar and rejoiced, the Lord with a body like a lovely dark cloud. He lives happily every day in Vaikunda Vinnagaram at Naangoor, where jasmine, serundi and champaka vie in scent, and fish swim and play through the rich groves. Bow there, gentle heart.
+mk: ಕೋಪದ ಹಿರಣ್ಯನ ವಿಶಾಲ ಎದೆಯನ್ನು ಸೀಳಿದವನು, ಮಹಾಸಾಗರವನ್ನು ಕಡೆದು ಅಮೃತವನ್ನು ತೆಗೆದು ಸಂತೋಷಪಟ್ಟವನು, ಸುಂದರ ಕಾರ್ಮೋಡದಂಥ ದೇಹದ ಸ್ವಾಮಿ, ದಿನವೂ ಆನಂದದಿಂದ ನೆಲೆಸಿರುವ ದೇವಾಲಯ, ಮಲ್ಲಿಗೆ, ಶೆರುಂದಿ, ಸಂಪಿಗೆಗಳು ಪೈಪೋಟಿಯಿಂದ ಕಂಪು ಬೀರುವ ತೋಪುಗಳಲ್ಲಿ ಮೀನುಗಳು ಓಡಿ ಆಡುವ ನಾಂಗೂರಿನ ವೈಕುಂಠ ವಿಣ್ಣಗರ. ಮುಗ್ಧ ಮನವೇ, ಅದನ್ನು ವಂದಿಸು.
+
+@ 3.9.2
+me: As a mighty man-lion he made all directions tremble and gods and demons quail, and sank his nails into Hiranya's chest. That Lord lives happily every day in Vaikunda Vinnagaram at Naangoor, full of good Brahmins rich in the shining Vedas, the seven notes and sacred learning. Bow there, gentle heart.
+mk: ಎಲ್ಲ ದಿಕ್ಕುಗಳೂ ನಡುಗುವಂತೆ, ದೇವ ದಾನವರು ಬೆದರುವಂತೆ ಬಲಶಾಲಿ ನರಸಿಂಹನಾಗಿ ಹಿರಣ್ಯನ ಬಳಿ ಬಂದು ಅವನ ಎದೆಯಲ್ಲಿ ಉಗುರುಗಳನ್ನು ಊರಿದ ಒಡೆಯನು ದಿನವೂ ಆನಂದದಿಂದ ನೆಲೆಸಿರುವ ದೇವಾಲಯ, ಎಣಿಸಲಾಗದ ಸಿರಿಯ ವೇದಗಳು, ಏಳು ಸ್ವರಗಳು, ಶಾಸ್ತ್ರಜ್ಞಾನ ತುಂಬಿದ ಗುಣವಂತ ಬ್ರಾಹ್ಮಣರಿರುವ ನಾಂಗೂರಿನ ವೈಕುಂಠ ವಿಣ್ಣಗರ. ಮುಗ್ಧ ಮನವೇ, ಅದನ್ನು ವಂದಿಸು.
+
+@ 3.9.3
+me: His belly took in the universe, the wave-tossed oceans and all the worlds, and he filled the skull that Shiva carried and ended his curse. That First One lives happily in Vaikunda Vinnagaram at Naangoor, rich on all sides in red paddy, coconut, plantain, betel and areca, where bees sing many tunes and peacocks dance. Bow there, gentle heart.
+mk: ಬ್ರಹ್ಮಾಂಡವನ್ನೂ ಅಲೆಗಳ ಸಾಗರಗಳನ್ನೂ ಎಲ್ಲ ಲೋಕಗಳನ್ನೂ ಹೊಟ್ಟೆಯಲ್ಲಿಟ್ಟವನು, ಶಿವನು ಹಿಡಿದು ಅಲೆದ ತಲೆಬುರುಡೆಯನ್ನು ತುಂಬಿಸಿ ಅವನ ಶಾಪವನ್ನು ನೀಗಿಸಿದ ಮೂಲಪುರುಷನು ಆನಂದದಿಂದ ನೆಲೆಸಿರುವ ದೇವಾಲಯ, ಎಲ್ಲೆಡೆ ಭತ್ತ, ತೆಂಗು, ಬಾಳೆ, ವೀಳ್ಯ, ಅಡಕೆ ಸಮೃದ್ಧವಾಗಿರುವ, ದುಂಬಿಗಳು ಹಾಡುವ, ನವಿಲುಗಳು ಕುಣಿಯುವ ನಾಂಗೂರಿನ ವೈಕುಂಠ ವಿಣ್ಣಗರ. ಮುಗ್ಧ ಮನವೇ, ಅದನ್ನು ವಂದಿಸು.
+
+@ 3.9.4
+me: He cut off the ears and nose of the demon clan's Surpanakha, and sent her howling, hands on her head, back to Lanka on its hill. The broad-shouldered Lord lives happily in Vaikunda Vinnagaram at Naangoor, where spires on jewelled mansions pierce the clouds' bellies and the pearls they shed lie heaped on hill-like houses. Bow there, gentle heart.
+mk: ರಾಕ್ಷಸ ಕುಲದ ಶೂರ್ಪಣಖೆಯ ಕಿವಿ ಮೂಗುಗಳನ್ನು ಕತ್ತರಿಸಿ, ಅವಳು ತಲೆಯ ಮೇಲೆ ಕೈಯಿಟ್ಟು ಅರಚುತ್ತಾ ಬೆಟ್ಟದ ಲಂಕೆಗೆ ಓಡುವಂತೆ ಮಾಡಿದ ವಿಶಾಲ ತೋಳಿನವನು ಆನಂದದಿಂದ ನೆಲೆಸಿರುವ ದೇವಾಲಯ, ರತ್ನದ ಮಾಳಿಗೆಗಳ ತುದಿಯ ತ್ರಿಶೂಲಗಳು ಮೋಡದ ಹೊಟ್ಟೆಯನ್ನು ಸೀಳಲು ಸುರಿದ ಮುತ್ತುಗಳು ಬೆಟ್ಟದಂಥ ಮನೆಗಳ ಮೇಲೆ ರಾಶಿಯಾಗುವ ನಾಂಗೂರಿನ ವೈಕುಂಠ ವಿಣ್ಣಗರ. ಮುಗ್ಧ ಮನವೇ, ಅದನ್ನು ವಂದಿಸು.
+
+@ 3.9.5
+me: For Sita, her waist slender as lightning, he bent his matchless bow, brought down the ten crowned heads and twenty arms of Lanka's king, and turned Lanka to dust. The broad-shouldered Lord lives happily in Vaikunda Vinnagaram at Naangoor, where paddy, lotuses, water-lilies and fish crowd the bright fields, and famed Vedic scholars abound. Bow there, gentle heart.
+mk: ಮಿಂಚಿನಂಥ ಸಣ್ಣ ನಡುವಿನ ಸೀತೆಗಾಗಿ ಅಸಮಾನ ಬಿಲ್ಲನ್ನು ಬಾಗಿಸಿ, ಲಂಕಾಧಿಪತಿಯ ಹತ್ತು ತಲೆಗಳೂ ಇಪ್ಪತ್ತು ತೋಳುಗಳೂ ಉದುರುವಂತೆ ಮಾಡಿ, ಲಂಕೆಯನ್ನು ಪುಡಿಮಾಡಿದ ವಿಶಾಲ ತೋಳಿನವನು ಆನಂದದಿಂದ ನೆಲೆಸಿರುವ ದೇವಾಲಯ, ಭತ್ತ, ಕೆಂದಾವರೆ, ನೈದಿಲೆ, ಮೀನುಗಳು ತುಂಬಿದ ಹೊಲಗಳ, ಕೀರ್ತಿವಂತ ವೇದವಿದರು ತುಂಬಿದ ನಾಂಗೂರಿನ ವೈಕುಂಠ ವಿಣ್ಣಗರ. ಮುಗ್ಧ ಮನವೇ, ಅದನ್ನು ವಂದಿಸು.
+
+@ 3.9.6
+me: The demoness came as a lovely woman; he sucked out her life and she died in her own huge form. He broke the strong marudha trees and the cart. That God lives happily in Vaikunda Vinnagaram at Naangoor, full of generous Brahmins rich in the true Vedas, the arts, good conduct, patience and giving. Bow there, gentle heart.
+mk: ಸುಂದರ ಹೆಣ್ಣಿನ ರೂಪದಲ್ಲಿ ಬಂದ ಪೂತನಿಯು ತನ್ನ ದೊಡ್ಡ ರೂಪದಲ್ಲಿ ಸಾಯುವಂತೆ ಅವಳ ಪ್ರಾಣವನ್ನು ಹೀರಿ, ಬಲವಾದ ಮತ್ತಿ ಮರಗಳನ್ನೂ ಬಂಡಿಯನ್ನೂ ಮುರಿದ ದೇವನು ಆನಂದದಿಂದ ನೆಲೆಸಿರುವ ದೇವಾಲಯ, ಸತ್ಯವಾದ ವೇದ, ಶಾಸ್ತ್ರ, ಗುಣ, ತಾಳ್ಮೆ, ದಾನಗಳಲ್ಲಿ ಎಂದೂ ಕುಂದದ ಉದಾರ ಬ್ರಾಹ್ಮಣರು ತುಂಬಿದ ನಾಂಗೂರಿನ ವೈಕುಂಠ ವಿಣ್ಣಗರ. ಮುಗ್ಧ ಮನವೇ, ಅದನ್ನು ವಂದಿಸು.
+
+@ 3.9.7
+me: He hurled the calf and brought down the wood-apple, ate to his heart's content the curds and butter the long-eyed cowherd women had put by, and swallowed this world. The young Lord lives happily every day in Vaikunda Vinnagaram at lovely Naangoor, where water running to the roots makes areca, coconut, betel, paddy and sweet sugarcane thrive. Bow there, gentle heart.
+mk: ಕರುವನ್ನು ಎಸೆದು ಬೇಲದ ಹಣ್ಣನ್ನು ಉದುರಿಸಿ, ಉದ್ದ ಕಣ್ಣಿನ ಗೋಪಿಯರು ಇಟ್ಟ ಮೊಸರು ಬೆಣ್ಣೆಯನ್ನು ಮನದಣಿಯೆ ತಿಂದು, ಈ ಲೋಕವನ್ನೇ ನುಂಗಿದ ಯುವಕನು ದಿನವೂ ಆನಂದದಿಂದ ನೆಲೆಸಿರುವ ದೇವಾಲಯ, ಬೇರುಗಳಿಗೆ ಹರಿಯುವ ನೀರಿನಿಂದ ಅಡಕೆ, ತೆಂಗು, ವೀಳ್ಯ, ಭತ್ತ, ಸಿಹಿ ಕಬ್ಬು ಬೆಳೆದು ಸಿರಿ ಹೆಚ್ಚುವ ಸುಂದರ ನಾಂಗೂರಿನ ವೈಕುಂಠ ವಿಣ್ಣಗರ. ಮುಗ್ಧ ಮನವೇ, ಅದನ್ನು ವಂದಿಸು.
+
+@ 3.9.8
+me: His discus broke the power of Naraka of the unending rage, and he graciously shares his own body with Lakshmi and with Shiva. The Lord of the immortals lives happily in Vaikunda Vinnagaram at lovely Naangoor, where honey floods from ever-blooming lotuses and water-lilies, farmers dam the channels, and wealth never fails. Bow there, gentle heart.
+mk: ತಣಿಯದ ಕೋಪದ ನರಕನ ಬಲವನ್ನು ಚಕ್ರದಿಂದ ಅಳಿಸಿ, ತನ್ನ ದಿವ್ಯ ದೇಹದಲ್ಲಿ ಲಕ್ಷ್ಮಿಗೂ ಶಿವನಿಗೂ ಪಾಲು ಕೊಟ್ಟ ನಿತ್ಯಸೂರಿಗಳ ಒಡೆಯನು ಆನಂದದಿಂದ ನೆಲೆಸಿರುವ ದೇವಾಲಯ, ಸದಾ ಅರಳುವ ತಾವರೆ ನೈದಿಲೆಗಳಿಂದ ಜೇನು ಹೊಳೆಯಾಗಿ ಹರಿಯಲು ರೈತರು ಕಾಲುವೆಗಳನ್ನು ಕಟ್ಟುವ, ಸಿರಿ ಕುಂದದ ಸುಂದರ ನಾಂಗೂರಿನ ವೈಕುಂಠ ವಿಣ್ಣಗರ. ಮುಗ್ಧ ಮನವೇ, ಅದನ್ನು ವಂದಿಸು.
+
+@ 3.9.9
+me: At the great ocean, gods and many sages gather, strew flowers and say, "Our only Lord, be gracious to us!" That Lord lives happily in Vaikunda Vinnagaram at Naangoor, where fish leap amid the paddy, rich fields lie all around, and the jewelled mansions crowding every street brush against the moon among the clouds. Bow there, gentle heart.
+mk: ಹಡಗುಗಳ ಮಹಾಸಾಗರದಲ್ಲಿ ದೇವತೆಗಳೊಡನೆ ಮಹಾಮುನಿಗಳು ಸೇರಿ ಹೂಗಳನ್ನು ಸುರಿಸಿ "ನಮ್ಮ ಏಕೈಕ ನಾಯಕನೇ, ನಮಗೆ ಕೃಪೆ ಮಾಡು" ಎನ್ನುವ ಈಶನು ಆನಂದದಿಂದ ನೆಲೆಸಿರುವ ದೇವಾಲಯ, ಭತ್ತದ ನಡುವೆ ಮೀನುಗಳು ಕುಪ್ಪಳಿಸುವ ಸಮೃದ್ಧ ಹೊಲಗಳು ಸುತ್ತಿದ, ಬೀದಿಬೀದಿಯ ರತ್ನದ ಮಾಳಿಗೆಗಳು ಮುಗಿಲಿನ ಚಂದ್ರನನ್ನು ಉಜ್ಜುವ ನಾಂಗೂರಿನ ವೈಕುಂಠ ವಿಣ್ಣಗರ. ಮುಗ್ಧ ಮನವೇ, ಅದನ್ನು ವಂದಿಸು.
+
+@ 3.9.10
+me: In Vaikunda Vinnagaram at prosperous Naangoor lives the lotus-eyed great Lord who bears the conch, the mace and the discus. On him Kaliyan, lord of grove-ringed Mangai, whose sword cuts down his foes, sang these ten Tamil songs, a garland for gatherings of poets. Those who master them will gain the rule of earth and heaven.
+mk: ಹಡಗುಗಳ ಸಾಗರ ಸುತ್ತಿದ ಲೋಕದಲ್ಲಿ ಸಮೃದ್ಧವಾದ ನಾಂಗೂರಿನ ವೈಕುಂಠ ವಿಣ್ಣಗರ, ಶಂಖ, ಗದೆ, ಚಕ್ರಗಳನ್ನು ಹಿಡಿದ ಕಮಲಾಕ್ಷ ಮಹಾಪ್ರಭುವಿನ ದೇವಾಲಯ. ಅದರ ಬಗ್ಗೆ, ದುಂಬಿಗಳ ತೋಪುಗಳ ತಿರುಮಂಗೈ ಒಡೆಯ, ಶತ್ರುಗಳನ್ನು ಕತ್ತರಿಸುವ ಖಡ್ಗದ ಕಲಿಯನ್ ಹಾಡಿದ ಈ ಹತ್ತು ತಮಿಳು ಪಾಶುರಗಳನ್ನು ಬಲ್ಲವರು ಭೂಮಿಯನ್ನೂ ಪರಮಪದವನ್ನೂ ಆಳುವ ಭಾಗ್ಯವನ್ನು ಪಡೆಯುತ್ತಾರೆ.
+
+# ---- 3.10 Thirumadandhai: Thirunaangoor Arimeya Vinnagaram ----
+
+@ 3.10.1
+me: With Lakshmi and the Earth goddess shining on either side, he removes evil and is ever gracious to his devotees; the seven worlds bow and the immortals praise him there. It is Arimeya Vinnagaram at lovely Naangoor, where famed Vedic Brahmins live, screwpine, water-lilies and lotuses shine at every pool, and tall groves embrace the sky. Bow there, gentle heart.
+mk: ಲಕ್ಷ್ಮಿ, ಭೂದೇವಿಯರು ಎರಡು ಬದಿಯಲ್ಲಿ ಬೆಳಗಲು, ದುಷ್ಕರ್ಮಗಳನ್ನು ನೀಗಿಸಿ ಭಕ್ತರಿಗೆ ಸದಾ ಕೃಪೆ ಮಾಡುತ್ತಾ, ಏಳು ಲೋಕದವರು ನಮಿಸಲು, ನಿತ್ಯಸೂರಿಗಳು ಸ್ತುತಿಸಲು ನೆಲೆಸಿದ ಸ್ಥಳ, ಕೀರ್ತಿವಂತ ವೇದವಿದರು ಬಾಳುವ, ಕೊಳಗಳಲ್ಲೆಲ್ಲಾ ಕೇದಗೆ, ನೈದಿಲೆ, ತಾವರೆಗಳು ಹೊಳೆಯುವ, ಎತ್ತರದ ತೋಪುಗಳು ಆಕಾಶವನ್ನು ಅಪ್ಪುವ ಸುಂದರ ನಾಂಗೂರಿನ ಅರಿಮೇಯ ವಿಣ್ಣಗರ. ಮುಗ್ಧ ಮನವೇ, ಅದನ್ನು ವಂದಿಸು.
+
+@ 3.10.2
+me: His mighty discus destroyed the strength of victorious Naraka. For the gods he once churned the roaring ocean with a mountain and gave them nectar. My gem-like Lord, my own nectar, lives in Arimeya Vinnagaram at Naangoor, among good Brahmins rich in Veda, music and learning, who are the equals of the Creator himself. Bow there, gentle heart.
+mk: ವಿಜಯಿ ನರಕನ ಬಲ ಅಳಿಯುವಂತೆ ಚಕ್ರವನ್ನು ಬೀಸಿದವನು, ದೇವತೆಗಳಿಗಾಗಿ ಅಂದು ಬೆಟ್ಟದಿಂದ ಗರ್ಜಿಸುವ ಕಡಲನ್ನು ಕಡೆದು ಅಮೃತವನ್ನು ಕೊಟ್ಟವನು, ರತ್ನದಂಥ ನನ್ನ ಅಮೃತವು ನೆಲೆಸಿದ ದೇವಾಲಯ, ವೇದ, ಸಂಗೀತ, ಶಾಸ್ತ್ರಗಳ ಸಿರಿಯುಳ್ಳ, ಲೋಕವನ್ನು ಸೃಷ್ಟಿಸಿದ ಬ್ರಹ್ಮನಿಗೇ ಸಮಾನರಾದ ಗುಣವಂತ ಬ್ರಾಹ್ಮಣರ ನಾಂಗೂರಿನ ಅರಿಮೇಯ ವಿಣ್ಣಗರ. ಮುಗ್ಧ ಮನವೇ, ಅದನ್ನು ವಂದಿಸು.
+
+@ 3.10.3
+me: He swallowed the gods, the seven worlds and seven oceans; and while the cowherds watched in joy he broke the great elephant's tusk, seized Kamsa by the hair and struck him down. His temple is Arimeya Vinnagaram at Naangoor, where punnai blossoms show gold and white pearl, jackfruit pour honey, and bright-eyed women rejoice. Bow there, gentle heart.
+mk: ದೇವತೆಗಳನ್ನೂ ಏಳು ಲೋಕಗಳನ್ನೂ ಏಳು ಸಾಗರಗಳನ್ನೂ ನುಂಗಿದ ಪ್ರಭುವು, ಗೊಲ್ಲರು ನೋಡಿ ಸಂತೋಷಪಡಲು ಮದ್ದಾನೆಯ ದಂತವನ್ನು ಮುರಿದು, ಕಂಸನ ಕೂದಲನ್ನು ಹಿಡಿದು ಹೊಡೆದವನು ನೆಲೆಸಿದ ದೇವಾಲಯ, ಪುನ್ನೈ ಹೂಗಳು ಚಿನ್ನವನ್ನೂ ಬಿಳಿ ಮುತ್ತನ್ನೂ ತೋರುವ, ಹಲಸಿನ ಹಣ್ಣುಗಳು ಜೇನು ಸುರಿಸುವ, ಬಾಣದಂಥ ಕಣ್ಣಿನ ಹೆಂಗಸರು ಸಂತೋಷಪಡುವ ನಾಂಗೂರಿನ ಅರಿಮೇಯ ವಿಣ್ಣಗರ. ಮುಗ್ಧ ಮನವೇ, ಅದನ್ನು ವಂದಿಸು.
+
+@ 3.10.4
+me: In the form of a lion that never retreats, he seized Hiranya of the countless great boons, split him with sharp, unbending nails, and was gracious to his son. He lives in Arimeya Vinnagaram at Naangoor, where jasmine, water-lily, serundi, areca blossom and champaka scent the groves, and sweet smoke drifts from the cane presses. Bow there, gentle heart.
+mk: ಹಿಂದೆಗೆಯದ ಬಲಶಾಲಿ ಸಿಂಹರೂಪವನ್ನು ತಾಳಿ, ಎಣಿಸಲಾಗದ ವರಗಳ ಹಿರಣ್ಯನನ್ನು ಹಿಡಿದು, ಹರಿತ ಉಗುರುಗಳಿಂದ ಸೀಳಿ, ಅವನ ಮಗನಿಗೆ ಕೃಪೆ ತೋರಿದವನು ಬಾಳುವ ಸ್ಥಳ, ಮಲ್ಲಿಗೆ, ನೈದಿಲೆ, ಶೆರುಂದಿ, ಅಡಕೆಯ ಹೊಂಬಾಳೆ, ಸಂಪಿಗೆಗಳು ಕಂಪು ಬೀರುವ ತೋಪುಗಳ ನಡುವೆ ಕಬ್ಬಿನ ಆಲೆಯ ಹೊಗೆ ಪರಿಮಳಿಸುವ ನಾಂಗೂರಿನ ಅರಿಮೇಯ ವಿಣ್ಣಗರ. ಮುಗ್ಧ ಮನವೇ, ಅದನ್ನು ವಂದಿಸು.
+
+@ 3.10.5
+me: Delighting all who saw him, he came as a tiny dwarf to Mahabali's sacrifice, begged three steps, and measured sky, oceans and all the worlds. He lives in Arimeya Vinnagaram at Naangoor, where near rich groves drums, bees, Vedic chant and women's anklets sound together like the great ocean whose waves reach the sky. Bow there, gentle heart.
+mk: ಕಂಡವರ ಮನ ಸಂತೋಷಪಡುವಂತೆ ಪುಟ್ಟ ವಾಮನನಾಗಿ ಮಹಾಬಲಿಯ ಯಜ್ಞಕ್ಕೆ ಹೋಗಿ ಮೂರು ಹೆಜ್ಜೆ ಬೇಡಿ, ಆಕಾಶ, ಸಾಗರ, ಎಲ್ಲ ಲೋಕಗಳನ್ನೂ ಅಳೆದ ಪ್ರಭುವು ನೆಲೆಸಿದ ಸ್ಥಳ, ಸೊಂಪಾದ ತೋಪುಗಳ ಬಳಿ ವಾದ್ಯಗಳ ದನಿ, ದುಂಬಿಗಳ ಝೇಂಕಾರ, ವೇದಘೋಷ, ಹೆಂಗಸರ ಗೆಜ್ಜೆಯ ಸದ್ದು ಮುಗಿಲು ಮುಟ್ಟುವ ಕಡಲಿನ ಸದ್ದಿನಂತೆ ಮೊಳಗುವ ನಾಂಗೂರಿನ ಅರಿಮೇಯ ವಿಣ್ಣಗರ. ಮುಗ್ಧ ಮನವೇ, ಅದನ್ನು ವಂದಿಸು.
+
+@ 3.10.6
+me: For Maithili of the sword-like eyes and flowered hair, Dasaratha's son bent his long, firm bow, and the ten crowned heads and twenty arms of Lanka's king fell. My only refuge, King of the gods, he chose Arimeya Vinnagaram at lovely Naangoor, where women reaping paddy among lotuses and fish gather up the pearls that spill. Bow there, gentle heart.
+mk: ಕತ್ತಿಯಂಥ ಉದ್ದ ಕಣ್ಣಿನ, ಹೂಮುಡಿಯ ಮೈಥಿಲಿಗಾಗಿ ಲಂಕಾಧಿಪತಿಯ ಹತ್ತು ತಲೆಗಳೂ ಇಪ್ಪತ್ತು ತೋಳುಗಳೂ ಉದುರುವಂತೆ ದೃಢವಾದ ಬಿಲ್ಲನ್ನು ಬಾಗಿಸಿದ ದಶರಥಪುತ್ರ, ನನ್ನ ಏಕೈಕ ಆಶ್ರಯ, ದೇವತೆಗಳ ರಾಜನು ಬಯಸಿದ ಸ್ಥಳ, ಕೊಳಗಳ ತಾವರೆ, ಮೀನುಗಳ ನಡುವೆ ಭತ್ತ ಕೊಯ್ಯುವಾಗ ಉದುರಿದ ಮುತ್ತುಗಳನ್ನು ಹೊಲದ ಹೆಂಗಸರು ಬಾಚುವ ಸುಂದರ ನಾಂಗೂರಿನ ಅರಿಮೇಯ ವಿಣ್ಣಗರ. ಮುಗ್ಧ ಮನವೇ, ಅದನ್ನು ವಂದಿಸು.
+
+@ 3.10.7
+me: He took the lives of Dhenuka and Putana, sent in disguise by evil-minded Kamsa. The dark Lord, father of the god of love, chose Arimeya Vinnagaram at lovely Naangoor, where dashing waters push pearls to every bank, and pure-hearted Brahmins hold the mantras on tongue and in mind, reciting four Vedas, five sacrifices and six Vedangas. Bow there, gentle heart.
+mk: ದುಷ್ಟಮನದ ಕಂಸನ ವಂಚನೆಯಿಂದ ಅಲೆದ ಧೇನುಕ, ಪೂತನಿಯರ ಪ್ರಾಣವನ್ನು ತೆಗೆದವನು, ಮನ್ಮಥನನ್ನು ಹೆತ್ತ ಕಪ್ಪು ದೇಹದ ಸ್ವಾಮಿಯು ಬಯಸಿದ ಸ್ಥಳ, ಅಲೆಗಳು ಘಟ್ಟಘಟ್ಟಕ್ಕೂ ಮುತ್ತುಗಳನ್ನು ತಳ್ಳುವ, ನಾಲಗೆಯಲ್ಲೂ ಮನಸ್ಸಿನಲ್ಲೂ ಮಂತ್ರಗಳನ್ನಿಟ್ಟು ನಾಲ್ಕು ವೇದ, ಐದು ಯಜ್ಞ, ಆರು ಅಂಗಗಳನ್ನು ಕಲಿತ ಶುದ್ಧಮನದ ಬ್ರಾಹ್ಮಣರ ಸುಂದರ ನಾಂಗೂರಿನ ಅರಿಮೇಯ ವಿಣ್ಣಗರ. ಮುಗ್ಧ ಮನವೇ, ಅದನ್ನು ವಂದಿಸು.
+
+@ 3.10.8
+me: He threw the calf and brought down the wood-apple's fruit, the lovely cloud-coloured youth who held off the rain with a hill to save the cows, and danced with pots. He delights in Arimeya Vinnagaram at Naangoor, full of flagged walls, mansions, towers and jewelled halls, loud with pure Brahmins, where bees drunk on fresh honey hum in the groves. Bow there, gentle heart.
+mk: ಕರುವನ್ನು ಎಸೆದು ಬೇಲದ ಹಣ್ಣನ್ನು ಉದುರಿಸಿದ ಯುವಕ, ಸುಂದರ ಮೋಡದ ಬಣ್ಣದವನು, ಹಸುಗಳನ್ನು ಕಾಯಲು ಬೆಟ್ಟದಿಂದ ಮಳೆಯನ್ನು ತಡೆದು, ಕೊಡ ಕುಣಿತವಾಡಿದ ನಟನು ಆನಂದಿಸುವ ಸ್ಥಳ, ಧ್ವಜದ ಕೋಟೆಗೋಡೆ, ಮಾಳಿಗೆ, ಗೋಪುರ, ರತ್ನಮಂಟಪ, ಯಾಗಶಾಲೆಗಳಲ್ಲಿ ಶುದ್ಧ ಬ್ರಾಹ್ಮಣರ ಘೋಷ ತುಂಬಿದ, ತೋಪುಗಳಲ್ಲಿ ಹೊಸ ಹೂವಿನ ಜೇನು ಕುಡಿದ ದುಂಬಿಗಳು ಝೇಂಕರಿಸುವ ನಾಂಗೂರಿನ ಅರಿಮೇಯ ವಿಣ್ಣಗರ. ಮುಗ್ಧ ಮನವೇ, ಅದನ್ನು ವಂದಿಸು.
+
+@ 3.10.9
+me: He drank the life of the woman who came in deceit, ate the curds and butter at hand, took the life of mighty Kamsa and swallowed this world. The young Lord chose Arimeya Vinnagaram at lovely Naangoor, where the Kaveri brings sandal, agil and gold through groves and fields, and great Brahmins strew flowers and bow, saying, "Hari, our refuge!" Bow there, gentle heart.
+mk: ವಂಚನೆಯಿಂದ ಬಂದವಳ ಪ್ರಾಣವನ್ನು ಹೀರಿ, ಸಿಕ್ಕಿದ ಮೊಸರು ಬೆಣ್ಣೆಯನ್ನು ತಿಂದು, ಬಲಿಷ್ಠ ಕಂಸನ ಪ್ರಾಣವನ್ನು ತೆಗೆದು, ಈ ಲೋಕವನ್ನೇ ನುಂಗಿದ ಯುವಕನು ಬಯಸಿದ ಸ್ಥಳ, ಕಾವೇರಿಯು ಶ್ರೀಗಂಧ, ಅಗಿಲು, ಚಿನ್ನವನ್ನು ತೋಪು ಹೊಲಗಳ ಮೂಲಕ ತಂದು ಸಮೃದ್ಧಿ ಕೊಡುವ, ಮಹಾಬ್ರಾಹ್ಮಣರು ಹೂಗಳನ್ನು ಸುರಿಸಿ ಕೈಮುಗಿದು "ಹರಿಯೇ ಶರಣು" ಎಂದು ವಂದಿಸುವ ಸುಂದರ ನಾಂಗೂರಿನ ಅರಿಮೇಯ ವಿಣ್ಣಗರ. ಮುಗ್ಧ ಮನವೇ, ಅದನ್ನು ವಂದಿಸು.
+
+@ 3.10.10
+me: Thirumaal himself subdued seven angry bulls and delighted in embracing Nappinnai's lovely shoulders. On him, the rich mountain settled in Arimeya Vinnagaram at Naangoor, whose people are equals of Brahma and Skanda, Kaliyan, spear-bearing king of Mangai, sang this musical garland of ten. Those who learn it will be first among devotees on earth, and gods thereafter.
+mk: ತಾನೇ ಹೋಗಿ ಕೋಪದ ಏಳು ಎತ್ತುಗಳನ್ನು ಅಡಗಿಸಿ, ನಪ್ಪಿನ್ನೈಯ ಸುಂದರ ತೋಳುಗಳನ್ನು ಅಪ್ಪಿ ಆನಂದಿಸಿದ ತಿರುಮಾಲನ ದೇವಾಲಯ, ಬ್ರಹ್ಮನಿಗೂ ಸ್ಕಂದನಿಗೂ ಸಮಾನರಾದವರ ನಾಂಗೂರಿನ ಅರಿಮೇಯ ವಿಣ್ಣಗರ. ಅಲ್ಲಿ ನೆಲೆಸಿದ ಸಮೃದ್ಧ ಬೆಟ್ಟದಂಥವನ ಬಗ್ಗೆ ಈಟಿಯ ನಿಪುಣ, ತಿರುಮಂಗೈ ರಾಜ ಕಲಿಯನ್ ಹಾಡಿದ ಈ ಹತ್ತು ಪಾಶುರಗಳ ಮಾಲೆಯನ್ನು ಕಲಿತು ಬಲ್ಲವರು ಲೋಕದಲ್ಲಿ ಭಕ್ತಶ್ರೇಷ್ಠರಾಗಿ, ನಂತರ ನಿತ್ಯಸೂರಿಗಳೂ ಆಗುತ್ತಾರೆ.
+
+# ---- 4.1 Podhalarndha: Thirunaangoor Thiruththevanaar Thogai ----
+
+@ 4.1.1
+me: Dashing waves shake the pollen from the blossoming groves on the south bank of the broad Manni river. There, at Naangai of the fields, Madhava himself lives in Thiruththevanaar Thogai, where striped bees hum "tenna, tenna" as their song.
+mk: ಹೂಗಳು ಅರಳಿದ ತೋಪುಗಳಲ್ಲೆಲ್ಲಾ ಅಲೆಗಳು ಅಪ್ಪಳಿಸಿ ಪರಾಗ ಉದುರಿಸುವ ವಿಶಾಲ ಮಣ್ಣಿ ನದಿಯ ದಕ್ಷಿಣ ದಡದಲ್ಲಿ, ಹೊಲಗಳ ನಾಂಗೂರಿನಲ್ಲಿ, ಗೆರೆಗಳ ದುಂಬಿಗಳು "ತೇನ ತೇನ" ಎಂದು ಹಾಡುವ ತಿರುತ್ತೇವನಾರ್ ತೊಗೈಯೇ ಮಾಧವನು ತಾನೇ ನೆಲೆಸಿದ ಸ್ಥಳ.
+
+@ 4.1.2
+me: He is all beings and all things, the meaning of the beautiful Vedas, the Three and their first cause. He dwells in Thiruththevanaar Thogai at Naangai, home of men who conquer kings with strong cavalry, and even the gods come to its groves to worship.
+mk: ಎಲ್ಲರೂ ಎಲ್ಲವೂ ಆಗಿ, ಸುಂದರ ವೇದಗಳ ಅರ್ಥವಾಗಿ, ತ್ರಿಮೂರ್ತಿಗಳೂ ಅವರ ಮೂಲವೂ ಆದ ಸ್ವಾಮಿ ನೆಲೆಸಿರುವ ಸ್ಥಳ, ಕುದುರೆ ಸೇನೆಯ ಬಲಶಾಲಿ ರಾಜರನ್ನೂ ಗೆಲ್ಲುವವರು ಬಾಳುವ ನಾಂಗೂರಿನ, ದೇವತೆಗಳೂ ಬಂದು ವಂದಿಸುವ ತೋಪುಗಳ ತಿರುತ್ತೇವನಾರ್ ತೊಗೈ.
+
+@ 4.1.3
+me: The heavens, this earth and every life in them are himself. He, our great Lord and Master, dwells in Thiruththevanaar Thogai, ringed by honeyed groves, at Naangai, home of Vedic scholars of unfailing wealth.
+mk: ಪರಮಪದ, ಭೂಲೋಕ, ಅಲ್ಲಿರುವ ಎಲ್ಲ ಜೀವಿಗಳೂ ತಾನೇ ಆಗಿರುವ ನಮ್ಮ ಮಹಾಪ್ರಭುವು, ಒಡೆಯನು ನೆಲೆಸಿರುವ ಸ್ಥಳ, ಕುಂದದ ಮಹಾಸಿರಿಯ ವೇದವಿದರ ನಾಂಗೂರಿನ, ಜೇನು ತುಂಬಿದ ಹೂದೋಟಗಳು ಸುತ್ತಿದ ತಿರುತ್ತೇವನಾರ್ ತೊಗೈ.
+
+@ 4.1.4
+me: Indra and the gods, the sages, four-faced Brahma on his lovely lotus, the sun and the moon all stand there saying, "Our Father, be gracious to us!" And he is gracious, in Thiruththevanaar Thogai at beautiful Naangai, amid fine, lovely groves.
+mk: ಇಂದ್ರ, ದೇವತೆಗಳು, ಮುನಿಗಳು, ಸುಂದರ ತಾವರೆಯ ಚತುರ್ಮುಖ ಬ್ರಹ್ಮ, ಸೂರ್ಯ, ಚಂದ್ರರು ನಿಂತು "ನಮ್ಮ ತಂದೆಯೇ, ನಮಗೆ ಕೃಪೆ ಮಾಡು" ಎಂದು ಬೇಡಲು ಅವನು ಕೃಪೆ ಮಾಡುವ ಸ್ಥಳ, ಸುಂದರ ತೋಪುಗಳು ಸುತ್ತಿದ ಚೆಲುವಾದ ನಾಂಗೂರಿನ ತಿರುತ್ತೇವನಾರ್ ತೊಗೈ.
+
+@ 4.1.5
+me: He swallowed the universe, the wave-tossed oceans, the worlds and the great mountains. He lives in Thiruththevanaar Thogai at Naangai, full of mighty men, on the south bank of the shining Manni, whose clear waves heap up bright gems, sandalwood, agil and gold.
+mk: ಬ್ರಹ್ಮಾಂಡ, ಅಲೆಗಳ ಸಾಗರಗಳು, ಲೋಕಗಳು, ಕುಲಪರ್ವತಗಳನ್ನು ನುಂಗಿದ ಪ್ರಭುವು ನೆಲೆಸಿದ ಸ್ಥಳ, ತಿಳಿ ಅಲೆಗಳು ಹೊಳೆಯುವ ರತ್ನ, ಶ್ರೀಗಂಧ, ಅಗಿಲು, ಚಿನ್ನವನ್ನು ತಂದು ರಾಶಿ ಹಾಕುವ ಮಣ್ಣಿ ನದಿಯ ದಕ್ಷಿಣ ದಡದಲ್ಲಿ, ಬಲಶಾಲಿಗಳು ತುಂಬಿದ ನಾಂಗೂರಿನ ತಿರುತ್ತೇವನಾರ್ ತೊಗೈ.
+
+@ 4.1.6
+me: He swallowed all the worlds and lay on a banyan leaf, a child whom even the four Vedas cannot follow. The Supreme One's home is Thiruththevanaar Thogai at Naangai, on the south bank of the broad Manni, where rich paddy grows and fish leap in the fields.
+mk: ಲೋಕವನ್ನೆಲ್ಲ ನುಂಗಿ, ನಾಲ್ಕು ವೇದಗಳೂ ತಲುಪಲಾಗದ ಮಗುವಾಗಿ ಆಲದೆಲೆಯ ಮೇಲೆ ಮಲಗುವ ಪರಮಾತ್ಮನ ಸ್ಥಳ, ಭತ್ತದ ಸಮೃದ್ಧಿ ಹೆಚ್ಚುವ ವಿಶಾಲ ಮಣ್ಣಿ ನದಿಯ ದಕ್ಷಿಣ ದಡದಲ್ಲಿ, ಮೀನುಗಳು ನೆಗೆಯುವ ಹೊಲಗಳ ನಾಂಗೂರಿನ ತಿರುತ್ತೇವನಾರ್ ತೊಗೈ.
+
+@ 4.1.7
+me: As a lion that never retreats he split Hiranya with sharp, unbending nails and stirred his blood. The home of that loving Lord is Thiruththevanaar Thogai, embraced by lush young groves, at Naangai of the good, learned and very wealthy Brahmins.
+mk: ಹಿಂದೆಗೆಯದ ಸಿಂಹರೂಪ ತಾಳಿ, ಹರಿತ ಉಗುರುಗಳಿಂದ ಹಿರಣ್ಯನನ್ನು ಸೀಳಿ ಕಲಕಿದ, ಭಕ್ತರ ಮೇಲೆ ವ್ಯಾಮೋಹವುಳ್ಳ ತಿರುಮಾಲನ ಸ್ಥಳ, ಬರೆದಿಡುವಷ್ಟು ಮಹಾಸಿರಿಯ ಸುಂದರ ವೇದವಿದರ ನಾಂಗೂರಿನ, ಎಳೆತನ ತುಂಬಿದ ತೋಪುಗಳು ಅಪ್ಪಿದ ತಿರುತ್ತೇವನಾರ್ ತೊಗೈ.
+
+@ 4.1.8
+me: To win young Maithili's hand, the peerless young hero broke the strong, dark bow. The place he loves is Thiruththevanaar Thogai, amid beautiful flowering groves, at Naangai of the learned Brahmins of splendid wealth.
+mk: ಎಳೆಯ ಮೈಥಿಲಿಯನ್ನು ಮದುವೆಯಾಗಲು ಕಪ್ಪಾದ ದೃಢ ಧನುಸ್ಸನ್ನು ಮುರಿದ ಅಸಮಾನ ಯುವಕನು ಬಯಸುವ ಸ್ಥಳ, ಚೆಲುವಾದ ಮಹಾಸಿರಿಯ ವೇದವಿದರ ನಾಂಗೂರಿನ, ಸುಂದರ ಹೂದೋಟಗಳು ಸುತ್ತಿದ ತಿರುತ್ತೇವನಾರ್ ತೊಗೈ.
+
+@ 4.1.9
+me: He made the huge-headed war elephant tremble and fall together with its mahout, and pulled out its tusk and threw it: so he played. He dwells in Thiruththevanaar Thogai, ringed by golden walls and groves, at Naangai, scented with newly opened champaka.
+mk: ದೊಡ್ಡ ತಲೆಯ ಮದ್ದಾನೆಯು ಮಾವುತನೊಡನೆ ನಡುಗಿ ಬೀಳುವಂತೆ ಅದರ ದಂತವನ್ನು ಕಿತ್ತೆಸೆದ ಲೀಲಾವಿನೋದಿಯು ನೆಲೆಸಿದ ಸ್ಥಳ, ಹೊಸದಾಗಿ ಅರಳಿದ ಸಂಪಿಗೆಯ ಕಂಪು ತುಂಬಿದ ನಾಂಗೂರಿನ, ಹೊನ್ನಿನ ಗೋಡೆಗಳೂ ತೋಪುಗಳೂ ಸುತ್ತಿದ ತಿರುತ್ತೇವನಾರ್ ತೊಗೈ.
+
+@ 4.1.10
+me: Kannan, whose body is dark as a cloud, dwells in Thiruththevanaar Thogai at Naangai of the lovely groves. Those who master these ten Tamil songs on it by Kaliyan of the sharp spear will live with the immortals in beautiful Vaikuntha.
+mk: ಕಾರ್ಮೋಡದಂಥ ದೇಹದ ಕಣ್ಣನು ನೆಲೆಸಿದ ಸ್ಥಳ, ಸುಂದರ ತೋಪುಗಳ ನಾಂಗೂರಿನ ತಿರುತ್ತೇವನಾರ್ ತೊಗೈ. ಅದರ ಬಗ್ಗೆ ಹರಿತ ಈಟಿಯ ಕಲಿಯನ್ ಹಾಡಿದ ಈ ಹತ್ತು ತಮಿಳು ಪಾಶುರಗಳನ್ನು ಬಲ್ಲವರು ಸುಂದರ ವೈಕುಂಠದಲ್ಲಿ ನಿತ್ಯಸೂರಿಗಳೊಡನೆ ಇರುತ್ತಾರೆ.
+
+# ---- 4.2 Kambamaa: Thirunaangoor Vanpurushoththamam ----
+
+@ 4.2.1
+me: He bridged the restless ocean, cut off with arrows the ten bright-crowned heads of Lanka's king, and gave the kingdom to his brother. His temple is Vanpurushoththamam at Naangoor, where jackfruit, champaka, madhavi, mango and plantain stand all around, and tall areca palms scent the air.
+mk: ಅಲುಗುವ ಮಹಾಸಾಗರಕ್ಕೆ ಸೇತುವೆ ಕಟ್ಟಿ, ಲಂಕಾಧಿಪತಿಯ ಹೊಳೆಯುವ ಹತ್ತು ತಲೆಗಳನ್ನು ಬಾಣಗಳಿಂದ ಕತ್ತರಿಸಿ, ಅವನ ತಮ್ಮನಿಗೆ ರಾಜ್ಯವನ್ನು ಕೊಟ್ಟವನು ನೆಲೆಸಿದ ದೇವಾಲಯ, ಹಲಸು, ಸಂಪಿಗೆ, ಮಾಧವಿ, ಮಾವು, ಬಾಳೆಗಳು ಸುತ್ತಿದ, ಪರಿಮಳದ ಎತ್ತರದ ಅಡಕೆ ಮರಗಳ ನಾಂಗೂರಿನ ವಣ್ಪುರುಷೋತ್ತಮ.
+
+@ 4.2.2
+me: He climbed the flowering kadamba tree, leapt onto Kaliya's hoods as onto a stage, and danced, the Lord of the gods. His temple is Vanpurushoththamam at Naangoor, full of Brahmins who command the three fires, four Vedas, five sacrifices and six Vedangas.
+mk: ಚಿಗುರುಗಳು ಹೊಳೆಯುವ ಹೂಗದಂಬ ಮರವನ್ನು ಏರಿ, ಕಾಳಿಯನ ಹೆಡೆಯೆಂಬ ರಂಗದ ಮೇಲೆ ಹಾರಿ ಅಪೂರ್ವ ನೃತ್ಯ ಮಾಡಿದ ದೇವತೆಗಳ ಒಡೆಯನು ನೆಲೆಸಿದ ದೇವಾಲಯ, ಮೂರು ಅಗ್ನಿ, ನಾಲ್ಕು ವೇದ, ಐದು ಯಜ್ಞ, ಆರು ಅಂಗಗಳನ್ನು ಬಲ್ಲ ಬ್ರಾಹ್ಮಣರು ತುಂಬಿದ ನಾಂಗೂರಿನ ವಣ್ಪುರುಷೋತ್ತಮ.
+
+@ 4.2.3
+me: He ate all the food the cowherds had prepared for the king of the gods, and he grazed and guarded the herds. His happy home is Vanpurushoththamam at Naangoor, where the clouds drum, flocks of peacocks dance in the cool tall groves, and bees sing the tune.
+mk: ಗೊಲ್ಲರು ಇಂದ್ರನಿಗೆಂದು ಸಿದ್ಧಪಡಿಸಿದ ಅನ್ನವನ್ನೆಲ್ಲ ಉಂಡು, ಹಸುಗಳನ್ನು ಮೇಯಿಸಿ ಕಾಪಾಡಿದವನು ಆನಂದದಿಂದ ನೆಲೆಸಿದ ದೇವಾಲಯ, ಮೋಡಗಳು ಮದ್ದಳೆಯಂತೆ ಮೊಳಗಲು, ತಂಪಾದ ಎತ್ತರದ ತೋಪುಗಳಲ್ಲಿ ನವಿಲುಗಳು ಕುಣಿಯುವ, ದುಂಬಿಗಳು ಹಾಡುವ ನಾಂಗೂರಿನ ವಣ್ಪುರುಷೋತ್ತಮ.
+
+@ 4.2.4
+me: He pulled out the great-trunked elephant's tusk and struck down its mahout, went in and killed the wrestlers, and then kicked Kamsa down. His temple is Vanpurushoththamam at Naangoor, where paddy stands tall among the sugarcane, ponds fill the fields, and groves rise on every side.
+mk: ದೊಡ್ಡ ಸೊಂಡಿಲಿನ ಆನೆಯ ದಂತವನ್ನು ಕಿತ್ತು, ಮಾವುತನನ್ನು ಹೊಡೆದು, ಒಳಹೊಕ್ಕು ಮಲ್ಲರನ್ನು ಕೊಂದು, ನಂತರ ಕಂಸನನ್ನು ಒದ್ದವನು ನೆಲೆಸಿದ ದೇವಾಲಯ, ಕಬ್ಬಿನ ನಡುವೆ ಭತ್ತ ಎತ್ತರವಾಗಿ ಬೆಳೆಯುವ ಹೊಲಗಳ, ಕೊಳಗಳು ತುಂಬಿದ, ಸುತ್ತಲೂ ತೋಪುಗಳು ಏರಿದ ನಾಂಗೂರಿನ ವಣ್ಪುರುಷೋತ್ತಮ.
+
+@ 4.2.5
+me: He stretched out his foot and the cart-demon fell. He put Shiva to flight with his army and his kin, and cut off Bana's thousand arms. His temple is Vanpurushoththamam at Naangoor, ringed by mansions whose great waving flags reach the wide sky and hide the light of the sun.
+mk: ಪಾದವನ್ನು ಚಾಚಿ ಶಕಟಾಸುರನನ್ನು ಬೀಳಿಸಿ, ಶಿವನು ಸೇನೆ ಬಂಧುಗಳೊಡನೆ ಓಡುವಂತೆ ಮಾಡಿ, ಬಾಣಾಸುರನ ಸಾವಿರ ತೋಳುಗಳನ್ನು ಕತ್ತರಿಸಿದವನು ನೆಲೆಸಿದ ದೇವಾಲಯ, ಆಕಾಶವನ್ನು ಮುಟ್ಟಿ ಸೂರ್ಯನ ಬೆಳಕನ್ನೇ ಮರೆಮಾಡುವ ದೊಡ್ಡ ಧ್ವಜಗಳ ಮಾಳಿಗೆಗಳು ಸುತ್ತಿದ ನಾಂಗೂರಿನ ವಣ್ಪುರುಷೋತ್ತಮ.
+
+@ 4.2.6
+me: He took the water of the gift of three steps in his lovely palm, and raised his foot so that Brahma worshipped it with flowers and the Ganga flowed down. Kannan came to live in Vanpurushoththamam at Naangoor, where kongu buds, red lilies and great lotuses show the beauty of its women.
+mk: ಮೂರು ಹೆಜ್ಜೆಗಾಗಿ ಸುಂದರ ಕೈಯಲ್ಲಿ ದಾನಜಲವನ್ನು ಪಡೆದು, ಬ್ರಹ್ಮನು ಹೂವಿನಿಂದ ಪೂಜಿಸಿ ಸ್ತುತಿಸಲು, ಗಂಗೆ ಹರಿಯುವಂತೆ ಪಾದವನ್ನು ಎತ್ತಿದ ಕಣ್ಣನು ಬಂದು ನೆಲೆಸಿದ ದೇವಾಲಯ, ಕೋಂಗು ಮೊಗ್ಗುಗಳು, ಆಂಬಲ್ ಹೂಗಳು, ದೊಡ್ಡ ತಾವರೆಗಳು ಅಲ್ಲಿನ ಹೆಂಗಸರ ಚೆಲುವನ್ನೂ ಮುಖವನ್ನೂ ತೋರುವ ನಾಂಗೂರಿನ ವಣ್ಪುರುಷೋತ್ತಮ.
+
+@ 4.2.7
+me: With the fierce rage of a man-lion he split the chest of mighty Hiranya and stirred his blood, and he tore open the horse Kesi. That Father came to live in Vanpurushoththamam at Naangoor, full of the sounds of young girls' anklets and of bangles ringing as they play ball.
+mk: ಉಗ್ರ ಕೋಪದ ನರಸಿಂಹನಾಗಿ ಬಲಿಷ್ಠ ಹಿರಣ್ಯನ ಎದೆಯನ್ನು ಸೀಳಿ ರಕ್ತವನ್ನು ಕಲಕಿ, ಕುದುರೆ ಕೇಶಿಯನ್ನು ಸೀಳಿದ ತಂದೆಯು ಬಂದು ನೆಲೆಸಿದ ದೇವಾಲಯ, ಎಳೆಯ ಹುಡುಗಿಯರ ಪಾದಗಳ ಗೆಜ್ಜೆಯ ಸದ್ದೂ, ಚೆಂಡಾಟದಲ್ಲಿ ಮೊಳಗುವ ಕೈಬಳೆಗಳ ಸದ್ದೂ ತುಂಬಿದ ನಾಂಗೂರಿನ ವಣ್ಪುರುಷೋತ್ತಮ.
+
+@ 4.2.8
+me: To lift the harsh curse from Shiva, who shares his body with bright-eyed Uma, our cloud-coloured Lord filled the skull he carried. His temple is Vanpurushoththamam at Naangoor, ringed by pools where, startled by coconuts falling from palms among the areca, the fish leap away.
+mk: ಹೊಳೆಯುವ ಉದ್ದ ಕಣ್ಣಿನ ಉಮೆಗೆ ದೇಹದ ಅರ್ಧವನ್ನು ಕೊಟ್ಟ ಶಿವನ ಕಠೋರ ಶಾಪ ನೀಗುವಂತೆ ಅವನ ಕೈಯ ತಲೆಬುರುಡೆಯನ್ನು ತುಂಬಿಸಿದ ನಮ್ಮ ಮೇಘವರ್ಣನು ನೆಲೆಸಿದ ದೇವಾಲಯ, ಅಡಕೆ ಮರಗಳ ನಡುವಿನ ತೆಂಗಿನಿಂದ ಕಾಯಿ ಬೀಳಲು ಹೆದರಿ ವಾಳೆ ಮೀನುಗಳು ನೆಗೆಯುವ ಕೊಳಗಳು ಸುತ್ತಿದ ನಾಂಗೂರಿನ ವಣ್ಪುರುಷೋತ್ತಮ.
+
+@ 4.2.9
+me: On the great flower of his lovely navel he created four-faced Brahma, who in turn fathered Shiva of the moonlit locks. His happy home is Vanpurushoththamam at Naangoor, where a monkey crouches to eat ripe plantains, hugs her little one, and goes to rest on a mango branch.
+mk: ಚಂದ್ರನ ಜಟೆಯ ಶಿವನನ್ನು ಹೆತ್ತ ಚತುರ್ಮುಖ ಬ್ರಹ್ಮನನ್ನು ತನ್ನ ಸುಂದರ ನಾಭಿಯ ದೊಡ್ಡ ಹೂವಿನ ಮೇಲೆ ಸೃಷ್ಟಿಸಿದವನು ಆನಂದದಿಂದ ನೆಲೆಸಿದ ದೇವಾಲಯ, ಹೆಣ್ಣು ಕೋತಿಯು ಕುಳಿತು ಬಾಳೆಯ ಸೊಂಪಾದ ಹಣ್ಣುಗಳನ್ನು ತಿಂದು, ಮರಿಯನ್ನು ಅಪ್ಪಿಕೊಂಡು ಹೋಗಿ ಮಾವಿನ ಕೊಂಬೆಯ ಮೇಲೆ ಮಲಗುವ ನಾಂಗೂರಿನ ವಣ್ಪುರುಷೋತ್ತಮ.
+
+@ 4.2.10
+me: Beneath the feet of the Lord in Vanpurushoththamam at Naangoor, home of Vedic scholars famed on earth, the king of Aali, a cloud raining grace, found refuge and was saved. Those who master the ten melodious songs he sang will know endless great joy in this world and join the immortals.
+mk: ಲೋಕಪ್ರಸಿದ್ಧ ವೇದವಿದರ ನಾಂಗೂರಿನ ವಣ್ಪುರುಷೋತ್ತಮದ ಸ್ವಾಮಿಯ ಪಾದಗಳ ಕೆಳಗೆ ಶರಣಾಗಿ ಉದ್ಧಾರವಾದ ಆಲಿಯ ರಾಜ, ಕೃಪೆಯ ಮಳೆಮೋಡ ಕಲಿಯನ್ ರಾಗಬದ್ಧವಾಗಿ ಹಾಡಿದ ಈ ಹತ್ತು ಪಾಶುರಗಳನ್ನು ಬಲ್ಲವರು ಲೋಕದಲ್ಲಿ ಎಣಿಸಲಾಗದ ಮಹಾನಂದವನ್ನು ಪಡೆದು ನಿತ್ಯಸೂರಿಗಳನ್ನು ಸೇರುತ್ತಾರೆ.
+
+# ---- 4.3 Peranindhu: Thirunaangoor Semponsey Koyil ----
+
+@ 4.3.1
+me: The whole world gathers to bow and praise our Lord of great grace, who stands with Lakshmi of the flower and the Earth goddess beside him. In Semponsey Koyil, in the midst of Naangai of the fine mansions, I saw him, like a dark cloud standing, and I was saved.
+mk: ಲೋಕದವರು ಸೇರಿ ವಂದಿಸಿ ಸ್ತುತಿಸುವ ಮಹಾಕೃಪೆಯ ನಮ್ಮ ಪ್ರಭುವು, ಹೂವಿನ ಲಕ್ಷ್ಮಿಯೂ ಭೂದೇವಿಯೂ ಜೊತೆಯಲ್ಲಿ ನಿಂತಿರಲು, ಸುಂದರ ಮಾಳಿಗೆಗಳ ನಾಂಗೂರಿನ ನಡುವಿನ ಸೆಂಪೊನ್ಸೆಯ್ ದೇವಾಲಯದಲ್ಲಿ ಕಾರ್ಮೋಡ ನಿಂತಂತೆ ಇದ್ದಾನೆ; ಅವನನ್ನು ಕಂಡು ನಾನು ಉದ್ಧಾರವಾದೆ.
+
+@ 4.3.2
+me: He has no birth and no old age; he is an unchanging flood of bliss; he is past, future and present, the sweetness of the seven notes, the great meaning of the Veda, King of the immortals. In Semponsey Koyil, in the midst of Naangai of the great Vedic scholars, I saw him, and I live.
+mk: ಹುಟ್ಟೂ ಮುಪ್ಪೂ ಇಲ್ಲದವನು, ಬದಲಾಗದ ಆನಂದದ ಪ್ರವಾಹ, ಭೂತ ಭವಿಷ್ಯ ವರ್ತಮಾನಗಳಾದವನು, ಏಳು ಸ್ವರಗಳ ಸವಿ, ವೇದದ ಮಹಾರ್ಥ, ನಿತ್ಯಸೂರಿಗಳ ರಾಜ; ಶ್ರೇಷ್ಠ ವೇದವಿದರ ನಾಂಗೂರಿನ ನಡುವಿನ ಸೆಂಪೊನ್ಸೆಯ್ ದೇವಾಲಯದಲ್ಲಿ ಅವನನ್ನು ಕಂಡು ನಾನು ಬಾಳಿದೆ.
+
+@ 4.3.3
+me: He is the firm sky, fire, water, moon and sun, the lives on the rich earth, and all else that spreads. In Semponsey Koyil, in the midst of Naangai, whose Brahmins of steadfast word are like lotus-born Brahma, I, his servant, saw the ocean-coloured Lord, and I was saved.
+mk: ದೃಢವಾದ ಆಕಾಶ, ಅಗ್ನಿ, ನೀರು, ಚಂದ್ರ, ಸೂರ್ಯ, ಸಮೃದ್ಧ ಭೂಮಿಯ ಜೀವಿಗಳು, ಹರಡಿರುವ ಎಲ್ಲವೂ ಆಗಿ ನಿಂತವನು; ಕಮಲಜ ಬ್ರಹ್ಮನಂಥ, ಸ್ಥಿರವಾದ ಮಾತಿನ ವೇದವಿದರ ನಾಂಗೂರಿನ ನಡುವಿನ ಸೆಂಪೊನ್ಸೆಯ್ ದೇವಾಲಯದಲ್ಲಿ ಆ ಕಡಲಬಣ್ಣದವನನ್ನು ಈ ದಾಸನು ಕಂಡು ಉದ್ಧಾರವಾದೆ.
+
+@ 4.3.4
+me: As a faultless dwarf he measured the earth at Mahabali's sacrifice; he sleeps on the rolling ocean while the tireless immortals bow at his feet. In Semponsey Koyil, in the midst of Naangai, whose people are like Brahma himself, I saw him standing in a tall jewelled crown, and I was saved.
+mk: ದೋಷವಿಲ್ಲದ ವಾಮನನಾಗಿ ಮಹಾಬಲಿಯ ಯಜ್ಞದಲ್ಲಿ ಭೂಮಿಯನ್ನು ಅಳೆದವನು, ನಿತ್ಯಸೂರಿಗಳು ಪಾದಗಳನ್ನು ವಂದಿಸಲು ಅಲೆಗಡಲಿನಲ್ಲಿ ಮಲಗಿದ ಸ್ವಾಮಿ; ಬ್ರಹ್ಮನಂಥವರ ನಾಂಗೂರಿನ ನಡುವಿನ ಸೆಂಪೊನ್ಸೆಯ್ ದೇವಾಲಯದಲ್ಲಿ ಎತ್ತರದ ರತ್ನಕಿರೀಟ ಧರಿಸಿ ನಿಂತ ಅವನನ್ನು ಕಂಡು ನಾನು ಉದ್ಧಾರವಾದೆ.
+
+@ 4.3.5
+me: To those who come to him saying, "You destroyed the power of the evil-minded demons," Dasaratha's son is gracious, his heart melting like a mother's. In Semponsey Koyil, in the midst of Naangai of the honeyed groves, I, his servant, saw him, the father of the god of love, and I was saved.
+mk: "ದುಷ್ಟಮನದ ರಾಕ್ಷಸರ ಬಲವನ್ನು ಅಳಿಸಿದವನೇ" ಎಂದು ಬಂದು ಶರಣಾದವರಿಗೆ ತಾಯಿಯ ಮನಸ್ಸಿನಿಂದ ಮರುಗಿ ಕೃಪೆ ಕೊಡುವ ದಶರಥಪುತ್ರನು, ಮನ್ಮಥನ ತಂದೆ; ಜೇನುಹೂಗಳ ತೋಪುಗಳು ಸುತ್ತಿದ ನಾಂಗೂರಿನ ನಡುವಿನ ಸೆಂಪೊನ್ಸೆಯ್ ದೇವಾಲಯದಲ್ಲಿ ಅವನನ್ನು ಈ ದಾಸನು ಕಂಡು ಉದ್ಧಾರವಾದೆ.
+
+@ 4.3.6
+me: He happily dammed the rich, great ocean with rocks, and shot his arrow so that Lanka with its strong walls on the hill was thrown into turmoil. In Semponsey Koyil, in the midst of Naangai of the wealthy Vedic scholars, I, his servant, saw him with Lakshmi of the lotus, and my sorrow ended.
+mk: ಸಂಪದ್ಭರಿತ ಮಹಾಸಾಗರಕ್ಕೆ ಬೆಟ್ಟಗಳಿಂದ ಸೇತುವೆ ಕಟ್ಟಿ ಸಂತೋಷಪಟ್ಟು, ಬೆಟ್ಟದ ಮೇಲಿನ ಕೋಟೆಯ ಲಂಕೆ ಕಂಗೆಡುವಂತೆ ಬಾಣ ಬಿಟ್ಟವನನ್ನು, ಸಿರಿವಂತ ವೇದವಿದರ ನಾಂಗೂರಿನ ನಡುವಿನ ಸೆಂಪೊನ್ಸೆಯ್ ದೇವಾಲಯದಲ್ಲಿ ತಾವರೆಯ ಲಕ್ಷ್ಮಿಯೊಡನೆ ಈ ದಾಸನು ಕಂಡು ದುಃಖವನ್ನು ನೀಗಿಸಿಕೊಂಡೆ.
+
+@ 4.3.7
+me: The raging elephant, the bow and the wrestlers he broke and crushed; he destroyed Kamsa, the young Lord with the colour of a dark cloud. In Semponsey Koyil, in the midst of Naangai of the true-spoken Vedic scholars, I saw him standing like a hill of kohl, and my sorrow ended.
+mk: ಉಗ್ರ ಆನೆ, ಬಿಲ್ಲು, ಮಲ್ಲರನ್ನು ಕೋಪದಿಂದ ಮುರಿದು ಅಡಗಿಸಿ, ಕಂಸನನ್ನು ಸಂಹರಿಸಿದ ಯುವ ಸ್ವಾಮಿ, ಕಾರ್ಮೋಡದ ಬಣ್ಣದವನು; ಸತ್ಯವಚನದ ವೇದವಿದರ ನಾಂಗೂರಿನ ನಡುವಿನ ಸೆಂಪೊನ್ಸೆಯ್ ದೇವಾಲಯದಲ್ಲಿ ಕಾಡಿಗೆಯ ಬೆಟ್ಟ ನಿಂತಂತೆ ಇರುವ ಅವನನ್ನು ಕಂಡು ದುಃಖವನ್ನು ನೀಗಿಸಿಕೊಂಡೆ.
+
+@ 4.3.8
+me: He sent the discus that cut off hostile Bana's thousand arms; he is the good lamp of the Vedas on Venkata hill with its shining peaks. In Semponsey Koyil at Naangai, whose people are the ornament of the south, he stands happily, gladdening the assembly. I bowed to him, and I live.
+mk: ಹಗೆಯ ಬಾಣಾಸುರನ ಸಾವಿರ ತೋಳುಗಳು ಕತ್ತರಿಸುವಂತೆ ಚಕ್ರವನ್ನು ಬಿಟ್ಟವನು, ಹೊಳೆಯುವ ಶಿಖರಗಳ ವೇಂಕಟಗಿರಿಯ ಮೇಲಿನ ವೇದದೀಪ; ದಕ್ಷಿಣ ದಿಕ್ಕಿನ ತಿಲಕದಂಥವರ ನಾಂಗೂರಿನ ಸೆಂಪೊನ್ಸೆಯ್ ದೇವಾಲಯದಲ್ಲಿ ಸಭೆ ಬೆಳಗುವಂತೆ ಸಂತೋಷದಿಂದ ನಿಂತ ಅವನನ್ನು ವಂದಿಸಿ ನಾನು ಬಾಳಿದೆ.
+
+@ 4.3.9
+me: "Berry-dark one! Kannan! My rain cloud!" So think his servants, and in their melting hearts he wells up as honey. In Semponsey Koyil, in the midst of Naangai of the clear-minded Vedic scholars, he stands in abundant, boundless bliss. I bowed to him, and I live.
+mk: "ಕಳಲೆಹಣ್ಣಿನ ಬಣ್ಣದವನೇ! ಕಣ್ಣನೇ! ನನ್ನ ಕಾರ್ಮುಗಿಲೇ!" ಎಂದು ನೆನೆದು ಮನ ಕರಗಿದ ಭಕ್ತರ ಹೃದಯದಲ್ಲಿ ಊರುವ ಜೇನು ಅವನು; ತಿಳಿಮನದ ವೇದವಿದರ ನಾಂಗೂರಿನ ನಡುವಿನ ಸೆಂಪೊನ್ಸೆಯ್ ದೇವಾಲಯದಲ್ಲಿ ಸಮೃದ್ಧ ಮಹಾನಂದದಿಂದ ನಿಂತ ಅವನನ್ನು ವಂದಿಸಿ ನಾನು ಬಾಳಿದೆ.
+
+@ 4.3.10
+me: Kaliyan, sword-bearer of Mangai, tells how he saw the King of the immortals in Semponsey Koyil, in the midst of Naangai of the bee-filled groves. Those who learn these ten flawless songs without fail will rule the earth under a great white umbrella, and then happily become immortals.
+mk: ದುಂಬಿಗಳು ತುಂಬಿದ ತೋಪುಗಳ ನಾಂಗೂರಿನ ನಡುವಿನ ಸೆಂಪೊನ್ಸೆಯ್ ದೇವಾಲಯದಲ್ಲಿ ನಿತ್ಯಸೂರಿಗಳ ರಾಜನನ್ನು ಕಂಡ ಬಗೆಯನ್ನು ತಿರುಮಂಗೈಯ ಖಡ್ಗಧಾರಿ ಕಲಿಯನ್ ಹಾಡಿದ ಈ ಹತ್ತು ದೋಷವಿಲ್ಲದ ಪಾಶುರಗಳನ್ನು ತಪ್ಪದೆ ಕಲಿತು ಬಲ್ಲವರು, ದೊಡ್ಡ ಬಿಳಿ ಕೊಡೆಯ ಕೆಳಗೆ ಲೋಕವನ್ನು ಆಳಿ, ನಂತರ ಸಂತೋಷದಿಂದ ನಿತ್ಯಸೂರಿಗಳಾಗುತ್ತಾರೆ.
+
+# ---- 4.4 Maatrarasar: Thirunaangoor Thiruththetriyambalam ----
+
+@ 4.4.1
+me: When he appeared, the hostile kings lost their jewelled crowns, might and fame, their wives their earrings, and his father the shackles on his feet; and he saved the elephant. He is Kannan, my red-eyed Lord in Thiruththetriyambalam at Naangoor, where areca blossoms spill white pearls into the crabs' muddy holes among the lotuses.
+mk: ಶತ್ರು ರಾಜರ ಕಿರೀಟ, ಬಲ, ತೇಜಸ್ಸು, ಅವರ ಪತ್ನಿಯರ ಓಲೆಗಳು, ತಂದೆಯ ಕಾಲಿನ ಸಂಕೋಲೆ ಎಲ್ಲವೂ ಕಳಚುವಂತೆ ಅವತರಿಸಿ ಆನೆಯನ್ನು ರಕ್ಷಿಸಿದ ಕಣ್ಣನು ಅವನೇ: ತಾವರೆಗಳ ನಡುವೆ ಏಡಿಗಳ ಕೆಸರು ಬಿಲಗಳಲ್ಲಿ ಅಡಕೆಯ ಹೊಂಬಾಳೆಗಳು ಬಿಳಿ ಮುತ್ತುಗಳನ್ನು ಚೆಲ್ಲುವ ನಾಂಗೂರಿನ ತಿರುತ್ತೆಟ್ರಿಯಂಬಲದ ನನ್ನ ಕೆಂಗಣ್ಣಿನ ತಿರುಮಾಲನು.
+
+@ 4.4.2
+me: The wicked demoness took the form of the gold-bangled mother and gave her breast like one who had borne him; the child gladly drank that poison nobody would want. He is my red-eyed Lord in Thiruththetriyambalam at Naangoor, where blue lilies fill the paddy fields, and the hum of bees mingles with women's anklets.
+mk: ಚಿನ್ನದ ಬಳೆಯ ಯಶೋದೆಯ ರೂಪ ತಾಳಿದ ದುಷ್ಟ ಪೂತನಿಯು ಹೆತ್ತ ತಾಯಿಯಂತೆ ಹಾಲೂಡಿಸಲು, ಯಾರೂ ಬಯಸದ ಆ ವಿಷವನ್ನು ಕುಡಿದು ಸಂತೋಷಪಟ್ಟ ಮಗು ಅವನೇ: ಭತ್ತದ ಹೊಲದಲ್ಲಿ ನೀಲಿ ಹೂಗಳು ತುಂಬಿ, ದುಂಬಿಗಳ ಝೇಂಕಾರವೂ ಹೆಂಗಸರ ಗೆಜ್ಜೆಯ ಸದ್ದೂ ಬೆರೆಯುವ ನಾಂಗೂರಿನ ತಿರುತ್ತೆಟ್ರಿಯಂಬಲದ ನನ್ನ ಕೆಂಗಣ್ಣಿನ ತಿರುಮಾಲನು.
+
+@ 4.4.3
+me: He slipped into the little huts with their closed doors, ate his fill of fresh butter, and went round the village tugging at the skirts of the spear-eyed girls and making mischief. He is my red-eyed Lord in Thiruththetriyambalam at Naangoor, where the Kaveri rolls down coconuts and mangoes, cuts through the sandbanks and carries flowers.
+mk: ಮುಚ್ಚಿದ ಪುಟ್ಟ ಗುಡಿಸಲುಗಳಿಗೆ ನುಸುಳಿ ಹಸಿ ಬೆಣ್ಣೆಯನ್ನು ಹೊಟ್ಟೆ ತುಂಬ ತಿಂದು, ಈಟಿಯಂಥ ಕಣ್ಣಿನ ಗೋಪಿಯರ ಸೆರಗನ್ನು ಹಿಡಿದೆಳೆದು ತುಂಟಾಟ ಮಾಡುತ್ತಾ ಊರೆಲ್ಲ ಅಲೆದ ಸ್ವಾಮಿ ಅವನೇ: ತೆಂಗಿನಕಾಯಿ ಮಾವಿನಹಣ್ಣುಗಳನ್ನು ಉರುಳಿಸಿ ಬರುವ ಕಾವೇರಿಯು ದಿಬ್ಬಗಳನ್ನು ಕೊರೆದು ಹೂಗಳನ್ನು ಹೊತ್ತು ಹರಿಯುವ ನಾಂಗೂರಿನ ತಿರುತ್ತೆಟ್ರಿಯಂಬಲದ ನನ್ನ ಕೆಂಗಣ್ಣಿನ ತಿರುಮಾಲನು.
+
+@ 4.4.4
+me: For young Nappinnai he subdued the strong black bulls with curved horns and fierce rage, and married her. He is my Kannan, dark as a rain cloud, my red-eyed Lord in Thiruththetriyambalam at Naangoor, where the breeze from the flowering groves follows the lovely moon and the jewelled mansions shine.
+mk: ನಪ್ಪಿನ್ನೈಗಾಗಿ ಬಾಗಿದ ಕೊಂಬು, ಉಗ್ರ ಕೋಪದ ಬಲವಾದ ಕಪ್ಪು ಎತ್ತುಗಳನ್ನು ಅಡಗಿಸಿ ಅವಳನ್ನು ಮದುವೆಯಾದ, ಕಾರ್ಮೋಡದ ಬಣ್ಣದ ನನ್ನ ಕಣ್ಣನು ಅವನೇ: ಹೂದೋಟಗಳನ್ನು ಅಪ್ಪಿ ಬರುವ ಗಾಳಿಯು ಸುಂದರ ಚಂದ್ರನನ್ನು ತಡೆಯಲು ರತ್ನದ ಮಾಳಿಗೆಗಳು ಬೆಳಗುವ ನಾಂಗೂರಿನ ತಿರುತ್ತೆಟ್ರಿಯಂಬಲದ ನನ್ನ ಕೆಂಗಣ್ಣಿನ ತಿರುಮಾಲನು.
+
+@ 4.4.5
+me: Lakshmi of the lotus, her teeth like bright pearls, and the dark-eyed cowherd girl Nappinnai press their jewelled necklaces against him, the ever-young one with the mountain-like shoulders. He is my red-eyed Lord in Thiruththetriyambalam at Naangoor, where, in streets of hill-like mansions, the sweet-spoken women's bow-like brows hold men's hearts captive.
+mk: ಮುತ್ತಿನಂಥ ಬಿಳಿನಗೆಯ ತಾವರೆಯ ಲಕ್ಷ್ಮಿಯೂ ಕಪ್ಪು ಕಣ್ಣಿನ ನಪ್ಪಿನ್ನೈಯೂ ತಮ್ಮ ರತ್ನಹಾರಗಳು ಉಜ್ಜುವಂತೆ ಅಪ್ಪಿದ, ಎಂದೂ ಮುಪ್ಪಾಗದ ಬೆಟ್ಟದಂಥ ತೋಳಿನ ಸ್ವಾಮಿ ಅವನೇ: ಬೆಟ್ಟದಂಥ ಮಾಳಿಗೆಗಳ ಬೀದಿಗಳಲ್ಲಿ ಸವಿಮಾತಿನ ಹೆಂಗಸರ ಬಿಲ್ಲಿನಂಥ ಹುಬ್ಬುಗಳು ಗಂಡಸರ ಮನಸ್ಸನ್ನು ಸೆರೆಹಿಡಿಯುವ ನಾಂಗೂರಿನ ತಿರುತ್ತೆಟ್ರಿಯಂಬಲದ ನನ್ನ ಕೆಂಗಣ್ಣಿನ ತಿರುಮಾಲನು.
+
+@ 4.4.6
+me: Ravana rose up thinking, "So this is the lord of the earth, and I am king of the demons!" And the matchless one cut off his twenty hill-like arms. He is my red-eyed Lord in Thiruththetriyambalam at Naangoor, where doe-eyed, red-lipped girls hold emerald parrots on their hands and teach them honey-sweet baby talk.
+mk: "ಇವನೋ ಭೂಪತಿ!" ಎಂದು ಹಗೆತನದಿಂದ, ತಾನು ರಾಕ್ಷಸರ ರಾಜನೆಂದು ಎದ್ದುಬಂದ ರಾವಣನ ಬೆಟ್ಟದಂಥ ಇಪ್ಪತ್ತು ತೋಳುಗಳನ್ನು ಒಟ್ಟಿಗೆ ಕತ್ತರಿಸಿದ ಅದ್ವಿತೀಯನು ಅವನೇ: ಜಿಂಕೆಯ ಮೃದುನೋಟದ, ಕೆಂದುಟಿಯ ಹುಡುಗಿಯರು ಪಚ್ಚೆಯಂಥ ಗಿಳಿಯನ್ನು ಕೈಯಲ್ಲಿಟ್ಟು ಜೇನಿನಂಥ ತೊದಲು ಮಾತನ್ನು ಕಲಿಸುವ ನಾಂಗೂರಿನ ತಿರುತ್ತೆಟ್ರಿಯಂಬಲದ ನನ್ನ ಕೆಂಗಣ್ಣಿನ ತಿರುಮಾಲನು.
+
+@ 4.4.7
+me: As a little dwarf, with bright sacred thread and deerskin hanging, he entered unbending Mahabali's holy Vedic sacrifice and begged for land. He is my red-eyed Lord in Thiruththetriyambalam at Naangoor, where the flood, reddened by kumkum washed from women with flowers in their hair, creeps over the white sand.
+mk: ಹೊಳೆಯುವ ಯಜ್ಞೋಪವೀತವೂ ಕೃಷ್ಣಾಜಿನವೂ ತೂಗಲು, ಪುಟ್ಟ ವಾಮನನಾಗಿ, ಹೊಂದಿಕೆಯಿಲ್ಲದ ಮಹಾಬಲಿಯ ಮಂಗಳಕರ ವೇದಯಜ್ಞವನ್ನು ಹೊಕ್ಕು ಭೂಮಿಯನ್ನು ಬೇಡಿದ ಕುಮಾರನು ಅವನೇ: ಹೂಮುಡಿಯ ಹೆಂಗಸರ ಕುಂಕುಮದ ಲೇಪ ಬೆರೆತು ಕೆಂಪಾದ ನೀರು ಬಿಳಿ ಮರಳಿನ ಮೇಲೆ ಹರಿದಾಡುವ ನಾಂಗೂರಿನ ತಿರುತ್ತೆಟ್ರಿಯಂಬಲದ ನನ್ನ ಕೆಂಗಣ್ಣಿನ ತಿರುಮಾಲನು.
+
+@ 4.4.8
+me: As the boar, with vast Meru rattling in his hoof like a pebble in an anklet and Lakshmi trembling on his breast, he dug out the Earth goddess, embraced her and set her between his tusks. He is my red-eyed Lord in Thiruththetriyambalam at Naangoor, where four Vedas, six Vedangas, seven notes and sacred learning resound on all sides.
+mk: ಗೆಜ್ಜೆಯೊಳಗಿನ ಸಣ್ಣ ಹರಳಿನಂತೆ ಮೇರುಪರ್ವತವು ಗೊರಸಿನಲ್ಲಿ ಗಣಗಣಿಸಲು, ಎದೆಯ ಲಕ್ಷ್ಮಿ ನಡುಗಲು, ವರಾಹನಾಗಿ ಭೂದೇವಿಯನ್ನು ಎತ್ತಿ ಅಪ್ಪಿ ಕೋರೆಗಳ ನಡುವೆ ಇಟ್ಟುಕೊಂಡ ನಮ್ಮ ಒಡೆಯನು ಅವನೇ: ನಾಲ್ಕು ವೇದ, ಆರು ಅಂಗ, ಏಳು ಸ್ವರ, ಶಾಸ್ತ್ರಗಳು ಎಂಟು ದಿಕ್ಕಿಗೂ ಮೊಳಗುವ ಮಹಾಸಿರಿಯ ನಾಂಗೂರಿನ ತಿರುತ್ತೆಟ್ರಿಯಂಬಲದ ನನ್ನ ಕೆಂಗಣ್ಣಿನ ತಿರುಮಾಲನು.
+
+@ 4.4.9
+me: When the flood of the deluge rose to cover the seven worlds, the mountains, all directions and the sky itself, he held it all in his belly. He is my red-eyed Lord in Thiruththetriyambalam at Naangoor, whose scholars bear the four Vedas on their tongues, age after age, amid towering jewelled mansions.
+mk: ಏಳು ಲೋಕಗಳನ್ನೂ ಬೆಟ್ಟಗಳನ್ನೂ ಎಂಟು ದಿಕ್ಕುಗಳನ್ನೂ ಮುಚ್ಚಿ ಬ್ರಹ್ಮಾಂಡದವರೆಗೆ ಉಕ್ಕಿದ ಪ್ರಳಯಜಲವನ್ನು ಹಿಂದೆ ತನ್ನ ಹೊಟ್ಟೆಯಲ್ಲಿ ಅಡಗಿಸಿದ ನಮ್ಮ ಸ್ವಾಮಿ ಅವನೇ: ಯುಗಯುಗಗಳಿಂದ ಬೆಳೆದ ಸಿರಿಯ, ನಾಲ್ಕು ವೇದಗಳನ್ನು ನಾಲಗೆಯಲ್ಲಿ ಧರಿಸಿದವರ, ಎತ್ತರದ ರತ್ನಮಾಳಿಗೆಗಳ ನಾಂಗೂರಿನ ತಿರುತ್ತೆಟ್ರಿಯಂಬಲದ ನನ್ನ ಕೆಂಗಣ್ಣಿನ ತಿರುಮಾಲನು.
+
+@ 4.4.10
+me: On my red-eyed Lord in Thiruththetriyambalam at Naangoor of the fine jewelled mansions, world-famed Kaliyan of the sharp spear, lord of Aali and Kuraiyalur, king of Mangai, sang this garland of ten. Those who master it will be kings in this rich world, and shine as immortals in the high heaven.
+mk: ಸುಂದರ ರತ್ನಮಾಳಿಗೆಗಳ ನಾಂಗೂರಿನ ತಿರುತ್ತೆಟ್ರಿಯಂಬಲದ ನನ್ನ ಕೆಂಗಣ್ಣಿನ ತಿರುಮಾಲನ ಬಗ್ಗೆ, ಹರಿತ ಈಟಿಯ ನಿಪುಣ, ಆಲಿ ಮತ್ತು ಕುರೈಯಲೂರಿನ ಒಡೆಯ, ತಿರುಮಂಗೈ ರಾಜ, ಲೋಕಪ್ರಸಿದ್ಧ ಕಲಿಯನ್ ಹಾಡಿದ ಈ ಹತ್ತು ಪಾಶುರಗಳ ಮಾಲೆಯನ್ನು ಬಲ್ಲವರು ಲೋಕದಲ್ಲಿ ರಾಜರಾಗಿ, ನಂತರ ಪರಮಪದದಲ್ಲಿ ನಿತ್ಯಸೂರಿಗಳಾಗಿ ಬೆಳಗುತ್ತಾರೆ.
+
+# ---- 4.5 Thoombudai: Thirunaangoor Thirumanikkoodam ----
+
+@ 4.5.1
+me: He ended the sorrow of the elephant with the palm-like trunk, and held up the bamboo-grown hill to stop the fierce rain. He is my Father, the Lord of Thirumanikkoodam at Naangoor, where the Kaveri's lovely water runs in everywhere, bringing gold, and the honeyed groves are fragrant.
+mk: ತಾಳೆಮರದಂಥ ಸೊಂಡಿಲಿನ ಆನೆಯ ದುಃಖವನ್ನು ನೀಗಿಸಿ, ಬಿದಿರು ಬೆಳೆದ ಬೆಟ್ಟವನ್ನು ಎತ್ತಿ ಘೋರ ಮಳೆಯಿಂದ ಕಾಪಾಡಿದ ನನ್ನ ತಂದೆಯು, ಸುಂದರ ನೀರಿನ ಕಾವೇರಿಯು ಎಲ್ಲೆಡೆ ಹರಿದು ಚಿನ್ನವನ್ನು ತರುವ, ಜೇನು ತುಂಬಿದ ತೋಪುಗಳು ಕಂಪು ಬೀರುವ ನಾಂಗೂರಿನ ತಿರುಮಣಿಕ್ಕೂಡದಲ್ಲಿ ಇದ್ದಾನೆ.
+
+@ 4.5.2
+me: He sucked at the breast of the loud, sword-toothed demoness, and shot swift arrows that brought disaster upon Lanka. He is my Father, the Lord of Thirumanikkoodam at Naangoor, where the sacred river flows fragrant with the kumkum washed from red-lipped women.
+mk: ಕತ್ತಿಯಂಥ ಹಲ್ಲಿನ ಅಬ್ಬರದ ಪೂತನಿಯ ಸ್ತನವನ್ನು ಹೀರಿ, ಲಂಕೆಗೆ ಕಷ್ಟ ಒದಗುವಂತೆ ಉಗ್ರ ಬಾಣಗಳನ್ನು ಬಿಟ್ಟ ನನ್ನ ತಂದೆಯು, ತೊಂಡೆಹಣ್ಣಿನಂಥ ತುಟಿಯ ಹೆಂಗಸರ ಕುಂಕುಮವನ್ನು ತೊಳೆದು ದಿವ್ಯ ನದಿ ಪರಿಮಳದಿಂದ ಹರಿಯುವ ನಾಂಗೂರಿನ ತಿರುಮಣಿಕ್ಕೂಡದಲ್ಲಿ ಇದ್ದಾನೆ.
+
+@ 4.5.3
+me: He put an end to the horse Kesi's deeds, walked through and broke the marudha trees, humbled the strong-legged bulls and embraced Nappinnai's lovely shoulders. He is my Father, the Lord of Thirumanikkoodam at Naangoor, where Vedic scholars lovingly uphold dharma and tend the fires with generous hands.
+mk: ಕುದುರೆ ಕೇಶಿಯ ಆಟವನ್ನು ಅಡಗಿಸಿ, ಮತ್ತಿ ಮರಗಳು ಮುರಿಯುವಂತೆ ನಡೆದು, ಬಲವಾದ ಕಾಲಿನ ಎತ್ತುಗಳನ್ನು ಸೋಲಿಸಿ ನಪ್ಪಿನ್ನೈಯ ಸುಂದರ ತೋಳುಗಳನ್ನು ಅಪ್ಪಿದ ನನ್ನ ತಂದೆಯು, ವೇದಪಾರಂಗತರು ಪ್ರೀತಿಯಿಂದ ಧರ್ಮವನ್ನು ನಡೆಸಿ, ಉದಾರ ಕೈಗಳಿಂದ ಅಗ್ನಿಕಾರ್ಯ ಮಾಡುವ ನಾಂಗೂರಿನ ತಿರುಮಣಿಕ್ಕೂಡದಲ್ಲಿ ಇದ್ದಾನೆ.
+
+@ 4.5.4
+me: He wrenched out the great tusk of the raging elephant, broke the flowering kurundu tree, tore open the bird-demon's beak and subdued the bulls. He is my Father, the Lord of Thirumanikkoodam at Naangoor, where a monkey, having eaten mangoes, comes to eat sweet plantains and the bees scatter.
+mk: ತಡೆಯಲಾಗದ ಕೋಪದ ಆನೆಯ ದೊಡ್ಡ ದಂತವನ್ನು ಕಿತ್ತು, ಹೂಗುರುಂದ ಮರವನ್ನು ಮುರಿದು, ಪಕ್ಷಿ ರಾಕ್ಷಸನ ಬಾಯನ್ನು ಸೀಳಿ, ಎತ್ತುಗಳನ್ನು ಅಡಗಿಸಿದ ನನ್ನ ತಂದೆಯು, ಮಾವಿನಹಣ್ಣು ತಿಂದ ಹೆಣ್ಣು ಕೋತಿಯು ಬಂದು ದುಂಬಿಗಳು ಚದುರುವಂತೆ ಸಿಹಿ ಬಾಳೆಹಣ್ಣನ್ನು ತಿನ್ನುವ ನಾಂಗೂರಿನ ತಿರುಮಣಿಕ್ಕೂಡದಲ್ಲಿ ಇದ್ದಾನೆ.
+
+@ 4.5.5
+me: When the black-hearted mistress of Lanka came at him with her cavern of a mouth wide open, he cut off her ears and nose with his sword. He is my Father, the Lord of Thirumanikkoodam at Naangoor, where he lives with the gentle Earth goddess and with Lakshmi, who never leaves him.
+mk: ಲಂಕೆಯ ಒಡತಿಯಾದ ದುಷ್ಟೆ ಶೂರ್ಪಣಖೆಯು ಗುಹೆಯಂಥ ಬಾಯನ್ನು ತೆರೆದು ತನ್ನ ಮೇಲೆ ಬರಲು, ಅವಳ ಕಿವಿ ಮೂಗುಗಳನ್ನು ಖಡ್ಗದಿಂದ ಕತ್ತರಿಸಿದ ನನ್ನ ತಂದೆಯು, ಮುಗ್ಧೆ ಭೂದೇವಿಯೊಡನೆಯೂ ಎಂದೂ ಅಗಲದ ಲಕ್ಷ್ಮಿಯೊಡನೆಯೂ ನಾಂಗೂರಿನ ತಿರುಮಣಿಕ್ಕೂಡದಲ್ಲಿ ಇದ್ದಾನೆ.
+
+@ 4.5.6
+me: Fish, dwarf, swan, boar, lion and horse; the universe, the sun and moon, and all other powers: he is these. He is my Father, the Lord of Thirumanikkoodam at Naangoor, home of the mighty men who put the strong southern king and the northern king to flight.
+mk: ಮೀನು, ವಾಮನ, ಹಂಸ, ವರಾಹ, ಸಿಂಹ, ಕುದುರೆಯಾಗಿ, ಬ್ರಹ್ಮಾಂಡವೂ ಸೂರ್ಯಚಂದ್ರರೂ ಉಳಿದ ಎಲ್ಲ ಶಕ್ತಿಗಳೂ ಆದ ನನ್ನ ತಂದೆಯು, ಬಲಿಷ್ಠ ದಕ್ಷಿಣದ ರಾಜನನ್ನೂ ಉತ್ತರದ ರಾಜನನ್ನೂ ಓಡಿಸಿದ ವೀರರ ನಾಂಗೂರಿನ ತಿರುಮಣಿಕ್ಕೂಡದಲ್ಲಿ ಇದ್ದಾನೆ.
+
+@ 4.5.7
+me: The mountains, sky, earth, cool water, the moon, the hot sun and all else that stands: he is these. He is my Father, the Lord of Thirumanikkoodam at Naangoor, where the southern breeze gathers the scent of streets, fields, gardens and mansions and wanders everywhere.
+mk: ಬೆಟ್ಟ, ಆಕಾಶ, ಭೂಮಿ, ತಂಪಾದ ನೀರು, ಚಂದ್ರ, ಬಿಸಿಲಿನ ಸೂರ್ಯ, ಉಳಿದ ಎಲ್ಲವೂ ಆದ ನನ್ನ ತಂದೆಯು, ಬೀದಿ, ಹೊಲ, ತೋಟ, ಮಾಳಿಗೆಗಳ ಕಂಪನ್ನು ಹೊತ್ತು ದಕ್ಷಿಣದ ತಂಗಾಳಿಯು ಎಲ್ಲೆಡೆ ಸುಳಿಯುವ ನಾಂಗೂರಿನ ತಿರುಮಣಿಕ್ಕೂಡದಲ್ಲಿ ಇದ್ದಾನೆ.
+
+@ 4.5.8
+me: Doubt and certainty, falsehood and truth, the swelling clouds that guard this earth, and everything else: he is these. He is my Father, the Lord of Thirumanikkoodam at Naangoor, where big fish that have drunk the lotus's honey leap, and the little red carp jump away.
+mk: ಸಂಶಯ, ನಿಶ್ಚಯ, ಸುಳ್ಳು, ಸತ್ಯ, ಈ ಭೂಮಿಯನ್ನು ಕಾಯುವ ಉಕ್ಕುವ ಮೋಡ, ಉಳಿದ ಎಲ್ಲ ವಸ್ತುಗಳೂ ಆದ ನನ್ನ ತಂದೆಯು, ತಾವರೆ ಸುರಿಸಿದ ಜೇನನ್ನು ಕುಡಿದ ವಾಳೆ ಮೀನು ನೆಗೆಯಲು ಕೆಂಪು ಕಯಲ್ ಮೀನುಗಳು ಕುಪ್ಪಳಿಸುವ ನಾಂಗೂರಿನ ತಿರುಮಣಿಕ್ಕೂಡದಲ್ಲಿ ಇದ್ದಾನೆ.
+
+@ 4.5.9
+me: Sin and virtue, liberation, joy and sorrow, anger and grace, and all other qualities: he is these. He is my Father, the Lord of Thirumanikkoodam at Naangoor, where sages and gods come and bow, saying, "Of the Three, this one is our Lord."
+mk: ಪಾಪ, ಪುಣ್ಯ, ಮೋಕ್ಷ, ಸುಖ, ದುಃಖ, ಕೋಪ, ಕೃಪೆ, ಉಳಿದ ಎಲ್ಲ ಗುಣಗಳೂ ಆದ ನನ್ನ ತಂದೆಯು, "ತ್ರಿಮೂರ್ತಿಗಳಲ್ಲಿ ಇವನೇ ನಮ್ಮ ಸ್ವಾಮಿ" ಎಂದು ಮುನಿಗಳೊಡನೆ ದೇವತೆಗಳು ಬಂದು ವಂದಿಸುವ ನಾಂಗೂರಿನ ತಿರುಮಣಿಕ್ಕೂಡದಲ್ಲಿ ಇದ್ದಾನೆ.
+
+@ 4.5.10
+me: On the Lord of Thirumanikkoodam at Naangoor, whose mansions touch the moon, Kaliyan, garlanded chief of Mangai, sang these songs. Those who master them will rule the sea-girt earth, then the golden heaven, and at last pass through the sun's orb and shine in the highest place.
+mk: ಚಂದ್ರನನ್ನು ಮುಟ್ಟುವ ಮಾಳಿಗೆಗಳ ನಾಂಗೂರಿನ ತಿರುಮಣಿಕ್ಕೂಡದವನ ಬಗ್ಗೆ, ಸುಂದರ ಮಾಲೆ ಧರಿಸಿದ ತಿರುಮಂಗೈ ಒಡೆಯ ಕಲಿಯನ್ ಹಾಡಿದ ಪಾಶುರಗಳನ್ನು ಬಲ್ಲವರು, ಸಾಗರ ಸುತ್ತಿದ ಲೋಕವನ್ನು ಆಳಿ, ಸ್ವರ್ಗವನ್ನು ಆಳಿ, ನಂತರ ಸೂರ್ಯಮಂಡಲದ ಮೂಲಕ ಹೋಗಿ ಪರಮಪದದಲ್ಲಿ ಬೆಳಗುತ್ತಾರೆ.
+
+# ---- 4.6 Thaavalandhu: Thirunaangoor Thirukkaavalampaadi ----
+
+@ 4.6.1
+me: The elephant had roamed the whole wide world. It entered a great lotus pool, was caught, and praised you with all its tongue's power; you ended its fear. Kannan, you live in Kaavalampaadi at Naangai, where Brahmins of growing wealth dwell. You are my refuge.
+mk: ಲೋಕವನ್ನೆಲ್ಲ ಸುತ್ತಿ ದೊಡ್ಡ ಹೂಕೊಳವನ್ನು ಹೊಕ್ಕ ಆನೆಯು ನಾಲಗೆಯಾರೆ ನಿನ್ನ ನಾಮವನ್ನು ಹಾಡಿ ಸ್ತುತಿಸಲು ಅದರ ನಡುಕವನ್ನು ನೀಗಿಸಿದವನೇ! ಮಹಾಸಿರಿ ಹೆಚ್ಚಿ ನೆಲೆಸಿದ ವೇದವಿದರು ಬಾಳುವ ನಾಂಗೂರಿನ ಕಾವಳಂಪಾಡಿಯಲ್ಲಿರುವ ಕಣ್ಣನೇ, ನೀನೇ ಆಶ್ರಯ.
+
+@ 4.6.2
+me: As a boar you dug out the earth. At the gods' prayer you went to Mahabali's sacrifice to end his power, and begged for what you lacked. Kannan of cool Kaavalampaadi at Naangai, home of men who swiftly destroy their foes, you are my refuge.
+mk: ವರಾಹನಾಗಿ ಭೂಮಿಯನ್ನು ಎತ್ತಿದವನೇ, ದೇವತೆಗಳು ಬೇಡಲು ಮಹಾಬಲಿಯ ಬಲವನ್ನು ಅಡಗಿಸಲು ಯಜ್ಞಕ್ಕೆ ಹೋಗಿ ಭೂಮಿಯನ್ನು ಬೇಡಿದವನೇ! ಶತ್ರುಗಳನ್ನು ಥಟ್ಟನೆ ನಾಶಮಾಡುವ ವೀರರ ನಾಂಗೂರಿನ ತಂಪಾದ ಕಾವಳಂಪಾಡಿಯ ಕಣ್ಣನೇ, ನೀನೇ ಆಶ್ರಯ.
+
+@ 4.6.3
+me: You sent a single arrow through the chest of raging Vali, and to his brother, who was in your heart, you gave the bright crown and the kingdom. Lord of cool Kaavalampaadi at Naangai, where ripe jackfruit and mangoes fall and run with juice, you are my refuge.
+mk: ಕೋಪದಿಂದ ಎದ್ದ ವಾಲಿಯ ಎದೆಯಲ್ಲಿ ಒಂದೇ ಬಾಣವನ್ನು ತೂರಿಸಿ, ನಿನ್ನ ಮನಸ್ಸಿಗೆ ಮೆಚ್ಚಿದ ತಮ್ಮ ಸುಗ್ರೀವನಿಗೆ ಹೊಳೆಯುವ ಕಿರೀಟವನ್ನೂ ರಾಜ್ಯವನ್ನೂ ಕೊಟ್ಟವನೇ! ದಪ್ಪ ಹಲಸು ಮಾವುಗಳ ಹಣ್ಣುಗಳು ಬಿದ್ದು ರಸ ಹರಿಯುವ ನಾಂಗೂರಿನ ತಂಪಾದ ಕಾವಳಂಪಾಡಿಯವನೇ, ನೀನೇ ಆಶ್ರಯ.
+
+@ 4.6.4
+me: You cut off the ten heads of the demon in battle and felled him, and to his younger brother you graciously gave the kingdom. Lord with the ringing anklets in cool Kaavalampaadi at Naangai, where fish leap in the pools and bees drink honey, you are my refuge.
+mk: ಯುದ್ಧರಂಗದಲ್ಲಿ ರಾಕ್ಷಸನು ಸಾಯುವಂತೆ ಹತ್ತು ತಲೆಗಳನ್ನು ಕತ್ತರಿಸಿ ಬೀಳಿಸಿ, ಅವನ ತಮ್ಮನಿಗೆ ರಾಜ್ಯವನ್ನು ಕೃಪೆಯಿಂದ ಕೊಟ್ಟವನೇ! ಕೊಳಗಳಲ್ಲಿ ಮೀನುಗಳು ನೆಗೆಯುವ, ದುಂಬಿಗಳು ಜೇನು ಕುಡಿಯುವ ನಾಂಗೂರಿನ ಕಾವಳಂಪಾಡಿಯ, ಮೊಳಗುವ ಕಾಲ್ಗಡಗದವನೇ, ನೀನೇ ಆಶ್ರಯ.
+
+@ 4.6.5
+me: You leapt onto the hooded serpent's head and danced many dances, and you set gentle Lakshmi on your chest. God of cool Kaavalampaadi at famed Naangai, whose mansions are like great hills, you are my refuge.
+mk: ಹೆಡೆಯೆತ್ತಿದ ಸರ್ಪದ ತಲೆಯ ಮೇಲೆ ಹಾರಿ ಬಗೆಬಗೆಯ ನೃತ್ಯಗಳನ್ನು ಮಾಡಿದವನೇ, ಮುಗ್ಧೆ ಲಕ್ಷ್ಮಿಯನ್ನು ಎದೆಯಲ್ಲಿ ಇರಿಸಿಕೊಂಡವನೇ! ದೊಡ್ಡ ಬೆಟ್ಟಗಳಂಥ ಮಾಳಿಗೆಗಳ ಪ್ರಸಿದ್ಧ ನಾಂಗೂರಿನ ತಂಪಾದ ಕಾವಳಂಪಾಡಿಯ ದೇವನೇ, ನೀನೇ ಆಶ್ರಯ.
+
+@ 4.6.6
+me: You slew the wrestlers, fought and killed Kamsa, and ended the Bharata war in which many kings fell. Lord of cool Kaavalampaadi with its stone walls, at Naangai, fragrant in the shade of its sheltering groves, you are my refuge.
+mk: ಮಲ್ಲರನ್ನು ಕೊಂದು, ಕಂಸನೊಡನೆ ಹೋರಾಡಿ ವಧಿಸಿ, ಹಲವು ರಾಜರು ಅಳಿಯುವಂತೆ ಭಾರತ ಯುದ್ಧವನ್ನು ಮುಗಿಸಿದವನೇ! ಕಾಪಾಡುವ ತೋಪುಗಳ ನೆರಳಿನಲ್ಲಿ ಪರಿಮಳ ತುಂಬಿದ ನಾಂಗೂರಿನ, ಕಲ್ಲಿನ ಕೋಟೆಯ ತಂಪಾದ ಕಾವಳಂಪಾಡಿಯವನೇ, ನೀನೇ ಆಶ್ರಯ.
+
+@ 4.6.7
+me: To win the kingdom for the eldest Pandava you once graciously went as a messenger. You broke the great elephant's tusk and its mahout fell. Protector, Lord of cool Kaavalampaadi at Naangai, where flowering groves rise high and waters spread and flow, you are my refuge.
+mk: ಹಿರಿಯ ಪಾಂಡವನಿಗೆ ರಾಜ್ಯವನ್ನು ಬಯಸಿ ಹಿಂದೆ ದೂತನಾಗಿ ಹೋದವನೇ, ಮಾವುತನು ಬೀಳುವಂತೆ ಮದ್ದಾನೆಯ ದಂತವನ್ನು ಮುರಿದವನೇ! ಹೂತೋಪುಗಳು ಎತ್ತರವಾಗಿ ಬೆಳೆದು ನೀರು ಹರಡಿ ಹರಿಯುವ ನಾಂಗೂರಿನ ತಂಪಾದ ಕಾವಳಂಪಾಡಿಯ ರಕ್ಷಕನೇ, ನೀನೇ ಆಶ್ರಯ.
+
+@ 4.6.8
+me: For young Satyabhama you defeated the king of the gods, swiftly broke into his garden and came away with the wish-giving tree. Kannan, you live in Kaavalampaadi at Naangai, ringed with rich flowering groves, a town made by Indra. You are my refuge.
+mk: ಎಳೆಯ ಸತ್ಯಭಾಮೆಗಾಗಿ ದೇವೇಂದ್ರನನ್ನು ಸೋಲಿಸಿ, ಅವನ ತೋಟವನ್ನು ಬೇಗನೆ ಭೇದಿಸಿ ಕಲ್ಪವೃಕ್ಷವನ್ನು ತಂದವನೇ! ಹೂವಿನ ಸಿರಿಯ ತೋಪುಗಳು ಸುತ್ತಿದ, ಇಂದ್ರನು ನಿರ್ಮಿಸಿದ ನಾಂಗೂರಿನ ಕಾವಳಂಪಾಡಿಯಲ್ಲಿರುವ ಕಣ್ಣನೇ, ನೀನೇ ಆಶ್ರಯ.
+
+@ 4.6.9
+me: You are the Vedic metres and their order, the five elements, the end and the beginning, and the deep Vedas themselves. Lord of fragrant, cool Kaavalampaadi at Naangai, where gentle peacocks dance in every grove of mandara trees, you are my refuge.
+mk: ವೇದದ ಛಂದಸ್ಸಾಗಿ, ಅದರ ಕ್ರಮವಾಗಿ, ಪಂಚಭೂತಗಳಾಗಿ, ಅಂತ್ಯವೂ ಆದಿಯೂ ಆಗಿ, ಗಹನವಾದ ವೇದಗಳೂ ಆದವನೇ! ಮಂದಾರ ತುಂಬಿದ ತೋಪುಗಳಲ್ಲೆಲ್ಲ ಮುಗ್ಧ ನವಿಲುಗಳು ಕುಣಿಯುವ ನಾಂಗೂರಿನ, ಪರಿಮಳ ತುಂಬಿದ ತಂಪಾದ ಕಾವಳಂಪಾಡಿಯವನೇ, ನೀನೇ ಆಶ್ರಯ.
+
+@ 4.6.10
+me: On Kannan, who lives in Kaavalampaadi at Naangai of the prosperous Vedic Brahmins, Kaliyan sang these ten rich songs. Those who master them will be kings on earth, shining in the shade of the royal umbrella while other princes bow.
+mk: ಮಹಾಸಿರಿ ಹೆಚ್ಚಿ ನೆಲೆಸಿದ ವೇದವಿದರು ಬಾಳುವ ನಾಂಗೂರಿನ ಕಾವಳಂಪಾಡಿಯಲ್ಲಿರುವ ಕಣ್ಣನ ಬಗ್ಗೆ ಕಲಿಯನ್ ಹಾಡಿದ ಈ ಹತ್ತು ಸೊಗಸಾದ ಪಾಶುರಗಳನ್ನು ಬಲ್ಲವರು, ಭೂಮಿಯ ಮೇಲೆ ರಾಜರಾಗಿ, ಇತರ ರಾಜಕುಮಾರರು ನಮಿಸಲು ಕೊಡೆಯ ನೆರಳಿನಲ್ಲಿ ಮೆರೆಯುತ್ತಾರೆ.
+
+# ---- 4.7 Kannaar kadal: Thirunaangoor Thiruvellakkulam ----
+
+@ 4.7.1
+me: Your sacred body is dark as the wide ocean, Lord of Thiruvellakkulam with its strong walls, at Naangoor, home of men who defeat their enemies in battle. Our elder and lord, take away my sorrow; I am your servant.
+mk: ವಿಶಾಲ ಕಡಲಿನಂತೆ ಕಪ್ಪಾದ ದಿವ್ಯದೇಹದವನೇ! ಯುದ್ಧದಲ್ಲಿ ಶತ್ರುಗಳನ್ನು ಗೆಲ್ಲುವವರು ನೆಲೆಸಿದ ನಾಂಗೂರಿನ, ದೃಢವಾದ ಕೋಟೆಗೋಡೆಗಳು ಸುತ್ತಿದ ತಿರುವೆಳ್ಳಕುಳದ ಅಣ್ಣನೇ! ಈ ದಾಸನ ದುಃಖವನ್ನು ನೀಗಿಸು.
+
+@ 4.7.2
+me: You wear garlands of clustered tulasi flowers, my Father in Thiruvellakkulam with its red lotus waters, at Naangoor of the Vedic scholars whose great fame never fails. Take away my sorrow; I am your servant.
+mk: ಗೊಂಚಲು ತುಳಸಿಯ ಹೂಮಾಲೆಯನ್ನು ಧರಿಸುವವನೇ! ಕುಂದದ ಮಹಾಕೀರ್ತಿಯ ವೇದವಿದರ ನಾಂಗೂರಿನ, ಕೆಂದಾವರೆ ತುಂಬಿದ ನೀರಿನ ತಿರುವೆಳ್ಳಕುಳದ ನನ್ನ ತಂದೆಯೇ! ಈ ದಾಸನ ದುಃಖವನ್ನು ನೀಗಿಸು.
+
+@ 4.7.3
+me: You held off the cold rain with a hill and rejoiced. You stand in Thiruvellakkulam, where all who come bow down, at Naangoor of the Vedic scholars of good and great fame. Tall One, take away my sorrow; I am your servant.
+mk: ಬೆಟ್ಟದಿಂದ ಚಳಿಮಳೆಯನ್ನು ತಡೆದು ಸಂತೋಷಪಟ್ಟವನೇ! ಒಳ್ಳೆಯ ಮಹಾಕೀರ್ತಿಯ ವೇದವಿದರ ನಾಂಗೂರಿನ, ಹೋದವರೆಲ್ಲ ವಂದಿಸುವ ತಿರುವೆಳ್ಳಕುಳದಲ್ಲಿ ನಿಂತವನೇ, ಮಹಾಪ್ರಭುವೇ! ಈ ದಾಸನ ಕಷ್ಟವನ್ನು ನೀಗಿಸು.
+
+@ 4.7.4
+me: Yourself a mighty elephant, you broke the tusk of the wild one. You are in Thiruvellakkulam amid honeyed groves, at Naangoor, where good people of every kind have made their home. Be gracious to me, your servant.
+mk: ಕಾಡಾನೆಯ ದಂತವನ್ನು ಮುರಿದ ಮದ್ದಾನೆಯಂಥವನೇ! ಎಲ್ಲ ಬಗೆಯಲ್ಲೂ ಒಳ್ಳೆಯವರು ನೆಲೆಸಿದ ನಾಂಗೂರಿನ, ಜೇನು ತುಂಬಿದ ತೋಪುಗಳು ಸುತ್ತಿದ ತಿರುವೆಳ್ಳಕುಳದಲ್ಲಿರುವವನೇ! ಈ ದಾಸನಿಗೆ ಕೃಪೆ ಮಾಡು.
+
+@ 4.7.5
+me: Lamp that shines on Thiruvenkatam, the hunters' hill! You are in Thiruvellakkulam amid young groves, at Naangoor of the Vedic scholars whose fame fills the land. I come to you singing; drive away my sins.
+mk: ಬೇಡರು ತುಂಬಿದ ತಿರುವೇಂಕಟದಲ್ಲಿ ನೆಲೆಸಿದ ದೀಪವೇ! ನಾಡಿನಲ್ಲೆಲ್ಲ ಕೀರ್ತಿ ಹಬ್ಬಿದ ವೇದವಿದರು ನೆಲೆಸಿದ ನಾಂಗೂರಿನ, ಎಳೆಯ ತೋಪುಗಳು ಸುತ್ತಿದ ತಿರುವೆಳ್ಳಕುಳದವನೇ! ಹಾಡುತ್ತಾ ಬರುತ್ತಿರುವೆ; ನನ್ನ ಪಾಪಗಳನ್ನು ಓಡಿಸು.
+
+@ 4.7.6
+me: You bridged the sea with rocks and rejoiced. Lord of all wealth, dweller in Thiruvellakkulam at Naangoor, where many good Vedic scholars live, be gracious, so that all my sorrows are destroyed.
+mk: ಕಲ್ಲುಗಳಿಂದ ಕಡಲಿಗೆ ಸೇತುವೆ ಕಟ್ಟಿ ಸಂತೋಷಪಟ್ಟವನೇ! ಹಲವು ಸಜ್ಜನ ವೇದವಿದರು ನೆಲೆಸಿದ ನಾಂಗೂರಿನ ಸಿರಿವಂತನೇ, ತಿರುವೆಳ್ಳಕುಳದಲ್ಲಿ ವಾಸಿಸುವವನೇ! ಎಲ್ಲ ಕಷ್ಟಗಳೂ ಅಳಿಯುವಂತೆ ಕೃಪೆ ಮಾಡು.
+
+@ 4.7.7
+me: King of our cowherds, you grazed the cows with a stick. Thirumaal in Thiruvellakkulam, ringed by fields full of fish, at Naangoor of the scholars of the four Vedas! As I call to you, graciously end my stubborn sins.
+mk: ಕೋಲು ಹಿಡಿದು ಹಸುಗಳನ್ನು ಮೇಯಿಸಿದ ನಮ್ಮ ಗೊಲ್ಲರ ರಾಜನೇ! ನಾಲ್ಕು ವೇದಗಳನ್ನು ಬಲ್ಲವರು ನೆಲೆಸಿದ ನಾಂಗೂರಿನ, ಮೀನು ತುಂಬಿದ ಹೊಲಗಳು ಸುತ್ತಿದ ತಿರುವೆಳ್ಳಕುಳದ ತಿರುಮಾಲನೇ! ಎಂದು ಕರೆಯುವ ನನ್ನ ಕಡು ಪಾಪಗಳನ್ನು ಕೃಪೆಯಿಂದ ನೀಗಿಸು.
+
+@ 4.7.8
+me: You became a boar and dug out this earth, Narayana! You are in Thiruvellakkulam amid lovely groves, at Naangoor of the good Vedic scholars. Nectar that never satiates, be gracious to me, your servant.
+mk: ವರಾಹನಾಗಿ ಈ ಭೂಮಿಯನ್ನು ಎತ್ತಿದವನೇ, ನಾರಾಯಣನೇ! ಒಳ್ಳೆಯ ವೇದವಿದರ ನಾಂಗೂರಿನ, ಸುಂದರ ತೋಪುಗಳು ಸುತ್ತಿದ ತಿರುವೆಳ್ಳಕುಳದ ತಣಿಯದ ಅಮೃತವೇ! ಈ ದಾಸನಿಗೆ ಕೃಪೆ ಮಾಡು.
+
+@ 4.7.9
+me: Lakshmi of the flower embraces your chest. God who dwells in Thiruvellakkulam at Naangoor, home of Vedic scholars whose praise is on every tongue, say "Ah, this one is my servant!" and be gracious to me.
+mk: ಹೂವಿನ ಲಕ್ಷ್ಮಿಯು ಅಪ್ಪಿದ ಎದೆಯವನೇ! ಎಲ್ಲರ ನಾಲಗೆಯಲ್ಲೂ ಕೀರ್ತಿಯಿರುವ ವೇದವಿದರು ನೆಲೆಸಿದ ನಾಂಗೂರಿನ ದೇವನೇ, ತಿರುವೆಳ್ಳಕುಳದಲ್ಲಿ ವಾಸಿಸುವವನೇ! "ಅಯ್ಯೋ, ಇವನು ನನ್ನ ದಾಸ" ಎಂದು ಕೃಪೆ ಮಾಡು.
+
+@ 4.7.10
+me: On the Lord of wealth who dwells in Thiruvellakkulam at Naangoor, home of loving Vedic scholars, Kaliyan, whose shoulders are stronger than rock, sang this garland. Those who truly master it will be among the immortals.
+mk: ಒಳ್ಳೆಯ ಭಕ್ತಿಯ ವೇದವಿದರು ನೆಲೆಸಿದ ನಾಂಗೂರಿನ ಸಿರಿವಂತನು, ತಿರುವೆಳ್ಳಕುಳದಲ್ಲಿ ವಾಸಿಸುವವನ ಬಗ್ಗೆ, ಕಲ್ಲಿಗಿಂತ ಬಲವಾದ ತೋಳಿನ ಕಲಿಯನ್ ಹಾಡಿದ ಈ ಮಾಲೆಯನ್ನು ಚೆನ್ನಾಗಿ ಬಲ್ಲವರು ನಿತ್ಯಸೂರಿಗಳೇ ಆಗುತ್ತಾರೆ.
+
+# ---- 4.8 Kavalayaanai: Thirunaangoor Paarththanpalli, the mother's words ----
+
+@ 4.8.1
+me: "Kannan who broke the well-fed elephant's tusk," she says; "my king, my elephant, his lovely body like a lily or a cloud; husband of the lotus goddess, in Naangai of the tall white mansions." So my coral-lipped girl goes on singing of Paarththanpalli.
+mk: "ತುತ್ತು ತಿನ್ನುವ ಆನೆಯ ದಂತವನ್ನು ಮುರಿದ ಕಣ್ಣನು" ಎನ್ನುತ್ತಾಳೆ; "ಕುವಳೆ, ಮೋಡದಂಥ ಸುಂದರ ದೇಹದ ರಾಜ, ನನ್ನ ಆನೆ" ಎನ್ನುತ್ತಾಳೆ; "ಬಿಳಿ ಮಾಳಿಗೆಗಳ ನಾಂಗೂರಿನ, ತಾವರೆಯ ಲಕ್ಷ್ಮಿಯ ಪತಿ" ಎನ್ನುತ್ತಾಳೆ. ಹೀಗೆ ಹವಳದ ತುಟಿಯ ನನ್ನ ಮಗಳು ಪಾರ್ಥನ್‌ಪಳ್ಳಿಯನ್ನು ಹಾಡುತ್ತಾಳೆ.
+
+@ 4.8.2
+me: "The young hero who beat the raging elephant Kamsa sent," she says; "the wonderful one who drank the life of the treacherous demoness; God of gods in Naangai, where true-spoken men live." Saying this again and again, my girl of the cotton-soft feet sings of Paarththanpalli.
+mk: "ಕಂಸನು ಕಳಿಸಿದ ಉಗ್ರ ಆನೆಯನ್ನು ಅಡಗಿಸಿದ ಯುವಕ" ಎಂದೂ, "ವಂಚನೆಯಿಂದ ಬಂದ ಪೂತನಿಯ ಪ್ರಾಣವನ್ನು ಹೀರಿದ ಮಾಯಾವಿ" ಎಂದೂ, "ಸತ್ಯವಚನದವರ ನಾಂಗೂರಿನ ದೇವಾಧಿದೇವ" ಎಂದೂ ಮತ್ತೆ ಮತ್ತೆ ಹೇಳುತ್ತಾ, ಹತ್ತಿಯಂಥ ಮೃದುಪಾದದ ನನ್ನ ಮಗಳು ಪಾರ್ಥನ್‌ಪಳ್ಳಿಯನ್ನು ಹಾಡುತ್ತಾಳೆ.
+
+@ 4.8.3
+me: "King of the universe, my elephant," she says; "the flower-ball player whom the cowherd girls embraced; the glorious one the four Vedas run to seek; the wonderful one who lives in Naangai of the bee-filled groves." My girl is not as she used to be; she sings of Paarththanpalli.
+mk: "ಬ್ರಹ್ಮಾಂಡದ ರಾಜ, ನನ್ನ ಆನೆ" ಎಂದೂ, "ಗೋಪಿಯರನ್ನು ಅಪ್ಪುವ ಹೂಚೆಂಡಿನವನು" ಎಂದೂ, "ನಾಲ್ಕು ವೇದಗಳು ಹುಡುಕುತ್ತಾ ಓಡುವ ಸಿರಿವಂತ" ಎಂದೂ, "ದುಂಬಿಗಳ ತೋಪುಗಳ ನಾಂಗೂರಿನಲ್ಲಿ ನೆಲೆಸಿದ ಮಾಯಾವಿ" ಎಂದೂ ಹೇಳುತ್ತಾ, ಹಿಂದಿನಂತಿಲ್ಲದ ನನ್ನ ಮಗಳು ಪಾರ್ಥನ್‌ಪಳ್ಳಿಯನ್ನು ಹಾಡುತ್ತಾಳೆ.
+
+@ 4.8.4
+me: She has broken all bounds and lost her reserve, right in front of the other bangled girls. "The wonderful one who dammed the great sea and broke Lanka's walls; God of gods in Naangai of the wealthy Vedic scholars," she says again and again. My many-bangled girl sings of Paarththanpalli.
+mk: ಬಳೆ ತೊಟ್ಟ ಇತರ ಹುಡುಗಿಯರ ಎದುರಿನಲ್ಲೇ ಮಿತಿ ಮೀರಿ, ನಾಚಿಕೆಯನ್ನು ಬಿಟ್ಟಳು. "ಮಹಾಸಾಗರವನ್ನು ಕಟ್ಟಿ ಲಂಕೆಯ ಕೋಟೆಯನ್ನು ಅಳಿಸಿದ ಮಾಯಾವಿ" ಎಂದೂ, "ಸಿರಿ ತುಂಬಿದ ವೇದವಿದರ ನಾಂಗೂರಿನ ದೇವಾಧಿದೇವ" ಎಂದೂ ಮತ್ತೆ ಮತ್ತೆ ಹೇಳುತ್ತಾ, ಹಲವು ಬಳೆಗಳ ನನ್ನ ಮಗಳು ಪಾರ್ಥನ್‌ಪಳ್ಳಿಯನ್ನು ಹಾಡುತ್ತಾಳೆ.
+
+@ 4.8.5
+me: "King of the monkeys, who slew the demons and destroyed Lanka in the deep sea," she says; "master of the lovely bow; the Pure One in Naangai, whose tall mansions crowd the moon." My girl has drawn blame upon herself; she sings of Paarththanpalli.
+mk: "ರಾಕ್ಷಸರ ಪ್ರಾಣ ಹೋಗುವಂತೆ ಆಳಸಾಗರ ಸುತ್ತಿದ ಲಂಕೆಯನ್ನು ನಾಶಮಾಡಿದ ಕಪಿಗಳ ರಾಜ" ಎಂದೂ, "ಸುಂದರ ಬಿಲ್ಲಿನವನು" ಎಂದೂ, "ಚಂದ್ರನನ್ನು ತಡೆಯುವ ಎತ್ತರದ ಮಾಳಿಗೆಗಳ ನಾಂಗೂರಿನ ನಿರ್ಮಲನು" ಎಂದೂ ಹೇಳುತ್ತಾ, ನಿಂದೆಗೆ ಗುರಿಯಾದ ನನ್ನ ಮಗಳು ಪಾರ್ಥನ್‌ಪಳ್ಳಿಯನ್ನು ಹಾಡುತ್ತಾಳೆ.
+
+@ 4.8.6
+me: "The Lord who swallowed the whole world and brought it out," she says; "the one with the lovely colour of the sea that rings the earth; God of gods in Naangai, where fish leap high in the fields." With speech sweeter than milk, my girl sings of Paarththanpalli.
+mk: "ಲೋಕವನ್ನೆಲ್ಲ ನುಂಗಿ ಹೊರತಂದ ಒಡೆಯ" ಎಂದೂ, "ಭೂಮಿಯನ್ನು ಸುತ್ತಿದ ಕಡಲಿನಂಥ ಸುಂದರ ದೇಹದ ಬಣ್ಣದವನು" ಎಂದೂ, "ಮೀನುಗಳು ಮೇಲೆದ್ದು ನೆಗೆಯುವ ಹೊಲಗಳ ನಾಂಗೂರಿನ ದೇವಾಧಿದೇವ" ಎಂದೂ ಮತ್ತೆ ಮತ್ತೆ ಹೇಳುತ್ತಾ, ಹಾಲಿಗಿಂತ ಸಿಹಿ ಮಾತಿನ ನನ್ನ ಮಗಳು ಪಾರ್ಥನ್‌ಪಳ್ಳಿಯನ್ನು ಹಾಡುತ್ತಾಳೆ.
+
+@ 4.8.7
+me: "The Lord who sought me out and took my heart," she says; "the glorious one the four Vedas search for and can never see; God of gods in Naangai of the groves where winged bees roam." My girl with anklets on her soft feet sings of Paarththanpalli.
+mk: "ನನ್ನನ್ನು ಹುಡುಕಿ ಬಂದು ಮನಸ್ಸನ್ನು ಕದ್ದ ಒಡೆಯ" ಎಂದೂ, "ನಾಲ್ಕು ವೇದಗಳು ಹುಡುಕಿದರೂ ಎಂದೂ ಕಾಣಲಾಗದ ಸಿರಿವಂತ" ಎಂದೂ, "ರೆಕ್ಕೆಯ ದುಂಬಿಗಳು ಸುಳಿಯುವ ತೋಪುಗಳ ನಾಂಗೂರಿನ ದೇವಾಧಿದೇವ" ಎಂದೂ ಮತ್ತೆ ಮತ್ತೆ ಹೇಳುತ್ತಾ, ಕಾಲ್ಗಡಗ ತೊಟ್ಟ ಮೃದುಪಾದದ ನನ್ನ ಮಗಳು ಪಾರ್ಥನ್‌ಪಳ್ಳಿಯನ್ನು ಹಾಡುತ್ತಾಳೆ.
+
+@ 4.8.8
+me: "The matchless one all the world praises," she says; "bearer of the discus, whom sun, moon and gods cannot reach; my loving one; God of gods in Naangai, whose scholars are the ornament of the south." Though many people blame her, my girl sings of Paarththanpalli.
+mk: "ಲೋಕವೆಲ್ಲ ಸ್ತುತಿಸುವ ಅದ್ವಿತೀಯ" ಎಂದೂ, "ಸೂರ್ಯ, ಚಂದ್ರ, ದೇವತೆಗಳೂ ತಲುಪಲಾಗದ ಚಕ್ರಾಯುಧದವನು" ಎಂದೂ, "ಪ್ರೇಮಿ" ಎಂದೂ, "ದಕ್ಷಿಣ ದಿಕ್ಕಿನ ತಿಲಕದಂಥ ವೇದವಿದರ ನಾಂಗೂರಿನ ದೇವಾಧಿದೇವ" ಎಂದೂ ಹೇಳುತ್ತಾ, ಹಲವರು ನಿಂದಿಸಿದರೂ ನನ್ನ ಮಗಳು ಪಾರ್ಥನ್‌ಪಳ್ಳಿಯನ್ನು ಹಾಡುತ್ತಾಳೆ.
+
+@ 4.8.9
+me: "Kannan," she says; "he who is in the thoughts of the gods as they lovingly strew flowers; the joy-giver; the beginning of the seven worlds; God of gods in Naangai of the strong, tall mansions." With soft speech like music, my girl sings of Paarththanpalli.
+mk: "ಕಣ್ಣನು" ಎಂದೂ, "ದೇವತೆಗಳು ಪ್ರೀತಿಯಿಂದ ಹೂ ಸುರಿಸಿ ಚಿಂತಿಸುವವನು" ಎಂದೂ, "ಆನಂದ ಕೊಡುವವನು" ಎಂದೂ, "ಏಳು ಲೋಕಗಳ ಮೂಲ" ಎಂದೂ, "ದೃಢವಾದ ಎತ್ತರದ ಮಾಳಿಗೆಗಳ ನಾಂಗೂರಿನ ದೇವಾಧಿದೇವ" ಎಂದೂ ಹೇಳುತ್ತಾ, ಹಾಡಿನಂಥ ಮೃದು ಮಾತಿನ ನನ್ನ ಮಗಳು ಪಾರ್ಥನ್‌ಪಳ್ಳಿಯನ್ನು ಹಾಡುತ್ತಾಳೆ.
+
+@ 4.8.10
+me: A young girl sang of the red-eyed Lord of Paarththanpalli at Naangai, home of the best Vedic scholars on earth, and her mother told of it. Those who master these ten Tamil songs, in which Kaliyan of the good sharp spear gives the mother's words, will have joy every day in lovely Vaikuntha.
+mk: ಲೋಕದ ಒಳ್ಳೆಯ ವೇದವಿದರ ನಾಂಗೂರಿನ ಪಾರ್ಥನ್‌ಪಳ್ಳಿಯ ಕೆಂಗಣ್ಣಿನ ತಿರುಮಾಲನನ್ನು ಎಳೆಯ ಹುಡುಗಿಯು ಹಾಡಿದ ಬಗೆಯನ್ನು ಅವಳ ತಾಯಿ ಹೇಳಿದ ಮಾತುಗಳಾಗಿ, ಹರಿತವಾದ ಈಟಿಯ ಕಲಿಯನ್ ಹಾಡಿದ ಈ ಹತ್ತು ತಮಿಳು ಪಾಶುರಗಳನ್ನು ಬಲ್ಲವರು ಸುಂದರ ವೈಕುಂಠದಲ್ಲಿ ದಿನವೂ ಆನಂದವನ್ನು ಪಡೆಯುತ್ತಾರೆ.
+
+# ---- 4.9 Nummai thozhudhom: Thiruvindhaloor ----
+
+@ 4.9.1
+me: We have bowed to you; we are your servants, living to do your work, and that has brought us joy here. Our Father in Indhaloor, quickly give us our task! If you said "Ah!" in pity, and just once showed yourself and walked before us, would we not be saved?
+mk: ನಿಮ್ಮನ್ನು ವಂದಿಸಿದೆವು; ನಿಮ್ಮ ಸೇವೆ ಮಾಡುತ್ತಿರುವ ನಿಮ್ಮ ದಾಸರು ನಾವು; ಈ ಜನ್ಮಕ್ಕೆ ಸುಖವನ್ನು ಪಡೆದೆವು. ಇಂದಳೂರಿನ ನಮ್ಮ ತಂದೆಯೇ! ಬೇಗನೆ ನಮಗೆ ಸೇವೆಯನ್ನು ಕರುಣಿಸಿ, "ಅಯ್ಯೋ" ಎಂದು ಮರುಗಿ, ಒಮ್ಮೆ ನಿಮ್ಮನ್ನು ತೋರಿ ನಡೆದರೆ ನಾವು ಉದ್ಧಾರವಾಗುವುದಿಲ್ಲವೇ?
+
+@ 4.9.2
+me: Treasure that never leaves my heart! Youth who grows sweeter the closer one comes! Lord of cool, lovely Aali, young elephant of the groves, flame of the undying lamp, perfect one who stands in Naraiyoor! My Father in Indhaloor, you show me, your servant, not even a little pity.
+mk: ಮನಸ್ಸಿನಿಂದ ಅಗಲದ ಸಿರಿಯೇ! ಒಡನಾಡಿದಷ್ಟೂ ಸಿಹಿಯಾದ ಯುವಕನೇ! ಸುಂದರ ತಂಪಾದ ಆಲಿಯ ತಿರುಮಾಲನೇ! ತೋಪಿನ ಮರಿಯಾನೆಯೇ! ನಂದಾದೀಪದ ಜ್ಯೋತಿಯೇ! ನರೈಯೂರಿನಲ್ಲಿ ನಿಂತ ಪರಿಪೂರ್ಣನೇ! ಇಂದಳೂರಿನ ನನ್ನ ತಂದೆಯೇ! ಈ ದಾಸನ ಮೇಲೆ ಸ್ವಲ್ಪವೂ ಮರುಗುತ್ತಿಲ್ಲವಲ್ಲ!
+
+@ 4.9.3
+me: You measured the world in two steps; bees swarm and hum on the garland on your crown. We fell into the ocean of longing to see you, and here we grow faint. This is all I speak of, and this is what the neighbours mock us for, Lord of Indhaloor!
+mk: ಲೋಕವನ್ನು ಎರಡು ಹೆಜ್ಜೆಗಳಲ್ಲಿ ಅಳೆದ, ದುಂಬಿಗಳು ಮುತ್ತಿ ಝೇಂಕರಿಸುವ ಹೂಮಾಲೆಯ ಕಿರೀಟದವರೇ! ನಿಮ್ಮನ್ನು ಕಾಣುವ ಆಸೆಯೆಂಬ ಕಡಲಿನಲ್ಲಿ ಬಿದ್ದು ಇಲ್ಲಿ ಬಳಲಿದೆವು. ನಾನು ಮಾತನಾಡುವುದೂ ಇದನ್ನೇ, ನೆರೆಯವರು ನಿಂದಿಸುವುದೂ ಇದನ್ನೇ ನೋಡಿ, ಇಂದಳೂರಿನವರೇ!
+
+@ 4.9.4
+me: We praise you with unfailing love, and it has only brought reproach on us here. The whole land knows that we go about as servants of none but you, and still you will not show us your form, brighter than gold. You are good at weighing your servants, Lord of Indhaloor. Live happily then, you!
+mk: ಆಸೆ ಕುಂದದೆ ಸ್ತುತಿಸುವ ನಮಗೆ ಇಲ್ಲಿ ನಿಂದೆಯೇ ಬಂತು. ನಿಮಗೇ ದಾಸರಾಗಿ ತಿರುಗುತ್ತಿರುವುದು ದೇಶಕ್ಕೆಲ್ಲ ತಿಳಿದಿದೆ; ಆದರೂ ಚಿನ್ನದ ನಾಣ್ಯಕ್ಕಿಂತ ಹೊಳೆಯುವ ನಿಮ್ಮ ಬಣ್ಣವನ್ನು ತೋರುತ್ತಿಲ್ಲ, ಸ್ವಾಮಿ! ತಾರತಮ್ಯ ಬಲ್ಲ ಇಂದಳೂರಿನವರೇ, ನೀವೇ ಸುಖವಾಗಿ ಬಾಳಿರಿ!
+
+@ 4.9.5
+me: You are fire, our Lord; you are water, our Lord; you are the directions and the wide earth. But if you stay like that, we your servants cannot see you. Are you not our mother, our father, our father's father, and the Lord of us your servants, you of Indhaloor?
+mk: ಅಗ್ನಿ ನೀವೇ ಸ್ವಾಮಿ, ನೀರು ನೀವೇ ಸ್ವಾಮಿ, ದಿಕ್ಕುಗಳೂ ವಿಶಾಲ ಭೂಮಿಯೂ ನೀವೇ; ಆದರೆ ಹೀಗೆ ನಿಂತರೆ ದಾಸರಾದ ನಮಗೆ ನೀವು ಕಾಣುವುದಿಲ್ಲವಲ್ಲ. ತಾಯಿ, ತಂದೆ, ತಂದೆಯ ತಂದೆಯಾಗಿರುವವರು, ದಾಸರಾದ ನಮ್ಮ ಸ್ವಾಮಿ ನೀವೇ ಅಲ್ಲವೇ, ಇಂದಳೂರಿನವರೇ!
+
+@ 4.9.6
+me: I cannot leave it unsaid. If I say what I know, you have counted me as just one among all your servants. You know who is good and who is bad; you know everything in this world. Only this, how we feel, you do not know, Lord of Indhaloor!
+mk: ಹೇಳದೆ ಇರಲಾರೆ. ತಿಳಿದದ್ದನ್ನು ಹೇಳುವುದಾದರೆ, ನೀವು ನನ್ನನ್ನು ನಿಮ್ಮ ಎಲ್ಲ ದಾಸರಂತೆಯೇ ಒಬ್ಬನೆಂದು ಎಣಿಸಿರುವಿರಿ. ಒಳ್ಳೆಯವರನ್ನು ಬಲ್ಲಿರಿ, ಕೆಟ್ಟವರನ್ನು ಬಲ್ಲಿರಿ, ಈ ಲೋಕದಲ್ಲಿ ಎಲ್ಲವನ್ನೂ ಬಲ್ಲಿರಿ; ನಮ್ಮ ಈ ಸ್ಥಿತಿಯೊಂದನ್ನು ಮಾತ್ರ ಅರಿಯಿರಿ, ಇಂದಳೂರಿನವರೇ!
+
+@ 4.9.7
+me: You were not willing to take our service; having given us the taste for it, you left us. This too we have told you plainly, Lord of Indhaloor. You have not shown us your feet. If you did, would we not be saved, we who became your servants even in a world like this?
+mk: ನಮ್ಮ ಸೇವೆಯನ್ನು ಸ್ವೀಕರಿಸಲು ನೀವು ಒಪ್ಪಲಿಲ್ಲ; ಸೇವೆಯ ರುಚಿಯನ್ನು ತಿಳಿಸಿ ನಮ್ಮನ್ನು ಬಿಟ್ಟುಬಿಟ್ಟಿರಿ. ಇದನ್ನೂ ಬೇರೆಯಾಗಿ ಹೇಳಿದೆವು, ಇಂದಳೂರಿನವರೇ! ನಿಮ್ಮ ಪಾದಗಳನ್ನು ತೋರಲಿಲ್ಲ; ತೋರಿದರೆ, ಇಂಥ ಲೋಕದಲ್ಲೂ ಬಂದು ನಿಮಗೆ ದಾಸರಾದ ನಾವು ಉದ್ಧಾರವಾಗುವುದಿಲ್ಲವೇ?
+
+@ 4.9.8
+me: In the first age your colour was that of milk; your lasting colour, in the last, is that of the rain cloud. In the ages between, your body was like gold and like the dark gem. Show us yourself, and tell us: which colour is this one, Lord of Indhaloor?
+mk: ಮೊದಲ ಯುಗದ ಬಣ್ಣ ಹಾಲಿನ ಬಣ್ಣ; ಸದಾ ನಿಲ್ಲುವ ಕೊನೆಯ ಬಣ್ಣ ಕಾರ್ಮೋಡದ ಬಣ್ಣ; ಎಣಿಸಿದರೆ ನಡುವಿನವು ಚಿನ್ನದ ಬಣ್ಣ, ನೀಲಮಣಿಯ ಬಣ್ಣ. ನಿಮ್ಮ ದಿವ್ಯದೇಹದ ಬಣ್ಣ ಇಂಥದ್ದೆಂದು ನಮಗೆ ತೋರಿಸಿರಿ, ಇಂದಳೂರಿನವರೇ!
+
+@ 4.9.9
+me: "Lord of my father, of his father, of his grandfather," so our people have come and stood as your servants for seven generations and more. Yet with us you weigh and consider. You stand foremost in our hearts, but you do not show us, even a little, what your form is like, Lord of Indhaloor!
+mk: "ನನ್ನ ತಂದೆ, ಅವರ ತಂದೆ, ಅವರ ಅಜ್ಜನ ಸ್ವಾಮಿ" ಎಂದು ಏಳೇಳು ತಲೆಮಾರಿನಿಂದ ಬಂದು ನಿಂತ ದಾಸರ ವಿಷಯದಲ್ಲೇ ನೀವು ತಾರತಮ್ಯ ಎಣಿಸುವಿರಲ್ಲ! ನಮ್ಮ ಮನಸ್ಸಿನಲ್ಲಿ ಮುಂದಾಗಿ ನಿಲ್ಲುವಿರಿ; ಆದರೆ ನಿಮ್ಮ ದಿವ್ಯದೇಹ ಇಂಥದ್ದೆಂದು ಸ್ವಲ್ಪವೂ ತೋರಿಸುವುದಿಲ್ಲ, ಇಂದಳೂರಿನವರೇ!
+
+@ 4.9.10
+me: On our Father and Lord in Indhaloor amid beautiful groves, Kaliyan, king of Mangai with its cloud-dark woods, sang this fine garland of sweet words. Whoever they may be in this world, those who learn it and live by it will be honoured as gods even by the immortals.
+mk: ಸುಂದರ ತೋಪುಗಳು ಸುತ್ತಿದ ಇಂದಳೂರಿನ ನಮ್ಮ ತಂದೆ, ಸ್ವಾಮಿಯ ಬಗ್ಗೆ, ಮೋಡ ಕವಿದ ಕಾಡುಗಳ ತಿರುಮಂಗೈಯ ರಾಜ ಕಲಿಯನ್ ಹಾಡಿದ ಈ ಸೊಗಸಾದ ಸಿಹಿಮಾತಿನ ಮಾಲೆಯನ್ನು ಕಲಿತು ಲೋಕದಲ್ಲಿ ಬಾಳುವವರು ಯಾರೇ ಆಗಿರಲಿ, ಅವರು ನಿತ್ಯಸೂರಿಗಳಿಗೂ ಪೂಜ್ಯರಾಗುತ್ತಾರೆ.
+
+# ---- 4.10 Aaycchiyar: Thiruvelliyangudi ----
+
+@ 4.10.1
+me: He ate the butter while the cowherd women cried out; he once lay as a child on a banyan leaf; he sucked the demoness's breast, broke the twin marudha trees and measured the wide earth. His temple is Thiruvelliyangudi, on the south bank of the full-flowing Manni, amid groves of tall areca, plantain and coconut.
+mk: ಗೋಪಿಯರು ಕೂಗಾಡಲು ಬೆಣ್ಣೆ ತಿಂದು, ಒಮ್ಮೆ ಆಲದೆಲೆಯ ಮೇಲೆ ಮಲಗಿದ ನಮ್ಮ ಸ್ವಾಮಿಯು, ಪೂತನಿಯ ಹಾಲು ಕುಡಿದು, ಜೋಡಿ ಮತ್ತಿ ಮರಗಳನ್ನು ಮುರಿದು, ವಿಶಾಲ ಭೂಮಿಯನ್ನು ಅಳೆದವನು; ಅವನ ದೇವಾಲಯ, ಎಲ್ಲೆಲ್ಲೂ ಅಡಕೆ, ಬಾಳೆ, ತೆಂಗಿನ ತೋಪುಗಳ ನಡುವೆ ನೀರು ಹರಿಯುವ ಮಣ್ಣಿ ನದಿಯ ದಕ್ಷಿಣದ ತಿರುವೆಳ್ಳಿಯಂಗುಡಿ.
+
+@ 4.10.2
+me: He grazed the cows, bridged the wave-tossed sea and sent the demons' heads rolling, Kannan whose form is like a dense rain cloud. The temple he chose is Thiruvelliyangudi, where serundi flowers bloom in rows, punnai buds like pearls, and striped bees crowd the hollows, drink the honey and hum their songs.
+mk: ಹಸುಗಳನ್ನು ಮೇಯಿಸಿ, ಅಲೆಗಡಲಿಗೆ ಸೇತುವೆ ಕಟ್ಟಿ, ರಾಕ್ಷಸರ ತಲೆಗಳನ್ನು ಉರುಳಿಸಿದ, ದಟ್ಟ ಕಾರ್ಮೋಡದಂಥ ರೂಪದ ಕಣ್ಣನು ಬಯಸಿದ ದೇವಾಲಯ, ಶೆರುಂದಿ ಹೂಗಳು ಸಾಲಾಗಿ ಅರಳುವ, ಪುನ್ನೈ ಮುತ್ತಿನಂತೆ ಮೊಗ್ಗು ಬಿಡುವ, ಗೆರೆಗಳ ದುಂಬಿಗಳು ಸೇರಿ ಜೇನು ಕುಡಿದು ಇಂಪಾಗಿ ಹಾಡುವ ತಿರುವೆಳ್ಳಿಯಂಗುಡಿ.
+
+@ 4.10.3
+me: He stirred up the pool of poisonous Kaliya, harried him and leapt on his hoods till they broke and the gems scattered, dancing many a dance. His temple is Thiruvelliyangudi, where the sound of lovely women's dance and drama fills every side and echoes to the sky.
+mk: ಘೋರ ವಿಷದ ಕಾಳಿಯನ ಕೊಳವನ್ನು ಕಲಕಿ, ಅವನನ್ನು ಬಳಲಿಸಿ, ಹೆಡೆಗಳು ಮುರಿದು ರತ್ನಗಳು ಚೆಲ್ಲುವಂತೆ ಹಾರಿ ಹಲವು ನೃತ್ಯಗಳನ್ನು ಮಾಡಿದವನ ದೇವಾಲಯ, ಸುಂದರ ಹೆಂಗಸರು ಅಭ್ಯಾಸ ಮಾಡುವ ನಾಟಕದ ಸದ್ದು ಸುತ್ತಲೂ ತುಂಬಿ ಆಕಾಶದವರೆಗೆ ಮೊಳಗುವ ತಿರುವೆಳ್ಳಿಯಂಗುಡಿ.
+
+@ 4.10.4
+me: He guarded the cows and destroyed Kamsa, he whose form is a dark cloud; he raised the bird Garuda as his banner, and sleeps on the ocean of milk. The Supreme One's temple is Thiruvelliyangudi, south of the Manni, whose waves strew gold and gems at every bank, where flags on jewelled mansions touch the sun.
+mk: ಹಸುಗಳನ್ನು ಕಾಯ್ದು ಕಂಸನನ್ನು ಸಂಹರಿಸಿದ ಕಾರ್ಮೋಡದ ರೂಪದವನು, ಗರುಡಧ್ವಜವನ್ನು ಎತ್ತಿ ಹಾಲ್ಗಡಲಲ್ಲಿ ಮಲಗಿದ ಪರಮಾತ್ಮನ ದೇವಾಲಯ, ಘಟ್ಟಘಟ್ಟಕ್ಕೂ ಚಿನ್ನ ರತ್ನಗಳನ್ನು ಚೆಲ್ಲುವ ಅಲೆಗಳ ಮಣ್ಣಿ ನದಿಯ ದಕ್ಷಿಣದಲ್ಲಿ, ರತ್ನದ ಮಾಳಿಗೆಗಳ ಧ್ವಜಗಳು ಸೂರ್ಯನನ್ನು ಮುಟ್ಟುವ ತಿರುವೆಳ್ಳಿಯಂಗುಡಿ.
+
+@ 4.10.5
+me: He swallowed the earth and brought it out; he marshalled the Bharata war, drove Arjuna's chariot and put the enemy's chariots to flight. The red-eyed Lord went to live in the temple of Thiruvelliyangudi, where fish, disturbed by the ploughs in the fields, think "This is no place for us" and make for the lovely pools.
+mk: ಭೂಮಿಯನ್ನು ನುಂಗಿ ಹೊರತಂದವನು, ಭಾರತ ಯುದ್ಧವನ್ನು ನಡೆಸಿ, ಅರ್ಜುನನ ರಥವನ್ನು ಓಡಿಸಿ, ಶತ್ರುಗಳ ರಥಗಳನ್ನು ಓಡಿಸಿದ ಕೆಂಗಣ್ಣಿನ ತಿರುಮಾಲನು ಹೋಗಿ ನೆಲೆಸಿದ ದೇವಾಲಯ, ನೇಗಿಲು ಸಾಲುಗಳ ಹೊಲದಲ್ಲಿ ಕಂಗೆಟ್ಟ ವಾಳೆ ಮೀನುಗಳು "ಇದು ನಮಗೆ ಸ್ಥಳವಲ್ಲ" ಎಂದು ಸುಂದರ ಕೊಳಗಳನ್ನು ಸೇರುವ ತಿರುವೆಳ್ಳಿಯಂಗುಡಿ.
+
+@ 4.10.6
+me: His fierce arrows sent the sea-like army of the demons to the god of death, scattered like fluff in the wind. The temple of Rama of the lovely bow is Thiruvelliyangudi, ringed by shining fields where fish crowd to eat the ripe plantains that fall from the trees by the springs, and leap about in the mud.
+mk: ಗಾಳಿಗೆ ಸಿಕ್ಕ ಹೂವಿನ ಹತ್ತಿಯಂತೆ ಚದುರಿ, ಕಡಲಿನಂಥ ರಾಕ್ಷಸರ ಸೇನೆಯು ಯಮನ ಬಳಿ ಸೇರುವಂತೆ ಉಗ್ರ ಬಾಣಗಳನ್ನು ಬಿಟ್ಟ ಸುಂದರ ಬಿಲ್ಲಿನ ರಾಮನ ದೇವಾಲಯ, ಊಟೆಗಳ ಬಳಿಯ ಬಾಳೆಯಿಂದ ಉದುರಿದ ಹಣ್ಣುಗಳನ್ನು ತಿಂದು ಕೆಸರಿನಲ್ಲಿ ಮೀನುಗಳು ನೆಗೆಯುವ ಹೊಳೆಯುವ ಹೊಲಗಳು ಸುತ್ತಿದ ತಿರುವೆಳ್ಳಿಯಂಗುಡಿ.
+
+@ 4.10.7
+me: Mahabali, proud of his good deeds, was holding a sacrifice; he entered as a clear-eyed dwarf, took three steps of land, and grew to fill all directions. His temple is Thiruvelliyangudi, where cuckoos in the lovely groves call "Hari, Hari," and he hurries to be gracious to the pure ones who bow.
+mk: "ಒಳ್ಳೆಯ ಕಾರ್ಯ ಮಾಡುವೆನು" ಎಂದು ಎಣಿಸಿದ ಮಹಾಬಲಿಯ ಯಜ್ಞವನ್ನು ತಿಳಿವಳಿಕೆಯ ವಾಮನನಾಗಿ ಹೊಕ್ಕು, ಮೂರು ಹೆಜ್ಜೆ ಪಡೆದು, ದಿಕ್ಕುಗಳನ್ನು ಮುಟ್ಟುವಂತೆ ಬೆಳೆದವನ ದೇವಾಲಯ, ಸುಂದರ ತೋಪಿನ ಕೋಗಿಲೆಗಳು "ಹರಿ ಹರಿ" ಎಂದು ಕೂಗುವ, ವಂದಿಸುವ ಶುದ್ಧರಿಗೆ ಬೇಗನೆ ಕೃಪೆ ಮಾಡುವವನ ತಿರುವೆಳ್ಳಿಯಂಗುಡಿ.
+
+@ 4.10.8
+me: As a man-lion he laid the king of the demons, tormentor of the crowned gods, across his lap and tore open his chest. The wonderful Lord's temple is Thiruvelliyangudi, where the many gems set in the pillars of the mansions shine so brightly that no one can tell dawn, day or night.
+mk: ಕಿರೀಟ ಧರಿಸಿದ ದೇವತೆಗಳಿಗೆ ಕಷ್ಟ ಕೊಟ್ಟ ಅಸುರರ ರಾಜನನ್ನು ನರಸಿಂಹನಾಗಿ ತೊಡೆಯ ಮೇಲಿಟ್ಟು ಎದೆಯನ್ನು ಸೀಳಿದ ಮಾಯಾವಿಯು ನೆಲೆಸಿದ ದೇವಾಲಯ, ಮಾಳಿಗೆಗಳ ಕಂಬಗಳಲ್ಲಿ ಕೆತ್ತಿದ ಬಗೆಬಗೆಯ ರತ್ನಗಳ ಬೆಳಕಿನಿಂದ ಮುಂಜಾನೆ, ಹಗಲು, ಇರುಳು ಎಂದು ತಿಳಿಯಲಾಗದ ತಿರುವೆಳ್ಳಿಯಂಗುಡಿ.
+
+@ 4.10.9
+me: The gods gather family by family, babbling his virtues and praising him; gracious to his devotees, he rests on the serpent bed, discus in hand. He dwells in Thiruvelliyangudi of the fields, where fragrant lotuses open below, sugarcane and tall paddy sway, and the lovely swan joins its mate.
+mk: ದೇವತೆಗಳು ಕುಟುಂಬ ಸಮೇತರಾಗಿ ಸೇರಿ ಗುಣಗಳನ್ನೇ ಹಾಡಿ ಸ್ತುತಿಸಲು, ಭಕ್ತರಿಗೆ ಕೃಪೆ ಮಾಡಿ ಸರ್ಪಶಯ್ಯೆಯಲ್ಲಿ ಮಲಗಿದ ಚಕ್ರಧಾರಿಯು ನೆಲೆಸಿದ ದೇವಾಲಯ, ಕೆಳಗೆ ಪರಿಮಳದ ತಾವರೆ ಅರಳುವ, ಕಬ್ಬೂ ಭತ್ತವೂ ತೂಗುವ, ಸುಂದರ ಹಂಸವು ಜೊತೆಗಾತಿಯನ್ನು ಸೇರುವ ಹೊಲಗಳ ತಿರುವೆಳ್ಳಿಯಂಗುಡಿ.
+
+@ 4.10.10
+me: Long ago he became a boar, dug out the earth and held it on his tusk; he sleeps on the ocean of milk, stroked by its clear waves: the Lord of Thiruvelliyangudi. Those blessed to sing these songs by Kaliyan of the great spear, chief of Mangai of the bee-filled groves, will rule this sea-girt world.
+mk: ಹಿಂದೆ ಒಮ್ಮೆ ವರಾಹನಾಗಿ ಭೂಮಿಯನ್ನು ಅಗೆದು ಕೋರೆಯ ಮೇಲೆ ಎತ್ತಿಕೊಂಡು, ತಿಳಿ ಅಲೆಗಳು ಸವರಲು ಹಾಲ್ಗಡಲಲ್ಲಿ ಮಲಗಿದ ತಿರುವೆಳ್ಳಿಯಂಗುಡಿಯವನ ಬಗ್ಗೆ, ದುಂಬಿಗಳ ತೋಪುಗಳ ತಿರುಮಂಗೈ ಒಡೆಯ, ಮಹಾ ಈಟಿಯ ಕಲಿಯನ್ ಹಾಡಿದ ಈ ಪಾಶುರಗಳನ್ನು ಹಾಡುವ ಭಾಗ್ಯವುಳ್ಳವರು ಮೊಳಗುವ ಸಾಗರ ಸುತ್ತಿದ ಲೋಕವನ್ನು ಆಳುತ್ತಾರೆ.

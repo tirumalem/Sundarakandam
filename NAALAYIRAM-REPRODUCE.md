@@ -5,7 +5,7 @@ for every prabandham what `tiruppaavai.html` does for the Thiruppaavai: each pā
 Kannada letters and easy English spelling, in chanting lines, with an index to move between works.
 
 It is a plan and a set of general instructions. It has been run for Thiruppallaandu and for
-Periya Thirumozhi 1.1–1.2 (`thiruppallaandu.html`, `periya-thirumozhi.html`); the folder layout
+Periya Thirumozhi 1.1–1.2 and 3.1–4.10 (`thiruppallaandu.html`, `periya-thirumozhi.html`); the folder layout
 below says what those runs actually use. The other works have not been done yet.
 The rules come from the Thiruppaavai sample; read [`TIRUPPAAVAI-RULES.md`](TIRUPPAAVAI-RULES.md)
 first, because this guide refers to it all the way through.

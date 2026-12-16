@@ -82,6 +82,34 @@ def word_form(key):
     return plain(conv.en(k)), plain(conv.kn(k))
 
 
+def spans(decads):
+    """['1.1', '1.2', '3.1', ..., '4.10'] -> '1.1–1.2, 3.1–4.10' (ten decads to a hundred)"""
+    runs = []
+    for d in decads:
+        a, b = map(int, d.split('.'))
+        k = a * 10 + b
+        if runs and runs[-1][2] == k - 1:
+            runs[-1][1:] = [d, k]
+        else:
+            runs.append([d, d, k])
+    return ', '.join(a if a == b else f'{a}–{b}' for a, b, _ in runs)
+
+
+def break_notes(pasurams):
+    """Where the two sites differ: in full when there are few, else the pāsuram numbers only."""
+    notes = [(p['n'], n) for p in pasurams for n in p.get('notes', [])]
+    twice = [f'{n}: {t}' for n, t in notes if t.startswith('chanted twice')]
+    brk = [(n, t) for n, t in notes if not t.startswith('chanted twice')]
+    out = ''
+    if len(brk) > 8:
+        out = ' The two sites break some lines differently in ' + ', '.join(dict.fromkeys(n for n, _ in brk)) + '.'
+    elif brk:
+        out = ' Where the two sites break a line differently: ' + '; '.join(f'{n}: {t}' for n, t in brk) + '.'
+    if twice:
+        out += ' ' + '; '.join(twice) + '.'
+    return out + ' The page follows prapatti.com.' if out else ''
+
+
 def build(work):
     data = json.load(open(os.path.join(ROOT, 'naalayiram', 'data', work + '.json'), encoding='utf-8'))
     mpath = os.path.join(ROOT, 'naalayiram', 'meanings', work + '.txt')
@@ -110,6 +138,8 @@ def build(work):
                   'me': mp.get('me', ''), 'mk': mp.get('mk', ''), 'koyil': p['koyil'], 'acharya_idx': p['acharya_idx']})
     yt = data['en'].replace('aa', 'a')
     vol = data['aayiram']
+    # the decad number of each part, from its first pāsuram: 3.1.1 -> 3.1
+    decads = [next(p['n'] for p in P if p['part'] == i).rpartition('.')[0] for i in range(len(data['parts']))]
     work_js = {
         'en': data['en'], 'ta': data['ta'], 'kn': data['kn'], 'by': data['by'], 'file': data['file'],
         'key': f'nl-{work}-settings',
@@ -122,10 +152,10 @@ def build(work):
             ['Video', 'Dushyanth Sridhar upanyāsam, pāsuram {n}', 'YouTube search, not one checked video',
              f'yt:Dushyanth Sridhar {yt} pasuram {{n}}'],
         ],
-        'parts': [{'head': f"{'1.' + str(i + 1) + ' · ' if len(data['parts']) > 1 else ''}{pt.get('title', data['en'])} · {pt.get('title_kn', data['kn'])}"}
+        'parts': [{'head': f"{decads[i]} · {pt.get('title', data['en'])} · {pt.get('title_kn', data['kn'])}"}
                   for i, pt in enumerate(data['parts'])] if len(data['parts']) > 1 else None,
+        'range': spans(decads) if len(data['parts']) > 1 else None,
     }
-    notes = [f'{p["n"]}: {n}' for p in data['pasurams'] for n in p.get('notes', [])]
     heads = {
         'TITLE': f'{data["en"]} chanting text',
         'META': f'A large-print chanting page for {data["by"]}\'s {data["en"]}. Each pasuram shows the original Tamil, '
@@ -135,7 +165,7 @@ def build(work):
                  'chanted-twice marks checked against acharya.org. The Tamil lines take their letters from the prapatti.com '
                  'Tamil text and their word spaces from the Roman text; please check them against a printed Tamil book. '
                  'Kannada uses ಯ for ೞ (red) and ರ for ಱ (blue); see TIRUPPAAVAI-RULES.md.'
-                 + (' Where the two sites break a line differently: ' + '; '.join(notes) + '. The page follows prapatti.com.' if notes else '')),
+                 + break_notes(data['pasurams'])),
     }
     if errors:
         raise SystemExit('\n'.join(errors))
