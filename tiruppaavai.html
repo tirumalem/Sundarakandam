@@ -119,7 +119,9 @@ h1 small{display:block;font:500 17px/1.4 "Noto Sans",sans-serif;font:500 clamp(1
 .mode button,.seg button{font:600 15px "Noto Sans",sans-serif;min-width:64px;padding:0 12px;border:0;background:transparent;color:#fff6ef;cursor:pointer}
 .mode button+button,.seg button+button{border-left:1.5px solid rgba(255,246,239,.5)}
 .mode button[aria-pressed=true],.seg button[aria-pressed=true]{background:#fff6ef;color:#8e1016}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.base{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;max-width:980px;margin:18px auto 0;font-size:15px}
+#clearBtn{font:600 15px "Noto Sans",sans-serif;height:44px;padding:0 16px;border-radius:22px;border:0;background:#fff6ef;color:#8e1016;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .chips label{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:20px;background:rgba(255,255,255,.12);font-size:15px;cursor:pointer;user-select:none}
 .chips input{width:18px;height:18px;margin:0;accent-color:var(--gold)}
 .jump{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:8px 16px;padding:8px max(5vw,16px);background:var(--bg);border-bottom:1.5px solid var(--gold)}
@@ -170,9 +172,9 @@ footer>p{overflow-wrap:anywhere;margin-top:0;margin-bottom:10px}
 .print .verse{grid-template-columns:60px minmax(0,1fr);padding:20px 0}
 .print .verse,.pdoc .verse{break-inside:avoid;page-break-inside:avoid}
 body.no-orig .orig,body.no-dev .dev,body.no-kan .kan,body.no-iast .iast,body.no-simp .simp,body.no-vib .vib,body.no-me .me,body.no-mk .mk,body.no-me.no-mk .mean{display:none}
-@media print{.home,header .tools,.chips,.jump,.save,.note,footer{display:none!important}header{background:#fff!important;color:#8e1016!important;padding:0 0 8px!important}:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--panel:#f6efe4!important}body{background:#fff;color:#111}.band{padding-left:0;padding-right:0}.sh{break-before:page;page-break-before:always}.sh:first-child{break-before:auto;page-break-before:auto}.verse{break-inside:avoid;page-break-inside:avoid}}
+@media print{.home,header .tools,.base,.chips,.jump,.save,.note,footer{display:none!important}header{background:#fff!important;color:#8e1016!important;padding:0 0 8px!important}:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--panel:#f6efe4!important}body{background:#fff;color:#111}.band{padding-left:0;padding-right:0}.sh{break-before:page;page-break-before:always}.sh:first-child{break-before:auto;page-break-before:auto}.verse{break-inside:avoid;page-break-inside:avoid}}
 @media screen{.verse{content-visibility:auto;contain-intrinsic-size:auto var(--vh,1000px)}}
-@media(max-width:600px){.jump{gap:8px}.all{margin-right:0}.all span{display:none}#goto{max-width:none}.jump>label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.jump select{flex:1 1 0;min-width:0;width:auto}.qs{flex:1 0 100%;gap:5px;font-size:13px}.jump .qs label{height:36px;padding:0 8px;gap:5px;font-size:13px}.qs input{width:16px;height:16px}.jump .btn{padding:0 14px;flex:none}.verse{grid-template-columns:minmax(0,1fr);padding:24px 0}.num{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}}
+@media(max-width:600px){.jump{gap:8px 6px}.all{margin-right:0}.all span{display:none}#goto{max-width:none}.jump>label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.jump select{flex:1 1 0;min-width:0;width:auto;padding:0 4px 0 8px}.qs{flex:1 0 100%;gap:5px;font-size:13px}.jump .qs label{height:36px;padding:0 8px;gap:5px;font-size:13px}.qs input{width:16px;height:16px}.jump .btn{padding:0 9px;flex:none;font-size:14px}.all{font-size:14px}.verse{grid-template-columns:minmax(0,1fr);padding:24px 0}.num{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}}
 
 /* Thiruppaavai additions */
 .orig.tam p:not(.lbl){font:500 calc(26px*var(--fs))/1.65 "Noto Serif Tamil","Tamil Sangam MN","Latha","Nirmala UI",serif;color:var(--ink)}
@@ -245,18 +247,6 @@ body.no-me.no-mk .wm .ge,body.no-me.no-mk .lm,body.no-me.no-mk .vm{display:none}
     </div>
     </div>
   </div>
-  <div class="chips" id="chips" role="group" aria-label="Show or hide"></div>
-</header>
-<nav class="jump" aria-label="Go to pasuram">
-  <a class="all" href="index.html" aria-label="All texts">← All<span> texts</span></a>
-  <label for="goto">Go to pāsuram</label>
-  <select id="goto"></select>
-  <button class="btn" id="goBtn">Go</button>
-  <button class="btn alt" id="topBtn">Top</button>
-</nav>
-<main class="band">
-  <p class="note"><span class="ac">Breaks as in acharya.org: each line ends at a <b>*</b>, the <b>**</b> and small gap after line 4 mark the half-verse, and every second line is indented. <b>**</b> before a pāsuram means it is chanted twice.</span><span class="pp">Breaks as in prapatti.com: each line ends at a <b>⋆</b>, and the pāsuram ends with <b>‖ n ‖</b>. <b>‡</b> before a pāsuram means it is chanted twice.</span> In the split lines a faint <b>-</b> only shows where a long word is joined: chant it joined, with no pause.</p>
-  <div class="key"><span class="c"><span class="zh">ಯ / zh</span> = ழ</span><span class="c"><span class="r">ರ / r</span> = ற</span><span class="c"><span class="j">green</span> = joined sound</span><span class="ac"><b>**</b> chanted twice · <b>*</b> line break · <b>**</b> half-verse</span><span class="pp"><b>‡</b> chanted twice · <b>⋆</b> line break</span></div>
   <div class="save">
     <label for="pick">Print or save a pāsuram</label>
     <select id="pick"></select>
@@ -266,8 +256,29 @@ body.no-me.no-mk .wm .ge,body.no-me.no-mk .lm,body.no-me.no-mk .vm{display:none}
     <button class="btn alt" id="offBtn">Download offline copy</button>
     <button class="btn" id="printBtn">Print or save this pāsuram as PDF</button>
     <button class="btn alt" id="printAllBtn">Print or save all as PDF</button>
-    <p id="saveMsg">Prints the scripts, meanings, split, colours and text size you have chosen above. In the print window, choose Save as PDF to make a PDF.</p>
+    <p id="saveMsg">Prints the scripts, meanings, split, colours and text size chosen on this page. In the print window, choose Save as PDF to make a PDF.</p>
   </div>
+  <div class="base" role="group" aria-label="Text to show">
+    <button id="clearBtn" title="Untick everything except the one text chosen here">Unselect all</button>
+    <span>but keep</span>
+    <div class="seg" id="baseSeg">
+      <button data-k="sa" aria-pressed="true">Tamil</button>
+      <button data-k="kn" aria-pressed="false">Kannada</button>
+    </div>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Show or hide"></div>
+</header>
+<nav class="jump" aria-label="Go to pasuram">
+  <button class="btn alt" id="backBtn" title="Back to where you were reading, or to the page you came from">← Back</button>
+  <a class="all" href="index.html" aria-label="All texts">All<span> texts</span></a>
+  <label for="goto">Go to pāsuram</label>
+  <select id="goto"></select>
+  <button class="btn" id="goBtn">Go</button>
+  <button class="btn alt" id="topBtn">Top</button>
+</nav>
+<main class="band">
+  <p class="note"><span class="ac">Breaks as in acharya.org: each line ends at a <b>*</b>, the <b>**</b> and small gap after line 4 mark the half-verse, and every second line is indented. <b>**</b> before a pāsuram means it is chanted twice.</span><span class="pp">Breaks as in prapatti.com: each line ends at a <b>⋆</b>, and the pāsuram ends with <b>‖ n ‖</b>. <b>‡</b> before a pāsuram means it is chanted twice.</span> In the split lines a faint <b>-</b> only shows where a long word is joined: chant it joined, with no pause.</p>
+  <div class="key"><span class="c"><span class="zh">ಯ / zh</span> = ழ</span><span class="c"><span class="r">ರ / r</span> = ற</span><span class="c"><span class="j">green</span> = joined sound</span><span class="ac"><b>**</b> chanted twice · <b>*</b> line break · <b>**</b> half-verse</span><span class="pp"><b>‡</b> chanted twice · <b>⋆</b> line break</span></div>
   <div id="verses"></div>
 </main>
 <footer class="band">
@@ -343,8 +354,20 @@ const apply=()=>{const r=document.documentElement;if(st.mode==='light'||st.mode=
   document.querySelectorAll('#colSeg button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.c===st.col)));
   BLOCKS.forEach(([k])=>document.body.classList.toggle('no-'+k,st.hide.includes(k)))};
 $('chips').innerHTML=BLOCKS.map(([k,l])=>`<label><input type="checkbox" id="show-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
-BLOCKS.forEach(([k])=>$('show-'+k).addEventListener('change',e=>{st.hide=st.hide.filter(x=>x!==k);if(!e.target.checked)st.hide.push(k);apply();keep()}));
+BLOCKS.forEach(([k])=>$('show-'+k).addEventListener('change',e=>{const on=x=>{st.hide=st.hide.filter(y=>y!==x);$('show-'+x).checked=true};if(e.target.checked){on(k);
+  /* a meaning shows only with a language ticked, and a language only with a meaning ticked */
+  if(['wm','lm','vm'].includes(k)&&['me','mk'].every(x=>st.hide.includes(x)))on('me');
+  if(['me','mk'].includes(k)&&['wm','lm','vm'].every(x=>st.hide.includes(x)))on('vm')}else st.hide.push(k);apply();keep()}));
 const size=d=>{st.fs=Math.min(1.8,Math.max(0.7,Math.round((st.fs+d)*10)/10));apply();keep()};
+/* Unselect all leaves one text on the page: the one chosen beside it, the same choice on every page */
+const BASE={sa:'tam',kn:'korig'};
+let base='sa';try{if(localStorage.getItem('sk-base')==='kn')base='kn'}catch(e){}
+const baseUi=()=>document.querySelectorAll('#baseSeg button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.k===base)));
+const onlyBase=()=>{st.hide=BLOCKS.map(([k])=>k).filter(k=>k!==BASE[base]);st.base=base;BLOCKS.forEach(([k])=>['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=!st.hide.includes(k)}));apply();keep()};
+const swapBase=()=>{const old=BASE[base==='kn'?'sa':'kn'];st.hide=st.hide.filter(k=>k!==BASE[base]&&k!==old).concat(old);st.base=base;[BASE[base],old].forEach(k=>['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=k!==old}));apply();keep()};
+$('clearBtn').addEventListener('click',onlyBase);
+document.querySelectorAll('#baseSeg button').forEach(x=>x.addEventListener('click',()=>{base=x.dataset.k;try{localStorage.setItem('sk-base',base)}catch(e){}baseUi();swapBase()}));
+baseUi();if((st.base||'sa')!==base)swapBase();
 $('smaller').addEventListener('click',()=>size(-0.1));
 $('bigger').addEventListener('click',()=>size(0.1));
 $('reset').addEventListener('click',()=>{st.fs=1;apply();keep()});
@@ -362,10 +385,20 @@ const hold=(el,y)=>{const id=++holdId;let ok=0,k=0;const step=()=>{if(id!==holdI
 ['wheel','touchstart','mousedown','keydown'].forEach(ev=>window.addEventListener(ev,()=>{holdId++},{passive:true}));
 const bar=()=>document.documentElement.style.setProperty('--nav',navH()+'px');
 bar();window.addEventListener('resize',bar);
-const jump=n=>{const t=$('p-'+n);if(!t)return;$('goto').value=String(n);hold(t,()=>navH()+8);try{history.replaceState(null,'','#p-'+n)}catch(e){}};
-$('goto').addEventListener('change',()=>jump($('goto').value));
-$('goBtn').addEventListener('click',()=>jump($('goto').value));
-$('topBtn').addEventListener('click',()=>{holdId++;window.scrollTo(0,0)});
+let at='';
+const jump=n=>{const t=$('p-'+n);if(!t)return;$('goto').value=String(n);at=String(n);hold(t,()=>navH()+8);try{history.replaceState(null,'','#p-'+n)}catch(e){}};
+$('goto').addEventListener('change',()=>{mark();jump($('goto').value)});
+$('goBtn').addEventListener('click',()=>{const t=$('p-'+$('goto').value);if(t&&Math.abs(t.getBoundingClientRect().top-navH()-8)>20)mark();jump($('goto').value)});
+$('topBtn').addEventListener('click',()=>{mark();holdId++;window.scrollTo(0,0)});
+/* Back: after a Go or Top, to the place you were reading; otherwise to the page you came from */
+const trail=[];
+const mark=()=>{const h=navH(),v=[...document.querySelectorAll('.verse')].find(x=>x.getBoundingClientRect().bottom>h+40);
+  trail.push(scrollY<5||!v||v.getBoundingClientRect().top>innerHeight?null:[v,v.getBoundingClientRect().top,at])};
+$('backBtn').addEventListener('click',()=>{
+  if(trail.length){const t=trail.pop();if(t){hold(t[0],()=>t[1]);if(t[2])$('goto').value=at=t[2]}else{holdId++;window.scrollTo(0,0)}return}
+  let from='';try{const u=new URL(document.referrer);if(u.origin===location.origin&&u.pathname!==location.pathname)from=u.href}catch(e){}
+  if(from&&history.length>1)history.back();else location.href=from||'index.html'});
+
 const fromHash=()=>{const m=/^#p-([\d.]+)$/.exec(location.hash);if(m&&$('p-'+m[1])){$('goto').value=m[1];jump(m[1])}};
 window.addEventListener('hashchange',fromHash);fromHash();
 
