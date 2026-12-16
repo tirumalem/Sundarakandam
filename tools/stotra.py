@@ -32,6 +32,11 @@ Header "lang: awadhi" (Hanuman Chalisa): a vowel + U+0310 is a nasal vowel (tihu
 are ड़ and ढ़, and "·" keeps two vowels apart (barana·u̐, बरनउँ). The Devanagari follows the
 prapatti.com Devanagari PDF (अंजनि, संत, मोहिं) and the English follows its IAST PDF (añjani, santa,
 mohi̐). "s:" may be left out; it is then made from the padas.
+
+Header "mode: prose" (the gadyams and the lists of names): a verse may have many text lines, each shown
+as one chanting line. A line ends in "," where the print has a star (⋆), in "|" or "||" where it has a
+danda, or in nothing when the phrase goes on in the next line. "_" is a chanting break, and "=" is a
+break at a sandhi, which the Middle way joins again. There is no "s:".
 """
 import json, os, re, sys
 
@@ -104,6 +109,9 @@ def parse(path):
         elif sep and key in ('s', 'me', 'mk'):
             cur[key] = val.strip()
         else:
+            if head.get('mode') == 'prose':
+                cur.setdefault('lines', []).append(line)
+                continue
             if 'p' in cur:
                 raise ValueError(f'{path}: two pada lines in verse {cur["num"]}: {line}')
             cur['p'] = line
@@ -154,11 +162,35 @@ def build_verse(v, path, lang=''):
     return out
 
 
+def build_prose(v, path):
+    """One section of a prose text: d/e are whole lines (not pairs of padas); k marks the Middle way."""
+    o, d, e, k, cur = [], [], [], [], ''
+    for line in v['lines']:
+        m = re.match(r'(.*?)\s*(,|\|\||\||)$', line)
+        body, end = m.group(1), m.group(2)
+        danda = {'||': ' ॥', '|': ' ।'}.get(end, end)
+        chunk = deva(re.sub('[_=]', ' ', body))
+        d.append(chunk + danda)
+        e.append(iast(chunk) + (' ' + end if '|' in end else end))
+        k.append(re.sub('[^ _=]', '', body).replace('=', '0').replace('_', '1').replace(' ', '1'))
+        cur += ('' if not cur else ' ') + deva(re.sub('[_=]', '', body)) + {',': ' ⋆'}.get(end, danda)
+        if '|' in end:
+            o.append(cur); cur = ''
+    if cur:
+        o.append(cur.removesuffix(' ⋆'))
+    out = {'o': o, 'd': d, 'e': e, 's': [], 'k': k, 'me': v.get('me', ''), 'mk': v.get('mk', ''),
+           'vn': int(v['num']) if v['num'] != '-' else ''}
+    if 'h' in v['opt']:
+        out['h'] = deva(v['opt']['h'].strip())
+    return out
+
+
 def convert(path):
     head, verses = parse(path)
     part = {'n': int(head['n']), 'name': deva(head['name']), 't': head.get('t', ''),
             'source': head.get('source', ''), 'complete': True,
-            'verses': [build_verse(v, path, head.get('lang', '')) for v in verses]}
+            'verses': [build_prose(v, path) if head.get('mode') == 'prose'
+                       else build_verse(v, path, head.get('lang', '')) for v in verses]}
     part['total'] = len(part['verses'])
     out = path[:-4] + '.json'
     with open(out, 'w', encoding='utf-8') as f:

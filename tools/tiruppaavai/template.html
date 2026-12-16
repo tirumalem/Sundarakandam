@@ -144,7 +144,7 @@ const partHead=(p,i)=>W.parts&&(i===0||P[i-1].part!==p.part)?`<h2 class="sh" id=
 const verseHTML=p=>`<section class="verse" data-p="${p.n}" id="p-${p.n}" aria-label="Pasuram ${p.n}">
   <div class="num">${knum(p.n)}<span>Pāsuram ${p.n}${p.twice?' · chanted twice':''}</span></div>
   <div>
-    <div class="blk orig tam" lang="ta"><p class="lbl">Tamil (original)</p>${plain(p,'ta')}</div>
+    <div class="blk orig tam" lang="ta"><p class="lbl">${p.sa?'Sanskrit':'Tamil'} (original)</p>${plain(p,'ta')}</div>
     <div class="blk korig" lang="kn"><p class="lbl">Kannada (original, as printed)</p>${plain(p,'ko')}</div>
     <div class="blk kan" lang="kn"><p class="lbl">Kannada (chanting split)</p>${chant(p,'kn')}</div>
     <div class="blk simp" lang="ta-Latn"><p class="lbl">English (chanting split)</p>${chant(p,'en')}</div>

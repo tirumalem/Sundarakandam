@@ -69,6 +69,7 @@ Two sites are used. Their files are other people's work: download them for your 
 | `tools/naalayiram/extract.py` | Reads the text taken from the prapatti.com PDFs: drops page headers, splits pāsurams and lines, puts the Tamil vowel signs back in order. |
 | `tools/naalayiram/conv.py` | IAST to easy Kannada, easy English and Tamil (section 5 rules); `ta_from_pdf` keeps the Tamil PDF's letters where they differ. |
 | `tools/naalayiram/make_data.py` | `python3 tools/naalayiram/make_data.py <work> <source folder>`: writes `naalayiram/data/<work>.json`, with the acharya.org breaks and any difference noted. |
+| `tools/naalayiram/saattumurai.py` | The Saatumurai (Thenkalai) is a set of verses, five of them in Sanskrit, so it has its own reader: `python3 tools/naalayiram/saattumurai.py <roman text> <tamil text>` writes `naalayiram/data/saattumurai.json`. |
 | `tools/naalayiram/build.py` | `python3 tools/naalayiram/build.py [work]`: adds the meanings and writes the page. |
 | `tools/tiruppaavai/template.html`, `build_page.py` | The page design and `render()`, shared with `tiruppaavai.html`. |
 | `<page>.html` (repository root) | The built pages, next to the other texts. Never edit them by hand; rebuild them. |
@@ -171,7 +172,10 @@ Fix every mismatch, or record why it is kept, before building.
 - **The text pages don't need meanings.** For every pāsuram, the page can link to acharya.org's
   commentary page and upanyāsam page (`&Comm=y` and `&Upan=y`).
 - **Meanings written for this project** (verse, word-by-word and sentence, in English and Kannada)
-  exist only for Thiruppaavai pāsurams 1–3. They are simple renderings, not taken from a
+  exist for Thiruppaavai pāsurams 1–3, Thiruppallaandu and Periya Thirumozhi 1.1–1.2; the other
+  works have verse meanings only. Thiruppaavai 1–3 live in `tools/tiruppaavai/data.json`, 4–30 here.
+  Before `make_data.py`, start each text at its first `‡` and drop the running title lines that sit
+  at page breaks, or they get into the first pāsuram and into lines. They are simple renderings, not taken from a
   vyākhyānam. Add more only work by work, each checked by a reader, in `naalayiram/meanings/`.
 - **Don't copy** meanings or commentary text from the source sites into this repository: link
   to them.

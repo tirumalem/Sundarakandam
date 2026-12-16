@@ -7,6 +7,7 @@
   data/parayana/samapana.json -> ramayana-parayana-samapana.html (made by tools/stotra.py)
   data/pattabhisheka/sarga-128.json -> rama-pattabhishekam.html (made by tools/stotra.py)
   data/stotras/NAME.json   -> NAME.html: hanuman-chalisa, hayagriva-stotram, sudarshanashtakam, aditya-hridayam
+                              and the Dhanur Masam texts (see PAGES)
   data/vsn/part-NN.json    -> vishnu-sahasranamam.html  (made by tools/stotra.py)
 
 Usage: python3 tools/build.py"""
@@ -29,6 +30,29 @@ def mask(full, mid):
         else:
             j += 1
     return out
+
+
+# Prose texts and lists of names: one line at a time instead of pairs of padas, and no sandhi vibhajanam.
+PROSE = (
+    ("const lines=(p,f,k)=>Array.from({length:p.length>>1},(_,x)=>2*x).map(i=>`<p class=\"ln\"><span class=\"pd\">${pada(f(p[i]),k&&k[i])},</span> <span class=\"pd\">${pada(f(p[i+1]),k&&k[i+1])}</span></p>`).join('');",
+     "const lines=(p,f,k)=>p.map((l,i)=>`<p class=\"ln\">${pada(f(l),k&&k[i])}</p>`).join('');"),
+    ('\n    <div class="blk vib" lang="sa"><p class="lbl">Sandhi vibhajanam</p>${plain(v.s)}</div>', ''),
+    ('["vib","Sandhi vibhajanam"],', ''),
+    ('ḥ(\\s*\\|*\\s*)$/', 'ḥ(,?\\s*\\|*\\s*)$/'),
+    (' Sandhi vibhajanam is for understanding only; chant from the lines above it.', ''),
+    (' Take a short pause at the comma and a full breath at the end of the line.', ''),
+)
+
+
+def unit(one, many):
+    """Call the sections of a text something other than verses."""
+    return PROSE + (('`Verse ${k}`', f'`{one} ${{k}}`'), ("c+' verses'", f"c+' {many}'"),)
+
+
+PROSE_NOTE = ('This text is prose, not verse. Each line is one phrase or part of a phrase, split into chanting chunks without '
+              'changing any sound. Take a short breath at a comma (a star in the print) and a full breath at the danda. A line '
+              'with no mark at its end runs on into the next.')
+NAMES_NOTE = 'Each line is one name, split into chanting chunks without changing any sound.'
 
 
 def stotra_page(data, out, title, file, h1, what, rng, src, single=False, also='', note='', swap=()):
@@ -133,6 +157,77 @@ PAGES = [
                 "the Aditya Hridayam, the hymn to the Sun that sage Agastya taught Rama",
                 'Taught to Rama by sage Agastya on the battlefield · 31 verses',
                 'https://www.prapatti.com/slokas/english/aadityahrudayam.pdf', single=True),
+    # the Dhanur Masam set (dhanur-masam.html)
+    stotra_page('data/stotras/krishna-ashtottara.json', 'krishna-ashtottara.html', 'Krishna Ashtottara', 'Krishna-Ashtottara-Shata-Namavali',
+                'श्रीकृष्णाष्टोत्तरशतनामावलिः · ಶ್ರೀಕೃಷ್ಣಾಷ್ಟೋತ್ತರಶತನಾಮಾವಲಿಃ',
+                'the 108 names of Krishna',
+                '108 names of Sri Krishna',
+                'https://www.prapatti.com/slokas/english/krishnaashtottarashatanaamaavali.pdf', single=True, note=NAMES_NOTE, swap=unit('Name', 'names')),
+    stotra_page('data/stotras/goda-ashtottara.json', 'goda-ashtottara.html', 'Goda Ashtottara', 'Goda-Ashtottara-Shata-Namavali',
+                'श्रीगोदाष्टोत्तरशतनामावलिः · ಶ್ರೀಗೋದಾಷ್ಟೋತ್ತರಶತನಾಮಾವಲಿಃ',
+                'the 108 names of Goda (Andal)',
+                '108 names of Goda Devi (Andal)',
+                'https://www.prapatti.com/slokas/english/godaashtottarashatanaamaavali.pdf', single=True, note=NAMES_NOTE, swap=unit('Name', 'names')),
+    stotra_page('data/stotras/srinivasa-gadyam.json', 'srinivasa-gadyam.html', 'Srinivasa Gadyam', 'Srinivasa-Gadyam',
+                'श्रीश्रीनिवासगद्यम् · ಶ್ರೀಶ್ರೀನಿವಾಸಗದ್ಯಮ್',
+                'the Srinivasa Gadyam of Srisaila Srirangacharya',
+                'By Srisaila Srirangacharya · prose, in 19 passages',
+                'https://www.prapatti.com/slokas/english/sriinivaasagadyam.pdf', single=True, note=PROSE_NOTE, swap=unit('Passage', 'passages')),
+    stotra_page('data/stotras/podu-taniyangal.json', 'podu-taniyangal.html', 'Podu Taniyangal', 'Podu-Taniyangal',
+                'सामान्य तनियन् श्लोकाः · ಸಾಮಾನ್ಯ ತನಿಯನ್ ಶ್ಲೋಕಾಃ',
+                'the common taniyans said before the Divya Prabandham',
+                'The common taniyans, Thenkalai sampradaya · 5 verses',
+                'https://www.prapatti.com/slokas/english/naalaayirattaniyangal_ten.pdf', single=True),
+    stotra_page('data/stotras/ranganatha-stotram.json', 'ranganatha-stotram.html', 'Ranganatha Stotram', 'Ranganatha-Stotram',
+                'श्रीरङ्गनाथस्तोत्रम् · ಶ್ರೀರಙ್ಗನಾಥಸ್ತೋತ್ರಮ್',
+                'the Ranganatha Stotram of Parashara Bhatta',
+                'By Parashara Bhatta · 8 verses',
+                'https://www.prapatti.com/slokas/english/ranganaathastotram.pdf', single=True),
+    stotra_page('data/stotras/goda-chatusloki.json', 'goda-chatusloki.html', 'Goda Chatusloki', 'Goda-Chatusloki',
+                'श्रीगोदाचतुःश्लोकी · ಶ್ರೀಗೋದಾಚತುಃಶ್ಲೋಕೀ',
+                'the Goda Chatusloki of Anantarya (Ananthazhvan)',
+                'By Anantarya (Ananthazhvan) of Tirumalai · 8 verses',
+                'https://www.prapatti.com/slokas/english/godaacatusslokii.pdf', single=True),
+    stotra_page('data/stotras/mangalashasanam.json', 'mangalashasanam.html', 'Mangalashasanam', 'Mangalashasanam',
+                'मङ्गळाशासनम् · ಮಙ್ಗಳಾಶಾಸನಮ್',
+                'the Mangalashasanam, verses wishing well to the Lord, the Alvars and the teachers',
+                'Wishing well to the Lord, the Alvars and the teachers · 10 verses',
+                'https://www.prapatti.com/slokas/english/mangalaashaasanam.pdf', single=True),
+    stotra_page('data/stotras/parankusha-ashtakam.json', 'parankusha-ashtakam.html', 'Parankusha Ashtakam', 'Parankusha-Ashtakam',
+                'श्रीपराङ्कुशाष्टकम् · ಶ್ರೀಪರಾಙ್ಕುಶಾಷ್ಟಕಮ್',
+                'the Parankusha Ashtakam, in praise of Nammalvar',
+                'In praise of Nammalvar · 9 verses',
+                'https://www.prapatti.com/slokas/english/paraankushaashtakam.pdf', single=True),
+    stotra_page('data/stotras/chatusloki.json', 'chatusloki.html', 'Chatusloki', 'Chatusloki',
+                'श्रीचतुःश्लोकी · ಶ್ರೀಚತುಃಶ್ಲೋಕೀ',
+                'the Chatusloki of Yamunacharya (Alavandar), in praise of Lakshmi',
+                'By Yamunacharya (Alavandar) · in praise of Lakshmi',
+                'https://www.prapatti.com/slokas/english/chatusslokii.pdf', single=True),
+    stotra_page('data/stotras/goda-stuti.json', 'goda-stuti.html', 'Goda Stuti', 'Goda-Stuti',
+                'श्रीगोदास्तुतिः · ಶ್ರೀಗೋದಾಸ್ತುತಿಃ',
+                'the Goda Stuti of Swami Vedanta Desika',
+                'By Swami Vedanta Desika · 29 verses',
+                'https://www.prapatti.com/slokas/english/desika-stotramaala/godaastuti.pdf', single=True),
+    stotra_page('data/stotras/saranagati-gadyam.json', 'saranagati-gadyam.html', 'Saranagati Gadyam', 'Saranagati-Gadyam',
+                'श्रीशरणागतिगद्यम् · ಶ್ರೀಶರಣಾಗತಿಗದ್ಯಮ್',
+                'the Saranagati Gadyam of Ramanuja',
+                'By Bhagavad Ramanuja · prose, in 32 passages',
+                'https://www.prapatti.com/slokas/english/saranaagatigadyam.pdf', single=True, note=PROSE_NOTE, swap=unit('Passage', 'passages')),
+    stotra_page('data/stotras/sriranga-gadyam.json', 'sriranga-gadyam.html', 'Sriranga Gadyam', 'Sriranga-Gadyam',
+                'श्रीरङ्गगद्यम् · ಶ್ರೀರಙ್ಗಗದ್ಯಮ್',
+                'the Sriranga Gadyam of Ramanuja',
+                'By Bhagavad Ramanuja · prose, in 9 passages',
+                'https://www.prapatti.com/slokas/english/sriirangagadyam.pdf', single=True, note=PROSE_NOTE, swap=unit('Passage', 'passages')),
+    stotra_page('data/stotras/vaikuntha-gadyam.json', 'vaikuntha-gadyam.html', 'Vaikuntha Gadyam', 'Vaikuntha-Gadyam',
+                'श्रीवैकुण्ठगद्यम् · ಶ್ರೀವೈಕುಣ್ಠಗದ್ಯಮ್',
+                'the Vaikuntha Gadyam of Ramanuja',
+                'By Bhagavad Ramanuja · prose, in 17 passages',
+                'https://www.prapatti.com/slokas/english/vaikunthagadyam.pdf', single=True, note=PROSE_NOTE, swap=unit('Passage', 'passages')),
+    stotra_page('data/stotras/raghuvira-gadyam.json', 'raghuvira-gadyam.html', 'Raghuvira Gadyam', 'Raghuvira-Gadyam',
+                'श्रीरघुवीरगद्यम् · ಶ್ರೀರಘುವೀರಗದ್ಯಮ್',
+                'the Raghuvira Gadyam (Mahavira Vaibhavam) of Swami Vedanta Desika',
+                'By Swami Vedanta Desika · prose, in 32 passages',
+                'https://www.prapatti.com/slokas/english/desika-stotramaala/raghuviiragadyam.pdf', single=True, note=PROSE_NOTE, swap=unit('Passage', 'passages')),
     stotra_page('data/vsn/part-*.json', 'vishnu-sahasranamam.html',
                 'Vishnu Sahasranamam',
                 'Vishnu-Sahasranamam',
@@ -148,6 +243,8 @@ for pg in PAGES:
         sg = json.load(open(f, encoding='utf-8'))
         if sg.get('verses'):
             for v in sg['verses']:
+                if 'k' in v:  # prose: tools/stotra.py has marked the Middle way already
+                    continue
                 # k: per pada, one digit per gap in the full split; 0 = the Middle way joins it
                 v['k'] = [''.join('1' if c == ' ' else '0' for c in mask(full, mid))
                           for full, mid in zip(v['d'], middle(v))]

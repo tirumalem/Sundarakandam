@@ -5,12 +5,13 @@ Run from the repository root:  python3 tools/tiruppaavai/build_page.py
 render() is also used by tools/naalayiram/build.py for the other Naalaayiram works.
 
 Inputs
-  tools/tiruppaavai/data.json      the pasurams (Tamil, Kannada and English lines, IAST, meanings)
+  tools/tiruppaavai/data.json      pasurams 1-3, with word and line meanings
+  naalayiram/data/thiruppaavai.json, naalayiram/meanings/thiruppaavai.txt   pasurams 4-30
   tools/tiruppaavai/template.html  the page layout, options and scripts
   sundarakandam.html               the embedded fonts and the base styles are copied from it,
                                    so both pages look the same
 """
-import json, os, re
+import json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 HERE = os.path.join(ROOT, 'tools', 'tiruppaavai')
@@ -62,7 +63,6 @@ TIRUPPAAVAI = {
 }
 
 if __name__ == '__main__':
-    data = json.load(open(os.path.join(HERE, 'data.json'), encoding='utf-8'))
-    for p in data['pasurams']:
-        assert len(p['lines']) == 8, p['n']
-    render(data, TIRUPPAAVAI, 'tiruppaavai.html')
+    sys.path.insert(0, os.path.join(ROOT, 'tools', 'naalayiram'))
+    import build
+    build.build('thiruppaavai')

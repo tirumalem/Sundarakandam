@@ -1,0 +1,740 @@
+{
+ "work": "saattumurai",
+ "en": "Saatumurai",
+ "kn": "ಸಾತ್ತುಮುರೈ",
+ "ta": "சாற்றுமுறை",
+ "by": "Thenkalai sampradaya",
+ "aayiram": 1,
+ "page": "saattumurai.html",
+ "file": "Saatumurai",
+ "number": "last",
+ "parts": [
+  {
+   "head": "Opening verses · ಆರಂಭದ ಪಾಸುರಗಳು"
+  },
+  {
+   "head": "Vaazhi Thirunaamam of Manavaala Maamunigal · ಮಣವಾಳ ಮಾಮುನಿಗಳ ವಾಳಿ ತಿರುನಾಮಂ"
+  },
+  {
+   "head": "Thiruppaavai 29, 30 and Thiruppallaandu 1, 2 · ತಿರುಪ್ಪಾವೈ 29, 30 ಮತ್ತು ತಿರುಪ್ಪಲ್ಲಾಂಡು 1, 2"
+  },
+  {
+   "head": "Sanskrit verses · ಸಂಸ್ಕೃತ ಶ್ಲೋಕಗಳು"
+  },
+  {
+   "head": "Praise of Manavaala Maamunigal · ಮಣವಾಳ ಮಾಮುನಿಗಳ ಸ್ತುತಿ"
+  },
+  {
+   "head": "Praise of Andal · ಆಂಡಾಳ್ ಸ್ತುತಿ"
+  }
+ ],
+ "pasurams": [
+  {
+   "n": "1",
+   "part": 0,
+   "twice": false,
+   "half": 0,
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/07/sarrumurai-simple/",
+   "acharya_idx": 0,
+   "lines": [
+    {
+     "iast": "nanṟun tiruvuḍaiyōm nānilattil evvuyirkkum",
+     "ta": "நன்றுந் திருவுடையோம் நானிலத்தில் எவ்வுயிர்க்கும்"
+    },
+    {
+     "iast": "onṟum kuṟaiyillai ōdinōm",
+     "ta": "ஒன்றும் குறையில்லை ஓதினோம்"
+    },
+    {
+     "iast": "kunṟam eḍuttānaḍi śērirāmānuśan tāḻ",
+     "ta": "குன்றம் எடுத்தானடி சேரிராமானுசன் தாள்"
+    },
+    {
+     "iast": "piḍittār piḍittārai ppaṭri",
+     "ta": "பிடித்தார் பிடித்தாரைப் பற்றி"
+    }
+   ]
+  },
+  {
+   "n": "2",
+   "part": 0,
+   "twice": false,
+   "half": 0,
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/07/sarrumurai-simple/",
+   "acharya_idx": 0,
+   "lines": [
+    {
+     "iast": "vāzi tirukkurugūr vāzi tirumaziśai",
+     "ta": "வாழி திருக்குருகூர் வாழி திருமழிசை"
+    },
+    {
+     "iast": "vāzi tirumalli vaḻanāḍu",
+     "ta": "வாழி திருமல்லி வளநாடு"
+    },
+    {
+     "iast": "vāzi cuziboṟitta nīr pponni tten araṅgan tannai",
+     "ta": "வாழி சுழிபொறித்த நீர்ப் பொன்னித் தென் அரங்கன் தன்னை"
+    },
+    {
+     "iast": "vazibaṟitta vāḻan vali",
+     "ta": "வழிபறித்த வாளன் வலி"
+    }
+   ]
+  },
+  {
+   "n": "3",
+   "part": 0,
+   "twice": false,
+   "half": 0,
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/07/sarrumurai-simple/",
+   "acharya_idx": 0,
+   "lines": [
+    {
+     "iast": "tirunāḍu vāzi tirupporunal vāzi",
+     "ta": "திருநாடு வாழி திருப்பொருநல் வாழி"
+    },
+    {
+     "iast": "tirunāṭṭu ttengurugūr vāzi",
+     "ta": "திருநாட்டுத் தென்குருகூர் வாழி"
+    },
+    {
+     "iast": "tirunāṭṭu cciṭṭattamar vāzi",
+     "ta": "திருநாட்டுச் சிட்டத்தமர் வாழி"
+    },
+    {
+     "iast": "vāzi śaḍagōban",
+     "ta": "வாழி சடகோபன்"
+    },
+    {
+     "iast": "iṭṭa ttamizppāviśai",
+     "ta": "இட்டத் தமிழ்ப்பாவிசை"
+    }
+   ]
+  },
+  {
+   "n": "4",
+   "part": 0,
+   "twice": false,
+   "half": 0,
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/07/sarrumurai-simple/",
+   "acharya_idx": 0,
+   "lines": [
+    {
+     "iast": "maṅgai nagar vāzi vaṇguṟaiyalūr vāzi",
+     "ta": "மங்கை நகர் வாழி வண்குறையலூர் வாழி"
+    },
+    {
+     "iast": "ceṅgai aruḻmāri śīrvāzi",
+     "ta": "செங்கை அருள்மாரி சீர்வாழி"
+    },
+    {
+     "iast": "poṅgu punal maṇṇi ttuṟai vāzi",
+     "ta": "பொங்கு புனல் மண்ணித் துறை வாழி"
+    },
+    {
+     "iast": "vāzi paragālan ēṇṇil tamiz ppāviśai",
+     "ta": "வாழி பரகாலன் ஏண்ணில் தமிழ்ப் பாவிசை"
+    }
+   ]
+  },
+  {
+   "n": "5",
+   "part": 0,
+   "twice": false,
+   "half": 0,
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/07/sarrumurai-simple/",
+   "acharya_idx": 0,
+   "lines": [
+    {
+     "iast": "vāziyarō ten kurugai vāziyarō ten puduvai",
+     "ta": "வாழியரோ தென் குருகை வாழியரோ தென் புதுவை"
+    },
+    {
+     "iast": "vāziyarō ten kuṟaiyal mānagaram",
+     "ta": "வாழியரோ தென் குறையல் மாநகரம்"
+    },
+    {
+     "iast": "vāziyarō takkōr paravum taḍañjūz perumbūdūr",
+     "ta": "வாழியரோ தக்கோர் பரவும் தடஞ்சூழ் பெரும்பூதூர்"
+    },
+    {
+     "iast": "mukkōl piḍittamuni",
+     "ta": "முக்கோல் பிடித்தமுனி"
+    }
+   ]
+  },
+  {
+   "n": "6",
+   "part": 0,
+   "twice": false,
+   "half": 0,
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/07/sarrumurai-simple/",
+   "acharya_idx": 0,
+   "lines": [
+    {
+     "iast": "moziyai kkaḍakkum perum pugazān",
+     "ta": "மொழியைக் கடக்கும் பெரும் புகழான்"
+    },
+    {
+     "iast": "vañja mukkuṟumbām kuziyai kkaḍakkum naṅgūrattāzvān śaraṇ kūḍiyabin",
+     "ta": "வஞ்ச முக்குறும்பாம் குழியைக் கடக்கும் நங்கூரத்தாழ்வான் சரண் கூடியபின்"
+    },
+    {
+     "iast": "paziyai kkaḍattum irāmānuśan pugaz pāḍiyallā",
+     "ta": "பழியைக் கடத்தும் இராமானுசன் புகழ் பாடியல்லா"
+    },
+    {
+     "iast": "vaziyai kkaḍattal",
+     "ta": "வழியைக் கடத்தல்"
+    },
+    {
+     "iast": "enakkini yādum varuttam anṟē",
+     "ta": "எனக்கினி யாதும் வருத்தம் அன்றே"
+    }
+   ]
+  },
+  {
+   "n": "7",
+   "part": 0,
+   "twice": false,
+   "half": 0,
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/07/sarrumurai-simple/",
+   "acharya_idx": 0,
+   "lines": [
+    {
+     "iast": "neñjattirundu nirandaramāga nirayattuykkum",
+     "ta": "நெஞ்சத்திருந்து நிரந்தரமாக நிரயத்துய்க்கும்"
+    },
+    {
+     "iast": "vañja kkuṟumbin vagaiyaṟuttēn",
+     "ta": "வஞ்சக் குறும்பின் வகையறுத்தேன்"
+    },
+    {
+     "iast": "māyavādiyar tām añja ppiṟandavan śīmādavanaḍi kkanbu śeyyum",
+     "ta": "மாயவாதியர் தாம் அஞ்சப் பிறந்தவன் சீமாதவனடிக் கன்பு செய்யும்"
+    },
+    {
+     "iast": "tañjattoruvan śaraṇāmbuyamen talai kkaṇindē",
+     "ta": "தஞ்சத்தொருவன் சரணாம்புயமென் தலைக் கணிந்தே"
+    }
+   ]
+  },
+  {
+   "n": "8",
+   "part": 0,
+   "twice": false,
+   "half": 0,
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/07/sarrumurai-simple/",
+   "acharya_idx": 0,
+   "lines": [
+    {
+     "iast": "ūzidoṟu mūzidoṟu mulagamuyya",
+     "ta": "ஊழிதொறு மூழிதொறு முலகமுய்ய"
+    },
+    {
+     "iast": "umbargaḻum kēṭṭuyya",
+     "ta": "உம்பர்களும் கேட்டுய்ய"
+    },
+    {
+     "iast": "anbinālē vāziyenum pūdambēy poygai māṟan",
+     "ta": "அன்பினாலே வாழியெனும் பூதம்பேய் பொய்கை மாறன்"
+    },
+    {
+     "iast": "maziśaiyargōn paṭṭar pirān maṅgai vēndan",
+     "ta": "மழிசையர்கோன் பட்டர் பிரான் மங்கை வேந்தன்"
+    },
+    {
+     "iast": "kōziyargōn toṇḍardugaḻ pāṇan kōdai",
+     "ta": "கோழியர்கோன் தொண்டர்துகள் பாணன் கோதை"
+    },
+    {
+     "iast": "kulamunivan kūṟiya nūlōdi",
+     "ta": "குலமுனிவன் கூறிய நூலோதி"
+    },
+    {
+     "iast": "vīdi vāziyena varundiraḻai vāzttuvār tam",
+     "ta": "வீதி வாழியென வருந்திரளை வாழ்த்துவார் தம்"
+    },
+    {
+     "iast": "malaraḍi enśennikku malarnda pūvē",
+     "ta": "மலரடி என்சென்னிக்கு மலர்ந்த பூவே"
+    }
+   ]
+  },
+  {
+   "n": "9",
+   "part": 1,
+   "twice": false,
+   "half": 0,
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/07/sarrumurai-simple/",
+   "acharya_idx": 0,
+   "lines": [
+    {
+     "iast": "ippuviyil araṅgēśarkku īḍaḻittān vāziyē",
+     "ta": "இப்புவியில் அரங்கேசர்க்கு ஈடளித்தான் வாழியே"
+    },
+    {
+     "iast": "ezil tiruvāymozi ppiḻḻai iṇai aḍiyōn vāziyē",
+     "ta": "எழில் திருவாய்மொழிப் பிள்ளை இணை அடியோன் வாழியே"
+    },
+    {
+     "iast": "aippaśiyil tirumūlattavadarittān vāziyē",
+     "ta": "ஐப்பசியில் திருமூலத்தவதரித்தான் வாழியே"
+    },
+    {
+     "iast": "aravaraśa pperuñjōdi anandan enṟum vāziyē",
+     "ta": "அரவரசப் பெருஞ்சோதி அனந்தன் என்றும் வாழியே"
+    },
+    {
+     "iast": "eppuviyum śrīśailam ētta vandōn vāziyē",
+     "ta": "எப்புவியும் ஶ்ரீசைலம் ஏத்த வந்தோன் வாழியே"
+    },
+    {
+     "iast": "ērārum edirāśar ena udittān vāziyē",
+     "ta": "ஏராரும் எதிராசர் என உதித்தான் வாழியே"
+    },
+    {
+     "iast": "muppuri nūl maṇivaḍamum mukkōl tarittān vāziyē",
+     "ta": "முப்புரி நூல் மணிவடமும் முக்கோல் தரித்தான் வாழியே"
+    },
+    {
+     "iast": "mūdariya maṇavāḻa māmunivan vāziyē",
+     "ta": "மூதரிய மணவாள மாமுனிவன் வாழியே"
+    }
+   ]
+  },
+  {
+   "n": "10",
+   "part": 2,
+   "twice": false,
+   "half": 0,
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/07/sarrumurai-simple/",
+   "acharya_idx": 0,
+   "lines": [
+    {
+     "iast": "śiṭram śiṟugālē vandunnai ccēvittu",
+     "ta": "சிற்றம் சிறுகாலே வந்துன்னைச் சேவித்து"
+    },
+    {
+     "iast": "un poṭrāmarai aḍiyē pōṭrum poruḻ kēḻāy",
+     "ta": "உன் பொற்றாமரை அடியே போற்றும் பொருள் கேளாய்"
+    },
+    {
+     "iast": "peṭram mēyttuṇṇum kulattil piṟandu",
+     "ta": "பெற்றம் மேய்த்துண்ணும் குலத்தில் பிறந்து"
+    },
+    {
+     "iast": "nī kuṭrēval eṅgaḻai kkoḻḻāmal pōgādu",
+     "ta": "நீ குற்றேவல் எங்களைக் கொள்ளாமல் போகாது"
+    },
+    {
+     "iast": "iṭrai ppaṟai koḻvān anṟugāṇ gōvindā !",
+     "ta": "இற்றைப் பறை கொள்வான் அன்றுகாண் கோவிந்தா"
+    },
+    {
+     "iast": "eṭraikkum ēzēz piṟavikkum",
+     "ta": "எற்றைக்கும் ஏழேழ் பிறவிக்கும்"
+    },
+    {
+     "iast": "unṟannōḍuṭrōmēyāvōm unakkē nām āṭceyvōm",
+     "ta": "உன்றன்னோடுற்றோமேயாவோம் உனக்கே நாம் ஆட்செய்வோம்"
+    },
+    {
+     "iast": "maṭrai nam kāmaṅgaḻ māṭrēlōr embāvāy",
+     "ta": "மற்றை நம் காமங்கள் மாற்றேலோர் எம்பாவாய்"
+    }
+   ]
+  },
+  {
+   "n": "11",
+   "part": 2,
+   "twice": false,
+   "half": 0,
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/07/sarrumurai-simple/",
+   "acharya_idx": 0,
+   "lines": [
+    {
+     "iast": "vaṅga kkaḍal kaḍainda mādavanai kkēśavanai",
+     "ta": "வங்கக் கடல் கடைந்த மாதவனைக் கேசவனை"
+    },
+    {
+     "iast": "tiṅgaḻ tirumugattu ccēyizaiyār śenṟiṟaiñji",
+     "ta": "திங்கள் திருமுகத்துச் சேயிழையார் சென்றிறைஞ்சி"
+    },
+    {
+     "iast": "aṅga ppaṟai koṇḍavāṭrai",
+     "ta": "அங்கப் பறை கொண்டவாற்றை"
+    },
+    {
+     "iast": "aṇi puduvai ppaiṅgamala ttaṇ teriyal paṭṭarbirān kōdai śonna",
+     "ta": "அணி புதுவைப் பைங்கமலத் தண் தெரியல் பட்டர்பிரான் கோதை சொன்ன"
+    },
+    {
+     "iast": "śaṅga ttamizmālai muppadum tappāmē",
+     "ta": "சங்கத் தமிழ்மாலை முப்பதும் தப்பாமே"
+    },
+    {
+     "iast": "iṅgippariśuraippār īriraṇḍu māl varai ttōḻ",
+     "ta": "இங்கிப்பரிசுரைப்பார் ஈரிரண்டு மால் வரைத் தோள்"
+    },
+    {
+     "iast": "śeṅgaṇ tirumugattu ccelva ttirumālāl",
+     "ta": "செங்கண் திருமுகத்துச் செல்வத் திருமாலால்"
+    },
+    {
+     "iast": "eṅgum tiruvaruḻ peṭrinbuṟuvar embāvāy",
+     "ta": "எங்கும் திருவருள் பெற்றின்புறுவர் எம்பாவாய்"
+    }
+   ]
+  },
+  {
+   "n": "12",
+   "part": 2,
+   "twice": false,
+   "half": 0,
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/07/sarrumurai-simple/",
+   "acharya_idx": 0,
+   "lines": [
+    {
+     "iast": "pallāṇḍu pallāṇḍu pallāyirattāṇḍu",
+     "ta": "பல்லாண்டு பல்லாண்டு பல்லாயிரத்தாண்டு"
+    },
+    {
+     "iast": "pala kōḍi nūṟāyiram",
+     "ta": "பல கோடி நூறாயிரம்"
+    },
+    {
+     "iast": "mallāṇḍa tiṇtōḻ maṇivaṇṇā !",
+     "ta": "மல்லாண்ட திண்தோள் மணிவண்ணா"
+    },
+    {
+     "iast": "un śēvaḍi śevvi tirukkāppu",
+     "ta": "உன் சேவடி செவ்வி திருக்காப்பு"
+    }
+   ]
+  },
+  {
+   "n": "13",
+   "part": 2,
+   "twice": false,
+   "half": 0,
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/07/sarrumurai-simple/",
+   "acharya_idx": 0,
+   "lines": [
+    {
+     "iast": "aḍiyōmōḍum ninnōḍum",
+     "ta": "அடியோமோடும் நின்னோடும்"
+    },
+    {
+     "iast": "pirivinṟi āyiram pallāṇḍu",
+     "ta": "பிரிவின்றி ஆயிரம் பல்லாண்டு"
+    },
+    {
+     "iast": "vaḍivāy ninvala mārbinil",
+     "ta": "வடிவாய் நின்வல மார்பினில்"
+    },
+    {
+     "iast": "vāzginṟa maṅgaiyum pallāṇḍu",
+     "ta": "வாழ்கின்ற மங்கையும் பல்லாண்டு"
+    },
+    {
+     "iast": "vaḍivār śōdi valattuṟaiyum",
+     "ta": "வடிவார் சோதி வலத்துறையும்"
+    },
+    {
+     "iast": "śuḍarāziyum pallāṇḍu",
+     "ta": "சுடராழியும் பல்லாண்டு"
+    },
+    {
+     "iast": "paḍaipōr pukku muzaṅgum",
+     "ta": "படைபோர் புக்கு முழங்கும்"
+    },
+    {
+     "iast": "appāñcajanniyamum pallāṇḍē",
+     "ta": "அப்பாஞ்சசன்னியமும் பல்லாண்டே"
+    }
+   ]
+  },
+  {
+   "n": "14",
+   "part": 3,
+   "twice": false,
+   "half": 0,
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/07/sarrumurai-simple/",
+   "acharya_idx": 0,
+   "sa": true,
+   "lines": [
+    {
+     "sa": "sarvadeśa_daśākāleṣva_vyāhata_parākramā"
+    },
+    {
+     "sa": "rāmānujārya_divyājñā vardhatā_mabhivardhatām"
+    }
+   ]
+  },
+  {
+   "n": "15",
+   "part": 3,
+   "twice": false,
+   "half": 0,
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/07/sarrumurai-simple/",
+   "acharya_idx": 0,
+   "sa": true,
+   "lines": [
+    {
+     "sa": "rāmānujārya_divyājñā prativāsara_mujjvalā"
+    },
+    {
+     "sa": "diganta_vyāpinī bhūyāt_sā hi loka_hitaiṣiṇī"
+    }
+   ]
+  },
+  {
+   "n": "16",
+   "part": 3,
+   "twice": false,
+   "half": 0,
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/07/sarrumurai-simple/",
+   "acharya_idx": 0,
+   "sa": true,
+   "lines": [
+    {
+     "sa": "śrīman śrīraṅga_śriya_manupadravā_manudinaṃ saṃvardhaya"
+    },
+    {
+     "sa": "śrīman śrīraṅga_śriya_manupadravā_manudinaṃ saṃvardhaya"
+    }
+   ]
+  },
+  {
+   "n": "17",
+   "part": 3,
+   "twice": false,
+   "half": 0,
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/07/sarrumurai-simple/",
+   "acharya_idx": 0,
+   "sa": true,
+   "lines": [
+    {
+     "sa": "namaḥ śrīśaila_nāthāya kuntī_nagara janmane"
+    },
+    {
+     "sa": "prasāda_labdha parama_prāpya kaiṅkarya_śāline"
+    }
+   ]
+  },
+  {
+   "n": "18",
+   "part": 3,
+   "twice": false,
+   "half": 0,
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/07/sarrumurai-simple/",
+   "acharya_idx": 0,
+   "sa": true,
+   "lines": [
+    {
+     "sa": "śrīśaileśa dayā_pātraṃ dhībhaktyādi guṇārṇavam"
+    },
+    {
+     "sa": "yatīndra pravaṇam vande ramya jāmātaraṃ munim"
+    }
+   ]
+  },
+  {
+   "n": "19",
+   "part": 4,
+   "twice": false,
+   "half": 0,
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/07/sarrumurai-simple/",
+   "acharya_idx": 0,
+   "lines": [
+    {
+     "iast": "vāzi tiruvāymozippiḻḻai mādagavāl vāzum",
+     "ta": "வாழி திருவாய்மொழிப்பிள்ளை மாதகவால் வாழும்"
+    },
+    {
+     "iast": "maṇavāḻa māmunivan",
+     "ta": "மணவாள மாமுனிவன்"
+    },
+    {
+     "iast": "vāziyavan",
+     "ta": "வாழியவன்"
+    },
+    {
+     "iast": "māṟan tiruvāymozi pporuḻai",
+     "ta": "மாறன் திருவாய்மொழிப் பொருளை"
+    },
+    {
+     "iast": "mānilattor tēṟum paḍiyuraikkum śīr",
+     "ta": "மாநிலத்தொர் தேறும் படியுரைக்கும் சீர்"
+    }
+   ]
+  },
+  {
+   "n": "20",
+   "part": 4,
+   "twice": false,
+   "half": 0,
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/07/sarrumurai-simple/",
+   "acharya_idx": 0,
+   "lines": [
+    {
+     "iast": "śeyya tāmarai ttāḻiṇai vāziyē",
+     "ta": "செய்ய தாமரைத் தாளிணை வாழியே"
+    },
+    {
+     "iast": "śēlai vāzi tirunābi vāziyē",
+     "ta": "சேலை வாழி திருநாபி வாழியே"
+    },
+    {
+     "iast": "tuyyamārbum purinūlum vāziyē",
+     "ta": "துய்யமார்பும் புரிநூலும் வாழியே"
+    },
+    {
+     "iast": "śundara ttiruttōḻiṇai vāziyē",
+     "ta": "சுந்தரத் திருத்தோளிணை வாழியே"
+    },
+    {
+     "iast": "kaiyumēndiya mukkōlum vāziyē",
+     "ta": "கையுமேந்திய முக்கோலும் வாழியே"
+    },
+    {
+     "iast": "karuṇai poṅgiya kaṇṇiṇai vāziyē",
+     "ta": "கருணை பொங்கிய கண்ணிணை வாழியே"
+    },
+    {
+     "iast": "poyyilāda maṇavāḻa māmuni",
+     "ta": "பொய்யிலாத மணவாள மாமுனி"
+    },
+    {
+     "iast": "pundi vāzi pugaz vāzi vāziyē",
+     "ta": "புந்தி வாழி புகழ் வாழி வாழியே"
+    }
+   ]
+  },
+  {
+   "n": "21",
+   "part": 4,
+   "twice": false,
+   "half": 0,
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/07/sarrumurai-simple/",
+   "acharya_idx": 0,
+   "lines": [
+    {
+     "iast": "aḍiyārgaḻ vāza araṅganagar vāza",
+     "ta": "அடியார்கள் வாழ அரங்கநகர் வாழ"
+    },
+    {
+     "iast": "śaḍagōpan taṇḍamiz nūl vāza",
+     "ta": "சடகோபன் தண்டமிழ் நூல் வாழ"
+    },
+    {
+     "iast": "kaḍal śūznda mannulagam vāza",
+     "ta": "கடல் சூழ்ந்த மன்னுலகம் வாழ"
+    },
+    {
+     "iast": "maṇavāḻa māmuniyē ! innumoru nūṭrāṇḍirum",
+     "ta": "மணவாள மாமுனியே இன்னுமொரு நூற்றாண்டிரும்"
+    }
+   ]
+  },
+  {
+   "n": "22",
+   "part": 5,
+   "twice": false,
+   "half": 0,
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/07/sarrumurai-simple/",
+   "acharya_idx": 0,
+   "lines": [
+    {
+     "iast": "kōdai piṟanda ūr gōvindan vāzumūr",
+     "ta": "கோதை பிறந்த ஊர் கோவிந்தன் வாழுமூர்"
+    },
+    {
+     "iast": "śōdi maṇi māḍam tōnṟum ūr",
+     "ta": "சோதி மணி மாடம் தோன்றும் ஊர்"
+    },
+    {
+     "iast": "nīdiyāl nalla pattar vāzum ūr",
+     "ta": "நீதியால் நல்ல பத்தர் வாழும் ஊர்"
+    },
+    {
+     "iast": "nānmaṟaigaḻ ōdumūr",
+     "ta": "நான்மறைகள் ஓதுமூர்"
+    },
+    {
+     "iast": "villiputtur vēda kkōnūr",
+     "ta": "வில்லிபுத்துர் வேதக் கோனூர்"
+    }
+   ]
+  },
+  {
+   "n": "23",
+   "part": 5,
+   "twice": false,
+   "half": 0,
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/07/sarrumurai-simple/",
+   "acharya_idx": 0,
+   "lines": [
+    {
+     "iast": "pātagaṅgaḻ tīrkkum paraman aḍi kāṭṭum",
+     "ta": "பாதகங்கள் தீர்க்கும் பரமன் அடி காட்டும்"
+    },
+    {
+     "iast": "vēdam anaittukkum vittāgum",
+     "ta": "வேதம் அனைத்துக்கும் வித்தாகும்"
+    },
+    {
+     "iast": "kōdai tamiz aiyaindum aindum aṟiyāda māniḍarai",
+     "ta": "கோதை தமிழ் ஐயைந்தும் ஐந்தும் அறியாத மானிடரை"
+    },
+    {
+     "iast": "vaiyam śumappadum vambu",
+     "ta": "வையம் சுமப்பதும் வம்பு"
+    }
+   ]
+  },
+  {
+   "n": "24",
+   "part": 5,
+   "twice": false,
+   "half": 0,
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2020/07/sarrumurai-simple/",
+   "acharya_idx": 0,
+   "lines": [
+    {
+     "iast": "tiruvāḍi ppūrattu jagattudittāḻ vāziyē",
+     "ta": "திருவாடிப் பூரத்து சகத்துதித்தாள் வாழியே"
+    },
+    {
+     "iast": "tiruppāvai muppadum śeppināḻ vāziyē",
+     "ta": "திருப்பாவை முப்பதும் செப்பினாள் வாழியே"
+    },
+    {
+     "iast": "periyāzvār peṭreḍutta peṇ piḻḻai vāziyē",
+     "ta": "பெரியாழ்வார் பெற்றெடுத்த பெண் பிள்ளை வாழியே"
+    },
+    {
+     "iast": "perumbūdūr māmunikku ppinnānāḻ vāziyē",
+     "ta": "பெரும்பூதூர் மாமுனிக்குப் பின்னானாள் வாழியே"
+    },
+    {
+     "iast": "oru nūṭru nāṟbattu mūnṟuraittāḻ vāziyē",
+     "ta": "ஒரு நூற்று நாற்பத்து மூன்றுரைத்தாள் வாழியே"
+    },
+    {
+     "iast": "uyar araṅgaṟkē kaṇṇi ugandaḻittāḻ vāziyē",
+     "ta": "உயர் அரங்கற்கே கண்ணி உகந்தளித்தாள் வாழியே"
+    },
+    {
+     "iast": "maruvārum tirumalli vaḻanāḍi vāziyē",
+     "ta": "மருவாரும் திருமல்லி வளநாடி வாழியே"
+    },
+    {
+     "iast": "vaṇ puduvai nagar kkōdai malar ppadaṅgaḻ vāziyē",
+     "ta": "வண் புதுவை நகர்க் கோதை மலர்ப் பதங்கள் வாழியே"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+# Thiruppaavai (Andal), pasurams 4-30. Pasurams 1-3, with word and line meanings, are in tools/tiruppaavai/data.json.
+# Verse meanings only, for the chanting page. Format: see tools/naalayiram/build.py. Written by Claude as
+# simple helps for chanting, not from a vyaakhyaanam; to be read by someone who knows the text, the Kannada
+# especially. To add word and line meanings, put 1: / le: / lk: lines under a pasuram (see thiruppallaandu.txt).
+
+@ 4
+me: O lord of the rain, deep as the sea, hold nothing back. Go into the ocean, draw up its water, rise with thunder and grow dark like the form of the first Lord of time. Flash like the discus in the hand of Padmanabha of the mighty shoulders, boom like his conch, and without delay pour down like the arrows from his bow Saarnga, so that the world may live and we too may joyfully bathe in Maargazhi.
+mk: ಸಮುದ್ರದಂತೆ ಗಂಭೀರನಾದ ಮಳೆಯ ದೇವನೇ, ನಿನ್ನ ಕೊಡುಗೆಯನ್ನು ಸ್ವಲ್ಪವೂ ಬಚ್ಚಿಡಬೇಡ. ಕಡಲೊಳಗೆ ಹೊಕ್ಕು ನೀರನ್ನು ಮೊಗೆದು, ಗುಡುಗಿ ಮೇಲೇರಿ, ಕಾಲಕ್ಕೆ ಕಾರಣನಾದ ಆದಿಪುರುಷನ ರೂಪದಂತೆ ಕಪ್ಪಾಗು. ಸುಂದರ ಭುಜಗಳ ಪದ್ಮನಾಭನ ಕೈಯ ಚಕ್ರದಂತೆ ಮಿಂಚಿ, ಶಂಖದಂತೆ ಮೊಳಗಿ, ತಡಮಾಡದೆ ಶಾರ್ಙ್ಗ ಬಿಲ್ಲು ಬಿಟ್ಟ ಬಾಣಗಳ ಮಳೆಯಂತೆ, ಲೋಕ ಬಾಳುವಂತೆ ಸುರಿ; ನಾವೂ ಮಾರ್ಗಶಿರದ ಸ್ನಾನವನ್ನು ಸಂತೋಷದಿಂದ ಮಾಡೋಣ.
+
+@ 5
+me: He is the wondrous one, the prince of northern Mathura, the Lord of the pure, wide Yamuna, the bright lamp born in the cowherd clan, Damodara who brought glory to his mother's womb. If we come to him pure, scatter fresh flowers, bow, sing of him with our lips and think of him in our hearts, our past sins and those still to come will vanish like cotton in fire. So speak his names.
+mk: ಮಾಯಾವಿಯೂ, ಉತ್ತರ ಮಥುರೆಯ ಕುಮಾರನೂ, ಪವಿತ್ರವಾದ ಮಹಾಜಲದ ಯಮುನೆಯ ತೀರದವನೂ, ಗೋಪಕುಲದಲ್ಲಿ ಹುಟ್ಟಿದ ಸುಂದರ ದೀಪವೂ, ತಾಯಿಯ ಹೊಟ್ಟೆಯನ್ನು ಬೆಳಗಿಸಿದ ದಾಮೋದರನೂ ಆದವನ ಬಳಿಗೆ ನಾವು ಶುದ್ಧರಾಗಿ ಬಂದು, ಹೊಸ ಹೂಗಳನ್ನು ಅರ್ಪಿಸಿ, ನಮಸ್ಕರಿಸಿ, ಬಾಯಿಂದ ಹಾಡಿ, ಮನಸ್ಸಿನಲ್ಲಿ ಧ್ಯಾನಿಸಿದರೆ, ಹಿಂದಿನ ಪಾಪಗಳೂ ಮುಂದೆ ಬರುವವೂ ಬೆಂಕಿಯಲ್ಲಿ ಬಿದ್ದ ಹತ್ತಿಯಂತಾಗುವವು. ಆದ್ದರಿಂದ ಅವನ ನಾಮಗಳನ್ನು ಹೇಳೋಣ.
+
+@ 6
+me: Look, the birds are calling. Did you not hear the great sound of the white conch in the temple of the Lord of Garuda? Wake up, child! He drank the poison of the demoness's breast, kicked the false cart to pieces, and rests on the serpent in the milk ocean, the seed of all. Sages and yogis hold him in their hearts, rise gently and say "Hari". That great sound has entered our hearts and made them cool.
+mk: ನೋಡು, ಹಕ್ಕಿಗಳೂ ಕೂಗುತ್ತಿವೆ. ಪಕ್ಷಿರಾಜನ ಒಡೆಯನ ದೇವಾಲಯದ ಬಿಳಿ ಶಂಖದ ದೊಡ್ಡ ಧ್ವನಿ ಕೇಳಲಿಲ್ಲವೇ? ಮಗುವೇ, ಏಳು! ಪೂತನಿಯ ಸ್ತನದ ವಿಷವನ್ನು ಕುಡಿದು, ಮೋಸದ ಬಂಡಿಯನ್ನು ಕಾಲಿನಿಂದ ಒದ್ದು ಮುರಿದು, ಕ್ಷೀರಸಾಗರದ ಶೇಷನ ಮೇಲೆ ಪವಡಿಸಿದ ಜಗತ್ಕಾರಣನನ್ನು ಹೃದಯದಲ್ಲಿಟ್ಟುಕೊಂಡು ಮುನಿಗಳೂ ಯೋಗಿಗಳೂ ಮೆಲ್ಲನೆ ಎದ್ದು "ಹರಿ" ಎನ್ನುವ ಮಹಾಧ್ವನಿಯು ನಮ್ಮ ಹೃದಯವನ್ನು ಹೊಕ್ಕು ತಂಪುಮಾಡಿತು.
+
+@ 7
+me: Did you not hear the chatter of the aanaichaathan birds calling "keesu keesu" to each other everywhere, you silly girl? Did you not hear the sound of the curd as the cowherd women with fragrant hair move their hands and churn, their necklaces jingling? O leader of girls, can you go on lying there even as you hear us sing of Narayana, of Kesava? O bright one, open the door.
+mk: ಎಲ್ಲೆಡೆ "ಕೀಚು ಕೀಚು" ಎಂದು ಭಾರದ್ವಾಜ ಪಕ್ಷಿಗಳು ಒಂದರೊಡನೊಂದು ಮಾತಾಡುವ ಧ್ವನಿ ಕೇಳಲಿಲ್ಲವೇ, ಹುಚ್ಚು ಹುಡುಗಿಯೇ? ಸುವಾಸಿತ ಕೂದಲಿನ ಗೋಪಿಯರು ತಾಳಿ ಸರಗಳು ಕಲಕಲ ಎನ್ನುವಂತೆ ಕೈಯಾಡಿಸಿ ಕಡೆಗೋಲಿನಿಂದ ಮೊಸರು ಕಡೆಯುವ ಸದ್ದು ಕೇಳಲಿಲ್ಲವೇ? ನಾಯಕಿಯಾದ ಹುಡುಗಿಯೇ, ನಾರಾಯಣಮೂರ್ತಿಯಾದ ಕೇಶವನನ್ನು ನಾವು ಹಾಡುವುದನ್ನು ಕೇಳಿಯೂ ಮಲಗಿರುವೆಯಾ? ತೇಜಸ್ವಿನಿಯೇ, ಬಾಗಿಲು ತೆರೆ.
+
+@ 8
+me: The eastern sky is white, and the buffaloes have been let out to graze for a while. The other girls were setting out, but we held them back and have come to stand here and call you. Wake up, joyful girl! If we sing, receive the drum, and go and serve the God of gods, who split the jaws of the horse demon and killed the wrestlers, he will say "Ah, ah!", ask after us and give his grace.
+mk: ಪೂರ್ವದ ಆಕಾಶ ಬೆಳ್ಳಗಾಯಿತು; ಎಮ್ಮೆಗಳು ಸ್ವಲ್ಪ ಹೊತ್ತು ಮೇಯಲು ಹರಡಿಕೊಂಡಿವೆ ನೋಡು. ಹೊರಟಿದ್ದ ಉಳಿದ ಹುಡುಗಿಯರನ್ನು ತಡೆದು, ನಿನ್ನನ್ನು ಕರೆಯಲು ಬಂದು ನಿಂತಿದ್ದೇವೆ. ಕುತೂಹಲವುಳ್ಳ ಹುಡುಗಿಯೇ, ಏಳು! ಹಾಡಿ ಪರೆಯನ್ನು ಪಡೆದು, ಕುದುರೆಯ ಅಸುರನ ಬಾಯಿಯನ್ನು ಸೀಳಿದ, ಮಲ್ಲರನ್ನು ಕೊಂದ ದೇವಾದಿದೇವನ ಬಳಿಗೆ ಹೋಗಿ ಸೇವಿಸಿದರೆ, ಅವನು "ಆಹಾ!" ಎಂದು ನಮ್ಮನ್ನು ವಿಚಾರಿಸಿ ಅನುಗ್ರಹಿಸುವನು.
+
+@ 9
+me: O cousin, asleep on your soft bed in the jewelled house where lamps burn all round and incense fills the air, open the bolt of the gemmed door. O aunt, will you not wake her? Is your daughter dumb, or deaf, or just weary? Is she under a spell of long sleep? Say with us his many names: "Great wonder-worker, Madhava, Lord of Vaikuntha."
+mk: ಸುತ್ತಲೂ ದೀಪ ಉರಿಯುವ, ಧೂಪ ಪರಿಮಳಿಸುವ ಶುದ್ಧಮಣಿಗಳ ಮಹಡಿಯಲ್ಲಿ ಹಾಸಿಗೆಯ ಮೇಲೆ ನಿದ್ರಿಸುವ ಮಾವನ ಮಗಳೇ, ಮಣಿಗಳ ಬಾಗಿಲಿನ ಅಗುಳಿ ತೆರೆ. ಅತ್ತೆಯೇ, ಅವಳನ್ನು ಎಬ್ಬಿಸಬಾರದೇ? ನಿನ್ನ ಮಗಳು ಮೂಕಳೋ, ಕಿವುಡಳೋ, ಆಲಸಿಯೋ? ದೀರ್ಘ ನಿದ್ರೆಯ ಮಂತ್ರಕ್ಕೆ ಸಿಕ್ಕಿರುವಳೋ? "ಮಹಾಮಾಯಾವಿ, ಮಾಧವ, ವೈಕುಂಠನಾಥ" ಎಂದು ಅವನ ಅನೇಕ ನಾಮಗಳನ್ನು ಹೇಳೋಣ.
+
+@ 10
+me: Lady who has kept the vow and is entering heaven, will those who do not open the door not give even an answer? Narayana, whose crown is fragrant with tulasi, whom we praise and who grants us the drum, the holy one, long ago sent Kumbhakarna into the jaws of death. Did Kumbhakarna lose to you and give you his great sleep? O girl of deep rest, precious jewel, come steady on your feet and open the door.
+mk: ವ್ರತ ಮಾಡಿ ಸ್ವರ್ಗವನ್ನು ಪ್ರವೇಶಿಸುವ ತಾಯಿಯೇ, ಬಾಗಿಲು ತೆರೆಯದವರು ಉತ್ತರವನ್ನಾದರೂ ಕೊಡಬಾರದೇ? ಪರಿಮಳಿಸುವ ತುಳಸಿಯ ಮುಡಿಯ ನಾರಾಯಣನು, ನಾವು ಸ್ತುತಿಸಿದರೆ ಪರೆಯನ್ನು ಕೊಡುವ ಪುಣ್ಯಸ್ವರೂಪನು, ಹಿಂದೆ ಯಮನ ಬಾಯಿಗೆ ಬೀಳಿಸಿದ ಕುಂಭಕರ್ಣನು ನಿನಗೆ ಸೋತು ತನ್ನ ದೊಡ್ಡ ನಿದ್ರೆಯನ್ನು ನಿನಗೇ ಕೊಟ್ಟನೋ? ಬಹಳ ನಿದ್ರೆಯವಳೇ, ಅಪೂರ್ವ ಆಭರಣದಂಥವಳೇ, ತಿಳಿದೆದ್ದು ಬಂದು ಬಾಗಿಲು ತೆರೆ.
+
+@ 11
+me: O golden creeper of the blameless cowherds, who milk many herds of young cows and go out to battle and break the strength of their foes! O peacock of the woods, slender and lovely, come. All your friends around you have come into your courtyard and sing the name of the cloud-hued Lord. Dear, wealthy girl, why do you sleep, without moving or speaking?
+mk: ಕರುಗಳಿರುವ ಹಸುಗಳ ಅನೇಕ ಹಿಂಡುಗಳನ್ನು ಕರೆಯುವ, ಶತ್ರುಗಳ ಬಲ ಅಳಿಯುವಂತೆ ಹೋಗಿ ಯುದ್ಧಮಾಡುವ, ಯಾವ ದೋಷವೂ ಇಲ್ಲದ ಗೋವಳರ ಚಿನ್ನದ ಬಳ್ಳಿಯೇ! ಸಣ್ಣ ನಡುವಿನ ವನದ ನವಿಲೇ, ಬಾ. ಸುತ್ತಲಿನ ಎಲ್ಲ ಗೆಳತಿಯರೂ ಬಂದು ನಿನ್ನ ಅಂಗಳವನ್ನು ಹೊಕ್ಕು ಮೇಘವರ್ಣನ ನಾಮವನ್ನು ಹಾಡುತ್ತಿರುವಾಗ, ಅಲುಗಾಡದೆ ಮಾತಾಡದೆ, ಭಾಗ್ಯಶಾಲಿಯೇ, ಯಾವ ಕಾರಣಕ್ಕೆ ಮಲಗಿರುವೆ?
+
+@ 12
+me: The young buffaloes call, think of their calves with love, and let the milk flow from their udders till your house is all wet mud. O sister of that fortunate man! The dew falls on our heads as we hold on to your doorway and sing of him who is dear to the heart, who in anger slew the king of southern Lanka. And you do not open your mouth. Wake up now at least! What deep sleep is this? Every house knows of it.
+mk: ಎಳೆಯ ಕರುಗಳ ಎಮ್ಮೆಗಳು ಕೂಗಿ, ಕರುಗಳಿಗಾಗಿ ಮರುಗಿ, ನೆನೆದು ಕೆಚ್ಚಲಿನಿಂದ ಹಾಲು ಸುರಿಸಿ ಮನೆಯನ್ನೆಲ್ಲ ನೆನೆಸಿ ಕೆಸರಾಗಿಸುವ ಭಾಗ್ಯವಂತನ ತಂಗಿಯೇ! ತಲೆಯ ಮೇಲೆ ಇಬ್ಬನಿ ಬೀಳುತ್ತಿರಲು ನಿನ್ನ ಬಾಗಿಲನ್ನು ಹಿಡಿದು ನಿಂತು, ಕೋಪದಿಂದ ದಕ್ಷಿಣದ ಲಂಕೆಯ ರಾಜನನ್ನು ಕೊಂದ ಮನೋಹರನನ್ನು ಹಾಡುತ್ತಿದ್ದರೂ ನೀನು ಬಾಯಿ ತೆರೆಯುತ್ತಿಲ್ಲ. ಈಗಲಾದರೂ ಏಳು; ಇದೆಂಥ ಗಾಢನಿದ್ರೆ! ಎಲ್ಲ ಮನೆಯವರಿಗೂ ತಿಳಿಯಿತು.
+
+@ 13
+me: Singing the glory of him who split the bird demon's beak and plucked off the heads of the wicked demon, all the girls have gone to the place of the vow. Venus has risen and Jupiter has set. Look, the birds are calling too, O girl with eyes like flowers. Will you lie in bed on this good day, and not plunge into the cool water and bathe? Give up your trick and join us.
+mk: ಹಕ್ಕಿಯ ಅಸುರನ ಬಾಯಿ ಸೀಳಿದವನ, ಕೆಟ್ಟ ರಾಕ್ಷಸನ ತಲೆಗಳನ್ನು ಚಿವುಟಿ ಹಾಕಿದವನ ಕೀರ್ತಿಯನ್ನು ಹಾಡುತ್ತ ಹುಡುಗಿಯರೆಲ್ಲ ವ್ರತದ ಸ್ಥಳಕ್ಕೆ ಹೋದರು. ಶುಕ್ರನು ಉದಯಿಸಿ ಗುರುವು ಅಸ್ತನಾದನು. ಹಕ್ಕಿಗಳೂ ಕೂಗುತ್ತಿವೆ ನೋಡು, ಹೂವಿನಂಥ ಕಣ್ಣಿನವಳೇ! ಈ ಒಳ್ಳೆಯ ದಿನ ಮೈ ತಂಪಾಗುವಂತೆ ನೀರಿನಲ್ಲಿ ಮುಳುಗಿ ಸ್ನಾನ ಮಾಡದೆ ಹಾಸಿಗೆಯಲ್ಲಿ ಮಲಗಿರುವೆಯಾ? ಕಪಟವನ್ನು ಬಿಟ್ಟು ನಮ್ಮೊಡನೆ ಸೇರು.
+
+@ 14
+me: In the pond of your back garden the red lilies have opened and the night lilies have closed. The ascetics with ochre robes and white teeth are going to blow the conch in their temples. You said you would wake us first, girl without shyness, girl of fine words; now wake up! Let us sing of the lotus-eyed Lord, who holds the conch and the discus in his broad hands.
+mk: ನಿಮ್ಮ ಹಿತ್ತಲಿನ ತೋಟದ ಕೊಳದಲ್ಲಿ ಕೆಂಪು ನೈದಿಲೆ ಅರಳಿ ಕಪ್ಪು ನೈದಿಲೆ ಮುಚ್ಚಿಕೊಂಡವು ನೋಡು. ಕಾವಿ ಬಟ್ಟೆಯ ಬಿಳಿ ಹಲ್ಲಿನ ತಪಸ್ವಿಗಳು ತಮ್ಮ ದೇವಾಲಯಗಳಲ್ಲಿ ಶಂಖ ಊದಲು ಹೋಗುತ್ತಿದ್ದಾರೆ. ನಮ್ಮನ್ನು ಮೊದಲು ಎಬ್ಬಿಸುವೆನೆಂದು ಬಾಯಿಮಾತು ಹೇಳಿದ ನಾಚಿಕೆಯಿಲ್ಲದವಳೇ, ಮಾತುಗಾರಳೇ, ಏಳು! ಶಂಖ ಚಕ್ರಗಳನ್ನು ವಿಶಾಲ ಕೈಗಳಲ್ಲಿ ಹಿಡಿದ ಕಮಲನಯನನನ್ನು ಹಾಡು.
+
+@ 15
+me: "Hey, young parrot! Still asleep?" "Do not call out so sharply, girls, I am coming." "You are clever; we have long known your strong words." "You are the clever ones; or let it be me." "Come quickly. What else is holding you?" "Has everyone come?" "They have; come and count them. Let us sing of the wondrous one, who killed the strong elephant and can end the enmity of his foes."
+mk: "ಎಲೇ, ಎಳೆಯ ಗಿಳಿಯೇ! ಇನ್ನೂ ಮಲಗಿರುವೆಯಾ?" "ಹುಡುಗಿಯರೇ, ಕಿರುಚಿ ಕರೆಯಬೇಡಿ, ಬರುತ್ತಿದ್ದೇನೆ." "ನೀನು ಜಾಣೆ; ನಿನ್ನ ಬಿರುಸು ಮಾತುಗಳು ನಮಗೆ ಹಿಂದಿನಿಂದಲೂ ಗೊತ್ತು." "ನೀವೇ ಜಾಣೆಯರು; ಇಲ್ಲ, ನಾನೇ ಆಗಿರಲಿ." "ಬೇಗ ಬಾ, ನಿನಗೆ ಬೇರೇನಿದೆ?" "ಎಲ್ಲರೂ ಬಂದರೇ?" "ಬಂದರು; ಬಂದು ಎಣಿಸಿಕೋ. ಬಲವಾದ ಆನೆಯನ್ನು ಕೊಂದವನೂ ಶತ್ರುಗಳ ವೈರವನ್ನು ಅಳಿಸಬಲ್ಲವನೂ ಆದ ಮಾಯಾವಿಯನ್ನು ಹಾಡೋಣ."
+
+@ 16
+me: O guard of the mansion of Nandagopa, our lord! O guard of the gate with its flags and arches! Open the bolt of the jewelled door. Yesterday the wondrous, sapphire-hued one gave his word to us cowherd girls that he would give us the drum. We have come pure, to sing and wake him. Good sir, do not begin by refusing us with words. Open the door that is shut so fast.
+mk: ನಮ್ಮ ನಾಯಕನಾದ ನಂದಗೋಪನ ಭವನದ ಕಾವಲುಗಾರನೇ! ಧ್ವಜ ತೋರಣಗಳ ಬಾಗಿಲಿನ ಕಾವಲುಗಾರನೇ! ಮಣಿಗಳ ಬಾಗಿಲಿನ ಅಗುಳಿ ತೆರೆ. ಮಾಯಾವಿಯಾದ ಮಣಿವರ್ಣನು ಗೋಪಬಾಲಿಕೆಯರಾದ ನಮಗೆ ಸದ್ದುಮಾಡುವ ಪರೆಯನ್ನು ಕೊಡುವೆನೆಂದು ನಿನ್ನೆಯೇ ಮಾತು ಕೊಟ್ಟಿದ್ದಾನೆ. ಅವನನ್ನು ಹಾಡಿ ಎಬ್ಬಿಸಲು ಶುದ್ಧರಾಗಿ ಬಂದಿದ್ದೇವೆ. ಅಯ್ಯಾ, ಮೊದಲೇ ಬಾಯಿಂದ ಬೇಡವೆನ್ನಬೇಡ; ಬಿಗಿಯಾಗಿ ಮುಚ್ಚಿದ ಬಾಗಿಲನ್ನು ತೆರೆ.
+
+@ 17
+me: Our lord Nandagopa, who gives cloth, water and food in charity, wake up! Yashoda, our lady, tender shoot among slender women, lamp of the family, awake! King of the gods, who broke through the sky, rose high and measured the worlds, sleep no more, wake up! Baladeva, with the anklet of red gold on your foot, may your younger brother and you sleep no longer.
+mk: ಬಟ್ಟೆ, ನೀರು, ಅನ್ನಗಳನ್ನು ದಾನಮಾಡುವ ನಮ್ಮ ಒಡೆಯ ನಂದಗೋಪನೇ, ಏಳು! ಬಳ್ಳಿಯಂಥ ಹೆಂಗಸರ ಚಿಗುರೇ, ಕುಲದೀಪವೇ, ನಮ್ಮ ಒಡತಿ ಯಶೋದೆಯೇ, ಎಚ್ಚರಗೊಳ್ಳು! ಆಕಾಶವನ್ನು ಭೇದಿಸಿ ಎತ್ತರ ಬೆಳೆದು ಲೋಕಗಳನ್ನು ಅಳೆದ ದೇವತೆಗಳ ಒಡೆಯನೇ, ನಿದ್ರಿಸದೆ ಏಳು! ಕೆಂಪು ಚಿನ್ನದ ಕಡಗ ಧರಿಸಿದ ಪಾದಗಳ ಬಲದೇವನೇ, ನಿನ್ನ ತಮ್ಮನೂ ನೀನೂ ಇನ್ನು ನಿದ್ರಿಸಬೇಡಿ.
+
+@ 18
+me: O daughter-in-law of Nandagopa, who is strong as a rutting elephant and never retreats in battle! O Nappinnai, girl of the fragrant hair, open the door. See, the cocks are calling everywhere, and flocks of cuckoos have called many times from the jasmine bower. You whose fingers hold the ball, we have come to sing your husband's name. Come gladly, your fine bangles ringing, and open the door with your red lotus hand.
+mk: ಮದ ಸುರಿಸುವ ಆನೆಯಂತಿರುವ, ಯುದ್ಧದಲ್ಲಿ ಹಿಂಜರಿಯದ ಭುಜಬಲದ ನಂದಗೋಪನ ಸೊಸೆಯೇ! ನಪ್ಪಿನ್ನೈಯೇ, ಪರಿಮಳದ ಕೂದಲಿನವಳೇ, ಬಾಗಿಲು ತೆರೆ. ಎಲ್ಲೆಡೆ ಕೋಳಿಗಳು ಕೂಗಿದವು ನೋಡು; ಮಾಧವೀ ಚಪ್ಪರದ ಮೇಲೆ ಕೋಗಿಲೆಗಳ ಗುಂಪುಗಳು ಹಲವು ಸಲ ಕೂಗಿದವು ನೋಡು. ಚೆಂಡು ಹಿಡಿದ ಬೆರಳುಗಳವಳೇ, ನಿನ್ನ ಪತಿಯ ನಾಮವನ್ನು ಹಾಡಲು ಬಂದಿದ್ದೇವೆ; ಕೆಂದಾವರೆಯ ಕೈಯಿಂದ ಸುಂದರ ಬಳೆಗಳು ಸದ್ದಾಗುವಂತೆ ಬಂದು ಸಂತೋಷದಿಂದ ತೆರೆ.
+
+@ 19
+me: The standing lamp burns, and on a cot with ivory legs, on a soft mattress, you rest on the breast of Nappinnai, whose hair is full of blossoms. O Lord with the flower-decked chest, open your mouth and speak! And you with the broad, dark-lined eyes, you never let your husband wake, however late it is. You cannot bear even a moment apart from him. This does not suit your nature, nor is it kind.
+mk: ಕಂಬದ ದೀಪ ಉರಿಯುತ್ತಿರಲು, ದಂತದ ಕಾಲುಗಳ ಮಂಚದ ಮೇಲೆ ಮೆತ್ತನೆಯ ಹಾಸಿಗೆಯನ್ನೇರಿ, ಹೂಗೊಂಚಲು ಮುಡಿದ ನಪ್ಪಿನ್ನೈಯ ಎದೆಯ ಮೇಲೆ ಒರಗಿರುವ ಪುಷ್ಪಮಾಲೆಯ ವಕ್ಷಸ್ಸುಳ್ಳವನೇ, ಬಾಯಿ ತೆರೆದು ಮಾತಾಡು! ಕಾಡಿಗೆಯ ವಿಶಾಲ ಕಣ್ಣಿನವಳೇ, ನೀನು ನಿನ್ನ ಪತಿಯನ್ನು ಎಷ್ಟು ಹೊತ್ತಾದರೂ ಏಳಲು ಬಿಡುವುದಿಲ್ಲ; ಕ್ಷಣಕಾಲದ ಅಗಲಿಕೆಯನ್ನೂ ಸಹಿಸಲಾರೆ. ಇದು ನಿನ್ನ ಸ್ವಭಾವಕ್ಕೂ ದಯೆಗೂ ತಕ್ಕದ್ದಲ್ಲ.
+
+@ 20
+me: O strong one, who goes ahead of the thirty-three gods and takes away their fear, wake up! O upright, O powerful, O pure one, who brings the heat of fear to your foes, wake up! O lady Nappinnai, with soft breasts, red lips and slender waist, O Lakshmi, wake up! Give us the fan and the mirror, and your husband too, and bathe us now.
+mk: ಮೂವತ್ಮೂರು ದೇವತೆಗಳಿಗೆ ಮುಂದಾಗಿ ಹೋಗಿ ಅವರ ನಡುಕವನ್ನು ನೀಗುವ ಬಲಶಾಲಿಯೇ, ಏಳು! ಪ್ರಾಮಾಣಿಕನೇ, ಪರಾಕ್ರಮಿಯೇ, ಶತ್ರುಗಳಿಗೆ ತಾಪವನ್ನುಂಟುಮಾಡುವ ನಿರ್ಮಲನೇ, ಏಳು! ಮೃದುವಾದ ಸ್ತನಗಳ, ಕೆಂದುಟಿಯ, ಸಣ್ಣ ನಡುವಿನ ನಪ್ಪಿನ್ನೈಯೇ, ಲಕ್ಷ್ಮಿಯೇ, ಏಳು! ಬೀಸಣಿಗೆಯನ್ನೂ ಕನ್ನಡಿಯನ್ನೂ ನಿನ್ನ ಪತಿಯನ್ನೂ ಕೊಟ್ಟು ಈಗಲೇ ನಮಗೆ ಸ್ನಾನ ಮಾಡಿಸು.
+
+@ 21
+me: O son of him who owned many great, generous cows, whose milk foams up and overflows every pail set under them without fail, awake! O mighty one, O great one, light that shone out in this world, wake up! As your foes lose their strength to you and come helpless to your gate to bow at your feet, so have we come, praising you and singing your glory.
+mk: ಹಿಡಿದ ಪಾತ್ರೆಗಳೆಲ್ಲ ಉಕ್ಕಿ ತುಂಬಿ ಹರಿಯುವಂತೆ ತಪ್ಪದೆ ಹಾಲು ಸುರಿಸುವ ಉದಾರವಾದ ದೊಡ್ಡ ಹಸುಗಳನ್ನು ಹೇರಳವಾಗಿ ಪಡೆದವನ ಮಗನೇ, ಎಚ್ಚರಗೊಳ್ಳು! ಶಕ್ತಿಶಾಲಿಯೇ, ಮಹಾಮಹಿಮನೇ, ಲೋಕದಲ್ಲಿ ಪ್ರಕಟನಾಗಿ ನಿಂತ ಜ್ಯೋತಿಯೇ, ಏಳು! ಶತ್ರುಗಳು ನಿನಗೆ ತಮ್ಮ ಬಲವನ್ನು ಸೋತು, ಗತಿಯಿಲ್ಲದೆ ನಿನ್ನ ಬಾಗಿಲಿಗೆ ಬಂದು ಪಾದಗಳಿಗೆ ನಮಸ್ಕರಿಸುವಂತೆ, ನಾವೂ ನಿನ್ನನ್ನು ಸ್ತುತಿಸಿ ಹೊಗಳುತ್ತ ಬಂದಿದ್ದೇವೆ.
+
+@ 22
+me: As the kings of this wide, lovely world give up their pride and gather beneath your couch, so have we come near. Will your red eyes not open on us little by little, like a lotus that opens like the mouth of a small bell? If you look at us with those two lovely eyes, like the moon and the sun rising together, the curse upon us will pass away.
+mk: ಸುಂದರ ವಿಶಾಲ ಭೂಮಿಯ ರಾಜರು ತಮ್ಮ ಅಭಿಮಾನವನ್ನು ಬಿಟ್ಟು ನಿನ್ನ ಮಂಚದ ಕೆಳಗೆ ಗುಂಪುಗೂಡಿ ಇರುವಂತೆ ನಾವೂ ಬಂದು ಸೇರಿದ್ದೇವೆ. ಕಿರುಗೆಜ್ಜೆಯ ಬಾಯಿಯಂತೆ ಅರಳಿದ ತಾವರೆಯ ಹಾಗೆ ನಿನ್ನ ಕೆಂಪು ಕಣ್ಣುಗಳು ಸ್ವಲ್ಪ ಸ್ವಲ್ಪವಾಗಿ ನಮ್ಮ ಮೇಲೆ ತೆರೆಯಬಾರದೇ? ಚಂದ್ರ ಸೂರ್ಯರು ಒಟ್ಟಿಗೆ ಉದಯಿಸಿದಂತೆ ಆ ಎರಡು ಸುಂದರ ಕಣ್ಣುಗಳಿಂದ ನಮ್ಮನ್ನು ನೋಡಿದರೆ ನಮ್ಮ ಮೇಲಿನ ಶಾಪವು ನೀಗುವುದು.
+
+@ 23
+me: A majestic lion, asleep in a mountain cave in the rains, wakes, opens eyes of fire, shakes itself on every side till its fragrant mane stands up, stretches, roars and steps out. Come like that, O Lord dark as the kaayaa flower, from your chamber to this place. Sit on your splendid, well-made lion throne, ask why we have come, and grant it.
+mk: ಮಳೆಗಾಲದಲ್ಲಿ ಬೆಟ್ಟದ ಗುಹೆಯಲ್ಲಿ ಮಲಗಿ ನಿದ್ರಿಸುವ ಶ್ರೇಷ್ಠ ಸಿಂಹವು ಎಚ್ಚೆತ್ತು, ಬೆಂಕಿಯಂತೆ ಕಣ್ಣು ತೆರೆದು, ಪರಿಮಳದ ಕೇಸರ ನಿಮಿರುವಂತೆ ಎಲ್ಲೆಡೆ ಕೊಡವಿಕೊಂಡು, ಮೈಮುರಿದು, ಗರ್ಜಿಸಿ ಹೊರಬರುವಂತೆ, ಕಾಯಾಹೂವಿನ ಬಣ್ಣದವನೇ, ನೀನು ನಿನ್ನ ಭವನದಿಂದ ಇಲ್ಲಿಗೆ ದಯಮಾಡಿಸಿ, ಸುಂದರವಾದ ಶ್ರೇಷ್ಠ ಸಿಂಹಾಸನದಲ್ಲಿ ಕುಳಿತು, ನಾವು ಬಂದ ಕಾರ್ಯವನ್ನು ವಿಚಾರಿಸಿ ಅನುಗ್ರಹಿಸು.
+
+@ 24
+me: You measured this world that day: praise to your feet! You went and destroyed southern Lanka: praise to your might! You kicked the cart to pieces: praise to your fame! You threw the calf demon like a stick: praise to your ankleted foot! You lifted the hill as an umbrella: praise to your goodness! Praise to the spear in your hand, which conquers and ends enmity! We have come today to praise your deeds always and receive the drum. Have mercy on us.
+mk: ಅಂದು ಈ ಲೋಕವನ್ನು ಅಳೆದವನೇ, ನಿನ್ನ ಪಾದಗಳಿಗೆ ಮಂಗಳ! ಹೋಗಿ ದಕ್ಷಿಣದ ಲಂಕೆಯನ್ನು ನಾಶಮಾಡಿದವನೇ, ನಿನ್ನ ಪರಾಕ್ರಮಕ್ಕೆ ಮಂಗಳ! ಬಂಡಿಯ ಅಸುರನನ್ನು ಒದ್ದು ಮುರಿದವನೇ, ನಿನ್ನ ಕೀರ್ತಿಗೆ ಮಂಗಳ! ಕರುವಿನ ಅಸುರನನ್ನು ಕೋಲಿನಂತೆ ಎಸೆದವನೇ, ನಿನ್ನ ಕಡಗದ ಪಾದಕ್ಕೆ ಮಂಗಳ! ಬೆಟ್ಟವನ್ನು ಕೊಡೆಯಾಗಿ ಎತ್ತಿದವನೇ, ನಿನ್ನ ಗುಣಕ್ಕೆ ಮಂಗಳ! ಗೆದ್ದು ಹಗೆಯನ್ನು ಅಳಿಸುವ ನಿನ್ನ ಕೈಯ ಈಟಿಗೆ ಮಂಗಳ! ಹೀಗೆ ಸದಾ ನಿನ್ನ ಸಾಹಸಗಳನ್ನೇ ಸ್ತುತಿಸಿ ಪರೆಯನ್ನು ಪಡೆಯಲು ಇಂದು ಬಂದಿದ್ದೇವೆ; ದಯೆತೋರು.
+
+@ 25
+me: You were born the son of one mother, and in that same night were hidden away to grow up as the son of another. Kamsa could not bear it and planned you harm; you upset his plan and stood like fire in his belly, O great Lord of love. We have come to beg of you. If you grant us the drum, we will sing of your wealth, worthy of Lakshmi, and of your valour, and our sorrow will end in joy.
+mk: ಒಬ್ಬಳ ಮಗನಾಗಿ ಹುಟ್ಟಿ, ಅದೇ ರಾತ್ರಿ ಇನ್ನೊಬ್ಬಳ ಮಗನಾಗಿ ಮರೆಯಲ್ಲಿ ಬೆಳೆದಾಗ, ಅದನ್ನು ಸಹಿಸದೆ ಕೇಡನ್ನು ಬಗೆದ ಕಂಸನ ಯೋಚನೆಯನ್ನು ಹಾಳುಮಾಡಿ, ಅವನ ಹೊಟ್ಟೆಯಲ್ಲಿ ಬೆಂಕಿಯಂತೆ ನಿಂತ ಭಕ್ತವತ್ಸಲನೇ! ನಿನ್ನನ್ನು ಬೇಡಿ ಬಂದಿದ್ದೇವೆ. ಪರೆಯನ್ನು ಕೊಡುವೆಯಾದರೆ, ಲಕ್ಷ್ಮಿಗೆ ತಕ್ಕ ನಿನ್ನ ಸಂಪತ್ತನ್ನೂ ಪರಾಕ್ರಮವನ್ನೂ ನಾವು ಹಾಡಿ, ದುಃಖ ನೀಗಿ ಸಂತೋಷಪಡುವೆವು.
+
+@ 26
+me: O loving Lord, sapphire-hued! If you ask what we need for the Maargazhi bath, as our elders have done it: conches like your Paanchajanya, white as milk, whose sound makes the whole world tremble; large, broad drums; singers of Pallaandu; beautiful lamps; flags; and canopies. O Lord who lay on the banyan leaf, grant us these.
+mk: ಭಕ್ತಪ್ರೇಮಿಯೇ, ಮಣಿವರ್ಣನೇ! ಹಿರಿಯರು ಆಚರಿಸಿದಂತೆ ಮಾರ್ಗಶಿರ ಸ್ನಾನಕ್ಕೆ ಬೇಕಾದುದನ್ನು ಕೇಳುವೆಯಾದರೆ: ಲೋಕವೆಲ್ಲ ನಡುಗುವಂತೆ ಮೊಳಗುವ, ಹಾಲಿನ ಬಣ್ಣದ ನಿನ್ನ ಪಾಂಚಜನ್ಯದಂಥ ಶಂಖಗಳು, ಬಹಳ ದೊಡ್ಡ ಪರೆಗಳು, ಪಲ್ಲಾಂಡು ಹಾಡುವವರು, ಸುಂದರ ದೀಪಗಳು, ಧ್ವಜಗಳು, ಮೇಲ್ಕಟ್ಟುಗಳು. ಆಲದ ಎಲೆಯ ಮೇಲೆ ಮಲಗಿದವನೇ, ಇವನ್ನು ಅನುಗ್ರಹಿಸು.
+
+@ 27
+me: O Govinda, whose glory wins over even those who will not join you! When we have sung of you and received the drum, our reward shall be such that the whole land praises it: bracelets, armlets, earrings, ear flowers, anklets and many other jewels we shall wear; we shall put on new clothes; and then, with milk rice so covered in ghee that it runs down to the elbow, we shall sit together and be glad.
+mk: ಒಪ್ಪದವರನ್ನೂ ಗೆಲ್ಲುವ ಗುಣದ ಗೋವಿಂದನೇ! ನಿನ್ನನ್ನು ಹಾಡಿ ಪರೆಯನ್ನು ಪಡೆದು ನಾವು ಹೊಂದುವ ಬಹುಮಾನವನ್ನು ನಾಡೆಲ್ಲ ಹೊಗಳುವಂತೆ, ಬಳೆ, ತೋಳಬಂದಿ, ಓಲೆ, ಕಿವಿಯ ಹೂ, ಕಾಲಂದುಗೆ ಮೊದಲಾದ ಅನೇಕ ಆಭರಣಗಳನ್ನು ಧರಿಸುವೆವು; ಹೊಸ ಬಟ್ಟೆಯುಡುವೆವು; ಆಮೇಲೆ ಹಾಲನ್ನ ಮುಚ್ಚುವಂತೆ ತುಪ್ಪ ಹಾಕಿ, ಅದು ಮೊಣಕೈಯವರೆಗೆ ಸುರಿಯುತ್ತಿರಲು, ನಿನ್ನೊಡನೆ ಕೂಡಿ ಕುಳಿತು ತಂಪಾಗುವೆವು.
+
+@ 28
+me: We follow the cows into the forest and eat there. We are cowherds without any learning, yet we have the merit that you were born among us. O Govinda, in whom nothing is wanting, the bond between you and us can never be broken here. We are ignorant children; if out of love we have called you by small names, do not be angry. O Lord, give us the drum.
+mk: ಹಸುಗಳ ಹಿಂದೆ ಕಾಡಿಗೆ ಹೋಗಿ ಅಲ್ಲಿಯೇ ಉಣ್ಣುವೆವು. ಏನೂ ಅರಿಯದ ಗೋಪಕುಲದಲ್ಲಿ ನೀನು ಹುಟ್ಟುವಂಥ ಪುಣ್ಯವನ್ನು ನಾವು ಪಡೆದಿದ್ದೇವೆ. ಯಾವ ಕೊರತೆಯೂ ಇಲ್ಲದ ಗೋವಿಂದನೇ, ನಿನಗೂ ನಮಗೂ ಇರುವ ಸಂಬಂಧವನ್ನು ಇಲ್ಲಿ ಅಳಿಸಲಾಗದು. ಅರಿಯದ ಮಕ್ಕಳಾದ ನಾವು ಪ್ರೀತಿಯಿಂದ ನಿನ್ನನ್ನು ಸಣ್ಣ ಹೆಸರುಗಳಿಂದ ಕರೆದರೆ ಕೋಪಿಸದೆ ಅನುಗ್ರಹಿಸು. ಸ್ವಾಮಿಯೇ, ಪರೆಯನ್ನು ಕೊಡು.
+
+@ 29
+me: In the small hours of dawn we have come to serve you and praise your golden lotus feet; hear the reason. You were born in our clan, which grazes cattle for its food; you must not refuse our humble service. It is not only to receive a drum today that we came, O Govinda. For ever, through seven times seven births, let us belong to you and serve you alone. Change every other desire in us.
+mk: ಮುಂಜಾನೆಯಲ್ಲೇ ಬಂದು ನಿನ್ನನ್ನು ಸೇವಿಸಿ, ನಿನ್ನ ಚಿನ್ನದ ತಾವರೆ ಪಾದಗಳನ್ನು ಸ್ತುತಿಸುವ ಕಾರಣವನ್ನು ಕೇಳು. ಹಸು ಮೇಯಿಸಿ ಉಣ್ಣುವ ಕುಲದಲ್ಲಿ ಹುಟ್ಟಿದ ನೀನು ನಮ್ಮ ಅಂತರಂಗ ಸೇವೆಯನ್ನು ಸ್ವೀಕರಿಸದೆ ಹೋಗಬಾರದು. ಗೋವಿಂದ, ಇಂದು ಪರೆಯನ್ನು ಪಡೆಯಲು ಮಾತ್ರ ಬಂದವರಲ್ಲ ನಾವು. ಎಂದೆಂದಿಗೂ, ಏಳೇಳು ಜನ್ಮಗಳಲ್ಲಿಯೂ, ನಿನ್ನ ಸಂಬಂಧಿಗಳೇ ಆಗಿ ನಿನಗೇ ಸೇವೆ ಮಾಡುವೆವು. ನಮ್ಮ ಬೇರೆ ಆಸೆಗಳನ್ನೆಲ್ಲ ಬದಲಿಸು.
+
+@ 30
+me: The moon-faced, fair-jewelled girls went to Madhava, Kesava, who churned the ocean of ships, bowed, and received the drum. Kodai, daughter of Bhattarpiraan of lovely Puduvai (Srivilliputtur), who wears a garland of cool lotuses, sang of that in a garland of thirty Tamil verses. Those who recite them here without fail will receive, everywhere, the grace of the Lord of Lakshmi, of red eyes, lovely face and four great mountain-like shoulders, and will be glad.
+mk: ಹಡಗುಗಳ ಕಡಲನ್ನು ಕಡೆದ ಮಾಧವನಾದ ಕೇಶವನ ಬಳಿಗೆ ಚಂದ್ರಮುಖಿಯರಾದ ಸುಂದರ ಆಭರಣದ ಹುಡುಗಿಯರು ಹೋಗಿ ನಮಸ್ಕರಿಸಿ ಅಲ್ಲಿ ಪರೆಯನ್ನು ಪಡೆದ ಬಗೆಯನ್ನು, ಸುಂದರ ಪುದುವೈಯ (ಶ್ರೀವಿಲ್ಲಿಪುತ್ತೂರಿನ) ತಂಪಾದ ತಾವರೆಮಾಲೆಯ ಪಟ್ಟರ್ಪಿರಾನರ ಮಗಳು ಕೋದೈ ಹಾಡಿದಳು. ಆ ಸಂಘತಮಿಳು ಮಾಲೆಯ ಮೂವತ್ತನ್ನೂ ತಪ್ಪದೆ ಇಲ್ಲಿ ಹೀಗೆ ಹೇಳುವವರು, ಬೆಟ್ಟದಂಥ ನಾಲ್ಕು ದೊಡ್ಡ ಭುಜಗಳ, ಕೆಂಪು ಕಣ್ಣುಗಳ ಶ್ರೀಮುಖದ ಲಕ್ಷ್ಮೀಪತಿಯಿಂದ ಎಲ್ಲೆಡೆ ಕೃಪೆಯನ್ನು ಪಡೆದು ಆನಂದಿಸುವರು.

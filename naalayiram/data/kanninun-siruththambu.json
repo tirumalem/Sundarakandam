@@ -1,0 +1,484 @@
+{
+ "work": "kanninun-siruththambu",
+ "en": "Kanninun Siruththambu",
+ "kn": "ಕಣ್ಣಿನುಣ್ ಶಿರುತ್ತಾಂಬು",
+ "ta": "கண்ணிநுண் சிறுத்தாம்பு",
+ "by": "Madhurakavi Aazhvaar",
+ "by_kn": "ಮಧುರಕವಿ ಆಳ್ವಾರ್",
+ "aayiram": 1,
+ "page": "kanninun-siruththambu.html",
+ "file": "Kanninun-Siruththambu",
+ "number": "last",
+ "parts": [
+  {
+   "roman": "https://www.prapatti.com/slokas/english/naalaayiram/madhurakaviyaazvaar/kanninunshiruttaambu.pdf",
+   "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/madhurakaviyaazvaar/kanninunshiruttaambu.pdf",
+   "acharya": "http://acharya.org/dp/v3/1/10-kst10/0937-kst-en.pdf"
+  }
+ ],
+ "pasurams": [
+  {
+   "n": "1",
+   "part": 0,
+   "twice": true,
+   "half": 3,
+   "lines": [
+    {
+     "iast": "kaṇṇi nuṇ śiṟu ttāmbināl",
+     "ta": "கண்ணி நுண் சிறுத் தாம்பினால்"
+    },
+    {
+     "iast": "kaṭṭuṇṇa ppaṇṇiya perumāyan",
+     "ta": "கட்டுண்ணப் பண்ணிய பெருமாயன்"
+    },
+    {
+     "iast": "ennappanil",
+     "ta": "என்னப்பனில்"
+    },
+    {
+     "iast": "naṇṇi tten kurugūr",
+     "ta": "நண்ணித் தென் குருகூர்"
+    },
+    {
+     "iast": "nambi enṟakkāl",
+     "ta": "நம்பி என்றக்கால்"
+    },
+    {
+     "iast": "aṇṇikkum amudūṟum",
+     "ta": "அண்ணிக்கும் அமுதூறும்"
+    },
+    {
+     "iast": "ennāvukkē",
+     "ta": "என்நாவுக்கே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2015/01/kanninun-chiru-thambu-1-kanninun/",
+   "acharya_idx": 937
+  },
+  {
+   "n": "2",
+   "part": 0,
+   "twice": false,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "nāvināl naviṭru",
+     "ta": "நாவினால் நவிற்று"
+    },
+    {
+     "iast": "inbam eydinēn",
+     "ta": "இன்பம் எய்தினேன்"
+    },
+    {
+     "iast": "mēvinēn",
+     "ta": "மேவினேன்"
+    },
+    {
+     "iast": "avan pon aḍi meymmaiyē",
+     "ta": "அவன் பொன் அடி மெய்ம்மையே"
+    },
+    {
+     "iast": "tēvu maṭraṟiyēn",
+     "ta": "தேவு மற்றறியேன்"
+    },
+    {
+     "iast": "kurugūr nambi",
+     "ta": "குருகூர் நம்பி"
+    },
+    {
+     "iast": "pāvin in iśai",
+     "ta": "பாவின் இன் இசை"
+    },
+    {
+     "iast": "pāḍi ttirivanē",
+     "ta": "பாடித் திரிவனே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2015/01/kanninun-chiru-thambu-2-navinal/",
+   "acharya_idx": 938
+  },
+  {
+   "n": "3",
+   "part": 0,
+   "twice": false,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "tiri tandāgilum",
+     "ta": "திரி தந்தாகிலும்"
+    },
+    {
+     "iast": "tēva pirān uḍai",
+     "ta": "தேவ பிரான் உடை"
+    },
+    {
+     "iast": "kariya kōla",
+     "ta": "கரிய கோலத்"
+    },
+    {
+     "iast": "tiru uru kkāṇban nān",
+     "ta": "திரு உருக் காண்பன் நான்"
+    },
+    {
+     "iast": "periya vaṇ kurugūr",
+     "ta": "பெரிய வண் குருகூர்"
+    },
+    {
+     "iast": "nagar nambikkāḻ uriyanāy",
+     "ta": "நகர் நம்பிக்காள் உரியனாய்"
+    },
+    {
+     "iast": "aḍiyēn",
+     "ta": "அடியேன்"
+    },
+    {
+     "iast": "peṭra nanmaiyē",
+     "ta": "பெற்ற நன்மையே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2015/01/kanninun-chiru-thambu-3-thirithanthagilum/",
+   "acharya_idx": 939,
+   "notes": [
+    "prapatti.com breaks the line after \"…anayadiyen\", acharya.org does not"
+   ]
+  },
+  {
+   "n": "4",
+   "part": 0,
+   "twice": false,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "nanmaiyāl mikka",
+     "ta": "நன்மையால் மிக்க"
+    },
+    {
+     "iast": "nānmaṟai āḻargaḻ",
+     "ta": "நான்மறை ஆளர்கள்"
+    },
+    {
+     "iast": "punmai āga",
+     "ta": "புன்மை ஆகக்"
+    },
+    {
+     "iast": "karuduvar ādalin",
+     "ta": "கருதுவர் ஆதலின்"
+    },
+    {
+     "iast": "annaiyāy attanāy",
+     "ta": "அன்னையாய் அத்தனாய்"
+    },
+    {
+     "iast": "ennai āṇḍiḍum tanmaiyān",
+     "ta": "என்னை ஆண்டிடும் தன்மையான்"
+    },
+    {
+     "iast": "śaḍagōban",
+     "ta": "சடகோபன்"
+    },
+    {
+     "iast": "en nambiyē",
+     "ta": "என் நம்பியே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2015/01/kanninun-chiru-thambu-4-nanmaiyal/",
+   "acharya_idx": 940,
+   "notes": [
+    "prapatti.com breaks the line after \"…nsadagoban\", acharya.org does not"
+   ]
+  },
+  {
+   "n": "5",
+   "part": 0,
+   "twice": false,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "nambinēn",
+     "ta": "நம்பினேன்"
+    },
+    {
+     "iast": "piṟar nan poruḻ tannaiyum",
+     "ta": "பிறர் நன் பொருள் தன்னையும்"
+    },
+    {
+     "iast": "nambinēn",
+     "ta": "நம்பினேன்"
+    },
+    {
+     "iast": "maḍa vāraiyum mun elām",
+     "ta": "மட வாரையும் முன் எலாம்"
+    },
+    {
+     "iast": "śem pon māḍa",
+     "ta": "செம் பொன் மாடத்"
+    },
+    {
+     "iast": "tiru kkurugūr nambikkanbanāy",
+     "ta": "திருக் குருகூர் நம்பிக்கன்பனாய்"
+    },
+    {
+     "iast": "aḍiyēn",
+     "ta": "அடியேன்"
+    },
+    {
+     "iast": "śadirttēn inṟē",
+     "ta": "சதிர்த்தேன் இன்றே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2015/01/kanninun-chiru-thambu-5-nambinen/",
+   "acharya_idx": 941,
+   "notes": [
+    "prapatti.com breaks the line after \"…anayadiyen\", acharya.org does not"
+   ]
+  },
+  {
+   "n": "6",
+   "part": 0,
+   "twice": false,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "inṟu toṭṭum",
+     "ta": "இன்று தொட்டும்"
+    },
+    {
+     "iast": "ezumaiyum embirān",
+     "ta": "எழுமையும் எம்பிரான்"
+    },
+    {
+     "iast": "ninṟu tan pugaz",
+     "ta": "நின்று தன் புகழ்"
+    },
+    {
+     "iast": "ētta aruḻinān",
+     "ta": "ஏத்த அருளினான்"
+    },
+    {
+     "iast": "kunṟa māḍa",
+     "ta": "குன்ற மாடத்"
+    },
+    {
+     "iast": "tiru kkurugūr nambi",
+     "ta": "திருக் குருகூர் நம்பி"
+    },
+    {
+     "iast": "enṟum ennai",
+     "ta": "என்றும் என்னை"
+    },
+    {
+     "iast": "igaz vilan kāṇminē",
+     "ta": "இகழ் விலன் காண்மினே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2015/02/kanninun-chiru-thambu-6-inru-thottum/",
+   "acharya_idx": 942
+  },
+  {
+   "n": "7",
+   "part": 0,
+   "twice": false,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "kaṇḍu koṇḍennai",
+     "ta": "கண்டு கொண்டென்னைக்"
+    },
+    {
+     "iast": "kāri māṟappirān",
+     "ta": "காரி மாறப்பிரான்"
+    },
+    {
+     "iast": "paṇḍai valvinai",
+     "ta": "பண்டை வல்வினை"
+    },
+    {
+     "iast": "pāṭri aruḻinān",
+     "ta": "பாற்றி அருளினான்"
+    },
+    {
+     "iast": "eṇḍiśaiyum",
+     "ta": "எண்டிசையும்"
+    },
+    {
+     "iast": "aṟiya iyambugēn",
+     "ta": "அறிய இயம்புகேன்"
+    },
+    {
+     "iast": "oṇ tamiz",
+     "ta": "ஒண் தமிழ்"
+    },
+    {
+     "iast": "śaḍagōban aruḻaiyē",
+     "ta": "சடகோபன் அருளையே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2015/02/kanninun-chiru-thambu-7-kandu-kondu/",
+   "acharya_idx": 943
+  },
+  {
+   "n": "8",
+   "part": 0,
+   "twice": false,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "aruḻ koṇḍāḍum",
+     "ta": "அருள் கொண்டாடும்"
+    },
+    {
+     "iast": "aḍiyavar inbuṟa",
+     "ta": "அடியவர் இன்புற"
+    },
+    {
+     "iast": "aruḻinān",
+     "ta": "அருளினான்"
+    },
+    {
+     "iast": "avvarumaṟaiyin poruḻ",
+     "ta": "அவ்வருமறையின் பொருள்"
+    },
+    {
+     "iast": "aruḻ koṇḍu",
+     "ta": "அருள் கொண்டு"
+    },
+    {
+     "iast": "āyiram in tamiz pāḍinān",
+     "ta": "ஆயிரம் இன் தமிழ் பாடினான்"
+    },
+    {
+     "iast": "aruḻ kaṇḍīr",
+     "ta": "அருள் கண்டீர்"
+    },
+    {
+     "iast": "ivvulaginil mikkadē",
+     "ta": "இவ்வுலகினில் மிக்கதே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2015/02/kanninun-chiru-thambu-8-arul-kondadum/",
+   "acharya_idx": 944
+  },
+  {
+   "n": "9",
+   "part": 0,
+   "twice": false,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "mikka vēdiyar",
+     "ta": "மிக்க வேதியர்"
+    },
+    {
+     "iast": "vēdattin uṭporuḻ",
+     "ta": "வேதத்தின் உட்பொருள்"
+    },
+    {
+     "iast": "niṟka ppāḍi",
+     "ta": "நிற்கப் பாடி"
+    },
+    {
+     "iast": "en neñjuḻ niṟuttinān",
+     "ta": "என் நெஞ்சுள் நிறுத்தினான்"
+    },
+    {
+     "iast": "takka śīr",
+     "ta": "தக்க சீர்ச்"
+    },
+    {
+     "iast": "śaḍagōban en nambikku",
+     "ta": "சடகோபன் என் நம்பிக்கு"
+    },
+    {
+     "iast": "āṭpukka kādal",
+     "ta": "ஆட்புக்க காதல்"
+    },
+    {
+     "iast": "aḍimai ppayananṟē",
+     "ta": "அடிமைப் பயனன்றே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2015/02/kanninun-chiruth-thambu-9-mikka-vedhiyar/",
+   "acharya_idx": 945
+  },
+  {
+   "n": "10",
+   "part": 0,
+   "twice": true,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "payan anṟāgilum",
+     "ta": "பயன் அன்றாகிலும்"
+    },
+    {
+     "iast": "pāṅgallar āgilum",
+     "ta": "பாங்கல்லர் ஆகிலும்"
+    },
+    {
+     "iast": "śeyal nanṟāga",
+     "ta": "செயல் நன்றாகத்"
+    },
+    {
+     "iast": "tirutti ppaṇi koḻvān",
+     "ta": "திருத்திப் பணி கொள்வான்"
+    },
+    {
+     "iast": "kuyil ninṟār pozil śūz",
+     "ta": "குயில் நின்றார் பொழில் சூழ்"
+    },
+    {
+     "iast": "kurugūr nambi",
+     "ta": "குருகூர் நம்பி"
+    },
+    {
+     "iast": "muyalginṟēn",
+     "ta": "முயல்கின்றேன்"
+    },
+    {
+     "iast": "un tan moy kazaṟkanbaiyē",
+     "ta": "உந் தன் மொய் கழற்கன்பையே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2015/02/kanninun-chiruth-thambu-10-payan-anragilum/",
+   "acharya_idx": 946
+  },
+  {
+   "n": "11",
+   "part": 0,
+   "twice": true,
+   "half": 4,
+   "lines": [
+    {
+     "iast": "anban tannai",
+     "ta": "அன்பன் தன்னை"
+    },
+    {
+     "iast": "aḍaindavargaṭkellām anban",
+     "ta": "அடைந்தவர்கட்கெல்லாம் அன்பன்"
+    },
+    {
+     "iast": "ten kurugūr",
+     "ta": "தென் குருகூர்"
+    },
+    {
+     "iast": "nagar nambikku",
+     "ta": "நகர் நம்பிக்கு"
+    },
+    {
+     "iast": "anbanāy",
+     "ta": "அன்பனாய்"
+    },
+    {
+     "iast": "madurakavi śonna śol nambuvār padi",
+     "ta": "மதுரகவி சொன்ன சொல் நம்புவார் பதி"
+    },
+    {
+     "iast": "vaigundam kāṇminē",
+     "ta": "வைகுந்தம் காண்மினே"
+    }
+   ],
+   "koyil": "https://divyaprabandham.koyil.org/index.php/2015/02/kanninun-chiruth-thambu-11-anban-thannai/",
+   "acharya_idx": 947
+  }
+ ]
+}

@@ -419,5 +419,122 @@
    "4.10.9": "https://divyaprabandham.koyil.org/index.php/2023/07/periya-thirumozhi-4-10-9/",
    "4.10.10": "https://divyaprabandham.koyil.org/index.php/2023/07/periya-thirumozhi-4-10-10/"
   }
+ },
+ "thiruppaavai": {
+  "en": "Thiruppaavai",
+  "kn": "ತಿರುಪ್ಪಾವೈ",
+  "ta": "திருப்பாவை",
+  "by": "Andal",
+  "by_kn": "ಆಂಡಾಳ್",
+  "aayiram": 1,
+  "page": "tiruppaavai.html",
+  "file": "Thiruppaavai",
+  "number": "last",
+  "parts": [
+   {
+    "prapatti": "aandaal/tiruppaavai",
+    "acharya": "http://acharya.org/dp/v3/1/03-tpavai10/0474-tpav-en.pdf",
+    "acharya_idx": 474
+   }
+  ],
+  "koyil": {
+   "1": "https://divyaprabandham.koyil.org/index.php/2014/12/thiruppavai-01-margazhi-thingal/",
+   "2": "https://divyaprabandham.koyil.org/index.php/2014/12/thiruppavai-02-vaiyaththu/",
+   "3": "https://divyaprabandham.koyil.org/index.php/2014/12/thiruppavai-03-ongi-ulagalandha/",
+   "4": "https://divyaprabandham.koyil.org/index.php/2014/12/thiruppavai-04-azhi-mazhai/",
+   "5": "https://divyaprabandham.koyil.org/index.php/2014/12/thiruppavai-05-mayanai/",
+   "6": "https://divyaprabandham.koyil.org/index.php/2014/12/thiruppavai-06-pullum-silambina-kan/",
+   "7": "https://divyaprabandham.koyil.org/index.php/2014/12/thiruppavai-07-kichu-kichu/",
+   "8": "https://divyaprabandham.koyil.org/index.php/2014/12/thiruppavai-08-kizh-vanam/",
+   "9": "https://divyaprabandham.koyil.org/index.php/2014/12/thiruppavai-09-thumani-madaththu/",
+   "10": "https://divyaprabandham.koyil.org/index.php/2014/12/thiruppavai-10-norru-suvarggam/",
+   "11": "https://divyaprabandham.koyil.org/index.php/2014/12/thiruppavai-11-karruk-karavai/",
+   "12": "https://divyaprabandham.koyil.org/index.php/2014/12/thiruppavai-12-kanaiththilam-karrerumai/",
+   "13": "https://divyaprabandham.koyil.org/index.php/2014/12/thiruppavai-13-pullin-vai-kindanai/",
+   "14": "https://divyaprabandham.koyil.org/index.php/2014/12/thiruppavai-14-ungal-puzhaikkadai/",
+   "15": "https://divyaprabandham.koyil.org/index.php/2014/12/thiruppavai-15-elle-ilam-kiliye/",
+   "16": "https://divyaprabandham.koyil.org/index.php/2014/12/thiruppavai-16-nayaganai-ninra/",
+   "17": "https://divyaprabandham.koyil.org/index.php/2014/12/thiruppavai-17-ambarame-thannire/",
+   "18": "https://divyaprabandham.koyil.org/index.php/2015/01/thiruppavai-18-undhu-madhakalirran/",
+   "19": "https://divyaprabandham.koyil.org/index.php/2015/01/thiruppavai-19-kuththu-vilakkeriya/",
+   "20": "https://divyaprabandham.koyil.org/index.php/2015/01/thiruppavai-20-muppaththu-muvar/",
+   "21": "https://divyaprabandham.koyil.org/index.php/2015/01/thiruppavai-21-erra-kalangal/",
+   "22": "https://divyaprabandham.koyil.org/index.php/2015/01/thiruppavai-22-anganma-gyalaththu/",
+   "23": "https://divyaprabandham.koyil.org/index.php/2015/01/thiruppavai-23-mari-malai-muzhainjil/",
+   "24": "https://divyaprabandham.koyil.org/index.php/2015/01/thiruppavai-24-anru-ivvulagam/",
+   "25": "https://divyaprabandham.koyil.org/index.php/2015/01/thiruppavai-25-oruththi-maganai/",
+   "26": "https://divyaprabandham.koyil.org/index.php/2015/01/thiruppavai-26-male-manivanna/",
+   "27": "https://divyaprabandham.koyil.org/index.php/2015/01/thiruppavai-27-kudarai-vellum/",
+   "28": "https://divyaprabandham.koyil.org/index.php/2015/01/thiruppavai-28-karavaigal-pin-chenru/",
+   "29": "https://divyaprabandham.koyil.org/index.php/2015/01/thiruppavai-29-chirram-chirukale/",
+   "30": "https://divyaprabandham.koyil.org/index.php/2015/01/thiruppavai-30-vangak-kadal-kadaindha-and-vazhi-thirunamam-etc/"
+  }
+ },
+ "thiruppalliyezhuchi": {
+  "en": "Thiruppalliyezhuchi",
+  "kn": "ತಿರುಪ್ಪಳ್ಳಿಯೆಳುಚ್ಚಿ",
+  "ta": "திருப்பள்ளியெழுச்சி",
+  "by": "Thondaradippodi Aazhvaar",
+  "by_kn": "ತೊಂಡರಡಿಪ್ಪೊಡಿ ಆಳ್ವಾರ್",
+  "aayiram": 1,
+  "page": "thiruppalliyezhuchi.html",
+  "file": "Thiruppalliyezhuchi",
+  "number": "last",
+  "parts": [
+   {
+    "prapatti": "tondaradippodiyaazvaar/tiruppalliyezuchchi",
+    "acharya": "http://acharya.org/dp/v3/1/08-tpezhu10/0917-tpe-en.pdf",
+    "acharya_idx": 917
+   }
+  ],
+  "koyil": {
+   "1": "https://divyaprabandham.koyil.org/index.php/2014/12/thiruppalliyezhuchchi-1-kathiravan/",
+   "2": "https://divyaprabandham.koyil.org/index.php/2014/12/thiruppalliyezhuchchi-2-kozhungodi/",
+   "3": "https://divyaprabandham.koyil.org/index.php/2014/12/thiruppalliyezhuchchi-3-sudaroli/",
+   "4": "https://divyaprabandham.koyil.org/index.php/2015/01/thiruppalliyezhuchchi-4-mettila/",
+   "5": "https://divyaprabandham.koyil.org/index.php/2015/01/thiruppalliyezhuchchi-5-pulambina/",
+   "6": "https://divyaprabandham.koyil.org/index.php/2015/01/thiruppalliyezhuchchi-6-iraviyar/",
+   "7": "https://divyaprabandham.koyil.org/index.php/2015/01/thiruppalliyezhuchchi-7-antharaththu/",
+   "8": "https://divyaprabandham.koyil.org/index.php/2015/01/thiruppalliyezhuchchi-8-vambavizh/",
+   "9": "https://divyaprabandham.koyil.org/index.php/2015/01/thiruppalliyezhuchchi-9-ethamil/",
+   "10": "https://divyaprabandham.koyil.org/index.php/2015/01/thiruppalliyezhuchchi-10-kadimalar/"
+  }
+ },
+ "kanninun-siruththambu": {
+  "en": "Kanninun Siruththambu",
+  "kn": "ಕಣ್ಣಿನುಣ್ ಶಿರುತ್ತಾಂಬು",
+  "ta": "கண்ணிநுண் சிறுத்தாம்பு",
+  "by": "Madhurakavi Aazhvaar",
+  "by_kn": "ಮಧುರಕವಿ ಆಳ್ವಾರ್",
+  "aayiram": 1,
+  "page": "kanninun-siruththambu.html",
+  "file": "Kanninun-Siruththambu",
+  "number": "last",
+  "parts": [
+   {
+    "prapatti": "madhurakaviyaazvaar/kanninunshiruttaambu",
+    "acharya": "http://acharya.org/dp/v3/1/10-kst10/0937-kst-en.pdf",
+    "acharya_idx": 937
+   }
+  ],
+  "koyil": {
+   "1": "https://divyaprabandham.koyil.org/index.php/2015/01/kanninun-chiru-thambu-1-kanninun/",
+   "2": "https://divyaprabandham.koyil.org/index.php/2015/01/kanninun-chiru-thambu-2-navinal/",
+   "3": "https://divyaprabandham.koyil.org/index.php/2015/01/kanninun-chiru-thambu-3-thirithanthagilum/",
+   "4": "https://divyaprabandham.koyil.org/index.php/2015/01/kanninun-chiru-thambu-4-nanmaiyal/",
+   "5": "https://divyaprabandham.koyil.org/index.php/2015/01/kanninun-chiru-thambu-5-nambinen/",
+   "6": "https://divyaprabandham.koyil.org/index.php/2015/02/kanninun-chiru-thambu-6-inru-thottum/",
+   "7": "https://divyaprabandham.koyil.org/index.php/2015/02/kanninun-chiru-thambu-7-kandu-kondu/",
+   "8": "https://divyaprabandham.koyil.org/index.php/2015/02/kanninun-chiru-thambu-8-arul-kondadum/",
+   "9": "https://divyaprabandham.koyil.org/index.php/2015/02/kanninun-chiruth-thambu-9-mikka-vedhiyar/",
+   "10": "https://divyaprabandham.koyil.org/index.php/2015/02/kanninun-chiruth-thambu-10-payan-anragilum/",
+   "11": "https://divyaprabandham.koyil.org/index.php/2015/02/kanninun-chiruth-thambu-11-anban-thannai/"
+  }
+ },
+ "saattumurai": {
+  "en": "Saatumurai",
+  "note": "made by tools/naalayiram/saattumurai.py, not make_data.py",
+  "prapatti": "saattrumurai_ten",
+  "page": "saattumurai.html"
  }
 }

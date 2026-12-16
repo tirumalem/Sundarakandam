@@ -26,8 +26,24 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(ROOT, 'tools', 'tiruppaavai'))
+sys.path.insert(0, os.path.join(ROOT, 'tools'))
 import conv
 import build_page
+import stotra
+
+SP = '<span class="sp">-</span>'
+SIMPLE = str.maketrans({'ā': 'aa', 'ī': 'ee', 'ū': 'oo', 'ṛ': 'ri', 'ṃ': 'm', 'ḥ': 'h', 'ṅ': 'n', 'ñ': 'n', 'ṇ': 'n',
+                        'ṭ': 't', 'ḍ': 'd', 'ś': 'sh', 'ṣ': 'sh', 'ḻ': 'l', 'c': 'ch'})
+
+
+def sanskrit_row(t):
+    """A line of a Sanskrit verse (IAST, _ = chanting break): Devanagari takes the place of the Tamil."""
+    d = [stotra.deva(x) for x in t.split('_')]
+    kn = [''.join(chr(ord(c) + 0x380) if 0x901 <= ord(c) <= 0x94D else c for c in x) for x in d]
+    kn = [re.sub('[ಙಞಣನಮ]್(?=[ಕ-ಘಚ-ಝಟ-ಢತ-ಧಪ-ಭ])', 'ಂ', x) for x in kn]
+    return {'kn': SP.join(kn), 'en': SP.join(x.translate(SIMPLE) for x in t.split('_')),
+            'iast': t.replace('_', ''), 'ta': stotra.deva(t.replace('_', ''))}
+
 
 plain = lambda h: re.sub(r'<[^>]+>', '', h)
 DOUBLE = conv.DOUBLE_JOIN
@@ -120,6 +136,8 @@ def build(work):
         mp = M.get(p['n'], {'lines': {}})
         lines = []
         for i, l in enumerate(p['lines'], 1):
+            if p.get('sa'):
+                lines.append(sanskrit_row(l['sa'])); missing.append(f'{p["n"]}.{i}'); continue
             ml = mp['lines'].get(i)
             line = l['iast']
             if ml:
@@ -135,7 +153,7 @@ def build(work):
                 missing.append(f'{p["n"]}.{i}')
             lines.append(row)
         P.append({'n': p['n'], 'part': p['part'], 'twice': p['twice'], 'half': p['half'], 'lines': lines,
-                  'me': mp.get('me', ''), 'mk': mp.get('mk', ''), 'koyil': p['koyil'], 'acharya_idx': p['acharya_idx']})
+                  'me': mp.get('me', ''), 'mk': mp.get('mk', ''), 'koyil': p['koyil'], 'acharya_idx': p['acharya_idx'], **({'sa': 1} if p.get('sa') else {})})
     yt = data['en'].replace('aa', 'a')
     vol = data['aayiram']
     # the decad number of each part, from its first pāsuram: 3.1.1 -> 3.1
@@ -152,10 +170,14 @@ def build(work):
             ['Video', 'Dushyanth Sridhar upanyāsam, pāsuram {n}', 'YouTube search, not one checked video',
              f'yt:Dushyanth Sridhar {yt} pasuram {{n}}'],
         ],
-        'parts': [{'head': f"{decads[i]} · {pt.get('title', data['en'])} · {pt.get('title_kn', data['kn'])}"}
+        'parts': [{'head': pt['head']} if 'head' in pt else {'head': f"{decads[i]} · {pt.get('title', data['en'])} · {pt.get('title_kn', data['kn'])}"}
                   for i, pt in enumerate(data['parts'])] if len(data['parts']) > 1 else None,
-        'range': spans(decads) if len(data['parts']) > 1 else None,
+        'range': spans(decads) if len(data['parts']) > 1 and decads[0] else None,
     }
+    if work == 'saattumurai':
+        work_js['links'] = [['Text', 'Saatrumurai, simple explanation (English; covers verses 14 to 21)', 'divyaprabandham.koyil.org', 'koyil'],
+                            ['Video', 'Saatrumurai recitation, Thenkalai', 'YouTube search, not one checked video',
+                             'yt:Thenkalai sattumurai divya prabandham']]
     heads = {
         'TITLE': f'{data["en"]} chanting text',
         'META': f'A large-print chanting page for {data["by"]}\'s {data["en"]}. Each pasuram shows the original Tamil, '
@@ -167,10 +189,30 @@ def build(work):
                  'Kannada uses ಯ for ೞ (red) and ರ for ಱ (blue); see TIRUPPAAVAI-RULES.md.'
                  + break_notes(data['pasurams'])),
     }
+    if work == 'saattumurai':
+        heads['META'] = ('A large-print chanting page for the Saatumurai verses said at the end of the Divya Prabandham '
+                         'recitation (Thenkalai sampradaya), in Tamil, Kannada and simple English, with verse meanings.')
+        heads['FOOT'] = ('Text: the Thenkalai Saatrumurai as given by prapatti.com (Sunder Kidāmbi). Verses 14 to 18 are in '
+                         'Sanskrit and are shown in Devanagari first. The chanting lines end at the printed pause marks. The Tamil '
+                         'lines take their letters from the prapatti.com Tamil text and their word spaces from the Roman text; '
+                         'please check them against a printed book. Kannada uses ಯ for ೞ (red) and ರ for ಱ (blue); see TIRUPPAAVAI-RULES.md.')
     if errors:
         raise SystemExit('\n'.join(errors))
     out = {'work': work_js, 'pasurams': P}
+    if work == 'thiruppaavai':
+        # pāsurams 1-3 have hand-made lines with word and line meanings; the page keeps its own links and settings
+        own = json.load(open(os.path.join(ROOT, 'tools', 'tiruppaavai', 'data.json'), encoding='utf-8'))['pasurams']
+        out = {'pasurams': own + P[len(own):]}
+        heads = dict(build_page.TIRUPPAAVAI)
+        missing = [m for m in missing if int(m.split('.')[0]) > len(own)]
     build_page.render(out, heads, data['page'], need_meanings=False)
+    if work == 'saattumurai':       # its breaks come from the printed text only, and it has no half-verse mark
+        path = os.path.join(ROOT, data['page'])
+        s = open(path, encoding='utf-8').read()
+        s, k = re.subn(r'<span class="ac">Breaks as in acharya\.org:.*?</span>',
+                       '<span class="ac">Each line ends at a <b>*</b>, where the printed text marks a pause.</span>', s, count=1)
+        assert k == 1
+        open(path, 'w', encoding='utf-8').write(s)
     if missing:
         print(f'  {work}: no meanings yet for {len(missing)} lines (first: {missing[0]})')
 
