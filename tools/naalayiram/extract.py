@@ -24,7 +24,7 @@ def pasurams(text, first_marker=None):
     body = []
     for ln in text.split('\n'):
         s = ln.strip()
-        if not s or HEADER.match(s) and not NUM.search(s):
+        if not s or HEADER.match(s) and not NUM.search(s) and '⋆' not in s:   # verse lines end in ⋆; headers never do
             continue
         body.append(s)
     joined = '\n'.join(body)

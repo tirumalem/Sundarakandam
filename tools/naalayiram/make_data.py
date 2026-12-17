@@ -84,8 +84,17 @@ def main(work, src):
     works = json.load(open(os.path.join(ROOT, 'naalayiram', 'works.json'), encoding='utf-8'))
     w = works[work]
     out = {'work': work, **{k: v for k, v in w.items() if k not in ('parts', 'koyil')}, 'parts': [], 'pasurams': []}
+    path = os.path.join(ROOT, 'naalayiram', 'data', work + '.json')
+    old = json.load(open(path, encoding='utf-8')) if os.path.exists(path) else {'parts': [], 'pasurams': []}
+    old_part = {pt['roman']: i for i, pt in enumerate(old['parts'])}
     for pi, part in enumerate(w['parts']):
         name = part['prapatti'].split('/')[-1]
+        roman = f"https://www.prapatti.com/slokas/english/naalaayiram/{part['prapatti']}.pdf"
+        if not os.path.exists(os.path.join(src, name + '-english.txt')) and roman in old_part:
+            # this part's source text is not in the folder: keep what was made from it before
+            out['parts'].append(old['parts'][old_part[roman]])
+            out['pasurams'] += [{**p, 'part': pi} for p in old['pasurams'] if p['part'] == old_part[roman]]
+            continue
         en = extract.pasurams(open(os.path.join(src, name + '-english.txt'), encoding='utf-8').read())
         tm = extract.pasurams(open(os.path.join(src, name + '-tamil.txt'), encoding='utf-8').read())
         code = part['acharya'].rsplit('/', 1)[1].replace('-en.pdf', '')
@@ -108,9 +117,8 @@ def main(work, src):
                 notes.append('chanted twice: prapatti.com and acharya.org differ')
             notes += bd
             out['pasurams'].append({'n': n, 'part': pi, 'twice': pe['twice'], 'half': half, 'lines': lines,
-                                    'koyil': w['koyil'][n], 'acharya_idx': part['acharya_idx'] + i,
+                                    'koyil': w.get('koyil', {}).get(n, ''), 'acharya_idx': part['acharya_idx'] + i,
                                     **({'notes': notes} if notes else {})})
-    path = os.path.join(ROOT, 'naalayiram', 'data', work + '.json')
     json.dump(out, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(f'{path}: {len(out["pasurams"])} pasurams')
     for p in out['pasurams']:

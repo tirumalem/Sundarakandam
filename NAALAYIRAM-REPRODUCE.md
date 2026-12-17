@@ -5,7 +5,7 @@ for every prabandham what `tiruppaavai.html` does for the Thiruppaavai: each pā
 Kannada letters and easy English spelling, in chanting lines, with an index to move between works.
 
 It is a plan and a set of general instructions. It has been run for Thiruppallaandu and for
-Periya Thirumozhi 1.1–1.2 and 3.1–4.10 (`thiruppallaandu.html`, `periya-thirumozhi.html`); the folder layout
+all of Periya Thirumozhi, 1.1–11.8 (`thiruppallaandu.html`, `periya-thirumozhi.html`); the folder layout
 below says what those runs actually use. The other works have not been done yet.
 The rules come from the Thiruppaavai sample; read [`TIRUPPAAVAI-RULES.md`](TIRUPPAAVAI-RULES.md)
 first, because this guide refers to it all the way through.
@@ -166,6 +166,21 @@ A check script should report, for each work:
 - words that differ between the sites, so they can be kept as two readings.
 
 Fix every mismatch, or record why it is kept, before building.
+
+### Notes from the full Periya Thirumozhi run (December 2026)
+
+- **Sources**: the decad PDFs are listed on `https://www.prapatti.com/categories/periyatirumozhi.html`
+  (108 decads, in order after the taniyan). Each decad's acharya.org English PDF is linked from its text
+  page, `http://acharya.org/dp/index.php?dp=2&Idx=<first pāsuram>.0&Text=y`; the first pāsuram numbers are
+  the `&Text=y` links on `index.php?dp=2`, 948 to 2022 for this work.
+- **koyil.org links**: each centum page (for example `.../2020/11/periya-thirumozhi-1/`) links to its decads,
+  and each decad page to its pāsurams. koyil.org has no pāsuram pages yet for centums 10 and 11
+  (December 2026), nor for four decads of centum 9; those pāsurams show the acharya.org and YouTube links only.
+- **make_data.py keeps decads whose text is not in the source folder**: their data is copied from the existing
+  `naalayiram/data/<work>.json`, so a run can add new decads without downloading the old ones again.
+- **extract.py** drops page headings, but keeps any line with a ⋆: the verse line அருளிச்செய்த அமலன் இடம்
+  (5.1.9) looks like a heading otherwise.
+- Pāsurams with fewer than eight lines follow the printed text (for example 10.10, a five-line decad).
 
 ## 8. Meanings and upanyāsam
 

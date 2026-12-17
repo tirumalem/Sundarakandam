@@ -296,7 +296,7 @@ const yt=s=>'https://www.youtube.com/results?search_query='+encodeURIComponent(s
 const W=Object.assign({en:'Thiruppaavai',ta:'திருப்பாவை',kn:'ತಿರುಪ್ಪಾವೈ',by:'Āṇḍāḷ',file:'Thiruppaavai',key:'tpv2-settings',links:null,parts:null},DATA.work||{});
 /* a work's own links: [type, label, source, url]; {n} is the pāsuram, url "koyil" is its koyil.org page, "yt:..." a YouTube search */
 const fill=(t,p)=>String(t).replace(/\{n\}/g,p.n).replace(/\{i\}/g,p.acharya_idx);
-const UPA=p=>W.links?W.links.map(([t,l,s,u])=>[t,fill(l,p),s,u==='koyil'?p.koyil:u.startsWith('yt:')?yt(fill(u.slice(3),p)):fill(u,p)]):[
+const UPA=p=>W.links?W.links.map(([t,l,s,u])=>[t,fill(l,p),s,u==='koyil'?p.koyil:u.startsWith('yt:')?yt(fill(u.slice(3),p)):fill(u,p)]).filter(x=>x[3]):[
   ['Text','Commentary on this pāsuram (English, from vyākhyānams and upanyāsams)','Raghuram Srinivasa Dāsan · divyaprabandham.koyil.org',p.koyil],
   ['PDF',`Thiruppāvai commentary by Poundarikapuram Srīmad Āṇḍavan (whole book; find pāsuram ${p.n} in its contents)`,'English by Sri C.G. Balaji · sadagopan.org','https://www.sadagopan.org/ebook/pdf/Thiruppavai%20-%20CGB.pdf'],
   ['PDF',`Thiruppāvai lectures by Sri U.Ve. Anbil Rāmaswāmy (whole book; find pāsuram ${p.n} in its contents)`,'sadagopan.org','https://sadagopan.org/ebook/pdf/Thiruppavai%20-%20AR%20Swamy.pdf'],
