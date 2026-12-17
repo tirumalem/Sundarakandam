@@ -1,0 +1,56 @@
+n: 1
+name: śrīhanumatprārthanā
+t: Asadhya Sadhaka and other prayers
+source: https://www.prapatti.com/slokas/english/sk_dhyaanaslokaa.pdf (Sunder Kidambi) for 2 to 8
+
+# Verse 1 (the karya siddhi sloka) is not in the prapatti.com text; it is widely chanted, and the wording was
+# checked on joyfulslokas.blogspot.com and raocollections.blogspot.com. Verses 2 to 8 are copied from
+# data/parayana/upakrama.txt with new numbers.
+
+@ 1
+asādhya_sādhaka svāmin / asādhyaṃ tava kiṃ vada / rāma_dūta kṛpā_sindho / mat_kāryaṃ sādhaya prabho
+s: asādhya-sādhaka svāmin asādhyam tava kim vada // rāma-dūta kṛpā-sindho mat-kāryam sādhaya prabho
+me: O Master who does what cannot be done, tell me, what is impossible for you? Messenger of Rama, ocean of mercy, Lord, please accomplish my task.
+mk: ಅಸಾಧ್ಯವನ್ನೂ ಸಾಧಿಸುವ ಸ್ವಾಮಿಯೇ, ನಿನಗೆ ಅಸಾಧ್ಯವಾದುದು ಏನಿದೆ, ಹೇಳು. ರಾಮದೂತನೇ, ಕರುಣಾಸಾಗರನೇ, ಪ್ರಭುವೇ, ನನ್ನ ಕಾರ್ಯವನ್ನು ಸಾಧಿಸಿಕೊಡು.
+
+@ 2  m=upajati
+mano_javaṃ māruta_tulya_vegaṃ / jitendriyaṃ buddhimatāṃ variṣṭham / vātātmajaṃ vānara_yūtha_mukhyaṃ / śrī_rāma_dūtaṃ śirasā namāmi
+s: manaḥ-javam māruta-tulya-vegam jita-indriyam buddhimatām variṣṭham // vāta-ātmajam vānara-yūtha-mukhyam śrī-rāma-dūtam śirasā namāmi
+me: I bow my head to Shri Rama's messenger, swift as the mind and fast as the wind, master of his senses, foremost of the wise, son of the Wind, chief of the monkey hosts.
+mk: ಮನಸ್ಸಿನಷ್ಟು ವೇಗದ, ಗಾಳಿಯಷ್ಟು ಜವದ, ಇಂದ್ರಿಯಗಳನ್ನು ಗೆದ್ದ, ಬುದ್ಧಿವಂತರಲ್ಲಿ ಶ್ರೇಷ್ಠನಾದ, ವಾಯುಪುತ್ರನಾದ, ವಾನರ ಸೇನೆಯ ಮುಖ್ಯನಾದ ಶ್ರೀರಾಮದೂತನಿಗೆ ತಲೆಬಾಗಿ ನಮಿಸುತ್ತೇನೆ.
+
+@ 3
+añjanā_nandanaṃ vīraṃ / jānakī_śoka_nāśanam / kapīśa_makṣa_hantāraṃ / vande laṅkā_bhayaṅkaram
+s: añjanā-nandanam vīram jānakī-śoka-nāśanam // kapi-īśam akṣa-hantāram vande laṅkā-bhayaṅkaram
+me: I salute the hero, son of Anjana, who removed Sita's grief, the lord among monkeys, slayer of Aksha, the terror of Lanka.
+mk: ಅಂಜನೆಯ ಮಗನಾದ, ವೀರನಾದ, ಜಾನಕಿಯ ದುಃಖವನ್ನು ನೀಗಿಸಿದ, ಕಪಿಶ್ರೇಷ್ಠನಾದ, ಅಕ್ಷಕುಮಾರನನ್ನು ಕೊಂದ, ಲಂಕೆಗೆ ಭಯಂಕರನಾದ ಹನುಮಂತನಿಗೆ ನಮಿಸುತ್ತೇನೆ.
+
+@ 4
+goṣpadī_kṛta_vārāśiṃ / maśakī_kṛta_rākṣasam / rāmāyaṇa_mahā_mālā/ratnaṃ vande'nilātmajam
+s: goṣpadī-kṛta-vārāśim maśakī-kṛta-rākṣasam // rāmāyaṇa-mahā-mālā-ratnam vande anila-ātmajam
+me: I salute Hanuman, son of the Wind, the jewel in the great garland of the Ramayana, who made the ocean like a calf's hoofprint and the rakshasas like mosquitoes.
+mk: ಸಮುದ್ರವನ್ನು ಕರುವಿನ ಹೆಜ್ಜೆಯಷ್ಟು ಮಾಡಿದ, ರಾಕ್ಷಸರನ್ನು ಸೊಳ್ಳೆಗಳಂತೆ ಮಾಡಿದ, ರಾಮಾಯಣವೆಂಬ ಮಹಾಮಾಲೆಯ ರತ್ನವಾದ ವಾಯುಪುತ್ರನಿಗೆ ನಮಿಸುತ್ತೇನೆ.
+
+@ 5  m=upajati
+ullaṅghya sindhoḥ salilaṃ salīlaṃ / yaḥ śoka_vahniṃ janakātmajāyāḥ / ādāya tenaiva dadāha laṅkāṃ / namāmi taṃ prāñjalir_āñjaneyam
+s: ullaṅghya sindhoḥ salilam salīlam yaḥ śoka-vahnim janaka-ātmajāyāḥ // ādāya tena eva dadāha laṅkām namāmi tam prāñjaliḥ āñjaneyam
+me: With joined hands I bow to Anjaneya, who playfully leapt over the waters of the ocean, took up the fire of Sita's grief, and with that very fire burnt Lanka.
+mk: ಸಮುದ್ರದ ನೀರನ್ನು ಆಟವೆಂಬಂತೆ ದಾಟಿ, ಜನಕನ ಮಗಳ ದುಃಖವೆಂಬ ಬೆಂಕಿಯನ್ನು ತೆಗೆದುಕೊಂಡು ಅದರಿಂದಲೇ ಲಂಕೆಯನ್ನು ಸುಟ್ಟ ಆಂಜನೇಯನಿಗೆ ಕೈಮುಗಿದು ನಮಿಸುತ್ತೇನೆ.
+
+@ 6  m=rathoddhata
+āñjaneya_mati_pāṭalānanaṃ / kāñcanādri kamanīya_vigraham / pārijāta taru_mūla vāsinaṃ / bhāvayāmi pavamāna_nandanam
+s: āñjaneyam ati-pāṭala-ānanam kāñcana-adri-kamanīya-vigraham // pārijāta-taru-mūla-vāsinam bhāvayāmi pavamāna-nandanam
+me: I meditate on Anjaneya, son of the Wind, with a rosy face and a form lovely as a golden mountain, who dwells at the foot of the parijata tree.
+mk: ಕೆಂಪಾದ ಮುಖದ, ಚಿನ್ನದ ಬೆಟ್ಟದಂತೆ ಸುಂದರ ದೇಹದ, ಪಾರಿಜಾತ ವೃಕ್ಷದ ಬುಡದಲ್ಲಿ ವಾಸಿಸುವ ವಾಯುಪುತ್ರ ಆಂಜನೇಯನನ್ನು ಧ್ಯಾನಿಸುತ್ತೇನೆ.
+
+@ 7  m=rathoddhata
+yatra yatra raghu_nātha_kīrtanaṃ / tatra tatra kṛta_mastakāñjalim / bāṣpa_vāri_paripūrṇa_locanaṃ / mārutiṃ namata rākṣasāntakam
+s: yatra yatra raghunātha-kīrtanam tatra tatra kṛta-mastaka-añjalim // bāṣpa-vāri-paripūrṇa-locanam mārutim namata rākṣasa-antakam
+me: Bow to Maruti, slayer of rakshasas, who wherever Raghunatha's glory is sung is there, with hands joined above his head and eyes full of tears.
+mk: ಎಲ್ಲೆಲ್ಲಿ ರಘುನಾಥನ ಕೀರ್ತನೆ ನಡೆಯುತ್ತದೋ ಅಲ್ಲಲ್ಲಿ ತಲೆಯ ಮೇಲೆ ಕೈಮುಗಿದು, ಆನಂದಬಾಷ್ಪ ತುಂಬಿದ ಕಣ್ಣುಗಳೊಂದಿಗೆ ಇರುವ, ರಾಕ್ಷಸಾಂತಕನಾದ ಮಾರುತಿಗೆ ನಮಿಸಿರಿ.
+
+@ 8
+buddhir_balaṃ yaśo dhairyaṃ / nirbhayatva_marogatā / ajāḍyaṃ vāk_paṭutvaṃ ca / hanūmat_smaraṇād_bhavet
+s: buddhiḥ balam yaśaḥ dhairyam nirbhayatvam arogatā // ajāḍyam vāk-paṭutvam ca hanūmat-smaraṇāt bhavet
+me: What Hanuman can grant: wisdom, strength, fame, courage, fearlessness, good health, a mind free of dullness, and skill in speech all come from simply remembering Hanuman. No one surpasses him in knowledge, strength, devotion, valour, fame, service and modesty.
+mk: ಹನುಮಂತನ ಸ್ಮರಣೆಯ ಫಲ: ಬುದ್ಧಿ, ಬಲ, ಯಶಸ್ಸು, ಧೈರ್ಯ, ನಿರ್ಭಯತೆ, ಆರೋಗ್ಯ, ಜಡತೆಯಿಲ್ಲದ ಚುರುಕು ಮತ್ತು ಮಾತಿನ ಚಾತುರ್ಯ, ಇವೆಲ್ಲವೂ ಹನುಮಂತನನ್ನು ಸ್ಮರಿಸುವುದರಿಂದಲೇ ದೊರೆಯುತ್ತವೆ. ಜ್ಞಾನ, ಬಲ, ಭಕ್ತಿ, ಶೌರ್ಯ, ಕೀರ್ತಿ, ಸೇವೆ, ವಿನಯಗಳಲ್ಲಿ ಅವನನ್ನು ಮೀರಿದವರಿಲ್ಲ.
