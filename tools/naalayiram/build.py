@@ -6,6 +6,8 @@ For each work with a data file, two pages in the Sundarakandam reading format:
   naalayiram/<work>-prapatti.html  prapatti.com text: Tamil, Kannada, English (no Devanagari)
 and naalayiram/index.html, listing every work in naalayiram/works.json.
 
+Under each pāsuram both pages show its verse meaning in English and Kannada, from prabandham/meanings/.
+
 Both pages use acharya.org's chanting lines (its * marks), half-verse gaps (its ** in the middle)
 and chanted-twice marks. Every script is made by the rules in convert.py; nothing is typed by hand
 except the two-readings list, naalayiram/variants.json.
@@ -25,6 +27,28 @@ NDIR = os.path.join(ROOT, 'naalayiram')
 TPL = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'template.html'), encoding='utf-8').read()
 WORKS = json.load(open(os.path.join(NDIR, 'works.json'), encoding='utf-8'))
 VARIANTS = json.load(open(os.path.join(NDIR, 'variants.json'), encoding='utf-8'))
+
+# Verse meanings: prabandham/meanings/<name>.txt (format in tools/prabandham/build.py; only the me: and
+# mk: lines are used here). Five works keep the names of their pages with meanings.
+MEANING_FILE = {'tiruppallaandu': 'thiruppallaandu', 'tiruppaavai': 'thiruppaavai',
+                'tiruppalliyezhuchchi': 'thiruppalliyezhuchi', 'kanninun-siruththaambu': 'kanninun-siruththambu'}
+MEANING_BLOCKS = [('men', 'Meaning'), ('mkn', 'ಅರ್ಥ (Kannada meaning)')]
+
+
+def meanings(work):
+    """The verse meanings of a work, by pāsuram number as on the page (1.1.1 or 1)."""
+    M, cur = {}, None
+    path = os.path.join(ROOT, 'prabandham', 'meanings', MEANING_FILE.get(work, work) + '.txt')
+    if os.path.exists(path):
+        for ln in open(path, encoding='utf-8'):
+            if ln.startswith('@ '):
+                cur = M.setdefault(ln[2:].strip(), {})
+            elif ln[:4] in ('me: ', 'mk: ') and cur is not None:
+                cur[ln[:2]] = ln[4:].strip()
+    if work == 'tiruppaavai':       # pāsurams 1-3 are in the hand-made sample's data
+        for q in json.load(open(os.path.join(ROOT, 'tools', 'tiruppaavai', 'data.json'), encoding='utf-8'))['pasurams']:
+            M.setdefault(str(q['n']), {'me': q['me'], 'mk': q['mk']})
+    return M
 
 DEV_DIGITS = str.maketrans('0123456789', '०१२३४५६७८९')
 KN_DIGITS = str.maketrans('0123456789', '೦೧೨೩೪೫೬೭೮೯')
@@ -159,6 +183,10 @@ def verse_html(ver, w, p):
             if p['half_after'] == k + 1:
                 rows.append('<div class="half"></div>')
         blocks.append(f'<div class="blk {key}"><p class="lbl">{lbl}</p>{"".join(rows)}</div>')
+    m = p.get('mean') or {}
+    for (key, lbl), k, lang in zip(MEANING_BLOCKS, ('me', 'mk'), ('en', 'kn')):
+        if m.get(k):
+            blocks.append(f'<div class="blk mng {key}"><p class="lbl">{lbl}</p><p lang="{lang}">{html.escape(m[k])}</p></div>')
     tw = '<span class="tw">chanted twice</span>' if tw2 else ''
     return (f'<section class="verse" id="p{p["n"]}"><div class="num">{label(p)}<span>Naalaayiram {gnum}</span>{tw}</div>'
             f'<div>{"".join(blocks)}</div></section>')
@@ -276,9 +304,13 @@ def page(ver, w, d, part, pas, nparts):
         foot = (f'<p>Text: <a href="{s["roman"]}">prapatti.com Roman</a> and <a href="{s["tamil"]}">Tamil</a> '
                 f'editions (Sunder Kidāmbi). Chanting lines: <a href="{s["acharya"]}">acharya.org</a>. '
                 f'Two readings in orange: the second is the acharya.org reading.</p>')
+    has_m = any(p.get('mean') for p in pas)
     foot += ('<p>Built by tools/naalayiram/build.py from naalayiram/data/'
-             f'{w["work"]}.json. Meanings will be added once all the works are converted.</p>')
-    hide_css = '\n'.join(f'body.no-{k} .{k}{{display:none}}' for k, _ in V['blocks'])
+             f'{w["work"]}.json' + (' and prabandham/meanings. The verse meanings were written by Claude as simple '
+             'helps for chanting, not taken from a vyaakhyaanam; they are to be read by someone who knows the text, '
+             'the Kannada especially.</p>' if has_m else '.</p>'))
+    blks = V['blocks'] + (MEANING_BLOCKS if has_m else [])
+    hide_css = '\n'.join(f'body.no-{k} .{k}{{display:none}}' for k, _ in blks)
     sub = f'{d["aazhvaar_en"]} · {V["title"]} · ' + (
         f'Paththu {part} of {nparts} · {len(pas)} of {len(d["pasurams"])} pāsurams' if part else f'{len(pas)} pāsurams')
     h1 = f'{d["name_kn"]} · {d["name_ta"]}' if ver == 'prapatti' else f'{d["name_kn"]} · {d["name_en"]}'
@@ -286,7 +318,7 @@ def page(ver, w, d, part, pas, nparts):
     rep = {
         '{{LANG}}': V['lang'], '{{TITLE}}': title, '{{H1}}': h1,
         '{{SUB}}': html.escape(sub), '{{NOTE}}': note, '{{BODY}}': '\n'.join(body), '{{FOOTER}}': foot,
-        '{{JUMP}}': ''.join(jump), '{{BLOCKS}}': json.dumps([[k, l] for k, l in V['blocks']], ensure_ascii=False),
+        '{{JUMP}}': ''.join(jump), '{{BLOCKS}}': json.dumps([[k, l] for k, l in blks], ensure_ascii=False),
         '{{DEFAULT_HIDE}}': json.dumps(V['hide']), '{{STORE}}': f'naal-{ver}', '{{FILENAME}}': fname,
         '{{HIDE_CSS}}': hide_css,
     }
@@ -378,7 +410,7 @@ footer{padding:0 16px 40px;padding:0 max(5vw,16px) 40px;color:var(--soft);font-s
 <main><div class="wrap">
 <p class="note"><b>acharya.org text</b>: acharya.org's words and chanting marks, in Devanagari, Kannada and English.
 <b>prapatti.com text</b>: prapatti.com's words, cut into the same chanting lines, in Tamil, Kannada and easy English.
-Both are made by rule from the source texts. Pages with verse meanings and upanyāsam links are under Divya Prabandham on the <a href="../index.html">start page</a>.</p>
+Both are made by rule from the source texts. Every pāsuram has a verse meaning in English and Kannada (the Meaning switches). Pages with upanyāsam links are under Divya Prabandham on the <a href="../index.html">start page</a>.</p>
 {{ROWS}}
 </div></main>
 <footer><div class="wrap">Sources: acharya.org (TCA Venkatesan) and prapatti.com (Sunder Kidāmbi). The source PDFs are not kept here.</div></footer>
@@ -396,7 +428,9 @@ def main(names):
         if (names and w['work'] not in names) or not os.path.exists(path):
             continue
         d = json.load(open(path, encoding='utf-8'))
+        M = meanings(w['work'])
         for p in d['pasurams']:
+            p['mean'] = M.get(label(p))
             p['variants'] = [v for v in VARIANTS if v['work'] == w['work'] and v['n'] == p['n']]
         P = parts_of(w, d)
         for ver in VERSIONS:

@@ -1,0 +1,405 @@
+# Thiruviruththam (Nammaazhvaar).
+# Verse meanings only, for the chanting page. Format: see tools/prabandham/build.py. Written by Claude as
+# simple helps for chanting, not from a vyaakhyaanam, then checked against the Tamil in a second pass;
+# to be read by someone who knows the text, the Kannada especially. To add word and line meanings, put
+# 1: / le: / lk: lines under a pasuram (see thiruppallaandu.txt).
+
+@ 1
+me: O Lord of the celestials, you were born in every kind of womb to save souls, so that we may never again have this state of ours: knowledge rooted in falsehood, evil conduct and a filthy body. Stand true to your nature and graciously listen to the plea that I, your servant, make.
+mk: ದೇವತೆಗಳ ಒಡೆಯನೇ, ಸುಳ್ಳಿನಲ್ಲಿ ನಿಂತ ಜ್ಞಾನ, ಕೆಟ್ಟ ನಡತೆ, ಕೊಳಕಾದ ದೇಹ ಎಂಬ ಈ ನಮ್ಮ ಸ್ಥಿತಿ ಇನ್ನು ನಮಗೆ ಬಾರದಂತೆ ಜೀವಿಗಳನ್ನು ಕಾಪಾಡಲು ನೀನು ಎಲ್ಲ ಬಗೆಯ ಯೋನಿಗಳಲ್ಲೂ ಹುಟ್ಟಿ ಬಂದೆ. ನಿನ್ನ ಸತ್ಯ ಸ್ವಭಾವದಲ್ಲಿ ನಿಂತು, ನಿನ್ನ ದಾಸನಾದ ನಾನು ಮಾಡುವ ಈ ಬಿನ್ನಹವನ್ನು ದಯೆಯಿಂದ ಕೇಳು.
+
+@ 2
+me: Like carp leaping in a lush pool of water, the red-streaked eyes, brimming with tears, are restless; may they live long! They are the eyes of her with curling tresses, who has offered her love to the twin feet of Kannan, who has the hue of a cloud full of water, feet worthy to be worshipped even by the elders of the heavenly world.
+mk: ತುಂಬಿದ ನೀರಿನ ಕೊಳದಲ್ಲಿ ಮೀನುಗಳು ಚಿಮ್ಮುವಂತೆ, ಕೆಂಪು ಗೆರೆಗಳಿರುವ ಕಣ್ಣುಗಳು ಕಣ್ಣೀರು ತುಳುಕುತ್ತಾ ತಳಮಳಿಸುತ್ತಿವೆ; ಅವು ಬಾಳಲಿ! ನೀರು ತುಂಬಿದ ಮೋಡದ ಬಣ್ಣದ ಕಣ್ಣನ್‌ನ, ಸ್ವರ್ಗಲೋಕದ ಹಿರಿಯರೂ ಪೂಜಿಸುವ ಎರಡು ಪಾದಗಳಿಗೆ ತನ್ನ ಪ್ರೀತಿಯನ್ನು ಅರ್ಪಿಸಿದ ಸುರುಳಿ ಕೂದಲಿನವಳ ಕಣ್ಣುಗಳು ಇವು.
+
+@ 3
+me: My lonely heart has gone after that bird, fierce like fire, which the noble Lord drives while the celestials worship him: the Lord who wears cool, lovely thulasi and holds the discus that destroys like flame. The tender maiden of the flute-playing cowherds, the Earth Lady and Thiru are always with him like his shadow. Will they see my heart and keep it there, or will it come back to me?
+mk: ತಂಪಾದ ಸುಂದರ ತುಳಸಿಯನ್ನು ಧರಿಸಿ, ಬೆಂಕಿಯಂತೆ ಸುಡುವ ಚಕ್ರವನ್ನು ಹಿಡಿದ ಒಡೆಯನು ದೇವತೆಗಳು ಪೂಜಿಸುತ್ತಿರಲು ಓಡಿಸುವ, ಬೆಂಕಿಯಂತೆ ಕೋಪವುಳ್ಳ ಆ ಪಕ್ಷಿಯ ಹಿಂದೆ ನನ್ನ ಒಂಟಿ ಮನಸ್ಸು ಹೋಗಿದೆ. ಕೊಳಲು ನುಡಿಸುವ ಗೋಪಾಲರ ಎಳೆಯ ಕನ್ಯೆ, ಭೂದೇವಿ, ಶ್ರೀದೇವಿ ಇವರು ಅವನೊಂದಿಗೆ ನೆರಳಿನಂತೆ ಇರುತ್ತಾರೆ. ಅವರು ನನ್ನ ಮನಸ್ಸನ್ನು ಕಂಡು ಅಲ್ಲೇ ಇರಿಸಿಕೊಳ್ಳುವರೋ, ಅಥವಾ ಅದು ಮರಳಿ ಬರುವುದೋ?
+
+@ 4
+me: My lonely heart was long ago carried off by his bird itself. Now we have no heart left here for the cool, lovely thulasi to steal. O cold, poisonous breeze, carrying the thulasi worn on the crown of him who sucked the breast of the angry, deceitful demoness, you come in between. Is it your nature to make my life tremble?
+mk: ನನ್ನ ಒಂಟಿ ಮನಸ್ಸನ್ನು ಹಿಂದೆಯೇ ಅವನ ಪಕ್ಷಿ ಕದ್ದುಕೊಂಡು ಹೋಯಿತು. ಈಗ ತಂಪಾದ ಸುಂದರ ತುಳಸಿ ಕದಿಯಲು ಇಲ್ಲಿ ನಮಗೆ ಮನಸ್ಸೇ ಇಲ್ಲ. ಕೋಪಗೊಂಡ ಮೋಸಗಾತಿ ರಾಕ್ಷಸಿಯ ಮೊಲೆಯನ್ನು ಹೀರಿದವನ ಕಿರೀಟದ ಮೇಲಿನ ತುಳಸಿಯ ಪರಿಮಳ ಹೊತ್ತ ತಣ್ಣನೆಯ ವಿಷದ ಗಾಳಿಯೇ, ನೀನು ನಡುವೆ ಬಂದು ನನ್ನ ಜೀವವನ್ನು ನಡುಗಿಸುವುದು ನಿನ್ನ ಸ್ವಭಾವವೇ?
+
+@ 5
+me: The cool north wind, whose nature is to chill, has in this season, in this town, given up all its chilling ways and blows fire. Is it because of the dark beauty of this wide-eyed girl, whose eyes pour tears like cold rain for the lovely cool thulasi? Has the just rule of the Lord with the hue of a cool rain cloud failed for once?
+mk: ನಡುಗಿಸುವುದೇ ಸ್ವಭಾವವಾಗಿರುವ ತಣ್ಣನೆಯ ಉತ್ತರದ ಗಾಳಿ, ಈ ಕಾಲದಲ್ಲಿ, ಈ ಊರಿನಲ್ಲಿ ತನ್ನ ತಂಪು ಸ್ವಭಾವವನ್ನೆಲ್ಲ ಬಿಟ್ಟು ಬೆಂಕಿಯನ್ನು ಬೀಸುತ್ತಿದೆ. ಸುಂದರ ತಂಪು ತುಳಸಿಗಾಗಿ ತಣ್ಣನೆಯ ಮಳೆಯಂತೆ ಕಣ್ಣೀರು ಸುರಿಸುವ ಈ ವಿಶಾಲ ಕಣ್ಣಿನವಳ ಕಪ್ಪು ಸೌಂದರ್ಯದ ಕಾರಣವೇ ಇದು? ತಂಪು ಮಳೆಮೋಡದ ಬಣ್ಣದವನ ನ್ಯಾಯದ ಆಡಳಿತ ಒಂದು ದಿನ ತಪ್ಪಿಹೋಯಿತೇ?
+
+@ 6
+me: Leaving aside the bent arrows and broken bows, this creeper-like girl sways, bearing the arrows that strike. Even so, know that she is Death itself, enforcing the rule of Madana, the son of the Lord who rides the swift bird driven to destroy the asuras. People of this world, guard your lives!
+mk: ಬಾಗಿದ ಬಾಣಗಳನ್ನೂ ಮುರಿದ ಬಿಲ್ಲುಗಳನ್ನೂ ಬಿಟ್ಟು, ಚುಚ್ಚುವ ಬಾಣಗಳನ್ನು ಹೊತ್ತು ಈ ಬಳ್ಳಿಯಂತಹ ಹುಡುಗಿ ತೂಗಾಡುತ್ತಾ ನಡೆಯುತ್ತಾಳೆ. ಆದರೂ, ಅಸುರರು ನಾಶವಾಗಲು ಓಡಿಸುವ ವೇಗದ ಪಕ್ಷಿಯ ಸವಾರನ ಮಗನಾದ ಮನ್ಮಥನ ಆಜ್ಞೆಯನ್ನು ನಡೆಸುವ ಯಮನೇ ಇವಳು ಎಂದು ತಿಳಿಯಿರಿ. ಲೋಕದ ಜನರೇ, ನಿಮ್ಮ ಪ್ರಾಣವನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳಿ!
+
+@ 7
+me: This sky, where strong dark bulls of cloud fight, crowding close so the earth shivers, pouring good water and breaking their legs, bears the form of Thirumaal and cries out the cruelty of the one who left me. Is this the cool flowering season? I do not know. These are what I, burdened by my deeds, now see.
+mk: ಭೂಮಿ ನಡುಗುವಂತೆ ದಟ್ಟವಾಗಿ ಸೇರಿ, ಒಳ್ಳೆಯ ನೀರನ್ನು ಸುರಿಸಿ, ಕಾಲುಗಳು ಮುರಿಯುವಂತೆ ಬಲವಾದ ನೀಲಿ ಮೋಡದ ಹೋರಿಗಳು ಹೋರಾಡುತ್ತಿರುವ ಈ ಆಕಾಶ, ತಿರುಮಾಲ್‌ನ ರೂಪವನ್ನು ಹೊತ್ತು, ನನ್ನನ್ನು ಅಗಲಿದವನ ಕ್ರೂರತೆಯನ್ನು ಕೂಗಿ ಹೇಳುತ್ತಿದೆ. ಇದು ತಂಪಾದ ಹೂ ಅರಳುವ ಕಾಲವೇ? ನನಗೆ ತಿಳಿಯದು. ಕರ್ಮಭಾರದ ನಾನು ಈಗ ಕಾಣುತ್ತಿರುವುದು ಇವೇ.
+
+@ 8
+me: If we look at all that we see and hear these days, the lord of the hills where bards sing is practising these things. We understand it all: this is the firm resolve he has learnt, to go to the far-off hills and earn wealth, the hills that even the celestials long to reach, the cool great mountain Venkatam of him who lifted the great hill.
+mk: ಈ ದಿನಗಳಲ್ಲಿ ನಾವು ಕಾಣುವುದನ್ನೂ ಕೇಳುವುದನ್ನೂ ನೋಡಿದರೆ, ಗಾಯಕರು ಹಾಡುವ ಬೆಟ್ಟದ ನಾಡಿನವನು ಇವನ್ನೆಲ್ಲ ಅಭ್ಯಾಸ ಮಾಡುತ್ತಿದ್ದಾನೆ. ಇದನ್ನೆಲ್ಲ ನಾವು ತಿಳಿದೆವು: ದೊಡ್ಡ ಬೆಟ್ಟವನ್ನು ಎತ್ತಿದವನ ತಂಪಾದ ಮಹಾ ಪರ್ವತ ವೇಂಗಡವನ್ನು ದೇವತೆಗಳೂ ಬಯಸುತ್ತಾರೆ; ಅಂತಹ ದೂರದ ಬೆಟ್ಟಗಳಿಗೆ ಹೋಗಿ ಸಂಪತ್ತು ಗಳಿಸಲು ಅವನು ಕಲಿತ ದೃಢ ನಿಶ್ಚಯವೇ ಇದು.
+
+@ 9
+me: Who would ever part from this creeper-like girl, rich with flowers and gems, who is like the heavenly world of the glorious Lord holding the strong, bright, sharp-edged discus? Are these her eyes? They are lotuses with dark gleaming pupils, budding white pearls of tears, like rich kuvalai flowers, great petals that look out like the eyes of a young deer.
+mk: ಬಲವಾದ, ಹೊಳೆಯುವ, ಹರಿತ ಅಂಚಿನ ಚಕ್ರವನ್ನು ಹಿಡಿದ ಶ್ರೀಮಂತ ಒಡೆಯನ ಸ್ವರ್ಗಲೋಕದಂತಿರುವ, ಹೂವು ರತ್ನಗಳಿಂದ ಶೋಭಿಸುವ ಈ ಬಳ್ಳಿಯಂತಹ ಹುಡುಗಿಯನ್ನು ಯಾರು ತಾನೇ ಅಗಲುವರು? ಇವು ಅವಳ ಕಣ್ಣುಗಳೇ? ಕಪ್ಪು ಹೊಳಪಿನ ಕಮಲಗಳು, ಬಿಳಿ ಮುತ್ತಿನಂತಹ ಕಣ್ಣೀರು ಮೊಗ್ಗುಗಟ್ಟಿದ, ಸುಂದರ ಕುವಲಯ ಹೂಗಳಂತಹ, ಎಳೆಯ ಜಿಂಕೆಯ ಕಣ್ಣಿನಂತೆ ನೋಡುವ ದೊಡ್ಡ ದಳಗಳು ಇವು.
+
+@ 10
+me: O creepers of the land of northern Thiruvenkatam of Maayan! Even when I tell you of my sickness, you do not listen. Tell me: is it your mouth? Or is it the red thondai fruit, which even I, of strong sins, and the parrot desire, that kills me? Alas, this is hard to know.
+mk: ಮಾಯನ್‌ನ ಉತ್ತರದ ತಿರುವೇಂಗಡ ನಾಡಿನ ಬಳ್ಳಿಗಳೇ! ನನ್ನ ರೋಗವನ್ನು ಹೇಳಿದರೂ ನೀವು ಕೇಳುತ್ತಿಲ್ಲ. ಹೇಳಿರಿ: ಅದು ನಿಮ್ಮ ಬಾಯಿಯೇ? ಅಥವಾ ಘೋರ ಪಾಪಿಯಾದ ನಾನೂ ಗಿಳಿಯೂ ಬಯಸುವ, ಕೊಲ್ಲುವ ಕೆಂಪು ತೊಂಡೆಹಣ್ಣೇ? ಅಯ್ಯೋ, ಇದು ತಿಳಿಯಲು ಕಷ್ಟ.
+
+@ 11
+me: O you who are like Kannan's heaven! What we see today is rare indeed. When I only said, "The distance is long; I must part for wealth", these shoals of carp, each as large as a cupped palm, came moving, carrying bright pearls and fresh gold worthy of buying the whole world.
+mk: ಕಣ್ಣನ್‌ನ ಸ್ವರ್ಗದಂತಿರುವವಳೇ! ಇಂದು ನಾವು ಕಾಣುತ್ತಿರುವುದು ಅಪರೂಪದ ಸಂಗತಿ. "ದಾರಿ ಬಹಳ ದೂರ; ಸಂಪತ್ತಿಗಾಗಿ ಅಗಲಬೇಕು" ಎಂದು ನಾನು ಹೇಳಿದ ಕೂಡಲೇ, ಒಂದೊಂದೂ ಬೊಗಸೆಯಷ್ಟು ದೊಡ್ಡ ಈ ಮೀನುಗಳ ಗುಂಪು, ಇಡೀ ಲೋಕವನ್ನೇ ಪಡೆಯಲು ಯೋಗ್ಯವಾದ ಹೊಳೆಯುವ ಮುತ್ತುಗಳನ್ನೂ ಹೊಸ ಚಿನ್ನವನ್ನೂ ಹೊತ್ತು ಬಂದು ಚಲಿಸುತ್ತಿವೆ.
+
+@ 12
+me: Her gem-like dark glow is leaving her; pale sallowness spreads over her like thick mud; the nights have become ages. All this is the unique wealth left behind by the one of good heart, who is drawn to the cool, lovely thulasi of Kannan, our Lord with the cutting discus, and who has gone away.
+mk: ಅವಳ ರತ್ನದಂತಹ ಕಪ್ಪು ಕಾಂತಿ ಹೊರಟುಹೋಗುತ್ತಿದೆ; ದಟ್ಟವಾದ ಕೆಸರಿನಂತೆ ಬಿಳಿಚಿಕೆ ಹರಡುತ್ತಿದೆ; ರಾತ್ರಿಗಳು ಯುಗಗಳಾಗಿವೆ. ಇವೆಲ್ಲವೂ, ಕತ್ತರಿಸುವ ಚಕ್ರವುಳ್ಳ ನಮ್ಮ ಸ್ವಾಮಿ ಕಣ್ಣನ್‌ನ ತಂಪಾದ ಸುಂದರ ತುಳಸಿಯನ್ನು ಸೇರುವ ಒಳ್ಳೆಯ ಮನಸ್ಸಿನವನು ಕೊಟ್ಟು ಹೋದ ವಿಶೇಷ ಸಂಪತ್ತು.
+
+@ 13
+me: The fiery-mouthed king, the sun, whose unique sceptre ruled, has gone out, and darkness, holding a sceptre that grows cold, sits enthroned over the whole earth. The cool north wind that stirs the thulasi, for which my longing grows with grief, has struck me. Who will now guard my bangles? These nights are ages that cut me apart.
+mk: ಏಕಚಕ್ರಾಧಿಪತ್ಯ ನಡೆಸಿದ ಬೆಂಕಿಬಾಯಿಯ ರಾಜನಾದ ಸೂರ್ಯನು ಆರಿಹೋಗಲು, ತಣ್ಣನೆಯ ರಾಜದಂಡವನ್ನು ಹಿಡಿದ ಕತ್ತಲು ಇಡೀ ಭೂಮಿಯ ಮೇಲೆ ಸಿಂಹಾಸನವೇರಿ ಕುಳಿತಿದೆ. ದುಃಖದೊಂದಿಗೆ ಬೆಳೆಯುವ ನನ್ನ ಬಯಕೆಯ ತುಳಸಿಯನ್ನು ಸವರಿ ಬರುವ ತಂಪು ಉತ್ತರದ ಗಾಳಿ ನನ್ನನ್ನು ಹೊಡೆದಿದೆ. ಇನ್ನು ನನ್ನ ಬಳೆಗಳನ್ನು ಕಾಪಾಡುವವರು ಯಾರು? ಈ ರಾತ್ರಿಗಳು ನನ್ನನ್ನು ಸೀಳುವ ಯುಗಗಳಾಗಿವೆ.
+
+@ 14
+me: Cutting spears and carp, flashing upon my life: are these things that move? No, they are the great brilliance of the arrows of the good god Kama. You are like the goddesses who seek the heaven of the Lord whose body pours out blue radiance. Are these your eyes, these lovely carp?
+mk: ಸೀಳುವ ಈಟಿಗಳೂ ಮೀನುಗಳೂ ನನ್ನ ಪ್ರಾಣದ ಮೇಲೆ ಮಿಂಚುತ್ತಿವೆ; ಇವು ಚಲಿಸುವ ವಸ್ತುಗಳೇ? ಅಲ್ಲ, ಇವು ಒಳ್ಳೆಯ ದೇವನಾದ ಮನ್ಮಥನ ಬಾಣಗಳ ಮಹಾ ಕಾಂತಿ. ನೀಲಿ ಕಾಂತಿಯನ್ನು ಸುರಿಸುವ ದೇಹದ ಸ್ವಾಮಿಯ ಸ್ವರ್ಗವನ್ನು ಬಯಸುವ ದೇವತೆಯರಂತಿರುವವರೇ, ಈ ಸುಂದರ ಮೀನುಗಳು ನಿಮ್ಮ ಕಣ್ಣುಗಳೇ?
+
+@ 15
+me: You stand asking, "Are your eyes carp?" and asking about an elephant. If the neighbours come to know, what kind of talk is this? Though the days we have guarded this field have been many, many, you have never been our acquaintance here in the millet fields of Venkatam of the Lord with the hue of the rain cloud that roams with the storm after drinking the sea.
+mk: "ನಿಮ್ಮ ಕಣ್ಣುಗಳು ಮೀನುಗಳೇ?" ಎಂದು ಕೇಳುತ್ತಾ, ಆನೆಯ ಬಗ್ಗೆ ವಿಚಾರಿಸುತ್ತಾ ನೀವು ನಿಂತಿದ್ದೀರಿ. ನೆರೆಯವರು ತಿಳಿದರೆ ಇದೆಂತಹ ಮಾತು? ಸಮುದ್ರವನ್ನು ಕುಡಿದು ಬಿರುಗಾಳಿಯೊಂದಿಗೆ ಸಂಚರಿಸುವ ಮಳೆಮೋಡದ ಬಣ್ಣದವನ ವೇಂಗಡದ ಹೊಲಗಳಲ್ಲಿ ನಾವು ಕಾವಲು ಕಾಯ್ದ ದಿನಗಳು ಬಹಳ ಬಹಳ; ಆದರೂ ನೀವು ನಮಗೆ ಪರಿಚಯದವರಲ್ಲ.
+
+@ 16
+me: O you who are like Kannan's heaven! This spreading darkness becomes many, many ages; or else a single moment becomes split into many, many parts. For many, many days, whether my beloved is with me or away, I grow thin. Mother! This vast darkness has many, many ways. Long may it live!
+mk: ಕಣ್ಣನ್‌ನ ಸ್ವರ್ಗದಂತಿರುವವಳೇ! ಹರಡಿದ ಈ ಕತ್ತಲು ಬಹಳ ಬಹಳ ಯುಗಗಳಾಗುತ್ತದೆ; ಇಲ್ಲವೇ ಒಂದು ಗಳಿಗೆಯನ್ನೇ ಬಹಳ ಬಹಳ ತುಂಡುಗಳಾಗಿ ಒಡೆದ ಚೂರಾಗುತ್ತದೆ. ಬಹಳ ಬಹಳ ದಿನ, ಪ್ರಿಯನು ಕೂಡಿದರೂ ಅಗಲಿದರೂ ನಾನು ಸೊರಗುತ್ತೇನೆ. ಅಮ್ಮಾ! ಈ ವಿಶಾಲ ಕತ್ತಲಿಗೆ ಬಹಳ ಬಹಳ ತಂತ್ರಗಳಿವೆ. ಅದು ಬಾಳಲಿ!
+
+@ 17
+me: O dashing ocean, where dwells the Lord whose radiance spreads a dark glow, like a dark blue sun pouring out its rays upon the snake bed! Long may you live! With your great waves, like darkness spread out, do not fill up the chariot path of my beloved who left in the dark.
+mk: ಹಾವಿನ ಹಾಸಿಗೆಯ ಮೇಲೆ ಕಪ್ಪು ನೀಲಿ ಸೂರ್ಯನು ಕಿರಣಗಳನ್ನು ಸುರಿಸುವಂತೆ, ಕಪ್ಪು ಕಾಂತಿಯನ್ನು ಹರಡುವ ಸ್ವಾಮಿ ವಾಸಿಸುವ ಅಲೆ ಹೊಡೆಯುವ ಸಮುದ್ರವೇ! ನೀನು ಬಾಳು! ಹರಡಿದ ಕತ್ತಲಿನಂತಿರುವ ನಿನ್ನ ಮಹಾ ಅಲೆಗಳಿಂದ, ಕತ್ತಲಲ್ಲಿ ಅಗಲಿಹೋದ ನನ್ನ ಪ್ರಿಯನ ರಥದ ದಾರಿಯನ್ನು ಮುಚ್ಚಬೇಡ.
+
+@ 18
+me: The sky has risen carrying the sea; and more, the sea has gone and swallowed that sky. Is this, then, the time when the sea rose and took Kannan's earth and heaven? Or is it the season of rain? This girl's eyes, holding a whole sea, keep pouring tears like a waterfall.
+mk: ಆಕಾಶವು ಸಮುದ್ರವನ್ನು ಹೊತ್ತು ಎದ್ದಿದೆ; ಅಷ್ಟೇ ಅಲ್ಲ, ಸಮುದ್ರವು ಹೋಗಿ ಆ ಆಕಾಶವನ್ನೇ ನುಂಗಿದೆ. ಹಾಗಾದರೆ ಇದು ಕಣ್ಣನ್‌ನ ಭೂಮಿ ಆಕಾಶಗಳನ್ನು ಸಮುದ್ರವು ಎದ್ದು ಆವರಿಸಿದ ಪ್ರಳಯ ಕಾಲವೇ? ಅಥವಾ ಮಳೆಗಾಲವೇ? ಸಮುದ್ರವನ್ನೇ ತುಂಬಿಕೊಂಡ ಈ ಹುಡುಗಿಯ ಕಣ್ಣುಗಳು ಜಲಪಾತದಂತೆ ಕಣ್ಣೀರು ಸುರಿಸುತ್ತಲೇ ಇವೆ.
+
+@ 19
+me: "Who can guard the modesty of women?" So the dark clouds, rising with rain, climb up and proclaim it. Even at such a time, may he live long, the Lord who rides the swift-moving bird does not call and grant even a little of his cool, lovely thulasi. For my soft-spoken girl, it has become a scandal raised by the whole village.
+mk: "ಹೆಂಗಸರ ಮಾನವನ್ನು ಯಾರು ಕಾಪಾಡಬಲ್ಲರು?" ಎಂದು ಕಪ್ಪು ಮೋಡಗಳು ಮಳೆಯೊಂದಿಗೆ ಮೇಲೇರಿ ಸಾರುತ್ತಿವೆ. ಅಂತಹ ಸಮಯದಲ್ಲೂ, ಅವನು ಬಾಳಲಿ, ವೇಗವಾಗಿ ಸಂಚರಿಸುವ ಪಕ್ಷಿಯ ಸವಾರನು ಕರೆದು ತನ್ನ ತಂಪಾದ ಸುಂದರ ತುಳಸಿಯನ್ನು ಸ್ವಲ್ಪವೂ ಕೊಡುತ್ತಿಲ್ಲ. ಮೃದುವಾಗಿ ಮಾತನಾಡುವ ನನ್ನ ಮಗಳಿಗೆ ಇದು ಇಡೀ ಕೇರಿ ಎತ್ತಿದ ಅಪವಾದವಾಗಿದೆ.
+
+@ 20
+me: Is this sickness of the soft-spoken girl caused by some great god? This is not the work of a small god who listens to sweet words, saying "this sickness is of this kind". Velan, stop! My mothers, hear my words: bring the garland of cool, lovely thulasi, famous in word, of him who swallowed the seven worlds, and put it on her.
+mk: ಮೃದುವಾಗಿ ಮಾತನಾಡುವ ಈ ಹುಡುಗಿಯ ರೋಗ ಯಾವುದೋ ಮಹಾದೇವತೆಯಿಂದ ಬಂದದ್ದೇ? "ಈ ರೋಗ ಇಂಥದ್ದು" ಎಂದು ಸಿಹಿಮಾತುಗಳನ್ನು ಕೇಳುವ ಸಣ್ಣ ದೇವತೆಯ ಕೆಲಸ ಇದಲ್ಲ. ವೇಲನ್, ನಿಲ್ಲು! ನನ್ನ ತಾಯಂದಿರೇ, ನನ್ನ ಮಾತು ಕೇಳಿರಿ: ಏಳು ಲೋಕಗಳನ್ನು ನುಂಗಿದವನ ಹೆಸರಾಂತ ತಂಪಾದ ಸುಂದರ ತುಳಸಿಯ ಮಾಲೆಯನ್ನು ತಂದು ಇವಳಿಗೆ ತೊಡಿಸಿರಿ.
+
+@ 21
+me: While the celestials, carrying pure and fine garlands to adorn you, bathed you in holy water and offered lovely incense, you came there by a magic of your own to eat the heaped-up butter, and for the sake of the slender bough-like girl of the mighty cowherds, you danced between the strong curved horns of the humped bulls.
+mk: ದೇವತೆಗಳು ನಿನಗೆ ತೊಡಿಸಲು ಶುದ್ಧವಾದ ಒಳ್ಳೆಯ ಮಾಲೆಗಳನ್ನು ಹಿಡಿದು, ಪವಿತ್ರ ಜಲದಿಂದ ಸ್ನಾನ ಮಾಡಿಸಿ, ಸುಂದರ ಧೂಪವನ್ನು ಅರ್ಪಿಸುತ್ತಿರುವಾಗಲೇ, ನೀನು ನಿನ್ನದೇ ಒಂದು ಮಾಯೆಯಿಂದ ಅಲ್ಲಿಗೆ ಬಂದು ರಾಶಿ ಹಾಕಿದ ಬೆಣ್ಣೆಯನ್ನು ತಿಂದೆ; ಬಲಶಾಲಿ ಗೋಪಾಲರ ಕೊಂಬೆಯಂತಹ ಕನ್ಯೆಗಾಗಿ ಡುಬ್ಬದ ಹೋರಿಗಳ ಬಲವಾದ ಬಾಗಿದ ಕೊಂಬುಗಳ ನಡುವೆ ಕುಣಿದೆ.
+
+@ 22
+me: We do not use leafy branches in our hands or small slings of string. You come, sir, asking about the hunt and about an elephant pierced with arrows. In the land of the thief who rides the bird, such things are never done; they do not fit together. Were we placed in this vast millet field only to answer idle questions?
+mk: ನಾವು ಕೈಯಲ್ಲಿ ಎಲೆಯ ಕೊಂಬೆಗಳನ್ನಾಗಲೀ ಸಣ್ಣ ದಾರದ ಕವಣೆಯನ್ನಾಗಲೀ ಬಳಸುವುದಿಲ್ಲ. ಸ್ವಾಮಿ, ನೀವು ಬೇಟೆಯ ಬಗ್ಗೆಯೂ ಬಾಣ ತಾಗಿದ ಆನೆಯ ಬಗ್ಗೆಯೂ ಕೇಳುತ್ತಾ ಬರುತ್ತೀರಿ. ಪಕ್ಷಿಯ ಮೇಲೆ ಸಂಚರಿಸುವ ಕಳ್ಳನ ನಾಡಿನಲ್ಲಿ ಇಂತಹವು ಎಂದೂ ನಡೆಯುವುದಿಲ್ಲ; ಇವು ಒಂದಕ್ಕೊಂದು ಹೊಂದುವುದೂ ಇಲ್ಲ. ವ್ಯರ್ಥ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರ ಹೇಳಲೆಂದೇ ನಮ್ಮನ್ನು ಈ ವಿಶಾಲ ಹೊಲದಲ್ಲಿ ಇರಿಸಿದ್ದಾರೆಯೇ?
+
+@ 23
+me: Girls, tell me what you guard: is it the field, or is it the mind of sinful me, who walks along the path beside the field? You, who are like the host of gods dwelling in the heaven of Kannan, whose eyes are like a forest of red lotuses, is this your nature?
+mk: ಹುಡುಗಿಯರೇ, ನೀವು ಕಾಯುತ್ತಿರುವುದು ಏನು ಹೇಳಿರಿ: ಹೊಲವನ್ನೇ, ಅಥವಾ ಹೊಲದ ಪಕ್ಕದ ದಾರಿಯಲ್ಲಿ ನಡೆಯುವ ಪಾಪಿಯಾದ ನನ್ನ ಮನಸ್ಸನ್ನೇ? ಕೆಂದಾವರೆಗಳ ಕಾಡಿನಂತಹ ಕಣ್ಣುಗಳುಳ್ಳ ಕಣ್ಣನ್‌ನ ಸ್ವರ್ಗದಲ್ಲಿ ವಾಸಿಸುವ ದೇವತೆಗಳ ಸಮೂಹದಂತಿರುವವರೇ, ಇದೇ ನಿಮ್ಮ ಸ್ವಭಾವವೇ?
+
+@ 24
+me: Her eyes, full of water, leap like carp each as large as a cupped palm, moving about with a treacherous sickness as their nature. Along with them, what will become of my bangled girl, whose mind is set on the honey-flowing thulasi flowers, fresh-plucked, of the Lord who rides the bird and protected the herds of cows from the storm with a single hill?
+mk: ನೀರು ತುಂಬಿದ ಅವಳ ಕಣ್ಣುಗಳು, ಒಂದೊಂದೂ ಬೊಗಸೆಯಷ್ಟು ದೊಡ್ಡ ಮೀನುಗಳಂತೆ ಚಿಮ್ಮುತ್ತಾ, ಮೋಸದ ರೋಗವನ್ನೇ ಸ್ವಭಾವವಾಗಿ ಹೊತ್ತು ಅಲೆದಾಡುತ್ತಿವೆ. ಒಂದೇ ಬೆಟ್ಟದಿಂದ ಮಳೆಯಿಂದ ಹಸುಗಳ ಹಿಂಡನ್ನು ಕಾಪಾಡಿದ, ಪಕ್ಷಿಯ ಮೇಲೆ ಸಂಚರಿಸುವವನ ಜೇನು ಸುರಿಸುವ ಹೊಸದಾಗಿ ಕೊಯ್ದ ತುಳಸಿ ಹೂಗಳ ಮೇಲೆ ಮನಸ್ಸಿಟ್ಟ ಬಳೆ ತೊಟ್ಟ ನನ್ನ ಮಗಳಿಗೆ ಆ ಕಣ್ಣುಗಳೊಂದಿಗೆ ಏನಾಗುವುದೋ?
+
+@ 25
+me: Beginning with my girl's bangles, the just sceptre of Kannan, who protects earth and heaven, now brings about injustice. Our King is the King of the king of the mighty immortals, the King of all who dwell above. The thulasi that our King delights in, what will it not do now in this world?
+mk: ನನ್ನ ಮಗಳ ಬಳೆಗಳಿಂದ ಮೊದಲುಗೊಂಡು, ಭೂಮಿ ಆಕಾಶಗಳನ್ನು ಕಾಪಾಡುವ ಕಣ್ಣನ್‌ನ ನ್ಯಾಯದ ರಾಜದಂಡ ಈಗ ಅನ್ಯಾಯವನ್ನು ಉಂಟುಮಾಡುತ್ತಿದೆ. ನಮ್ಮ ಒಡೆಯನು ಬಲಶಾಲಿ ದೇವತೆಗಳ ರಾಜನಿಗೂ ರಾಜ, ಮೇಲಿನ ಲೋಕದ ಎಲ್ಲರಿಗೂ ರಾಜ. ನಮ್ಮ ಒಡೆಯನು ಮೆಚ್ಚುವ ತುಳಸಿ ಇನ್ನು ಈ ಲೋಕದಲ್ಲಿ ಏನನ್ನು ತಾನೇ ಮಾಡದು?
+
+@ 26
+me: O golden one, who has crossed the desert that the sun, lord of summer, took in his mouth, chewing the four lands until no good water was left and spitting out the dry husk! There is Vehka of Kannan, whom the celestials worship as he sets his feet on the earth. Beyond it lies a young grove with lovely flowers and honey, safe from every desert.
+mk: ಬೇಸಿಗೆಯ ಒಡೆಯನಾದ ಸೂರ್ಯನು ನಾಲ್ಕು ಬಗೆಯ ಭೂಮಿಯನ್ನು ಬಾಯಿಗೆ ಹಾಕಿಕೊಂಡು, ಒಳ್ಳೆಯ ನೀರು ಉಳಿಯದಂತೆ ಅಗಿದು, ಸಿಪ್ಪೆಯನ್ನು ಉಗುಳಿದ ಮರುಭೂಮಿಯನ್ನು ದಾಟಿದ ಚಿನ್ನದಂತಹವಳೇ! ಅಲ್ಲಿ ನೋಡು, ಭೂಮಿಯ ಮೇಲೆ ಪಾದವಿಟ್ಟು ದೇವತೆಗಳು ಪೂಜಿಸುವ ಕಣ್ಣನ್‌ನ ವೆಹ್ಕಾ ಇದೆ. ಅದರಾಚೆ ಸುಂದರ ಹೂಗಳೂ ಜೇನೂ ಇರುವ ಎಳೆಯ ತೋಪು ಇದೆ; ಅದು ಎಲ್ಲ ಮರುಭೂಮಿಯಿಂದಲೂ ಸುರಕ್ಷಿತವಾಗಿದೆ.
+
+@ 27
+me: "Safety lies in the grace of the just king; even enemies become friends." So the world says for comfort, and it is true. All this while the north wind proclaimed itself and blew fire through every watch of the night. Now that I wear the garland of cool, lovely thulasi of our Kannan, that same wind has come and turned cool.
+mk: "ನ್ಯಾಯವಂತ ರಾಜನ ಕೃಪೆಯೇ ರಕ್ಷೆ; ಶತ್ರುಗಳೂ ಮಿತ್ರರಾಗುತ್ತಾರೆ" ಎಂದು ಸಮಾಧಾನಕ್ಕಾಗಿ ಲೋಕ ಹೇಳುತ್ತದೆ; ಅದು ಸತ್ಯವೇ. ಇಷ್ಟು ಕಾಲ ಉತ್ತರದ ಗಾಳಿ ಸಾರಿ ಹೇಳುತ್ತಾ ರಾತ್ರಿಯ ಪ್ರತಿ ಜಾವದಲ್ಲೂ ಬೆಂಕಿಯನ್ನು ಬೀಸುತ್ತಿತ್ತು. ಈಗ ನಮ್ಮ ಕಣ್ಣನ್‌ನ ತಂಪಾದ ಸುಂದರ ತುಳಸಿ ಮಾಲೆಯನ್ನು ನಾನು ತೊಟ್ಟಾಗ, ಅದೇ ಗಾಳಿ ಬಂದು ತಣ್ಣಗಾಗಿದೆ.
+
+@ 28
+me: The cool, lovely thulasi takes away my bangles, and I lose them. In between, a north wind roams, stirring away my colour. O Lord of Thiruvarangam with its surging waters, be gracious so that birds with sharp beaks do not peck at us. In the times before, were there such things in the place where my thoughts are churned?
+mk: ತಂಪಾದ ಸುಂದರ ತುಳಸಿ ನನ್ನ ಬಳೆಗಳನ್ನು ಕೊಂಡೊಯ್ಯುತ್ತದೆ; ನಾನು ಅವನ್ನು ಕಳೆದುಕೊಳ್ಳುತ್ತೇನೆ. ನಡುವೆ ಒಂದು ಉತ್ತರದ ಗಾಳಿ ನನ್ನ ಮೈಬಣ್ಣವನ್ನು ಕದಡುತ್ತಾ ಅಲೆದಾಡುತ್ತದೆ. ಅಲೆಯುಕ್ಕುವ ನೀರಿನ ತಿರುವರಂಗದ ಸ್ವಾಮಿಯೇ, ಹರಿತ ಕೊಕ್ಕಿನ ಪಕ್ಷಿಗಳು ನಮ್ಮನ್ನು ಕುಕ್ಕದಂತೆ ದಯೆ ತೋರು. ನನ್ನ ಯೋಚನೆಗಳು ಕದಡುವ ಈ ಸ್ಥಿತಿಯಲ್ಲಿ, ಹಿಂದೆಯೂ ಇಂತಹವು ಇದ್ದವೇ?
+
+@ 29
+me: "She, with no one to help her, begged us to carry such messages": without saying even this, these swans go about and come back with their mates. In the world of the Lord whose body is like lightning that has drunk up blue, is it the nature of swans of noble family not to go as messengers for a woman?
+mk: "ಯಾರೂ ಇಲ್ಲದೆ ಇವಳು ಇಂತಹ ದೂತಕಾರ್ಯವನ್ನು ನಮ್ಮಲ್ಲಿ ಬೇಡಿಕೊಂಡಳು" ಎಂದು ಹೇಳುವುದೂ ಇಲ್ಲದೆ, ಈ ಹಂಸಗಳು ತಮ್ಮ ಸಂಗಾತಿಗಳೊಂದಿಗೆ ಹೋಗಿ ಬರುತ್ತವೆ. ನೀಲಿಯನ್ನು ಕುಡಿದ ಮಿಂಚಿನಂತಹ ದೇಹದ ಸ್ವಾಮಿಯ ಲೋಕದಲ್ಲಿ, ಒಳ್ಳೆಯ ಕುಲದ ಹಂಸಗಳಿಗೆ ಹೆಣ್ಣಿಗಾಗಿ ದೂತರಾಗಿ ಹೋಗದಿರುವುದೇ ಸ್ವಭಾವವೇ?
+
+@ 30
+me: You swans who are going, and you storks who are going, I have begged you with folded hands. Whichever of you goes first, do not forget: if you see my heart, which is now with Kannan, the Lord of Vaikuntham, speak of me, and say to him, "Will you not go to her even now? Is this right?"
+mk: ಹೋಗುತ್ತಿರುವ ಹಂಸಗಳೇ, ಹೋಗುತ್ತಿರುವ ಕೊಕ್ಕರೆಗಳೇ, ಕೈಮುಗಿದು ನಿಮ್ಮನ್ನು ಬೇಡಿಕೊಂಡಿದ್ದೇನೆ. ನಿಮ್ಮಲ್ಲಿ ಯಾರು ಮೊದಲು ಹೋದರೂ ಮರೆಯಬೇಡಿ: ವೈಕುಂಠನಾಥನಾದ ಕಣ್ಣನ್‌ನ ಬಳಿ ಇರುವ ನನ್ನ ಮನಸ್ಸನ್ನು ಕಂಡರೆ, ನನ್ನ ಬಗ್ಗೆ ಹೇಳಿ, "ಇನ್ನೂ ನೀವು ಅವಳ ಬಳಿಗೆ ಹೋಗುವುದಿಲ್ಲವೇ? ಇದು ಸರಿಯೇ?" ಎಂದು ಅವನಿಗೆ ಹೇಳಿರಿ.
+
+@ 31
+me: O clouds, setting out on your way, making lightning flash over the peaks of strong-footed Thiruvenkatam, where lovely gold and great gems flash like lightning in every direction! When I ask, "Agree to be my messengers", you do not agree. If I say, "Move over my head", will you even move?
+mk: ಸುಂದರ ಚಿನ್ನವೂ ದೊಡ್ಡ ರತ್ನಗಳೂ ಎಲ್ಲ ದಿಕ್ಕುಗಳಲ್ಲಿ ಮಿಂಚಿನಂತೆ ಹೊಳೆಯುವ, ಬಲವಾದ ತಪ್ಪಲಿನ ತಿರುವೇಂಗಡದ ಶಿಖರಗಳ ಮೇಲೆ ಮಿಂಚು ಹೊಳೆಯುವಂತೆ ದಾರಿ ಹಿಡಿದು ಹೋಗುವ ಮೋಡಗಳೇ! "ನನ್ನ ದೂತರಾಗಲು ಒಪ್ಪಿರಿ" ಎಂದು ಕೇಳಿದರೆ ನೀವು ಒಪ್ಪುವುದಿಲ್ಲ. "ನನ್ನ ತಲೆಯ ಮೇಲೆ ಸರಿಯಿರಿ" ಎಂದರೆ ಸರಿಯುವಿರೋ?
+
+@ 32
+me: O clouds, tell me: how did you win the good fortune of resembling the holy form of Thirumaal? Was it the grace you gained by penance, roaming through all the skies, carrying good waters to save living beings, until your very bodies ached?
+mk: ಮೋಡಗಳೇ, ಹೇಳಿರಿ: ತಿರುಮಾಲ್‌ನ ದಿವ್ಯ ದೇಹವನ್ನು ಹೋಲುವ ಭಾಗ್ಯವನ್ನು ನೀವು ಹೇಗೆ ಪಡೆದಿರಿ? ಜೀವಿಗಳನ್ನು ಕಾಪಾಡಲು ಒಳ್ಳೆಯ ನೀರನ್ನು ಹೊತ್ತು, ಎಲ್ಲ ಆಕಾಶಗಳಲ್ಲೂ ಅಲೆದಾಡಿ, ನಿಮ್ಮ ದೇಹಗಳು ನೋಯುವಷ್ಟು ಕಷ್ಟಪಟ್ಟ ತಪಸ್ಸಿನಿಂದ ಪಡೆದ ಕೃಪೆಯೇ ಇದು?
+
+@ 33
+me: With your holy discus full of grace you rule the wide sky and the earth, so that dark deeds are destroyed. Is it scorn, thinking, "Here is only a woman"? Or do you think she is outside all these? We cannot understand, O Lord who rests on the snake bed: her dark beauty is fading away.
+mk: ಕೃಪೆ ತುಂಬಿದ ನಿನ್ನ ದಿವ್ಯ ಚಕ್ರದಿಂದ, ಕತ್ತಲಿನಂತಹ ಕರ್ಮಗಳು ನಾಶವಾಗುವಂತೆ ವಿಶಾಲ ಆಕಾಶವನ್ನೂ ಭೂಮಿಯನ್ನೂ ಆಳುತ್ತೀಯೆ. "ಇಲ್ಲಿ ಒಬ್ಬ ಹೆಣ್ಣು ಮಾತ್ರ" ಎಂಬ ತಿರಸ್ಕಾರವೇ? ಅಥವಾ ಇವಳು ಇವೆಲ್ಲಕ್ಕೂ ಹೊರಗಿನವಳು ಎಂಬ ಯೋಚನೆಯೇ? ನಮಗೆ ತಿಳಿಯುತ್ತಿಲ್ಲ, ಹಾವಿನ ಹಾಸಿಗೆಯ ಮೇಲೆ ಮಲಗಿದವನೇ: ಇವಳ ಕಪ್ಪು ಸೌಂದರ್ಯ ಕರಗಿಹೋಗುತ್ತಿದೆ.
+
+@ 34
+me: Saying, "The sea is wearing me away", she grows angry at the sea and kicks it with her little feet, this girl who is our chief. O Thirumaal, her mind is set only on wearing the cool, lovely thulasi that crowds your cool garland, and she trembles for it. For this girl, I do not know what should be done.
+mk: "ಸಮುದ್ರವು ನನ್ನನ್ನು ಕರಗಿಸುತ್ತಿದೆ" ಎಂದು ಸಮುದ್ರದ ಮೇಲೆ ಕೋಪಗೊಂಡು ತನ್ನ ಪುಟ್ಟ ಪಾದಗಳಿಂದ ಅದನ್ನು ಒದೆಯುತ್ತಾಳೆ ನಮ್ಮ ಒಡತಿಯಾದ ಈ ಹುಡುಗಿ. ತಿರುಮಾಲ್, ನಿನ್ನ ತಂಪಾದ ಮಾಲೆಯಲ್ಲಿ ದಟ್ಟವಾಗಿರುವ ತಂಪಾದ ಸುಂದರ ತುಳಸಿಯನ್ನು ತೊಡುವುದರಲ್ಲೇ ಮನಸ್ಸಿಟ್ಟು ಅವಳು ತಳಮಳಿಸುತ್ತಿದ್ದಾಳೆ. ಈ ಹುಡುಗಿಗಾಗಿ ಏನು ಮಾಡಬೇಕೆಂದು ನನಗೆ ತಿಳಿಯದು.
+
+@ 35
+me: This is the evening when the western quarter, a woman who has lost the day, holds on her hip her child, the young crescent moon with a milky mouth, and laments. As if to tell all that is given to those whose minds are set on the thulasi of Maal who measured the worlds, a cold north wind comes in and searches through everything.
+mk: ಹಗಲನ್ನು ಕಳೆದುಕೊಂಡ ಪಶ್ಚಿಮ ದಿಕ್ಕೆಂಬ ಹೆಣ್ಣು, ಹಾಲುಬಾಯಿಯ ಎಳೆಯ ಚಂದ್ರನೆಂಬ ಮಗುವನ್ನು ಸೊಂಟದ ಮೇಲೆ ಎತ್ತಿಕೊಂಡು ಅಳುವ ಸಂಜೆ ಇದು. ಲೋಕಗಳನ್ನು ಅಳೆದ ಮಾಲ್‌ನ ತುಳಸಿಯ ಮೇಲೆ ಮನಸ್ಸಿಟ್ಟವರಿಗೆ ಸಿಗುವುದನ್ನೆಲ್ಲ ಹೇಳಲೆಂಬಂತೆ, ಒಂದು ತಣ್ಣನೆಯ ಉತ್ತರದ ಗಾಳಿ ಒಳಹೊಕ್ಕು ಎಲ್ಲೆಡೆ ಹುಡುಕುತ್ತಾ ಸುಳಿಯುತ್ತಿದೆ.
+
+@ 36
+me: Saying, "This is a long, dense, all-enclosing darkness", he does not send his cool garland. Even now, when an endless age has risen that will not pass, he has no pity, thinking, "Here she is, in long, unending sorrow." Alas, the cruelties of the Lord who smashed the clustered tall mansions of Lanka!
+mk: "ಇದು ಉದ್ದವಾದ, ದಟ್ಟವಾಗಿ ಸುತ್ತುವರಿದ ಕತ್ತಲು" ಎಂದು ಅವನು ತನ್ನ ತಂಪಾದ ಮಾಲೆಯನ್ನು ಕಳುಹಿಸುತ್ತಿಲ್ಲ. ಮುಗಿಯದ ಉದ್ದವಾದ ಯುಗ ಎದ್ದಿರುವ ಈ ಕಾಲದಲ್ಲೂ, "ಇಲ್ಲಿ ಇವಳು ತಪ್ಪದ ದೀರ್ಘ ದುಃಖದಲ್ಲಿದ್ದಾಳೆ" ಎಂದು ಕನಿಕರಪಡುವುದಿಲ್ಲ. ಅಯ್ಯೋ, ಲಂಕೆಯ ಗುಂಪುಗುಂಪಾದ ಎತ್ತರದ ಮಹಡಿಗಳನ್ನು ಕೆಡವಿದ ಸ್ವಾಮಿಯ ಕ್ರೂರತೆಗಳೇ!
+
+@ 37
+me: My young doe, whose waist bends when touched, whom sinful me gained after long praising the great flower-like feet of Kannan, has gone into a dense forest. It echoes with the drums of hunters who carry cruel curved bows, who drive off cattle, who are fierce in killing and fast on their feet.
+mk: ಮುಟ್ಟಿದರೆ ಬಾಗುವ ಸೊಂಟದ ನನ್ನ ಎಳೆಯ ಜಿಂಕೆ, ಪಾಪಿಯಾದ ನಾನು ಬಹಳ ಕಾಲ ಕಣ್ಣನ್‌ನ ಹಿರಿಯ ಹೂವಿನಂತಹ ಪಾದಗಳನ್ನು ಸ್ತುತಿಸಿ ಪಡೆದ ಮಗಳು, ದಟ್ಟವಾದ ಕಾಡಿಗೆ ಹೋಗಿದ್ದಾಳೆ. ಆ ಕಾಡು ಕ್ರೂರವಾದ ಬಾಗಿದ ಬಿಲ್ಲುಗಳನ್ನು ಹಿಡಿದ, ಹಸುಗಳನ್ನು ಸೆಳೆದೊಯ್ಯುವ, ಕೊಲೆಯಲ್ಲಿ ಉಗ್ರರಾದ, ವೇಗವಾಗಿ ಓಡುವ ಬೇಡ ಯುವಕರ ಡೋಲುಗಳ ಸದ್ದಿನಿಂದ ಮೊಳಗುತ್ತಿದೆ.
+
+@ 38
+me: These blue lilies resemble the form of the Lord who danced with pots, and who measured the worlds so that this earth and heaven shook. Is it because of the penance they did, leaving the forests, entering the pools by the strength of their stalks, and standing in the water for many days?
+mk: ಈ ನೀಲಿ ನೈದಿಲೆಗಳು ಕೊಡಗಳೊಂದಿಗೆ ಕುಣಿದ, ಈ ಭೂಮಿ ಆಕಾಶ ನಡುಗುವಂತೆ ಲೋಕಗಳನ್ನು ಅಳೆದ ಸ್ವಾಮಿಯ ರೂಪವನ್ನು ಹೋಲುತ್ತಿವೆ. ಕಾಡುಗಳನ್ನು ಬಿಟ್ಟು, ತಮ್ಮ ದಂಟಿನ ಬಲದಿಂದ ಕೊಳಗಳನ್ನು ಹೊಕ್ಕು, ಬಹಳ ದಿನ ನೀರಿನಲ್ಲಿ ನಿಂತು ಮಾಡಿದ ತಪಸ್ಸಿನ ಫಲವೇ ಇದು?
+
+@ 39
+me: Like long, wide pools of lotuses upon a vast blue mountain, the beauty of the eyes of our Lord shines for us everywhere: he is Lord of the world surrounded by the swelling ocean, Lord of heaven, and Lord of all good people too, the Lord of dark and lovely form.
+mk: ವಿಶಾಲವಾದ ನೀಲಿ ಪರ್ವತದ ಮೇಲೆ ಕಮಲಗಳ ಉದ್ದವಾದ ವಿಶಾಲ ಕೊಳಗಳಂತೆ, ನಮ್ಮ ಸ್ವಾಮಿಯ ಕಣ್ಣುಗಳ ಸೌಂದರ್ಯ ನಮಗೆ ಎಲ್ಲೆಡೆಯೂ ಶೋಭಿಸುತ್ತದೆ. ಅವನು ಉಕ್ಕುವ ಸಮುದ್ರ ಸುತ್ತಿದ ಲೋಕದ ಒಡೆಯ, ಸ್ವರ್ಗದ ಒಡೆಯ, ಒಳ್ಳೆಯವರೆಲ್ಲರ ಒಡೆಯ, ಕಪ್ಪಾದ ಸುಂದರ ರೂಪದ ಒಡೆಯ.
+
+@ 40
+me: The one lovely elephant of day, the sun, has sunk behind the hill, and the elephants of blue night have spread out in herds and filled everything. O girls with fine jewels! When will my mothers fittingly adorn our curling tresses with the thulasi of the consort of the golden Lady and of the Earth, and look upon us with kindness?
+mk: ಹಗಲು ಎಂಬ ಒಂದೇ ಸುಂದರ ಆನೆ, ಸೂರ್ಯ, ಬೆಟ್ಟದ ಹಿಂದೆ ಮುಳುಗಿದೆ; ನೀಲಿ ರಾತ್ರಿಯ ಆನೆಗಳೆಲ್ಲ ಗುಂಪುಗುಂಪಾಗಿ ಹರಡಿ ಎಲ್ಲೆಡೆ ತುಂಬಿವೆ. ಒಳ್ಳೆಯ ಆಭರಣ ತೊಟ್ಟವರೇ! ಭೂದೇವಿಗೂ ಸ್ವರ್ಣವರ್ಣದ ಶ್ರೀದೇವಿಗೂ ಪತಿಯಾದವನ ತುಳಸಿಯನ್ನು ನಮ್ಮ ಸುರುಳಿ ಕೂದಲಿಗೆ ತಕ್ಕಂತೆ ಮುಡಿಸಿ, ನನ್ನ ತಾಯಂದಿರು ನಮ್ಮನ್ನು ಪ್ರೀತಿಯಿಂದ ನೋಡುವುದು ಎಂದಿಗೋ?
+
+@ 41
+me: This mean north wind is always here; we have known it. But such heat as this, we have never seen any shape or trace of. On this day, when the Lord who rides the bird to destroy the mighty asuras does not grant his grace, the strong wind stands and kills me, spreading full slander about me in the open square.
+mk: ಈ ಕೀಳಾದ ಉತ್ತರದ ಗಾಳಿ ಯಾವಾಗಲೂ ಇರುತ್ತದೆ; ಅದನ್ನು ನಾವು ಬಲ್ಲೆವು. ಆದರೆ ಇಂತಹ ಸುಡುವ ಬಿಸಿಯ ರೂಪವನ್ನಾಗಲೀ ಗುರುತನ್ನಾಗಲೀ ನಾವು ಎಂದೂ ಕಂಡಿಲ್ಲ. ಬಲಶಾಲಿ ಅಸುರರು ನಾಶವಾಗುವಂತೆ ಪಕ್ಷಿಯ ಮೇಲೆ ಸಂಚರಿಸುವ ಸ್ವಾಮಿ ಕೃಪೆ ತೋರದ ಈ ದಿನ, ಬಲವಾದ ಗಾಳಿ ಊರಿನ ಚೌಕದಲ್ಲಿ ನನ್ನ ಬಗ್ಗೆ ಪೂರ್ತಿ ಅಪವಾದವನ್ನು ಹರಡಿ, ನಿಂತು ನನ್ನನ್ನು ಕೊಲ್ಲುತ್ತಿದೆ.
+
+@ 42
+me: Like a pond of soft-stalked lotuses that, beaten by a strong wind, bend over all together and lie blooming, so shone upon me, who bowed at his feet, the wide eyes of our Lord, who rose up to the sky as if to say, "See how earth and heaven are not enough for my feet."
+mk: ಬಲವಾದ ಗಾಳಿ ಹೊಡೆದಾಗ ಎಲ್ಲವೂ ಒಟ್ಟಿಗೆ ಬಾಗಿ ಅರಳಿ ಬಿದ್ದಿರುವ ಮೃದು ದಂಟಿನ ಕಮಲಗಳ ಕೊಳದಂತೆ, "ನೋಡಿರಿ, ನನ್ನ ಪಾದಗಳಿಗೆ ಭೂಮಿ ಆಕಾಶಗಳು ಸಾಲವು" ಎಂದು ಹೇಳುವವನಂತೆ ಆಕಾಶದವರೆಗೂ ಬೆಳೆದ ನಮ್ಮ ಸ್ವಾಮಿಯ ವಿಶಾಲ ಕಣ್ಣುಗಳು, ಅವನ ಪಾದಗಳಿಗೆ ನಮಿಸಿದ ನನ್ನ ಮೇಲೆ ಶೋಭಿಸಿದವು.
+
+@ 43
+me: His eyes are red lotuses, his hands are the same, and his feet too are those very lotuses. His colour is like a great dark mountain. Is the beautiful colour of our Lord within the reach of anyone's thought, anywhere, when by the measures of the mind it goes beyond heaven and far beyond that again?
+mk: ಅವನ ಕಣ್ಣುಗಳು ಕೆಂದಾವರೆಗಳು, ಕೈಗಳೂ ಅವೇ, ಪಾದಗಳೂ ಅವೇ ಕಮಲಗಳು. ಅವನ ಬಣ್ಣ ಒಂದು ದೊಡ್ಡ ಕಪ್ಪು ಪರ್ವತದಂತೆ. ಮನಸ್ಸಿನ ಅಳತೆಗಳಿಂದ ನೋಡಿದರೆ ಸ್ವರ್ಗವನ್ನೂ ಅದರಾಚೆಯನ್ನೂ ಮೀರಿ ನಿಂತ ನಮ್ಮ ಸ್ವಾಮಿಯ ಸುಂದರ ಬಣ್ಣ, ಎಲ್ಲಿಯೂ ಯಾರ ಯೋಚನೆಗಾದರೂ ಸಿಗುವಂಥದ್ದೇ?
+
+@ 44
+me: The followers of the many schools of knowledge, who strive for dharma, may speak of his colour, his lofty form, his names and his shapes, saying "they are these and these". Yet, apart from his standing everywhere as the bright, lofty lamp of knowledge, no one has been able to grasp anything of the greatness of our Lord.
+mk: ಧರ್ಮಕ್ಕಾಗಿ ಶ್ರಮಿಸುವ ಜ್ಞಾನದ ಅನೇಕ ಮತಗಳವರು ಅವನ ಬಣ್ಣ, ಎತ್ತರದ ರೂಪ, ಹೆಸರುಗಳು, ಆಕಾರಗಳು "ಇವು ಇವು" ಎಂದು ಹೇಳಿದರೂ, ಎಲ್ಲೆಡೆಯೂ ಎತ್ತರದ ಜ್ಞಾನದ ಪ್ರಕಾಶಮಾನ ದೀಪವಾಗಿ ಅವನು ನಿಂತಿರುವುದನ್ನು ಬಿಟ್ಟು, ನಮ್ಮ ಸ್ವಾಮಿಯ ಮಹಿಮೆಯ ಯಾವುದನ್ನೂ ಯಾರೂ ಹಿಡಿಯಲು ಸಾಧ್ಯವಾಗಿಲ್ಲ.
+
+@ 45
+me: The Lord who became the great boar has now turned his great lotus-flower eyes upon us, all together. At this time, is there anyone as blessed as we are? Can the ancient round of births that surrounds all life ever come near us again? Tell me, my simple heart, and may you live long!
+mk: ಮಹಾ ವರಾಹನಾದ ಪ್ರಭು ತನ್ನ ದೊಡ್ಡ ತಾವರೆ ಹೂವಿನಂತಹ ಕಣ್ಣುಗಳನ್ನು ಈಗ ಒಟ್ಟಾಗಿ ನಮ್ಮ ಮೇಲೆ ಹರಿಸಿದ್ದಾನೆ. ಈ ಕಾಲದಲ್ಲಿ ನಮ್ಮಷ್ಟು ಭಾಗ್ಯವಂತರು ಯಾರಾದರೂ ಇದ್ದಾರೆಯೇ? ಜೀವಿಗಳನ್ನು ಸುತ್ತಿರುವ ಹಳೆಯ ಜನ್ಮಚಕ್ರ ಇನ್ನು ನಮ್ಮ ಹತ್ತಿರ ಬರಲು ಸಾಧ್ಯವೇ? ನನ್ನ ಮುಗ್ಧ ಮನಸ್ಸೇ, ಹೇಳು, ನೀನು ಬಾಳು!
+
+@ 46
+me: We called this simple heart our own, and I sent it with one errand in mind; can those who send their heart away bear to lose it? I let it go to the feet of the Lord who tore open the broad chest of Hiranya, the one named for gold. It went there, grew firm and hard, left me behind, and to this day it wanders about there.
+mk: ಈ ಮುಗ್ಧ ಮನಸ್ಸನ್ನು ನಮ್ಮದೆಂದು ತಿಳಿದು, ಒಂದು ಕೆಲಸಕ್ಕಾಗಿ ಅದನ್ನು ಕಳುಹಿಸಿದೆ; ಮನಸ್ಸನ್ನು ಕಳುಹಿಸಿದವರು ಅದನ್ನು ಕಳೆದುಕೊಳ್ಳುವುದು ಸರಿಯೇ? ಹೊನ್ನಿನ ಹೆಸರಿನ ಹಿರಣ್ಯನ ವಿಶಾಲ ಎದೆಯನ್ನು ಸೀಳಿದ ಪ್ರಭುವಿನ ಪಾದಗಳ ಕೆಳಗೆ ಅದನ್ನು ಬಿಟ್ಟೆ. ಅದು ಅಲ್ಲಿಗೆ ಹೋಗಿ ಗಟ್ಟಿ ಮನಸ್ಸಾಗಿ, ನನ್ನನ್ನು ತೊರೆದು, ಇಂದಿನವರೆಗೂ ಅಲ್ಲಿಯೇ ಅಲೆಯುತ್ತಿದೆ.
+
+@ 47
+me: The mother says: the north wind blows about; the moon scoops up hot fire and pours it down, and that too goes on. Longing to worship Kannan's town in the sky, her conch bangles slip from her wrists. Longing for his cool, lovely thulasi, pallor spreads over her whole body. What will become of my gentle girl?
+mk: ತಾಯಿ ಹೇಳುತ್ತಾಳೆ: ಉತ್ತರದ ಗಾಳಿ ಸುತ್ತುತ್ತಿದೆ; ಚಂದ್ರನು ಬಿಸಿ ಬೆಂಕಿಯನ್ನು ಬಾಚಿ ಸುರಿಯುತ್ತಿದ್ದಾನೆ, ಅದೂ ಹಾಗೆಯೇ ನಡೆಯುತ್ತಿದೆ. ಕಣ್ಣನ್‌ನ ಆಕಾಶದ ಊರನ್ನು ಕೈಮುಗಿಯಬೇಕೆಂದು ಅವಳ ಶಂಖದ ಬಳೆಗಳು ಜಾರುತ್ತಿವೆ. ಅವನ ತಂಪಾದ ಸುಂದರ ತುಳಸಿಗಾಗಿ ಅವಳ ಮೈಯೆಲ್ಲಾ ಬಿಳಿಚಿಕೊಳ್ಳುತ್ತಿದೆ. ನನ್ನ ಕೋಮಲೆಗೆ ಏನಾಗುವುದೋ?
+
+@ 48
+me: The world is like a worm inside a soft fruit, which glows in its colour and moves about only there; what can it know? What songs of Thirumaal have I ever learned, when it was he who arranged that he should be sung through me? From very old times, has it not been the way that people take even the chirp of a lizard as meaningful words?
+mk: ಲೋಕವು ಮೆತ್ತನೆಯ ಹಣ್ಣಿನೊಳಗಿನ ಹುಳುವಿನಂತೆ, ಅದರ ಬಣ್ಣದಲ್ಲಿ ಹೊಳೆಯುತ್ತಾ ಅಲ್ಲಿಯೇ ಓಡಾಡುತ್ತದೆ; ಅದು ಏನನ್ನು ಕಾಣಬಲ್ಲದು? ನನ್ನ ಮೂಲಕ ತನ್ನನ್ನು ಹಾಡಿಸಿಕೊಳ್ಳಬೇಕೆಂದು ಏರ್ಪಡಿಸಿದ ತಿರುಮಾಲ್‌ನ ಯಾವ ಕವಿತೆಯನ್ನು ನಾನು ಕಲಿತಿದ್ದೇನೆ? ಹಲ್ಲಿಯ ಲೊಚಗುಟ್ಟುವಿಕೆಯನ್ನೂ ಅರ್ಥವಿರುವ ಮಾತೆಂದು ಸ್ವೀಕರಿಸುವ ವಾಡಿಕೆ ಬಹಳ ಹಿಂದಿನಿಂದಲೂ ಇದೆಯಲ್ಲವೇ?
+
+@ 49
+me: The heroine says to her friend: O girl with a bright forehead like the earth, which was swallowed, brought out again and ruled by the dark-hued Lord who wears bee-filled thulasi, Madhusoodhanan, Dhaamodharan! Long ago we have seen many, many thick nights, but we have never seen, known or heard of one like this darkness spreading everywhere now.
+mk: ನಾಯಕಿ ಗೆಳತಿಗೆ ಹೇಳುತ್ತಾಳೆ: ಕಪ್ಪು ಬಣ್ಣದ, ದುಂಬಿಗಳು ಮುತ್ತುವ ತುಳಸಿಯನ್ನು ಧರಿಸಿದ ಪ್ರಭು ಮಧುಸೂದನ, ದಾಮೋದರನು ನುಂಗಿ, ಉಗುಳಿ, ಆಳಿದ ಭೂಮಿಯಂತಹ ಹೊಳೆಯುವ ಹಣೆಯವಳೇ! ಹಿಂದೆಯೂ ನಾವು ಅನೇಕಾನೇಕ ದಟ್ಟ ಇರುಳುಗಳನ್ನು ಕಂಡಿದ್ದೇವೆ; ಆದರೆ ಈಗ ಹರಡಿರುವ ಈ ಕತ್ತಲೆಯಂತಹದನ್ನು ನಾವು ಕಂಡೂ ಇಲ್ಲ, ತಿಳಿದೂ ಇಲ್ಲ, ಕೇಳಿಯೂ ಇಲ್ಲ.
+
+@ 50
+me: The hero says to his charioteer: so that the dark beauty of my bright-browed girl does not lose its glow, our chariot must reach her quickly. Charioteer, drive on to the great mountain where bees hum, where the waterfalls run from the top down to the ground like the garland of white pearls on the long crown of the first Lord of the heavens.
+mk: ನಾಯಕನು ಸಾರಥಿಗೆ ಹೇಳುತ್ತಾನೆ: ಹೊಳೆಯುವ ಹಣೆಯವಳ ಕಪ್ಪು ಚೆಲುವು ಕಾಂತಿ ಕಳೆದುಕೊಳ್ಳದಂತೆ ನಮ್ಮ ರಥ ಬೇಗನೆ ಅವಳನ್ನು ಸೇರಬೇಕು. ಸಾರಥಿಯೇ, ದುಂಬಿಗಳು ಗುಂಜಿಸುವ, ಆಕಾಶದವರ ಮೊದಲ ಒಡೆಯನ ಉದ್ದನೆಯ ಕಿರೀಟದ ಮೇಲಿನ ಬಿಳಿ ಮುತ್ತಿನ ಮಾಲೆಯಂತೆ ಶಿಖರದಿಂದ ನೆಲದವರೆಗೆ ಜಲಪಾತಗಳು ಹರಿಯುವ ಆ ಮಹಾ ಪರ್ವತದ ಕಡೆಗೆ ರಥವನ್ನು ಓಡಿಸು.
+
+@ 51
+me: The wondrous Lord churned the ocean, using the mountain as the churning staff and the snake as the rope, and took the nectar from its waves. Not content with that loss, the sea now roars and calls out, as if it has risen up with a balance, with the fragrant thulasi as its ally, to claim back as its share these conch bangles that fishermen sold for a price.
+mk: ಅದ್ಭುತ ಪ್ರಭುವು ಪರ್ವತವನ್ನು ಕಡೆಗೋಲಾಗಿ, ಹಾವನ್ನು ಹಗ್ಗವಾಗಿ ಮಾಡಿ ಸಮುದ್ರವನ್ನು ಕಡೆದು ಅಲೆಗಳಿಂದ ಅಮೃತವನ್ನು ತೆಗೆದುಕೊಂಡನು. ಅದನ್ನು ಸಹಿಸದ ಸಮುದ್ರವು, ಸುಗಂಧದ ತುಳಸಿಯನ್ನು ಜೊತೆಮಾಡಿಕೊಂಡು, ಬೆಸ್ತರು ಬೆಲೆಗೆ ಮಾರಿದ ಈ ಶಂಖದ ಬಳೆಗಳನ್ನು ತಕ್ಕಡಿ ಹಿಡಿದು ತನ್ನ ಪಾಲೆಂದು ಮರಳಿ ಪಡೆಯಲು ಎದ್ದಂತೆ ಈಗ ಗರ್ಜಿಸಿ ಕರೆಯುತ್ತಿದೆ.
+
+@ 52
+me: The dark ocean calls out; it carried off with its white wave-hands the maiden with blossoming lips and cool, rain-like eyes, and she has climbed onto the serpent bed with the Lord. So Mother Earth calls out to the sky and laments, and the tears of her rain-like eyes stream down from the mountains of her breasts as rivers, as she cries, "Thirumaal is cruel!"
+mk: ಕಪ್ಪು ಸಮುದ್ರವು ಕರೆಯುತ್ತಿದೆ; ತನ್ನ ಬಿಳಿ ಅಲೆಗಳ ಕೈಗಳಿಂದ ಅರಳಿದ ತುಟಿಯ, ಮಳೆಯಂತೆ ತಂಪಾದ ಕಣ್ಣುಗಳ ಕನ್ಯೆಯನ್ನು ಕೊಂಡೊಯ್ದಿತು; ಅವಳು ಪ್ರಭುವಿನೊಡನೆ ಸರ್ಪಶಯ್ಯೆಯನ್ನೇರಿದಳು. ಆಗ ಭೂಮಾತೆಯು ಆಕಾಶದ ಕಡೆಗೆ ಕರೆದು ಗೋಳಾಡುತ್ತಾ, "ತಿರುಮಾಲ್ ಕ್ರೂರಿ" ಎಂದು ಹೇಳುತ್ತಿರುವಾಗ ಅವಳ ಮಳೆಯಂತಹ ಕಣ್ಣೀರು ಸ್ತನಗಳೆಂಬ ಪರ್ವತಗಳ ಮೇಲಿಂದ ನದಿಗಳಾಗಿ ಹರಿಯುತ್ತಿದೆ.
+
+@ 53
+me: The friend says to the mothers: this girl, with her breasts bound in a bodice, has this good and divine sickness, which is the glory of the chief of the heavenly ones. Bring the divine, cool, lovely thulasi, whether its garland, or its leaves, or a cool twig, or the root below, or even the soil it grew in, and fan her with it.
+mk: ಗೆಳತಿ ತಾಯಂದಿರಿಗೆ ಹೇಳುತ್ತಾಳೆ: ಕುಪ್ಪಸದಿಂದ ಬಿಗಿದ ಸ್ತನಗಳ ಈ ಹುಡುಗಿಗೆ ಬಂದಿರುವುದು ದೇವತೆಗಳ ಒಡೆಯನ ಮಹಿಮೆಯಾದ ಒಳ್ಳೆಯ ದೈವಿಕ ರೋಗ. ದಿವ್ಯವಾದ ತಂಪಾದ ಸುಂದರ ತುಳಸಿಯ ಮಾಲೆಯಾಗಲಿ, ಎಲೆಯಾಗಲಿ, ತಂಪಾದ ಕೊಂಬೆಯಾಗಲಿ, ಕೆಳಗಿನ ಬೇರಾಗಲಿ, ಅದು ನಿಂತಿದ್ದ ಮಣ್ಣಾಗಲಿ ತಂದು ಅವಳಿಗೆ ಬೀಸಿರಿ.
+
+@ 54
+me: The heroine says to the bees: you fly with your fanning wings, and the heavenly land is easy for you to reach. Go there and speak as it should be spoken. O bees, will you bring me under the spotless flower feet of our Lord, the Lord of the heavenly ones, who did such things as touching and eating the ghee and being scolded for it?
+mk: ನಾಯಕಿ ದುಂಬಿಗಳಿಗೆ ಹೇಳುತ್ತಾಳೆ: ಬೀಸುವ ರೆಕ್ಕೆಗಳಿಂದ ನೀವು ಹಾರುತ್ತೀರಿ; ಆಕಾಶದ ನಾಡು ನಿಮಗೆ ಸುಲಭ. ಅಲ್ಲಿಗೆ ಹೋಗಿ ಹೇಳಬೇಕಾದ ರೀತಿಯಲ್ಲಿ ಮಾತನಾಡಿರಿ. ತುಪ್ಪವನ್ನು ಮುಟ್ಟಿ ತಿಂದು ಬೈಸಿಕೊಳ್ಳುವಂತಹ ಕೆಲಸಗಳನ್ನು ಮಾಡಿದ ನಮ್ಮ ಒಡೆಯ, ದೇವತೆಗಳ ಪ್ರಭುವಿನ ನಿರ್ಮಲ ಹೂವಿನಂತಹ ಪಾದಗಳ ಕೆಳಗೆ ದುಂಬಿಗಳೇ, ನನ್ನನ್ನು ಸೇರಿಸುವಿರಾ?
+
+@ 55
+me: The hero says: Bees, come here! You wander about, drunk on water flowers, land flowers and bright flowers of the trees; we have one thing to ask you. In all your wide range, are there any flowers dripping honey with a fragrance like that of the hair of my girl, who is like Vaikuntham of the Lord who became a unique boar and was covered with the dust of the earth?
+mk: ನಾಯಕನು ಹೇಳುತ್ತಾನೆ: ದುಂಬಿಗಳೇ, ಬನ್ನಿ! ನೀರಿನ ಹೂ, ನೆಲದ ಹೂ, ಮರಗಳ ಹೊಳೆಯುವ ಹೂಗಳನ್ನು ಸವಿದು ಮತ್ತರಾಗಿ ಅಲೆಯುವ ನಿಮಗೆ ಒಂದು ಮಾತು ಕೇಳುತ್ತೇವೆ. ಅಪೂರ್ವ ವರಾಹನಾಗಿ ಮಣ್ಣಿನ ಧೂಳಿನಲ್ಲಿ ಆಡಿದ ಪ್ರಭುವಿನ ವೈಕುಂಠದಂತಿರುವ ಅವಳ ಮುಡಿಯ ಪರಿಮಳದಂತಹ ಪರಿಮಳದಿಂದ ಜೇನು ಸುರಿಸುವ ಹೂಗಳು ನಿಮ್ಮ ವಿಶಾಲ ಸಂಚಾರದ ಪ್ರದೇಶದಲ್ಲಿ ಇವೆಯೇ?
+
+@ 56
+me: The heroine says: by the gracious favour sent by the Lord who swallowed the wide world, we have found a place to live and are saved; we have no fear, my friend. A cool southern breeze came, without anyone near knowing it, carrying the sweet honey of the lovely flowering thulasi, and with the kindness of a rain cloud it gently touched my senses and my ornaments.
+mk: ನಾಯಕಿ ಹೇಳುತ್ತಾಳೆ: ವಿಶಾಲ ಲೋಕವನ್ನು ನುಂಗಿದ ಪ್ರಭು ಕಳುಹಿಸಿದ ಕೃಪೆಯಿಂದ ನಾವು ಬದುಕುವ ನೆಲೆ ಪಡೆದು ಉಳಿದುಕೊಂಡೆವು; ಗೆಳತಿ, ನಮಗೆ ಭಯವಿಲ್ಲ. ಹತ್ತಿರವಿದ್ದ ಯಾರಿಗೂ ತಿಳಿಯದಂತೆ ಒಂದು ತಂಪಾದ ತೆಂಕಣ ಗಾಳಿ ಬಂದು, ಸುಂದರ ಹೂ ತುಳಸಿಯ ಸಿಹಿ ಜೇನನ್ನು ಹೊತ್ತು, ಮಳೆಮೋಡದ ತಂಪಿನಿಂದ ನನ್ನ ಇಂದ್ರಿಯಗಳನ್ನೂ ಆಭರಣಗಳನ್ನೂ ಮೆಲ್ಲನೆ ಸವರಿತು.
+
+@ 57
+me: The hero says: in her lotus face, her eyes, like two fighting kendai fish reaching to her earrings and held apart by one creeper, her nose, move about and look like spears. Those who saw me that day, shaken by them like the rolling sea churned by Kannan's hand until it poured out nectar, will none of them blame me.
+mk: ನಾಯಕನು ಹೇಳುತ್ತಾನೆ: ಅವಳ ತಾವರೆಯಂತಹ ಮುಖದಲ್ಲಿ ಕುಂಡಲಗಳವರೆಗೆ ಚಾಚಿದ, ಮೂಗೆಂಬ ಒಂದು ಬಳ್ಳಿಯಿಂದ ಬೇರ್ಪಟ್ಟ, ಹೋರಾಡುವ ಕೆಂಡೈ ಮೀನುಗಳಂತಹ ಕಣ್ಣುಗಳು ಓಡಾಡುತ್ತಾ ಈಟಿಗಳಂತೆ ನೋಡುತ್ತಿವೆ. ಕಣ್ಣನ್‌ನ ಕೈಯಿಂದ ಕಡೆಯಲ್ಪಟ್ಟು ಅಮೃತವನ್ನು ಸುರಿಸಿದ ಅಲೆಗಳ ಸಮುದ್ರದಂತೆ ಅವುಗಳಿಂದ ನಾನು ಕಲಕಲ್ಪಟ್ಟ ಆ ದಿನ ನನ್ನನ್ನು ಕಂಡವರು ಯಾರೂ ನನ್ನನ್ನು ದೂಷಿಸುವುದಿಲ್ಲ.
+
+@ 58
+me: The sole of one of his feet became the whole earth; his other foot went up, gave shade and filled all the sky. He is the lotus-eyed one, bright as blazing lotus flowers, a shining lamp of knowledge for those in the long universe who are free of confusion, with none higher than him. What is it that he is measuring here now?
+mk: ಅವನ ಒಂದು ಪಾದದ ಅಂಗಾಲೇ ಇಡೀ ಭೂಮಿಯಾಯಿತು; ಇನ್ನೊಂದು ಪಾದ ಮೇಲೆ ಹೋಗಿ ನೆರಳು ಕೊಡುತ್ತಾ ಇಡೀ ಆಕಾಶವನ್ನು ತುಂಬಿತು. ವಿಶಾಲ ಬ್ರಹ್ಮಾಂಡದಲ್ಲಿ ಗೊಂದಲವಿಲ್ಲದವರಿಗೆ ಜ್ಞಾನದ ಬೆಳಗುವ ದೀಪವಾಗಿ, ತನಗಿಂತ ಮೇಲಿನವರಿಲ್ಲದ, ಉರಿಯುವಂತೆ ಅರಳಿದ ತಾವರೆಯಂತಹ ಕಣ್ಣುಗಳವನು ಅವನು. ಅವನು ಈಗ ಇಲ್ಲಿ ಏನನ್ನು ಅಳೆಯುತ್ತಿದ್ದಾನೋ?
+
+@ 59
+me: The mother says: the nights, each as long as an age and beyond measure, have grown longer still because of her great love in her heart for the lovely cool thulasi. My daughter, of me the great sinner, with her long jasmine-bud smile, her red mouth and full breasts, keeps saying, "Madhusoodhanan, Lord of the great rich land surrounded by the rising ocean!"
+mk: ತಾಯಿ ಹೇಳುತ್ತಾಳೆ: ಅಳೆಯಲಾಗದ, ಯುಗದಷ್ಟು ಉದ್ದದ ಇರುಳುಗಳು ಸುಂದರ ತಂಪಾದ ತುಳಸಿಯ ಮೇಲಿನ ಅವಳ ಮನಸ್ಸಿನ ಮಹಾ ಪ್ರೀತಿಯಿಂದ ಇನ್ನೂ ಉದ್ದವಾಗಿವೆ. ಮಹಾಪಾಪಿಯಾದ ನನ್ನ ಮಗಳು, ಮಲ್ಲಿಗೆ ಮೊಗ್ಗಿನಂತಹ ಉದ್ದನೆಯ ನಗೆಯ, ಕೆಂಪು ತುಟಿಯ, ತುಂಬಿದ ಸ್ತನಗಳವಳು, "ಉಕ್ಕುವ ಸಮುದ್ರ ಸುತ್ತಿದ ಸಮೃದ್ಧ ಮಹಾ ನಾಡಿನ ಒಡೆಯ ಮಧುಸೂದನ!" ಎಂದು ಹೇಳುತ್ತಲೇ ಇದ್ದಾಳೆ.
+
+@ 60
+me: The mother says: her breasts have not fully grown; her thick flowered hair is still short; her waist cannot yet hold her garment; her tongue still lisps; her eyes sparkle as if asking, "Is the whole sea-girt earth enough to be our price?" Is she ready for such a thing? Yet the words she is learning are, "The Lord's hill, is it Thiruvenkatam?"
+mk: ತಾಯಿ ಹೇಳುತ್ತಾಳೆ: ಅವಳ ಸ್ತನಗಳು ಇನ್ನೂ ಪೂರ್ತಿ ಬೆಳೆದಿಲ್ಲ; ದಟ್ಟವಾದ ಹೂಮುಡಿ ಇನ್ನೂ ಚಿಕ್ಕದು; ಸೊಂಟದಲ್ಲಿ ಉಡುಗೆ ನಿಲ್ಲುವುದಿಲ್ಲ; ನಾಲಿಗೆ ತೊದಲುತ್ತದೆ; "ಸಮುದ್ರ ಸುತ್ತಿದ ಭೂಮಿಯೆಲ್ಲಾ ನಮ್ಮ ಬೆಲೆಗೆ ಸಾಕೇ?" ಎನ್ನುವಂತೆ ಅವಳ ಕಣ್ಣುಗಳು ಹೊಳೆಯುತ್ತವೆ. ಇವಳು ಇದಕ್ಕೆ ತಕ್ಕವಳೇ? ಆದರೂ ಅವಳು ಕಲಿಯುತ್ತಿರುವ ಮಾತು "ಪ್ರಭುವಿನ ಬೆಟ್ಟ ತಿರುವೇಂಗಡವೇ?" ಎಂಬುದು.
+
+@ 61
+me: Is it within our power to speak of him? He is the Lord of the ancient heavenly ones, whom all chiefs worship. With just two steps he strode over the whole world, leaving not even the space inside a bamboo untouched. This very Lord of ours has come and appeared in the cowherd clan.
+mk: ಅವನ ಬಗ್ಗೆ ಮಾತನಾಡುವುದು ನಮ್ಮಿಂದಾಗುವುದೇ? ಅವನು ಪುರಾತನ ದೇವತೆಗಳ ಒಡೆಯ; ಎಲ್ಲ ಒಡೆಯರೂ ಕೈಮುಗಿಯುವವನು. ಬಿದಿರಿನ ಒಳಗಿನಷ್ಟು ಜಾಗವನ್ನೂ ಬಿಡದಂತೆ ಎರಡೇ ಹೆಜ್ಜೆಗಳಿಂದ ಇಡೀ ಲೋಕವನ್ನು ಅಳೆದವನು. ಅಂತಹ ನಮ್ಮ ಪ್ರಭುವೇ ಗೊಲ್ಲರ ಕುಲದಲ್ಲಿ ಬಂದು ಅವತರಿಸಿದನು.
+
+@ 62
+me: The friend says to the Lord: even when she begs a little, the dark sea does not pity her, though she is a woman here; it stands and roars as if shouting a challenge. From now on, this girl's self-restraint here cannot be guarded except by your grace. Is this right, O cloud-coloured one who sleeps on the serpent bed?
+mk: ಗೆಳತಿ ಪ್ರಭುವಿಗೆ ಹೇಳುತ್ತಾಳೆ: ಇವಳು ಸ್ವಲ್ಪ ಬೇಡಿಕೊಂಡರೂ, ಇಲ್ಲಿ ಇವಳೊಬ್ಬ ಹೆಣ್ಣೆಂದು ಕಪ್ಪು ಸಮುದ್ರ ಕನಿಕರಪಡುವುದಿಲ್ಲ; ಸವಾಲು ಹಾಕುವಂತೆ ನಿಂತು ಗರ್ಜಿಸುತ್ತಿದೆ. ಇನ್ನು ನಿನ್ನ ಕೃಪೆಯ ಹೊರತು ಇಲ್ಲಿ ಇವಳ ಸಂಯಮವನ್ನು ಕಾಪಾಡುವುದು ಕಷ್ಟ. ಸರ್ಪಶಯ್ಯೆಯ ಮೇಲೆ ಮಲಗಿರುವ ಮೋಡದ ಬಣ್ಣದವನೇ, ಇದು ನ್ಯಾಯವೇ?
+
+@ 63
+me: Are these the eyes, reddish in colour and cool, in which the heavenly world seems to dwell, shining like a pond of cool, soft lotuses? For me, who loved them together with the holy face of Kannan, Thirumaal, they have entered my thoughts and stay with me, his servant, at this time.
+mk: ಕೆಂಪಾದ ಬಣ್ಣದ, ತಂಪಾದ, ಆಕಾಶಲೋಕವೇ ನೆಲೆಸಿರುವಂತಹ, ತಂಪಾದ ಮೃದು ತಾವರೆಗಳ ಕೊಳದಂತೆ ಬೆಳಗುವ ಕಣ್ಣುಗಳು ಇವೇನಾ? ಕಣ್ಣನ್ ತಿರುಮಾಲ್‌ನ ದಿವ್ಯ ಮುಖದೊಡನೆ ಇವುಗಳನ್ನೂ ಪ್ರೀತಿಸಿದ ನನ್ನ ಮನಸ್ಸಿನೊಳಗೆ ಅವು ಹೊಕ್ಕು, ಈ ಕಾಲದಲ್ಲಿ ದಾಸನಾದ ನನ್ನೊಡನೆ ನೆಲೆಸಿವೆ.
+
+@ 64
+me: The holy ones of the earth, with the words of the Rig Veda and without straying from the right path, worship the pair of holy feet that measured the world. We too, out of longing, with our unruly deeds and with ourselves, in our sorrow, like people who bite unripe fruit because there is no ripe fruit, have learned the words of his holy names.
+mk: ಭೂಮಿಯ ದೇವತೆಗಳಾದ ಬ್ರಾಹ್ಮಣರು ಋಗ್ವೇದದ ಮಾತುಗಳಿಂದ, ದಾರಿ ತಪ್ಪದೆ, ಲೋಕವನ್ನು ಅಳೆದ ಜೋಡಿ ದಿವ್ಯ ಪಾದಗಳಿಗೆ ನಮಿಸುತ್ತಾರೆ. ನಾವೂ ಆಸೆಯಿಂದ, ಹಿಡಿತವಿಲ್ಲದ ಕರ್ಮಗಳೊಡನೆ ನಮ್ಮೊಡನೆ ನೊಂದು, ಹಣ್ಣಿಲ್ಲದಿದ್ದಾಗ ಕಾಯಿಯನ್ನು ಕಚ್ಚುವವರಂತೆ, ಅವನ ದಿವ್ಯ ನಾಮಗಳ ಮಾತುಗಳನ್ನು ಕಲಿತೆವು.
+
+@ 65
+me: The hero says: O girl with sparkling eyes! Your flower-like eyes have beaten the whole race of young does' eyes; they have practised many skills, reached your ears and talked with them. Now touching, now not touching, like those near and far from the holy feet of the Lord who swallowed the whole world and brought it out again, they are devouring me.
+mk: ನಾಯಕನು ಹೇಳುತ್ತಾನೆ: ಹೊಳೆಯುವ ಕಣ್ಣುಗಳವಳೇ! ನಿನ್ನ ಹೂವಿನಂತಹ ಕಣ್ಣುಗಳು ಹೆಣ್ಣು ಜಿಂಕೆಗಳ ಕಣ್ಣುಗಳ ಕುಲವನ್ನೇ ಗೆದ್ದು, ಒಂದೊಂದು ಕೆಲಸವನ್ನೂ ಅಭ್ಯಾಸ ಮಾಡಿ, ಕಿವಿಗಳವರೆಗೆ ಚಾಚಿ ಅವುಗಳೊಡನೆ ಮಾತನಾಡುತ್ತಿವೆ. ಲೋಕವನ್ನೆಲ್ಲಾ ನುಂಗಿ ಉಗುಳಿದ ಪ್ರಭುವಿನ ದಿವ್ಯ ಪಾದಗಳನ್ನು ಒಮ್ಮೆ ಸೇರಿದಂತೆ ಒಮ್ಮೆ ಸೇರದಂತೆ ಇರುವವರಂತೆ ಅವು ನನ್ನನ್ನು ತಿನ್ನುತ್ತಿವೆ.
+
+@ 66
+me: These kaavi flowers have become the eyes of her who is like Vaikuntham of our Lord, who is fire, water, wind, sky and earth; and they have become the very life of me, the great sinner. Their nature is to shine as the very object of thought for all the yogis who, without eating or sleeping, reach true awareness.
+mk: ಬೆಂಕಿ, ನೀರು, ಗಾಳಿ, ಆಕಾಶ, ಭೂಮಿ ಆಗಿರುವ ನಮ್ಮ ಪ್ರಭುವಿನ ವೈಕುಂಠದಂತಿರುವವಳ ಕಣ್ಣುಗಳಾದ ಈ ಕಾವಿ ಹೂಗಳು, ಮಹಾಪಾಪಿಯಾದ ನನ್ನ ಪ್ರಾಣವೇ ಆಗಿವೆ. ಉಣ್ಣದೆ, ನಿದ್ರಿಸದೆ ಅರಿವನ್ನು ಪಡೆಯುವ ಎಷ್ಟೇ ಯೋಗಿಗಳಿಗೂ ಧ್ಯಾನದ ವಸ್ತುವಾಗಿ ಹೊಳೆಯುವ ಸ್ವಭಾವ ಅವುಗಳದು.
+
+@ 67
+me: They defeat the kaavi flower, the blue lily, the spear and the kayal fish, again and again; their spread is beyond the measure of life itself. They are the pair of flowers that are the eyes of her who is like the lovely-feathered hen-swan of Venkatam, where dwells Maadhavan, Govindhan, who destroyed the asuras and rides skilfully on the great wondrous bird.
+mk: ಕಾವಿ ಹೂ, ನೀಲೋತ್ಪಲ, ಈಟಿ, ಕಯಲ್ ಮೀನುಗಳನ್ನು ಮತ್ತೆ ಮತ್ತೆ ಗೆದ್ದು, ಪ್ರಾಣದ ಅಳತೆಗೂ ಮೀರಿ ಹರಡಿವೆ. ಅಸುರರನ್ನು ಕೊಂದ, ಮಹಾ ಅದ್ಭುತ ಪಕ್ಷಿಯನ್ನು ಸವಾರಿ ಮಾಡುವುದರಲ್ಲಿ ಸಮರ್ಥನಾದ ಮಾಧವ, ಗೋವಿಂದನು ನೆಲೆಸಿರುವ ವೇಂಗಡದ ಸುಂದರ ಗರಿಗಳ ಹೆಣ್ಣು ಹಂಸದಂತಿರುವವಳ ಕಣ್ಣುಗಳಾದ ಜೋಡಿ ಹೂಗಳು ಇವು.
+
+@ 68
+me: The friend says: O girl who is like Vaikuntham of our Lord who strode over the earth surrounded by the dashing sea! The strong kondrai trees have not merely blossomed; they hang out garlands and golden flower circlets, dangling down to the ground like a leafy bower on its poles. They have bloomed to welcome the return of the one who united with you.
+mk: ಗೆಳತಿ ಹೇಳುತ್ತಾಳೆ: ಅಪ್ಪಳಿಸುವ ಸಮುದ್ರ ಸುತ್ತಿದ ಭೂಮಿಯನ್ನು ಅಳೆದ ನಮ್ಮ ಪ್ರಭುವಿನ ವೈಕುಂಠದಂತಿರುವವಳೇ! ಗಟ್ಟಿಯಾದ ಕೊಂದೈ ಮರಗಳು ಕೇವಲ ಅರಳಿಲ್ಲ; ಮಾಲೆಗಳನ್ನೂ ಚಿನ್ನದ ಹೂವಿನ ಸುತ್ತುಗಳನ್ನೂ ನೇತುಹಾಕಿ, ನೆಲ ಮುಟ್ಟುವ ಎಲೆಯ ಚಪ್ಪರದಂತೆ ಕಂಬಗಳ ಉದ್ದಕ್ಕೂ ಇಳಿಬಿಟ್ಟಿವೆ. ನಿನ್ನೊಡನೆ ಕೂಡಿದವನ ಬರುವಿಕೆಯನ್ನು ಸ್ವಾಗತಿಸಲು ಅವು ಅರಳಿವೆ.
+
+@ 69
+me: The friend says: the dark bull of night, which had given way before the glow of the red bull of the sun, has now come forward again, ready for battle to win, and this sad evening has arrived. Will the tall Lord, who received water as a gift and measured the whole world, fail to show his grace? O girl with young breasts bound in a bodice, do not worry about your bangles.
+mk: ಗೆಳತಿ ಹೇಳುತ್ತಾಳೆ: ಕೆಂಪು ಹೋರಿಯಾದ ಸೂರ್ಯನ ಬೆಳಕಿಗೆ ಸೋತು ಹಿಂದೆ ಸರಿದಿದ್ದ ಕತ್ತಲೆಯೆಂಬ ಕಪ್ಪು ಹೋರಿ, ಗೆಲ್ಲಲೆಂದು ಮತ್ತೆ ಯುದ್ಧಕ್ಕೆ ಎದುರು ಬಂದಿದೆ; ಈ ದುಃಖದ ಸಂಜೆ ಬಂದಿದೆ. ನೀರನ್ನು ದಾನವಾಗಿ ಪಡೆದು ಲೋಕವನ್ನೆಲ್ಲಾ ಅಳೆದ ಎತ್ತರದ ಪ್ರಭು ಕೃಪೆ ತೋರದೆ ಬಿಡುವನೇ? ಕುಪ್ಪಸ ಬಿಗಿದ ಎಳೆಯ ಸ್ತನಗಳವಳೇ, ನಿನ್ನ ಬಳೆಗಳ ಬಗ್ಗೆ ಚಿಂತಿಸಬೇಡ.
+
+@ 70
+me: The heroine says: pallor has spread over me out of longing for the cool, lovely, fragrant thulasi wreath on the crown of our Lord of the heavens, who holds the holy discus with its curved edge. This one night, standing still like days, months, years and ages, has entered to torment us; it is a thousand ages long.
+mk: ನಾಯಕಿ ಹೇಳುತ್ತಾಳೆ: ಬಾಗಿದ ಅಂಚಿನ ದಿವ್ಯ ಚಕ್ರವನ್ನು ಹಿಡಿದ ನಮ್ಮ ಆಕಾಶದ ಒಡೆಯನ ಕಿರೀಟದ ಮೇಲಿನ ತಂಪಾದ ಸುಂದರ ಸುಗಂಧದ ತುಳಸಿ ಮಾಲೆಗಾಗಿ ನನ್ನ ಮೈ ಬಿಳಿಚಿಕೊಂಡಿದೆ. ದಿನ, ತಿಂಗಳು, ವರ್ಷ, ಯುಗಗಳಂತೆ ನಿಂತುಕೊಂಡು ನಮ್ಮನ್ನು ಹಿಂಸಿಸಲು ಬಂದಿರುವ ಈ ಒಂದು ಇರುಳು ಸಾವಿರ ಯುಗಗಳಷ್ಟು ಉದ್ದವಾಗಿದೆ.
+
+@ 71
+me: The heroine says: I never said, "He who became the ages and swallowed the seven worlds." I only saw a fruit and the sea and said, "the colour of the kalaa fruit." Taking just that word, mother says, "Is she so shameless?" and adds, "She spoke of the colour of the one who swallowed the world." Friends, tell me, see how mother watches over us from every side!
+mk: ನಾಯಕಿ ಹೇಳುತ್ತಾಳೆ: "ಯುಗಗಳಾಗಿ ಏಳು ಲೋಕಗಳನ್ನು ನುಂಗಿದವನು" ಎಂದು ನಾನು ಹೇಳಲೇ ಇಲ್ಲ. ಒಂದು ಹಣ್ಣನ್ನೂ ಸಮುದ್ರವನ್ನೂ ಕಂಡು "ಕಳಾ ಹಣ್ಣಿನ ಬಣ್ಣ" ಎಂದಷ್ಟೇ ಹೇಳಿದೆ. ಅದೇ ಮಾತನ್ನು ಹಿಡಿದುಕೊಂಡು ತಾಯಿ "ಇವಳು ಇಷ್ಟು ನಾಚಿಕೆಗೆಟ್ಟವಳೇ?" ಎನ್ನುತ್ತಾಳೆ, "ಲೋಕವನ್ನು ನುಂಗಿದವನ ಬಣ್ಣವನ್ನು ಹೇಳಿದಳು" ಎನ್ನುತ್ತಾಳೆ. ಗೆಳತಿಯರೇ, ಹೇಳಿರಿ, ತಾಯಿ ನಮ್ಮನ್ನು ಹೇಗೆ ಸುತ್ತುವರಿದು ಕಾಯುತ್ತಿದ್ದಾಳೆ!
+
+@ 72
+me: The heroine says: let the lovely young moon go on splitting the black, dense mass of the unshrinking darkness of this surrounding night. But for me, a lonely woman whose heart sinks for the thulasi flowers alone, is this the way my fair beauty is to live today? That white moon has come and appeared.
+mk: ನಾಯಕಿ ಹೇಳುತ್ತಾಳೆ: ಸುತ್ತುವರಿದ ಈ ಇರುಳಿನ ಕುಗ್ಗದ ಕತ್ತಲೆಯ ಕಪ್ಪು ದಟ್ಟ ರಾಶಿಯನ್ನು ಸೀಳುವ ಸುಂದರ ಎಳೆಯ ಚಂದ್ರನು ಸೀಳುತ್ತಲೇ ಇರಲಿ. ಆದರೆ ತುಳಸಿ ಹೂವಿಗಾಗಿಯೇ ಕುಸಿಯುವ ಮನಸ್ಸಿನ ಒಂಟಿಯಾದ ನನ್ನ ಚೆಲುವು ಇಂದು ಬದುಕುವ ರೀತಿ ಇದೇನಾ? ಆ ಬಿಳಿಯ ಚಂದ್ರನು ಬಂದು ಕಾಣಿಸಿಕೊಂಡಿದ್ದಾನೆ.
+
+@ 73
+me: In this evening, the white moon, like a milk cow of the sky, pours out its milk of bright white moonlight to fill the whole world. Is it the noble way of the Lord, who holds the shining, mighty discus like the sun's disc and protects the seven worlds, that this lonely girl has grown faint?
+mk: ಈ ಸಂಜೆಯಲ್ಲಿ ಬಿಳಿಯ ಚಂದ್ರನೆಂಬ ಆಕಾಶದ ಹಾಲು ಹಸುವು ಲೋಕವೆಲ್ಲಾ ತುಂಬುವಂತೆ ಬೆಳ್ಳನೆಯ ಬೆಳದಿಂಗಳ ಹಾಲನ್ನು ಸುರಿಸುತ್ತಿದೆ. ಸೂರ್ಯನ ಬಿಂಬದಂತಹ ಹೊಳೆಯುವ ಬಲಿಷ್ಠ ಚಕ್ರವನ್ನು ಹಿಡಿದು ಏಳು ಲೋಕಗಳನ್ನು ಕಾಪಾಡುವ ಪ್ರಭುವಿನ ಉದಾರ ಸ್ವಭಾವವೇ ಇದೇನಾ, ಈ ಒಂಟಿ ಹುಡುಗಿ ಬಳಲಿಹೋದದ್ದು?
+
+@ 74
+me: The Lord lies on a bed of waves that come breaking and tumbling, his long holy eyes both asleep and awake; he swallowed the world; he rose up and dug out the great mountain so that it toppled over, and lifted it. Alas, the little fresh southern breeze, having mingled with and taken in the thulasi worn on his crown, has come and is wandering about here!
+mk: ಮುರಿದು ಉರುಳುತ್ತಾ ಬರುವ ಅಲೆಗಳ ಹಾಸಿಗೆಯ ಮೇಲೆ ಉದ್ದನೆಯ ದಿವ್ಯ ಕಣ್ಣುಗಳಿಂದ ನಿದ್ರಿಸುತ್ತಲೂ ಎಚ್ಚರದಿಂದಲೂ ಇರುವ, ಲೋಕವನ್ನು ನುಂಗಿದ, ಮಹಾ ಪರ್ವತವನ್ನು ಕಿತ್ತು ಉರುಳುವಂತೆ ಎತ್ತಿದ ಪ್ರಭುವಿನ ಕಿರೀಟದ ತುಳಸಿಯನ್ನು ಬೆರೆತು ಸವಿದ ಪುಟ್ಟ ಹೊಸ ತೆಂಕಣ ಗಾಳಿ, ಅಯ್ಯೋ, ಇಲ್ಲಿ ಬಂದು ಸುಳಿದಾಡುತ್ತಿದೆ!
+
+@ 75
+me: The hero says to the girls: O you with bright faces, whose curved, cruel bow-like brows send the shining arrows of your darting kendai-fish eyes to pierce right through my life! Is your dwelling place Vaikuntham, where the devotees of the Lord stand, the Lord who sleeps on the lovely bed of the fish-smelling ocean that tosses its curved conches? Or is it this earth?
+mk: ನಾಯಕನು ಹುಡುಗಿಯರಿಗೆ ಹೇಳುತ್ತಾನೆ: ಓಡಾಡುವ ಕೆಂಡೈ ಮೀನುಗಳಂತಹ ಕಣ್ಣುಗಳೆಂಬ ಹೊಳೆಯುವ ಬಾಣಗಳನ್ನು ನನ್ನ ಪ್ರಾಣವನ್ನು ತೂರಿಹೋಗುವಂತೆ ಬಿಡುವ, ಬಾಗಿದ ಕ್ರೂರ ಬಿಲ್ಲಿನಂತಹ ಹುಬ್ಬುಗಳ ಹೊಳೆಯುವ ಮುಖದವರೇ! ಬಾಗಿದ ಶಂಖಗಳನ್ನು ಎಸೆಯುವ, ಮೀನಿನ ವಾಸನೆಯ ಸಮುದ್ರದ ಸುಂದರ ಹಾಸಿಗೆಯಲ್ಲಿ ಮಲಗಿರುವ ಪ್ರಭುವಿನ ಭಕ್ತರು ನೆಲೆಸಿರುವ ವೈಕುಂಠವೇ ನಿಮ್ಮ ವಾಸಸ್ಥಳವೋ? ಅಥವಾ ಈ ಭೂಮಿಯೋ?
+
+@ 76
+me: The heroine says: O simple heart, which went off seeking even the garland of beautiful, cool thulasi of the one who grew vast and measured this world! The white moon, which makes the big blossoms of the wide lotus close and makes the soft lilies open, spreads like poison only upon our white bangles; is that any wonder?
+mk: ನಾಯಕಿ ಹೇಳುತ್ತಾಳೆ: ವಿಶಾಲವಾಗಿ ಬೆಳೆದು ಈ ಲೋಕವನ್ನು ಅಳೆದವನ ಸುಂದರ ತಂಪಾದ ತುಳಸಿ ಮಾಲೆಯನ್ನೂ ಹುಡುಕಿಕೊಂಡು ಹೋದ ಮುಗ್ಧ ಮನಸ್ಸೇ! ವಿಶಾಲ ತಾವರೆಯ ದೊಡ್ಡ ಹೂಗಳನ್ನು ಮುಚ್ಚಿಸಿ ಮೃದುವಾದ ನೈದಿಲೆಗಳನ್ನು ಅರಳಿಸುವ ಬಿಳಿಯ ಚಂದ್ರನು ನಮ್ಮ ಬಿಳಿಯ ಬಳೆಗಳ ಮೇಲೆ ಮಾತ್ರ ವಿಷದಂತೆ ಹರಡುತ್ತಾನೆ; ಇದು ಆಶ್ಚರ್ಯವೇ?
+
+@ 77
+me: The mean evening, while the lovely young moon laments, holds on to the red battlefield where the sun's sceptre-rule fell, and stands there mocking. Taking as its ally the thulasi of our Lord of the heavens, who made a cruel battlefield of Lanka in the south, it has come and appeared and torments us, to rob us of our fair beauty.
+mk: ಸುಂದರ ಎಳೆಯ ಚಂದ್ರನು ಗೋಳಾಡುತ್ತಿರುವಾಗ, ಸೂರ್ಯನ ರಾಜದಂಡದ ಆಳ್ವಿಕೆ ಬಿದ್ದ ಕೆಂಪು ರಣರಂಗವನ್ನು ಹಿಡಿದುಕೊಂಡು ಅಣಕಿಸುತ್ತಾ ನಿಂತಿರುವ ಕ್ಷುದ್ರ ಸಂಜೆಯು, ದಕ್ಷಿಣದ ಲಂಕೆಯನ್ನು ಭೀಕರ ರಣರಂಗವನ್ನಾಗಿ ಮಾಡಿದ ನಮ್ಮ ಆಕಾಶದ ಒಡೆಯನ ತುಳಸಿಯನ್ನು ಜೊತೆಮಾಡಿಕೊಂಡು, ನಮ್ಮ ಚೆಲುವನ್ನು ಕಸಿಯಲು ಬಂದು ಕಾಣಿಸಿಕೊಂಡು ಹಿಂಸಿಸುತ್ತಿದೆ.
+
+@ 78
+me: The mother says: the strength and greatness he showed in killing the tormenting Naraka and cutting off the strong shoulders of Baana are not things we can describe. And oh, the pain that my simple-hearted girl, wasting away for the flowering thulasi worn by the Lord whose form shines like a dark mountain, has given us and gone!
+mk: ತಾಯಿ ಹೇಳುತ್ತಾಳೆ: ಹಿಂಸಿಸುತ್ತಿದ್ದ ನರಕನನ್ನು ಕೊಂದದ್ದೂ, ಬಾಣನ ಬಲಿಷ್ಠ ಭುಜಗಳನ್ನು ಕತ್ತರಿಸಿದ್ದೂ ಆದ ಅವನ ಬಲವೂ ಮಹಿಮೆಯೂ ನಾವು ಹೇಳಬಹುದಾದವುಗಳಲ್ಲ. ಕಪ್ಪು ಬೆಟ್ಟದಂತೆ ಹೊಳೆಯುವ ರೂಪದ ಪ್ರಭು ಧರಿಸಿದ ಹೂ ತುಳಸಿಗಾಗಿ ಸೊರಗುವ ನನ್ನ ಮುಗ್ಧ ಮಗಳು ನಮಗೆ ಕೊಟ್ಟು ಹೋದ ಈ ನೋವು ಎಂತಹದು!
+
+@ 79
+me: He is the Veda; he wears the white sacred thread; he is the Master who stands praised by the gods; he has no master above him and swallows the world; his feet strode across the world; he is the cool one who graciously sleeps on the serpent bed in the ocean of milk. Those who worship him alone are greater even than those who live in heaven.
+mk: ಅವನು ವೇದ ಸ್ವರೂಪನು; ಬಿಳಿಯ ಜನಿವಾರ ಧರಿಸಿದವನು; ದೇವತೆಗಳು ಸ್ತುತಿಸುವಂತೆ ನಿಂತಿರುವ ಒಡೆಯನು; ತನಗೆ ಒಡೆಯನಿಲ್ಲದೆ ಲೋಕವನ್ನು ನುಂಗುವವನು; ಲೋಕವನ್ನು ಅಳೆದ ಪಾದಗಳವನು; ಹಾಲ್ಗಡಲಲ್ಲಿ ಸರ್ಪಶಯ್ಯೆಯ ಮೇಲೆ ಮಲಗಿರುವ ತಂಪಾದವನು. ಅವನನ್ನೇ ಕೈಮುಗಿಯುವವರು ಸ್ವರ್ಗದಲ್ಲಿರುವವರಿಗಿಂತಲೂ ಶ್ರೇಷ್ಠರು.
+
+@ 80
+me: The heroine says: the sun ruled gloriously and drove its sceptre for a few days, and then vanished like a king of the earth whose time has passed. O great King who measured the earth! O King of our heavens! O unique King who left us and deceived us! Show your grace; darkness is coming upon us.
+mk: ನಾಯಕಿ ಹೇಳುತ್ತಾಳೆ: ಸೂರ್ಯನು ವೈಭವದಿಂದ ಆಳಿ, ಕೆಲವು ದಿನ ತನ್ನ ರಾಜದಂಡವನ್ನು ನಡೆಸಿ, ಕಾಲ ಕಳೆದ ಭೂಮಿಯ ರಾಜನಂತೆ ಮರೆಯಾದನು. ಭೂಮಿಯನ್ನು ಅಳೆದ ಮಹಾರಾಜನೇ! ನಮ್ಮ ಆಕಾಶದ ರಾಜನೇ! ನಮ್ಮನ್ನು ತೊರೆದು ವಂಚಿಸಿದ ಅಪೂರ್ವ ರಾಜನೇ! ಕೃಪೆ ತೋರು; ಕತ್ತಲೆ ನಮ್ಮ ಮೇಲೆ ಬಂದು ಮುತ್ತುತ್ತಿದೆ.
+
+@ 81
+me: The friend says: the mothers who bore this girl do not think of what is happening to her; did they really bear her with the pains of the body? They do not put thulasi into her hair, nor do they think of taking her to bathe at ancient Venkatam. Her body is breaking down, as fire seizes her tender life.
+mk: ಗೆಳತಿ ಹೇಳುತ್ತಾಳೆ: ಇವಳನ್ನು ಹೆತ್ತ ತಾಯಂದಿರು ಇವಳಿಗೆ ಆಗುತ್ತಿರುವುದನ್ನು ಯೋಚಿಸುವುದಿಲ್ಲ; ಅವರು ನಿಜವಾಗಿ ಮೈನೊಂದು ಇವಳನ್ನು ಹೆತ್ತರೇ? ಅವಳ ಮುಡಿಯಲ್ಲಿ ತುಳಸಿಯನ್ನು ಮುಡಿಸುವುದಿಲ್ಲ; ಪುರಾತನ ವೇಂಗಡದಲ್ಲಿ ಸ್ನಾನ ಮಾಡಿಸಲೂ ಯೋಚಿಸುವುದಿಲ್ಲ. ಅವಳ ಮೃದುವಾದ ಪ್ರಾಣವನ್ನು ಬೆಂಕಿ ಹಿಡಿಯುತ್ತಿರುವುದರಿಂದ ಅವಳ ದೇಹ ಕುಸಿಯುತ್ತಿದೆ.
+
+@ 82
+me: The eyes of our Lord are coloured like two blazing red suns rising together on the eastern mountain. Tell me, will they once more spread their fire even upon people like us, as upon the asuras who fall into the blazing red fire? Is this why the whole world is singing a mournful tune?
+mk: ನಮ್ಮ ಪ್ರಭುವಿನ ಕಣ್ಣುಗಳು ಉದಯ ಪರ್ವತದ ಮೇಲೆ ಒಟ್ಟಿಗೆ ಉದಯಿಸುವ ಉರಿಯುವ ಎರಡು ಕೆಂಪು ಸೂರ್ಯರ ಬಣ್ಣದವು. ಉರಿಯುವ ಕೆಂಪು ಬೆಂಕಿಯಲ್ಲಿ ಬೀಳುವ ಅಸುರರ ಮೇಲೆ ಹರಡಿದಂತೆ ಅವು ಮತ್ತೆ ನಮ್ಮಂತಹವರ ಮೇಲೂ ಹರಡುವುವೇ? ಹೇಳಿರಿ, ಇದಕ್ಕಾಗಿಯೇ ಇಡೀ ಲೋಕ ದುಃಖದ ರಾಗವನ್ನು ಹಾಡುತ್ತಿದೆಯೇ?
+
+@ 83
+me: The mother says: with this before her, the palmyra palm in our front yard where the anril bird with its mournful voice stays close to its soft mate in their nest of twigs, she rises up again and again, babbling the names of the cloud-coloured Lord. Will her tender life and all her pining end only when she fades away? I do not know how this girl can be saved.
+mk: ತಾಯಿ ಹೇಳುತ್ತಾಳೆ: ದುಃಖದ ಧ್ವನಿಯ ಅನ್ರಿಲ್ ಹಕ್ಕಿ ತನ್ನ ಮೃದುವಾದ ಸಂಗಾತಿಯೊಡನೆ ಕಡ್ಡಿಗಳ ಗೂಡಿನಲ್ಲಿ ಕೂಡಿರುವ ಅಂಗಳದ ತಾಳೆ ಮರ ಕಣ್ಣೆದುರಿಗಿರುವಾಗ, ಇವಳು ಮತ್ತೆ ಮತ್ತೆ ಎದ್ದು ಮೋಡದ ಬಣ್ಣದವನ ಹೆಸರುಗಳನ್ನು ಹೇಳುತ್ತಾ ಬಡಬಡಿಸುತ್ತಾಳೆ. ಅವಳ ಮೃದುವಾದ ಪ್ರಾಣವೂ ಸೊರಗುವಿಕೆಯೂ ಎಲ್ಲವೂ ಅವಳು ಬಾಡಿಹೋದಾಗಲೇ ಮುಗಿಯುವುದೋ? ಈ ಹುಡುಗಿ ಹೇಗೆ ಉಳಿಯುವಳೋ ನಾನರಿಯೆ.
+
+@ 84
+me: The heroine says: in the gatherings where groups of fine young women come together, and in the festivals where good and noble people gather, everywhere there I long to see you with the golden discus and the white conch in your hands. O dark-coloured one! O gem! O pearl! O my ruby!
+mk: ನಾಯಕಿ ಹೇಳುತ್ತಾಳೆ: ಒಳ್ಳೆಯ ಯುವತಿಯರ ಗುಂಪುಗಳು ಸೇರುವ ಸಭೆಗಳಲ್ಲಿಯೂ, ಸಜ್ಜನರು ಸೇರುವ ಉತ್ಸವಗಳಲ್ಲಿಯೂ, ಅಲ್ಲಲ್ಲಿ ಎಲ್ಲೆಡೆಯೂ, ಕೈಗಳಲ್ಲಿ ಚಿನ್ನದ ಚಕ್ರ ಮತ್ತು ಬಿಳಿಯ ಶಂಖದೊಡನೆ ನಿನ್ನನ್ನು ಕಾಣಲು ನಾನು ಹಂಬಲಿಸುತ್ತೇನೆ. ಕಪ್ಪು ಬಣ್ಣದವನೇ! ಮಣಿಯೇ! ಮುತ್ತೇ! ನನ್ನ ಮಾಣಿಕ್ಯವೇ!
+
+@ 85
+me: This is the evening when the sun, bright like pure gold, clashes with the darkness and sinks, like a ruby thrown by a monkey. O ruby who measured the world! O my emerald! O pure gold with no equal! Your feet are the refuge of the life of me, your servant.
+mk: ಕೋತಿಯೊಂದು ಮಾಣಿಕ್ಯವನ್ನು ಎಸೆದಂತೆ, ಶುದ್ಧ ಚಿನ್ನದಂತೆ ಹೊಳೆಯುವ ಸೂರ್ಯನು ಕತ್ತಲೆಯೊಡನೆ ಡಿಕ್ಕಿ ಹೊಡೆದು ಮುಳುಗುವ ಸಂಜೆ ಇದು. ಲೋಕವನ್ನು ಅಳೆದ ಮಾಣಿಕ್ಯವೇ! ನನ್ನ ಪಚ್ಚೆಯೇ! ಸರಿಸಾಟಿಯಿಲ್ಲದ ಶುದ್ಧ ಚಿನ್ನವೇ! ನಿನ್ನ ಪಾದಗಳೇ ದಾಸನಾದ ನನ್ನ ಪ್ರಾಣದ ಆಶ್ರಯ.
+
+@ 86
+me: Long ago he freed Hara from eating out of the foul bowl, the skull of Ayan, Brahma, who rose on the lotus that grows from his navel. He holds the discus and conch as his weapons. Once, for stealing butter, he was beaten with strong ropes by the cowherd woman and suffered. With what words can I lament for such a Lord of mine?
+mk: ತನ್ನ ನಾಭಿಯಿಂದ ಬೆಳೆದ ತಾವರೆಯಲ್ಲಿ ಹುಟ್ಟಿದ ಅಯನ್ ಬ್ರಹ್ಮನ ತಲೆಬುರುಡೆಯೆಂಬ ದುರ್ವಾಸನೆಯ ಪಾತ್ರೆಯಲ್ಲಿ ಉಣ್ಣುವುದರಿಂದ ಹಿಂದೆ ಹರನನ್ನು ಬಿಡಿಸಿದವನು; ಚಕ್ರ ಶಂಖಗಳನ್ನು ಆಯುಧವಾಗಿ ಹಿಡಿದವನು; ಒಮ್ಮೆ ಬೆಣ್ಣೆಗಾಗಿ ಗೊಲ್ಲತಿಯಿಂದ ಗಟ್ಟಿ ಹಗ್ಗಗಳಿಂದ ಹೊಡೆಸಿಕೊಂಡು ನೊಂದವನು. ಅಂತಹ ನನ್ನ ಪ್ರಭುವಿಗಾಗಿ ಯಾವ ಮಾತುಗಳನ್ನು ಹೇಳಿ ಗೋಳಾಡಲಿ?
+
+@ 87
+me: The mother says to the Lord: the anril bird with its split beak laments in a deep voice, and the ocean with its surrounding waves rushes into the flowery backwaters and roars in a deep voice; there, they both sing the greatness of your victorious bird. Thirumaal, taking this as her fault, should you let the whole world clamour about this blessed girl?
+mk: ತಾಯಿ ಪ್ರಭುವಿಗೆ ಹೇಳುತ್ತಾಳೆ: ಸೀಳಿದ ಕೊಕ್ಕಿನ ಅನ್ರಿಲ್ ಹಕ್ಕಿ ಗಂಭೀರ ಧ್ವನಿಯಲ್ಲಿ ಗೋಳಾಡುತ್ತದೆ; ಸುತ್ತುವ ಅಲೆಗಳ ಸಮುದ್ರವು ಹೂವಿನ ಹಿನ್ನೀರಿಗೆ ನುಗ್ಗಿ ಗಂಭೀರ ಧ್ವನಿಯಲ್ಲಿ ಮೊರೆಯುತ್ತದೆ; ಅಲ್ಲಿ ಅವೆರಡೂ ನಿನ್ನ ವಿಜಯದ ಪಕ್ಷಿಯ ಹಿರಿಮೆಯನ್ನು ಹಾಡುತ್ತವೆ. ತಿರುಮಾಲ್, ಇದನ್ನೇ ಅವಳ ತಪ್ಪೆಂದು ಮಾಡಿ, ಈ ಭಾಗ್ಯವಂತ ಹುಡುಗಿಯ ಬಗ್ಗೆ ಲೋಕವೆಲ್ಲಾ ಗದ್ದಲ ಮಾಡುವಂತೆ ಮಾಡುವುದು ಸರಿಯೇ?
+
+@ 88
+me: Mount Meru looks like the form of Thirumaal, and the red sun upon that Meru looks like the holy discus in Thirumaal's holy hand. Seeing these, we keep babbling only of Thirumaal's form and his marks. For us who have taken Thirumaal upon our heads, from where can evil deeds come?
+mk: ಮೇರು ಪರ್ವತವು ತಿರುಮಾಲ್‌ನ ರೂಪದಂತಿದೆ; ಆ ಮೇರುವಿನ ಮೇಲಿನ ಕೆಂಪು ಸೂರ್ಯನು ತಿರುಮಾಲ್‌ನ ದಿವ್ಯ ಕೈಯಲ್ಲಿನ ದಿವ್ಯ ಚಕ್ರದಂತಿದ್ದಾನೆ. ಇವುಗಳನ್ನು ಕಂಡು ನಾವು ತಿರುಮಾಲ್‌ನ ರೂಪವನ್ನೂ ಅವನ ಚಿಹ್ನೆಗಳನ್ನೂ ಮಾತ್ರ ಬಡಬಡಿಸುತ್ತಿರುತ್ತೇವೆ. ತಿರುಮಾಲ್‌ನನ್ನು ತಲೆಯ ಮೇಲೆ ಹೊತ್ತಿರುವ ನಮಗೆ ಪಾಪಕರ್ಮಗಳು ಎಲ್ಲಿಂದ ಬರಬೇಕು?
+
+@ 89
+me: He is deadly poison to evil deeds and sweet nectar to good deeds. He is the husband of the goddess who dwells on the lotus. He is the strong cowherd who tended the cows without shrinking from that lowly work. He is the bull who long ago measured the worlds with his two feet. He is my Lord. When will I ever reach him?
+mk: ಅವನು ಕೆಟ್ಟ ಕರ್ಮಗಳಿಗೆ ಕರಾಳ ವಿಷ, ಒಳ್ಳೆಯ ಕರ್ಮಗಳಿಗೆ ಸಿಹಿಯಾದ ಅಮೃತ. ತಾವರೆಯಲ್ಲಿ ನೆಲೆಸಿದ ದೇವಿಯ ಪತಿ. ಕೀಳು ಕೆಲಸವೆಂದು ಹಿಂಜರಿಯದೆ ಹಸುಗಳನ್ನು ಮೇಯಿಸಿದ ಬಲಶಾಲಿ ಗೊಲ್ಲ. ಹಿಂದೆ ತನ್ನ ಎರಡು ಪಾದಗಳಿಂದ ಲೋಕಗಳನ್ನು ಅಳೆದ ವೃಷಭ. ನನ್ನ ಸ್ವಾಮಿ. ಅವನನ್ನು ನಾನು ಎಂದು ಸೇರುವೆನು?
+
+@ 90
+me: O my Father, whose discus destroyed the hosts of the asuras! Because I have the grace of reaching you and wearing your holy feet on my head, whenever I see this illusion I suffer for the sake of this firmly bound body, and this state in which the illusion is not yet truly gone, the long ancient ages never seem to grow shorter.
+mk: ಅಸುರರ ಗುಂಪುಗಳನ್ನು ನಾಶಮಾಡಿದ ಚಕ್ರವುಳ್ಳ ನನ್ನ ತಂದೆಯೇ! ನಿನ್ನನ್ನು ಸೇರಿ ನಿನ್ನ ದಿವ್ಯ ಪಾದಗಳನ್ನು ತಲೆಯ ಮೇಲೆ ಧರಿಸುವ ಭಾಗ್ಯ ನನಗಿರುವುದರಿಂದ, ಬಿಗಿಯಾಗಿ ಕಟ್ಟಿದ ಈ ದೇಹಕ್ಕಾಗಿ ನಾನು ಅನುಭವಿಸುವ ಈ ಮಾಯೆಯನ್ನೂ, ಆ ಮಾಯೆ ಇನ್ನೂ ಸರಿಯಾಗಿ ತೊಲಗದ ಈ ಸ್ಥಿತಿಯನ್ನೂ ನೋಡಿದಾಗಲೆಲ್ಲ, ಹಳೆಯ ದೀರ್ಘ ಯುಗಗಳು ಎಂದಿಗೂ ಕುಗ್ಗುವುದೇ ಇಲ್ಲ ಎನಿಸುತ್ತದೆ.
+
+@ 91
+me: He is the thief who reached the butter kept in small hanging pots and ate it. He is the one with the great belly who swallowed the whole world at once. He is the one of great cunning who went to Maavali as a little dwarf and begged for three steps of land so that he would agree. My heart, the heart of his servant, cares for no one but him.
+mk: ಸಣ್ಣ ತೂಗು ಮಡಕೆಗಳಲ್ಲಿಟ್ಟ ಬೆಣ್ಣೆಯನ್ನು ಎಟುಕಿಸಿಕೊಂಡು ತಿಂದ ಕಳ್ಳನು ಅವನು. ಇಡೀ ಲೋಕವನ್ನು ಒಮ್ಮೆಲೇ ನುಂಗಿದ ದೊಡ್ಡ ಹೊಟ್ಟೆಯವನು. ಮಾವಲಿಯ ಬಳಿಗೆ ಪುಟ್ಟ ವಾಮನನಾಗಿ ಹೋಗಿ, ಅವನು ಒಪ್ಪುವಂತೆ ಮೂರು ಹೆಜ್ಜೆ ನೆಲವನ್ನು ಬೇಡಿದ ಮಹಾ ಉಪಾಯಗಾರನು. ಅವನನ್ನು ಬಿಟ್ಟು ಈ ದಾಸನ ಮನಸ್ಸು ಬೇರೆ ಯಾರನ್ನೂ ಬಯಸುವುದಿಲ್ಲ.
+
+@ 92
+me: The heavenly ones come down, let their feet touch the earth and worship you, praying: "Graciously set a great blazing fire to the long city, the great capital surrounded by the sea, of the rakshasas who have no goodness." And every day, evening and morning, they wonder, "Shall we be able to see even one of your many forms?"
+mk: ದೇವತೆಗಳು ಕೆಳಗಿಳಿದು ತಮ್ಮ ಪಾದಗಳನ್ನು ನೆಲಕ್ಕೆ ತಾಗಿಸಿ ನಿನ್ನನ್ನು ಪೂಜಿಸಿ, "ಒಳ್ಳೆಯತನವಿಲ್ಲದ ರಾಕ್ಷಸರ ಸಮುದ್ರ ಸುತ್ತಿದ ಮಹಾ ರಾಜಧಾನಿಯಾದ ಆ ಉದ್ದವಾದ ನಗರಕ್ಕೆ ದೊಡ್ಡ ಬೆಂಕಿಯನ್ನು ಇಟ್ಟು ಕೃಪೆ ಮಾಡು" ಎಂದು ಬೇಡುತ್ತಾರೆ. ಪ್ರತಿದಿನ ಸಂಜೆ ಮತ್ತು ಬೆಳಿಗ್ಗೆ, "ನಿನ್ನ ಅನೇಕ ರೂಪಗಳಲ್ಲಿ ಒಂದನ್ನಾದರೂ ನೋಡಲು ಸಾಧ್ಯವೇ?" ಎಂದು ಹಂಬಲಿಸುತ್ತಾರೆ.
+
+@ 93
+me: The rogues of the dark night, who fled before the hot morning sun, spread over the whole earth again when the sun sets in the evening. Even seeing this, people do not rise in the morning, bathe in the holy ghat of true knowledge, open their eyes like flowers, take Maal upon their good tongues, or think of his dark-hued form.
+mk: ಬೆಳಿಗ್ಗೆ ಸುಡುವ ಸೂರ್ಯನ ಮುಂದೆ ಓಡಿಹೋದ ಕತ್ತಲೆಯ ರಾತ್ರಿಯ ಪುಂಡರು, ಸಂಜೆ ಸೂರ್ಯ ಮುಳುಗಿದಾಗ ಮತ್ತೆ ಭೂಮಿಯನ್ನೆಲ್ಲ ಆವರಿಸುತ್ತಾರೆ. ಇದನ್ನು ನೋಡಿಯೂ ಜನರು ಬೆಳಿಗ್ಗೆ ಎದ್ದು ಒಳ್ಳೆಯ ಜ್ಞಾನದ ತೀರ್ಥಘಟ್ಟದಲ್ಲಿ ಮಿಂದು, ಕಣ್ಣುಗಳನ್ನು ಹೂವಿನಂತೆ ಅರಳಿಸಿ, ಮಾಲ್‌ನನ್ನು ತಮ್ಮ ಒಳ್ಳೆಯ ನಾಲಿಗೆಯಲ್ಲಿ ಹೇಳುವುದಿಲ್ಲ, ಅವನ ಕಪ್ಪುಬಣ್ಣದ ರೂಪವನ್ನು ನೆನೆಯುವುದೂ ಇಲ್ಲ.
+
+@ 94
+me: The Vedic seers, who truly have the grace of wearing your holy feet on their heads, praise your body of dark hue and your red lotus eyes. As the saying goes, "When the village cows low, the blind cow lows too," in the same way I too have spoken of you. What else can I, your servant, say?
+mk: ನಿನ್ನ ದಿವ್ಯ ಪಾದಗಳನ್ನು ನಿಜವಾಗಿ ತಲೆಯ ಮೇಲೆ ಧರಿಸುವ ಭಾಗ್ಯವುಳ್ಳ ವೈದಿಕರು ನಿನ್ನ ಕಪ್ಪುಬಣ್ಣದ ದೇಹವನ್ನೂ ಕೆಂದಾವರೆಯ ಕಣ್ಣುಗಳನ್ನೂ ಹೊಗಳುತ್ತಾರೆ. "ಊರಿನ ಹಸುಗಳು ಅಂಬಾ ಎಂದಾಗ ಕುರುಡು ಹಸುವೂ ಅಂಬಾ ಎನ್ನುತ್ತದೆ" ಎಂಬ ಗಾದೆಯಂತೆ ನಾನೂ ಹಾಗೆಯೇ ಹೇಳಿದೆನು. ಈ ದಾಸನು ಇನ್ನೇನು ಹೇಳಲಿ?
+
+@ 95
+me: The soul enters one body or another, is bound there and set loose again, and stumbles about in feeble old age. Before that happens to me, I will worship Thirumaal, who is mother and father, and who grants the good release to those who keep the vow of giving up every attachment.
+mk: ಜೀವವು ಯಾವುದೋ ಒಂದು ದೇಹವನ್ನು ಹೊಕ್ಕು, ಅಲ್ಲಿ ಕಟ್ಟಿಸಿಕೊಂಡು ಮತ್ತೆ ಬಿಡಿಸಿಕೊಂಡು, ದುರ್ಬಲ ಮುಪ್ಪಿನಲ್ಲಿ ತಡವರಿಸುತ್ತದೆ. ನನಗೆ ಹಾಗಾಗುವ ಮೊದಲೇ, ಎಲ್ಲ ಆಸಕ್ತಿಗಳನ್ನು ಬಿಡುವ ವ್ರತವನ್ನು ಹಿಡಿದವರಿಗೆ ಒಳ್ಳೆಯ ಮೋಕ್ಷವನ್ನು ಕೊಡುವ, ತಾಯಿಯೂ ತಂದೆಯೂ ಆದ ತಿರುಮಾಲ್‌ನನ್ನು ನಾನು ವಂದಿಸುವೆನು.
+
+@ 96
+me: You made many, many paths of worship. You made many, many religions that quarrel through differences of thought. In each of them you made many, many deities, and so you spread out your forms everywhere. O you who have no one equal to you! I shall awaken in people a longing for you.
+mk: ನೀನು ಪೂಜೆಯ ಅನೇಕಾನೇಕ ಮಾರ್ಗಗಳನ್ನು ಮಾಡಿದೆ. ಬುದ್ಧಿಯ ಭೇದಗಳಿಂದ ಜಗಳವಾಡುವ ಅನೇಕಾನೇಕ ಮತಗಳನ್ನು ಮಾಡಿದೆ. ಅವುಗಳಲ್ಲಿ ಒಂದೊಂದರಲ್ಲೂ ಅನೇಕಾನೇಕ ದೇವತೆಗಳನ್ನು ಮಾಡಿ, ನಿನ್ನ ರೂಪಗಳನ್ನು ಎಲ್ಲೆಡೆ ಹರಡಿಟ್ಟೆ. ನಿನಗೆ ಸಮನಾದವರು ಯಾರೂ ಇಲ್ಲದವನೇ! ಜನರಲ್ಲಿ ನಿನ್ನ ಮೇಲೆ ಹಂಬಲವನ್ನು ನಾನು ಎಬ್ಬಿಸುವೆನು.
+
+@ 97
+me: The sun rises and sets again, and many ages pass by; watching this again and again, they can only languish. For those who have the love that ends only when they see with their eyes full the ancient Lord Maal, whom the hosts of the heavenly ones worship and circle round, can their eyes ever sleep?
+mk: ಸೂರ್ಯ ಏಳುವುದೂ ಮತ್ತೆ ಮುಳುಗುವುದೂ, ಅನೇಕ ಯುಗಗಳು ಕಳೆದು ಹೋಗುವುದೂ ನಡೆಯುತ್ತಿರುತ್ತದೆ; ಇದನ್ನು ಮತ್ತೆ ಮತ್ತೆ ನೋಡಿ ಸೊರಗುವುದಲ್ಲದೆ ಬೇರೇನೂ ಇಲ್ಲ. ದೇವತೆಗಳ ಗುಂಪುಗಳು ಪೂಜಿಸಿ ಪ್ರದಕ್ಷಿಣೆ ಮಾಡುವ ಪುರಾತನ ಸ್ವಾಮಿ ಮಾಲ್‌ನನ್ನು ಕಣ್ತುಂಬ ನೋಡಿದಾಗ ಮಾತ್ರ ತೀರುವ ಪ್ರೀತಿ ಉಳ್ಳವರಿಗೆ ಕಣ್ಣುಗಳಿಗೆ ನಿದ್ರೆ ಉಂಟೇ?
+
+@ 98
+me: He removes the endless sorrow of births that follows both the sleepless sages and all others. He is the unique, great Being whom even the heavenly ones cannot reach by their own means. His wondrous ways cannot be rightly grasped by the mind; and so to call him "the one who ate butter" is a lowly word.
+mk: ನಿದ್ರಿಸದ ಮುನಿಗಳನ್ನೂ ಇತರರನ್ನೂ ಬೆನ್ನಟ್ಟಿ ಬರುವ ಕೊನೆಯಿಲ್ಲದ ಜನ್ಮಗಳ ದುಃಖವನ್ನು ಅವನು ಹೋಗಲಾಡಿಸುತ್ತಾನೆ. ದೇವತೆಗಳಿಗೂ ತಮ್ಮ ಸ್ವಂತ ಬಲದಿಂದ ಎಟುಕದ ಅನನ್ಯ ಮಹಾ ಮೂರ್ತಿ ಅವನು. ಅವನ ಅದ್ಭುತ ಲೀಲೆಗಳನ್ನು ಮನಸ್ಸಿನಿಂದ ಸರಿಯಾಗಿ ಗ್ರಹಿಸುವುದು ಕಷ್ಟ; ಆದ್ದರಿಂದ ಅವನನ್ನು "ಬೆಣ್ಣೆ ತಿಂದವನು" ಎನ್ನುವುದು ಕೀಳು ಮಾತು.
+
+@ 99
+me: Let it be a humble word, so be it. The Lord who took the form of a boar and dug up the whole earth with its dashing waves; the Lord of knowledge. For the heavenly ones in the sky where the great kalpaka tree grows, for those who are not, and for all other beings, there is no one but him. This is the good truth that I have found.
+mk: ಅದು ಕೀಳು ಮಾತಾದರೂ ಆಗಲಿ. ಅಪ್ಪಳಿಸುವ ಅಲೆಗಳ ಇಡೀ ಭೂಮಿಯನ್ನು ವರಾಹ ರೂಪನಾಗಿ ಅಗೆದೆತ್ತಿದ ಸ್ವಾಮಿ, ಜ್ಞಾನದ ಸ್ವಾಮಿ ಅವನು. ದೊಡ್ಡ ಕಲ್ಪವೃಕ್ಷವಿರುವ ಸ್ವರ್ಗದ ದೇವತೆಗಳಿಗೂ, ಅವರಲ್ಲದವರಿಗೂ, ಮತ್ತೆಲ್ಲ ಜೀವಿಗಳಿಗೂ ಅವನನ್ನು ಬಿಟ್ಟರೆ ಬೇರೆ ಯಾರೂ ಇಲ್ಲ. ನಾನು ಕಂಡುಕೊಂಡ ಒಳ್ಳೆಯ ಸತ್ಯ ಇದೇ.
+
+@ 100
+me: Maaran of the town of Kurugur, praised by the good, who wears as a garland on his head the feet of those who know the holy names of Thirumaal, offered this petition, this garland of a hundred verses of words. Those who master these hundred will not sink in this false world into the cruel, hard karma of birth, the strong, deep mire of illusion.
+mk: ಒಳ್ಳೆಯವರು ಹೊಗಳುವ ಕುರುಗೂರು ನಗರದ ಮಾರನ್, ತಿರುಮಾಲ್‌ನ ದಿವ್ಯ ನಾಮಗಳನ್ನು ಬಲ್ಲವರ ಪಾದಗಳನ್ನು ತಲೆಯ ಮೇಲೆ ಮಾಲೆಯಾಗಿ ಧರಿಸಿದವನು, ಮಾಡಿದ ವಿಜ್ಞಾಪನೆಯಾದ ಈ ನೂರು ಪದಗಳ ಮಾಲೆಯನ್ನು ಕಲಿತವರು, ಈ ಸುಳ್ಳು ಲೋಕದಲ್ಲಿ ಜನ್ಮವೆಂಬ ಕ್ರೂರವಾದ ಕಠಿಣ ಕರ್ಮದಲ್ಲಿ, ಮಾಯೆಯ ಬಲವಾದ ಆಳವಾದ ಕೆಸರಿನಲ್ಲಿ ಮುಳುಗುವುದಿಲ್ಲ.

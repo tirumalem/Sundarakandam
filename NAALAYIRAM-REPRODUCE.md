@@ -3,7 +3,7 @@
 This guide explains how the Naalaayira Divya Prabandham pages are made, and how to add the next work.
 Python rules in `tools/naalayiram/` do all the work. Only two things are typed by hand: the list of
 two readings (`naalayiram/variants.json`) and a few fixes to typos in the source (`AC_FIXES` in
-`extract.py`). **All 24 works, 4,000 pāsurams, are converted.** Meanings come later.
+`extract.py`). **All 24 works, 4,000 pāsurams, are converted, each with a verse meaning in English and Kannada** (section 9).
 
 Also read [`TIRUPPAAVAI-RULES.md`](TIRUPPAAVAI-RULES.md). The easy Kannada and easy English follow it.
 
@@ -41,7 +41,7 @@ some pāsurams, so check.py notes these.
 Each page shows its own site's taniyans. The counts agree except in Periya Thirumozhi (4 on
 acharya.org, 5 on prapatti.com) and Raamaanusa Nootrandhaadhi (3 and 4).
 
-Meanings are left for later, after all 4,000 pāsurams are converted.
+Under each pāsuram there is its verse meaning in English and in Kannada, with switches to hide them (section 9).
 
 ## 2. The rules
 
@@ -247,5 +247,25 @@ rebuild.
 - Look at every line that `check.py` reports.
 - This repository is public. Credit both sources on each page (the build does this), and keep the
   source PDFs out.
-- Meanings come next, now that all 4,000 pāsurams are converted. Don't copy meanings or commentary from the source
+- Don't copy meanings or commentary from the source
   sites; write them yourself, or link to them.
+
+## 9. Meanings
+
+The verse meanings are in `prabandham/meanings/<work>.txt`, the same files as the pages with meanings
+(format at the top of `tools/prabandham/build.py`). The two-version pages use only the `me:` (English) and
+`mk:` (Kannada) lines. The key is the pāsuram's number as on the page: `1.1.1` in works with decads, else `1`.
+Five works keep the file names of their older pages: `thiruppallaandu`, `thiruppaavai` (pāsurams 1-3 are in
+`tools/tiruppaavai/data.json`), `thiruppalliyezhuchi`, `kanninun-siruththambu` and `periya-thirumozhi`.
+
+- 283 meanings were there before: Thiruppallaandu, Thiruppaavai, Thiruppalliyezhuchchi, Kanninun
+  Siruththaambu, and Periya Thirumozhi 1.1-1.2 (with word and line meanings) and 3.1-4.10.
+- The other 3,717 were written by Claude in December 2026, from the Tamil text with the prapatti.com Roman and
+  acharya.org word split beside it, about 50 pāsurams at a time. A second pass compared each meaning with the
+  Tamil and corrected 524 of them (wrong speaker, a word misread, something added or left out). They were not
+  checked against a vyaakhyaanam or koyil.org.
+- To correct a meaning, edit its `me:` or `mk:` line and rebuild (`python3 tools/naalayiram/build.py`, and
+  `python3 tools/prabandham/build.py periya-thirumozhi` for that page). To add word and line meanings, put
+  `1:` / `le:` / `lk:` lines under the pāsuram, as in Periya Thirumozhi 1.1.1.
+- Have someone who knows the text read them, the Kannada especially, before relying on them.
+

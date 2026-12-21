@@ -1,0 +1,353 @@
+# Periya Thiruvandhaadhi (Nammaazhvaar).
+# Verse meanings only, for the chanting page. Format: see tools/prabandham/build.py. Written by Claude as
+# simple helps for chanting, not from a vyaakhyaanam, then checked against the Tamil in a second pass;
+# to be read by someone who knows the text, the Kannada especially. To add word and line meanings, put
+# 1: / le: / lk: lines under a pasuram (see thiruppallaandu.txt).
+
+@ 1
+me: O my heart, you took up the effort, rose up and came forward first. Now join with me and do this work: let us pack the praise of the Lord, whose color is that of the fine blooming kaayaa flower, into sweet garlands of words that the tongue brings forth with delight.
+mk: ಓ ನನ್ನ ಮನಸ್ಸೇ, ನೀನು ಪ್ರಯತ್ನವನ್ನು ಹೊತ್ತು ಎದ್ದು ಮೊದಲು ಮುಂದೆ ಬಂದೆ. ಈಗ ನನ್ನ ಜೊತೆ ಸೇರಿ ಈ ಕೆಲಸ ಮಾಡು: ಚೆಲುವಾದ ಕಾಯಾ ಹೂವಿನ ಬಣ್ಣದ ಸ್ವಾಮಿಯ ಕೀರ್ತಿಯನ್ನು ನಾಲಿಗೆ ಹುಟ್ಟಿಸುವ ಇಂಪಾದ ಮಾತುಗಳ ಹಾರಗಳಲ್ಲಿ ಒಳಗೆ ತುಂಬಿಡೋಣ.
+
+@ 2
+me: We may praise you, or we may blame you; we may not praise, or we may not blame; we may scorn you or honor you, or not honor or not scorn. O our Maal, red-eyed Maal, do not be angry with us. We are people of evil deeds; see, our Maal, these are just our ways.
+mk: ನಾವು ನಿನ್ನನ್ನು ಹೊಗಳಬಹುದು, ಹಳಿಯಬಹುದು; ಹೊಗಳದಿರಬಹುದು, ಹಳಿಯದಿರಬಹುದು; ತೆಗಳಬಹುದು, ಗೌರವಿಸಬಹುದು, ಗೌರವಿಸದಿರಬಹುದು, ತೆಗಳದಿರಬಹುದು. ಓ ನಮ್ಮ ಮಾಲ್, ಕೆಂಗಣ್ಣ ಮಾಲ್, ನಮ್ಮ ಮೇಲೆ ಕೋಪಿಸಬೇಡ. ನಾವು ಕೆಟ್ಟ ಕರ್ಮದವರು; ನೋಡು ನಮ್ಮ ಮಾಲ್, ಇವು ನಮ್ಮ ರೀತಿಗಳೇ.
+
+@ 3
+me: These things are good, and these are bad: even though I know this, I cannot by myself remove all these blocks that stand in my way. O Lord, what is there that I can do by my own power?
+mk: ಇವು ಒಳ್ಳೆಯವು, ಇವು ಕೆಟ್ಟವು ಎಂದು ನಾನು ತಿಳಿದಿದ್ದರೂ, ನನ್ನ ದಾರಿಗೆ ಅಡ್ಡವಾದ ಈ ಎಲ್ಲ ತಡೆಗಳನ್ನು ನಾನೇ ತೆಗೆದುಹಾಕಲಾರೆ. ಓ ಸ್ವಾಮಿಯೇ, ನನ್ನ ಸ್ವಂತ ಶಕ್ತಿಯಿಂದ ನಾನು ಮಾಡಬಹುದಾದುದು ಏನಿದೆ?
+
+@ 4
+me: Who has greater fame than me? Even if one counts again, there is no one of great fame except me. For my heart has been taken into service by Kannan, that wondrous dark radiance, the great light whose goodness of nature is as vast as the ocean.
+mk: ನನಗಿಂತ ಹೆಚ್ಚು ಕೀರ್ತಿಯುಳ್ಳವರು ಯಾರು? ಮತ್ತೆ ಎಣಿಸಿದರೂ ನನ್ನ ಹೊರತು ಹೆಚ್ಚು ಕೀರ್ತಿಯವರು ಯಾರೂ ಇಲ್ಲ. ಏಕೆಂದರೆ ಎಂಥ ಅದ್ಭುತ ಕಪ್ಪು ಕಾಂತಿಯಾದ, ಸಾಗರದಷ್ಟು ಒಳ್ಳೆಯ ಸ್ವಭಾವದ ಮಹಾ ಜ್ಯೋತಿಯಾದ ಕಣ್ಣನ್ ನನ್ನ ಮನಸ್ಸನ್ನು ತನ್ನ ಸೇವೆಗೆ ಪಡೆದುಕೊಂಡಿದ್ದಾನೆ.
+
+@ 5
+me: You are the mother who bore me; you are the father who gave me birth; if one speaks of it, you are all the others as well. O wondrous one, you who put your mouth to the deceitful breast of the great deceitful demoness! O Lord, how wonderful is the path you show!
+mk: ನನ್ನನ್ನು ಹೆತ್ತ ತಾಯಿ ನೀನೇ; ನನ್ನನ್ನು ಹುಟ್ಟಿಸಿದ ತಂದೆ ನೀನು; ಹೇಳುವುದಾದರೆ ಉಳಿದ ಎಲ್ಲ ಬಂಧುಗಳೂ ನೀನೇ. ಓ ಮಾಯಾವಿಯೇ, ಮಹಾ ಮಾಯಗಾತಿಯಾದ ರಾಕ್ಷಸಿಯ ಮೋಸದ ಮೊಲೆಗೆ ಬಾಯಿ ಇಟ್ಟವನೇ! ಸ್ವಾಮಿ, ನೀನು ತೋರಿಸುವ ದಾರಿ ಎಷ್ಟು ಅದ್ಭುತ!
+
+@ 6
+me: Will you show us some other path and send us away from you? Or will you show us, near you, your dark body that is like a great tender mango shoot? O Kannan, what do you mean to do with us, who know nothing of what lies ahead? Tell us this. Whatever you do, what is there that we will not bear?
+mk: ಬೇರೆ ದಾರಿ ತೋರಿಸಿ ನಮ್ಮನ್ನು ನಿನ್ನಿಂದ ದೂರ ಮಾಡುವೆಯೋ? ಅಥವಾ ನಿನ್ನ ಬಳಿ ದೊಡ್ಡ ಮಾವಿನ ಚಿಗುರಿನಂತಿರುವ ನಿನ್ನ ಕಪ್ಪು ದೇಹವನ್ನು ತೋರಿಸುವೆಯೋ? ಓ ಕಣ್ಣನೇ, ಮುಂದೆ ಏನಾಗುವುದೆಂದು ಅರಿಯದ ನಮ್ಮನ್ನು ಏನು ಮಾಡಬೇಕೆಂದು ಯೋಚಿಸಿರುವೆ? ಇದನ್ನು ಹೇಳು. ನೀನು ಏನು ಮಾಡಿದರೂ ನಾವು ಸಹಿಸದಿರುವುದು ಏನಿದೆ?
+
+@ 7
+me: We are people of hard sins, standing far away. But my heart, all by itself, has become your close one and has gone to stay near your feet, O Lord, who placed the red lotus lady who dwells in the flower upon your chest, and who dug up the earth as a boar.
+mk: ನಾವು ಕಠಿಣ ಪಾಪಗಳುಳ್ಳವರು, ದೂರದಲ್ಲಿರುವವರು. ಆದರೆ ನನ್ನ ಮನಸ್ಸು ತಾನಾಗಿಯೇ ನಿನಗೆ ಹತ್ತಿರವಾಗಿ, ಹೂವಿನಲ್ಲಿ ವಾಸಿಸುವ ಕೆಂಪು ಬಣ್ಣದ ಲಕ್ಷ್ಮಿಯನ್ನು ನಿನ್ನ ಎದೆಯಲ್ಲಿ ಇರಿಸಿಕೊಂಡು, ವರಾಹನಾಗಿ ಭೂಮಿಯನ್ನು ಅಗೆದೆತ್ತಿದ ಸ್ವಾಮಿಯೇ, ನಿನ್ನ ಪಾದಗಳ ಬಳಿ ಸೇರಿಕೊಂಡಿದೆ.
+
+@ 8
+me: We know neither how near you are nor any trace of you, yet love alone keeps growing greater. What is this? Tell us, O you whose sweetness can be drunk, you who measured the earth, you so subtle that the eyes of us sinners cannot see you! Only you can tell yourself about yourself.
+mk: ನೀನು ಎಷ್ಟು ಹತ್ತಿರವಿರುವೆ ಎಂಬುದಾಗಲೀ ನಿನ್ನ ಗುರುತಾಗಲೀ ನಮಗೆ ತಿಳಿಯದು, ಆದರೂ ಪ್ರೀತಿ ಮಾತ್ರ ಹೆಚ್ಚುತ್ತಲೇ ಇದೆ. ಇದೇನು? ಹೇಳು, ಕುಡಿಯಬಹುದಾದಷ್ಟು ಸಿಹಿಯ ಸ್ವಭಾವದವನೇ, ಭೂಮಿಯನ್ನು ಅಳೆದವನೇ, ಪಾಪಿಗಳಾದ ನಮ್ಮ ಕಣ್ಣಿಗೆ ಕಾಣದಷ್ಟು ಸೂಕ್ಷ್ಮನೇ! ನಿನ್ನ ಬಗ್ಗೆ ನಿನಗೆ ನೀನೇ ಹೇಳಬಲ್ಲೆ.
+
+@ 9
+me: What use is it to keep saying in pain, again and again, "We are your servants," if Maal is hard to reach even for those who are his own? O heart, let whatever may happen to us from now on happen; you just stay thinking about him in whatever way you can.
+mk: ಮಾಲ್ ತನ್ನವರಿಗೂ ತಲುಪಲು ಕಷ್ಟನಾದರೆ, "ನಾವು ನಿನ್ನ ದಾಸರು" ಎಂದು ಮತ್ತೆ ಮತ್ತೆ ನೊಂದು ಹೇಳುವುದರಿಂದ ಏನು ಪ್ರಯೋಜನ? ಓ ಮನಸ್ಸೇ, ಇನ್ನು ಮುಂದೆ ನಮಗೆ ಏನಾದರೂ ಆಗಲಿ; ನೀನು ಹೇಗಾದರೂ ಸರಿ ಅವನ ಬಗ್ಗೆಯೇ ಯೋಚಿಸುತ್ತಾ ಇರು.
+
+@ 10
+me: When the gods worship him, the twice four, the one more than twice five, the four with eight, and the two, who are we to Thirumaal, and what is our worship worth? Alas, my good heart, we have far too much pride in thinking we can worship him.
+mk: ಎರಡು ನಾಲ್ಕು ಮಂದಿ, ಎರಡು ಐದರ ಮೇಲೆ ಒಬ್ಬರು, ಎಂಟರೊಂದಿಗೆ ನಾಲ್ಕು ಮಂದಿ, ಮತ್ತು ಇಬ್ಬರು ಎಂಬ ದೇವತೆಗಳೇ ಪೂಜಿಸುವಾಗ, ತಿರುಮಾಲನಿಗೆ ನಾವು ಯಾರು, ನಮ್ಮ ನಮಸ್ಕಾರ ಯಾವ ಲೆಕ್ಕ? ಅಯ್ಯೋ, ನನ್ನ ಒಳ್ಳೆಯ ಮನಸ್ಸೇ, ಅವನನ್ನು ಪೂಜಿಸಬಲ್ಲೆವು ಎಂದು ಯೋಚಿಸುವಲ್ಲಿ ನಮಗೆ ಅತಿಯಾದ ಅಹಂಕಾರವಿದೆ.
+
+@ 11
+me: That the strong demon who came to battle in his pride lost his sweet life and could not live on was due to your strength alone. You are the earth that never sinks, you are the sky, you are the wind, you are the fire, you are the water; you stand as all of these.
+mk: ಅಹಂಕಾರದಿಂದ ಯುದ್ಧಕ್ಕೆ ಬಂದ ಬಲಶಾಲಿ ರಾಕ್ಷಸನು ತನ್ನ ಪ್ರಿಯ ಪ್ರಾಣವನ್ನು ಕಳೆದುಕೊಂಡು ಬದುಕದಂತಾದುದು ನಿನ್ನ ಶಕ್ತಿಯಿಂದಲೇ. ಮುಳುಗದ ಭೂಮಿ ನೀನು, ಆಕಾಶ ನೀನು, ಗಾಳಿ ನೀನು, ಬೆಂಕಿ ನೀನು, ನೀರು ನೀನು; ಇವೆಲ್ಲವೂ ಆಗಿ ನಿಂತವನು ನೀನು.
+
+@ 12
+me: O heart, was it not you who kept wandering about to make me fall into deep sorrow? What use is it to go and tell you anything? Go away, heart! Even when you are always given firm advice, you never take it. Know that praising the feet of Kannan is the right way.
+mk: ಓ ಮನಸ್ಸೇ, ನನ್ನನ್ನು ಆಳವಾದ ದುಃಖದಲ್ಲಿ ಬೀಳಿಸಲು ಅಲೆದಾಡುತ್ತಿದ್ದವನು ನೀನೇ ಅಲ್ಲವೇ? ನಿನಗೆ ಏನಾದರೂ ಹೇಳಿ ಏನು ಪ್ರಯೋಜನ? ಹೋಗು ಮನಸ್ಸೇ! ಯಾವಾಗಲೂ ದೃಢವಾದ ಉಪದೇಶ ಕೊಟ್ಟರೂ ನೀನು ಸ್ವೀಕರಿಸುವುದಿಲ್ಲ. ಕಣ್ಣನ ಪಾದಗಳನ್ನು ಸ್ತುತಿಸುವುದೇ ಸರಿಯಾದ ದಾರಿ ಎಂದು ತಿಳಿ.
+
+@ 13
+me: O Lord, we have seen that when your devotees ask, you even take the side against what is fair and give up fairness itself. Is there any loss in that for you? So, even if only by taking us as your servants, as I ask, show my eyes the beauty of your body.
+mk: ಓ ಸ್ವಾಮಿಯೇ, ನಿನ್ನ ಭಕ್ತರು ಕೇಳಿದಾಗ ನೀನು ನ್ಯಾಯಕ್ಕೆ ವಿರುದ್ಧವಾದ ಪಕ್ಷವನ್ನು ಹಿಡಿದು ನ್ಯಾಯವನ್ನೇ ಬಿಟ್ಟುಕೊಡುವುದನ್ನು ನಾವು ಕಂಡಿದ್ದೇವೆ. ಅದರಿಂದ ನಿನಗೆ ಏನಾದರೂ ನಷ್ಟವಿದೆಯೇ? ಆದ್ದರಿಂದ ನಮ್ಮನ್ನು ನಿನ್ನ ದಾಸರನ್ನಾಗಿ ಸ್ವೀಕರಿಸಿಯಾದರೂ, ನಾನು ಕೇಳುವಂತೆ ನನ್ನ ಕಣ್ಣುಗಳಿಗೆ ನಿನ್ನ ದೇಹದ ಸೊಬಗನ್ನು ತೋರಿಸು.
+
+@ 14
+me: O heart, the demoness who did not know within her who the dark-hued one was gave him her breast and came to ruin. And who are you? You go and taste sweet pleasures, knowing full well that they are only of the flesh, and you look to stretch your hand into the mouth of the snake that is evil deeds.
+mk: ಓ ಮನಸ್ಸೇ, ಕಪ್ಪು ಬಣ್ಣದವನು ಯಾರೆಂದು ಒಳಗೆ ಅರಿಯದ ರಾಕ್ಷಸಿ ಅವನಿಗೆ ಮೊಲೆ ಕೊಟ್ಟು ನಾಶವಾದಳು. ಹಾಗಿರುವಾಗ ನೀನು ಯಾರು? ಅವು ಕೇವಲ ದೇಹದ ಸುಖಗಳೆಂದು ಚೆನ್ನಾಗಿ ತಿಳಿದಿದ್ದರೂ, ನೀನು ಹೋಗಿ ಸಿಹಿಯಾದ ಸುಖಗಳನ್ನು ಸವಿದು, ಕೆಟ್ಟ ಕರ್ಮವೆಂಬ ಹಾವಿನ ಬಾಯಿಗೆ ಕೈ ಚಾಚಲು ನೋಡುತ್ತಿರುವೆ.
+
+@ 15
+me: O heart, look and see: here before us is the glory of him who lies there, the roaring sea stroking his body and feet, sleeping in his own red-glowing form. With that before us, to tell over again the sorrows we have suffered would only lower us; let there be no such talk.
+mk: ಓ ಮನಸ್ಸೇ, ನೋಡು: ಘರ್ಜಿಸುವ ಸಮುದ್ರ ತನ್ನ ದೇಹವನ್ನೂ ಪಾದಗಳನ್ನೂ ಸವರುತ್ತಿರಲು, ತನ್ನ ಕೆಂಪು ಕಾಂತಿಯ ರೂಪದಲ್ಲಿ ಮಲಗಿ ಯೋಗನಿದ್ರೆ ಮಾಡುವವನ ಕೀರ್ತಿ ಇಗೋ ನಮ್ಮ ಎದುರಿಗಿದೆ. ಹೀಗಿರುವಾಗ ನಾವು ಪಟ್ಟ ದುಃಖಗಳನ್ನು ಮತ್ತೆ ಮತ್ತೆ ಹೇಳುವುದು ನಮ್ಮ ಘನತೆಯನ್ನು ಕಳೆಯುತ್ತದೆ; ಅಂಥ ಮಾತೇ ಬೇಡ.
+
+@ 16
+me: O great one, the earth that you hugged to your chest, swallowed and brought out again: would it have been hard for you to take it if you had not been born in glory and, without growing in stature, become the famous dwarf Vaamana, receiving it with poured water? Think it over and tell us, so that we may know.
+mk: ಓ ಮಹಾನುಭಾವನೇ, ನೀನು ಎದೆಗೆ ಅಪ್ಪಿಕೊಂಡು, ನುಂಗಿ, ಮತ್ತೆ ಹೊರಗೆ ಉಗುಳಿದ ಭೂಮಿಯನ್ನು, ವೈಭವದಿಂದ ಹುಟ್ಟಿ, ಎತ್ತರಕ್ಕೆ ಬೆಳೆಯದೆ, ಪ್ರಸಿದ್ಧ ಕುಳ್ಳ ವಾಮನನಾಗಿ ನೀರೆರೆಸಿ ದಾನ ಪಡೆಯದಿದ್ದರೆ ಪಡೆಯುವುದು ನಿನಗೆ ಕಷ್ಟವಾಗುತ್ತಿತ್ತೇ? ನಾವು ತಿಳಿಯುವಂತೆ ಆಲೋಚಿಸಿ ಹೇಳು.
+
+@ 17
+me: Even if, when his devotees gather round and pray, he does not appear and leaves them, they will still live on, and even then they will not open their mouths to complain. Such is he who held the tall bow like a mountain, so that the strong heads of the demon fell all around like shining hills.
+mk: ಭಕ್ತರು ಸುತ್ತುವರಿದು ಬೇಡಿಕೊಂಡಾಗ ಅವನು ಕಾಣಿಸಿಕೊಳ್ಳದೆ ಬಿಟ್ಟರೂ, ಅವರು ಬದುಕಿಯೇ ಇರುತ್ತಾರೆ, ಆಗಲೂ ದೂರಲು ಬಾಯಿ ತೆರೆಯುವುದಿಲ್ಲ. ರಾಕ್ಷಸನ ಬಲಿಷ್ಠ ತಲೆಗಳು ಹೊಳೆಯುವ ಬೆಟ್ಟಗಳಂತೆ ಎಲ್ಲೆಡೆ ಉರುಳುವಂತೆ ಪರ್ವತದಂತಹ ಎತ್ತರದ ಬಿಲ್ಲನ್ನು ಹಿಡಿದವನು ಅಂಥವನು.
+
+@ 18
+me: You were tied with a rope, and that scar has not yet faded; you were bound by the snake and suffered; yet, O seed who tirelessly spread out all these many forms, who can know your ancient form? Tell me.
+mk: ನಿನ್ನನ್ನು ಹಗ್ಗದಿಂದ ಕಟ್ಟಿದರು, ಆ ಗಾಯದ ಗುರುತು ಇನ್ನೂ ಮಾಸಿಲ್ಲ; ನಾಗಪಾಶದಿಂದ ಕಟ್ಟಲ್ಪಟ್ಟು ನೋವು ಪಟ್ಟೆ; ಆದರೂ ದಣಿಯದೆ ಈ ಅನೇಕ ರೂಪಗಳನ್ನೆಲ್ಲ ಹರಡಿಸಿದ ಬೀಜವೇ, ನಿನ್ನ ಪುರಾತನ ರೂಪವನ್ನು ಯಾರು ತಿಳಿಯಬಲ್ಲರು? ಹೇಳು.
+
+@ 19
+me: There is nothing lacking in what I say, O heart that knows no deceit. Without thinking of night or day, at all times, look at him who long ago guarded the five brothers alone against the whole great army of the enemy; see him and keep seeing him.
+mk: ಮೋಸ ಅರಿಯದ ಓ ಮನಸ್ಸೇ, ನಾನು ಹೇಳುವುದರಲ್ಲಿ ಯಾವ ಕೊರತೆಯೂ ಇಲ್ಲ. ರಾತ್ರಿ ಹಗಲು ಎನ್ನದೆ ಯಾವಾಗಲೂ, ಹಿಂದೆ ಶತ್ರುಗಳ ದೊಡ್ಡ ಸೈನ್ಯವೆಲ್ಲದರ ಎದುರು ಐವರು ಸಹೋದರರನ್ನು ಮಾತ್ರ ಕಾಪಾಡಿದವನನ್ನು ನೋಡು; ನೋಡುತ್ತಲೇ ಇರು.
+
+@ 20
+me: If we speak of it, will not my good heart, which has gained true knowledge as it tried to see him, feel shy? For it went and touched the holy body of the glorious Lord who took the form of a young brahmin boy and received the world with poured water.
+mk: ನಾವು ಹೇಳಿದರೆ, ಅವನನ್ನು ಕಾಣಲು ಹೊರಟು ನಿಜವಾದ ಜ್ಞಾನವನ್ನು ಪಡೆದ ನನ್ನ ಒಳ್ಳೆಯ ಮನಸ್ಸು ನಾಚಿಕೊಳ್ಳುವುದಿಲ್ಲವೇ? ಏಕೆಂದರೆ ಅದು ಹೋಗಿ, ವಟು ಬ್ರಾಹ್ಮಣನ ರೂಪ ತಾಳಿ ನೀರೆರೆಸಿಕೊಂಡು ಲೋಕವನ್ನು ದಾನವಾಗಿ ಪಡೆದ ವೈಭವಶಾಲಿಯ ದಿವ್ಯ ದೇಹವನ್ನು ಮುಟ್ಟಿತು.
+
+@ 21
+me: To keep me from going there and falling into the hot hell, today my heart has held tight here the foot that the dark-hued Lord stretched out long ago, so that the form of the earth and the form of the waters that surround the earth were hidden from sight.
+mk: ನಾನು ಅಲ್ಲಿ ಹೋಗಿ ಸುಡುವ ನರಕದಲ್ಲಿ ಬೀಳದಂತೆ ಕಾಪಾಡಲು, ಹಿಂದೆ ಕಪ್ಪು ರೂಪದ ಸ್ವಾಮಿ ಭೂಮಿಯ ರೂಪವೂ ಭೂಮಿಯನ್ನು ಸುತ್ತಿದ ನೀರಿನ ರೂಪವೂ ಕಣ್ಣಿಗೆ ಮರೆಯಾಗುವಂತೆ ಚಾಚಿದ ಪಾದವನ್ನು ಇಂದು ಇಲ್ಲಿ ನನ್ನ ಮನಸ್ಸು ಬಿಗಿಯಾಗಿ ಹಿಡಿದುಕೊಂಡಿದೆ.
+
+@ 22
+me: Maal has come and made his home in my heart. So my mighty sins, not finding the place where they once sat proudly in state with song, have grown weary, and from now on they will wander about till their feet swell, crying out.
+mk: ಮಾಲ್ ಬಂದು ನನ್ನ ಮನಸ್ಸಿನಲ್ಲಿ ನೆಲೆಸಿದ್ದಾನೆ. ಆದ್ದರಿಂದ ನನ್ನ ಬಲಿಷ್ಠ ಪಾಪಗಳು ಹಿಂದೆ ಹಾಡಿನೊಡನೆ ಗರ್ವದಿಂದ ಮೆರೆದು ಕುಳಿತಿದ್ದ ಜಾಗವನ್ನು ಕಾಣದೆ ದಣಿದಿವೆ; ಇನ್ನು ಮುಂದೆ ಅವು ಕಾಲು ಬಾತುಹೋಗುವವರೆಗೆ ಅಲೆದಾಡುತ್ತಾ ಕೂಗಿಕೊಳ್ಳುತ್ತವೆ.
+
+@ 23
+me: O heart, whether you grow weary or not, I have told you this: when the servants of Yama seize a person and wear him down, he will not let them set dogs on the exhausted one to strike him. He gives his grace and protects well, for he is mother and father to every living being.
+mk: ಓ ಮನಸ್ಸೇ, ನೀನು ದಣಿದರೂ ದಣಿಯದಿದ್ದರೂ ನಾನು ಇದನ್ನು ಹೇಳಿದ್ದೇನೆ: ಯಮನ ದೂತರು ಒಬ್ಬನನ್ನು ಹಿಡಿದು ದಣಿಸುವಾಗ, ಆ ದಣಿದವನ ಮೇಲೆ ನಾಯಿಗಳನ್ನು ಬಿಟ್ಟು ಹೊಡೆಸಲು ಅವನು ಬಿಡುವುದಿಲ್ಲ. ಅವನು ಕೃಪೆ ಮಾಡಿ ಚೆನ್ನಾಗಿ ಕಾಪಾಡುತ್ತಾನೆ, ಏಕೆಂದರೆ ಎಲ್ಲ ಜೀವಿಗಳಿಗೂ ಅವನೇ ತಾಯಿ ತಂದೆ.
+
+@ 24
+me: He alone appeared by himself, unique; he has no measure at all; he himself is the source from which all others arise. If he lets go, the world turns upside down; and if he sets it right again, who on earth can measure him?
+mk: ಅವನೊಬ್ಬನೇ ತಾನಾಗಿ ಪ್ರಕಟನಾದ ಅದ್ವಿತೀಯನು; ಅವನಿಗೆ ಯಾವ ಅಳತೆಯೂ ಇಲ್ಲ; ಉಳಿದವರೆಲ್ಲರೂ ಹುಟ್ಟುವ ಮೂಲ ಅವನೇ. ಅವನು ಕೈಬಿಟ್ಟರೆ ಲೋಕ ತಲೆಕೆಳಗಾಗುತ್ತದೆ; ಮತ್ತೆ ಅವನು ಅದನ್ನು ಸರಿಪಡಿಸಿದರೆ, ಭೂಮಿಯ ಮೇಲೆ ಅವನನ್ನು ಅಳೆಯಬಲ್ಲವರು ಯಾರು?
+
+@ 25
+me: Can anyone at all, whatever they do, look over this wide world and set it right? Not so; but through Kannan, the chief of the host of the gods, I have driven out the mighty sorrow from my mind, which is now full of goodness.
+mk: ಯಾರೇ ಆಗಲಿ, ಏನೇ ಮಾಡಲಿ, ಈ ವಿಶಾಲ ಲೋಕವನ್ನು ಪರಿಶೀಲಿಸಿ ಸರಿಪಡಿಸಲು ಸಾಧ್ಯವೇ? ಇಲ್ಲ; ಆದರೆ ದೇವತೆಗಳ ಸಮೂಹದ ಒಡೆಯನಾದ ಕಣ್ಣನ ಮೂಲಕ, ಈಗ ಒಳ್ಳೆಯತನದಿಂದ ತುಂಬಿದ ನನ್ನ ಮನಸ್ಸಿನಿಂದ ಕಠಿಣ ದುಃಖವನ್ನು ನಾನು ಹೊರಗಟ್ಟಿದ್ದೇನೆ.
+
+@ 26
+me: I and my heart are now of one mind. Our Lord, whose great body is like darkness, will drive away our mighty sins, beating them with the stick called grace that he has given, so that they flee into the forests and the hills.
+mk: ನಾನೂ ನನ್ನ ಮನಸ್ಸೂ ಈಗ ಒಂದೇ ಮನಸ್ಸಿನವರಾಗಿದ್ದೇವೆ. ಕತ್ತಲೆಯಂತಹ ಮಹಾ ದೇಹವುಳ್ಳ ನಮ್ಮ ಸ್ವಾಮಿ, ತಾನು ಕೊಟ್ಟ ಕೃಪೆಯೆಂಬ ದಂಡದಿಂದ ಹೊಡೆದು, ನಮ್ಮ ಬಲಿಷ್ಠ ಪಾಪಗಳು ಕಾಡುಗಳಿಗೂ ಬೆಟ್ಟಗಳಿಗೂ ಓಡಿಹೋಗುವಂತೆ ಓಡಿಸುತ್ತಾನೆ.
+
+@ 27
+me: O tall one, on that day when you measured the worlds, stretching out your feet with their close-fitting anklets and going over all the world, was it your foot that crossed the earth that came first, or your crown that measured the sky? We cannot tell.
+mk: ಓ ಎತ್ತರದವನೇ, ಬಿಗಿಯಾದ ಕಾಲ್ಗಡಗಗಳುಳ್ಳ ನಿನ್ನ ಪಾದಗಳನ್ನು ಚಾಚಿ, ಲೋಕವೆಲ್ಲವನ್ನೂ ದಾಟಿ ನೀನು ಅಳೆದ ಆ ದಿನ, ಮೊದಲು ಭೂಮಿಯನ್ನು ದಾಟಿದ್ದು ನಿನ್ನ ಪಾದವೋ, ಅಥವಾ ಆಕಾಶವನ್ನು ಅಳೆದ ನಿನ್ನ ಕಿರೀಟವೋ? ನಮಗೆ ತಿಳಿಯದು.
+
+@ 28
+me: Some day our eyes will surely see the dark form of the Lord who holds the discus, even though today we do not see it. That form, which the outer eye can never see, the inner eye called the heart sees by knowing him.
+mk: ಚಕ್ರಧಾರಿ ಸ್ವಾಮಿಯ ಕಪ್ಪು ರೂಪವನ್ನು ಇಂದು ನಾವು ಕಾಣದಿದ್ದರೂ, ಎಂದಾದರೊಂದು ದಿನ ನಮ್ಮ ಕಣ್ಣುಗಳು ಖಂಡಿತ ಕಾಣುತ್ತವೆ. ಹೊರಗಣ್ಣಿಗೆ ಎಂದೂ ಕಾಣದ ಆ ರೂಪವನ್ನು ಮನಸ್ಸೆಂಬ ಒಳಗಣ್ಣು ಅವನನ್ನು ಅರಿತು ಕಾಣುತ್ತದೆ.
+
+@ 29
+me: Is he easy for anyone to know? Truly, my father, who wears the garland of tulasi in clusters, becomes just as easy to reach as people are open to him. And so my Lord has become easy for me, here.
+mk: ಅವನು ಯಾರಿಗಾದರೂ ಸುಲಭವಾಗಿ ತಿಳಿಯುವವನೇ? ನಿಜವಾಗಿಯೂ, ಗೊಂಚಲು ಗೊಂಚಲಾದ ತುಳಸಿ ಮಾಲೆ ಧರಿಸಿದ ನನ್ನ ತಂದೆ, ಜನರು ಅವನಿಗೆ ಎಷ್ಟು ತೆರೆದುಕೊಳ್ಳುತ್ತಾರೋ ಅಷ್ಟೇ ಸುಲಭನಾಗುತ್ತಾನೆ. ಹೀಗೆ ನನ್ನ ಸ್ವಾಮಿ ಇಲ್ಲಿ ನನಗೆ ಸುಲಭನಾಗಿದ್ದಾನೆ.
+
+@ 30
+me: No longer do my sins sit here in state as they did before. Now that my red-eyed Maal stands there in my small heart, tucking up his garment and settling in, is it not fitting that the mighty sins should step back and leave?
+mk: ಹಿಂದಿನಂತೆ ನನ್ನ ಪಾಪಗಳು ಇಲ್ಲಿ ಮೆರೆದು ಕುಳಿತಿರುವುದು ಇನ್ನಿಲ್ಲ. ನನ್ನ ಕೆಂಗಣ್ಣ ಮಾಲ್ ನನ್ನ ಚಿಕ್ಕ ಮನಸ್ಸಿನಲ್ಲಿ ವಸ್ತ್ರವನ್ನು ಸಿಕ್ಕಿಸಿಕೊಂಡು ನೆಲೆಯಾಗಿ ನಿಂತಿರುವಾಗ, ಬಲಿಷ್ಠ ಪಾಪಗಳು ಹಿಂದೆ ಸರಿದು ಹೊರಟುಹೋಗುವುದು ಸರಿಯಲ್ಲವೇ?
+
+@ 31
+me: Knowing his beauty too, we have become his shadow and his footsteps, following him who removes our mighty sins: him who long ago danced the pot dance, spinning with pots raised on his head, and who dwells in the wide, deep ocean.
+mk: ಅವನ ಸೊಬಗನ್ನೂ ಅರಿತು, ನಮ್ಮ ಬಲಿಷ್ಠ ಪಾಪಗಳನ್ನು ನೀಗುವವನಿಗೆ ನಾವು ನೆರಳೂ ಹೆಜ್ಜೆಯೂ ಆಗಿ ಹಿಂಬಾಲಿಸುತ್ತಿದ್ದೇವೆ. ಹಿಂದೆ ತಲೆಯ ಮೇಲೆ ಕೊಡಗಳನ್ನು ಎತ್ತಿ ಸುತ್ತುತ್ತಾ ಕೊಡ ಕುಣಿತವನ್ನು ಕುಣಿದವನು, ವಿಶಾಲ ಆಳ ಸಮುದ್ರದಲ್ಲಿ ವಾಸಿಸುವವನು ಅವನು.
+
+@ 32
+me: Damodara wants service done for him. Yet when I tell my heart, "Do service to him," it will not do it; instead it bows down only to the evil deeds it does for its own sake. What can I do here in such a state?
+mk: ದಾಮೋದರನು ತನಗೆ ಸೇವೆ ಮಾಡುವುದನ್ನು ಬಯಸುತ್ತಾನೆ. ಆದರೂ "ಅವನಿಗೆ ಸೇವೆ ಮಾಡು" ಎಂದು ನನ್ನ ಮನಸ್ಸಿಗೆ ಹೇಳಿದರೆ ಅದು ಮಾಡುವುದಿಲ್ಲ; ಬದಲಿಗೆ ತನಗಾಗಿ ತಾನು ಮಾಡುವ ಕೆಟ್ಟ ಕೆಲಸಗಳಿಗೇ ತಲೆಬಾಗುತ್ತದೆ. ಇಂಥ ಸ್ಥಿತಿಯಲ್ಲಿ ನಾನು ಇಲ್ಲಿ ಏನು ಮಾಡಲಿ?
+
+@ 33
+me: What does it matter if one knows something, or pleases oneself with it? Why is it that one does not, in some way or other, draw near to him who with his discus cut into pieces the asuras who would by no means come to their senses?
+mk: ಏನನ್ನಾದರೂ ಸ್ವಲ್ಪ ತಿಳಿದರೆ, ಅಥವಾ ಅದರಲ್ಲಿ ತಾನು ಸಂತೋಷಪಟ್ಟರೆ ಏನು ಪ್ರಯೋಜನ? ಯಾವ ರೀತಿಯಿಂದಲೂ ಬುದ್ಧಿ ಬಾರದ ಅಸುರರನ್ನು ತನ್ನ ಚಕ್ರದಿಂದ ಚೂರು ಚೂರು ಮಾಡಿದವನ ಬಳಿಗೆ ಹೇಗಾದರೂ ಸರಿ ಏಕೆ ಸಮೀಪಿಸುವುದಿಲ್ಲ?
+
+@ 34
+me: Even when we only hear of how you lie on the ocean of milk, our legs give way, our heart melts and our eyes swim. O light like the blue sea, O First One, O just Lord who removes our old sins from us, we stand here clinging to you.
+mk: ನೀನು ಹಾಲ್ಗಡಲಲ್ಲಿ ಮಲಗಿರುವ ರೀತಿಯನ್ನು ಕೇಳಿದರೆ ಸಾಕು, ನಮ್ಮ ಕಾಲುಗಳು ಕುಸಿಯುತ್ತವೆ, ಮನಸ್ಸು ಕರಗುತ್ತದೆ, ಕಣ್ಣುಗಳು ತಿರುಗುತ್ತವೆ. ಓ ನೀಲಿ ಸಮುದ್ರದಂತಹ ಜ್ಯೋತಿಯೇ, ಓ ಆದಿಪುರುಷನೇ, ನಮ್ಮ ಹಳೆಯ ಪಾಪಗಳನ್ನು ನೀಗುವ ನ್ಯಾಯವಂತನೇ, ನಾವು ನಿನ್ನನ್ನೇ ಆಶ್ರಯಿಸಿ ನಿಂತಿದ್ದೇವೆ.
+
+@ 35
+me: Standing, sitting, lying down or walking about, he is never satisfied, and he will not leave my heart. Long ago, with the strong blow of his lovely hand, he smashed the mouth of the demon named for gold, Hiranya, and tore open his chest. Is he not full of love?
+mk: ನಿಂತಿರಲಿ, ಕುಳಿತಿರಲಿ, ಮಲಗಿರಲಿ, ಅಲೆಯುತ್ತಿರಲಿ, ಅವನಿಗೆ ತೃಪ್ತಿಯೇ ಇಲ್ಲ, ನನ್ನ ಮನಸ್ಸನ್ನು ಬಿಟ್ಟು ಹೋಗುವುದಿಲ್ಲ. ಹಿಂದೆ ತನ್ನ ಸುಂದರ ಕೈಯ ಬಲವಾದ ಹೊಡೆತದಿಂದ ಚಿನ್ನದ ಹೆಸರಿನ ರಾಕ್ಷಸನಾದ ಹಿರಣ್ಯನ ಬಾಯಿಯನ್ನು ಜಜ್ಜಿ ಅವನ ಎದೆಯನ್ನು ಸೀಳಿದನು. ಅವನು ಪ್ರೀತಿಯಿಂದ ತುಂಬಿದವನಲ್ಲವೇ?
+
+@ 36
+me: Do not keep thinking that this one, that one, the one in between, or that one in the heavens is the Lord. Become clear that he alone is the Lord, and give yourself wholly to Kannan; then he himself will become everything for you.
+mk: ಇವನು, ಅವನು, ನಡುವಿನವನು, ಸ್ವರ್ಗದಲ್ಲಿರುವ ಅವನು ಸ್ವಾಮಿ ಎಂದು ಯೋಚಿಸುತ್ತಾ ಇರಬೇಡ. ಅವನೊಬ್ಬನೇ ಸ್ವಾಮಿ ಎಂದು ಸ್ಪಷ್ಟವಾಗಿ ತಿಳಿದು, ಕಣ್ಣನಿಗೇ ಸಂಪೂರ್ಣವಾಗಿ ನಿನ್ನನ್ನು ಒಪ್ಪಿಸಿಕೊಂಡರೆ, ಅವನೇ ನಿನಗೆ ಎಲ್ಲವೂ ಆಗುತ್ತಾನೆ.
+
+@ 37
+me: Is it not hard to have the knowledge of the right way? But we have it, my good heart. Like the bee that feeds on flowers, praise Maal who wears the cool tulasi; that is the proper thing to do. Settle into it with love.
+mk: ಸರಿಯಾದ ದಾರಿಯ ಜ್ಞಾನವನ್ನು ಪಡೆಯುವುದು ಕಷ್ಟವಲ್ಲವೇ? ಆದರೆ ನನ್ನ ಒಳ್ಳೆಯ ಮನಸ್ಸೇ, ಅದು ನಮಗಿದೆ. ಹೂಗಳಲ್ಲಿ ಮೇಯುವ ದುಂಬಿಯಂತೆ, ತಂಪಾದ ತುಳಸಿ ಧರಿಸಿದ ಮಾಲನನ್ನು ಸ್ತುತಿಸು; ಅದೇ ಮಾಡಬೇಕಾದ ಸರಿಯಾದ ಕೆಲಸ. ಪ್ರೀತಿಯಿಂದ ಅದರಲ್ಲೇ ನೆಲೆಸು.
+
+@ 38
+me: O heart, if you think about it, is there any time to spare? Even for the blink of an eye, even if it is only to tease him about the ways the cowherd woman punished him, speak only of the wondrous Lord with the sweet tulasi, and so do away with your faults.
+mk: ಓ ಮನಸ್ಸೇ, ಯೋಚಿಸಿ ನೋಡಿದರೆ, ಬಿಡುವಿನ ಸಮಯವೇನಾದರೂ ಇದೆಯೇ? ಕಣ್ಣು ಮಿಟುಕಿಸುವಷ್ಟು ಹೊತ್ತಾದರೂ, ಗೊಲ್ಲತಿ ಅವನನ್ನು ದಂಡಿಸಿದ ರೀತಿಗಳನ್ನು ಹೇಳಿ ಹಾಸ್ಯ ಮಾಡುವುದಾದರೂ ಸರಿ, ಸಿಹಿಯಾದ ತುಳಸಿಯ ಮಾಯನನ್ನೇ ಕುರಿತು ಮಾತನಾಡಿ ನಿನ್ನ ತಪ್ಪುಗಳನ್ನು ಕಳೆದುಕೋ.
+
+@ 39
+me: O heart, tell me, did we make any effort to save ourselves? We did not call on him, whose chest bears the flourishing tulasi, and go even once to receive some rich favor from him. Our good fortune is that our mouth has taken his praise alone as its gain.
+mk: ಓ ಮನಸ್ಸೇ, ಹೇಳು, ನಮ್ಮನ್ನು ನಾವು ಉಳಿಸಿಕೊಳ್ಳಲು ಏನಾದರೂ ಪ್ರಯತ್ನಿಸಿದೆವೆಯೇ? ಸೊಂಪಾದ ತುಳಸಿ ಧರಿಸಿದ ಎದೆಯವನನ್ನು ಕರೆದು, ಒಮ್ಮೆಯೂ ಹೋಗಿ ಅವನಿಂದ ಯಾವ ದೊಡ್ಡ ಉಪಕಾರವನ್ನೂ ಪಡೆಯಲಿಲ್ಲ. ನಮ್ಮ ಬಾಯಿ ಅವನ ಕೀರ್ತಿಯನ್ನೇ ಲಾಭವಾಗಿ ಪಡೆದುದೇ ನಮ್ಮ ಭಾಗ್ಯ.
+
+@ 40
+me: Is there any good fortune equal to this? Come, my heart, do not go and keep falling into the hot hell. Our only strength is to praise him who drank the milk of the demon who came as a mother with a poisoned breast, drinking her life along with it and ending her.
+mk: ಇದಕ್ಕೆ ಸಮನಾದ ಭಾಗ್ಯ ಬೇರೇನಾದರೂ ಇದೆಯೇ? ಬಾ ನನ್ನ ಮನಸ್ಸೇ, ಹೋಗಿ ಹೋಗಿ ಸುಡುವ ನರಕದಲ್ಲಿ ಬೀಳಬೇಡ. ವಿಷದ ಮೊಲೆಯೊಡನೆ ತಾಯಿಯಾಗಿ ಬಂದ ರಾಕ್ಷಸಿಯ ಹಾಲನ್ನು ಕುಡಿದು, ಅದರೊಂದಿಗೆ ಅವಳ ಪ್ರಾಣವನ್ನೂ ಹೀರಿ ಅವಳನ್ನು ಕೊಂದವನನ್ನು ಸ್ತುತಿಸುವುದೇ ನಮ್ಮ ಏಕೈಕ ಬಲ.
+
+@ 41
+me: The wrestlers thought, "We are strong," and came to fight you. You seized them so that their strong heads were crushed, and struck them down with your strong hand that holds the golden discus. Had you not torn them apart, would this earth stand firm for so many days?
+mk: "ನಾವು ಬಲಶಾಲಿಗಳು" ಎಂದು ಭಾವಿಸಿ ಮಲ್ಲರು ನಿನ್ನೊಡನೆ ಹೋರಾಡಲು ಬಂದರು. ಅವರ ಬಲಿಷ್ಠ ತಲೆಗಳು ಜಜ್ಜಿಹೋಗುವಂತೆ ನೀನು ಅವರನ್ನು ಹಿಡಿದು, ಚಿನ್ನದ ಚಕ್ರ ಹಿಡಿದ ನಿನ್ನ ಬಲವಾದ ಕೈಯಿಂದ ಹೊಡೆದು ಉರುಳಿಸಿದೆ. ನೀನು ಅವರನ್ನು ಸೀಳದಿದ್ದರೆ ಈ ಭೂಮಿ ಇಷ್ಟು ದಿನ ಸ್ಥಿರವಾಗಿ ನಿಲ್ಲುತ್ತಿತ್ತೇ?
+
+@ 42
+me: People say that he swallowed the earth, brought it out again, dug it up, measured it, and long ago created it. If he himself is also the space in which the earth rests, whose place could it be but his? Since the worlds can find shelter in no one else, he alone is their refuge.
+mk: ಅವನು ಭೂಮಿಯನ್ನು ನುಂಗಿದನು, ಮತ್ತೆ ಉಗುಳಿದನು, ಅಗೆದೆತ್ತಿದನು, ಅಳೆದನು, ಹಿಂದೆ ಸೃಷ್ಟಿಸಿದನು ಎಂದು ಜನರು ಹೇಳುತ್ತಾರೆ. ಭೂಮಿ ನೆಲೆಸಿರುವ ಸ್ಥಳವೂ ಅವನೇ ಆದರೆ, ಅದು ಅವನದಲ್ಲದೆ ಬೇರೆ ಯಾರ ಸ್ಥಳ? ಲೋಕಗಳು ಬೇರೆ ಯಾರಲ್ಲೂ ಆಶ್ರಯ ಪಡೆಯಲಾರವಾದ್ದರಿಂದ ಅವನೊಬ್ಬನೇ ಅವುಗಳ ಆಶ್ರಯ.
+
+@ 43
+me: When the gods came to him, thinking of him as their refuge, he cooled away their distress. For those who do not keep him firmly in a mind free of doubt and praise him, is there any other way to end the sorrow of the mind?
+mk: ದೇವತೆಗಳು ಅವನನ್ನೇ ಆಶ್ರಯವೆಂದು ಭಾವಿಸಿ ಬಂದಾಗ, ಅವನು ಅವರ ಸಂಕಟವನ್ನು ತಣಿಸಿದನು. ಸಂಶಯವಿಲ್ಲದ ಮನಸ್ಸಿನಲ್ಲಿ ಅವನನ್ನು ದೃಢವಾಗಿ ಇರಿಸಿಕೊಂಡು ಸ್ತುತಿಸದವರಿಗೆ, ಮನಸ್ಸಿನ ದುಃಖವನ್ನು ನೀಗಲು ಬೇರೆ ದಾರಿ ಏನಾದರೂ ಇದೆಯೇ?
+
+@ 44
+me: People have a good heart fit for the task and a mouth with a tongue, both well suited and never failing; yet, though they look into many things, they do not praise Thirumaal. Is this not the fruit of the deeds they did before?
+mk: ಜನರಿಗೆ ಈ ಕೆಲಸಕ್ಕೆ ತಕ್ಕ ಒಳ್ಳೆಯ ಮನಸ್ಸೂ, ನಾಲಿಗೆಯುಳ್ಳ ಬಾಯೂ ಇವೆ; ಎರಡೂ ಚೆನ್ನಾಗಿ ಹೊಂದಿಕೊಂಡಿವೆ, ಎಂದೂ ಕುಂದುವುದಿಲ್ಲ. ಆದರೂ ಅನೇಕ ವಿಷಯಗಳನ್ನು ಪರಿಶೀಲಿಸಿದರೂ ಅವರು ತಿರುಮಾಲನನ್ನು ಸ್ತುತಿಸುವುದಿಲ್ಲ. ಇದು ಅವರು ಹಿಂದೆ ಮಾಡಿದ ಕರ್ಮಗಳ ಫಲವಲ್ಲವೇ?
+
+@ 45
+me: Fearing the cruel suffering that my karmas keep trying to give me, and not thinking of going elsewhere even by a millet-grain's measure, I praised with my words the golden feet of the Lord, the Leader whom the gods of heaven worship and bow to.
+mk: ನನ್ನ ಕರ್ಮಗಳು ಕೊಡಲು ಪ್ರಯತ್ನಿಸುವ ಕ್ರೂರ ದುಃಖಕ್ಕೆ ಹೆದರಿ, ಒಂದು ನವಣೆ ಕಾಳಿನಷ್ಟೂ ಬೇರೆಡೆಗೆ ಹೋಗಲು ಯೋಚಿಸದೆ, ದೇವತೆಗಳು ಕೈಮುಗಿದು ನಮಸ್ಕರಿಸುವ ನಾಯಕನಾದ ಭಗವಂತನ ಬಂಗಾರದ ಪಾದಗಳನ್ನು ನಾನು ನನ್ನ ಮಾತುಗಳಿಂದ ಸ್ತುತಿಸಿದೆ.
+
+@ 46
+me: This alone is what I have to say: O my heart, think of red-eyed Thirumaal, whose form is like the waters of the ocean that brim and swell day after day, as your only refuge, to save you from falling into the cruel hell, the great place from which there is no escape.
+mk: ನಾನು ಹೇಳುವ ಮಾತು ಇಷ್ಟೇ: ಓ ಮನಸ್ಸೇ, ದಿನದಿನವೂ ತುಂಬಿ ಉಕ್ಕುವ ಸಾಗರದ ನೀರಿನಂತಹ ರೂಪವುಳ್ಳ, ಕೆಂಪು ಕಣ್ಣುಗಳ ತಿರುಮಾಲನನ್ನು, ಬಿಡಿಸಿಕೊಳ್ಳಲಾಗದ ಮಹಾ ಗತಿಯಾದ ಕ್ರೂರ ನರಕಕ್ಕೆ ಸೇರದಂತೆ ಕಾಪಾಡಲು, ನಿನ್ನ ಏಕೈಕ ಆಶ್ರಯವೆಂದು ನೆನೆ.
+
+@ 47
+me: O Thirumaal, do not even think that people who think of you and bow to you will ask you for something in return. Who are they, how great and from where, who can think of you directly and worship you? And is even that within our reach in any measure?
+mk: ಓ ತಿರುಮಾಲ್, ನಿನ್ನನ್ನು ನೆನೆದು ನಮಸ್ಕರಿಸುವ ಮನುಷ್ಯರು ಪ್ರತಿಯಾಗಿ ಏನನ್ನಾದರೂ ಬೇಡುತ್ತಾರೆ ಎಂದು ನೀನು ಯೋಚಿಸಲೂ ಬೇಡ. ನಿನ್ನನ್ನು ನೇರವಾಗಿ ನೆನೆದು ನಮಸ್ಕರಿಸುವವರು ಎಷ್ಟು ದೊಡ್ಡವರು, ಎಲ್ಲಿಯವರು? ಅದೂ ಕೂಡ ನಮಗೆ ಸ್ವಲ್ಪವಾದರೂ ಸಾಧ್ಯವೇ?
+
+@ 48
+me: Keeping in our mind only him who, for the sake of the maiden with soft shoulders lovely as bamboo, killed the seven fierce-horned bulls all at once, we have made for ourselves the highest home, the summit above the heavenly world. Is that not our way?
+mk: ಬಿದಿರಿನಂತೆ ಸುಂದರವಾದ ಮೃದು ಭುಜಗಳ ಕನ್ಯೆಗಾಗಿ ಕ್ರೂರ ಕೊಂಬುಗಳ ಏಳು ಹೋರಿಗಳನ್ನು ಒಟ್ಟಿಗೆ ಕೊಂದವನನ್ನೇ ಮನಸ್ಸಿನಲ್ಲಿ ಇಟ್ಟುಕೊಂಡು, ಸ್ವರ್ಗಲೋಕಕ್ಕೂ ಮೇಲಿನ ಶಿಖರವಾದ ಮೋಕ್ಷವನ್ನು ನಾವು ನಮಗಾಗಿ ಮಾಡಿಕೊಂಡಿದ್ದೇವೆ. ಅದೇ ಅಲ್ಲವೇ ನಮ್ಮ ದಾರಿ?
+
+@ 49
+me: The rain cloud, the great mountain, the vast ocean, the thick darkness, the poovai flower that bees never leave, and anything else of that kind: from the day I saw them, each time I see such a dark form, my heart leaves me and runs off, crying, "This is the great form of Kannan!"
+mk: ಮಳೆಮೋಡ, ದೊಡ್ಡ ಪರ್ವತ, ಮಹಾಸಾಗರ, ದಟ್ಟ ಕತ್ತಲು, ದುಂಬಿಗಳು ಬಿಡದ ಪೂವೈ ಹೂ, ಮತ್ತು ಅಂತಹ ಬೇರೆ ಯಾವುದಾದರೂ - ಅವನ್ನು ಕಂಡ ದಿನದಿಂದ, ಅಂತಹ ಕಪ್ಪು ರೂಪವನ್ನು ಕಂಡಾಗಲೆಲ್ಲ "ಇದು ಕಣ್ಣನ ಮಹಾ ರೂಪ" ಎಂದು ನನ್ನ ಮನಸ್ಸು ನನ್ನನ್ನು ಬಿಟ್ಟು ಓಡಿಹೋಗುತ್ತದೆ.
+
+@ 50
+me: Those whose hearts have left them, who look at nothing else and only wander about behind him: he does not even once take pity on them and say, "Ah, ah!" Alas, is the heart of him who split open the mouth of the horse demon so very hard?
+mk: ತಮ್ಮನ್ನು ಬಿಟ್ಟುಹೋಗಿ, ಬೇರೆ ಯಾವುದನ್ನೂ ನೋಡದೆ, ಅವನ ಹಿಂದೆಯೇ ಅಲೆಯುವ ಮನಸ್ಸುಳ್ಳವರನ್ನು ಕಂಡು ಅವನು ಒಮ್ಮೆಯಾದರೂ "ಅಯ್ಯೋ" ಎಂದು ಕರುಣೆ ತೋರುವುದಿಲ್ಲ. ಅಯ್ಯೋ! ಕುದುರೆ ರಾಕ್ಷಸನ ಬಾಯಿಯನ್ನು ಸೀಳಿದವನ ಮನಸ್ಸು ಅಷ್ಟು ಕಠಿಣವೇ?
+
+@ 51
+me: To make the five strong troublemakers, the senses that rule the mind, lose their fury, to bring them together in one place, and to see the feet of the Lord who wears the cool thulasi of the fields: is that not the greatness of those who have the glory of the Lord of the rich thulasi?
+mk: ಮನಸ್ಸನ್ನು ಆಳುವ ಐದು ಬಲಿಷ್ಠ ಕಿಡಿಗೇಡಿಗಳಾದ ಇಂದ್ರಿಯಗಳ ಕೋಪವನ್ನು ಅಡಗಿಸಿ, ಅವನ್ನು ಒಂದೇ ಕಡೆ ಸೇರಿಸಿ, ಹೊಲದಲ್ಲಿ ಬೆಳೆಯುವ ತಂಪಾದ ತುಳಸಿಯನ್ನು ಧರಿಸಿದವನ ಪಾದಗಳನ್ನು ಕಾಣುವುದು - ಅದೇ ಅಲ್ಲವೇ ಸಮೃದ್ಧ ತುಳಸಿಯ ಸ್ವಾಮಿಯ ಕೀರ್ತಿಯನ್ನು ಹೊಂದಿದವರ ಹಿರಿಮೆ?
+
+@ 52
+me: That day he took the guise of a little brahmin boy and begged for the earth; he pretended to suck the breast of the deceitful demoness and drank her poison. My eyes long to see that one form and do not wish to see anything else. Will my mouth care to eat anything without praising his glory?
+mk: ಅಂದು ಅವನು ಬಾಲ ಬ್ರಹ್ಮಚಾರಿಯ ವೇಷ ಧರಿಸಿ ಭೂಮಿಯನ್ನು ಬೇಡಿದನು; ಮಾಯಾವಿ ರಾಕ್ಷಸಿಯ ಹಾಲು ಕುಡಿಯುವಂತೆ ನಟಿಸಿ ಅವಳ ವಿಷವನ್ನು ಕುಡಿದನು. ಆ ಒಂದು ರೂಪವನ್ನು ಕಾಣಲು ನನ್ನ ಕಣ್ಣುಗಳು ಹಂಬಲಿಸುತ್ತವೆ, ಬೇರೆ ಯಾವುದನ್ನೂ ಕಾಣಲು ಬಯಸುವುದಿಲ್ಲ. ಅವನ ಕೀರ್ತಿಯನ್ನು ಹಾಡದೆ ಏನನ್ನಾದರೂ ತಿನ್ನಲು ನನ್ನ ಬಾಯಿ ಬಯಸೀತೆ?
+
+@ 53
+me: O red-eyed Thirumaal, there is one thing I want to say. You keep thinking, "What shall I do for my devotees?" and you grant them the heaven called Vaikuntham. But is that any sweeter to them than their own minds, which dwell in your praise?
+mk: ಓ ಕೆಂಪು ಕಣ್ಣುಗಳ ತಿರುಮಾಲ್, ನಾನು ಹೇಳಬೇಕಾದ ಒಂದು ಮಾತಿದೆ. "ನನ್ನ ಭಕ್ತರಿಗೆ ಏನು ಮಾಡಲಿ?" ಎಂದೇ ನೀನು ಯೋಚಿಸುತ್ತಿರುವೆ, ಅವರಿಗೆ ವೈಕುಂಠವೆಂಬ ಪರಮಪದವನ್ನು ಕರುಣಿಸುವೆ. ಆದರೆ ನಿನ್ನ ಕೀರ್ತಿಯಲ್ಲಿ ನೆಲೆಸಿರುವ ಅವರ ಸ್ವಂತ ಮನಸ್ಸಿಗಿಂತ ಅದು ಹೆಚ್ಚು ಇನಿದೇ?
+
+@ 54
+me: We bowed at the feet of him who threw a calf born of a cow high up and knocked down the wood-apple fruits. And our hard sorrows: did they go into the sky, or the rolling sea, or the wind, or the fire, or the forest? We did not see where they all vanished together. Ah, what a wonder!
+mk: ಹಸುವಿನ ಕರುವನ್ನು ಮೇಲಕ್ಕೆ ಎಸೆದು ಬೇಲದ ಹಣ್ಣುಗಳನ್ನು ಉದುರಿಸಿದವನ ಪಾದಗಳಿಗೆ ನಾವು ನಮಸ್ಕರಿಸಿದೆವು. ನಮ್ಮ ಕಠಿಣ ದುಃಖಗಳು ಆಕಾಶಕ್ಕೆ ಹೋದವೋ, ಅಲೆ ಮಗುಚುವ ಸಾಗರಕ್ಕೋ, ಗಾಳಿಗೋ, ಬೆಂಕಿಗೋ, ಕಾಡಿಗೋ? ಅವೆಲ್ಲ ಒಟ್ಟಿಗೆ ಎಲ್ಲಿ ಮಾಯವಾದವೆಂದು ನಾವು ಕಾಣಲಿಲ್ಲ. ಆಹಾ, ಎಂತಹ ಅಚ್ಚರಿ!
+
+@ 55
+me: He lies on the jewelled serpent bed, with the ocean waves beating at its side. Though it is hard to come near him, we can see him fully, for he who removes the worries of our mind always comes and stays within us.
+mk: ಪಕ್ಕದಲ್ಲಿ ಸಾಗರದ ಅಲೆಗಳು ಅಪ್ಪಳಿಸುವ ರತ್ನಮಯ ಸರ್ಪಶಯ್ಯೆಯ ಮೇಲೆ ಅವನು ಮಲಗಿದ್ದಾನೆ. ಅವನ ಹತ್ತಿರ ಬರುವುದು ಕಷ್ಟವಾದರೂ, ನಾವು ಅವನನ್ನು ಪೂರ್ಣವಾಗಿ ಕಾಣಬಹುದು; ಏಕೆಂದರೆ ನಮ್ಮ ಮನಸ್ಸಿನ ಚಿಂತೆಗಳನ್ನು ನೀಗಿಸುವವನು ಯಾವಾಗಲೂ ನಮ್ಮೊಳಗೆ ಬಂದು ನೆಲೆಸುತ್ತಾನೆ.
+
+@ 56
+me: There is no other path for us to come by, and so our life is sweet. Ah! The path shown by the wondrous Lord, who changes his forms, who came as a cowherd, who is far beyond reach, and who that day measured the worlds, is a unique path that no one can enter on his own.
+mk: ನಮಗೆ ಬರಲು ಬೇರೆ ದಾರಿಯೇ ಇಲ್ಲ, ಆದ್ದರಿಂದ ನಮ್ಮ ಬಾಳು ಇನಿದಾಗಿದೆ. ಆಹಾ! ರೂಪಗಳನ್ನು ಬದಲಿಸುವ, ಗೊಲ್ಲನಾಗಿ ಬಂದ, ಬಹಳ ದೂರದಲ್ಲಿರುವ, ಅಂದು ಲೋಕಗಳನ್ನು ಅಳೆದ ಮಾಯಾವಿ ತೋರಿಸುವ ದಾರಿ, ಯಾರೂ ತಾವಾಗಿ ಪ್ರವೇಶಿಸಲಾಗದ ಅಪೂರ್ವ ದಾರಿ.
+
+@ 57
+me: O my heart, will Thirumaal not remove the strong karmas that lie in wait on our path? He seized the warring asura, held him fast, grasped him at his weak places, and tore open his chest, so that a flood of blood and flesh surged everywhere and his life came to an end.
+mk: ಓ ಮನಸ್ಸೇ, ನಮ್ಮ ದಾರಿಯಲ್ಲಿ ಕಾದು ಕುಳಿತಿರುವ ಬಲಿಷ್ಠ ಕರ್ಮಗಳನ್ನು ತಿರುಮಾಲ್ ನೀಗಿಸುವುದಿಲ್ಲವೇ? ಯುದ್ಧಕ್ಕೆ ಬಂದ ಅಸುರನನ್ನು ಹಿಡಿದು, ಬಿಗಿಯಾಗಿ ಅಪ್ಪಿ, ಅವನ ದುರ್ಬಲ ಜಾಗಗಳನ್ನು ಹಿಡಿದು, ಎಲ್ಲೆಡೆ ರಕ್ತಮಾಂಸದ ಪ್ರವಾಹ ಉಕ್ಕುವಂತೆ, ಅವನ ಬಾಳು ಮುಗಿಯುವಂತೆ ಅವನ ಎದೆಯನ್ನು ಸೀಳಿದವನು ಅವನು.
+
+@ 58
+me: O Thirumaal, do not change the radiance of your form. Now I have ripened fully in your good qualities, which are sweet like milk. What I want from you is not freedom from birth, nor even service at your feet; what I want beside you is that I never forget you.
+mk: ಓ ತಿರುಮಾಲ್, ನಿನ್ನ ರೂಪದ ಕಾಂತಿಯನ್ನು ಬದಲಿಸಬೇಡ. ಈಗ ನಾನು ಹಾಲಿನಂತೆ ಸಿಹಿಯಾದ ನಿನ್ನ ಸದ್ಗುಣಗಳಲ್ಲಿ ಪೂರ್ಣವಾಗಿ ಹಣ್ಣಾಗಿದ್ದೇನೆ. ನಾನು ನಿನ್ನಿಂದ ಬಯಸುವುದು ಜನ್ಮವಿಲ್ಲದಿರುವಿಕೆಯಲ್ಲ, ನಿನ್ನ ಪಾದಗಳ ಕೆಳಗಿನ ಸೇವೆಯೂ ಅಲ್ಲ; ನಿನ್ನ ಬಳಿ ನಾನು ಬೇಡುವುದು ನಿನ್ನನ್ನು ಎಂದೂ ಮರೆಯದಿರುವುದು.
+
+@ 59
+me: When people chant the names of the great Lord who sleeps on the waves of the vast ocean, and think of him, the strong karmas say, "These people will reach his side," and leave them and run away; they do not hold on to them in any way at all.
+mk: ವಿಶಾಲ ಸಾಗರದ ಅಲೆಗಳ ಮೇಲೆ ಯೋಗನಿದ್ರೆ ಮಾಡುವ ಮಹಾ ಪ್ರಭುವಿನ ನಾಮಗಳನ್ನು ಜನರು ಹಾಡಿ ಅವನನ್ನು ನೆನೆದರೆ, "ಇವರು ಅವನ ಬಳಿ ಸೇರುವರು" ಎಂದು ಬಲಿಷ್ಠ ಕರ್ಮಗಳು ಅವರನ್ನು ಬಿಟ್ಟು ಓಡಿಹೋಗುತ್ತವೆ; ಯಾವ ರೀತಿಯಲ್ಲೂ ಅವರನ್ನು ಹಿಡಿಯುವುದಿಲ್ಲ.
+
+@ 60
+me: O my heart, without turning to look at anything else, follow and stand firm behind the wondrous Lord who wears the honeyed thulasi. Know that there is no other lord who can save you from wandering everywhere and falling into the ancient, great and cruel hell.
+mk: ಓ ನನ್ನ ಮನಸ್ಸೇ, ಬೇರೆ ಯಾವುದರ ಕಡೆಗೂ ತಿರುಗಿ ನೋಡದೆ, ಜೇನು ತುಂಬಿದ ತುಳಸಿ ಧರಿಸಿದ ಮಾಯಾವಿಯ ಹಿಂದೆಯೇ ದೃಢವಾಗಿ ನಿಲ್ಲು. ಎಲ್ಲೆಡೆ ಅಲೆದು ಪ್ರಾಚೀನವಾದ ಮಹಾ ಕ್ರೂರ ನರಕಕ್ಕೆ ಸೇರದಂತೆ ಕಾಪಾಡಲು ಬೇರೆ ಯಾವ ಒಡೆಯನೂ ಇಲ್ಲ ಎಂದು ತಿಳಿ.
+
+@ 61
+me: That day, when the Lord, who is Lord by right, measured the earth, the gods of heaven gathered and, following the rules of the Veda, sprinkled flowers bright with pollen on his red feet, one after another. Did that not look just like the stars that lie shining in the low-hanging sky?
+mk: ಅಂದು ನ್ಯಾಯವಾಗಿ ಎಲ್ಲರ ಒಡೆಯನಾದ ಭಗವಂತನು ಭೂಮಿಯನ್ನು ಅಳೆದಾಗ, ಸ್ವರ್ಗದ ದೇವತೆಗಳು ಒಟ್ಟಾಗಿ ಸೇರಿ, ವೇದದ ನಿಯಮದಂತೆ, ಪರಾಗದಿಂದ ಹೊಳೆಯುವ ಹೂಗಳನ್ನು ಅವನ ಕೆಂಪು ಪಾದಗಳ ಮೇಲೆ ಒಂದರ ನಂತರ ಒಂದು ಚೆಲ್ಲಿದರು. ಅದು ಕೆಳಗೆ ಬಾಗಿದ ಆಕಾಶದಲ್ಲಿ ಹೊಳೆಯುತ್ತಿರುವ ನಕ್ಷತ್ರಗಳಂತೆಯೇ ಕಾಣಲಿಲ್ಲವೇ?
+
+@ 62
+me: He stood tall and measured the earth, like a jewelled handle for the great, unfailing umbrella of the sky, which has the stars as its ribs and its brightness as its silver covering. He is the great medicine for our sickness from now on.
+mk: ನಕ್ಷತ್ರಗಳೇ ಕಡ್ಡಿಗಳಾಗಿ, ಅದರ ಪ್ರಕಾಶವೇ ಬೆಳ್ಳಿಯ ಹೊದಿಕೆಯಾಗಿರುವ, ಎಂದೂ ಕೆಡದ ಆಕಾಶವೆಂಬ ಮಹಾ ಕೊಡೆಗೆ ರತ್ನದ ಹಿಡಿಯಂತೆ ಅವನು ಎತ್ತರವಾಗಿ ಬೆಳೆದು ಭೂಮಿಯನ್ನು ಅಳೆದನು. ಇನ್ನು ಮುಂದೆ ನಮ್ಮ ರೋಗಕ್ಕೆ ಅವನೇ ಮಹಾ ಔಷಧಿ.
+
+@ 63
+me: The heavy rain cloud, pushed by the wind behind it, comes down, moves on, and rests upon the strong waves of the sea. It truly looks like the Supreme Lord with the beautiful red discus, who that day cut off the nose and the big ears of the cruel demoness.
+mk: ಹಿಂದಿನಿಂದ ಗಾಳಿ ತಳ್ಳಲು ಕೆಳಗಿಳಿದ ಭಾರವಾದ ಮಳೆಮೋಡ, ಮುಂದೆ ಸಾಗಿ, ಸಮುದ್ರದ ಬಲಿಷ್ಠ ಅಲೆಗಳ ಮೇಲೆ ಬಂದು ಸೇರುತ್ತದೆ. ಅಂದು ಕ್ರೂರ ರಾಕ್ಷಸಿಯ ಮೂಗನ್ನೂ ದೊಡ್ಡ ಕಿವಿಗಳನ್ನೂ ಕತ್ತರಿಸಿದ, ಸುಂದರ ಕೆಂಪು ಚಕ್ರವುಳ್ಳ ಪರಮಪುರುಷನಂತೆಯೇ ಅದು ನಿಜವಾಗಿ ಕಾಣುತ್ತದೆ.
+
+@ 64
+me: If people only thought that he is the Supreme One, then would the hands of the gods not join together and worship him with firm strength at all three times of the day, him who that day shot through the seven trees and him who tore open the beak of the bird demon?
+mk: ಅವನೇ ಪರಮಪುರುಷನೆಂದು ಜನರು ಯೋಚಿಸಿದರೆ ಸಾಕು; ಅಂದು ಏಳು ಮರಗಳನ್ನು ಬಾಣದಿಂದ ಭೇದಿಸಿದವನನ್ನು, ಹಕ್ಕಿ ರಾಕ್ಷಸನ ಕೊಕ್ಕನ್ನು ಸೀಳಿದವನನ್ನು, ದೇವತೆಗಳ ಕೈಗಳು ದಿನದ ಮೂರು ಹೊತ್ತೂ ದೃಢವಾಗಿ ಒಟ್ಟಾಗಿ ಜೋಡಿಸಿ ನಮಸ್ಕರಿಸುವುದಿಲ್ಲವೇ?
+
+@ 65
+me: O my heart, he will strike down and destroy the cruel sorrows that cling to you and torment you, scattering them in confusion. So always adorn with a garland of words Kesavan, Naaraayanan and Maadhavan, the ancient Thirumaal who stands like a mountain.
+mk: ಓ ಮನಸ್ಸೇ, ನಿನ್ನನ್ನು ಅಂಟಿಕೊಂಡು ಹಿಂಸಿಸುವ ಕ್ರೂರ ದುಃಖಗಳನ್ನು ಅವನು ಚದುರಿಸಿ, ಹೊಡೆದು ನಾಶಮಾಡುವನು. ಆದ್ದರಿಂದ ಪರ್ವತದಂತಿರುವ ಪ್ರಾಚೀನ ತಿರುಮಾಲನಾದ ಕೇಶವನನ್ನು, ನಾರಾಯಣನನ್ನು, ಮಾಧವನನ್ನು ಯಾವಾಗಲೂ ಮಾತಿನ ಮಾಲೆಯಿಂದ ಅಲಂಕರಿಸು.
+
+@ 66
+me: O my heart, know him; I have told you. He is the wondrous Lord with the shining discus, who brought sorrow right there to the dear life of the ancient demon king; he is the Lord of the Vedas, who wears the cool thulasi full of rich fragrance.
+mk: ಓ ಮನಸ್ಸೇ, ಅವನನ್ನು ತಿಳಿ; ನಾನು ನಿನಗೆ ಹೇಳಿದ್ದೇನೆ. ಹೊಳೆಯುವ ಚಕ್ರವುಳ್ಳ, ಪ್ರಾಚೀನ ರಾಕ್ಷಸ ರಾಜನ ಪ್ರಿಯ ಪ್ರಾಣಕ್ಕೆ ಅಲ್ಲೇ ದುಃಖವನ್ನು ತಂದ ಮಾಯಾವಿ ಅವನು; ದಟ್ಟ ಪರಿಮಳ ತುಂಬಿದ ತಂಪಾದ ತುಳಸಿಯನ್ನು ಧರಿಸಿದ ವೇದಸ್ವರೂಪನು ಅವನು.
+
+@ 67
+me: O foolish heart, if you think that the world where the gods dwell is good and you want it, that is not a thing of any worth. Leaving that aside, even if you say, "I will rule this earth today," that too can happen. But learn only to praise the feet of Kannan.
+mk: ಓ ಮೂಢ ಮನಸ್ಸೇ, ದೇವತೆಗಳು ವಾಸಿಸುವ ಲೋಕವೇ ಒಳ್ಳೆಯದು ಎಂದು ನೀನು ಅದನ್ನು ಬಯಸಿದರೆ, ಅದು ಯಾವ ಬೆಲೆಯೂ ಇಲ್ಲದ ವಸ್ತು. ಅದನ್ನು ಬಿಟ್ಟು, "ಇಂದು ನಾನು ಈ ಭೂಮಿಯನ್ನು ಆಳುವೆನು" ಎಂದರೂ ಅದೂ ಸಾಧ್ಯವಾದೀತು. ಆದರೆ ಕಣ್ಣನ ಪಾದಗಳನ್ನು ಸ್ತುತಿಸುವುದನ್ನೇ ಕಲಿ.
+
+@ 68
+me: Have the hill, the roaring ocean and the heavenly land of Vaikuntham all become as worthless as grass to him? Ah, the pity of it! The tall, victorious Lord, dark in colour, has entered deep into the heart of me, his servant, and he will not leave it.
+mk: ಬೆಟ್ಟವೂ, ಘರ್ಜಿಸುವ ಸಾಗರವೂ, ಸ್ವರ್ಗದ ವೈಕುಂಠ ಲೋಕವೂ ಅವನಿಗೆ ಹುಲ್ಲಿನಂತೆ ಬೆಲೆಯಿಲ್ಲದವಾದವೇ? ಅಯ್ಯೋ, ಪಾಪ! ಗೆಲ್ಲುವ, ಎತ್ತರದ, ಕಪ್ಪು ಬಣ್ಣದ ಪ್ರಭು ತನ್ನ ದಾಸನಾದ ನನ್ನ ಹೃದಯದೊಳಗೆ ಆಳವಾಗಿ ಹೊಕ್ಕು, ಅದನ್ನು ಬಿಟ್ಟು ಹೋಗುವುದಿಲ್ಲ.
+
+@ 69
+me: The strong karmas may come with eyes red with rage, but they will only strain and have their faces broken. Who can press me down and overcome me, whose mind holds within it the ocean of the great glories of Thirumaal?
+mk: ಬಲಿಷ್ಠ ಕರ್ಮಗಳು ಕೋಪದಿಂದ ಕೆಂಪಾದ ಕಣ್ಣುಗಳೊಂದಿಗೆ ಬಂದರೂ, ಅವು ತಿಣುಕಿ ಮುಖ ಮುರಿದುಕೊಳ್ಳುತ್ತವೆ ಅಷ್ಟೇ. ಮಹಾನ್ ತಿರುಮಾಲನ ಕೀರ್ತಿಯ ಸಾಗರವನ್ನು ಮನಸ್ಸಿನೊಳಗೆ ತುಂಬಿಕೊಂಡಿರುವ ನನ್ನನ್ನು ನೇರವಾಗಿ ಅದುಮಿ ಗೆಲ್ಲಲು ಯಾರಿಗೆ ಸಾಧ್ಯ?
+
+@ 70
+me: I have placed within me, as the mother and father who drive away all distress, the Lord with the dense golden crown, the Lord of a thousand names, the Lord with the bright, radiant discus. Now, whatever may happen, what does it matter?
+mk: ಎಲ್ಲ ಕಷ್ಟಗಳನ್ನೂ ಓಡಿಸುವ ತಾಯಿ ತಂದೆಯರಾಗಿ, ದಟ್ಟವಾದ ಬಂಗಾರದ ಕಿರೀಟವುಳ್ಳವನನ್ನು, ಸಾವಿರ ನಾಮಗಳವನನ್ನು, ಕಾಂತಿಯುಳ್ಳ ಪ್ರಕಾಶಮಾನ ಚಕ್ರಧಾರಿಯನ್ನು ನಾನು ನನ್ನೊಳಗೆ ಇರಿಸಿಕೊಂಡಿದ್ದೇನೆ. ಇನ್ನು ಏನಾದರೂ ಆಗಲಿ, ಅದರಿಂದ ಏನು?
+
+@ 71
+me: O Lord who stands alone, needing no support! What can I say now of your greatness? The one with red matted hair, in which the cool water flows, lives in your body, and the four-faced one was born first from your navel.
+mk: ಯಾವ ಆಧಾರವೂ ಬೇಡದೆ ಒಬ್ಬನೇ ನಿಂತಿರುವ ಸ್ವಾಮಿಯೇ! ನಿನ್ನ ಹಿರಿಮೆಯ ಬಗ್ಗೆ ಈಗ ನಾನು ಏನು ಹೇಳಲಿ? ತಂಪಾದ ನೀರು ಹರಿಯುವ ಕೆಂಪು ಜಡೆಯವನು ನಿನ್ನ ದೇಹದಲ್ಲಿ ನೆಲೆಸಿದ್ದಾನೆ; ನಾಲ್ಕು ಮುಖದವನು ನಿನ್ನ ನಾಭಿಯಿಂದ ಮೊದಲು ಹುಟ್ಟಿದನು.
+
+@ 72
+me: Some say that the first divine forms are three; others say that one alone is the first of the three. O First One! O Lord with a dark cloud-like form of matchless splendour! Is not the lustrous lotus flower within you, born from your navel?
+mk: ಮೊದಲ ದಿವ್ಯ ರೂಪಗಳು ಮೂರು ಎಂದು ಕೆಲವರು ಹೇಳುತ್ತಾರೆ; ಆ ಮೂವರಿಗೂ ಒಬ್ಬನೇ ಮೊದಲಿಗನು ಎಂದು ಹೇಳುತ್ತಾರೆ. ಓ ಮೊದಲಿಗನೇ! ಸಾಟಿಯಿಲ್ಲದ ಕಾಂತಿಯ ಕಪ್ಪು ಮೋಡದಂತಹ ರೂಪದವನೇ! ಹೊಳೆಯುವ ತಾವರೆ ಹೂ ನಿನ್ನೊಳಗೇ, ನಿನ್ನ ನಾಭಿಯಲ್ಲೇ ಅಲ್ಲವೇ ಇರುವುದು?
+
+@ 73
+me: Each time I see the poovai, the kaayaa and the neelam flowers in bloom, and the kaavi flowers, the tender soul and the body of me, a sinner, swell with great joy, thinking, "All of these are the form of my Lord."
+mk: ಅರಳಿದ ಪೂವೈ, ಕಾಯಾ, ನೀಲ ಹೂಗಳನ್ನೂ ಕಾವಿ ಹೂಗಳನ್ನೂ ಕಂಡಾಗಲೆಲ್ಲ, "ಇವೆಲ್ಲವೂ ನನ್ನ ಪ್ರಭುವಿನ ರೂಪವೇ" ಎಂದು ಪಾಪಿಯಾದ ನನ್ನ ಮೃದುವಾದ ಪ್ರಾಣವೂ ದೇಹವೂ ಬಹಳ ಆನಂದದಿಂದ ಉಬ್ಬುತ್ತವೆ.
+
+@ 74
+me: Though I beg him every day without missing a single day, he does not take pity on me at all, nor does he show me his form: the cowherd who held up the hill as an umbrella and protected the cows. O my heart, is the world around him so very big?
+mk: ಒಂದು ದಿನವೂ ತಪ್ಪದೆ ಪ್ರತಿದಿನ ನಾನು ಬೇಡಿಕೊಂಡರೂ, ಬೆಟ್ಟವನ್ನು ಕೊಡೆಯಾಗಿ ಎತ್ತಿ ಹಸುಗಳನ್ನು ಕಾಪಾಡಿದ ಗೊಲ್ಲನು ನನ್ನ ಮೇಲೆ ಸ್ವಲ್ಪವೂ ಕರುಣೆ ತೋರುವುದಿಲ್ಲ, ತನ್ನ ರೂಪವನ್ನೂ ತೋರಿಸುವುದಿಲ್ಲ. ಓ ಮನಸ್ಸೇ, ಅವನ ಸುತ್ತಲಿನ ಈ ಲೋಕ ಅಷ್ಟು ದೊಡ್ಡದೇ?
+
+@ 75
+me: The earth and the wide sky are within you, and you have entered through my ears and are within me. So without doubt I am great, and you are great; who can tell which is greater? O Lord whose discus drinks the flesh of foes, think about it.
+mk: ಭೂಮಿಯೂ ವಿಶಾಲ ಆಕಾಶವೂ ನಿನ್ನೊಳಗಿವೆ; ನೀನು ನನ್ನ ಕಿವಿಗಳ ಮೂಲಕ ಒಳಹೊಕ್ಕು ನನ್ನೊಳಗಿರುವೆ. ಹೀಗಿರುವಾಗ ಸಂದೇಹವಿಲ್ಲದೆ ನಾನೂ ದೊಡ್ಡವನು, ನೀನೂ ದೊಡ್ಡವನು; ಯಾರು ದೊಡ್ಡವರು ಎಂದು ಯಾರು ಬಲ್ಲರು? ಶತ್ರುಗಳ ಮಾಂಸವನ್ನು ಕುಡಿಯುವ ಚಕ್ರಧಾರಿಯೇ, ಇದನ್ನು ಯೋಚಿಸು.
+
+@ 76
+me: If the screen of karma that grows thick even inside my mind breaks apart, and I open my eyes and truly reach you, then I too would become as vast as the whole world. How would that be? O Lord who measured the world, tell me.
+mk: ನನ್ನ ಮನಸ್ಸಿನೊಳಗೂ ದಪ್ಪವಾಗಿ ಬೆಳೆಯುವ ಕರ್ಮದ ತೆರೆ ಹರಿದು, ನಾನು ಕಣ್ಣು ತೆರೆದು ನಿಜವಾಗಿ ನಿನ್ನನ್ನು ಸೇರಿದರೆ, ನಾನೂ ಇಡೀ ಲೋಕದಷ್ಟು ವಿಶಾಲನಾಗುವೆನು. ಅದು ಹೇಗೆ? ಲೋಕವನ್ನು ಅಳೆದ ಸ್ವಾಮಿಯೇ, ಹೇಳು.
+
+@ 77
+me: If I speak of it, can relatives and kinsfolk be called true kin? O my Father who lies on the roaring ocean! Know that in all my words I have no one but you. For my soul you alone are the one good helper, of great renown.
+mk: ಹೇಳುವುದಾದರೆ, ಬಂಧುಗಳನ್ನೂ ನೆಂಟರನ್ನೂ ನಿಜವಾದ ಸಂಬಂಧಿಗಳೆನ್ನಲು ಸಾಧ್ಯವೇ? ಘರ್ಜಿಸುವ ಸಾಗರದಲ್ಲಿ ಮಲಗಿರುವ ನನ್ನ ತಂದೆಯೇ! ನನ್ನ ಎಲ್ಲ ಮಾತುಗಳಲ್ಲೂ ನಿನ್ನನ್ನು ಬಿಟ್ಟು ನನಗೆ ಬೇರೆ ಯಾರೂ ಇಲ್ಲ ಎಂದು ತಿಳಿ. ನನ್ನ ಪ್ರಾಣಕ್ಕೆ ಹೆಸರಾಂತ ಒಳ್ಳೆಯ ಸಹಾಯಕ ನೀನೊಬ್ಬನೇ.
+
+@ 78
+me: Even if friends, a large family, an ancient lineage and the whole circle of kin give joy every day, O good heart, feed without end, as your never-ceasing food, on the ancient glories of the Lord of the Saarngam bow, whose arrows never stop flying from its string.
+mk: ಸ್ನೇಹಿತರೂ, ದೊಡ್ಡ ಕುಟುಂಬವೂ, ಪ್ರಾಚೀನ ಕುಲವೂ, ಬಂಧುಬಳಗವೆಲ್ಲವೂ ಪ್ರತಿದಿನ ಆನಂದ ಕೊಟ್ಟರೂ, ಓ ಒಳ್ಳೆಯ ಮನಸ್ಸೇ, ಬಿಲ್ಲಿನ ಹಗ್ಗದಿಂದ ಬಾಣಗಳು ನಿಲ್ಲದೆ ಹಾರುವ ಶಾರ್ಙ್ಗ ಧನುಸ್ಸಿನ ಒಡೆಯನ ಪ್ರಾಚೀನ ಕೀರ್ತಿಯನ್ನು ಎಂದೂ ನಿಲ್ಲದ ಆಹಾರವಾಗಿ ಉಣ್ಣು.
+
+@ 79
+me: A birth as a servant of the great cowherd who holds the discus in his lovely hand, whoever one may be in this world and however low one's state, is that not the light of the inner world? Will such a one fear old karma? Will such a one praise even heaven as something special?
+mk: ಸುಂದರ ಕೈಯಲ್ಲಿ ಚಕ್ರ ಹಿಡಿದ ಮಹಾ ಗೊಲ್ಲನಿಗೆ ದಾಸನಾಗಿ ಹುಟ್ಟುವುದು - ಈ ಲೋಕದಲ್ಲಿ ಯಾರಾಗಿದ್ದರೂ, ಎಷ್ಟು ಕೀಳು ಸ್ಥಿತಿಯಲ್ಲಿದ್ದರೂ - ಅದು ಒಳಗಿನ ಲೋಕದ ಬೆಳಕಲ್ಲವೇ? ಅಂಥವನು ಹಳೆಯ ಕರ್ಮಕ್ಕೆ ಹೆದರುವನೇ? ಸ್ವರ್ಗವನ್ನಾದರೂ ವಿಶೇಷವೆಂದು ಹೊಗಳುವನೇ?
+
+@ 80
+me: Even if being free of birth, death, old age and disease, and then leaving this body, were full of joy, could I think of a day on which I did not praise the feet of him who measured the earth as anything but harm? All forgetting of him is only evil.
+mk: ಹುಟ್ಟು, ಸಾವು, ಮುಪ್ಪು, ರೋಗಗಳಿಂದ ಮುಕ್ತನಾಗಿ, ನಂತರ ಈ ದೇಹವನ್ನು ಬಿಡುವುದು ಆನಂದಮಯವಾದರೂ, ಭೂಮಿಯನ್ನು ಅಳೆದವನ ಪಾದಗಳನ್ನು ಸ್ತುತಿಸದ ದಿನವನ್ನು ಕೇಡು ಎಂದಲ್ಲದೆ ಬೇರೆ ಏನೆಂದು ನಾನು ಯೋಚಿಸಲಿ? ಅವನನ್ನು ಮರೆಯುವುದೆಲ್ಲವೂ ಕೇಡೇ.
+
+@ 81
+me: Not minding whether it is day or night, he wrestles with us and rules us at both times. Yet he who dwells in the rich ocean does not stop to understand that these unworthy servants have no support at all other than his glories.
+mk: ಹಗಲು ರಾತ್ರಿ ಎನ್ನದೆ ಅವನು ನಮ್ಮೊಡನೆ ಹೋರಾಡಿ ಎರಡು ಹೊತ್ತೂ ನಮ್ಮನ್ನು ಆಳುತ್ತಾನೆ. ಆದರೂ ಸಮೃದ್ಧ ಸಾಗರದಲ್ಲಿ ನೆಲೆಸಿರುವ ಅವನು, ಅರ್ಹತೆಯಿಲ್ಲದ ಈ ದಾಸರಿಗೆ ಅವನ ಕೀರ್ತಿಯನ್ನು ಬಿಟ್ಟು ಬೇರೆ ಯಾವ ಆಧಾರವೂ ಇಲ್ಲ ಎಂದು ತಿಳಿದುಕೊಳ್ಳುವುದಿಲ್ಲ.
+
+@ 82
+me: Having no clear knowledge to discern, I, a sinner, stayed idle all my past days. I forgot to praise the Lord with the discus in his lovely hand, who that day chased after the demon who had come hiding in a disguised form.
+mk: ವಿವೇಚಿಸಿ ತಿಳಿಯುವ ಜ್ಞಾನವಿಲ್ಲದೆ, ಪಾಪಿಯಾದ ನಾನು ಕಳೆದ ದಿನಗಳನ್ನೆಲ್ಲ ಸುಮ್ಮನೆ ಕಳೆದುಬಿಟ್ಟೆ. ಅಂದು ಮಾರುವೇಷದಲ್ಲಿ ಅಡಗಿ ಬಂದ ರಾಕ್ಷಸನನ್ನು ಹಿಂಬಾಲಿಸಿದ, ಸುಂದರ ಕೈಯಲ್ಲಿ ಚಕ್ರವುಳ್ಳ ಪ್ರಭುವನ್ನು ಸ್ತುತಿಸಲು ನಾನು ಮರೆತೆ.
+
+@ 83
+me: O my heart, whether you forget or do not forget, I have told you: know that this alone is the path by which we will be saved. O heart, you do things that should not be done, and I am afraid. Praise him who took away the lives of the wrestlers.
+mk: ಓ ಮನಸ್ಸೇ, ನೀನು ಮರೆತರೂ ಮರೆಯದಿದ್ದರೂ ನಾನು ಹೇಳಿದ್ದೇನೆ: ನಾವು ಉದ್ಧಾರವಾಗುವ ದಾರಿ ಇದೊಂದೇ ಎಂದು ತಿಳಿ. ಓ ಮನಸ್ಸೇ, ಮಾಡಬಾರದ ಕೆಲಸಗಳನ್ನು ನೀನು ಮಾಡುತ್ತಿರುವೆ; ನನಗೆ ಭಯವಾಗಿದೆ. ಮಲ್ಲರ ಪ್ರಾಣವನ್ನು ಸೆಳೆದವನನ್ನು ಸ್ತುತಿಸು.
+
+@ 84
+me: When I say, "Praise his feet, adorn them with flowers, bow your head and join both your hands," you do not join them. O ruinous fate, where did you come from? My heart, not praising him, stay that way if you can bear it.
+mk: "ಅವನ ಪಾದಗಳನ್ನು ಸ್ತುತಿಸಿ, ಹೂಗಳಿಂದ ಅಲಂಕರಿಸಿ, ನಿನ್ನ ತಲೆಯನ್ನು ಬಾಗಿಸಿ, ಎರಡು ಕೈಗಳನ್ನೂ ಜೋಡಿಸು" ಎಂದರೆ ನೀನು ಜೋಡಿಸುವುದಿಲ್ಲ. ಓ ಹಾಳು ವಿಧಿಯೇ, ನೀನು ಎಲ್ಲಿಂದ ಬಂದೆ? ನನ್ನ ಮನಸ್ಸೇ, ಅವನನ್ನು ಸ್ತುತಿಸದೆ, ಸಹಿಸಲು ಸಾಧ್ಯವಾದರೆ ಹಾಗೆಯೇ ಇರು.
+
+@ 85
+me: The dark clouds have taken the fine colour of my Kannan, who sleeps on the cool, lovely ocean of milk with its swelling waves. Striving without rest, leaping up into the low-hanging sky, where did they go, and what penance did they do to gain it?
+mk: ಉಕ್ಕುವ ಅಲೆಗಳ ತಂಪಾದ ಸುಂದರ ಹಾಲ್ಗಡಲಲ್ಲಿ ಯೋಗನಿದ್ರೆ ಮಾಡುವ ನನ್ನ ಕಣ್ಣನ ಸುಂದರ ಬಣ್ಣವನ್ನು ಕಪ್ಪು ಮೋಡಗಳು ಪಡೆದಿವೆ. ವಿಶ್ರಾಂತಿಯಿಲ್ಲದೆ ಪ್ರಯತ್ನಿಸಿ, ಕೆಳಗೆ ಬಾಗಿದ ಆಕಾಶಕ್ಕೆ ಹಾರಿ, ಎಲ್ಲಿ ಹೋಗಿ ಎಂತಹ ತಪಸ್ಸು ಮಾಡಿದವೋ?
+
+@ 86
+me: His body is blended with the colour of the rain cloud; the discus is joined to his hand; his strong belly holds the whole earth; he lies on the serpent bed. If people do not remove their sorrow by thinking of words full of his glory, by thinking of what else will they now remove the deep sorrow of the karma that surrounds them?
+mk: ಅವನ ದೇಹ ಮಳೆಮೋಡದ ಬಣ್ಣದಿಂದ ಕೂಡಿದೆ; ಅವನ ಕೈಯಲ್ಲಿ ಚಕ್ರ ಸೇರಿದೆ; ಅವನ ಬಲಿಷ್ಠ ಹೊಟ್ಟೆ ಇಡೀ ಭೂಮಿಯನ್ನು ಹಿಡಿದಿದೆ; ಅವನು ಸರ್ಪಶಯ್ಯೆಯ ಮೇಲೆ ಮಲಗಿದ್ದಾನೆ. ಅವನ ಕೀರ್ತಿ ತುಂಬಿದ ಮಾತುಗಳನ್ನು ನೆನೆದು ಜನರು ದುಃಖವನ್ನು ನೀಗಿಸಿಕೊಳ್ಳದಿದ್ದರೆ, ತಮ್ಮನ್ನು ಸುತ್ತಿರುವ ಕರ್ಮದ ಆಳವಾದ ದುಃಖವನ್ನು ಈಗ ಬೇರೆ ಏನನ್ನು ನೆನೆದು ನೀಗಿಸಿಕೊಳ್ಳುವರು?
+
+@ 87
+me: Now, and even if this life lasts a little longer, always say only this, my heart: strive to praise the strong, anklet-adorned feet of the Lord whose hand never lets go of the discus, who drives away the karmas that lie on us.
+mk: ಈಗಲೂ, ಈ ಬಾಳು ಇನ್ನು ಸ್ವಲ್ಪ ಕಾಲ ಉಳಿದರೂ, ಓ ನನ್ನ ಮನಸ್ಸೇ, ಯಾವಾಗಲೂ ಇದನ್ನೇ ಹೇಳು: ಕೈಯಿಂದ ಎಂದೂ ಚಕ್ರವನ್ನು ಬಿಡದ, ನಮ್ಮ ಮೇಲಿನ ಕರ್ಮಗಳನ್ನು ಓಡಿಸುವ ಪ್ರಭುವಿನ ಬಲಿಷ್ಠ, ಕಡಗ ತೊಟ್ಟ ಪಾದಗಳನ್ನು ಸ್ತುತಿಸಲು ಪ್ರಯತ್ನಿಸು.
