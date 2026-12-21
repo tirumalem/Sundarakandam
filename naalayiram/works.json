@@ -1,0 +1,519 @@
+[
+ {
+  "work": "tiruppallaandu",
+  "name_en": "Thiruppallaandu",
+  "name_kn": "ತಿರುಪ್ಪಲ್ಲಾಂಡು",
+  "name_ta": "திருப்பல்லாண்டு",
+  "aazhvaar_en": "Periyaazhvaar",
+  "aazhvaar_kn": "ಪೆರಿಯಾಳ್ವಾರ್",
+  "aazhvaar_ta": "பெரியாழ்வார்",
+  "aayiram": 1,
+  "count": 12,
+  "first_number": 1,
+  "sources": {
+   "acharya": "https://acharya.org/bk/eb/dp/dp1-gr-en.pdf",
+   "roman": "https://www.prapatti.com/slokas/english/naalaayiram/periyaazvaar/tiruppallaandu.pdf",
+   "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/periyaazvaar/tiruppallaandu.pdf",
+   "taniyans": "https://www.prapatti.com/slokas/english/naalaayiram/periyaazvaar/periyaazvaartaniyan.pdf"
+  },
+  "ac_book": 1,
+  "ac_title": "thiruppallANDu",
+  "pp_file": "periyaazvaar/tiruppallaandu",
+  "pp_taniyan_file": "periyaazvaar/periyaazvaartaniyan"
+ },
+ {
+  "work": "periyaazhvaar-thirumozhi",
+  "name_en": "Periyaazhvaar Thirumozhi",
+  "name_kn": "ಪೆರಿಯಾಳ್ವಾರ್ ತಿರುಮೊಳಿ",
+  "name_ta": "பெரியாழ்வார் திருமொழி",
+  "aazhvaar_en": "Periyaazhvaar",
+  "aazhvaar_kn": "ಪೆರಿಯಾಳ್ವಾರ್",
+  "aazhvaar_ta": "பெரியாழ்வார்",
+  "aayiram": 1,
+  "count": 461,
+  "first_number": 13,
+  "sources": {
+   "acharya": "https://acharya.org/bk/eb/dp/dp1-gr-en.pdf",
+   "roman": "https://www.prapatti.com/slokas/english/naalaayiram/periyaazvaar/periyaazvaartirumozi.pdf",
+   "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/periyaazvaar/periyaazvaartirumozi.pdf"
+  },
+  "ac_book": 1,
+  "ac_title": "periyAzhvAr thirumozhi",
+  "pp_file": "periyaazvaar/periyaazvaartirumozi",
+  "decads": true,
+  "pages": "paththu",
+  "pp_skip_decads": [
+   "1.1"
+  ],
+  "ac_taniyans_of": "thiruppallANDu"
+ },
+ {
+  "work": "tiruppaavai",
+  "name_en": "Thiruppaavai",
+  "name_kn": "ತಿರುಪ್ಪಾವೈ",
+  "name_ta": "திருப்பாவை",
+  "aazhvaar_en": "Aandaal",
+  "aazhvaar_kn": "ಆಂಡಾಳ್",
+  "aazhvaar_ta": "ஆண்டாள்",
+  "aayiram": 1,
+  "count": 30,
+  "first_number": 474,
+  "sources": {
+   "acharya": "https://acharya.org/bk/eb/dp/dp1-gr-en.pdf",
+   "roman": "https://www.prapatti.com/slokas/english/naalaayiram/aandaal/tiruppaavai.pdf",
+   "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/aandaal/tiruppaavai.pdf"
+  },
+  "ac_book": 1,
+  "ac_title": "thiruppAvai",
+  "pp_file": "aandaal/tiruppaavai"
+ },
+ {
+  "work": "naachchiyaar-thirumozhi",
+  "name_en": "Naachchiyaar Thirumozhi",
+  "name_kn": "ನಾಚ್ಚಿಯಾರ್ ತಿರುಮೊಳಿ",
+  "name_ta": "நாச்சியார் திருமொழி",
+  "aazhvaar_en": "Aandaal",
+  "aazhvaar_kn": "ಆಂಡಾಳ್",
+  "aazhvaar_ta": "ஆண்டாள்",
+  "aayiram": 1,
+  "count": 143,
+  "first_number": 504,
+  "sources": {
+   "acharya": "https://acharya.org/bk/eb/dp/dp1-gr-en.pdf",
+   "roman": "https://www.prapatti.com/slokas/english/naalaayiram/aandaal/naachchiyaartirumozi.pdf",
+   "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/aandaal/naachchiyaartirumozi.pdf"
+  },
+  "ac_book": 1,
+  "ac_title": "nAchchiyAr thirumozhi",
+  "pp_file": "aandaal/naachchiyaartirumozi",
+  "decads": true
+ },
+ {
+  "work": "perumaal-thirumozhi",
+  "name_en": "Perumaal Thirumozhi",
+  "name_kn": "ಪೆರುಮಾಳ್ ತಿರುಮೊಳಿ",
+  "name_ta": "பெருமாள் திருமொழி",
+  "aazhvaar_en": "Kulasekhara Aazhvaar",
+  "aazhvaar_kn": "ಕುಲಶೇಖರಪ್ಪೆರುಮಾಳ್",
+  "aazhvaar_ta": "குலஶேகரப்பெருமாள்",
+  "aayiram": 1,
+  "count": 105,
+  "first_number": 647,
+  "sources": {
+   "acharya": "https://acharya.org/bk/eb/dp/dp1-gr-en.pdf",
+   "roman": "https://www.prapatti.com/slokas/english/naalaayiram/kulashekharaazvaar/perumaaltirumozi.pdf",
+   "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/kulashekharaazvaar/perumaaltirumozi.pdf"
+  },
+  "ac_book": 1,
+  "ac_title": "perumAL thirumozhi",
+  "pp_file": "kulashekharaazvaar/perumaaltirumozi",
+  "decads": true
+ },
+ {
+  "work": "thiruchchandha-viruththam",
+  "name_en": "Thiruchchandha Viruththam",
+  "name_kn": "ತಿರುಚ್ಚಂದವಿರುತ್ತಂ",
+  "name_ta": "திருச்சந்தவிருத்தம்",
+  "aazhvaar_en": "Thirumazhisai Aazhvaar",
+  "aazhvaar_kn": "ತಿರುಮಳಿಶೈಪ್ಪಿರಾನ್",
+  "aazhvaar_ta": "திருமழிசைப்பிரான்",
+  "aayiram": 1,
+  "count": 120,
+  "first_number": 752,
+  "sources": {
+   "acharya": "https://acharya.org/bk/eb/dp/dp1-gr-en.pdf",
+   "roman": "https://www.prapatti.com/slokas/english/naalaayiram/tirumazishaiyaazvaar/tiruchchandaviruttam.pdf",
+   "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/tirumazishaiyaazvaar/tiruchchandaviruttam.pdf"
+  },
+  "ac_book": 1,
+  "ac_title": "thiruchchandha viruththam",
+  "pp_file": "tirumazishaiyaazvaar/tiruchchandaviruttam"
+ },
+ {
+  "work": "thirumaalai",
+  "name_en": "Thirumaalai",
+  "name_kn": "ತಿರುಮಾಲೈ",
+  "name_ta": "திருமாலை",
+  "aazhvaar_en": "Thondaradippodi Aazhvaar",
+  "aazhvaar_kn": "ತೊಂಡರಡಿಪ್ಪೊಡಿಯಾಳ್ವಾರ್",
+  "aazhvaar_ta": "தொண்டரடிப்பொடியாழ்வார்",
+  "aayiram": 1,
+  "count": 45,
+  "first_number": 872,
+  "sources": {
+   "acharya": "https://acharya.org/bk/eb/dp/dp1-gr-en.pdf",
+   "roman": "https://www.prapatti.com/slokas/english/naalaayiram/tondaradippodiyaazvaar/tirumaalai.pdf",
+   "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/tondaradippodiyaazvaar/tirumaalai.pdf"
+  },
+  "ac_book": 1,
+  "ac_title": "thirumAlai",
+  "pp_file": "tondaradippodiyaazvaar/tirumaalai"
+ },
+ {
+  "work": "tiruppalliyezhuchchi",
+  "name_en": "Thiruppalliyezhuchchi",
+  "name_kn": "ತಿರುಪ್ಪಳ್ಳಿಯೆಳುಚ್ಚಿ",
+  "name_ta": "திருப்பள்ளியெழுச்சி",
+  "aazhvaar_en": "Thondaradippodi Aazhvaar",
+  "aazhvaar_kn": "ತೊಂಡರಡಿಪ್ಪೊಡಿಯಾಳ್ವಾರ್",
+  "aazhvaar_ta": "தொண்டரடிப்பொடியாழ்வார்",
+  "aayiram": 1,
+  "count": 10,
+  "first_number": 917,
+  "sources": {
+   "acharya": "https://acharya.org/bk/eb/dp/dp1-gr-en.pdf",
+   "roman": "https://www.prapatti.com/slokas/english/naalaayiram/tondaradippodiyaazvaar/tiruppalliyezuchchi.pdf",
+   "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/tondaradippodiyaazvaar/tiruppalliyezuchchi.pdf"
+  },
+  "ac_book": 1,
+  "ac_title": "thiruppaLLiyezhuchchi",
+  "pp_file": "tondaradippodiyaazvaar/tiruppalliyezuchchi"
+ },
+ {
+  "work": "amalanaadhipiraan",
+  "name_en": "Amalanaadhipiraan",
+  "name_kn": "ಅಮಲನಾದಿಪಿರಾನ್",
+  "name_ta": "அமலனாதிபிரான்",
+  "aazhvaar_en": "Thiruppaan Aazhvaar",
+  "aazhvaar_kn": "ತಿರುಪ್ಪಾಣಾಳ್ವಾರ್",
+  "aazhvaar_ta": "திருப்பாணாழ்வார்",
+  "aayiram": 1,
+  "count": 10,
+  "first_number": 927,
+  "sources": {
+   "acharya": "https://acharya.org/bk/eb/dp/dp1-gr-en.pdf",
+   "roman": "https://www.prapatti.com/slokas/english/naalaayiram/tiruppaanaazvaar/amalanaadipiraan.pdf",
+   "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/tiruppaanaazvaar/amalanaadipiraan.pdf"
+  },
+  "ac_book": 1,
+  "ac_title": "amalanAdhipirAn",
+  "pp_file": "tiruppaanaazvaar/amalanaadipiraan"
+ },
+ {
+  "work": "kanninun-siruththaambu",
+  "name_en": "Kanninun Siruththaambu",
+  "name_kn": "ಕಣ್ಣಿನುಣ್ಶಿರುತ್ತಾಂಬು",
+  "name_ta": "கண்ணிநுண்சிறுத்தாம்பு",
+  "aazhvaar_en": "Madhurakavi Aazhvaar",
+  "aazhvaar_kn": "ಮಧುರಕವಿಯಾಳ್ವಾರ್",
+  "aazhvaar_ta": "மதுரகவியாழ்வார்",
+  "aayiram": 1,
+  "count": 11,
+  "first_number": 937,
+  "sources": {
+   "acharya": "https://acharya.org/bk/eb/dp/dp1-gr-en.pdf",
+   "roman": "https://www.prapatti.com/slokas/english/naalaayiram/madhurakaviyaazvaar/kanninunshiruttaambu.pdf",
+   "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/madhurakaviyaazvaar/kanninunshiruttaambu.pdf"
+  },
+  "ac_book": 1,
+  "ac_title": "kaNNinuN siRuththAmbu",
+  "pp_file": "madhurakaviyaazvaar/kanninunshiruttaambu"
+ },
+ {
+  "work": "periya-thirumozhi",
+  "name_en": "Periya Thirumozhi",
+  "name_kn": "ಪೆರಿಯ ತಿರುಮೊಳಿ",
+  "name_ta": "பெரிய திருமொழி",
+  "aazhvaar_en": "Thirumangai Aazhvaar",
+  "aazhvaar_kn": "ತಿರುಮಂಗೈಯಾಳ್ವಾರ್",
+  "aazhvaar_ta": "திருமங்கையாழ்வார்",
+  "aayiram": 2,
+  "count": 1084,
+  "first_number": 948,
+  "sources": {
+   "acharya": "https://acharya.org/bk/eb/dp/dp2-gr-en.pdf",
+   "roman": "https://www.prapatti.com/slokas/english/naalaayiram/tirumangaiyaazvaar/periyatirumozi.pdf",
+   "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/tirumangaiyaazvaar/periyatirumozi.pdf"
+  },
+  "ac_book": 2,
+  "ac_title": "periya thirumozhi",
+  "pp_file": "tirumangaiyaazvaar/periyatirumozi",
+  "decads": true,
+  "pages": "paththu"
+ },
+ {
+  "work": "thirukkurundhaandagam",
+  "name_en": "Thirukkurundhaandagam",
+  "name_kn": "ತಿರುಕ್ಕುರುಂದಾಂಡಗಂ",
+  "name_ta": "திருக்குறுந்தாண்டகம்",
+  "aazhvaar_en": "Thirumangai Aazhvaar",
+  "aazhvaar_kn": "ತಿರುಮಂಗೈಯಾಳ್ವಾರ್",
+  "aazhvaar_ta": "திருமங்கையாழ்வார்",
+  "aayiram": 2,
+  "count": 20,
+  "first_number": 2032,
+  "sources": {
+   "acharya": "https://acharya.org/bk/eb/dp/dp2-gr-en.pdf",
+   "roman": "https://www.prapatti.com/slokas/english/naalaayiram/tirumangaiyaazvaar/tirukkurundaandagam.pdf",
+   "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/tirumangaiyaazvaar/tirukkurundaandagam.pdf"
+  },
+  "ac_book": 2,
+  "ac_title": "thirukkuRunthANDagam",
+  "pp_file": "tirumangaiyaazvaar/tirukkurundaandagam"
+ },
+ {
+  "work": "thirunedundhaandagam",
+  "name_en": "Thirunedundhaandagam",
+  "name_kn": "ತಿರುನೆಡುಂದಾಂಡಗಂ",
+  "name_ta": "திருநெடுந்தாண்டகம்",
+  "aazhvaar_en": "Thirumangai Aazhvaar",
+  "aazhvaar_kn": "ತಿರುಮಂಗೈಯಾಳ್ವಾರ್",
+  "aazhvaar_ta": "திருமங்கையாழ்வார்",
+  "aayiram": 2,
+  "count": 30,
+  "first_number": 2052,
+  "sources": {
+   "acharya": "https://acharya.org/bk/eb/dp/dp2-gr-en.pdf",
+   "roman": "https://www.prapatti.com/slokas/english/naalaayiram/tirumangaiyaazvaar/tirunedundaandagam.pdf",
+   "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/tirumangaiyaazvaar/tirunedundaandagam.pdf"
+  },
+  "ac_book": 2,
+  "ac_title": "thiruneDunthANDagam",
+  "pp_file": "tirumangaiyaazvaar/tirunedundaandagam"
+ },
+ {
+  "work": "mudhal-thiruvandhaadhi",
+  "name_en": "Mudhal Thiruvandhaadhi",
+  "name_kn": "ಮುದಲ್ ತಿರುವಂದಾದಿ",
+  "name_ta": "முதல் திருவந்தாதி",
+  "aazhvaar_en": "Poygai Aazhvaar",
+  "aazhvaar_kn": "ಪೊಯ್ಗೈಯಾಳ್ವಾರ್",
+  "aazhvaar_ta": "பொய்கையாழ்வார்",
+  "aayiram": 3,
+  "count": 100,
+  "first_number": 2082,
+  "sources": {
+   "acharya": "https://acharya.org/bk/eb/dp/dp3-gr-en.pdf",
+   "roman": "https://www.prapatti.com/slokas/english/naalaayiram/poygaiyaazvaar/mudaltiruvandaadi.pdf",
+   "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/poygaiyaazvaar/mudaltiruvandaadi.pdf"
+  },
+  "ac_book": 3,
+  "ac_title": "mudhal thiruvandhAdhi",
+  "pp_file": "poygaiyaazvaar/mudaltiruvandaadi"
+ },
+ {
+  "work": "irandaam-thiruvandhaadhi",
+  "name_en": "Irandaam Thiruvandhaadhi",
+  "name_kn": "ಇರಂಡಾಂ ತಿರುವಂದಾದಿ",
+  "name_ta": "இரண்டாம் திருவந்தாதி",
+  "aazhvaar_en": "Bhoothaththaazhvaar",
+  "aazhvaar_kn": "ಭೂದತ್ತಾಳ್ವಾರ್",
+  "aazhvaar_ta": "பூதத்தாழ்வார்",
+  "aayiram": 3,
+  "count": 100,
+  "first_number": 2182,
+  "sources": {
+   "acharya": "https://acharya.org/bk/eb/dp/dp3-gr-en.pdf",
+   "roman": "https://www.prapatti.com/slokas/english/naalaayiram/bhuudattaazvaar/irandaantiruvandaadi.pdf",
+   "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/bhuudattaazvaar/irandaantiruvandaadi.pdf"
+  },
+  "ac_book": 3,
+  "ac_title": "iraNDAm thiruvandhAdhi",
+  "pp_file": "bhuudattaazvaar/irandaantiruvandaadi"
+ },
+ {
+  "work": "moonraam-thiruvandhaadhi",
+  "name_en": "Moonraam Thiruvandhaadhi",
+  "name_kn": "ಮೂನ್ರಾಂ ತಿರುವಂದಾದಿ",
+  "name_ta": "மூன்றாம் திருவந்தாதி",
+  "aazhvaar_en": "Peyaazhvaar",
+  "aazhvaar_kn": "ಪೇಯಾಳ್ವಾರ್",
+  "aazhvaar_ta": "பேயாழ்வார்",
+  "aayiram": 3,
+  "count": 100,
+  "first_number": 2282,
+  "sources": {
+   "acharya": "https://acharya.org/bk/eb/dp/dp3-gr-en.pdf",
+   "roman": "https://www.prapatti.com/slokas/english/naalaayiram/peyaazvaar/muunraantiruvandaadi.pdf",
+   "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/peyaazvaar/muunraantiruvandaadi.pdf"
+  },
+  "ac_book": 3,
+  "ac_title": "mUnRAm thiruvandhAdhi",
+  "pp_file": "peyaazvaar/muunraantiruvandaadi"
+ },
+ {
+  "work": "naanmugan-thiruvandhaadhi",
+  "name_en": "Naanmugan Thiruvandhaadhi",
+  "name_kn": "ನಾನ್ಮುಗನ್ ತಿರುವಂದಾದಿ",
+  "name_ta": "நான்முகன் திருவந்தாதி",
+  "aazhvaar_en": "Thirumazhisai Aazhvaar",
+  "aazhvaar_kn": "ತಿರುಮಳಿಶೈಪ್ಪಿರಾನ್",
+  "aazhvaar_ta": "திருமழிசைப்பிரான்",
+  "aayiram": 3,
+  "count": 96,
+  "first_number": 2382,
+  "sources": {
+   "acharya": "https://acharya.org/bk/eb/dp/dp3-gr-en.pdf",
+   "roman": "https://www.prapatti.com/slokas/english/naalaayiram/tirumazishaiyaazvaar/naanmugantiruvandaadi.pdf",
+   "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/tirumazishaiyaazvaar/naanmugantiruvandaadi.pdf"
+  },
+  "ac_book": 3,
+  "ac_title": "nAnmugan thiruvandhAdhi",
+  "pp_file": "tirumazishaiyaazvaar/naanmugantiruvandaadi"
+ },
+ {
+  "work": "thiruviruththam",
+  "name_en": "Thiruviruththam",
+  "name_kn": "ತಿರುವಿರುತ್ತಂ",
+  "name_ta": "திருவிருத்தம்",
+  "aazhvaar_en": "Nammaazhvaar",
+  "aazhvaar_kn": "ನಮ್ಮಾಳ್ವಾರ್",
+  "aazhvaar_ta": "நம்மாழ்வார்",
+  "aayiram": 3,
+  "count": 100,
+  "first_number": 2478,
+  "sources": {
+   "acharya": "https://acharya.org/bk/eb/dp/dp3-gr-en.pdf",
+   "roman": "https://www.prapatti.com/slokas/english/naalaayiram/nammaazvaar/tiruviruttam.pdf",
+   "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/nammaazvaar/tiruviruttam.pdf"
+  },
+  "ac_book": 3,
+  "ac_title": "thiruviruththam",
+  "pp_file": "nammaazvaar/tiruviruttam"
+ },
+ {
+  "work": "thiruvaasiriyam",
+  "name_en": "Thiruvaasiriyam",
+  "name_kn": "ತಿರುವಾಶಿರಿಯಂ",
+  "name_ta": "திருவாசிரியம்",
+  "aazhvaar_en": "Nammaazhvaar",
+  "aazhvaar_kn": "ನಮ್ಮಾಳ್ವಾರ್",
+  "aazhvaar_ta": "நம்மாழ்வார்",
+  "aayiram": 3,
+  "count": 7,
+  "first_number": 2578,
+  "sources": {
+   "acharya": "https://acharya.org/bk/eb/dp/dp3-gr-en.pdf",
+   "roman": "https://www.prapatti.com/slokas/english/naalaayiram/nammaazvaar/tiruvaashiriyam.pdf",
+   "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/nammaazvaar/tiruvaashiriyam.pdf"
+  },
+  "ac_book": 3,
+  "ac_title": "thiruvAsiriyam",
+  "pp_file": "nammaazvaar/tiruvaashiriyam"
+ },
+ {
+  "work": "periya-thiruvandhaadhi",
+  "name_en": "Periya Thiruvandhaadhi",
+  "name_kn": "ಪೆರಿಯ ತಿರುವಂದಾದಿ",
+  "name_ta": "பெரிய திருவந்தாதி",
+  "aazhvaar_en": "Nammaazhvaar",
+  "aazhvaar_kn": "ನಮ್ಮಾಳ್ವಾರ್",
+  "aazhvaar_ta": "நம்மாழ்வார்",
+  "aayiram": 3,
+  "count": 87,
+  "first_number": 2585,
+  "sources": {
+   "acharya": "https://acharya.org/bk/eb/dp/dp3-gr-en.pdf",
+   "roman": "https://www.prapatti.com/slokas/english/naalaayiram/nammaazvaar/periyatiruvandaadi.pdf",
+   "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/nammaazvaar/periyatiruvandaadi.pdf"
+  },
+  "ac_book": 3,
+  "ac_title": "periya thiruvandhAdhi",
+  "pp_file": "nammaazvaar/periyatiruvandaadi"
+ },
+ {
+  "work": "thiruvezhukootrirukkai",
+  "name_en": "Thiruvezhukootrirukkai",
+  "name_kn": "ತಿರುವೆಳುಕೂಟ್ರಿರುಕ್ಕೈ",
+  "name_ta": "திருவெழுகூற்றிருக்கை",
+  "aazhvaar_en": "Thirumangai Aazhvaar",
+  "aazhvaar_kn": "ತಿರುಮಂಗೈಯಾಳ್ವಾರ್",
+  "aazhvaar_ta": "திருமங்கையாழ்வார்",
+  "aayiram": 3,
+  "count": 1,
+  "first_number": 2672,
+  "sources": {
+   "acharya": "https://acharya.org/bk/eb/dp/dp3-gr-en.pdf",
+   "roman": "https://www.prapatti.com/slokas/english/naalaayiram/tirumangaiyaazvaar/tiruvezukuurrirukkai.pdf",
+   "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/tirumangaiyaazvaar/tiruvezukuurrirukkai.pdf"
+  },
+  "ac_book": 3,
+  "ac_title": "thiruvezhukURRirukkai",
+  "pp_file": "tirumangaiyaazvaar/tiruvezukuurrirukkai",
+  "kind": "single"
+ },
+ {
+  "work": "siriya-thirumadal",
+  "name_en": "Siriya Thirumadal",
+  "name_kn": "ಶಿರಿಯ ತಿರುಮಡಲ್",
+  "name_ta": "சிறிய திருமடல்",
+  "aazhvaar_en": "Thirumangai Aazhvaar",
+  "aazhvaar_kn": "ತಿರುಮಂಗೈಯಾಳ್ವಾರ್",
+  "aazhvaar_ta": "திருமங்கையாழ்வார்",
+  "aayiram": 3,
+  "count": 40,
+  "first_number": 2673,
+  "sources": {
+   "acharya": "https://acharya.org/bk/eb/dp/dp3-gr-en.pdf",
+   "roman": "https://www.prapatti.com/slokas/english/naalaayiram/tirumangaiyaazvaar/shiriyatirumadal.pdf",
+   "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/tirumangaiyaazvaar/shiriyatirumadal.pdf"
+  },
+  "ac_book": 3,
+  "ac_title": "siRiya thirumaDal",
+  "pp_file": "tirumangaiyaazvaar/shiriyatirumadal",
+  "kind": "madal"
+ },
+ {
+  "work": "periya-thirumadal",
+  "name_en": "Periya Thirumadal",
+  "name_kn": "ಪೆರಿಯ ತಿರುಮಡಲ್",
+  "name_ta": "பெரிய திருமடல்",
+  "aazhvaar_en": "Thirumangai Aazhvaar",
+  "aazhvaar_kn": "ತಿರುಮಂಗೈಯಾಳ್ವಾರ್",
+  "aazhvaar_ta": "திருமங்கையாழ்வார்",
+  "aayiram": 3,
+  "count": 78,
+  "first_number": 2713,
+  "sources": {
+   "acharya": "https://acharya.org/bk/eb/dp/dp3-gr-en.pdf",
+   "roman": "https://www.prapatti.com/slokas/english/naalaayiram/tirumangaiyaazvaar/periyatirumadal.pdf",
+   "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/tirumangaiyaazvaar/periyatirumadal.pdf"
+  },
+  "ac_book": 3,
+  "ac_title": "periya thirumaDal",
+  "pp_file": "tirumangaiyaazvaar/periyatirumadal",
+  "kind": "madal"
+ },
+ {
+  "work": "raamaanusa-nootrandhaadhi",
+  "name_en": "Raamaanusa Nootrandhaadhi",
+  "name_kn": "ಇರಾಮಾನುಜ ನೂಟ್ರಂದಾದಿ",
+  "name_ta": "இராமாநுச நூற்றந்தாதி",
+  "aazhvaar_en": "Thiruvarangaththu Amudhanaar",
+  "aazhvaar_kn": "ತಿರುವರಂಗತ್ತಮುದನಾರ್",
+  "aazhvaar_ta": "திருவரங்கத்தமுதனார்",
+  "aayiram": 3,
+  "count": 108,
+  "first_number": 2791,
+  "sources": {
+   "acharya": "https://acharya.org/bk/eb/dp/dp4-gr-en.pdf",
+   "roman": "https://www.prapatti.com/slokas/english/naalaayiram/tamudanaar/iraamaanujanuutandaadi.pdf",
+   "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/tamudanaar/iraamaanujanuutandaadi.pdf"
+  },
+  "ac_book": 4,
+  "ac_title": "irAmAnusa nURRandhAdhi",
+  "pp_file": "tamudanaar/iraamaanujanuutandaadi"
+ },
+ {
+  "work": "thiruvaaymozhi",
+  "name_en": "Thiruvaaymozhi",
+  "name_kn": "ತಿರುವಾಯ್ಮೊಳಿ",
+  "name_ta": "திருவாய்மொழி",
+  "aazhvaar_en": "Nammaazhvaar",
+  "aazhvaar_kn": "ನಮ್ಮಾಳ್ವಾರ್",
+  "aazhvaar_ta": "நம்மாழ்வார்",
+  "aayiram": 4,
+  "count": 1102,
+  "first_number": 2899,
+  "sources": {
+   "acharya": "https://acharya.org/bk/eb/dp/dp4-gr-en.pdf",
+   "roman": "https://www.prapatti.com/slokas/english/naalaayiram/nammaazvaar/tiruvaaymozi.pdf",
+   "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/nammaazvaar/tiruvaaymozi.pdf"
+  },
+  "ac_book": 4,
+  "ac_title": "thiruvAymozhi",
+  "pp_file": "nammaazvaar/tiruvaaymozi",
+  "decads": true,
+  "pages": "paththu"
+ }
+]

@@ -1,0 +1,475 @@
+{
+ "work": "kanninun-siruththaambu",
+ "name_en": "Kanninun Siruththaambu",
+ "name_kn": "ಕಣ್ಣಿನುಣ್ಶಿರುತ್ತಾಂಬು",
+ "name_ta": "கண்ணிநுண்சிறுத்தாம்பு",
+ "aazhvaar_en": "Madhurakavi Aazhvaar",
+ "aazhvaar_kn": "ಮಧುರಕವಿಯಾಳ್ವಾರ್",
+ "aazhvaar_ta": "மதுரகவியாழ்வார்",
+ "aayiram": 1,
+ "sources": {
+  "acharya": "https://acharya.org/bk/eb/dp/dp1-gr-en.pdf",
+  "roman": "https://www.prapatti.com/slokas/english/naalaayiram/madhurakaviyaazvaar/kanninunshiruttaambu.pdf",
+  "tamil": "https://www.prapatti.com/slokas/tamil/naalaayiram/madhurakaviyaazvaar/kanninunshiruttaambu.pdf"
+ },
+ "first_number": 937,
+ "taniyans_ac": [
+  {
+   "kind": "sa",
+   "by": "nAthamunigaL aruLich cheydhavai",
+   "ac": [
+    "aviditaviShayAntara:",
+    "shaThArE: upaniShadAm upagAnamAtrabhOga: |",
+    "api cha guNavashAt tadEkashEShI",
+    "madhurakavirhrudayE mamAvirastu ||"
+   ],
+   "pp": 0
+  },
+  {
+   "kind": "ta",
+   "by": "nAthamunigaL aruLich cheydhavai",
+   "ac": [
+    "vERonRum nAn aRiyEn vEdham thamizh seydha *",
+    "mARan saDagOpan vaNkurugUr- ERu * enggaL",
+    "vAzhvAm enRu Eththum madhurakaviyAr * emmai",
+    "ALvAr avarE araN"
+   ],
+   "pp": 1
+  }
+ ],
+ "taniyans_pp": [
+  {
+   "kind": "sa",
+   "pp": [
+    "avidita viṣayāntaraḥ śaṭhārēḥ",
+    "upaniṣadām upagānamātra bhōgaḥ",
+    "api ca guṇavaśā ttadēkaśēṣī",
+    "madhurakavirhṛdayē mamāvirastu"
+   ],
+   "ta": [
+    "அவிதி₃த விஷயாந்தர: ஶடா₂ரே:",
+    "உபநிஷதா₃ம் உபகா₃நமாத்ர போ₄க₃:",
+    "அபி ச கு₃ணவஶாத் ததே₃கஶேஷீ",
+    "மது₄ரகவிர்ஹ்ரு’த₃யே மமாவிரஸ்து"
+   ]
+  },
+  {
+   "kind": "ta",
+   "pp": [
+    "vēṟonṟum nān aṟiyēn vēdam tamiz śeyda",
+    "māṟan śaḍagōban vaṇ kurugūr ēreṅgaḻ",
+    "vāzvām enṟēttum",
+    "madurakaviyār emmai āḻvār avarē araṇ"
+   ],
+   "ta": [
+    "வேறொன்றும் நான் அறியேன் வேதம் தமிழ் செய்த",
+    "மாறன் சடகோபன் வண் குருகூர் ஏரெங்கள்",
+    "வாழ்வாம் என்றேத்தும்",
+    "மதுரகவியார் எம்மை ஆள்வார் அவரே அரண்"
+   ]
+  }
+ ],
+ "pasurams": [
+  {
+   "n": 1,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 3,
+   "ac": [
+    "kaNNinuN siRuth thAmbinAl",
+    "kaTTuNNap paNNiya peru mAyan",
+    "en appanil",
+    "naNNith thenkurugUr",
+    "nambi enRakkAl",
+    "aNNikkum amudhURum",
+    "en nAvukkE"
+   ],
+   "pp": [
+    "kaṇṇi nuṇ śiṟu ttāmbināl",
+    "kaṭṭuṇṇa ppaṇṇiya perumāyan",
+    "ennappanil",
+    "naṇṇi tten kurugūr",
+    "nambi enṟakkāl",
+    "aṇṇikkum amudūṟum",
+    "ennāvukkē"
+   ],
+   "ta": [
+    "கண்ணி நுண் சிறுத் தாம்பினால்",
+    "கட்டுண்ணப் பண்ணிய பெருமாயன்",
+    "என்னப்பனில்",
+    "நண்ணித் தென் குருகூர்",
+    "நம்பி என்றக்கால்",
+    "அண்ணிக்கும் அமுதூறும்",
+    "என்நாவுக்கே"
+   ],
+   "pp_id": "1"
+  },
+  {
+   "n": 2,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "nAvinAl naviRRu",
+    "inbam eydhinEn",
+    "mEvinEn",
+    "avan ponnaDi meymmaiyE",
+    "dhEvu maRRaRiyEn",
+    "kurugUr nambi",
+    "pAvin innisai",
+    "pADith thirivanE"
+   ],
+   "pp": [
+    "nāvināl naviṭru",
+    "inbam eydinēn",
+    "mēvinēn",
+    "avan pon aḍi meymmaiyē",
+    "tēvu maṭraṟiyēn",
+    "kurugūr nambi",
+    "pāvin in iśai",
+    "pāḍi ttirivanē"
+   ],
+   "ta": [
+    "நாவினால் நவிற்று",
+    "இன்பம் எய்தினேன்",
+    "மேவினேன்",
+    "அவன் பொன் அடி மெய்ம்மையே",
+    "தேவு மற்றறியேன்",
+    "குருகூர் நம்பி",
+    "பாவின் இன் இசை",
+    "பாடித் திரிவனே"
+   ],
+   "pp_id": "2"
+  },
+  {
+   "n": 3,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "thiridhandhAgilum",
+    "dhEva pirAnuDai",
+    "kariya kOlath",
+    "thiru uruk kANban nAn",
+    "periya vaNkurugUr",
+    "nagar nambikku AL uriyanAy",
+    "aDiyEn peRRa nanmaiyE"
+   ],
+   "pp": [
+    "tiri tandāgilum",
+    "tēva pirān uḍai",
+    "kariya kōla",
+    "tiru uru kkāṇban nān",
+    "periya vaṇ kurugūr",
+    "nagar nambikkāḻ uriyanāy",
+    "aḍiyēn peṭra nanmaiyē"
+   ],
+   "ta": [
+    "திரி தந்தாகிலும்",
+    "தேவ பிரான் உடை",
+    "கரிய கோலத்",
+    "திரு உருக் காண்பன் நான்",
+    "பெரிய வண் குருகூர்",
+    "நகர் நம்பிக்காள் உரியனாய்",
+    "அடியேன் பெற்ற நன்மையே"
+   ],
+   "pp_id": "3",
+   "pp_joined": [
+    7
+   ]
+  },
+  {
+   "n": 4,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "nanmaiyAl mikka",
+    "nAnmaRaiyALargaL",
+    "punmaiyAgak",
+    "karudhuvar Adhalin",
+    "annaiyAy aththanAy",
+    "ennai ANDiDum thanmaiyAn",
+    "saDagOpan en nambiyE"
+   ],
+   "pp": [
+    "nanmaiyāl mikka",
+    "nānmaṟai āḻargaḻ",
+    "punmai āga",
+    "karuduvar ādalin",
+    "annaiyāy attanāy",
+    "ennai āṇḍiḍum tanmaiyān",
+    "śaḍagōban en nambiyē"
+   ],
+   "ta": [
+    "நன்மையால் மிக்க",
+    "நான்மறை ஆளர்கள்",
+    "புன்மை ஆகக்",
+    "கருதுவர் ஆதலின்",
+    "அன்னையாய் அத்தனாய்",
+    "என்னை ஆண்டிடும் தன்மையான்",
+    "சடகோபன் என் நம்பியே"
+   ],
+   "pp_id": "4",
+   "pp_joined": [
+    7
+   ]
+  },
+  {
+   "n": 5,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "nambinEn",
+    "piRar nanporuL thannaiyum",
+    "nambinEn",
+    "maDavAraiyum munnelAm",
+    "sempon mADath",
+    "thirukkurugUr nambikku anbanAy",
+    "aDiyEn sadhirththEn inRE"
+   ],
+   "pp": [
+    "nambinēn",
+    "piṟar nan poruḻ tannaiyum",
+    "nambinēn",
+    "maḍa vāraiyum mun elām",
+    "śem pon māḍa",
+    "tiru kkurugūr nambikkanbanāy",
+    "aḍiyēn śadirttēn inṟē"
+   ],
+   "ta": [
+    "நம்பினேன்",
+    "பிறர் நன் பொருள் தன்னையும்",
+    "நம்பினேன்",
+    "மட வாரையும் முன் எலாம்",
+    "செம் பொன் மாடத்",
+    "திருக் குருகூர் நம்பிக்கன்பனாய்",
+    "அடியேன் சதிர்த்தேன் இன்றே"
+   ],
+   "pp_id": "5",
+   "pp_joined": [
+    7
+   ]
+  },
+  {
+   "n": 6,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "inRu thoTTum",
+    "ezhumaiyum empirAn",
+    "ninRu than pugazh",
+    "Eththa aruLinAn",
+    "kunRa mADath",
+    "thirukkurugUr nambi",
+    "enRum ennai",
+    "igazhvilan kANminE"
+   ],
+   "pp": [
+    "inṟu toṭṭum",
+    "ezumaiyum embirān",
+    "ninṟu tan pugaz",
+    "ētta aruḻinān",
+    "kunṟa māḍa",
+    "tiru kkurugūr nambi",
+    "enṟum ennai",
+    "igaz vilan kāṇminē"
+   ],
+   "ta": [
+    "இன்று தொட்டும்",
+    "எழுமையும் எம்பிரான்",
+    "நின்று தன் புகழ்",
+    "ஏத்த அருளினான்",
+    "குன்ற மாடத்",
+    "திருக் குருகூர் நம்பி",
+    "என்றும் என்னை",
+    "இகழ் விலன் காண்மினே"
+   ],
+   "pp_id": "6"
+  },
+  {
+   "n": 7,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "kaNDu koNDennaik",
+    "kArimARap pirAn",
+    "paNDai valvinai",
+    "pARRi aruLinAn",
+    "eNthisaiyum",
+    "aRiya iyambugEn",
+    "oNthamizh",
+    "saDagOpan aruLaiyE"
+   ],
+   "pp": [
+    "kaṇḍu koṇḍennai",
+    "kāri māṟappirān",
+    "paṇḍai valvinai",
+    "pāṭri aruḻinān",
+    "eṇḍiśaiyum",
+    "aṟiya iyambugēn",
+    "oṇ tamiz",
+    "śaḍagōban aruḻaiyē"
+   ],
+   "ta": [
+    "கண்டு கொண்டென்னைக்",
+    "காரி மாறப்பிரான்",
+    "பண்டை வல்வினை",
+    "பாற்றி அருளினான்",
+    "எண்டிசையும்",
+    "அறிய இயம்புகேன்",
+    "ஒண் தமிழ்",
+    "சடகோபன் அருளையே"
+   ],
+   "pp_id": "7"
+  },
+  {
+   "n": 8,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "aruL koNDADum",
+    "aDiyavar inbuRa",
+    "aruLinAn",
+    "avvarumaRaiyin poruL",
+    "aruL koNDu",
+    "Ayiram inthamizh pADinAn",
+    "aruL kaNDIr",
+    "ivvulaginil mikkadhE"
+   ],
+   "pp": [
+    "aruḻ koṇḍāḍum",
+    "aḍiyavar inbuṟa",
+    "aruḻinān",
+    "avvarumaṟaiyin poruḻ",
+    "aruḻ koṇḍu",
+    "āyiram in tamiz pāḍinān",
+    "aruḻ kaṇḍīr",
+    "ivvulaginil mikkadē"
+   ],
+   "ta": [
+    "அருள் கொண்டாடும்",
+    "அடியவர் இன்புற",
+    "அருளினான்",
+    "அவ்வருமறையின் பொருள்",
+    "அருள் கொண்டு",
+    "ஆயிரம் இன் தமிழ் பாடினான்",
+    "அருள் கண்டீர்",
+    "இவ்வுலகினில் மிக்கதே"
+   ],
+   "pp_id": "8"
+  },
+  {
+   "n": 9,
+   "twice": false,
+   "twice_pp": false,
+   "half_after": 4,
+   "ac": [
+    "mikka vEdhiyar",
+    "vEdhaththin uTporuL",
+    "niRkap pADi",
+    "en nenjchuL niRuththinAn",
+    "thakka sIrch",
+    "saDagOpan en nambikku",
+    "AL pukka kAdhal",
+    "aDimaip payan anRE"
+   ],
+   "pp": [
+    "mikka vēdiyar",
+    "vēdattin uṭporuḻ",
+    "niṟka ppāḍi",
+    "en neñjuḻ niṟuttinān",
+    "takka śīr",
+    "śaḍagōban en nambikku",
+    "āṭpukka kādal",
+    "aḍimai ppayananṟē"
+   ],
+   "ta": [
+    "மிக்க வேதியர்",
+    "வேதத்தின் உட்பொருள்",
+    "நிற்கப் பாடி",
+    "என் நெஞ்சுள் நிறுத்தினான்",
+    "தக்க சீர்ச்",
+    "சடகோபன் என் நம்பிக்கு",
+    "ஆட்புக்க காதல்",
+    "அடிமைப் பயனன்றே"
+   ],
+   "pp_id": "9"
+  },
+  {
+   "n": 10,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "payan anRAgilum",
+    "pAnggallar Agilum",
+    "seyal nanRAgath",
+    "thiruththip paNi koLvAn",
+    "kuyil ninRAr pozhil sUzh",
+    "kurugUr nambi!",
+    "muyalginREn",
+    "undhan moy kazhaRku anbaiyE"
+   ],
+   "pp": [
+    "payan anṟāgilum",
+    "pāṅgallar āgilum",
+    "śeyal nanṟāga",
+    "tirutti ppaṇi koḻvān",
+    "kuyil ninṟār pozil śūz",
+    "kurugūr nambi",
+    "muyalginṟēn",
+    "un tan moy kazaṟkanbaiyē"
+   ],
+   "ta": [
+    "பயன் அன்றாகிலும்",
+    "பாங்கல்லர் ஆகிலும்",
+    "செயல் நன்றாகத்",
+    "திருத்திப் பணி கொள்வான்",
+    "குயில் நின்றார் பொழில் சூழ்",
+    "குருகூர் நம்பி",
+    "முயல்கின்றேன்",
+    "உந் தன் மொய் கழற்கன்பையே"
+   ],
+   "pp_id": "10"
+  },
+  {
+   "n": 11,
+   "twice": true,
+   "twice_pp": true,
+   "half_after": 4,
+   "ac": [
+    "anban thannai",
+    "aDaindhavargaTku ellAm anban",
+    "thenkurugUr",
+    "nagar nambikku",
+    "anbanAy",
+    "madhurakavi sonna sol nambuvAr padhi",
+    "vaikundham kANminE"
+   ],
+   "pp": [
+    "anban tannai",
+    "aḍaindavargaṭkellām anban",
+    "ten kurugūr",
+    "nagar nambikku",
+    "anbanāy",
+    "madurakavi śonna śol nambuvār padi",
+    "vaigundam kāṇminē"
+   ],
+   "ta": [
+    "அன்பன் தன்னை",
+    "அடைந்தவர்கட்கெல்லாம் அன்பன்",
+    "தென் குருகூர்",
+    "நகர் நம்பிக்கு",
+    "அன்பனாய்",
+    "மதுரகவி சொன்ன சொல் நம்புவார் பதி",
+    "வைகுந்தம் காண்மினே"
+   ],
+   "pp_id": "11"
+  }
+ ]
+}
