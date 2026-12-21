@@ -1,5 +1,5 @@
 # Thiruppalliyezhuchi (Thondaradippodi Aazhvaar).
-# Verse meanings only, for the chanting page. Format: see tools/naalayiram/build.py. Written by Claude as
+# Verse meanings only, for the chanting page. Format: see tools/prabandham/build.py. Written by Claude as
 # simple helps for chanting, not from a vyaakhyaanam; to be read by someone who knows the text, the Kannada
 # especially. To add word and line meanings, put 1: / le: / lk: lines under a pasuram (see thiruppallaandu.txt).
 

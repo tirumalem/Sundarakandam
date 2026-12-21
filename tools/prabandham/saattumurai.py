@@ -1,6 +1,6 @@
-"""Make naalayiram/data/saattumurai.json from the text of the prapatti.com Saatrumurai PDFs (Thenkalai).
+"""Make prabandham/data/saattumurai.json from the text of the prapatti.com Saatrumurai PDFs (Thenkalai).
 
-    python3 tools/naalayiram/saattumurai.py <roman text file> <tamil text file>
+    python3 tools/prabandham/saattumurai.py <roman text file> <tamil text file>
 
 The text is not one prabandham but a set of verses, so it has its own reader: a verse starts at a known
 first word (STARTS), a chanting line ends at ⋆ or at the dash that sets off a venbaa's extra word, and a
@@ -78,7 +78,7 @@ def main(roman, tamil):
     out = {'work': 'saattumurai', 'en': 'Saatumurai', 'kn': 'ಸಾತ್ತುಮುರೈ', 'ta': 'சாற்றுமுறை',
            'by': 'Thenkalai sampradaya', 'aayiram': 1, 'page': 'saattumurai.html', 'file': 'Saatumurai', 'number': 'last',
            'parts': [{'head': f'{a} · {b}'} for _, a, b in PARTS], 'pasurams': P}
-    path = os.path.join(ROOT, 'naalayiram', 'data', 'saattumurai.json')
+    path = os.path.join(ROOT, 'prabandham', 'data', 'saattumurai.json')
     json.dump(out, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(f'{path}: {len(P)} verses')
 

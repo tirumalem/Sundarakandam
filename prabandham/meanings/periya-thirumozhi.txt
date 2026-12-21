@@ -1,5 +1,5 @@
 # Periya Thirumozhi (Thirumangai Aazhvaar), decads 1.1, 1.2, 3.1-3.10 and 4.1-4.10: meanings for the
-# chanting page. Format: see tools/naalayiram/build.py. Written by Claude as simple helps for chanting,
+# chanting page. Format: see tools/prabandham/build.py. Written by Claude as simple helps for chanting,
 # not from a vyaakhyaanam; to be read by someone who knows the text, the Kannada especially.
 # 1.1 and 1.2 have verse, line and word meanings. 3.1-4.10 have only the verse meaning so far (its sense
 # was checked against the English explanations at divyaprabandham.koyil.org); to add word and line

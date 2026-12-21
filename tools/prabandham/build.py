@@ -1,11 +1,11 @@
 """Build the Naalaayiram pages (other than the Thiruppaavai sample) in the Thiruppaavai design.
 
-    python3 tools/naalayiram/build.py              all works in naalayiram/works.json that have data
-    python3 tools/naalayiram/build.py <work>
+    python3 tools/prabandham/build.py              all works in prabandham/works.json that have data
+    python3 tools/prabandham/build.py <work>
 
 Inputs
-  naalayiram/data/<work>.json       the text (from make_data.py): Roman lines as printed, Tamil lines
-  naalayiram/meanings/<work>.txt    the meanings, written by hand (format below)
+  prabandham/data/<work>.json       the text (from make_data.py): Roman lines as printed, Tamil lines
+  prabandham/meanings/<work>.txt    the meanings, written by hand (format below)
   tools/tiruppaavai/template.html   the page, shared with tiruppaavai.html
 
 Meanings file
@@ -127,8 +127,8 @@ def break_notes(pasurams):
 
 
 def build(work):
-    data = json.load(open(os.path.join(ROOT, 'naalayiram', 'data', work + '.json'), encoding='utf-8'))
-    mpath = os.path.join(ROOT, 'naalayiram', 'meanings', work + '.txt')
+    data = json.load(open(os.path.join(ROOT, 'prabandham', 'data', work + '.json'), encoding='utf-8'))
+    mpath = os.path.join(ROOT, 'prabandham', 'meanings', work + '.txt')
     M = read_meanings(mpath) if os.path.exists(mpath) else {}
     missing, errors = [], []
     P = []
@@ -218,7 +218,7 @@ def build(work):
 
 
 if __name__ == '__main__':
-    works = json.load(open(os.path.join(ROOT, 'naalayiram', 'works.json'), encoding='utf-8'))
-    todo = sys.argv[1:] or [w for w in works if os.path.exists(os.path.join(ROOT, 'naalayiram', 'data', w + '.json'))]
+    works = json.load(open(os.path.join(ROOT, 'prabandham', 'works.json'), encoding='utf-8'))
+    todo = sys.argv[1:] or [w for w in works if os.path.exists(os.path.join(ROOT, 'prabandham', 'data', w + '.json'))]
     for w in todo:
         build(w)

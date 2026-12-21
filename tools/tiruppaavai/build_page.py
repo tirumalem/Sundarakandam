@@ -2,11 +2,11 @@
 
 Run from the repository root:  python3 tools/tiruppaavai/build_page.py
 
-render() is also used by tools/naalayiram/build.py for the other Naalaayiram works.
+render() is also used by tools/prabandham/build.py for the other Naalaayiram works.
 
 Inputs
   tools/tiruppaavai/data.json      pasurams 1-3, with word and line meanings
-  naalayiram/data/thiruppaavai.json, naalayiram/meanings/thiruppaavai.txt   pasurams 4-30
+  prabandham/data/thiruppaavai.json, prabandham/meanings/thiruppaavai.txt   pasurams 4-30
   tools/tiruppaavai/template.html  the page layout, options and scripts
   sundarakandam.html               the embedded fonts and the base styles are copied from it,
                                    so both pages look the same
@@ -63,6 +63,6 @@ TIRUPPAAVAI = {
 }
 
 if __name__ == '__main__':
-    sys.path.insert(0, os.path.join(ROOT, 'tools', 'naalayiram'))
+    sys.path.insert(0, os.path.join(ROOT, 'tools', 'prabandham'))
     import build
     build.build('thiruppaavai')

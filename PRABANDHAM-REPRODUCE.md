@@ -1,4 +1,9 @@
-# How to reproduce the Naalaayiram reading pages
+# How to reproduce the Divya Prabandham pages with meanings
+
+This guide is for the pages in the main folder that carry meanings and upanyāsam links
+(`thiruppallaandu.html`, `periya-thirumozhi.html` and others), built from `prabandham/` by
+`tools/prabandham/`. The text-only pages of all 4,000 pāsurams are in `naalayiram/` and are built
+by `tools/naalayiram/`; see [`NAALAYIRAM-REPRODUCE.md`](NAALAYIRAM-REPRODUCE.md).
 
 This guide explains how to turn the Naalaayira Divya Prabandham into easy-to-read pages. It does
 for every prabandham what `tiruppaavai.html` does for the Thiruppaavai: each pāsuram in easy
@@ -61,16 +66,16 @@ Two sites are used. Their files are other people's work: download them for your 
 
 | Path | What it is |
 |---|---|
-| `NAALAYIRAM-REPRODUCE.md` | This guide. |
+| `PRABANDHAM-REPRODUCE.md` | This guide. |
 | `TIRUPPAAVAI-RULES.md` | The letter, spelling, joining and break rules. They apply to every work. |
-| `naalayiram/works.json` | The list of works: name in English, Kannada and Tamil, aazhvaar, page name, the prapatti.com and acharya.org source of each part, and the koyil.org link of each pāsuram. |
-| `naalayiram/data/<work>.json` | The converted text of one work, one entry per pāsuram (section 6). Made by `make_data.py`; do not edit by hand. |
-| `naalayiram/meanings/<work>.txt` | Verse, word and line meanings, in English and Kannada. The format is at the top of `tools/naalayiram/build.py`; the word groups must spell each line exactly. |
-| `tools/naalayiram/extract.py` | Reads the text taken from the prapatti.com PDFs: drops page headers, splits pāsurams and lines, puts the Tamil vowel signs back in order. |
-| `tools/naalayiram/conv.py` | IAST to easy Kannada, easy English and Tamil (section 5 rules); `ta_from_pdf` keeps the Tamil PDF's letters where they differ. |
-| `tools/naalayiram/make_data.py` | `python3 tools/naalayiram/make_data.py <work> <source folder>`: writes `naalayiram/data/<work>.json`, with the acharya.org breaks and any difference noted. |
-| `tools/naalayiram/saattumurai.py` | The Saatumurai (Thenkalai) is a set of verses, five of them in Sanskrit, so it has its own reader: `python3 tools/naalayiram/saattumurai.py <roman text> <tamil text>` writes `naalayiram/data/saattumurai.json`. |
-| `tools/naalayiram/build.py` | `python3 tools/naalayiram/build.py [work]`: adds the meanings and writes the page. |
+| `prabandham/works.json` | The list of works: name in English, Kannada and Tamil, aazhvaar, page name, the prapatti.com and acharya.org source of each part, and the koyil.org link of each pāsuram. |
+| `prabandham/data/<work>.json` | The converted text of one work, one entry per pāsuram (section 6). Made by `make_data.py`; do not edit by hand. |
+| `prabandham/meanings/<work>.txt` | Verse, word and line meanings, in English and Kannada. The format is at the top of `tools/prabandham/build.py`; the word groups must spell each line exactly. |
+| `tools/prabandham/extract.py` | Reads the text taken from the prapatti.com PDFs: drops page headers, splits pāsurams and lines, puts the Tamil vowel signs back in order. |
+| `tools/prabandham/conv.py` | IAST to easy Kannada, easy English and Tamil (section 5 rules); `ta_from_pdf` keeps the Tamil PDF's letters where they differ. |
+| `tools/prabandham/make_data.py` | `python3 tools/prabandham/make_data.py <work> <source folder>`: writes `prabandham/data/<work>.json`, with the acharya.org breaks and any difference noted. |
+| `tools/prabandham/saattumurai.py` | The Saatumurai (Thenkalai) is a set of verses, five of them in Sanskrit, so it has its own reader: `python3 tools/prabandham/saattumurai.py <roman text> <tamil text>` writes `prabandham/data/saattumurai.json`. |
+| `tools/prabandham/build.py` | `python3 tools/prabandham/build.py [work]`: adds the meanings and writes the page. |
 | `tools/tiruppaavai/template.html`, `build_page.py` | The page design and `render()`, shared with `tiruppaavai.html`. |
 | `<page>.html` (repository root) | The built pages, next to the other texts. Never edit them by hand; rebuild them. |
 
@@ -80,7 +85,7 @@ run Python with `-I` when it reads them.
 
 ## 5. The steps
 
-1. **Make the works list.** Write `naalayiram/works.json` from the prapatti.com table and the four
+1. **Make the works list.** Write `prabandham/works.json` from the prapatti.com table and the four
    acharya.org volume pages: one entry per work with its three source addresses.
 2. **Download** each work's Roman and Kannada PDFs from prapatti.com and its English PDF from
    acharya.org into `~/naalayiram-source/`. Wait a second or two between files so the sites aren't
@@ -115,7 +120,7 @@ run Python with `-I` when it reads them.
    - **Two readings:** where the words differ (Thiruppaavai 14: pōdandār or pOginRAr), keep both,
      joined by ಅಥವಾ ("or") in orange, and note which site each came from.
    - **Kannada:** spot-check a few pāsurams of each work against the Kannada PDF's printed page.
-7. **Save** the result in `naalayiram/data/<work>.json` (section 6).
+7. **Save** the result in `prabandham/data/<work>.json` (section 6).
 8. **Check** every work (section 7), then **build** the pages and the index from the template.
 9. **Review** before sharing (section 8), and record what was checked in a log.
 
@@ -177,7 +182,7 @@ Fix every mismatch, or record why it is kept, before building.
   and each decad page to its pāsurams. koyil.org has no pāsuram pages yet for centums 10 and 11
   (December 2026), nor for four decads of centum 9; those pāsurams show the acharya.org and YouTube links only.
 - **make_data.py keeps decads whose text is not in the source folder**: their data is copied from the existing
-  `naalayiram/data/<work>.json`, so a run can add new decads without downloading the old ones again.
+  `prabandham/data/<work>.json`, so a run can add new decads without downloading the old ones again.
 - **extract.py** drops page headings, but keeps any line with a ⋆: the verse line அருளிச்செய்த அமலன் இடம்
   (5.1.9) looks like a heading otherwise.
 - Pāsurams with fewer than eight lines follow the printed text (for example 10.10, a five-line decad).
@@ -191,7 +196,7 @@ Fix every mismatch, or record why it is kept, before building.
   works have verse meanings only. Thiruppaavai 1–3 live in `tools/tiruppaavai/data.json`, 4–30 here.
   Before `make_data.py`, start each text at its first `‡` and drop the running title lines that sit
   at page breaks, or they get into the first pāsuram and into lines. They are simple renderings, not taken from a
-  vyākhyānam. Add more only work by work, each checked by a reader, in `naalayiram/meanings/`.
+  vyākhyānam. Add more only work by work, each checked by a reader, in `prabandham/meanings/`.
 - **Don't copy** meanings or commentary text from the source sites into this repository: link
   to them.
 - Upanyāsam links used in the sample: the koyil.org commentary for each pāsuram, the
@@ -204,10 +209,10 @@ Fix every mismatch, or record why it is kept, before building.
 1. Open this folder in Claude Code.
 2. Ask for one work at a time, for example:
 
-   > Read NAALAYIRAM-REPRODUCE.md and TIRUPPAAVAI-RULES.md. Download the three source PDFs for
+   > Read PRABANDHAM-REPRODUCE.md and TIRUPPAAVAI-RULES.md. Download the three source PDFs for
    > <work> into ~/naalayiram-source/<work>/ (not into this repository). Extract the Roman text,
    > convert it by the rules, compare the breaks and marks with the acharya.org PDF, and save
-   > naalayiram/data/<work>.json. Run the checks, build the page and the index, and list every
+   > prabandham/data/<work>.json. Run the checks, build the page and the index, and list every
    > mismatch and doubtful reading. Don't commit the PDFs, and don't publish anything without asking.
 
 3. Start with the short works (Thiruppallaandu, Amalanaadhipiraan, Kanninun Siruththaambu), then

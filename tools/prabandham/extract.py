@@ -1,6 +1,6 @@
 """Read the text of a prapatti.com Naalaayiram PDF (Roman or Tamil) into pāsurams.
 
-The PDF text itself is read with pypdf in a separate step (see NAALAYIRAM-REPRODUCE.md), because
+The PDF text itself is read with pypdf in a separate step (see PRABANDHAM-REPRODUCE.md), because
 downloaded files stay outside this repository:
     python -I -c "import pypdf,sys; print('\\n'.join(p.extract_text() for p in pypdf.PdfReader(sys.argv[1]).pages))" x.pdf > x.txt
 

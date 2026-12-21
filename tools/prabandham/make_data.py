@@ -1,12 +1,12 @@
-"""Make naalayiram/data/<work>.json from the text of the downloaded PDFs.
+"""Make prabandham/data/<work>.json from the text of the downloaded PDFs.
 
-    python3 tools/naalayiram/make_data.py <work> <source folder>
+    python3 tools/prabandham/make_data.py <work> <source folder>
 
-The source folder holds, for each part of the work (names from naalayiram/works.json):
+The source folder holds, for each part of the work (names from prabandham/works.json):
   <name>-english.txt   prapatti.com Roman text      (name = last part of the "prapatti" path)
   <name>-tamil.txt     prapatti.com Tamil text
   ac-<code>.txt        acharya.org English text     (code = the acharya PDF name without -en.pdf)
-each made from the PDF with pypdf (see NAALAYIRAM-REPRODUCE.md). The PDFs stay outside the repository.
+each made from the PDF with pypdf (see PRABANDHAM-REPRODUCE.md). The PDFs stay outside the repository.
 
 For every pāsuram it keeps: the Roman lines as printed, the Tamil lines (letters from the Tamil PDF,
 word spaces from the Roman text), chanted twice (‡), the half-verse line from acharya.org (**), the
@@ -81,10 +81,10 @@ def acharya_breaks(lines, body):
 
 
 def main(work, src):
-    works = json.load(open(os.path.join(ROOT, 'naalayiram', 'works.json'), encoding='utf-8'))
+    works = json.load(open(os.path.join(ROOT, 'prabandham', 'works.json'), encoding='utf-8'))
     w = works[work]
     out = {'work': work, **{k: v for k, v in w.items() if k not in ('parts', 'koyil')}, 'parts': [], 'pasurams': []}
-    path = os.path.join(ROOT, 'naalayiram', 'data', work + '.json')
+    path = os.path.join(ROOT, 'prabandham', 'data', work + '.json')
     old = json.load(open(path, encoding='utf-8')) if os.path.exists(path) else {'parts': [], 'pasurams': []}
     old_part = {pt['roman']: i for i, pt in enumerate(old['parts'])}
     for pi, part in enumerate(w['parts']):
