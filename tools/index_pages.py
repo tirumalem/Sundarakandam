@@ -1,11 +1,11 @@
 """Write dhanur-masam.html (the Dhanur Masam index, in the order of the printed book) and hanuman.html
-(the Hanuman index), and put the same texts on the start page, between the <!--dm:NAME--> and <!--/dm:NAME--> marks of index.html.
+(the Hanuman index) and desika.html (the Swami Vedanta Desika index), and put the same texts on the start page, between the <!--dm:NAME--> and <!--/dm:NAME--> marks of index.html.
 
     python3 tools/index_pages.py
 
 DHANUR is the list: number in the book, page, title (Sanskrit or Tamil script), Kannada, English, one line
 about it, group on the start page ('p' Divya Prabandham, 's' stotras, 'h' Hanuman, '' already has its own
-card there). HANUMAN is the same for the Hanuman index.
+card there). HANUMAN and DESIKA are the same for the Hanuman and Desika indexes ('d': the Desika section).
 """
 import html, os, re
 
@@ -41,6 +41,38 @@ HANUMAN = [
     (7, 'hanuman-chalisa.html', 'श्री हनुमान चालीसा', 'ಶ್ರೀ ಹನುಮಾನ ಚಾಲೀಸಾ', 'Hanuman Chalisa', 'The 40 chaupais of Goswami Tulasidasa.', ''),
     (8, 'sundarakandam.html', 'सुन्दरकाण्डम्', 'ಸುಂದರಕಾಂಡಮ್', 'Sundara Kandam', "Hanuman's journey to Lanka and his finding of Sita, all 68 sargas.", ''),
 ]
+DESIKA = [
+    (1, 'hayagriva-stotram.html', 'श्रीहयग्रीवस्तोत्रम्', 'ಶ್ರೀಹಯಗ್ರೀವಸ್ತೋತ್ರಮ್', 'Hayagriva Stotram', '33 verses to Hayagriva, the Lord of learning.', ''),
+    (2, 'daya-shatakam.html', 'श्रीदयाशतकम्', 'ಶ್ರೀದಯಾಶತಕಮ್', 'Daya Shatakam', '108 verses on the compassion (daya) of Srinivasa.', 'd'),
+    (3, 'sri-stuti.html', 'श्रीस्तुतिः', 'ಶ್ರೀಸ್ತುತಿಃ', 'Sri Stuti', '25 verses in praise of Mahalakshmi.', 'd'),
+    (4, 'bhu-stuti.html', 'श्रीभूस्तुतिः', 'ಶ್ರೀಭೂಸ್ತುತಿಃ', 'Bhu Stuti', '33 verses in praise of Bhudevi, the Earth.', 'd'),
+    (5, 'goda-stuti.html', 'श्रीगोदास्तुतिः', 'ಶ್ರೀಗೋದಾಸ್ತುತಿಃ', 'Goda Stuti', '29 verses in praise of Goda (Andal).', ''),
+    (6, 'nyasa-dashakam.html', 'श्रीन्यासदशकम्', 'ಶ್ರೀನ್ಯಾಸದಶಕಮ್', 'Nyasa Dashakam', 'Ten verses of saranagati to Varadaraja.', 'd'),
+    (7, 'nyasa-vimshati.html', 'श्रीन्यासविंशतिः', 'ಶ್ರೀನ್ಯಾಸವಿಂಶತಿಃ', 'Nyasa Vimshati', 'Twenty verses on the meaning and practice of saranagati.', 'd'),
+    (8, 'nyasa-tilakam.html', 'श्रीन्यासतिलकम्', 'ಶ್ರೀನ್ಯಾಸತಿಲಕಮ್', 'Nyasa Tilakam', 'Saranagati to Sri Ranganatha, 32 verses.', 'd'),
+    (9, 'saranagati-dipika.html', 'श्रीशरणागतिदीपिका', 'ಶ್ರೀಶರಣಾಗತಿದೀಪಿಕಾ', 'Saranagati Dipika', 'The lamp of surrender, to the Lord of Thiruthangaa (Tuppul).', 'd'),
+    (10, 'varadaraja-panchashat.html', 'श्रीवरदराजपञ्चाशत्', 'ಶ್ರೀವರದರಾಜಪಂಚಾಶತ್', 'Varadaraja Panchashat', 'Fifty verses to Lord Varadaraja of Kanchi.', 'd'),
+    (11, 'devanayaka-panchashat.html', 'श्रीदेवनायकपञ्चाशत्', 'ಶ್ರೀದೇವನಾಯಕಪಂಚಾಶತ್', 'Devanayaka Panchashat', 'Fifty verses to Devanatha of Thiruvahindrapuram.', 'd'),
+    (12, 'achyuta-shatakam.html', 'श्रीअच्युतशतकम्', 'ಶ್ರೀಅಚ್ಯುತಶತಕಮ್', 'Achyuta Shatakam', 'In Prakrit, to Devanatha of Thiruvahindrapuram, with the Sanskrit chaaya.', 'd'),
+    (13, 'garuda-panchashat.html', 'श्रीगरुडपञ्चाशत्', 'ಶ್ರೀಗರುಡಪಂಚಾಶತ್', 'Garuda Panchashat', 'Fifty verses in praise of Garuda.', 'd'),
+    (14, 'garuda-dandakam.html', 'श्रीगरुडदण्डकः', 'ಶ್ರೀಗರುಡದಂಡಕಃ', 'Garuda Dandakam', 'A long-metre (dandaka) hymn to Garuda.', 'd'),
+    (15, 'sudarshanashtakam.html', 'श्रीसुदर्शनाष्टकम्', 'ಶ್ರೀಸುದರ್ಶನಾಷ್ಟಕಮ್', 'Sudarshanashtakam', '8 verses and a phalashruti on the discus of Vishnu.', ''),
+    (16, 'shodashayudha-stotram.html', 'श्रीषोडशायुधस्तोत्रम्', 'ಶ್ರೀಷೋಡಶಾಯುಧಸ್ತೋತ್ರಮ್', 'Shodashayudha Stotram', 'The sixteen weapons of Sudarshana.', 'd'),
+    (17, 'yatiraja-saptati.html', 'श्रीयतिराजसप्ततिः', 'ಶ್ರೀಯತಿರಾಜಸಪ್ತತಿಃ', 'Yatiraja Saptati', 'Seventy verses in praise of Ramanuja and the teachers.', 'd'),
+    (18, 'abhiti-stavam.html', 'श्रीअभीतिस्तवः', 'ಶ್ರೀಅಭೀತಿಸ್ತವಃ', 'Abhiti Stavam', 'A prayer to Ranganatha for freedom from fear, 29 verses.', 'd'),
+    (19, 'raghuvira-gadyam.html', 'श्रीरघुवीरगद्यम्', 'ಶ್ರೀರಘುವೀರಗದ್ಯಮ್', 'Raghuvira Gadyam', 'The whole Ramayana in prose (Mahavira Vaibhavam).', ''),
+    (20, 'dashavatara-stotram.html', 'श्रीदशावतारस्तोत्रम्', 'ಶ್ರೀದಶಾವತಾರಸ್ತೋತ್ರಮ್', 'Dashavatara Stotram', 'The ten avataras of the Lord, 13 verses.', 'd'),
+    (21, 'gopala-vimshati.html', 'श्रीगोपालविंशतिः', 'ಶ್ರೀಗೋಪಾಲವಿಂಶತಿಃ', 'Gopala Vimshati', 'Twenty verses to Krishna the cowherd.', 'd'),
+    (22, 'dehalisha-stuti.html', 'श्रीदेहलीशस्तुतिः', 'ಶ್ರೀದೇಹಲೀಶಸ್ತುತಿಃ', 'Dehalisha Stuti', 'To Trivikrama of Thirukkovalur, Lord of the narrow passage.', 'd'),
+    (23, 'bhagavad-dhyana-sopanam.html', 'श्रीभगवद्ध्यानसोपानम्', 'ಶ್ರೀಭಗವದ್ಧ್ಯಾನಸೋಪಾನಮ್', 'Bhagavad Dhyana Sopanam', 'Steps of meditation on Ranganatha, from feet to crown.', 'd'),
+    (24, 'ashtabhuja-ashtakam.html', 'श्रीअष्टभुजाष्टकम्', 'ಶ್ರೀಅಷ್ಟಭುಜಾಷ್ಟಕಮ್', 'Ashtabhuja Ashtakam', 'To the eight-armed Lord of Kanchi.', 'd'),
+    (25, 'kamasika-ashtakam.html', 'श्रीकामासिकाष्टकम्', 'ಶ್ರೀಕಾಮಾಸಿಕಾಷ್ಟಕಮ್', 'Kamasika Ashtakam', 'To Narasimha of Thiruvelukkai, Kanchi.', 'd'),
+    (26, 'vegasetu-stotram.html', 'श्रीवेगासेतुस्तोत्रम्', 'ಶ್ರೀವೇಗಾಸೇತುಸ್ತೋತ್ರಮ್', 'Vegasetu Stotram', 'To Yathoktakari, who lay across the Vegavati as a dam.', 'd'),
+    (27, 'paramartha-stuti.html', 'श्रीपरमार्थस्तुतिः', 'ಶ್ರೀಪರಮಾರ್ಥಸ್ತುತಿಃ', 'Paramartha Stuti', 'To Vijayaraghava (Rama) of Thiruputkuzhi.', 'd'),
+    (28, 'vairagya-panchakam.html', 'श्रीवैराग्यपञ्चकम्', 'ಶ್ರೀವೈರಾಗ್ಯಪಂಚಕಮ್', 'Vairagya Panchakam', 'Five verses on detachment from wealth.', 'd'),
+    (29, 'divyadesha-mangalashasanam.html', 'श्रीदिव्यदेशमङ्गळाशासनश्लोकाः', 'ಶ್ರೀದಿವ್ಯದೇಶಮಂಗಳಾಶಾಸನಶ್ಲೋಕಾಃ', 'Divyadesha Mangalashasanam', 'Five verses of mangalam to Srirangam, Tirumala, Kanchi and others.', 'd'),
+    (30, 'desika-mangalam.html', 'श्रीदेशिकमङ्गळम्', 'ಶ್ರೀದೇಶಿಕಮಂಗಳಮ್', 'Desika Mangalam', 'Verses of mangalam to Swami Vedanta Desika.', 'd'),
+]
 tamil = lambda t: any('஀' <= c <= '௿' for c in t)
 
 
@@ -57,11 +89,11 @@ def card(row, num=False):
 def main():
     p = os.path.join(ROOT, 'index.html')
     s = open(p, encoding='utf-8').read()
-    for g in 'psh':
+    for g in 'pshd':
         a, b = f'<!--dm:{g}-->\n', f'    <!--/dm:{g}-->'
         i, j = s.index(a) + len(a), s.index(b)
-        s = s[:i] + ''.join(card(r) for r in DHANUR + HANUMAN if r[6] == g) + s[j:]
-    total = len(re.findall(r'<a class="card"', s)) - 2            # the Dhanur Masam and Hanuman cards are lists, not texts
+        s = s[:i] + ''.join(card(r) for r in DHANUR + HANUMAN + DESIKA if r[6] == g) + s[j:]
+    total = len(re.findall(r'<a class="card"', s)) - 4            # the Dhanur Masam, Hanuman, Desika and Naalaayiram cards are lists
     s = re.sub(r'(<b id="count">)\d+', rf'\g<1>{total}', s)
     open(p, 'w', encoding='utf-8').write(s)
     style = s[s.index('<style>'):s.index('</style>') + 8]
@@ -74,6 +106,10 @@ def main():
             'Names, prayers and stotras of Hanuman as large-print pages split for chanting, with meanings in English and Kannada.',
             'श्रीहनुमान् · ಶ್ರೀಹನುಮಾನ್', 'Hanuman: names, prayers and stotras',
             'Texts from prapatti.com (Sunder Kidāmbi). Asadhya Sadhaka and Buddhir Balam are widely chanted slokas from other sources.')
+    listing('desika.html', DESIKA, style, script, 'Swami Vedanta Desika chanting texts',
+            'The stotras of Swami Vedanta Desika as large-print pages split for chanting, with meanings in English and Kannada.',
+            'श्रीवेदान्तदेशिकस्तोत्राणि · ಶ್ರೀವೇದಾಂತದೇಶಿಕಸ್ತೋತ್ರಾಣಿ', 'Swami Vedanta Desika: the stotramaala',
+            'Texts from prapatti.com (Sunder Kidāmbi), the Desika Stotramaala. The Achyuta Shatakam is in Prakrit, with the Sanskrit chaaya under each verse. Meanings written by Claude; not yet reviewed by a scholar.')
     print(f'index.html: {total} texts')
 
 
