@@ -6,6 +6,7 @@
 DHANUR is the list: number in the book, page, title (Sanskrit or Tamil script), Kannada, English, one line
 about it, group on the start page ('p' Divya Prabandham, 's' stotras, 'h' Hanuman, '' already has its own
 card there). HANUMAN and DESIKA are the same for the Hanuman and Desika indexes ('d': the Desika section).
+It also writes maaruti-raaya.html, which shows data/stotras/maaruti-raaya.txt exactly as it is (no split, no meanings).
 """
 import html, os, re
 
@@ -40,6 +41,7 @@ HANUMAN = [
     (6, 'apaduddharana-hanumat-stotram.html', 'श्रीआपदुद्धारण हनूमत्स्तोत्रम्', 'ಶ್ರೀಆಪದುದ್ಧಾರಣ ಹನೂಮತ್ಸ್ತೋತ್ರಮ್', 'Apaduddharana Hanumat Stotram', "Vibhishana's 15 verses to Hanuman who rescues from danger.", 'h'),
     (7, 'hanuman-chalisa.html', 'श्री हनुमान चालीसा', 'ಶ್ರೀ ಹನುಮಾನ ಚಾಲೀಸಾ', 'Hanuman Chalisa', 'The 40 chaupais of Goswami Tulasidasa.', ''),
     (8, 'sundarakandam.html', 'सुन्दरकाण्डम्', 'ಸುಂದರಕಾಂಡಮ್', 'Sundara Kandam', "Hanuman's journey to Lanka and his finding of Sita, all 68 sargas.", ''),
+    (9, 'maaruti-raaya.html', 'मारुतिराया', 'ಮಾರುತಿರಾಯಾ', 'Maaruti Raaya', 'A bhajan to Maaruti and Rama, 6 lines in English letters.', 'h'),
 ]
 DESIKA = [
     (1, 'hayagriva-stotram.html', 'श्रीहयग्रीवस्तोत्रम्', 'ಶ್ರೀಹಯಗ್ರೀವಸ್ತೋತ್ರಮ್', 'Hayagriva Stotram', '33 verses to Hayagriva, the Lord of learning.', ''),
@@ -89,6 +91,9 @@ def card(row, num=False):
 def main():
     p = os.path.join(ROOT, 'index.html')
     s = open(p, encoding='utf-8').read()
+    style = s[s.index('<style>'):s.index('</style>') + 8]
+    script = s[s.rindex('<script>'):s.rindex('</script>') + 9]
+    plain('data/stotras/maaruti-raaya.txt', 'maaruti-raaya.html', 'Maaruti Raaya', 'मारुतिराया · ಮಾರುತಿರಾಯಾ', style, script)
     for g in 'pshd':
         a, b = f'<!--dm:{g}-->\n', f'    <!--/dm:{g}-->'
         i, j = s.index(a) + len(a), s.index(b)
@@ -96,8 +101,6 @@ def main():
     total = len(re.findall(r'<a class="card"', s)) - 4            # the Dhanur Masam, Hanuman, Desika and Naalaayiram cards are lists
     s = re.sub(r'(<b id="count">)\d+', rf'\g<1>{total}', s)
     open(p, 'w', encoding='utf-8').write(s)
-    style = s[s.index('<style>'):s.index('</style>') + 8]
-    script = s[s.rindex('<script>'):s.rindex('</script>') + 9]
     listing('dhanur-masam.html', DHANUR, style, script, 'Dhanur Masam chanting texts',
             'The texts chanted in Dhanur Masam (Margazhi), in order, as large-print pages split for chanting, with meanings in English and Kannada.',
             'धनुर्मासः · ಧನುರ್ಮಾಸ', 'Dhanur Masam: the texts chanted in the month of Margazhi, in order',
@@ -105,12 +108,51 @@ def main():
     listing('hanuman.html', HANUMAN, style, script, 'Hanuman chanting texts',
             'Names, prayers and stotras of Hanuman as large-print pages split for chanting, with meanings in English and Kannada.',
             'श्रीहनुमान् · ಶ್ರೀಹನುಮಾನ್', 'Hanuman: names, prayers and stotras',
-            'Texts from prapatti.com (Sunder Kidāmbi). Asadhya Sadhaka and Buddhir Balam are widely chanted slokas from other sources.')
+            'Texts from prapatti.com (Sunder Kidāmbi). Asadhya Sadhaka and Buddhir Balam are widely chanted slokas from other sources. Maaruti Raaya is a bhajan, shown as it was given.')
     listing('desika.html', DESIKA, style, script, 'Swami Vedanta Desika chanting texts',
             'The stotras of Swami Vedanta Desika as large-print pages split for chanting, with meanings in English and Kannada.',
             'श्रीवेदान्तदेशिकस्तोत्राणि · ಶ್ರೀವೇದಾಂತದೇಶಿಕಸ್ತೋತ್ರಾಣಿ', 'Swami Vedanta Desika: the stotramaala',
             'Texts from prapatti.com (Sunder Kidāmbi), the Desika Stotramaala. The Achyuta Shatakam is in Prakrit, with the Sanskrit chaaya under each verse. Meanings written by Claude; not yet reviewed by a scholar.')
     print(f'index.html: {total} texts')
+
+
+def plain(src, out, title, h1, style, script):
+    """A text shown exactly as its source file has it: first line the heading, blank lines between stanzas."""
+    head, body = open(os.path.join(ROOT, src), encoding='utf-8').read().strip().split('\n', 1)
+    e = lambda t: html.escape(t, False)
+    stanzas = ''.join('    <p class="st">' + '<br>\n'.join(e(l) for l in st.split('\n')) + '</p>\n' for st in body.strip().split('\n\n'))
+    style = style.replace('</style>', """.st{margin:0 0 28px;padding:0 0 28px;border-bottom:1.5px solid var(--gold);font-size:23px;font-size:clamp(23px,3vw,30px);line-height:1.6;font-weight:500;overflow-wrap:break-word}
+.st:last-child{border:0}
+.hd{margin:0 0 24px;font-size:22px;color:var(--red)}
+@media print{header{background:#fff;color:#8e1016;padding:0 0 12px}.back{display:none}.st{break-inside:avoid}}
+</style>""")
+    page = f'''<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content="{title}, a bhajan to Maaruti and Rama, in large print.">
+{style}
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="back"><a href="hanuman.html">← Hanuman index</a></p>
+    <h1>{h1}</h1>
+    <p>{title}</p>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <h2 class="hd">{e(head)}</h2>
+{stanzas}  </div>
+</main>
+{script}
+</body>
+</html>
+'''
+    open(os.path.join(ROOT, out), 'w', encoding='utf-8').write(page)
 
 
 def listing(out, rows, style, script, title, desc, h1, sub, foot):
