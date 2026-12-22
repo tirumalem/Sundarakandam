@@ -79,9 +79,10 @@ DESIKA = [
 SUNDARA = [
     (1, 'sankshepa-ramayanam.html', 'सङ्क्षेप रामायणम्', 'ಸಂಕ್ಷೇಪ ರಾಮಾಯಣಮ್', 'Sankshepa Ramayanam', 'Bala Kanda, Sarga 1 · 100 verses. Narada tells Valmiki the whole story of Rama in brief.', ''),
     (2, 'sundarakandam.html', 'सुन्दरकाण्डम्', 'ಸುಂದರಕಾಂಡಮ್', 'Sundara Kandam', "68 sargas · 2,865 verses. Hanuman's journey to Lanka and his finding of Sita.", ''),
-    (3, 'rama-pattabhishekam.html', 'श्रीराम पट्टाभिषेकः', 'ಶ್ರೀರಾಮ ಪಟ್ಟಾಭಿಷೇಕಃ', 'Rama Pattabhishekam', "Yuddha Kanda, Sarga 128 · 125 verses. Rama's return to Ayodhya, his coronation and his reign.", ''),
-    (4, 'ramayana-parayana-slokas.html', 'रामायण पारायण उपक्रम श्लोकाः', 'ರಾಮಾಯಣ ಪಾರಾಯಣ ಉಪಕ್ರಮ ಶ್ಲೋಕಾಃ', 'Ramayana Parayana: upakrama slokas', 'The slokas recited before the parayana: 30 slokas, and one on what remembering Hanuman grants.', ''),
-    (5, 'ramayana-parayana-samapana.html', 'रामायण पारायण समापन श्लोकाः', 'ರಾಮಾಯಣ ಪಾರಾಯಣ ಸಮಾಪನ ಶ್ಲೋಕಾಃ', 'Ramayana Parayana: samapana slokas', 'The slokas recited after the parayana: 18 slokas, and one on what remembering Hanuman grants.', ''),
+    (3, 'sankshepa-sundarakandam.html', 'सङ्क्षेप सुन्दरकाण्डम्', 'ಸಂಕ್ಷೇಪ ಸುಂದರಕಾಂಡಮ್', 'Sankshepa Sundarakandam', "The Sundara Kandam in brief: 41 verses, from Hanuman's leap to his return to Rama, and the coronation.", ''),
+    (4, 'rama-pattabhishekam.html', 'श्रीराम पट्टाभिषेकः', 'ಶ್ರೀರಾಮ ಪಟ್ಟಾಭಿಷೇಕಃ', 'Rama Pattabhishekam', "Yuddha Kanda, Sarga 128 · 125 verses. Rama's return to Ayodhya, his coronation and his reign.", ''),
+    (5, 'ramayana-parayana-slokas.html', 'रामायण पारायण उपक्रम श्लोकाः', 'ರಾಮಾಯಣ ಪಾರಾಯಣ ಉಪಕ್ರಮ ಶ್ಲೋಕಾಃ', 'Ramayana Parayana: upakrama slokas', 'The slokas recited before the parayana: 30 slokas, and one on what remembering Hanuman grants.', ''),
+    (6, 'ramayana-parayana-samapana.html', 'रामायण पारायण समापन श्लोकाः', 'ರಾಮಾಯಣ ಪಾರಾಯಣ ಸಮಾಪನ ಶ್ಲೋಕಾಃ', 'Ramayana Parayana: samapana slokas', 'The slokas recited after the parayana: 18 slokas, and one on what remembering Hanuman grants.', ''),
 ]
 tamil = lambda t: any('஀' <= c <= '௿' for c in t)
 
