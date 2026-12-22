@@ -1,11 +1,11 @@
 """Write dhanur-masam.html (the Dhanur Masam index, in the order of the printed book) and hanuman.html
-(the Hanuman index) and desika.html (the Swami Vedanta Desika index), and put the same texts on the start page, between the <!--dm:NAME--> and <!--/dm:NAME--> marks of index.html.
+(the Hanuman index) and desika.html (the Swami Vedanta Desika index) and sundarakandam-index.html (the Sundarakandam index), and put the same texts on the start page, between the <!--dm:NAME--> and <!--/dm:NAME--> marks of index.html.
 
     python3 tools/index_pages.py
 
 DHANUR is the list: number in the book, page, title (Sanskrit or Tamil script), Kannada, English, one line
 about it, group on the start page ('p' Divya Prabandham, 's' stotras, 'h' Hanuman, '' already has its own
-card there). HANUMAN and DESIKA are the same for the Hanuman and Desika indexes ('d': the Desika section).
+card there). HANUMAN, DESIKA and SUNDARA are the same for the Hanuman, Desika and Sundarakandam indexes ('d': the Desika section).
 It also writes maaruti-raaya.html and dehi-mangalam.html, which show data/stotras/NAME.txt exactly as it is (no split, no meanings).
 """
 import html, os, re
@@ -76,6 +76,13 @@ DESIKA = [
     (29, 'divyadesha-mangalashasanam.html', 'श्रीदिव्यदेशमङ्गळाशासनश्लोकाः', 'ಶ್ರೀದಿವ್ಯದೇಶಮಂಗಳಾಶಾಸನಶ್ಲೋಕಾಃ', 'Divyadesha Mangalashasanam', 'Five verses of mangalam to Srirangam, Tirumala, Kanchi and others.', 'd'),
     (30, 'desika-mangalam.html', 'श्रीदेशिकमङ्गळम्', 'ಶ್ರೀದೇಶಿಕಮಂಗಳಮ್', 'Desika Mangalam', 'Verses of mangalam to Swami Vedanta Desika.', 'd'),
 ]
+SUNDARA = [
+    (1, 'sankshepa-ramayanam.html', 'सङ्क्षेप रामायणम्', 'ಸಂಕ್ಷೇಪ ರಾಮಾಯಣಮ್', 'Sankshepa Ramayanam', 'Bala Kanda, Sarga 1 · 100 verses. Narada tells Valmiki the whole story of Rama in brief.', ''),
+    (2, 'sundarakandam.html', 'सुन्दरकाण्डम्', 'ಸುಂದರಕಾಂಡಮ್', 'Sundara Kandam', "68 sargas · 2,865 verses. Hanuman's journey to Lanka and his finding of Sita.", ''),
+    (3, 'rama-pattabhishekam.html', 'श्रीराम पट्टाभिषेकः', 'ಶ್ರೀರಾಮ ಪಟ್ಟಾಭಿಷೇಕಃ', 'Rama Pattabhishekam', "Yuddha Kanda, Sarga 128 · 125 verses. Rama's return to Ayodhya, his coronation and his reign.", ''),
+    (4, 'ramayana-parayana-slokas.html', 'रामायण पारायण उपक्रम श्लोकाः', 'ರಾಮಾಯಣ ಪಾರಾಯಣ ಉಪಕ್ರಮ ಶ್ಲೋಕಾಃ', 'Ramayana Parayana: upakrama slokas', 'The slokas recited before the parayana: 30 slokas, and one on what remembering Hanuman grants.', ''),
+    (5, 'ramayana-parayana-samapana.html', 'रामायण पारायण समापन श्लोकाः', 'ರಾಮಾಯಣ ಪಾರಾಯಣ ಸಮಾಪನ ಶ್ಲೋಕಾಃ', 'Ramayana Parayana: samapana slokas', 'The slokas recited after the parayana: 18 slokas, and one on what remembering Hanuman grants.', ''),
+]
 tamil = lambda t: any('஀' <= c <= '௿' for c in t)
 
 
@@ -100,7 +107,7 @@ def main():
         a, b = f'<!--dm:{g}-->\n', f'    <!--/dm:{g}-->'
         i, j = s.index(a) + len(a), s.index(b)
         s = s[:i] + ''.join(card(r) for r in DHANUR + HANUMAN + DESIKA if r[6] == g) + s[j:]
-    total = len(re.findall(r'<a class="card"', s)) - 4            # the Dhanur Masam, Hanuman, Desika and Naalaayiram cards are lists
+    total = len(re.findall(r'<a class="card"', s)) - 5            # the Sundarakandam, Dhanur Masam, Hanuman, Desika and Naalaayiram cards are lists
     s = re.sub(r'(<b id="count">)\d+', rf'\g<1>{total}', s)
     open(p, 'w', encoding='utf-8').write(s)
     listing('dhanur-masam.html', DHANUR, style, script, 'Dhanur Masam chanting texts',
@@ -115,6 +122,10 @@ def main():
             'The stotras of Swami Vedanta Desika as large-print pages split for chanting, with meanings in English and Kannada.',
             'श्रीवेदान्तदेशिकस्तोत्राणि · ಶ್ರೀವೇದಾಂತದೇಶಿಕಸ್ತೋತ್ರಾಣಿ', 'Swami Vedanta Desika: the stotramaala',
             'Texts from prapatti.com (Sunder Kidāmbi), the Desika Stotramaala. The Achyuta Shatakam is in Prakrit, with the Sanskrit chaaya under each verse. Meanings written by Claude; not yet reviewed by a scholar.')
+    listing('sundarakandam-index.html', SUNDARA, style, script, 'Sundarakandam parayana texts',
+            'The Sundara Kandam and the texts recited with it, as large-print pages split for chanting, with meanings in English and Kannada.',
+            'सुन्दरकाण्डम् · ಸುಂದರಕಾಂಡಮ್', 'Sundarakandam: the kandam and the texts recited with it',
+            "The upakrama slokas are recited before the parayana and the samapana slokas after it.")
     print(f'index.html: {total} texts')
 
 
