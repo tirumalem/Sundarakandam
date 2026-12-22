@@ -1,0 +1,73 @@
+n: 5
+name: śrīmannārāyaṇīyē pañcamaṃ daśakam
+t: Narayaniyam Dashaka 5
+source: https://www.prapatti.com/slokas/english/naaraayaniiyam/naaraayaniiyam.pdf (Sunder Kidāmbi)
+
+@ 5.1  h=virāṭ puruṣōtpattiprakāravarṇanam  m=shardulavikridita
+vyaktāvyakta_midaṃ na kiñcida_bhavat_prāk_prākṛta_prakṣayē / māyāyāṃ guṇa_sāmya_ruddha_vikṛtau tvayyāgatāyāṃ layam / nō mṛtyuśca tadā’mṛtaṃ ca samabhūn nāhnō na rātrēḥ sthiti / statraika_stvamaśiṣyathāḥ kila parā_nanda_prakāśātmanā
+s: vyakta-avyaktam idam na kiñcit abhavat prāk prākṛta-prakṣayē māyāyām guṇa-sāmya-ruddha-vikṛtau tvayi āgatāyām layam // nō mṛtyuḥ ca tadā amṛtam ca samabhūt na ahnaḥ na rātrēḥ sthitiḥ tatra ēkaḥ tvam aśiṣyathāḥ kila para-ānanda-prakāśa-ātmanā
+me: At the great dissolution of nature, when Maya, her changes held still by the balance of the three gunas, had merged into you, nothing of this world, manifest or unmanifest, existed. There was then neither death nor deathlessness, and no day or night. You alone remained there, as the very self of supreme bliss and light.
+mk: ಪ್ರಕೃತಿಯ ಮಹಾಪ್ರಳಯದಲ್ಲಿ, ಮೂರು ಗುಣಗಳ ಸಮತೆಯಿಂದ ವಿಕಾರಗಳು ನಿಂತುಹೋದ ಮಾಯೆಯು ನಿನ್ನಲ್ಲಿ ಲಯವನ್ನು ಹೊಂದಿದಾಗ, ವ್ಯಕ್ತವಾಗಲಿ ಅವ್ಯಕ್ತವಾಗಲಿ ಈ ಜಗತ್ತಿನ ಯಾವುದೂ ಇರಲಿಲ್ಲ. ಆಗ ಮೃತ್ಯುವೂ ಇರಲಿಲ್ಲ, ಅಮೃತವೂ ಇರಲಿಲ್ಲ; ಹಗಲು ರಾತ್ರಿಗಳ ಸ್ಥಿತಿಯೂ ಇರಲಿಲ್ಲ. ಪರಮಾನಂದ ಪ್ರಕಾಶಸ್ವರೂಪನಾಗಿ ನೀನೊಬ್ಬನೇ ಅಲ್ಲಿ ಉಳಿದಿದ್ದೆ.
+
+# Part 3 (source lines 1066-1485): daśakam 5 verses 5.2-5.10, daśakams 6, 7 and 8 complete, daśakam 9 verses 9.1-9.4.
+# note: page running titles (śrīmannārāyaṇīyē N daśakam, at lines 1083 1124 1197 1275 1316 1383 1428) are page furniture and are not transcribed; cmp2.py counts them, so it reports 7 differences, all of them these titles. With those lines blanked the letters match exactly (OK).
+
+@ 5.2  m=shardulavikridita
+kālaḥ karma guṇāśca jīva_nivahā viśvaṃ ca kāryaṃ vibhō / cillīlā_rati_mēyuṣi tvayi tadā nirlīnatā_māyayuḥ / tēṣāṃ naiva vadantya_sattvamayi bhōḥ śaktyātmanā tiṣṭhatāṃ / nō cēt kiṃ gagana_prasūna_sadṛśāṃ bhūyō bhavēt_saṃbhavaḥ
+s: kālaḥ karma guṇāḥ ca jīva-nivahāḥ viśvam ca kāryam vibhō cit-līlā-ratim ēyuṣi tvayi tadā nirlīnatām āyayuḥ // tēṣām na ēva vadanti asattvam ayi bhōḥ śakti-ātmanā tiṣṭhatām nō cēt kim gagana-prasūna-sadṛśām bhūyaḥ bhavēt sambhavaḥ
+me: O all-pervading Lord, when you took delight in the play of pure consciousness, time, karma, the gunas, the hosts of souls and the whole world of effects lay merged in you. O Lord, the wise do not say that they ceased to exist, for they remained in the form of power. Otherwise, how could things like a flower in the sky come into being again?
+mk: ಓ ವಿಭುವೇ, ನೀನು ಚಿತ್ತಿನ ಲೀಲೆಯಲ್ಲಿ ರಮಿಸುತ್ತಿದ್ದಾಗ ಕಾಲ, ಕರ್ಮ, ಗುಣಗಳು, ಜೀವಸಮೂಹಗಳು ಮತ್ತು ಕಾರ್ಯರೂಪವಾದ ವಿಶ್ವವೆಲ್ಲವೂ ನಿನ್ನಲ್ಲಿ ಲೀನವಾದವು. ಓ ಪ್ರಭುವೇ, ಶಕ್ತಿರೂಪದಲ್ಲಿ ಉಳಿದಿದ್ದ ಅವುಗಳಿಗೆ ಇಲ್ಲದಿರುವಿಕೆಯನ್ನು ಜ್ಞಾನಿಗಳು ಹೇಳುವುದಿಲ್ಲ. ಹಾಗಿಲ್ಲದಿದ್ದರೆ ಆಕಾಶಕುಸುಮದಂತಿರುವ ವಸ್ತುಗಳು ಮತ್ತೆ ಹೇಗೆ ಹುಟ್ಟಲು ಸಾಧ್ಯ?
+
+@ 5.3  m=shardulavikridita
+ēvaṃ ca dvi_parārdha_kāla_vigatā_vīkṣāṃ sisṛkṣātmikāṃ / bibhrāṇē tvayi cukṣubhē tribhuvanī_bhāvāya māyā svayam / māyātaḥ khalu kāla_śakti_rakhilā_dṛṣṭaṃ svabhāvō’pi ca / prādurbhūya guṇān_vikāsya vidadhu_stasyā_ssahāya_kriyām
+s: ēvam ca dvi-parārdha-kāla-vigatau īkṣām sisṛkṣā-ātmikām bibhrāṇē tvayi cukṣubhē tri-bhuvanī-bhāvāya māyā svayam // māyātaḥ khalu kāla-śaktiḥ akhila-adṛṣṭam svabhāvaḥ api ca prādurbhūya guṇān vikāsya vidadhuḥ tasyāḥ sahāya-kriyām
+me: When the period of two parardhas had passed in this way and you cast a glance filled with the will to create, Maya herself was stirred to bring the three worlds into being. From Maya then arose the power of time, the unseen karma of all beings and their inborn nature. Appearing, they awakened the gunas and gave her their help.
+mk: ಹೀಗೆ ಎರಡು ಪರಾರ್ಧಗಳ ಕಾಲ ಕಳೆದ ಮೇಲೆ ನೀನು ಸೃಷ್ಟಿಸುವ ಇಚ್ಛೆಯಿಂದ ಕೂಡಿದ ನೋಟವನ್ನು ಬೀರಿದಾಗ, ಮೂರು ಲೋಕಗಳನ್ನು ಉಂಟುಮಾಡಲು ಮಾಯೆಯು ತಾನೇ ಕ್ಷೋಭೆಗೊಂಡಿತು. ಮಾಯೆಯಿಂದ ಕಾಲಶಕ್ತಿ, ಎಲ್ಲ ಜೀವರ ಅದೃಷ್ಟ (ಕರ್ಮ) ಮತ್ತು ಸ್ವಭಾವ ಇವು ಪ್ರಕಟವಾಗಿ, ಗುಣಗಳನ್ನು ಅರಳಿಸಿ ಅವಳಿಗೆ ಸಹಾಯಕಾರ್ಯವನ್ನು ಮಾಡಿದವು.
+
+@ 5.4  m=shardulavikridita
+māyā_sannihitō’praviṣṭa_vapuṣā sākṣīti gītō bhavān / bhēdaistāṃ pratibiṃbatō viviśivān jīvō’pi naivāparaḥ / kālādi_pratibōdhitā’tha bhavatā sañcōditā ca svayaṃ / māyā sā khalu buddhi_tattva_masṛja_dyō’sau mahā_nucyatē
+s: māyā-sannihitaḥ apraviṣṭa-vapuṣā sākṣī iti gītaḥ bhavān bhēdaiḥ tām pratibimbataḥ viviśivān jīvaḥ api na ēva aparaḥ // kāla-ādi-pratibōdhitā atha bhavatā sañcōditā ca svayam māyā sā khalu buddhi-tattvam asṛjat yaḥ asau mahān ucyatē
+me: You, standing near Maya without entering her in your own form, are praised as the Witness. The soul too, which entered her in many forms as your reflection, is nothing other than you. Then Maya, awakened by time and the rest and urged on by you yourself, created the principle of intellect, which is called Mahat.
+mk: ಮಾಯೆಯ ಸಮೀಪದಲ್ಲಿದ್ದರೂ ನಿನ್ನ ಸ್ವರೂಪದಿಂದ ಅದನ್ನು ಪ್ರವೇಶಿಸದಿರುವ ನೀನು ಸಾಕ್ಷಿ ಎಂದು ಹಾಡಲ್ಪಟ್ಟಿರುವೆ. ಪ್ರತಿಬಿಂಬರೂಪದಿಂದ ಅನೇಕ ಭೇದಗಳಾಗಿ ಅದನ್ನು ಪ್ರವೇಶಿಸಿದ ಜೀವನೂ ನಿನಗಿಂತ ಬೇರೆಯಲ್ಲ. ಆಮೇಲೆ ಕಾಲಾದಿಗಳಿಂದ ಎಚ್ಚರಗೊಂಡು ನಿನ್ನಿಂದಲೇ ಪ್ರೇರಿತಳಾದ ಆ ಮಾಯೆಯು ಬುದ್ಧಿತತ್ತ್ವವನ್ನು ಸೃಷ್ಟಿಸಿದಳು; ಅದನ್ನೇ ಮಹತ್ ಎಂದು ಕರೆಯುತ್ತಾರೆ.
+
+@ 5.5  m=shardulavikridita
+tatrāsau triguṇātmakō’pi ca mahān sattva_pradhānaḥ svayaṃ / jīvē’smin khalu nirvikalpa_mahamit_yudbōdha_niṣpādakaḥ / cakrē’smin savikalpa_bōdhaka_mahan_tattvaṃ mahān khalvasau / sampuṣṭaṃ triguṇai_stamō’ti_bahulaṃ viṣṇō bhavat_prēraṇāt
+s: tatra asau tri-guṇa-ātmakaḥ api ca mahān sattva-pradhānaḥ svayam jīvē asmin khalu nirvikalpam aham iti udbōdha-niṣpādakaḥ // cakrē asmin savikalpa-bōdhakam ahan-tattvam mahān khalu asau sampuṣṭam tri-guṇaiḥ tamaḥ-ati-bahulam viṣṇō bhavat-prēraṇāt
+me: Though made of the three gunas, that Mahat was in itself mainly sattva, and it awakened in the soul the simple awareness "I am". O Vishnu, prompted by you, this Mahat then produced in the soul the principle of ego, which gives rise to awareness of distinctions; it was nourished by the three gunas, with tamas greatly prevailing.
+mk: ಆ ಮಹತ್ತತ್ತ್ವವು ತ್ರಿಗುಣಾತ್ಮಕವಾಗಿದ್ದರೂ ತಾನು ಸತ್ತ್ವಪ್ರಧಾನವಾಗಿದ್ದು, ಈ ಜೀವನಲ್ಲಿ "ನಾನು" ಎಂಬ ನಿರ್ವಿಕಲ್ಪವಾದ ಅರಿವನ್ನು ಉಂಟುಮಾಡಿತು. ಓ ವಿಷ್ಣುವೇ, ನಿನ್ನ ಪ್ರೇರಣೆಯಿಂದ ಆ ಮಹತ್ತು ಈ ಜೀವನಲ್ಲಿ ಸವಿಕಲ್ಪವಾದ ಅರಿವನ್ನು ಕೊಡುವ ಅಹಂಕಾರತತ್ತ್ವವನ್ನು ಉಂಟುಮಾಡಿತು; ಅದು ಮೂರು ಗುಣಗಳಿಂದ ಪುಷ್ಟವಾಗಿದ್ದು ತಮೋಗುಣವು ಬಹಳವಾಗಿತ್ತು.
+
+@ 5.6  m=shardulavikridita
+sō’haṃ ca triguṇa_kramāt trividhatā_māsādya vaikārikō / bhūya_staijasa_tāmasāviti bhavannādyēna sattvātmanā / dēvā_nindriya_māninō’kṛta diśā_vātārka_pāśyaśvinō / vahnīndrācyuta_mitrakān vidhu_vidhi_śrī_rudra_śārīrakān
+s: saḥ aham ca tri-guṇa-kramāt tri-vidhatām āsādya vaikārikaḥ bhūyaḥ taijasa-tāmasau iti bhavan ādyēna sattva-ātmanā // dēvān indriya-māninaḥ akṛta diśā-vāta-arka-pāśi-aśvinaḥ vahni-indra-acyuta-mitrakān vidhu-vidhi-śrī-rudra-śārīrakān
+me: That ego, following the order of the three gunas, became threefold: vaikarika, and then taijasa and tamasa. Through its first, sattvic, form it made the deities who preside over the senses: the Directions, Vayu, the Sun, Varuna, the Ashvins, Agni, Indra, Achyuta and Mitra, and also the Moon, Brahma, Rudra and the indwelling soul.
+mk: ಆ ಅಹಂಕಾರವು ಮೂರು ಗುಣಗಳ ಕ್ರಮದಿಂದ ಮೂರು ವಿಧವಾಗಿ, ವೈಕಾರಿಕ, ಮತ್ತೆ ತೈಜಸ ಮತ್ತು ತಾಮಸ ಎಂದಾಯಿತು. ಅದರ ಮೊದಲನೆಯ ಸಾತ್ತ್ವಿಕ ರೂಪದಿಂದ ಇಂದ್ರಿಯಗಳ ಅಭಿಮಾನಿ ದೇವತೆಗಳಾದ ದಿಕ್ಕುಗಳು, ವಾಯು, ಸೂರ್ಯ, ವರುಣ, ಅಶ್ವಿನೀದೇವತೆಗಳು, ಅಗ್ನಿ, ಇಂದ್ರ, ಅಚ್ಯುತ, ಮಿತ್ರ, ಹಾಗೆಯೇ ಚಂದ್ರ, ಬ್ರಹ್ಮ, ರುದ್ರ ಮತ್ತು ಶಾರೀರಕ (ಕ್ಷೇತ್ರಜ್ಞ) ಇವರನ್ನು ಸೃಷ್ಟಿಸಿತು.
+
+@ 5.7  m=shardulavikridita
+bhūman mānasa_buddhyahaṅkṛti_milac cittākhya_vṛttyanvitaṃ / taccāntaḥkaraṇaṃ vibhō tava balāt sattvāṃśa ēvāsṛjat / jāta_staijasatō daśēndriya_gaṇas tattāmasāṃśāt_puna / stanmātraṃ nabhasō marutpura_patē śabdō’jani tvad_balāt
+s: bhūman mānasa-buddhi-ahaṅkṛti-milat-citta-ākhya-vṛtti-anvitam tat ca antaḥkaraṇam vibhō tava balāt sattva-aṃśaḥ ēva asṛjat // jātaḥ taijasataḥ daśa-indriya-gaṇaḥ tat-tāmasa-aṃśāt punaḥ tanmātram nabhasaḥ marut-pura-patē śabdaḥ ajani tvat-balāt
+me: O infinite, all-pervading Lord, by your power that same sattvic part created the inner instrument, with its functions known as mind, intellect, ego and chitta joined together. From the taijasa part arose the group of ten senses. And again, O Lord of Guruvayur, by your power, from its tamasic part arose sound, the subtle element of space.
+mk: ಓ ಅನಂತನೇ, ಓ ವಿಭುವೇ, ನಿನ್ನ ಬಲದಿಂದ ಆ ಸಾತ್ತ್ವಿಕ ಅಂಶವೇ ಮನಸ್ಸು, ಬುದ್ಧಿ, ಅಹಂಕಾರ ಮತ್ತು ಚಿತ್ತ ಎಂಬ ವೃತ್ತಿಗಳಿಂದ ಕೂಡಿದ ಅಂತಃಕರಣವನ್ನು ಸೃಷ್ಟಿಸಿತು. ತೈಜಸ ಅಂಶದಿಂದ ಹತ್ತು ಇಂದ್ರಿಯಗಳ ಸಮೂಹವು ಹುಟ್ಟಿತು. ಮತ್ತೆ, ಓ ಗುರುವಾಯೂರಿನ ಒಡೆಯನೇ, ನಿನ್ನ ಬಲದಿಂದ ಅದರ ತಾಮಸ ಅಂಶದಿಂದ ಆಕಾಶದ ತನ್ಮಾತ್ರೆಯಾದ ಶಬ್ದವು ಹುಟ್ಟಿತು.
+
+@ 5.8  m=shardulavikridita
+śabdād_vyōma tataḥ sasarjitha vibhō sparśaṃ tatō mārutaṃ / tasmād_rūpa_matō mahō’tha ca rasaṃ tōyaṃ ca gandhaṃ mahīm / ēvaṃ mādhava pūrva_pūrva_kalanā_dādyādya_dharmānvitaṃ / bhūta_grāma_mimaṃ tvamēva bhagavan prākāśaya_stāmasāt
+s: śabdāt vyōma tataḥ sasarjitha vibhō sparśam tataḥ mārutam tasmāt rūpam ataḥ mahaḥ atha ca rasam tōyam ca gandham mahīm // ēvam mādhava pūrva-pūrva-kalanāt ādya-ādya-dharma-anvitam bhūta-grāmam imam tvam ēva bhagavan prākāśayaḥ tāmasāt
+me: O Lord, from sound you created space, from that touch, and from touch air; from air came form, and from form fire; then taste and water, and then smell and earth. Thus, O Madhava, O blessed Lord, you alone brought forth from the tamasic ego this group of elements, each later one holding the qualities of all the earlier ones.
+mk: ಓ ವಿಭುವೇ, ಶಬ್ದದಿಂದ ಆಕಾಶವನ್ನು ಸೃಷ್ಟಿಸಿದೆ; ಅದರಿಂದ ಸ್ಪರ್ಶವನ್ನು, ಅದರಿಂದ ವಾಯುವನ್ನು; ವಾಯುವಿನಿಂದ ರೂಪವನ್ನು, ಅದರಿಂದ ತೇಜಸ್ಸನ್ನು; ಆಮೇಲೆ ರಸವನ್ನು ಮತ್ತು ಜಲವನ್ನು, ಗಂಧವನ್ನು ಮತ್ತು ಭೂಮಿಯನ್ನು ಸೃಷ್ಟಿಸಿದೆ. ಹೀಗೆ, ಓ ಮಾಧವ, ಓ ಭಗವಂತ, ಹಿಂದಿನ ಹಿಂದಿನವುಗಳ ಗುಣಗಳನ್ನು ಸೇರಿಸಿಕೊಂಡ ಈ ಭೂತಸಮೂಹವನ್ನು ತಾಮಸ ಅಹಂಕಾರದಿಂದ ನೀನೇ ಪ್ರಕಟಗೊಳಿಸಿದೆ.
+
+@ 5.9  m=shardulavikridita
+ētē bhūta_gaṇā_stathēndriya_gaṇā dēvāśca jātāḥ pṛthaṅ / nō śēkur_bhuvanāṇḍa_nirmiti_vidhau dēvai_ramībhi_stadā / tvaṃ nānāvidha_sūktibhir_nuta_guṇa_stattvānya_mūnyāviśaṃ / ścēṣṭā_śakti_mudīrya tāni ghaṭayan hairaṇya_maṇḍaṃ vyadhāḥ
+s: ētē bhūta-gaṇāḥ tathā indriya-gaṇāḥ dēvāḥ ca jātāḥ pṛthak nō śēkuḥ bhuvana-aṇḍa-nirmiti-vidhau dēvaiḥ amībhiḥ tadā // tvam nānāvidha-sūktibhiḥ nuta-guṇaḥ tattvāni amūni āviśan cēṣṭā-śaktim udīrya tāni ghaṭayan hairaṇyam aṇḍam vyadhāḥ
+me: These groups of elements and of senses, and the deities too, born separately, were unable to shape the egg of the universe. Then you, whose virtues these deities praised in hymns of many kinds, entered these principles, stirred up in them the power of action, joined them together and made the golden egg.
+mk: ಹೀಗೆ ಬೇರೆ ಬೇರೆಯಾಗಿ ಹುಟ್ಟಿದ ಭೂತಸಮೂಹಗಳು, ಇಂದ್ರಿಯಸಮೂಹಗಳು ಮತ್ತು ದೇವತೆಗಳು ಬ್ರಹ್ಮಾಂಡವನ್ನು ನಿರ್ಮಿಸಲು ಶಕ್ತರಾಗಲಿಲ್ಲ. ಆಗ ಈ ದೇವತೆಗಳು ಬಗೆಬಗೆಯ ಸೂಕ್ತಿಗಳಿಂದ ನಿನ್ನ ಗುಣಗಳನ್ನು ಸ್ತುತಿಸಿದಾಗ ನೀನು ಈ ತತ್ತ್ವಗಳನ್ನು ಪ್ರವೇಶಿಸಿ, ಅವುಗಳಲ್ಲಿ ಕ್ರಿಯಾಶಕ್ತಿಯನ್ನು ಎಬ್ಬಿಸಿ, ಅವುಗಳನ್ನು ಒಟ್ಟುಗೂಡಿಸಿ ಹಿರಣ್ಮಯವಾದ ಅಂಡವನ್ನು ನಿರ್ಮಿಸಿದೆ.
+
+@ 5.10  m=shardulavikridita
+aṇḍaṃ tat_khalu pūrva_sṛṣṭa_salilē’tiṣṭhat sahasraṃ samāḥ / nirbhinda_nnakṛthā_ścaturdaśa_jagad_rūpaṃ virāḍāhvayam / sāhasraiḥ kara_pāda_mūrdha_nivahai_rniśśēṣa_jīvātmakō / nirbhātō’si marutpurādhipa sa māṃ trāyasva sarvāmayāt
+s: aṇḍam tat khalu pūrva-sṛṣṭa-salilē atiṣṭhat sahasram samāḥ nirbhindan akṛthāḥ caturdaśa-jagat-rūpam virāṭ-āhvayam // sāhasraiḥ kara-pāda-mūrdha-nivahaiḥ niśśēṣa-jīva-ātmakaḥ nirbhātaḥ asi marut-pura-adhipa saḥ mām trāyasva sarva-āmayāt
+me: That egg lay for a thousand years in the waters created before. Breaking it open, you took on the form called Virat, made of the fourteen worlds. With thousands of hands, feet and heads, you shone forth as the self of all beings. O Lord of Guruvayur, may you, that very Lord, save me from every ailment.
+mk: ಆ ಅಂಡವು ಮೊದಲೇ ಸೃಷ್ಟಿಸಿದ ಜಲದಲ್ಲಿ ಸಾವಿರ ವರ್ಷಗಳ ಕಾಲ ಇತ್ತು. ಅದನ್ನು ಒಡೆದು ನೀನು ಹದಿನಾಲ್ಕು ಲೋಕಗಳ ರೂಪವಾದ ವಿರಾಟ್ ಎಂಬ ಸ್ವರೂಪವನ್ನು ಮಾಡಿಕೊಂಡೆ. ಸಾವಿರಾರು ಕೈ, ಕಾಲು, ತಲೆಗಳ ಸಮೂಹಗಳಿಂದ ಎಲ್ಲ ಜೀವಿಗಳ ಆತ್ಮನಾಗಿ ನೀನು ಬೆಳಗಿದೆ. ಓ ಗುರುವಾಯೂರಿನ ಒಡೆಯನೇ, ಅಂಥ ನೀನು ನನ್ನನ್ನು ಎಲ್ಲ ರೋಗಗಳಿಂದ ಕಾಪಾಡು.
+
+@ -
+iti śrīmannārāyaṇīyē / pañcamaṃ daśakaṃ samāptam
+s: iti śrīmat-nārāyaṇīyē pañcamam daśakam samāptam
+me: Thus ends the fifth dashaka of the glorious Narayaniyam.
+mk: ಹೀಗೆ ಶ್ರೀಮನ್ನಾರಾಯಣೀಯದ ಐದನೆಯ ದಶಕವು ಮುಗಿಯಿತು.

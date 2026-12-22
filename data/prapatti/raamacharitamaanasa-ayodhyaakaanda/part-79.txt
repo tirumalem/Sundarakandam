@@ -1,0 +1,41 @@
+n: 79
+name: caupāī
+t: Doha 78
+source: https://www.prapatti.com/slokas/english/Raamacharitamaanasa/ayodhyaakaanda.pdf (Sunder Kidambi)
+lang: awadhi
+
+@ 1
+rāya̐ rāma / rākhana hita lāgī / bahuta upāya / kiē chalu tyāgī / lakhī rāma rukha / rahata na jānē / dharama dhurandhara / dhīra sayānē
+s: rāya̐ rāma rākhana hita lāgī // bahuta upāya kiē chalu tyāgī // lakhī rāma rukha rahata na jānē // dharama dhurandhara dhīra sayānē
+me: To keep Rama back, the king tried many ways, putting aside all pretence. But reading Rama's mind, he knew that he would not stay, for Rama was the upholder of dharma, steadfast and wise.
+mk: ರಾಮನನ್ನು ಉಳಿಸಿಕೊಳ್ಳಲು ರಾಜನು ಕಪಟವನ್ನು ಬಿಟ್ಟು ಅನೇಕ ಉಪಾಯಗಳನ್ನು ಮಾಡಿದನು. ಆದರೆ ರಾಮನ ಮನೋಭಾವವನ್ನು ಕಂಡು, ಧರ್ಮಧುರಂಧರನೂ ಧೀರನೂ ಜಾಣನೂ ಆದ ಅವನು ಉಳಿಯನು ಎಂದು ತಿಳಿದನು.
+
+# Ayōdhyākāṇḍa part 7 (source lines 2483-2889): from caupāī 2 before dōhā 78 to caupāī 2 before dōhā 91.
+# The print's vowel with a ring (sabahı̊, jaů, āgē̊, gōsāī̊) is a nasal vowel; it is written here with
+# U+0310 (sabahi̐, jau̐, āgē̐, gōsāī̐) as in the other Tulasidasa files, so the print's ı and ů are i and u̐ here.
+# Each numbered caupāī (four printed half-lines) is one verse of eight padas; each dōhā with the caupāīs
+# before it is one %part.
+
+@ 2
+taba nṛpa sīya / lāi ura līnhī / ati hita bahuta / bhā̐ti sikha dīnhī / kahi bana kē dukha / dusaha sunāē / sāsu sasura pitu / sukha samujhāē
+s: taba nṛpa sīya lāi ura līnhī // ati hita bahuta bhā̐ti sikha dīnhī // kahi bana kē dukha dusaha sunāē // sāsu sasura pitu sukha samujhāē
+me: Then the king took Sita to his heart and, with great affection, gave her counsel in many ways. He told her of the unbearable hardships of the forest, and explained to her the comfort she would have staying with her mother-in-law, her father-in-law or her own father.
+mk: ಆಗ ರಾಜನು ಸೀತೆಯನ್ನು ಎದೆಗಪ್ಪಿಕೊಂಡು, ಬಹಳ ಪ್ರೀತಿಯಿಂದ ಅನೇಕ ರೀತಿಯಲ್ಲಿ ಬುದ್ಧಿಮಾತು ಹೇಳಿದನು. ಕಾಡಿನ ಸಹಿಸಲಾಗದ ಕಷ್ಟಗಳನ್ನು ಹೇಳಿ, ಅತ್ತೆ, ಮಾವ ಅಥವಾ ತಂದೆಯ ಬಳಿ ಇರುವುದರ ಸುಖವನ್ನು ತಿಳಿಸಿ ಹೇಳಿದನು.
+
+@ 3
+siya manu / rāma carana anurāgā / gharu na sugamu / banu biṣamu na lāgā / aurau sabahi̐ / sīya samujhāī / kahi kahi bipina / bipati adhikāī
+s: siya manu rāma carana anurāgā // gharu na sugamu banu biṣamu na lāgā // aurau sabahi̐ sīya samujhāī // kahi kahi bipina bipati adhikāī
+me: But Sita's mind was devoted to Rama's feet: home did not seem pleasant to her, nor did the forest seem hard. All the others too tried to persuade Sita, telling her again and again how great the hardships of the forest are.
+mk: ಆದರೆ ಸೀತೆಯ ಮನಸ್ಸು ರಾಮನ ಪಾದಗಳಲ್ಲಿ ಅನುರಕ್ತವಾಗಿತ್ತು; ಅವಳಿಗೆ ಮನೆ ಸುಖಕರವೆನಿಸಲಿಲ್ಲ, ಕಾಡು ಕಷ್ಟವೆನಿಸಲಿಲ್ಲ. ಉಳಿದವರೆಲ್ಲರೂ ಕಾಡಿನ ಕಷ್ಟಗಳು ಎಷ್ಟು ಹೆಚ್ಚು ಎಂದು ಮತ್ತೆ ಮತ್ತೆ ಹೇಳಿ ಸೀತೆಗೆ ತಿಳಿಹೇಳಿದರು.
+
+@ 4
+saciva nāri / gura nāri sayānī / sahita sanēha / kahahi̐ mṛdu bānī / tumha kahu̐ tau / na dīnha banabāsū / karahu jō kahahi̐ / sasura gura sāsū
+s: saciva nāri gura nāri sayānī // sahita sanēha kahahi̐ mṛdu bānī // tumha kahu̐ tau na dīnha bana-bāsū // karahu jō kahahi̐ sasura gura sāsū
+me: The minister's wife and the wise wife of the guru said lovingly, in gentle words: "No one has sent you into exile in the forest. Do as your father-in-law, the guru and your mother-in-law tell you."
+mk: ಮಂತ್ರಿಯ ಪತ್ನಿಯೂ ಗುರುವಿನ ಜಾಣ ಪತ್ನಿಯೂ ಪ್ರೀತಿಯಿಂದ ಮೃದುವಾದ ಮಾತುಗಳಲ್ಲಿ ಹೇಳಿದರು: "ನಿನಗಂತೂ ಯಾರೂ ವನವಾಸವನ್ನು ಕೊಟ್ಟಿಲ್ಲ. ಮಾವ, ಗುರು ಮತ್ತು ಅತ್ತೆ ಹೇಳಿದಂತೆ ಮಾಡು."
+
+@ 78  h=dōhā
+sikha sītali hita madhura mṛdu / suni sītahi na sōhāni / sarada canda candini lagata / janu cakaī akulāni
+s: sikha sītali hita madhura mṛdu suni sītahi na sōhāni // sarada canda candini lagata janu cakaī akulāni
+me: This advice, cool, kindly, sweet and gentle as it was, did not please Sita when she heard it, just as the female cakravaka bird is distressed when the light of the autumn moon falls on her.
+mk: ತಂಪಾದ, ಹಿತಕರವಾದ, ಮಧುರವಾದ, ಮೃದುವಾದ ಆ ಬುದ್ಧಿಮಾತು ಕೇಳಿ ಸೀತೆಗೆ ಹಿಡಿಸಲಿಲ್ಲ; ಶರತ್ಕಾಲದ ಚಂದ್ರನ ಬೆಳದಿಂಗಳು ತಾಕಿದಾಗ ಚಕ್ರವಾಕ ಹಕ್ಕಿ ತಳಮಳಗೊಳ್ಳುವಂತೆ ಅವಳು ವ್ಯಾಕುಲಗೊಂಡಳು.

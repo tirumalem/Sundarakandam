@@ -1,0 +1,49 @@
+n: 10
+name: caupāī
+t: Doha 8
+source: https://www.prapatti.com/slokas/english/Raamacharitamaanasa/uttarakaanda.pdf (Sunder Kidambi)
+lang: awadhi
+
+@ 1
+laṅkāpati kapīsa / nala nīlā / jāmavanta aṅgada / subhasīlā / hanumadādi saba / bānara bīrā / dharē manōhara / manuja sarīrā
+me: Vibhishana the lord of Lanka, Sugriva the monkey king, Nala, Nila, Jambavan, Angada of noble character, Hanuman and all the other monkey heroes took on charming human bodies.
+mk: ಲಂಕಾಪತಿ ವಿಭೀಷಣ, ಕಪೀಶ ಸುಗ್ರೀವ, ನಳ, ನೀಲ, ಜಾಂಬವಂತ, ಶುಭಶೀಲನಾದ ಅಂಗದ, ಹನುಮಂತ ಮೊದಲಾದ ಎಲ್ಲ ವಾನರವೀರರೂ ಮನೋಹರವಾದ ಮನುಷ್ಯದೇಹಗಳನ್ನು ಧರಿಸಿದರು.
+
+@ 2
+bharata sanēha / sīla brata nēmā / sādara saba / baranahi̐ ati prēmā / dēkhi nagarabāsinha / kai rītī / sakala sarāhahi̐ / prabhu pada prītī
+me: With reverence and great love they all described Bharata's affection, good conduct, vows and discipline. Seeing the ways of the citizens, they all praised their love for the Lord's feet.
+mk: ಎಲ್ಲರೂ ಆದರದಿಂದ, ಅತಿ ಪ್ರೇಮದಿಂದ ಭರತನ ಸ್ನೇಹ, ಶೀಲ, ವ್ರತ, ನಿಯಮಗಳನ್ನು ವರ್ಣಿಸಿದರು. ನಗರವಾಸಿಗಳ ನಡವಳಿಕೆಯನ್ನು ಕಂಡು ಅವರ ಪ್ರಭುಪಾದಪ್ರೀತಿಯನ್ನು ಎಲ್ಲರೂ ಹೊಗಳಿದರು.
+
+@ 3
+puni raghupati / saba sakhā bōlāē / muni pada lāgahu / sakala sikhāē / gura basiṣṭa / kulapūjya hamārē / inha kī kṛpā̐ / danuja rana mārē
+me: Then Raghupati called all his friends and taught them all to bow at the sage's feet: This is our guru Vasishtha, worshipped by our family; by his grace the demons were killed in battle.
+mk: ಅನಂತರ ರಘುಪತಿಯು ಎಲ್ಲ ಸಖರನ್ನೂ ಕರೆದು, ಮುನಿಯ ಪಾದಗಳಿಗೆ ನಮಿಸಿರಿ ಎಂದು ಎಲ್ಲರಿಗೂ ಹೇಳಿಕೊಟ್ಟನು: ಇವರು ನಮ್ಮ ಕುಲಪೂಜ್ಯರಾದ ಗುರು ವಸಿಷ್ಠರು; ಇವರ ಕೃಪೆಯಿಂದಲೇ ರಾಕ್ಷಸರು ಯುದ್ಧದಲ್ಲಿ ಹತರಾದರು.
+
+@ 4
+ē saba sakhā / sunahu muni mērē / bhaē samara / sāgara kaha̐ bērē / mama hita lāgi / janma inha hārē / bharatahu tē mōhi / adhika piārē
+me: Listen, sage: all these are my friends; they became rafts for me to cross the ocean of battle. For my sake they staked their very lives; they are dearer to me even than Bharata.
+mk: ಮುನಿಗಳೇ ಕೇಳಿ, ಇವರೆಲ್ಲರೂ ನನ್ನ ಸಖರು; ಯುದ್ಧವೆಂಬ ಸಾಗರವನ್ನು ದಾಟಲು ನನಗೆ ತೆಪ್ಪಗಳಾದರು. ನನ್ನ ಹಿತಕ್ಕಾಗಿ ಇವರು ತಮ್ಮ ಜೀವನವನ್ನೇ ಪಣವಿಟ್ಟರು; ಇವರು ನನಗೆ ಭರತನಿಗಿಂತಲೂ ಹೆಚ್ಚು ಪ್ರಿಯರು.
+
+
+# The print's vowel with a ring (dēkhahı̊, bīthī̊, kē̊, karaů, ramanå) is a nasal vowel; it is written
+# here with U+0310 (dēkhahi̐, bīthī̐, kē̐, karau̐, ramana̐), as in the Hanuman Bajaranga Baana file, so the
+# print's ı, å and ů are i, a and u here. Dohā numbers printed "8( ka )" are written 8(ka), 8(kha), 8(ga), as in part 1.
+# Spaces the PDF text puts inside a word (pu ni, tum ha, bibid ha, ta ba, gi rā, divā ē) are closed up.
+
+@ 5
+suni prabhu bacana / magana saba bhaē / nimiṣa nimiṣa / upajata sukha naē
+s: suni prabhu bacana magana saba bhaē // nimiṣa nimiṣa upajata sukha naē
+me: Hearing these words of the Lord, all of them were lost in love, and fresh joy welled up in them at every moment.
+mk: ಪ್ರಭುವಿನ ಈ ಮಾತುಗಳನ್ನು ಕೇಳಿ ಎಲ್ಲರೂ ಪ್ರೇಮದಲ್ಲಿ ಮುಳುಗಿದರು; ಕ್ಷಣಕ್ಷಣಕ್ಕೂ ಅವರಲ್ಲಿ ಹೊಸ ಹೊಸ ಆನಂದ ಉಕ್ಕುತ್ತಿತ್ತು.
+
+@ 8(ka)  h=dōhā
+kausalyā kē carananhi / puni tinha nāyau mātha / āsiṣa dīnhē haraṣi tumha / priya mama jimi raghunātha
+s: kausalyā kē carananhi puni tinha nāyau mātha // āsiṣa dīnhē haraṣi tumha priya mama jimi raghu-nātha
+me: Then they bowed their heads at the feet of Kausalya. Full of joy, she blessed them and said: "You are as dear to me as Raghunatha himself."
+mk: ಅನಂತರ ಅವರು ಕೌಸಲ್ಯೆಯ ಪಾದಗಳಿಗೆ ತಲೆಬಾಗಿ ನಮಸ್ಕರಿಸಿದರು. ಅವಳು ಹರ್ಷದಿಂದ ಅವರನ್ನು ಆಶೀರ್ವದಿಸಿ, "ನೀವು ನನಗೆ ರಘುನಾಥನಂತೆಯೇ ಪ್ರಿಯರು" ಎಂದಳು.
+
+@ 8(kha)
+sumana bṛṣṭi nabha saṅkula / bhavana calē sukha_kanda / caḍ̣hī aṭārinha dēkhahi̐ / nagara nāri nara bṛnda
+s: sumana bṛṣṭi nabha saṅkula bhavana calē sukha-kanda // caḍ̣hī aṭārinha dēkhahi̐ nagara nāri nara bṛnda
+me: The sky was crowded with a shower of flowers as Rama, the root of all joy, went on towards the palace. Crowds of the city's men and women climbed onto the balconies and upper rooms to watch him.
+mk: ಆಕಾಶವೆಲ್ಲ ಹೂಮಳೆಯಿಂದ ತುಂಬಿತ್ತು; ಆನಂದದ ಮೂಲನಾದ ರಾಮನು ಅರಮನೆಯ ಕಡೆಗೆ ನಡೆದನು. ನಗರದ ಸ್ತ್ರೀಪುರುಷರ ಗುಂಪುಗಳು ಉಪ್ಪರಿಗೆಗಳನ್ನು ಹತ್ತಿ ಅವನನ್ನು ನೋಡುತ್ತಿದ್ದರು.

@@ -26,12 +26,16 @@ the pada end, "/" with no spaces where a printed word runs on into the next pada
 Inside a pada, a space is a printed space and "_" is a chanting break inside a printed word.
 Two padas make one printed line of the original (o); the dandas are added here.
 "s:" is the sandhi vibhajanam, one printed line per "//". Long vowels e/o may be written e or ē, o or ō;
-ḻ (as prapatti.com prints it) and ḷ both give ळ; ' or ’ is the avagraha.
+ḻ (as prapatti.com prints it) and ḷ both give ळ; z (ழ in a Tamil name, as in vāzi) gives ऴ; ' or ’ is the avagraha.
+A verse number may be dotted as printed (1.5 in a text whose sections are numbered).
 
 Header "lang: awadhi" (Hanuman Chalisa): a vowel + U+0310 is a nasal vowel (tihu̐, mohi̐), ḍ̣ and ḍ̣h
 are ड़ and ढ़, and "·" keeps two vowels apart (barana·u̐, बरनउँ). The Devanagari follows the
 prapatti.com Devanagari PDF (अंजनि, संत, मोहिं) and the English follows its IAST PDF (añjani, santa,
 mohi̐). "s:" may be left out; it is then made from the padas.
+
+Header "lang: tamil" (Tamil texts as prapatti.com writes them in Roman letters): e and o are the short
+vowels (ऎ ॆ, ऒ ॊ) and ē, ō the long ones; ṟ is ऱ, ṉ is ऩ, ḻ is ऴ (ழ) and ḷ is ळ (ள). "s:" is the word split.
 
 Header "mode: prose" (the gadyams and the lists of names): a verse may have many text lines, each shown
 as one chanting line. A line ends in "," where the print has a star (⋆), in "|" or "||" where it has a
@@ -50,24 +54,38 @@ CON = [('ḍ̣h', 'ढ़'), ('ḍ̣', 'ड़'), ('kh', 'ख'), ('gh', 'घ'), 
        ('dh', 'ध'), ('ph', 'फ'), ('bh', 'भ'), ('k', 'क'), ('g', 'ग'), ('ṅ', 'ङ'), ('c', 'च'),
        ('j', 'ज'), ('ñ', 'ञ'), ('ṭ', 'ट'), ('ḍ', 'ड'), ('ṇ', 'ण'), ('t', 'त'), ('d', 'द'),
        ('n', 'न'), ('p', 'प'), ('b', 'ब'), ('m', 'म'), ('y', 'य'), ('r', 'र'), ('l', 'ल'),
-       ('v', 'व'), ('ś', 'श'), ('ṣ', 'ष'), ('s', 'स'), ('h', 'ह'), ('ḻ', 'ळ')]
-OTHER = {'ṃ': 'ं', 'ṁ': 'ं', 'ḥ': 'ः', "'": 'ऽ', '’': 'ऽ', '-': '-', '_': '_', '̐': 'ँ', '·': ''}
+       ('v', 'व'), ('ś', 'श'), ('ṣ', 'ष'), ('s', 'स'), ('h', 'ह'), ('ḻ', 'ळ'), ('z', 'ऴ'), ('ṟ', 'ऱ'), ('ṉ', 'ऩ')]   # ṟ ṉ: Tamil words quoted in Sanskrit texts
+OTHER = {'ṃ': 'ं', 'ṁ': 'ं', 'ḥ': 'ः', "'": 'ऽ', '’': 'ऽ', '-': '-', '_': '_', '̐': 'ँ', '·': '', '–': '–', ',': ',', ';': ';', '(': '(', ')': ')', '.': '.', **{d: '०१२३४५६७८९'[int(d)] for d in '0123456789'}}   # punctuation and numbers in section names
 
 
-def deva(t):
+TA_VOW = [x for x in VOW if x[0] not in ('e', 'o')] + [('e', 'ऎ', 'ॆ'), ('o', 'ऒ', 'ॊ')]
+TA_VOW.sort(key=lambda x: -len(x[0]))
+TA_CON = [x for x in CON if x[0] not in ('ḻ', 'ṟ', 'ṉ')] + [('ṟ', 'ऱ'), ('ṉ', 'ऩ'), ('ḻ', 'ऴ'), ('ḷ', 'ळ')]
+
+
+def deva(t, lang=''):
     """IAST (prapatti.com style allowed) -> Devanagari. Spaces, '_' and '-' are kept."""
-    t = t.replace('ḷ', 'ḻ')  # ळ; the vowel ऌ (only in kḷpta) is handled below
+    tamil = lang == 'tamil'
+    vow, con = (TA_VOW, TA_CON) if tamil else (VOW, CON)
+    if not tamil:
+        t = t.replace('ḷ', 'ḻ')  # ळ; the vowel ऌ (only in kḷpta) is handled below
     out, i, after_con = [], 0, False
     while i < len(t):
-        if t[i] == 'ḻ' and after_con:          # क्लृप्त: vowel ḷ after a consonant
+        if t[i] == 'ḻ' and after_con and not tamil:          # क्लृप्त: vowel ḷ after a consonant
             out[-1] = out[-1][:-1] + 'ॢ'; after_con = False; i += 1; continue
-        for k, c in CON:
+        if t[i] == 'ḹ' and not tamil:                         # the long vowel ḹ (ॡ, ॣ after a consonant)
+            if after_con:
+                out[-1] = out[-1][:-1] + 'ॣ'
+            else:
+                out.append('ॡ')
+            after_con = False; i += 1; continue
+        for k, c in con:
             if t.startswith(k, i):
                 if after_con:
                     pass
                 out.append(c + '्'); after_con = True; i += len(k); break
         else:
-            for k, ind, sign in VOW:
+            for k, ind, sign in vow:
                 if t.startswith(k, i):
                     if after_con:
                         out[-1] = out[-1][:-1] + sign
@@ -120,7 +138,7 @@ def parse(path):
 
 def build_verse(v, path, lang=''):
     raw = v['p']
-    dv = (lambda t: awadhi(deva(t))) if lang == 'awadhi' else deva
+    dv = (lambda t: awadhi(deva(t))) if lang == 'awadhi' else (lambda t: deva(t, lang))
     padas, joins = [], []
     for m in re.finditer(r'([^/]+)(/|$)', raw):
         txt = m.group(1)
@@ -144,7 +162,7 @@ def build_verse(v, path, lang=''):
             chunk = dv(p.replace('_', ' '))
             end = '' if j == 0 else (' ॥' if last else ' ।')
             d.append(chunk + end)
-            lat = p.replace('_', ' ').replace('·', '') if lang == 'awadhi' else iast(chunk)
+            lat = p.replace('_', ' ').replace('·', '') if lang in ('awadhi', 'tamil') else iast(chunk)
             e.append(lat + end.replace('॥', '||').replace('।', '|'))
     if lang == 'awadhi' and 's' not in v:
         v['s'] = ' // '.join(f'{padas[2 * k]} {padas[2 * k + 1]}'.replace('_', '-') for k in range(h))
@@ -154,42 +172,43 @@ def build_verse(v, path, lang=''):
     s = [dv(x) + (' ॥' if k == h - 1 else ' ।') for k, x in enumerate(sl)]
     out = {'o': o, 'd': d, 'e': e, 's': s, 'me': v.get('me', ''), 'mk': v.get('mk', '')}
     # vn: the number the page shows, as printed; "" for a line the source leaves unnumbered.
-    out['vn'] = int(v['num']) if v['num'] != '-' else ''
+    out['vn'] = (int(v['num']) if v['num'].isdigit() else v['num']) if v['num'] != '-' else ''
     if 'h' in v['opt']:
-        out['h'] = deva(v['opt']['h'].strip())
+        out['h'] = deva(v['opt']['h'].strip(), lang)
     if 'm' in v['opt']:
         out['m'] = v['opt']['m'].strip()
     return out
 
 
-def build_prose(v, path):
+def build_prose(v, path, lang=''):
     """One section of a prose text: d/e are whole lines (not pairs of padas); k marks the Middle way."""
     o, d, e, k, cur = [], [], [], [], ''
     for line in v['lines']:
         m = re.match(r'(.*?)\s*(,|\|\||\||)$', line)
         body, end = m.group(1), m.group(2)
         danda = {'||': ' ॥', '|': ' ।'}.get(end, end)
-        chunk = deva(re.sub('[_=]', ' ', body))
+        chunk = deva(re.sub('[_=]', ' ', body), lang)
         d.append(chunk + danda)
-        e.append(iast(chunk) + (' ' + end if '|' in end else end))
+        e.append((re.sub('[_=]', ' ', body) if lang == 'tamil' else iast(chunk)) + (' ' + end if '|' in end else end))
         k.append(re.sub('[^ _=]', '', body).replace('=', '0').replace('_', '1').replace(' ', '1'))
-        cur += ('' if not cur else ' ') + deva(re.sub('[_=]', '', body)) + {',': ' ⋆'}.get(end, danda)
+        cur += ('' if not cur else ' ') + deva(re.sub('[_=]', '', body), lang) + {',': ' ⋆'}.get(end, danda)
         if '|' in end:
             o.append(cur); cur = ''
     if cur:
         o.append(cur.removesuffix(' ⋆'))
     out = {'o': o, 'd': d, 'e': e, 's': [], 'k': k, 'me': v.get('me', ''), 'mk': v.get('mk', ''),
-           'vn': int(v['num']) if v['num'] != '-' else ''}
+           'vn': (int(v['num']) if v['num'].isdigit() else v['num']) if v['num'] != '-' else ''}
     if 'h' in v['opt']:
-        out['h'] = deva(v['opt']['h'].strip())
+        out['h'] = deva(v['opt']['h'].strip(), lang)
     return out
 
 
 def convert(path):
     head, verses = parse(path)
-    part = {'n': int(head['n']), 'name': deva(head['name']), 't': head.get('t', ''),
+    lang = head.get('lang', '')
+    part = {'n': int(head['n']), 'name': deva(head['name'], lang), 't': head.get('t', ''),
             'source': head.get('source', ''), 'complete': True,
-            'verses': [build_prose(v, path) if head.get('mode') == 'prose'
+            'verses': [build_prose(v, path, lang) if head.get('mode') == 'prose'
                        else build_verse(v, path, head.get('lang', '')) for v in verses]}
     part['total'] = len(part['verses'])
     out = path[:-4] + '.json'

@@ -1,0 +1,37 @@
+n: 14
+name: caupāī
+t: Doha 13
+source: https://www.prapatti.com/slokas/english/Raamacharitamaanasa/ayodhyaakaanda.pdf (Sunder Kidambi)
+lang: awadhi
+
+@ 1
+dīkha mantharā / nagaru banāvā / mañjula maṅgala / bāja badhāvā / pūchēsi lōganha / kāha uchāhū / rāma tilaku suni / bhā ura dāhū
+me: Manthara saw the city decorated and heard lovely auspicious festive music playing. She asked the people what the celebration was for, and when she heard of Rama's coronation her heart burned.
+mk: ಮಂಥರೆಯು ಅಲಂಕೃತವಾದ ನಗರವನ್ನು ಕಂಡಳು; ಸುಂದರವಾದ ಮಂಗಳ ವಾದ್ಯಗಳು ಮೊಳಗುತ್ತಿದ್ದವು. ಈ ಉತ್ಸವ ಏನು ಎಂದು ಜನರನ್ನು ಕೇಳಿದಳು; ರಾಮನ ಪಟ್ಟಾಭಿಷೇಕದ ಸುದ್ದಿ ಕೇಳಿ ಅವಳ ಎದೆ ಉರಿಯಿತು.
+
+# Part 2 (from caupāī 2 before dōhā 13). The print's vowel with a ring (pahı̊, jaů, tōrē̊, kubarī̊) is a
+# nasal vowel; it is written here with U+0310 (pahi̐, jau̐, tōrē̐, kubarī̐), as in the other kāṇḍas.
+
+@ 2
+karai bicāru / kubuddhi kujātī / hōi akāju / kavani bidhi rātī / dēkhi lāgi madhu / kuṭila kirātī / jimi gava̐ takai / lēu̐ kēhi bhā̐tī
+s: karai bicāru ku-buddhi ku-jātī // hōi akāju kavani bidhi rātī // dēkhi lāgi madhu kuṭila kirātī // jimi gava̐ takai lēu̐ kēhi bhā̐tī
+me: The evil-minded maid of low birth began to think how the plan could be spoiled that very night, like a crafty Bhil woman who sees a honeycomb hanging high and watches for her chance, wondering how she may get hold of it.
+mk: ಕೆಟ್ಟ ಬುದ್ಧಿಯ, ಕೀಳು ಜಾತಿಯ ಆ ದಾಸಿ ಈ ರಾತ್ರಿಯೇ ಈ ಕಾರ್ಯ ಹೇಗೆ ಕೆಡಬಹುದು ಎಂದು ಯೋಚಿಸತೊಡಗಿದಳು. ಎತ್ತರದಲ್ಲಿ ತೂಗುತ್ತಿರುವ ಜೇನುಗೂಡನ್ನು ಕಂಡ ಕುಟಿಲ ಬೇಡತಿ, ಅದನ್ನು ಹೇಗೆ ಪಡೆಯಲಿ ಎಂದು ಸಮಯ ಕಾಯುವಂತೆ ಅವಳು ಹೊಂಚು ಹಾಕಿದಳು.
+
+@ 3
+bharata mātu pahi̐ / gai bilakhānī / kā anamani hasi / kaha ha̐si rānī / ūtaru dēi na / lēi usāsū / nāri carita kari / ḍhārai ā̐sū
+s: bharata mātu pahi̐ gai bilakhānī // kā anamani hasi kaha ha̐si rānī // ūtaru dēi na lēi usāsū // nāri carita kari ḍhārai ā̐sū
+me: Looking woeful, she went to Bharata's mother. The queen smiled and asked her, "Why are you so downcast?" She gave no answer, but only heaved deep sighs, and playing a woman's tricks she let her tears flow.
+mk: ದುಃಖದ ಮುಖ ಮಾಡಿಕೊಂಡು ಅವಳು ಭರತನ ತಾಯಿಯ ಬಳಿಗೆ ಹೋದಳು. ರಾಣಿ ನಗುತ್ತ, "ಏಕೆ ಹೀಗೆ ಮನಸ್ಸು ಕೆಡಿಸಿಕೊಂಡಿರುವೆ?" ಎಂದು ಕೇಳಿದಳು. ಅವಳು ಉತ್ತರ ಕೊಡದೆ ದೀರ್ಘವಾಗಿ ನಿಟ್ಟುಸಿರು ಬಿಡುತ್ತ, ಹೆಣ್ಣಿನ ನಾಟಕವಾಡಿ ಕಣ್ಣೀರು ಸುರಿಸಿದಳು.
+
+@ 4
+ha̐si kaha rāni / gālu baḍ̣a tōrē̐ / dīnha lakhana sikha / asa mana mōrē̐ / tabahu̐ na bōla / cēri baḍ̣i pāpini / chāḍ̣ai svāsa / kāri janu sā̐pini
+s: ha̐si kaha rāni gālu baḍ̣a tōrē̐ // dīnha lakhana sikha asa mana mōrē̐ // tabahu̐ na bōla cēri baḍ̣i pāpini // chāḍ̣ai svāsa kāri janu sā̐pini
+me: The queen laughed and said, "You have a very loose tongue; I think Lakshmana has taught you a lesson." Even then the great sinful maid did not speak, but went on breathing out hard, like a black she-serpent hissing.
+mk: ರಾಣಿ ನಕ್ಕು ಹೇಳಿದಳು: "ನಿನ್ನ ಬಾಯಿ ಬಹಳ ದೊಡ್ಡದು; ಲಕ್ಷ್ಮಣನು ನಿನಗೆ ಬುದ್ಧಿ ಕಲಿಸಿದ್ದಾನೆ ಎಂದು ನನ್ನ ಮನಸ್ಸಿಗೆ ತೋರುತ್ತದೆ." ಆಗಲೂ ಆ ಮಹಾಪಾಪಿ ದಾಸಿ ಮಾತನಾಡಲಿಲ್ಲ; ಕರಿಯ ಹೆಣ್ಣುಹಾವು ಬುಸುಗುಟ್ಟುವಂತೆ ಉಸಿರು ಬಿಡುತ್ತಿದ್ದಳು.
+
+@ 13  h=dōhā
+sabhaya rāni kaha kahasi kina / kusala rāmu mahipālu / lakhanu bharatu ripudamanu suni / bhā kubarī ura sālu
+s: sabhaya rāni kaha kahasi kina kusala rāmu mahi-pālu // lakhanu bharatu ripu-damanu suni bhā kubarī ura sālu
+me: Alarmed, the queen said, "Why do you not speak? Are Rama, the king, Lakshmana, Bharata and Shatrughna well?" Hearing this, a sharp pang went through the hunchback's heart.
+mk: ಭಯಗೊಂಡ ರಾಣಿ ಹೇಳಿದಳು: "ಏಕೆ ಮಾತನಾಡುವುದಿಲ್ಲ? ರಾಮ, ಮಹಾರಾಜ, ಲಕ್ಷ್ಮಣ, ಭರತ, ಶತ್ರುಘ್ನರು ಕ್ಷೇಮವಾಗಿದ್ದಾರೆಯೇ?" ಇದನ್ನು ಕೇಳಿ ಕುಬ್ಜೆಯ ಎದೆಯಲ್ಲಿ ಚುಚ್ಚುವ ನೋವುಂಟಾಯಿತು.

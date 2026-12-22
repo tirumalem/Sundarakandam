@@ -1,0 +1,20 @@
+n: 30
+name: periya tirumozi – tivaḻum
+t: Periya Tirumozhi 2.7 (Tivazhum, Tiruvidavendai)
+source: https://www.prapatti.com/slokas/english/narasimhapaasurangal.pdf (Sunder Kidāmbi)
+lang: tamil
+
+@ 2.7.10
+annamum mīnum āmaiyum ariyum / āya em māyanē aruḻāy / ennum in toṇḍarkkin aruḻ puriyum / iḍavendai endai pirānai / mannu mā māḍa maṅgaiyar talaivan / mānavēl kaliyan vāy oligaḻ / panniya panuval pāḍuvār nāḻum / pazavinai paṭraṟuppārē
+s: annamum mīnum āmaiyum ariyum āya em māyanē aruḷāy // ennum in toṇḍarkku in aruḷ puriyum iḍavendai endai pirānai // mannu mā māḍa maṅgaiyar talaivan māna-vēl kaliyan vāy oligaḷ // panniya panuval pāḍuvār nāḷum paḻa-vinai paṭru aṟuppārē
+me: To his sweet devotees who say, "Our Maaya, who became the swan, the fish, the tortoise and the lion, grant us grace!", the Lord of Thiruvidavendhai, my father, gives sweet grace. Kaliyan of the great spear, chief of Mangai of lasting great mansions, sang these songs on him. Those who sing these verses will cut away the ties of their old deeds every day.
+mk: "ಹಂಸ, ಮೀನು, ಆಮೆ, ಸಿಂಹ ಆದ ನಮ್ಮ ಮಾಯನೇ, ಕೃಪೆ ಮಾಡು!" ಎನ್ನುವ ಸಿಹಿ ಭಕ್ತರಿಗೆ ಸಿಹಿ ಕೃಪೆ ತೋರುವ ತಿರುವಿಡವೆಂದೈಯ ನನ್ನ ತಂದೆಯಾದ ಸ್ವಾಮಿಯ ಬಗ್ಗೆ, ಶಾಶ್ವತ ಮಹಾ ಮಹಡಿಮನೆಗಳ ಮಂಗೈಯವರ ನಾಯಕ, ಮಹಾ ಈಟಿಯ ಕಲಿಯನ್ ಹಾಡಿದ ಈ ಹಾಡುಗಳನ್ನು ಹಾಡುವವರು ಪ್ರತಿದಿನವೂ ಹಳೆಯ ಕರ್ಮಗಳ ಬಂಧನವನ್ನು ಕತ್ತರಿಸುವರು.
+
+# Part 3: source lines 1271-1885. Line order follows the printed page (pdftotext -layout). The plain text
+# extraction displaces two lines: in 6.6.4 "viṟal mannar tiṟal aziya ..." (line 1688) comes before "śeṅgaṇān kō
+# ccōzan ..." (line 1687), and in 7.8.5 "manamēvu vañjanaiyāl ..." (line 1813) comes before "māḻa ⋆ uyir vavviya ..."
+# (line 1810). In 4.2.7 the print breaks "tana -" / "duram" over two lines. The rotated watermark letters, the
+# stray "i" marks, the running titles and the "‡" "⋆" "!" marks are page furniture and are left out. With those
+# lines in printed order (/tmp/claude-0/s/111125360083/scratchpad/w397/clean.txt), cmp2.py prints OK for lines
+# 1271-1885; on the raw extraction it cannot. Verses printed in eight half-lines have one pada per half-line;
+# verses printed in four long lines are split at the caesura. s: has one part per full line.

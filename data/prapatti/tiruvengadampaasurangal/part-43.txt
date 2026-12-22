@@ -1,0 +1,291 @@
+n: 43
+name: tiruvāymozi - vāyum tirai
+t: Tiruvaymozhi 2.1 (Vayum Tirai)
+source: https://www.prapatti.com/slokas/english/tiruvengadampaasurangal.pdf (Sunder Kidāmbi)
+lang: tamil
+
+@ 2.1.4
+kaḍalum malaiyum / viśumbum tuzāy em pōl / śuḍar koḻ irā ppagal / tuñjāyāl taṇ vāḍāy / aḍal koḻ paḍai āzi / ammānai kkāṇbān nī / uḍalam nōy uṭrāyō / ūzidōṟūziyē
+s: kaḍalum malaiyum viśumbum tuzāy em pōl // śuḍar koḻ irā pagal tuñjāyāl taṇ vāḍāy // aḍal koḻ paḍai āzi ammānai kāṇbān nī // uḍalam nōy uṭrāyō ūzi tōṟu ūziyē
+me: O cool north wind! Like us, you search the sea, the mountains and the sky, and you do not sleep through the bright night or the day. Has your body fallen sick, age after age, from longing to see the Lord who holds the mighty discus?
+mk: ತಂಪಾದ ಉತ್ತರದ ಗಾಳಿಯೇ! ನಮ್ಮಂತೆಯೇ ನೀನು ಕಡಲು, ಬೆಟ್ಟ, ಆಕಾಶಗಳನ್ನೆಲ್ಲ ಹುಡುಕುತ್ತ, ಬೆಳಕಿನ ಇರುಳಿನಲ್ಲೂ ಹಗಲಿನಲ್ಲೂ ನಿದ್ರಿಸುವುದಿಲ್ಲ. ಬಲಿಷ್ಠ ಚಕ್ರಾಯುಧವುಳ್ಳ ಸ್ವಾಮಿಯನ್ನು ಕಾಣಬೇಕೆಂದು ಯುಗ ಯುಗಗಳಿಂದ ನಿನ್ನ ದೇಹವೂ ರೋಗಗ್ರಸ್ತವಾಯಿತೆ?
+
+# Part 4 of tiruvengadampaasurangal, source lines 1355-1871. The running title "divya pirabandam pōṭrum tiruvēṅgaḍam"
+# at each page top is page furniture and is left out; cmp2.py does not know it as furniture, and with those lines
+# blanked (chk713_src.txt) it prints OK. "‡", "⋆" and "!" are left out. Meanings from prabandham/meanings/ (checked).
+
+@ 2.6.9  h=tiruvāymozi - vaigundā
+endāy taṇ tiruvēṅgaḍattuḻ ninṟāy / ilaṅgai śeṭrāy / marāmaram paindāḻ ēz uruva / oru vāḻi kōtta villā / kondār taṇṇan tuzāyināy amudē / unnai en uḻḻē kuzaitta em maindā / vān ēṟē / ini eṅgu ppōginṟadē
+s: endāy taṇ tiruvēṅgaḍattuḻ ninṟāy ilaṅgai śeṭrāy // marāmaram paim tāḻ ēz uruva oru vāḻi kōtta villā // kondu ār taṇ am tuzāyināy amudē unnai en uḻḻē kuzaitta em maindā // vān ēṟē ini eṅgu pōginṟadē
+me: My father! You who stand in cool Thiruvenkatam! You who destroyed Lanka! O archer who fitted a single arrow to pierce the seven maraa trees with their thick trunks! You who wear clusters of cool, lovely thulasi! My nectar! My young lord, who melted yourself into me! O bull of the heavens! Where can you go now?
+mk: ನನ್ನ ತಂದೆಯೇ! ತಂಪಾದ ತಿರುವೇಂಗಡದಲ್ಲಿ ನಿಂತವನೇ! ಲಂಕೆಯನ್ನು ನಾಶಮಾಡಿದವನೇ! ದಪ್ಪ ಕಾಂಡಗಳ ಏಳು ಮರಾಮರಗಳನ್ನು ಭೇದಿಸುವಂತೆ ಒಂದೇ ಬಾಣವನ್ನು ಹೂಡಿದ ಬಿಲ್ಲುಗಾರನೇ! ಗೊಂಚಲುಗೊಂಚಲಾದ ತಂಪಾದ ಸುಂದರ ತುಳಸಿ ಧರಿಸಿದವನೇ! ಅಮೃತವೇ! ನನ್ನೊಳಗೆ ನಿನ್ನನ್ನೇ ಕರಗಿಸಿ ಬೆರೆಸಿದ ನನ್ನ ಯುವ ಒಡೆಯನೇ! ದೇವಲೋಕದ ಹೋರಿಯೇ! ಇನ್ನು ನೀನು ಎಲ್ಲಿಗೆ ಹೋಗುವೆ?
+
+@ 2.6.10
+pōginṟa kālaṅgaḻ pōya kālaṅgaḻ / pōgu kālaṅgaḻ / tāy tandai uyir āginṟāy / unnai nān aḍaindēn viḍuvēnō / pāginṟa tol pugaz mūvulagukkum / nādanē paramā / taṇ vēṅgaḍam mēginṟāy / taṇ tuzāy virai nāṟu kaṇṇiyanē
+s: pōginṟa kālaṅgaḻ pōya kālaṅgaḻ pōgu kālaṅgaḻ // tāy tandai uyir āginṟāy unnai nān aḍaindēn viḍuvēnō // pāginṟa tol pugaz mū ulagukkum nādanē paramā // taṇ vēṅgaḍam mēginṟāy taṇ tuzāy virai nāṟu kaṇṇiyanē
+me: In times that are passing, times that are past and times to come, you are my mother, my father and my life. I have reached you; will I ever let you go? O Lord of the three worlds, whose ancient glory spreads everywhere! O Supreme one! You who dwell on cool Venkatam! You who wear the cool, fragrant thulasi garland!
+mk: ಈಗ ಸಾಗುತ್ತಿರುವ ಕಾಲ, ಕಳೆದ ಕಾಲ, ಬರಲಿರುವ ಕಾಲಗಳಲ್ಲಿ ನೀನೇ ನನ್ನ ತಾಯಿ, ತಂದೆ, ಪ್ರಾಣ. ನಾನು ನಿನ್ನನ್ನು ಸೇರಿದ್ದೇನೆ; ಇನ್ನು ಬಿಡುವೆನೇ? ಎಲ್ಲೆಡೆ ಹರಡುವ ಪ್ರಾಚೀನ ಕೀರ್ತಿಯ ಮೂರು ಲೋಕಗಳ ಒಡೆಯನೇ! ಪರಮನೇ! ತಂಪಾದ ವೇಂಗಡದಲ್ಲಿ ನೆಲೆಸಿದವನೇ! ಪರಿಮಳಿಸುವ ತಂಪಾದ ತುಳಸಿಮಾಲೆ ಧರಿಸಿದವನೇ!
+
+@ 2.7.11  h=tiruvāymozi - kēśavan tamar
+paṟpanāban uyarvaṟa uyarum / perum tiṟalōn / eṟparan ennai ākki kkoṇḍu / enakkē tannai ttanda kaṟpagam / en amudam kār mugil pōlum / vēṅgaḍa nal veṟpan / viśumbōr pirān / endai tāmōdaranē
+s: paṟpanāban uyarvu aṟa uyarum perum tiṟalōn // en paran ennai ākki koṇḍu enakkē tannai tanda kaṟpagam // en amudam kār mugil pōlum vēṅgaḍa nal veṟpan // viśumbōr pirān endai tāmōdaranē
+me: Padmanabhan, of great might, who rises high beyond all comparison, is my Supreme Lord. He made me his own and gave himself to me alone: my wish-granting tree, my nectar, like a dark rain cloud, the Lord of the good Venkatam hill, the Lord of the dwellers of heaven, my father Damodaran.
+mk: ಹೋಲಿಕೆಯೇ ಇಲ್ಲದಷ್ಟು ಎತ್ತರಕ್ಕೆ ಏರಿರುವ, ಮಹಾ ಶಕ್ತಿಯುಳ್ಳ ಪದ್ಮನಾಭನು ನನ್ನ ಪರಮ ಪ್ರಭು. ನನ್ನನ್ನು ತನ್ನವನನ್ನಾಗಿ ಮಾಡಿಕೊಂಡು ನನಗೊಬ್ಬನಿಗೇ ತನ್ನನ್ನು ಕೊಟ್ಟ ಕಲ್ಪವೃಕ್ಷ, ನನ್ನ ಅಮೃತ, ಕಪ್ಪು ಮಳೆಮೋಡದಂತಹವನು, ಒಳ್ಳೆಯ ವೇಂಕಟ ಬೆಟ್ಟದ ಒಡೆಯ, ಸ್ವರ್ಗವಾಸಿಗಳ ಪ್ರಭು, ನನ್ನ ತಂದೆ ದಾಮೋದರನೇ.
+
+@ 3.3.1  h=tiruvāymozi - ozivil kālam
+ozivil kālam ellām / uḍanāy manni / vazuvilā aḍimai / śeyya vēṇḍum nām / tezi kural aruvi / tiruvēṅgaḍattu / ezil koḻ śōdi / endai tandai tandaikkē
+s: ozivu il kālam ellām uḍan āy manni // vazu ilā aḍimai śeyya vēṇḍum nām // tezi kural aruvi tiruvēṅgaḍattu // ezil koḻ śōdi endai tandai tandaikkē
+me: Through all time without end, staying always close to him, we must do flawless service to the Lord of beautiful radiance at Thiruvengadam, with its loudly roaring waterfalls: the Lord of my father, of his father, and of his father before him.
+mk: ಕೊನೆಯಿಲ್ಲದ ಎಲ್ಲ ಕಾಲದಲ್ಲೂ ಅವನೊಡನೆಯೇ ಇದ್ದು, ಜೋರಾಗಿ ಮೊಳಗುವ ಜಲಪಾತಗಳ ತಿರುವೇಂಗಡದಲ್ಲಿರುವ ಸುಂದರ ಕಾಂತಿಯ ಸ್ವಾಮಿಗೆ, ನನ್ನ ತಂದೆ, ಅವನ ತಂದೆ, ಅವನ ತಂದೆಗೂ ಒಡೆಯನಾದವನಿಗೆ, ನಾವು ದೋಷವಿಲ್ಲದ ಸೇವೆ ಮಾಡಬೇಕು.
+
+@ 3.3.2
+endai tandai tandai / tandai tandaikkum mundai / vānavar / vānavar kōnoḍum / śindu pū magizum / tiruvēṅgaḍattu / anda mil pugaz / kār ezil aṇṇalē
+s: endai tandai tandai tandai tandaikkum mundai // vānavar vānavar kōnoḍum // śindu pū magizum tiruvēṅgaḍattu // andam il pugaz kār ezil aṇṇalē
+me: He is the first, before my father, his father, his father, and the father of his father. He is the Lord of endless fame and the beauty of the dark cloud, at Thiruvengadam, where the gods with their king strew flowers and rejoice.
+mk: ನನ್ನ ತಂದೆ, ಅವನ ತಂದೆ, ಅವನ ತಂದೆ, ಆ ತಂದೆಯ ತಂದೆಗೂ ಮೊದಲಿನವನು ಅವನು. ದೇವತೆಗಳು ತಮ್ಮ ರಾಜನೊಡನೆ ಹೂಗಳನ್ನು ಚೆಲ್ಲಿ ಸಂತೋಷಪಡುವ ತಿರುವೇಂಗಡದಲ್ಲಿರುವ, ಕೊನೆಯಿಲ್ಲದ ಕೀರ್ತಿಯ, ಕಪ್ಪು ಮೋಡದ ಸೌಂದರ್ಯದ ಸ್ವಾಮಿ ಅವನೇ.
+
+@ 3.3.3
+aṇṇal māyan / aṇi koḻ śendāmaraikkaṇṇan / śeṅgani vāy / karumāṇikkam / teṇṇiṟai ccunai nīr / tiruvēṅgaḍattu / eṇṇil tol pugaz / vānavar īśanē
+s: aṇṇal māyan aṇi koḻ śem tāmarai kaṇṇan // śem kani vāy karu māṇikkam // teḻ niṟai śunai nīr tiruvēṅgaḍattu // eṇ il tol pugaz vānavar īśanē
+me: He is the Lord, the wondrous one, Kannan with lovely red lotus eyes, the dark gem with a mouth like a red fruit. He is the Lord of the gods, of countless ancient glories, at Thiruvengadam with its pools full of clear water.
+mk: ಅವನು ಸ್ವಾಮಿ, ಮಾಯನು, ಸುಂದರ ಕೆಂದಾವರೆ ಕಣ್ಣುಗಳ ಕಣ್ಣನ್, ಕೆಂಪು ಹಣ್ಣಿನಂತಹ ಬಾಯಿಯ ಕಪ್ಪು ಮಾಣಿಕ್ಯ. ತಿಳಿನೀರು ತುಂಬಿದ ಕೊಳಗಳ ತಿರುವೇಂಗಡದಲ್ಲಿರುವ, ಎಣಿಸಲಾಗದ ಪುರಾತನ ಕೀರ್ತಿಯ ದೇವತೆಗಳ ಒಡೆಯನು ಅವನೇ.
+
+@ 3.3.4
+īśan vānavarkku / enban enṟāl / adu tēśamō / tiruvēṅgaḍa ttānukku / nīśanēn / niṟaivonṟum ilēn / en kaṇ pāśam vaitta / parañjuḍar ccōdikkē
+s: īśan vānavarkku enban enṟāl // adu tēśamō tiruvēṅgaḍattānukku // nīśanēn niṟaivu onṟum ilēn // en kaṇ pāśam vaitta param śuḍar śōdikkē
+me: If I say that he is the Lord of the gods, is that any glory for the Lord of Thiruvengadam? He is the supreme radiant light who set his love on me, lowly as I am and without any good in me.
+mk: ಅವನು ದೇವತೆಗಳ ಒಡೆಯ ಎಂದು ನಾನು ಹೇಳಿದರೆ, ಅದು ತಿರುವೇಂಗಡದವನಿಗೆ ಹಿರಿಮೆಯೇ? ಕೀಳಾದ, ಯಾವ ಒಳ್ಳೆಯ ಗುಣವೂ ಇಲ್ಲದ ನನ್ನ ಮೇಲೆ ಪ್ರೀತಿ ಇಟ್ಟ ಪರಮ ಕಾಂತಿಯ ಜ್ಯೋತಿ ಅವನು.
+
+@ 3.3.5
+śōdiyāgi / ellā ulagum tozum / ādi mūrtti enṟāl / aḻavāgumō / vēdiyar / muzu vēdattamudattai / tīdil śīr / tiruvēṅgaḍa ttānaiyē
+s: śōdi āgi ellā ulagum tozum // ādi mūrtti enṟāl aḻavu āgumō // vēdiyar muzu vēdattu amudattai // tīdu il śīr tiruvēṅgaḍattānaiyē
+me: If I call him the first form, who shines as light and whom all the worlds worship, is that the measure of him? He is the nectar of the whole Veda of the Vedic sages, the Lord of Thiruvengadam of faultless glory.
+mk: ಜ್ಯೋತಿಯಾಗಿ, ಎಲ್ಲ ಲೋಕಗಳೂ ವಂದಿಸುವ ಆದಿಮೂರ್ತಿ ಎಂದು ಹೇಳಿದರೆ ಅದು ಅವನ ಅಳತೆಯಾದೀತೇ? ವೇದಜ್ಞರ ಸಮಗ್ರ ವೇದದ ಅಮೃತವೂ, ದೋಷವಿಲ್ಲದ ಕೀರ್ತಿಯ ತಿರುವೇಂಗಡದವನೂ ಅವನೇ.
+
+@ 3.3.6
+vēṅgaḍaṅgaḻ / meymmēl vinai muṭravum / tāṅgaḻ taṅgaṭku / nallanavē śeyvār / vēṅgaḍattuṟai vārkku / namavennalām / kaḍamai / aduśumandārgaṭkē
+s: vem kaḍaṅgaḻ mey mēl vinai muṭravum // tāṅgaḻ taṅgaṭku nallanavē śeyvār // vēṅgaḍattu uṟaivārkku nama ennalām // kaḍamai adu śumandārgaṭkē
+me: For those who take up the duty of saying "namah" to the Lord who dwells at Vengadam, all the burning debts and deeds that cling to their body will be burnt away, and they will do only what is good for themselves.
+mk: ವೇಂಗಡದಲ್ಲಿ ನೆಲೆಸಿರುವವನಿಗೆ "ನಮಃ" ಎಂದು ಹೇಳುವ ಕರ್ತವ್ಯವನ್ನು ಹೊತ್ತವರಿಗೆ, ಅವರ ದೇಹಕ್ಕೆ ಅಂಟಿದ ಸುಡುವ ಋಣಗಳೂ ಕರ್ಮಗಳೂ ಎಲ್ಲವೂ ಸುಟ್ಟುಹೋಗುತ್ತವೆ; ಅವರು ತಮಗೆ ತಾವೇ ಒಳ್ಳೆಯದನ್ನೇ ಮಾಡಿಕೊಳ್ಳುತ್ತಾರೆ.
+
+@ 3.3.7
+śumandu māmalar / nīr śuḍar tūbam koṇḍu / amarndu vānavar / vānavar kōnoḍum / namanṟezum / tiruvēṅgaḍam naṅgaṭku / śaman koḻ vīḍu tarum / taḍaṅgunṟamē
+s: śumandu mā malar nīr śuḍar tūbam koṇḍu // amarndu vānavar vānavar kōnoḍum // namanṟu ezum tiruvēṅgaḍam naṅgaṭku // śamam koḻ vīḍu tarum taḍam kunṟamē
+me: The gods, together with their king, carry great flowers, water, lamps and incense, come and stay there, and bow down in worship at Thiruvengadam. That great hill will grant us the liberation in which we become equal to him in bliss.
+mk: ದೇವತೆಗಳು ತಮ್ಮ ರಾಜನೊಡನೆ ದೊಡ್ಡ ಹೂಗಳು, ನೀರು, ದೀಪ, ಧೂಪಗಳನ್ನು ಹೊತ್ತು ಬಂದು ನೆಲೆಸಿ, ತಲೆಬಾಗಿ ವಂದಿಸುವ ತಿರುವೇಂಗಡ ಎಂಬ ಆ ದೊಡ್ಡ ಬೆಟ್ಟ, ನಮಗೆ ಆನಂದದಲ್ಲಿ ಅವನಿಗೆ ಸಮಾನರಾಗುವ ಮೋಕ್ಷವನ್ನು ಕೊಡುತ್ತದೆ.
+
+@ 3.3.8
+kunṟam ēndi / kuḻir mazai kāttavan / anṟu ñālam / aḻanda pirān / paran śenṟu śēr / tiruvēṅgaḍa mā malai / onṟumē toza / nam vinai ōyumē
+s: kunṟam ēndi kuḻir mazai kāttavan // anṟu ñālam aḻanda pirān // paran śenṟu śēr tiruvēṅgaḍa mā malai // onṟumē toza nam vinai ōyumē
+me: He lifted up the hill and protected the cows from the cold rain; he is the Lord who measured the earth long ago. The Supreme One has gone to the great hill of Thiruvengadam and stays there. If we worship that hill alone, our deeds will come to an end.
+mk: ಬೆಟ್ಟವನ್ನು ಎತ್ತಿ ತಣ್ಣನೆಯ ಮಳೆಯಿಂದ ಗೋವುಗಳನ್ನು ಕಾಪಾಡಿದವನು, ಅಂದು ಭೂಮಿಯನ್ನು ಅಳೆದ ಸ್ವಾಮಿ. ಆ ಪರಮನು ಹೋಗಿ ನೆಲೆಸಿರುವ ತಿರುವೇಂಗಡ ಮಹಾ ಬೆಟ್ಟವನ್ನು ಮಾತ್ರ ನಾವು ವಂದಿಸಿದರೆ ನಮ್ಮ ಕರ್ಮಗಳು ಕೊನೆಗೊಳ್ಳುತ್ತವೆ.
+
+@ 3.3.9
+ōyum mūppu / piṟappiṟappuppiṇi / vīyumāṟu śeyvān / tiruvēṅgaḍattāyan / nāḻ malarām / aḍi ttāmarai / vāy uḻḻum manattuḻḻum / vaippārgaṭkē
+s: ōyum mūppu piṟappu iṟappu piṇi // vīyum āṟu śeyvān tiruvēṅgaḍattu āyan // nāḻ malar ām aḍi tāmarai // vāy uḻḻum manattu uḻḻum vaippārgaṭkē
+me: The cowherd Lord of Thiruvengadam will make old age, birth, death and disease cease and perish for those who keep his lotus feet, fresh as flowers just bloomed, in their mouth and in their mind.
+mk: ತಿರುವೇಂಗಡದ ಗೊಲ್ಲನಾದ ಸ್ವಾಮಿ, ಆಗತಾನೇ ಅರಳಿದ ಹೂಗಳಂತಹ ತನ್ನ ಪಾದಕಮಲಗಳನ್ನು ಬಾಯಲ್ಲೂ ಮನಸ್ಸಲ್ಲೂ ಇಟ್ಟುಕೊಳ್ಳುವವರಿಗೆ, ಮುಪ್ಪು, ಹುಟ್ಟು, ಸಾವು, ರೋಗ ಎಲ್ಲವೂ ನಿಂತು ನಾಶವಾಗುವಂತೆ ಮಾಡುತ್ತಾನೆ.
+
+@ 3.3.10
+vaitta nāḻ varai / ellai kuṟugi ccenṟu / eyttiḻaippadan munnam / aḍaiminō / paitta pāmbaṇaiyān / tiruvēṅgaḍam / moytta śōlai / moy pūn taḍam tāzvarē
+s: vaitta nāḻ varai ellai kuṟugi śenṟu // eyttu iḻaippadan munnam aḍaiminō // paitta pāmbu aṇaiyān tiruvēṅgaḍam // moytta śōlai moy pūm taḍam tāzvarē
+me: Before the span of days fixed for you runs short and you grow weak and weary, go and reach it! Reach the slopes of Thiruvengadam of the Lord who lies on the hooded serpent, with its dense groves and its ponds crowded with flowers.
+mk: ನಿಮಗೆ ನಿಗದಿಯಾದ ದಿನಗಳ ಎಲ್ಲೆ ಕಡಿಮೆಯಾಗಿ ನೀವು ದಣಿದು ಬಳಲುವ ಮೊದಲೇ ಹೋಗಿ ಸೇರಿರಿ! ಹೆಡೆಯುಳ್ಳ ಸರ್ಪದ ಮೇಲೆ ಮಲಗಿರುವವನ, ದಟ್ಟ ತೋಪುಗಳೂ ಹೂಗಳು ತುಂಬಿದ ಕೊಳಗಳೂ ಇರುವ ತಿರುವೇಂಗಡದ ತಪ್ಪಲನ್ನು ಸೇರಿರಿ.
+
+@ 3.3.11
+tāḻ parappi / maṇ tāviya īśanai / nīḻ pozil / kurugūr ccaḍagōban śol / kēzil āyirattu / ippattum vallavar / vāzvar vāzveydi / ñālam pugazavē
+s: tāḻ parappi maṇ tāviya īśanai // nīḻ pozil kurugūr śaḍagōban śol // kēzu il āyirattu ippattum vallavar // vāzvar vāzvu eydi ñālam pugazavē
+me: Sadagopan of Kurugur with its tall groves sang a matchless thousand on the Lord who spread out his feet and strode over the earth. Those who master these ten among them will live, gaining the good life, while the whole world praises them.
+mk: ಪಾದಗಳನ್ನು ಚಾಚಿ ಭೂಮಿಯನ್ನು ದಾಟಿ ಅಳೆದ ಈಶನ ಬಗ್ಗೆ, ಎತ್ತರದ ತೋಪುಗಳ ಕುರುಗೂರಿನ ಶಠಕೋಪನು ಹೇಳಿದ ಸಾಟಿಯಿಲ್ಲದ ಸಾವಿರ ಪಾಶುರಗಳಲ್ಲಿ ಈ ಹತ್ತನ್ನು ಬಲ್ಲವರು, ಲೋಕವೇ ಹೊಗಳುವಂತೆ ಒಳ್ಳೆಯ ಬಾಳನ್ನು ಪಡೆದು ಬಾಳುತ್ತಾರೆ.
+
+@ 3.5.8  h=tiruvāymozi - moymmām
+vār punal andaṇ aruvi / vaḍa tiruvēṅgaḍattendai / pēr pala śolli ppidaṭri / pittar enṟē piṟar kūṟa / ūr pala pukkum pugādum / ulōgar śirikka ninṟāḍi / ārvam perugi kkunippār / amarar tozappaḍuvārē
+s: vār punal am taṇ aruvi vaḍa tiruvēṅgaḍattu endai // pēr pala śolli pidaṭri pittar enṟē piṟar kūṟa // ūr pala pukkum pugādum ulōgar śirikka ninṟu āḍi // ārvam perugi kunippār amarar tozappaḍuvārē
+me: My father lives at northern Thiruvenkatam, with its beautiful cool waterfalls of flowing water. Those who babble his many names until others call them mad, who go into many towns and stay out of them, who stand and dance while worldly people laugh, and who leap about with swelling love, will be worshipped by the immortals.
+mk: ಹರಿಯುವ ನೀರಿನ ಸುಂದರ ತಂಪಾದ ಜಲಪಾತಗಳಿರುವ ಉತ್ತರದ ತಿರುವೇಂಗಡದ ನನ್ನ ತಂದೆಯ ಅನೇಕ ಹೆಸರುಗಳನ್ನು ಹೇಳಿ ಬಡಬಡಿಸಿ, ಇತರರು ಹುಚ್ಚರೆಂದು ಕರೆಯುವಂತೆ, ಅನೇಕ ಊರುಗಳಿಗೆ ಹೋಗಿಯೂ ಹೋಗದೆಯೂ, ಲೋಕದ ಜನರು ನಗುವಂತೆ ನಿಂತು ಕುಣಿದು, ಪ್ರೀತಿ ಉಕ್ಕಿ ಕುಪ್ಪಳಿಸುವವರು ದೇವತೆಗಳಿಂದ ಪೂಜಿಸಲ್ಪಡುತ್ತಾರೆ.
+
+@ 3.9.1  h=tiruvāymozi - śonnāl
+śonnāl virōdam idu / āgilum śolluvan kēṇminō / en nāvil in kavi / yān oruvarkkum koḍukkilēn / tennā tenāvenṟu / vaṇḍu mural tiruvēṅgaḍattu / ennānai ennappan / em perumān uḻan āgavē
+s: śonnāl virōdam idu āgilum śolluvan kēṇminō // en nāvil in kavi yān oruvarkkum koḍukkilēn // tennā tenā enṟu vaṇḍu mural tiruvēṅgaḍattu // en ānai en appan em perumān uḻan āgavē
+me: If I say this, it will make enemies; still I will say it, so listen. I will not give the sweet poems on my tongue to anyone else at all, because my Lord is there in Thiruvenkatam, where bees hum "thenna thena": he is my elephant, my father, my Lord.
+mk: ಇದನ್ನು ಹೇಳಿದರೆ ವಿರೋಧ ಬರುತ್ತದೆ; ಆದರೂ ಹೇಳುತ್ತೇನೆ, ಕೇಳಿರಿ. ನನ್ನ ನಾಲಿಗೆಯ ಮೇಲಿನ ಸಿಹಿ ಕವಿತೆಯನ್ನು ನಾನು ಬೇರೆ ಯಾರಿಗೂ ಕೊಡುವುದಿಲ್ಲ. ಏಕೆಂದರೆ ದುಂಬಿಗಳು "ತೆನ್ನಾ ತೆನಾ" ಎಂದು ಗುಂಜಿಸುವ ತಿರುವೇಂಗಡದಲ್ಲಿ ನನ್ನ ಆನೆ, ನನ್ನ ತಂದೆ, ನನ್ನ ಸ್ವಾಮಿ ಇದ್ದಾನಲ್ಲವೆ.
+
+@ 4.5.11  h=tiruvāymozi - vīṭrirundu
+māri māṟāda taṇṇam malai / vēṅgaḍattaṇṇalai / vāri māṟāda paim pūm pozil śūz / kurugūr nagar / kāri māṟan śaḍagōban / śol āyirattippattāl / vēri māṟāda pūmēl iruppāḻ / vinai tīrkkumē
+s: māri māṟāda taṇ am malai vēṅgaḍattu aṇṇalai // vāri māṟāda paim pūm pozil śūz kurugūr nagar // kāri māṟan śaḍagōban śol āyirattu ippattāl // vēri māṟāda pū mēl iruppāḻ vinai tīrkkumē
+me: Kari Maran Sadagopan of the city of Kurugur, surrounded by green flowering groves where water never fails, sang a thousand verses on the Lord of Venkatam, the cool, beautiful hill where the rain never stops. Through these ten among them, she who sits on the flower whose fragrance never fades will remove the karma of those who sing them.
+mk: ಮಳೆ ನಿಲ್ಲದ ತಂಪಾದ ಸುಂದರ ಬೆಟ್ಟವಾದ ವೇಂಗಡದ ಒಡೆಯನ ಮೇಲೆ, ನೀರು ಬತ್ತದ ಹಸಿರು ಹೂದೋಟಗಳು ಸುತ್ತಿರುವ ಕುರುಗೂರು ನಗರದ ಕಾರಿ ಮಾರನ್ ಶಠಕೋಪನ್ ಹಾಡಿದ ಸಾವಿರ ಹಾಡುಗಳಲ್ಲಿ ಈ ಹತ್ತರಿಂದ, ಪರಿಮಳ ಮಾಸದ ಕಮಲದ ಮೇಲೆ ಕುಳಿತಿರುವ ಲಕ್ಷ್ಮಿಯು ಹಾಡುವವರ ಕರ್ಮವನ್ನು ನೀಗಿಸುವಳು.
+
+@ 5.10.6  h=tiruvāymozi - piṟandavāṟum
+ninṟa āṟum irunda āṟum / kiḍanda āṟum ninaippariyana / onṟalā uruvāy / aruvāya nin māyaṅgaḻ / ninṟu ninṟu ninaiginṟēn / unnai eṅṅanam ninaigiṟpan / pāviyēṟkonṟu nanguraiyāy / ulagam uṇḍa oṇ śuḍarē
+s: ninṟa āṟum irunda āṟum kiḍanda āṟum ninaippu ariyana // onṟu alā uru āy aru āya nin māyaṅgaḻ // ninṟu ninṟu ninaiginṟēn unnai eṅṅanam ninaigiṟpan // pāviyēṟku onṟu nangu uraiyāy ulagam uṇḍa oṇ śuḍarē
+me: The ways you stand, sit and lie down are hard to think of; your wonders, being many forms and also formless, I think of again and again, but how can I think of you truly? Tell me, a sinner, one clear word, O bright light who swallowed the worlds!
+mk: ನೀನು ನಿಂತ ರೀತಿ, ಕುಳಿತ ರೀತಿ, ಮಲಗಿದ ರೀತಿ ನೆನೆಯಲು ಕಷ್ಟವಾದವು. ಹಲವು ರೂಪಗಳಾಗಿಯೂ ರೂಪವಿಲ್ಲದವನಾಗಿಯೂ ಇರುವ ನಿನ್ನ ಅದ್ಭುತಗಳನ್ನು ನಾನು ಮತ್ತೆ ಮತ್ತೆ ನೆನೆಯುತ್ತೇನೆ; ಆದರೆ ನಿನ್ನನ್ನು ನಾನು ಹೇಗೆ ನೆನೆಯಬಲ್ಲೆ? ಲೋಕಗಳನ್ನು ನುಂಗಿದ ಹೊಳೆಯುವ ಜ್ಯೋತಿಯೇ! ಪಾಪಿಯಾದ ನನಗೆ ಒಂದು ಸ್ಪಷ್ಟ ಮಾತನ್ನು ಹೇಳು.
+
+@ 6.6.1  h=tiruvāymozi - mālukku
+mālukku / vaiyam aḻanda maṇāḻaṟku / nīla kkaru niṟa / mēga niyāyaṟku / kōla ccendāmarai / kaṇṇaṟku / en koṅgalar ēla kkuzali / izandadu śaṅgē
+s: mālukku vaiyam aḻanda maṇāḻaṟku // nīla karu niṟa mēgam niyāyaṟku // kōla śem tāmarai kaṇṇaṟku // en koṅgu alar ēla kuzali izandadu śaṅgē
+me: The mother speaks: To Mal, the bridegroom who measured the world, to the Lord who is like the dark blue rain cloud, to the one with beautiful red lotus eyes, my daughter, whose fragrant hair is decked with honey-filled flowers, has lost her conch bangles.
+mk: ತಾಯಿ ಹೇಳುತ್ತಾಳೆ: ಲೋಕವನ್ನು ಅಳೆದ ಮದುಮಗ ಮಾಲನಿಗೆ, ನೀಲಿ ಕಪ್ಪು ಮಳೆಮೋಡದಂತಹ ಒಡೆಯನಿಗೆ, ಸುಂದರ ಕೆಂದಾವರೆ ಕಣ್ಣುಗಳುಳ್ಳವನಿಗೆ, ಜೇನು ತುಂಬಿದ ಹೂಗಳ ಪರಿಮಳದ ಕೂದಲಿನ ನನ್ನ ಮಗಳು ತನ್ನ ಶಂಖದ ಬಳೆಗಳನ್ನು ಕಳೆದುಕೊಂಡಳು.
+
+@ 6.6.2
+śaṅgu vil vāḻ taṇḍu / śakkara kkaiyaṟku / śeṅgani vāy / śeyya tāmarai kaṇṇaṟku / koṅgalar taṇṇan tuzāy / muḍiyānukku / en maṅgai izandadu / māmai niṟamē
+s: śaṅgu vil vāḻ taṇḍu śakkara kaiyaṟku // śem kani vāy śeyya tāmarai kaṇṇaṟku // koṅgu alar taṇ am tuzāy muḍiyānukku // en maṅgai izandadu māmai niṟamē
+me: To him who holds the conch, bow, sword, mace and discus in his hands, to the one with lips red as ripe fruit and eyes like red lotuses, to him who wears a crown of cool tulasi with honey-filled flowers, my young girl has lost her lovely dark complexion.
+mk: ಶಂಖ, ಬಿಲ್ಲು, ಖಡ್ಗ, ಗದೆ, ಚಕ್ರಗಳನ್ನು ಕೈಯಲ್ಲಿ ಹಿಡಿದವನಿಗೆ, ಕೆಂಪು ಹಣ್ಣಿನಂತಹ ತುಟಿಗಳೂ ಕೆಂದಾವರೆ ಕಣ್ಣುಗಳೂ ಉಳ್ಳವನಿಗೆ, ಜೇನು ತುಂಬಿದ ತಂಪಾದ ತುಳಸಿಯ ಕಿರೀಟವುಳ್ಳವನಿಗೆ, ನನ್ನ ಯುವತಿ ತನ್ನ ಸುಂದರ ಕಪ್ಪು ಮೈಬಣ್ಣವನ್ನು ಕಳೆದುಕೊಂಡಳು.
+
+@ 6.6.3
+niṟam kariyānukku / nīḍulaguṇḍa / tiṟaṅgiḻar vāy / śiṟu kkaḻḻan avaṟku / kaṟaṅgiya śakkara / kaiyavanukku / en piṟaṅgirum kūndal / izandadu pīḍē
+s: niṟam kariyānukku nīḍu ulagu uṇḍa // tiṟam kiḻar vāy śiṟu kaḻḻan avaṟku // kaṟaṅgiya śakkara kaiyavanukku // en piṟaṅgu irum kūndal izandadu pīḍē
+me: To the dark-coloured one, to the little thief whose mouth showed its power by swallowing the vast world, to him who holds the whirling discus in his hand, my daughter with thick, shining dark hair has lost her dignity.
+mk: ಕಪ್ಪು ಬಣ್ಣದವನಿಗೆ, ವಿಶಾಲ ಲೋಕವನ್ನು ನುಂಗಿದ ಶಕ್ತಿ ಹೊಳೆಯುವ ಬಾಯಿಯುಳ್ಳ ಪುಟ್ಟ ಕಳ್ಳನಿಗೆ, ಸುತ್ತುವ ಚಕ್ರವನ್ನು ಕೈಯಲ್ಲಿ ಹಿಡಿದವನಿಗೆ, ದಟ್ಟವಾದ ಹೊಳೆಯುವ ಕಪ್ಪು ಕೂದಲಿನ ನನ್ನ ಮಗಳು ತನ್ನ ಘನತೆಯನ್ನು ಕಳೆದುಕೊಂಡಳು.
+
+@ 6.6.4
+pīḍuḍai nānmuganai / paḍaittānukku / māḍuḍai vaiyam / aḻanda maṇāḻaṟku / nāḍuḍai mannarkku / tūdu śel nambikku / en pāḍuḍai algul / izandadu paṇbē
+s: pīḍu uḍai nānmuganai paḍaittānukku // māḍu uḍai vaiyam aḻanda maṇāḻaṟku // nāḍu uḍai mannarkku tūdu śel nambikku // en pāḍu uḍai algul izandadu paṇbē
+me: To him who created the glorious four-faced Brahma, to the bridegroom who measured the rich world, to Nambi, the perfect one who went as a messenger for the kings to whom the land belonged, my daughter with broad hips has lost her good nature.
+mk: ಮಹಿಮೆಯುಳ್ಳ ನಾಲ್ಮೊಗದ ಬ್ರಹ್ಮನನ್ನು ಸೃಷ್ಟಿಸಿದವನಿಗೆ, ಸಂಪತ್ತಿನ ಲೋಕವನ್ನು ಅಳೆದ ಮದುಮಗನಿಗೆ, ನಾಡಿಗೆ ಒಡೆಯರಾದ ರಾಜರಿಗಾಗಿ ದೂತನಾಗಿ ಹೋದ ನಂಬಿಗೆ, ವಿಶಾಲವಾದ ನಿತಂಬಗಳ ನನ್ನ ಮಗಳು ತನ್ನ ಒಳ್ಳೆಯ ಸ್ವಭಾವವನ್ನು ಕಳೆದುಕೊಂಡಳು.
+
+@ 6.6.5
+paṇbuḍai vēdam / payanda paranukku / maṇ purai vaiyam / iḍanda varāgaṟku / teṇ punal paḻḻi / em tēva pirānukku / en kaṇ punai kōdai / izandadu kaṟpē
+s: paṇbu uḍai vēdam payanda paranukku // maṇ purai vaiyam iḍanda varāgaṟku // teḻ punal paḻḻi em tēva pirānukku // en kaṇ punai kōdai izandadu kaṟpē
+me: To the Supreme one who gave the excellent Vedas, to the Boar who dug up and lifted the earth, to our Lord of the gods who rests on the clear waters, my daughter, a girl lovely to the eyes and decked with garlands, has lost her modesty.
+mk: ಶ್ರೇಷ್ಠವಾದ ವೇದಗಳನ್ನು ಕೊಟ್ಟ ಪರಮನಿಗೆ, ಮಣ್ಣಿನ ಭೂಮಿಯನ್ನು ಅಗೆದೆತ್ತಿದ ವರಾಹನಿಗೆ, ತಿಳಿನೀರಿನಲ್ಲಿ ಮಲಗಿರುವ ನಮ್ಮ ದೇವಪ್ರಭುವಿಗೆ, ಕಣ್ಣಿಗೆ ಸುಂದರಳಾದ ಹೂಮಾಲೆ ತೊಟ್ಟ ನನ್ನ ಮಗಳು ತನ್ನ ಸಂಯಮವನ್ನು ಕಳೆದುಕೊಂಡಳು.
+
+@ 6.6.6
+kaṟpaga kkāvana / naṟpala tōḻaṟku / poṟcuḍar kkunṟanna / pūn taṇ muḍiyaṟku / naṟpala tāmarai / nāḻ malar kkaiyaṟku / en vil puruva kkoḍi / tōṭradu meyyē
+s: kaṟpaga kā anna nal pala tōḻaṟku // pon śuḍar kunṟu anna pūm taṇ muḍiyaṟku // nal pala tāmarai nāḻ malar kaiyaṟku // en vil puruva koḍi tōṭradu meyyē
+me: To him whose many fine shoulders are like a grove of kalpaka trees, to him whose cool flower-decked crown is like a hill of golden light, to him whose hands are like many fresh lotus flowers, my creeper-like daughter with bow-shaped brows has lost her very body.
+mk: ಕಲ್ಪವೃಕ್ಷಗಳ ತೋಪಿನಂತಹ ಹಲವು ಸುಂದರ ಭುಜಗಳುಳ್ಳವನಿಗೆ, ಚಿನ್ನದ ಬೆಳಕಿನ ಬೆಟ್ಟದಂತಹ ತಂಪಾದ ಹೂ ಕಿರೀಟವುಳ್ಳವನಿಗೆ, ಹಲವು ಹೊಸ ತಾವರೆ ಹೂಗಳಂತಹ ಕೈಗಳುಳ್ಳವನಿಗೆ, ಬಿಲ್ಲಿನಂತಹ ಹುಬ್ಬುಗಳ ಬಳ್ಳಿಯಂತಹ ನನ್ನ ಮಗಳು ತನ್ನ ದೇಹವನ್ನೇ ಸೋತಳು.
+
+@ 6.6.7
+meyyamar pal kalan / nangaṇindānukku / pai aravin aṇai / paḻḻiyinānukku / kaiyoḍu kāl śeyya / kaṇṇa pirānukku / en taiyal izandadu / tannuḍai ccāyē
+s: mey amar pal kalan nangu aṇindānukku // pai aravin aṇai paḻḻiyinānukku // kaiyoḍu kāl śeyya kaṇṇa pirānukku // en taiyal izandadu tannuḍai śāyē
+me: To him who wears many jewels beautifully on his body, to him who rests on the bed of the hooded serpent, to Kannapiran whose hands and feet are red, my young daughter has lost her own glow.
+mk: ದೇಹದ ಮೇಲೆ ಹಲವು ಆಭರಣಗಳನ್ನು ಚೆನ್ನಾಗಿ ಧರಿಸಿದವನಿಗೆ, ಹೆಡೆಯುಳ್ಳ ಸರ್ಪದ ಹಾಸಿಗೆಯ ಮೇಲೆ ಮಲಗಿರುವವನಿಗೆ, ಕೆಂಪು ಕೈಕಾಲುಗಳುಳ್ಳ ಕಣ್ಣಪಿರಾನನಿಗೆ, ನನ್ನ ಎಳೆಯ ಮಗಳು ತನ್ನ ಕಾಂತಿಯನ್ನು ಕಳೆದುಕೊಂಡಳು.
+
+@ 6.6.8
+śāya kkurundam / ośitta tamiyaṟku / māya ccagaḍam / udaitta maṇāḻaṟku / pēyai ppiṇam paḍa / pāl uṇ pirānukku / en vāśa kkuzali / izandadu māṇbē
+s: śāya kurundam ośitta tamiyaṟku // māya śagaḍam udaitta maṇāḻaṟku // pēyai piṇam paḍa pāl uṇ pirānukku // en vāśa kuzali izandadu māṇbē
+me: To the unique one who broke the leaning kurundu tree, to the bridegroom who kicked the magic cart, to the Lord who drank the milk of the demoness until she fell a corpse, my daughter with fragrant hair has lost her dignity.
+mk: ವಾಲಿದ ಕುರುಂದು ಮರವನ್ನು ಮುರಿದ ಅದ್ವಿತೀಯನಿಗೆ, ಮಾಯೆಯ ಬಂಡಿಯನ್ನು ಒದ್ದ ಮದುಮಗನಿಗೆ, ರಾಕ್ಷಸಿ ಶವವಾಗುವಂತೆ ಹಾಲು ಕುಡಿದ ಪ್ರಭುವಿಗೆ, ಪರಿಮಳದ ಕೂದಲಿನ ನನ್ನ ಮಗಳು ತನ್ನ ಗೌರವವನ್ನು ಕಳೆದುಕೊಂಡಳು.
+
+@ 6.6.9
+māṇbamai kōlattu / em māya kkuṟaḻaṟku / śēṇ śuḍar kkunṟanna / śeñjuḍar mūrttikku / kāṇ perum tōṭrattu / em kāgutta nambikku / en pūṇ punai menmulai / tōṭradu poṟpē
+s: māṇbu amai kōlattu em māya kuṟaḻaṟku // śēṇ śuḍar kunṟu anna śem śuḍar mūrttikku // kāṇ perum tōṭrattu em kāgutta nambikku // en pūṇ punai men mulai tōṭradu poṟpē
+me: To our wondrous dwarf of splendid form, to the one of red radiance like a lofty hill of light, to our Kakuttha Nambi (Rama of Kakutstha's line), glorious to behold, my daughter with soft breasts adorned with jewels has lost her golden beauty.
+mk: ಸುಂದರ ರೂಪದ ನಮ್ಮ ಮಾಯಾ ವಾಮನನಿಗೆ, ಎತ್ತರದ ಬೆಳಕಿನ ಬೆಟ್ಟದಂತಹ ಕೆಂಪು ಜ್ಯೋತಿಯ ಮೂರ್ತಿಗೆ, ನೋಡಲು ಮಹಾ ವೈಭವದ ನಮ್ಮ ಕಾಕುತ್ಥ ನಂಬಿಗೆ (ಕಕುತ್ಸ್ಥ ವಂಶದ ರಾಮನಿಗೆ), ಆಭರಣ ತೊಟ್ಟ ಮೃದು ಸ್ತನಗಳ ನನ್ನ ಮಗಳು ತನ್ನ ಚಿನ್ನದಂತಹ ಸೌಂದರ್ಯವನ್ನು ಸೋತಳು.
+
+@ 6.6.10
+poṟpamai nīḻ muḍi / pūn taṇ tuzāyaṟku / maṟporu tōḻ uḍai / māya ppirānukku / niṟpana pal uruvāy / niṟku māyaṟku / en kaṟpuḍai āṭṭi / izandadu kaṭṭē
+s: poṟpu amai nīḻ muḍi pūm taṇ tuzāyaṟku // mal poru tōḻ uḍai māya pirānukku // niṟpana pal uru āy niṟku māyaṟku // en kaṟpu uḍai āṭṭi izandadu kaṭṭē
+me: To him with the tall golden crown and cool tulasi flowers, to the wondrous Lord whose shoulders fought the wrestlers, to the wondrous one who stands as the many forms of all things that stand, my chaste daughter has lost all her restraint.
+mk: ಚಿನ್ನದ ಎತ್ತರದ ಕಿರೀಟದ ಮೇಲೆ ತಂಪಾದ ತುಳಸಿ ಹೂಗಳುಳ್ಳವನಿಗೆ, ಮಲ್ಲರೊಡನೆ ಹೋರಾಡಿದ ಭುಜಗಳುಳ್ಳ ಮಾಯಾ ಪ್ರಭುವಿಗೆ, ನಿಂತಿರುವ ಎಲ್ಲವುಗಳ ಹಲವು ರೂಪಗಳಾಗಿ ನಿಂತಿರುವ ಮಾಯನಿಗೆ, ಪತಿವ್ರತೆಯಾದ ನನ್ನ ಮಗಳು ತನ್ನ ಸಂಯಮವನ್ನೆಲ್ಲ ಕಳೆದುಕೊಂಡಳು.
+
+@ 6.6.11
+kaṭṭezil śōlai / nal vēṅgaḍa vāṇanai / kaṭṭezil ten kurugūr / śaḍagōban śol / kaṭṭezil āyirattu / ippattum vallavar / kaṭṭezil vānavar / pōgam uṇbārē
+s: kaṭṭu ezil śōlai nal vēṅgaḍa vāṇanai // kaṭṭu ezil ten kurugūr śaḍagōban śol // kaṭṭu ezil āyirattu ippattum vallavar // kaṭṭu ezil vānavar pōgam uṇbārē
+me: Sadagopan of beautiful, well-guarded southern Kurugur sang of the Lord who dwells on good Venkatam with its dense, beautiful groves. Those who know these ten from the well-made thousand will enjoy the bliss of the gods in the well-guarded heaven.
+mk: ದಟ್ಟವಾದ ಸುಂದರ ತೋಪುಗಳ ಒಳ್ಳೆಯ ವೇಂಕಟದಲ್ಲಿ ನೆಲೆಸಿರುವವನ ಬಗ್ಗೆ, ಸುಭದ್ರವಾದ ಸುಂದರ ದಕ್ಷಿಣ ಕುರುಗೂರಿನ ಶಠಕೋಪನ್ ಹೇಳಿದ, ಸುಂದರವಾಗಿ ರಚಿಸಿದ ಸಾವಿರ ಪಾಶುರಗಳಲ್ಲಿ ಈ ಹತ್ತನ್ನು ಬಲ್ಲವರು ಸುಭದ್ರವಾದ ಸ್ವರ್ಗದಲ್ಲಿ ದೇವತೆಗಳ ಆನಂದವನ್ನು ಅನುಭವಿಸುತ್ತಾರೆ.
+
+@ 6.10.1  h=tiruvāymozi - ulagam uṇḍa
+ulagam uṇḍa peruvāyā / ulappil kīrtti ammānē / nilavum śuḍar śūz oḻi mūrtti / neḍiyāy aḍiyēn ār uyirē / tiladam ulagukkāy ninṟa / tiruvēṅgaḍattem perumānē / kula tol aḍiyēn una pādam / kūḍum āṟu kūṟāyē
+s: ulagam uṇḍa peru vāyā ulappu il kīrtti ammānē // nilavum śuḍar śūz oḻi mūrtti neḍiyāy aḍiyēn ār uyirē // tiladam ulagukku āy ninṟa tiruvēṅgaḍattu em perumānē // kulam tol aḍiyēn una pādam kūḍum āṟu kūṟāyē
+me: O great mouth that swallowed the worlds! Lord of unending fame! Radiant form ringed by spreading rays! Tall one! Precious life of me, your servant! My Lord at Thiruvenkatam, who stands as the tilak of the world! Tell me the way by which I, your servant from an ancient line of servants, may reach your feet.
+mk: ಲೋಕಗಳನ್ನು ನುಂಗಿದ ದೊಡ್ಡ ಬಾಯಿಯವನೇ! ಕೊನೆಯಿಲ್ಲದ ಕೀರ್ತಿಯ ಸ್ವಾಮಿಯೇ! ಹರಡುವ ಕಿರಣಗಳು ಸುತ್ತಿದ ತೇಜೋರೂಪನೇ! ಎತ್ತರದವನೇ! ದಾಸನಾದ ನನ್ನ ಅಮೂಲ್ಯ ಪ್ರಾಣವೇ! ಲೋಕಕ್ಕೆ ತಿಲಕವಾಗಿ ನಿಂತ ತಿರುವೇಂಗಡದ ನನ್ನ ಸ್ವಾಮಿಯೇ! ಹಳೆಯ ವಂಶದ ದಾಸನಾದ ನಾನು ನಿನ್ನ ಪಾದಗಳನ್ನು ಸೇರುವ ದಾರಿಯನ್ನು ಹೇಳು.
+
+@ 6.10.2
+kūṟāy nīṟāy nilan āgi / koḍu val aśurar kulam ellām / śīṟā eṟiyum tiru nēmi valavā / teyva kkōmānē / śēṟār śunai ttāmarai śendī malarum / tiruvēṅgaḍattānē / āṟā anbil aḍiyēn / un aḍiśēr vaṇṇam aruḻāyē
+s: kūṟu āy nīṟu āy nilan āgi koḍu val aśurar kulam ellām // śīṟā eṟiyum tiru nēmi valavā teyva kōmānē // śēṟu ār śunai tāmarai śem tī malarum tiruvēṅgaḍattānē // āṟā anbil aḍiyēn un aḍi śēr vaṇṇam aruḻāyē
+me: O wielder of the holy discus, which is hurled in anger so that the whole race of cruel, strong asuras is cut to pieces, turned to dust and laid level with the ground! King of the gods! Lord of Thiruvenkatam, where lotuses bloom like red fire in the muddy pools! Grant that I, your servant with a love that is never satisfied, may reach your feet.
+mk: ಕ್ರೂರರೂ ಬಲಶಾಲಿಗಳೂ ಆದ ಅಸುರರ ಕುಲವನ್ನೆಲ್ಲಾ ತುಂಡುತುಂಡಾಗಿ ಧೂಳಾಗಿ ನೆಲಕ್ಕೆ ಸಮವಾಗುವಂತೆ ಕೋಪದಿಂದ ಎಸೆಯುವ ಪವಿತ್ರ ಚಕ್ರಧಾರಿಯೇ! ದೇವತೆಗಳ ರಾಜನೇ! ಕೆಸರು ತುಂಬಿದ ಕೊಳಗಳಲ್ಲಿ ತಾವರೆಗಳು ಕೆಂಪು ಬೆಂಕಿಯಂತೆ ಅರಳುವ ತಿರುವೇಂಗಡದವನೇ! ತಣಿಯದ ಪ್ರೀತಿಯ ದಾಸನಾದ ನಾನು ನಿನ್ನ ಪಾದಗಳನ್ನು ಸೇರುವಂತೆ ಕೃಪೆ ಮಾಡು.
+
+@ 6.10.3
+vaṇṇa maruḻ koḻ aṇi mēga vaṇṇā / māya ammānē / eṇṇam pugundu tittikkum amudē / imaiyōr adibadiyē / teṇṇal aruvi maṇi pon muttalaikkum / tiruvēṅgaḍattānē / aṇṇalē un aḍiśēra / aḍiyēṟkāvā ennāyē
+s: vaṇṇam maruḻ koḻ aṇi mēga vaṇṇā māya ammānē // eṇṇam pugundu tittikkum amudē imaiyōr adibadiyē // teḻ nal aruvi maṇi pon muttu alaikkum tiruvēṅgaḍattānē // aṇṇalē un aḍi śēra aḍiyēṟku āvā ennāyē
+me: O you whose colour is that of a beautiful dark cloud, enchanting to see! Wondrous Lord! Nectar that enters the mind and tastes sweet! Lord of the unblinking gods! Lord of Thiruvenkatam, where clear, fine waterfalls tumble gems, gold and pearls! O great one, will you not say "Ah, ah!" in pity, so that I, your servant, may reach your feet?
+mk: ಮನಸೆಳೆಯುವ ಸುಂದರ ಕಪ್ಪು ಮೋಡದ ಬಣ್ಣದವನೇ! ಮಾಯಾವಿ ಸ್ವಾಮಿಯೇ! ಮನಸ್ಸಿನೊಳಗೆ ಹೊಕ್ಕು ಸಿಹಿಯಾಗುವ ಅಮೃತವೇ! ದೇವತೆಗಳ ಅಧಿಪತಿಯೇ! ತಿಳಿಯಾದ ಜಲಪಾತಗಳು ರತ್ನ ಚಿನ್ನ ಮುತ್ತುಗಳನ್ನು ಉರುಳಿಸಿ ತರುವ ತಿರುವೇಂಗಡದವನೇ! ಮಹಾಪುರುಷನೇ! ದಾಸನಾದ ನಾನು ನಿನ್ನ ಪಾದಗಳನ್ನು ಸೇರಲು "ಅಯ್ಯೋ ಪಾಪ" ಎಂದು ಕರುಣೆ ತೋರುವುದಿಲ್ಲವೇ?
+
+@ 6.10.4
+āvā ennādulagattai alaikkum / aśurar vāṇāḻ mēl / tīvāy vāḻi mazai pozinda śilaiyā / tiru mā magaḻ kēḻvā tēvā / śurargaḻ muni kkaṇaṅgaḻ virumbum / tiruvēṅgaḍattānē / pūvār kazalgaḻ aruvinaiyēn / porundum āṟu puṇarāyē
+s: āvā ennādu ulagattai alaikkum aśurar vāḻ nāḻ mēl // tī vāy vāḻi mazai pozinda śilaiyā tiru mā magaḻ kēḻvā tēvā // śurargaḻ muni kaṇaṅgaḻ virumbum tiruvēṅgaḍattānē // pū ār kazalgaḻ aru vinaiyēn porundum āṟu puṇarāyē
+me: O archer, who rained fire-tipped arrows on the lives of the asuras who tormented the world without saying "ah" in pity! Husband of the great Lakshmi! God! Lord of Thiruvenkatam, desired by the gods and the hosts of sages! Unite me, of stubborn karma, with your flower-like feet.
+mk: "ಅಯ್ಯೋ" ಎಂದು ಸ್ವಲ್ಪವೂ ಕರುಣೆಯಿಲ್ಲದೆ ಲೋಕವನ್ನು ಪೀಡಿಸುವ ಅಸುರರ ಪ್ರಾಣಗಳ ಮೇಲೆ ಬೆಂಕಿ ಬಾಯಿಯ ಬಾಣಗಳ ಮಳೆಯನ್ನು ಸುರಿಸಿದ ಬಿಲ್ಲುಗಾರನೇ! ಮಹಾಲಕ್ಷ್ಮಿಯ ಪತಿಯೇ! ದೇವನೇ! ದೇವತೆಗಳೂ ಮುನಿಗಳ ಸಮೂಹಗಳೂ ಬಯಸುವ ತಿರುವೇಂಗಡದವನೇ! ಕಠಿಣ ಕರ್ಮದ ನಾನು ನಿನ್ನ ಹೂವಿನಂತಹ ಪಾದಗಳನ್ನು ಸೇರುವಂತೆ ಮಾಡು.
+
+@ 6.10.5
+puṇarā ninṟa maram ēz / anṟeyda oru vil valavāvō / puṇar ēy ninṟa maram iraṇḍin / naḍuvē pōna mudalvāvō / tiṇar ār mēgam ena kkaḻiṟu śērum / tiruvēṅgaḍattānē / tiṇar ār śārṅgattuna pādam / śērvadaḍiyēn ennāḻē
+s: puṇarā ninṟa maram ēz anṟu eyda oru vil valavāvō // puṇar ēy ninṟa maram iraṇḍin naḍuvē pōna mudalvāvō // tiṇar ār mēgam ena kaḻiṟu śērum tiruvēṅgaḍattānē // tiṇar ār śārṅgattu una pādam śērvadu aḍiyēn ennāḻē
+me: Ah, master of the single bow, who long ago shot through the seven trees standing in a row! Ah, first one, who went between the two trees standing joined together! Lord of Thiruvenkatam, where elephants gather like dense clouds! You of the mighty Sarnga bow, on what day will I, your servant, reach your feet?
+mk: ಸಾಲಾಗಿ ನಿಂತಿದ್ದ ಏಳು ಮರಗಳನ್ನು ಹಿಂದೆ ಒಂದೇ ಬಿಲ್ಲಿನಿಂದ ಹೊಡೆದ ವೀರನೇ! ಜೊತೆಯಾಗಿ ಕೂಡಿ ನಿಂತಿದ್ದ ಎರಡು ಮರಗಳ ನಡುವೆ ಹೋದ ಆದಿಪುರುಷನೇ! ದಟ್ಟ ಮೋಡಗಳಂತೆ ಆನೆಗಳು ಸೇರುವ ತಿರುವೇಂಗಡದವನೇ! ಬಲಿಷ್ಠ ಶಾರ್ಙ್ಗ ಬಿಲ್ಲಿನವನೇ! ದಾಸನಾದ ನಾನು ನಿನ್ನ ಪಾದಗಳನ್ನು ಸೇರುವುದು ಯಾವ ದಿನ?
+
+@ 6.10.6
+ennāḻē nām maṇ aḻanda / iṇai ttāmaraigaḻ kāṇbadaṟkenṟu / ennāḻum ninṟimaiyōrgaḻ ētti / iṟaiñji inam inamāy / meyn nā manattāl vazi pāḍu śeyyum / tiruvēṅgaḍattānē / meyn nān eydi ennāḻ / un aḍi kkaṇ aḍiyēn mēvuvadē
+s: ennāḻē nām maṇ aḻanda iṇai tāmaraigaḻ kāṇbadaṟku enṟu // ennāḻum ninṟu imaiyōrgaḻ ētti iṟaiñji inam inam āy // mey nā manattāl vazipāḍu śeyyum tiruvēṅgaḍattānē // mey nān eydi ennāḻ un aḍikkaṇ aḍiyēn mēvuvadē
+me: "On what day shall we see the pair of lotus feet that measured the earth?" So saying, the gods stand there always, praising and bowing in group after group, and worship you with true tongue and mind, O Lord of Thiruvenkatam! On what day will I, your servant, truly reach you and stay at your feet?
+mk: "ಭೂಮಿಯನ್ನು ಅಳೆದ ಜೋಡಿ ತಾವರೆ ಪಾದಗಳನ್ನು ನಾವು ಕಾಣುವುದು ಯಾವ ದಿನ?" ಎಂದು, ದೇವತೆಗಳು ಸದಾ ನಿಂತು, ಗುಂಪುಗುಂಪಾಗಿ ಸ್ತುತಿಸಿ ನಮಸ್ಕರಿಸಿ, ಸತ್ಯವಾದ ನಾಲಿಗೆ ಮನಸ್ಸುಗಳಿಂದ ಪೂಜಿಸುವ ತಿರುವೇಂಗಡದವನೇ! ದಾಸನಾದ ನಾನು ನಿಜವಾಗಿ ನಿನ್ನನ್ನು ಸೇರಿ ನಿನ್ನ ಪಾದಗಳಲ್ಲಿ ನೆಲೆಸುವುದು ಯಾವ ದಿನ?
+
+@ 6.10.7
+aḍiyēn mēvi amarginṟa amudē / imaiyōr adibadiyē / koḍiyā aḍu puḻ uḍaiyānē / kōla kkanivāy pperumānē / śeḍi ār vinaigaḻ tīr marundē / tiruvēṅgaḍattem perumānē / noḍi ār pozudum una pādam / kāṇa nōlādāṭrēnē
+s: aḍiyēn mēvi amarginṟa amudē imaiyōr adibadiyē // koḍi ā aḍu puḻ uḍaiyānē kōla kani vāy perumānē // śeḍi ār vinaigaḻ tīr marundē tiruvēṅgaḍattu em perumānē // noḍi ār pozudum una pādam kāṇa nōlādu āṭrēnē
+me: O nectar, who have come and settled in me, your servant! Lord of the gods! You who have for your banner the bird that strikes down foes! Lord with beautiful fruit-red lips! Medicine that cures karma dense as a thicket! My Lord of Thiruvenkatam! I have done no penance to see your feet, yet I cannot bear even a moment without seeing them.
+mk: ದಾಸನಾದ ನನ್ನಲ್ಲಿ ಬಂದು ನೆಲೆಸಿರುವ ಅಮೃತವೇ! ದೇವತೆಗಳ ಅಧಿಪತಿಯೇ! ಶತ್ರುಗಳನ್ನು ಕೊಲ್ಲುವ ಗರುಡನನ್ನು ಧ್ವಜವಾಗಿ ಹೊಂದಿದವನೇ! ಸುಂದರ ಹಣ್ಣಿನಂತಹ ತುಟಿಗಳ ಸ್ವಾಮಿಯೇ! ಪೊದೆಯಂತೆ ದಟ್ಟವಾದ ಕರ್ಮಗಳನ್ನು ನೀಗಿಸುವ ಔಷಧವೇ! ತಿರುವೇಂಗಡದ ನನ್ನ ಸ್ವಾಮಿಯೇ! ನಿನ್ನ ಪಾದಗಳನ್ನು ಕಾಣಲು ನಾನು ಯಾವ ತಪಸ್ಸನ್ನೂ ಮಾಡಿಲ್ಲ, ಆದರೂ ಅವುಗಳನ್ನು ಕಾಣದೆ ಒಂದು ಕ್ಷಣವೂ ಸಹಿಸಲಾರೆ.
+
+@ 6.10.8
+nōlādāṭrēn una pādam / kāṇavenṟu nuṇ uṇarvin / nīl ār kaṇḍattammānum / niṟai nānmuganum indiranum / śēl ēy kaṇṇār palar śūza virumbum / tiruvēṅgaḍattānē / māl āy mayakki aḍiyēn pāl / vandāy pōlē vārāyē
+s: nōlādu āṭrēn una pādam kāṇa enṟu nuṇ uṇarvin // nīl ār kaṇḍattu ammānum niṟai nānmuganum indiranum // śēl ēy kaṇṇār palar śūza virumbum tiruvēṅgaḍattānē // māl āy mayakki aḍiyēn pāl vandāy pōlē vārāyē
+me: I have done no penance, yet I cannot bear to be without seeing your feet. O Lord of Thiruvenkatam, longed for by blue-throated Shiva of subtle wisdom, by the perfect four-faced Brahma and by Indra, who come surrounded by many fish-eyed women! Just as you once came to me, your servant, bewitching me with love, come to me again.
+mk: ನಾನು ಯಾವ ತಪಸ್ಸನ್ನೂ ಮಾಡಿಲ್ಲ, ಆದರೂ ನಿನ್ನ ಪಾದಗಳನ್ನು ಕಾಣದೆ ಸಹಿಸಲಾರೆ. ಸೂಕ್ಷ್ಮ ಜ್ಞಾನದ ನೀಲಕಂಠ ಶಿವನೂ, ಪರಿಪೂರ್ಣನಾದ ಚತುರ್ಮುಖ ಬ್ರಹ್ಮನೂ, ಇಂದ್ರನೂ, ಮೀನಿನಂತಹ ಕಣ್ಣುಗಳ ಅನೇಕ ಹೆಂಗಸರು ಸುತ್ತುವರಿಯಲು ಬಂದು ಬಯಸುವ ತಿರುವೇಂಗಡದವನೇ! ಹಿಂದೆ ಪ್ರೀತಿಯಿಂದ ನನ್ನನ್ನು ಮೋಹಗೊಳಿಸಿ ದಾಸನಾದ ನನ್ನ ಬಳಿ ಬಂದ ಹಾಗೆಯೇ ಮತ್ತೆ ಬಾ.
+
+@ 6.10.9
+vandāy pōlē vārādāy / vārādāy pōl varuvānē / śen tāmarai kkaṇ śeṅgani vāy / nāl tōḻ amudē enaduyirē / śindā maṇigaḻ pagar allai ppagal śey / tiruvēṅgaḍattānē / andō aḍiyēn una pādam / agalagillēn iṟaiyumē
+s: vandāy pōlē vārādāy vārādāy pōl varuvānē // śem tāmarai kaṇ śem kani vāy nāl tōḻ amudē enadu uyirē // śindā maṇigaḻ pagar allai pagal śey tiruvēṅgaḍattānē // andō aḍiyēn una pādam agalagillēn iṟaiyumē
+me: You seem to come, yet do not come! You seem not to come, yet you come! Nectar with red lotus eyes, red fruit-like lips and four shoulders! My very life! Lord of Thiruvenkatam, where scattered gems spread their light and turn night into day! Alas, I, your servant, cannot leave your feet even for a moment.
+mk: ಬಂದ ಹಾಗೆ ತೋರಿ ಬಾರದವನೇ! ಬಾರದ ಹಾಗೆ ತೋರಿ ಬರುವವನೇ! ಕೆಂದಾವರೆಯ ಕಣ್ಣುಗಳ, ಕೆಂಪು ಹಣ್ಣಿನಂತಹ ತುಟಿಗಳ, ನಾಲ್ಕು ಭುಜಗಳ ಅಮೃತವೇ! ನನ್ನ ಪ್ರಾಣವೇ! ಚೆಲ್ಲಿದ ರತ್ನಗಳು ಬೆಳಕು ಹರಡಿ ರಾತ್ರಿಯನ್ನು ಹಗಲಾಗಿಸುವ ತಿರುವೇಂಗಡದವನೇ! ಅಯ್ಯೋ! ದಾಸನಾದ ನಾನು ನಿನ್ನ ಪಾದಗಳನ್ನು ಒಂದು ಕ್ಷಣವೂ ಬಿಟ್ಟಿರಲಾರೆ.
+
+@ 6.10.10
+agalagillēn iṟaiyum enṟu / alarmēl maṅgai uṟai mārbā / nigaril pugazāy ulagam mūnṟuḍaiyāy / ennai āḻvānē / nigaril amarar muni kkaṇaṅgaḻ virumbum / tiruvēṅgaḍattānē / pugal onṟillā aḍiyēn / un aḍi kkīz amarndu pugundēnē
+s: agalagillēn iṟaiyum enṟu alar mēl maṅgai uṟai mārbā // nigar il pugazāy ulagam mūnṟu uḍaiyāy ennai āḻvānē // nigar il amarar muni kaṇaṅgaḻ virumbum tiruvēṅgaḍattānē // pugal onṟu illā aḍiyēn un aḍi kīz amarndu pugundēnē
+me: O Lord, on whose chest dwells Alarmel Mangai, the lady of the lotus, who says, "I cannot leave him even for a moment"! You of matchless fame! Owner of the three worlds! You who rule over me! Lord of Thiruvenkatam, desired by the matchless gods and hosts of sages! I, your servant with no other refuge, have entered and settled beneath your feet.
+mk: "ಒಂದು ಕ್ಷಣವೂ ಅಗಲಲಾರೆ" ಎಂದು ತಾವರೆಯ ಮೇಲಿನ ಅಲರ್ಮೇಲ್ ಮಂಗೈ ನೆಲೆಸಿರುವ ಎದೆಯವನೇ! ಸಾಟಿಯಿಲ್ಲದ ಕೀರ್ತಿಯವನೇ! ಮೂರು ಲೋಕಗಳ ಒಡೆಯನೇ! ನನ್ನನ್ನು ಆಳುವವನೇ! ಸಾಟಿಯಿಲ್ಲದ ದೇವತೆಗಳೂ ಮುನಿಗಳ ಸಮೂಹಗಳೂ ಬಯಸುವ ತಿರುವೇಂಗಡದವನೇ! ಬೇರೆ ಯಾವ ಆಸರೆಯೂ ಇಲ್ಲದ ದಾಸನಾದ ನಾನು ನಿನ್ನ ಪಾದಗಳ ಕೆಳಗೆ ಬಂದು ನೆಲೆಸಿದ್ದೇನೆ.
+
+@ 6.10.11
+aḍi kkīz amarndu pugundu / aḍiyīr vāzmin enṟenṟaruḻ koḍukkum / paḍikkēz illā pperumānai / pazana kkurugūr ccaḍagōban / muḍippān śonna āyirattu / tiruvēṅgaḍattukkivai pattum / piḍittār piḍittār vīṭrirundu / periya vānuḻ nilāvuvarē
+s: aḍi kīz amarndu pugundu aḍiyīr vāzmin enṟu enṟu aruḻ koḍukkum // paḍi kēzu illā perumānai pazanam kurugūr śaḍagōban // muḍippān śonna āyirattu tiruvēṅgaḍattukku ivai pattum // piḍittār piḍittār vīṭrirundu periya vānuḻ nilāvuvarē
+me: Sadagopan of Kurugur with its fertile fields sang of the matchless Lord who gives his grace again and again, saying, "My servants, come in, settle beneath my feet and live!" Those who hold fast to these ten on Thiruvenkatam, among the thousand he sang to reach that goal, will sit in glory and shine in the great heaven.
+mk: "ದಾಸರೇ, ನನ್ನ ಪಾದಗಳ ಕೆಳಗೆ ಬಂದು ನೆಲೆಸಿ ಬಾಳಿರಿ" ಎಂದು ಮತ್ತೆ ಮತ್ತೆ ಕೃಪೆ ನೀಡುವ ಸಾಟಿಯಿಲ್ಲದ ಸ್ವಾಮಿಯ ಬಗ್ಗೆ, ಹೊಲಗಳಿಂದ ಸಮೃದ್ಧವಾದ ಕುರುಗೂರಿನ ಶಠಕೋಪನ್ ಆ ಗುರಿಯನ್ನು ಸೇರಲು ಹಾಡಿದ ಸಾವಿರ ಪಾಶುರಗಳಲ್ಲಿ ತಿರುವೇಂಗಡದ ಬಗ್ಗೆ ಇರುವ ಈ ಹತ್ತನ್ನು ದೃಢವಾಗಿ ಹಿಡಿದವರು ವೈಭವದಿಂದ ಕುಳಿತು ಮಹಾ ವೈಕುಂಠದಲ್ಲಿ ಬೆಳಗುತ್ತಾರೆ.
+
+@ 8.2.1  h=tiruvāymozi - naṅgaḻ varivaḻai
+naṅgaḻ varivaḻai āyaṅgāḻō / nammuḍai ēdalar munbu nāṇi / nuṅgaṭku yān onṟuraikkum māṭram / nōkkuginṟēn eṅgum kāṇa māṭṭēn / śaṅgam śarindana śāy izandēn / taḍa mulai pon niṟamāy ttaḻarndēn / veṅgaṇ paṟavaiyin pāgan eṅgōn / vēṅgaḍa vāṇanai vēṇḍi ccenṟē
+s: naṅgaḻ vari vaḻai āyaṅgāḻō nammuḍai ēdalar munbu nāṇi // nuṅgaṭku yān onṟu uraikkum māṭram nōkkuginṟēn eṅgum kāṇa māṭṭēn // śaṅgam śarindana śāy izandēn taḍa mulai pon niṟam āy taḻarndēn // vem kaṇ paṟavaiyin pāgan em kōn vēṅgaḍa vāṇanai vēṇḍi śenṟē
+me: The girl says: O my friends with striped bangles! Ashamed before those who are against us, I look for some word to tell you, and I cannot find one anywhere. My conch bangles have slipped off, I have lost my beauty, my full breasts have turned pale gold, and I have grown weak, for my heart went longing for my king who dwells at Venkatam, the rider of the fierce-eyed bird.
+mk: ನಾಯಕಿ ಹೇಳುತ್ತಾಳೆ: ಗೆರೆಗಳ ಬಳೆಗಳ ನನ್ನ ಗೆಳತಿಯರೇ! ನಮ್ಮನ್ನು ವಿರೋಧಿಸುವವರ ಎದುರು ನಾಚಿಕೆಪಡುತ್ತ, ನಿಮಗೆ ಹೇಳಲು ಒಂದು ಮಾತನ್ನು ಹುಡುಕುತ್ತೇನೆ, ಎಲ್ಲಿಯೂ ಸಿಗುತ್ತಿಲ್ಲ. ಉಗ್ರ ಕಣ್ಣಿನ ಪಕ್ಷಿಯ ಸವಾರನಾದ ನನ್ನ ಒಡೆಯ, ವೇಂಕಟದಲ್ಲಿ ನೆಲೆಸಿದವನನ್ನು ನನ್ನ ಮನಸ್ಸು ಬಯಸಿ ಹೋದುದರಿಂದ ನನ್ನ ಶಂಖದ ಬಳೆಗಳು ಜಾರಿದವು, ಕಾಂತಿ ಕಳೆದುಕೊಂಡೆನು, ತುಂಬಿದ ಸ್ತನಗಳು ಚಿನ್ನದ ಬಣ್ಣಕ್ಕೆ ತಿರುಗಿ ನಾನು ಸೊರಗಿದೆನು.
+
+@ 8.2.8
+iḍai illai yān vaḻartta kiḻigāḻ / pūvaigāḻ kuyilgāḻ mayilgāḻ / uḍaiya nam māmaiyum śaṅgum neñjum / onṟum oziya oṭṭādu koṇḍān / aḍaiyum vaigundamum pāṟkaḍalum / añjana veṟpum avai naṇiya / kaḍaiyaṟa ppāśaṅgaḻ viṭṭa pinnai anṟi / avan avai kāṇ koḍānē
+s: iḍai illai yān vaḻartta kiḻigāḻ pūvaigāḻ kuyilgāḻ mayilgāḻ // uḍaiya nam māmaiyum śaṅgum neñjum onṟum oziya oṭṭādu koṇḍān // aḍaiyum vaigundamum pāl kaḍalum añjana veṟpum avai naṇiya // kaḍai aṟa pāśaṅgaḻ viṭṭa pinnai anṟi avan avai kāṇ koḍānē
+me: There is nothing left between us now, O parrots I raised, mynas, cuckoos and peacocks! He took our fair colour, our bangles and our heart, letting not one remain. Vaikuntham, the milk ocean and the Anjana hill, the places where he is reached, are near; but unless one gives up every attachment to the very end, he will not let us see them.
+mk: ಇನ್ನು ನಮ್ಮ ನಡುವೆ ಯಾವ ಸಂಬಂಧವೂ ಉಳಿದಿಲ್ಲ, ನಾನು ಸಾಕಿದ ಗಿಳಿಗಳೇ! ಮೈನಾಗಳೇ! ಕೋಗಿಲೆಗಳೇ! ನವಿಲುಗಳೇ! ನಮ್ಮ ಮೈಬಣ್ಣ, ಬಳೆಗಳು, ಹೃದಯ ಯಾವುದನ್ನೂ ಉಳಿಸದೆ ಅವನು ಕೊಂಡೊಯ್ದನು. ಅವನನ್ನು ಸೇರುವ ವೈಕುಂಠ, ಹಾಲ್ಗಡಲು, ಅಂಜನ ಬೆಟ್ಟ ಇವು ಹತ್ತಿರದಲ್ಲೇ ಇವೆ; ಆದರೆ ಎಲ್ಲ ಬಂಧನಗಳನ್ನು ಕೊನೆಯವರೆಗೂ ಬಿಟ್ಟ ಹೊರತು ಅವನು ಅವುಗಳನ್ನು ಕಾಣಲು ಬಿಡುವುದಿಲ್ಲ.
+
+@ 9.3.8  h=tiruvāymozi - ōrāyiramāy
+inṟi ppōga / iru vinaiyum keḍuttu / onṟi yākkai pugāmai / uyya kkoḻvān / ninṟa vēṅgaḍam / nīḻ nilattuḻḻadu / śenṟu tēvargaḻ / kai tozuvārgaḻē
+s: inṟi pōga iru vinaiyum keḍuttu // onṟi yākkai pugāmai uyya koḻvān // ninṟa vēṅgaḍam nīḻ nilattu uḻḻadu // śenṟu tēvargaḻ kai tozuvārgaḻē
+me: He destroys both kinds of deeds so that they go away completely, and saves us so that we never again enter a body. Venkatam, where he stands, is right here on this wide earth; the gods go there and worship him with folded hands.
+mk: ಎರಡು ಬಗೆಯ ಕರ್ಮಗಳನ್ನೂ ಪೂರ್ತಿಯಾಗಿ ಹೋಗುವಂತೆ ನಾಶಮಾಡಿ, ಮತ್ತೆ ದೇಹವನ್ನು ಪ್ರವೇಶಿಸದಂತೆ ನಮ್ಮನ್ನು ಉದ್ಧರಿಸುವವನು ನಿಂತಿರುವ ವೇಂಗಡವು ಈ ವಿಶಾಲ ಭೂಮಿಯಲ್ಲೇ ಇದೆ; ದೇವತೆಗಳು ಅಲ್ಲಿಗೆ ಹೋಗಿ ಕೈಮುಗಿದು ಪೂಜಿಸುತ್ತಾರೆ.
+
+@ 10.4.4  h=tiruvāymozi - śārvē tavaneṟi
+talaimēl punaindēn / śaraṇaṅgaḻ / ālin ilaimēl tuyinṟān / imaiyōr vaṇaṅga / malaimēl tān ninṟu / en manattuḻ irundānai / nilai pērkkal āgāmai / niccittirundēnē
+s: talai mēl punaindēn śaraṇaṅgaḻ // ālin ilai mēl tuyinṟān imaiyōr vaṇaṅga // malai mēl tān ninṟu en manattuḻ irundānai // nilai pērkkal āgāmai niccittu irundēnē
+me: I have placed on my head the feet of him who slept on a banyan leaf, who stands on the hill as the gods bow to him, and who sits within my mind. I am firmly resolved that he can never be moved from that place.
+mk: ಆಲದ ಎಲೆಯ ಮೇಲೆ ಮಲಗಿದವನ, ದೇವತೆಗಳು ವಂದಿಸುವಂತೆ ಬೆಟ್ಟದ ಮೇಲೆ ನಿಂತಿರುವವನ, ನನ್ನ ಮನಸ್ಸಿನೊಳಗೆ ಕುಳಿತಿರುವವನ ಪಾದಗಳನ್ನು ತಲೆಯ ಮೇಲೆ ಧರಿಸಿಕೊಂಡೆನು. ಆ ಸ್ಥಾನದಿಂದ ಅವನನ್ನು ಕದಲಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ ಎಂದು ದೃಢವಾಗಿ ನಿಶ್ಚಯಿಸಿದ್ದೇನೆ.
+
+@ 10.5.6  h=tiruvāymozi - kaṇṇan kazaliṇai
+mēyān vēṅgaḍam / kāyā malar vaṇṇan / pēyār mulai uṇḍa / vāyān mādavanē
+s: mēyān vēṅgaḍam kāyā malar vaṇṇan // pēy ār mulai uṇḍa vāyān mādavanē
+me: He dwells on Venkatam; he has the colour of the kaya flower; his mouth sucked the breast of the demoness Putana. He is Madhavan.
+mk: ಅವನು ವೇಂಕಟದಲ್ಲಿ ನೆಲೆಸಿದ್ದಾನೆ; ಕಾಯಾ ಹೂವಿನ ಬಣ್ಣದವನು; ರಾಕ್ಷಸಿ ಪೂತನೆಯ ಸ್ತನವನ್ನು ಹೀರಿದ ಬಾಯಿಯವನು; ಅವನೇ ಮಾಧವನು.
+
+@ 10.7.8  h=tiruvāymozi - śeñjoṟkavigāḻ
+tirumāliruñjōlai malaiyē / tiruppāṟkaḍalē en talaiyē / tirumāl vaigundamē / taṇ tiruvēṅgaḍamē enaduḍalē / aru mā māyattenaduyirē / manamē vākkē karumamē / oru mā noḍiyum piriyān / en ūzi mudalvan oruvanē
+s: tirumāliruñjōlai malaiyē tiruppāṟkaḍalē en talaiyē // tirumāl vaigundamē taṇ tiruvēṅgaḍamē enadu uḍalē // aru mā māyattu enadu uyirē manamē vākkē karumamē // oru mā noḍiyum piriyān en ūzi mudalvan oruvanē
+me: The hill of Thirumalirunjolai, the sacred ocean of milk, my head, Tirumal's Vaikuntam, cool Thiruvenkatam, my body, my life held in this rare and wondrous nature, my mind, my speech and my deeds: from these he never parts for even a single moment, the one first Lord of the ages.
+mk: ತಿರುಮಾಲಿರುಂಜೋಲೈ ಬೆಟ್ಟ, ಪವಿತ್ರ ಹಾಲ್ಗಡಲು, ನನ್ನ ತಲೆ, ತಿರುಮಾಲನ ವೈಕುಂಠ, ತಂಪಾದ ತಿರುವೇಂಕಟ, ನನ್ನ ದೇಹ, ಅಪೂರ್ವವಾದ ಮಹಾ ಮಾಯೆಯಲ್ಲಿರುವ ನನ್ನ ಪ್ರಾಣ, ಮನಸ್ಸು, ಮಾತು, ಕರ್ಮ ಇವುಗಳಿಂದ ಒಂದು ಕ್ಷಣವೂ ಅಗಲದವನು, ಯುಗಗಳ ಆದಿಪುರುಷನಾದ ಆ ಏಕೈಕನು.

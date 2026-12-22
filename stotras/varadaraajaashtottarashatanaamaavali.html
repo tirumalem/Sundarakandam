@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="sa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sri Varadaraja Ashtottara Shata Namavali chanting text</title>
+<meta name="claude:search" content="A large-print chanting page for the Sri Varadaraja Ashtottara Shata Namavali. Each verse shows the original printed text, then half-verse lines split for chanting in Devanagari, Kannada, exact IAST and simple English, a Sanskrit sandhi split and meanings in English and Kannada. Readers can enlarge text, hide scripts, jump to a sarga, and save a sarga as PDF or the whole text as an offline file. Looks like a printed parayana book.">
+<link rel="stylesheet" href="fonts.css">
+<style id="fonts"></style>
+<style>
+/* VOICE devotional and calm: a page to chant from
+   IDEA a printed parayana book, one verse per block, half-verse lines
+   PICTURE the verses themselves, set very large in several scripts
+   COLOUR white page, near-black ink, kumkum red band and numbers, turmeric hairlines
+   TYPE Noto Serif Devanagari / Kannada for verses, Noto Serif italic for IAST, Noto Sans for the rest
+   LAYOUT header band, sticky sarga bar, save panel, verses with a 72px number gutter; stacked on phones */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+:root{color-scheme:light;--bg:#ffffff;--ink:#1b1513;--soft:#5b4f4a;--red:#a8141a;--band:#8e1016;--gold:#e2a32a;--panel:#fbf4ea;--onred:#ffffff;--fs:1}
+:root[data-mode=dark],:root[data-theme=dark]:not([data-mode=light]){color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--onred:#1b0e0e}
+@media(prefers-color-scheme:dark){:root:not([data-mode]):not([data-theme=light]){color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--onred:#1b0e0e}}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+.band{padding-top:22px;padding-top:clamp(22px,3.5vw,44px);padding-bottom:22px;padding-bottom:clamp(22px,3.5vw,44px);padding-left:16px;padding-left:max(5vw,16px);padding-right:16px;padding-right:max(5vw,16px)}
+header{background:var(--band);color:#fff6ef}
+.hwrap,.chips,main,footer>p{max-width:980px;margin-left:auto;margin-right:auto}
+.hwrap{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:end;justify-content:space-between}
+h1{font:600 32px/1.05 "Noto Serif Devanagari","Noto Serif",serif;font:600 clamp(32px,5vw,48px)/1.05 "Noto Serif Devanagari","Noto Serif",serif;margin:0}
+.home{display:inline-block;margin-bottom:10px;color:#fff6ef;font:600 15px "Noto Sans",sans-serif;text-decoration:none;opacity:.85}.home:hover{opacity:1;text-decoration:underline}
+.mid .g{display:none}
+h1 small{display:block;font:500 17px/1.4 "Noto Sans",sans-serif;font:500 clamp(17px,2.2vw,21px)/1.4 "Noto Sans",sans-serif;margin-top:10px;opacity:.9}
+.size{display:flex;gap:10px}
+.size button{font:600 17px "Noto Sans",sans-serif;min-width:48px;height:44px;border-radius:22px;border:1.5px solid #fff6ef;background:transparent;color:#fff6ef;cursor:pointer}
+.size button:hover{background:rgba(255,255,255,.14)}
+.tools{display:flex;flex-wrap:wrap;gap:10px 18px}
+.mode,.seg{display:flex;border:1.5px solid #fff6ef;border-radius:22px;overflow:hidden;height:44px}
+.mode button,.seg button{font:600 15px "Noto Sans",sans-serif;min-width:64px;padding:0 12px;border:0;background:transparent;color:#fff6ef;cursor:pointer}
+.mode button+button,.seg button+button{border-left:1.5px solid rgba(255,246,239,.5)}
+.mode button[aria-pressed=true],.seg button[aria-pressed=true]{background:#fff6ef;color:#8e1016}
+.base{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;max-width:980px;margin:18px auto 0;font-size:15px}
+#clearBtn{font:600 15px "Noto Sans",sans-serif;height:44px;padding:0 16px;border-radius:22px;border:0;background:#fff6ef;color:#8e1016;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips label{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:20px;background:rgba(255,255,255,.12);font-size:15px;cursor:pointer;user-select:none}
+.chips input{width:18px;height:18px;margin:0;accent-color:var(--gold)}
+.jump{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:8px 16px;padding:8px max(5vw,16px);background:var(--bg);border-bottom:1.5px solid var(--gold)}
+.all{display:inline-flex;align-items:center;min-height:40px;margin-right:8px;color:var(--red);font-weight:600;font-size:15px;text-decoration:none;white-space:pre}.all:hover{text-decoration:underline}
+#goto{max-width:290px;text-overflow:ellipsis}
+.jump label,.save>label{font-weight:600;font-size:15px}
+select{font:16px "Noto Sans",sans-serif;height:44px;border-radius:8px;border:1.5px solid var(--soft);background:var(--bg);color:var(--ink);padding:0 10px;max-width:100%}
+.btn{font:600 16px/1.25 "Noto Sans",sans-serif;min-height:44px;padding:8px 18px;border-radius:22px;border:0;background:var(--red);color:var(--onred);cursor:pointer}
+.btn.alt{background:transparent;color:var(--red);border:1.5px solid var(--red)}
+.jump .btn{min-height:40px;padding-top:0;padding-bottom:0}
+.qs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:15px}
+.qs span{font-weight:600}
+.jump .qs label{display:flex;align-items:center;gap:7px;height:40px;padding:0 12px;border-radius:20px;background:var(--panel);font-weight:500;cursor:pointer;user-select:none}
+.qs input{width:18px;height:18px;margin:0;accent-color:var(--gold)}
+.btn:disabled{opacity:.55;cursor:progress}
+button:focus-visible,select:focus-visible,.chips label:focus-within,.qs label:focus-within{outline:3px solid var(--gold);outline-offset:2px}
+.note{font-size:15px;color:var(--soft);margin:0 0 8px;max-width:70ch}
+.save{display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:var(--panel);border-radius:12px;padding:14px 16px;margin:14px 0 8px}
+header .save{max-width:980px;margin:18px auto 0;color:var(--ink)}
+#saveMsg{flex-basis:100%;margin:0;font-size:14px;color:var(--soft)}
+.sh{font:600 calc(28px*var(--fs))/1.2 "Noto Serif Devanagari","Noto Serif",serif;color:var(--red);margin:26px 0 6px;scroll-margin-top:calc(var(--nav,64px) + 8px)}
+.verse{display:grid;grid-template-columns:72px minmax(0,1fr);gap:0 24px;padding:30px 0;border-top:1.5px solid var(--gold);scroll-margin-top:calc(var(--nav,64px) + 8px)}
+.num{font:600 calc(34px*var(--fs))/1.2 "Noto Serif Devanagari","Noto Serif",serif;color:var(--red)}
+.num span{display:block;font:500 13px "Noto Sans",sans-serif;color:var(--soft);margin-top:4px}
+.blk{margin:0 0 20px}
+.lbl{font:600 13px "Noto Sans",sans-serif;color:var(--soft);margin:0 0 4px}
+.spk{margin:0 0 10px;font:600 calc(20px*var(--fs))/1.4 "Noto Serif Devanagari","Noto Serif Kannada","Noto Serif",serif;color:var(--red)}
+.orig p:not(.lbl){overflow-wrap:break-word;margin:0;font:500 calc(27px*var(--fs))/1.6 "Noto Serif Devanagari","Noto Serif",serif;color:var(--soft)}
+.ln{margin:0;padding-left:1.2em;text-indent:-1.2em}
+.pd{display:inline-block;max-width:100%;text-indent:0;vertical-align:top;word-spacing:.25em}
+.pd+.pd{margin-left:.5em}
+.dev .ln{font:500 calc(32px*var(--fs))/1.55 "Noto Serif Devanagari","Noto Serif",serif}
+.kan .ln{font:500 calc(30px*var(--fs))/1.6 "Noto Serif Kannada","Noto Sans Kannada","Noto Serif",serif}
+.iast .ln{font:italic 400 calc(24px*var(--fs))/1.5 "Noto Serif",Georgia,serif}
+.simp .ln{font:500 calc(23px*var(--fs))/1.5 "Noto Sans",system-ui,sans-serif}
+.vib{background:var(--panel);border-radius:10px;padding:14px 18px}
+.vib p:not(.lbl){margin:0;font:500 calc(24px*var(--fs))/1.6 "Noto Serif Devanagari","Noto Serif",serif}
+.mean p{margin:0 0 10px;font-size:calc(19px*var(--fs));line-height:1.6;max-width:62ch}
+.mean p[lang=kn]{font-family:"Noto Sans Kannada","Noto Sans",sans-serif;font-size:calc(20px*var(--fs))}
+.mean b{font-size:14px;font-weight:600;color:var(--red);margin-right:8px;white-space:nowrap}
+footer{border-top:1.5px solid var(--gold);font-size:15px;color:var(--soft)}
+h1,.ln,.pl{overflow-wrap:anywhere}
+footer>p{overflow-wrap:anywhere;margin-top:0;margin-bottom:10px}
+.offstage{position:fixed;left:-10000px;top:0;width:760px;overflow:hidden}
+.print{width:740px;padding:0 10px;background:#fff;color:#111;--bg:#fff;--ink:#111;--soft:#555;--red:#a8141a;--gold:#d99a22;--panel:#f6efe4}
+.print h2,.pdoc h2{font:600 30px/1.2 "Noto Serif Devanagari","Noto Serif",serif;margin:0 0 4px;color:#8e1016}
+.print .sub,.pdoc .sub{font-size:14px;color:#555;margin:0 0 6px}
+.print .verse{grid-template-columns:60px minmax(0,1fr);padding:20px 0}
+.print .verse,.pdoc .verse{break-inside:avoid;page-break-inside:avoid}
+body.no-orig .orig,body.no-dev .dev,body.no-kan .kan,body.no-iast .iast,body.no-simp .simp,body.no-vib .vib,body.no-me .me,body.no-mk .mk,body.no-me.no-mk .mean{display:none}
+@media print{.home,header .tools,.base,.chips,.jump,.save,.note,footer{display:none!important}header{background:#fff!important;color:#8e1016!important;padding:0 0 8px!important}:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--panel:#f6efe4!important}body{background:#fff;color:#111}.band{padding-left:0;padding-right:0}.sh{break-before:page;page-break-before:always}.sh:first-child{break-before:auto;page-break-before:auto}.verse{break-inside:avoid;page-break-inside:avoid}}
+@media screen{.verse{content-visibility:auto;contain-intrinsic-size:auto var(--vh,1000px)}}
+@media(max-width:600px){.jump{gap:8px 6px}.all{margin-right:0}.all span{display:none}#goto{max-width:none}.jump>label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.jump select{flex:1 1 0;min-width:0;width:auto;padding:0 4px 0 8px}.qs{flex:1 0 100%;gap:5px;font-size:13px}.jump .qs label{height:36px;padding:0 8px;gap:5px;font-size:13px}.qs input{width:16px;height:16px}.jump .btn{padding:0 9px;flex:none;font-size:14px}.all{font-size:14px}.verse{grid-template-columns:minmax(0,1fr);padding:24px 0}.num{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="hwrap">
+    <div><a class="home" href="index.html">← All texts</a><h1>श्री वरदराजाष्टोत्तरशतनामावलिः · ಶ್ರೀ ವರದರಾಜಾಷ್ಟೋತ್ತರಶತನಾಮಾವಲಿಃ<small id="range"></small></h1></div>
+    <div class="tools">
+    <div class="seg" role="group" aria-label="Chanting split" title="Full split: every word and compound part apart. Middle way: words joined by sandhi stay together.">
+      <button data-s="full" aria-pressed="true">Full split</button>
+      <button data-s="mid" aria-pressed="false">Middle way</button>
+    </div>
+    <div class="mode" role="group" aria-label="Colour mode">
+      <button data-m="auto" aria-pressed="true">Auto</button>
+      <button data-m="light" aria-pressed="false">Light</button>
+      <button data-m="dark" aria-pressed="false">Dark</button>
+    </div>
+    <div class="size" role="group" aria-label="Text size">
+      <button id="smaller" aria-label="Smaller text">A−</button>
+      <button id="reset" aria-label="Default text size">A</button>
+      <button id="bigger" aria-label="Larger text">A+</button>
+    </div>
+    </div>
+  </div>
+  <div class="save">
+    <label for="sarga">Print or save a part</label>
+    <select id="sarga"></select>
+    <select id="paper" aria-label="Paper size"><option value="a4">A4</option><option value="letter">Letter</option></select>
+    <button class="btn" id="pdfBtn">Download PDF</button>
+    <button class="btn alt" id="htmlBtn">Download print-ready page</button>
+    <button class="btn alt" id="offBtn">Download offline copy</button>
+    <button class="btn" id="printBtn">Print or save this part as PDF</button>
+    <button class="btn alt" id="printAllBtn">Print or save the whole text as PDF</button>
+    <p id="saveMsg">Prints the scripts, meanings, split and text size chosen on this page. In the print window, choose Save as PDF to make a PDF.</p>
+  </div>
+  <div class="base" role="group" aria-label="Text to show">
+    <button id="clearBtn" title="Untick everything except the one text chosen here">Unselect all</button>
+    <span>but keep</span>
+    <div class="seg" id="baseSeg">
+      <button data-k="sa" aria-pressed="true">Devanagari</button>
+      <button data-k="kn" aria-pressed="false">Kannada</button>
+    </div>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Show or hide"></div>
+</header>
+<nav class="jump" aria-label="Go to part">
+  <button class="btn alt" id="backBtn" title="Back to where you were reading, or to the page you came from">← Back</button>
+  <a class="all" href="index.html" aria-label="All texts">All<span> texts</span></a>
+  <label for="goto">Go to part</label>
+  <select id="goto"></select>
+  <button class="btn" id="goBtn">Go</button>
+  <button class="btn alt" id="topBtn">Top</button>
+  <div class="qs" id="qs" role="group" aria-label="Chanting split: show or hide"></div>
+</nav>
+<main class="band">
+  <p class="note">Each line is one name, split into chanting chunks without changing any sound. The text follows the prapatti.com edition; the meanings are not yet reviewed by a scholar.</p>
+  <div id="verses"></div>
+</main>
+<footer class="band">
+  <p>Text from prapatti.com (https://www.prapatti.com/slokas/english/varadaraajaashtottarashatanaamaavali.pdf), prepared by Sunder Kidambi. Kannada lines are converted letter for letter from the Devanagari, so the sounds match exactly.</p>
+</footer>
+<script id="app">
+{
+const SARGAS=[{"n":1,"name":"श्री वरदराजाष्टोत्तरशतनामावलिः","t":"Sri Varadaraja Ashtottara Shata Namavali","verses":[{"o":["ओं श्रीमद्वरदराजेन्द्राय नमः"],"d":["ओं श्रीमद् वरद राजेन्द्राय नमः"],"e":["oṃ śrīmad varada rājendrāya namaḥ"],"s":[],"k":["1111"],"me":"Salutations to Sri Varadaraja, the glorious king among those who grant boons.","mk":"ವರಗಳನ್ನು ಕೊಡುವವರಲ್ಲಿ ರಾಜಶ್ರೇಷ್ಠನಾದ ಶ್ರೀ ವರದರಾಜನು. ನಮಸ್ಕಾರ.","vn":1},{"o":["ओं श्रीवत्साङ्काय नमः"],"d":["ओं श्रीवत्साङ्काय नमः"],"e":["oṃ śrīvatsāṅkāya namaḥ"],"s":[],"k":["11"],"me":"Salutations to him who bears the Srivatsa mark on his chest.","mk":"ಎದೆಯಲ್ಲಿ ಶ್ರೀವತ್ಸ ಚಿಹ್ನೆಯನ್ನು ಹೊಂದಿರುವವನು. ನಮಸ್ಕಾರ.","vn":2},{"o":["ओं शुभप्रदाय नमः"],"d":["ओं शुभ प्रदाय नमः"],"e":["oṃ śubha pradāya namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who grants all that is auspicious.","mk":"ಎಲ್ಲ ಮಂಗಳಗಳನ್ನೂ ಕೊಡುವವನು. ನಮಸ್ಕಾರ.","vn":3},{"o":["ओं तुण्डीरमण्डलोल्लासिने नमः"],"d":["ओं तुण्डीर मण्डलोल्लासिने नमः"],"e":["oṃ tuṇḍīra maṇḍalollāsine namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who shines in the Tundira region (Tondai nadu).","mk":"ತುಂಡೀರ ಮಂಡಲದಲ್ಲಿ (ತೊಂಡೈ ನಾಡಿನಲ್ಲಿ) ಬೆಳಗುವವನು. ನಮಸ್ಕಾರ.","vn":4},{"o":["ओं तापत्रयनिवारकाय नमः"],"d":["ओं तापत्रय निवारकाय नमः"],"e":["oṃ tāpatraya nivārakāya namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who removes the three kinds of suffering.","mk":"ಮೂರು ಬಗೆಯ ತಾಪಗಳನ್ನು ಪರಿಹರಿಸುವವನು. ನಮಸ್ಕಾರ.","vn":5},{"o":["ओं सत्यव्रतक्षेत्रवासिने नमः"],"d":["ओं सत्यव्रत क्षेत्र वासिने नमः"],"e":["oṃ satyavrata kṣetra vāsine namaḥ"],"s":[],"k":["1111"],"me":"Salutations to him who dwells in the holy place called Satyavrata kshetra (Kanchi).","mk":"ಸತ್ಯವ್ರತ ಕ್ಷೇತ್ರದಲ್ಲಿ (ಕಾಂಚಿಯಲ್ಲಿ) ವಾಸಿಸುವವನು. ನಮಸ್ಕಾರ.","vn":6},{"o":["ओं सत्याय नमः"],"d":["ओं सत्याय नमः"],"e":["oṃ satyāya namaḥ"],"s":[],"k":["11"],"me":"Salutations to him who is the Truth itself.","mk":"ಸತ್ಯಸ್ವರೂಪನಾದವನು. ನಮಸ್ಕಾರ.","vn":7},{"o":["ओं सज्जनपोषकाय नमः"],"d":["ओं सज्जन पोषकाय नमः"],"e":["oṃ sajjana poṣakāya namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who nurtures the good.","mk":"ಸಜ್ಜನರನ್ನು ಪೋಷಿಸುವವನು. ನಮಸ್ಕಾರ.","vn":8},{"o":["ओं सर्गस्थित्युपसम्हारकारिणे नमः"],"d":["ओं सर्ग स्थित्युपसम्हार कारिणे नमः"],"e":["oṃ sarga sthityupasamhāra kāriṇe namaḥ"],"s":[],"k":["1111"],"me":"Salutations to him who brings about the creation, sustenance and dissolution of the world.","mk":"ಜಗತ್ತಿನ ಸೃಷ್ಟಿ, ಸ್ಥಿತಿ, ಸಂಹಾರಗಳನ್ನು ಮಾಡುವವನು. ನಮಸ್ಕಾರ.","vn":9},{"o":["ओं सुगुणवारिधये नमः"],"d":["ओं सुगुण वारिधये नमः"],"e":["oṃ suguṇa vāridhaye namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who is an ocean of good qualities.","mk":"ಸದ್ಗುಣಗಳ ಸಾಗರನು. ನಮಸ್ಕಾರ.","vn":10},{"o":["ओं हरये नमः"],"d":["ओं हरये नमः"],"e":["oṃ haraye namaḥ"],"s":[],"k":["11"],"me":"Salutations to Hari, who takes away the sins of his devotees.","mk":"ಭಕ್ತರ ಪಾಪಗಳನ್ನು ಹರಿಸುವ ಹರಿಯು. ನಮಸ್ಕಾರ.","vn":11},{"o":["ओं हस्तिगिरीशानाय नमः"],"d":["ओं हस्तिगिरीशानाय नमः"],"e":["oṃ hastigirīśānāya namaḥ"],"s":[],"k":["11"],"me":"Salutations to the lord of Hastigiri, the elephant hill at Kanchi.","mk":"ಕಾಂಚಿಯ ಹಸ್ತಿಗಿರಿಯ ಒಡೆಯನು. ನಮಸ್ಕಾರ.","vn":12},{"o":["ओं हृतप्रणतदुष्कृताय नमः"],"d":["ओं हृत प्रणत दुष्कृताय नमः"],"e":["oṃ hṛta praṇata duṣkṛtāya namaḥ"],"s":[],"k":["1111"],"me":"Salutations to him who takes away the sins of those who bow to him.","mk":"ತನಗೆ ನಮಿಸುವವರ ಪಾಪಗಳನ್ನು ಹೋಗಲಾಡಿಸುವವನು. ನಮಸ್ಕಾರ.","vn":13},{"o":["ओं तत्त्वरूपाय नमः"],"d":["ओं तत्त्व रूपाय नमः"],"e":["oṃ tattva rūpāya namaḥ"],"s":[],"k":["111"],"me":"Salutations to him whose form is the ultimate reality.","mk":"ಪರತತ್ತ್ವವೇ ರೂಪವಾಗಿರುವವನು. ನಮಸ್ಕಾರ.","vn":14},{"o":["ओं त्वष्टकृतकाञ्चीपुरवराश्रिताय नमः"],"d":["ओं त्वष्ट कृत काञ्चीपुर वराश्रिताय नमः"],"e":["oṃ tvaṣṭa kṛta kāñcīpura varāśritāya namaḥ"],"s":[],"k":["11111"],"me":"Salutations to him who dwells in the excellent city of Kanchi built by Tvashta, the divine architect.","mk":"ದೇವಶಿಲ್ಪಿಯಾದ ತ್ವಷ್ಟನು ನಿರ್ಮಿಸಿದ ಶ್ರೇಷ್ಠ ಕಾಂಚೀಪುರದಲ್ಲಿ ನೆಲೆಸಿರುವವನು. ನಮಸ್ಕಾರ.","vn":15},{"o":["ओं ब्रह्मारब्धाश्वमेधाख्यमहामखसुपूजिताय नमः"],"d":["ओं ब्रह्मारब्धाश्वमेधाख्य महा मख सुपूजिताय नमः"],"e":["oṃ brahmārabdhāśvamedhākhya mahā makha supūjitāya namaḥ"],"s":[],"k":["11111"],"me":"Salutations to him who was worshipped well in the great sacrifice called Ashvamedha begun by Brahma.","mk":"ಬ್ರಹ್ಮನು ಆರಂಭಿಸಿದ ಅಶ್ವಮೇಧವೆಂಬ ಮಹಾಯಜ್ಞದಲ್ಲಿ ಚೆನ್ನಾಗಿ ಪೂಜಿಸಲ್ಪಟ್ಟವನು. ನಮಸ್ಕಾರ.","vn":16},{"o":["ओं वेदवेद्याय नमः"],"d":["ओं वेद वेद्याय नमः"],"e":["oṃ veda vedyāya namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who is to be known through the Vedas.","mk":"ವೇದಗಳಿಂದ ತಿಳಿಯಲ್ಪಡುವವನು. ನಮಸ್ಕಾರ.","vn":17},{"o":["ओं वेगवतीवेगभीतात्मभूस्तुताय नमः"],"d":["ओं वेगवती वेग भीतात्मभू स्तुताय नमः"],"e":["oṃ vegavatī vega bhītātmabhū stutāya namaḥ"],"s":[],"k":["11111"],"me":"Salutations to him who was praised by Brahma when he was frightened by the rushing flood of the river Vegavati.","mk":"ವೇಗವತೀ ನದಿಯ ರಭಸಕ್ಕೆ ಹೆದರಿದ ಬ್ರಹ್ಮನಿಂದ ಸ್ತುತಿಸಲ್ಪಟ್ಟವನು. ನಮಸ್ಕಾರ.","vn":18},{"o":["ओं विश्वसेतवे नमः"],"d":["ओं विश्व सेतवे नमः"],"e":["oṃ viśva setave namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who is the bridge and the boundary that holds the universe in order.","mk":"ವಿಶ್ವವನ್ನು ಮರ್ಯಾದೆಯಲ್ಲಿ ಹಿಡಿದಿಡುವ ಸೇತುವಾದವನು. ನಮಸ್ಕಾರ.","vn":19},{"o":["ओं वेगवतीसेतवे नमः"],"d":["ओं वेगवती सेतवे नमः"],"e":["oṃ vegavatī setave namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who lay across the river Vegavati as a dam to stop its flood.","mk":"ವೇಗವತೀ ನದಿಗೆ ಅಡ್ಡಲಾಗಿ ಮಲಗಿ ಅಣೆಕಟ್ಟಾದವನು. ನಮಸ್ಕಾರ.","vn":20},{"o":["ओं विश्वाधिकाय नमः"],"d":["ओं विश्वाधिकाय नमः"],"e":["oṃ viśvādhikāya namaḥ"],"s":[],"k":["11"],"me":"Salutations to him who is greater than the whole universe.","mk":"ಇಡೀ ವಿಶ್ವಕ್ಕಿಂತಲೂ ಮಿಗಿಲಾದವನು. ನಮಸ್ಕಾರ.","vn":21},{"o":["ओं अनघाय नमः"],"d":["ओं अनघाय नमः"],"e":["oṃ anaghāya namaḥ"],"s":[],"k":["11"],"me":"Salutations to him who is free from all sin and blemish.","mk":"ಯಾವ ದೋಷವೂ ಇಲ್ಲದ ನಿರ್ಮಲನು. ನಮಸ್ಕಾರ.","vn":22},{"o":["ओं यथोक्तकारिनामाढ्याय नमः"],"d":["ओं यथोक्त कारि नामाढ्याय नमः"],"e":["oṃ yathokta kāri nāmāḍhyāya namaḥ"],"s":[],"k":["1111"],"me":"Salutations to him who is rich with the name Yathoktakari, \"he who does as he is told\".","mk":"ಹೇಳಿದಂತೆ ಮಾಡುವವನು ಎಂಬ ಯಥೋಕ್ತಕಾರಿ ಹೆಸರಿನಿಂದ ಶೋಭಿಸುವವನು. ನಮಸ್ಕಾರ.","vn":23},{"o":["ओं यज्ञभुजे नमः"],"d":["ओं यज्ञ भुजे नमः"],"e":["oṃ yajña bhuje namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who partakes of the sacrificial offerings.","mk":"ಯಜ್ಞದ ಹವಿಸ್ಸನ್ನು ಸ್ವೀಕರಿಸುವವನು. ನಮಸ್ಕಾರ.","vn":24},{"o":["ओं यज्ञरक्षकाय नमः"],"d":["ओं यज्ञ रक्षकाय नमः"],"e":["oṃ yajña rakṣakāya namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who protects the sacrifice.","mk":"ಯಜ್ಞವನ್ನು ರಕ್ಷಿಸುವವನು. ನಮಸ್ಕಾರ.","vn":25},{"o":["ओं ब्रह्मकुण्डोत्पन्नदिव्यपुण्यकोटिविमानगाय नमः"],"d":["ओं ब्रह्म कुण्डोत्पन्न दिव्य पुण्यकोटि विमानगाय नमः"],"e":["oṃ brahma kuṇḍotpanna divya puṇyakoṭi vimānagāya namaḥ"],"s":[],"k":["111111"],"me":"Salutations to him who stands in the divine Punyakoti vimana that arose from Brahma's sacrificial fire-pit.","mk":"ಬ್ರಹ್ಮನ ಯಜ್ಞಕುಂಡದಿಂದ ಹುಟ್ಟಿದ ದಿವ್ಯ ಪುಣ್ಯಕೋಟಿ ವಿಮಾನದಲ್ಲಿ ನೆಲೆಸಿರುವವನು. ನಮಸ್ಕಾರ.","vn":26},{"o":["ओं वाणीपत्यर्पितहयवपासुरभिळाधराय नमः"],"d":["ओं वाणीपत्यर्पित हयवपा सुरभिळाधराय नमः"],"e":["oṃ vāṇīpatyarpita hayavapā surabhiḷādharāya namaḥ"],"s":[],"k":["1111"],"me":"Salutations to him whose lips are fragrant with the vapa offering of the horse sacrifice made by Brahma, the lord of Sarasvati.","mk":"ಸರಸ್ವತೀಪತಿಯಾದ ಬ್ರಹ್ಮನು ಅರ್ಪಿಸಿದ ಅಶ್ವಮೇಧದ ವಪೆಯಿಂದ ಸುಗಂಧಿತವಾದ ತುಟಿಗಳುಳ್ಳವನು. ನಮಸ್ಕಾರ.","vn":27},{"o":["ओं वरदाभयहस्ताब्जाय नमः"],"d":["ओं वरदाभय हस्ताब्जाय नमः"],"e":["oṃ varadābhaya hastābjāya namaḥ"],"s":[],"k":["111"],"me":"Salutations to him whose lotus hands show the gestures of granting boons and freedom from fear.","mk":"ವರದ ಮತ್ತು ಅಭಯ ಮುದ್ರೆಗಳುಳ್ಳ ಕರಕಮಲಗಳುಳ್ಳವನು. ನಮಸ್ಕಾರ.","vn":28},{"o":["ओं वनमालाविराजिताय नमः"],"d":["ओं वनमाला विराजिताय नमः"],"e":["oṃ vanamālā virājitāya namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who shines with the garland of forest flowers (vanamala).","mk":"ವನಮಾಲೆಯಿಂದ ಶೋಭಿಸುವವನು. ನಮಸ್ಕಾರ.","vn":29},{"o":["ओं शङ्कचक्रलसत्पाणये नमः"],"d":["ओं शङ्क चक्र लसत् पाणये नमः"],"e":["oṃ śaṅka cakra lasat pāṇaye namaḥ"],"s":[],"k":["11111"],"me":"Salutations to him whose hands shine with the conch and the discus.","mk":"ಶಂಖ ಚಕ್ರಗಳಿಂದ ಹೊಳೆಯುವ ಕೈಗಳುಳ್ಳವನು. ನಮಸ್ಕಾರ.","vn":30},{"o":["ओं शरणागतरक्षकाय नमः"],"d":["ओं शरणागत रक्षकाय नमः"],"e":["oṃ śaraṇāgata rakṣakāya namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who protects those who take refuge in him.","mk":"ಶರಣು ಬಂದವರನ್ನು ರಕ್ಷಿಸುವವನು. ನಮಸ್ಕಾರ.","vn":31},{"o":["ओं नारायणाय नमः"],"d":["ओं नारायणाय नमः"],"e":["oṃ nārāyaṇāya namaḥ"],"s":[],"k":["11"],"me":"Salutations to Narayana, the refuge and inner dweller of all beings.","mk":"ಎಲ್ಲ ಜೀವಿಗಳಿಗೆ ಆಶ್ರಯನೂ ಅಂತರ್ಯಾಮಿಯೂ ಆದ ನಾರಾಯಣನು. ನಮಸ್ಕಾರ.","vn":32},{"o":["ओं नीरजाक्षाय नमः"],"d":["ओं नीरजाक्षाय नमः"],"e":["oṃ nīrajākṣāya namaḥ"],"s":[],"k":["11"],"me":"Salutations to him whose eyes are like lotuses.","mk":"ತಾವರೆಯಂತಹ ಕಣ್ಣುಗಳುಳ್ಳವನು. ನಮಸ್ಕಾರ.","vn":33},{"o":["ओं नित्यसूरिसमर्चिताय नमः"],"d":["ओं नित्य सूरि समर्चिताय नमः"],"e":["oṃ nitya sūri samarcitāya namaḥ"],"s":[],"k":["1111"],"me":"Salutations to him who is worshipped by the eternal souls (nityasuris) of Vaikuntha.","mk":"ವೈಕುಂಠದ ನಿತ್ಯಸೂರಿಗಳಿಂದ ಪೂಜಿಸಲ್ಪಡುವವನು. ನಮಸ್ಕಾರ.","vn":34},{"o":["ओं नताज्ञानतमोहन्त्रे नमः"],"d":["ओं नताज्ञान तमो हन्त्रे नमः"],"e":["oṃ natājñāna tamo hantre namaḥ"],"s":[],"k":["1111"],"me":"Salutations to him who destroys the darkness of ignorance of those who bow to him.","mk":"ತನಗೆ ನಮಿಸುವವರ ಅಜ್ಞಾನವೆಂಬ ಕತ್ತಲೆಯನ್ನು ನಾಶಮಾಡುವವನು. ನಮಸ್ಕಾರ.","vn":35},{"o":["ओं नित्याय नमः"],"d":["ओं नित्याय नमः"],"e":["oṃ nityāya namaḥ"],"s":[],"k":["11"],"me":"Salutations to him who is eternal.","mk":"ನಿತ್ಯನಾದವನು. ನಮಸ್ಕಾರ.","vn":36},{"o":["ओं नरकनाशनाय नमः"],"d":["ओं नरक नाशनाय नमः"],"e":["oṃ naraka nāśanāya namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who destroyed the demon Naraka and saves from hell.","mk":"ನರಕಾಸುರನನ್ನು ಕೊಂದು ನರಕದಿಂದ ಕಾಪಾಡುವವನು. ನಮಸ್ಕಾರ.","vn":37},{"o":["ओं उदारधिये नमः"],"d":["ओं उदार धिये नमः"],"e":["oṃ udāra dhiye namaḥ"],"s":[],"k":["111"],"me":"Salutations to him whose mind is generous and noble.","mk":"ಉದಾರವಾದ ಬುದ್ಧಿಯುಳ್ಳವನು. ನಮಸ್ಕಾರ.","vn":38},{"o":["ओं उत्सवैषिणे नमः"],"d":["ओं उत्सवैषिणे नमः"],"e":["oṃ utsavaiṣiṇe namaḥ"],"s":[],"k":["11"],"me":"Salutations to him who loves festivals.","mk":"ಉತ್ಸವಗಳನ್ನು ಪ್ರೀತಿಸುವವನು. ನಮಸ್ಕಾರ.","vn":39},{"o":["ओं जित्वराय नमः"],"d":["ओं जित्वराय नमः"],"e":["oṃ jitvarāya namaḥ"],"s":[],"k":["11"],"me":"Salutations to him who is ever victorious.","mk":"ಸದಾ ಜಯಶೀಲನಾದವನು. ನಮಸ್ಕಾರ.","vn":40},{"o":["ओं जगदीश्वराय नमः"],"d":["ओं जगदीश्वराय नमः"],"e":["oṃ jagadīśvarāya namaḥ"],"s":[],"k":["11"],"me":"Salutations to the lord of the world.","mk":"ಜಗತ್ತಿನ ಈಶ್ವರನು. ನಮಸ್ಕಾರ.","vn":41},{"o":["ओं सूर्यप्रभाङ्गदोद्भासिने नमः"],"d":["ओं सूर्य प्रभाङ्गदोद्भासिने नमः"],"e":["oṃ sūrya prabhāṅgadodbhāsine namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who shines with armlets as bright as the sun.","mk":"ಸೂರ್ಯನಂತೆ ಹೊಳೆಯುವ ತೋಳ್ಬಳೆಗಳಿಂದ ಶೋಭಿಸುವವನು. ನಮಸ್ಕಾರ.","vn":42},{"o":["ओं सदाराध्याय नमः"],"d":["ओं सदाराध्याय नमः"],"e":["oṃ sadārādhyāya namaḥ"],"s":[],"k":["11"],"me":"Salutations to him who is to be worshipped at all times.","mk":"ಸದಾ ಆರಾಧಿಸಲು ಯೋಗ್ಯನಾದವನು. ನಮಸ್ಕಾರ.","vn":43},{"o":["ओं सनातनाय नमः"],"d":["ओं सनातनाय नमः"],"e":["oṃ sanātanāya namaḥ"],"s":[],"k":["11"],"me":"Salutations to him who is eternal and ancient.","mk":"ಸನಾತನನಾದವನು. ನಮಸ್ಕಾರ.","vn":44},{"o":["ओं सार्थीकृतस्रष्टृयज्ञाय नमः"],"d":["ओं सार्थीकृत स्रष्टृ यज्ञाय नमः"],"e":["oṃ sārthīkṛta sraṣṭṛ yajñāya namaḥ"],"s":[],"k":["1111"],"me":"Salutations to him who made the sacrifice of Brahma, the creator, fruitful.","mk":"ಸೃಷ್ಟಿಕರ್ತನಾದ ಬ್ರಹ್ಮನ ಯಜ್ಞವನ್ನು ಸಫಲಗೊಳಿಸಿದವನು. ನಮಸ್ಕಾರ.","vn":45},{"o":["ओं सच्चिदानन्दविग्रहाय नमः"],"d":["ओं सच्चिदानन्द विग्रहाय नमः"],"e":["oṃ saccidānanda vigrahāya namaḥ"],"s":[],"k":["111"],"me":"Salutations to him whose form is existence, knowledge and bliss.","mk":"ಸತ್, ಚಿತ್, ಆನಂದಗಳೇ ರೂಪವಾಗಿರುವವನು. ನಮಸ್ಕಾರ.","vn":46},{"o":["ओं दिव्यपीताम्बरधराय नमः"],"d":["ओं दिव्य पीताम्बर धराय नमः"],"e":["oṃ divya pītāmbara dharāya namaḥ"],"s":[],"k":["1111"],"me":"Salutations to him who wears a divine yellow silk garment.","mk":"ದಿವ್ಯವಾದ ಪೀತಾಂಬರವನ್ನು ಧರಿಸಿರುವವನು. ನಮಸ್ಕಾರ.","vn":47},{"o":["ओं दीप्यन्मकरकुण्डलाय नमः"],"d":["ओं दीप्यन् मकर कुण्डलाय नमः"],"e":["oṃ dīpyan makara kuṇḍalāya namaḥ"],"s":[],"k":["1111"],"me":"Salutations to him who wears glittering fish-shaped earrings.","mk":"ಹೊಳೆಯುವ ಮಕರಕುಂಡಲಗಳನ್ನು ಧರಿಸಿರುವವನು. ನಮಸ್ಕಾರ.","vn":48},{"o":["ओं देवेन्द्रादिस्तुतिप्रीताय नमः"],"d":["ओं देवेन्द्रादि स्तुति प्रीताय नमः"],"e":["oṃ devendrādi stuti prītāya namaḥ"],"s":[],"k":["1111"],"me":"Salutations to him who is pleased by the praises of Indra and the other gods.","mk":"ಇಂದ್ರನೇ ಮೊದಲಾದ ದೇವತೆಗಳ ಸ್ತುತಿಯಿಂದ ಪ್ರೀತನಾಗುವವನು. ನಮಸ್ಕಾರ.","vn":49},{"o":["ओं दहराकाशमध्यगाय नमः"],"d":["ओं दहराकाश मध्यगाय नमः"],"e":["oṃ daharākāśa madhyagāya namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who dwells within the small inner space of the heart (daharakasha).","mk":"ಹೃದಯದ ಒಳಗಿನ ದಹರಾಕಾಶದಲ್ಲಿ ನೆಲೆಸಿರುವವನು. ನಮಸ್ಕಾರ.","vn":50},{"o":["ओं अग्निमध्यलसन्मूर्तये नमः"],"d":["ओं अग्नि मध्य लसन् मूर्तये नमः"],"e":["oṃ agni madhya lasan mūrtaye namaḥ"],"s":[],"k":["11111"],"me":"Salutations to him whose form shone forth in the middle of the sacrificial fire.","mk":"ಯಜ್ಞಾಗ್ನಿಯ ಮಧ್ಯದಲ್ಲಿ ಪ್ರಕಾಶಿಸಿದ ರೂಪವುಳ್ಳವನು. ನಮಸ್ಕಾರ.","vn":51},{"o":["ओं आनन्दकरदर्शनाय नमः"],"d":["ओं आनन्द कर दर्शनाय नमः"],"e":["oṃ ānanda kara darśanāya namaḥ"],"s":[],"k":["1111"],"me":"Salutations to him the very sight of whom gives joy.","mk":"ನೋಡಿದರೇ ಆನಂದವನ್ನು ಕೊಡುವವನು. ನಮಸ್ಕಾರ.","vn":52},{"o":["ओं अजप्रार्थितहस्तीन्द्रशैलवासाय नमः"],"d":["ओं अज प्रार्थित हस्तीन्द्र शैल वासाय नमः"],"e":["oṃ aja prārthita hastīndra śaila vāsāya namaḥ"],"s":[],"k":["111111"],"me":"Salutations to him who dwells on Hastigiri, the elephant hill, at the prayer of Brahma.","mk":"ಬ್ರಹ್ಮನ ಪ್ರಾರ್ಥನೆಯಂತೆ ಹಸ್ತಿಗಿರಿಯಲ್ಲಿ ನೆಲೆಸಿರುವವನು. ನಮಸ್ಕಾರ.","vn":53},{"o":["ओं सुधाप्रदाय नमः"],"d":["ओं सुधा प्रदाय नमः"],"e":["oṃ sudhā pradāya namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who bestows the nectar of immortality.","mk":"ಅಮೃತವನ್ನು ಕೊಡುವವನು. ನಮಸ್ಕಾರ.","vn":54},{"o":["ओं ज्ञानिप्रियाय नमः"],"d":["ओं ज्ञानि प्रियाय नमः"],"e":["oṃ jñāni priyāya namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who is dear to the wise, and to whom the wise are dear.","mk":"ಜ್ಞಾನಿಗಳಿಗೆ ಪ್ರಿಯನೂ, ಜ್ಞಾನಿಗಳನ್ನು ಪ್ರೀತಿಸುವವನೂ ಆದವನು. ನಮಸ್ಕಾರ.","vn":55},{"o":["ओं ज्ञानगम्याय नमः"],"d":["ओं ज्ञान गम्याय नमः"],"e":["oṃ jñāna gamyāya namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who is reached through true knowledge.","mk":"ಜ್ಞಾನದಿಂದ ಹೊಂದಲ್ಪಡುವವನು. ನಮಸ್ಕಾರ.","vn":56},{"o":["ओं ज्ञानदीपप्रकाशकाय नमः"],"d":["ओं ज्ञान दीप प्रकाशकाय नमः"],"e":["oṃ jñāna dīpa prakāśakāya namaḥ"],"s":[],"k":["1111"],"me":"Salutations to him who lights the lamp of knowledge.","mk":"ಜ್ಞಾನದೀಪವನ್ನು ಬೆಳಗಿಸುವವನು. ನಮಸ್ಕಾರ.","vn":57},{"o":["ओं प्रणवार्थाय नमः"],"d":["ओं प्रणवार्थाय नमः"],"e":["oṃ praṇavārthāya namaḥ"],"s":[],"k":["11"],"me":"Salutations to him who is the meaning of the Pranava, Om.","mk":"ಪ್ರಣವದ (ಓಂಕಾರದ) ಅರ್ಥವಾಗಿರುವವನು. ನಮಸ್ಕಾರ.","vn":58},{"o":["ओं प्रसन्नेन्दुमुखाय नमः"],"d":["ओं प्रसन्नेन्दु मुखाय नमः"],"e":["oṃ prasannendu mukhāya namaḥ"],"s":[],"k":["111"],"me":"Salutations to him whose face is like the clear, serene moon.","mk":"ಪ್ರಸನ್ನವಾದ ಚಂದ್ರನಂತಹ ಮುಖವುಳ್ಳವನು. ನಮಸ್ಕಾರ.","vn":59},{"o":["ओं पतितपावनाय नमः"],"d":["ओं पतित पावनाय नमः"],"e":["oṃ patita pāvanāya namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who purifies the fallen.","mk":"ಪತಿತರನ್ನು ಪಾವನಗೊಳಿಸುವವನು. ನಮಸ್ಕಾರ.","vn":60},{"o":["ओं प्रतिचित्रापौर्णमासीपरमेष्टिकृतार्चनाय नमः"],"d":["ओं प्रति चित्रा पौर्णमासी परमेष्टि कृतार्चनाय नमः"],"e":["oṃ prati citrā paurṇamāsī parameṣṭi kṛtārcanāya namaḥ"],"s":[],"k":["111111"],"me":"Salutations to him who is worshipped by Brahma (Parameshti) on every full-moon day of the Chitra star.","mk":"ಪ್ರತಿ ಚಿತ್ರಾ ಹುಣ್ಣಿಮೆಯಂದು ಬ್ರಹ್ಮನಿಂದ ಪೂಜಿಸಲ್ಪಡುವವನು. ನಮಸ್ಕಾರ.","vn":61},{"o":["ओं कलिध्वम्सिने नमः"],"d":["ओं कलि ध्वम्सिने नमः"],"e":["oṃ kali dhvamsine namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who destroys the evils of the Kali age.","mk":"ಕಲಿಯುಗದ ದೋಷಗಳನ್ನು ನಾಶಮಾಡುವವನು. ನಮಸ್ಕಾರ.","vn":62},{"o":["ओं कृतयुगकमलासनपूजिताय नमः"],"d":["ओं कृत युग कमलासन पूजिताय नमः"],"e":["oṃ kṛta yuga kamalāsana pūjitāya namaḥ"],"s":[],"k":["11111"],"me":"Salutations to him who was worshipped in the Krita age by Brahma, who is seated on the lotus.","mk":"ಕೃತಯುಗದಲ್ಲಿ ಕಮಲಾಸನನಾದ ಬ್ರಹ್ಮನಿಂದ ಪೂಜಿಸಲ್ಪಟ್ಟವನು. ನಮಸ್ಕಾರ.","vn":63},{"o":["ओं काननीभूतकाञ्चीस्थाय नमः"],"d":["ओं काननीभूत काञ्चीस्थाय नमः"],"e":["oṃ kānanībhūta kāñcīsthāya namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who dwelt in Kanchi when it was still a forest.","mk":"ಕಾಡಾಗಿದ್ದ ಕಾಂಚಿಯಲ್ಲಿ ನೆಲೆಸಿದ್ದವನು. ನಮಸ್ಕಾರ.","vn":64},{"o":["ओं करुणावरुणालयाय नमः"],"d":["ओं करुणा वरुणालयाय नमः"],"e":["oṃ karuṇā varuṇālayāya namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who is an ocean of compassion.","mk":"ಕರುಣೆಯ ಸಾಗರನು. ನಮಸ್ಕಾರ.","vn":65},{"o":["ओं पुण्यक्षेत्रासनासक्तपीलुत्रेतायुगार्चिताय नमः"],"d":["ओं पुण्य क्षेत्रासनासक्त पीलु त्रेता युगार्चिताय नमः"],"e":["oṃ puṇya kṣetrāsanāsakta pīlu tretā yugārcitāya namaḥ"],"s":[],"k":["111111"],"me":"Salutations to him who was worshipped in the Treta age by the elephant (Gajendra) devoted to staying in this holy place.","mk":"ತ್ರೇತಾಯುಗದಲ್ಲಿ ಈ ಪುಣ್ಯಕ್ಷೇತ್ರದಲ್ಲೇ ನೆಲೆಸಲು ಆಸಕ್ತನಾದ ಗಜೇಂದ್ರನಿಂದ ಪೂಜಿಸಲ್ಪಟ್ಟವನು. ನಮಸ್ಕಾರ.","vn":66},{"o":["ओं पुण्यश्लोकाय नमः"],"d":["ओं पुण्य श्लोकाय नमः"],"e":["oṃ puṇya ślokāya namaḥ"],"s":[],"k":["111"],"me":"Salutations to him whose fame is holy and purifying.","mk":"ಪವಿತ್ರವಾದ ಕೀರ್ತಿಯುಳ್ಳವನು. ನಮಸ್ಕಾರ.","vn":67},{"o":["ओं परब्रह्मणे नमः"],"d":["ओं पर ब्रह्मणे नमः"],"e":["oṃ para brahmaṇe namaḥ"],"s":[],"k":["111"],"me":"Salutations to the Supreme Brahman.","mk":"ಪರಬ್ರಹ್ಮನು. ನಮಸ್ಕಾರ.","vn":68},{"o":["ओं पुष्पवन्तविलोचनाय नमः"],"d":["ओं पुष्पवन्त विलोचनाय नमः"],"e":["oṃ puṣpavanta vilocanāya namaḥ"],"s":[],"k":["111"],"me":"Salutations to him whose eyes are the sun and the moon (Pushpavantas).","mk":"ಸೂರ್ಯ ಚಂದ್ರರನ್ನೇ ಕಣ್ಣುಗಳನ್ನಾಗಿ ಹೊಂದಿರುವವನು. ನಮಸ್ಕಾರ.","vn":69},{"o":["ओं गम्भीरनाभये नमः"],"d":["ओं गम्भीर नाभये नमः"],"e":["oṃ gambhīra nābhaye namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who has a deep navel.","mk":"ಆಳವಾದ ನಾಭಿಯುಳ್ಳವನು. ನಮಸ್ಕಾರ.","vn":70},{"o":["ओं गोविन्दाय नमः"],"d":["ओं गोविन्दाय नमः"],"e":["oṃ govindāya namaḥ"],"s":[],"k":["11"],"me":"Salutations to Govinda, the protector of cows and the one known through the Vedas.","mk":"ಗೋವುಗಳನ್ನು ಕಾಪಾಡುವ, ವೇದಗಳಿಂದ ತಿಳಿಯಲ್ಪಡುವ ಗೋವಿಂದನು. ನಮಸ್ಕಾರ.","vn":71},{"o":["ओं गेयकीर्तये नमः"],"d":["ओं गेय कीर्तये नमः"],"e":["oṃ geya kīrtaye namaḥ"],"s":[],"k":["111"],"me":"Salutations to him whose glory is worthy to be sung.","mk":"ಹಾಡಲು ಯೋಗ್ಯವಾದ ಕೀರ್ತಿಯುಳ್ಳವನು. ನಮಸ್ಕಾರ.","vn":72},{"o":["ओं गदाधराय नमः"],"d":["ओं गदा धराय नमः"],"e":["oṃ gadā dharāya namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who holds the mace.","mk":"ಗದೆಯನ್ನು ಧರಿಸಿರುವವನು. ನಮಸ್ಕಾರ.","vn":73},{"o":["ओं दन्तिनित्यार्पितचतुर्दशसहस्रपङ्कजाय नमः"],"d":["ओं दन्ति नित्यार्पित चतुर्दश सहस्र पङ्कजाय नमः"],"e":["oṃ danti nityārpita caturdaśa sahasra paṅkajāya namaḥ"],"s":[],"k":["111111"],"me":"Salutations to him to whom the elephant offered fourteen thousand lotuses every day.","mk":"ಆನೆಯಿಂದ ಪ್ರತಿದಿನವೂ ಹದಿನಾಲ್ಕು ಸಾವಿರ ಕಮಲಗಳನ್ನು ಅರ್ಪಿಸಿಕೊಳ್ಳುತ್ತಿದ್ದವನು. ನಮಸ್ಕಾರ.","vn":74},{"o":["ओं दीनत्रात्रे नमः"],"d":["ओं दीन त्रात्रे नमः"],"e":["oṃ dīna trātre namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who rescues the helpless.","mk":"ದೀನರನ್ನು ರಕ್ಷಿಸುವವನು. ನಮಸ್ಕಾರ.","vn":75},{"o":["ओं देवदेवाय नमः"],"d":["ओं देव देवाय नमः"],"e":["oṃ deva devāya namaḥ"],"s":[],"k":["111"],"me":"Salutations to the god of gods.","mk":"ದೇವತೆಗಳಿಗೂ ದೇವನಾದವನು. ನಮಸ್ಕಾರ.","vn":76},{"o":["ओं धनुजारये नमः"],"d":["ओं धनुजारये नमः"],"e":["oṃ dhanujāraye namaḥ"],"s":[],"k":["11"],"me":"Salutations to him who is the enemy of the demons (Danavas).","mk":"ದಾನವರ ಶತ್ರುವಾದವನು. ನಮಸ್ಕಾರ.","vn":77},{"o":["ओं अधोक्षजाय नमः"],"d":["ओं अधोक्षजाय नमः"],"e":["oṃ adhokṣajāya namaḥ"],"s":[],"k":["11"],"me":"Salutations to Adhokshaja, who is beyond the reach of the senses.","mk":"ಇಂದ್ರಿಯಗಳಿಗೆ ಗೋಚರನಲ್ಲದ ಅಧೋಕ್ಷಜನು. ನಮಸ್ಕಾರ.","vn":78},{"o":["ओं चक्रधारितनक्रास्याय नमः"],"d":["ओं चक्र धारित नक्रास्याय नमः"],"e":["oṃ cakra dhārita nakrāsyāya namaḥ"],"s":[],"k":["1111"],"me":"Salutations to him who pierced the crocodile's mouth with his discus.","mk":"ಮೊಸಳೆಯ ಬಾಯನ್ನು ಚಕ್ರದಿಂದ ಸೀಳಿದವನು. ನಮಸ್ಕಾರ.","vn":79},{"o":["ओं ग्राहग्रस्तगजार्तिहृते नमः"],"d":["ओं ग्राह ग्रस्त गजार्ति हृते नमः"],"e":["oṃ grāha grasta gajārti hṛte namaḥ"],"s":[],"k":["11111"],"me":"Salutations to him who removed the distress of the elephant seized by the crocodile.","mk":"ಮೊಸಳೆಯ ಹಿಡಿತಕ್ಕೆ ಸಿಕ್ಕ ಆನೆಯ ಸಂಕಟವನ್ನು ಪರಿಹರಿಸಿದವನು. ನಮಸ್ಕಾರ.","vn":80},{"o":["ओं हस्तीन्द्रोपात्त कमलहर्षिताय नमः"],"d":["ओं हस्तीन्द्रोपात्त कमल हर्षिताय नमः"],"e":["oṃ hastīndropātta kamala harṣitāya namaḥ"],"s":[],"k":["1111"],"me":"Salutations to him who was delighted by the lotus offered by the king of elephants.","mk":"ಗಜರಾಜನು ಅರ್ಪಿಸಿದ ಕಮಲದಿಂದ ಸಂತೋಷಗೊಂಡವನು. ನಮಸ್ಕಾರ.","vn":81},{"o":["ओं मुक्तिदायकाय नमः"],"d":["ओं मुक्ति दायकाय नमः"],"e":["oṃ mukti dāyakāya namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who grants liberation.","mk":"ಮೋಕ್ಷವನ್ನು ಕೊಡುವವನು. ನಮಸ್ಕಾರ.","vn":82},{"o":["ओं सुधीज्ञेयाय नमः"],"d":["ओं सुधी ज्ञेयाय नमः"],"e":["oṃ sudhī jñeyāya namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who is known by the wise.","mk":"ಜ್ಞಾನಿಗಳಿಂದ ತಿಳಿಯಲ್ಪಡುವವನು. ನಮಸ್ಕಾರ.","vn":83},{"o":["ओं सुराचार्याय सुकृतद्वापरार्चनाय नमः"],"d":["ओं सुराचार्याय सुकृत द्वापरार्चनाय नमः"],"e":["oṃ surācāryāya sukṛta dvāparārcanāya namaḥ"],"s":[],"k":["1111"],"me":"Salutations to him who was well worshipped in the Dvapara age by Brihaspati, the teacher of the gods.","mk":"ದ್ವಾಪರಯುಗದಲ್ಲಿ ದೇವಗುರು ಬೃಹಸ್ಪತಿಯಿಂದ ಚೆನ್ನಾಗಿ ಪೂಜಿಸಲ್ಪಟ್ಟವನು. ನಮಸ್ಕಾರ.","vn":84},{"o":["ओं सिद्धसेव्यभूताय नमः"],"d":["ओं सिद्ध सेव्य भूताय नमः"],"e":["oṃ siddha sevya bhūtāya namaḥ"],"s":[],"k":["1111"],"me":"Salutations to him who is to be served by the perfected beings (siddhas).","mk":"ಸಿದ್ಧರಿಂದ ಸೇವಿಸಲ್ಪಡಲು ಯೋಗ್ಯನಾದವನು. ನಮಸ್ಕಾರ.","vn":85},{"o":["ओं सिद्धसङ्कल्पाय नमः"],"d":["ओं सिद्ध सङ्कल्पाय नमः"],"e":["oṃ siddha saṅkalpāya namaḥ"],"s":[],"k":["111"],"me":"Salutations to him whose every resolve is fulfilled.","mk":"ಸಂಕಲ್ಪಿಸಿದ್ದೆಲ್ಲವೂ ಸಿದ್ಧಿಸುವವನು. ನಮಸ್ಕಾರ.","vn":86},{"o":["ओं सुन्दराकृतये नमः"],"d":["ओं सुन्दराकृतये नमः"],"e":["oṃ sundarākṛtaye namaḥ"],"s":[],"k":["11"],"me":"Salutations to him whose form is beautiful.","mk":"ಸುಂದರವಾದ ರೂಪವುಳ್ಳವನು. ನಮಸ್ಕಾರ.","vn":87},{"o":["ओं पुत्रेच्छावदयोध्येश कुशध्वजसुसेविताय नमः"],"d":["ओं पुत्रेच्छावद् अयोध्येश कुशध्वज सुसेविताय नमः"],"e":["oṃ putrecchāvad ayodhyeśa kuśadhvaja susevitāya namaḥ"],"s":[],"k":["11111"],"me":"Salutations to him who was devoutly served by the king of Ayodhya longing for a son, and by Kushadhvaja.","mk":"ಪುತ್ರನನ್ನು ಬಯಸಿದ ಅಯೋಧ್ಯೆಯ ರಾಜನಿಂದಲೂ ಕುಶಧ್ವಜನಿಂದಲೂ ಚೆನ್ನಾಗಿ ಸೇವಿಸಲ್ಪಟ್ಟವನು. ನಮಸ್ಕಾರ.","vn":88},{"o":["ओं निजार्चामहिमोत्पन्नविश्वजित्कृतपत्तनाय नमः"],"d":["ओं निजार्चा महिमोत्पन्न विश्वजित् कृत पत्तनाय नमः"],"e":["oṃ nijārcā mahimotpanna viśvajit kṛta pattanāya namaḥ"],"s":[],"k":["111111"],"me":"Salutations to him for whom a city was built by Vishvajit, who was born through the glory of his sacred image.","mk":"ತನ್ನ ಅರ್ಚಾಮೂರ್ತಿಯ ಮಹಿಮೆಯಿಂದ ಜನಿಸಿದ ವಿಶ್ವಜಿತ್ ರಾಜನಿಂದ ತನಗಾಗಿ ನಗರವನ್ನು ಕಟ್ಟಿಸಿಕೊಂಡವನು. ನಮಸ್ಕಾರ.","vn":89},{"o":["ओं अनन्तकृतकल्यर्चाप्रीताय नमः"],"d":["ओं अनन्त कृत कल्यर्चा प्रीताय नमः"],"e":["oṃ ananta kṛta kalyarcā prītāya namaḥ"],"s":[],"k":["11111"],"me":"Salutations to him who is pleased by the worship offered by Ananta (Adisesha) in the Kali age.","mk":"ಕಲಿಯುಗದಲ್ಲಿ ಅನಂತನು (ಆದಿಶೇಷನು) ಮಾಡಿದ ಪೂಜೆಯಿಂದ ಪ್ರೀತನಾದವನು. ನಮಸ್ಕಾರ.","vn":90},{"o":["ओं अनन्तावतारकृते नमः"],"d":["ओं अनन्तावतार कृते नमः"],"e":["oṃ anantāvatāra kṛte namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who takes countless incarnations.","mk":"ಅಸಂಖ್ಯ ಅವತಾರಗಳನ್ನು ತಾಳುವವನು. ನಮಸ್ಕಾರ.","vn":91},{"o":["ओं माधवाय नमः"],"d":["ओं माधवाय नमः"],"e":["oṃ mādhavāya namaḥ"],"s":[],"k":["11"],"me":"Salutations to Madhava, the consort of Lakshmi.","mk":"ಲಕ್ಷ್ಮೀಪತಿಯಾದ ಮಾಧವನು. ನಮಸ್ಕಾರ.","vn":92},{"o":["ओं मुचुकुन्दादिसेविताय नमः"],"d":["ओं मुचुकुन्दादि सेविताय नमः"],"e":["oṃ mucukundādi sevitāya namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who was served by Muchukunda and others.","mk":"ಮುಚುಕುಂದನೇ ಮೊದಲಾದವರಿಂದ ಸೇವಿಸಲ್ಪಟ್ಟವನು. ನಮಸ್ಕಾರ.","vn":93},{"o":["ओं लक्ष्म्याश्लिष्टभुजमध्याय नमः"],"d":["ओं लक्ष्म्याश्लिष्ट भुज मध्याय नमः"],"e":["oṃ lakṣmyāśliṣṭa bhuja madhyāya namaḥ"],"s":[],"k":["1111"],"me":"Salutations to him whose chest, between his arms, is embraced by Lakshmi.","mk":"ಲಕ್ಷ್ಮಿಯಿಂದ ಆಲಿಂಗಿಸಲ್ಪಟ್ಟ ಎದೆಯುಳ್ಳವನು. ನಮಸ್ಕಾರ.","vn":94},{"o":["ओं लक्ष्मणार्योपदेशकृते नमः"],"d":["ओं लक्ष्मणार्योपदेश कृते नमः"],"e":["oṃ lakṣmaṇāryopadeśa kṛte namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who gave his teachings to Lakshmanarya (Sri Ramanuja).","mk":"ಲಕ್ಷ್ಮಣಾರ್ಯರಿಗೆ (ಶ್ರೀ ರಾಮಾನುಜರಿಗೆ) ಉಪದೇಶ ಮಾಡಿದವನು. ನಮಸ್ಕಾರ.","vn":95},{"o":["ओं रामाद्यष्टादशक्षेत्रराजितात्मनिवासभुवे नमः"],"d":["ओं रामाद्यष्टादश क्षेत्र राजितात्म निवास भुवे नमः"],"e":["oṃ rāmādyaṣṭādaśa kṣetra rājitātma nivāsa bhuve namaḥ"],"s":[],"k":["111111"],"me":"Salutations to him whose dwelling place shines with eighteen holy shrines, beginning with that of Rama.","mk":"ರಾಮನ ಕ್ಷೇತ್ರವೇ ಮೊದಲಾದ ಹದಿನೆಂಟು ಕ್ಷೇತ್ರಗಳಿಂದ ಶೋಭಿಸುವ ವಾಸಸ್ಥಾನವುಳ್ಳವನು. ನಮಸ್ಕಾರ.","vn":96},{"o":["ओं रम्यतेजसे नमः"],"d":["ओं रम्य तेजसे नमः"],"e":["oṃ ramya tejase namaḥ"],"s":[],"k":["111"],"me":"Salutations to him whose radiance is delightful.","mk":"ಮನೋಹರವಾದ ತೇಜಸ್ಸುಳ್ಳವನು. ನಮಸ್ಕಾರ.","vn":97},{"o":["ओं राजसेव्याय नमः"],"d":["ओं राज सेव्याय नमः"],"e":["oṃ rāja sevyāya namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who is served by kings.","mk":"ರಾಜರಿಂದ ಸೇವಿಸಲ್ಪಡುವವನು. ನಮಸ್ಕಾರ.","vn":98},{"o":["ओं राजत्काञ्चीविभूषणाय नमः"],"d":["ओं राजत् काञ्ची विभूषणाय नमः"],"e":["oṃ rājat kāñcī vibhūṣaṇāya namaḥ"],"s":[],"k":["1111"],"me":"Salutations to him who is the shining ornament of Kanchi.","mk":"ಕಾಂಚಿಗೆ ಹೊಳೆಯುವ ಆಭರಣವಾಗಿರುವವನು. ನಮಸ್ಕಾರ.","vn":99},{"o":["ओं वृषार्कपूर्णिमाकॢप्तगरुडोत्सवतोषिताय नमः"],"d":["ओं वृषार्क पूर्णिमा कॢप्त गरुडोत्सव तोषिताय नमः"],"e":["oṃ vṛṣārka pūrṇimā kḷpta garuḍotsava toṣitāya namaḥ"],"s":[],"k":["111111"],"me":"Salutations to him who is pleased by the Garuda festival held on the full moon of the month when the sun is in Taurus (Vaikasi).","mk":"ವೃಷಭಮಾಸದ (ವೈಕಾಸಿ) ಹುಣ್ಣಿಮೆಯಂದು ನಡೆಯುವ ಗರುಡೋತ್ಸವದಿಂದ ಸಂತುಷ್ಟನಾಗುವವನು. ನಮಸ್ಕಾರ.","vn":100},{"o":["ओं श्वेतातपत्रव्यजनश्रीविराजितदिगन्तराय नमः"],"d":["ओं श्वेतातपत्र व्यजन श्री विराजित दिगन्तराय नमः"],"e":["oṃ śvetātapatra vyajana śrī virājita digantarāya namaḥ"],"s":[],"k":["111111"],"me":"Salutations to him whose splendour of white umbrellas and fans makes the quarters shine.","mk":"ಬಿಳಿಯ ಕೊಡೆ ಚಾಮರಗಳ ವೈಭವದಿಂದ ದಿಕ್ಕುಗಳನ್ನು ಬೆಳಗಿಸುವವನು. ನಮಸ್ಕಾರ.","vn":101},{"o":["ओं अनेकमण्टपास्थानकृतनित्योत्सवाय नमः"],"d":["ओं अनेक मण्टपास्थान कृत नित्योत्सवाय नमः"],"e":["oṃ aneka maṇṭapāsthāna kṛta nityotsavāya namaḥ"],"s":[],"k":["11111"],"me":"Salutations to him for whom daily festivals are held in many halls (mandapas).","mk":"ಅನೇಕ ಮಂಟಪಗಳಲ್ಲಿ ನಿತ್ಯೋತ್ಸವಗಳನ್ನು ಸ್ವೀಕರಿಸುವವನು. ನಮಸ್ಕಾರ.","vn":102},{"o":["ओं अव्ययाय नमः"],"d":["ओं अव्ययाय नमः"],"e":["oṃ avyayāya namaḥ"],"s":[],"k":["11"],"me":"Salutations to him who is imperishable.","mk":"ನಾಶವಿಲ್ಲದವನು. ನಮಸ್ಕಾರ.","vn":103},{"o":["ओं महते नमः"],"d":["ओं महते नमः"],"e":["oṃ mahate namaḥ"],"s":[],"k":["11"],"me":"Salutations to him who is great.","mk":"ಮಹಾನ್ ಆದವನು. ನಮಸ್ಕಾರ.","vn":104},{"o":["ओं कल्याणकोटिस्थमहादेवीमनः प्रियाय नमः"],"d":["ओं कल्याणकोटि स्थ महादेवी मनः प्रियाय नमः"],"e":["oṃ kalyāṇakoṭi stha mahādevī manaḥ priyāya namaḥ"],"s":[],"k":["111111"],"me":"Salutations to him who is dear to the heart of Mahadevi (Perundevi Thayar), who dwells in the Kalyanakoti vimana.","mk":"ಕಲ್ಯಾಣಕೋಟಿ ವಿಮಾನದಲ್ಲಿ ನೆಲೆಸಿರುವ ಮಹಾದೇವಿಯ (ಪೆರುಂದೇವಿ ತಾಯಾರ್) ಮನಸ್ಸಿಗೆ ಪ್ರಿಯನಾದವನು. ನಮಸ್ಕಾರ.","vn":105},{"o":["ओं भगवते नमः"],"d":["ओं भगवते नमः"],"e":["oṃ bhagavate namaḥ"],"s":[],"k":["11"],"me":"Salutations to the Bhagavan, possessed of all six divine excellences.","mk":"ಆರು ದಿವ್ಯ ಗುಣಗಳನ್ನು ಹೊಂದಿರುವ ಭಗವಂತನು. ನಮಸ್ಕಾರ.","vn":106},{"o":["ओं भूरिकल्याणदायकाय नमः"],"d":["ओं भूरि कल्याण दायकाय नमः"],"e":["oṃ bhūri kalyāṇa dāyakāya namaḥ"],"s":[],"k":["1111"],"me":"Salutations to him who bestows abundant blessings.","mk":"ಅಪಾರ ಮಂಗಳಗಳನ್ನು ಕೊಡುವವನು. ನಮಸ್ಕಾರ.","vn":107},{"o":["ओं भक्तवत्सलाय नमः"],"d":["ओं भक्त वत्सलाय नमः"],"e":["oṃ bhakta vatsalāya namaḥ"],"s":[],"k":["111"],"me":"Salutations to him who is full of love for his devotees.","mk":"ಭಕ್ತರ ಮೇಲೆ ವಾತ್ಸಲ್ಯವುಳ್ಳವನು. ನಮಸ್ಕಾರ.","vn":108},{"o":["इति श्री वरदराजाष्टोत्तरशतनामावलिः समाप्ता ॥"],"d":["इति श्री वरदराजाष्टोत्तर शत नामावलिः समाप्ता ॥"],"e":["iti śrī varadarājāṣṭottara śata nāmāvaliḥ samāptā ||"],"s":[],"k":["11111"],"me":"Here ends the Sri Varadaraja Ashtottara Shata Namavali, the list of one hundred and eight names of Sri Varadaraja.","mk":"ಇಲ್ಲಿಗೆ ಶ್ರೀ ವರದರಾಜ ಅಷ್ಟೋತ್ತರಶತ ನಾಮಾವಳಿಯು ಸಮಾಪ್ತವಾಯಿತು.","vn":""}]}];
+
+/* generators */
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const kn=t=>[...t].map(c=>{const o=c.codePointAt(0);return (o>=0x0901&&o<=0x094D)||(o>=0x0966&&o<=0x096F)?String.fromCodePoint(o+0x380):c}).join('');
+const ECHO={ai:'i',au:'u','ā':'a','ī':'i','ū':'u',a:'a',i:'i',u:'u',e:'e',o:'o','ṛ':'i'};
+const simple=t=>t.replace(/(ai|au|ā|ī|ū|a|i|u|e|o|ṛ)ḥ(,?\s*\|*\s*)$/,(m,v,s)=>v+'ḥ'+ECHO[v]+s).replace(/ch|c/g,m=>m==='ch'?'chh':'ch').replace(/ā/g,'aa').replace(/ī/g,'ee').replace(/ū/g,'oo').replace(/ṛ/g,'ru').replace(/ṣ/g,'Sh').replace(/ś/g,'sh').replace(/ṃ/g,'m').replace(/ḥ/g,'h').replace(/ṭ/g,'T').replace(/ḍ/g,'D').replace(/ṇ/g,'N').replace(/[ñṅ]/g,'n');
+const num=n=>String(n).replace(/\d/g,d=>String.fromCodePoint(0x0966+ +d));
+const nb=s=>s.replace(/ ([।॥|]+)/g,'\u00a0$1').replace(/([॥|]+) ([०-९0-9]+) ([॥|]+)/g,'$1\u00a0$2\u00a0$3');
+const pada=(t,m)=>{let j=0;return nb(esc(t).split(' ').reduce((a,w,i)=>i?a+(m&&m[j++]==='0'?'<span class="g"> </span>':' ')+w:w,''))};
+const lines=(p,f,k)=>p.map((l,i)=>`<p class="ln">${pada(f(l),k&&k[i])}</p>`).join('');
+const plain=(arr)=>arr.map(l=>`<p>${nb(esc(l))}</p>`).join('');
+const verseHTML=(v,i,n,k=v.vn===undefined?i+1:v.vn)=>`<section class="verse" data-sarga="${n}" aria-label="${k===''?'Unnumbered line':`Name ${k}`}">
+  <div class="num">${k===''?'':num(k)}<span>${k===''?'':`Name ${k}`}${v.m?' · '+esc(v.m):''}</span></div>
+  <div>
+    ${v.h?`<p class="spk" lang="sa">${esc(v.h)} · <span lang="sa-Knda">${kn(v.h)}</span></p>`:''}
+    <div class="blk orig" lang="sa"><p class="lbl">Devanagari (as printed)</p>${plain(v.o)}</div>
+    <div class="blk dev" lang="sa"><p class="lbl">Devanagari (chanting split)</p>${lines(v.d,x=>x,v.k)}</div>
+    <div class="blk kan" lang="sa-Knda"><p class="lbl">Kannada (chanting split)</p>${lines(v.d,kn,v.k)}</div>
+    <div class="blk iast" lang="sa-Latn"><p class="lbl">English (IAST, exact)</p>${lines(v.e,x=>x,v.k)}</div>
+    <div class="blk simp" lang="sa-Latn"><p class="lbl">English (simple)</p>${lines(v.e,simple,v.k)}</div>
+    <div class="blk mean"><p class="me"><b>English</b>${esc(v.me)}</p><p class="mk" lang="kn"><b>ಕನ್ನಡ</b>${esc(v.mk)}</p></div>
+  </div>
+</section>`;
+
+/* render */
+$('verses').innerHTML=SARGAS.map(sg=>`<h2 class="sh" id="sarga-${sg.n}">${esc(sg.name)} · ${esc(sg.t)}</h2>`+sg.verses.map((v,i)=>verseHTML(v,i,sg.n)).join('')).join('');
+const opt=SARGAS.map(sg=>`<option value="${sg.n}">${esc(sg.t)} · ${(c=>c?c+' names':sg.verses.length+' lines')(sg.verses.filter(v=>v.vn!=='').length)}</option>`).join('');
+$('goto').innerHTML=opt;$('sarga').innerHTML=opt;
+$('range').textContent="A\u1e63\u1e6dottara\u015bata N\u0101m\u0101vali \u00b7 108 names";
+
+/* settings */
+const BLOCKS=[["orig","Devanagari"],["dev","Devanagari split"],["kan","Kannada split"],["iast","English split (IAST)"],["simp","English split (simple)"],["me","English meaning"],["mk","Kannada meaning"]];
+const DEF_HIDE=["dev","kan","iast","simp","vib","mk"];
+let st={fs:1,hide:DEF_HIDE.slice(),mode:"auto",split:"full",v:2};
+try{const sv=JSON.parse(localStorage.getItem('sk-settings')||'{}');if(sv.v!==2){sv.hide=DEF_HIDE.slice();sv.v=2}st=Object.assign(st,sv)}catch(e){}
+if(st.hide.includes('mean'))st.hide=st.hide.filter(x=>x!=='mean').concat(['me','mk']);
+const keep=()=>{try{localStorage.setItem('sk-settings',JSON.stringify(st))}catch(e){}};
+const apply=()=>{const r=document.documentElement;if(st.mode==='light'||st.mode==='dark')r.setAttribute('data-mode',st.mode);else r.removeAttribute('data-mode');document.querySelectorAll('.mode button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===(st.mode||'auto'))));r.style.setProperty('--fs',st.fs);document.body.classList.toggle('mid',st.split==='mid');document.querySelectorAll('.seg [data-s]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.s===(st.split||'full'))));BLOCKS.forEach(([k])=>document.body.classList.toggle('no-'+k,st.hide.includes(k)))};
+$('chips').innerHTML=BLOCKS.map(([k,l])=>`<label><input type="checkbox" id="show-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
+/* the same three split scripts again in the sticky bar, so they can be switched while reading */
+const QS=[["dev","Devanagari"],["kan","Kannada"],["simp","English"]];
+$('qs').innerHTML='<span>Split</span>'+QS.map(([k,l])=>`<label><input type="checkbox" id="qs-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
+const navH=()=>document.querySelector('.jump').offsetHeight;
+/* hold an element at a height while verses above and around it take their real size (content-visibility, fonts) */
+let holdId=0;
+const hold=(el,y)=>{const id=++holdId;let ok=0,k=0;const step=()=>{if(id!==holdId)return;const d=el.getBoundingClientRect().top-y();if(Math.abs(d)>1){window.scrollBy(0,d);ok=0}else ok++;if(ok<10&&k++<120)requestAnimationFrame(step)};step()};
+['wheel','touchstart','mousedown','keydown'].forEach(ev=>window.addEventListener(ev,()=>{holdId++},{passive:true}));
+const show=(k,on)=>{
+  const stuck=document.querySelector('.jump').getBoundingClientRect().top<=0;
+  const at=stuck&&[...document.querySelectorAll('.verse')].find(v=>v.getBoundingClientRect().bottom>navH()+40);
+  const y=at&&at.getBoundingClientRect().top;
+  st.hide=st.hide.filter(x=>x!==k);if(!on)st.hide.push(k);
+  ['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=on});
+  apply();keep();
+  if(at)hold(at,()=>Math.max(y,navH()+8-at.offsetHeight/2));
+};
+BLOCKS.forEach(([k])=>$('show-'+k).addEventListener('change',e=>show(k,e.target.checked)));
+QS.forEach(([k])=>$('qs-'+k).addEventListener('change',e=>show(k,e.target.checked)));
+const size=d=>{st.fs=Math.min(1.8,Math.max(0.7,Math.round((st.fs+d)*10)/10));apply();keep()};
+$('smaller').addEventListener('click',()=>size(-0.1));
+$('bigger').addEventListener('click',()=>size(0.1));
+$('reset').addEventListener('click',()=>{st.fs=1;apply();keep()});
+document.querySelectorAll('.mode button').forEach(b=>b.addEventListener('click',()=>{st.mode=b.dataset.m;apply();keep()}));
+document.querySelectorAll('.seg [data-s]').forEach(b=>b.addEventListener('click',()=>{st.split=b.dataset.s;apply();keep()}));
+apply();
+/* Unselect all leaves one text on the page: the one chosen beside it, the same choice on every page */
+const BASE={sa:'orig',kn:'kan'};
+let base='sa';try{if(localStorage.getItem('sk-base')==='kn')base='kn'}catch(e){}
+const baseUi=()=>document.querySelectorAll('#baseSeg button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.k===base)));
+const onlyBase=()=>{st.hide=BLOCKS.map(([k])=>k).filter(k=>k!==BASE[base]);st.base=base;BLOCKS.forEach(([k])=>['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=!st.hide.includes(k)}));apply();keep()};
+const swapBase=()=>{const old=BASE[base==='kn'?'sa':'kn'];st.hide=st.hide.filter(k=>k!==BASE[base]&&k!==old).concat(old);st.base=base;[BASE[base],old].forEach(k=>['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=k!==old}));apply();keep()};
+$('clearBtn').addEventListener('click',onlyBase);
+document.querySelectorAll('#baseSeg button').forEach(x=>x.addEventListener('click',()=>{base=x.dataset.k;try{localStorage.setItem('sk-base',base)}catch(e){}baseUi();swapBase()}));
+baseUi();if((st.base||'sa')!==base)swapBase();
+/* typical verse height for off-screen verses, so scrolling stays steady (content-visibility) */
+const est=()=>{const H=innerHeight,vs=[...document.querySelectorAll('.verse')].map(v=>v.getBoundingClientRect()).filter(r=>r.bottom>-H&&r.top<4*H&&r.height>50).map(r=>r.height);if(vs.length)document.documentElement.style.setProperty('--vh',Math.round(vs.reduce((a,b)=>a+b,0)/vs.length)+'px')};
+const est2=()=>requestAnimationFrame(est);
+est2();let rt;window.addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(est2,300)});
+document.querySelectorAll('.tools button,.base button,#chips input,#qs input').forEach(x=>x.addEventListener(x.tagName==='INPUT'?'change':'click',est2));
+
+/* go to sarga */
+let at='';
+const jump=n=>{const t=$('sarga-'+n);if(!t)return;$('goto').value=String(n);at=String(n);hold(t,()=>navH()+8);try{history.replaceState(null,'','#sarga-'+n)}catch(e){}};
+const bar=()=>document.documentElement.style.setProperty('--nav',navH()+'px');
+bar();window.addEventListener('resize',bar);
+$('goto').addEventListener('change',()=>{mark();jump($('goto').value)});
+$('goBtn').addEventListener('click',()=>{const t=$('sarga-'+$('goto').value);if(t&&Math.abs(t.getBoundingClientRect().top-navH()-8)>20)mark();jump($('goto').value)});
+$('topBtn').addEventListener('click',()=>{mark();holdId++;window.scrollTo(0,0)});
+/* Back: after a Go or Top, to the place you were reading; otherwise to the page you came from */
+const trail=[];
+const mark=()=>{const h=navH(),v=[...document.querySelectorAll('.verse')].find(x=>x.getBoundingClientRect().bottom>h+40);
+  trail.push(scrollY<5||!v||v.getBoundingClientRect().top>innerHeight?null:[v,v.getBoundingClientRect().top,at])};
+$('backBtn').addEventListener('click',()=>{
+  if(trail.length){const t=trail.pop();if(t){hold(t[0],()=>t[1]);if(t[2])$('goto').value=at=t[2]}else{holdId++;window.scrollTo(0,0)}return}
+  let from='';try{const u=new URL(document.referrer);if(u.origin===location.origin&&u.pathname!==location.pathname)from=u.href}catch(e){}
+  if(from&&history.length>1)history.back();else location.href=from||'index.html'});
+
+const fromHash=()=>{const m=/^#sarga-(\d+)$/.exec(location.hash);if(m&&$('sarga-'+m[1])){$('goto').value=m[1];jump(m[1])}};
+window.addEventListener('hashchange',fromHash);fromHash();
+
+/* saving */
+const msg=t=>{$('saveMsg').textContent=t};
+const shownList=()=>BLOCKS.filter(([k])=>!st.hide.includes(k)).map(([,l])=>l).join(', ');
+const fname=(n,ext)=>`Sri-Varadaraja-Ashtottara-Shata-Namavali.${ext}`;
+const sargaBody=n=>{
+  const sg=SARGAS.find(x=>String(x.n)===String(n));
+  const wrap=document.createElement('div');
+  wrap.innerHTML=`<h2>${esc(sg.name)} · ${esc(sg.t)}</h2><p class="sub">Sri Varadaraja Ashtottara Shata Namavali · ${(c=>c?c+' names':sg.verses.length+' lines')(sg.verses.filter(v=>v.vn!=='').length)} · ${esc(shownList())}</p>`+sg.verses.map((v,i)=>verseHTML(v,i,sg.n)).join('');
+  st.hide.forEach(k=>wrap.querySelectorAll('.'+k).forEach(el=>el.remove()));
+  wrap.querySelectorAll('.mean').forEach(el=>{if(!el.children.length)el.remove()});
+  if(st.split==='mid')wrap.querySelectorAll('.g').forEach(el=>el.remove());
+  return wrap;
+};
+const errText=e=>e&&e.code==='declined'?'Download cancelled.':e&&e.code==='rate_limited'?'A download is already waiting for your answer.':'This view cannot save files. Open the page on claude.ai in a browser to download.';
+let dl=null,lib=null;
+const loadLib=()=>lib||(lib=new Promise((res,rej)=>{const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js';sc.onload=()=>res(window.html2pdf);sc.onerror=()=>{lib=null;rej(new Error('load'))};document.head.appendChild(sc)}));
+const busy=async(btn,fn)=>{if(!dl){msg('Downloads work when the page is opened on claude.ai by a signed-in viewer.');return}btn.disabled=true;try{await fn()}catch(e){msg(e&&e.message==='load'?'Could not load the PDF maker. Check your connection and try again.':errText(e))}finally{btn.disabled=false}};
+const css=()=>[...document.querySelectorAll('style:not(#fonts)')].find(x=>x.textContent.includes('VOICE')).textContent;
+let FONTS='';fetch('fonts.css').then(r=>r.text()).then(t=>{FONTS=t}).catch(()=>{});
+const fontLink=()=>`<style id="fonts">${FONTS}</style>`;
+
+$('pdfBtn').addEventListener('click',()=>busy($('pdfBtn'),async()=>{
+  const n=$('sarga').value,paper=$('paper').value;
+  msg('Preparing the PDF…');
+  const h2p=await loadLib();await document.fonts.ready;
+  const box=sargaBody(n);box.className='print';
+  const stage=document.createElement('div');stage.className='offstage';stage.appendChild(box);document.body.appendChild(stage);
+  try{
+    const blob=await h2p().set({margin:[12,12,14,12],image:{type:'jpeg',quality:0.95},html2canvas:{scale:2,backgroundColor:'#ffffff',scrollX:0,scrollY:0,windowWidth:800},jsPDF:{unit:'mm',format:paper,orientation:'portrait'},pagebreak:{mode:['css'],avoid:'.verse'}}).from(box).outputPdf('blob');
+    msg('Confirm the download to save it.');
+    await dl.save({filename:fname(n,'pdf'),data:blob});
+    msg('PDF saved: '+fname(n,'pdf'));
+  }finally{stage.remove()}
+}));
+
+$('htmlBtn').addEventListener('click',()=>busy($('htmlBtn'),async()=>{
+  const n=$('sarga').value,paper=$('paper').value;
+  const doc=`<!DOCTYPE html><html lang="sa"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${fname(n,'html')}</title>${fontLink()}<style>${css()}
+:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--gold:#d99a22!important;--panel:#f6efe4!important;--fs:${st.fs}}
+body{max-width:760px;margin:24px auto;padding:0 16px}
+@page{size:${paper==='a4'?'A4':'letter'};margin:14mm}
+@media print{body{margin:0;max-width:none}}
+</style></head><body class="pdoc">${sargaBody(n).innerHTML}</body></html>`;
+  msg('Confirm the download to save it.');
+  await dl.save({filename:fname(n,'html'),data:doc});
+  msg('Saved '+fname(n,'html')+'. Open it and choose Print, then Save as PDF.');
+}));
+
+$('offBtn').addEventListener('click',()=>busy($('offBtn'),async()=>{
+  const strip=sel=>{const c=document.querySelector(sel).cloneNode(true);c.querySelectorAll('#chips,#qs,#verses,#goto,#sarga,#range').forEach(x=>x.innerHTML='');return c.outerHTML};
+  const doc=`<!DOCTYPE html>
+<html lang="sa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(document.title)}</title>
+${fontLink()}
+<style>${css()}</style>
+</head>
+<body>
+${strip('header')}
+${strip('nav.jump')}
+${strip('main')}
+${strip('footer')}
+<script>${$('app').textContent}<\/script>
+</body>
+</html>`;
+  msg('Confirm the download to save it.');
+  await dl.save({filename:'Sri-Varadaraja-Ashtottara-Shata-Namavali-chanting.html',data:doc});
+  msg('Saved Sri-Varadaraja-Ashtottara-Shata-Namavali-chanting.html. Share this one file; anyone can open it in a web browser, no sign-in needed.');
+}));
+
+const only=n=>{let s=$('printOnly');if(!s){s=document.createElement('style');s.id='printOnly';document.head.appendChild(s)}
+  s.textContent=n?`@media print{.verse:not([data-sarga="${n}"]),.sh:not(#sarga-${n}){display:none!important}#sarga-${n}{break-before:auto!important;page-break-before:auto!important}}`:''};
+window.addEventListener('afterprint',()=>only(''));
+$('printBtn').addEventListener('click',()=>{only($('sarga').value);window.print()});
+$('printAllBtn').addEventListener('click',()=>{
+  const n=SARGAS.reduce((a,s)=>a+s.verses.length,0);
+  if(n>300&&!confirm(`The whole text is ${n} verses, so the PDF will be very long. To make it shorter, untick the scripts you don't need first. Continue?`))return;
+  only('');window.print();
+});
+
+if(!(window.claude&&window.claude.use)){
+  ['pdfBtn','htmlBtn','offBtn','paper'].forEach(id=>$(id).hidden=true);
+}else{
+  (async()=>{try{dl=await window.claude.use('downloads')}catch(e){dl=null}
+    if(!dl)msg('Downloads work when the page is opened on claude.ai by a signed-in viewer.')})();
+}
+}
+</script>
+</body>
+</html>

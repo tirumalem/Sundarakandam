@@ -1,0 +1,174 @@
+n: 21
+name: viṃśaḥ sargaḥ
+t: Sarga 20
+source: https://www.prapatti.com/slokas/english/Raamaayanam/kishkindhaakaandam.pdf (Sunder Kidāmbi)
+
+@ 1  h=tārāyā vilāpaḥ
+rāmacāpa_visṛṣṭēna / śarēṇāntakarēṇa tam / dṛṣṭvā vinihataṃ bhūmau / tārā tārādhipānanā
+s: rāma-cāpa-visṛṣṭēna śarēṇa antakarēṇa tam // dṛṣṭvā vinihatam bhūmau tārā tārā-adhipa-ānanā
+me: Tara, whose face was like the moon, lord of the stars, saw him lying slain on the ground, struck by the deadly arrow released from Rama's bow.
+mk: ತಾರಾಪತಿಯಾದ ಚಂದ್ರನಂತಹ ಮುಖವುಳ್ಳ ತಾರೆಯು, ರಾಮನ ಬಿಲ್ಲಿನಿಂದ ಬಿಡಲ್ಪಟ್ಟ ಮರಣಕಾರಕ ಬಾಣದಿಂದ ಹತನಾಗಿ ನೆಲದ ಮೇಲೆ ಬಿದ್ದಿದ್ದ ಅವನನ್ನು ನೋಡಿ,
+
+# Part 12: sarga 20 from verse 2, sargas 21 and 22, and verses 1 to 5 of sarga 23 (source lines 5468-5974).
+# Tara's lament over Vali, Hanuman's consolation, Vali's last words to Sugriva and Angada, and his death.
+# Not transcribed (page furniture): the running titles, the page numbers, the śrīḥ / śrīmatē ... namaḥ lines
+# and the śrīsītā... parabrahmaṇē namaḥ invocation at sarga starts. Each sarga's subtitle is the h= of its first verse.
+# cmp2.py reports one difference: the running title "ēkaviṃśaḥ sargaḥ" (source line 5683), page furniture printed
+# only once in the PDF text, so the checker cannot tell it is a running title. Left out on purpose; with that line
+# blanked in the source, cmp2.py prints OK.
+
+@ 2
+sā samāsādya bhartāraṃ / paryaṣvajata bhāminī / iṣuṇābhihataṃ dṛṣṭvā / vālinaṃ kuñjarōpamam
+s: sā samāsādya bhartāram paryaṣvajata bhāminī // iṣuṇā abhihatam dṛṣṭvā vālinam kuñjara-upamam
+me: That noble lady reached her husband and embraced him. She saw Vali, who was like a mighty elephant, lying struck down by the arrow,
+mk: ಆ ಮಾನಿನಿಯು ತನ್ನ ಪತಿಯ ಬಳಿಗೆ ಬಂದು ಅವನನ್ನು ಅಪ್ಪಿಕೊಂಡಳು. ಆನೆಯಂತೆ ಬಲಶಾಲಿಯಾದ ವಾಲಿಯು ಬಾಣದಿಂದ ಹೊಡೆಯಲ್ಪಟ್ಟು ಬಿದ್ದಿರುವುದನ್ನು ಅವಳು ನೋಡಿದಳು,
+
+@ 3
+vānaraṃ parvatēndrābhaṃ / śōka_santapta_mānasā / tārā tarumivōnmūlaṃ / paryadēvayatāturā
+s: vānaram parvata-indra-ābham śōka-santapta-mānasā // tārā tarum iva unmūlam paryadēvayata āturā
+me: that monkey who was like a king of mountains, fallen like an uprooted tree. Her mind burning with grief, the distressed Tara lamented over him.
+mk: ಪರ್ವತರಾಜನಂತಿದ್ದ ಆ ಕಪಿಯು ಬೇರುಸಹಿತ ಕಿತ್ತ ಮರದಂತೆ ಬಿದ್ದಿದ್ದನು. ಶೋಕದಿಂದ ಮನಸ್ಸು ಬೆಂದುಹೋದ ತಾರೆಯು ದುಃಖದಿಂದ ಅವನಿಗಾಗಿ ವಿಲಾಪಿಸಿದಳು.
+
+@ 4
+raṇē dāruṇa_vikrānta / pravīra plavatāṃ vara / kimidānīṃ purōbhāgā/madya tvaṃ nābhibhāṣasē
+s: raṇē dāruṇa-vikrānta pravīra plavatām vara // kim idānīm purōbhāgām adya tvam na abhibhāṣasē
+me: "O you whose valour in battle was terrible, great hero, best of the leaping monkeys! Why do you not speak to me today, though I stand right here before you?
+mk: "ಯುದ್ಧದಲ್ಲಿ ಭಯಂಕರ ಪರಾಕ್ರಮವುಳ್ಳವನೇ, ಮಹಾವೀರನೇ, ಕಪಿಗಳಲ್ಲಿ ಶ್ರೇಷ್ಠನೇ! ನಿನ್ನ ಎದುರಿನಲ್ಲೇ ನಿಂತಿರುವ ನನ್ನೊಡನೆ ಇಂದು ನೀನು ಏಕೆ ಮಾತನಾಡುತ್ತಿಲ್ಲ?
+
+@ 5
+uttiṣṭha hari_śārdūla / bhajasva śayanōttamam / naivaṃvidhāḥ śēratē hi / bhūmau nṛpati_sattamāḥ
+s: uttiṣṭha hari-śārdūla bhajasva śayana-uttamam // na ēvaṃvidhāḥ śēratē hi bhūmau nṛpati-sattamāḥ
+me: Rise up, tiger among monkeys, and take to your fine bed. Excellent kings such as you do not lie on the bare ground.
+mk: ಕಪಿಶ್ರೇಷ್ಠನೇ, ಎದ್ದೇಳು; ಉತ್ತಮವಾದ ಹಾಸಿಗೆಯನ್ನು ಸೇರು. ನಿನ್ನಂತಹ ಶ್ರೇಷ್ಠ ರಾಜರು ಬರಿಯ ನೆಲದ ಮೇಲೆ ಮಲಗುವುದಿಲ್ಲ.
+
+@ 6
+atīva khalu tē kāntā / vasudhā vasudhādhipa / gatāsurapi tāṃ gātrai/rmāṃ vihāya niṣēvasē
+s: atīva khalu tē kāntā vasudhā vasudhā-adhipa // gata-asuḥ api tām gātraiḥ mām vihāya niṣēvasē
+me: O lord of the earth, the earth must surely be very dear to you, for even now that your life has gone you leave me and cling to her with your limbs.
+mk: ಭೂಪತಿಯೇ, ಭೂಮಿಯು ನಿನಗೆ ನಿಜಕ್ಕೂ ಅತ್ಯಂತ ಪ್ರಿಯಳಾಗಿರಬೇಕು. ಪ್ರಾಣ ಹೋದ ಮೇಲೂ ನೀನು ನನ್ನನ್ನು ಬಿಟ್ಟು ನಿನ್ನ ಅಂಗಗಳಿಂದ ಅವಳನ್ನೇ ಅಪ್ಪಿಕೊಂಡಿರುವೆ.
+
+@ 7
+vyaktamadya tvayā vīra / dharmataḥ sampravartatā / kiṣkindhēva purī ramyā / svarga_mārgē vinirmitā
+s: vyaktam adya tvayā vīra dharmataḥ sampravartatā // kiṣkindhā iva purī ramyā svarga-mārgē vinirmitā
+me: O hero, it is clear today that you, who lived by dharma, have built on the path to heaven a lovely city just like Kishkindha.
+mk: ವೀರನೇ, ಧರ್ಮದಂತೆ ನಡೆದ ನೀನು ಸ್ವರ್ಗದ ದಾರಿಯಲ್ಲಿ ಕಿಷ್ಕಿಂಧೆಯಂತೆಯೇ ಸುಂದರವಾದ ಒಂದು ನಗರವನ್ನು ನಿರ್ಮಿಸಿಕೊಂಡಿರುವೆ ಎಂಬುದು ಇಂದು ಸ್ಪಷ್ಟವಾಗಿದೆ.
+
+@ 8
+yānyasmābhistvayā sārdhaṃ / vanēṣu madhu_gandhiṣu / vihṛtāni tvayā kālē / tēṣāmuparamaḥ kṛtaḥ
+s: yāni asmābhiḥ tvayā sārdham vanēṣu madhu-gandhiṣu // vihṛtāni tvayā kālē tēṣām uparamaḥ kṛtaḥ
+me: All the pleasures we enjoyed together with you in the forests fragrant with honey, you have now brought to an end.
+mk: ಜೇನಿನ ಸುಗಂಧವುಳ್ಳ ಕಾಡುಗಳಲ್ಲಿ ನಾವು ನಿನ್ನೊಡನೆ ಸವಿದ ವಿಹಾರಗಳೆಲ್ಲಕ್ಕೂ ಈಗ ನೀನು ಕೊನೆ ಹಾಡಿರುವೆ.
+
+@ 9
+nirānandā nirāśāhaṃ / nimagnā śōka_sāgarē / tvayi pañcatva_māpannē / mahā_yūthapa_yūthapē
+s: nirānandā nirāśā aham nimagnā śōka-sāgarē // tvayi pañcatvam āpannē mahā-yūthapa-yūthapē
+me: Now that you, the leader of great troop-leaders, have met your death, I am without joy and without hope, sunk in an ocean of grief.
+mk: ಮಹಾ ಸೇನಾಪತಿಗಳಿಗೂ ನಾಯಕನಾದ ನೀನು ಮರಣ ಹೊಂದಿದ ಮೇಲೆ, ನಾನು ಆನಂದವೂ ಆಸೆಯೂ ಇಲ್ಲದವಳಾಗಿ ಶೋಕಸಾಗರದಲ್ಲಿ ಮುಳುಗಿದ್ದೇನೆ.
+
+@ 10
+hṛdayaṃ susthitaṃ mahyaṃ / dṛṣṭvā nipatitaṃ bhuvi / yanna śōkābhisantaptaṃ / sphuṭatē’dya sahasradhā
+s: hṛdayam susthitam mahyam dṛṣṭvā nipatitam bhuvi // yat na śōka-abhisantaptam sphuṭatē adya sahasradhā
+me: My heart must be very hard indeed, for even after seeing you fallen on the ground, burning with grief, it does not burst into a thousand pieces today.
+mk: ನೆಲದ ಮೇಲೆ ಬಿದ್ದಿರುವ ನಿನ್ನನ್ನು ನೋಡಿಯೂ, ಶೋಕದಿಂದ ಬೆಂದ ನನ್ನ ಹೃದಯವು ಇಂದು ಸಾವಿರ ಹೋಳಾಗಿ ಒಡೆಯುತ್ತಿಲ್ಲ; ಅದು ಬಹಳ ಗಟ್ಟಿಯಾಗಿರಬೇಕು.
+
+@ 11
+sugrīvasya tvayā bhāryā / hṛtā sa ca vivāsitaḥ / yat tat tasya tvayā vyuṣṭiḥ / prāptēyaṃ plavagādhipa
+s: sugrīvasya tvayā bhāryā hṛtā saḥ ca vivāsitaḥ // yat tat tasya tvayā vyuṣṭiḥ prāptā iyam plavaga-adhipa
+me: You took away Sugriva's wife and drove him into exile. O lord of monkeys, this is the fruit you have reaped for that deed.
+mk: ನೀನು ಸುಗ್ರೀವನ ಹೆಂಡತಿಯನ್ನು ಅಪಹರಿಸಿದೆ, ಅವನನ್ನು ದೇಶದಿಂದ ಹೊರಹಾಕಿದೆ. ಕಪಿರಾಜನೇ, ಆ ಕೃತ್ಯದ ಫಲವನ್ನೇ ನೀನು ಈಗ ಪಡೆದಿರುವೆ.
+
+@ 12
+niḥśrēyasaparā mōhāt / tvayā cāhaṃ vigarhitā / yaiṣābruvaṃ hitaṃ vākyaṃ / vānarēndra hitaiṣiṇī
+s: niḥśrēyasa-parā mōhāt tvayā ca aham vigarhitā // yā ēṣā abruvam hitam vākyam vānara-indra hita-eṣiṇī
+me: O king of monkeys, in your delusion you even rebuked me, though I was devoted to your highest good and spoke words for your welfare, wishing you well.
+mk: ಕಪಿರಾಜನೇ, ನಿನ್ನ ಶ್ರೇಯಸ್ಸನ್ನೇ ಬಯಸಿ, ನಿನ್ನ ಹಿತಕ್ಕಾಗಿ ಹಿತವಾದ ಮಾತನ್ನು ಹೇಳಿದ ನನ್ನನ್ನು ಸಹ ನೀನು ಮೋಹದಿಂದ ನಿಂದಿಸಿದೆ.
+
+@ 13
+rūpa_yauvana_dṛptānāṃ / dakṣiṇānāṃ ca mānada / nūnamapsarasāmārya / cittāni pramathiṣyasi
+s: rūpa-yauvana-dṛptānām dakṣiṇānām ca mānada // nūnam apsarasām ārya cittāni pramathiṣyasi
+me: O noble one, giver of honour, surely you will now stir the hearts of the charming apsaras in heaven, who are proud of their beauty and youth.
+mk: ಮಾನದಾಯಕನೇ, ಆರ್ಯನೇ, ರೂಪ ಯೌವನಗಳಿಂದ ಗರ್ವಿತರಾದ, ಚತುರರಾದ ಅಪ್ಸರೆಯರ ಮನಸ್ಸುಗಳನ್ನು ನೀನು ಈಗ ಸ್ವರ್ಗದಲ್ಲಿ ಖಂಡಿತವಾಗಿ ಕಲಕುವೆ.
+
+@ 14
+kālō niḥsaṃśayō nūnaṃ / jīvitāntakarastava / balād yēnāvapannō’si / sugrīvasyāvaśō vaśam
+s: kālaḥ niḥsaṃśayaḥ nūnam jīvita-anta-karaḥ tava // balāt yēna avapannaḥ asi sugrīvasya avaśaḥ vaśam
+me: Without doubt it was Time, the ender of your life, that forcibly made you, who could never be subdued, fall into Sugriva's power.
+mk: ನಿನ್ನ ಜೀವನವನ್ನು ಕೊನೆಗೊಳಿಸುವ ಕಾಲವೇ ನಿಸ್ಸಂಶಯವಾಗಿ, ಯಾರಿಗೂ ವಶನಾಗದ ನಿನ್ನನ್ನು ಬಲವಂತವಾಗಿ ಸುಗ್ರೀವನ ವಶಕ್ಕೆ ಬೀಳುವಂತೆ ಮಾಡಿತು.
+
+@ 15
+asthānē vālinaṃ hatvā / yudhyamānaṃ parēṇa ca / na santapyati kākutsthaḥ / kṛtvā karma sugarhitam
+s: asthānē vālinam hatvā yudhyamānam parēṇa ca // na santapyati kākutsthaḥ kṛtvā karma su-garhitam
+me: Kakutstha Rama killed Vali wrongly, while he was fighting with another. Yet even after doing such a blameworthy deed, he feels no remorse.
+mk: ಮತ್ತೊಬ್ಬನೊಡನೆ ಯುದ್ಧ ಮಾಡುತ್ತಿದ್ದ ವಾಲಿಯನ್ನು ಅನುಚಿತವಾಗಿ ಕೊಂದು, ಅಷ್ಟು ನಿಂದನೀಯವಾದ ಕೆಲಸ ಮಾಡಿದರೂ ಕಾಕುತ್ಸ್ಥನಾದ ರಾಮನು ಪಶ್ಚಾತ್ತಾಪಪಡುತ್ತಿಲ್ಲ.
+
+@ 16
+vaidhavyaṃ śōka_santāpaṃ / kṛpaṇākṛpaṇā satī / aduḥkhōpacitā pūrvaṃ / vartayiṣyāmyanāthavat
+s: vaidhavyam śōka-santāpam kṛpaṇā akṛpaṇā satī // aduḥkha-upacitā pūrvam vartayiṣyāmi anāthavat
+me: I was never wretched before and never knew sorrow, but now, made wretched, I shall live on like one without a protector, in widowhood and the torment of grief.
+mk: ಹಿಂದೆ ದೀನಳಾಗಿರದ, ದುಃಖವನ್ನೇ ಅರಿಯದ ನಾನು ಈಗ ದೀನಳಾಗಿ, ಅನಾಥಳಂತೆ ವೈಧವ್ಯವನ್ನೂ ಶೋಕದ ಸಂತಾಪವನ್ನೂ ಅನುಭವಿಸುತ್ತಾ ಬದುಕುವೆನು.
+
+@ 17
+lālitaścāṅgadō vīraḥ / sukumāraḥ sukhōcitaḥ / vatsyatē kāmavasthāṃ mē / pitṛvyē krōdha_mūrcchitē
+s: lālitaḥ ca aṅgadaḥ vīraḥ sukumāraḥ sukha-ucitaḥ // vatsyatē kām avasthām mē pitṛvyē krōdha-mūrcchitē
+me: And my heroic Angada, tenderly brought up, delicate and used to comfort, what state will he live in when his uncle is overcome with anger?
+mk: ಮುದ್ದಿನಿಂದ ಬೆಳೆದ, ಸುಕುಮಾರನಾದ, ಸುಖಕ್ಕೆ ಒಗ್ಗಿಕೊಂಡಿರುವ ನನ್ನ ವೀರ ಅಂಗದನು, ಚಿಕ್ಕಪ್ಪನು ಕೋಪದಿಂದ ಉರಿಯುತ್ತಿರುವಾಗ ಯಾವ ಸ್ಥಿತಿಯಲ್ಲಿ ಬದುಕುವನೋ?
+
+@ 18
+kuruṣva pitaraṃ putra / sudṛṣṭaṃ dharma_vatsalam / durlabhaṃ darśanaṃ tasya / tava vatsa bhaviṣyati
+s: kuruṣva pitaram putra su-dṛṣṭam dharma-vatsalam // durlabham darśanam tasya tava vatsa bhaviṣyati
+me: My son, look well at your father, who loved dharma. Dear child, from now on it will be hard for you to see him.
+mk: ಮಗನೇ, ಧರ್ಮಪ್ರಿಯನಾದ ನಿನ್ನ ತಂದೆಯನ್ನು ಚೆನ್ನಾಗಿ ನೋಡಿಕೋ. ಕಂದಾ, ಇನ್ನು ಮುಂದೆ ಅವನನ್ನು ಕಾಣುವುದು ನಿನಗೆ ದುರ್ಲಭವಾಗುವುದು.
+
+@ 19
+samāśvāsaya putraṃ tvaṃ / sandēśaṃ sandiśasva mē / mūrdhni cainaṃ samāghrāya / pravāsaṃ prasthitō hyasi
+s: samāśvāsaya putram tvam sandēśam sandiśasva mē // mūrdhni ca ēnam samāghrāya pravāsam prasthitaḥ hi asi
+me: Comfort your son and give me your last message. Kiss him on the head, for you are setting out on a long journey.
+mk: ನಿನ್ನ ಮಗನನ್ನು ಸಮಾಧಾನಪಡಿಸು; ನನಗೆ ನಿನ್ನ ಕೊನೆಯ ಸಂದೇಶವನ್ನು ಹೇಳು. ಅವನ ನೆತ್ತಿಯನ್ನು ಆಘ್ರಾಣಿಸು; ಏಕೆಂದರೆ ನೀನು ದೂರದ ಪಯಣಕ್ಕೆ ಹೊರಟಿರುವೆ.
+
+@ 20
+rāmēṇa hi mahat karma / kṛtaṃ tvāmabhinighnatā / ānṛṇyaṃ tu gataṃ tasya / sugrīvasya pratiśravē
+s: rāmēṇa hi mahat karma kṛtam tvām abhinighnatā // ānṛṇyam tu gatam tasya sugrīvasya pratiśravē
+me: Rama has done a great deed in striking you down. He has freed himself of the debt of his promise to Sugriva.
+mk: ನಿನ್ನನ್ನು ಕೊಂದು ರಾಮನು ದೊಡ್ಡ ಕೆಲಸವನ್ನೇ ಮಾಡಿದ್ದಾನೆ. ಸುಗ್ರೀವನಿಗೆ ಕೊಟ್ಟ ವಚನದ ಋಣದಿಂದ ಅವನು ಮುಕ್ತನಾಗಿದ್ದಾನೆ.
+
+@ 21
+sakāmō bhava sugrīva / rumāṃ tvaṃ pratipatsyasē / bhuṅkṣva rājyamanudvignaḥ / śastō bhrātā ripustava
+s: sakāmaḥ bhava sugrīva rumām tvam pratipatsyasē // bhuṅkṣva rājyam anudvignaḥ śastaḥ bhrātā ripuḥ tava
+me: Sugriva, have your wish fulfilled. You will get back Ruma. Enjoy the kingdom without worry; your brother, your enemy, has been slain.
+mk: ಸುಗ್ರೀವಾ, ನಿನ್ನ ಬಯಕೆ ಈಡೇರಲಿ. ನೀನು ರುಮೆಯನ್ನು ಮರಳಿ ಪಡೆಯುವೆ. ನಿನ್ನ ಶತ್ರುವಾದ ಅಣ್ಣನು ಹತನಾದನು; ಯಾವ ಆತಂಕವೂ ಇಲ್ಲದೆ ರಾಜ್ಯವನ್ನು ಅನುಭವಿಸು.
+
+@ 22
+kiṃ māmēvaṃ pralapatīṃ / priyāṃ tvaṃ nābhibhāṣasē / imāḥ paśya varā bahvyō / bhāryāstē vānarēśvara
+s: kim mām ēvam pralapatīm priyām tvam na abhibhāṣasē // imāḥ paśya varāḥ bahvyaḥ bhāryāḥ tē vānara-īśvara
+me: Why do you not speak to me, your beloved, as I lament like this? Lord of monkeys, look at these many fine wives of yours."
+mk: ಹೀಗೆ ಗೋಳಾಡುತ್ತಿರುವ ನಿನ್ನ ಪ್ರಿಯೆಯಾದ ನನ್ನೊಡನೆ ನೀನು ಏಕೆ ಮಾತನಾಡುತ್ತಿಲ್ಲ? ಕಪಿರಾಜನೇ, ನಿನ್ನ ಈ ಅನೇಕ ಶ್ರೇಷ್ಠ ಪತ್ನಿಯರನ್ನು ನೋಡು."
+
+@ 23
+tasyā vilapitaṃ śrutvā / vānaryaḥ sarvataśca tāḥ / parigṛhyāṅgadaṃ dīnā / duḥkhārtāḥ praticukruśuḥ
+s: tasyāḥ vilapitam śrutvā vānaryaḥ sarvataḥ ca tāḥ // parigṛhya aṅgadam dīnāḥ duḥkha-ārtāḥ praticukruśuḥ
+me: Hearing her lament, the female monkeys all around, wretched and stricken with sorrow, held Angada and cried aloud in response.
+mk: ಅವಳ ವಿಲಾಪವನ್ನು ಕೇಳಿ, ಸುತ್ತಲೂ ಇದ್ದ ಆ ಕಪಿಸ್ತ್ರೀಯರೆಲ್ಲರೂ ದೀನರಾಗಿ, ದುಃಖದಿಂದ ಪೀಡಿತರಾಗಿ, ಅಂಗದನನ್ನು ಹಿಡಿದುಕೊಂಡು ಜೋರಾಗಿ ಗೋಳಾಡಿದರು.
+
+@ 24  m=upajāti
+kimaṅgadaṃ sāṅgada_vīrabāhō / vihāya yātō’si ciraṃ pravāsam / na yuktamēvaṃ guṇa_sannikṛṣṭaṃ / vihāya putraṃ priya_cāruvēṣam
+s: kim aṅgadam sa-aṅgada-vīra-bāhō vihāya yātaḥ asi ciram pravāsam // na yuktam ēvam guṇa-sannikṛṣṭam vihāya putram priya-cāru-vēṣam
+me: "O you whose heroic arms wear armlets, why have you gone on a long journey, leaving Angada behind? It is not right to leave like this your son, who is close to you in virtues and so dear and handsome.
+mk: "ಅಂಗದಗಳನ್ನು (ತೋಳ್ಬಳೆಗಳನ್ನು) ಧರಿಸಿದ ವೀರಬಾಹುಗಳುಳ್ಳವನೇ, ಅಂಗದನನ್ನು ಬಿಟ್ಟು ನೀನು ದೀರ್ಘ ಪಯಣಕ್ಕೆ ಏಕೆ ಹೊರಟುಹೋದೆ? ಗುಣಗಳಲ್ಲಿ ನಿನ್ನನ್ನೇ ಹೋಲುವ, ಪ್ರಿಯನೂ ಸುಂದರನೂ ಆದ ಮಗನನ್ನು ಹೀಗೆ ಬಿಟ್ಟುಹೋಗುವುದು ಸರಿಯಲ್ಲ.
+
+@ 25  m=upajāti
+yadyapriyaṃ kiñcidasampradhārya / kṛtaṃ mayā syāt tava dīrghabāhō / kṣamasva mē taddharivaṃśa_nātha / vrajāmi mūrdhnā tava vīra pādau
+s: yadi apriyam kiñcit asampradhārya kṛtam mayā syāt tava dīrgha-bāhō // kṣamasva mē tat hari-vaṃśa-nātha vrajāmi mūrdhnā tava vīra pādau
+me: O long-armed one, if I have done anything unpleasant to you without thinking, forgive me for it, lord of the monkey race. O hero, I bow my head at your feet."
+mk: ದೀರ್ಘಬಾಹುವೇ, ನಾನು ಯೋಚಿಸದೆ ನಿನಗೆ ಏನಾದರೂ ಅಪ್ರಿಯವನ್ನು ಮಾಡಿದ್ದರೆ, ಕಪಿವಂಶದ ಒಡೆಯನೇ, ಅದನ್ನು ಕ್ಷಮಿಸು. ವೀರನೇ, ನಿನ್ನ ಪಾದಗಳಿಗೆ ತಲೆಬಾಗಿ ನಮಸ್ಕರಿಸುತ್ತೇನೆ."
+
+@ 26  m=upajāti
+tathā tu tārā karuṇaṃ rudantī / bhartuḥ samīpē saha vānarībhiḥ / vyavasyata prāyamanindyavarṇā / upōpavēṣṭuṃ bhuvi yatra vālī
+s: tathā tu tārā karuṇam rudantī bhartuḥ samīpē saha vānarībhiḥ // vyavasyata prāyam anindya-varṇā upōpavēṣṭum bhuvi yatra vālī
+me: Weeping piteously in this way near her husband, together with the other female monkeys, Tara of faultless complexion resolved to fast unto death, sitting on the ground where Vali lay.
+mk: ಹೀಗೆ ಇತರ ಕಪಿಸ್ತ್ರೀಯರೊಡನೆ ಪತಿಯ ಬಳಿಯಲ್ಲಿ ಕರುಣಾಜನಕವಾಗಿ ಅಳುತ್ತಿದ್ದ, ದೋಷರಹಿತ ಮೈಬಣ್ಣದ ತಾರೆಯು, ವಾಲಿಯು ಬಿದ್ದಿದ್ದ ನೆಲದ ಮೇಲೆಯೇ ಕುಳಿತು ಪ್ರಾಯೋಪವೇಶ ಮಾಡಲು (ಉಪವಾಸದಿಂದ ಪ್ರಾಣ ತ್ಯಜಿಸಲು) ನಿಶ್ಚಯಿಸಿದಳು.
+
+@ -
+ityārṣē śrīmad_rāmāyaṇē vālmīkīyē / ādikāvyē kiṣkindhākāṇḍē viṃśaḥ sargaḥ
+s: iti ārṣē śrīmat-rāmāyaṇē vālmīkīyē ādi-kāvyē kiṣkindhā-kāṇḍē viṃśaḥ sargaḥ
+me: Thus ends the twentieth sarga of the Kishkindhakanda in the glorious Ramayana of Valmiki, the first poem, composed by a sage.
+mk: ಹೀಗೆ ಋಷಿಪ್ರಣೀತವೂ ಆದಿಕಾವ್ಯವೂ ಆದ ಶ್ರೀಮದ್ವಾಲ್ಮೀಕಿ ರಾಮಾಯಣದ ಕಿಷ್ಕಿಂಧಾಕಾಂಡದಲ್ಲಿ ಇಪ್ಪತ್ತನೆಯ ಸರ್ಗವು ಮುಗಿಯಿತು.

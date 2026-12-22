@@ -1,0 +1,47 @@
+n: 32
+name: caupāī
+t: Doha 30
+source: https://www.prapatti.com/slokas/english/Raamacharitamaanasa/baalakaanda.pdf (Sunder Kidambi)
+lang: awadhi
+
+@ 1
+jāgabalika jō / kathā suhāī / bharadvāja / muni_barahi sunāī / kahihau̐ sōi / saṃbāda bakhānī / sunahu̐ sakala / sajjana sukhu mānī
+s: jāgabalika jō kathā suhāī // bharadvāja muni-barahi sunāī // kahihau̐ sōi saṃbāda bakhānī // sunahu̐ sakala sajjana sukhu mānī
+me: The lovely story which Yajnavalkya told to the great sage Bharadvaja, that same dialogue I shall relate in full. Listen to it, all good people, with joy.
+mk: ಯಾಜ್ಞವಲ್ಕ್ಯರು ಮುನಿಶ್ರೇಷ್ಠ ಭರದ್ವಾಜರಿಗೆ ಹೇಳಿದ ಸುಂದರವಾದ ಕಥೆ ಯಾವುದೋ, ಅದೇ ಸಂವಾದವನ್ನು ನಾನು ವಿವರಿಸಿ ಹೇಳುತ್ತೇನೆ. ಎಲ್ಲ ಸಜ್ಜನರೂ ಸಂತೋಷದಿಂದ ಕೇಳಿರಿ.
+
+
+# Part 4 (from caupāī 2 before dōhā 30 to dōhā 39). The print's vowel with a ring (maı̊, jaů, mōrē̊)
+# is a nasal vowel, written here with U+0310 (mai̐, jau̐, mōrē̐), as in the other parts. Each dōhā with the caupāīs
+# before it is one %part. Dōhā numbers printed "30( ka )" are written 30(ka); the print's "ja.. da" is jaḍ̣a and
+# its split "gyānanid hi" is joined. The caupāī heading of the first section (Doha 30) is printed before this stretch, in part 3.
+
+@ 2
+saṃbhu kīnha / yaha carita suhāvā / bahuri kṛpā kari / umahi sunāvā / sōi siva / kāgabhusuṇḍihi dīnhā / rāma bhagata / adhikārī cīnhā
+s: saṃbhu kīnha yaha carita suhāvā // bahuri kṛpā kari umahi sunāvā // sōi siva kāga-bhusuṇḍihi dīnhā // rāma bhagata adhikārī cīnhā
+me: Shambhu composed this lovely story, and later, out of grace, he told it to Uma. Shiva then gave the same story to Kakabhushundi, knowing him to be a devotee of Rama and fit to receive it.
+mk: ಶಂಭುವು ಈ ಸುಂದರ ಚರಿತ್ರೆಯನ್ನು ರಚಿಸಿದನು; ಅನಂತರ ಕೃಪೆಯಿಂದ ಅದನ್ನು ಉಮೆಗೆ ಹೇಳಿದನು. ಅದೇ ಕಥೆಯನ್ನು ಶಿವನು ಕಾಕಭುಶುಂಡಿಗೆ ಕೊಟ್ಟನು; ಅವನನ್ನು ರಾಮಭಕ್ತನೆಂದೂ ಇದಕ್ಕೆ ಅಧಿಕಾರಿಯೆಂದೂ ಗುರುತಿಸಿದ್ದನು.
+
+@ 3
+tēhi sana / jāgabalika puni pāvā / tinha puni / bharadvāja prati gāvā / tē śrōtā / bakatā samasīlā / sava̐darasī / jānahi̐ harilīlā
+s: tēhi sana jāgabalika puni pāvā // tinha puni bharadvāja prati gāvā // tē śrōtā bakatā sama-sīlā // sava̐-darasī jānahi̐ hari-līlā
+me: From him Yajnavalkya received it, and he in turn sang it to Bharadvaja. These listeners and speakers are alike in character; they look on all with an equal eye and know the play of Hari.
+mk: ಅವನಿಂದ ಯಾಜ್ಞವಲ್ಕ್ಯನು ಅದನ್ನು ಪಡೆದನು; ಅವನು ಮತ್ತೆ ಅದನ್ನು ಭರದ್ವಾಜನಿಗೆ ಹಾಡಿದನು. ಈ ಶ್ರೋತೃಗಳೂ ವಕ್ತೃಗಳೂ ಸಮಾನ ಶೀಲವುಳ್ಳವರು; ಎಲ್ಲವನ್ನೂ ಸಮದೃಷ್ಟಿಯಿಂದ ಕಾಣುವವರು, ಹರಿಯ ಲೀಲೆಯನ್ನು ಬಲ್ಲವರು.
+
+@ 4
+jānahi̐ tīni / kāla nija gyānā / karatala gata / āmalaka samānā / aurau jē / haribhagata sujānā / kahahi̐ sunahi̐ / samujhahi̐ bidhi nānā
+s: jānahi̐ tīni kāla nija gyānā // kara-tala gata āmalaka samānā // aurau jē hari-bhagata sujānā // kahahi̐ sunahi̐ samujhahi̐ bidhi nānā
+me: By their own wisdom they know the three times, past, present and future, as plainly as an amalaka fruit held in the palm of the hand. Other wise devotees of Hari, too, tell, hear and understand this story in many ways.
+mk: ತಮ್ಮ ಜ್ಞಾನದಿಂದ ಅವರು ಮೂರು ಕಾಲಗಳನ್ನೂ ಅಂಗೈಯಲ್ಲಿರುವ ನೆಲ್ಲಿಕಾಯಿಯಂತೆ ಸ್ಪಷ್ಟವಾಗಿ ತಿಳಿದಿರುತ್ತಾರೆ. ಇತರ ಜ್ಞಾನಿಗಳಾದ ಹರಿಭಕ್ತರೂ ಈ ಕಥೆಯನ್ನು ಬಗೆಬಗೆಯಾಗಿ ಹೇಳುತ್ತಾರೆ, ಕೇಳುತ್ತಾರೆ, ತಿಳಿಯುತ್ತಾರೆ.
+
+@ 30(ka)  h=dōhā
+mai̐ puni nija gura sana sunī / kathā sō sūkarakhēta / samujhī nahi̐ tasi bālapana / taba ati rahēu̐ acēta
+s: mai̐ puni nija gura sana sunī kathā sō sūkara-khēta // samujhī nahi̐ tasi bāla-pana taba ati rahēu̐ acēta
+me: I too heard that story from my own Guru at Sukarakhet. But I was a mere child then and quite without understanding, so I could not grasp it as it deserved.
+mk: ನಾನೂ ಆ ಕಥೆಯನ್ನು ಸೂಕರಕ್ಷೇತ್ರದಲ್ಲಿ ನನ್ನ ಗುರುವಿನಿಂದ ಕೇಳಿದೆ. ಆದರೆ ಆಗ ನಾನು ಬಾಲಕನಾಗಿದ್ದು ಏನೂ ಅರಿಯದವನಾಗಿದ್ದೆ; ಆದ್ದರಿಂದ ಅದನ್ನು ಸರಿಯಾಗಿ ತಿಳಿಯಲಿಲ್ಲ.
+
+@ 30(kha)
+śrōtā bakatā gyānanidhi / kathā rāma kai gūḍ̣ha / kimi samujhau̐ mai̐ jīva jaḍ̣a / kali mala grasita bimūḍ̣ha
+s: śrōtā bakatā gyāna-nidhi kathā rāma kai gūḍ̣ha // kimi samujhau̐ mai̐ jīva jaḍ̣a kali mala grasita bimūḍ̣ha
+me: The listener and the speaker of it should be treasures of wisdom, for the story of Rama is deep and hidden. How could I understand it, a dull creature, gripped by the filth of the Kali age and utterly deluded?
+mk: ಇದರ ಶ್ರೋತೃವೂ ವಕ್ತೃವೂ ಜ್ಞಾನನಿಧಿಗಳಾಗಿರಬೇಕು; ರಾಮನ ಕಥೆಯು ಗೂಢವಾದುದು. ಕಲಿಯ ಕೊಳೆಯಿಂದ ಹಿಡಿಯಲ್ಪಟ್ಟ, ಮೂಢನಾದ, ಜಡಜೀವಿಯಾದ ನಾನು ಅದನ್ನು ಹೇಗೆ ತಿಳಿಯಬಲ್ಲೆ?

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="sa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sri Parankusa Panchavimshati chanting text</title>
+<meta name="claude:search" content="A large-print chanting page for the Sri Parankusa Panchavimshati. Each verse shows the original printed text, then half-verse lines split for chanting in Devanagari, Kannada, exact IAST and simple English, a Sanskrit sandhi split and meanings in English and Kannada. Readers can enlarge text, hide scripts, jump to a sarga, and save a sarga as PDF or the whole text as an offline file. Looks like a printed parayana book.">
+<link rel="stylesheet" href="fonts.css">
+<style id="fonts"></style>
+<style>
+/* VOICE devotional and calm: a page to chant from
+   IDEA a printed parayana book, one verse per block, half-verse lines
+   PICTURE the verses themselves, set very large in several scripts
+   COLOUR white page, near-black ink, kumkum red band and numbers, turmeric hairlines
+   TYPE Noto Serif Devanagari / Kannada for verses, Noto Serif italic for IAST, Noto Sans for the rest
+   LAYOUT header band, sticky sarga bar, save panel, verses with a 72px number gutter; stacked on phones */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+:root{color-scheme:light;--bg:#ffffff;--ink:#1b1513;--soft:#5b4f4a;--red:#a8141a;--band:#8e1016;--gold:#e2a32a;--panel:#fbf4ea;--onred:#ffffff;--fs:1}
+:root[data-mode=dark],:root[data-theme=dark]:not([data-mode=light]){color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--onred:#1b0e0e}
+@media(prefers-color-scheme:dark){:root:not([data-mode]):not([data-theme=light]){color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--onred:#1b0e0e}}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+.band{padding-top:22px;padding-top:clamp(22px,3.5vw,44px);padding-bottom:22px;padding-bottom:clamp(22px,3.5vw,44px);padding-left:16px;padding-left:max(5vw,16px);padding-right:16px;padding-right:max(5vw,16px)}
+header{background:var(--band);color:#fff6ef}
+.hwrap,.chips,main,footer>p{max-width:980px;margin-left:auto;margin-right:auto}
+.hwrap{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:end;justify-content:space-between}
+h1{font:600 32px/1.05 "Noto Serif Devanagari","Noto Serif",serif;font:600 clamp(32px,5vw,48px)/1.05 "Noto Serif Devanagari","Noto Serif",serif;margin:0}
+.home{display:inline-block;margin-bottom:10px;color:#fff6ef;font:600 15px "Noto Sans",sans-serif;text-decoration:none;opacity:.85}.home:hover{opacity:1;text-decoration:underline}
+.mid .g{display:none}
+h1 small{display:block;font:500 17px/1.4 "Noto Sans",sans-serif;font:500 clamp(17px,2.2vw,21px)/1.4 "Noto Sans",sans-serif;margin-top:10px;opacity:.9}
+.size{display:flex;gap:10px}
+.size button{font:600 17px "Noto Sans",sans-serif;min-width:48px;height:44px;border-radius:22px;border:1.5px solid #fff6ef;background:transparent;color:#fff6ef;cursor:pointer}
+.size button:hover{background:rgba(255,255,255,.14)}
+.tools{display:flex;flex-wrap:wrap;gap:10px 18px}
+.mode,.seg{display:flex;border:1.5px solid #fff6ef;border-radius:22px;overflow:hidden;height:44px}
+.mode button,.seg button{font:600 15px "Noto Sans",sans-serif;min-width:64px;padding:0 12px;border:0;background:transparent;color:#fff6ef;cursor:pointer}
+.mode button+button,.seg button+button{border-left:1.5px solid rgba(255,246,239,.5)}
+.mode button[aria-pressed=true],.seg button[aria-pressed=true]{background:#fff6ef;color:#8e1016}
+.base{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;max-width:980px;margin:18px auto 0;font-size:15px}
+#clearBtn{font:600 15px "Noto Sans",sans-serif;height:44px;padding:0 16px;border-radius:22px;border:0;background:#fff6ef;color:#8e1016;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips label{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:20px;background:rgba(255,255,255,.12);font-size:15px;cursor:pointer;user-select:none}
+.chips input{width:18px;height:18px;margin:0;accent-color:var(--gold)}
+.jump{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:8px 16px;padding:8px max(5vw,16px);background:var(--bg);border-bottom:1.5px solid var(--gold)}
+.all{display:inline-flex;align-items:center;min-height:40px;margin-right:8px;color:var(--red);font-weight:600;font-size:15px;text-decoration:none;white-space:pre}.all:hover{text-decoration:underline}
+#goto{max-width:290px;text-overflow:ellipsis}
+.jump label,.save>label{font-weight:600;font-size:15px}
+select{font:16px "Noto Sans",sans-serif;height:44px;border-radius:8px;border:1.5px solid var(--soft);background:var(--bg);color:var(--ink);padding:0 10px;max-width:100%}
+.btn{font:600 16px/1.25 "Noto Sans",sans-serif;min-height:44px;padding:8px 18px;border-radius:22px;border:0;background:var(--red);color:var(--onred);cursor:pointer}
+.btn.alt{background:transparent;color:var(--red);border:1.5px solid var(--red)}
+.jump .btn{min-height:40px;padding-top:0;padding-bottom:0}
+.qs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:15px}
+.qs span{font-weight:600}
+.jump .qs label{display:flex;align-items:center;gap:7px;height:40px;padding:0 12px;border-radius:20px;background:var(--panel);font-weight:500;cursor:pointer;user-select:none}
+.qs input{width:18px;height:18px;margin:0;accent-color:var(--gold)}
+.btn:disabled{opacity:.55;cursor:progress}
+button:focus-visible,select:focus-visible,.chips label:focus-within,.qs label:focus-within{outline:3px solid var(--gold);outline-offset:2px}
+.note{font-size:15px;color:var(--soft);margin:0 0 8px;max-width:70ch}
+.save{display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:var(--panel);border-radius:12px;padding:14px 16px;margin:14px 0 8px}
+header .save{max-width:980px;margin:18px auto 0;color:var(--ink)}
+#saveMsg{flex-basis:100%;margin:0;font-size:14px;color:var(--soft)}
+.sh{font:600 calc(28px*var(--fs))/1.2 "Noto Serif Devanagari","Noto Serif",serif;color:var(--red);margin:26px 0 6px;scroll-margin-top:calc(var(--nav,64px) + 8px)}
+.verse{display:grid;grid-template-columns:72px minmax(0,1fr);gap:0 24px;padding:30px 0;border-top:1.5px solid var(--gold);scroll-margin-top:calc(var(--nav,64px) + 8px)}
+.num{font:600 calc(34px*var(--fs))/1.2 "Noto Serif Devanagari","Noto Serif",serif;color:var(--red)}
+.num span{display:block;font:500 13px "Noto Sans",sans-serif;color:var(--soft);margin-top:4px}
+.blk{margin:0 0 20px}
+.lbl{font:600 13px "Noto Sans",sans-serif;color:var(--soft);margin:0 0 4px}
+.spk{margin:0 0 10px;font:600 calc(20px*var(--fs))/1.4 "Noto Serif Devanagari","Noto Serif Kannada","Noto Serif",serif;color:var(--red)}
+.orig p:not(.lbl){overflow-wrap:break-word;margin:0;font:500 calc(27px*var(--fs))/1.6 "Noto Serif Devanagari","Noto Serif",serif;color:var(--soft)}
+.ln{margin:0;padding-left:1.2em;text-indent:-1.2em}
+.pd{display:inline-block;max-width:100%;text-indent:0;vertical-align:top;word-spacing:.25em}
+.pd+.pd{margin-left:.5em}
+.dev .ln{font:500 calc(32px*var(--fs))/1.55 "Noto Serif Devanagari","Noto Serif",serif}
+.kan .ln{font:500 calc(30px*var(--fs))/1.6 "Noto Serif Kannada","Noto Sans Kannada","Noto Serif",serif}
+.iast .ln{font:italic 400 calc(24px*var(--fs))/1.5 "Noto Serif",Georgia,serif}
+.simp .ln{font:500 calc(23px*var(--fs))/1.5 "Noto Sans",system-ui,sans-serif}
+.vib{background:var(--panel);border-radius:10px;padding:14px 18px}
+.vib p:not(.lbl){margin:0;font:500 calc(24px*var(--fs))/1.6 "Noto Serif Devanagari","Noto Serif",serif}
+.mean p{margin:0 0 10px;font-size:calc(19px*var(--fs));line-height:1.6;max-width:62ch}
+.mean p[lang=kn]{font-family:"Noto Sans Kannada","Noto Sans",sans-serif;font-size:calc(20px*var(--fs))}
+.mean b{font-size:14px;font-weight:600;color:var(--red);margin-right:8px;white-space:nowrap}
+footer{border-top:1.5px solid var(--gold);font-size:15px;color:var(--soft)}
+h1,.ln,.pl{overflow-wrap:anywhere}
+footer>p{overflow-wrap:anywhere;margin-top:0;margin-bottom:10px}
+.offstage{position:fixed;left:-10000px;top:0;width:760px;overflow:hidden}
+.print{width:740px;padding:0 10px;background:#fff;color:#111;--bg:#fff;--ink:#111;--soft:#555;--red:#a8141a;--gold:#d99a22;--panel:#f6efe4}
+.print h2,.pdoc h2{font:600 30px/1.2 "Noto Serif Devanagari","Noto Serif",serif;margin:0 0 4px;color:#8e1016}
+.print .sub,.pdoc .sub{font-size:14px;color:#555;margin:0 0 6px}
+.print .verse{grid-template-columns:60px minmax(0,1fr);padding:20px 0}
+.print .verse,.pdoc .verse{break-inside:avoid;page-break-inside:avoid}
+body.no-orig .orig,body.no-dev .dev,body.no-kan .kan,body.no-iast .iast,body.no-simp .simp,body.no-vib .vib,body.no-me .me,body.no-mk .mk,body.no-me.no-mk .mean{display:none}
+@media print{.home,header .tools,.base,.chips,.jump,.save,.note,footer{display:none!important}header{background:#fff!important;color:#8e1016!important;padding:0 0 8px!important}:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--panel:#f6efe4!important}body{background:#fff;color:#111}.band{padding-left:0;padding-right:0}.sh{break-before:page;page-break-before:always}.sh:first-child{break-before:auto;page-break-before:auto}.verse{break-inside:avoid;page-break-inside:avoid}}
+@media screen{.verse{content-visibility:auto;contain-intrinsic-size:auto var(--vh,1000px)}}
+@media(max-width:600px){.jump{gap:8px 6px}.all{margin-right:0}.all span{display:none}#goto{max-width:none}.jump>label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.jump select{flex:1 1 0;min-width:0;width:auto;padding:0 4px 0 8px}.qs{flex:1 0 100%;gap:5px;font-size:13px}.jump .qs label{height:36px;padding:0 8px;gap:5px;font-size:13px}.qs input{width:16px;height:16px}.jump .btn{padding:0 9px;flex:none;font-size:14px}.all{font-size:14px}.verse{grid-template-columns:minmax(0,1fr);padding:24px 0}.num{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="hwrap">
+    <div><a class="home" href="index.html">← All texts</a><h1>श्री पराङ्कुशपञ्चविंशतिः · ಶ್ರೀ ಪರಾಙ್ಕುಶಪಞ್ಚವಿಂಶತಿಃ<small id="range"></small></h1></div>
+    <div class="tools">
+    <div class="seg" role="group" aria-label="Chanting split" title="Full split: every word and compound part apart. Middle way: words joined by sandhi stay together.">
+      <button data-s="full" aria-pressed="true">Full split</button>
+      <button data-s="mid" aria-pressed="false">Middle way</button>
+    </div>
+    <div class="mode" role="group" aria-label="Colour mode">
+      <button data-m="auto" aria-pressed="true">Auto</button>
+      <button data-m="light" aria-pressed="false">Light</button>
+      <button data-m="dark" aria-pressed="false">Dark</button>
+    </div>
+    <div class="size" role="group" aria-label="Text size">
+      <button id="smaller" aria-label="Smaller text">A−</button>
+      <button id="reset" aria-label="Default text size">A</button>
+      <button id="bigger" aria-label="Larger text">A+</button>
+    </div>
+    </div>
+  </div>
+  <div class="save">
+    <label for="sarga">Print or save a part</label>
+    <select id="sarga"></select>
+    <select id="paper" aria-label="Paper size"><option value="a4">A4</option><option value="letter">Letter</option></select>
+    <button class="btn" id="pdfBtn">Download PDF</button>
+    <button class="btn alt" id="htmlBtn">Download print-ready page</button>
+    <button class="btn alt" id="offBtn">Download offline copy</button>
+    <button class="btn" id="printBtn">Print or save this part as PDF</button>
+    <button class="btn alt" id="printAllBtn">Print or save the whole text as PDF</button>
+    <p id="saveMsg">Prints the scripts, meanings, split and text size chosen on this page. In the print window, choose Save as PDF to make a PDF.</p>
+  </div>
+  <div class="base" role="group" aria-label="Text to show">
+    <button id="clearBtn" title="Untick everything except the one text chosen here">Unselect all</button>
+    <span>but keep</span>
+    <div class="seg" id="baseSeg">
+      <button data-k="sa" aria-pressed="true">Devanagari</button>
+      <button data-k="kn" aria-pressed="false">Kannada</button>
+    </div>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Show or hide"></div>
+</header>
+<nav class="jump" aria-label="Go to part">
+  <button class="btn alt" id="backBtn" title="Back to where you were reading, or to the page you came from">← Back</button>
+  <a class="all" href="index.html" aria-label="All texts">All<span> texts</span></a>
+  <label for="goto">Go to part</label>
+  <select id="goto"></select>
+  <button class="btn" id="goBtn">Go</button>
+  <button class="btn alt" id="topBtn">Top</button>
+  <div class="qs" id="qs" role="group" aria-label="Chanting split: show or hide"></div>
+</nav>
+<main class="band">
+  <p class="note">Each line is half a verse (two padas), split into chanting chunks without changing any sound. Take a short pause at the comma and a full breath at the end of the line. Sandhi vibhajanam is for understanding only; chant from the lines above it. The text follows the prapatti.com edition; the meanings are not yet reviewed by a scholar.</p>
+  <div id="verses"></div>
+</main>
+<footer class="band">
+  <p>Text from prapatti.com (https://www.prapatti.com/slokas/english/paraankushapanchavimshati.pdf), prepared by Sunder Kidambi. Kannada lines are converted letter for letter from the Devanagari, so the sounds match exactly.</p>
+</footer>
+<script id="app">
+{
+const SARGAS=[{"n":1,"name":"श्री पराङ्कुशपञ्चविंशतिः","t":"Sri Parankusa Panchavimshati","verses":[{"o":["श्रीपराङ्कुशनुतिं य आतनोत् तत्पदाब्जपरभक्तिचोदितः ।","तं वधूलकुलभूषणं दया वारिधिं वरददेशिकं भजे ॥"],"d":["श्री पराङ्कुश नुतिं य आतनोत्","तत्पदाब्ज परभक्ति चोदितः ।","तं वधूल कुल भूषणं दया","वारिधिं वरद देशिकं भजे ॥"],"e":["śrī parāṅkuśa nutiṃ ya ātanot","tatpadābja parabhakti coditaḥ |","taṃ vadhūla kula bhūṣaṇaṃ dayā","vāridhiṃ varada deśikaṃ bhaje ||"],"s":["श्री-पराङ्कुश-नुतिम् यः आतनोत् तत्-पद-अब्ज-पर-भक्ति-चोदितः ।","तम् वधूल-कुल-भूषणम् दया-वारिधिम् वरद-देशिकम् भजे ॥"],"me":"I worship Varada Deshika, the ornament of the Vadhula family and an ocean of compassion, who composed this hymn of praise to Sri Parankusa (Nammazhvar), moved by supreme devotion to his lotus feet.","mk":"ಶ್ರೀ ಪರಾಂಕುಶರ (ನಮ್ಮಾಳ್ವಾರರ) ಪಾದಕಮಲಗಳಲ್ಲಿನ ಪರಮ ಭಕ್ತಿಯಿಂದ ಪ್ರೇರಿತರಾಗಿ ಅವರ ಈ ಸ್ತುತಿಯನ್ನು ರಚಿಸಿದ, ವಾಧೂಲ ಕುಲದ ಭೂಷಣರೂ ದಯಾಸಾಗರರೂ ಆದ ವರದ ದೇಶಿಕರನ್ನು ನಾನು ಭಜಿಸುತ್ತೇನೆ.","vn":"","m":"rathoddhata","k":["1111","111","1111","1111"]},{"o":["श्रीमन् पराङ्कुशनिरङ्कुशतत्त्वबोध वात्सल्यपूर्णकरुणापरिणामरूप ।","सौशील्यसागरमनन्तगुणाकरं त्वां संसारतापहरणं शरणं वृणेहम् ॥ १ ॥"],"d":["श्रीमन् पराङ्कुश निरङ्कुश तत्त्व बोध","वात्सल्य पूर्ण करुणा परिणाम रूप ।","सौशील्य सागर मनन्त गुणाकरं त्वां","संसार ताप हरणं शरणं वृणेहम् ॥"],"e":["śrīman parāṅkuśa niraṅkuśa tattva bodha","vātsalya pūrṇa karuṇā pariṇāma rūpa |","sauśīlya sāgara mananta guṇākaraṃ tvāṃ","saṃsāra tāpa haraṇaṃ śaraṇaṃ vṛṇeham ||"],"s":["श्रीमन् पराङ्कुश निरङ्कुश-तत्त्व-बोध-वात्सल्य-पूर्ण-करुणा-परिणाम-रूप ।","सौशील्य-सागरम् अनन्त-गुण-आकरम् त्वाम् संसार-ताप-हरणम् शरणम् वृणे अहम् ॥"],"me":"O glorious Parankusa! Your form is the full ripening of unbounded knowledge of the truth and of compassion filled with motherly love. You are an ocean of gentle goodness and a mine of endless virtues. I choose you, who take away the burning heat of worldly life, as my refuge.","mk":"ಶ್ರೀಮಂತರಾದ ಪರಾಂಕುಶರೇ! ಅಡೆತಡೆಯಿಲ್ಲದ ತತ್ತ್ವಜ್ಞಾನವೂ ವಾತ್ಸಲ್ಯ ತುಂಬಿದ ಕರುಣೆಯೂ ಪೂರ್ಣವಾಗಿ ಪಕ್ವವಾದ ರೂಪ ನಿಮ್ಮದು. ಸೌಶೀಲ್ಯದ ಸಾಗರರೂ ಅನಂತ ಗುಣಗಳ ಗಣಿಯೂ ಸಂಸಾರದ ತಾಪವನ್ನು ಹರಿಸುವವರೂ ಆದ ನಿಮ್ಮನ್ನು ನಾನು ಶರಣಾಗಿ ಆರಿಸಿಕೊಳ್ಳುತ್ತೇನೆ.","vn":1,"m":"vasantatilaka","k":["1111","11111","1011","11111"]},{"o":["कासारसंयमिमुखाः कमलासहाय भक्ताः प्रपत्तिपदवीनियता महान्तः ।","यस्याभवन्नवयवा इव पारतन्त्र्यात् तस्मै नमो वकुळभूषणदेशिकाय ॥ २ ॥"],"d":["कासार संयमि मुखाः कमला सहाय","भक्ताः प्रपत्ति पदवी नियता महान्तः ।","यस्याभव न्नवयवा इव पारतन्त्र्यात्","तस्मै नमो वकुळ भूषण देशिकाय ॥"],"e":["kāsāra saṃyami mukhāḥ kamalā sahāya","bhaktāḥ prapatti padavī niyatā mahāntaḥ |","yasyābhava nnavayavā iva pāratantryāt","tasmai namo vakuḷa bhūṣaṇa deśikāya ||"],"s":["कासार-संयमि-मुखाः कमला-सहाय-भक्ताः प्रपत्ति-पदवी-नियताः महान्तः ।","यस्य अभवन् अवयवाः इव पारतन्त्र्यात् तस्मै नमः वकुळ-भूषण-देशिकाय ॥"],"me":"The great devotees of Lakshmi's Lord, led by the sage Kasara (Poygai Azhvar), who were firm on the path of surrender, became like his own limbs because of their total dependence. Salutations to that teacher adorned with the vakula flower garland.","mk":"ಕಾಸಾರ ಯೋಗಿ (ಪೊಯ್ಗೈ ಆಳ್ವಾರ್) ಮೊದಲಾದ, ಶರಣಾಗತಿಯ ಮಾರ್ಗದಲ್ಲಿ ದೃಢರಾದ, ಲಕ್ಷ್ಮೀಪತಿಯ ಮಹಾ ಭಕ್ತರು ಪಾರತಂತ್ರ್ಯದಿಂದಾಗಿ ಯಾರ ಅವಯವಗಳಂತೆ ಆದರೋ, ವಕುಳ ಹಾರದಿಂದ ಅಲಂಕೃತರಾದ ಆ ಆಚಾರ್ಯರಿಗೆ ನಮಸ್ಕಾರ.","vn":2,"m":"vasantatilaka","k":["1111","11111","011","11111"]},{"o":["श्रीरङ्गराजपदपङ्कजसङ्गशीलं श्रेयःपरं मधुरपूर्वकवेरपूर्वम् ।","नाथार्ययामुनयतीश्वरभागधेयं नाथं कुलस्य मम नौमि पराङ्कुशार्यम् ॥ ३ ॥"],"d":["श्रीरङ्ग राज पद पङ्कज सङ्ग शीलं","श्रेयः परं मधुर पूर्व कवेर पूर्वम् ।","नाथार्य यामुन यतीश्वर भागधेयं","नाथं कुलस्य मम नौमि पराङ्कुशार्यम् ॥"],"e":["śrīraṅga rāja pada paṅkaja saṅga śīlaṃ","śreyaḥ paraṃ madhura pūrva kavera pūrvam |","nāthārya yāmuna yatīśvara bhāgadheyaṃ","nāthaṃ kulasya mama naumi parāṅkuśāryam ||"],"s":["श्रीरङ्ग-राज-पद-पङ्कज-सङ्ग-शीलम् श्रेयः-परम् मधुर-पूर्व-कवेः अपूर्वम् ।","नाथ-आर्य-यामुन-यति-ईश्वर-भागधेयम् नाथम् कुलस्य मम नौमि पराङ्कुश-आर्यम् ॥"],"me":"I praise the venerable Parankusa, the lord of my lineage. He is ever devoted to the lotus feet of Sri Ranganatha, he is the supreme good and the matchless treasure of Madhurakavi, and he is the treasured fortune of Nathamuni, Yamuna and Ramanuja, the king of ascetics.","mk":"ನಮ್ಮ ಕುಲದ ಒಡೆಯರಾದ ಪೂಜ್ಯ ಪರಾಂಕುಶರನ್ನು ನಾನು ಸ್ತುತಿಸುತ್ತೇನೆ. ಅವರು ಶ್ರೀರಂಗನಾಥನ ಪಾದಕಮಲಗಳಲ್ಲಿ ಸದಾ ಆಸಕ್ತರು, ಪರಮ ಶ್ರೇಯಸ್ಸು, ಮಧುರಕವಿಗಳ ಅಪೂರ್ವ ನಿಧಿ, ನಾಥಮುನಿ, ಯಾಮುನಾಚಾರ್ಯ, ಯತಿರಾಜ ರಾಮಾನುಜರ ಭಾಗ್ಯನಿಧಿ.","vn":3,"m":"vasantatilaka","k":["11111","111101","111","11111"]},{"o":["पापक्रियासु निरताः शृणुतास्मदुक्तिं तापत्रयेण भविनः परितप्यमानाः ।","आपद्धनं मधुरिपोर्भवतामविद्या स्वापप्रहाणनिपुणः शरणं शठारिः ॥ ४ ॥"],"d":["पाप क्रियासु निरताः शृणुता स्मदुक्तिं","ताप त्रयेण भविनः परितप्यमानाः ।","आपद्धनं मधुरिपो र्भवता मविद्या","स्वाप प्रहाण निपुणः शरणं शठारिः ॥"],"e":["pāpa kriyāsu niratāḥ śṛṇutā smaduktiṃ","tāpa trayeṇa bhavinaḥ paritapyamānāḥ |","āpaddhanaṃ madhuripo rbhavatā mavidyā","svāpa prahāṇa nipuṇaḥ śaraṇaṃ śaṭhāriḥ ||"],"s":["पाप-क्रियासु निरताः शृणुत अस्मत्-उक्तिम् ताप-त्रयेण भविनः परितप्यमानाः ।","आपत्-धनम् मधुरिपोः भवताम् अविद्या-स्वाप-प्रहाण-निपुणः शरणम् शठारिः ॥"],"me":"O people of this world, given to sinful deeds and scorched by the three kinds of suffering, listen to our words! Shatari (Nammazhvar), the treasure of Madhu's slayer kept for times of trouble, who is skilled in ending your sleep of ignorance, is your refuge.","mk":"ಪಾಪಕಾರ್ಯಗಳಲ್ಲಿ ಮುಳುಗಿರುವ, ಮೂರು ಬಗೆಯ ತಾಪಗಳಿಂದ ಬೇಯುತ್ತಿರುವ ಸಂಸಾರಿಗಳೇ, ನಮ್ಮ ಮಾತನ್ನು ಕೇಳಿರಿ! ಮಧುಸೂದನನು ಆಪತ್ತಿನ ಕಾಲಕ್ಕಾಗಿ ಇಟ್ಟ ನಿಧಿಯೂ, ನಿಮ್ಮ ಅಜ್ಞಾನದ ನಿದ್ರೆಯನ್ನು ಹೋಗಲಾಡಿಸುವುದರಲ್ಲಿ ನಿಪುಣರೂ ಆದ ಶಠಾರಿ (ನಮ್ಮಾಳ್ವಾರ್) ನಿಮಗೆ ಆಶ್ರಯ.","vn":4,"m":"vasantatilaka","k":["1110","1111","100","11111"]},{"o":["नित्योथ मुक्त उत तद्गुणको मुमुक्षुः व्यासादिवद्भगवता किमनुप्रविष्टः ।","अत्र्यादिसूनुरिह वर्णयुगक्रमात् किम् आसीत्पुराणपुरुषः शठवैरियोगी ॥ ५ ॥"],"d":["नित्योथ मुक्त उत तद्गुणको मुमुक्षुः","व्यासादि वद्भगवता किमनुप्रविष्टः ।","अत्र्यादि सूनुरिह वर्ण युग क्रमात् किम्","आसीत्पुराण पुरुषः शठवैरि योगी ॥"],"e":["nityotha mukta uta tadguṇako mumukṣuḥ","vyāsādi vadbhagavatā kimanupraviṣṭaḥ |","atryādi sūnuriha varṇa yuga kramāt kim","āsītpurāṇa puruṣaḥ śaṭhavairi yogī ||"],"s":["नित्यः अथ मुक्तः उत तत्-गुणकः मुमुक्षुः व्यास-आदि-वत् भगवता किम् अनुप्रविष्टः ।","अत्रि-आदि-सूनुः इह वर्ण-युग-क्रमात् किम् आसीत् पुराण-पुरुषः शठवैरि-योगी ॥"],"me":"Is the yogi Shathavairi an eternal soul, or a liberated one, or a seeker of liberation with their qualities? Is he one into whom the Lord entered, as into Vyasa and others? Or did the Ancient Person himself come here as he, as he came as the son of Atri and others, in keeping with the order of castes and ages?","mk":"ಶಠವೈರಿ ಯೋಗಿಗಳು ನಿತ್ಯಸೂರಿಯೋ, ಮುಕ್ತರೋ, ಅಥವಾ ಅವರ ಗುಣಗಳುಳ್ಳ ಮುಮುಕ್ಷುವೋ? ವ್ಯಾಸ ಮೊದಲಾದವರಲ್ಲಿ ಪ್ರವೇಶಿಸಿದಂತೆ ಭಗವಂತನೇ ಇವರಲ್ಲಿ ಪ್ರವೇಶಿಸಿದನೋ? ಅಥವಾ ಅತ್ರಿ ಮೊದಲಾದವರ ಮಗನಾಗಿ ಬಂದಂತೆ, ವರ್ಣ ಮತ್ತು ಯುಗಗಳ ಕ್ರಮಕ್ಕೆ ತಕ್ಕಂತೆ ಪುರಾಣಪುರುಷನೇ ಇಲ್ಲಿ ಇವರಾಗಿ ಅವತರಿಸಿದನೋ?","vn":5,"m":"vasantatilaka","k":["1111","011","01111","1111"]},{"o":["कर्मेति केचिदपरे मतिरित्यथान्ये भक्तिं परे प्रपदनं प्रवदन्त्युपायम् ।","आम्नायसारचतुरास्त्वमितानुभावं त्वामेव यान्ति शरणं शठजिन्मुनीन्द्र ॥ ६ ॥"],"d":["कर्मेति केचिदपरे मतिरित्यथान्ये","भक्तिं परे प्रपदनं प्रवदन्त्युपायम् ।","आम्नाय सार चतुरा स्त्वमितानुभावं","त्वामेव यान्ति शरणं शठजिन्मुनीन्द्र ॥"],"e":["karmeti kecidapare matirityathānye","bhaktiṃ pare prapadanaṃ pravadantyupāyam |","āmnāya sāra caturā stvamitānubhāvaṃ","tvāmeva yānti śaraṇaṃ śaṭhajinmunīndra ||"],"s":["कर्म इति केचित् अपरे मतिः इति अथ अन्ये भक्तिम् परे प्रपदनम् प्रवदन्ति उपायम् ।","आम्नाय-सार-चतुराः तु अमित-अनुभावम् त्वाम् एव यान्ति शरणम् शठजित्-मुनि-इन्द्र ॥"],"me":"Some say that the means is ritual action, others that it is knowledge; still others say devotion, and others surrender. But those who are wise in the essence of the Vedas go to you alone for refuge, O Shathajit, king of sages, whose greatness has no measure.","mk":"ಕೆಲವರು ಕರ್ಮವೇ ಉಪಾಯ ಎನ್ನುತ್ತಾರೆ, ಇನ್ನು ಕೆಲವರು ಜ್ಞಾನ ಎನ್ನುತ್ತಾರೆ; ಮತ್ತೆ ಕೆಲವರು ಭಕ್ತಿ, ಬೇರೆ ಕೆಲವರು ಪ್ರಪತ್ತಿ ಎನ್ನುತ್ತಾರೆ. ಆದರೆ ವೇದಗಳ ಸಾರವನ್ನು ಅರಿತ ಜಾಣರು, ಅಳೆಯಲಾಗದ ಮಹಿಮೆಯುಳ್ಳ ಶಠಜಿತ್ ಮುನೀಂದ್ರರೇ, ನಿಮ್ಮನ್ನೇ ಶರಣಾಗಿ ಹೊಂದುತ್ತಾರೆ.","vn":6,"m":"vasantatilaka","k":["11","1111","110","1111"]},{"o":["भक्त्याद्युपायरहितः पतितो भवाब्धौ त्वत्पादसेवनरसेपि च दुर्बलोऽहम् ।","इत्थं सतीह शठकोप दयैकमूर्ते कृत्यं किमस्ति मम संसृतिमोचनाय ॥ ७ ॥"],"d":["भक्त्याद्युपाय रहितः पतितो भवाब्धौ","त्वत्पाद सेवन रसेपि च दुर्बलोऽहम् ।","इत्थं सतीह शठकोप दयैक मूर्ते","कृत्यं किमस्ति मम संसृति मोचनाय ॥"],"e":["bhaktyādyupāya rahitaḥ patito bhavābdhau","tvatpāda sevana rasepi ca durbalo'ham |","itthaṃ satīha śaṭhakopa dayaika mūrte","kṛtyaṃ kimasti mama saṃsṛti mocanāya ||"],"s":["भक्ति-आदि-उपाय-रहितः पतितः भव-अब्धौ त्वत्-पाद-सेवन-रसे अपि च दुर्बलः अहम् ।","इत्थम् सति इह शठकोप दया-एक-मूर्ते कृत्यम् किम् अस्ति मम संसृति-मोचनाय ॥"],"me":"I have no means such as devotion, and I have fallen into the ocean of worldly life. I am weak even in tasting the joy of serving your feet. This being so, O Shathakopa, you who are compassion itself in form, what is there that I can do to be freed from this cycle of births?","mk":"ಭಕ್ತಿ ಮೊದಲಾದ ಯಾವ ಉಪಾಯವೂ ನನ್ನಲ್ಲಿಲ್ಲ; ಸಂಸಾರಸಾಗರದಲ್ಲಿ ಬಿದ್ದಿದ್ದೇನೆ. ನಿಮ್ಮ ಪಾದಸೇವೆಯ ರಸವನ್ನು ಸವಿಯುವುದರಲ್ಲೂ ನಾನು ದುರ್ಬಲ. ಹೀಗಿರುವಾಗ, ದಯೆಯೇ ಮೈವೆತ್ತ ಶಠಕೋಪರೇ, ಸಂಸಾರದಿಂದ ಬಿಡುಗಡೆ ಹೊಂದಲು ನಾನು ಮಾಡಬಹುದಾದುದು ಏನಿದೆ?","vn":7,"m":"vasantatilaka","k":["111","11111","1110","11111"]},{"o":["त्वद्दिव्यसूक्तिपरिशीलनमात्रमेव निःश्रेयसाधिगमने निरपेक्षहेतुः ।","तच्चास्ति मे न शठवैरिगुरो महात्मन् उज्जीवनं कथमहो मम जाघटीति ॥ ८ ॥"],"d":["त्वद्दिव्य सूक्ति परिशीलन मात्रमेव","निःश्रेयसाधिगमने निरपेक्ष हेतुः ।","तच्चास्ति मे न शठवैरि गुरो महात्मन्","उज्जीवनं कथमहो मम जाघटीति ॥"],"e":["tvaddivya sūkti pariśīlana mātrameva","niḥśreyasādhigamane nirapekṣa hetuḥ |","taccāsti me na śaṭhavairi guro mahātman","ujjīvanaṃ kathamaho mama jāghaṭīti ||"],"s":["त्वत्-दिव्य-सूक्ति-परिशीलन-मात्रम् एव निःश्रेयस-अधिगमने निरपेक्ष-हेतुः ।","तत् च अस्ति मे न शठवैरि-गुरो महात्मन् उज्जीवनम् कथम् अहो मम जाघटीति ॥"],"me":"Just the study of your divine hymns is by itself enough, needing nothing else, to reach the highest good of liberation. But even that I do not have, O great-souled teacher Shathavairi. Alas, how then can my salvation ever come about?","mk":"ನಿಮ್ಮ ದಿವ್ಯ ಸೂಕ್ತಿಗಳ ಅಧ್ಯಯನವೊಂದೇ ಬೇರೆ ಯಾವುದರ ಅಪೇಕ್ಷೆಯೂ ಇಲ್ಲದೆ ಮೋಕ್ಷವನ್ನು ಪಡೆಯಲು ಕಾರಣವಾಗುತ್ತದೆ. ಆದರೆ ಮಹಾತ್ಮರಾದ ಶಠವೈರಿ ಗುರುಗಳೇ, ಅದೂ ನನ್ನಲ್ಲಿಲ್ಲ. ಅಯ್ಯೋ, ನನ್ನ ಉದ್ಧಾರ ಹೇಗೆ ತಾನೇ ಆದೀತು?","vn":8,"m":"vasantatilaka","k":["111","111","11111","1111"]},{"o":["त्वन्नामकीर्तनमकृत्रिममातनोति यस्तस्य संसरणनिस्तरणं घटेत ।","दुर्वासनाकलुषितस्य न मेऽस्ति बुद्धिः तत्रापि केसरविभूष किमात्मनीनम् ॥ ९ ॥"],"d":["त्वन्नाम कीर्तन मकृत्रिम मातनोति","यस्तस्य संसरण निस्तरणं घटेत ।","दुर्वासना कलुषितस्य न मेऽस्ति बुद्धिः","तत्रापि केसर विभूष किमात्मनीनम् ॥"],"e":["tvannāma kīrtana makṛtrima mātanoti","yastasya saṃsaraṇa nistaraṇaṃ ghaṭeta |","durvāsanā kaluṣitasya na me'sti buddhiḥ","tatrāpi kesara vibhūṣa kimātmanīnam ||"],"s":["त्वत्-नाम-कीर्तनम् अकृत्रिमम् आतनोति यः तस्य संसरण-निस्तरणम् घटेत ।","दुर्वासना-कलुषितस्य न मे अस्ति बुद्धिः तत्र अपि केसर-विभूष किम् आत्मनीनम् ॥"],"me":"Whoever sincerely sings your name can cross over the round of births. But I am stained by evil tendencies, and I have no mind for even that. O you who are adorned with the kesara (vakula) flowers, what then is good for me?","mk":"ಯಾರು ನಿಮ್ಮ ನಾಮವನ್ನು ಕಪಟವಿಲ್ಲದೆ ಕೀರ್ತಿಸುತ್ತಾರೋ ಅವರು ಸಂಸಾರವನ್ನು ದಾಟಬಲ್ಲರು. ಆದರೆ ಕೆಟ್ಟ ವಾಸನೆಗಳಿಂದ ಕಲುಷಿತನಾದ ನನಗೆ ಅದರಲ್ಲೂ ಮನಸ್ಸಿಲ್ಲ. ಕೇಸರ (ವಕುಳ) ಹೂವುಗಳಿಂದ ಅಲಂಕೃತರೇ, ನನಗೆ ಹಿತವಾದುದು ಏನು?","vn":9,"m":"vasantatilaka","k":["100","1111","1111","1111"]},{"o":["त्वत्किङ्करत्वरसिकाः तव दासदास दास्यैकरस्यमुदिताश्च भजन्ति मुक्तिम् ।","तत्राप्यहं शकनवान् न शठारियोगिन् अत्याहितं कथमपैतु भवोत्थितं मे ॥ १० ॥"],"d":["त्वत्किङ्करत्व रसिकाः तव दास दास","दास्यैक रस्य मुदिताश्च भजन्ति मुक्तिम् ।","तत्राप्यहं शकनवान् न शठारि योगिन्","अत्याहितं कथमपैतु भवोत्थितं मे ॥"],"e":["tvatkiṅkaratva rasikāḥ tava dāsa dāsa","dāsyaika rasya muditāśca bhajanti muktim |","tatrāpyahaṃ śakanavān na śaṭhāri yogin","atyāhitaṃ kathamapaitu bhavotthitaṃ me ||"],"s":["त्वत्-किङ्करत्व-रसिकाः तव दास-दास-दास्य-एक-रस्य-मुदिताः च भजन्ति मुक्तिम् ।","तत्र अपि अहम् शकनवान् न शठारि-योगिन् अत्याहितम् कथम् अपैतु भव-उत्थितम् मे ॥"],"me":"Those who delight in being your servants, and those who rejoice in the one joy of serving the servants of your servants, attain liberation. Even in that I am not able, O yogi Shatari. How then can this great danger that arises from worldly life leave me?","mk":"ನಿಮ್ಮ ದಾಸ್ಯದಲ್ಲಿ ಸವಿ ಕಾಣುವವರೂ, ನಿಮ್ಮ ದಾಸರ ದಾಸರ ದಾಸ್ಯವೆಂಬ ಏಕೈಕ ರಸದಲ್ಲಿ ಸಂತೋಷಪಡುವವರೂ ಮೋಕ್ಷವನ್ನು ಪಡೆಯುತ್ತಾರೆ. ಶಠಾರಿ ಯೋಗಿಗಳೇ, ಅದರಲ್ಲೂ ನಾನು ಸಮರ್ಥನಲ್ಲ. ಸಂಸಾರದಿಂದ ಹುಟ್ಟಿದ ಈ ಮಹಾ ಅಪಾಯ ನನ್ನಿಂದ ಹೇಗೆ ತಾನೇ ದೂರವಾದೀತು?","vn":10,"m":"vasantatilaka","k":["1111","01111","1111","1111"]},{"o":["त्वद्विग्रहेक्षणमथो तव संस्मृतिश्च मुक्त्यै भवेदिति वदन्ति पराङ्कुशार्य ।","निद्राप्रमादमलिनीकृतमानसस्य तत्रापि शक्तिरिह मे न कथं भवेयम् ॥ ११ ॥"],"d":["त्वद्विग्रहेक्षण मथो तव संस्मृतिश्च","मुक्त्यै भवेदिति वदन्ति पराङ्कुशार्य ।","निद्रा प्रमाद मलिनीकृत मानसस्य","तत्रापि शक्तिरिह मे न कथं भवेयम् ॥"],"e":["tvadvigrahekṣaṇa matho tava saṃsmṛtiśca","muktyai bhavediti vadanti parāṅkuśārya |","nidrā pramāda malinīkṛta mānasasya","tatrāpi śaktiriha me na kathaṃ bhaveyam ||"],"s":["त्वत्-विग्रह-ईक्षणम् अथो तव संस्मृतिः च मुक्त्यै भवेत् इति वदन्ति पराङ्कुश-आर्य ।","निद्रा-प्रमाद-मलिनीकृत-मानसस्य तत्र अपि शक्तिः इह मे न कथम् भवेयम् ॥"],"me":"They say that seeing your holy form, and also remembering you, can lead to liberation, O venerable Parankusa. But my mind is soiled by sleep and carelessness, and here I have no strength even for that. What will become of me?","mk":"ಪೂಜ್ಯ ಪರಾಂಕುಶರೇ, ನಿಮ್ಮ ದಿವ್ಯ ವಿಗ್ರಹದ ದರ್ಶನವೂ ನಿಮ್ಮ ಸ್ಮರಣೆಯೂ ಮೋಕ್ಷಕ್ಕೆ ಕಾರಣವಾಗುತ್ತವೆ ಎಂದು ಹೇಳುತ್ತಾರೆ. ಆದರೆ ನಿದ್ರೆ ಮತ್ತು ಅಜಾಗರೂಕತೆಯಿಂದ ಕಲುಷಿತವಾದ ಮನಸ್ಸುಳ್ಳ ನನಗೆ ಅದರಲ್ಲೂ ಶಕ್ತಿಯಿಲ್ಲ. ನನ್ನ ಗತಿ ಏನಾದೀತು?","vn":11,"m":"vasantatilaka","k":["011","1111","111","111111"]},{"o":["एवं कदाचिदपि कुत्रचिदस्त्युपायः नैवाघनाशनविधौ मम तावकस्य ।","आकस्मिकीं तव कृपामपहाय मायाकोलाहलप्रशमनीं कुरुकापुरीश ॥ १२ ॥"],"d":["एवं कदाचिदपि कुत्रचिदस्त्युपायः","नैवाघ नाशन विधौ मम तावकस्य ।","आकस्मिकीं तव कृपा मपहाय माया","कोलाहल प्रशमनीं कुरुकापुरीश ॥"],"e":["evaṃ kadācidapi kutracidastyupāyaḥ","naivāgha nāśana vidhau mama tāvakasya |","ākasmikīṃ tava kṛpā mapahāya māyā","kolāhala praśamanīṃ kurukāpurīśa ||"],"s":["एवम् कदाचित् अपि कुत्रचित् अस्ति उपायः न एव अघ-नाशन-विधौ मम तावकस्य ।","आकस्मिकीम् तव कृपाम् अपहाय माया-कोलाहल-प्रशमनीम् कुरुकापुरी-ईश ॥"],"me":"Thus there is no means at any time or in any place for me, who am yours, to destroy my sins, O Lord of Kurukapuri, apart from your spontaneous grace, which stills the uproar of maya.","mk":"ಹೀಗೆ, ಕುರುಕಾಪುರಿಯ ಒಡೆಯರೇ, ನಿಮ್ಮವನಾದ ನನ್ನ ಪಾಪಗಳನ್ನು ನಾಶಮಾಡಲು ಯಾವ ಕಾಲದಲ್ಲೂ ಯಾವ ಸ್ಥಳದಲ್ಲೂ ಬೇರೆ ಉಪಾಯವೇ ಇಲ್ಲ, ಮಾಯೆಯ ಕೋಲಾಹಲವನ್ನು ಶಾಂತಗೊಳಿಸುವ ನಿಮ್ಮ ಸಹಜ ಕೃಪೆಯ ಹೊರತು.","vn":12,"m":"vasantatilaka","k":["11","01111","1101","111"]},{"o":["अव्याजबन्धुमविशेषमशेषजन्तोः उद्वेलवत्सलतया कृपया च पूर्णम् ।","त्वामामनन्ति शठवैरिमुने ततस्ते हातुं न युक्तमपराधिनमप्यहो माम् ॥ १३ ॥"],"d":["अव्याज बन्धु मविशेष मशेष जन्तोः","उद्वेल वत्सलतया कृपया च पूर्णम् ।","त्वामामनन्ति शठवैरि मुने ततस्ते","हातुं न युक्त मपराधिन मप्यहो माम् ॥"],"e":["avyāja bandhu maviśeṣa maśeṣa jantoḥ","udvela vatsalatayā kṛpayā ca pūrṇam |","tvāmāmananti śaṭhavairi mune tataste","hātuṃ na yukta maparādhina mapyaho mām ||"],"s":["अव्याज-बन्धुम् अविशेषम् अशेष-जन्तोः उद्वेल-वत्सलतया कृपया च पूर्णम् ।","त्वाम् आमनन्ति शठवैरि-मुने ततः ते हातुम् न युक्तम् अपराधिनम् अपि अहो माम् ॥"],"me":"O sage Shathavairi, the wise declare that you are the kinsman of every living being without any reason and without distinction, and that you are full of overflowing love and compassion. Therefore, ah, it is not right for you to give me up, even though I am an offender.","mk":"ಶಠವೈರಿ ಮುನಿಗಳೇ, ನೀವು ಯಾವ ಕಾರಣವೂ ಇಲ್ಲದೆ, ಭೇದವಿಲ್ಲದೆ ಎಲ್ಲ ಜೀವಿಗಳ ಬಂಧು ಎಂದೂ, ಉಕ್ಕಿ ಹರಿಯುವ ವಾತ್ಸಲ್ಯ ಮತ್ತು ಕೃಪೆಯಿಂದ ತುಂಬಿದವರು ಎಂದೂ ಜ್ಞಾನಿಗಳು ಹೇಳುತ್ತಾರೆ. ಆದ್ದರಿಂದ ನಾನು ಅಪರಾಧಿಯಾದರೂ ನನ್ನನ್ನು ಕೈಬಿಡುವುದು ನಿಮಗೆ ಸರಿಯಲ್ಲ.","vn":13,"m":"vasantatilaka","k":["1001","11111","111","110011"]},{"o":["यावच्च यच्च दुरितं सकलस्य जन्तोः तावच्च तत्तदधिकञ्च ममास्ति सत्यम् ।","एतद्वचः कथमभूत् सततानृतोक्तिशीलस्य मे शठरिपो तदिदं विचित्रम् ॥ १४ ॥"],"d":["यावच्च यच्च दुरितं सकलस्य जन्तोः","तावच्च तत्तदधिकञ्च ममास्ति सत्यम् ।","एतद्वचः कथमभूत् सततानृतोक्ति","शीलस्य मे शठरिपो तदिदं विचित्रम् ॥"],"e":["yāvacca yacca duritaṃ sakalasya jantoḥ","tāvacca tattadadhikañca mamāsti satyam |","etadvacaḥ kathamabhūt satatānṛtokti","śīlasya me śaṭharipo tadidaṃ vicitram ||"],"s":["यावत् च यत् च दुरितम् सकलस्य जन्तोः तावत् च तत् तत् अधिकम् च मम अस्ति सत्यम् ।","एतत् वचः कथम् अभूत् सतत-अनृत-उक्ति-शीलस्य मे शठरिपो तत् इदम् विचित्रम् ॥"],"me":"\"Whatever sins all living beings have, and however many, all those and even more are truly mine.\" How did these words come out true from me, whose habit is always to speak untruth? O Shatharipu, this is a strange wonder.","mk":"\"ಎಲ್ಲ ಜೀವಿಗಳ ಪಾಪಗಳು ಎಷ್ಟಿವೆಯೋ, ಯಾವುವಿವೆಯೋ, ಅವೆಲ್ಲವೂ ಅದಕ್ಕಿಂತ ಹೆಚ್ಚೂ ನಿಜವಾಗಿ ನನ್ನಲ್ಲಿವೆ.\" ಸದಾ ಸುಳ್ಳು ಹೇಳುವ ಸ್ವಭಾವದ ನನ್ನಿಂದ ಈ ಸತ್ಯವಾದ ಮಾತು ಹೇಗೆ ಹೊರಬಂತು? ಶಠರಿಪುಗಳೇ, ಇದೊಂದು ವಿಚಿತ್ರ.","vn":14,"m":"vasantatilaka","k":["1111","1111","11","11111"]},{"o":["शास्त्रेण यद्विहितमाचरणीयमेतत् सर्वैर्निषिद्धमिह यत्तदुपेक्षणीयम् ।","इत्यादिकं शठरिपो सदसि ब्रवीमि है सन्तनोमि रहसि स्ववचोविरुद्धम् ॥ १५ ॥"],"d":["शास्त्रेण यद्विहित माचरणीय मेतत्","सर्वैर्निषिद्धमिह यत्तदुपेक्षणीयम् ।","इत्यादिकं शठरिपो सदसि ब्रवीमि","है सन्तनोमि रहसि स्ववचो विरुद्धम् ॥"],"e":["śāstreṇa yadvihita mācaraṇīya metat","sarvairniṣiddhamiha yattadupekṣaṇīyam |","ityādikaṃ śaṭharipo sadasi bravīmi","hai santanomi rahasi svavaco viruddham ||"],"s":["शास्त्रेण यत् विहितम् आचरणीयम् एतत् सर्वैः निषिद्धम् इह यत् तत् उपेक्षणीयम् ।","इति आदिकम् शठरिपो सदसि ब्रवीमि है सन्तनोमि रहसि स्व-वचः-विरुद्धम् ॥"],"me":"\"What the scriptures enjoin must be done; what all of them forbid must be avoided.\" I say such things in the assembly, O Shatharipu. But alas, in secret I do the very opposite of my own words.","mk":"\"ಶಾಸ್ತ್ರ ವಿಧಿಸಿದುದನ್ನು ಆಚರಿಸಬೇಕು; ಎಲ್ಲವೂ ನಿಷೇಧಿಸಿದುದನ್ನು ಬಿಡಬೇಕು.\" ಶಠರಿಪುಗಳೇ, ಇಂಥ ಮಾತುಗಳನ್ನು ನಾನು ಸಭೆಯಲ್ಲಿ ಹೇಳುತ್ತೇನೆ. ಆದರೆ ಅಯ್ಯೋ, ಏಕಾಂತದಲ್ಲಿ ನನ್ನ ಮಾತಿಗೇ ವಿರುದ್ಧವಾದುದನ್ನು ಮಾಡುತ್ತೇನೆ.","vn":15,"m":"vasantatilaka","k":["100","11","111","11101"]},{"o":["प्रच्छन्नपातकशतावृतचेतसो मे संप्रीणिताः प्रणतिभूमिकया कयाचित् ।","सत्कारमादरभरेण परावरज्ञाः कुर्वन्ति हन्त शठवैरिमुने हतोऽस्मि ॥ १६ ॥"],"d":["प्रच्छन्न पातक शतावृत चेतसो मे","संप्रीणिताः प्रणति भूमिकया कयाचित् ।","सत्कार मादरभरेण परावरज्ञाः","कुर्वन्ति हन्त शठवैरि मुने हतोऽस्मि ॥"],"e":["pracchanna pātaka śatāvṛta cetaso me","saṃprīṇitāḥ praṇati bhūmikayā kayācit |","satkāra mādarabhareṇa parāvarajñāḥ","kurvanti hanta śaṭhavairi mune hato'smi ||"],"s":["प्रच्छन्न-पातक-शत-आवृत-चेतसः मे संप्रीणिताः प्रणति-भूमिकया कयाचित् ।","सत्कारम् आदर-भरेण पर-अवर-ज्ञाः कुर्वन्ति हन्त शठवैरि-मुने हतः अस्मि ॥"],"me":"My mind is covered by hundreds of hidden sins. Yet, pleased by some show of humble bowing that I put on, even those who know the high and the low honour me with great respect. Alas, O sage Shathavairi, I am ruined!","mk":"ನನ್ನ ಮನಸ್ಸು ನೂರಾರು ಗುಪ್ತ ಪಾಪಗಳಿಂದ ಮುಚ್ಚಿಹೋಗಿದೆ. ಆದರೂ ನಾನು ತೋರುವ ಯಾವುದೋ ವಿನಯದ ನಮಸ್ಕಾರದ ವೇಷದಿಂದ ಸಂತುಷ್ಟರಾಗಿ, ಮೇಲು ಕೀಳುಗಳನ್ನು ಅರಿತ ಜ್ಞಾನಿಗಳೂ ನನ್ನನ್ನು ಬಹಳ ಆದರದಿಂದ ಸತ್ಕರಿಸುತ್ತಾರೆ. ಅಯ್ಯೋ, ಶಠವೈರಿ ಮುನಿಗಳೇ, ನಾನು ಹಾಳಾದೆ!","vn":16,"m":"vasantatilaka","k":["1111","1111","01","11111"]},{"o":["पद्भ्यां शपे तव शठारिमुनीन्द्र योऽभूत् उद्दामदोषगणनान्तिमकोटिनिष्ठः ।","सोऽपि प्रकृष्टविभवो यदपेक्षया स्यात् तस्माच्च पापभरितोऽहमितो न पापः ॥ १७ ॥"],"d":["पद्भ्यां शपे तव शठारि मुनीन्द्र योऽभूत्","उद्दाम दोष गणनान्तिम कोटि निष्ठः ।","सोऽपि प्रकृष्ट विभवो यदपेक्षया स्यात्","तस्माच्च पाप भरितोऽहमितो न पापः ॥"],"e":["padbhyāṃ śape tava śaṭhāri munīndra yo'bhūt","uddāma doṣa gaṇanāntima koṭi niṣṭhaḥ |","so'pi prakṛṣṭa vibhavo yadapekṣayā syāt","tasmācca pāpa bharito'hamito na pāpaḥ ||"],"s":["पद्भ्याम् शपे तव शठारि-मुनि-इन्द्र यः अभूत् उद्दाम-दोष-गणना-अन्तिम-कोटि-निष्ठः ।","सः अपि प्रकृष्ट-विभवः यत्-अपेक्षया स्यात् तस्मात् च पाप-भरितः अहम् इतः न पापः ॥"],"me":"I swear by your feet, O Shatari, king of sages: even the one who stands at the very last point in any count of unbridled faults would be of high glory compared with me. Therefore I am filled with sin, and there is no sinner beyond me.","mk":"ಶಠಾರಿ ಮುನೀಂದ್ರರೇ, ನಿಮ್ಮ ಪಾದಗಳ ಮೇಲೆ ಆಣೆ ಮಾಡಿ ಹೇಳುತ್ತೇನೆ: ಅಂಕೆಯಿಲ್ಲದ ದೋಷಗಳ ಎಣಿಕೆಯಲ್ಲಿ ಕೊನೆಯ ಅಂಚಿನಲ್ಲಿ ನಿಂತಿರುವವನೂ ನನಗೆ ಹೋಲಿಸಿದರೆ ಶ್ರೇಷ್ಠ ವೈಭವವುಳ್ಳವನಾಗುತ್ತಾನೆ. ಆದ್ದರಿಂದ ನಾನು ಪಾಪದಿಂದ ತುಂಬಿದವನು; ನನಗಿಂತ ಮಿಗಿಲಾದ ಪಾಪಿ ಇಲ್ಲ.","vn":17,"m":"vasantatilaka","k":["11111","11111","1111","11111"]},{"o":["पूर्वैः स्वनैच्यमनुसंहितमार्यवर्यैः मामेव वीक्ष्य महतां न तदस्ति तेषाम् ।","नैच्यं त्विदं शठरिपो मम सत्यमेव मत्तः परो न मलिनो यत आविरस्ति ॥ १८ ॥"],"d":["पूर्वैः स्वनैच्य मनुसंहित मार्य वर्यैः","मामेव वीक्ष्य महतां न तदस्ति तेषाम् ।","नैच्यं त्विदं शठरिपो मम सत्यमेव","मत्तः परो न मलिनो यत आविरस्ति ॥"],"e":["pūrvaiḥ svanaicya manusaṃhita mārya varyaiḥ","māmeva vīkṣya mahatāṃ na tadasti teṣām |","naicyaṃ tvidaṃ śaṭharipo mama satyameva","mattaḥ paro na malino yata āvirasti ||"],"s":["पूर्वैः स्व-नैच्यम् अनुसंहितम् आर्य-वर्यैः माम् एव वीक्ष्य महताम् न तत् अस्ति तेषाम् ।","नैच्यम् तु इदम् शठरिपो मम सत्यम् एव मत्तः परः न मलिनः यतः आविः अस्ति ॥"],"me":"The lowliness that the great teachers of old spoke of in themselves was spoken with me in view; it is not truly found in those great ones. But this lowliness of mine, O Shatharipu, is real indeed, for no one more defiled than I has ever appeared.","mk":"ಹಿಂದಿನ ಶ್ರೇಷ್ಠ ಆಚಾರ್ಯರು ತಮ್ಮಲ್ಲಿ ಹೇಳಿಕೊಂಡ ನೀಚತ್ವವನ್ನು ನನ್ನನ್ನೇ ನೋಡಿ ಹೇಳಿದರು; ಆ ಮಹಾತ್ಮರಲ್ಲಿ ಅದು ನಿಜವಾಗಿ ಇಲ್ಲ. ಆದರೆ ಶಠರಿಪುಗಳೇ, ನನ್ನ ಈ ನೀಚತ್ವ ನಿಜವೇ, ಏಕೆಂದರೆ ನನಗಿಂತ ಹೆಚ್ಚು ಮಲಿನನಾದವನು ಯಾರೂ ಕಾಣಿಸಿಕೊಂಡಿಲ್ಲ.","vn":18,"m":"vasantatilaka","k":["1001","111111","1111","111111"]},{"o":["उक्त्वा स्वदोषविषयं वचनं त्वदग्रे संसारभीरुरिव तेन च वञ्चकोऽहम् ।","सामर्थ्यमेव शठकोप विभावयामि संवीक्ष्य कं गुणमिहासि मयि प्रसन्नः ॥ १९ ॥"],"d":["उक्त्वा स्वदोष विषयं वचनं त्वदग्रे","संसार भीरुरिव तेन च वञ्चकोऽहम् ।","सामर्थ्यमेव शठकोप विभावयामि","संवीक्ष्य कं गुणमिहासि मयि प्रसन्नः ॥"],"e":["uktvā svadoṣa viṣayaṃ vacanaṃ tvadagre","saṃsāra bhīruriva tena ca vañcako'ham |","sāmarthyameva śaṭhakopa vibhāvayāmi","saṃvīkṣya kaṃ guṇamihāsi mayi prasannaḥ ||"],"s":["उक्त्वा स्व-दोष-विषयम् वचनम् त्वत्-अग्रे संसार-भीरुः इव तेन च वञ्चकः अहम् ।","सामर्थ्यम् एव शठकोप विभावयामि संवीक्ष्य कम् गुणम् इह असि मयि प्रसन्नः ॥"],"me":"I speak words about my own faults before you as if I feared worldly life, and by that very act I am a cheat. O Shathakopa, I can only wonder at your power: seeing what virtue in me here are you gracious to me?","mk":"ಸಂಸಾರಕ್ಕೆ ಹೆದರಿದವನಂತೆ ನಿಮ್ಮ ಮುಂದೆ ನನ್ನ ದೋಷಗಳ ಬಗ್ಗೆ ಮಾತನಾಡುತ್ತೇನೆ; ಅದರಿಂದಲೇ ನಾನು ವಂಚಕ. ಶಠಕೋಪರೇ, ನಿಮ್ಮ ಸಾಮರ್ಥ್ಯವನ್ನೇ ನಾನು ಚಿಂತಿಸುತ್ತೇನೆ: ನನ್ನಲ್ಲಿ ಯಾವ ಗುಣವನ್ನು ಕಂಡು ನೀವು ನನ್ನ ಮೇಲೆ ಪ್ರಸನ್ನರಾಗಿದ್ದೀರಿ?","vn":19,"m":"vasantatilaka","k":["1111","11111","11","11111"]},{"o":["किन्तु क्रियासमभिहारकृतापराधः हन्तानुतप्य पुनरप्यपराधकारी ।","पद्मासखस्य परिहासरसोचितोऽहम् एतद्विलोक्य शठकोप मयि प्रसीद ॥ २० ॥"],"d":["किन्तु क्रिया समभिहार कृतापराधः","हन्तानुतप्य पुनरप्यपराध कारी ।","पद्मा सखस्य परिहास रसोचितोऽहम्","एतद्विलोक्य शठकोप मयि प्रसीद ॥"],"e":["kintu kriyā samabhihāra kṛtāparādhaḥ","hantānutapya punarapyaparādha kārī |","padmā sakhasya parihāsa rasocito'ham","etadvilokya śaṭhakopa mayi prasīda ||"],"s":["किन्तु क्रिया-समभिहार-कृत-अपराधः हन्त अनुतप्य पुनः अपि अपराध-कारी ।","पद्मा-सखस्य परिहास-रस-उचितः अहम् एतत् विलोक्य शठकोप मयि प्रसीद ॥"],"me":"Yet I have committed offences again and again; alas, after repenting I offend once more. I am fit only to be laughed at by the Lord, the companion of Lakshmi. Seeing this state of mine, O Shathakopa, be gracious to me.","mk":"ಆದರೆ ನಾನು ಮತ್ತೆ ಮತ್ತೆ ಅಪರಾಧಗಳನ್ನು ಮಾಡಿದ್ದೇನೆ; ಅಯ್ಯೋ, ಪಶ್ಚಾತ್ತಾಪಪಟ್ಟ ಮೇಲೂ ಪುನಃ ಅಪರಾಧ ಮಾಡುತ್ತೇನೆ. ಲಕ್ಷ್ಮೀಸಖನಾದ ಭಗವಂತನ ಪರಿಹಾಸಕ್ಕೆ ಮಾತ್ರ ನಾನು ಯೋಗ್ಯ. ನನ್ನ ಈ ಸ್ಥಿತಿಯನ್ನು ನೋಡಿ, ಶಠಕೋಪರೇ, ನನ್ನ ಮೇಲೆ ಕೃಪೆ ತೋರಿರಿ.","vn":20,"m":"vasantatilaka","k":["111","111","111","1111"]},{"o":["कामप्रमोऽहमदमत्सरमन्युलोभैः पारम्परीत उदितैः परिपीड्यमानम् ।","दैवात्त्वदीक्षणपथं दयया शठारे पाहि प्रपन्नमिममुन्नमदागसं माम् ॥ २१ ॥"],"d":["कामप्रमोऽहमद मत्सर मन्यु लोभैः","पारम्परीत उदितैः परिपीड्यमानम् ।","दैवात्त्वदीक्षण पथं दयया शठारे","पाहि प्रपन्न मिममुन्नमदागसं माम् ॥"],"e":["kāmapramo'hamada matsara manyu lobhaiḥ","pāramparīta uditaiḥ paripīḍyamānam |","daivāttvadīkṣaṇa pathaṃ dayayā śaṭhāre","pāhi prapanna mimamunnamadāgasaṃ mām ||"],"s":["काम-प्रमोह-मद-मत्सर-मन्यु-लोभैः पारम्परीतः उदितैः परिपीड्यमानम् ।","दैवात् त्वत्-ईक्षण-पथम् दयया शठारे पाहि प्रपन्नम् इमम् उन्नमत्-आगसम् माम् ॥"],"me":"I am tormented by desire, delusion, pride, envy, anger and greed, which rise up one after another. By good fortune I have come into the path of your glance. O Shatari, in your compassion protect me, who have surrendered to you, though my sins keep growing.","mk":"ಕಾಮ, ಮೋಹ, ಮದ, ಮತ್ಸರ, ಕೋಪ, ಲೋಭಗಳು ಒಂದರ ನಂತರ ಒಂದರಂತೆ ಏಳುತ್ತಾ ನನ್ನನ್ನು ಪೀಡಿಸುತ್ತಿವೆ. ದೈವವಶಾತ್ ನಾನು ನಿಮ್ಮ ದೃಷ್ಟಿಯ ದಾರಿಗೆ ಬಂದಿದ್ದೇನೆ. ಶಠಾರಿಗಳೇ, ಪಾಪಗಳು ಬೆಳೆಯುತ್ತಲೇ ಇದ್ದರೂ ಶರಣಾಗತನಾದ ನನ್ನನ್ನು ದಯೆಯಿಂದ ರಕ್ಷಿಸಿರಿ.","vn":21,"m":"vasantatilaka","k":["011","111","111","1011"]},{"o":["कार्या कृपा सुमतिभिः खलु दुःखितेषु दुःखी मया न सदृशो भृशदुःखभाजाम् ।","तस्मात्तवाखिलजनेषु च यानुकम्पा मय्येव तां शठरिपो निभृतं निधेहि ॥ २२ ॥"],"d":["कार्या कृपा सुमतिभिः खलु दुःखितेषु","दुःखी मया न सदृशो भृश दुःख भाजाम् ।","तस्मात्तवाखिल जनेषु च यानुकम्पा","मय्येव तां शठरिपो निभृतं निधेहि ॥"],"e":["kāryā kṛpā sumatibhiḥ khalu duḥkhiteṣu","duḥkhī mayā na sadṛśo bhṛśa duḥkha bhājām |","tasmāttavākhila janeṣu ca yānukampā","mayyeva tāṃ śaṭharipo nibhṛtaṃ nidhehi ||"],"s":["कार्या कृपा सुमतिभिः खलु दुःखितेषु दुःखी मया न सदृशः भृश-दुःख-भाजाम् ।","तस्मात् तव अखिल-जनेषु च या अनुकम्पा मयि एव ताम् शठरिपो निभृतम् निधेहि ॥"],"me":"The wise should surely show mercy to those who suffer, and among all who bear great sorrow there is no sufferer equal to me. Therefore, O Shatharipu, the compassion that you have for all people, place it wholly and quietly on me alone.","mk":"ಜ್ಞಾನಿಗಳು ದುಃಖಿತರ ಮೇಲೆ ಕೃಪೆ ತೋರಬೇಕಲ್ಲವೇ; ಅತಿಯಾದ ದುಃಖವನ್ನು ಅನುಭವಿಸುವವರಲ್ಲಿ ನನಗೆ ಸಮಾನನಾದ ದುಃಖಿ ಇಲ್ಲ. ಆದ್ದರಿಂದ ಶಠರಿಪುಗಳೇ, ಎಲ್ಲ ಜನರ ಮೇಲೆ ನಿಮಗಿರುವ ಅನುಕಂಪವನ್ನು ಸದ್ದಿಲ್ಲದೆ ಸಂಪೂರ್ಣವಾಗಿ ನನ್ನ ಮೇಲೆಯೇ ಇರಿಸಿರಿ.","vn":22,"m":"vasantatilaka","k":["1111","1111111","111","11111"]},{"o":["विश्वोपकारकमघार्णवतारकं त्वाम् अप्राप्य है शठरिपो हत एव पूर्वम् ।","अद्य त्वदीयकृपया प्रतिलब्धसत्त्वः त्वत्सेवनामृतरसेन सुखी भवानि ॥ २३ ॥"],"d":["विश्वोपकारक मघार्णव तारकं त्वाम्","अप्राप्य है शठरिपो हत एव पूर्वम् ।","अद्य त्वदीय कृपया प्रतिलब्ध सत्त्वः","त्वत्सेवनामृत रसेन सुखी भवानि ॥"],"e":["viśvopakāraka maghārṇava tārakaṃ tvām","aprāpya hai śaṭharipo hata eva pūrvam |","adya tvadīya kṛpayā pratilabdha sattvaḥ","tvatsevanāmṛta rasena sukhī bhavāni ||"],"s":["विश्व-उपकारकम् अघ-अर्णव-तारकम् त्वाम् अप्राप्य है शठरिपो हतः एव पूर्वम् ।","अद्य त्वदीय-कृपया प्रतिलब्ध-सत्त्वः त्वत्-सेवन-अमृत-रसेन सुखी भवानि ॥"],"me":"Alas, O Shatharipu, before this I was lost, for I had not reached you, the benefactor of the whole world, who ferry souls across the ocean of sin. Today, having regained my strength by your grace, may I be happy with the nectar of serving you.","mk":"ಅಯ್ಯೋ ಶಠರಿಪುಗಳೇ, ಇಡೀ ಲೋಕಕ್ಕೆ ಉಪಕಾರಿಗಳೂ ಪಾಪಸಾಗರವನ್ನು ದಾಟಿಸುವವರೂ ಆದ ನಿಮ್ಮನ್ನು ಹೊಂದದೆ ನಾನು ಹಿಂದೆ ಹಾಳಾಗಿದ್ದೆ. ಇಂದು ನಿಮ್ಮ ಕೃಪೆಯಿಂದ ಮತ್ತೆ ಶಕ್ತಿಯನ್ನು ಪಡೆದು, ನಿಮ್ಮ ಸೇವೆಯೆಂಬ ಅಮೃತರಸದಿಂದ ನಾನು ಸುಖಿಯಾಗುವಂತಾಗಲಿ.","vn":23,"m":"vasantatilaka","k":["011","111111","1111","1111"]},{"o":["अत्राप्यमुत्र करणत्रितयप्रवृत्त्या त्वत्पादपङ्कजजुषां विदुषां प्रसादम् ।","नित्यं लभेमहि न चान्यदपेक्षितं नः प्रत्यग्रकेसरपरिष्कृतकारिसूनो ॥ २४ ॥"],"d":["अत्राप्यमुत्र करण त्रितय प्रवृत्त्या","त्वत्पाद पङ्कज जुषां विदुषां प्रसादम् ।","नित्यं लभेमहि न चान्यदपेक्षितं नः","प्रत्यग्र केसर परिष्कृत कारि सूनो ॥"],"e":["atrāpyamutra karaṇa tritaya pravṛttyā","tvatpāda paṅkaja juṣāṃ viduṣāṃ prasādam |","nityaṃ labhemahi na cānyadapekṣitaṃ naḥ","pratyagra kesara pariṣkṛta kāri sūno ||"],"s":["अत्र अपि अमुत्र करण-त्रितय-प्रवृत्त्या त्वत्-पाद-पङ्कज-जुषाम् विदुषाम् प्रसादम् ।","नित्यम् लभेमहि न च अन्यत् अपेक्षितम् नः प्रत्यग्र-केसर-परिष्कृत-कारि-सूनो ॥"],"me":"Here and in the world beyond, by the work of our mind, speech and body, may we always win the grace of the wise who serve your lotus feet. We want nothing else, O son of Kari, adorned with fresh kesara (vakula) flowers.","mk":"ಈ ಲೋಕದಲ್ಲೂ ಪರಲೋಕದಲ್ಲೂ ಮನಸ್ಸು, ಮಾತು, ದೇಹ ಎಂಬ ಮೂರು ಕರಣಗಳ ಕಾರ್ಯದಿಂದ, ನಿಮ್ಮ ಪಾದಕಮಲಗಳನ್ನು ಸೇವಿಸುವ ಜ್ಞಾನಿಗಳ ಅನುಗ್ರಹವನ್ನು ನಾವು ಸದಾ ಪಡೆಯುವಂತಾಗಲಿ. ಹೊಸ ಕೇಸರ (ವಕುಳ) ಹೂವುಗಳಿಂದ ಅಲಂಕೃತರಾದ ಕಾರಿಯ ಮಗನೇ, ನಮಗೆ ಬೇರೇನೂ ಬೇಡ.","vn":24,"m":"vasantatilaka","k":["111","11111","1111","11111"]},{"o":["वाधूलवेङ्कटपतिं वरदार्यसूनुम् अस्मद्गुरुं तव पदप्रवणं समीक्ष्य ।","अज्ञं कृतागसमनाथमकिञ्चनं मां त्वत्किङ्करं शठरिपो सततं कुरुष्व ॥ २५ ॥"],"d":["वाधूल वेङ्कटपतिं वरदार्य सूनुम्","अस्मद्गुरुं तव पद प्रवणं समीक्ष्य ।","अज्ञं कृतागस मनाथ मकिञ्चनं मां","त्वत्किङ्करं शठरिपो सततं कुरुष्व ॥"],"e":["vādhūla veṅkaṭapatiṃ varadārya sūnum","asmadguruṃ tava pada pravaṇaṃ samīkṣya |","ajñaṃ kṛtāgasa manātha makiñcanaṃ māṃ","tvatkiṅkaraṃ śaṭharipo satataṃ kuruṣva ||"],"s":["वाधूल-वेङ्कटपतिम् वरद-आर्य-सूनुम् अस्मत्-गुरुम् तव पद-प्रवणम् समीक्ष्य ।","अज्ञम् कृत-आगसम् अनाथम् अकिञ्चनम् माम् त्वत्-किङ्करम् शठरिपो सततम् कुरुष्व ॥"],"me":"O Shatharipu, look upon our teacher Vadhula Venkatapati, the son of Varadarya, who is devoted to your feet. For his sake make me, who am ignorant, guilty of offences, without a protector and without anything of my own, your servant for ever.","mk":"ಶಠರಿಪುಗಳೇ, ನಿಮ್ಮ ಪಾದಗಳಲ್ಲಿ ಭಕ್ತಿಯುಳ್ಳ, ವರದಾರ್ಯರ ಮಗನಾದ ನಮ್ಮ ಗುರು ವಾಧೂಲ ವೇಂಕಟಪತಿಗಳನ್ನು ನೋಡಿ, ಅಜ್ಞನೂ ಅಪರಾಧಿಯೂ ಅನಾಥನೂ ಅಕಿಂಚನನೂ ಆದ ನನ್ನನ್ನು ಸದಾ ನಿಮ್ಮ ದಾಸನನ್ನಾಗಿ ಮಾಡಿಕೊಳ್ಳಿರಿ.","vn":25,"m":"vasantatilaka","k":["111","11111","1001","1111"]},{"o":["श्री पराङ्कुशपञ्चविंशतिः समाप्ता ॥"],"d":["श्री पराङ्कुश पञ्चविंशतिः","समाप्ता ॥"],"e":["śrī parāṅkuśa pañcaviṃśatiḥ","samāptā ||"],"s":["श्री-पराङ्कुश-पञ्चविंशतिः समाप्ता ॥"],"me":"Here ends the Sri Parankusa Panchavimshati, the twenty-five verses on Parankusa (Nammazhvar).","mk":"ಇಲ್ಲಿಗೆ ಶ್ರೀ ಪರಾಂಕುಶ ಪಂಚವಿಂಶತಿ (ನಮ್ಮಾಳ್ವಾರರ ಕುರಿತ ಇಪ್ಪತ್ತೈದು ಶ್ಲೋಕಗಳು) ಮುಗಿಯಿತು.","vn":"","k":["11","1"]}]}];
+
+/* generators */
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const kn=t=>[...t].map(c=>{const o=c.codePointAt(0);return (o>=0x0901&&o<=0x094D)||(o>=0x0966&&o<=0x096F)?String.fromCodePoint(o+0x380):c}).join('');
+const ECHO={ai:'i',au:'u','ā':'a','ī':'i','ū':'u',a:'a',i:'i',u:'u',e:'e',o:'o','ṛ':'i'};
+const simple=t=>t.replace(/(ai|au|ā|ī|ū|a|i|u|e|o|ṛ)ḥ(\s*\|*\s*)$/,(m,v,s)=>v+'ḥ'+ECHO[v]+s).replace(/ch|c/g,m=>m==='ch'?'chh':'ch').replace(/ā/g,'aa').replace(/ī/g,'ee').replace(/ū/g,'oo').replace(/ṛ/g,'ru').replace(/ṣ/g,'Sh').replace(/ś/g,'sh').replace(/ṃ/g,'m').replace(/ḥ/g,'h').replace(/ṭ/g,'T').replace(/ḍ/g,'D').replace(/ṇ/g,'N').replace(/[ñṅ]/g,'n');
+const num=n=>String(n).replace(/\d/g,d=>String.fromCodePoint(0x0966+ +d));
+const nb=s=>s.replace(/ ([।॥|]+)/g,'\u00a0$1').replace(/([॥|]+) ([०-९0-9]+) ([॥|]+)/g,'$1\u00a0$2\u00a0$3');
+const pada=(t,m)=>{let j=0;return nb(esc(t).split(' ').reduce((a,w,i)=>i?a+(m&&m[j++]==='0'?'<span class="g"> </span>':' ')+w:w,''))};
+const lines=(p,f,k)=>Array.from({length:p.length>>1},(_,x)=>2*x).map(i=>`<p class="ln"><span class="pd">${pada(f(p[i]),k&&k[i])},</span> <span class="pd">${pada(f(p[i+1]),k&&k[i+1])}</span></p>`).join('');
+const plain=(arr)=>arr.map(l=>`<p>${nb(esc(l))}</p>`).join('');
+const verseHTML=(v,i,n,k=v.vn===undefined?i+1:v.vn)=>`<section class="verse" data-sarga="${n}" aria-label="${k===''?'Unnumbered line':`Verse ${k}`}">
+  <div class="num">${k===''?'':num(k)}<span>${k===''?'':`Verse ${k}`}${v.m?' · '+esc(v.m):''}</span></div>
+  <div>
+    ${v.h?`<p class="spk" lang="sa">${esc(v.h)} · <span lang="sa-Knda">${kn(v.h)}</span></p>`:''}
+    <div class="blk orig" lang="sa"><p class="lbl">Devanagari (as printed)</p>${plain(v.o)}</div>
+    <div class="blk dev" lang="sa"><p class="lbl">Devanagari (chanting split)</p>${lines(v.d,x=>x,v.k)}</div>
+    <div class="blk kan" lang="sa-Knda"><p class="lbl">Kannada (chanting split)</p>${lines(v.d,kn,v.k)}</div>
+    <div class="blk iast" lang="sa-Latn"><p class="lbl">English (IAST, exact)</p>${lines(v.e,x=>x,v.k)}</div>
+    <div class="blk simp" lang="sa-Latn"><p class="lbl">English (simple)</p>${lines(v.e,simple,v.k)}</div>
+    <div class="blk vib" lang="sa"><p class="lbl">Sandhi vibhajanam</p>${plain(v.s)}</div>
+    <div class="blk mean"><p class="me"><b>English</b>${esc(v.me)}</p><p class="mk" lang="kn"><b>ಕನ್ನಡ</b>${esc(v.mk)}</p></div>
+  </div>
+</section>`;
+
+/* render */
+$('verses').innerHTML=SARGAS.map(sg=>`<h2 class="sh" id="sarga-${sg.n}">${esc(sg.name)} · ${esc(sg.t)}</h2>`+sg.verses.map((v,i)=>verseHTML(v,i,sg.n)).join('')).join('');
+const opt=SARGAS.map(sg=>`<option value="${sg.n}">${esc(sg.t)} · ${(c=>c?c+' verses':sg.verses.length+' lines')(sg.verses.filter(v=>v.vn!=='').length)}</option>`).join('');
+$('goto').innerHTML=opt;$('sarga').innerHTML=opt;
+$('range').textContent="V\u0101dh\u016bla Varadan\u0101r\u0101ya\u1e47a Guru \u00b7 25 verses";
+
+/* settings */
+const BLOCKS=[["orig","Devanagari"],["dev","Devanagari split"],["kan","Kannada split"],["iast","English split (IAST)"],["simp","English split (simple)"],["vib","Sandhi vibhajanam"],["me","English meaning"],["mk","Kannada meaning"]];
+const DEF_HIDE=["dev","kan","iast","simp","vib","mk"];
+let st={fs:1,hide:DEF_HIDE.slice(),mode:"auto",split:"full",v:2};
+try{const sv=JSON.parse(localStorage.getItem('sk-settings')||'{}');if(sv.v!==2){sv.hide=DEF_HIDE.slice();sv.v=2}st=Object.assign(st,sv)}catch(e){}
+if(st.hide.includes('mean'))st.hide=st.hide.filter(x=>x!=='mean').concat(['me','mk']);
+const keep=()=>{try{localStorage.setItem('sk-settings',JSON.stringify(st))}catch(e){}};
+const apply=()=>{const r=document.documentElement;if(st.mode==='light'||st.mode==='dark')r.setAttribute('data-mode',st.mode);else r.removeAttribute('data-mode');document.querySelectorAll('.mode button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===(st.mode||'auto'))));r.style.setProperty('--fs',st.fs);document.body.classList.toggle('mid',st.split==='mid');document.querySelectorAll('.seg [data-s]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.s===(st.split||'full'))));BLOCKS.forEach(([k])=>document.body.classList.toggle('no-'+k,st.hide.includes(k)))};
+$('chips').innerHTML=BLOCKS.map(([k,l])=>`<label><input type="checkbox" id="show-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
+/* the same three split scripts again in the sticky bar, so they can be switched while reading */
+const QS=[["dev","Devanagari"],["kan","Kannada"],["simp","English"]];
+$('qs').innerHTML='<span>Split</span>'+QS.map(([k,l])=>`<label><input type="checkbox" id="qs-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
+const navH=()=>document.querySelector('.jump').offsetHeight;
+/* hold an element at a height while verses above and around it take their real size (content-visibility, fonts) */
+let holdId=0;
+const hold=(el,y)=>{const id=++holdId;let ok=0,k=0;const step=()=>{if(id!==holdId)return;const d=el.getBoundingClientRect().top-y();if(Math.abs(d)>1){window.scrollBy(0,d);ok=0}else ok++;if(ok<10&&k++<120)requestAnimationFrame(step)};step()};
+['wheel','touchstart','mousedown','keydown'].forEach(ev=>window.addEventListener(ev,()=>{holdId++},{passive:true}));
+const show=(k,on)=>{
+  const stuck=document.querySelector('.jump').getBoundingClientRect().top<=0;
+  const at=stuck&&[...document.querySelectorAll('.verse')].find(v=>v.getBoundingClientRect().bottom>navH()+40);
+  const y=at&&at.getBoundingClientRect().top;
+  st.hide=st.hide.filter(x=>x!==k);if(!on)st.hide.push(k);
+  ['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=on});
+  apply();keep();
+  if(at)hold(at,()=>Math.max(y,navH()+8-at.offsetHeight/2));
+};
+BLOCKS.forEach(([k])=>$('show-'+k).addEventListener('change',e=>show(k,e.target.checked)));
+QS.forEach(([k])=>$('qs-'+k).addEventListener('change',e=>show(k,e.target.checked)));
+const size=d=>{st.fs=Math.min(1.8,Math.max(0.7,Math.round((st.fs+d)*10)/10));apply();keep()};
+$('smaller').addEventListener('click',()=>size(-0.1));
+$('bigger').addEventListener('click',()=>size(0.1));
+$('reset').addEventListener('click',()=>{st.fs=1;apply();keep()});
+document.querySelectorAll('.mode button').forEach(b=>b.addEventListener('click',()=>{st.mode=b.dataset.m;apply();keep()}));
+document.querySelectorAll('.seg [data-s]').forEach(b=>b.addEventListener('click',()=>{st.split=b.dataset.s;apply();keep()}));
+apply();
+/* Unselect all leaves one text on the page: the one chosen beside it, the same choice on every page */
+const BASE={sa:'orig',kn:'kan'};
+let base='sa';try{if(localStorage.getItem('sk-base')==='kn')base='kn'}catch(e){}
+const baseUi=()=>document.querySelectorAll('#baseSeg button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.k===base)));
+const onlyBase=()=>{st.hide=BLOCKS.map(([k])=>k).filter(k=>k!==BASE[base]);st.base=base;BLOCKS.forEach(([k])=>['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=!st.hide.includes(k)}));apply();keep()};
+const swapBase=()=>{const old=BASE[base==='kn'?'sa':'kn'];st.hide=st.hide.filter(k=>k!==BASE[base]&&k!==old).concat(old);st.base=base;[BASE[base],old].forEach(k=>['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=k!==old}));apply();keep()};
+$('clearBtn').addEventListener('click',onlyBase);
+document.querySelectorAll('#baseSeg button').forEach(x=>x.addEventListener('click',()=>{base=x.dataset.k;try{localStorage.setItem('sk-base',base)}catch(e){}baseUi();swapBase()}));
+baseUi();if((st.base||'sa')!==base)swapBase();
+/* typical verse height for off-screen verses, so scrolling stays steady (content-visibility) */
+const est=()=>{const H=innerHeight,vs=[...document.querySelectorAll('.verse')].map(v=>v.getBoundingClientRect()).filter(r=>r.bottom>-H&&r.top<4*H&&r.height>50).map(r=>r.height);if(vs.length)document.documentElement.style.setProperty('--vh',Math.round(vs.reduce((a,b)=>a+b,0)/vs.length)+'px')};
+const est2=()=>requestAnimationFrame(est);
+est2();let rt;window.addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(est2,300)});
+document.querySelectorAll('.tools button,.base button,#chips input,#qs input').forEach(x=>x.addEventListener(x.tagName==='INPUT'?'change':'click',est2));
+
+/* go to sarga */
+let at='';
+const jump=n=>{const t=$('sarga-'+n);if(!t)return;$('goto').value=String(n);at=String(n);hold(t,()=>navH()+8);try{history.replaceState(null,'','#sarga-'+n)}catch(e){}};
+const bar=()=>document.documentElement.style.setProperty('--nav',navH()+'px');
+bar();window.addEventListener('resize',bar);
+$('goto').addEventListener('change',()=>{mark();jump($('goto').value)});
+$('goBtn').addEventListener('click',()=>{const t=$('sarga-'+$('goto').value);if(t&&Math.abs(t.getBoundingClientRect().top-navH()-8)>20)mark();jump($('goto').value)});
+$('topBtn').addEventListener('click',()=>{mark();holdId++;window.scrollTo(0,0)});
+/* Back: after a Go or Top, to the place you were reading; otherwise to the page you came from */
+const trail=[];
+const mark=()=>{const h=navH(),v=[...document.querySelectorAll('.verse')].find(x=>x.getBoundingClientRect().bottom>h+40);
+  trail.push(scrollY<5||!v||v.getBoundingClientRect().top>innerHeight?null:[v,v.getBoundingClientRect().top,at])};
+$('backBtn').addEventListener('click',()=>{
+  if(trail.length){const t=trail.pop();if(t){hold(t[0],()=>t[1]);if(t[2])$('goto').value=at=t[2]}else{holdId++;window.scrollTo(0,0)}return}
+  let from='';try{const u=new URL(document.referrer);if(u.origin===location.origin&&u.pathname!==location.pathname)from=u.href}catch(e){}
+  if(from&&history.length>1)history.back();else location.href=from||'index.html'});
+
+const fromHash=()=>{const m=/^#sarga-(\d+)$/.exec(location.hash);if(m&&$('sarga-'+m[1])){$('goto').value=m[1];jump(m[1])}};
+window.addEventListener('hashchange',fromHash);fromHash();
+
+/* saving */
+const msg=t=>{$('saveMsg').textContent=t};
+const shownList=()=>BLOCKS.filter(([k])=>!st.hide.includes(k)).map(([,l])=>l).join(', ');
+const fname=(n,ext)=>`Sri-Parankusa-Panchavimshati.${ext}`;
+const sargaBody=n=>{
+  const sg=SARGAS.find(x=>String(x.n)===String(n));
+  const wrap=document.createElement('div');
+  wrap.innerHTML=`<h2>${esc(sg.name)} · ${esc(sg.t)}</h2><p class="sub">Sri Parankusa Panchavimshati · ${(c=>c?c+' verses':sg.verses.length+' lines')(sg.verses.filter(v=>v.vn!=='').length)} · ${esc(shownList())}</p>`+sg.verses.map((v,i)=>verseHTML(v,i,sg.n)).join('');
+  st.hide.forEach(k=>wrap.querySelectorAll('.'+k).forEach(el=>el.remove()));
+  wrap.querySelectorAll('.mean').forEach(el=>{if(!el.children.length)el.remove()});
+  if(st.split==='mid')wrap.querySelectorAll('.g').forEach(el=>el.remove());
+  return wrap;
+};
+const errText=e=>e&&e.code==='declined'?'Download cancelled.':e&&e.code==='rate_limited'?'A download is already waiting for your answer.':'This view cannot save files. Open the page on claude.ai in a browser to download.';
+let dl=null,lib=null;
+const loadLib=()=>lib||(lib=new Promise((res,rej)=>{const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js';sc.onload=()=>res(window.html2pdf);sc.onerror=()=>{lib=null;rej(new Error('load'))};document.head.appendChild(sc)}));
+const busy=async(btn,fn)=>{if(!dl){msg('Downloads work when the page is opened on claude.ai by a signed-in viewer.');return}btn.disabled=true;try{await fn()}catch(e){msg(e&&e.message==='load'?'Could not load the PDF maker. Check your connection and try again.':errText(e))}finally{btn.disabled=false}};
+const css=()=>[...document.querySelectorAll('style:not(#fonts)')].find(x=>x.textContent.includes('VOICE')).textContent;
+let FONTS='';fetch('fonts.css').then(r=>r.text()).then(t=>{FONTS=t}).catch(()=>{});
+const fontLink=()=>`<style id="fonts">${FONTS}</style>`;
+
+$('pdfBtn').addEventListener('click',()=>busy($('pdfBtn'),async()=>{
+  const n=$('sarga').value,paper=$('paper').value;
+  msg('Preparing the PDF…');
+  const h2p=await loadLib();await document.fonts.ready;
+  const box=sargaBody(n);box.className='print';
+  const stage=document.createElement('div');stage.className='offstage';stage.appendChild(box);document.body.appendChild(stage);
+  try{
+    const blob=await h2p().set({margin:[12,12,14,12],image:{type:'jpeg',quality:0.95},html2canvas:{scale:2,backgroundColor:'#ffffff',scrollX:0,scrollY:0,windowWidth:800},jsPDF:{unit:'mm',format:paper,orientation:'portrait'},pagebreak:{mode:['css'],avoid:'.verse'}}).from(box).outputPdf('blob');
+    msg('Confirm the download to save it.');
+    await dl.save({filename:fname(n,'pdf'),data:blob});
+    msg('PDF saved: '+fname(n,'pdf'));
+  }finally{stage.remove()}
+}));
+
+$('htmlBtn').addEventListener('click',()=>busy($('htmlBtn'),async()=>{
+  const n=$('sarga').value,paper=$('paper').value;
+  const doc=`<!DOCTYPE html><html lang="sa"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${fname(n,'html')}</title>${fontLink()}<style>${css()}
+:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--gold:#d99a22!important;--panel:#f6efe4!important;--fs:${st.fs}}
+body{max-width:760px;margin:24px auto;padding:0 16px}
+@page{size:${paper==='a4'?'A4':'letter'};margin:14mm}
+@media print{body{margin:0;max-width:none}}
+</style></head><body class="pdoc">${sargaBody(n).innerHTML}</body></html>`;
+  msg('Confirm the download to save it.');
+  await dl.save({filename:fname(n,'html'),data:doc});
+  msg('Saved '+fname(n,'html')+'. Open it and choose Print, then Save as PDF.');
+}));
+
+$('offBtn').addEventListener('click',()=>busy($('offBtn'),async()=>{
+  const strip=sel=>{const c=document.querySelector(sel).cloneNode(true);c.querySelectorAll('#chips,#qs,#verses,#goto,#sarga,#range').forEach(x=>x.innerHTML='');return c.outerHTML};
+  const doc=`<!DOCTYPE html>
+<html lang="sa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(document.title)}</title>
+${fontLink()}
+<style>${css()}</style>
+</head>
+<body>
+${strip('header')}
+${strip('nav.jump')}
+${strip('main')}
+${strip('footer')}
+<script>${$('app').textContent}<\/script>
+</body>
+</html>`;
+  msg('Confirm the download to save it.');
+  await dl.save({filename:'Sri-Parankusa-Panchavimshati-chanting.html',data:doc});
+  msg('Saved Sri-Parankusa-Panchavimshati-chanting.html. Share this one file; anyone can open it in a web browser, no sign-in needed.');
+}));
+
+const only=n=>{let s=$('printOnly');if(!s){s=document.createElement('style');s.id='printOnly';document.head.appendChild(s)}
+  s.textContent=n?`@media print{.verse:not([data-sarga="${n}"]),.sh:not(#sarga-${n}){display:none!important}#sarga-${n}{break-before:auto!important;page-break-before:auto!important}}`:''};
+window.addEventListener('afterprint',()=>only(''));
+$('printBtn').addEventListener('click',()=>{only($('sarga').value);window.print()});
+$('printAllBtn').addEventListener('click',()=>{
+  const n=SARGAS.reduce((a,s)=>a+s.verses.length,0);
+  if(n>300&&!confirm(`The whole text is ${n} verses, so the PDF will be very long. To make it shorter, untick the scripts you don't need first. Continue?`))return;
+  only('');window.print();
+});
+
+if(!(window.claude&&window.claude.use)){
+  ['pdfBtn','htmlBtn','offBtn','paper'].forEach(id=>$(id).hidden=true);
+}else{
+  (async()=>{try{dl=await window.claude.use('downloads')}catch(e){dl=null}
+    if(!dl)msg('Downloads work when the page is opened on claude.ai by a signed-in viewer.')})();
+}
+}
+</script>
+</body>
+</html>

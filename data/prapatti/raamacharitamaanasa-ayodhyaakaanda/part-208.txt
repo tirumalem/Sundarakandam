@@ -1,0 +1,36 @@
+n: 208
+name: caupāī
+t: Doha 207
+source: https://www.prapatti.com/slokas/english/Raamacharitamaanasa/ayodhyaakaanda.pdf (Sunder Kidambi)
+lang: awadhi
+
+@ 1
+yahau kahata bhala / kahihi na kōū / lōku bēdu / budha saṃmata dōū / tāta tumhāra / bimala jasu gāī / pāihi lōkau / bēdu baḍ̣āī
+me: "Even if I say this, no one will call it right, for the wise accept the authority of both the world and the Veda. Yet, dear son, by singing your spotless fame both the world and the Veda will gain in honour."
+mk: "ಇದನ್ನು ಹೇಳಿದರೂ ಯಾರೂ ಇದನ್ನು ಸರಿಯೆನ್ನುವುದಿಲ್ಲ; ಏಕೆಂದರೆ ಲೋಕ ಮತ್ತು ವೇದ ಎರಡೂ ಜ್ಞಾನಿಗಳಿಗೆ ಸಮ್ಮತವಾದವು. ಆದರೆ ಮಗೂ, ನಿನ್ನ ನಿರ್ಮಲ ಕೀರ್ತಿಯನ್ನು ಹಾಡುವುದರಿಂದ ಲೋಕವೂ ವೇದವೂ ಹಿರಿಮೆಯನ್ನು ಪಡೆಯುತ್ತವೆ."
+
+@ 2
+lōka bēda saṃmata / sabu kahaī / jēhi pitu dēi / rāju sō lahaī / rāu satyabrata / tumhahi bōlāī / dēta rāju sukhu / dharamu baḍ̣āī
+me: "Everyone states what both the world and the Veda approve: he to whom the father gives the kingdom receives it. If the king, true to his vow, had called you and given you the kingdom, it would have brought joy, righteousness and glory."
+mk: "ತಂದೆ ಯಾರಿಗೆ ರಾಜ್ಯವನ್ನು ಕೊಡುತ್ತಾನೋ ಅವನೇ ಅದನ್ನು ಪಡೆಯುತ್ತಾನೆ — ಇದು ಲೋಕಕ್ಕೂ ವೇದಕ್ಕೂ ಸಮ್ಮತವೆಂದು ಎಲ್ಲರೂ ಹೇಳುತ್ತಾರೆ. ಸತ್ಯವ್ರತನಾದ ರಾಜನು ನಿನ್ನನ್ನು ಕರೆಸಿ ರಾಜ್ಯವನ್ನು ಕೊಟ್ಟಿದ್ದರೆ ಸುಖವೂ ಧರ್ಮವೂ ಹಿರಿಮೆಯೂ ದೊರೆಯುತ್ತಿದ್ದವು."
+
+@ 3
+rāma gavanu bana / anaratha mūlā / jō suni sakala / bisva bhai sūlā / sō bhāvī basa / rāni ayānī / kari kucāli / antahu̐ pachitānī
+me: "Rama's going to the forest is the root of all misfortune; hearing of it the whole world was pierced with pain. That happened by the force of destiny; the foolish queen did the wicked deed and in the end repented of it."
+mk: "ರಾಮನು ಕಾಡಿಗೆ ಹೋದದ್ದು ಅನರ್ಥಕ್ಕೆ ಮೂಲ; ಅದನ್ನು ಕೇಳಿ ಇಡೀ ಜಗತ್ತಿಗೆ ಶೂಲ ಚುಚ್ಚಿದಂತಾಯಿತು. ಅದು ವಿಧಿವಶದಿಂದ ನಡೆಯಿತು; ತಿಳಿಗೇಡಿ ರಾಣಿ ಕೆಟ್ಟ ಕೆಲಸ ಮಾಡಿ ಕೊನೆಯಲ್ಲಿ ಪಶ್ಚಾತ್ತಾಪಪಟ್ಟಳು."
+
+# Part 17: from caupāī 4 before dōhā 207 to caupāī 3 before dōhā 220. The print's vowel with a ring
+# (hōhı̊, kē̊, jaů, nāhī̊) is a nasal vowel, written here with U+0310 (hōhi̐, kē̐, jau̐, nāhī̐); the print's
+# ı and ů are i and u here. In dōhā 208 the print's broken words "ya ha" and "hi ta" are joined (yaha, hita). Each dōhā with the caupāīs before it is one %part.
+
+@ 4
+taha̐u̐ tumhāra / alapa aparādhū / kahai sō adhama / ayāna asādhū / karatēhu rāju / ta tumhahi na dōṣū / rāmahi hōta / sunata santōṣū
+s: taha̐u̐ tumhāra alapa aparādhū // kahai sō adhama a-yāna a-sādhū // karatēhu rāju ta tumhahi na dōṣū // rāmahi hōta sunata santōṣū
+me: Bharadvaja says: Even so, whoever calls this even a slight fault of yours is base, ignorant and wicked. Even if you had taken up the kingdom and ruled, there would have been no fault in you; Rama would only have been pleased to hear of it.
+mk: ಭರದ್ವಾಜರು ಹೇಳುತ್ತಾರೆ: ಹಾಗಿದ್ದರೂ ಇದನ್ನು ನಿನ್ನ ಸ್ವಲ್ಪ ತಪ್ಪು ಎಂದು ಹೇಳುವವನು ಅಧಮನೂ ಅಜ್ಞಾನಿಯೂ ದುಷ್ಟನೂ ಆಗಿರುತ್ತಾನೆ. ನೀನು ರಾಜ್ಯವನ್ನು ಆಳಿದ್ದರೂ ನಿನಗೆ ದೋಷವಿರುತ್ತಿರಲಿಲ್ಲ; ಅದನ್ನು ಕೇಳಿ ರಾಮನಿಗೆ ಸಂತೋಷವೇ ಆಗುತ್ತಿತ್ತು.
+
+@ 207  h=dōhā
+aba ati kīnhēhu bharata / bhala tumhahi ucita mata ēhu / sakala sumaṅgala mūla jaga / raghubara carana sanēhu
+s: aba ati kīnhēhu bharata bhala tumhahi ucita mata ēhu // sakala su-maṅgala mūla jaga raghu-bara carana sanēhu
+me: Now, Bharata, you have done exceedingly well; this resolve is fitting for you. In this world, love for the feet of Raghubara is the root of every blessing and all good fortune.
+mk: ಭರತ, ಈಗ ನೀನು ಬಹಳ ಒಳ್ಳೆಯದನ್ನೇ ಮಾಡಿರುವೆ; ಈ ನಿಶ್ಚಯ ನಿನಗೆ ತಕ್ಕುದಾಗಿದೆ. ಜಗತ್ತಿನಲ್ಲಿ ರಘುವರನ ಚರಣಗಳಲ್ಲಿನ ಪ್ರೀತಿಯೇ ಎಲ್ಲ ಮಂಗಳಗಳ ಮೂಲ.

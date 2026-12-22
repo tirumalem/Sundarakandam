@@ -1,0 +1,47 @@
+n: 115
+name: caupāī
+t: Doha 110
+source: https://www.prapatti.com/slokas/english/Raamacharitamaanasa/lankaakaanda.pdf (Sunder Kidāmbi)
+lang: awadhi
+
+@ 1
+taba raghupati / anusāsana pāī / mātali calēu / carana siru nāī / āē dēva / sadā svārathī / bacana kahahi̐ / janu paramārathī
+s: taba raghu-pati anusāsana pāī // mātali calēu carana siru nāī // āē dēva sadā svārathī // bacana kahahi̐ janu paramārathī
+me: Then, receiving Raghupati's leave, Matali bowed his head at his feet and departed. The gods, ever intent on their own ends, came and spoke words as if they sought only the highest good.
+mk: ಆಗ ರಘುಪತಿಯ ಅಪ್ಪಣೆ ಪಡೆದು ಮಾತಲಿಯು ಅವನ ಪಾದಗಳಿಗೆ ತಲೆಬಾಗಿ ಹೊರಟನು. ಸದಾ ಸ್ವಾರ್ಥಿಗಳಾದ ದೇವತೆಗಳು ಬಂದು, ಪರಮಾರ್ಥವನ್ನೇ ಬಯಸುವವರಂತೆ ಮಾತನಾಡಿದರು.
+
+# Part 12 (from caupāī 2 after dōhā 109 to caupāī 1 after dōhā 118). The print's vowel with a ring
+# or a dotless ı (nahı̊, karaů, hamarē̊, bhayå) is a nasal vowel, written here with U+0310 (nahi̐,
+# karau̐, hamarē̐, bhaya̐); cmp2.py does not count the print's ı, ů and å as letters, and it counts the
+# "ka"/"kha" of the doha numbers 114 ( ka ) etc., kept here in the @ numbers. Words the PDF text
+# breaks in two (ca lē, gadaga da) are joined.
+
+@ 2
+dīna bandhu / dayāla raghurāyā / dēva kīnhi / dēvanha para dāyā / bisva drōha / rata yaha khala kāmī / nija agha / gayau kumāragagāmī
+me: The gods said: O friend of the lowly, merciful Lord of the Raghus, you have shown kindness to the gods. This wicked and lustful one, given to hating the whole world, walked the evil path and has perished through his own sins.
+mk: ದೇವತೆಗಳು ಹೇಳಿದರು: ದೀನಬಂಧುವೇ, ದಯಾಳುವಾದ ರಘುರಾಯನೇ, ದೇವನೇ, ನೀನು ದೇವತೆಗಳ ಮೇಲೆ ದಯೆ ತೋರಿದೆ. ಜಗತ್ತಿಗೆಲ್ಲ ದ್ರೋಹ ಮಾಡುವುದರಲ್ಲೇ ತೊಡಗಿದ್ದ ಈ ದುಷ್ಟ ಕಾಮಿಯು ಕೆಟ್ಟ ದಾರಿಯಲ್ಲಿ ನಡೆದು ತನ್ನ ಪಾಪದಿಂದಲೇ ನಾಶವಾದನು.
+
+@ 3
+tumha samarūpa / brahma abināsī / sadā ēkarasa / sahaja udāsī / akala aguna / aja anagha anāmaya / ajita amōgha/sakti karunāmaya
+me: You are the same in all, the imperishable Brahman, ever of one unchanging nature and naturally detached. You are without parts and without qualities, unborn, sinless and free from all ills; unconquered, of unfailing power, and full of compassion.
+mk: ನೀನು ಎಲ್ಲೆಡೆ ಸಮರೂಪನಾದ ಅವಿನಾಶಿ ಬ್ರಹ್ಮ; ಸದಾ ಏಕರಸನು, ಸಹಜವಾಗಿಯೇ ಉದಾಸೀನನು. ಕಲೆಗಳಿಲ್ಲದವನು, ಗುಣಾತೀತನು, ಹುಟ್ಟಿಲ್ಲದವನು, ಪಾಪರಹಿತನು, ರೋಗರಹಿತನು; ಅಜೇಯನು, ಎಂದೂ ವ್ಯರ್ಥವಾಗದ ಶಕ್ತಿಯುಳ್ಳವನು, ಕರುಣಾಮಯನು.
+
+@ 4
+mīna kamaṭha / sūkara naraharī / bāmana parasurāma / bapu dharī / jaba jaba nātha / suranha dukhu pāyō / nānā tanu dhari / tumhai̐ nasāyō
+me: You took the forms of the Fish, the Tortoise, the Boar, the Man-lion, the Dwarf and Parashurama. Whenever, O Lord, the gods were in distress, you took one body or another and destroyed the cause of their suffering.
+mk: ನೀನು ಮತ್ಸ್ಯ, ಕೂರ್ಮ, ವರಾಹ, ನರಸಿಂಹ, ವಾಮನ, ಪರಶುರಾಮರ ದೇಹಗಳನ್ನು ಧರಿಸಿದೆ. ನಾಥನೇ, ಯಾವಾಗ ಯಾವಾಗ ದೇವತೆಗಳು ದುಃಖಪಟ್ಟರೋ, ಆಗೆಲ್ಲ ನಾನಾ ದೇಹಗಳನ್ನು ತಾಳಿ ನೀನೇ ಅವರ ದುಃಖವನ್ನು ನಾಶಮಾಡಿದೆ.
+
+@ 5
+yaha khala malina / sadā suradrōhī / kāma lōbha mada / rata ati kōhī / adhama sirōmani / tava pada pāvā / yaha hamarē̐ mana / bisamaya āvā
+me: This wicked and impure one was always an enemy of the gods, given to lust, greed and pride, and terribly wrathful. Yet this crest-jewel of the vile has reached your abode; this fills our minds with wonder.
+mk: ಈ ದುಷ್ಟನು ಮಲಿನನು, ಸದಾ ದೇವತೆಗಳ ದ್ರೋಹಿ; ಕಾಮ, ಲೋಭ, ಮದಗಳಲ್ಲಿ ತೊಡಗಿದವನು, ಅತಿ ಕೋಪಿಷ್ಠನು. ಅಧಮರಲ್ಲಿ ಶಿರೋಮಣಿಯಾದ ಇವನು ನಿನ್ನ ಪದವನ್ನು ಪಡೆದನು; ಇದು ನಮ್ಮ ಮನಸ್ಸಿಗೆ ಆಶ್ಚರ್ಯವನ್ನುಂಟುಮಾಡಿದೆ.
+
+@ 6
+hama dēvatā / parama adhikārī / svāratha rata / prabhu bhagati bisārī / bhava prabāha̐ / santata hama parē / aba prabhu pāhi / sarana anusarē
+me: We gods hold the highest rank, yet, given to our own selfish ends, we forgot devotion to the Lord. We have always been lying in the current of worldly life. Now, O Lord, protect us; we have come seeking your refuge.
+mk: ನಾವು ದೇವತೆಗಳು ಶ್ರೇಷ್ಠ ಅಧಿಕಾರಿಗಳು; ಆದರೆ ಸ್ವಾರ್ಥದಲ್ಲಿ ತೊಡಗಿ ಪ್ರಭುವಿನ ಭಕ್ತಿಯನ್ನು ಮರೆತೆವು. ನಾವು ಸದಾ ಸಂಸಾರದ ಪ್ರವಾಹದಲ್ಲಿ ಬಿದ್ದಿದ್ದೇವೆ. ಈಗ ಪ್ರಭುವೇ, ನಮ್ಮನ್ನು ರಕ್ಷಿಸು; ನಿನ್ನ ಶರಣು ಬಂದಿದ್ದೇವೆ.
+
+@ 110  h=dōhā
+kari binatī sura siddha saba / rahē jaha̐ taha̐ kara jōri / ati saprēma tana pulaki bidhi / astuti karata bahōri
+me: Having made their prayer, all the gods and siddhas stood here and there with folded hands. Then Brahma, full of love, his body thrilling, began again to sing the Lord's praise.
+mk: ಹೀಗೆ ಪ್ರಾರ್ಥಿಸಿ ಎಲ್ಲ ದೇವತೆಗಳೂ ಸಿದ್ಧರೂ ಕೈಮುಗಿದು ಅಲ್ಲಲ್ಲಿ ನಿಂತರು. ಆಗ ಬ್ರಹ್ಮನು ಅತಿಶಯ ಪ್ರೇಮದಿಂದ, ದೇಹ ಪುಳಕಗೊಂಡು, ಮತ್ತೆ ಸ್ತುತಿಸತೊಡಗಿದನು.

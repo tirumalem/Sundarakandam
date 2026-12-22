@@ -1,0 +1,40 @@
+n: 66
+name: caupāī
+t: Doha 65
+source: https://www.prapatti.com/slokas/english/Raamacharitamaanasa/ayodhyaakaanda.pdf (Sunder Kidambi)
+lang: awadhi
+
+@ 1
+mātu pitā / bhaginī priya bhāī / priya parivāru / suhṛda samudāī / sāsu sasura gura / sajana sahāī / suta sundara / susīla sukhadāī
+s: mātu pitā bhaginī priya bhāī // priya parivāru suhṛda samudāī // sāsu sasura gura sajana sahāī // suta sundara su-sīla sukha-dāī
+me: Mother, father, sister, dear brother, beloved family and the circle of friends, mother-in-law, father-in-law, guru, kinsmen and helpers, and even a son who is handsome, well-behaved and a source of joy:
+mk: ತಾಯಿ, ತಂದೆ, ಸಹೋದರಿ, ಪ್ರಿಯ ಸಹೋದರ, ಪ್ರಿಯ ಪರಿವಾರ, ಸ್ನೇಹಿತರ ಸಮೂಹ, ಅತ್ತೆ, ಮಾವ, ಗುರು, ಬಂಧುಗಳು, ಸಹಾಯಕರು, ಸುಂದರನೂ ಸುಶೀಲನೂ ಸುಖದಾಯಕನೂ ಆದ ಮಗನೂ ಕೂಡ:
+
+@ 2
+jaha̐ lagi nātha / nēha aru nātē / piya binu tiyahi / taranihu tē tātē / tanu dhanu dhāmu / dharani pura rājū / pati bihīna sabu / sōka samājū
+s: jaha̐ lagi nātha nēha aru nātē // piya binu tiyahi taranihu tē tātē // tanu dhanu dhāmu dharani pura rājū // pati bihīna sabu sōka samājū
+me: Lord, all the loves and ties there are, without her beloved, are hotter than the sun to a wife. Body, wealth, home, land, city and kingdom: without her husband, all of it is only a heap of sorrow.
+mk: ಒಡೆಯಾ, ಎಷ್ಟೆಲ್ಲ ಪ್ರೀತಿ ಸಂಬಂಧಗಳಿವೆಯೋ ಅವೆಲ್ಲ ಪ್ರಿಯನಿಲ್ಲದ ಹೆಂಡತಿಗೆ ಸೂರ್ಯನಿಗಿಂತಲೂ ಹೆಚ್ಚು ಸುಡುತ್ತವೆ. ದೇಹ, ಹಣ, ಮನೆ, ಭೂಮಿ, ನಗರ, ರಾಜ್ಯ ಇವೆಲ್ಲವೂ ಪತಿಯಿಲ್ಲದಿದ್ದರೆ ಕೇವಲ ದುಃಖದ ರಾಶಿ.
+
+
+# Part 6: from caupāī 3 before dohā 65 to caupāī 1 before dohā 78 (source lines 2076-2482).
+# The print's vowel with a ring (maı̊, jaů, nāhī̊, tē̊) is a nasal vowel, written here with U+0310
+# (mai̐, jau̐, nāhī̐, tē̐) as in the other Awadhi files; the print's ı and ů are i and u here.
+
+@ 3
+bhōga rōgasama / bhūṣana bhārū / jama jātanā / sarisa saṃsārū / prānanātha tumha / binu jaga māhī̐ / mō kahu̐ sukhada / katahu̐ kachu nāhī̐
+s: bhōga rōga-sama bhūṣana bhārū // jama jātanā sarisa saṃsārū // prāna-nātha tumha binu jaga māhī̐ // mō kahu̐ sukhada katahu̐ kachu nāhī̐
+me: Sita said: Pleasures are like an illness to me, ornaments are a burden, and the world is like the torments of Yama. O lord of my life, without you there is nothing anywhere in this world that could give me happiness.
+mk: ಸೀತೆ ಹೇಳಿದಳು: ಭೋಗಗಳು ನನಗೆ ರೋಗದಂತೆ, ಆಭರಣಗಳು ಭಾರದಂತೆ, ಈ ಸಂಸಾರವು ಯಮಯಾತನೆಯಂತೆ. ಪ್ರಾಣನಾಥ, ನೀನಿಲ್ಲದೆ ಈ ಜಗತ್ತಿನಲ್ಲಿ ಎಲ್ಲಿಯೂ ನನಗೆ ಸುಖ ಕೊಡುವಂಥದ್ದು ಏನೂ ಇಲ್ಲ.
+
+@ 4
+jiya binu dēha / nadī binu bārī / taisia nātha / puruṣa binu nārī / nātha sakala sukha / sātha tumhārē̐ / sarada bimala bidhu / badanu nihārē̐
+s: jiya binu dēha nadī binu bārī // taisia nātha puruṣa binu nārī // nātha sakala sukha sātha tumhārē̐ // sarada bimala bidhu badanu nihārē̐
+me: As a body is without life and a river without water, so, my lord, is a woman without her husband. My lord, with you I have every happiness, as I gaze at your face, which is like the spotless moon of autumn.
+mk: ಜೀವವಿಲ್ಲದ ದೇಹ, ನೀರಿಲ್ಲದ ನದಿ ಹೇಗೋ ಹಾಗೆಯೇ, ನಾಥ, ಪತಿಯಿಲ್ಲದ ಸ್ತ್ರೀ. ನಾಥ, ಶರತ್ಕಾಲದ ನಿರ್ಮಲ ಚಂದ್ರನಂತಿರುವ ನಿನ್ನ ಮುಖವನ್ನು ನೋಡುತ್ತ ನಿನ್ನ ಜೊತೆಯಲ್ಲಿದ್ದರೆ ನನಗೆ ಎಲ್ಲ ಸುಖಗಳೂ ಇವೆ.
+
+@ 65  h=dōhā
+khaga mṛga parijana nagaru banu / balakala bimala dukūla / nātha sātha surasadana sama / paranasāla sukha mūla
+s: khaga mṛga parijana nagaru banu balakala bimala dukūla // nātha sātha sura-sadana sama parana-sāla sukha mūla
+me: Birds and beasts will be my family, the forest my city, and garments of bark my pure fine silk. With my lord, a hut of leaves will be like the abode of the gods, the very root of happiness.
+mk: ಪಕ್ಷಿಗಳು ಮೃಗಗಳು ನನ್ನ ಪರಿವಾರ, ಕಾಡೇ ನನ್ನ ನಗರ, ನಾರುಮಡಿಯೇ ನನಗೆ ನಿರ್ಮಲವಾದ ರೇಷ್ಮೆ ವಸ್ತ್ರ. ನಾಥನ ಜೊತೆಯಲ್ಲಿ ಎಲೆಯ ಗುಡಿಸಲು ದೇವತೆಗಳ ಮನೆಯಂತೆ ಸುಖದ ಮೂಲವಾಗುವುದು.

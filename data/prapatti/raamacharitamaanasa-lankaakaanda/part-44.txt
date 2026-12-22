@@ -1,0 +1,34 @@
+n: 44
+name: caupāī
+t: Doha 43
+source: https://www.prapatti.com/slokas/english/Raamacharitamaanasa/lankaakaanda.pdf (Sunder Kidāmbi)
+lang: awadhi
+
+@ 1
+bhaya ātura kapi / bhāgana lāgē / jadyapi umā / jītihahi̐ āgē / kōu kaha kaha̐ / aṅgada hanumantā / kaha̐ nala nīla / dubida balavantā
+me: Overcome by fear, the monkeys began to run, though, Uma, they will win in the end. Someone cries out: Where are Angada and Hanuman? Where are the mighty Nala, Nila and Dvivida?
+mk: ಭಯದಿಂದ ತಲ್ಲಣಗೊಂಡ ಕಪಿಗಳು ಓಡತೊಡಗಿದರು; ಆದರೂ, ಉಮೆಯೇ, ಮುಂದೆ ಅವರೇ ಗೆಲ್ಲುವರು. ಯಾರೋ ಕೂಗುತ್ತಾರೆ: ಅಂಗದ, ಹನುಮಂತರು ಎಲ್ಲಿ? ಬಲಶಾಲಿಗಳಾದ ನಳ, ನೀಲ, ದ್ವಿವಿದರು ಎಲ್ಲಿ?
+
+@ 2
+nija dala bikala / sunā hanumānā / pacchima dvāra / rahā balavānā / mēghanāda taha̐ / karai larāī / ṭūṭa na dvāra / parama kaṭhināī
+me: Hanuman heard that his army was in distress. The mighty one was at the western gate, where Meghanada was fighting; the gate would not break, it was very hard to force.
+mk: ತಮ್ಮ ಸೈನ್ಯ ತಲ್ಲಣಗೊಂಡಿದೆ ಎಂದು ಹನುಮಂತನು ಕೇಳಿದನು. ಆ ಬಲಶಾಲಿಯು ಪಶ್ಚಿಮ ದ್ವಾರದಲ್ಲಿದ್ದನು; ಅಲ್ಲಿ ಮೇಘನಾದನು ಯುದ್ಧ ಮಾಡುತ್ತಿದ್ದನು. ದ್ವಾರವು ಮುರಿಯುತ್ತಿರಲಿಲ್ಲ, ಅದು ಬಹಳ ಕಠಿಣವಾಗಿತ್ತು.
+
+
+# Part 5: from caupāī 3 after dohā 42 to caupāī 3 after dohā 54. The print's vowel with a ring
+# (karahı̊, nāhī̊, sō̊, kahaů) is a nasal vowel, written here with U+0310 (karahi̐, nāhī̐, sō̐, kahau̐).
+
+@ 3
+pavana_tanaya mana / bhā ati krōdhā / garjēu prabala / kāla sama jōdhā / kūdi laṅka / gaḍ̣ha ūpara āvā / gahi giri mēgha_nāda / kahu̐ dhāvā
+me: The Son of the Wind grew furious at heart and roared, a mighty warrior like Death himself. Leaping, he came up onto the fort of Lanka, and seizing a mountain peak he rushed at Meghanada.
+mk: ವಾಯುಪುತ್ರ ಹನುಮಂತನ ಮನಸ್ಸಿನಲ್ಲಿ ಅತಿಯಾದ ಕೋಪ ಉಕ್ಕಿತು; ಕಾಲನಂತಹ ಆ ಪ್ರಬಲ ಯೋಧನು ಗರ್ಜಿಸಿದನು. ಹಾರಿ ಲಂಕೆಯ ಕೋಟೆಯ ಮೇಲೆ ಬಂದು, ಒಂದು ಬೆಟ್ಟವನ್ನು ಹಿಡಿದು ಮೇಘನಾದನ ಕಡೆಗೆ ನುಗ್ಗಿದನು.
+
+@ 4
+bhañjēu ratha / sārathī nipātā / tāhi hṛdaya mahu̐ / mārēsi lātā / dusarē̐ sūta / bikala tēhi jānā / syandana ghāli / turata gṛha ānā
+me: He smashed the chariot, struck down the charioteer, and gave Meghanada a kick in the chest. Another charioteer, seeing him in agony, put him into a chariot and quickly brought him home.
+mk: ಅವನು ರಥವನ್ನು ಮುರಿದು, ಸಾರಥಿಯನ್ನು ಕೆಡವಿ, ಮೇಘನಾದನ ಎದೆಗೆ ಒದೆದನು. ಮತ್ತೊಬ್ಬ ಸಾರಥಿ ಅವನು ವ್ಯಾಕುಲನಾಗಿರುವುದನ್ನು ಕಂಡು, ಅವನನ್ನು ರಥದಲ್ಲಿ ಹಾಕಿಕೊಂಡು ಬೇಗನೆ ಮನೆಗೆ ಕರೆತಂದನು.
+
+@ 43  h=dōhā
+aṅgada sunā pavana_suta / gaḍ̣ha para gayau akēla / rana bā̐kurā bāli_suta / taraki caḍ̣hēu kapi khēla
+me: Angada heard that the Son of the Wind had gone up onto the fort alone. At once Vali's son, a bold warrior in battle, sprang up and climbed it too, as easily as a monkey at play.
+mk: ವಾಯುಪುತ್ರನು ಒಬ್ಬನೇ ಕೋಟೆಯ ಮೇಲೆ ಹೋಗಿದ್ದಾನೆಂದು ಅಂಗದನು ಕೇಳಿದನು. ಯುದ್ಧದಲ್ಲಿ ಶೂರನಾದ ವಾಲಿಪುತ್ರನು ಕೂಡಲೇ ನೆಗೆದು, ಕಪಿಗಳ ಆಟದಂತೆ ಸುಲಭವಾಗಿ ಅದನ್ನು ಏರಿದನು.

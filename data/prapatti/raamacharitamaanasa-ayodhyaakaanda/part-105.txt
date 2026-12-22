@@ -1,0 +1,42 @@
+n: 105
+name: caupāī
+t: Doha 104
+source: https://www.prapatti.com/slokas/english/Raamacharitamaanasa/ayodhyaakaanda.pdf (Sunder Kidambi)
+lang: awadhi
+
+@ 1
+gaṅga bacana suni / maṅgala mūlā / mudita sīya / surasari anukūlā / taba prabhu guhahi / kahēu ghara jāhū / sunata sūkha mukhu / bhā ura dāhū
+s: gaṅga bacana suni maṅgala mūlā // mudita sīya sura-sari anukūlā // taba prabhu guhahi kahēu ghara jāhū // sunata sūkha mukhu bhā ura dāhū
+me: Hearing the Ganga's words, the root of all blessings, Sita rejoiced that the divine river was favourable. Then the Lord told Guha to go home. On hearing this his face dried up and his heart burned.
+mk: ಮಂಗಳಗಳಿಗೆ ಮೂಲವಾದ ಗಂಗೆಯ ಮಾತುಗಳನ್ನು ಕೇಳಿ, ದೇವನದಿ ಅನುಕೂಲಳಾದುದರಿಂದ ಸೀತೆ ಸಂತೋಷಪಟ್ಟಳು. ಆಗ ಪ್ರಭುವು ಗುಹನಿಗೆ ಮನೆಗೆ ಹೋಗು ಎಂದು ಹೇಳಿದನು. ಅದನ್ನು ಕೇಳುತ್ತಲೇ ಅವನ ಮುಖ ಬಾಡಿತು, ಎದೆಯಲ್ಲಿ ಉರಿ ಉಂಟಾಯಿತು.
+
+# Part 9 of the Ayōdhyā Kāṇḍa (source lines 3306-3720): from caupāī 2 after dōhā 103 to caupāī 1 after
+# dōhā 116. As in the other parts of the Rāmacaritamānasa, the print's vowel with a ring (maı̊, nahī̊,
+# tumharē̊) is a nasal vowel and is written here with U+0310 (mai̐, nahī̐, tumharē̐); the print's ı is i.
+# Each numbered caupāī (four printed half-lines) is one verse of eight padas; as in part 1, each dōhā with the
+# caupāīs before it is one %part, and the dōhā heading is in h=. In dōhā 107 the print's "cha lu" is
+# written chalu.
+
+@ 2
+dīna bacana guha / kaha kara jōrī / binaya sunahu / raghu_kula_mani mōrī / nātha sātha rahi / panthu dēkhāī / kari dina cāri / carana sēvakāī
+s: dīna bacana guha kaha kara jōrī // binaya sunahu raghu-kula-mani mōrī // nātha sātha rahi panthu dēkhāī // kari dina cāri carana sēvakāī
+me: With folded hands Guha spoke humble words: Jewel of the Raghu race, hear my plea. Lord, let me stay with you and show you the way, and for a few days serve at your feet.
+mk: ಕೈಮುಗಿದು ಗುಹನು ದೀನವಾದ ಮಾತುಗಳನ್ನು ಹೇಳಿದನು: ರಘುಕುಲಮಣಿಯೇ, ನನ್ನ ಬಿನ್ನಹವನ್ನು ಕೇಳು. ಸ್ವಾಮೀ, ನಿನ್ನ ಜೊತೆಯಲ್ಲೇ ಇದ್ದು ದಾರಿ ತೋರಿಸುತ್ತ, ಕೆಲವು ದಿನಗಳ ಕಾಲ ನಿನ್ನ ಪಾದಸೇವೆ ಮಾಡುತ್ತೇನೆ.
+
+@ 3
+jēhi̐ bana jāi / rahaba raghurāī / paranakuṭī mai̐ / karabi suhāī / taba mōhi kaha̐ / jasi dēba rajāī / sōi karihau̐ / raghubīra dōhāī
+s: jēhi̐ bana jāi rahaba raghu-rāī // parana-kuṭī mai̐ karabi suhāī // taba mōhi kaha̐ jasi dēba rajāī // sōi karihau̐ raghu-bīra dōhāī
+me: In whatever forest you go to stay, O lord of the Raghus, I will build you a lovely hut of leaves. Then whatever command you give me, that I will carry out; I swear it by you, Raghubira.
+mk: ರಘುರಾಯನೇ, ನೀನು ಯಾವ ಕಾಡಿಗೆ ಹೋಗಿ ನೆಲೆಸುವೆಯೋ ಅಲ್ಲಿ ನಾನು ಸುಂದರವಾದ ಎಲೆಗಳ ಗುಡಿಸಲನ್ನು ಕಟ್ಟುತ್ತೇನೆ. ಆಮೇಲೆ ನೀನು ನನಗೆ ಯಾವ ಅಪ್ಪಣೆ ಕೊಡುವೆಯೋ ಅದನ್ನೇ ಮಾಡುತ್ತೇನೆ; ರಘುವೀರನೇ, ನಿನ್ನಾಣೆ.
+
+@ 4
+sahaja sanēha / rāma lakhi tāsū / saṅga līnha guha / hṛdaya̐ hulāsū / puni guha̐ gyāti / bōli saba līnhē / kari paritōṣu / bidā taba kīnhē
+s: sahaja sanēha rāma lakhi tāsū // saṅga līnha guha hṛdaya̐ hulāsū // puni guha̐ gyāti bōli saba līnhē // kari paritōṣu bidā taba kīnhē
+me: Seeing his natural love, Rama took him along, and Guha's heart was filled with joy. Then Guha called all his kinsmen together, satisfied them, and sent them back home.
+mk: ಅವನ ಸಹಜವಾದ ಪ್ರೀತಿಯನ್ನು ಕಂಡು ರಾಮನು ಅವನನ್ನು ಜೊತೆಗೆ ಕರೆದುಕೊಂಡನು; ಗುಹನ ಹೃದಯದಲ್ಲಿ ಆನಂದ ಉಕ್ಕಿತು. ಆಮೇಲೆ ಗುಹನು ತನ್ನ ಬಂಧುಗಳನ್ನೆಲ್ಲ ಕರೆದು, ಅವರನ್ನು ಸಮಾಧಾನಪಡಿಸಿ ಕಳುಹಿಸಿಕೊಟ್ಟನು.
+
+@ 104  h=dōhā
+taba ganapati siva sumiri prabhu / nāi surasarihi mātha / sakhā anuja siya sahita bana / gavanu kīnha raghunātha
+s: taba ganapati siva sumiri prabhu nāi sura-sarihi mātha // sakhā anuja siya sahita bana gavanu kīnha raghu-nātha
+me: Then the Lord remembered Ganapati and Shiva and bowed his head to the Ganga, the river of the gods; and Raghunatha set out for the forest with his friend, his younger brother and Sita.
+mk: ಆಗ ಪ್ರಭುವು ಗಣಪತಿಯನ್ನೂ ಶಿವನನ್ನೂ ಸ್ಮರಿಸಿ, ದೇವನದಿ ಗಂಗೆಗೆ ತಲೆಬಾಗಿದನು; ಗೆಳೆಯ, ತಮ್ಮ ಮತ್ತು ಸೀತೆಯೊಂದಿಗೆ ರಘುನಾಥನು ಕಾಡಿನತ್ತ ಹೊರಟನು.

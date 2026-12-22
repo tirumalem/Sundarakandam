@@ -1,0 +1,22 @@
+n: 57
+name: periya tirumozi – viṇṇavar taṅgaḻ
+t: Periya Tirumozhi 8.4 (Vinnavar Tangal, Tirukkannapuram)
+source: https://www.prapatti.com/slokas/english/narasimhapaasurangal.pdf (Sunder Kidāmbi)
+lang: tamil
+
+@ 8.4.4
+nīr maliginṟadōr / mīnāy ōr āmaiyumāy / śīr maliginṟadōr / śiṅga uruvāgi / kār mali vaṇṇan / kaṇṇaburattem perumān / tār mali taṇ tuzāy / tāzndūdāy kōl tumbī
+s: nīr maliginṟadu ōr mīn āy ōr āmaiyum āy // śīr maliginṟadu ōr śiṅga uru āgi // kār mali vaṇṇan kaṇṇaburattu em perumān // tār mali taṇ tuḻāy tāḻndu ūdāy kōl tumbī
+me: He became a fish in the vast waters, and a tortoise, and took the glorious form of a lion. He has the colour of the dark rain cloud; he is my Lord of Kannapuram. O fine bee, bend low to his cool tulasi garland, rich with blossoms, and hum it to me.
+mk: ಅವನು ವಿಶಾಲ ನೀರಿನಲ್ಲಿ ಮೀನಾದನು, ಆಮೆಯೂ ಆದನು, ಮಹಿಮೆ ತುಂಬಿದ ಸಿಂಹರೂಪವನ್ನೂ ತಾಳಿದನು. ಕಪ್ಪು ಮಳೆಮೋಡದ ಬಣ್ಣದವನು ಅವನು, ಕಣ್ಣಪುರದ ನನ್ನ ಸ್ವಾಮಿ. ಓ ಚೆಲುವಾದ ದುಂಬಿಯೇ, ಹೂಗಳು ತುಂಬಿದ ಅವನ ತಂಪಾದ ತುಳಸಿ ಮಾಲೆಯ ಬಳಿ ಬಾಗಿ ನನ್ನ ಬಳಿ ಝೇಂಕರಿಸು.
+
+# Part 4: source lines 1886-2533. Line order follows the printed page. The plain text extraction displaces
+# some lines: in 8.8.10 "tēnār in śol tamiz mālai" (line 1959) is the seventh half-line, before "śeppa ..."; in
+# 10.1.4 "tuḻakkamil śuḍarai ..." (line 2018) is the first line, after the heading "10.1 – orunal śuṭram";
+# "muḍiyādaden enakkē" (line 2214) ends 2.6.6 and comes before the heading "aṇaivadu"; in 7.2.3 "oruvanē !
+# ennum ..." (line 2338) comes after "uṭkuḍai aśurar ..."; line 2456 runs two pieces together: "aḍiyanēn periya
+# ammānē" comes after "kkaḍutta pērinba ..." (line 2462); in 9.3.3 "aṟindanar ellām ..." (line 2526) comes
+# before "aṟindanar ⋆ nōygaḻ ...". The rotated watermark letters, the stray "i" marks, the running titles and
+# the "‡" "⋆" marks are page furniture and are left out. With those lines blanked and in printed order
+# (/tmp/claude-0/s/111125360083/scratchpad/w398/clean.txt), cmp2.py prints OK for lines 1886-2533; on the
+# raw extraction it cannot.

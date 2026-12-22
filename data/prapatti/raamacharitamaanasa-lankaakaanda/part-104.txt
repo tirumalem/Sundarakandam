@@ -1,0 +1,35 @@
+n: 104
+name: chanda
+t: Doha 101
+source: https://www.prapatti.com/slokas/english/Raamacharitamaanasa/lankaakaanda.pdf (Sunder Kidāmbi)
+lang: awadhi
+
+@ 1
+tēhi̐ madhya kōsala_rāja / sundara syāma tana sōbhā lahī / janu indra_dhanuṣa anēka / kī bara bāri tuṅga tamālahī / prabhu dēkhi haraṣa biṣāda ura / sura badata jaya jaya jaya karī / raghu_bīra ēkahi̐ tīra kōpi / nimēṣa mahu̐ māyā harī
+s: tēhi̐ madhya kōsala-rāja sundara syāma tana sōbhā lahī // janu indra-dhanuṣa anēka kī bara bāri tuṅga tamālahī // prabhu dēkhi haraṣa biṣāda ura sura badata jaya jaya jaya karī // raghu-bīra ēkahi̐ tīra kōpi nimēṣa mahu̐ māyā harī
+me: In their midst the king of Kosala, with his beautiful dark body, shone in splendour, like a tall tamala tree fenced around by many rainbows. Seeing the Lord, the gods felt both joy and sorrow in their hearts and cried "Victory, victory, victory!" Then Raghubira in anger took away the illusion in an instant with a single arrow.
+mk: ಅವರ ನಡುವೆ ಸುಂದರವಾದ ಶ್ಯಾಮಲ ದೇಹದ ಕೋಸಲರಾಜನು ಶೋಭಿಸಿದನು; ಅನೇಕ ಕಾಮನಬಿಲ್ಲುಗಳ ಬೇಲಿಯಿಂದ ಸುತ್ತುವರಿದ ಎತ್ತರದ ತಮಾಲವೃಕ್ಷದಂತೆ ಕಂಡನು. ಪ್ರಭುವನ್ನು ಕಂಡು ದೇವತೆಗಳ ಮನಸ್ಸಿನಲ್ಲಿ ಹರ್ಷವೂ ವಿಷಾದವೂ ಉಂಟಾಗಿ ಅವರು "ಜಯ ಜಯ ಜಯ" ಎಂದು ಕೂಗಿದರು. ಆಗ ರಘುವೀರನು ಕೋಪದಿಂದ ಒಂದೇ ಬಾಣದಿಂದ ಕ್ಷಣಮಾತ್ರದಲ್ಲಿ ಆ ಮಾಯೆಯನ್ನು ಹೋಗಲಾಡಿಸಿದನು.
+
+@ 2
+māyā bigata kapi bhālu haraṣē / biṭapa giri gahi saba phirē / sara nikara chāḍ̣ē rāma rāvana / bāhu sira puni mahi girē / śrī_rāma rāvana samara carita / anēka kalpa jō gāvahī̐ / sata sēṣa sārada nigama kabi tēu / tadapi pāra na pāvahī̐
+s: māyā bigata kapi bhālu haraṣē biṭapa giri gahi saba phirē // sara nikara chāḍ̣ē rāma rāvana bāhu sira puni mahi girē // śrī-rāma rāvana samara carita anēka kalpa jō gāvahī̐ // sata sēṣa sārada nigama kabi tēu tadapi pāra na pāvahī̐
+me: With the illusion gone, the monkeys and bears rejoiced and all came back, holding trees and mountains. Rama let fly a host of arrows, and Ravana's arms and heads fell to the ground once more. Even if hundreds of Sheshas, Sharadas, Vedas and poets were to sing the many deeds of the battle between Shri Rama and Ravana for countless ages, still they could not reach the end of them.
+mk: ಮಾಯೆ ತೊಲಗಿದಾಗ ಕಪಿಗಳೂ ಕರಡಿಗಳೂ ಸಂತೋಷಪಟ್ಟು ಮರಗಳನ್ನೂ ಬೆಟ್ಟಗಳನ್ನೂ ಹಿಡಿದು ಎಲ್ಲರೂ ಹಿಂದಿರುಗಿದರು. ರಾಮನು ಬಾಣಗಳ ರಾಶಿಯನ್ನು ಬಿಟ್ಟನು; ರಾವಣನ ತೋಳುಗಳೂ ತಲೆಗಳೂ ಮತ್ತೆ ನೆಲಕ್ಕೆ ಉರುಳಿದವು. ನೂರಾರು ಶೇಷರೂ ಶಾರದೆಯರೂ ವೇದಗಳೂ ಕವಿಗಳೂ ಅನೇಕ ಕಲ್ಪಗಳವರೆಗೆ ಶ್ರೀರಾಮ ರಾವಣರ ಯುದ್ಧಚರಿತ್ರೆಯನ್ನು ಹಾಡಿದರೂ ಅದರ ಕೊನೆಯನ್ನು ಮುಟ್ಟಲಾರರು.
+
+
+# Lanka Kanda, doha 101 to 109 (part 11). The print's vowel with a ring (rōvahı̊, hataů, jākī̊, svayå)
+# is a nasal vowel; it is written here with U+0310 (rōvahi̐, hatau̐, jākī̐, svaya̐), as in the other
+# Tulasidasa files, so the print's ı and ů are i and u here (cmp2.py does not count ı and ů as letters,
+# and it counts the "ka"/"kha" of the doha numbers 101 (ka) etc., which are in the @ numbers here, as 101(ka)).
+
+@ 101(ka)  h=dōhā
+tākē guna gana kachu kahē / jaḍ̣amati tulasīdāsa / jimi nija bala anurūpa tē / māchī uḍ̣ai akāsa
+s: tākē guna gana kachu kahē jaḍ̣a-mati tulasī-dāsa // jimi nija bala anurūpa tē māchī uḍ̣ai akāsa
+me: Dull-witted Tulasidas has told only a little of the host of his virtues, just as a fly flies up into the sky only as far as its own strength allows.
+mk: ಮಂದಬುದ್ಧಿಯಾದ ತುಲಸೀದಾಸನು ಅವನ ಗುಣಗಳ ರಾಶಿಯಲ್ಲಿ ಸ್ವಲ್ಪವನ್ನು ಮಾತ್ರ ಹೇಳಿದ್ದಾನೆ; ನೊಣವು ತನ್ನ ಬಲಕ್ಕೆ ತಕ್ಕಷ್ಟೇ ಆಕಾಶದಲ್ಲಿ ಹಾರುವಂತೆ.
+
+@ 101(kha)
+kāṭē sira bhuja bāra bahu / marata na bhaṭa laṅkēsa / prabhu krīḍ̣ata sura siddha muni / byākula dēkhi kalēsa
+s: kāṭē sira bhuja bāra bahu marata na bhaṭa laṅkā-īsa // prabhu krīḍ̣ata sura siddha muni byākula dēkhi kalēsa
+me: His heads and arms were cut off many times, yet the warrior lord of Lanka did not die. The Lord was only at play, but the gods, siddhas and sages were distressed to see the trouble.
+mk: ಅವನ ತಲೆಗಳೂ ತೋಳುಗಳೂ ಬಹಳ ಬಾರಿ ಕತ್ತರಿಸಲ್ಪಟ್ಟರೂ ಲಂಕೇಶನಾದ ಆ ವೀರನು ಸಾಯಲಿಲ್ಲ. ಪ್ರಭುವು ಆಟವಾಡುತ್ತಿದ್ದನು; ಆದರೆ ಆ ಕ್ಲೇಶವನ್ನು ಕಂಡು ದೇವತೆಗಳು, ಸಿದ್ಧರು, ಮುನಿಗಳು ವ್ಯಾಕುಲರಾದರು.

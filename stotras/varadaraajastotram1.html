@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="sa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Varadaraja Stotram chanting text</title>
+<meta name="claude:search" content="A large-print chanting page for the Varadaraja Stotram. Each verse shows the original printed text, then half-verse lines split for chanting in Devanagari, Kannada, exact IAST and simple English, a Sanskrit sandhi split and meanings in English and Kannada. Readers can enlarge text, hide scripts, jump to a sarga, and save a sarga as PDF or the whole text as an offline file. Looks like a printed parayana book.">
+<link rel="stylesheet" href="fonts.css">
+<style id="fonts"></style>
+<style>
+/* VOICE devotional and calm: a page to chant from
+   IDEA a printed parayana book, one verse per block, half-verse lines
+   PICTURE the verses themselves, set very large in several scripts
+   COLOUR white page, near-black ink, kumkum red band and numbers, turmeric hairlines
+   TYPE Noto Serif Devanagari / Kannada for verses, Noto Serif italic for IAST, Noto Sans for the rest
+   LAYOUT header band, sticky sarga bar, save panel, verses with a 72px number gutter; stacked on phones */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+:root{color-scheme:light;--bg:#ffffff;--ink:#1b1513;--soft:#5b4f4a;--red:#a8141a;--band:#8e1016;--gold:#e2a32a;--panel:#fbf4ea;--onred:#ffffff;--fs:1}
+:root[data-mode=dark],:root[data-theme=dark]:not([data-mode=light]){color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--onred:#1b0e0e}
+@media(prefers-color-scheme:dark){:root:not([data-mode]):not([data-theme=light]){color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--onred:#1b0e0e}}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+.band{padding-top:22px;padding-top:clamp(22px,3.5vw,44px);padding-bottom:22px;padding-bottom:clamp(22px,3.5vw,44px);padding-left:16px;padding-left:max(5vw,16px);padding-right:16px;padding-right:max(5vw,16px)}
+header{background:var(--band);color:#fff6ef}
+.hwrap,.chips,main,footer>p{max-width:980px;margin-left:auto;margin-right:auto}
+.hwrap{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:end;justify-content:space-between}
+h1{font:600 32px/1.05 "Noto Serif Devanagari","Noto Serif",serif;font:600 clamp(32px,5vw,48px)/1.05 "Noto Serif Devanagari","Noto Serif",serif;margin:0}
+.home{display:inline-block;margin-bottom:10px;color:#fff6ef;font:600 15px "Noto Sans",sans-serif;text-decoration:none;opacity:.85}.home:hover{opacity:1;text-decoration:underline}
+.mid .g{display:none}
+h1 small{display:block;font:500 17px/1.4 "Noto Sans",sans-serif;font:500 clamp(17px,2.2vw,21px)/1.4 "Noto Sans",sans-serif;margin-top:10px;opacity:.9}
+.size{display:flex;gap:10px}
+.size button{font:600 17px "Noto Sans",sans-serif;min-width:48px;height:44px;border-radius:22px;border:1.5px solid #fff6ef;background:transparent;color:#fff6ef;cursor:pointer}
+.size button:hover{background:rgba(255,255,255,.14)}
+.tools{display:flex;flex-wrap:wrap;gap:10px 18px}
+.mode,.seg{display:flex;border:1.5px solid #fff6ef;border-radius:22px;overflow:hidden;height:44px}
+.mode button,.seg button{font:600 15px "Noto Sans",sans-serif;min-width:64px;padding:0 12px;border:0;background:transparent;color:#fff6ef;cursor:pointer}
+.mode button+button,.seg button+button{border-left:1.5px solid rgba(255,246,239,.5)}
+.mode button[aria-pressed=true],.seg button[aria-pressed=true]{background:#fff6ef;color:#8e1016}
+.base{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;max-width:980px;margin:18px auto 0;font-size:15px}
+#clearBtn{font:600 15px "Noto Sans",sans-serif;height:44px;padding:0 16px;border-radius:22px;border:0;background:#fff6ef;color:#8e1016;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips label{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:20px;background:rgba(255,255,255,.12);font-size:15px;cursor:pointer;user-select:none}
+.chips input{width:18px;height:18px;margin:0;accent-color:var(--gold)}
+.jump{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:8px 16px;padding:8px max(5vw,16px);background:var(--bg);border-bottom:1.5px solid var(--gold)}
+.all{display:inline-flex;align-items:center;min-height:40px;margin-right:8px;color:var(--red);font-weight:600;font-size:15px;text-decoration:none;white-space:pre}.all:hover{text-decoration:underline}
+#goto{max-width:290px;text-overflow:ellipsis}
+.jump label,.save>label{font-weight:600;font-size:15px}
+select{font:16px "Noto Sans",sans-serif;height:44px;border-radius:8px;border:1.5px solid var(--soft);background:var(--bg);color:var(--ink);padding:0 10px;max-width:100%}
+.btn{font:600 16px/1.25 "Noto Sans",sans-serif;min-height:44px;padding:8px 18px;border-radius:22px;border:0;background:var(--red);color:var(--onred);cursor:pointer}
+.btn.alt{background:transparent;color:var(--red);border:1.5px solid var(--red)}
+.jump .btn{min-height:40px;padding-top:0;padding-bottom:0}
+.qs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:15px}
+.qs span{font-weight:600}
+.jump .qs label{display:flex;align-items:center;gap:7px;height:40px;padding:0 12px;border-radius:20px;background:var(--panel);font-weight:500;cursor:pointer;user-select:none}
+.qs input{width:18px;height:18px;margin:0;accent-color:var(--gold)}
+.btn:disabled{opacity:.55;cursor:progress}
+button:focus-visible,select:focus-visible,.chips label:focus-within,.qs label:focus-within{outline:3px solid var(--gold);outline-offset:2px}
+.note{font-size:15px;color:var(--soft);margin:0 0 8px;max-width:70ch}
+.save{display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:var(--panel);border-radius:12px;padding:14px 16px;margin:14px 0 8px}
+header .save{max-width:980px;margin:18px auto 0;color:var(--ink)}
+#saveMsg{flex-basis:100%;margin:0;font-size:14px;color:var(--soft)}
+.sh{font:600 calc(28px*var(--fs))/1.2 "Noto Serif Devanagari","Noto Serif",serif;color:var(--red);margin:26px 0 6px;scroll-margin-top:calc(var(--nav,64px) + 8px)}
+.verse{display:grid;grid-template-columns:72px minmax(0,1fr);gap:0 24px;padding:30px 0;border-top:1.5px solid var(--gold);scroll-margin-top:calc(var(--nav,64px) + 8px)}
+.num{font:600 calc(34px*var(--fs))/1.2 "Noto Serif Devanagari","Noto Serif",serif;color:var(--red)}
+.num span{display:block;font:500 13px "Noto Sans",sans-serif;color:var(--soft);margin-top:4px}
+.blk{margin:0 0 20px}
+.lbl{font:600 13px "Noto Sans",sans-serif;color:var(--soft);margin:0 0 4px}
+.spk{margin:0 0 10px;font:600 calc(20px*var(--fs))/1.4 "Noto Serif Devanagari","Noto Serif Kannada","Noto Serif",serif;color:var(--red)}
+.orig p:not(.lbl){overflow-wrap:break-word;margin:0;font:500 calc(27px*var(--fs))/1.6 "Noto Serif Devanagari","Noto Serif",serif;color:var(--soft)}
+.ln{margin:0;padding-left:1.2em;text-indent:-1.2em}
+.pd{display:inline-block;max-width:100%;text-indent:0;vertical-align:top;word-spacing:.25em}
+.pd+.pd{margin-left:.5em}
+.dev .ln{font:500 calc(32px*var(--fs))/1.55 "Noto Serif Devanagari","Noto Serif",serif}
+.kan .ln{font:500 calc(30px*var(--fs))/1.6 "Noto Serif Kannada","Noto Sans Kannada","Noto Serif",serif}
+.iast .ln{font:italic 400 calc(24px*var(--fs))/1.5 "Noto Serif",Georgia,serif}
+.simp .ln{font:500 calc(23px*var(--fs))/1.5 "Noto Sans",system-ui,sans-serif}
+.vib{background:var(--panel);border-radius:10px;padding:14px 18px}
+.vib p:not(.lbl){margin:0;font:500 calc(24px*var(--fs))/1.6 "Noto Serif Devanagari","Noto Serif",serif}
+.mean p{margin:0 0 10px;font-size:calc(19px*var(--fs));line-height:1.6;max-width:62ch}
+.mean p[lang=kn]{font-family:"Noto Sans Kannada","Noto Sans",sans-serif;font-size:calc(20px*var(--fs))}
+.mean b{font-size:14px;font-weight:600;color:var(--red);margin-right:8px;white-space:nowrap}
+footer{border-top:1.5px solid var(--gold);font-size:15px;color:var(--soft)}
+h1,.ln,.pl{overflow-wrap:anywhere}
+footer>p{overflow-wrap:anywhere;margin-top:0;margin-bottom:10px}
+.offstage{position:fixed;left:-10000px;top:0;width:760px;overflow:hidden}
+.print{width:740px;padding:0 10px;background:#fff;color:#111;--bg:#fff;--ink:#111;--soft:#555;--red:#a8141a;--gold:#d99a22;--panel:#f6efe4}
+.print h2,.pdoc h2{font:600 30px/1.2 "Noto Serif Devanagari","Noto Serif",serif;margin:0 0 4px;color:#8e1016}
+.print .sub,.pdoc .sub{font-size:14px;color:#555;margin:0 0 6px}
+.print .verse{grid-template-columns:60px minmax(0,1fr);padding:20px 0}
+.print .verse,.pdoc .verse{break-inside:avoid;page-break-inside:avoid}
+body.no-orig .orig,body.no-dev .dev,body.no-kan .kan,body.no-iast .iast,body.no-simp .simp,body.no-vib .vib,body.no-me .me,body.no-mk .mk,body.no-me.no-mk .mean{display:none}
+@media print{.home,header .tools,.base,.chips,.jump,.save,.note,footer{display:none!important}header{background:#fff!important;color:#8e1016!important;padding:0 0 8px!important}:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--panel:#f6efe4!important}body{background:#fff;color:#111}.band{padding-left:0;padding-right:0}.sh{break-before:page;page-break-before:always}.sh:first-child{break-before:auto;page-break-before:auto}.verse{break-inside:avoid;page-break-inside:avoid}}
+@media screen{.verse{content-visibility:auto;contain-intrinsic-size:auto var(--vh,1000px)}}
+@media(max-width:600px){.jump{gap:8px 6px}.all{margin-right:0}.all span{display:none}#goto{max-width:none}.jump>label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.jump select{flex:1 1 0;min-width:0;width:auto;padding:0 4px 0 8px}.qs{flex:1 0 100%;gap:5px;font-size:13px}.jump .qs label{height:36px;padding:0 8px;gap:5px;font-size:13px}.qs input{width:16px;height:16px}.jump .btn{padding:0 9px;flex:none;font-size:14px}.all{font-size:14px}.verse{grid-template-columns:minmax(0,1fr);padding:24px 0}.num{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="hwrap">
+    <div><a class="home" href="index.html">← All texts</a><h1>श्रीवरदराजस्तोत्रम् · ಶ್ರೀವರದರಾಜಸ್ತೋತ್ರಮ್<small id="range"></small></h1></div>
+    <div class="tools">
+    <div class="seg" role="group" aria-label="Chanting split" title="Full split: every word and compound part apart. Middle way: words joined by sandhi stay together.">
+      <button data-s="full" aria-pressed="true">Full split</button>
+      <button data-s="mid" aria-pressed="false">Middle way</button>
+    </div>
+    <div class="mode" role="group" aria-label="Colour mode">
+      <button data-m="auto" aria-pressed="true">Auto</button>
+      <button data-m="light" aria-pressed="false">Light</button>
+      <button data-m="dark" aria-pressed="false">Dark</button>
+    </div>
+    <div class="size" role="group" aria-label="Text size">
+      <button id="smaller" aria-label="Smaller text">A−</button>
+      <button id="reset" aria-label="Default text size">A</button>
+      <button id="bigger" aria-label="Larger text">A+</button>
+    </div>
+    </div>
+  </div>
+  <div class="save">
+    <label for="sarga">Print or save a part</label>
+    <select id="sarga"></select>
+    <select id="paper" aria-label="Paper size"><option value="a4">A4</option><option value="letter">Letter</option></select>
+    <button class="btn" id="pdfBtn">Download PDF</button>
+    <button class="btn alt" id="htmlBtn">Download print-ready page</button>
+    <button class="btn alt" id="offBtn">Download offline copy</button>
+    <button class="btn" id="printBtn">Print or save this part as PDF</button>
+    <button class="btn alt" id="printAllBtn">Print or save the whole text as PDF</button>
+    <p id="saveMsg">Prints the scripts, meanings, split and text size chosen on this page. In the print window, choose Save as PDF to make a PDF.</p>
+  </div>
+  <div class="base" role="group" aria-label="Text to show">
+    <button id="clearBtn" title="Untick everything except the one text chosen here">Unselect all</button>
+    <span>but keep</span>
+    <div class="seg" id="baseSeg">
+      <button data-k="sa" aria-pressed="true">Devanagari</button>
+      <button data-k="kn" aria-pressed="false">Kannada</button>
+    </div>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Show or hide"></div>
+</header>
+<nav class="jump" aria-label="Go to part">
+  <button class="btn alt" id="backBtn" title="Back to where you were reading, or to the page you came from">← Back</button>
+  <a class="all" href="index.html" aria-label="All texts">All<span> texts</span></a>
+  <label for="goto">Go to part</label>
+  <select id="goto"></select>
+  <button class="btn" id="goBtn">Go</button>
+  <button class="btn alt" id="topBtn">Top</button>
+  <div class="qs" id="qs" role="group" aria-label="Chanting split: show or hide"></div>
+</nav>
+<main class="band">
+  <p class="note">Each line is half a verse (two padas), split into chanting chunks without changing any sound. Take a short pause at the comma and a full breath at the end of the line. Sandhi vibhajanam is for understanding only; chant from the lines above it. The text follows the prapatti.com edition; the meanings are not yet reviewed by a scholar.</p>
+  <div id="verses"></div>
+</main>
+<footer class="band">
+  <p>Text from prapatti.com (https://www.prapatti.com/slokas/english/varadaraajastotram1.pdf), prepared by Sunder Kidambi. Kannada lines are converted letter for letter from the Devanagari, so the sounds match exactly.</p>
+</footer>
+<script id="app">
+{
+const SARGAS=[{"n":1,"name":"श्रीवरदराजस्तोत्रम्","t":"Varadaraja Stotram","verses":[{"o":["दद्यान्मे देवराजो वितरतु भगवान् मङ्गलं मङ्गलानाम् ।","आवासो हस्तिशैले मणिमयशिखरे शेखरो दीप्यमानः ।","लक्ष्मीनाथो दयालुर्विधिमुखविबुधै र्वन्दितश्रीपदाब्जः ।","सर्वेषामिष्टदाता स्मितमधुरमुखः श्रीनिधिर्लोकनाथः ॥ १ ॥"],"d":["दद्यान्मे देवराजो वितरतु भगवान्","मङ्गलं मङ्गलानाम् ।","आवासो हस्ति शैले मणिमय शिखरे","शेखरो दीप्यमानः ।","लक्ष्मी नाथो दयालुर् विधि मुख विबुधै","र्वन्दित श्री पदाब्जः ।","सर्वेषा मिष्ट दाता स्मित मधुर मुखः","श्री निधिर् लोक नाथः ॥"],"e":["dadyānme devarājo vitaratu bhagavān","maṅgalaṃ maṅgalānām |","āvāso hasti śaile maṇimaya śikhare","śekharo dīpyamānaḥ |","lakṣmī nātho dayālur vidhi mukha vibudhai","rvandita śrī padābjaḥ |","sarveṣā miṣṭa dātā smita madhura mukhaḥ","śrī nidhir loka nāthaḥ ||"],"s":["दद्यात् मे देवराजः वितरतु भगवान् मङ्गलम् मङ्गलानाम् ।","आवासः हस्ति-शैले मणि-मय-शिखरे शेखरः दीप्यमानः ।","लक्ष्मी-नाथः दयालुः विधि-मुख-विबुधैः वन्दित-श्री-पद-अब्जः ।","सर्वेषाम् इष्ट-दाता स्मित-मधुर-मुखः श्री-निधिः लोक-नाथः ॥"],"me":"May Lord Devaraja grant me the most auspicious of all auspicious things. He dwells on Hastishaila and shines like a crown on its jewelled peak. He is the lord of Lakshmi, full of compassion, and his glorious lotus feet are worshipped by Brahma and the other gods. He gives everyone what they desire; his face is sweet with a smile; he is the treasure of Sri and the lord of the worlds.","mk":"ಹಸ್ತಿಶೈಲದಲ್ಲಿ ವಾಸಿಸುವವನೂ, ಅದರ ರತ್ನಮಯ ಶಿಖರದ ಮೇಲೆ ಕಿರೀಟದಂತೆ ಬೆಳಗುವವನೂ, ಲಕ್ಷ್ಮೀನಾಥನೂ, ದಯಾಳುವೂ, ಬ್ರಹ್ಮಾದಿ ದೇವತೆಗಳಿಂದ ವಂದಿತವಾದ ಶ್ರೀಪಾದಕಮಲಗಳುಳ್ಳವನೂ, ಎಲ್ಲರಿಗೂ ಇಷ್ಟಾರ್ಥವನ್ನು ಕೊಡುವವನೂ, ಮಂದಹಾಸದಿಂದ ಮಧುರವಾದ ಮುಖವುಳ್ಳವನೂ, ಶ್ರೀನಿಧಿಯೂ, ಲೋಕನಾಥನೂ ಆದ ಭಗವಂತ ದೇವರಾಜನು ನನಗೆ ಮಂಗಳಗಳಿಗೂ ಮಂಗಳವಾದುದನ್ನು ಕರುಣಿಸಲಿ.","vn":1,"m":"sragdhara","k":["111","11","1110","11","11011","111","01111","1011"]},{"o":["हस्त्यद्रौ पुण्यकोट्यां विलसितममलं वत्सलं देवराजं ।","शेषाद्यैः सूरिसङ्घैर्नतपदकमलं लोकनाथं दयालुम् ।","पारावारप्रसूतापदकमललस ल्लाक्षया लक्षिताङ्गं ।","वेदान्ते पाञ्चरात्रे प्रविदितविभवं वन्दिषीय क्षमाब्धिम् ॥ २ ॥"],"d":["हस्त्यद्रौ पुण्य कोट्यां विलसित ममलं","वत्सलं देवराजं ।","शेषाद्यैः सूरि सङ्घैर् नत पद कमलं","लोक नाथं दयालुम् ।","पारावार प्रसूता पद कमल लस","ल्लाक्षया लक्षिताङ्गं ।","वेदान्ते पाञ्चरात्रे प्रविदित विभवं","वन्दिषीय क्षमाब्धिम् ॥"],"e":["hastyadrau puṇya koṭyāṃ vilasita mamalaṃ","vatsalaṃ devarājaṃ |","śeṣādyaiḥ sūri saṅghair nata pada kamalaṃ","loka nāthaṃ dayālum |","pārāvāra prasūtā pada kamala lasa","llākṣayā lakṣitāṅgaṃ |","vedānte pāñcarātre pravidita vibhavaṃ","vandiṣīya kṣamābdhim ||"],"s":["हस्ति-अद्रौ पुण्य-कोट्याम् विलसितम् अमलम् वत्सलम् देवराजम् ।","शेष-आद्यैः सूरि-सङ्घैः नत-पद-कमलम् लोक-नाथम् दयालुम् ।","पारावार-प्रसूता-पद-कमल-लसत्-लाक्षया लक्षित-अङ्गम् ।","वेदान्ते पाञ्चरात्रे प्रविदित-विभवम् वन्दिषीय क्षमा-अब्धिम् ॥"],"me":"I bow to Devaraja, the ocean of forbearance, who shines spotless on Hastigiri at Punyakoti, loving to his own. Shesha and the hosts of the eternal ones bow at his lotus feet; he is the compassionate lord of the worlds. His body bears the marks of the red lac from the lotus feet of Lakshmi, born of the ocean, and his greatness is made known in the Upanishads and the Pancharatra.","mk":"ಹಸ್ತಿಗಿರಿಯ ಪುಣ್ಯಕೋಟಿಯಲ್ಲಿ ನಿರ್ಮಲನಾಗಿ ಬೆಳಗುವವನೂ, ವಾತ್ಸಲ್ಯಪೂರ್ಣನೂ, ಶೇಷನೇ ಮೊದಲಾದ ಸೂರಿಗಳ ಸಮೂಹದಿಂದ ನಮಸ್ಕರಿಸಲ್ಪಟ್ಟ ಪಾದಕಮಲಗಳುಳ್ಳವನೂ, ಲೋಕನಾಥನೂ, ದಯಾಳುವೂ, ಸಮುದ್ರದಲ್ಲಿ ಜನಿಸಿದ ಲಕ್ಷ್ಮಿಯ ಪಾದಕಮಲಗಳ ಲಾಕ್ಷಾರಸದಿಂದ ಗುರುತಿಸಲ್ಪಟ್ಟ ದೇಹವುಳ್ಳವನೂ, ವೇದಾಂತ ಮತ್ತು ಪಾಂಚರಾತ್ರಗಳಲ್ಲಿ ಪ್ರಸಿದ್ಧವಾದ ವೈಭವವುಳ್ಳವನೂ, ಕ್ಷಮೆಯ ಸಾಗರನೂ ಆದ ದೇವರಾಜನನ್ನು ವಂದಿಸುತ್ತೇನೆ.","vn":2,"m":"sragdhara","k":["1110","11","11000","111","1111","11","111","11"]},{"o":["तीरे श्रीवेगवत्या विलसति विमलै रुत्तरे पुण्यकोट्यां ।","सर्वाभीष्टप्रदाता प्रवरगुणनिधि र्देवराजो मुकुन्दः ।","वेदान्तेषु प्रसिद्धः सरसिजनयनो भासमानप्रभावः ।","दिव्यं कल्याणमाद्यं दिशतु मम पदं वत्सलः स्वाश्रितानाम् ॥ ३ ॥"],"d":["तीरे श्री वेगवत्या विलसति विमलै","रुत्तरे पुण्य कोट्यां ।","सर्वाभीष्ट प्रदाता प्रवर गुण निधि","र्देवराजो मुकुन्दः ।","वेदान्तेषु प्रसिद्धः सरसिज नयनो","भासमान प्रभावः ।","दिव्यं कल्याण माद्यं दिशतु मम पदं","वत्सलः स्वाश्रितानाम् ॥"],"e":["tīre śrī vegavatyā vilasati vimalai","ruttare puṇya koṭyāṃ |","sarvābhīṣṭa pradātā pravara guṇa nidhi","rdevarājo mukundaḥ |","vedānteṣu prasiddhaḥ sarasija nayano","bhāsamāna prabhāvaḥ |","divyaṃ kalyāṇa mādyaṃ diśatu mama padaṃ","vatsalaḥ svāśritānām ||"],"s":["तीरे श्री-वेगवत्याः विलसति विमलैः उत्तरे पुण्य-कोट्याम् ।","सर्व-अभीष्ट-प्रदाता प्रवर-गुण-निधिः देवराजः मुकुन्दः ।","वेदान्तेषु प्रसिद्धः सरसिज-नयनः भासमान-प्रभावः ।","दिव्यम् कल्याणम् आद्यम् दिशतु मम पदम् वत्सलः स्व-आश्रितानाम् ॥"],"me":"On the bank of the holy Vegavati, north of Punyakoti, shines Devaraja Mukunda with his pure qualities. He grants all that is desired and is a treasure of the noblest virtues. Lotus-eyed, renowned in the Upanishads, of radiant glory, and loving to those who depend on him, may he grant me his divine, auspicious, supreme abode.","mk":"ಶ್ರೀ ವೇಗವತೀ ನದಿಯ ತೀರದಲ್ಲಿ, ಪುಣ್ಯಕೋಟಿಯ ಉತ್ತರದಲ್ಲಿ ನಿರ್ಮಲ ಗುಣಗಳಿಂದ ಬೆಳಗುವ, ಎಲ್ಲ ಇಷ್ಟಾರ್ಥಗಳನ್ನು ಕೊಡುವ, ಶ್ರೇಷ್ಠ ಗುಣಗಳ ನಿಧಿಯಾದ ದೇವರಾಜ ಮುಕುಂದನು, ವೇದಾಂತಗಳಲ್ಲಿ ಪ್ರಸಿದ್ಧನೂ, ಕಮಲನಯನನೂ, ಪ್ರಕಾಶಮಾನವಾದ ಮಹಿಮೆಯುಳ್ಳವನೂ, ತನ್ನನ್ನು ಆಶ್ರಯಿಸಿದವರಲ್ಲಿ ವಾತ್ಸಲ್ಯವುಳ್ಳವನೂ ಆಗಿ, ನನಗೆ ದಿವ್ಯವೂ ಮಂಗಳಕರವೂ ಆದ ಪರಮಪದವನ್ನು ಕರುಣಿಸಲಿ.","vn":3,"m":"sragdhara","k":["1111","111","1111","11","111","11","10111","11"]},{"o":["अनन्तगरुडादिभिः प्रणतपादपद्मो रमा ।","स्तनस्तबकचञ्चलो वरदराजभृङ्गः सदा ।","मुदा मम हृदम्बुजे रमतु हस्तिशैलप्रभुः ।","नितान्तललिताननः कमलदिव्यनेत्रोज्ज्वलः ॥ ४ ॥"],"d":["अनन्तगरुडादिभिः","प्रणत पाद पद्मो रमा ।","स्तन स्तबक चञ्चलो","वरदराज भृङ्गः सदा ।","मुदा मम हृदम्बुजे","रमतु हस्ति शैल प्रभुः ।","नितान्त ललिताननः","कमल दिव्य नेत्रोज्ज्वलः ॥"],"e":["anantagaruḍādibhiḥ","praṇata pāda padmo ramā |","stana stabaka cañcalo","varadarāja bhṛṅgaḥ sadā |","mudā mama hṛdambuje","ramatu hasti śaila prabhuḥ |","nitānta lalitānanaḥ","kamala divya netrojjvalaḥ ||"],"s":["अनन्त-गरुड-आदिभिः प्रणत-पाद-पद्मः रमा- ।","स्तन-स्तबक-चञ्चलः वरदराज-भृङ्गः सदा ।","मुदा मम हृत्-अम्बुजे रमतु हस्ति-शैल-प्रभुः ।","नितान्त-ललित-आननः कमल-दिव्य-नेत्र-उज्ज्वलः ॥"],"me":"Ananta, Garuda and the others bow at his lotus feet; he is Varadaraja, the bee who ever hovers over the flower-clusters of Lakshmi's bosom. May that lord of Hastishaila, whose face is supremely lovely and who shines with divine lotus eyes, always sport with joy in the lotus of my heart.","mk":"ಅನಂತ ಗರುಡಾದಿಗಳಿಂದ ನಮಸ್ಕರಿಸಲ್ಪಟ್ಟ ಪಾದಕಮಲಗಳುಳ್ಳವನೂ, ಲಕ್ಷ್ಮಿಯ ಸ್ತನಗಳೆಂಬ ಹೂಗೊಂಚಲುಗಳ ಮೇಲೆ ಸುಳಿದಾಡುವ ದುಂಬಿಯಂತಿರುವವನೂ, ಅತ್ಯಂತ ಸುಂದರ ಮುಖವುಳ್ಳವನೂ, ದಿವ್ಯ ಕಮಲನೇತ್ರಗಳಿಂದ ಬೆಳಗುವವನೂ ಆದ ಹಸ್ತಿಶೈಲಪ್ರಭು ವರದರಾಜನು ಸದಾ ಸಂತೋಷದಿಂದ ನನ್ನ ಹೃದಯಕಮಲದಲ್ಲಿ ರಮಿಸಲಿ.","vn":4,"m":"prithvi","k":["","1111","11","111","11","1111","1","111"]},{"o":["सुवर्णमकुटोज्ज्वलं सुभगदिव्यनीलालकं ।","ललाटफलकोल्लसत्तिलकपुण्ड्रदीप्राननम् ।","विचित्रमणिभूषणज्वलितनीलगात्रप्रभं ।","भजे करिगिरीश्वरं वरदराजमत्युज्ज्वलम् ॥ ५ ॥"],"d":["सुवर्ण मकुटोज्ज्वलं","सुभग दिव्य नीलालकं ।","ललाट फलकोल्लसत्","तिलक पुण्ड्र दीप्राननम् ।","विचित्र मणि भूषण","ज्वलित नील गात्र प्रभं ।","भजे करिगिरीश्वरं","वरदराज मत्युज्ज्वलम् ॥"],"e":["suvarṇa makuṭojjvalaṃ","subhaga divya nīlālakaṃ |","lalāṭa phalakollasat","tilaka puṇḍra dīprānanam |","vicitra maṇi bhūṣaṇa","jvalita nīla gātra prabhaṃ |","bhaje karigirīśvaraṃ","varadarāja matyujjvalam ||"],"s":["सुवर्ण-मकुट-उज्ज्वलम् सुभग-दिव्य-नील-अलकम् ।","ललाट-फलक-उल्लसत्-तिलक-पुण्ड्र-दीप्र-आननम् ।","विचित्र-मणि-भूषण-ज्वलित-नील-गात्र-प्रभम् ।","भजे करि-गिरि-ईश्वरम् वरदराजम् अति-उज्ज्वलम् ॥"],"me":"I worship Varadaraja, the lord of Karigiri, exceedingly radiant. He shines with a golden crown and has lovely, divine dark curls. His face glows with the tilaka mark shining on his forehead, and the dark lustre of his body gleams with wonderful jewelled ornaments.","mk":"ಚಿನ್ನದ ಕಿರೀಟದಿಂದ ಬೆಳಗುವವನೂ, ಸುಂದರವಾದ ದಿವ್ಯ ಕಪ್ಪು ಮುಂಗುರುಳುಗಳುಳ್ಳವನೂ, ಹಣೆಯ ಮೇಲೆ ಹೊಳೆಯುವ ತಿಲಕ ಪುಂಡ್ರದಿಂದ ದೀಪ್ತವಾದ ಮುಖವುಳ್ಳವನೂ, ವಿಚಿತ್ರ ರತ್ನಾಭರಣಗಳಿಂದ ಹೊಳೆಯುವ ನೀಲವರ್ಣದ ದೇಹಕಾಂತಿಯುಳ್ಳವನೂ, ಅತ್ಯಂತ ಉಜ್ಜ್ವಲನೂ ಆದ ಕರಿಗಿರೀಶ್ವರ ವರದರಾಜನನ್ನು ಭಜಿಸುತ್ತೇನೆ.","vn":5,"m":"prithvi","k":["1","111","1","111","11","1111","1","01"]},{"o":["रथाङ्गजलजाङ्कुशध्वजसरोजरेखादिभिः ।","स्वलङ्कृततलौ बहिर्विलसदिन्द्रनीलप्रभौ ।","विकासिकमलोपमौ विविधरत्नभूषोज्ज्वलौ ।","करीशचरणौ भजे सकलभक्तसौख्यप्रदौ ॥ ६ ॥"],"d":["रथाङ्ग जलजाङ्कुश","ध्वज सरोज रेखादिभिः ।","स्वलङ्कृत तलौ बहि","र्विलस दिन्द्र नील प्रभौ ।","विकासि कमलोपमौ","विविध रत्न भूषोज्ज्वलौ ।","करीश चरणौ भजे","सकल भक्त सौख्य प्रदौ ॥"],"e":["rathāṅga jalajāṅkuśa","dhvaja saroja rekhādibhiḥ |","svalaṅkṛta talau bahi","rvilasa dindra nīla prabhau |","vikāsi kamalopamau","vividha ratna bhūṣojjvalau |","karīśa caraṇau bhaje","sakala bhakta saukhya pradau ||"],"s":["रथ-अङ्ग-जलज-अङ्कुश-ध्वज-सरोज-रेखा-आदिभिः ।","सु-अलङ्कृत-तलौ बहिः विलसत्-इन्द्रनील-प्रभौ ।","विकासि-कमल-उपमौ विविध-रत्न-भूष-उज्ज्वलौ ।","करीश-चरणौ भजे सकल-भक्त-सौख्य-प्रदौ ॥"],"me":"I worship the feet of the lord of Karigiri. Their soles are adorned with the marks of the discus, the conch, the goad, the banner and the lotus; outside they shine with the lustre of sapphire. They are like blossoming lotuses, gleam with many jewelled ornaments, and give happiness to all devotees.","mk":"ಚಕ್ರ, ಶಂಖ, ಅಂಕುಶ, ಧ್ವಜ, ಕಮಲ ಮೊದಲಾದ ರೇಖೆಗಳಿಂದ ಅಲಂಕೃತವಾದ ಅಂಗಾಲುಗಳುಳ್ಳ, ಹೊರಭಾಗದಲ್ಲಿ ಇಂದ್ರನೀಲಮಣಿಯ ಕಾಂತಿಯಿಂದ ಹೊಳೆಯುವ, ಅರಳಿದ ಕಮಲಗಳಂತಿರುವ, ಬಗೆಬಗೆಯ ರತ್ನಾಭರಣಗಳಿಂದ ಬೆಳಗುವ, ಸಕಲ ಭಕ್ತರಿಗೂ ಸುಖವನ್ನು ಕೊಡುವ ಕರಿಗಿರೀಶನ ಚರಣಗಳನ್ನು ಭಜಿಸುತ್ತೇನೆ.","vn":6,"m":"prithvi","k":["1","111","11","0011","1","111","11","1111"]},{"o":["सुकल्पकतरुश्रिया तुलितदिव्यजङ्घोज्ज्वलं ।","कनत्प्रभककुत्समज्वलितभास्वदूरुप्रभम् ।","कटीतटसमुल्लसत्सुभगदिव्यपीताम्बरं ।","भजे करिगिरीश्वरं वरदमब्जनीलप्रभम् ॥ ७ ॥"],"d":["सुकल्पक तरु श्रिया","तुलित दिव्य जङ्घोज्ज्वलं ।","कनत् प्रभ ककुत् सम","ज्वलित भास्व दूरु प्रभम् ।","कटी तट समुल्लसत्","सुभग दिव्य पीताम्बरं ।","भजे करिगिरीश्वरं","वरद मब्ज नील प्रभम् ॥"],"e":["sukalpaka taru śriyā","tulita divya jaṅghojjvalaṃ |","kanat prabha kakut sama","jvalita bhāsva dūru prabham |","kaṭī taṭa samullasat","subhaga divya pītāmbaraṃ |","bhaje karigirīśvaraṃ","varada mabja nīla prabham ||"],"s":["सु-कल्पक-तरु-श्रिया तुलित-दिव्य-जङ्घा-उज्ज्वलम् ।","कनत्-प्रभ-ककुत्-सम-ज्वलित-भास्वत्-ऊरु-प्रभम् ।","कटी-तट-समुल्लसत्-सुभग-दिव्य-पीत-अम्बरम् ।","भजे करि-गिरि-ईश्वरम् वरदम् अब्ज-नील-प्रभम् ॥"],"me":"I worship Varada, the lord of Karigiri, whose lustre is like the blue lotus. His shining divine shanks rival the beauty of the wish-fulfilling tree; his thighs blaze with a brilliant, glowing radiance; and a lovely divine yellow garment gleams upon his waist.","mk":"ಕಲ್ಪವೃಕ್ಷದ ಶೋಭೆಗೆ ಸಮಾನವಾದ ದಿವ್ಯ ಜಂಘೆಗಳಿಂದ ಬೆಳಗುವವನೂ, ಹೊಳೆಯುವ ಕಾಂತಿಯಿಂದ ಪ್ರಕಾಶಿಸುವ ತೊಡೆಗಳುಳ್ಳವನೂ, ಸೊಂಟದಲ್ಲಿ ಶೋಭಿಸುವ ಸುಂದರ ದಿವ್ಯ ಪೀತಾಂಬರವುಳ್ಳವನೂ, ನೀಲಕಮಲದಂತಹ ಕಾಂತಿಯುಳ್ಳವನೂ ಆದ ಕರಿಗಿರೀಶ್ವರ ವರದನನ್ನು ಭಜಿಸುತ್ತೇನೆ.","vn":7,"m":"prithvi","k":["11","111","111","1001","11","111","1","0111"]},{"o":["सनाभिकनकप्रभज्वलितयज्ञसूत्रोज्ज्वलं ।","मणीन्द्रकमलालसद्विपुलदिव्यवक्षःस्थलम् ।","करीन्द्रकरसन्निभस्फुरितवृत्तबाहोज्ज्वलं ।","भजे करिगिरीश्वरं विलसदंसभूषोज्ज्वलम् ॥ ८ ॥"],"d":["सनाभि कनक प्रभ","ज्वलित यज्ञ सूत्रोज्ज्वलं ।","मणीन्द्र कमला लसद्","विपुल दिव्य वक्षः स्थलम् ।","करीन्द्र कर सन्निभ","स्फुरित वृत्त बाहोज्ज्वलं ।","भजे करिगिरीश्वरं","विलस दंस भूषोज्ज्वलम् ॥"],"e":["sanābhi kanaka prabha","jvalita yajña sūtrojjvalaṃ |","maṇīndra kamalā lasad","vipula divya vakṣaḥ sthalam |","karīndra kara sannibha","sphurita vṛtta bāhojjvalaṃ |","bhaje karigirīśvaraṃ","vilasa daṃsa bhūṣojjvalam ||"],"s":["स-नाभि-कनक-प्रभ-ज्वलित-यज्ञ-सूत्र-उज्ज्वलम् ।","मणि-इन्द्र-कमला-लसत्-विपुल-दिव्य-वक्षः-स्थलम् ।","करि-इन्द्र-कर-सन्निभ-स्फुरित-वृत्त-बाहु-उज्ज्वलम् ।","भजे करि-गिरि-ईश्वरम् विलसत्-अंस-भूष-उज्ज्वलम् ॥"],"me":"I worship the lord of Karigiri, who shines with the sacred thread blazing with golden light down to his navel. His broad divine chest shines with the Kaustubha, king of gems, and with Lakshmi. His round arms gleam like the trunk of a lordly elephant, and ornaments shine on his shoulders.","mk":"ನಾಭಿಯವರೆಗೂ ಚಿನ್ನದ ಕಾಂತಿಯಿಂದ ಹೊಳೆಯುವ ಯಜ್ಞೋಪವೀತದಿಂದ ಬೆಳಗುವವನೂ, ಕೌಸ್ತುಭಮಣಿ ಮತ್ತು ಲಕ್ಷ್ಮಿಯಿಂದ ಶೋಭಿಸುವ ವಿಶಾಲವಾದ ದಿವ್ಯ ವಕ್ಷಸ್ಥಳವುಳ್ಳವನೂ, ಗಜರಾಜನ ಸೊಂಡಿಲಿನಂತೆ ಹೊಳೆಯುವ ದುಂಡಾದ ತೋಳುಗಳಿಂದ ಬೆಳಗುವವನೂ, ಭುಜಗಳಲ್ಲಿ ಶೋಭಿಸುವ ಆಭರಣಗಳಿಂದ ಉಜ್ಜ್ವಲನೂ ಆದ ಕರಿಗಿರೀಶ್ವರನನ್ನು ಭಜಿಸುತ್ತೇನೆ.","vn":8,"m":"prithvi","k":["11","111","11","1111","11","111","1","001"]},{"o":["लसद्गलसमुज्ज्वलस्फटिकरत्नहारोज्ज्वलं ।","विलास्यधरपल्लवप्रभवदिव्यमन्दस्मितम् ।","सुफालतलमुन्नसं नमितसुन्दरभ्रूयुगं ।","भजे करिगिरीश्वरं विकचपद्मनेत्रोज्ज्वलम् ॥ ९ ॥"],"d":["लसद् गल समुज्ज्वल","स्फटिक रत्न हारोज्ज्वलं ।","विलास्यधर पल्लव","प्रभव दिव्य मन्द स्मितम् ।","सुफाल तल मुन्नसं","नमित सुन्दर भ्रू युगं ।","भजे करिगिरीश्वरं","विकच पद्म नेत्रोज्ज्वलम् ॥"],"e":["lasad gala samujjvala","sphaṭika ratna hārojjvalaṃ |","vilāsyadhara pallava","prabhava divya manda smitam |","suphāla tala munnasaṃ","namita sundara bhrū yugaṃ |","bhaje karigirīśvaraṃ","vikaca padma netrojjvalam ||"],"s":["लसत्-गल-समुज्ज्वल-स्फटिक-रत्न-हार-उज्ज्वलम् ।","विलासि-अधर-पल्लव-प्रभव-दिव्य-मन्द-स्मितम् ।","सु-फाल-तलम् उन्नसम् नमित-सुन्दर-भ्रू-युगम् ।","भजे करि-गिरि-ईश्वरम् विकच-पद्म-नेत्र-उज्ज्वलम् ॥"],"me":"I worship the lord of Karigiri, who shines with necklaces of crystal and gems gleaming on his lovely neck. A divine gentle smile rises from his graceful, tender lips. He has a fine forehead, a high nose and a pair of beautiful curved eyebrows, and he shines with eyes like blossoming lotuses.","mk":"ಶೋಭಿಸುವ ಕಂಠದಲ್ಲಿ ಹೊಳೆಯುವ ಸ್ಫಟಿಕ ರತ್ನಹಾರಗಳಿಂದ ಬೆಳಗುವವನೂ, ವಿಲಾಸಪೂರ್ಣವಾದ ಚಿಗುರಿನಂತಹ ತುಟಿಗಳಿಂದ ಹೊರಹೊಮ್ಮುವ ದಿವ್ಯ ಮಂದಹಾಸವುಳ್ಳವನೂ, ಸುಂದರ ಹಣೆಯೂ ಎತ್ತರವಾದ ಮೂಗೂ ಬಾಗಿದ ಸುಂದರ ಹುಬ್ಬುಗಳೂ ಉಳ್ಳವನೂ, ಅರಳಿದ ಕಮಲದಂತಹ ಕಣ್ಣುಗಳಿಂದ ಬೆಳಗುವವನೂ ಆದ ಕರಿಗಿರೀಶ್ವರನನ್ನು ಭಜಿಸುತ್ತೇನೆ.","vn":9,"m":"prithvi","k":["00","111","0","1111","10","1111","1","111"]},{"o":["सुनीलघनसन्निभं सुभगदिव्यरत्नाढ्यक ।","स्फुरन्मकुटशोभितं कनकदिव्यभूषोज्ज्वलम् ।","दयागुणपयोनिधिं दरदलत्सरोजाननं ।","भजे करिगिरीश्वरं वरदराजमत्यद्भुतम् ॥ १० ॥"],"d":["सुनील घन सन्निभं","सुभग दिव्य रत्नाढ्यक ।","स्फुरन् मकुट शोभितं","कनक दिव्य भूषोज्ज्वलम् ।","दया गुण पयो निधिं","दर दलत् सरोजाननं ।","भजे करिगिरीश्वरं","वरदराज मत्यद्भुतम् ॥"],"e":["sunīla ghana sannibhaṃ","subhaga divya ratnāḍhyaka |","sphuran makuṭa śobhitaṃ","kanaka divya bhūṣojjvalam |","dayā guṇa payo nidhiṃ","dara dalat sarojānanaṃ |","bhaje karigirīśvaraṃ","varadarāja matyadbhutam ||"],"s":["सु-नील-घन-सन्निभम् सुभग-दिव्य-रत्न-आढ्यक- ।","स्फुरत्-मकुट-शोभितम् कनक-दिव्य-भूष-उज्ज्वलम् ।","दया-गुण-पयोनिधिम् दर-दलत्-सरोज-आननम् ।","भजे करि-गिरि-ईश्वरम् वरदराजम् अति-अद्भुतम् ॥"],"me":"I worship Varadaraja, the lord of Karigiri, most wonderful. He is like a deep-blue rain cloud, adorned with a gleaming crown rich in lovely divine gems, and shines with divine golden ornaments. He is an ocean of compassion and every virtue, and his face is like a lotus just beginning to bloom.","mk":"ಕಡುನೀಲ ಮೇಘದಂತಿರುವವನೂ, ಸುಂದರ ದಿವ್ಯ ರತ್ನಗಳಿಂದ ತುಂಬಿದ ಹೊಳೆಯುವ ಕಿರೀಟದಿಂದ ಶೋಭಿಸುವವನೂ, ಚಿನ್ನದ ದಿವ್ಯ ಆಭರಣಗಳಿಂದ ಬೆಳಗುವವನೂ, ದಯೆ ಮುಂತಾದ ಗುಣಗಳ ಸಾಗರನೂ, ಸ್ವಲ್ಪ ಅರಳಿದ ಕಮಲದಂತಹ ಮುಖವುಳ್ಳವನೂ, ಅತ್ಯದ್ಭುತನೂ ಆದ ಕರಿಗಿರೀಶ್ವರ ವರದರಾಜನನ್ನು ಭಜಿಸುತ್ತೇನೆ.","vn":10,"m":"prithvi","k":["11","111","01","111","110","111","1","01"]},{"o":["अव्यादव्याजबन्धुर्दिवि भुवि जगतां वेदशास्त्रप्रशस्तः ।","लोकानामाभिमुख्ये त्वभिमतवरदो देवदेवाधिराजः ।","भक्तानां दोषभोग्यः करिगिरिशिखर प्रोल्लसत्कल्पवृक्षः ।","संसाराब्धौ निमग्नं मदनपरवशं दुर्दशं दुर्गुणं माम् ॥ ११ ॥"],"d":["अव्या दव्याज बन्धुर् दिवि भुवि जगतां","वेद शास्त्र प्रशस्तः ।","लोकाना माभिमुख्ये त्वभिमत वरदो","देव देवाधिराजः ।","भक्तानां दोष भोग्यः करि गिरि शिखर","प्रोल्लसत् कल्प वृक्षः ।","संसाराब्धौ निमग्नं मदन परवशं","दुर्दशं दुर्गुणं माम् ॥"],"e":["avyā davyāja bandhur divi bhuvi jagatāṃ","veda śāstra praśastaḥ |","lokānā mābhimukhye tvabhimata varado","deva devādhirājaḥ |","bhaktānāṃ doṣa bhogyaḥ kari giri śikhara","prollasat kalpa vṛkṣaḥ |","saṃsārābdhau nimagnaṃ madana paravaśaṃ","durdaśaṃ durguṇaṃ mām ||"],"s":["अव्यात् अव्याज-बन्धुः दिवि भुवि जगताम् वेद-शास्त्र-प्रशस्तः ।","लोकानाम् आभिमुख्ये तु अभिमत-वरदः देव-देव-अधिराजः ।","भक्तानाम् दोष-भोग्यः करि-गिरि-शिखर-प्रोल्लसत्-कल्प-वृक्षः ।","संसार-अब्धौ निमग्नम् मदन-परवशम् दुर्दशम् दुर्गुणम् माम् ॥"],"me":"May he protect me, sunk in the ocean of samsara, ruled by desire, wretched and full of faults. He is the friend of all beings in heaven and on earth without any motive, praised in the Vedas and shastras. When people turn to him he grants what they wish; he is the overlord of the god of gods. Even the faults of his devotees are dear to him; he is the wish-fulfilling tree shining on the peak of Karigiri.","mk":"ಸ್ವರ್ಗದಲ್ಲೂ ಭೂಮಿಯಲ್ಲೂ ಇರುವ ಜಗತ್ತುಗಳಿಗೆ ನಿರ್ವ್ಯಾಜ ಬಂಧುವೂ, ವೇದಶಾಸ್ತ್ರಗಳಿಂದ ಪ್ರಶಂಸಿಸಲ್ಪಟ್ಟವನೂ, ಜನರು ತನ್ನತ್ತ ತಿರುಗಿದಾಗ ಇಷ್ಟವರವನ್ನು ಕೊಡುವವನೂ, ದೇವದೇವರ ಅಧಿರಾಜನೂ, ಭಕ್ತರ ದೋಷಗಳನ್ನೂ ಭೋಗ್ಯವೆಂದು ಸ್ವೀಕರಿಸುವವನೂ, ಕರಿಗಿರಿ ಶಿಖರದಲ್ಲಿ ಬೆಳಗುವ ಕಲ್ಪವೃಕ್ಷನೂ ಆದ ಅವನು, ಸಂಸಾರಸಾಗರದಲ್ಲಿ ಮುಳುಗಿರುವ, ಕಾಮಕ್ಕೆ ವಶನಾದ, ದುರ್ದಶೆಯಲ್ಲಿರುವ, ದುರ್ಗುಣಿಯಾದ ನನ್ನನ್ನು ರಕ್ಷಿಸಲಿ.","vn":11,"m":"sragdhara","k":["01011","111","011","11","11111","111","111","111"]},{"o":["मेघश्यामः कृपालुः करिगिरिशिखर प्रोज्ज्वलत्पारिजातः ।","पद्माक्षः पद्मपाणिः सरसिजवदनः सर्ववेदान्तवेद्यः ।","मुक्तादामप्रभास्वन्मणिवरकमला वत्सजाज्वल्यवक्षाः ।","पित्रादिर्बन्धुवर्गो मम किल विविधः पातु मां देवराजः ॥ १२ ॥"],"d":["मेघ श्यामः कृपालुः करि गिरि शिखर","प्रोज्ज्वलत् पारिजातः ।","पद्माक्षः पद्म पाणिः सरसिज वदनः","सर्व वेदान्त वेद्यः ।","मुक्ता दाम प्रभास्वन् मणि वर कमला","वत्स जाज्वल्य वक्षाः ।","पित्रादिर् बन्धु वर्गो मम किल विविधः","पातु मां देवराजः ॥"],"e":["megha śyāmaḥ kṛpāluḥ kari giri śikhara","projjvalat pārijātaḥ |","padmākṣaḥ padma pāṇiḥ sarasija vadanaḥ","sarva vedānta vedyaḥ |","muktā dāma prabhāsvan maṇi vara kamalā","vatsa jājvalya vakṣāḥ |","pitrādir bandhu vargo mama kila vividhaḥ","pātu māṃ devarājaḥ ||"],"s":["मेघ-श्यामः कृपालुः करि-गिरि-शिखर-प्रोज्ज्वलत्-पारिजातः ।","पद्म-अक्षः पद्म-पाणिः सरसिज-वदनः सर्व-वेदान्त-वेद्यः ।","मुक्ता-दाम-प्रभास्वत्-मणि-वर-कमला-वत्स-जाज्वल्य-वक्षाः ।","पितृ-आदिः बन्धु-वर्गः मम किल विविधः पातु माम् देवराजः ॥"],"me":"May Devaraja protect me, he who is truly my father and all my many kinsmen. He is dark as a rain cloud and full of mercy, the Parijata tree blazing on the peak of Karigiri. Lotus-eyed, lotus-handed and lotus-faced, he is known through all the Upanishads. His chest blazes with strings of pearls, the shining Kaustubha, Lakshmi and the Srivatsa mark.","mk":"ಮೇಘಶ್ಯಾಮನೂ, ಕೃಪಾಳುವೂ, ಕರಿಗಿರಿ ಶಿಖರದಲ್ಲಿ ಬೆಳಗುವ ಪಾರಿಜಾತನೂ, ಪದ್ಮಾಕ್ಷನೂ, ಪದ್ಮಪಾಣಿಯೂ, ಕಮಲಮುಖನೂ, ಸಕಲ ವೇದಾಂತಗಳಿಂದ ತಿಳಿಯಲ್ಪಡುವವನೂ, ಮುತ್ತಿನ ಹಾರಗಳು, ಹೊಳೆಯುವ ಕೌಸ್ತುಭಮಣಿ, ಲಕ್ಷ್ಮಿ ಮತ್ತು ಶ್ರೀವತ್ಸಗಳಿಂದ ಜಾಜ್ವಲ್ಯಮಾನವಾದ ವಕ್ಷಸ್ಥಳವುಳ್ಳವನೂ, ನನಗೆ ತಂದೆಯೇ ಮೊದಲಾದ ಎಲ್ಲ ಬಗೆಯ ಬಂಧುವರ್ಗವೂ ಆದ ದೇವರಾಜನು ನನ್ನನ್ನು ರಕ್ಷಿಸಲಿ.","vn":12,"m":"sragdhara","k":["11111","11","1111","111","11011","111","01111","111"]},{"o":["अब्जानाथः पदाब्जप्रणतजननिधिः प्रज्वलत्कौस्तुभादि ।","श्रीभूषादीप्रगात्रः प्रवरगुणनिधि र्नीलमेघप्रभाभः ।","सर्वज्ञः सर्वधाता शकनबलयुतः सत्यसङ्कल्पमानो ।","भूतानामादिबन्धुः करिगिरिवरदः पातु मां देवराजः ॥ १३ ॥"],"d":["अब्जानाथः पदाब्ज प्रणत जन निधिः","प्रज्वलत् कौस्तुभादि ।","श्री भूषा दीप्र गात्रः प्रवर गुण निधि","र्नील मेघ प्रभाभः ।","सर्वज्ञः सर्व धाता शकन बल युतः","सत्य सङ्कल्प मानो ।","भूताना मादि बन्धुः करि गिरि वरदः","पातु मां देवराजः ॥"],"e":["abjānāthaḥ padābja praṇata jana nidhiḥ","prajvalat kaustubhādi |","śrī bhūṣā dīpra gātraḥ pravara guṇa nidhi","rnīla megha prabhābhaḥ |","sarvajñaḥ sarva dhātā śakana bala yutaḥ","satya saṅkalpa māno |","bhūtānā mādi bandhuḥ kari giri varadaḥ","pātu māṃ devarājaḥ ||"],"s":["अब्जा-नाथः पद-अब्ज-प्रणत-जन-निधिः प्रज्वलत्-कौस्तुभ-आदि- ।","श्री-भूषा-दीप्र-गात्रः प्रवर-गुण-निधिः नील-मेघ-प्रभा-आभः ।","सर्वज्ञः सर्व-धाता शकन-बल-युतः सत्य-सङ्कल्प-मानः ।","भूतानाम् आदि-बन्धुः करि-गिरि-वरदः पातु माम् देवराजः ॥"],"me":"May Devaraja, the granter of boons on Karigiri, protect me. He is the lord of Lakshmi, a treasure for those who bow at his lotus feet. His body glows with the blazing Kaustubha and other splendid ornaments; he is a store of the noblest virtues and has the lustre of a dark cloud. He knows all, sustains all, is endowed with strength, his resolve always comes true, and he is the first kinsman of all beings.","mk":"ಲಕ್ಷ್ಮೀನಾಥನೂ, ತನ್ನ ಪಾದಕಮಲಗಳಿಗೆ ನಮಿಸುವ ಜನರಿಗೆ ನಿಧಿಯೂ, ಹೊಳೆಯುವ ಕೌಸ್ತುಭವೇ ಮೊದಲಾದ ಶ್ರೀಭೂಷಣಗಳಿಂದ ದೀಪ್ತವಾದ ದೇಹವುಳ್ಳವನೂ, ಶ್ರೇಷ್ಠ ಗುಣಗಳ ನಿಧಿಯೂ, ನೀಲಮೇಘದ ಕಾಂತಿಯುಳ್ಳವನೂ, ಸರ್ವಜ್ಞನೂ, ಎಲ್ಲವನ್ನೂ ಧರಿಸುವವನೂ, ಬಲದಿಂದ ಕೂಡಿದವನೂ, ಸತ್ಯಸಂಕಲ್ಪನೂ, ಸಕಲ ಜೀವಿಗಳ ಆದಿಬಂಧುವೂ ಆದ ಕರಿಗಿರಿ ವರದ ದೇವರಾಜನು ನನ್ನನ್ನು ರಕ್ಷಿಸಲಿ.","vn":13,"m":"sragdhara","k":["1111","11","111111","111","11111","111","00111","111"]},{"o":["असारं संसारं धिगशुचिमलाजं हृदय मे ।","निराबाधं नित्यं कमलनयनं शेषशयनम् ।","करीशं कन्दर्पप्रभममलकल्याणगुणकं ।","मुरारिं लोकेशं मधुमथनमाद्यं भज हरिम् ॥ १४ ॥"],"d":["असारं संसारं","धिग शुचि मलाजं हृदय मे ।","निराबाधं नित्यं","कमल नयनं शेष शयनम् ।","करीशं कन्दर्प","प्रभ ममल कल्याण गुणकं ।","मुरारिं लोकेशं","मधु मथन माद्यं भज हरिम् ॥"],"e":["asāraṃ saṃsāraṃ","dhiga śuci malājaṃ hṛdaya me |","nirābādhaṃ nityaṃ","kamala nayanaṃ śeṣa śayanam |","karīśaṃ kandarpa","prabha mamala kalyāṇa guṇakaṃ |","murāriṃ lokeśaṃ","madhu mathana mādyaṃ bhaja harim ||"],"s":["असारम् संसारम् धिक् अशुचि-मला-जम् हृदय मे ।","निराबाधम् नित्यम् कमल-नयनम् शेष-शयनम् ।","करीशम् कन्दर्प-प्रभम् अमल-कल्याण-गुणकम् ।","मुरारिम् लोक-ईशम् मधु-मथनम् आद्यम् भज हरिम् ॥"],"me":"Fie on this worthless samsara, born of impurity and filth! O my heart, worship Hari: the eternal one whom nothing can hinder, lotus-eyed, who reclines on Shesha; the lord of Karigiri, lovely as Manmatha, rich in spotless auspicious qualities; the foe of Mura, the lord of the worlds, the slayer of Madhu, the First Being.","mk":"ಸಾರವಿಲ್ಲದ, ಅಶುಚಿಯಾದ ಮಲದಿಂದ ಹುಟ್ಟಿದ ಈ ಸಂಸಾರಕ್ಕೆ ಧಿಕ್ಕಾರ! ಓ ನನ್ನ ಹೃದಯವೇ, ಯಾವ ಅಡ್ಡಿಯೂ ಇಲ್ಲದ ನಿತ್ಯನೂ, ಕಮಲನಯನನೂ, ಶೇಷಶಾಯಿಯೂ, ಕರಿಗಿರೀಶನೂ, ಮನ್ಮಥನಂತೆ ಸುಂದರನೂ, ನಿರ್ಮಲ ಕಲ್ಯಾಣಗುಣಗಳುಳ್ಳವನೂ, ಮುರಾರಿಯೂ, ಲೋಕೇಶನೂ, ಮಧುಸೂದನನೂ, ಆದಿಪುರುಷನೂ ಆದ ಹರಿಯನ್ನು ಭಜಿಸು.","vn":14,"m":"shikharini","k":["1","01111","1","1111","1","0011","1","10111"]},{"o":["जगन्नाथं नाथं भज हृदय नाथं प्रणमताम् ।","अनाथं मानाथं कमलभववन्द्यं गुणनिधिम् ।","पयः पारावारप्रभववदनं पद्मचरणं ।","मदीशं हस्तीशं मदनशततुल्यं मुरभिदम् ॥ १५ ॥"],"d":["जगन्नाथं नाथं","भज हृदय नाथं प्रणमताम् ।","अनाथं मानाथं","कमल भव वन्द्यं गुण निधिम् ।","पयः पारावार","प्रभव वदनं पद्म चरणं ।","मदीशं हस्तीशं","मदन शत तुल्यं मुरभिदम् ॥"],"e":["jagannāthaṃ nāthaṃ","bhaja hṛdaya nāthaṃ praṇamatām |","anāthaṃ mānāthaṃ","kamala bhava vandyaṃ guṇa nidhim |","payaḥ pārāvāra","prabhava vadanaṃ padma caraṇaṃ |","madīśaṃ hastīśaṃ","madana śata tulyaṃ murabhidam ||"],"s":["जगत्-नाथम् नाथम् भज हृदय नाथम् प्रणमताम् ।","अनाथम् मा-नाथम् कमल-भव-वन्द्यम् गुण-निधिम् ।","पयः-पारावार-प्रभव-वदनम् पद्म-चरणम् ।","मत्-ईशम् हस्ति-ईशम् मदन-शत-तुल्यम् मुर-भिदम् ॥"],"me":"O heart, worship the lord of the universe, the protector of those who bow to him. He has no master over him; he is the lord of Lakshmi, worshipped by lotus-born Brahma, a treasure of virtues. His face is like the moon risen from the milk ocean, his feet are lotuses; he is my lord, the lord of Hastigiri, lovely as a hundred Manmathas, the slayer of Mura.","mk":"ಓ ಹೃದಯವೇ, ಜಗನ್ನಾಥನೂ, ನಮಸ್ಕರಿಸುವವರಿಗೆ ರಕ್ಷಕನೂ, ತನಗೆ ಮೇಲೆ ಯಾವ ಒಡೆಯನೂ ಇಲ್ಲದವನೂ, ಲಕ್ಷ್ಮೀನಾಥನೂ, ಕಮಲಸಂಭವ ಬ್ರಹ್ಮನಿಂದ ವಂದಿತನೂ, ಗುಣನಿಧಿಯೂ, ಕ್ಷೀರಸಾಗರದಲ್ಲಿ ಹುಟ್ಟಿದ ಚಂದ್ರನಂತಹ ಮುಖವುಳ್ಳವನೂ, ಕಮಲಚರಣನೂ, ನನ್ನ ಒಡೆಯನೂ, ಹಸ್ತಿಗಿರೀಶನೂ, ನೂರು ಮನ್ಮಥರಿಗೆ ಸಮನಾದ ಸೌಂದರ್ಯವುಳ್ಳವನೂ, ಮುರನನ್ನು ಕೊಂದವನೂ ಆದ ನಾಥನನ್ನು ಭಜಿಸು.","vn":15,"m":"shikharini","k":["1","1111","1","11111","1","1111","1","1111"]},{"o":["करीशं लोकेशं कमलचरणं भक्तरमणम् ।","उमेशब्रह्मेन्द्रप्रमुखसुरसङ्घस्तुतपदम् ।","घनाभं श्रीनाभिप्रविलसितसूत्रोज्ज्वलतनुं ।","भजेयं देवेशं शुभगुणसुधाम्भोनिधिमहम् ॥ १६ ॥"],"d":["करीशं लोकेशं","कमल चरणं भक्त रमणम् ।","उमेश ब्रह्मेन्द्र","प्रमुख सुर सङ्घ स्तुत पदम् ।","घनाभं श्रीनाभि","प्रविलसित सूत्रोज्ज्वल तनुं ।","भजेयं देवेशं","शुभ गुण सुधाम्भो निधिमहम् ॥"],"e":["karīśaṃ lokeśaṃ","kamala caraṇaṃ bhakta ramaṇam |","umeśa brahmendra","pramukha sura saṅgha stuta padam |","ghanābhaṃ śrīnābhi","pravilasita sūtrojjvala tanuṃ |","bhajeyaṃ deveśaṃ","śubha guṇa sudhāmbho nidhimaham ||"],"s":["करीशम् लोक-ईशम् कमल-चरणम् भक्त-रमणम् ।","उमा-ईश-ब्रह्म-इन्द्र-प्रमुख-सुर-सङ्घ-स्तुत-पदम् ।","घन-आभम् श्री-नाभि-प्रविलसित-सूत्र-उज्ज्वल-तनुम् ।","भजेयम् देव-ईशम् शुभ-गुण-सुधा-अम्भोनिधिम् अहम् ॥"],"me":"Let me worship the lord of the gods, the lord of Karigiri and of the worlds, with lotus feet, the delight of his devotees. His feet are praised by Shiva, Brahma, Indra and the hosts of gods. He is dark like a cloud, his body shines with the sacred thread gleaming down to his lovely navel, and he is an ocean of the nectar of auspicious qualities.","mk":"ಕರಿಗಿರೀಶನೂ, ಲೋಕೇಶನೂ, ಕಮಲಚರಣನೂ, ಭಕ್ತರಿಗೆ ಆನಂದ ನೀಡುವವನೂ, ಶಿವ ಬ್ರಹ್ಮ ಇಂದ್ರ ಮೊದಲಾದ ದೇವಸಮೂಹದಿಂದ ಸ್ತುತಿಸಲ್ಪಟ್ಟ ಪಾದಗಳುಳ್ಳವನೂ, ಮೇಘದಂತಹ ಕಾಂತಿಯುಳ್ಳವನೂ, ಸುಂದರ ನಾಭಿಯವರೆಗೆ ಶೋಭಿಸುವ ಯಜ್ಞಸೂತ್ರದಿಂದ ಬೆಳಗುವ ದೇಹವುಳ್ಳವನೂ, ಶುಭಗುಣಗಳೆಂಬ ಅಮೃತದ ಸಾಗರನೂ ಆದ ದೇವೇಶನನ್ನು ನಾನು ಭಜಿಸುವೆನು.","vn":16,"m":"shikharini","k":["1","1111","0","11111","1","111","1","1101"]},{"o":["रथाङ्गं श्रीशार्ङ्गं प्रणतजनरक्षार्थममलो ।","हरिः शङ्खं खड्गं सततमपि बिभ्रन्मुररिपुः ।","गरिष्ठश्श्रेष्ठानां करिगिरिलसन् कल्पकतरुः ।","वरिष्ठं कल्याणं दिशतु मम वात्सल्यजलधिः ॥ १७ ॥"],"d":["रथाङ्गं श्रीशार्ङ्गं","प्रणत जन रक्षार्थ ममलो ।","हरिः शङ्खं खड्गं","सतत मपि बिभ्रन् मुररिपुः ।","गरिष्ठश्श्रेष्ठानां","करिगिरि लसन् कल्पक तरुः ।","वरिष्ठं कल्याणं","दिशतु मम वात्सल्य जलधिः ॥"],"e":["rathāṅgaṃ śrīśārṅgaṃ","praṇata jana rakṣārtha mamalo |","hariḥ śaṅkhaṃ khaḍgaṃ","satata mapi bibhran muraripuḥ |","gariṣṭhaśśreṣṭhānāṃ","karigiri lasan kalpaka taruḥ |","variṣṭhaṃ kalyāṇaṃ","diśatu mama vātsalya jaladhiḥ ||"],"s":["रथ-अङ्गम् श्री-शार्ङ्गम् प्रणत-जन-रक्षा-अर्थम् अमलः ।","हरिः शङ्खम् खड्गम् सततम् अपि बिभ्रत् मुर-रिपुः ।","गरिष्ठः श्रेष्ठानाम् करि-गिरि-लसन् कल्पक-तरुः ।","वरिष्ठम् कल्याणम् दिशतु मम वात्सल्य-जलधिः ॥"],"me":"Spotless Hari, the foe of Mura, ever bears the discus, the glorious Sharnga bow, the conch and the sword to protect those who bow to him. Greatest among the great, the wish-fulfilling tree shining on Karigiri, an ocean of loving tenderness: may he grant me the highest good.","mk":"ನಮಸ್ಕರಿಸುವ ಜನರ ರಕ್ಷಣೆಗಾಗಿ ಚಕ್ರ, ಶ್ರೀಶಾರ್ಙ್ಗ ಧನುಸ್ಸು, ಶಂಖ, ಖಡ್ಗಗಳನ್ನು ಸದಾ ಧರಿಸಿರುವ ನಿರ್ಮಲನಾದ ಮುರಾರಿ ಹರಿಯು, ಶ್ರೇಷ್ಠರಲ್ಲಿ ಅತಿ ಶ್ರೇಷ್ಠನೂ, ಕರಿಗಿರಿಯಲ್ಲಿ ಶೋಭಿಸುವ ಕಲ್ಪವೃಕ್ಷನೂ, ವಾತ್ಸಲ್ಯದ ಸಾಗರನೂ ಆಗಿ ನನಗೆ ಅತ್ಯುತ್ತಮವಾದ ಮಂಗಳವನ್ನು ಕರುಣಿಸಲಿ.","vn":17,"m":"shikharini","k":["1","1101","11","0101","","1111","1","1111"]},{"o":["कलानाथः क्षीरप्रभवलसदास्यस्मितरुचिः ।","दयासिन्धुर्बन्धुर्मम तु करिशैलोज्ज्वलतरुः ।","जगन्नाथो दिव्यस्फटिकमकुटप्रोज्ज्वलतनुः ।","मम क्षेमं दद्यादतुलगुणवात्सल्यजलधिः ॥ १८ ॥"],"d":["कलानाथः क्षीर","प्रभव लस दास्य स्मित रुचिः ।","दया सिन्धुर् बन्धुर्","मम तु करि शैलोज्ज्वल तरुः ।","जगन्नाथो दिव्य","स्फटिक मकुट प्रोज्ज्वल तनुः ।","मम क्षेमं दद्या","दतुल गुण वात्सल्य जलधिः ॥"],"e":["kalānāthaḥ kṣīra","prabhava lasa dāsya smita ruciḥ |","dayā sindhur bandhur","mama tu kari śailojjvala taruḥ |","jagannātho divya","sphaṭika makuṭa projjvala tanuḥ |","mama kṣemaṃ dadyā","datula guṇa vātsalya jaladhiḥ ||"],"s":["कला-नाथः क्षीर-प्रभव-लसत्-आस्य-स्मित-रुचिः ।","दया-सिन्धुः बन्धुः मम तु करि-शैल-उज्ज्वल-तरुः ।","जगत्-नाथः दिव्य-स्फटिक-मकुट-प्रोज्ज्वल-तनुः ।","मम क्षेमम् दद्यात् अतुल-गुण-वात्सल्य-जलधिः ॥"],"me":"The smile on his shining face has the brightness of the moon born of the milk ocean. He is an ocean of compassion, my own kinsman, the radiant tree of Karishaila. Lord of the world, his body blazes under a divine crystal-bright crown. May he, an ocean of matchless virtues and tender love, grant me well-being.","mk":"ಕ್ಷೀರಸಾಗರದಲ್ಲಿ ಹುಟ್ಟಿದ ಚಂದ್ರನಂತೆ ಹೊಳೆಯುವ ಮುಖದ ಮಂದಹಾಸದ ಕಾಂತಿಯುಳ್ಳವನೂ, ದಯಾಸಿಂಧುವೂ, ನನ್ನ ಬಂಧುವೂ, ಕರಿಶೈಲದಲ್ಲಿ ಬೆಳಗುವ ವೃಕ್ಷನೂ, ಜಗನ್ನಾಥನೂ, ದಿವ್ಯ ಸ್ಫಟಿಕದಂತೆ ಹೊಳೆಯುವ ಕಿರೀಟದಿಂದ ಪ್ರಕಾಶಿಸುವ ದೇಹವುಳ್ಳವನೂ, ಅತುಲ ಗುಣಗಳ ಮತ್ತು ವಾತ್ಸಲ್ಯದ ಸಾಗರನೂ ಆದ ಅವನು ನನಗೆ ಕ್ಷೇಮವನ್ನು ಕೊಡಲಿ.","vn":18,"m":"shikharini","k":["1","10111","10","11111","1","1111","11","1111"]},{"o":["विधीशाधीशानो विनतजनताकल्पकतरुः ।","करीशः पद्मेशः परमपुरुषो वत्सलतरः ।","सुशीलो देवेशः कमलनयनः सौम्यवदनः ।","मम क्षेमं दद्यादतुलमहिमा भक्तरमणः ॥ १९ ॥"],"d":["विधीशाधीशानो","विनत जनता कल्पक तरुः ।","करीशः पद्मेशः","परम पुरुषो वत्सल तरः ।","सुशीलो देवेशः","कमल नयनः सौम्य वदनः ।","मम क्षेमं दद्या","दतुल महिमा भक्त रमणः ॥"],"e":["vidhīśādhīśāno","vinata janatā kalpaka taruḥ |","karīśaḥ padmeśaḥ","parama puruṣo vatsala taraḥ |","suśīlo deveśaḥ","kamala nayanaḥ saumya vadanaḥ |","mama kṣemaṃ dadyā","datula mahimā bhakta ramaṇaḥ ||"],"s":["विधि-ईश-अधीशानः विनत-जनता-कल्पक-तरुः ।","करीशः पद्मा-ईशः परम-पुरुषः वत्सल-तरः ।","सु-शीलः देव-ईशः कमल-नयनः सौम्य-वदनः ।","मम क्षेमम् दद्यात् अतुल-महिमा भक्त-रमणः ॥"],"me":"He is the overlord of Brahma and Shiva, the wish-fulfilling tree for those who bow to him, the lord of Karigiri and of Lakshmi, the Supreme Person, most tender in his love, of gracious nature, lord of the gods, lotus-eyed and gentle of face. May he of matchless greatness, the delight of his devotees, grant me well-being.","mk":"ಬ್ರಹ್ಮ ಶಿವರಿಗೂ ಅಧಿಪತಿಯೂ, ನಮಿಸುವ ಜನರಿಗೆ ಕಲ್ಪವೃಕ್ಷನೂ, ಕರಿಗಿರೀಶನೂ, ಪದ್ಮೇಶನೂ, ಪರಮಪುರುಷನೂ, ಅತಿ ವಾತ್ಸಲ್ಯವುಳ್ಳವನೂ, ಸುಶೀಲನೂ, ದೇವೇಶನೂ, ಕಮಲನಯನನೂ, ಸೌಮ್ಯಮುಖನೂ, ಅತುಲ ಮಹಿಮೆಯುಳ್ಳವನೂ, ಭಕ್ತರಿಗೆ ಆನಂದ ನೀಡುವವನೂ ಆದ ಅವನು ನನಗೆ ಕ್ಷೇಮವನ್ನು ಕೊಡಲಿ.","vn":19,"m":"shikharini","k":["","1111","1","1111","1","1111","11","1111"]},{"o":["सदामारामोराः करिगिरिशिरोभूषणवरः ।","दयापारावारः परमपुरुषो मङ्गलनिधिः ।","गुणानां पाथोधिः सुभगसुलभोदारचरणो ।","मम क्षेमं दद्यादतुलमहिमा भक्तरमणः ॥ २० ॥"],"d":["सदामारामोराः","करिगिरि शिरो भूषण वरः ।","दया पारावारः","परम पुरुषो मङ्गल निधिः ।","गुणानां पाथोधिः","सुभग सुलभोदार चरणो ।","मम क्षेमं दद्या","दतुल महिमा भक्त रमणः ॥"],"e":["sadāmārāmorāḥ","karigiri śiro bhūṣaṇa varaḥ |","dayā pārāvāraḥ","parama puruṣo maṅgala nidhiḥ |","guṇānāṃ pāthodhiḥ","subhaga sulabhodāra caraṇo |","mama kṣemaṃ dadyā","datula mahimā bhakta ramaṇaḥ ||"],"s":["सदा मा-आराम-उराः करि-गिरि-शिरो-भूषण-वरः ।","दया-पारावारः परम-पुरुषः मङ्गल-निधिः ।","गुणानाम् पाथोधिः सुभग-सुलभ-उदार-चरणः ।","मम क्षेमम् दद्यात् अतुल-महिमा भक्त-रमणः ॥"],"me":"His chest is ever the pleasure-garden of Lakshmi; he is the finest ornament on the crest of Karigiri. He is an ocean of compassion, the Supreme Person, a treasure of auspiciousness, a sea of virtues, and his lovely, generous feet are easy to reach. May he of matchless greatness, the delight of his devotees, grant me well-being.","mk":"ಸದಾ ಲಕ್ಷ್ಮಿಗೆ ಉದ್ಯಾನದಂತಿರುವ ವಕ್ಷಸ್ಥಳವುಳ್ಳವನೂ, ಕರಿಗಿರಿಯ ಶಿಖರಕ್ಕೆ ಶ್ರೇಷ್ಠ ಆಭರಣವಾದವನೂ, ದಯಾಸಾಗರನೂ, ಪರಮಪುರುಷನೂ, ಮಂಗಳನಿಧಿಯೂ, ಗುಣಗಳ ಸಮುದ್ರನೂ, ಸುಂದರವೂ ಸುಲಭವೂ ಉದಾರವೂ ಆದ ಚರಣಗಳುಳ್ಳವನೂ, ಅತುಲ ಮಹಿಮೆಯುಳ್ಳವನೂ, ಭಕ್ತರಿಗೆ ಆನಂದ ನೀಡುವವನೂ ಆದ ಅವನು ನನಗೆ ಕ್ಷೇಮವನ್ನು ಕೊಡಲಿ.","vn":20,"m":"shikharini","k":["","1111","1","1111","1","111","11","1111"]},{"o":["सकलभुवननाथः सर्वबन्धुर्दयालुः ।","विमलमधुरमन्दस्मेरवक्त्त्रारविन्दः ।","कलशजलधिकन्याप्राणनाथो मुकुन्दः ।","प्रणतवरदराजः पातु मां देवराजः ॥ २१ ॥"],"d":["सकल भुवन नाथः","सर्व बन्धुर् दयालुः ।","विमल मधुर मन्द","स्मेर वक्त्त्रारविन्दः ।","कलश जलधि कन्या","प्राण नाथो मुकुन्दः ।","प्रणत वरद राजः","पातु मां देवराजः ॥"],"e":["sakala bhuvana nāthaḥ","sarva bandhur dayāluḥ |","vimala madhura manda","smera vakttrāravindaḥ |","kalaśa jaladhi kanyā","prāṇa nātho mukundaḥ |","praṇata varada rājaḥ","pātu māṃ devarājaḥ ||"],"s":["सकल-भुवन-नाथः सर्व-बन्धुः दयालुः ।","विमल-मधुर-मन्द-स्मेर-वक्त्र-अरविन्दः ।","कलश-जलधि-कन्या-प्राण-नाथः मुकुन्दः ।","प्रणत-वरद-राजः पातु माम् देवराजः ॥"],"me":"May Devaraja protect me: the lord of all the worlds, the kinsman of all, the compassionate one, whose lotus face wears a pure, sweet, gentle smile; Mukunda, the beloved lord of Lakshmi, daughter of the milk ocean; the king among granters of boons to those who bow to him.","mk":"ಸಕಲ ಭುವನಗಳ ನಾಥನೂ, ಎಲ್ಲರ ಬಂಧುವೂ, ದಯಾಳುವೂ, ನಿರ್ಮಲ ಮಧುರ ಮಂದಹಾಸದಿಂದ ಕೂಡಿದ ಮುಖಕಮಲವುಳ್ಳವನೂ, ಕ್ಷೀರಸಾಗರದ ಕನ್ಯೆಯಾದ ಲಕ್ಷ್ಮಿಯ ಪ್ರಾಣನಾಥನೂ, ಮುಕುಂದನೂ, ನಮಿಸುವವರಿಗೆ ವರ ನೀಡುವವರಲ್ಲಿ ರಾಜನೂ ಆದ ದೇವರಾಜನು ನನ್ನನ್ನು ರಕ್ಷಿಸಲಿ.","vn":21,"m":"malini","k":["11","101","11","11","11","111","11","111"]},{"o":["इति श्रीवरदराजस्तोत्रं समाप्तम् ॥"],"d":["इति श्री वरदराज स्तोत्रं","समाप्तम् ॥"],"e":["iti śrī varadarāja stotraṃ","samāptam ||"],"s":["इति श्री-वरदराज-स्तोत्रम् समाप्तम् ॥"],"me":"Here ends the Sri Varadaraja Stotram.","mk":"ಇಲ್ಲಿಗೆ ಶ್ರೀ ವರದರಾಜ ಸ್ತೋತ್ರ ಸಮಾಪ್ತವಾಯಿತು.","vn":"","k":["111","1"]}]}];
+
+/* generators */
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const kn=t=>[...t].map(c=>{const o=c.codePointAt(0);return (o>=0x0901&&o<=0x094D)||(o>=0x0966&&o<=0x096F)?String.fromCodePoint(o+0x380):c}).join('');
+const ECHO={ai:'i',au:'u','ā':'a','ī':'i','ū':'u',a:'a',i:'i',u:'u',e:'e',o:'o','ṛ':'i'};
+const simple=t=>t.replace(/(ai|au|ā|ī|ū|a|i|u|e|o|ṛ)ḥ(\s*\|*\s*)$/,(m,v,s)=>v+'ḥ'+ECHO[v]+s).replace(/ch|c/g,m=>m==='ch'?'chh':'ch').replace(/ā/g,'aa').replace(/ī/g,'ee').replace(/ū/g,'oo').replace(/ṛ/g,'ru').replace(/ṣ/g,'Sh').replace(/ś/g,'sh').replace(/ṃ/g,'m').replace(/ḥ/g,'h').replace(/ṭ/g,'T').replace(/ḍ/g,'D').replace(/ṇ/g,'N').replace(/[ñṅ]/g,'n');
+const num=n=>String(n).replace(/\d/g,d=>String.fromCodePoint(0x0966+ +d));
+const nb=s=>s.replace(/ ([।॥|]+)/g,'\u00a0$1').replace(/([॥|]+) ([०-९0-9]+) ([॥|]+)/g,'$1\u00a0$2\u00a0$3');
+const pada=(t,m)=>{let j=0;return nb(esc(t).split(' ').reduce((a,w,i)=>i?a+(m&&m[j++]==='0'?'<span class="g"> </span>':' ')+w:w,''))};
+const lines=(p,f,k)=>Array.from({length:p.length>>1},(_,x)=>2*x).map(i=>`<p class="ln"><span class="pd">${pada(f(p[i]),k&&k[i])},</span> <span class="pd">${pada(f(p[i+1]),k&&k[i+1])}</span></p>`).join('');
+const plain=(arr)=>arr.map(l=>`<p>${nb(esc(l))}</p>`).join('');
+const verseHTML=(v,i,n,k=v.vn===undefined?i+1:v.vn)=>`<section class="verse" data-sarga="${n}" aria-label="${k===''?'Unnumbered line':`Verse ${k}`}">
+  <div class="num">${k===''?'':num(k)}<span>${k===''?'':`Verse ${k}`}${v.m?' · '+esc(v.m):''}</span></div>
+  <div>
+    ${v.h?`<p class="spk" lang="sa">${esc(v.h)} · <span lang="sa-Knda">${kn(v.h)}</span></p>`:''}
+    <div class="blk orig" lang="sa"><p class="lbl">Devanagari (as printed)</p>${plain(v.o)}</div>
+    <div class="blk dev" lang="sa"><p class="lbl">Devanagari (chanting split)</p>${lines(v.d,x=>x,v.k)}</div>
+    <div class="blk kan" lang="sa-Knda"><p class="lbl">Kannada (chanting split)</p>${lines(v.d,kn,v.k)}</div>
+    <div class="blk iast" lang="sa-Latn"><p class="lbl">English (IAST, exact)</p>${lines(v.e,x=>x,v.k)}</div>
+    <div class="blk simp" lang="sa-Latn"><p class="lbl">English (simple)</p>${lines(v.e,simple,v.k)}</div>
+    <div class="blk vib" lang="sa"><p class="lbl">Sandhi vibhajanam</p>${plain(v.s)}</div>
+    <div class="blk mean"><p class="me"><b>English</b>${esc(v.me)}</p><p class="mk" lang="kn"><b>ಕನ್ನಡ</b>${esc(v.mk)}</p></div>
+  </div>
+</section>`;
+
+/* render */
+$('verses').innerHTML=SARGAS.map(sg=>`<h2 class="sh" id="sarga-${sg.n}">${esc(sg.name)} · ${esc(sg.t)}</h2>`+sg.verses.map((v,i)=>verseHTML(v,i,sg.n)).join('')).join('');
+const opt=SARGAS.map(sg=>`<option value="${sg.n}">${esc(sg.t)} · ${(c=>c?c+' verses':sg.verses.length+' lines')(sg.verses.filter(v=>v.vn!=='').length)}</option>`).join('');
+$('goto').innerHTML=opt;$('sarga').innerHTML=opt;
+$('range').textContent="prapatti.com \u00b7 21 verses";
+
+/* settings */
+const BLOCKS=[["orig","Devanagari"],["dev","Devanagari split"],["kan","Kannada split"],["iast","English split (IAST)"],["simp","English split (simple)"],["vib","Sandhi vibhajanam"],["me","English meaning"],["mk","Kannada meaning"]];
+const DEF_HIDE=["dev","kan","iast","simp","vib","mk"];
+let st={fs:1,hide:DEF_HIDE.slice(),mode:"auto",split:"full",v:2};
+try{const sv=JSON.parse(localStorage.getItem('sk-settings')||'{}');if(sv.v!==2){sv.hide=DEF_HIDE.slice();sv.v=2}st=Object.assign(st,sv)}catch(e){}
+if(st.hide.includes('mean'))st.hide=st.hide.filter(x=>x!=='mean').concat(['me','mk']);
+const keep=()=>{try{localStorage.setItem('sk-settings',JSON.stringify(st))}catch(e){}};
+const apply=()=>{const r=document.documentElement;if(st.mode==='light'||st.mode==='dark')r.setAttribute('data-mode',st.mode);else r.removeAttribute('data-mode');document.querySelectorAll('.mode button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===(st.mode||'auto'))));r.style.setProperty('--fs',st.fs);document.body.classList.toggle('mid',st.split==='mid');document.querySelectorAll('.seg [data-s]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.s===(st.split||'full'))));BLOCKS.forEach(([k])=>document.body.classList.toggle('no-'+k,st.hide.includes(k)))};
+$('chips').innerHTML=BLOCKS.map(([k,l])=>`<label><input type="checkbox" id="show-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
+/* the same three split scripts again in the sticky bar, so they can be switched while reading */
+const QS=[["dev","Devanagari"],["kan","Kannada"],["simp","English"]];
+$('qs').innerHTML='<span>Split</span>'+QS.map(([k,l])=>`<label><input type="checkbox" id="qs-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
+const navH=()=>document.querySelector('.jump').offsetHeight;
+/* hold an element at a height while verses above and around it take their real size (content-visibility, fonts) */
+let holdId=0;
+const hold=(el,y)=>{const id=++holdId;let ok=0,k=0;const step=()=>{if(id!==holdId)return;const d=el.getBoundingClientRect().top-y();if(Math.abs(d)>1){window.scrollBy(0,d);ok=0}else ok++;if(ok<10&&k++<120)requestAnimationFrame(step)};step()};
+['wheel','touchstart','mousedown','keydown'].forEach(ev=>window.addEventListener(ev,()=>{holdId++},{passive:true}));
+const show=(k,on)=>{
+  const stuck=document.querySelector('.jump').getBoundingClientRect().top<=0;
+  const at=stuck&&[...document.querySelectorAll('.verse')].find(v=>v.getBoundingClientRect().bottom>navH()+40);
+  const y=at&&at.getBoundingClientRect().top;
+  st.hide=st.hide.filter(x=>x!==k);if(!on)st.hide.push(k);
+  ['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=on});
+  apply();keep();
+  if(at)hold(at,()=>Math.max(y,navH()+8-at.offsetHeight/2));
+};
+BLOCKS.forEach(([k])=>$('show-'+k).addEventListener('change',e=>show(k,e.target.checked)));
+QS.forEach(([k])=>$('qs-'+k).addEventListener('change',e=>show(k,e.target.checked)));
+const size=d=>{st.fs=Math.min(1.8,Math.max(0.7,Math.round((st.fs+d)*10)/10));apply();keep()};
+$('smaller').addEventListener('click',()=>size(-0.1));
+$('bigger').addEventListener('click',()=>size(0.1));
+$('reset').addEventListener('click',()=>{st.fs=1;apply();keep()});
+document.querySelectorAll('.mode button').forEach(b=>b.addEventListener('click',()=>{st.mode=b.dataset.m;apply();keep()}));
+document.querySelectorAll('.seg [data-s]').forEach(b=>b.addEventListener('click',()=>{st.split=b.dataset.s;apply();keep()}));
+apply();
+/* Unselect all leaves one text on the page: the one chosen beside it, the same choice on every page */
+const BASE={sa:'orig',kn:'kan'};
+let base='sa';try{if(localStorage.getItem('sk-base')==='kn')base='kn'}catch(e){}
+const baseUi=()=>document.querySelectorAll('#baseSeg button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.k===base)));
+const onlyBase=()=>{st.hide=BLOCKS.map(([k])=>k).filter(k=>k!==BASE[base]);st.base=base;BLOCKS.forEach(([k])=>['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=!st.hide.includes(k)}));apply();keep()};
+const swapBase=()=>{const old=BASE[base==='kn'?'sa':'kn'];st.hide=st.hide.filter(k=>k!==BASE[base]&&k!==old).concat(old);st.base=base;[BASE[base],old].forEach(k=>['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=k!==old}));apply();keep()};
+$('clearBtn').addEventListener('click',onlyBase);
+document.querySelectorAll('#baseSeg button').forEach(x=>x.addEventListener('click',()=>{base=x.dataset.k;try{localStorage.setItem('sk-base',base)}catch(e){}baseUi();swapBase()}));
+baseUi();if((st.base||'sa')!==base)swapBase();
+/* typical verse height for off-screen verses, so scrolling stays steady (content-visibility) */
+const est=()=>{const H=innerHeight,vs=[...document.querySelectorAll('.verse')].map(v=>v.getBoundingClientRect()).filter(r=>r.bottom>-H&&r.top<4*H&&r.height>50).map(r=>r.height);if(vs.length)document.documentElement.style.setProperty('--vh',Math.round(vs.reduce((a,b)=>a+b,0)/vs.length)+'px')};
+const est2=()=>requestAnimationFrame(est);
+est2();let rt;window.addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(est2,300)});
+document.querySelectorAll('.tools button,.base button,#chips input,#qs input').forEach(x=>x.addEventListener(x.tagName==='INPUT'?'change':'click',est2));
+
+/* go to sarga */
+let at='';
+const jump=n=>{const t=$('sarga-'+n);if(!t)return;$('goto').value=String(n);at=String(n);hold(t,()=>navH()+8);try{history.replaceState(null,'','#sarga-'+n)}catch(e){}};
+const bar=()=>document.documentElement.style.setProperty('--nav',navH()+'px');
+bar();window.addEventListener('resize',bar);
+$('goto').addEventListener('change',()=>{mark();jump($('goto').value)});
+$('goBtn').addEventListener('click',()=>{const t=$('sarga-'+$('goto').value);if(t&&Math.abs(t.getBoundingClientRect().top-navH()-8)>20)mark();jump($('goto').value)});
+$('topBtn').addEventListener('click',()=>{mark();holdId++;window.scrollTo(0,0)});
+/* Back: after a Go or Top, to the place you were reading; otherwise to the page you came from */
+const trail=[];
+const mark=()=>{const h=navH(),v=[...document.querySelectorAll('.verse')].find(x=>x.getBoundingClientRect().bottom>h+40);
+  trail.push(scrollY<5||!v||v.getBoundingClientRect().top>innerHeight?null:[v,v.getBoundingClientRect().top,at])};
+$('backBtn').addEventListener('click',()=>{
+  if(trail.length){const t=trail.pop();if(t){hold(t[0],()=>t[1]);if(t[2])$('goto').value=at=t[2]}else{holdId++;window.scrollTo(0,0)}return}
+  let from='';try{const u=new URL(document.referrer);if(u.origin===location.origin&&u.pathname!==location.pathname)from=u.href}catch(e){}
+  if(from&&history.length>1)history.back();else location.href=from||'index.html'});
+
+const fromHash=()=>{const m=/^#sarga-(\d+)$/.exec(location.hash);if(m&&$('sarga-'+m[1])){$('goto').value=m[1];jump(m[1])}};
+window.addEventListener('hashchange',fromHash);fromHash();
+
+/* saving */
+const msg=t=>{$('saveMsg').textContent=t};
+const shownList=()=>BLOCKS.filter(([k])=>!st.hide.includes(k)).map(([,l])=>l).join(', ');
+const fname=(n,ext)=>`Varadaraja-Stotram.${ext}`;
+const sargaBody=n=>{
+  const sg=SARGAS.find(x=>String(x.n)===String(n));
+  const wrap=document.createElement('div');
+  wrap.innerHTML=`<h2>${esc(sg.name)} · ${esc(sg.t)}</h2><p class="sub">Varadaraja Stotram · ${(c=>c?c+' verses':sg.verses.length+' lines')(sg.verses.filter(v=>v.vn!=='').length)} · ${esc(shownList())}</p>`+sg.verses.map((v,i)=>verseHTML(v,i,sg.n)).join('');
+  st.hide.forEach(k=>wrap.querySelectorAll('.'+k).forEach(el=>el.remove()));
+  wrap.querySelectorAll('.mean').forEach(el=>{if(!el.children.length)el.remove()});
+  if(st.split==='mid')wrap.querySelectorAll('.g').forEach(el=>el.remove());
+  return wrap;
+};
+const errText=e=>e&&e.code==='declined'?'Download cancelled.':e&&e.code==='rate_limited'?'A download is already waiting for your answer.':'This view cannot save files. Open the page on claude.ai in a browser to download.';
+let dl=null,lib=null;
+const loadLib=()=>lib||(lib=new Promise((res,rej)=>{const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js';sc.onload=()=>res(window.html2pdf);sc.onerror=()=>{lib=null;rej(new Error('load'))};document.head.appendChild(sc)}));
+const busy=async(btn,fn)=>{if(!dl){msg('Downloads work when the page is opened on claude.ai by a signed-in viewer.');return}btn.disabled=true;try{await fn()}catch(e){msg(e&&e.message==='load'?'Could not load the PDF maker. Check your connection and try again.':errText(e))}finally{btn.disabled=false}};
+const css=()=>[...document.querySelectorAll('style:not(#fonts)')].find(x=>x.textContent.includes('VOICE')).textContent;
+let FONTS='';fetch('fonts.css').then(r=>r.text()).then(t=>{FONTS=t}).catch(()=>{});
+const fontLink=()=>`<style id="fonts">${FONTS}</style>`;
+
+$('pdfBtn').addEventListener('click',()=>busy($('pdfBtn'),async()=>{
+  const n=$('sarga').value,paper=$('paper').value;
+  msg('Preparing the PDF…');
+  const h2p=await loadLib();await document.fonts.ready;
+  const box=sargaBody(n);box.className='print';
+  const stage=document.createElement('div');stage.className='offstage';stage.appendChild(box);document.body.appendChild(stage);
+  try{
+    const blob=await h2p().set({margin:[12,12,14,12],image:{type:'jpeg',quality:0.95},html2canvas:{scale:2,backgroundColor:'#ffffff',scrollX:0,scrollY:0,windowWidth:800},jsPDF:{unit:'mm',format:paper,orientation:'portrait'},pagebreak:{mode:['css'],avoid:'.verse'}}).from(box).outputPdf('blob');
+    msg('Confirm the download to save it.');
+    await dl.save({filename:fname(n,'pdf'),data:blob});
+    msg('PDF saved: '+fname(n,'pdf'));
+  }finally{stage.remove()}
+}));
+
+$('htmlBtn').addEventListener('click',()=>busy($('htmlBtn'),async()=>{
+  const n=$('sarga').value,paper=$('paper').value;
+  const doc=`<!DOCTYPE html><html lang="sa"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${fname(n,'html')}</title>${fontLink()}<style>${css()}
+:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--gold:#d99a22!important;--panel:#f6efe4!important;--fs:${st.fs}}
+body{max-width:760px;margin:24px auto;padding:0 16px}
+@page{size:${paper==='a4'?'A4':'letter'};margin:14mm}
+@media print{body{margin:0;max-width:none}}
+</style></head><body class="pdoc">${sargaBody(n).innerHTML}</body></html>`;
+  msg('Confirm the download to save it.');
+  await dl.save({filename:fname(n,'html'),data:doc});
+  msg('Saved '+fname(n,'html')+'. Open it and choose Print, then Save as PDF.');
+}));
+
+$('offBtn').addEventListener('click',()=>busy($('offBtn'),async()=>{
+  const strip=sel=>{const c=document.querySelector(sel).cloneNode(true);c.querySelectorAll('#chips,#qs,#verses,#goto,#sarga,#range').forEach(x=>x.innerHTML='');return c.outerHTML};
+  const doc=`<!DOCTYPE html>
+<html lang="sa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(document.title)}</title>
+${fontLink()}
+<style>${css()}</style>
+</head>
+<body>
+${strip('header')}
+${strip('nav.jump')}
+${strip('main')}
+${strip('footer')}
+<script>${$('app').textContent}<\/script>
+</body>
+</html>`;
+  msg('Confirm the download to save it.');
+  await dl.save({filename:'Varadaraja-Stotram-chanting.html',data:doc});
+  msg('Saved Varadaraja-Stotram-chanting.html. Share this one file; anyone can open it in a web browser, no sign-in needed.');
+}));
+
+const only=n=>{let s=$('printOnly');if(!s){s=document.createElement('style');s.id='printOnly';document.head.appendChild(s)}
+  s.textContent=n?`@media print{.verse:not([data-sarga="${n}"]),.sh:not(#sarga-${n}){display:none!important}#sarga-${n}{break-before:auto!important;page-break-before:auto!important}}`:''};
+window.addEventListener('afterprint',()=>only(''));
+$('printBtn').addEventListener('click',()=>{only($('sarga').value);window.print()});
+$('printAllBtn').addEventListener('click',()=>{
+  const n=SARGAS.reduce((a,s)=>a+s.verses.length,0);
+  if(n>300&&!confirm(`The whole text is ${n} verses, so the PDF will be very long. To make it shorter, untick the scripts you don't need first. Continue?`))return;
+  only('');window.print();
+});
+
+if(!(window.claude&&window.claude.use)){
+  ['pdfBtn','htmlBtn','offBtn','paper'].forEach(id=>$(id).hidden=true);
+}else{
+  (async()=>{try{dl=await window.claude.use('downloads')}catch(e){dl=null}
+    if(!dl)msg('Downloads work when the page is opened on claude.ai by a signed-in viewer.')})();
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="sa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indranila Paddhati (Paduka Sahasram, Twentieth Section) chanting text</title>
+<meta name="claude:search" content="A large-print chanting page for the Indranila Paddhati (Paduka Sahasram, Twentieth Section). Each verse shows the original printed text, then half-verse lines split for chanting in Devanagari, Kannada, exact IAST and simple English, a Sanskrit sandhi split and meanings in English and Kannada. Readers can enlarge text, hide scripts, jump to a sarga, and save a sarga as PDF or the whole text as an offline file. Looks like a printed parayana book.">
+<link rel="stylesheet" href="fonts.css">
+<style id="fonts"></style>
+<style>
+/* VOICE devotional and calm: a page to chant from
+   IDEA a printed parayana book, one verse per block, half-verse lines
+   PICTURE the verses themselves, set very large in several scripts
+   COLOUR white page, near-black ink, kumkum red band and numbers, turmeric hairlines
+   TYPE Noto Serif Devanagari / Kannada for verses, Noto Serif italic for IAST, Noto Sans for the rest
+   LAYOUT header band, sticky sarga bar, save panel, verses with a 72px number gutter; stacked on phones */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+:root{color-scheme:light;--bg:#ffffff;--ink:#1b1513;--soft:#5b4f4a;--red:#a8141a;--band:#8e1016;--gold:#e2a32a;--panel:#fbf4ea;--onred:#ffffff;--fs:1}
+:root[data-mode=dark],:root[data-theme=dark]:not([data-mode=light]){color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--onred:#1b0e0e}
+@media(prefers-color-scheme:dark){:root:not([data-mode]):not([data-theme=light]){color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--onred:#1b0e0e}}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+.band{padding-top:22px;padding-top:clamp(22px,3.5vw,44px);padding-bottom:22px;padding-bottom:clamp(22px,3.5vw,44px);padding-left:16px;padding-left:max(5vw,16px);padding-right:16px;padding-right:max(5vw,16px)}
+header{background:var(--band);color:#fff6ef}
+.hwrap,.chips,main,footer>p{max-width:980px;margin-left:auto;margin-right:auto}
+.hwrap{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:end;justify-content:space-between}
+h1{font:600 32px/1.05 "Noto Serif Devanagari","Noto Serif",serif;font:600 clamp(32px,5vw,48px)/1.05 "Noto Serif Devanagari","Noto Serif",serif;margin:0}
+.home{display:inline-block;margin-bottom:10px;color:#fff6ef;font:600 15px "Noto Sans",sans-serif;text-decoration:none;opacity:.85}.home:hover{opacity:1;text-decoration:underline}
+.mid .g{display:none}
+h1 small{display:block;font:500 17px/1.4 "Noto Sans",sans-serif;font:500 clamp(17px,2.2vw,21px)/1.4 "Noto Sans",sans-serif;margin-top:10px;opacity:.9}
+.size{display:flex;gap:10px}
+.size button{font:600 17px "Noto Sans",sans-serif;min-width:48px;height:44px;border-radius:22px;border:1.5px solid #fff6ef;background:transparent;color:#fff6ef;cursor:pointer}
+.size button:hover{background:rgba(255,255,255,.14)}
+.tools{display:flex;flex-wrap:wrap;gap:10px 18px}
+.mode,.seg{display:flex;border:1.5px solid #fff6ef;border-radius:22px;overflow:hidden;height:44px}
+.mode button,.seg button{font:600 15px "Noto Sans",sans-serif;min-width:64px;padding:0 12px;border:0;background:transparent;color:#fff6ef;cursor:pointer}
+.mode button+button,.seg button+button{border-left:1.5px solid rgba(255,246,239,.5)}
+.mode button[aria-pressed=true],.seg button[aria-pressed=true]{background:#fff6ef;color:#8e1016}
+.base{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;max-width:980px;margin:18px auto 0;font-size:15px}
+#clearBtn{font:600 15px "Noto Sans",sans-serif;height:44px;padding:0 16px;border-radius:22px;border:0;background:#fff6ef;color:#8e1016;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips label{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:20px;background:rgba(255,255,255,.12);font-size:15px;cursor:pointer;user-select:none}
+.chips input{width:18px;height:18px;margin:0;accent-color:var(--gold)}
+.jump{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:8px 16px;padding:8px max(5vw,16px);background:var(--bg);border-bottom:1.5px solid var(--gold)}
+.all{display:inline-flex;align-items:center;min-height:40px;margin-right:8px;color:var(--red);font-weight:600;font-size:15px;text-decoration:none;white-space:pre}.all:hover{text-decoration:underline}
+#goto{max-width:290px;text-overflow:ellipsis}
+.jump label,.save>label{font-weight:600;font-size:15px}
+select{font:16px "Noto Sans",sans-serif;height:44px;border-radius:8px;border:1.5px solid var(--soft);background:var(--bg);color:var(--ink);padding:0 10px;max-width:100%}
+.btn{font:600 16px/1.25 "Noto Sans",sans-serif;min-height:44px;padding:8px 18px;border-radius:22px;border:0;background:var(--red);color:var(--onred);cursor:pointer}
+.btn.alt{background:transparent;color:var(--red);border:1.5px solid var(--red)}
+.jump .btn{min-height:40px;padding-top:0;padding-bottom:0}
+.qs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:15px}
+.qs span{font-weight:600}
+.jump .qs label{display:flex;align-items:center;gap:7px;height:40px;padding:0 12px;border-radius:20px;background:var(--panel);font-weight:500;cursor:pointer;user-select:none}
+.qs input{width:18px;height:18px;margin:0;accent-color:var(--gold)}
+.btn:disabled{opacity:.55;cursor:progress}
+button:focus-visible,select:focus-visible,.chips label:focus-within,.qs label:focus-within{outline:3px solid var(--gold);outline-offset:2px}
+.note{font-size:15px;color:var(--soft);margin:0 0 8px;max-width:70ch}
+.save{display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:var(--panel);border-radius:12px;padding:14px 16px;margin:14px 0 8px}
+header .save{max-width:980px;margin:18px auto 0;color:var(--ink)}
+#saveMsg{flex-basis:100%;margin:0;font-size:14px;color:var(--soft)}
+.sh{font:600 calc(28px*var(--fs))/1.2 "Noto Serif Devanagari","Noto Serif",serif;color:var(--red);margin:26px 0 6px;scroll-margin-top:calc(var(--nav,64px) + 8px)}
+.verse{display:grid;grid-template-columns:72px minmax(0,1fr);gap:0 24px;padding:30px 0;border-top:1.5px solid var(--gold);scroll-margin-top:calc(var(--nav,64px) + 8px)}
+.num{font:600 calc(34px*var(--fs))/1.2 "Noto Serif Devanagari","Noto Serif",serif;color:var(--red)}
+.num span{display:block;font:500 13px "Noto Sans",sans-serif;color:var(--soft);margin-top:4px}
+.blk{margin:0 0 20px}
+.lbl{font:600 13px "Noto Sans",sans-serif;color:var(--soft);margin:0 0 4px}
+.spk{margin:0 0 10px;font:600 calc(20px*var(--fs))/1.4 "Noto Serif Devanagari","Noto Serif Kannada","Noto Serif",serif;color:var(--red)}
+.orig p:not(.lbl){overflow-wrap:break-word;margin:0;font:500 calc(27px*var(--fs))/1.6 "Noto Serif Devanagari","Noto Serif",serif;color:var(--soft)}
+.ln{margin:0;padding-left:1.2em;text-indent:-1.2em}
+.pd{display:inline-block;max-width:100%;text-indent:0;vertical-align:top;word-spacing:.25em}
+.pd+.pd{margin-left:.5em}
+.dev .ln{font:500 calc(32px*var(--fs))/1.55 "Noto Serif Devanagari","Noto Serif",serif}
+.kan .ln{font:500 calc(30px*var(--fs))/1.6 "Noto Serif Kannada","Noto Sans Kannada","Noto Serif",serif}
+.iast .ln{font:italic 400 calc(24px*var(--fs))/1.5 "Noto Serif",Georgia,serif}
+.simp .ln{font:500 calc(23px*var(--fs))/1.5 "Noto Sans",system-ui,sans-serif}
+.vib{background:var(--panel);border-radius:10px;padding:14px 18px}
+.vib p:not(.lbl){margin:0;font:500 calc(24px*var(--fs))/1.6 "Noto Serif Devanagari","Noto Serif",serif}
+.mean p{margin:0 0 10px;font-size:calc(19px*var(--fs));line-height:1.6;max-width:62ch}
+.mean p[lang=kn]{font-family:"Noto Sans Kannada","Noto Sans",sans-serif;font-size:calc(20px*var(--fs))}
+.mean b{font-size:14px;font-weight:600;color:var(--red);margin-right:8px;white-space:nowrap}
+footer{border-top:1.5px solid var(--gold);font-size:15px;color:var(--soft)}
+h1,.ln,.pl{overflow-wrap:anywhere}
+footer>p{overflow-wrap:anywhere;margin-top:0;margin-bottom:10px}
+.offstage{position:fixed;left:-10000px;top:0;width:760px;overflow:hidden}
+.print{width:740px;padding:0 10px;background:#fff;color:#111;--bg:#fff;--ink:#111;--soft:#555;--red:#a8141a;--gold:#d99a22;--panel:#f6efe4}
+.print h2,.pdoc h2{font:600 30px/1.2 "Noto Serif Devanagari","Noto Serif",serif;margin:0 0 4px;color:#8e1016}
+.print .sub,.pdoc .sub{font-size:14px;color:#555;margin:0 0 6px}
+.print .verse{grid-template-columns:60px minmax(0,1fr);padding:20px 0}
+.print .verse,.pdoc .verse{break-inside:avoid;page-break-inside:avoid}
+body.no-orig .orig,body.no-dev .dev,body.no-kan .kan,body.no-iast .iast,body.no-simp .simp,body.no-vib .vib,body.no-me .me,body.no-mk .mk,body.no-me.no-mk .mean{display:none}
+@media print{.home,header .tools,.base,.chips,.jump,.save,.note,footer{display:none!important}header{background:#fff!important;color:#8e1016!important;padding:0 0 8px!important}:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--panel:#f6efe4!important}body{background:#fff;color:#111}.band{padding-left:0;padding-right:0}.sh{break-before:page;page-break-before:always}.sh:first-child{break-before:auto;page-break-before:auto}.verse{break-inside:avoid;page-break-inside:avoid}}
+@media screen{.verse{content-visibility:auto;contain-intrinsic-size:auto var(--vh,1000px)}}
+@media(max-width:600px){.jump{gap:8px 6px}.all{margin-right:0}.all span{display:none}#goto{max-width:none}.jump>label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.jump select{flex:1 1 0;min-width:0;width:auto;padding:0 4px 0 8px}.qs{flex:1 0 100%;gap:5px;font-size:13px}.jump .qs label{height:36px;padding:0 8px;gap:5px;font-size:13px}.qs input{width:16px;height:16px}.jump .btn{padding:0 9px;flex:none;font-size:14px}.all{font-size:14px}.verse{grid-template-columns:minmax(0,1fr);padding:24px 0}.num{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="hwrap">
+    <div><a class="home" href="index.html">← All texts</a><h1>इन्द्रनीलपद्धतिः विंशी · ಇನ್ದ್ರನೀಲಪದ್ಧತಿಃ ವಿಂಶೀ<small id="range"></small></h1></div>
+    <div class="tools">
+    <div class="seg" role="group" aria-label="Chanting split" title="Full split: every word and compound part apart. Middle way: words joined by sandhi stay together.">
+      <button data-s="full" aria-pressed="true">Full split</button>
+      <button data-s="mid" aria-pressed="false">Middle way</button>
+    </div>
+    <div class="mode" role="group" aria-label="Colour mode">
+      <button data-m="auto" aria-pressed="true">Auto</button>
+      <button data-m="light" aria-pressed="false">Light</button>
+      <button data-m="dark" aria-pressed="false">Dark</button>
+    </div>
+    <div class="size" role="group" aria-label="Text size">
+      <button id="smaller" aria-label="Smaller text">A−</button>
+      <button id="reset" aria-label="Default text size">A</button>
+      <button id="bigger" aria-label="Larger text">A+</button>
+    </div>
+    </div>
+  </div>
+  <div class="save">
+    <label for="sarga">Print or save a part</label>
+    <select id="sarga"></select>
+    <select id="paper" aria-label="Paper size"><option value="a4">A4</option><option value="letter">Letter</option></select>
+    <button class="btn" id="pdfBtn">Download PDF</button>
+    <button class="btn alt" id="htmlBtn">Download print-ready page</button>
+    <button class="btn alt" id="offBtn">Download offline copy</button>
+    <button class="btn" id="printBtn">Print or save this part as PDF</button>
+    <button class="btn alt" id="printAllBtn">Print or save the whole text as PDF</button>
+    <p id="saveMsg">Prints the scripts, meanings, split and text size chosen on this page. In the print window, choose Save as PDF to make a PDF.</p>
+  </div>
+  <div class="base" role="group" aria-label="Text to show">
+    <button id="clearBtn" title="Untick everything except the one text chosen here">Unselect all</button>
+    <span>but keep</span>
+    <div class="seg" id="baseSeg">
+      <button data-k="sa" aria-pressed="true">Devanagari</button>
+      <button data-k="kn" aria-pressed="false">Kannada</button>
+    </div>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Show or hide"></div>
+</header>
+<nav class="jump" aria-label="Go to part">
+  <button class="btn alt" id="backBtn" title="Back to where you were reading, or to the page you came from">← Back</button>
+  <a class="all" href="index.html" aria-label="All texts">All<span> texts</span></a>
+  <label for="goto">Go to part</label>
+  <select id="goto"></select>
+  <button class="btn" id="goBtn">Go</button>
+  <button class="btn alt" id="topBtn">Top</button>
+  <div class="qs" id="qs" role="group" aria-label="Chanting split: show or hide"></div>
+</nav>
+<main class="band">
+  <p class="note">Each line is half a verse (two padas), split into chanting chunks without changing any sound. Take a short pause at the comma and a full breath at the end of the line. Sandhi vibhajanam is for understanding only; chant from the lines above it. The text follows the prapatti.com edition; the meanings are not yet reviewed by a scholar.</p>
+  <div id="verses"></div>
+</main>
+<footer class="band">
+  <p>Text from prapatti.com (https://www.prapatti.com/slokas/english/paadukaasahasram/indraniilapaddhati.pdf), prepared by Sunder Kidambi. Kannada lines are converted letter for letter from the Devanagari, so the sounds match exactly.</p>
+</footer>
+<script id="app">
+{
+const SARGAS=[{"n":1,"name":"इन्द्रनीलपद्धतिः विंशी","t":"Indranila Paddhati (Paduka Sahasram, Twentieth Section)","verses":[{"o":["श्रीमान् वेङ्कटनाथार्यः कवितार्किककेसरी ।","वेदान्ताचार्यवर्यो मे सन्निधत्तां सदा हृदि ॥"],"d":["श्रीमान् वेङ्कट नाथार्यः","कवि तार्किक केसरी ।","वेदान्ता चार्य वर्यो मे","सन्निधत्तां सदा हृदि ॥"],"e":["śrīmān veṅkaṭa nāthāryaḥ","kavi tārkika kesarī |","vedāntā cārya varyo me","sannidhattāṃ sadā hṛdi ||"],"s":["श्रीमान् वेङ्कट-नाथ-आर्यः कवि-तार्किक-केसरी ।","वेदान्त-आचार्य-वर्यः मे सन्निधत्ताम् सदा हृदि ॥"],"me":"May the glorious Venkatanatha, a lion among poets and logicians, the foremost teacher of Vedanta, always dwell in my heart.","mk":"ಕವಿಗಳಿಗೂ ತಾರ್ಕಿಕರಿಗೂ ಸಿಂಹದಂತಿರುವ, ವೇದಾಂತಾಚಾರ್ಯರಲ್ಲಿ ಶ್ರೇಷ್ಠರಾದ ಶ್ರೀ ವೇಂಕಟನಾಥರು ಸದಾ ನನ್ನ ಹೃದಯದಲ್ಲಿ ನೆಲೆಸಲಿ.","vn":"","k":["11","111","011","111"]},{"o":["हरिणा हरिनीलैश्च प्रतियत्नवतीं सदा ।","अयत्नलभ्यनिर्वाणाम् आश्रये मणिपादुकाम् ॥ २०.१ ॥"],"d":["हरिणा हरिनीलैश्च","प्रतियत्नवतीं सदा ।","अयत्न लभ्य निर्वाणाम्","आश्रये मणि पादुकाम् ॥"],"e":["hariṇā harinīlaiśca","pratiyatnavatīṃ sadā |","ayatna labhya nirvāṇām","āśraye maṇi pādukām ||"],"s":["हरिणा हरिनीलैः च प्रतियत्नवतीम् सदा ।","अयत्न-लभ्य-निर्वाणाम् आश्रये मणि-पादुकाम् ॥"],"me":"I take refuge in the jewelled Paduka, which is always adorned and enriched both by Hari, who wears it, and by sapphires, the gems that bear Hari's name and colour. Through it, final liberation is gained without any effort of one's own.","mk":"ತನ್ನನ್ನು ಧರಿಸುವ ಹರಿಯಿಂದಲೂ, ಹರಿಯ ಹೆಸರನ್ನೂ ಬಣ್ಣವನ್ನೂ ಹೊಂದಿದ ಇಂದ್ರನೀಲ ರತ್ನಗಳಿಂದಲೂ ಸದಾ ಅಲಂಕೃತವಾಗಿರುವ ರತ್ನಪಾದುಕೆಯನ್ನು ನಾನು ಆಶ್ರಯಿಸುತ್ತೇನೆ. ಅದರ ಮೂಲಕ ತನ್ನ ಪ್ರಯತ್ನವಿಲ್ಲದೆಯೇ ಮೋಕ್ಷವು ದೊರೆಯುತ್ತದೆ.","vn":"20.1","m":"anushtubh","k":["1","11","11","111"]},{"o":["हरिरत्नमरीचयस्तवैते नवनीलीरसनिर्विशेषवर्णाः ।","श्रुतिमूर्धनि शौरिपादरक्षे पलितानुद्भवभेषजं भवन्ति ॥ २०.२ ॥"],"d":["हरि रत्न मरीचय स्तवैते","नव नीली रस निर्विशेष वर्णाः ।","श्रुति मूर्धनि शौरि पाद रक्षे","पलितानुद्भव भेषजं भवन्ति ॥"],"e":["hari ratna marīcaya stavaite","nava nīlī rasa nirviśeṣa varṇāḥ |","śruti mūrdhani śauri pāda rakṣe","palitānudbhava bheṣajaṃ bhavanti ||"],"s":["हरि-रत्न-मरीचयः तव एते नव-नीली-रस-निर्विशेष-वर्णाः ।","श्रुति-मूर्धनि शौरि-पाद-रक्षे पलित-अनुद्भव-भेषजम् भवन्ति ॥"],"me":"O Paduka of Shauri, these rays of your sapphires, whose colour is no different from the juice of fresh indigo, become, on the head of the Vedas, a medicine that keeps grey hair from appearing. So the Vedas, though very ancient, never grow grey.","mk":"ಓ ಶೌರಿಯ ಪಾದುಕೆಯೇ, ಹೊಸ ನೀಲಿಯ ರಸಕ್ಕಿಂತ ಬೇರೆಯಲ್ಲದ ಬಣ್ಣವುಳ್ಳ ನಿನ್ನ ಇಂದ್ರನೀಲಗಳ ಈ ಕಿರಣಗಳು ವೇದಗಳ ತಲೆಯ ಮೇಲೆ ಕೂದಲು ನರೆಯದಂತೆ ತಡೆಯುವ ಔಷಧಿಯಾಗುತ್ತವೆ. ಹೀಗಾಗಿ ವೇದಗಳು ಅತಿ ಪ್ರಾಚೀನವಾದರೂ ಎಂದಿಗೂ ನರೆಯುವುದಿಲ್ಲ.","vn":"20.2","m":"aupacchandasika","k":["110","11111","1111","111"]},{"o":["अळकैरिव बिम्बितैः श्रुतीनां हरिनीलैः सृजसि त्वमुन्मयूखैः ।","कमलादयितस्य पादरक्षे करुणोदन्वति शैवलप्ररोहान् ॥ २०.३ ॥"],"d":["अळकैरिव बिम्बितैः श्रुतीनां","हरिनीलैः सृजसि त्वमुन् मयूखैः ।","कमला दयितस्य पाद रक्षे","करुणोदन्वति शैवल प्ररोहान् ॥"],"e":["aḷakairiva bimbitaiḥ śrutīnāṃ","harinīlaiḥ sṛjasi tvamun mayūkhaiḥ |","kamalā dayitasya pāda rakṣe","karuṇodanvati śaivala prarohān ||"],"s":["अळकैः इव बिम्बितैः श्रुतीनाम् हरिनीलैः सृजसि त्वम् उत्-मयूखैः ।","कमला-दयितस्य पाद-रक्षे करुणा-उदन्वति शैवल-प्ररोहान् ॥"],"me":"O Paduka of the beloved of Kamala, with your sapphires sending their rays upward, which look like the reflected curls of the Vedas as they bow at the Lord's feet, you create shoots of green moss in the ocean of His compassion.","mk":"ಓ ಕಮಲೆಯ ಪ್ರಿಯನ ಪಾದುಕೆಯೇ, ಭಗವಂತನ ಪಾದಗಳಿಗೆ ನಮಿಸುವ ವೇದಗಳ ಪ್ರತಿಬಿಂಬಿತವಾದ ಮುಂಗುರುಳುಗಳಂತೆ ಕಾಣುವ, ಮೇಲಕ್ಕೆ ಕಿರಣಗಳನ್ನು ಚಿಮ್ಮುವ ನಿನ್ನ ಇಂದ್ರನೀಲಗಳಿಂದ, ಅವನ ಕರುಣಾಸಾಗರದಲ್ಲಿ ಪಾಚಿಯ ಚಿಗುರುಗಳನ್ನು ನೀನು ಸೃಷ್ಟಿಸುತ್ತೀಯೆ.","vn":"20.3","m":"aupacchandasika","k":["11","1101","111","111"]},{"o":["अनघैर्हरिनीलपद्धतीनां प्रथमानैर्मणिपादुके मयूखैः ।","अधरीकुरुषे रथाङ्गपाणेः अमितामूर्ध्वमवस्थितस्य कान्तिम् ॥ २०.४ ॥"],"d":["अनघै र्हरिनील पद्धतीनां","प्रथमानैर् मणि पादुके मयूखैः ।","अधरीकुरुषे रथाङ्ग पाणेः","अमिता मूर्ध्व मवस्थितस्य कान्तिम् ॥"],"e":["anaghai rharinīla paddhatīnāṃ","prathamānair maṇi pāduke mayūkhaiḥ |","adharīkuruṣe rathāṅga pāṇeḥ","amitā mūrdhva mavasthitasya kāntim ||"],"s":["अनघैः हरिनील-पद्धतीनाम् प्रथमानैः मणि-पादुके मयूखैः ।","अधरीकुरुषे रथाङ्ग-पाणेः अमिताम् ऊर्ध्वम् अवस्थितस्य कान्तिम् ॥"],"me":"O jewelled Paduka, with the pure, spreading rays of your rows of sapphires you outshine and put beneath you the boundless radiance of the Lord who holds the discus, even though He stands above you.","mk":"ಓ ರತ್ನಪಾದುಕೆಯೇ, ನಿನ್ನ ಇಂದ್ರನೀಲಗಳ ಸಾಲುಗಳ ನಿರ್ಮಲವಾದ, ಹರಡುವ ಕಿರಣಗಳಿಂದ, ನಿನ್ನ ಮೇಲೆ ನಿಂತಿರುವ ಚಕ್ರಧಾರಿಯ ಅಪಾರ ಕಾಂತಿಯನ್ನೂ ನೀನು ಮೀರಿಸಿ ಕೆಳಗಾಗಿಸುತ್ತೀಯೆ.","vn":"20.4","m":"aupacchandasika","k":["01","0111","11","0011"]},{"o":["चरणावनि भाति सह्यकन्या हरिनीलद्युतिभिस्तवानुविद्धा ।","वसुदेवसुतस्य रङ्गवृत्तेः यमुनेव स्वयमागता समीपम् ॥ २०.५ ॥"],"d":["चरणावनि भाति सह्य कन्या","हरिनील द्युतिभि स्तवानुविद्धा ।","वसुदेव सुतस्य रङ्ग वृत्तेः","यमुनेव स्वयमागता समीपम् ॥"],"e":["caraṇāvani bhāti sahya kanyā","harinīla dyutibhi stavānuviddhā |","vasudeva sutasya raṅga vṛtteḥ","yamuneva svayamāgatā samīpam ||"],"s":["चरण-अवनि भाति सह्य-कन्या हरिनील-द्युतिभिः तव अनुविद्धा ।","वसुदेव-सुतस्य रङ्ग-वृत्तेः यमुना इव स्वयम् आगता समीपम् ॥"],"me":"O Paduka, the Kaveri, daughter of the Sahya mountain, mingled with the dark light of your sapphires, shines like the Yamuna herself, come of her own accord close to the son of Vasudeva, who now dwells at Ranga.","mk":"ಓ ಪಾದುಕೆಯೇ, ನಿನ್ನ ಇಂದ್ರನೀಲಗಳ ಕಾಂತಿಯೊಂದಿಗೆ ಬೆರೆತ ಸಹ್ಯಪರ್ವತದ ಮಗಳಾದ ಕಾವೇರಿಯು, ರಂಗದಲ್ಲಿ ನೆಲೆಸಿರುವ ವಸುದೇವನ ಮಗನ ಬಳಿಗೆ ತಾನಾಗಿಯೇ ಬಂದ ಯಮುನೆಯಂತೆ ಹೊಳೆಯುತ್ತಾಳೆ.","vn":"20.5","m":"aupacchandasika","k":["111","101","111","111"]},{"o":["अवधीरितदेवतान्तराणाम् अनघैस्त्वं मणिपादुके मयूखैः ।","हरिनीलसमुद्भवैर्विधत्से हरिसारूप्यमयत्नतो जनानाम् ॥ २०.६ ॥"],"d":["अवधीरित देवतान्तराणाम्","अनघै स्त्वं मणि पादुके मयूखैः ।","हरिनील समुद्भवैर् विधत्से","हरि सारूप्य मयत्नतो जनानाम् ॥"],"e":["avadhīrita devatāntarāṇām","anaghai stvaṃ maṇi pāduke mayūkhaiḥ |","harinīla samudbhavair vidhatse","hari sārūpya mayatnato janānām ||"],"s":["अवधीरित-देवता-अन्तराणाम् अनघैः त्वम् मणि-पादुके मयूखैः ।","हरिनील-समुद्भवैः विधत्से हरि-सारूप्यम् अयत्नतः जनानाम् ॥"],"me":"O jewelled Paduka, with the pure rays born of your sapphires, you effortlessly give the people who have turned away from all other gods sameness of form with Hari, the dark colour of the Lord Himself.","mk":"ಓ ರತ್ನಪಾದುಕೆಯೇ, ಇತರ ದೇವತೆಗಳನ್ನು ತಿರಸ್ಕರಿಸಿದ ಜನರಿಗೆ, ಇಂದ್ರನೀಲಗಳಿಂದ ಹುಟ್ಟಿದ ನಿನ್ನ ನಿರ್ಮಲ ಕಿರಣಗಳಿಂದ, ಯಾವ ಪ್ರಯತ್ನವೂ ಇಲ್ಲದೆ ಹರಿಯ ಸಾರೂಪ್ಯವನ್ನು, ಅಂದರೆ ಹರಿಯ ಶ್ಯಾಮಲ ರೂಪವನ್ನು, ನೀನು ಕೊಡುತ್ತೀಯೆ.","vn":"20.6","m":"aupacchandasika","k":["1","01111","10","1011"]},{"o":["नेत्रेषु पुंसां तव पादरक्षे नीलाश्मभासा निहिताञ्जनेषु ।","श्रिया समं संश्रितरङ्गकोशो निधिः स्वयं व्यक्तिमुपैति नित्यम् ॥ २०.७ ॥"],"d":["नेत्रेषु पुंसां तव पाद रक्षे","नीलाश्म भासा निहिताञ्जनेषु ।","श्रिया समं संश्रित रङ्ग कोशो","निधिः स्वयं व्यक्ति मुपैति नित्यम् ॥"],"e":["netreṣu puṃsāṃ tava pāda rakṣe","nīlāśma bhāsā nihitāñjaneṣu |","śriyā samaṃ saṃśrita raṅga kośo","nidhiḥ svayaṃ vyakti mupaiti nityam ||"],"s":["नेत्रेषु पुंसाम् तव पाद-रक्षे नील-अश्म-भासा निहित-अञ्जनेषु ।","श्रिया समम् संश्रित-रङ्ग-कोशः निधिः स्वयम् व्यक्तिम् उपैति नित्यम् ॥"],"me":"O Paduka, when the light of your sapphires has been applied like a magic collyrium to the eyes of men, the treasure who dwells with Lakshmi in the inner chamber of Ranga, the Lord Himself, always becomes visible to them of His own accord.","mk":"ಓ ಪಾದುಕೆಯೇ, ನಿನ್ನ ಇಂದ್ರನೀಲಗಳ ಕಾಂತಿಯು ಮಾಯಾಂಜನದಂತೆ ಜನರ ಕಣ್ಣುಗಳಿಗೆ ಹಚ್ಚಲ್ಪಟ್ಟಾಗ, ಲಕ್ಷ್ಮಿಯೊಂದಿಗೆ ರಂಗದ ಗರ್ಭಗೃಹವನ್ನು ಆಶ್ರಯಿಸಿರುವ ನಿಧಿಯಾದ ಭಗವಂತನು ತಾನಾಗಿಯೇ ಸದಾ ಅವರಿಗೆ ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತಾನೆ.","vn":"20.7","m":"upajati","k":["1111","111","1111","11011"]},{"o":["अभङ्गुरामच्युतपादरक्षे मान्यां महानीलरुचिं त्वदीयाम् ।","निः श्रेयसद्वारकवाटिकायाः शङ्के समुत्पाटनकुञ्चिकां नः ॥ २०.८ ॥"],"d":["अभङ्गुरा मच्युत पाद रक्षे","मान्यां महानील रुचिं त्वदीयाम् ।","निः श्रेयस द्वार कवाटिकायाः","शङ्के समुत्पाटन कुञ्चिकां नः ॥"],"e":["abhaṅgurā macyuta pāda rakṣe","mānyāṃ mahānīla ruciṃ tvadīyām |","niḥ śreyasa dvāra kavāṭikāyāḥ","śaṅke samutpāṭana kuñcikāṃ naḥ ||"],"s":["अभङ्गुराम् अच्युत-पाद-रक्षे मान्याम् महानील-रुचिम् त्वदीयाम् ।","निःश्रेयस-द्वार-कवाटिकायाः शङ्के समुत्पाटन-कुञ्चिकाम् नः ॥"],"me":"O Paduka of Achyuta, I imagine that the unfading, honoured lustre of your great sapphires is the key that opens for us the little door at the gateway of final beatitude.","mk":"ಓ ಅಚ್ಯುತನ ಪಾದುಕೆಯೇ, ಎಂದೂ ಮಸುಕಾಗದ, ಗೌರವಾರ್ಹವಾದ ನಿನ್ನ ಮಹಾನೀಲ ರತ್ನಗಳ ಕಾಂತಿಯು, ಮೋಕ್ಷದ ಬಾಗಿಲಿನ ಸಣ್ಣ ಕದವನ್ನು ನಮಗಾಗಿ ತೆರೆಯುವ ಬೀಗದ ಕೈ ಎಂದು ನಾನು ಭಾವಿಸುತ್ತೇನೆ.","vn":"20.8","m":"upajati","k":["011","1111","111","1111"]},{"o":["जीवयत्यमृतवर्षिणी प्रजाः तावकी दनुजवैरिपादुके ।","घोरसंसरणघर्मनाशिनी काळिकेव हरिनीलपद्धतिः ॥ २०.९ ॥"],"d":["जीवयत्यमृत वर्षिणी प्रजाः","तावकी दनुज वैरि पादुके ।","घोर संसरण घर्म नाशिनी","काळिकेव हरिनील पद्धतिः ॥"],"e":["jīvayatyamṛta varṣiṇī prajāḥ","tāvakī danuja vairi pāduke |","ghora saṃsaraṇa gharma nāśinī","kāḷikeva harinīla paddhatiḥ ||"],"s":["जीवयति अमृत-वर्षिणी प्रजाः तावकी दनुज-वैरि-पादुके ।","घोर-संसरण-घर्म-नाशिनी काळिका इव हरिनील-पद्धतिः ॥"],"me":"O Paduka of the enemy of the demons, your row of sapphires is like a mass of dark rain clouds. It rains nectar, revives all beings and ends the scorching heat of the terrible round of births and deaths.","mk":"ಓ ದಾನವರ ಶತ್ರುವಿನ ಪಾದುಕೆಯೇ, ನಿನ್ನ ಇಂದ್ರನೀಲಗಳ ಸಾಲು ಕಪ್ಪು ಮಳೆಮೋಡಗಳ ರಾಶಿಯಂತಿದೆ. ಅದು ಅಮೃತವನ್ನು ಸುರಿಸಿ ಜೀವಿಗಳನ್ನು ಬದುಕಿಸುತ್ತದೆ, ಭಯಂಕರವಾದ ಸಂಸಾರದ ಬಿಸಿಲಿನ ತಾಪವನ್ನು ನಾಶಮಾಡುತ್ತದೆ.","vn":"20.9","m":"rathoddhata","k":["11","1111","111","111"]},{"o":["शतमखोपलभङ्गमनोहरा विहरसे मुरमर्दनपादुके ।","मणिकिरीटगणेषु दिवौकसां मधुकरीव मनोरमपङ्क्तिषु ॥ २०.१० ॥"],"d":["शतमखोपल भङ्ग मनोहरा","विहरसे मुर मर्दन पादुके ।","मणि किरीट गणेषु दिवौकसां","मधुकरीव मनोरम पङ्क्तिषु ॥"],"e":["śatamakhopala bhaṅga manoharā","viharase mura mardana pāduke |","maṇi kirīṭa gaṇeṣu divaukasāṃ","madhukarīva manorama paṅktiṣu ||"],"s":["शतमख-उपल-भङ्ग-मनोहरा विहरसे मुर-मर्दन-पादुके ।","मणि-किरीट-गणेषु दिवौकसाम् मधुकरी इव मनोरम-पङ्क्तिषु ॥"],"me":"O Paduka of the slayer of Mura, made lovely by pieces of sapphire, the stone of Indra, you move about over the rows of jewelled crowns of the gods, like a female bee moving over lovely rows of flowers.","mk":"ಓ ಮುರನನ್ನು ಕೊಂದವನ ಪಾದುಕೆಯೇ, ಇಂದ್ರನ ರತ್ನವಾದ ಇಂದ್ರನೀಲದ ತುಂಡುಗಳಿಂದ ಮನೋಹರವಾಗಿರುವ ನೀನು, ಸುಂದರವಾದ ಹೂವಿನ ಸಾಲುಗಳಲ್ಲಿ ಸಂಚರಿಸುವ ಹೆಣ್ಣುದುಂಬಿಯಂತೆ, ದೇವತೆಗಳ ರತ್ನಕಿರೀಟಗಳ ಸಾಲುಗಳಲ್ಲಿ ವಿಹರಿಸುತ್ತೀಯೆ.","vn":"20.10","m":"drutavilambita","k":["01","1111","111","111"]},{"o":["अन्विच्छतां किमपि तत्त्वमनन्यदृश्यं सम्यक्प्रकाशजननी धृतकृष्णरूपा ।","पादावनि स्फुरसि वासवरत्नरम्या मध्ये समाधिनयनस्य कनीनिकेव ॥ २०.११ ॥"],"d":["अन्विच्छतां किमपि तत्त्व मनन्य दृश्यं","सम्यक् प्रकाश जननी धृत कृष्ण रूपा ।","पादावनि स्फुरसि वासव रत्न रम्या","मध्ये समाधि नयनस्य कनीनिकेव ॥"],"e":["anvicchatāṃ kimapi tattva mananya dṛśyaṃ","samyak prakāśa jananī dhṛta kṛṣṇa rūpā |","pādāvani sphurasi vāsava ratna ramyā","madhye samādhi nayanasya kanīnikeva ||"],"s":["अन्विच्छताम् किम् अपि तत्त्वम् अनन्य-दृश्यम् सम्यक्-प्रकाश-जननी धृत-कृष्ण-रूपा ।","पाद-अवनि स्फुरसि वासव-रत्न-रम्या मध्ये समाधि-नयनस्य कनीनिका इव ॥"],"me":"O Paduka, for those who seek a certain truth that no other means can show, you, lovely with the gems of Indra and wearing a dark form, give perfect light. You shine like the dark pupil in the middle of the eye of meditation.","mk":"ಓ ಪಾದುಕೆಯೇ, ಬೇರೆ ಯಾವುದರಿಂದಲೂ ಕಾಣಲಾಗದ ಒಂದು ತತ್ತ್ವವನ್ನು ಹುಡುಕುವವರಿಗೆ, ಇಂದ್ರನೀಲ ರತ್ನಗಳಿಂದ ರಮ್ಯವಾಗಿ, ಕಪ್ಪು ರೂಪವನ್ನು ಧರಿಸಿರುವ ನೀನು ಸಂಪೂರ್ಣ ಬೆಳಕನ್ನು ನೀಡುತ್ತೀಯೆ. ಧ್ಯಾನವೆಂಬ ಕಣ್ಣಿನ ನಡುವಿನ ಕಪ್ಪು ಪಾಪೆಯಂತೆ ನೀನು ಹೊಳೆಯುತ್ತೀಯೆ.","vn":"20.11","m":"vasantatilaka","k":["1101","111111","1111","1111"]},{"o":["मातः सलीलमधिगम्य विहारवेलां कान्तिं समुद्वहसि काञ्चनपादुके त्वम् ।","लक्ष्मीकटाक्षरुचिरैर्हरिनीलरत्नैः लावण्यसिन्धुपृषतैरिव रङ्गधाम्नः ॥ २०.१२ ॥"],"d":["मातः सलील मधिगम्य विहार वेलां","कान्तिं समुद्वहसि काञ्चन पादुके त्वम् ।","लक्ष्मी कटाक्ष रुचिरैर् हरिनील रत्नैः","लावण्य सिन्धु पृषतैरिव रङ्ग धाम्नः ॥"],"e":["mātaḥ salīla madhigamya vihāra velāṃ","kāntiṃ samudvahasi kāñcana pāduke tvam |","lakṣmī kaṭākṣa rucirair harinīla ratnaiḥ","lāvaṇya sindhu pṛṣatairiva raṅga dhāmnaḥ ||"],"s":["मातः स-लीलम् अधिगम्य विहार-वेलाम् कान्तिम् समुद्वहसि काञ्चन-पादुके त्वम् ।","लक्ष्मी-कटाक्ष-रुचिरैः हरिनील-रत्नैः लावण्य-सिन्धु-पृषतैः इव रङ्ग-धाम्नः ॥"],"me":"Mother, golden Paduka, when the hour of the Lord's playful walk comes, you bear a great beauty through your sapphires, lovely as Lakshmi's glances. They look like drops sprinkled from the ocean of beauty of the Lord whose home is Ranga.","mk":"ತಾಯೇ, ಓ ಚಿನ್ನದ ಪಾದುಕೆಯೇ, ಭಗವಂತನ ವಿಹಾರದ ಸಮಯ ಬಂದಾಗ, ಲಕ್ಷ್ಮಿಯ ಕಡೆಗಣ್ಣ ನೋಟಗಳಂತೆ ಸುಂದರವಾದ ನಿನ್ನ ಇಂದ್ರನೀಲ ರತ್ನಗಳಿಂದ ನೀನು ಮಹಾ ಕಾಂತಿಯನ್ನು ಧರಿಸುತ್ತೀಯೆ. ಅವು ರಂಗನಾಥನ ಸೌಂದರ್ಯಸಾಗರದಿಂದ ಚಿಮ್ಮಿದ ಹನಿಗಳಂತೆ ಕಾಣುತ್ತವೆ.","vn":"20.12","m":"vasantatilaka","k":["1011","11111","1101","11111"]},{"o":["कॢप्तावकुण्ठनविधिर्मणिपादरक्षे नीलांशुकैर्वलभिदश्मसमुद्भवैस्ते ।","सङ्गच्छते मुनिजनस्य मतिः समाधौ रात्रौ समस्तजगतां रमणेन लक्ष्म्याः ॥ २०.१३ ॥"],"d":["कॢप्तावकुण्ठन विधिर् मणि पाद रक्षे","नीलांशुकैर् वलभि दश्म समुद्भवै स्ते ।","सङ्गच्छते मुनि जनस्य मतिः समाधौ","रात्रौ समस्त जगतां रमणेन लक्ष्म्याः ॥"],"e":["kḷptāvakuṇṭhana vidhir maṇi pāda rakṣe","nīlāṃśukair valabhi daśma samudbhavai ste |","saṅgacchate muni janasya matiḥ samādhau","rātrau samasta jagatāṃ ramaṇena lakṣmyāḥ ||"],"s":["कॢप्त-अवकुण्ठन-विधिः मणि-पाद-रक्षे नील-अंशुकैः वलभित्-अश्म-समुद्भवैः ते ।","सङ्गच्छते मुनि-जनस्य मतिः समाधौ रात्रौ समस्त-जगताम् रमणेन लक्ष्म्याः ॥"],"me":"O jewelled Paduka, veiled in the dark garment of the blue rays born of your sapphires, the mind of the sages, like a woman going by night to meet her lover, unites in meditation with the beloved of Lakshmi at the hour that is night for all the world.","mk":"ಓ ರತ್ನಪಾದುಕೆಯೇ, ನಿನ್ನ ಇಂದ್ರನೀಲಗಳಿಂದ ಹುಟ್ಟಿದ ನೀಲಿ ಕಿರಣಗಳೆಂಬ ಕಪ್ಪು ವಸ್ತ್ರದಿಂದ ಮುಸುಕು ಹಾಕಿಕೊಂಡ ಮುನಿಗಳ ಮನಸ್ಸು, ರಾತ್ರಿಯಲ್ಲಿ ಪ್ರಿಯನನ್ನು ಸೇರಲು ಹೋಗುವ ಸ್ತ್ರೀಯಂತೆ, ಎಲ್ಲ ಲೋಕಗಳಿಗೂ ರಾತ್ರಿಯಾಗಿರುವ ಸಮಯದಲ್ಲಿ ಧ್ಯಾನದಲ್ಲಿ ಲಕ್ಷ್ಮೀಪತಿಯನ್ನು ಸೇರುತ್ತದೆ.","vn":"20.13","m":"vasantatilaka","k":["1011","00101","1111","11111"]},{"o":["द्रष्टुं कदाचन पदावनि नैव जन्तुः शक्नोति शाश्वतनिधिं निहितं गुहायाम् ।","कृष्णानुरूपहरिनीलविशेषदृश्या सिद्धाञ्जनं त्वमसि यस्य न देवि दृष्टेः ॥ २०.१४ ॥"],"d":["द्रष्टुं कदाचन पदावनि नैव जन्तुः","शक्नोति शाश्वत निधिं निहितं गुहायाम् ।","कृष्णानुरूप हरिनील विशेष दृश्या","सिद्धाञ्जनं त्वमसि यस्य न देवि दृष्टेः ॥"],"e":["draṣṭuṃ kadācana padāvani naiva jantuḥ","śaknoti śāśvata nidhiṃ nihitaṃ guhāyām |","kṛṣṇānurūpa harinīla viśeṣa dṛśyā","siddhāñjanaṃ tvamasi yasya na devi dṛṣṭeḥ ||"],"s":["द्रष्टुम् कदाचन पद-अवनि न एव जन्तुः शक्नोति शाश्वत-निधिम् निहितम् गुहायाम् ।","कृष्ण-अनुरूप-हरिनील-विशेष-दृश्या सिद्ध-अञ्जनम् त्वम् असि यस्य न देवि दृष्टेः ॥"],"me":"O divine Paduka, seen with special sapphires that match Krishna's colour, you are a magic collyrium for the eyes. A being whose sight you have not touched in this way can never see the eternal treasure, the Lord hidden in the cave of the heart.","mk":"ಓ ದೇವಿ ಪಾದುಕೆಯೇ, ಕೃಷ್ಣನ ಬಣ್ಣಕ್ಕೆ ಹೊಂದುವ ವಿಶೇಷ ಇಂದ್ರನೀಲಗಳಿಂದ ಕಾಣುವ ನೀನು ಕಣ್ಣಿಗೆ ಸಿದ್ಧಾಂಜನವಾಗಿದ್ದೀಯೆ. ಯಾರ ದೃಷ್ಟಿಗೆ ನೀನು ಹೀಗೆ ಅಂಜನವಾಗಿಲ್ಲವೋ, ಆ ಜೀವಿಯು ಹೃದಯದ ಗುಹೆಯಲ್ಲಿ ಅಡಗಿರುವ ಶಾಶ್ವತ ನಿಧಿಯಾದ ಭಗವಂತನನ್ನು ಎಂದಿಗೂ ಕಾಣಲಾರದು.","vn":"20.14","m":"vasantatilaka","k":["1111","11111","111","111111"]},{"o":["प्रत्येमि रङ्गनृपतेर्मणिपादुके त्वां कृष्णान्तरङ्गरुचिभिर्हरिनीलरत्नैः ।","विश्वापराधसहनाय पदं तदीयं विश्वम्भरां भगवतीं समये भजन्तीम् ॥ २०.१५ ॥"],"d":["प्रत्येमि रङ्ग नृपतेर् मणि पादुके त्वां","कृष्णान्तरङ्ग रुचिभिर् हरिनील रत्नैः ।","विश्वापराध सहनाय पदं तदीयं","विश्वम्भरां भगवतीं समये भजन्तीम् ॥"],"e":["pratyemi raṅga nṛpater maṇi pāduke tvāṃ","kṛṣṇāntaraṅga rucibhir harinīla ratnaiḥ |","viśvāparādha sahanāya padaṃ tadīyaṃ","viśvambharāṃ bhagavatīṃ samaye bhajantīm ||"],"s":["प्रत्येमि रङ्ग-नृपतेः मणि-पादुके त्वाम् कृष्ण-अन्तरङ्ग-रुचिभिः हरिनील-रत्नैः ।","विश्व-अपराध-सहनाय पदम् तदीयम् विश्वम्भराम् भगवतीम् समये भजन्तीम् ॥"],"me":"O jewelled Paduka of the king of Ranga, because of your sapphires, dark like Krishna's dear inner self, I know you to be the divine Earth goddess herself, who at the right time serves His foot so that He may bear with the offences of the whole world.","mk":"ಓ ರಂಗರಾಜನ ರತ್ನಪಾದುಕೆಯೇ, ಕೃಷ್ಣನ ಅಂತರಂಗದಂತೆ ಶ್ಯಾಮಲವಾದ ನಿನ್ನ ಇಂದ್ರನೀಲ ರತ್ನಗಳಿಂದಾಗಿ, ಇಡೀ ಜಗತ್ತಿನ ಅಪರಾಧಗಳನ್ನು ಅವನು ಸಹಿಸಿಕೊಳ್ಳುವಂತೆ ತಕ್ಕ ಸಮಯದಲ್ಲಿ ಅವನ ಪಾದವನ್ನು ಸೇವಿಸುವ ಭೂದೇವಿಯೇ ನೀನು ಎಂದು ನಾನು ತಿಳಿಯುತ್ತೇನೆ.","vn":"20.15","m":"vasantatilaka","k":["11011","1011","111","1111"]},{"o":["मत्वा मषीं परिमितां भवती तदन्यां वैकुण्ठपादरसिके मणिपादुके स्वान् ।","अङ्क्ते स्वयं किरणलेपिभिरिन्द्रनीलैः आशातटेषु लळितानपदानवर्णान् ॥ २०.१६ ॥"],"d":["मत्वा मषीं परिमितां भवती तदन्यां","वैकुण्ठ पाद रसिके मणि पादुके स्वान् ।","अङ्क्ते स्वयं किरण लेपिभिर् इन्द्रनीलैः","आशा तटेषु लळिता नपदान वर्णान् ॥"],"e":["matvā maṣīṃ parimitāṃ bhavatī tadanyāṃ","vaikuṇṭha pāda rasike maṇi pāduke svān |","aṅkte svayaṃ kiraṇa lepibhir indranīlaiḥ","āśā taṭeṣu laḷitā napadāna varṇān ||"],"s":["मत्वा मषीम् परिमिताम् भवती तत्-अन्याम् वैकुण्ठ-पाद-रसिके मणि-पादुके स्वान् ।","अङ्क्ते स्वयम् किरण-लेपिभिः इन्द्रनीलैः आशा-तटेषु लळितान् अपदान-वर्णान् ॥"],"me":"O jewelled Paduka, who delights in the feet of Vaikuntha's Lord, you think ordinary ink too little. So you take another ink, your sapphires that smear their rays everywhere, and with it you yourself write the lovely letters of your glorious deeds on the shores of all the directions.","mk":"ಓ ವೈಕುಂಠನಾಥನ ಪಾದಗಳಲ್ಲಿ ಆಸಕ್ತಳಾದ ರತ್ನಪಾದುಕೆಯೇ, ಸಾಮಾನ್ಯ ಮಸಿ ಸಾಲದೆಂದು ಭಾವಿಸಿ, ಕಿರಣಗಳನ್ನು ಲೇಪಿಸುವ ಇಂದ್ರನೀಲಗಳೆಂಬ ಬೇರೊಂದು ಮಸಿಯಿಂದ, ನಿನ್ನ ಮಹಿಮೆಯ ಸುಂದರ ಅಕ್ಷರಗಳನ್ನು ದಿಕ್ಕುಗಳ ತೀರಗಳಲ್ಲಿ ನೀನೇ ಬರೆಯುತ್ತೀಯೆ.","vn":"20.16","m":"vasantatilaka","k":["1111","111111","1110","11011"]},{"o":["वलमथनमणीनां धामभिस्तावकानां मधुरिपुपदरक्षे वासरैरव्यपेता ।","अभिसरणपराणां वल्लवीनां तदाऽऽसीत् शमितगुरुभयार्तिः शर्वरी काचिदन्या ॥ २०.१७ ॥"],"d":["वलमथन मणीनां धामभि स्तावकानां","मधुरिपु पदरक्षे वासरै रव्यपेता ।","अभिसरण पराणां वल्लवीनां तदाऽऽसीत्","शमित गुरु भयार्तिः शर्वरी काचिदन्या ॥"],"e":["valamathana maṇīnāṃ dhāmabhi stāvakānāṃ","madhuripu padarakṣe vāsarai ravyapetā |","abhisaraṇa parāṇāṃ vallavīnāṃ tadā''sīt","śamita guru bhayārtiḥ śarvarī kācidanyā ||"],"s":["वल-मथन-मणीनाम् धामभिः तावकानाम् मधु-रिपु-पद-रक्षे वासरैः अव्यपेता ।","अभिसरण-पराणाम् वल्लवीनाम् तदा आसीत् शमित-गुरु-भय-आर्तिः शर्वरी काचित् अन्या ॥"],"me":"O Paduka of Madhu's foe, in the days of Krishna the light of your sapphires, the gems of Indra, made a strange new kind of night that came even in the daytime. It ended the great fear and distress of the cowherd women who were going secretly to meet Him.","mk":"ಓ ಮಧುವಿನ ಶತ್ರುವಿನ ಪಾದುಕೆಯೇ, ಕೃಷ್ಣನ ಕಾಲದಲ್ಲಿ ಇಂದ್ರನ ರತ್ನಗಳಾದ ನಿನ್ನ ಇಂದ್ರನೀಲಗಳ ಕಾಂತಿಯಿಂದ ಹಗಲಿನಲ್ಲೂ ಇರುವ ಒಂದು ವಿಚಿತ್ರವಾದ ಹೊಸ ರಾತ್ರಿ ಉಂಟಾಯಿತು. ಅದು ಅವನನ್ನು ಗುಟ್ಟಾಗಿ ಸೇರಲು ಹೋಗುತ್ತಿದ್ದ ಗೋಪಿಯರ ದೊಡ್ಡ ಭಯವನ್ನೂ ದುಃಖವನ್ನೂ ಶಮನಗೊಳಿಸಿತು.","vn":"20.17","m":"malini","k":["110","1101","111","11111"]},{"o":["शतमखमणिभङ्गैरुन्मयूखैर्दिशन्ती शरणमुपगतानां रङ्गनाथेन साम्यम् ।","प्रथयसि जगति त्वं पादुके हैतुकानाम् उपनिषदुपगीतां तत्क्रतुन्यायवार्ताम् ॥ २०.१८ ॥"],"d":["शतमख मणि भङ्गै रुन्मयूखैर् दिशन्ती","शरण मुपगतानां रङ्गनाथेन साम्यम् ।","प्रथयसि जगति त्वं पादुके हैतुकानाम्","उपनिष दुपगीतां तत्क्रतु न्याय वार्ताम् ॥"],"e":["śatamakha maṇi bhaṅgai runmayūkhair diśantī","śaraṇa mupagatānāṃ raṅganāthena sāmyam |","prathayasi jagati tvaṃ pāduke haitukānām","upaniṣa dupagītāṃ tatkratu nyāya vārtām ||"],"s":["शतमख-मणि-भङ्गैः उत्-मयूखैः दिशन्ती शरणम् उपगतानाम् रङ्गनाथेन साम्यम् ।","प्रथयसि जगति त्वम् पादुके हैतुकानाम् उपनिषत्-उपगीताम् तत्-क्रतु-न्याय-वार्ताम् ॥"],"me":"O Paduka, by your pieces of sapphire with their rising rays, you give those who come to you for refuge sameness with Ranganatha, even in His dark colour. In this way you make plain to the doubting reasoners of the world the principle sung in the Upanishads, that one becomes what one meditates upon.","mk":"ಓ ಪಾದುಕೆಯೇ, ಮೇಲಕ್ಕೆ ಕಿರಣಗಳನ್ನು ಚಿಮ್ಮುವ ನಿನ್ನ ಇಂದ್ರನೀಲದ ತುಂಡುಗಳಿಂದ ನಿನ್ನನ್ನು ಶರಣಾದವರಿಗೆ ರಂಗನಾಥನೊಂದಿಗೆ, ಅವನ ಶ್ಯಾಮಲ ಬಣ್ಣದಲ್ಲೂ, ಸಾಮ್ಯವನ್ನು ಕೊಡುತ್ತೀಯೆ. ಹೀಗೆ ಉಪನಿಷತ್ತುಗಳು ಹಾಡಿರುವ \"ಯಾವುದನ್ನು ಧ್ಯಾನಿಸುತ್ತಾನೋ ಅದೇ ಆಗುತ್ತಾನೆ\" ಎಂಬ ತತ್ಕ್ರತುನ್ಯಾಯವನ್ನು ಜಗತ್ತಿನ ಸಂದೇಹವಾದಿ ತಾರ್ಕಿಕರಿಗೆ ನೀನು ಸ್ಪಷ್ಟಪಡಿಸುತ್ತೀಯೆ.","vn":"20.18","m":"malini","k":["1100","0111","1111","01111"]},{"o":["परिचरति विधौ त्वां पादुके रङ्गभर्तुः पदसरसिजभृङ्गैर्भासुरैरिन्द्रनीलैः ।","प्रकटितयमुनौघा भक्तिनम्रस्य शम्भोः परिणमयसि चूडाविष्णुपद्याः प्रयागम् ॥ २०.१९ ॥"],"d":["परिचरति विधौ त्वां पादुके रङ्ग भर्तुः","पद सरसिज भृङ्गैर् भासुरैर् इन्द्रनीलैः ।","प्रकटित यमुनौघा भक्ति नम्रस्य शम्भोः","परिणमयसि चूडा विष्णुपद्याः प्रयागम् ॥"],"e":["paricarati vidhau tvāṃ pāduke raṅga bhartuḥ","pada sarasija bhṛṅgair bhāsurair indranīlaiḥ |","prakaṭita yamunaughā bhakti namrasya śambhoḥ","pariṇamayasi cūḍā viṣṇupadyāḥ prayāgam ||"],"s":["परिचरति विधौ त्वाम् पादुके रङ्ग-भर्तुः पद-सरसिज-भृङ्गैः भासुरैः इन्द्रनीलैः ।","प्रकटित-यमुना-ओघा भक्ति-नम्रस्य शम्भोः परिणमयसि चूडा-विष्णुपद्याः प्रयागम् ॥"],"me":"O Paduka of the Lord of Ranga, while Brahma serves you, your bright sapphires, like bees at the lotus of the Lord's foot, show streams of the Yamuna. When Shambhu bows low in devotion, you turn the Ganga on his crown into Prayaga, where the Ganga and the Yamuna meet.","mk":"ಓ ರಂಗನಾಥನ ಪಾದುಕೆಯೇ, ಬ್ರಹ್ಮನು ನಿನ್ನನ್ನು ಸೇವಿಸುತ್ತಿರುವಾಗ, ಭಗವಂತನ ಪಾದಕಮಲದ ದುಂಬಿಗಳಂತಿರುವ ನಿನ್ನ ಹೊಳೆಯುವ ಇಂದ್ರನೀಲಗಳು ಯಮುನೆಯ ಪ್ರವಾಹಗಳನ್ನು ತೋರುತ್ತವೆ. ಭಕ್ತಿಯಿಂದ ಬಾಗಿದ ಶಂಭುವಿನ ಜಟೆಯಲ್ಲಿರುವ ಗಂಗೆಯನ್ನು ನೀನು ಗಂಗೆ ಯಮುನೆಗಳು ಸೇರುವ ಪ್ರಯಾಗವನ್ನಾಗಿ ಮಾರ್ಪಡಿಸುತ್ತೀಯೆ.","vn":"20.19","m":"malini","k":["11111","11001","1111","1111"]},{"o":["पदकिसलयसङ्गात् पादुके पत्रळश्रीः नखमणिभिरुदारैर्नित्यनिष्पन्नपुष्पा ।","शतमखमणिनीला शौरिलावण्यसिन्धोः निबिडतमतमाला काऽपि वेलावनी त्वम् ॥ २०.२० ॥"],"d":["पद किसलय सङ्गात् पादुके पत्रळ श्रीः","नख मणिभि रुदारैर् नित्य निष्पन्न पुष्पा ।","शतमख मणि नीला शौरि लावण्य सिन्धोः","निबिडतम तमाला काऽपि वेलावनी त्वम् ॥"],"e":["pada kisalaya saṅgāt pāduke patraḷa śrīḥ","nakha maṇibhi rudārair nitya niṣpanna puṣpā |","śatamakha maṇi nīlā śauri lāvaṇya sindhoḥ","nibiḍatama tamālā kā'pi velāvanī tvam ||"],"s":["पद-किसलय-सङ्गात् पादुके पत्रळ-श्रीः नख-मणिभिः उदारैः नित्य-निष्पन्न-पुष्पा ।","शतमख-मणि-नीला शौरि-लावण्य-सिन्धोः निबिडतम-तमाला का अपि वेला-वनी त्वम् ॥"],"me":"O Paduka, you are a wonderful forest on the shore of the ocean of Shauri's beauty. From touching His tender sprout-like feet you have the beauty of rich leaves; with the fine gems of His toenails you are always in flower; dark with sapphires, you are thick with dense tamala trees.","mk":"ಓ ಪಾದುಕೆಯೇ, ನೀನು ಶೌರಿಯ ಸೌಂದರ್ಯಸಾಗರದ ತೀರದಲ್ಲಿರುವ ಒಂದು ಅದ್ಭುತ ಕಾಡು. ಅವನ ಚಿಗುರಿನಂತಹ ಪಾದಗಳ ಸಂಪರ್ಕದಿಂದ ನಿನಗೆ ದಟ್ಟ ಎಲೆಗಳ ಶೋಭೆ; ಅವನ ಉಗುರುಗಳೆಂಬ ಶ್ರೇಷ್ಠ ರತ್ನಗಳಿಂದ ನೀನು ಸದಾ ಹೂಬಿಟ್ಟಿರುವೆ; ಇಂದ್ರನೀಲಗಳಿಂದ ಕಪ್ಪಾಗಿರುವ ನೀನು ದಟ್ಟವಾದ ತಮಾಲ ವೃಕ್ಷಗಳಿಂದ ತುಂಬಿರುವೆ.","vn":"20.20","m":"malini","k":["11111","100111","11111","11111"]},{"o":["त्वयि विनिहितमेतत् केऽपि पश्यन्ति मन्दाः शतमखमणिजालं शार्ङ्गिणः पादरक्षे ।","वयमिदमिह विद्मः प्राणिनां भावुकानां हृदयगृहगुहाभ्यः पीतमन्धं तमिस्रम् ॥ २०.२१ ॥"],"d":["त्वयि विनिहित मेतत् केऽपि पश्यन्ति मन्दाः","शतमख मणि जालं शार्ङ्गिणः पाद रक्षे ।","वयमिदमिह विद्मः प्राणिनां भावुकानां","हृदय गृह गुहाभ्यः पीत मन्धं तमिस्रम् ॥"],"e":["tvayi vinihita metat ke'pi paśyanti mandāḥ","śatamakha maṇi jālaṃ śārṅgiṇaḥ pāda rakṣe |","vayamidamiha vidmaḥ prāṇināṃ bhāvukānāṃ","hṛdaya gṛha guhābhyaḥ pīta mandhaṃ tamisram ||"],"s":["त्वयि विनिहितम् एतत् के अपि पश्यन्ति मन्दाः शतमख-मणि-जालम् शार्ङ्गिणः पाद-रक्षे ।","वयम् इदम् इह विद्मः प्राणिनाम् भावुकानाम् हृदय-गृह-गुहाभ्यः पीतम् अन्धम् तमिस्रम् ॥"],"me":"O Paduka of the bearer of the Sharnga bow, some dull people see this cluster of sapphires as merely set in you. We know it to be the blinding darkness that you have drunk up from the cave-like chambers of the hearts of fortunate beings.","mk":"ಓ ಶಾರ್ಙ್ಗಧನ್ವಿಯ ಪಾದುಕೆಯೇ, ಕೆಲವು ಮಂದಬುದ್ಧಿಗಳು ಈ ಇಂದ್ರನೀಲಗಳ ಸಮೂಹವನ್ನು ನಿನ್ನಲ್ಲಿ ಕೇವಲ ಕೂಡಿಸಿದ ರತ್ನಗಳೆಂದು ನೋಡುತ್ತಾರೆ. ಭಾಗ್ಯಶಾಲಿಗಳಾದ ಜೀವಿಗಳ ಹೃದಯಗಳೆಂಬ ಗುಹೆಗಳಿಂದ ನೀನು ಕುಡಿದು ತೆಗೆದ ಕುರುಡುಗತ್ತಲೆಯೇ ಇದು ಎಂದು ನಾವು ತಿಳಿಯುತ್ತೇವೆ.","vn":"20.21","m":"malini","k":["10111","111111","111","111011"]},{"o":["कॢप्तश्यामा मणिभिरसितैः कृष्णपक्षेण जुष्टा श्रेयः पुंसां जनयसि गतिं दक्षिणामुद्वहन्ती ।","तेनास्माकं प्रथयसि परं पादुके तत्त्वविद्भिः मौळौ दृष्टां निगमवचसां मुक्तिकालाव्यवस्थाम् ॥ २०.२२ ॥"],"d":["कॢप्त श्यामा मणिभि रसितैः कृष्ण पक्षेण जुष्टा","श्रेयः पुंसां जनयसि गतिं दक्षिणा मुद्वहन्ती ।","तेनास्माकं प्रथयसि परं पादुके तत्त्व विद्भिः","मौळौ दृष्टां निगम वचसां मुक्ति कालाव्यवस्थाम् ॥"],"e":["kḷpta śyāmā maṇibhi rasitaiḥ kṛṣṇa pakṣeṇa juṣṭā","śreyaḥ puṃsāṃ janayasi gatiṃ dakṣiṇā mudvahantī |","tenāsmākaṃ prathayasi paraṃ pāduke tattva vidbhiḥ","mauḷau dṛṣṭāṃ nigama vacasāṃ mukti kālāvyavasthām ||"],"s":["कॢप्त-श्यामा मणिभिः असितैः कृष्ण-पक्षेण जुष्टा श्रेयः पुंसाम् जनयसि गतिम् दक्षिणाम् उद्वहन्ती ।","तेन अस्माकम् प्रथयसि परम् पादुके तत्त्व-विद्भिः मौळौ दृष्टाम् निगम-वचसाम् मुक्ति-काल-अव्यवस्थाम् ॥"],"me":"O Paduka, you are made dark by your black gems, you belong to the dark half of the month, that is, to Krishna's side, and you take the southern path, that is, you move on His right; yet you bring men the highest good. So you show us the great truth that the wise have seen in the Upanishads: for liberation there is no rule of time.","mk":"ಓ ಪಾದುಕೆಯೇ, ಕಪ್ಪು ರತ್ನಗಳಿಂದ ಶ್ಯಾಮಲಳಾದ ನೀನು ಕೃಷ್ಣಪಕ್ಷಕ್ಕೆ, ಅಂದರೆ ಕೃಷ್ಣನ ಪಕ್ಷಕ್ಕೆ ಸೇರಿದವಳು; ದಕ್ಷಿಣಮಾರ್ಗವನ್ನು, ಅಂದರೆ ಅವನ ಬಲಬದಿಯ ನಡಿಗೆಯನ್ನು ಹೊಂದಿದವಳು; ಆದರೂ ಜನರಿಗೆ ಶ್ರೇಯಸ್ಸನ್ನು ಉಂಟುಮಾಡುತ್ತೀಯೆ. ಹೀಗೆ ಉಪನಿಷತ್ತುಗಳ ತುದಿಯಲ್ಲಿ ತತ್ತ್ವಜ್ಞರು ಕಂಡ, ಮೋಕ್ಷಕ್ಕೆ ಕಾಲದ ನಿಯಮವಿಲ್ಲ ಎಂಬ ಶ್ರೇಷ್ಠ ಸತ್ಯವನ್ನು ನಮಗೆ ತೋರಿಸುತ್ತೀಯೆ.","vn":"20.22","m":"mandakranta","k":["110111","111101","11111","111111"]},{"o":["सद्भिर्जुष्टा समुदितविधुर्जैत्रयात्राविनोदे ष्वातन्वाना रजनिमनघामिन्द्रनीलांशुजालैः ।","चित्रं ख्याता कुमुदवनतः पादुके पुष्यसि त्वं व्याकोचत्वं विबुधवनितावक्त्रपङ्केरुहाणाम् ॥ २०.२३ ॥"],"d":["सद्भिर्जुष्टा समुदित विधुर् जैत्र यात्रा विनोदे","ष्वातन्वाना रजनि मनघा मिन्द्रनीलांशु जालैः ।","चित्रं ख्याता कुमुद वनतः पादुके पुष्यसि त्वं","व्याकोचत्वं विबुध वनिता वक्त्र पङ्केरुहाणाम् ॥"],"e":["sadbhirjuṣṭā samudita vidhur jaitra yātrā vinode","ṣvātanvānā rajani managhā mindranīlāṃśu jālaiḥ |","citraṃ khyātā kumuda vanataḥ pāduke puṣyasi tvaṃ","vyākocatvaṃ vibudha vanitā vaktra paṅkeruhāṇām ||"],"s":["सद्भिः जुष्टा समुदित-विधुः जैत्र-यात्रा-विनोदेषु आतन्वाना रजनिम् अनघाम् इन्द्रनील-अंशु-जालैः ।","चित्रम् ख्याता कुमुद-वनतः पादुके पुष्यसि त्वम् व्याकोचत्वम् विबुध-वनिता-वक्त्र-पङ्केरुहाणाम् ॥"],"me":"O Paduka, like a night with the moon risen in it, you are attended by the good, and on the Lord's playful victory marches you spread a spotless night with the rays of your sapphires. Night is famed for the groves of lilies it opens; yet, wonderfully, you make the lotus faces of the heavenly women bloom.","mk":"ಓ ಪಾದುಕೆಯೇ, ಚಂದ್ರನು ಉದಯಿಸಿದ ರಾತ್ರಿಯಂತೆ ನೀನು ಸಜ್ಜನರಿಂದ ಸೇವಿತಳು; ಭಗವಂತನ ವಿಜಯಯಾತ್ರೆಯ ವಿನೋದಗಳಲ್ಲಿ ನಿನ್ನ ಇಂದ್ರನೀಲಗಳ ಕಿರಣಜಾಲದಿಂದ ನಿರ್ಮಲವಾದ ರಾತ್ರಿಯನ್ನು ಹರಡುತ್ತೀಯೆ. ರಾತ್ರಿಯು ನೈದಿಲೆಯ ವನಗಳನ್ನು ಅರಳಿಸುವುದಕ್ಕೆ ಪ್ರಸಿದ್ಧ; ಆದರೆ ಆಶ್ಚರ್ಯ, ನೀನು ದೇವಸ್ತ್ರೀಯರ ಮುಖಕಮಲಗಳನ್ನು ಅರಳಿಸುತ್ತೀಯೆ.","vn":"20.23","m":"mandakranta","k":["11011","10011","111111","11111"]},{"o":["नित्यं लक्ष्मीनयनरुचिरैः शोभिता शक्रनीलैः शालग्रामक्षितिरिव शुभैः शार्ङ्गिणो रूपभेदैः ।","साकेतादेः समधिकगुणां सम्पदं दर्शयन्ती मुक्तिक्षेत्रं मुनिभिरखिलैर्गीयसे पादुके त्वम् ॥ २०.२४ ॥"],"d":["नित्यं लक्ष्मी नयन रुचिरैः शोभिता शक्रनीलैः","शालग्राम क्षितिरिव शुभैः शार्ङ्गिणो रूप भेदैः ।","साकेतादेः समधिक गुणां सम्पदं दर्शयन्ती","मुक्ति क्षेत्रं मुनिभि रखिलैर् गीयसे पादुके त्वम् ॥"],"e":["nityaṃ lakṣmī nayana ruciraiḥ śobhitā śakranīlaiḥ","śālagrāma kṣitiriva śubhaiḥ śārṅgiṇo rūpa bhedaiḥ |","sāketādeḥ samadhika guṇāṃ sampadaṃ darśayantī","mukti kṣetraṃ munibhi rakhilair gīyase pāduke tvam ||"],"s":["नित्यम् लक्ष्मी-नयन-रुचिरैः शोभिता शक्र-नीलैः शालग्राम-क्षितिः इव शुभैः शार्ङ्गिणः रूप-भेदैः ।","साकेत-आदेः समधिक-गुणाम् सम्पदम् दर्शयन्ती मुक्ति-क्षेत्रम् मुनिभिः अखिलैः गीयसे पादुके त्वम् ॥"],"me":"O Paduka, you are always adorned with sapphires as lovely as Lakshmi's eyes, like the land of Shalagrama adorned with the holy stone forms of the Lord who bears the Sharnga bow. You show a glory greater than that of Saketa and the other holy cities, and all the sages sing of you as a sacred place of liberation.","mk":"ಓ ಪಾದುಕೆಯೇ, ಶಾರ್ಙ್ಗಧನ್ವಿಯ ಮಂಗಳಕರವಾದ ಶಿಲಾರೂಪಗಳಿಂದ ಶೋಭಿಸುವ ಸಾಲಗ್ರಾಮ ಕ್ಷೇತ್ರದಂತೆ, ಲಕ್ಷ್ಮಿಯ ಕಣ್ಣುಗಳಂತೆ ಸುಂದರವಾದ ಇಂದ್ರನೀಲಗಳಿಂದ ನೀನು ಸದಾ ಶೋಭಿಸುತ್ತೀಯೆ. ಸಾಕೇತ (ಅಯೋಧ್ಯೆ) ಮೊದಲಾದ ಕ್ಷೇತ್ರಗಳಿಗಿಂತ ಹೆಚ್ಚಿನ ಗುಣವುಳ್ಳ ಸಂಪತ್ತನ್ನು ತೋರುವ ನಿನ್ನನ್ನು ಎಲ್ಲ ಮುನಿಗಳೂ ಮುಕ್ತಿಕ್ಷೇತ್ರವೆಂದು ಹಾಡುತ್ತಾರೆ.","vn":"20.24","m":"mandakranta","k":["11111","111111","1111","1100111"]},{"o":["पादन्यासप्रियसहचरीं पादुके वासगेहात् त्वामारुह्य त्रिचतुरपदं निर्गते रङ्गनाथे ।","अन्तः स्निग्धैरसुरमहिळावेणिविक्षेपमित्रैः श्यामच्छायं भवति भवनं शक्रनीलांशुभिस्ते ॥ २०.२५ ॥"],"d":["पाद न्यास प्रिय सहचरीं पादुके वास गेहात्","त्वामारुह्य त्रिचतुर पदं निर्गते रङ्गनाथे ।","अन्तः स्निग्धै रसुर महिळा वेणि विक्षेप मित्रैः","श्यामच्छायं भवति भवनं शक्रनीलांशुभि स्ते ॥"],"e":["pāda nyāsa priya sahacarīṃ pāduke vāsa gehāt","tvāmāruhya tricatura padaṃ nirgate raṅganāthe |","antaḥ snigdhai rasura mahiḷā veṇi vikṣepa mitraiḥ","śyāmacchāyaṃ bhavati bhavanaṃ śakranīlāṃśubhi ste ||"],"s":["पाद-न्यास-प्रिय-सहचरीम् पादुके वास-गेहात् त्वाम् आरुह्य त्रि-चतुर-पदम् निर्गते रङ्गनाथे ।","अन्तः स्निग्धैः असुर-महिळा-वेणि-विक्षेप-मित्रैः श्याम-छायम् भवति भवनम् शक्र-नील-अंशुभिः ते ॥"],"me":"O Paduka, when Ranganatha mounts you, His dear companion in every step, and goes out three or four steps from His chamber, the inside of the house turns dark with the glossy rays of your sapphires. They look like the braids that the wives of the demons let loose in grief when He sets out.","mk":"ಓ ಪಾದುಕೆಯೇ, ತನ್ನ ಪ್ರತಿ ಹೆಜ್ಜೆಯ ಪ್ರಿಯ ಸಂಗಾತಿಯಾದ ನಿನ್ನನ್ನು ಏರಿ ರಂಗನಾಥನು ತನ್ನ ಮಂದಿರದಿಂದ ಮೂರು ನಾಲ್ಕು ಹೆಜ್ಜೆ ಹೊರಬಂದಾಗ, ನಿನ್ನ ಇಂದ್ರನೀಲಗಳ ನುಣುಪಾದ ಕಿರಣಗಳಿಂದ ಮನೆಯ ಒಳಭಾಗವು ಕಪ್ಪಾಗುತ್ತದೆ. ಅವನು ಹೊರಟಾಗ ದುಃಖದಿಂದ ರಾಕ್ಷಸಸ್ತ್ರೀಯರು ಬಿಚ್ಚಿಹಾಕುವ ಜಡೆಗಳಂತೆ ಆ ಕಿರಣಗಳು ಕಾಣುತ್ತವೆ.","vn":"20.25","m":"mandakranta","k":["111111","11111","101111","11101"]},{"o":["या ते बाह्याङ्गणमभियतः पादुके रङ्गभर्तुः सञ्चारेषु स्फुरति विततिः शक्रनीलप्रभायाः ।","विष्वक्सेनप्रभृतिभिरसौ गृह्यते वेत्रहस्तैः भ्रूविक्षेपस्तव दिविषदां नूनमाह्वानहेतुः ॥ २०.२६ ॥"],"d":["या ते बाह्याङ्गण मभियतः पादुके रङ्ग भर्तुः","सञ्चारेषु स्फुरति विततिः शक्रनील प्रभायाः ।","विष्वक्सेन प्रभृतिभि रसौ गृह्यते वेत्र हस्तैः","भ्रू विक्षेप स्तव दिविषदां नून माह्वान हेतुः ॥"],"e":["yā te bāhyāṅgaṇa mabhiyataḥ pāduke raṅga bhartuḥ","sañcāreṣu sphurati vitatiḥ śakranīla prabhāyāḥ |","viṣvaksena prabhṛtibhi rasau gṛhyate vetra hastaiḥ","bhrū vikṣepa stava diviṣadāṃ nūna māhvāna hetuḥ ||"],"s":["या ते बाह्य-अङ्गणम् अभियतः पादुके रङ्ग-भर्तुः सञ्चारेषु स्फुरति विततिः शक्र-नील-प्रभायाः ।","विष्वक्सेन-प्रभृतिभिः असौ गृह्यते वेत्र-हस्तैः भ्रू-विक्षेपः तव दिविषदाम् नूनम् आह्वान-हेतुः ॥"],"me":"O Paduka, as the Lord of Ranga walks out towards the outer courtyard, a spread of sapphire light flashes from you, and Vishvaksena and the other attendants, canes in hand, take it as a sign. Surely it is the movement of your eyebrow, beckoning the gods to come.","mk":"ಓ ಪಾದುಕೆಯೇ, ರಂಗನಾಥನು ಹೊರಗಿನ ಅಂಗಳದ ಕಡೆಗೆ ಸಂಚರಿಸುವಾಗ ನಿನ್ನಿಂದ ಹೊಳೆಯುವ ಇಂದ್ರನೀಲ ಕಾಂತಿಯ ಹರಹನ್ನು ಬೆತ್ತ ಹಿಡಿದ ವಿಷ್ವಕ್ಸೇನರೇ ಮೊದಲಾದವರು ಸೂಚನೆಯೆಂದು ಗ್ರಹಿಸುತ್ತಾರೆ. ಅದು ದೇವತೆಗಳನ್ನು ಕರೆಯುವ ನಿನ್ನ ಹುಬ್ಬಿನ ಸನ್ನೆಯೇ ಸರಿ.","vn":"20.26","m":"mandakranta","k":["110111","11111","10111","1011011"]},{"o":["अक्ष्णोरञ्जनकल्पना यवनिका लास्यप्रसूतेर्गतेः चिद्गङ्गायमुना मुकुन्दजलधेर्वेलातमालाटवी ।","कान्ताकुन्तळसन्ततिः श्रुतिवधूकस्तूरिकालङ्क्रिया नित्यं रत्नपदावनि स्फुरति ते नीला मणिश्रेणिका ॥ २०.२७ ॥"],"d":["अक्ष्णो रञ्जन कल्पना यवनिका लास्य प्रसूतेर् गतेः","चिद् गङ्गा यमुना मुकुन्द जलधेर् वेला तमालाटवी ।","कान्ता कुन्तळ सन्ततिः श्रुति वधू कस्तूरिका लङ्क्रिया","नित्यं रत्न पदावनि स्फुरति ते नीला मणि श्रेणिका ॥"],"e":["akṣṇo rañjana kalpanā yavanikā lāsya prasūter gateḥ","cid gaṅgā yamunā mukunda jaladher velā tamālāṭavī |","kāntā kuntaḷa santatiḥ śruti vadhū kastūrikā laṅkriyā","nityaṃ ratna padāvani sphurati te nīlā maṇi śreṇikā ||"],"s":["अक्ष्णोः अञ्जन-कल्पना यवनिका लास्य-प्रसूतेः गतेः चित्-गङ्गा-यमुना मुकुन्द-जलधेः वेला-तमाल-अटवी ।","कान्ता-कुन्तळ-सन्ततिः श्रुति-वधू-कस्तूरिका-अलङ्क्रिया नित्यम् रत्न-पद-अवनि स्फुरति ते नीला मणि-श्रेणिका ॥"],"me":"O jewelled Paduka, your row of sapphires always shines as many things: a collyrium for the eyes, a curtain for the Lord's dance-like gait, a Yamuna joining the Ganga of pure consciousness, a forest of tamala trees on the shore of the ocean Mukunda, the tresses of His beloved Lakshmi, and the musk ornament of the bride, the Vedas.","mk":"ಓ ರತ್ನಪಾದುಕೆಯೇ, ನಿನ್ನ ನೀಲ ರತ್ನಗಳ ಸಾಲು ಸದಾ ಅನೇಕ ರೂಪಗಳಲ್ಲಿ ಹೊಳೆಯುತ್ತದೆ: ಕಣ್ಣುಗಳಿಗೆ ಕಾಡಿಗೆಯಾಗಿ, ಭಗವಂತನ ನೃತ್ಯದಂತಹ ನಡಿಗೆಗೆ ತೆರೆಯಾಗಿ, ಜ್ಞಾನವೆಂಬ ಗಂಗೆಯನ್ನು ಸೇರುವ ಯಮುನೆಯಾಗಿ, ಮುಕುಂದನೆಂಬ ಸಾಗರದ ತೀರದ ತಮಾಲವನವಾಗಿ, ಅವನ ಪ್ರಿಯೆ ಲಕ್ಷ್ಮಿಯ ಮುಂಗುರುಳುಗಳಾಗಿ, ವೇದವೆಂಬ ವಧುವಿನ ಕಸ್ತೂರಿ ಅಲಂಕಾರವಾಗಿ.","vn":"20.27","m":"shardulavikridita","k":["011110","0111011","111110","11111111"]},{"o":["निरन्तरपुरन्दरोपलभुवं द्युतिं तावकीम् अवैमि मणिपादुके सरणिसङ्गिनीं रङ्गिणः ।","तदीयनवयौवनद्विरदमल्लगण्डस्थली गळन्मदझलञ्झलाबहुळकज्जळश्यामिकाम् ॥ २०.२८ ॥"],"d":["निरन्तर पुरन्दरोपल भुवं द्युतिं तावकीम्","अवैमि मणि पादुके सरणि सङ्गिनीं रङ्गिणः ।","तदीय नव यौवन द्विरद मल्ल गण्ड स्थली","गळन्मद झलञ्झला बहुळ कज्जळ श्यामिकाम् ॥"],"e":["nirantara purandaropala bhuvaṃ dyutiṃ tāvakīm","avaimi maṇi pāduke saraṇi saṅginīṃ raṅgiṇaḥ |","tadīya nava yauvana dvirada malla gaṇḍa sthalī","gaḷanmada jhalañjhalā bahuḷa kajjaḷa śyāmikām ||"],"s":["निरन्तर-पुरन्दर-उपल-भुवम् द्युतिम् तावकीम् अवैमि मणि-पादुके सरणि-सङ्गिनीम् रङ्गिणः ।","तदीय-नव-यौवन-द्विरद-मल्ल-गण्ड-स्थली-गळत्-मद-झलञ्झला-बहुळ-कज्जळ-श्यामिकाम् ॥"],"me":"O jewelled Paduka, the light that comes from your close-set sapphires and clings to the path of the Lord of Ranga, I take to be the deep black of the ichor that streams, splashing, from the temples of the mighty elephant that is His fresh youth.","mk":"ಓ ರತ್ನಪಾದುಕೆಯೇ, ನಿನ್ನಲ್ಲಿ ಎಡೆಬಿಡದೆ ಕೂಡಿರುವ ಇಂದ್ರನೀಲಗಳಿಂದ ಹುಟ್ಟಿ ರಂಗನಾಥನ ದಾರಿಯನ್ನು ಅಂಟಿಕೊಂಡಿರುವ ಕಾಂತಿಯನ್ನು, ಅವನ ಹೊಸ ಯೌವನವೆಂಬ ಬಲಿಷ್ಠ ಆನೆಯ ಕಪೋಲಗಳಿಂದ ಜಲಜಲನೆ ಹರಿಯುವ ಮದಜಲದ ಕಾಡಿಗೆಯಂತಹ ಕಪ್ಪು ಎಂದು ನಾನು ತಿಳಿಯುತ್ತೇನೆ.","vn":"20.28","m":"prithvi","k":["1011","111111","111111","01111"]},{"o":["प्रतीमस्त्वां पादावनि भगवतो रङ्गवसतेः घनीभूतामित्थं पदकमलमाध्वीपरिणतिम् ।","स्फुरन्तः पर्यन्ते मदगरिमनिष्पन्दमधुप प्रसक्तिं यत्रैते विदधति महानीलमणयः ॥ २०.२९ ॥"],"d":["प्रतीम स्त्वां पादावनि भगवतो रङ्ग वसतेः","घनीभूता मित्थं पद कमल माध्वी परिणतिम् ।","स्फुरन्तः पर्यन्ते मद गरिम निष्पन्द मधुप","प्रसक्तिं यत्रैते विदधति महानील मणयः ॥"],"e":["pratīma stvāṃ pādāvani bhagavato raṅga vasateḥ","ghanībhūtā mitthaṃ pada kamala mādhvī pariṇatim |","sphurantaḥ paryante mada garima niṣpanda madhupa","prasaktiṃ yatraite vidadhati mahānīla maṇayaḥ ||"],"s":["प्रतीमः त्वाम् पाद-अवनि भगवतः रङ्ग-वसतेः घनीभूताम् इत्थम् पद-कमल-माध्वी-परिणतिम् ।","स्फुरन्तः पर्यन्ते मद-गरिम-निष्पन्द-मधुप-प्रसक्तिम् यत्र एते विदधति महानील-मणयः ॥"],"me":"O Paduka of the Lord who dwells in Ranga, we take you to be the honey of His lotus feet, thickened and made solid. For the great sapphires shining at your edges look like bees that cling there, unable to move, heavy with the intoxication of that honey.","mk":"ಓ ರಂಗದಲ್ಲಿ ನೆಲೆಸಿರುವ ಭಗವಂತನ ಪಾದುಕೆಯೇ, ನೀನು ಅವನ ಪಾದಕಮಲಗಳ ಮಕರಂದವೇ ಗಟ್ಟಿಯಾಗಿ ಘನರೂಪ ತಾಳಿದುದು ಎಂದು ನಾವು ತಿಳಿಯುತ್ತೇವೆ. ಏಕೆಂದರೆ ನಿನ್ನ ಅಂಚುಗಳಲ್ಲಿ ಹೊಳೆಯುವ ಮಹಾನೀಲ ರತ್ನಗಳು, ಆ ಮಧುವಿನ ಮತ್ತಿನ ಭಾರದಿಂದ ಅಲುಗಾಡದೆ ಅಂಟಿಕೊಂಡಿರುವ ದುಂಬಿಗಳಂತೆ ಕಾಣುತ್ತವೆ.","vn":"20.29","m":"shikharini","k":["01111","011111","11111","11111"]},{"o":["नमतां निजेन्द्रनील प्रभवेन मुकुन्दपादुके भवती ।","तमसा निरस्यति तमः कण्टकमिव कण्टकेनैव ॥ २०.३० ॥"],"d":["नमतां निजेन्द्रनील","प्रभवेन मुकुन्द पादुके भवती ।","तमसा निरस्यति तमः","कण्टक मिव कण्टकेनैव ॥"],"e":["namatāṃ nijendranīla","prabhavena mukunda pāduke bhavatī |","tamasā nirasyati tamaḥ","kaṇṭaka miva kaṇṭakenaiva ||"],"s":["नमताम् निज-इन्द्रनील-प्रभवेन मुकुन्द-पादुके भवती ।","तमसा निरस्यति तमः कण्टकम् इव कण्टकेन एव ॥"],"me":"O Paduka of Mukunda, with the darkness born of your own sapphires you drive away the darkness of ignorance of those who bow to you, just as one removes a thorn with a thorn.","mk":"ಓ ಮುಕುಂದನ ಪಾದುಕೆಯೇ, ಮುಳ್ಳನ್ನು ಮುಳ್ಳಿನಿಂದಲೇ ತೆಗೆಯುವಂತೆ, ನಿನ್ನದೇ ಇಂದ್ರನೀಲಗಳಿಂದ ಹುಟ್ಟಿದ ಕತ್ತಲೆಯಿಂದ ನಿನಗೆ ನಮಿಸುವವರ ಅಜ್ಞಾನವೆಂಬ ಕತ್ತಲೆಯನ್ನು ನೀನು ಹೋಗಲಾಡಿಸುತ್ತೀಯೆ.","vn":"20.30","m":"arya","k":["1","1111","11","011"]},{"o":["इति श्रीकवितार्किकसिंहस्य सर्वतन्त्रस्वतन्त्रस्य ।","श्रीमद्वेङ्कटनाथस्य वेदान्ताचार्यस्य कृतिषु ।","श्रीरङ्गनाथपादुकासहस्रे इन्द्रनीलपद्धतिः विंशी ॥"],"d":["इति श्रीकवितार्किक सिंहस्य","सर्वतन्त्र स्वतन्त्रस्य ।","श्रीमद् वेङ्कट नाथस्य","वेदान्ता चार्यस्य कृतिषु ।","श्रीरङ्गनाथ पादुका सहस्रे","इन्द्रनील पद्धतिः विंशी ॥"],"e":["iti śrīkavitārkika siṃhasya","sarvatantra svatantrasya |","śrīmad veṅkaṭa nāthasya","vedāntā cāryasya kṛtiṣu |","śrīraṅganātha pādukā sahasre","indranīla paddhatiḥ viṃśī ||"],"s":["इति श्री-कवि-तार्किक-सिंहस्य सर्व-तन्त्र-स्वतन्त्रस्य ।","श्रीमत्-वेङ्कट-नाथस्य वेदान्त-आचार्यस्य कृतिषु ।","श्री-रङ्गनाथ-पादुका-सहस्रे इन्द्रनील-पद्धतिः विंशी ॥"],"me":"Thus ends the twentieth chapter, the Indranila Paddhati (chapter on the sapphires), of the Sri Ranganatha Paduka Sahasram, among the works of the glorious Venkatanatha, Vedantacharya, a lion among poets and logicians, master of all branches of learning.","mk":"ಹೀಗೆ ಕವಿತಾರ್ಕಿಕಸಿಂಹರೂ ಸರ್ವತಂತ್ರಸ್ವತಂತ್ರರೂ ಆದ ಶ್ರೀಮದ್ವೇಂಕಟನಾಥರೆಂಬ ವೇದಾಂತಾಚಾರ್ಯರ ಕೃತಿಗಳಲ್ಲಿ ಒಂದಾದ ಶ್ರೀರಂಗನಾಥಪಾದುಕಾಸಹಸ್ರದ ಇಪ್ಪತ್ತನೆಯ ಇಂದ್ರನೀಲಪದ್ಧತಿ (ಇಂದ್ರನೀಲ ರತ್ನಗಳ ಅಧ್ಯಾಯ) ಮುಗಿಯಿತು.","vn":"","k":["11","11","01","011","11","111"]},{"o":["कवितार्किकसिंहाय कल्याणगुणशालिने ।","श्रीमते वेङ्कटेशाय वेदान्तगुरवे नमः ॥"],"d":["कवि तार्किक सिंहाय","कल्याण गुण शालिने ।","श्रीमते वेङ्कटेशाय","वेदान्त गुरवे नमः ॥"],"e":["kavi tārkika siṃhāya","kalyāṇa guṇa śāline |","śrīmate veṅkaṭeśāya","vedānta gurave namaḥ ||"],"s":["कवि-तार्किक-सिंहाय कल्याण-गुण-शालिने ।","श्रीमते वेङ्कट-ईशाय वेदान्त-गुरवे नमः ॥"],"me":"Salutations to the glorious Venkatesha, the teacher of Vedanta, a lion among poets and logicians, rich in good qualities.","mk":"ಕವಿತಾರ್ಕಿಕಸಿಂಹರೂ ಕಲ್ಯಾಣಗುಣಶಾಲಿಗಳೂ ವೇದಾಂತಗುರುಗಳೂ ಆದ ಶ್ರೀಮದ್ವೇಂಕಟೇಶರಿಗೆ ನಮಸ್ಕಾರ.","vn":"","k":["11","111","1","111"]}]}];
+
+/* generators */
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const kn=t=>[...t].map(c=>{const o=c.codePointAt(0);return (o>=0x0901&&o<=0x094D)||(o>=0x0966&&o<=0x096F)?String.fromCodePoint(o+0x380):c}).join('');
+const ECHO={ai:'i',au:'u','ā':'a','ī':'i','ū':'u',a:'a',i:'i',u:'u',e:'e',o:'o','ṛ':'i'};
+const simple=t=>t.replace(/(ai|au|ā|ī|ū|a|i|u|e|o|ṛ)ḥ(\s*\|*\s*)$/,(m,v,s)=>v+'ḥ'+ECHO[v]+s).replace(/ch|c/g,m=>m==='ch'?'chh':'ch').replace(/ā/g,'aa').replace(/ī/g,'ee').replace(/ū/g,'oo').replace(/ṛ/g,'ru').replace(/ṣ/g,'Sh').replace(/ś/g,'sh').replace(/ṃ/g,'m').replace(/ḥ/g,'h').replace(/ṭ/g,'T').replace(/ḍ/g,'D').replace(/ṇ/g,'N').replace(/[ñṅ]/g,'n');
+const num=n=>String(n).replace(/\d/g,d=>String.fromCodePoint(0x0966+ +d));
+const nb=s=>s.replace(/ ([।॥|]+)/g,'\u00a0$1').replace(/([॥|]+) ([०-९0-9]+) ([॥|]+)/g,'$1\u00a0$2\u00a0$3');
+const pada=(t,m)=>{let j=0;return nb(esc(t).split(' ').reduce((a,w,i)=>i?a+(m&&m[j++]==='0'?'<span class="g"> </span>':' ')+w:w,''))};
+const lines=(p,f,k)=>Array.from({length:p.length>>1},(_,x)=>2*x).map(i=>`<p class="ln"><span class="pd">${pada(f(p[i]),k&&k[i])},</span> <span class="pd">${pada(f(p[i+1]),k&&k[i+1])}</span></p>`).join('');
+const plain=(arr)=>arr.map(l=>`<p>${nb(esc(l))}</p>`).join('');
+const verseHTML=(v,i,n,k=v.vn===undefined?i+1:v.vn)=>`<section class="verse" data-sarga="${n}" aria-label="${k===''?'Unnumbered line':`Verse ${k}`}">
+  <div class="num">${k===''?'':num(k)}<span>${k===''?'':`Verse ${k}`}${v.m?' · '+esc(v.m):''}</span></div>
+  <div>
+    ${v.h?`<p class="spk" lang="sa">${esc(v.h)} · <span lang="sa-Knda">${kn(v.h)}</span></p>`:''}
+    <div class="blk orig" lang="sa"><p class="lbl">Devanagari (as printed)</p>${plain(v.o)}</div>
+    <div class="blk dev" lang="sa"><p class="lbl">Devanagari (chanting split)</p>${lines(v.d,x=>x,v.k)}</div>
+    <div class="blk kan" lang="sa-Knda"><p class="lbl">Kannada (chanting split)</p>${lines(v.d,kn,v.k)}</div>
+    <div class="blk iast" lang="sa-Latn"><p class="lbl">English (IAST, exact)</p>${lines(v.e,x=>x,v.k)}</div>
+    <div class="blk simp" lang="sa-Latn"><p class="lbl">English (simple)</p>${lines(v.e,simple,v.k)}</div>
+    <div class="blk vib" lang="sa"><p class="lbl">Sandhi vibhajanam</p>${plain(v.s)}</div>
+    <div class="blk mean"><p class="me"><b>English</b>${esc(v.me)}</p><p class="mk" lang="kn"><b>ಕನ್ನಡ</b>${esc(v.mk)}</p></div>
+  </div>
+</section>`;
+
+/* render */
+$('verses').innerHTML=SARGAS.map(sg=>`<h2 class="sh" id="sarga-${sg.n}">${esc(sg.name)} · ${esc(sg.t)}</h2>`+sg.verses.map((v,i)=>verseHTML(v,i,sg.n)).join('')).join('');
+const opt=SARGAS.map(sg=>`<option value="${sg.n}">${esc(sg.t)} · ${(c=>c?c+' verses':sg.verses.length+' lines')(sg.verses.filter(v=>v.vn!=='').length)}</option>`).join('');
+$('goto').innerHTML=opt;$('sarga').innerHTML=opt;
+$('range').textContent="Ved\u0101nta De\u015bikan \u00b7 30 verses";
+
+/* settings */
+const BLOCKS=[["orig","Devanagari"],["dev","Devanagari split"],["kan","Kannada split"],["iast","English split (IAST)"],["simp","English split (simple)"],["vib","Sandhi vibhajanam"],["me","English meaning"],["mk","Kannada meaning"]];
+const DEF_HIDE=["dev","kan","iast","simp","vib","mk"];
+let st={fs:1,hide:DEF_HIDE.slice(),mode:"auto",split:"full",v:2};
+try{const sv=JSON.parse(localStorage.getItem('sk-settings')||'{}');if(sv.v!==2){sv.hide=DEF_HIDE.slice();sv.v=2}st=Object.assign(st,sv)}catch(e){}
+if(st.hide.includes('mean'))st.hide=st.hide.filter(x=>x!=='mean').concat(['me','mk']);
+const keep=()=>{try{localStorage.setItem('sk-settings',JSON.stringify(st))}catch(e){}};
+const apply=()=>{const r=document.documentElement;if(st.mode==='light'||st.mode==='dark')r.setAttribute('data-mode',st.mode);else r.removeAttribute('data-mode');document.querySelectorAll('.mode button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===(st.mode||'auto'))));r.style.setProperty('--fs',st.fs);document.body.classList.toggle('mid',st.split==='mid');document.querySelectorAll('.seg [data-s]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.s===(st.split||'full'))));BLOCKS.forEach(([k])=>document.body.classList.toggle('no-'+k,st.hide.includes(k)))};
+$('chips').innerHTML=BLOCKS.map(([k,l])=>`<label><input type="checkbox" id="show-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
+/* the same three split scripts again in the sticky bar, so they can be switched while reading */
+const QS=[["dev","Devanagari"],["kan","Kannada"],["simp","English"]];
+$('qs').innerHTML='<span>Split</span>'+QS.map(([k,l])=>`<label><input type="checkbox" id="qs-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
+const navH=()=>document.querySelector('.jump').offsetHeight;
+/* hold an element at a height while verses above and around it take their real size (content-visibility, fonts) */
+let holdId=0;
+const hold=(el,y)=>{const id=++holdId;let ok=0,k=0;const step=()=>{if(id!==holdId)return;const d=el.getBoundingClientRect().top-y();if(Math.abs(d)>1){window.scrollBy(0,d);ok=0}else ok++;if(ok<10&&k++<120)requestAnimationFrame(step)};step()};
+['wheel','touchstart','mousedown','keydown'].forEach(ev=>window.addEventListener(ev,()=>{holdId++},{passive:true}));
+const show=(k,on)=>{
+  const stuck=document.querySelector('.jump').getBoundingClientRect().top<=0;
+  const at=stuck&&[...document.querySelectorAll('.verse')].find(v=>v.getBoundingClientRect().bottom>navH()+40);
+  const y=at&&at.getBoundingClientRect().top;
+  st.hide=st.hide.filter(x=>x!==k);if(!on)st.hide.push(k);
+  ['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=on});
+  apply();keep();
+  if(at)hold(at,()=>Math.max(y,navH()+8-at.offsetHeight/2));
+};
+BLOCKS.forEach(([k])=>$('show-'+k).addEventListener('change',e=>show(k,e.target.checked)));
+QS.forEach(([k])=>$('qs-'+k).addEventListener('change',e=>show(k,e.target.checked)));
+const size=d=>{st.fs=Math.min(1.8,Math.max(0.7,Math.round((st.fs+d)*10)/10));apply();keep()};
+$('smaller').addEventListener('click',()=>size(-0.1));
+$('bigger').addEventListener('click',()=>size(0.1));
+$('reset').addEventListener('click',()=>{st.fs=1;apply();keep()});
+document.querySelectorAll('.mode button').forEach(b=>b.addEventListener('click',()=>{st.mode=b.dataset.m;apply();keep()}));
+document.querySelectorAll('.seg [data-s]').forEach(b=>b.addEventListener('click',()=>{st.split=b.dataset.s;apply();keep()}));
+apply();
+/* Unselect all leaves one text on the page: the one chosen beside it, the same choice on every page */
+const BASE={sa:'orig',kn:'kan'};
+let base='sa';try{if(localStorage.getItem('sk-base')==='kn')base='kn'}catch(e){}
+const baseUi=()=>document.querySelectorAll('#baseSeg button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.k===base)));
+const onlyBase=()=>{st.hide=BLOCKS.map(([k])=>k).filter(k=>k!==BASE[base]);st.base=base;BLOCKS.forEach(([k])=>['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=!st.hide.includes(k)}));apply();keep()};
+const swapBase=()=>{const old=BASE[base==='kn'?'sa':'kn'];st.hide=st.hide.filter(k=>k!==BASE[base]&&k!==old).concat(old);st.base=base;[BASE[base],old].forEach(k=>['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=k!==old}));apply();keep()};
+$('clearBtn').addEventListener('click',onlyBase);
+document.querySelectorAll('#baseSeg button').forEach(x=>x.addEventListener('click',()=>{base=x.dataset.k;try{localStorage.setItem('sk-base',base)}catch(e){}baseUi();swapBase()}));
+baseUi();if((st.base||'sa')!==base)swapBase();
+/* typical verse height for off-screen verses, so scrolling stays steady (content-visibility) */
+const est=()=>{const H=innerHeight,vs=[...document.querySelectorAll('.verse')].map(v=>v.getBoundingClientRect()).filter(r=>r.bottom>-H&&r.top<4*H&&r.height>50).map(r=>r.height);if(vs.length)document.documentElement.style.setProperty('--vh',Math.round(vs.reduce((a,b)=>a+b,0)/vs.length)+'px')};
+const est2=()=>requestAnimationFrame(est);
+est2();let rt;window.addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(est2,300)});
+document.querySelectorAll('.tools button,.base button,#chips input,#qs input').forEach(x=>x.addEventListener(x.tagName==='INPUT'?'change':'click',est2));
+
+/* go to sarga */
+let at='';
+const jump=n=>{const t=$('sarga-'+n);if(!t)return;$('goto').value=String(n);at=String(n);hold(t,()=>navH()+8);try{history.replaceState(null,'','#sarga-'+n)}catch(e){}};
+const bar=()=>document.documentElement.style.setProperty('--nav',navH()+'px');
+bar();window.addEventListener('resize',bar);
+$('goto').addEventListener('change',()=>{mark();jump($('goto').value)});
+$('goBtn').addEventListener('click',()=>{const t=$('sarga-'+$('goto').value);if(t&&Math.abs(t.getBoundingClientRect().top-navH()-8)>20)mark();jump($('goto').value)});
+$('topBtn').addEventListener('click',()=>{mark();holdId++;window.scrollTo(0,0)});
+/* Back: after a Go or Top, to the place you were reading; otherwise to the page you came from */
+const trail=[];
+const mark=()=>{const h=navH(),v=[...document.querySelectorAll('.verse')].find(x=>x.getBoundingClientRect().bottom>h+40);
+  trail.push(scrollY<5||!v||v.getBoundingClientRect().top>innerHeight?null:[v,v.getBoundingClientRect().top,at])};
+$('backBtn').addEventListener('click',()=>{
+  if(trail.length){const t=trail.pop();if(t){hold(t[0],()=>t[1]);if(t[2])$('goto').value=at=t[2]}else{holdId++;window.scrollTo(0,0)}return}
+  let from='';try{const u=new URL(document.referrer);if(u.origin===location.origin&&u.pathname!==location.pathname)from=u.href}catch(e){}
+  if(from&&history.length>1)history.back();else location.href=from||'index.html'});
+
+const fromHash=()=>{const m=/^#sarga-(\d+)$/.exec(location.hash);if(m&&$('sarga-'+m[1])){$('goto').value=m[1];jump(m[1])}};
+window.addEventListener('hashchange',fromHash);fromHash();
+
+/* saving */
+const msg=t=>{$('saveMsg').textContent=t};
+const shownList=()=>BLOCKS.filter(([k])=>!st.hide.includes(k)).map(([,l])=>l).join(', ');
+const fname=(n,ext)=>`Indranila-Paddhati-Paduka-Sahasram-Twentieth-Section.${ext}`;
+const sargaBody=n=>{
+  const sg=SARGAS.find(x=>String(x.n)===String(n));
+  const wrap=document.createElement('div');
+  wrap.innerHTML=`<h2>${esc(sg.name)} · ${esc(sg.t)}</h2><p class="sub">Indranila Paddhati (Paduka Sahasram, Twentieth Section) · ${(c=>c?c+' verses':sg.verses.length+' lines')(sg.verses.filter(v=>v.vn!=='').length)} · ${esc(shownList())}</p>`+sg.verses.map((v,i)=>verseHTML(v,i,sg.n)).join('');
+  st.hide.forEach(k=>wrap.querySelectorAll('.'+k).forEach(el=>el.remove()));
+  wrap.querySelectorAll('.mean').forEach(el=>{if(!el.children.length)el.remove()});
+  if(st.split==='mid')wrap.querySelectorAll('.g').forEach(el=>el.remove());
+  return wrap;
+};
+const errText=e=>e&&e.code==='declined'?'Download cancelled.':e&&e.code==='rate_limited'?'A download is already waiting for your answer.':'This view cannot save files. Open the page on claude.ai in a browser to download.';
+let dl=null,lib=null;
+const loadLib=()=>lib||(lib=new Promise((res,rej)=>{const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js';sc.onload=()=>res(window.html2pdf);sc.onerror=()=>{lib=null;rej(new Error('load'))};document.head.appendChild(sc)}));
+const busy=async(btn,fn)=>{if(!dl){msg('Downloads work when the page is opened on claude.ai by a signed-in viewer.');return}btn.disabled=true;try{await fn()}catch(e){msg(e&&e.message==='load'?'Could not load the PDF maker. Check your connection and try again.':errText(e))}finally{btn.disabled=false}};
+const css=()=>[...document.querySelectorAll('style:not(#fonts)')].find(x=>x.textContent.includes('VOICE')).textContent;
+let FONTS='';fetch('fonts.css').then(r=>r.text()).then(t=>{FONTS=t}).catch(()=>{});
+const fontLink=()=>`<style id="fonts">${FONTS}</style>`;
+
+$('pdfBtn').addEventListener('click',()=>busy($('pdfBtn'),async()=>{
+  const n=$('sarga').value,paper=$('paper').value;
+  msg('Preparing the PDF…');
+  const h2p=await loadLib();await document.fonts.ready;
+  const box=sargaBody(n);box.className='print';
+  const stage=document.createElement('div');stage.className='offstage';stage.appendChild(box);document.body.appendChild(stage);
+  try{
+    const blob=await h2p().set({margin:[12,12,14,12],image:{type:'jpeg',quality:0.95},html2canvas:{scale:2,backgroundColor:'#ffffff',scrollX:0,scrollY:0,windowWidth:800},jsPDF:{unit:'mm',format:paper,orientation:'portrait'},pagebreak:{mode:['css'],avoid:'.verse'}}).from(box).outputPdf('blob');
+    msg('Confirm the download to save it.');
+    await dl.save({filename:fname(n,'pdf'),data:blob});
+    msg('PDF saved: '+fname(n,'pdf'));
+  }finally{stage.remove()}
+}));
+
+$('htmlBtn').addEventListener('click',()=>busy($('htmlBtn'),async()=>{
+  const n=$('sarga').value,paper=$('paper').value;
+  const doc=`<!DOCTYPE html><html lang="sa"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${fname(n,'html')}</title>${fontLink()}<style>${css()}
+:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--gold:#d99a22!important;--panel:#f6efe4!important;--fs:${st.fs}}
+body{max-width:760px;margin:24px auto;padding:0 16px}
+@page{size:${paper==='a4'?'A4':'letter'};margin:14mm}
+@media print{body{margin:0;max-width:none}}
+</style></head><body class="pdoc">${sargaBody(n).innerHTML}</body></html>`;
+  msg('Confirm the download to save it.');
+  await dl.save({filename:fname(n,'html'),data:doc});
+  msg('Saved '+fname(n,'html')+'. Open it and choose Print, then Save as PDF.');
+}));
+
+$('offBtn').addEventListener('click',()=>busy($('offBtn'),async()=>{
+  const strip=sel=>{const c=document.querySelector(sel).cloneNode(true);c.querySelectorAll('#chips,#qs,#verses,#goto,#sarga,#range').forEach(x=>x.innerHTML='');return c.outerHTML};
+  const doc=`<!DOCTYPE html>
+<html lang="sa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(document.title)}</title>
+${fontLink()}
+<style>${css()}</style>
+</head>
+<body>
+${strip('header')}
+${strip('nav.jump')}
+${strip('main')}
+${strip('footer')}
+<script>${$('app').textContent}<\/script>
+</body>
+</html>`;
+  msg('Confirm the download to save it.');
+  await dl.save({filename:'Indranila-Paddhati-Paduka-Sahasram-Twentieth-Section-chanting.html',data:doc});
+  msg('Saved Indranila-Paddhati-Paduka-Sahasram-Twentieth-Section-chanting.html. Share this one file; anyone can open it in a web browser, no sign-in needed.');
+}));
+
+const only=n=>{let s=$('printOnly');if(!s){s=document.createElement('style');s.id='printOnly';document.head.appendChild(s)}
+  s.textContent=n?`@media print{.verse:not([data-sarga="${n}"]),.sh:not(#sarga-${n}){display:none!important}#sarga-${n}{break-before:auto!important;page-break-before:auto!important}}`:''};
+window.addEventListener('afterprint',()=>only(''));
+$('printBtn').addEventListener('click',()=>{only($('sarga').value);window.print()});
+$('printAllBtn').addEventListener('click',()=>{
+  const n=SARGAS.reduce((a,s)=>a+s.verses.length,0);
+  if(n>300&&!confirm(`The whole text is ${n} verses, so the PDF will be very long. To make it shorter, untick the scripts you don't need first. Continue?`))return;
+  only('');window.print();
+});
+
+if(!(window.claude&&window.claude.use)){
+  ['pdfBtn','htmlBtn','offBtn','paper'].forEach(id=>$(id).hidden=true);
+}else{
+  (async()=>{try{dl=await window.claude.use('downloads')}catch(e){dl=null}
+    if(!dl)msg('Downloads work when the page is opened on claude.ai by a signed-in viewer.')})();
+}
+}
+</script>
+</body>
+</html>

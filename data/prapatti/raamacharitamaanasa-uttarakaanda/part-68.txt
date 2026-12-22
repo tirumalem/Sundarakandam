@@ -1,0 +1,40 @@
+n: 68
+name: caupāī
+t: Doha 65
+source: https://www.prapatti.com/slokas/english/Raamacharitamaanasa/uttarakaanda.pdf (Sunder Kidambi)
+lang: awadhi
+
+@ 1
+bahuri rāma / abhiṣēka prasaṅgā / puni nṛpa bacana / rāja rasa bhaṅgā / purabāsinha kara / biraha biṣādā / kahēsi rāma / lachimana saṃbādā
+s: bahuri rāma abhiṣēka prasaṅgā // puni nṛpa bacana rāja rasa bhaṅgā // pura-bāsinha kara biraha biṣādā // kahēsi rāma lachimana saṃbādā
+me: Next came the episode of Rama's coronation, then the king's promise and the breaking of the joy of the kingdom, the grief of the citizens at being parted from Rama, and he told the dialogue of Rama and Lakshmana.
+mk: ಅನಂತರ ರಾಮನ ಪಟ್ಟಾಭಿಷೇಕದ ಪ್ರಸಂಗ, ಆಮೇಲೆ ರಾಜನ ವಚನ ಮತ್ತು ರಾಜ್ಯದ ಸಂಭ್ರಮಭಂಗ, ಪುರವಾಸಿಗಳ ವಿರಹದುಃಖ, ಮತ್ತು ರಾಮ ಲಕ್ಷ್ಮಣರ ಸಂವಾದವನ್ನು ಹೇಳಿದನು.
+
+@ 2
+bipina gavana / kēvaṭa anurāgā / surasari utari / nivāsa prayāgā / bālamīka prabhu / milana bakhānā / citrakūṭa jimi / basē bhagavānā
+s: bipina gavana kēvaṭa anurāgā // sura-sari utari nivāsa prayāgā // bālamīka prabhu milana bakhānā // citra-kūṭa jimi basē bhagavānā
+me: He told of the going to the forest, the love of the boatman, the crossing of the Ganga and the stay at Prayaga; he described the Lord's meeting with Valmiki and how the Lord lived at Chitrakuta.
+mk: ಕಾಡಿಗೆ ಹೊರಟದ್ದು, ಅಂಬಿಗನ ಪ್ರೇಮ, ಗಂಗೆಯನ್ನು ದಾಟಿ ಪ್ರಯಾಗದಲ್ಲಿ ತಂಗಿದ್ದು, ಪ್ರಭು ವಾಲ್ಮೀಕಿಯನ್ನು ಭೇಟಿಯಾದದ್ದು, ಭಗವಂತನು ಚಿತ್ರಕೂಟದಲ್ಲಿ ಹೇಗೆ ನೆಲೆಸಿದನು ಎಂಬುದನ್ನು ವರ್ಣಿಸಿದನು.
+
+
+# Part 7 of 13. As in the earlier parts, the print's vowel with a ring (tēhı̊, maı̊, pañcabaṭī̊) is a nasal
+# vowel, written here with U+0310 (tēhi̐, mai̐, pañcabaṭī̐). Spaces the PDF puts inside a word (prab hu,
+# a ru, su nēu̐) are dropped. Dohā numbers printed "66( ka )" are written 66(ka).
+
+@ 3
+sacivāgavana / nagara nṛpa maranā / bharatāgavana / prēma bahu baranā / kari nṛpa kriyā / saṅga purabāsī / bharata gaē jaha̐ / prabhu sukha rāsī
+s: saciva-āgavana nagara nṛpa maranā // bharata-āgavana prēma bahu baranā // kari nṛpa kriyā saṅga pura-bāsī // bharata gaē jaha̐ prabhu sukha rāsī
+me: He told of the minister Sumantra's return to the city and the king's death, of Bharata's arrival, and described his great love. Then he told how Bharata, after performing the king's funeral rites, went with the citizens to where the Lord, the abode of bliss, was staying.
+mk: ಮಂತ್ರಿ ಸುಮಂತ್ರನು ನಗರಕ್ಕೆ ಮರಳಿದುದು, ರಾಜನ ಮರಣ, ಭರತನ ಆಗಮನ, ಅವನ ಅಪಾರ ಪ್ರೇಮ ಇವನ್ನು ವರ್ಣಿಸಿದನು. ರಾಜನ ಉತ್ತರಕ್ರಿಯೆಗಳನ್ನು ಮಾಡಿ ಭರತನು ಪುರವಾಸಿಗಳೊಡನೆ ಸುಖದ ರಾಶಿಯಾದ ಪ್ರಭುವಿದ್ದಲ್ಲಿಗೆ ಹೋದುದನ್ನು ಹೇಳಿದನು.
+
+@ 4
+puni raghupati / bahu bidhi samujhāē / lai pādukā / avadhapura āē / bharata rahani / surapati suta karanī / prabhu aru atri / bhēṇṭa puni baranī
+s: puni raghu-pati bahu bidhi samujhāē // lai pādukā avadha-pura āē // bharata rahani sura-pati suta karanī // prabhu aru atri bhēṇṭa puni baranī
+me: Then he described how Raghupati consoled Bharata in many ways and Bharata returned to Ayodhya with the sandals; how Bharata lived there; the deed of Jayanta, son of Indra; and then the meeting of the Lord with the sage Atri.
+mk: ಆಮೇಲೆ ರಘುಪತಿಯು ಭರತನನ್ನು ಬಗೆಬಗೆಯಾಗಿ ಸಮಾಧಾನಪಡಿಸಿದುದು, ಅವನು ಪಾದುಕೆಗಳನ್ನು ತೆಗೆದುಕೊಂಡು ಅಯೋಧ್ಯೆಗೆ ಮರಳಿದುದು, ಭರತನ ಜೀವನರೀತಿ, ಇಂದ್ರನ ಮಗ ಜಯಂತನ ಕೃತ್ಯ, ಮತ್ತೆ ಪ್ರಭುವು ಅತ್ರಿ ಮುನಿಯನ್ನು ಭೇಟಿಯಾದುದು ಇವನ್ನು ವರ್ಣಿಸಿದನು.
+
+@ 65  h=dōhā
+kahi birādha badha jēhi bidhi / dēha tajī sarabhaṅga / barani sutīchana prīti puni / prabhu agasti satasaṅga
+s: kahi birādha badha jēhi bidhi dēha tajī sara-bhaṅga // barani sutīchana prīti puni prabhu agasti sata-saṅga
+me: He told of the slaying of Viradha and of how Sharabhanga gave up his body; then he described the love of Sutikshna and the Lord's holy meeting with the sage Agastya.
+mk: ವಿರಾಧನ ವಧೆ, ಶರಭಂಗನು ದೇಹತ್ಯಾಗ ಮಾಡಿದ ರೀತಿ ಇವನ್ನು ಹೇಳಿ, ಆಮೇಲೆ ಸುತೀಕ್ಷ್ಣನ ಪ್ರೀತಿಯನ್ನೂ ಪ್ರಭುವು ಅಗಸ್ತ್ಯ ಮುನಿಯೊಡನೆ ಮಾಡಿದ ಸತ್ಸಂಗವನ್ನೂ ವರ್ಣಿಸಿದನು.

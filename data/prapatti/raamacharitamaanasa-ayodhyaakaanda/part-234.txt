@@ -1,0 +1,42 @@
+n: 234
+name: caupāī
+t: Doha 233
+source: https://www.prapatti.com/slokas/english/Raamacharitamaanasa/ayodhyaakaanda.pdf (Sunder Kidambi)
+lang: awadhi
+
+@ 1
+jau̐ na hōta jaga / janama bharata kō / sakala dharama dhura / dharani dharata kō / kabi kula agama / bharata guna gāthā / kō jānai tumha / binu raghu_nāthā
+s: jau̐ na hōta jaga janama bharata kō // sakala dharama dhura dharani dharata kō // kabi kula agama bharata guna gāthā // kō jānai tumha binu raghu-nāthā
+me: If Bharata had not been born into the world, who on earth would have carried the burden of all dharma? The story of Bharata's virtues is beyond the reach of the whole race of poets; who could know it but you, Raghunatha?
+mk: ಭರತನು ಜಗತ್ತಿನಲ್ಲಿ ಹುಟ್ಟದಿದ್ದರೆ ಭೂಮಿಯ ಮೇಲೆ ಸಕಲ ಧರ್ಮಗಳ ಭಾರವನ್ನು ಯಾರು ಹೊರುತ್ತಿದ್ದರು? ಭರತನ ಗುಣಗಳ ಕಥೆ ಕವಿಕುಲಕ್ಕೇ ಅಗಮ್ಯವಾದುದು; ರಘುನಾಥ, ನಿನ್ನ ಹೊರತು ಅದನ್ನು ಯಾರು ತಿಳಿಯಬಲ್ಲರು?
+
+@ 2
+lakhana rāma siya̐ / suni sura bānī / ati sukhu lahēu / na jāi bakhānī / ihā̐ bharatu saba / sahita sahāē / mandākinī̐ / punīta nahāē
+s: lakhana rāma siya̐ suni sura bānī // ati sukhu lahēu na jāi bakhānī // ihā̐ bharatu saba sahita sahāē // mandākinī̐ punīta nahāē
+me: Hearing the words of the gods, Lakshmana, Rama and Sita felt a joy too great to be described. Here, meanwhile, Bharata and all his companions bathed in the holy Mandakini.
+mk: ದೇವತೆಗಳ ಮಾತನ್ನು ಕೇಳಿ ಲಕ್ಷ್ಮಣ, ರಾಮ, ಸೀತೆಯರು ವರ್ಣಿಸಲಾಗದಷ್ಟು ಸುಖವನ್ನು ಪಡೆದರು. ಇತ್ತ ಭರತನು ತನ್ನ ಸಹಚರರೆಲ್ಲರೊಡನೆ ಪವಿತ್ರವಾದ ಮಂದಾಕಿನಿಯಲ್ಲಿ ಸ್ನಾನಮಾಡಿದನು.
+
+# Ayodhya Kanda, part 19 (source lines 7394-7807: from caupai 3 before doha 233 to caupai 2 after doha 245).
+# The print's vowel with a ring (karahı̊, māhī̊, mōrē̊, jaů) is a nasal vowel, written here with U+0310
+# (karahi̐, māhī̐, mōrē̐, jau̐), as in the other Awadhi files; the print's dotless ı is i and ů is u here.
+# The caupāī numbers start again after each dōhā: each dōhā with the caupāīs before it is one %part.
+# Each printed half-line of a caupāī is split into two padas. The page-top "caupāī" repeated after
+# caupāī 1 before dōhā 239 is left out.
+
+@ 3
+sarita samīpa / rākhi saba lōgā / māgi mātu gura / saciva niyōgā / calē bharatu jaha̐ / siya raghurāī / sātha niṣāda_nāthu / laghu bhāī
+s: sarita samīpa rākhi saba lōgā // māgi mātu gura saciva niyōgā // calē bharatu jaha̐ siya raghu-rāī // sātha niṣāda-nāthu laghu bhāī
+me: Leaving all the people near the river, and taking leave of the mothers, the guru and the ministers, Bharata set out for the place where Sita and Raghurai were, with the lord of the Nishadas and his younger brother beside him.
+mk: ಎಲ್ಲ ಜನರನ್ನೂ ನದಿಯ ಬಳಿಯಲ್ಲೇ ಇರಿಸಿ, ತಾಯಂದಿರು, ಗುರು, ಮಂತ್ರಿಗಳ ಅನುಮತಿ ಪಡೆದು, ಭರತನು ನಿಷಾದರಾಜನನ್ನೂ ತಮ್ಮನನ್ನೂ ಜೊತೆಗೆ ಕರೆದುಕೊಂಡು ಸೀತೆಯೂ ರಘುರಾಯನೂ ಇದ್ದಲ್ಲಿಗೆ ಹೊರಟನು.
+
+@ 4
+samujhi mātu / karataba sakucāhī̐ / karata kutaraka / kōṭi mana māhī̐ / rāmu lakhanu siya / suni mama nāū̐ / uṭhi jani anata / jāhi̐ taji ṭhāū̐
+s: samujhi mātu karataba sakucāhī̐ // karata ku-taraka kōṭi mana māhī̐ // rāmu lakhanu siya suni mama nāū̐ // uṭhi jani anata jāhi̐ taji ṭhāū̐
+me: Thinking of what his mother had done, he shrank with shame, and in his mind he raised a crore of anxious doubts: Hearing my name, may Rama, Lakshmana and Sita not get up, leave this place and go somewhere else.
+mk: ತಾಯಿಯ ಕೃತ್ಯವನ್ನು ನೆನೆದು ಅವನು ನಾಚಿಕೆಯಿಂದ ಕುಗ್ಗಿಹೋದನು; ಮನಸ್ಸಿನಲ್ಲಿ ಕೋಟಿ ಕುತರ್ಕಗಳನ್ನು ಮಾಡತೊಡಗಿದನು: ನನ್ನ ಹೆಸರು ಕೇಳಿ ರಾಮ, ಲಕ್ಷ್ಮಣ, ಸೀತೆಯರು ಈ ಸ್ಥಳವನ್ನು ಬಿಟ್ಟು ಎದ್ದು ಬೇರೆಡೆಗೆ ಹೊರಟುಹೋಗದಿರಲಿ.
+
+@ 233  h=dōhā
+mātu matē mahu̐ māni mōhi / jō kachu karahi̐ sō thōra / agha avaguna chami ādarahi̐ / samujhi āpanī ōra
+s: mātu matē mahu̐ māni mōhi jō kachu karahi̐ sō thōra // agha avaguna chami ādarahi̐ samujhi āpanī ōra
+me: If, taking me to be a party to my mother's plan, they do anything at all to me, it would be too little. Yet, looking to their own goodness, they may forgive my sins and faults and receive me with kindness.
+mk: ನಾನು ತಾಯಿಯ ಸಂಚಿನಲ್ಲಿ ಭಾಗಿಯೆಂದು ಭಾವಿಸಿ ಅವರು ನನಗೆ ಏನು ಮಾಡಿದರೂ ಅದು ಕಡಿಮೆಯೇ. ಆದರೂ ತಮ್ಮ ಸ್ವಭಾವವನ್ನು ನೋಡಿಕೊಂಡು ಅವರು ನನ್ನ ಪಾಪ ದೋಷಗಳನ್ನು ಕ್ಷಮಿಸಿ ನನ್ನನ್ನು ಆದರಿಸಬಹುದು.

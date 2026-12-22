@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="sa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nrisimha Avataram chanting text</title>
+<meta name="claude:search" content="A large-print chanting page for the Nrisimha Avataram. Each verse shows the original printed text, then half-verse lines split for chanting in Devanagari, Kannada, exact IAST and simple English, a Sanskrit sandhi split and meanings in English and Kannada. Readers can enlarge text, hide scripts, jump to a sarga, and save a sarga as PDF or the whole text as an offline file. Looks like a printed parayana book.">
+<link rel="stylesheet" href="fonts.css">
+<style id="fonts"></style>
+<style>
+/* VOICE devotional and calm: a page to chant from
+   IDEA a printed parayana book, one verse per block, half-verse lines
+   PICTURE the verses themselves, set very large in several scripts
+   COLOUR white page, near-black ink, kumkum red band and numbers, turmeric hairlines
+   TYPE Noto Serif Devanagari / Kannada for verses, Noto Serif italic for IAST, Noto Sans for the rest
+   LAYOUT header band, sticky sarga bar, save panel, verses with a 72px number gutter; stacked on phones */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+:root{color-scheme:light;--bg:#ffffff;--ink:#1b1513;--soft:#5b4f4a;--red:#a8141a;--band:#8e1016;--gold:#e2a32a;--panel:#fbf4ea;--onred:#ffffff;--fs:1}
+:root[data-mode=dark],:root[data-theme=dark]:not([data-mode=light]){color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--onred:#1b0e0e}
+@media(prefers-color-scheme:dark){:root:not([data-mode]):not([data-theme=light]){color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--onred:#1b0e0e}}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+.band{padding-top:22px;padding-top:clamp(22px,3.5vw,44px);padding-bottom:22px;padding-bottom:clamp(22px,3.5vw,44px);padding-left:16px;padding-left:max(5vw,16px);padding-right:16px;padding-right:max(5vw,16px)}
+header{background:var(--band);color:#fff6ef}
+.hwrap,.chips,main,footer>p{max-width:980px;margin-left:auto;margin-right:auto}
+.hwrap{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:end;justify-content:space-between}
+h1{font:600 32px/1.05 "Noto Serif Devanagari","Noto Serif",serif;font:600 clamp(32px,5vw,48px)/1.05 "Noto Serif Devanagari","Noto Serif",serif;margin:0}
+.home{display:inline-block;margin-bottom:10px;color:#fff6ef;font:600 15px "Noto Sans",sans-serif;text-decoration:none;opacity:.85}.home:hover{opacity:1;text-decoration:underline}
+.mid .g{display:none}
+h1 small{display:block;font:500 17px/1.4 "Noto Sans",sans-serif;font:500 clamp(17px,2.2vw,21px)/1.4 "Noto Sans",sans-serif;margin-top:10px;opacity:.9}
+.size{display:flex;gap:10px}
+.size button{font:600 17px "Noto Sans",sans-serif;min-width:48px;height:44px;border-radius:22px;border:1.5px solid #fff6ef;background:transparent;color:#fff6ef;cursor:pointer}
+.size button:hover{background:rgba(255,255,255,.14)}
+.tools{display:flex;flex-wrap:wrap;gap:10px 18px}
+.mode,.seg{display:flex;border:1.5px solid #fff6ef;border-radius:22px;overflow:hidden;height:44px}
+.mode button,.seg button{font:600 15px "Noto Sans",sans-serif;min-width:64px;padding:0 12px;border:0;background:transparent;color:#fff6ef;cursor:pointer}
+.mode button+button,.seg button+button{border-left:1.5px solid rgba(255,246,239,.5)}
+.mode button[aria-pressed=true],.seg button[aria-pressed=true]{background:#fff6ef;color:#8e1016}
+.base{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;max-width:980px;margin:18px auto 0;font-size:15px}
+#clearBtn{font:600 15px "Noto Sans",sans-serif;height:44px;padding:0 16px;border-radius:22px;border:0;background:#fff6ef;color:#8e1016;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips label{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:20px;background:rgba(255,255,255,.12);font-size:15px;cursor:pointer;user-select:none}
+.chips input{width:18px;height:18px;margin:0;accent-color:var(--gold)}
+.jump{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:8px 16px;padding:8px max(5vw,16px);background:var(--bg);border-bottom:1.5px solid var(--gold)}
+.all{display:inline-flex;align-items:center;min-height:40px;margin-right:8px;color:var(--red);font-weight:600;font-size:15px;text-decoration:none;white-space:pre}.all:hover{text-decoration:underline}
+#goto{max-width:290px;text-overflow:ellipsis}
+.jump label,.save>label{font-weight:600;font-size:15px}
+select{font:16px "Noto Sans",sans-serif;height:44px;border-radius:8px;border:1.5px solid var(--soft);background:var(--bg);color:var(--ink);padding:0 10px;max-width:100%}
+.btn{font:600 16px/1.25 "Noto Sans",sans-serif;min-height:44px;padding:8px 18px;border-radius:22px;border:0;background:var(--red);color:var(--onred);cursor:pointer}
+.btn.alt{background:transparent;color:var(--red);border:1.5px solid var(--red)}
+.jump .btn{min-height:40px;padding-top:0;padding-bottom:0}
+.qs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:15px}
+.qs span{font-weight:600}
+.jump .qs label{display:flex;align-items:center;gap:7px;height:40px;padding:0 12px;border-radius:20px;background:var(--panel);font-weight:500;cursor:pointer;user-select:none}
+.qs input{width:18px;height:18px;margin:0;accent-color:var(--gold)}
+.btn:disabled{opacity:.55;cursor:progress}
+button:focus-visible,select:focus-visible,.chips label:focus-within,.qs label:focus-within{outline:3px solid var(--gold);outline-offset:2px}
+.note{font-size:15px;color:var(--soft);margin:0 0 8px;max-width:70ch}
+.save{display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:var(--panel);border-radius:12px;padding:14px 16px;margin:14px 0 8px}
+header .save{max-width:980px;margin:18px auto 0;color:var(--ink)}
+#saveMsg{flex-basis:100%;margin:0;font-size:14px;color:var(--soft)}
+.sh{font:600 calc(28px*var(--fs))/1.2 "Noto Serif Devanagari","Noto Serif",serif;color:var(--red);margin:26px 0 6px;scroll-margin-top:calc(var(--nav,64px) + 8px)}
+.verse{display:grid;grid-template-columns:72px minmax(0,1fr);gap:0 24px;padding:30px 0;border-top:1.5px solid var(--gold);scroll-margin-top:calc(var(--nav,64px) + 8px)}
+.num{font:600 calc(34px*var(--fs))/1.2 "Noto Serif Devanagari","Noto Serif",serif;color:var(--red)}
+.num span{display:block;font:500 13px "Noto Sans",sans-serif;color:var(--soft);margin-top:4px}
+.blk{margin:0 0 20px}
+.lbl{font:600 13px "Noto Sans",sans-serif;color:var(--soft);margin:0 0 4px}
+.spk{margin:0 0 10px;font:600 calc(20px*var(--fs))/1.4 "Noto Serif Devanagari","Noto Serif Kannada","Noto Serif",serif;color:var(--red)}
+.orig p:not(.lbl){overflow-wrap:break-word;margin:0;font:500 calc(27px*var(--fs))/1.6 "Noto Serif Devanagari","Noto Serif",serif;color:var(--soft)}
+.ln{margin:0;padding-left:1.2em;text-indent:-1.2em}
+.pd{display:inline-block;max-width:100%;text-indent:0;vertical-align:top;word-spacing:.25em}
+.pd+.pd{margin-left:.5em}
+.dev .ln{font:500 calc(32px*var(--fs))/1.55 "Noto Serif Devanagari","Noto Serif",serif}
+.kan .ln{font:500 calc(30px*var(--fs))/1.6 "Noto Serif Kannada","Noto Sans Kannada","Noto Serif",serif}
+.iast .ln{font:italic 400 calc(24px*var(--fs))/1.5 "Noto Serif",Georgia,serif}
+.simp .ln{font:500 calc(23px*var(--fs))/1.5 "Noto Sans",system-ui,sans-serif}
+.vib{background:var(--panel);border-radius:10px;padding:14px 18px}
+.vib p:not(.lbl){margin:0;font:500 calc(24px*var(--fs))/1.6 "Noto Serif Devanagari","Noto Serif",serif}
+.mean p{margin:0 0 10px;font-size:calc(19px*var(--fs));line-height:1.6;max-width:62ch}
+.mean p[lang=kn]{font-family:"Noto Sans Kannada","Noto Sans",sans-serif;font-size:calc(20px*var(--fs))}
+.mean b{font-size:14px;font-weight:600;color:var(--red);margin-right:8px;white-space:nowrap}
+footer{border-top:1.5px solid var(--gold);font-size:15px;color:var(--soft)}
+h1,.ln,.pl{overflow-wrap:anywhere}
+footer>p{overflow-wrap:anywhere;margin-top:0;margin-bottom:10px}
+.offstage{position:fixed;left:-10000px;top:0;width:760px;overflow:hidden}
+.print{width:740px;padding:0 10px;background:#fff;color:#111;--bg:#fff;--ink:#111;--soft:#555;--red:#a8141a;--gold:#d99a22;--panel:#f6efe4}
+.print h2,.pdoc h2{font:600 30px/1.2 "Noto Serif Devanagari","Noto Serif",serif;margin:0 0 4px;color:#8e1016}
+.print .sub,.pdoc .sub{font-size:14px;color:#555;margin:0 0 6px}
+.print .verse{grid-template-columns:60px minmax(0,1fr);padding:20px 0}
+.print .verse,.pdoc .verse{break-inside:avoid;page-break-inside:avoid}
+body.no-orig .orig,body.no-dev .dev,body.no-kan .kan,body.no-iast .iast,body.no-simp .simp,body.no-vib .vib,body.no-me .me,body.no-mk .mk,body.no-me.no-mk .mean{display:none}
+@media print{.home,header .tools,.base,.chips,.jump,.save,.note,footer{display:none!important}header{background:#fff!important;color:#8e1016!important;padding:0 0 8px!important}:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--panel:#f6efe4!important}body{background:#fff;color:#111}.band{padding-left:0;padding-right:0}.sh{break-before:page;page-break-before:always}.sh:first-child{break-before:auto;page-break-before:auto}.verse{break-inside:avoid;page-break-inside:avoid}}
+@media screen{.verse{content-visibility:auto;contain-intrinsic-size:auto var(--vh,1000px)}}
+@media(max-width:600px){.jump{gap:8px 6px}.all{margin-right:0}.all span{display:none}#goto{max-width:none}.jump>label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.jump select{flex:1 1 0;min-width:0;width:auto;padding:0 4px 0 8px}.qs{flex:1 0 100%;gap:5px;font-size:13px}.jump .qs label{height:36px;padding:0 8px;gap:5px;font-size:13px}.qs input{width:16px;height:16px}.jump .btn{padding:0 9px;flex:none;font-size:14px}.all{font-size:14px}.verse{grid-template-columns:minmax(0,1fr);padding:24px 0}.num{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="hwrap">
+    <div><a class="home" href="index.html">← All texts</a><h1>श्री नृसिंहावतारम् · ಶ್ರೀ ನೃಸಿಂಹಾವತಾರಮ್<small id="range"></small></h1></div>
+    <div class="tools">
+    <div class="seg" role="group" aria-label="Chanting split" title="Full split: every word and compound part apart. Middle way: words joined by sandhi stay together.">
+      <button data-s="full" aria-pressed="true">Full split</button>
+      <button data-s="mid" aria-pressed="false">Middle way</button>
+    </div>
+    <div class="mode" role="group" aria-label="Colour mode">
+      <button data-m="auto" aria-pressed="true">Auto</button>
+      <button data-m="light" aria-pressed="false">Light</button>
+      <button data-m="dark" aria-pressed="false">Dark</button>
+    </div>
+    <div class="size" role="group" aria-label="Text size">
+      <button id="smaller" aria-label="Smaller text">A−</button>
+      <button id="reset" aria-label="Default text size">A</button>
+      <button id="bigger" aria-label="Larger text">A+</button>
+    </div>
+    </div>
+  </div>
+  <div class="save">
+    <label for="sarga">Print or save a part</label>
+    <select id="sarga"></select>
+    <select id="paper" aria-label="Paper size"><option value="a4">A4</option><option value="letter">Letter</option></select>
+    <button class="btn" id="pdfBtn">Download PDF</button>
+    <button class="btn alt" id="htmlBtn">Download print-ready page</button>
+    <button class="btn alt" id="offBtn">Download offline copy</button>
+    <button class="btn" id="printBtn">Print or save this part as PDF</button>
+    <button class="btn alt" id="printAllBtn">Print or save the whole text as PDF</button>
+    <p id="saveMsg">Prints the scripts, meanings, split and text size chosen on this page. In the print window, choose Save as PDF to make a PDF.</p>
+  </div>
+  <div class="base" role="group" aria-label="Text to show">
+    <button id="clearBtn" title="Untick everything except the one text chosen here">Unselect all</button>
+    <span>but keep</span>
+    <div class="seg" id="baseSeg">
+      <button data-k="sa" aria-pressed="true">Devanagari</button>
+      <button data-k="kn" aria-pressed="false">Kannada</button>
+    </div>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Show or hide"></div>
+</header>
+<nav class="jump" aria-label="Go to part">
+  <button class="btn alt" id="backBtn" title="Back to where you were reading, or to the page you came from">← Back</button>
+  <a class="all" href="index.html" aria-label="All texts">All<span> texts</span></a>
+  <label for="goto">Go to part</label>
+  <select id="goto"></select>
+  <button class="btn" id="goBtn">Go</button>
+  <button class="btn alt" id="topBtn">Top</button>
+  <div class="qs" id="qs" role="group" aria-label="Chanting split: show or hide"></div>
+</nav>
+<main class="band">
+  <p class="note">Each line is half a verse (two padas), split into chanting chunks without changing any sound. Take a short pause at the comma and a full breath at the end of the line. Sandhi vibhajanam is for understanding only; chant from the lines above it. The text follows the prapatti.com edition; the meanings are not yet reviewed by a scholar.</p>
+  <div id="verses"></div>
+</main>
+<footer class="band">
+  <p>Text from prapatti.com (https://www.prapatti.com/slokas/english/nrisimhaavataaram1.pdf), prepared by Sunder Kidambi. Kannada lines are converted letter for letter from the Devanagari, so the sounds match exactly.</p>
+</footer>
+<script id="app">
+{
+const SARGAS=[{"n":1,"name":"श्री नृसिंहावतारम्","t":"Nrisimha Avataram","verses":[{"o":["अथागतं ते प्रह्लादं दृष्ट्वा दैत्याः सुविस्मिताः ।","शशंसुर्दैत्यपतये यैः क्षिप्तः स महार्णवे ॥ १ ॥"],"d":["अथागतं ते प्रह्लादं","दृष्ट्वा दैत्याः सुविस्मिताः ।","शशंसुर् दैत्य पतये","यैः क्षिप्तः स महार्णवे ॥"],"e":["athāgataṃ te prahlādaṃ","dṛṣṭvā daityāḥ suvismitāḥ |","śaśaṃsur daitya pataye","yaiḥ kṣiptaḥ sa mahārṇave ||"],"s":["अथ आगतम् ते प्रह्लादम् दृष्ट्वा दैत्याः सु-विस्मिताः ।","शशंसुः दैत्य-पतये यैः क्षिप्तः सः महा-अर्णवे ॥"],"me":"Markandeya said: Then the demons saw that Prahlada had come back, and they were greatly astonished. These were the very demons who had thrown him into the great ocean, and they went and told the lord of the daityas what had happened.","mk":"ಮಾರ್ಕಂಡೇಯರು ಹೇಳಿದರು: ಆಗ ಪ್ರಹ್ಲಾದನು ಹಿಂತಿರುಗಿ ಬಂದದ್ದನ್ನು ನೋಡಿ ರಾಕ್ಷಸರು ಬಹಳ ಆಶ್ಚರ್ಯಪಟ್ಟರು. ಅವನನ್ನು ಮಹಾಸಾಗರಕ್ಕೆ ಎಸೆದಿದ್ದ ಅದೇ ರಾಕ್ಷಸರು ಹೋಗಿ ದೈತ್ಯರಾಜನಿಗೆ ಈ ಸುದ್ದಿಯನ್ನು ತಿಳಿಸಿದರು.","vn":1,"h":"मार्कण्डेय उवाच","k":["11","111","01","1111"]},{"o":["स्वस्थं तमागतं श्रुत्वा दैत्यराड्विस्मयाकुलः ।","आहूयतां च इत्याह क्रोधान्मृत्युवशे स्थितः ॥ २ ॥"],"d":["स्वस्थं तम् आगतं श्रुत्वा","दैत्य राड् विस्मयाकुलः ।","आहूयतां च इत्याह","क्रोधान् मृत्यु वशे स्थितः ॥"],"e":["svasthaṃ tam āgataṃ śrutvā","daitya rāḍ vismayākulaḥ |","āhūyatāṃ ca ityāha","krodhān mṛtyu vaśe sthitaḥ ||"],"s":["स्वस्थम् तम् आगतम् श्रुत्वा दैत्य-राट् विस्मय-आकुलः ।","आहूयताम् च इति आह क्रोधात् मृत्यु-वशे स्थितः ॥"],"me":"Hearing that Prahlada had returned safe and unharmed, the king of the daityas was shaken with amazement. Already in the grip of death, he said in anger, \"Let him be brought here.\"","mk":"ಪ್ರಹ್ಲಾದನು ಯಾವ ಹಾನಿಯೂ ಇಲ್ಲದೆ ಸುರಕ್ಷಿತವಾಗಿ ಹಿಂತಿರುಗಿದನೆಂದು ಕೇಳಿ ದೈತ್ಯರಾಜನು ಆಶ್ಚರ್ಯದಿಂದ ತಳಮಳಗೊಂಡನು. ಆಗಲೇ ಮೃತ್ಯುವಿನ ವಶದಲ್ಲಿದ್ದ ಅವನು ಕೋಪದಿಂದ \"ಅವನನ್ನು ಇಲ್ಲಿಗೆ ಕರೆತನ್ನಿ\" ಎಂದು ಹೇಳಿದನು.","vn":2,"k":["111","101","11","0111"]},{"o":["तथासुरैर्दुरानीतः समासीनं स दिव्यदृक् ।","आसन्नमृत्युं दैत्येन्द्रं ददर्शात्यूर्जितश्रियम् ॥ ३ ॥"],"d":["तथा सुरैर् दुरानीतः","समासीनं स दिव्य दृक् ।","आसन्न मृत्युं दैत्येन्द्रं","ददर्शा त्यूर्जित श्रियम् ॥"],"e":["tathā surair durānītaḥ","samāsīnaṃ sa divya dṛk |","āsanna mṛtyuṃ daityendraṃ","dadarśā tyūrjita śriyam ||"],"s":["तथा असुरैः दुरानीतः समासीनम् सः दिव्य-दृक् ।","आसन्न-मृत्युम् दैत्य-इन्द्रम् ददर्श अति-ऊर्जित-श्रियम् ॥"],"me":"Dragged there roughly by the asuras, Prahlada, whose vision was divine, saw the lord of the daityas seated before him. He was blazing with great splendour, yet his death was close at hand.","mk":"ಅಸುರರು ಒರಟಾಗಿ ಎಳೆದುಕೊಂಡು ಬಂದಾಗ, ದಿವ್ಯ ದೃಷ್ಟಿಯುಳ್ಳ ಪ್ರಹ್ಲಾದನು ಅಲ್ಲಿ ಕುಳಿತಿದ್ದ ದೈತ್ಯೇಂದ್ರನನ್ನು ಕಂಡನು. ಅವನು ಅತಿಶಯವಾದ ವೈಭವದಿಂದ ಬೆಳಗುತ್ತಿದ್ದರೂ ಅವನ ಮರಣವು ಹತ್ತಿರ ಬಂದಿತ್ತು.","vn":3,"k":["00","1111","11","011"]},{"o":["नीलांशुमिश्रमाणिक्यद्युतिच्छन्नविभूषणम् ।","सधूमाग्निमिव व्याप्तमुच्चासनचितिस्थितम् ॥ ४ ॥"],"d":["नीलांशु मिश्र माणिक्य","द्युति च्छन्न विभूषणम् ।","सधूमाग्निम् इव व्याप्त","मुच्चासन चिति स्थितम् ॥"],"e":["nīlāṃśu miśra māṇikya","dyuti cchanna vibhūṣaṇam |","sadhūmāgnim iva vyāpta","muccāsana citi sthitam ||"],"s":["नील-अंशु-मिश्र-माणिक्य-द्युति-छन्न-विभूषणम् ।","स-धूम-अग्निम् इव व्याप्तम् उच्च-आसन-चिति-स्थितम् ॥"],"me":"His ornaments were covered by the glow of rubies mixed with blue rays of sapphires. Seated high on a raised throne platform, he looked like a fire wrapped in smoke, spreading out all around.","mk":"ನೀಲಮಣಿಗಳ ಕಿರಣಗಳೊಡನೆ ಬೆರೆತ ಮಾಣಿಕ್ಯಗಳ ಕಾಂತಿಯಿಂದ ಅವನ ಆಭರಣಗಳು ಮುಚ್ಚಿಹೋಗಿದ್ದವು. ಎತ್ತರದ ಸಿಂಹಾಸನದ ವೇದಿಕೆಯ ಮೇಲೆ ಕುಳಿತಿದ್ದ ಅವನು ಹೊಗೆಯಿಂದ ಸುತ್ತುವರಿದು ಎಲ್ಲೆಡೆ ಹರಡಿದ ಬೆಂಕಿಯಂತೆ ಕಾಣುತ್ತಿದ್ದನು.","vn":4,"k":["11","011","11","011"]},{"o":["दंष्ट्रोत्कटैर्घोरतरैर्घनच्छविभिरुद्भटैः ।","कुमार्गदर्शिभिर्दैत्यैर्यमद्त्तैरिवावृतम् ॥ ५ ॥"],"d":["दंष्ट्रोत्कटैर् घोरतरैर्","घनच्छविभिर् उद्भटैः ।","कुमार्ग दर्शिभिर् दैत्यैर्","यमद्त्तैर् इवावृतम् ॥"],"e":["daṃṣṭrotkaṭair ghoratarair","ghanacchavibhir udbhaṭaiḥ |","kumārga darśibhir daityair","yamadttair ivāvṛtam ||"],"s":["दंष्ट्रा-उत्कटैः घोर-तरैः घन-छविभिः उद्भटैः ।","कु-मार्ग-दर्शिभिः दैत्यैः यम-दत्तैः इव आवृतम् ॥"],"me":"He was surrounded by daityas with fearsome tusks, most terrible, dark as rain clouds and arrogant. They were guides on the evil path, and looked as if Yama himself had sent them.","mk":"ಭಯಂಕರವಾದ ಕೋರೆಹಲ್ಲುಗಳುಳ್ಳ, ಅತಿ ಘೋರರಾದ, ಮಳೆಮೋಡದಂತೆ ಕಪ್ಪಾದ, ಅಹಂಕಾರಿಗಳಾದ ದೈತ್ಯರು ಅವನನ್ನು ಸುತ್ತುವರಿದಿದ್ದರು. ಕೆಟ್ಟ ದಾರಿಯನ್ನು ತೋರಿಸುವ ಅವರು ಯಮನೇ ಕಳುಹಿಸಿದವರಂತೆ ಕಾಣುತ್ತಿದ್ದರು.","vn":5,"k":["0","01","10","01"]},{"o":["दूरात् प्रणम्य पितरं प्राञ्जलिस्तु व्यवस्थितः ।","अथाहाकारणक्रोधः स खलो भर्त्सयन् सुतम् ॥ ६ ॥"],"d":["दूरात् प्रणम्य पितरं","प्राञ्जलिस् तु व्यवस्थितः ।","अथाहा कारण क्रोधः","स खलो भर्त्सयन् सुतम् ॥"],"e":["dūrāt praṇamya pitaraṃ","prāñjalis tu vyavasthitaḥ |","athāhā kāraṇa krodhaḥ","sa khalo bhartsayan sutam ||"],"s":["दूरात् प्रणम्य पितरम् प्राञ्जलिः तु व्यवस्थितः ।","अथ आह अकारण-क्रोधः सः खलः भर्त्सयन् सुतम् ॥"],"me":"Prahlada bowed to his father from a distance and stood there with palms joined. Then that wicked one, angry without any cause, spoke, scolding his son.","mk":"ಪ್ರಹ್ಲಾದನು ದೂರದಿಂದಲೇ ತಂದೆಗೆ ನಮಸ್ಕರಿಸಿ ಕೈಮುಗಿದು ನಿಂತನು. ಆಗ ಯಾವ ಕಾರಣವೂ ಇಲ್ಲದೆ ಕೋಪಗೊಂಡ ಆ ದುಷ್ಟನು ಮಗನನ್ನು ಗದರಿಸುತ್ತಾ ಹೀಗೆ ಹೇಳಿದನು.","vn":6,"k":["11","011","01","1111"]},{"o":["भगवत्प्रियमत्युच्चैर्मृत्युमेवाश्रयन्निव ।","मूढ रे शृणु मद्वाक्यमेतदेवान्तिमं ध्रुवम् ॥ ७ ॥"],"d":["भगवत् प्रियम् अत्युच्चैर्","मृत्युम् एवाश्रयन्न् इव ।","मूढ रे शृणु मद्वाक्य","मेतदेवान्तिमं ध्रुवम् ॥"],"e":["bhagavat priyam atyuccair","mṛtyum evāśrayann iva |","mūḍha re śṛṇu madvākya","metadevāntimaṃ dhruvam ||"],"s":["भगवत्-प्रियम् अति-उच्चैः मृत्युम् एव आश्रयन् इव ।","मूढ रे शृणु मत्-वाक्यम् एतत् एव अन्तिमम् ध्रुवम् ॥"],"me":"Very loudly, to that son so dear to the Lord, as if he were taking hold of death itself, he said: \"Fool, listen to my words. This is surely the last thing I will say to you.\"","mk":"ಭಗವಂತನಿಗೆ ಪ್ರಿಯನಾದ ಆ ಮಗನಿಗೆ, ಮೃತ್ಯುವನ್ನೇ ಆಶ್ರಯಿಸುತ್ತಿರುವವನಂತೆ, ಅವನು ಗಟ್ಟಿಯಾಗಿ ಹೇಳಿದನು: \"ಮೂರ್ಖನೇ, ನನ್ನ ಮಾತನ್ನು ಕೇಳು. ಇದೇ ನಿನಗೆ ನಾನು ಹೇಳುವ ಕೊನೆಯ ಮಾತು, ಇದು ಖಚಿತ.\"","vn":7,"k":["11","101","111","11"]},{"o":["इतो न त्वां प्रवक्ष्यामि श्रुत्वा कुरु यथेप्सितम् ।","उक्त्वेति द्रूतमाकृष्य चन्द्रहासासिमद्भुतम् ॥ ८ ॥"],"d":["इतो न त्वां प्रवक्ष्यामि","श्रुत्वा कुरु यथेप्सितम् ।","उक्त्वेति द्रूतम् आकृष्य","चन्द्रहासासिम् अद्भुतम् ॥"],"e":["ito na tvāṃ pravakṣyāmi","śrutvā kuru yathepsitam |","uktveti drūtam ākṛṣya","candrahāsāsim adbhutam ||"],"s":["इतः न त्वाम् प्रवक्ष्यामि श्रुत्वा कुरु यथा ईप्सितम् ।","उक्त्वा इति द्रुतम् आकृष्य चन्द्रहास-असिम् अद्भुतम् ॥"],"me":"\"After this I will not speak to you again. Having heard me, do as you please.\" Saying this, he quickly drew out his wondrous sword called Chandrahasa.","mk":"\"ಇನ್ನು ಮುಂದೆ ನಾನು ನಿನ್ನೊಡನೆ ಮಾತನಾಡುವುದಿಲ್ಲ. ಇದನ್ನು ಕೇಳಿ ನಿನಗೆ ಇಷ್ಟಬಂದಂತೆ ಮಾಡು.\" ಹೀಗೆ ಹೇಳಿ ಅವನು ಚಂದ್ರಹಾಸವೆಂಬ ಅದ್ಭುತವಾದ ಖಡ್ಗವನ್ನು ಬೇಗನೆ ಹಿರಿದನು.","vn":8,"k":["111","111","11","11"]},{"o":["सम्भ्रमाद्वीक्षितः सर्वैश्चालयन्नाह तं पुनः ।","क्व चास्ति मूढ ते विष्णुः स त्वामद्य प्ररक्षतु ॥ ९ ॥"],"d":["सम्भ्रमाद् वीक्षितः सर्वैश्","चालयन्न् आह तं पुनः ।","क्व चास्ति मूढ ते विष्णुः","स त्वाम् अद्य प्ररक्षतु ॥"],"e":["sambhramād vīkṣitaḥ sarvaiś","cālayann āha taṃ punaḥ |","kva cāsti mūḍha te viṣṇuḥ","sa tvām adya prarakṣatu ||"],"s":["सम्भ्रमात् वीक्षितः सर्वैः चालयन् आह तम् पुनः ।","क्व च अस्ति मूढ ते विष्णुः सः त्वाम् अद्य प्ररक्षतु ॥"],"me":"While everyone watched in alarm, he brandished the sword and said to him again: \"Fool, where is this Vishnu of yours? Let him protect you today.\"","mk":"ಎಲ್ಲರೂ ಗಾಬರಿಯಿಂದ ನೋಡುತ್ತಿರುವಾಗ ಅವನು ಖಡ್ಗವನ್ನು ಝಳಪಿಸುತ್ತಾ ಮತ್ತೆ ಅವನಿಗೆ ಹೇಳಿದನು: \"ಮೂರ್ಖನೇ, ನಿನ್ನ ವಿಷ್ಣು ಎಲ್ಲಿದ್ದಾನೆ? ಇಂದು ಅವನೇ ನಿನ್ನನ್ನು ರಕ್ಷಿಸಲಿ.\"","vn":9,"k":["01","0111","1111","1111"]},{"o":["त्वयोक्तं स हि सर्वत्र कस्मात्स्तम्भे न दृश्यते ।","यदि पश्यामि तं विष्णुमधुना स्तम्भमध्यगम् ॥ १० ॥"],"d":["त्वयोक्तं स हि सर्वत्र","कस्मात् स्तम्भे न दृश्यते ।","यदि पश्यामि तं विष्णु","मधुना स्तम्भ मध्यगम् ॥"],"e":["tvayoktaṃ sa hi sarvatra","kasmāt stambhe na dṛśyate |","yadi paśyāmi taṃ viṣṇu","madhunā stambha madhyagam ||"],"s":["त्वया उक्तम् सः हि सर्वत्र कस्मात् स्तम्भे न दृश्यते ।","यदि पश्यामि तम् विष्णुम् अधुना स्तम्भ-मध्य-गम् ॥"],"me":"\"You said that he is everywhere. Then why is he not seen in this pillar? If I now see that Vishnu inside the pillar,\"","mk":"\"ಅವನು ಎಲ್ಲೆಡೆಯೂ ಇದ್ದಾನೆ ಎಂದು ನೀನು ಹೇಳಿದೆ. ಹಾಗಾದರೆ ಈ ಕಂಬದಲ್ಲಿ ಏಕೆ ಕಾಣುತ್ತಿಲ್ಲ? ಈಗ ಆ ವಿಷ್ಣುವನ್ನು ಕಂಬದ ಒಳಗೆ ನಾನು ಕಂಡರೆ,\"","vn":10,"k":["111","1111","111","111"]},{"o":["तर्हि त्वां न वधिष्यामि भविष्यसि द्विधान्यथा ।","प्रह्लादोऽपि तथा दृष्ट्वा दध्यौ तं परमेश्वरम् ॥ ११ ॥"],"d":["तर्हि त्वां न वधिष्यामि","भविष्यसि द्विधान्यथा ।","प्रह्लादोऽपि तथा दृष्ट्वा","दध्यौ तं परमेश्वरम् ॥"],"e":["tarhi tvāṃ na vadhiṣyāmi","bhaviṣyasi dvidhānyathā |","prahlādo'pi tathā dṛṣṭvā","dadhyau taṃ parameśvaram ||"],"s":["तर्हि त्वाम् न वधिष्यामि भविष्यसि द्विधा अन्यथा ।","प्रह्लादः अपि तथा दृष्ट्वा दध्यौ तम् परम-ईश्वरम् ॥"],"me":"\"then I will not kill you. Otherwise you will be cut in two.\" Seeing his father like this, Prahlada too fixed his mind in meditation on that Supreme Lord.","mk":"\"ಆಗ ನಾನು ನಿನ್ನನ್ನು ಕೊಲ್ಲುವುದಿಲ್ಲ. ಇಲ್ಲದಿದ್ದರೆ ನೀನು ಎರಡು ತುಂಡಾಗುವೆ.\" ತಂದೆಯನ್ನು ಹಾಗೆ ನೋಡಿ ಪ್ರಹ್ಲಾದನೂ ಆ ಪರಮೇಶ್ವರನನ್ನು ಧ್ಯಾನಿಸಿದನು.","vn":11,"k":["111","11","11","111"]},{"o":["पुरोक्तं तद्वचः स्मृत्वा प्रणनाम कृताञ्जलिः ।","तावत्प्रस्फुटितस्तम्भो वीक्षितो दैत्यसूनुना ॥ १२ ॥"],"d":["पुरोक्तं तद् वचः स्मृत्वा","प्रणनाम कृताञ्जलिः ।","तावत् प्रस्फुटित स्तम्भो","वीक्षितो दैत्य सूनुना ॥"],"e":["puroktaṃ tad vacaḥ smṛtvā","praṇanāma kṛtāñjaliḥ |","tāvat prasphuṭita stambho","vīkṣito daitya sūnunā ||"],"s":["पुरा उक्तम् तत् वचः स्मृत्वा प्रणनाम कृत-अञ्जलिः ।","तावत् प्रस्फुटित-स्तम्भः वीक्षितः दैत्य-सूनुना ॥"],"me":"Remembering those words spoken to him earlier, he bowed with joined palms. At that very moment the son of the daitya saw the pillar burst open.","mk":"ಹಿಂದೆ ತನಗೆ ಹೇಳಲಾಗಿದ್ದ ಆ ಮಾತನ್ನು ನೆನೆದು ಅವನು ಕೈಮುಗಿದು ನಮಸ್ಕರಿಸಿದನು. ಅದೇ ಕ್ಷಣದಲ್ಲಿ ಕಂಬವು ಸೀಳಿ ಒಡೆಯುವುದನ್ನು ದೈತ್ಯನ ಮಗನು ಕಂಡನು.","vn":12,"k":["101","11","11","111"]},{"o":["आदर्शरूपौ दैत्यस्य खड्गतो यः प्रतिष्ठितः ।","तन्मध्ये दृश्यते रूपं बहुयोजनमायतम् ॥ १३ ॥"],"d":["आदर्श रूपौ दैत्यस्य","खड्गतो यः प्रतिष्ठितः ।","तन्मध्ये दृश्यते रूपं","बहु योजनम् आयतम् ॥"],"e":["ādarśa rūpau daityasya","khaḍgato yaḥ pratiṣṭhitaḥ |","tanmadhye dṛśyate rūpaṃ","bahu yojanam āyatam ||"],"s":["आदर्श-रूपौ दैत्यस्य खड्गतः यः प्रतिष्ठितः ।","तत्-मध्ये दृश्यते रूपम् बहु-योजनम् आयतम् ॥"],"me":"Inside that pillar, which stood shining like a mirror before the daitya's sword, a form was seen that stretched over many yojanas.","mk":"ದೈತ್ಯನ ಖಡ್ಗದ ಎದುರು ಕನ್ನಡಿಯಂತೆ ಹೊಳೆಯುತ್ತಾ ನಿಂತಿದ್ದ ಆ ಕಂಬದ ಮಧ್ಯದಲ್ಲಿ ಅನೇಕ ಯೋಜನಗಳಷ್ಟು ವಿಸ್ತಾರವಾದ ಒಂದು ರೂಪವು ಕಾಣಿಸಿತು.","vn":13,"k":["11","111","11","111"]},{"o":["अतिरौद्रं महाकायं दानवानां भयङ्करम् ।","महानेत्रं महावक्त्रं महादंष्ट्रं महाभुजम् ॥ १४ ॥"],"d":["अतिरौद्रं महाकायं","दानवानां भयङ्करम् ।","महा नेत्रं महा वक्त्रं","महा दंष्ट्रं महा भुजम् ॥"],"e":["atiraudraṃ mahākāyaṃ","dānavānāṃ bhayaṅkaram |","mahā netraṃ mahā vaktraṃ","mahā daṃṣṭraṃ mahā bhujam ||"],"s":["अति-रौद्रम् महा-कायम् दानवानाम् भयङ्करम् ।","महा-नेत्रम् महा-वक्त्रम् महा-दंष्ट्रम् महा-भुजम् ॥"],"me":"It was extremely fierce, with a huge body, terrifying to the danavas. It had great eyes, a great mouth, great fangs and mighty arms.","mk":"ಅದು ಅತ್ಯಂತ ಉಗ್ರವಾದ, ಮಹಾಕಾಯವುಳ್ಳ, ದಾನವರಿಗೆ ಭಯವನ್ನುಂಟುಮಾಡುವ ರೂಪವಾಗಿತ್ತು. ಅದಕ್ಕೆ ದೊಡ್ಡ ಕಣ್ಣುಗಳು, ದೊಡ್ಡ ಬಾಯಿ, ದೊಡ್ಡ ಕೋರೆಹಲ್ಲುಗಳು ಮತ್ತು ಬಲಿಷ್ಠ ತೋಳುಗಳು ಇದ್ದವು.","vn":14,"k":["1","11","111","1111"]},{"o":["महानखं महापादं कालाग्निसदृशाननम् ।","कर्णान्तकृतविस्तारवदनं चातिभीषणम् ॥ १५ ॥"],"d":["महानखं महापादं","कालाग्नि सदृशाननम् ।","कर्णान्त कृत विस्तार","वदनं चातिभीषणम् ॥"],"e":["mahānakhaṃ mahāpādaṃ","kālāgni sadṛśānanam |","karṇānta kṛta vistāra","vadanaṃ cātibhīṣaṇam ||"],"s":["महा-नखम् महा-पादम् काल-अग्नि-सदृश-आननम् ।","कर्ण-अन्त-कृत-विस्तार-वदनम् च अति-भीषणम् ॥"],"me":"It had great claws and great feet, and a face like the fire of universal destruction. Its mouth was opened wide right up to the ears, and it was most dreadful to behold.","mk":"ಅದಕ್ಕೆ ದೊಡ್ಡ ಉಗುರುಗಳು, ದೊಡ್ಡ ಪಾದಗಳು, ಪ್ರಳಯಾಗ್ನಿಯಂತಹ ಮುಖವಿತ್ತು. ಅದರ ಬಾಯಿ ಕಿವಿಗಳವರೆಗೂ ಅಗಲವಾಗಿ ತೆರೆದಿತ್ತು; ಅದು ಅತ್ಯಂತ ಭೀಕರವಾಗಿತ್ತು.","vn":15,"k":["1","11","11","11"]},{"o":["कृत्वेत्थं नारसिंहं तु ययौ विष्णुस्त्रिविक्रमः ।","नरसिंहः स्तम्भमध्यान् निर्गत्य प्रणनाद च ॥ १६ ॥"],"d":["कृत्वेत्थं नारसिंहं तु","ययौ विष्णुस् त्रिविक्रमः ।","नरसिंहः स्तम्भ मध्यान्","निर्गत्य प्रणनाद च ॥"],"e":["kṛtvetthaṃ nārasiṃhaṃ tu","yayau viṣṇus trivikramaḥ |","narasiṃhaḥ stambha madhyān","nirgatya praṇanāda ca ||"],"s":["कृत्वा इत्थम् नारसिंहम् तु ययौ विष्णुः त्रिविक्रमः ।","नरसिंहः स्तम्भ-मध्यात् निर्गत्य प्रणनाद च ॥"],"me":"Having taken on such a man-lion form, Vishnu, the Trivikrama, went forth. Narasimha came out from the middle of the pillar and gave a mighty roar.","mk":"ಹೀಗೆ ನರಸಿಂಹ ರೂಪವನ್ನು ಧರಿಸಿ ತ್ರಿವಿಕ್ರಮನಾದ ವಿಷ್ಣುವು ಹೊರಟನು. ನರಸಿಂಹನು ಕಂಬದ ಮಧ್ಯದಿಂದ ಹೊರಬಂದು ಗಟ್ಟಿಯಾಗಿ ಗರ್ಜಿಸಿದನು.","vn":16,"k":["11","101","11","111"]},{"o":["निनादश्रवणाद्दैत्या नरसिंहमवेष्टयन् ।","तान् हत्वा सकलांस्तत्र स्वपौरुषपराक्रमात् ॥ १७ ॥"],"d":["निनाद श्रवणाद् दैत्या","नरसिंहम् अवेष्टयन् ।","तान् हत्वा सकलांस् तत्र","स्व पौरुष पराक्रमात् ॥"],"e":["nināda śravaṇād daityā","narasiṃham aveṣṭayan |","tān hatvā sakalāṃs tatra","sva pauruṣa parākramāt ||"],"s":["निनाद-श्रवणात् दैत्याः नरसिंहम् अवेष्टयन् ।","तान् हत्वा सकलान् तत्र स्व-पौरुष-पराक्रमात् ॥"],"me":"Hearing that roar, the daityas surrounded Narasimha. By his own manly might and valour he killed every one of them there,","mk":"ಆ ಗರ್ಜನೆಯನ್ನು ಕೇಳಿ ದೈತ್ಯರು ನರಸಿಂಹನನ್ನು ಸುತ್ತುವರಿದರು. ತನ್ನ ಪೌರುಷ ಪರಾಕ್ರಮದಿಂದ ಅವನು ಅಲ್ಲಿ ಅವರೆಲ್ಲರನ್ನೂ ಕೊಂದು,","vn":17,"k":["10","11","110","111"]},{"o":["बभञ्ज च सभां दिव्यां हिरण्यकशिपोर्नृप ।","वारयामासुरभ्येत्य नरसिंहं महाभटाः ॥ १८ ॥"],"d":["बभञ्ज च सभां दिव्यां","हिरण्यकशिपोर् नृप ।","वारयामासुर् अभ्येत्य","नरसिंहं महा भटाः ॥"],"e":["babhañja ca sabhāṃ divyāṃ","hiraṇyakaśipor nṛpa |","vārayāmāsur abhyetya","narasiṃhaṃ mahā bhaṭāḥ ||"],"s":["बभञ्ज च सभाम् दिव्याम् हिरण्यकशिपोः नृप ।","वारयामासुः अभ्येत्य नरसिंहम् महा-भटाः ॥"],"me":"and, O king, he shattered the splendid assembly hall of Hiranyakashipu. Then great warriors rushed up and tried to hold Narasimha back.","mk":"ಓ ರಾಜನೇ, ಹಿರಣ್ಯಕಶಿಪುವಿನ ದಿವ್ಯವಾದ ಸಭಾಮಂಟಪವನ್ನು ಮುರಿದು ಹಾಕಿದನು. ಆಗ ಮಹಾವೀರರು ಬಂದು ನರಸಿಂಹನನ್ನು ತಡೆಯಲು ಯತ್ನಿಸಿದರು.","vn":18,"k":["111","01","0","111"]},{"o":["ते तु राजन् क्षणादेव नरसिंहेन वै हताः ।","ततः शस्त्राणि वर्षन्ति नरसिंहे प्रतापिनि ॥ १९ ॥"],"d":["ते तु राजन् क्षणादेव","नरसिंहेन वै हताः ।","ततः शस्त्राणि वर्षन्ति","नरसिंहे प्रतापिनि ॥"],"e":["te tu rājan kṣaṇādeva","narasiṃhena vai hatāḥ |","tataḥ śastrāṇi varṣanti","narasiṃhe pratāpini ||"],"s":["ते तु राजन् क्षणात् एव नरसिंहेन वै हताः ।","ततः शस्त्राणि वर्षन्ति नरसिंहे प्रतापिनि ॥"],"me":"But, O king, they were killed by Narasimha in a single moment. Then they rained down weapons upon the mighty Narasimha.","mk":"ಆದರೆ ಓ ರಾಜನೇ, ಅವರು ಒಂದೇ ಕ್ಷಣದಲ್ಲಿ ನರಸಿಂಹನಿಂದ ಹತರಾದರು. ಆಗ ಅವರು ಪ್ರತಾಪಶಾಲಿಯಾದ ನರಸಿಂಹನ ಮೇಲೆ ಶಸ್ತ್ರಗಳ ಮಳೆಗರೆದರು.","vn":19,"k":["111","111","11","11"]},{"o":["स तु क्षणेन भगवान् हत्वा तद्बलमोजसा ।","ननाद च महानादं दिशः शब्देन पूरयन् ॥ २० ॥"],"d":["स तु क्षणेन भगवान्","हत्वा तद् बलम् ओजसा ।","ननाद च महानादं","दिशः शब्देन पूरयन् ॥"],"e":["sa tu kṣaṇena bhagavān","hatvā tad balam ojasā |","nanāda ca mahānādaṃ","diśaḥ śabdena pūrayan ||"],"s":["सः तु क्षणेन भगवान् हत्वा तत् बलम् ओजसा ।","ननाद च महा-नादम् दिशः शब्देन पूरयन् ॥"],"me":"In a moment the Lord destroyed that army with his might. He let out a great roar, filling all the directions with its sound.","mk":"ಭಗವಂತನು ಒಂದು ಕ್ಷಣದಲ್ಲಿ ತನ್ನ ಶಕ್ತಿಯಿಂದ ಆ ಸೈನ್ಯವನ್ನು ನಾಶಮಾಡಿದನು. ತನ್ನ ಶಬ್ದದಿಂದ ಎಲ್ಲಾ ದಿಕ್ಕುಗಳನ್ನೂ ತುಂಬುತ್ತಾ ಮಹಾಗರ್ಜನೆ ಮಾಡಿದನು.","vn":20,"k":["111","1011","11","111"]},{"o":["तान्मृतानपि विज्ञाय पुनरन्यान्महासुरः ।","अष्टाशीतिसहस्राणि हेतिहस्तान् समादिशत् ॥ २१ ॥"],"d":["तान् मृतान् अपि विज्ञाय","पुनर् अन्यान् महासुरः ।","अष्टाशीति सहस्राणि","हेति हस्तान् समादिशत् ॥"],"e":["tān mṛtān api vijñāya","punar anyān mahāsuraḥ |","aṣṭāśīti sahasrāṇi","heti hastān samādiśat ||"],"s":["तान् मृतान् अपि विज्ञाय पुनः अन्यान् महा-असुरः ।","अष्टाशीति-सहस्राणि हेति-हस्तान् समादिशत् ॥"],"me":"Learning that those too had been killed, the great asura sent out eighty-eight thousand more demons, each holding weapons in hand.","mk":"ಅವರೂ ಸತ್ತರೆಂದು ತಿಳಿದು ಆ ಮಹಾಸುರನು ಕೈಯಲ್ಲಿ ಆಯುಧಗಳನ್ನು ಹಿಡಿದ ಇನ್ನೂ ಎಂಭತ್ತೆಂಟು ಸಾವಿರ ರಾಕ್ಷಸರನ್ನು ಕಳುಹಿಸಿದನು.","vn":21,"k":["111","011","1","111"]},{"o":["तेऽप्यागत्य च तं देवं रुरुधुः सर्वतोदिशम् ।","हत्वा तानखिलान् युद्धे युध्यमानो ननाद सः ॥ २२ ॥"],"d":["तेऽप्यागत्य च तं देवं","रुरुधुः सर्वतो दिशम् ।","हत्वा तान् अखिलान् युद्धे","युध्यमानो ननाद सः ॥"],"e":["te'pyāgatya ca taṃ devaṃ","rurudhuḥ sarvato diśam |","hatvā tān akhilān yuddhe","yudhyamāno nanāda saḥ ||"],"s":["ते अपि आगत्य च तम् देवम् रुरुधुः सर्वतः-दिशम् ।","हत्वा तान् अखिलान् युद्धे युध्यमानः ननाद सः ॥"],"me":"They too came and hemmed in the Lord from every direction. Fighting on, he killed all of them in the battle and roared again.","mk":"ಅವರೂ ಬಂದು ಎಲ್ಲಾ ದಿಕ್ಕುಗಳಿಂದಲೂ ಆ ದೇವನನ್ನು ಮುತ್ತಿಕೊಂಡರು. ಯುದ್ಧ ಮಾಡುತ್ತಾ ಅವನು ಅವರೆಲ್ಲರನ್ನೂ ಕೊಂದು ಮತ್ತೆ ಗರ್ಜಿಸಿದನು.","vn":22,"k":["111","101","111","111"]},{"o":["पुनः सभां बभञ्जासौ हिरण्यकशिपोः शुभाम् ।","तान् हतानपि विज्ञाय क्रोधसंरक्तलोचनः ॥ २३ ॥"],"d":["पुनः सभां बभञ्जासौ","हिरण्यकशिपोः शुभाम् ।","तान् हतान् अपि विज्ञाय","क्रोध संरक्त लोचनः ॥"],"e":["punaḥ sabhāṃ babhañjāsau","hiraṇyakaśipoḥ śubhām |","tān hatān api vijñāya","krodha saṃrakta locanaḥ ||"],"s":["पुनः सभाम् बभञ्ज असौ हिरण्यकशिपोः शुभाम् ।","तान् हतान् अपि विज्ञाय क्रोध-संरक्त-लोचनः ॥"],"me":"Once more he wrecked the beautiful hall of Hiranyakashipu. Learning that these too had been slain, Hiranyakashipu, his eyes red with rage,","mk":"ಅವನು ಮತ್ತೊಮ್ಮೆ ಹಿರಣ್ಯಕಶಿಪುವಿನ ಸುಂದರವಾದ ಸಭೆಯನ್ನು ಮುರಿದು ಹಾಕಿದನು. ಅವರೂ ಹತರಾದರೆಂದು ತಿಳಿದು, ಕೋಪದಿಂದ ಕೆಂಪಾದ ಕಣ್ಣುಗಳುಳ್ಳ,","vn":23,"k":["11","11","111","111"]},{"o":["ततो हिरण्यकशिपुर्निश्चक्राम महाबलः ।","उवाच च महीपाल दानवान् बलदर्पितान् ॥ २४ ॥"],"d":["ततो हिरण्यकशिपुर्","निश्चक्राम महाबलः ।","उवाच च महीपाल","दानवान् बल दर्पितान् ॥"],"e":["tato hiraṇyakaśipur","niścakrāma mahābalaḥ |","uvāca ca mahīpāla","dānavān bala darpitān ||"],"s":["ततः हिरण्यकशिपुः निश्चक्राम महा-बलः ।","उवाच च मही-पाल दानवान् बल-दर्पितान् ॥"],"me":"then the mighty Hiranyakashipu came out himself. And, O king, he spoke to the danavas, who were proud of their strength:","mk":"ಮಹಾಬಲಶಾಲಿಯಾದ ಹಿರಣ್ಯಕಶಿಪುವು ತಾನೇ ಹೊರಗೆ ಬಂದನು. ಓ ರಾಜನೇ, ತಮ್ಮ ಬಲದಿಂದ ಗರ್ವಿತರಾದ ದಾನವರಿಗೆ ಅವನು ಹೀಗೆ ಹೇಳಿದನು:","vn":24,"k":["1","11","11","111"]},{"o":["हन्यतां हन्यतामेष गृह्यतां गृह्यतामयम् ।","इत्येवं वदतस्तस्य प्रमुखे तु महासुरान् ॥ २५ ॥"],"d":["हन्यतां हन्यताम् एष","गृह्यतां गृह्यताम् अयम् ।","इत्येवं वदतस् तस्य","प्रमुखे तु महासुरान् ॥"],"e":["hanyatāṃ hanyatām eṣa","gṛhyatāṃ gṛhyatām ayam |","ityevaṃ vadatas tasya","pramukhe tu mahāsurān ||"],"s":["हन्यताम् हन्यताम् एषः गृह्यताम् गृह्यताम् अयम् ।","इति एवम् वदतः तस्य प्रमुखे तु महा-असुरान् ॥"],"me":"\"Kill him, kill him! Seize him, seize him!\" Even as he was shouting this, right in front of him, the great asuras","mk":"\"ಇವನನ್ನು ಕೊಲ್ಲಿರಿ, ಕೊಲ್ಲಿರಿ! ಇವನನ್ನು ಹಿಡಿಯಿರಿ, ಹಿಡಿಯಿರಿ!\" ಎಂದು ಅವನು ಹೀಗೆ ಕೂಗುತ್ತಿರುವಾಗಲೇ, ಅವನ ಕಣ್ಣೆದುರಿನಲ್ಲೇ ಮಹಾಸುರರನ್ನು,","vn":25,"k":["11","111","10","111"]},{"o":["युध्यमानान् रणे हत्वा नरसिंहो ननाद च ।","ततोऽतिदुद्रुवुर्दैत्या हतशेषा दिशो दश ॥ २६ ॥"],"d":["युध्यमानान् रणे हत्वा","नरसिंहो ननाद च ।","ततोऽति दुद्रुवुर् दैत्या","हत शेषा दिशो दश ॥"],"e":["yudhyamānān raṇe hatvā","narasiṃho nanāda ca |","tato'ti dudruvur daityā","hata śeṣā diśo daśa ||"],"s":["युध्यमानान् रणे हत्वा नरसिंहः ननाद च ।","ततः अति दुद्रुवुः दैत्याः हत-शेषाः दिशः दश ॥"],"me":"who were fighting in the battle, Narasimha killed, and he roared. Then the daityas who were left alive fled in panic in all ten directions.","mk":"ಯುದ್ಧದಲ್ಲಿ ಹೋರಾಡುತ್ತಿದ್ದ ಅವರನ್ನು ನರಸಿಂಹನು ಕೊಂದು ಗರ್ಜಿಸಿದನು. ಆಗ ಉಳಿದ ದೈತ್ಯರು ಭಯದಿಂದ ಹತ್ತೂ ದಿಕ್ಕುಗಳಿಗೆ ಓಡಿಹೋದರು.","vn":26,"k":["11","111","00","1111"]},{"o":["तावद्धता युध्यमाना दैत्याः कोटिसहस्रशः ।","नरसिंहेन यावच्च नभोभागं गतो रविः ॥ २७ ॥"],"d":["तावद् धता युध्यमाना","दैत्याः कोटि सहस्रशः ।","नरसिंहेन यावच्च","नभो भागं गतो रविः ॥"],"e":["tāvad dhatā yudhyamānā","daityāḥ koṭi sahasraśaḥ |","narasiṃhena yāvacca","nabho bhāgaṃ gato raviḥ ||"],"s":["तावत् हताः युध्यमानाः दैत्याः कोटि-सहस्रशः ।","नरसिंहेन यावत् च नभः-भागम् गतः रविः ॥"],"me":"Until the sun had gone across the sky, daityas by thousands of crores, still fighting, were being killed by Narasimha.","mk":"ಸೂರ್ಯನು ಆಕಾಶವನ್ನು ದಾಟುವವರೆಗೂ, ಹೋರಾಡುತ್ತಿದ್ದ ಸಾವಿರಾರು ಕೋಟಿ ದೈತ್ಯರು ನರಸಿಂಹನಿಂದ ಹತರಾಗುತ್ತಲೇ ಇದ್ದರು.","vn":27,"k":["01","111","1","0111"]},{"o":["शस्त्रास्त्रवर्षचतुरं हिरण्यकशिपुं जवात् ।","प्रगृह्य तु बलाद्राजन् नरसिंहो महाबलः ॥ २८ ॥"],"d":["शस्त्रास्त्र वर्ष चतुरं","हिरण्यकशिपुं जवात् ।","प्रगृह्य तु बलाद् राजन्","नरसिंहो महाबलः ॥"],"e":["śastrāstra varṣa caturaṃ","hiraṇyakaśipuṃ javāt |","pragṛhya tu balād rājan","narasiṃho mahābalaḥ ||"],"s":["शस्त्र-अस्त्र-वर्ष-चतुरम् हिरण्यकशिपुम् जवात् ।","प्रगृह्य तु बलात् राजन् नरसिंहः महा-बलः ॥"],"me":"O king, the mighty Narasimha swiftly seized by force Hiranyakashipu, who was skilled at raining down weapons and missiles,","mk":"ಓ ರಾಜನೇ, ಶಸ್ತ್ರಾಸ್ತ್ರಗಳ ಮಳೆಗರೆಯುವುದರಲ್ಲಿ ನಿಪುಣನಾದ ಹಿರಣ್ಯಕಶಿಪುವನ್ನು ಮಹಾಬಲಶಾಲಿಯಾದ ನರಸಿಂಹನು ವೇಗವಾಗಿ ಬಲವಂತವಾಗಿ ಹಿಡಿದುಕೊಂಡು,","vn":28,"k":["11","11","110","11"]},{"o":["संध्याकाले गृहद्वारि स्थित्वोरौ स्थाप्य तं रिपुम् ।","वज्रतुल्यमहोरस्कं हिरण्यकशिपुं रुषा ।","नखैः किसलयमिव दारयत्याह सोऽसुरः ॥ २९ ॥"],"d":["संध्याकाले गृह द्वारि","स्थित्वोरौ स्थाप्य तं रिपुम् ।","वज्र तुल्य महोरस्कं","हिरण्यकशिपुं रुषा ।","नखैः किसलयम् इव","दारयत्याह सोऽसुरः ॥"],"e":["saṃdhyākāle gṛha dvāri","sthitvorau sthāpya taṃ ripum |","vajra tulya mahoraskaṃ","hiraṇyakaśipuṃ ruṣā |","nakhaiḥ kisalayam iva","dārayatyāha so'suraḥ ||"],"s":["संध्या-काले गृह-द्वारि स्थित्वा ऊरौ स्थाप्य तम् रिपुम् ।","वज्र-तुल्य-महा-उरस्कम् हिरण्यकशिपुम् रुषा ।","नखैः किसलयम् इव दारयति आह सः असुरः ॥"],"me":"and at twilight, standing at the doorway of the house, he placed that enemy on his thighs. In fury he began tearing apart with his claws, as easily as a tender leaf, Hiranyakashipu, whose broad chest was as hard as a thunderbolt. Then the asura spoke:","mk":"ಸಂಧ್ಯಾಕಾಲದಲ್ಲಿ ಮನೆಯ ಹೊಸ್ತಿಲಲ್ಲಿ ನಿಂತು ಆ ಶತ್ರುವನ್ನು ತನ್ನ ತೊಡೆಗಳ ಮೇಲೆ ಇರಿಸಿಕೊಂಡನು. ವಜ್ರದಂತೆ ಗಟ್ಟಿಯಾದ ವಿಶಾಲ ಎದೆಯುಳ್ಳ ಹಿರಣ್ಯಕಶಿಪುವನ್ನು ಕೋಪದಿಂದ ತನ್ನ ಉಗುರುಗಳಿಂದ ಚಿಗುರೆಲೆಯಂತೆ ಸುಲಭವಾಗಿ ಸೀಳುತ್ತಿರುವಾಗ, ಆ ಅಸುರನು ಹೀಗೆ ಹೇಳಿದನು:","vn":29,"k":["11","1111","11","11","11","11"]},{"o":["यत्राखण्डलदन्तिदन्तमुसलान्याखण्डितान्याहवे ।","धारा यत्र पिनाकपाणिपरशोराकुण्ठतामागमत् ।","तन्मे तावदुरो नृसिंहकरजैर्व्यादीर्यते साम्प्रतं ।","दैवे दुर्जनतां गते तृणमपि प्रायोऽप्यवज्ञायते ॥ ३० ॥"],"d":["यत्राखण्डल दन्ति दन्त मुसला","न्याखण्डिता न्याहवे ।","धारा यत्र पिनाक पाणि परशो","राकुण्ठताम् आगमत् ।","तन्मे तावदुरो नृसिंह करजैर्","व्यादीर्यते साम्प्रतं ।","दैवे दुर्जनतां गते तृणम् अपि","प्रायोऽप्यवज्ञायते ॥"],"e":["yatrākhaṇḍala danti danta musalā","nyākhaṇḍitā nyāhave |","dhārā yatra pināka pāṇi paraśo","rākuṇṭhatām āgamat |","tanme tāvaduro nṛsiṃha karajair","vyādīryate sāmprataṃ |","daive durjanatāṃ gate tṛṇam api","prāyo'pyavajñāyate ||"],"s":["यत्र आखण्डल-दन्ति-दन्त-मुसलानि आखण्डितानि आहवे ।","धारा यत्र पिनाक-पाणि-परशोः आकुण्ठताम् आगमत् ।","तत् मे तावत् उरः नृसिंह-करजैः व्यादीर्यते साम्प्रतम् ।","दैवे दुर्जनताम् गते तृणम् अपि प्रायः अपि अवज्ञायते ॥"],"me":"\"This chest of mine, against which the pestle-like tusks of Indra's elephant were shattered in battle, and on which the edge of the axe of Shiva, the wielder of the Pinaka bow, grew blunt, is now being torn open by the claws of a man-lion. When fate turns hostile, it seems that even a blade of grass can treat one with contempt.\"","mk":"\"ಯುದ್ಧದಲ್ಲಿ ಇಂದ್ರನ ಆನೆಯ ಒನಕೆಯಂತಹ ದಂತಗಳು ಯಾವುದಕ್ಕೆ ಬಡಿದು ಮುರಿದುಹೋದವೋ, ಪಿನಾಕಪಾಣಿಯಾದ ಶಿವನ ಕೊಡಲಿಯ ಅಂಚು ಯಾವುದರ ಮೇಲೆ ಮೊಂಡಾಯಿತೋ, ಅಂತಹ ನನ್ನ ಈ ಎದೆಯು ಈಗ ನರಸಿಂಹನ ಉಗುರುಗಳಿಂದ ಸೀಳಲ್ಪಡುತ್ತಿದೆ. ದೈವವು ಪ್ರತಿಕೂಲವಾದಾಗ ಒಂದು ಹುಲ್ಲುಕಡ್ಡಿಯೂ ಅವಮಾನಿಸುತ್ತದೆ ಎಂದು ತೋರುತ್ತದೆ.\"","vn":30,"m":"shardulavikridita","k":["111","01","1111","11","111","11","1111","1"]},{"o":["एवं वदति दैत्येन्द्रे ददार नरकेसरी ।","हृदयं दैत्यराजस्य पद्मपत्रमिव द्विपः ॥ ३१ ॥"],"d":["एवं वदति दैत्येन्द्रे","ददार नर केसरी ।","हृदयं दैत्य राजस्य","पद्म पत्रम् इव द्विपः ॥"],"e":["evaṃ vadati daityendre","dadāra nara kesarī |","hṛdayaṃ daitya rājasya","padma patram iva dvipaḥ ||"],"s":["एवम् वदति दैत्य-इन्द्रे ददार नर-केसरी ।","हृदयम् दैत्य-राजस्य पद्म-पत्रम् इव द्विपः ॥"],"me":"While the lord of the daityas was speaking thus, the Man-Lion tore open the heart of the daitya king, just as an elephant tears a lotus leaf.","mk":"ದೈತ್ಯೇಂದ್ರನು ಹೀಗೆ ಹೇಳುತ್ತಿರುವಾಗಲೇ, ಆನೆಯು ಕಮಲದ ಎಲೆಯನ್ನು ಸೀಳುವಂತೆ ನರಸಿಂಹನು ದೈತ್ಯರಾಜನ ಹೃದಯವನ್ನು ಸೀಳಿಹಾಕಿದನು.","vn":31,"k":["11","111","11","1111"]},{"o":["शकले द्वे तिरोभूते नखरन्ध्रे महात्मनः ।","ततः क्व यातो दुष्टोऽसाविति देवोऽतिविस्मितः ॥ ३२ ॥"],"d":["शकले द्वे तिरोभूते","नख रन्ध्रे महात्मनः ।","ततः क्व यातो दुष्टोऽसा","विति देवोऽति विस्मितः ॥"],"e":["śakale dve tirobhūte","nakha randhre mahātmanaḥ |","tataḥ kva yāto duṣṭo'sā","viti devo'ti vismitaḥ ||"],"s":["शकले द्वे तिरोभूते नख-रन्ध्रे महात्मनः ।","ततः क्व यातः दुष्टः असौ इति देवः अति-विस्मितः ॥"],"me":"The two halves of the body disappeared into the gaps between the great Lord's claws. Then the Lord, greatly surprised, wondered, \"Where has that wicked one gone?\"","mk":"ಆ ದೇಹದ ಎರಡು ತುಂಡುಗಳು ಮಹಾತ್ಮನಾದ ಭಗವಂತನ ಉಗುರುಗಳ ಸಂದುಗಳಲ್ಲಿ ಮರೆಯಾದವು. ಆಗ ದೇವನು ಬಹಳ ಆಶ್ಚರ್ಯಪಟ್ಟು \"ಆ ದುಷ್ಟನು ಎಲ್ಲಿಗೆ ಹೋದನು?\" ಎಂದು ಯೋಚಿಸಿದನು.","vn":32,"k":["11","111","111","101"]},{"o":["निरीक्ष्य सर्वतो राजन् वृथैतत्कर्म मेऽभवत् ।","इति संचिन्त्य राजेन्द्र नरसिंहो महाबलः ॥ ३३ ॥"],"d":["निरीक्ष्य सर्वतो राजन्","वृथैतत् कर्म मेऽभवत् ।","इति संचिन्त्य राजेन्द्र","नरसिंहो महाबलः ॥"],"e":["nirīkṣya sarvato rājan","vṛthaitat karma me'bhavat |","iti saṃcintya rājendra","narasiṃho mahābalaḥ ||"],"s":["निरीक्ष्य सर्वतः राजन् वृथा एतत् कर्म मे अभवत् ।","इति संचिन्त्य राज-इन्द्र नरसिंहः महा-बलः ॥"],"me":"O king, looking all around, he thought, \"This deed of mine has been in vain.\" Thinking so, O best of kings, the mighty Narasimha","mk":"ಓ ರಾಜನೇ, ಸುತ್ತಲೂ ನೋಡಿ \"ನನ್ನ ಈ ಕಾರ್ಯವು ವ್ಯರ್ಥವಾಯಿತು\" ಎಂದು ಯೋಚಿಸಿ, ಓ ರಾಜೇಂದ್ರನೇ, ಮಹಾಬಲಶಾಲಿಯಾದ ನರಸಿಂಹನು","vn":33,"k":["11","111","11","11"]},{"o":["व्यधूनयत्करावुच्चैस्ततस्ते शकले नृप ।","नखरन्ध्रान्निपतिते भूमौ रेणुसमे हरेः ॥ ३४ ॥"],"d":["व्यधूनयत् करावुच्चैस्","ततस्ते शकले नृप ।","नख रन्ध्रान् निपतिते","भूमौ रेणु समे हरेः ॥"],"e":["vyadhūnayat karāvuccais","tataste śakale nṛpa |","nakha randhrān nipatite","bhūmau reṇu same hareḥ ||"],"s":["व्यधूनयत् करौ उच्चैः ततः ते शकले नृप ।","नख-रन्ध्रात् निपतिते भूमौ रेणु-समे हरेः ॥"],"me":"shook his hands high in the air. Then, O king, those two pieces, now no bigger than specks of dust, fell to the ground from the gaps in Hari's claws.","mk":"ತನ್ನ ಕೈಗಳನ್ನು ಮೇಲಕ್ಕೆತ್ತಿ ಒದರಿದನು. ಆಗ ಓ ರಾಜನೇ, ಧೂಳಿನ ಕಣಗಳಂತಾಗಿದ್ದ ಆ ಎರಡು ತುಂಡುಗಳು ಹರಿಯ ಉಗುರುಗಳ ಸಂದುಗಳಿಂದ ನೆಲಕ್ಕೆ ಬಿದ್ದವು.","vn":34,"k":["1","111","10","1111"]},{"o":["दृष्ट्वा व्यतीतसंरोषो जहास परमेश्वरः ।","पुष्पवर्षं च वर्षन्तो नरसिंहस्य मूर्धनि ॥ ३५ ॥"],"d":["दृष्ट्वा व्यतीत संरोषो","जहास परमेश्वरः ।","पुष्प वर्षं च वर्षन्तो","नरसिंहस्य मूर्धनि ॥"],"e":["dṛṣṭvā vyatīta saṃroṣo","jahāsa parameśvaraḥ |","puṣpa varṣaṃ ca varṣanto","narasiṃhasya mūrdhani ||"],"s":["दृष्ट्वा व्यतीत-संरोषः जहास परम-ईश्वरः ।","पुष्प-वर्षम् च वर्षन्तः नरसिंहस्य मूर्धनि ॥"],"me":"Seeing this, the Supreme Lord, his fury now gone, laughed. Showering a rain of flowers on the head of Narasimha,","mk":"ಇದನ್ನು ಕಂಡು ಕೋಪವು ಶಾಂತವಾದ ಪರಮೇಶ್ವರನು ನಕ್ಕನು. ನರಸಿಂಹನ ತಲೆಯ ಮೇಲೆ ಹೂಮಳೆಯನ್ನು ಸುರಿಸುತ್ತಾ,","vn":35,"k":["11","11","111","11"]},{"o":["देवाः सब्रह्मकाः सर्वे आगताः प्रीतिसंयुताः ।","आगत्य पूजयामासुर्नरसिंहं परं प्रभुम् ॥ ३६ ॥"],"d":["देवाः सब्रह्मकाः सर्वे","आगताः प्रीति संयुताः ।","आगत्य पूजयामासुर्","नरसिंहं परं प्रभुम् ॥"],"e":["devāḥ sabrahmakāḥ sarve","āgatāḥ prīti saṃyutāḥ |","āgatya pūjayāmāsur","narasiṃhaṃ paraṃ prabhum ||"],"s":["देवाः स-ब्रह्मकाः सर्वे आगताः प्रीति-संयुताः ।","आगत्य पूजयामासुः नरसिंहम् परम् प्रभुम् ॥"],"me":"all the gods, together with Brahma, arrived full of joy. Having come, they worshipped Narasimha, the Supreme Master.","mk":"ಬ್ರಹ್ಮನೊಡನೆ ಎಲ್ಲಾ ದೇವತೆಗಳೂ ಸಂತೋಷದಿಂದ ಅಲ್ಲಿಗೆ ಬಂದರು. ಬಂದು ಪರಮಪ್ರಭುವಾದ ನರಸಿಂಹನನ್ನು ಪೂಜಿಸಿದರು.","vn":36,"k":["11","111","1","111"]},{"o":["ब्रह्मा च दैत्यराजानं प्रह्लादमभिषेचयत् ।","धर्मे रतिः समस्तानां जनानामभवत्तदा ॥ ३७ ॥"],"d":["ब्रह्मा च दैत्य राजानं","प्रह्लादम् अभिषेचयत् ।","धर्मे रतिः समस्तानां","जनानाम् अभवत् तदा ॥"],"e":["brahmā ca daitya rājānaṃ","prahlādam abhiṣecayat |","dharme ratiḥ samastānāṃ","janānām abhavat tadā ||"],"s":["ब्रह्मा च दैत्य-राजानम् प्रह्लादम् अभिषेचयत् ।","धर्मे रतिः समस्तानाम् जनानाम् अभवत् तदा ॥"],"me":"Brahma crowned Prahlada as king of the daityas. From then on, all the people came to delight in dharma.","mk":"ಬ್ರಹ್ಮನು ಪ್ರಹ್ಲಾದನನ್ನು ದೈತ್ಯರ ರಾಜನನ್ನಾಗಿ ಪಟ್ಟಾಭಿಷೇಕ ಮಾಡಿದನು. ಆಗಿನಿಂದ ಎಲ್ಲಾ ಜನರಿಗೂ ಧರ್ಮದಲ್ಲಿ ಆಸಕ್ತಿ ಉಂಟಾಯಿತು.","vn":37,"k":["111","11","11","111"]},{"o":["इन्द्रोऽपि सर्वदेवैस्तु हरिणा स्थापितो दिवि ।","नरसिंहोऽपि भगवान् सर्वलोकहिताय वै ॥ ३८ ॥"],"d":["इन्द्रोऽपि सर्व देवैस्तु","हरिणा स्थापितो दिवि ।","नरसिंहोऽपि भगवान्","सर्व लोक हिताय वै ॥"],"e":["indro'pi sarva devaistu","hariṇā sthāpito divi |","narasiṃho'pi bhagavān","sarva loka hitāya vai ||"],"s":["इन्द्रः अपि सर्व-देवैः तु हरिणा स्थापितः दिवि ।","नरसिंहः अपि भगवान् सर्व-लोक-हिताय वै ॥"],"me":"Indra too, along with all the gods, was set back in heaven by Hari. And Lord Narasimha, for the good of all the worlds,","mk":"ಎಲ್ಲಾ ದೇವತೆಗಳೊಡನೆ ಇಂದ್ರನನ್ನೂ ಹರಿಯು ಮತ್ತೆ ಸ್ವರ್ಗದಲ್ಲಿ ನೆಲೆಗೊಳಿಸಿದನು. ಭಗವಾನ್ ನರಸಿಂಹನೂ ಎಲ್ಲಾ ಲೋಕಗಳ ಹಿತಕ್ಕಾಗಿ,","vn":38,"k":["11","111","1","1111"]},{"o":["श्रीशैलशिखरं प्राप्य विश्रुतः सुरपूजितः ।","स्थितो भक्तहितार्थाय अभक्तानां क्षयाय च ॥ ३९ ॥"],"d":["श्रीशैल शिखरं प्राप्य","विश्रुतः सुर पूजितः ।","स्थितो भक्त हितार्थाय","अभक्तानां क्षयाय च ॥"],"e":["śrīśaila śikharaṃ prāpya","viśrutaḥ sura pūjitaḥ |","sthito bhakta hitārthāya","abhaktānāṃ kṣayāya ca ||"],"s":["श्री-शैल-शिखरम् प्राप्य विश्रुतः सुर-पूजितः ।","स्थितः भक्त-हित-अर्थाय अभक्तानाम् क्षयाय च ॥"],"me":"went to the peak of Srishaila. Renowned and worshipped by the gods, he dwells there for the good of his devotees and for the destruction of those who are not devoted.","mk":"ಶ್ರೀಶೈಲ ಪರ್ವತದ ಶಿಖರವನ್ನು ಸೇರಿದನು. ಪ್ರಸಿದ್ಧನಾದ, ದೇವತೆಗಳಿಂದ ಪೂಜಿಸಲ್ಪಡುವ ಅವನು ಭಕ್ತರ ಹಿತಕ್ಕಾಗಿಯೂ ಅಭಕ್ತರ ನಾಶಕ್ಕಾಗಿಯೂ ಅಲ್ಲಿ ನೆಲೆಸಿದ್ದಾನೆ.","vn":39,"k":["11","111","11","111"]},{"o":["इत्येतन्नरसिंहस्य माहात्म्यं यः पठेन्नरः ।","शृणोति वा नृपश्रेष्ठ मुच्यते सर्वपातकैः ॥ ४० ॥"],"d":["इत्येतन् नरसिंहस्य","माहात्म्यं यः पठेन् नरः ।","शृणोति वा नृप श्रेष्ठ","मुच्यते सर्व पातकैः ॥"],"e":["ityetan narasiṃhasya","māhātmyaṃ yaḥ paṭhen naraḥ |","śṛṇoti vā nṛpa śreṣṭha","mucyate sarva pātakaiḥ ||"],"s":["इति एतत् नरसिंहस्य माहात्म्यम् यः पठेत् नरः ।","शृणोति वा नृप-श्रेष्ठ मुच्यते सर्व-पातकैः ॥"],"me":"O best of kings, whoever reads this account of the glory of Narasimha, or listens to it, is freed from all sins.","mk":"ಓ ರಾಜಶ್ರೇಷ್ಠನೇ, ನರಸಿಂಹನ ಈ ಮಹಿಮೆಯನ್ನು ಯಾರು ಓದುತ್ತಾರೋ ಅಥವಾ ಕೇಳುತ್ತಾರೋ ಅವರು ಎಲ್ಲಾ ಪಾಪಗಳಿಂದ ಮುಕ್ತರಾಗುತ್ತಾರೆ.","vn":40,"k":["0","1101","111","111"]},{"o":["नरो वा यदि वा नारी शृणोत्याख्यानमुत्तमम् ।","वैधव्याद्दुःखशोकाच्च दुष्टसङ्गात्प्रमुच्यते ॥ ४१ ॥"],"d":["नरो वा यदि वा नारी","शृणोत्याख्यानम् उत्तमम् ।","वैधव्याद् दुःख शोकाच्च","दुष्ट सङ्गात् प्रमुच्यते ॥"],"e":["naro vā yadi vā nārī","śṛṇotyākhyānam uttamam |","vaidhavyād duḥkha śokācca","duṣṭa saṅgāt pramucyate ||"],"s":["नरः वा यदि वा नारी शृणोति आख्यानम् उत्तमम् ।","वैधव्यात् दुःख-शोकात् च दुष्ट-सङ्गात् प्रमुच्यते ॥"],"me":"Whether a man or a woman, whoever listens to this excellent story is set free from widowhood, from sorrow and grief, and from the company of the wicked.","mk":"ಪುರುಷನಾಗಲಿ ಸ್ತ್ರೀಯಾಗಲಿ, ಈ ಉತ್ತಮವಾದ ಕಥೆಯನ್ನು ಕೇಳುವವರು ವೈಧವ್ಯದಿಂದಲೂ, ದುಃಖ ಶೋಕಗಳಿಂದಲೂ, ದುಷ್ಟರ ಸಹವಾಸದಿಂದಲೂ ಬಿಡುಗಡೆ ಹೊಂದುತ್ತಾರೆ.","vn":41,"k":["1111","11","01","111"]},{"o":["दुश्शीलोऽपि दुराचारो दुष्प्रजो दोषकर्मकृत् ।","अधर्मिष्ठोऽनभोगी च शृण्वन् शुद्धो भवेन्नरः ॥ ४२ ॥"],"d":["दुश्शीलोऽपि दुराचारो","दुष्प्रजो दोष कर्म कृत् ।","अधर्मिष्ठोऽनभोगी च","शृण्वन् शुद्धो भवेन् नरः ॥"],"e":["duśśīlo'pi durācāro","duṣprajo doṣa karma kṛt |","adharmiṣṭho'nabhogī ca","śṛṇvan śuddho bhaven naraḥ ||"],"s":["दुश्शीलः अपि दुराचारः दुष्प्रजः दोष-कर्म-कृत् ।","अधर्मिष्ठः अनभोगी च शृण्वन् शुद्धः भवेत् नरः ॥"],"me":"Even a man of bad character and bad conduct, one with wicked children, one who does sinful deeds, one who is most unrighteous or who has no joy in life, becomes pure by listening to this.","mk":"ಕೆಟ್ಟ ಸ್ವಭಾವದವನಾಗಲಿ, ದುರಾಚಾರಿಯಾಗಲಿ, ಕೆಟ್ಟ ಸಂತಾನವುಳ್ಳವನಾಗಲಿ, ಪಾಪಕರ್ಮಗಳನ್ನು ಮಾಡುವವನಾಗಲಿ, ಅಧರ್ಮಿಷ್ಠನಾಗಲಿ, ಸುಖವಿಲ್ಲದವನಾಗಲಿ, ಇದನ್ನು ಕೇಳುವ ಮನುಷ್ಯನು ಶುದ್ಧನಾಗುತ್ತಾನೆ.","vn":42,"k":["1","1111","1","1101"]},{"o":["हरिः सुरेशो नरलोकपूजितो ।","हिताय लोकस्य चराचरस्य ।","कृत्वा विरूपं च पुराऽऽत्ममायया ।","हिरण्यकं दुःखकरं नखैश्छिनत् ॥ ४३ ॥"],"d":["हरिः सुरेशो","नरलोक पूजितो ।","हिताय लोकस्य","चराचरस्य ।","कृत्वा विरूपं","च पुराऽऽत्म मायया ।","हिरण्यकं","दुःख करं नखैश् छिनत् ॥"],"e":["hariḥ sureśo","naraloka pūjito |","hitāya lokasya","carācarasya |","kṛtvā virūpaṃ","ca purā''tma māyayā |","hiraṇyakaṃ","duḥkha karaṃ nakhaiś chinat ||"],"s":["हरिः सुर-ईशः नर-लोक-पूजितः ।","हिताय लोकस्य चर-अचरस्य ।","कृत्वा विरूपम् च पुरा आत्म-मायया ।","हिरण्यकम् दुःख-करम् नखैः छिनत् ॥"],"me":"Long ago Hari, the lord of the gods, worshipped by the world of men, for the good of the whole world of moving and unmoving beings, took on a strange form by his own wondrous power and tore apart with his claws Hiranyaka, the cause of all suffering.","mk":"ಹಿಂದೆ ದೇವತೆಗಳ ಒಡೆಯನಾದ, ಮನುಷ್ಯಲೋಕದಿಂದ ಪೂಜಿಸಲ್ಪಡುವ ಹರಿಯು ಚರಾಚರಗಳಿಂದ ಕೂಡಿದ ಲೋಕದ ಹಿತಕ್ಕಾಗಿ ತನ್ನ ಮಾಯೆಯಿಂದ ವಿಚಿತ್ರವಾದ ರೂಪವನ್ನು ಧರಿಸಿ, ಎಲ್ಲರಿಗೂ ದುಃಖವನ್ನುಂಟುಮಾಡುತ್ತಿದ್ದ ಹಿರಣ್ಯಕನನ್ನು ತನ್ನ ಉಗುರುಗಳಿಂದ ಸೀಳಿದನು.","vn":43,"m":"upajati","k":["1","11","1","1","1","111","","1101"]},{"o":["इति श्री नृसिंहावतारं समाप्तम् ॥"],"d":["इति श्री नृसिंहावतारं","समाप्तम् ॥"],"e":["iti śrī nṛsiṃhāvatāraṃ","samāptam ||"],"s":["इति श्री-नृसिंह-अवतारम् समाप्तम् ॥"],"me":"Here ends the account of the Sri Narasimha Avatara.","mk":"ಇಲ್ಲಿಗೆ ಶ್ರೀ ನರಸಿಂಹಾವತಾರದ ಕಥೆಯು ಸಮಾಪ್ತವಾಯಿತು.","vn":"","k":["11","1"]}]}];
+
+/* generators */
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const kn=t=>[...t].map(c=>{const o=c.codePointAt(0);return (o>=0x0901&&o<=0x094D)||(o>=0x0966&&o<=0x096F)?String.fromCodePoint(o+0x380):c}).join('');
+const ECHO={ai:'i',au:'u','ā':'a','ī':'i','ū':'u',a:'a',i:'i',u:'u',e:'e',o:'o','ṛ':'i'};
+const simple=t=>t.replace(/(ai|au|ā|ī|ū|a|i|u|e|o|ṛ)ḥ(\s*\|*\s*)$/,(m,v,s)=>v+'ḥ'+ECHO[v]+s).replace(/ch|c/g,m=>m==='ch'?'chh':'ch').replace(/ā/g,'aa').replace(/ī/g,'ee').replace(/ū/g,'oo').replace(/ṛ/g,'ru').replace(/ṣ/g,'Sh').replace(/ś/g,'sh').replace(/ṃ/g,'m').replace(/ḥ/g,'h').replace(/ṭ/g,'T').replace(/ḍ/g,'D').replace(/ṇ/g,'N').replace(/[ñṅ]/g,'n');
+const num=n=>String(n).replace(/\d/g,d=>String.fromCodePoint(0x0966+ +d));
+const nb=s=>s.replace(/ ([।॥|]+)/g,'\u00a0$1').replace(/([॥|]+) ([०-९0-9]+) ([॥|]+)/g,'$1\u00a0$2\u00a0$3');
+const pada=(t,m)=>{let j=0;return nb(esc(t).split(' ').reduce((a,w,i)=>i?a+(m&&m[j++]==='0'?'<span class="g"> </span>':' ')+w:w,''))};
+const lines=(p,f,k)=>Array.from({length:p.length>>1},(_,x)=>2*x).map(i=>`<p class="ln"><span class="pd">${pada(f(p[i]),k&&k[i])},</span> <span class="pd">${pada(f(p[i+1]),k&&k[i+1])}</span></p>`).join('');
+const plain=(arr)=>arr.map(l=>`<p>${nb(esc(l))}</p>`).join('');
+const verseHTML=(v,i,n,k=v.vn===undefined?i+1:v.vn)=>`<section class="verse" data-sarga="${n}" aria-label="${k===''?'Unnumbered line':`Verse ${k}`}">
+  <div class="num">${k===''?'':num(k)}<span>${k===''?'':`Verse ${k}`}${v.m?' · '+esc(v.m):''}</span></div>
+  <div>
+    ${v.h?`<p class="spk" lang="sa">${esc(v.h)} · <span lang="sa-Knda">${kn(v.h)}</span></p>`:''}
+    <div class="blk orig" lang="sa"><p class="lbl">Devanagari (as printed)</p>${plain(v.o)}</div>
+    <div class="blk dev" lang="sa"><p class="lbl">Devanagari (chanting split)</p>${lines(v.d,x=>x,v.k)}</div>
+    <div class="blk kan" lang="sa-Knda"><p class="lbl">Kannada (chanting split)</p>${lines(v.d,kn,v.k)}</div>
+    <div class="blk iast" lang="sa-Latn"><p class="lbl">English (IAST, exact)</p>${lines(v.e,x=>x,v.k)}</div>
+    <div class="blk simp" lang="sa-Latn"><p class="lbl">English (simple)</p>${lines(v.e,simple,v.k)}</div>
+    <div class="blk vib" lang="sa"><p class="lbl">Sandhi vibhajanam</p>${plain(v.s)}</div>
+    <div class="blk mean"><p class="me"><b>English</b>${esc(v.me)}</p><p class="mk" lang="kn"><b>ಕನ್ನಡ</b>${esc(v.mk)}</p></div>
+  </div>
+</section>`;
+
+/* render */
+$('verses').innerHTML=SARGAS.map(sg=>`<h2 class="sh" id="sarga-${sg.n}">${esc(sg.name)} · ${esc(sg.t)}</h2>`+sg.verses.map((v,i)=>verseHTML(v,i,sg.n)).join('')).join('');
+const opt=SARGAS.map(sg=>`<option value="${sg.n}">${esc(sg.t)} · ${(c=>c?c+' verses':sg.verses.length+' lines')(sg.verses.filter(v=>v.vn!=='').length)}</option>`).join('');
+$('goto').innerHTML=opt;$('sarga').innerHTML=opt;
+$('range').textContent="Narasi\u1e43ha Pur\u0101\u1e47am \u00b7 43 verses";
+
+/* settings */
+const BLOCKS=[["orig","Devanagari"],["dev","Devanagari split"],["kan","Kannada split"],["iast","English split (IAST)"],["simp","English split (simple)"],["vib","Sandhi vibhajanam"],["me","English meaning"],["mk","Kannada meaning"]];
+const DEF_HIDE=["dev","kan","iast","simp","vib","mk"];
+let st={fs:1,hide:DEF_HIDE.slice(),mode:"auto",split:"full",v:2};
+try{const sv=JSON.parse(localStorage.getItem('sk-settings')||'{}');if(sv.v!==2){sv.hide=DEF_HIDE.slice();sv.v=2}st=Object.assign(st,sv)}catch(e){}
+if(st.hide.includes('mean'))st.hide=st.hide.filter(x=>x!=='mean').concat(['me','mk']);
+const keep=()=>{try{localStorage.setItem('sk-settings',JSON.stringify(st))}catch(e){}};
+const apply=()=>{const r=document.documentElement;if(st.mode==='light'||st.mode==='dark')r.setAttribute('data-mode',st.mode);else r.removeAttribute('data-mode');document.querySelectorAll('.mode button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===(st.mode||'auto'))));r.style.setProperty('--fs',st.fs);document.body.classList.toggle('mid',st.split==='mid');document.querySelectorAll('.seg [data-s]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.s===(st.split||'full'))));BLOCKS.forEach(([k])=>document.body.classList.toggle('no-'+k,st.hide.includes(k)))};
+$('chips').innerHTML=BLOCKS.map(([k,l])=>`<label><input type="checkbox" id="show-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
+/* the same three split scripts again in the sticky bar, so they can be switched while reading */
+const QS=[["dev","Devanagari"],["kan","Kannada"],["simp","English"]];
+$('qs').innerHTML='<span>Split</span>'+QS.map(([k,l])=>`<label><input type="checkbox" id="qs-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
+const navH=()=>document.querySelector('.jump').offsetHeight;
+/* hold an element at a height while verses above and around it take their real size (content-visibility, fonts) */
+let holdId=0;
+const hold=(el,y)=>{const id=++holdId;let ok=0,k=0;const step=()=>{if(id!==holdId)return;const d=el.getBoundingClientRect().top-y();if(Math.abs(d)>1){window.scrollBy(0,d);ok=0}else ok++;if(ok<10&&k++<120)requestAnimationFrame(step)};step()};
+['wheel','touchstart','mousedown','keydown'].forEach(ev=>window.addEventListener(ev,()=>{holdId++},{passive:true}));
+const show=(k,on)=>{
+  const stuck=document.querySelector('.jump').getBoundingClientRect().top<=0;
+  const at=stuck&&[...document.querySelectorAll('.verse')].find(v=>v.getBoundingClientRect().bottom>navH()+40);
+  const y=at&&at.getBoundingClientRect().top;
+  st.hide=st.hide.filter(x=>x!==k);if(!on)st.hide.push(k);
+  ['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=on});
+  apply();keep();
+  if(at)hold(at,()=>Math.max(y,navH()+8-at.offsetHeight/2));
+};
+BLOCKS.forEach(([k])=>$('show-'+k).addEventListener('change',e=>show(k,e.target.checked)));
+QS.forEach(([k])=>$('qs-'+k).addEventListener('change',e=>show(k,e.target.checked)));
+const size=d=>{st.fs=Math.min(1.8,Math.max(0.7,Math.round((st.fs+d)*10)/10));apply();keep()};
+$('smaller').addEventListener('click',()=>size(-0.1));
+$('bigger').addEventListener('click',()=>size(0.1));
+$('reset').addEventListener('click',()=>{st.fs=1;apply();keep()});
+document.querySelectorAll('.mode button').forEach(b=>b.addEventListener('click',()=>{st.mode=b.dataset.m;apply();keep()}));
+document.querySelectorAll('.seg [data-s]').forEach(b=>b.addEventListener('click',()=>{st.split=b.dataset.s;apply();keep()}));
+apply();
+/* Unselect all leaves one text on the page: the one chosen beside it, the same choice on every page */
+const BASE={sa:'orig',kn:'kan'};
+let base='sa';try{if(localStorage.getItem('sk-base')==='kn')base='kn'}catch(e){}
+const baseUi=()=>document.querySelectorAll('#baseSeg button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.k===base)));
+const onlyBase=()=>{st.hide=BLOCKS.map(([k])=>k).filter(k=>k!==BASE[base]);st.base=base;BLOCKS.forEach(([k])=>['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=!st.hide.includes(k)}));apply();keep()};
+const swapBase=()=>{const old=BASE[base==='kn'?'sa':'kn'];st.hide=st.hide.filter(k=>k!==BASE[base]&&k!==old).concat(old);st.base=base;[BASE[base],old].forEach(k=>['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=k!==old}));apply();keep()};
+$('clearBtn').addEventListener('click',onlyBase);
+document.querySelectorAll('#baseSeg button').forEach(x=>x.addEventListener('click',()=>{base=x.dataset.k;try{localStorage.setItem('sk-base',base)}catch(e){}baseUi();swapBase()}));
+baseUi();if((st.base||'sa')!==base)swapBase();
+/* typical verse height for off-screen verses, so scrolling stays steady (content-visibility) */
+const est=()=>{const H=innerHeight,vs=[...document.querySelectorAll('.verse')].map(v=>v.getBoundingClientRect()).filter(r=>r.bottom>-H&&r.top<4*H&&r.height>50).map(r=>r.height);if(vs.length)document.documentElement.style.setProperty('--vh',Math.round(vs.reduce((a,b)=>a+b,0)/vs.length)+'px')};
+const est2=()=>requestAnimationFrame(est);
+est2();let rt;window.addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(est2,300)});
+document.querySelectorAll('.tools button,.base button,#chips input,#qs input').forEach(x=>x.addEventListener(x.tagName==='INPUT'?'change':'click',est2));
+
+/* go to sarga */
+let at='';
+const jump=n=>{const t=$('sarga-'+n);if(!t)return;$('goto').value=String(n);at=String(n);hold(t,()=>navH()+8);try{history.replaceState(null,'','#sarga-'+n)}catch(e){}};
+const bar=()=>document.documentElement.style.setProperty('--nav',navH()+'px');
+bar();window.addEventListener('resize',bar);
+$('goto').addEventListener('change',()=>{mark();jump($('goto').value)});
+$('goBtn').addEventListener('click',()=>{const t=$('sarga-'+$('goto').value);if(t&&Math.abs(t.getBoundingClientRect().top-navH()-8)>20)mark();jump($('goto').value)});
+$('topBtn').addEventListener('click',()=>{mark();holdId++;window.scrollTo(0,0)});
+/* Back: after a Go or Top, to the place you were reading; otherwise to the page you came from */
+const trail=[];
+const mark=()=>{const h=navH(),v=[...document.querySelectorAll('.verse')].find(x=>x.getBoundingClientRect().bottom>h+40);
+  trail.push(scrollY<5||!v||v.getBoundingClientRect().top>innerHeight?null:[v,v.getBoundingClientRect().top,at])};
+$('backBtn').addEventListener('click',()=>{
+  if(trail.length){const t=trail.pop();if(t){hold(t[0],()=>t[1]);if(t[2])$('goto').value=at=t[2]}else{holdId++;window.scrollTo(0,0)}return}
+  let from='';try{const u=new URL(document.referrer);if(u.origin===location.origin&&u.pathname!==location.pathname)from=u.href}catch(e){}
+  if(from&&history.length>1)history.back();else location.href=from||'index.html'});
+
+const fromHash=()=>{const m=/^#sarga-(\d+)$/.exec(location.hash);if(m&&$('sarga-'+m[1])){$('goto').value=m[1];jump(m[1])}};
+window.addEventListener('hashchange',fromHash);fromHash();
+
+/* saving */
+const msg=t=>{$('saveMsg').textContent=t};
+const shownList=()=>BLOCKS.filter(([k])=>!st.hide.includes(k)).map(([,l])=>l).join(', ');
+const fname=(n,ext)=>`Nrisimha-Avataram.${ext}`;
+const sargaBody=n=>{
+  const sg=SARGAS.find(x=>String(x.n)===String(n));
+  const wrap=document.createElement('div');
+  wrap.innerHTML=`<h2>${esc(sg.name)} · ${esc(sg.t)}</h2><p class="sub">Nrisimha Avataram · ${(c=>c?c+' verses':sg.verses.length+' lines')(sg.verses.filter(v=>v.vn!=='').length)} · ${esc(shownList())}</p>`+sg.verses.map((v,i)=>verseHTML(v,i,sg.n)).join('');
+  st.hide.forEach(k=>wrap.querySelectorAll('.'+k).forEach(el=>el.remove()));
+  wrap.querySelectorAll('.mean').forEach(el=>{if(!el.children.length)el.remove()});
+  if(st.split==='mid')wrap.querySelectorAll('.g').forEach(el=>el.remove());
+  return wrap;
+};
+const errText=e=>e&&e.code==='declined'?'Download cancelled.':e&&e.code==='rate_limited'?'A download is already waiting for your answer.':'This view cannot save files. Open the page on claude.ai in a browser to download.';
+let dl=null,lib=null;
+const loadLib=()=>lib||(lib=new Promise((res,rej)=>{const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js';sc.onload=()=>res(window.html2pdf);sc.onerror=()=>{lib=null;rej(new Error('load'))};document.head.appendChild(sc)}));
+const busy=async(btn,fn)=>{if(!dl){msg('Downloads work when the page is opened on claude.ai by a signed-in viewer.');return}btn.disabled=true;try{await fn()}catch(e){msg(e&&e.message==='load'?'Could not load the PDF maker. Check your connection and try again.':errText(e))}finally{btn.disabled=false}};
+const css=()=>[...document.querySelectorAll('style:not(#fonts)')].find(x=>x.textContent.includes('VOICE')).textContent;
+let FONTS='';fetch('fonts.css').then(r=>r.text()).then(t=>{FONTS=t}).catch(()=>{});
+const fontLink=()=>`<style id="fonts">${FONTS}</style>`;
+
+$('pdfBtn').addEventListener('click',()=>busy($('pdfBtn'),async()=>{
+  const n=$('sarga').value,paper=$('paper').value;
+  msg('Preparing the PDF…');
+  const h2p=await loadLib();await document.fonts.ready;
+  const box=sargaBody(n);box.className='print';
+  const stage=document.createElement('div');stage.className='offstage';stage.appendChild(box);document.body.appendChild(stage);
+  try{
+    const blob=await h2p().set({margin:[12,12,14,12],image:{type:'jpeg',quality:0.95},html2canvas:{scale:2,backgroundColor:'#ffffff',scrollX:0,scrollY:0,windowWidth:800},jsPDF:{unit:'mm',format:paper,orientation:'portrait'},pagebreak:{mode:['css'],avoid:'.verse'}}).from(box).outputPdf('blob');
+    msg('Confirm the download to save it.');
+    await dl.save({filename:fname(n,'pdf'),data:blob});
+    msg('PDF saved: '+fname(n,'pdf'));
+  }finally{stage.remove()}
+}));
+
+$('htmlBtn').addEventListener('click',()=>busy($('htmlBtn'),async()=>{
+  const n=$('sarga').value,paper=$('paper').value;
+  const doc=`<!DOCTYPE html><html lang="sa"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${fname(n,'html')}</title>${fontLink()}<style>${css()}
+:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--gold:#d99a22!important;--panel:#f6efe4!important;--fs:${st.fs}}
+body{max-width:760px;margin:24px auto;padding:0 16px}
+@page{size:${paper==='a4'?'A4':'letter'};margin:14mm}
+@media print{body{margin:0;max-width:none}}
+</style></head><body class="pdoc">${sargaBody(n).innerHTML}</body></html>`;
+  msg('Confirm the download to save it.');
+  await dl.save({filename:fname(n,'html'),data:doc});
+  msg('Saved '+fname(n,'html')+'. Open it and choose Print, then Save as PDF.');
+}));
+
+$('offBtn').addEventListener('click',()=>busy($('offBtn'),async()=>{
+  const strip=sel=>{const c=document.querySelector(sel).cloneNode(true);c.querySelectorAll('#chips,#qs,#verses,#goto,#sarga,#range').forEach(x=>x.innerHTML='');return c.outerHTML};
+  const doc=`<!DOCTYPE html>
+<html lang="sa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(document.title)}</title>
+${fontLink()}
+<style>${css()}</style>
+</head>
+<body>
+${strip('header')}
+${strip('nav.jump')}
+${strip('main')}
+${strip('footer')}
+<script>${$('app').textContent}<\/script>
+</body>
+</html>`;
+  msg('Confirm the download to save it.');
+  await dl.save({filename:'Nrisimha-Avataram-chanting.html',data:doc});
+  msg('Saved Nrisimha-Avataram-chanting.html. Share this one file; anyone can open it in a web browser, no sign-in needed.');
+}));
+
+const only=n=>{let s=$('printOnly');if(!s){s=document.createElement('style');s.id='printOnly';document.head.appendChild(s)}
+  s.textContent=n?`@media print{.verse:not([data-sarga="${n}"]),.sh:not(#sarga-${n}){display:none!important}#sarga-${n}{break-before:auto!important;page-break-before:auto!important}}`:''};
+window.addEventListener('afterprint',()=>only(''));
+$('printBtn').addEventListener('click',()=>{only($('sarga').value);window.print()});
+$('printAllBtn').addEventListener('click',()=>{
+  const n=SARGAS.reduce((a,s)=>a+s.verses.length,0);
+  if(n>300&&!confirm(`The whole text is ${n} verses, so the PDF will be very long. To make it shorter, untick the scripts you don't need first. Continue?`))return;
+  only('');window.print();
+});
+
+if(!(window.claude&&window.claude.use)){
+  ['pdfBtn','htmlBtn','offBtn','paper'].forEach(id=>$(id).hidden=true);
+}else{
+  (async()=>{try{dl=await window.claude.use('downloads')}catch(e){dl=null}
+    if(!dl)msg('Downloads work when the page is opened on claude.ai by a signed-in viewer.')})();
+}
+}
+</script>
+</body>
+</html>

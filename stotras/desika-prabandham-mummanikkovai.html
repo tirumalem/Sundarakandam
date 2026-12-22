@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="sa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mummanikkovai chanting text</title>
+<meta name="claude:search" content="A large-print chanting page for the Mummanikkovai. Each verse shows the original printed text, then half-verse lines split for chanting in Devanagari, Kannada, exact IAST and simple English, a Sanskrit sandhi split and meanings in English and Kannada. Readers can enlarge text, hide scripts, jump to a sarga, and save a sarga as PDF or the whole text as an offline file. Looks like a printed parayana book.">
+<link rel="stylesheet" href="fonts.css">
+<style id="fonts"></style>
+<style>
+/* VOICE devotional and calm: a page to chant from
+   IDEA a printed parayana book, one verse per block, half-verse lines
+   PICTURE the verses themselves, set very large in several scripts
+   COLOUR white page, near-black ink, kumkum red band and numbers, turmeric hairlines
+   TYPE Noto Serif Devanagari / Kannada for verses, Noto Serif italic for IAST, Noto Sans for the rest
+   LAYOUT header band, sticky sarga bar, save panel, verses with a 72px number gutter; stacked on phones */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+:root{color-scheme:light;--bg:#ffffff;--ink:#1b1513;--soft:#5b4f4a;--red:#a8141a;--band:#8e1016;--gold:#e2a32a;--panel:#fbf4ea;--onred:#ffffff;--fs:1}
+:root[data-mode=dark],:root[data-theme=dark]:not([data-mode=light]){color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--onred:#1b0e0e}
+@media(prefers-color-scheme:dark){:root:not([data-mode]):not([data-theme=light]){color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--onred:#1b0e0e}}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+.band{padding-top:22px;padding-top:clamp(22px,3.5vw,44px);padding-bottom:22px;padding-bottom:clamp(22px,3.5vw,44px);padding-left:16px;padding-left:max(5vw,16px);padding-right:16px;padding-right:max(5vw,16px)}
+header{background:var(--band);color:#fff6ef}
+.hwrap,.chips,main,footer>p{max-width:980px;margin-left:auto;margin-right:auto}
+.hwrap{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:end;justify-content:space-between}
+h1{font:600 32px/1.05 "Noto Serif Devanagari","Noto Serif",serif;font:600 clamp(32px,5vw,48px)/1.05 "Noto Serif Devanagari","Noto Serif",serif;margin:0}
+.home{display:inline-block;margin-bottom:10px;color:#fff6ef;font:600 15px "Noto Sans",sans-serif;text-decoration:none;opacity:.85}.home:hover{opacity:1;text-decoration:underline}
+.mid .g{display:none}
+h1 small{display:block;font:500 17px/1.4 "Noto Sans",sans-serif;font:500 clamp(17px,2.2vw,21px)/1.4 "Noto Sans",sans-serif;margin-top:10px;opacity:.9}
+.size{display:flex;gap:10px}
+.size button{font:600 17px "Noto Sans",sans-serif;min-width:48px;height:44px;border-radius:22px;border:1.5px solid #fff6ef;background:transparent;color:#fff6ef;cursor:pointer}
+.size button:hover{background:rgba(255,255,255,.14)}
+.tools{display:flex;flex-wrap:wrap;gap:10px 18px}
+.mode,.seg{display:flex;border:1.5px solid #fff6ef;border-radius:22px;overflow:hidden;height:44px}
+.mode button,.seg button{font:600 15px "Noto Sans",sans-serif;min-width:64px;padding:0 12px;border:0;background:transparent;color:#fff6ef;cursor:pointer}
+.mode button+button,.seg button+button{border-left:1.5px solid rgba(255,246,239,.5)}
+.mode button[aria-pressed=true],.seg button[aria-pressed=true]{background:#fff6ef;color:#8e1016}
+.base{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;max-width:980px;margin:18px auto 0;font-size:15px}
+#clearBtn{font:600 15px "Noto Sans",sans-serif;height:44px;padding:0 16px;border-radius:22px;border:0;background:#fff6ef;color:#8e1016;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips label{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:20px;background:rgba(255,255,255,.12);font-size:15px;cursor:pointer;user-select:none}
+.chips input{width:18px;height:18px;margin:0;accent-color:var(--gold)}
+.jump{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:8px 16px;padding:8px max(5vw,16px);background:var(--bg);border-bottom:1.5px solid var(--gold)}
+.all{display:inline-flex;align-items:center;min-height:40px;margin-right:8px;color:var(--red);font-weight:600;font-size:15px;text-decoration:none;white-space:pre}.all:hover{text-decoration:underline}
+#goto{max-width:290px;text-overflow:ellipsis}
+.jump label,.save>label{font-weight:600;font-size:15px}
+select{font:16px "Noto Sans",sans-serif;height:44px;border-radius:8px;border:1.5px solid var(--soft);background:var(--bg);color:var(--ink);padding:0 10px;max-width:100%}
+.btn{font:600 16px/1.25 "Noto Sans",sans-serif;min-height:44px;padding:8px 18px;border-radius:22px;border:0;background:var(--red);color:var(--onred);cursor:pointer}
+.btn.alt{background:transparent;color:var(--red);border:1.5px solid var(--red)}
+.jump .btn{min-height:40px;padding-top:0;padding-bottom:0}
+.qs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:15px}
+.qs span{font-weight:600}
+.jump .qs label{display:flex;align-items:center;gap:7px;height:40px;padding:0 12px;border-radius:20px;background:var(--panel);font-weight:500;cursor:pointer;user-select:none}
+.qs input{width:18px;height:18px;margin:0;accent-color:var(--gold)}
+.btn:disabled{opacity:.55;cursor:progress}
+button:focus-visible,select:focus-visible,.chips label:focus-within,.qs label:focus-within{outline:3px solid var(--gold);outline-offset:2px}
+.note{font-size:15px;color:var(--soft);margin:0 0 8px;max-width:70ch}
+.save{display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:var(--panel);border-radius:12px;padding:14px 16px;margin:14px 0 8px}
+header .save{max-width:980px;margin:18px auto 0;color:var(--ink)}
+#saveMsg{flex-basis:100%;margin:0;font-size:14px;color:var(--soft)}
+.sh{font:600 calc(28px*var(--fs))/1.2 "Noto Serif Devanagari","Noto Serif",serif;color:var(--red);margin:26px 0 6px;scroll-margin-top:calc(var(--nav,64px) + 8px)}
+.verse{display:grid;grid-template-columns:72px minmax(0,1fr);gap:0 24px;padding:30px 0;border-top:1.5px solid var(--gold);scroll-margin-top:calc(var(--nav,64px) + 8px)}
+.num{font:600 calc(34px*var(--fs))/1.2 "Noto Serif Devanagari","Noto Serif",serif;color:var(--red)}
+.num span{display:block;font:500 13px "Noto Sans",sans-serif;color:var(--soft);margin-top:4px}
+.blk{margin:0 0 20px}
+.lbl{font:600 13px "Noto Sans",sans-serif;color:var(--soft);margin:0 0 4px}
+.spk{margin:0 0 10px;font:600 calc(20px*var(--fs))/1.4 "Noto Serif Devanagari","Noto Serif Kannada","Noto Serif",serif;color:var(--red)}
+.orig p:not(.lbl){overflow-wrap:break-word;margin:0;font:500 calc(27px*var(--fs))/1.6 "Noto Serif Devanagari","Noto Serif",serif;color:var(--soft)}
+.ln{margin:0;padding-left:1.2em;text-indent:-1.2em}
+.pd{display:inline-block;max-width:100%;text-indent:0;vertical-align:top;word-spacing:.25em}
+.pd+.pd{margin-left:.5em}
+.dev .ln{font:500 calc(32px*var(--fs))/1.55 "Noto Serif Devanagari","Noto Serif",serif}
+.kan .ln{font:500 calc(30px*var(--fs))/1.6 "Noto Serif Kannada","Noto Sans Kannada","Noto Serif",serif}
+.iast .ln{font:italic 400 calc(24px*var(--fs))/1.5 "Noto Serif",Georgia,serif}
+.simp .ln{font:500 calc(23px*var(--fs))/1.5 "Noto Sans",system-ui,sans-serif}
+.vib{background:var(--panel);border-radius:10px;padding:14px 18px}
+.vib p:not(.lbl){margin:0;font:500 calc(24px*var(--fs))/1.6 "Noto Serif Devanagari","Noto Serif",serif}
+.mean p{margin:0 0 10px;font-size:calc(19px*var(--fs));line-height:1.6;max-width:62ch}
+.mean p[lang=kn]{font-family:"Noto Sans Kannada","Noto Sans",sans-serif;font-size:calc(20px*var(--fs))}
+.mean b{font-size:14px;font-weight:600;color:var(--red);margin-right:8px;white-space:nowrap}
+footer{border-top:1.5px solid var(--gold);font-size:15px;color:var(--soft)}
+h1,.ln,.pl{overflow-wrap:anywhere}
+footer>p{overflow-wrap:anywhere;margin-top:0;margin-bottom:10px}
+.offstage{position:fixed;left:-10000px;top:0;width:760px;overflow:hidden}
+.print{width:740px;padding:0 10px;background:#fff;color:#111;--bg:#fff;--ink:#111;--soft:#555;--red:#a8141a;--gold:#d99a22;--panel:#f6efe4}
+.print h2,.pdoc h2{font:600 30px/1.2 "Noto Serif Devanagari","Noto Serif",serif;margin:0 0 4px;color:#8e1016}
+.print .sub,.pdoc .sub{font-size:14px;color:#555;margin:0 0 6px}
+.print .verse{grid-template-columns:60px minmax(0,1fr);padding:20px 0}
+.print .verse,.pdoc .verse{break-inside:avoid;page-break-inside:avoid}
+body.no-orig .orig,body.no-dev .dev,body.no-kan .kan,body.no-iast .iast,body.no-simp .simp,body.no-vib .vib,body.no-me .me,body.no-mk .mk,body.no-me.no-mk .mean{display:none}
+@media print{.home,header .tools,.base,.chips,.jump,.save,.note,footer{display:none!important}header{background:#fff!important;color:#8e1016!important;padding:0 0 8px!important}:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--panel:#f6efe4!important}body{background:#fff;color:#111}.band{padding-left:0;padding-right:0}.sh{break-before:page;page-break-before:always}.sh:first-child{break-before:auto;page-break-before:auto}.verse{break-inside:avoid;page-break-inside:avoid}}
+@media screen{.verse{content-visibility:auto;contain-intrinsic-size:auto var(--vh,1000px)}}
+@media(max-width:600px){.jump{gap:8px 6px}.all{margin-right:0}.all span{display:none}#goto{max-width:none}.jump>label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.jump select{flex:1 1 0;min-width:0;width:auto;padding:0 4px 0 8px}.qs{flex:1 0 100%;gap:5px;font-size:13px}.jump .qs label{height:36px;padding:0 8px;gap:5px;font-size:13px}.qs input{width:16px;height:16px}.jump .btn{padding:0 9px;flex:none;font-size:14px}.all{font-size:14px}.verse{grid-template-columns:minmax(0,1fr);padding:24px 0}.num{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="hwrap">
+    <div><a class="home" href="index.html">← All texts</a><h1>मुम्मणिक्कोवै · ಮುಮ್ಮಣಿಕ್ಕೋವೈ<small id="range"></small></h1></div>
+    <div class="tools">
+    <div class="seg" role="group" aria-label="Chanting split" title="Full split: every word and compound part apart. Middle way: words joined by sandhi stay together.">
+      <button data-s="full" aria-pressed="true">Full split</button>
+      <button data-s="mid" aria-pressed="false">Middle way</button>
+    </div>
+    <div class="mode" role="group" aria-label="Colour mode">
+      <button data-m="auto" aria-pressed="true">Auto</button>
+      <button data-m="light" aria-pressed="false">Light</button>
+      <button data-m="dark" aria-pressed="false">Dark</button>
+    </div>
+    <div class="size" role="group" aria-label="Text size">
+      <button id="smaller" aria-label="Smaller text">A−</button>
+      <button id="reset" aria-label="Default text size">A</button>
+      <button id="bigger" aria-label="Larger text">A+</button>
+    </div>
+    </div>
+  </div>
+  <div class="save">
+    <label for="sarga">Print or save a part</label>
+    <select id="sarga"></select>
+    <select id="paper" aria-label="Paper size"><option value="a4">A4</option><option value="letter">Letter</option></select>
+    <button class="btn" id="pdfBtn">Download PDF</button>
+    <button class="btn alt" id="htmlBtn">Download print-ready page</button>
+    <button class="btn alt" id="offBtn">Download offline copy</button>
+    <button class="btn" id="printBtn">Print or save this part as PDF</button>
+    <button class="btn alt" id="printAllBtn">Print or save the whole text as PDF</button>
+    <p id="saveMsg">Prints the scripts, meanings, split and text size chosen on this page. In the print window, choose Save as PDF to make a PDF.</p>
+  </div>
+  <div class="base" role="group" aria-label="Text to show">
+    <button id="clearBtn" title="Untick everything except the one text chosen here">Unselect all</button>
+    <span>but keep</span>
+    <div class="seg" id="baseSeg">
+      <button data-k="sa" aria-pressed="true">Devanagari</button>
+      <button data-k="kn" aria-pressed="false">Kannada</button>
+    </div>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Show or hide"></div>
+</header>
+<nav class="jump" aria-label="Go to part">
+  <button class="btn alt" id="backBtn" title="Back to where you were reading, or to the page you came from">← Back</button>
+  <a class="all" href="index.html" aria-label="All texts">All<span> texts</span></a>
+  <label for="goto">Go to part</label>
+  <select id="goto"></select>
+  <button class="btn" id="goBtn">Go</button>
+  <button class="btn alt" id="topBtn">Top</button>
+  <div class="qs" id="qs" role="group" aria-label="Chanting split: show or hide"></div>
+</nav>
+<main class="band">
+  <p class="note">This text is in Tamil, written as prapatti.com writes it. Each line is half a verse, split into chanting chunks without changing any sound. e and o are short, ē and ō long; ḻ is ழ (ೞ), ḷ is ள (ಳ) and ṟ is ற (ಱ). Take a short pause at the comma and a full breath at the end of the line. Word split is for understanding only; chant from the lines above it. The text follows the prapatti.com edition; the meanings are not yet reviewed by a scholar.</p>
+  <div id="verses"></div>
+</main>
+<footer class="band">
+  <p>Text from prapatti.com (https://www.prapatti.com/slokas/english/desika-prabandham/mummanikkovai.pdf), prepared by Sunder Kidambi. Kannada lines are converted letter for letter from the Devanagari, so the sounds match exactly.</p>
+</footer>
+<script id="app">
+{
+const SARGAS=[{"n":1,"name":"मुम्मणिक्कोवै","t":"Mummanikkovai","verses":[{"o":["शीरॊन्ऱु तूप्पुल् तिरुवेङ्गडमुडैयान् ।","पारॊन्ऱ च्चॊन्न पऴमॊऴियुऴ् - ओरॊन्ऱु ।","ताने अमैयादो तारणियिल् वाऴ्वार्क्कु ।","वानेऱ प्पोमऴवुम् वाऴ्वु ॥"],"d":["शीरॊन्ऱु तूप्पुल्","तिरुवेङ्गड मुडैयान् ।","पारॊन्ऱ च्चॊन्न","पऴमॊऴियुऴ् - ओरॊन्ऱु ।","ताने अमैयादो","तारणियिल् वाऴ्वार्क्कु ।","वानेऱ","प्पोमऴवुम् वाऴ्वु ॥"],"e":["śīronṟu tūppul","tiruvēṅgaḍa muḍaiyān |","pāronṟa cconna","pazamoziyuḻ - ōronṟu |","tānē amaiyādō","tāraṇiyil vāzvārkku |","vānēṟa","ppōmaḻavum vāzvu ||"],"s":["शीर् ऒन्ऱु तूप्पुल् तिरुवेङ्गडम् उडैयान् ।","पार् ऒन्ऱ शॊन्न पऴमॊऴियुऴ् ओर् ऒन्ऱु ।","ताने अमैयादो तारणियिल् वाऴ्वार्क्कु ।","वान् एऱ पोम् अऴवुम् वाऴ्वु ॥"],"me":"Tiruvenkatamudaiyan (Vedanta Desika) of glorious Thuppul spoke these age-old sayings for the whole world to accept. For those who live on this earth, will not even one of them by itself be enough to sustain their life until they go up to the supreme heaven?","mk":"ಕೀರ್ತಿವಂತವಾದ ತೂಪ್ಪುಲ್‌ನ ತಿರುವೇಂಕಟಮುಡೈಯಾನ್ (ವೇದಾಂತ ದೇಶಿಕರು) ಲೋಕವೆಲ್ಲ ಒಪ್ಪುವಂತೆ ಹೇಳಿದ ಈ ಹಿರಿಯ ನುಡಿಗಳಲ್ಲಿ ಒಂದೊಂದೇ ಸಾಕಲ್ಲವೇ? ಭೂಮಿಯಲ್ಲಿ ಬಾಳುವವರಿಗೆ ಪರಮಪದಕ್ಕೆ ಏರಿ ಹೋಗುವವರೆಗೂ ಅದೇ ಅವರ ಜೀವನಾಧಾರವಾಗುವುದು.","vn":"","k":["1","01","1","111","1","11","","11"]},{"o":["अरुऴ् तरुम् अडियवर् पाल् मॆय्यै वैत्तु ।","तॆरुऴ् तर निन्ऱ तॆय्वनायग ।","निन् अरुऴ् ऎनुम् शीर् ओर् अरिवैयानदॆन ।","इरुऴ् शॆग ऎमक्कोर् इन् ऒऴि विऴक्काय् ।","मणिवरै अन्न निन् तिरु उरुविल् ।","अणि अमर् आगत्तलङ्गलाय् इलङ्गि ।","निन् पडिक्कॆल्लान् तन् पडि एऱ्क ।","अन्बुडन् निन्नोडवदरित्तरुऴि ।","वेण्डुरै केट्टु मीण्डवै केट्पित्तु ।","ईण्डिय विनैगऴ् माण्डिड मुयन्ऱु ।","तन् अडि शेर्न्द तमर् उनै अणुग ।","निन्नुडन् शेर्न्दु निऱ्कु निन् तिरुवे ॥ १ ॥"],"d":["अरुऴ् तरुम् अडियवर्","पाल् मॆय्यै वैत्तु ।","तॆरुऴ् तर निन्ऱ","तॆय्वनायग ।","निन् अरुऴ् ऎनुम् शीर्","ओर् अरिवै यानदॆन ।","इरुऴ् शॆग ऎमक्कोर्","इन् ऒऴि विऴक्काय् ।","मणिवरै अन्न","निन् तिरु उरुविल् ।","अणि अमर्","आगत्तलङ्गलाय् इलङ्गि ।","निन् पडिक्कॆल्लान्","तन् पडि एऱ्क ।","अन्बुडन्","निन्नोड वदरित्तरुऴि ।","वेण्डुरै केट्टु","मीण्डवै केट्पित्तु ।","ईण्डिय विनैगऴ्","माण्डिड मुयन्ऱु ।","तन् अडि शेर्न्द","तमर् उनै अणुग ।","निन्नुडन् शेर्न्दु","निऱ्कु निन् तिरुवे ॥"],"e":["aruḻ tarum aḍiyavar","pāl meyyai vaittu |","teruḻ tara ninṟa","teyvanāyaga |","nin aruḻ enum śīr","ōr arivai yānadena |","iruḻ śega emakkōr","in oḻi viḻakkāy |","maṇivarai anna","nin tiru uruvil |","aṇi amar","āgattalaṅgalāy ilaṅgi |","nin paḍikkellān","tan paḍi ēṟka |","anbuḍan","ninnōḍa vadarittaruḻi |","vēṇḍurai kēṭṭu","mīṇḍavai kēṭpittu |","īṇḍiya vinaigaḻ","māṇḍiḍa muyanṟu |","tan aḍi śērnda","tamar unai aṇuga |","ninnuḍan śērndu","niṟku nin tiruvē ||"],"s":["अरुऴ् तरुम् अडियवर् पाल् मॆय्यै वैत्तु ।","तॆरुऴ् तर निन्ऱ तॆय्व-नायग ।","निन् अरुऴ् ऎनुम् शीर् ओर् अरिवै आनदु ऎन ।","इरुऴ् शॆग ऎमक्कु ओर् इन् ऒऴि विऴक्काय् ।","मणि-वरै अन्न निन् तिरु उरुविल् ।","अणि अमर् आगत्तु अलङ्गलाय् इलङ्गि ।","निन् पडिक्कु ऎल्लाम् तन् पडि एऱ्क ।","अन्बुडन् निन्नोडु अवदरित्तु अरुऴि ।","वेण्डु उरै केट्टु मीण्डु अवै केट्पित्तु ।","ईण्डिय विनैगऴ् माण्डिड मुयन्ऱु ।","तन् अडि शेर्न्द तमर् उनै अणुग ।","निन्नुडन् शेर्न्दु निऱ्कुम् निन् तिरुवे ॥"],"me":"O Devanayaka, Lord of the gods, who stand giving clear wisdom to your devotees and showing them the truth! Your Lakshmi is like your own grace taking the form of a lady. To end our darkness she is a sweet, bright lamp. On your form, like a mountain of sapphire, she shines as a garland on your lovely chest. She takes a form to suit each of your forms and lovingly comes down with you in every incarnation. She hears our pleas and makes you hear them, and works to wipe out our heaped-up sins. So that those who come to her feet may reach you, she stays ever united with you.","mk":"ಭಕ್ತರಿಗೆ ಸತ್ಯವನ್ನು ತೋರಿಸಿ ಸ್ಪಷ್ಟವಾದ ಜ್ಞಾನವನ್ನು ನೀಡುತ್ತ ನಿಂತಿರುವ ದೇವನಾಯಕನೇ! ನಿನ್ನ ಲಕ್ಷ್ಮಿಯು ನಿನ್ನ ಕೃಪೆಯೇ ಒಬ್ಬ ಸ್ತ್ರೀರೂಪ ತಳೆದಂತಿದ್ದಾಳೆ. ನಮ್ಮ ಕತ್ತಲೆಯನ್ನು ನೀಗಿಸಲು ಅವಳು ಸಿಹಿಯಾದ ಬೆಳಗುವ ದೀಪ. ನೀಲಮಣಿಯ ಬೆಟ್ಟದಂತಿರುವ ನಿನ್ನ ದಿವ್ಯ ರೂಪದಲ್ಲಿ, ಸುಂದರ ಎದೆಯ ಮೇಲೆ ಹಾರದಂತೆ ಬೆಳಗುತ್ತಾಳೆ. ನಿನ್ನ ಎಲ್ಲ ರೂಪಗಳಿಗೆ ತಕ್ಕಂತೆ ತಾನೂ ರೂಪ ತಳೆದು, ಪ್ರೀತಿಯಿಂದ ನಿನ್ನೊಡನೆ ಅವತರಿಸುತ್ತಾಳೆ. ನಮ್ಮ ಬೇಡಿಕೆಗಳನ್ನು ಕೇಳಿ ಅವನ್ನು ನಿನಗೆ ಕೇಳಿಸುತ್ತಾಳೆ; ರಾಶಿಯಾದ ಪಾಪಗಳನ್ನು ನಾಶಮಾಡಲು ಪ್ರಯತ್ನಿಸುತ್ತಾಳೆ. ತನ್ನ ಪಾದ ಸೇರಿದವರು ನಿನ್ನನ್ನು ಸೇರುವಂತೆ ಅವಳು ಸದಾ ನಿನ್ನೊಡನೆ ಕೂಡಿರುತ್ತಾಳೆ.","vn":1,"k":["11","111","11","1","111","101","11","111","1","111","1","11","1","111","","01","1","11","1","11","11","111","1","111"]},{"o":["तिरुमाल् अडियवर्क्कु मॆय्यनार् ।","शॆय्य तिरुमामगऴ् ऎन्ऱुम् शेरुम् ।","तिरुमार्बिल् इम् मणिक्कोवै ।","उडन् एऱ्किन्ऱार् ।","ऎन् तन् इम् मुम्मणिक्कोवै मॊऴि ॥ २ ॥"],"d":["तिरुमाल् अडियवर्क्कु","मॆय्यनार् ।","शॆय्य तिरुमामगऴ्","ऎन्ऱुम् शेरुम् ।","तिरुमार्बिल्","इम् मणिक्कोवै ।","उडन्","एऱ्किन्ऱार् ।","ऎन् तन् इम्","मुम्मणिक्कोवै मॊऴि ॥"],"e":["tirumāl aḍiyavarkku","meyyanār |","śeyya tirumāmagaḻ","enṟum śērum |","tirumārbil","im maṇikkōvai |","uḍan","ēṟkinṟār |","en tan im","mummaṇikkōvai mozi ||"],"s":["तिरुमाल् अडियवर्क्कु मॆय्यनार् ।","शॆय्य तिरु-मा-मगऴ् ऎन्ऱुम् शेरुम् ।","तिरु-मार्बिल् इम् मणि-क्कोवै ।","उडन् एऱ्किन्ऱार् ।","ऎन् तन् इम् मुम्मणि-क्कोवै मॊऴि ॥"],"me":"Tirumal, who is ever true to his devotees, accepts this Mummanikkovai of mine, this string of words woven of three kinds of gems, together with the necklace of gems on his holy chest, where the great and lovely Lakshmi, red as the lotus, always dwells.","mk":"ತನ್ನ ಭಕ್ತರಿಗೆ ಸದಾ ಸತ್ಯವಂತನಾದ ತಿರುಮಾಲ್, ಕೆಂಪು ಕಮಲದಂತಿರುವ ಶ್ರೇಷ್ಠ ಲಕ್ಷ್ಮಿಯು ಎಂದೂ ನೆಲೆಸಿರುವ ತನ್ನ ದಿವ್ಯ ಎದೆಯ ಮೇಲಿನ ಈ ಮಣಿಹಾರದೊಂದಿಗೆ, ಮೂರು ಬಗೆಯ ಮಣಿಗಳಿಂದ ಹೆಣೆದ ನನ್ನ ಈ ಮುಮ್ಮಣಿಕ್ಕೋವೈ ಎಂಬ ನುಡಿಮಾಲೆಯನ್ನೂ ಸ್ವೀಕರಿಸುತ್ತಾನೆ.","vn":2,"k":["1","1","1","11","","11","","1","11","11"]},{"o":["मॊऴिवार् मॊऴिवन मुम्मऱै आगुम् अयिन्दैयिल् वन्दु ।","इऴिवार् इऴिग ऎन्ऱु इन् अमुद क्कडल् आगि निन्ऱ ।","विऴिवार् अरुऴ् मॆय्यर् मॆल् अडि वेण्डिय मॆल् इयल् मेल् ।","पॊऴिवार् अनङ्गर् तम् पूङ्गरुम्बुन्दिय पू मऴैये ॥ ३ ॥"],"d":["मॊऴिवार् मॊऴिवन मुम्मऱै आगुम्","अयिन्दैयिल् वन्दु ।","इऴिवार् इऴिग ऎन्ऱु","इन् अमुद क्कडल् आगि निन्ऱ ।","विऴिवार् अरुऴ् मॆय्यर् मॆल् अडि वेण्डिय","मॆल् इयल् मेल् ।","पॊऴिवार् अनङ्गर् तम्","पूङ्गरुम्बुन्दिय पू मऴैये ॥"],"e":["mozivār mozivana mummaṟai āgum","ayindaiyil vandu |","izivār iziga enṟu","in amuda kkaḍal āgi ninṟa |","vizivār aruḻ meyyar mel aḍi vēṇḍiya","mel iyal mēl |","pozivār anaṅgar tam","pūṅgarumbundiya pū mazaiyē ||"],"s":["मॊऴिवार् मॊऴिवन मुम्मऱै आगुम् अयिन्दैयिल् वन्दु ।","इऴिवार् इऴिग ऎन्ऱु इन् अमुद-क्कडल् आगि निन्ऱ ।","विऴि वार् अरुऴ् मॆय्यर् मॆल् अडि वेण्डिय मॆल् इयल् मेल् ।","पॊऴिवार् अनङ्गर् तम् पूम् करुम्बु उन्दिय पू मऴैये ॥"],"me":"The words he speaks become the three Vedas. He came to Ayindai and stood there as a sweet ocean of nectar, as if saying \"let all who wish to plunge in, plunge in\". This tender girl longs for the soft feet of that true Lord whose eyes stream with grace. On her the bodiless god of love pours a shower of flowers shot from his flowery sugarcane bow.","mk":"ಅವನು ಆಡುವ ನುಡಿಗಳೇ ಮೂರು ವೇದಗಳಾಗುತ್ತವೆ. ಅವನು ಅಯಿಂದೈಗೆ (ತಿರುವಹೀಂದ್ರಪುರಕ್ಕೆ) ಬಂದು, \"ಮುಳುಗಬಯಸುವವರೆಲ್ಲ ಮುಳುಗಲಿ\" ಎನ್ನುವಂತೆ ಸಿಹಿಯಾದ ಅಮೃತ ಸಮುದ್ರವಾಗಿ ನಿಂತನು. ಕಣ್ಣುಗಳಿಂದ ಕೃಪೆ ಹರಿಯುವ ಆ ಸತ್ಯಸ್ವರೂಪನ ಮೃದುವಾದ ಪಾದಗಳನ್ನು ಈ ಕೋಮಲೆಯಾದ ಹುಡುಗಿ ಬಯಸುತ್ತಾಳೆ. ಅವಳ ಮೇಲೆ ಅನಂಗನಾದ ಮನ್ಮಥನು ತನ್ನ ಹೂವಿನ ಕಬ್ಬಿನ ಬಿಲ್ಲಿನಿಂದ ಹೊಡೆದ ಹೂಮಳೆಯನ್ನು ಸುರಿಸುತ್ತಾನೆ.","vn":3,"k":["111","11","11","11111","11111","111","11","111"]},{"o":["मऴैयिल् ऎऴुन्द मॊक्कुऴ् पोल् वैयम् ।","अऴिय ऒन्ऱऴिया अडियवर् मॆय्य ।","अरु मऱैयिन् पॊरुऴ् आय्न्दॆडुक्कुङ्गाल् ।","तिरुवुडन् अमर्न्द तॆय्वनायग ।","निन् तिरु त्तनक्कु नी तिरुवागि ।","इन्दु तन् निलवुडन् इलङ्गु तन्मैयिनै ।","नन्दुदल् इल्ला नल् विऴक्कागि ।","अन्दम् इल् अमुद आऴियाय् निट्रि ।","पाऱ्कडल् तन्निल् पन्मणि अन्न ।","शीर् क्कणम् शेर्न्द शीलम् ऎल्लै इलै ।","अडियवर् पिऴैगऴ् निन् करुत्तडैयादु ।","अडैय आण्डरुऴुम् अरशनुम् नीये ।","उयर्न्द नी उन्नै ऎम्मुडन् कलन्दनै ।","अयिन्दै मा नगरिल् अमर्न्दनै ऎमक्काय् ।","शित्तिर मणि ऎन त्तिगऴु मन् उरुविल् ।","अत्तिरम् अणि ऎन अनैत्तुम् नी अणुगि ।","विण्णुऴ् अमर्न्द वियन् उरुवदनाल् ।","ऎण्णिय ईर् इरण्डुरुक्कऴुम् अडैदि ।","पन्निरु नामम् पल पल उरुवाय् ।","इन् उरु ऎङ्गुम् ऎय्दि नी निट्रि ।","मीनोडामै केऴल् कोऴरियाय् ।","वानार् कुऱऴाय् मऴुप्पडै मुनियाय् ।","पिन्नुम् इरामर् इरुवराय् प्पारिल् ।","तुन्निय परम् तीर् तुवरै मन्ननुमाय् ।","कलि तविर्त्तरुऴुम् कऱ्कियाय् मट्रुम् ।","मलिवदऱ्कॆण्णुम् वल्विनै माट्र ।","नाना उरुवम् कॊण्डु नल् अडियोर् ।","वानार् इन्बम् इङ्गुऱ वरुदि ।","ओर् उयिर् उलगुक्कॆन्नु नी तिरुवोडु ।","एर् उयिर् ऎल्लाम् एन्दि इन्बुऱुदि ।","यावरुम् अऱियादॆङ्गु नी करन्दु ।","मेवुरु च्चूऴ्न्दु वियप्पिनाल् मिगुदि ।","कॊण्डिड ऎम्मै अडैक्कलम् उलगिल् ।","कण्डिलम् कदि उनै अन्ऱि मट्रॊन्ऱुम् ।","पल् वगै निन्ऱ निन् पडि अनैत्तिनुम् ।","तॊल् वगै काट्टुम् तुणिन्दु तू मऱैये ॥ ४ ॥"],"d":["मऴैयिल् ऎऴुन्द","मॊक्कुऴ् पोल् वैयम् ।","अऴिय ऒन्ऱऴिया","अडियवर् मॆय्य ।","अरु मऱैयिन् पॊरुऴ्","आय्न्दॆडुक्कुङ्गाल् ।","तिरुवुडन् अमर्न्द","तॆय्वनायग ।","निन् तिरु त्तनक्कु","नी तिरुवागि ।","इन्दु तन् निलवुडन्","इलङ्गु तन्मैयिनै ।","नन्दुदल् इल्ला","नल् विऴक्कागि ।","अन्दम् इल् अमुद","आऴियाय् निट्रि ।","पाऱ्कडल् तन्निल्","पन्मणि अन्न ।","शीर् क्कणम् शेर्न्द","शीलम् ऎल्लै इलै ।","अडियवर् पिऴैगऴ्","निन् करुत्तडैयादु ।","अडैय आण्डरुऴुम्","अरशनुम् नीये ।","उयर्न्द नी उन्नै","ऎम्मुडन् कलन्दनै ।","अयिन्दै मा नगरिल्","अमर्न्दनै ऎमक्काय् ।","शित्तिर मणि ऎन","त्तिगऴु मन् उरुविल् ।","अत्तिरम् अणि ऎन","अनैत्तुम् नी अणुगि ।","विण्णुऴ् अमर्न्द","वियन् उरुवदनाल् ।","ऎण्णिय ईर्","इरण्डुरुक्कऴुम् अडैदि ।","पन्निरु नामम्","पल पल उरुवाय् ।","इन् उरु ऎङ्गुम्","ऎय्दि नी निट्रि ।","मीनोडामै","केऴल् कोऴरियाय् ।","वानार् कुऱऴाय्","मऴुप्पडै मुनियाय् ।","पिन्नुम् इरामर्","इरुवराय् प्पारिल् ।","तुन्निय परम् तीर्","तुवरै मन्ननुमाय् ।","कलि तविर्त्तरुऴुम्","कऱ्कियाय् मट्रुम् ।","मलिवदऱ्कॆण्णुम्","वल्विनै माट्र ।","नाना उरुवम्","कॊण्डु नल् अडियोर् ।","वानार् इन्बम्","इङ्गुऱ वरुदि ।","ओर् उयिर् उलगुक्कॆन्नु","नी तिरुवोडु ।","एर् उयिर् ऎल्लाम्","एन्दि इन्बुऱुदि ।","यावरुम् अऱियादॆङ्गु","नी करन्दु ।","मेवुरु च्चूऴ्न्दु","वियप्पिनाल् मिगुदि ।","कॊण्डिड ऎम्मै","अडैक्कलम् उलगिल् ।","कण्डिलम् कदि उनै","अन्ऱि मट्रॊन्ऱुम् ।","पल् वगै निन्ऱ","निन् पडि अनैत्तिनुम् ।","तॊल् वगै काट्टुम्","तुणिन्दु तू मऱैये ॥"],"e":["mazaiyil ezunda","mokkuḻ pōl vaiyam |","aziya onṟaziyā","aḍiyavar meyya |","aru maṟaiyin poruḻ","āyndeḍukkuṅgāl |","tiruvuḍan amarnda","teyvanāyaga |","nin tiru ttanakku","nī tiruvāgi |","indu tan nilavuḍan","ilaṅgu tanmaiyinai |","nandudal illā","nal viḻakkāgi |","andam il amuda","āziyāy niṭri |","pāṟkaḍal tannil","panmaṇi anna |","śīr kkaṇam śērnda","śīlam ellai ilai |","aḍiyavar pizaigaḻ","nin karuttaḍaiyādu |","aḍaiya āṇḍaruḻum","araśanum nīyē |","uyarnda nī unnai","emmuḍan kalandanai |","ayindai mā nagaril","amarndanai emakkāy |","śittira maṇi ena","ttigazu man uruvil |","attiram aṇi ena","anaittum nī aṇugi |","viṇṇuḻ amarnda","viyan uruvadanāl |","eṇṇiya īr","iraṇḍurukkaḻum aḍaidi |","panniru nāmam","pala pala uruvāy |","in uru eṅgum","eydi nī niṭri |","mīnōḍāmai","kēzal kōḻariyāy |","vānār kuṟaḻāy","mazuppaḍai muniyāy |","pinnum irāmar","iruvarāy ppāril |","tunniya param tīr","tuvarai mannanumāy |","kali tavirttaruḻum","kaṟkiyāy maṭrum |","malivadaṟkeṇṇum","valvinai māṭra |","nānā uruvam","koṇḍu nal aḍiyōr |","vānār inbam","iṅguṟa varudi |","ōr uyir ulagukkennu","nī tiruvōḍu |","ēr uyir ellām","ēndi inbuṟudi |","yāvarum aṟiyādeṅgu","nī karandu |","mēvuru ccūzndu","viyappināl migudi |","koṇḍiḍa emmai","aḍaikkalam ulagil |","kaṇḍilam kadi unai","anṟi maṭronṟum |","pal vagai ninṟa","nin paḍi anaittinum |","tol vagai kāṭṭum","tuṇindu tū maṟaiyē ||"],"s":["मऴैयिल् ऎऴुन्द मॊक्कुऴ् पोल् वैयम् ।","अऴिय ऒन्ऱु अऴिया अडियवर् मॆय्य ।","अरु मऱैयिन् पॊरुऴ् आय्न्दु ऎडुक्कुङ्गाल् ।","तिरुवुडन् अमर्न्द तॆय्व-नायग ।","निन् तिरु तनक्कु नी तिरु आगि ।","इन्दु तन् निलवुडन् इलङ्गु तन्मैयिनै ।","नन्दुदल् इल्ला नल् विऴक्कु आगि ।","अन्दम् इल् अमुद आऴियाय् निट्रि ।","पाल् कडल् तन्निल् पल् मणि अन्न ।","शीर् कणम् शेर्न्द शीलम् ऎल्लै इलै ।","अडियवर् पिऴैगऴ् निन् करुत्तु अडैयादु ।","अडैय आण्डु अरुऴुम् अरशनुम् नीये ।","उयर्न्द नी उन्नै ऎम्मुडन् कलन्दनै ।","अयिन्दै मा नगरिल् अमर्न्दनै ऎमक्काय् ।","शित्तिर मणि ऎन तिगऴु मन् उरुविल् ।","अत्तिरम् अणि ऎन अनैत्तुम् नी अणुगि ।","विण्णुऴ् अमर्न्द वियन् उरु अदनाल् ।","ऎण्णिय ईर् इरण्डु उरुक्कऴुम् अडैदि ।","पल्-इरु नामम् पल पल उरुवाय् ।","इन् उरु ऎङ्गुम् ऎय्दि नी निट्रि ।","मीन् ओडु आमै केऴल् कोऴ् अरियाय् ।","वान् आर् कुऱऴाय् मऴु-प्पडै मुनियाय् ।","पिन्नुम् इरामर् इरुवराय् पारिल् ।","तुन्निय परम् तीर् तुवरै मन्ननुमाय् ।","कलि तविर्त्तु अरुऴुम् कऱ्कियाय् मट्रुम् ।","मलिवदऱ्कु ऎण्णुम् वल्-विनै माट्र ।","नाना उरुवम् कॊण्डु नल् अडियोर् ।","वान् आर् इन्बम् इङ्गु उऱ वरुदि ।","ओर् उयिर् उलगुक्कु ऎन्नु नी तिरुवोडु ।","एर् उयिर् ऎल्लाम् एन्दि इन्बु उऱुदि ।","यावरुम् अऱियादु ऎङ्गुम् नी करन्दु ।","मेवु उरु शूऴ्न्दु वियप्पिनाल् मिगुदि ।","कॊण्डिड ऎम्मै अडैक्कलम् उलगिल् ।","कण्डिलम् कदि उनै अन्ऱि मट्रु ऒन्ऱुम् ।","पल् वगै निन्ऱ निन् पडि अनैत्तिनुम् ।","तॊल् वगै काट्टुम् तुणिन्दु तू मऱैये ॥"],"me":"O Devanayaka, seated with Lakshmi! When the meaning of the rare Vedas is searched out, you are the true Lord of devotees who do not perish even when the world vanishes like bubbles in the rain. You are the glory of your own Lakshmi, as the moon shines with its own light; you stand as an unfading lamp and a boundless sea of nectar. Your hosts of virtues are like the many gems in the ocean of milk, and your goodness has no limit. The faults of devotees never enter your mind; you are the king who graciously takes in all who come. Though most exalted, you mingled with us and settled in the great city of Ayindai for our sake. All the principles of the world you bear as weapons and ornaments on your form, shining like a wondrous gem. From your vast form in heaven you take the four forms counted in the scriptures, and the twelve forms with twelve names, and you stand in sweet forms everywhere. You became the fish, the tortoise, the boar and the fierce lion; the dwarf who reached the sky; the sage with the axe; then the two Ramas on earth; the king of Dvaraka who removed the earth's heavy burden; and Kalki who will end the Kali age. To remove the strong karma that keeps growing, you take many other forms and come, so that good devotees may enjoy here the bliss of heaven. You are the one soul of the world; with Lakshmi you bear all souls and rejoice. Unknown to all, you hide everywhere, pervade everything and surpass all in wonder. We see in this world no refuge other than you to take us as your wards. In all your many modes of being, the pure Veda boldly shows the ancient way.","mk":"ಲಕ್ಷ್ಮಿಯೊಡನೆ ಕುಳಿತಿರುವ ದೇವನಾಯಕನೇ! ಅಪರೂಪದ ವೇದಗಳ ಅರ್ಥವನ್ನು ಶೋಧಿಸಿ ನೋಡಿದರೆ, ಮಳೆಯಲ್ಲಿ ಏಳುವ ಗುಳ್ಳೆಗಳಂತೆ ಲೋಕ ನಾಶವಾದರೂ ನಾಶವಾಗದ ಭಕ್ತರ ಸತ್ಯಸ್ವರೂಪನು ನೀನು. ಚಂದ್ರನು ತನ್ನ ಬೆಳದಿಂಗಳಿಂದ ಬೆಳಗುವಂತೆ, ನೀನು ನಿನ್ನ ಲಕ್ಷ್ಮಿಗೂ ಶೋಭೆಯಾಗಿದ್ದೀಯೆ; ಆರದ ಒಳ್ಳೆಯ ದೀಪವಾಗಿ, ಕೊನೆಯಿಲ್ಲದ ಅಮೃತ ಸಮುದ್ರವಾಗಿ ನಿಂತಿದ್ದೀಯೆ. ಕ್ಷೀರಸಾಗರದ ಅನೇಕ ರತ್ನಗಳಂತೆ ನಿನ್ನಲ್ಲಿ ಗುಣಗಳ ಸಮೂಹವಿದೆ; ನಿನ್ನ ಸೌಶೀಲ್ಯಕ್ಕೆ ಎಲ್ಲೆಯಿಲ್ಲ. ಭಕ್ತರ ತಪ್ಪುಗಳು ನಿನ್ನ ಮನಸ್ಸಿಗೆ ಬರುವುದೇ ಇಲ್ಲ; ಬಂದವರೆಲ್ಲರನ್ನೂ ಕೃಪೆಯಿಂದ ಆಳುವ ರಾಜನು ನೀನೇ. ಅತ್ಯುನ್ನತನಾದರೂ ನಮ್ಮೊಡನೆ ಬೆರೆತು, ನಮಗಾಗಿ ಅಯಿಂದೈ ಎಂಬ ಮಹಾನಗರದಲ್ಲಿ ನೆಲೆಸಿದೆ. ಅದ್ಭುತ ರತ್ನದಂತೆ ಹೊಳೆಯುವ ನಿನ್ನ ರೂಪದಲ್ಲಿ ಜಗತ್ತಿನ ಎಲ್ಲ ತತ್ತ್ವಗಳನ್ನೂ ಆಯುಧಗಳಾಗಿ ಆಭರಣಗಳಾಗಿ ಧರಿಸಿದ್ದೀಯೆ. ಪರಮಪದದ ವಿಶಾಲ ರೂಪದಿಂದ ಶಾಸ್ತ್ರ ಎಣಿಸುವ ನಾಲ್ಕು ವ್ಯೂಹ ರೂಪಗಳನ್ನೂ, ಹನ್ನೆರಡು ನಾಮಗಳ ಹನ್ನೆರಡು ರೂಪಗಳನ್ನೂ ತಳೆದು, ಎಲ್ಲೆಡೆಯೂ ಸುಂದರ ರೂಪಗಳಲ್ಲಿ ನಿಂತಿದ್ದೀಯೆ. ಮೀನು, ಆಮೆ, ವರಾಹ, ಉಗ್ರ ನರಸಿಂಹ, ಆಕಾಶವನ್ನು ಮುಟ್ಟಿದ ವಾಮನ, ಕೊಡಲಿ ಹಿಡಿದ ಮುನಿ ಪರಶುರಾಮ, ಭೂಮಿಯಲ್ಲಿ ಇಬ್ಬರು ರಾಮರು, ಭೂಭಾರವನ್ನು ನೀಗಿದ ದ್ವಾರಕೆಯ ರಾಜ, ಕಲಿಯನ್ನು ಕೊನೆಗೊಳಿಸುವ ಕಲ್ಕಿ ಆದೆ. ಬೆಳೆಯುತ್ತಲೇ ಇರುವ ಬಲವಾದ ಕರ್ಮವನ್ನು ನೀಗಿಸಲು ನಾನಾ ರೂಪಗಳನ್ನು ತಳೆದು ಬರುತ್ತೀಯೆ, ಒಳ್ಳೆಯ ಭಕ್ತರು ಇಲ್ಲಿಯೇ ಪರಮಪದದ ಆನಂದವನ್ನು ಪಡೆಯಲೆಂದು. ಲೋಕಕ್ಕೆ ನೀನೇ ಏಕೈಕ ಆತ್ಮ; ಲಕ್ಷ್ಮಿಯೊಡನೆ ಎಲ್ಲ ಜೀವಿಗಳನ್ನೂ ಹೊತ್ತು ಆನಂದಿಸುತ್ತೀಯೆ. ಯಾರಿಗೂ ತಿಳಿಯದಂತೆ ಎಲ್ಲೆಡೆ ಅಡಗಿ, ಎಲ್ಲವನ್ನೂ ವ್ಯಾಪಿಸಿ, ಅದ್ಭುತದಲ್ಲಿ ಎಲ್ಲರನ್ನೂ ಮೀರಿದ್ದೀಯೆ. ನಮ್ಮನ್ನು ಶರಣಾಗತರಾಗಿ ಸ್ವೀಕರಿಸಲು ನಿನ್ನ ಹೊರತು ಬೇರೆ ಯಾವ ಆಶ್ರಯವನ್ನೂ ಈ ಲೋಕದಲ್ಲಿ ನಾವು ಕಾಣೆವು. ನಿನ್ನ ಎಲ್ಲ ಬಗೆಯ ಸ್ಥಿತಿಗಳಲ್ಲೂ ಪವಿತ್ರ ವೇದವು ಧೈರ್ಯದಿಂದ ಪ್ರಾಚೀನ ಮಾರ್ಗವನ್ನು ತೋರಿಸುತ್ತದೆ.","vn":4,"k":["1","111","1","11","11","1","1","1","11","11","11","11","1","11","11","11","1","11","11","111","1","11","1","11","11","11","11","11","11","111","11","111","1","11","1","11","1","111","11","111","","11","1","11","1","11","11","11","1","11","","11","1","111","1","11","11","11","11","11","1","11","1","11","1","11","11","11","11","111","11","111"]},{"o":["तूमऱैयिन् उऴ्ऴम् तुऴङ्गा त्तुणिवु तरुम् ।","आम् अऱिवाल् आर्न्दडिमै आगिन्ऱोम् ।","पू मऱैयोन् पारायणत्तिल् पणियुम् अयिन्दै नगर् ।","नारायणनार्क्के नाम् ॥ ५ ॥"],"d":["तूमऱैयिन् उऴ्ऴम्","तुऴङ्गा त्तुणिवु तरुम् ।","आम् अऱिवाल्","आर्न्दडिमै आगिन्ऱोम् ।","पू मऱैयोन् पारायणत्तिल् पणियुम्","अयिन्दै नगर् ।","नारायणनार्क्के","नाम् ॥"],"e":["tūmaṟaiyin uḻḻam","tuḻaṅgā ttuṇivu tarum |","ām aṟivāl","ārndaḍimai āginṟōm |","pū maṟaiyōn pārāyaṇattil paṇiyum","ayindai nagar |","nārāyaṇanārkkē","nām ||"],"s":["तू मऱैयिन् उऴ्ऴम् तुऴङ्गा तुणिवु तरुम् ।","आम् अऱिवाल् आर्न्दु अडिमै आगिन्ऱोम् ।","पू मऱैयोन् पारायणत्तिल् पणियुम् अयिन्दै नगर् ।","नारायणनार्क्के नाम् ॥"],"me":"The heart of the pure Vedas gives us a firm conviction that never wavers. With the knowledge that comes from it we have fully become servants. We belong only to Narayana of the city of Ayindai, whom Brahma, the lotus-born master of the Vedas, worships by reciting the Vedas.","mk":"ಪವಿತ್ರ ವೇದಗಳ ಹೃದಯಾರ್ಥವು ಎಂದೂ ಅಲುಗಾಡದ ದೃಢವಾದ ನಿಶ್ಚಯವನ್ನು ಕೊಡುತ್ತದೆ. ಅದರಿಂದ ಬರುವ ಜ್ಞಾನದಿಂದ ನಾವು ಸಂಪೂರ್ಣವಾಗಿ ದಾಸರಾಗಿದ್ದೇವೆ. ಕಮಲದಲ್ಲಿ ಹುಟ್ಟಿದ ವೇದವೇತ್ತನಾದ ಬ್ರಹ್ಮನು ವೇದಪಾರಾಯಣದಿಂದ ಪೂಜಿಸುವ ಅಯಿಂದೈ ನಗರದ ನಾರಾಯಣನಿಗೇ ನಾವು ಸೇರಿದವರು.","vn":5,"k":["1","111","1","11","111","11","","1"]},{"o":["आर्क्कुम् करुणै पॊऴिवान् अयिन्दैयिल् वन्दमर्न्द ।","कार्क्कॊण्डलै क्कण्ड कादल् पुनमयिल् कण् पनिया ।","वेर्क्कुम् मुगिऴ्क्कुम् विदिर्विदिर्क्कुम् वॆऴ्गि वॆव्वुयिर्क्कुम् ।","पार्क्किन्ऱवर्क्किदु नाम् ऎन् कॊल् ऎन्ऱु पयिलुवमे ॥ ६ ॥"],"d":["आर्क्कुम् करुणै पॊऴिवान्","अयिन्दैयिल् वन्दमर्न्द ।","कार्क्कॊण्डलै क्कण्ड कादल्","पुनमयिल् कण् पनिया ।","वेर्क्कुम् मुगिऴ्क्कुम् विदिर्विदिर्क्कुम्","वॆऴ्गि वॆव्वुयिर्क्कुम् ।","पार्क्किन्ऱवर्क्किदु नाम् ऎन् कॊल् ऎन्ऱु","पयिलुवमे ॥"],"e":["ārkkum karuṇai pozivān","ayindaiyil vandamarnda |","kārkkoṇḍalai kkaṇḍa kādal","punamayil kaṇ paniyā |","vērkkum mugizkkum vidirvidirkkum","veḻgi vevvuyirkkum |","pārkkinṟavarkkidu nām en kol enṟu","payiluvamē ||"],"s":["आर्क्कुम् करुणै पॊऴिवान् अयिन्दैयिल् वन्दु अमर्न्द ।","कार्-क्कॊण्डलै कण्ड कादल् पुन-मयिल् कण् पनिया ।","वेर्क्कुम् मुगिऴ्क्कुम् विदिर् विदिर्क्कुम् वॆऴ्गि वॆव्-उयिर्क्कुम् ।","पार्क्किन्ऱवर्क्कु इदु नाम् ऎन् कॊल् ऎन्ऱु पयिलुवमे ॥"],"me":"She saw the dark rain cloud, the Lord who came and settled in Ayindai, pouring down a roaring flood of compassion. Ever since, this girl, a peacock of the woods in love, has eyes filled with tears. She sweats, her hair stands on end, she trembles again and again, she is shy and she heaves hot sighs. What shall we say of this to those who see her? That is all we keep asking.","mk":"ಅಯಿಂದೈಗೆ ಬಂದು ನೆಲೆಸಿ ಗರ್ಜಿಸುವಂತೆ ಕರುಣೆಯನ್ನು ಸುರಿಸುವ ಕಪ್ಪು ಮಳೆಮೋಡವಾದ ಭಗವಂತನನ್ನು ಕಂಡಂದಿನಿಂದ, ಕಾಡಿನ ನವಿಲಿನಂತಿರುವ ಈ ಪ್ರೇಮಿಸುವ ಹುಡುಗಿಯ ಕಣ್ಣುಗಳಲ್ಲಿ ನೀರು ತುಂಬುತ್ತದೆ. ಅವಳು ಬೆವರುತ್ತಾಳೆ, ರೋಮಾಂಚನಗೊಳ್ಳುತ್ತಾಳೆ, ಮತ್ತೆ ಮತ್ತೆ ನಡುಗುತ್ತಾಳೆ, ನಾಚುತ್ತಾಳೆ, ಬಿಸಿಯಾದ ನಿಟ್ಟುಸಿರು ಬಿಡುತ್ತಾಳೆ. ಅವಳನ್ನು ನೋಡುವವರಿಗೆ ನಾವು ಇದನ್ನು ಏನೆಂದು ಹೇಳುವುದು? ಎಂದು ನಾವು ಮತ್ತೆ ಮತ್ತೆ ಕೇಳಿಕೊಳ್ಳುತ್ತೇವೆ.","vn":6,"k":["11","11","11","111","11","11","1111","1"]},{"o":["पयिन् मदि नीये पयिन् मदि तरुदलिन् ।","वॆऴियुम् नीये वॆऴि उऱ निट्रलिन् ।","तायुम् नीये शायै तन्दुगत्तलिन् ।","तन्दैयुम् नीये मुन्दि निन्ऱऴित्तलिन् ।","उऱवुम् नीये तुऱवादॊऴिदलिन् ।","उट्रदुम् नीये शिट्रिन्बम् इन्मैयिन् ।","आऱुम् नीये आट्रुक्करुऴ्दलिन् ।","अऱमुम् नीये मऱ निलै माय्त्तलिन् ।","तुणैवनुम् नीये इणै इलैयादलिन् ।","तुय्यनुम् नीये शॆय्याऴ् उऱैदलिन् ।","कारणम् नीये नारणन् आदलिन् ।","कऱ्पगम् नीये नऱ्पदम् तरुदलिन् ।","इऱैवनुम् नीये कुऱै ऒन्ऱिलामैयिन् ।","इन्बमुम् नीये तुन्बम् तुडैत्तलिन् ।","यानुम् नीये ऎन्नुऴ् उऱैदलिन् ।","ऎनदुम् नीये उनदन्ऱि इन्मैयिन् ।","नल्लाय् नीये पॊल्लाङ्गिलामैयिन् ।","वल्लाय् नीये वैयम् उण्डुमिऴ्दलिन् ।","ऎङ्ङनम् आगुम् मॆय्य निन् वियप्पे ।","अङ्ङने ऒक्क अऱिवदारणमे ॥ ७ ॥"],"d":["पयिन् मदि नीये","पयिन् मदि तरुदलिन् ।","वॆऴियुम् नीये","वॆऴि उऱ निट्रलिन् ।","तायुम् नीये","शायै तन्दुगत्तलिन् ।","तन्दैयुम् नीये","मुन्दि निन्ऱऴित्तलिन् ।","उऱवुम् नीये","तुऱवादॊऴिदलिन् ।","उट्रदुम् नीये","शिट्रिन्बम् इन्मैयिन् ।","आऱुम् नीये","आट्रुक्करुऴ्दलिन् ।","अऱमुम् नीये","मऱ निलै माय्त्तलिन् ।","तुणैवनुम् नीये","इणै इलैयादलिन् ।","तुय्यनुम् नीये","शॆय्याऴ् उऱैदलिन् ।","कारणम् नीये","नारणन् आदलिन् ।","कऱ्पगम् नीये","नऱ्पदम् तरुदलिन् ।","इऱैवनुम् नीये","कुऱै ऒन्ऱिलामैयिन् ।","इन्बमुम् नीये","तुन्बम् तुडैत्तलिन् ।","यानुम् नीये","ऎन्नुऴ् उऱैदलिन् ।","ऎनदुम् नीये","उनदन्ऱि इन्मैयिन् ।","नल्लाय् नीये","पॊल्लाङ्गिलामैयिन् ।","वल्लाय् नीये","वैयम् उण्डुमिऴ्दलिन् ।","ऎङ्ङनम् आगुम्","मॆय्य निन् वियप्पे ।","अङ्ङने ऒक्क","अऱिवदारणमे ॥"],"e":["payin madi nīyē","payin madi tarudalin |","veḻiyum nīyē","veḻi uṟa niṭralin |","tāyum nīyē","śāyai tandugattalin |","tandaiyum nīyē","mundi ninṟaḻittalin |","uṟavum nīyē","tuṟavādozidalin |","uṭradum nīyē","śiṭrinbam inmaiyin |","āṟum nīyē","āṭrukkaruḻdalin |","aṟamum nīyē","maṟa nilai māyttalin |","tuṇaivanum nīyē","iṇai ilaiyādalin |","tuyyanum nīyē","śeyyāḻ uṟaidalin |","kāraṇam nīyē","nāraṇan ādalin |","kaṟpagam nīyē","naṟpadam tarudalin |","iṟaivanum nīyē","kuṟai onṟilāmaiyin |","inbamum nīyē","tunbam tuḍaittalin |","yānum nīyē","ennuḻ uṟaidalin |","enadum nīyē","unadanṟi inmaiyin |","nallāy nīyē","pollāṅgilāmaiyin |","vallāy nīyē","vaiyam uṇḍumizdalin |","eṅṅanam āgum","meyya nin viyappē |","aṅṅanē okka","aṟivadāraṇamē ||"],"s":["पयिल् मदि नीये पयिल् मदि तरुदलिन् ।","वॆऴियुम् नीये वॆऴि उऱ निट्रलिन् ।","तायुम् नीये शायै तन्दु उगत्तलिन् ।","तन्दैयुम् नीये मुन्दि निन्ऱु अऴित्तलिन् ।","उऱवुम् नीये तुऱवादु ऒऴिदलिन् ।","उट्रदुम् नीये शिट्रिन्बम् इन्मैयिन् ।","आऱुम् नीये आट्रुक्कु अरुऴ्दलिन् ।","अऱमुम् नीये मऱ निलै माय्त्तलिन् ।","तुणैवनुम् नीये इणै इलै आदलिन् ।","तुय्यनुम् नीये शॆय्याऴ् उऱैदलिन् ।","कारणम् नीये नारणन् आदलिन् ।","कऱ्पगम् नीये नल् पदम् तरुदलिन् ।","इऱैवनुम् नीये कुऱै ऒन्ऱु इलामैयिन् ।","इन्बमुम् नीये तुन्बम् तुडैत्तलिन् ।","यानुम् नीये ऎन्नुऴ् उऱैदलिन् ।","ऎनदुम् नीये उनदु अन्ऱि इन्मैयिन् ।","नल्लाय् नीये पॊल्लाङ्गु इलामैयिन् ।","वल्लाय् नीये वैयम् उण्डु उमिऴ्दलिन् ।","ऎङ्ङनम् आगुम् मॆय्य निन् वियप्पे ।","अङ्ङने ऒक्क अऱिवदु आरणमे ॥"],"me":"You are true knowledge, for you give true knowledge. You are the open space, for you stand so that all may have room. You are the mother, for you give shelter and delight in it. You are the father, for you go before us and protect us. You are our kin, for you never give us up. You are the one dear to us, for in you there is no petty pleasure. You are the path, for you give grace to those who walk on it. You are dharma, for you destroy the state of sin. You are our companion, for you have no equal. You are the pure one, for the lady of the red lotus dwells in you. You are the cause, for you are Narayana. You are the wish-granting tree, for you give the good state of liberation. You are the Lord, for you lack nothing. You are bliss, for you wipe away sorrow. You are even \"I\", for you dwell within me. You are even \"mine\", for nothing exists that is not yours. You are the good one, for there is no evil in you. You are the mighty one, for you swallowed the world and brought it out again. O true one, how could your wonder be told? Only the Veda knows it as it truly is.","mk":"ನಿಜವಾದ ಜ್ಞಾನವನ್ನು ಕೊಡುವುದರಿಂದ ನೀನೇ ಜ್ಞಾನ. ಎಲ್ಲರಿಗೂ ಸ್ಥಳ ದೊರೆಯುವಂತೆ ನಿಲ್ಲುವುದರಿಂದ ನೀನೇ ಆಕಾಶ. ನೆರಳು ಕೊಟ್ಟು ಆನಂದಿಸುವುದರಿಂದ ನೀನೇ ತಾಯಿ. ಮುಂದೆ ನಿಂತು ರಕ್ಷಿಸುವುದರಿಂದ ನೀನೇ ತಂದೆ. ಎಂದೂ ಕೈಬಿಡದಿರುವುದರಿಂದ ನೀನೇ ಬಂಧು. ನಿನ್ನಲ್ಲಿ ಅಲ್ಪ ಸುಖವಿಲ್ಲದಿರುವುದರಿಂದ ನೀನೇ ಆಪ್ತ. ಮಾರ್ಗದಲ್ಲಿ ನಡೆಯುವವರಿಗೆ ಕೃಪೆ ತೋರುವುದರಿಂದ ನೀನೇ ಮಾರ್ಗ. ಪಾಪದ ಸ್ಥಿತಿಯನ್ನು ನಾಶಮಾಡುವುದರಿಂದ ನೀನೇ ಧರ್ಮ. ಸಮಾನರಿಲ್ಲದಿರುವುದರಿಂದ ನೀನೇ ಸಂಗಾತಿ. ಕೆಂಪು ಕಮಲದವಳು ನಿನ್ನಲ್ಲಿ ನೆಲೆಸಿರುವುದರಿಂದ ನೀನೇ ಪರಿಶುದ್ಧ. ನಾರಾಯಣನಾಗಿರುವುದರಿಂದ ನೀನೇ ಕಾರಣ. ಮೋಕ್ಷವೆಂಬ ಉತ್ತಮ ಪದವನ್ನು ಕೊಡುವುದರಿಂದ ನೀನೇ ಕಲ್ಪವೃಕ್ಷ. ಯಾವ ಕೊರತೆಯೂ ಇಲ್ಲದಿರುವುದರಿಂದ ನೀನೇ ಒಡೆಯ. ದುಃಖವನ್ನು ಒರೆಸುವುದರಿಂದ ನೀನೇ ಆನಂದ. ನನ್ನೊಳಗೆ ನೆಲೆಸಿರುವುದರಿಂದ \"ನಾನು\" ಎಂಬುದೂ ನೀನೇ. ನಿನ್ನದಲ್ಲದ್ದು ಏನೂ ಇಲ್ಲದಿರುವುದರಿಂದ \"ನನ್ನದು\" ಎಂಬುದೂ ನೀನೇ. ಕೆಡುಕಿಲ್ಲದಿರುವುದರಿಂದ ನೀನೇ ಒಳ್ಳೆಯವನು. ಲೋಕವನ್ನು ನುಂಗಿ ಮತ್ತೆ ಹೊರತಂದುದರಿಂದ ನೀನೇ ಸಮರ್ಥನು. ಸತ್ಯಸ್ವರೂಪನೇ, ನಿನ್ನ ಅದ್ಭುತವನ್ನು ಹೇಗೆ ಹೇಳಲಾದೀತು? ಅದನ್ನು ಇದ್ದಂತೆಯೇ ಅರಿಯುವುದು ವೇದವೊಂದೇ.","vn":7,"k":["11","111","1","111","1","11","1","11","1","1","1","11","1","1","1","111","1","11","1","11","1","11","1","11","1","11","1","11","1","11","1","11","1","1","1","11","1","111","1","1"]},{"o":["आरणङ्गऴ् तेड अयिन्दैनगर् वन्दुदित्त ।","कारणराय् निन्ऱ कडल् वण्णर् ।","नारणनार् इप्पडिक्कु मिक्कन्ऱॆडुत्त ।","पादम् कऴुव मॆय् प्पडिक्कम् आनदु पॊन् वॆऱ्पु ॥ ८ ॥"],"d":["आरणङ्गऴ् तेड","अयिन्दैनगर् वन्दुदित्त ।","कारणराय् निन्ऱ","कडल् वण्णर् ।","नारणनार् इप्पडिक्कु","मिक्कन्ऱॆडुत्त ।","पादम् कऴुव","मॆय् प्पडिक्कम् आनदु पॊन् वॆऱ्पु ॥"],"e":["āraṇaṅgaḻ tēḍa","ayindainagar vanduditta |","kāraṇarāy ninṟa","kaḍal vaṇṇar |","nāraṇanār ippaḍikku","mikkanṟeḍutta |","pādam kazuva","mey ppaḍikkam ānadu pon veṟpu ||"],"s":["आरणङ्गऴ् तेड अयिन्दै-नगर् वन्दु उदित्त ।","कारणराय् निन्ऱ कडल् वण्णर् ।","नारणनार् इप् पडिक्कु मिक्कु अन्ऱु ऎडुत्त ।","पादम् कऴुव मॆय् पडिक्कम् आनदु पॊन् वॆऱ्पु ॥"],"me":"While the Vedas were still searching for him, he came and appeared in the city of Ayindai: Narayana, the cause of all, whose colour is that of the sea. Long ago he raised his foot beyond this earth to measure the worlds. To wash that foot, the golden mountain Meru itself became the true vessel.","mk":"ವೇದಗಳು ಇನ್ನೂ ಹುಡುಕುತ್ತಿರುವಾಗಲೇ ಅವನು ಅಯಿಂದೈ ನಗರಕ್ಕೆ ಬಂದು ಅವತರಿಸಿದನು: ಎಲ್ಲಕ್ಕೂ ಕಾರಣನಾಗಿ ನಿಂತ, ಸಮುದ್ರದ ಬಣ್ಣದ ನಾರಾಯಣನು. ಹಿಂದೆ ಲೋಕಗಳನ್ನು ಅಳೆಯಲು ಅವನು ಈ ಭೂಮಿಯನ್ನು ಮೀರಿ ಎತ್ತಿದ ಪಾದವನ್ನು ತೊಳೆಯಲು ಚಿನ್ನದ ಮೇರು ಪರ್ವತವೇ ನಿಜವಾದ ಪಾತ್ರೆಯಾಯಿತು.","vn":8,"k":["1","11","1","11","1","1","1","11111"]},{"o":["वॆऱ्पुडन् ऒन्ऱि अयिन्दैयिल् वॆव्विनै तीर् मरुन्दॊन्ऱु ।","अऱ्पुदमाग अमर्न्दमै केट्टु अरुऴ् वेण्डि निऱ्कप् ।","पऱ्पिल् अमर्न्द शॆय्याऴ् पडि काट्टिय पण्बुडै ।","ऎम् विऱ्पुरुव क्कॊडिक्कोर् विलङ्गा मयल् पॆट्रनमे ॥ ९ ॥"],"d":["वॆऱ्पुडन् ऒन्ऱि","अयिन्दैयिल् वॆव्विनै तीर् मरुन्दॊन्ऱु ।","अऱ्पुदमाग अमर्न्दमै केट्टु","अरुऴ् वेण्डि निऱ्कप् ।","पऱ्पिल् अमर्न्द शॆय्याऴ्","पडि काट्टिय पण्बुडै ।","ऎम् विऱ्पुरुव क्कॊडिक्कोर्","विलङ्गा मयल् पॆट्रनमे ॥"],"e":["veṟpuḍan onṟi","ayindaiyil vevvinai tīr marundonṟu |","aṟpudamāga amarndamai kēṭṭu","aruḻ vēṇḍi niṟkap |","paṟpil amarnda śeyyāḻ","paḍi kāṭṭiya paṇbuḍai |","em viṟpuruva kkoḍikkōr","vilaṅgā mayal peṭranamē ||"],"s":["वॆऱ्पुडन् ऒन्ऱि अयिन्दैयिल् वॆम्-विनै तीर् मरुन्दु ऒन्ऱु ।","अऱ्पुदमाग अमर्न्दमै केट्टु अरुऴ् वेण्डि निऱ्क ।","पऱ्पिल् अमर्न्द शॆय्याऴ् पडि काट्टिय पण्बु उडै ।","ऎम् विऱ्-पुरुव-क्कॊडिक्कु ओर् विलङ्गा मयल् पॆट्रनमे ॥"],"me":"She heard that a unique medicine, which cures the cruel disease of karma, has wondrously settled on the hill at Ayindai, and she stands longing for his grace. Our girl, slender as a creeper, with brows curved like a bow, has the nature shown by Lakshmi, the red lady seated on the lotus. We now find that she has been seized by a love-sickness that will not leave her.","mk":"ಕ್ರೂರವಾದ ಕರ್ಮರೋಗವನ್ನು ಗುಣಪಡಿಸುವ ಅಪೂರ್ವ ಔಷಧವೊಂದು ಅಯಿಂದೈಯ ಬೆಟ್ಟದ ಮೇಲೆ ಅದ್ಭುತವಾಗಿ ನೆಲೆಸಿದೆ ಎಂದು ಕೇಳಿ, ಅವನ ಕೃಪೆಯನ್ನು ಬಯಸಿ ನಿಂತಿದ್ದಾಳೆ. ಕಮಲದಲ್ಲಿ ಕುಳಿತ ಕೆಂಪು ಬಣ್ಣದ ಲಕ್ಷ್ಮಿ ತೋರಿಸಿದ ಸ್ವಭಾವವನ್ನು ಹೊಂದಿರುವ, ಬಿಲ್ಲಿನಂತೆ ಬಾಗಿದ ಹುಬ್ಬುಗಳ, ಬಳ್ಳಿಯಂತೆ ತೆಳ್ಳಗಿನ ನಮ್ಮ ಹುಡುಗಿ, ಬಿಟ್ಟುಹೋಗದ ಪ್ರೇಮದ ಮೋಹಕ್ಕೆ ಒಳಗಾಗಿದ್ದಾಳೆ ಎಂದು ನಾವು ಕಂಡಿದ್ದೇವೆ.","vn":9,"k":["1","1111","11","111","11","111","11","111"]},{"o":["पॆट्रनै नीये मट्रुऴदॆल्लाम् ।","पॆऱुवदु निन्नै उऱुवदु कॊऴ्वार् ।","निन्नाल् अन्ऱि मन्नार् इन्बम् ।","निन् पॊरुट्टु नी ऎन् पॊरुट्टिल्लै ।","निन् उरुनिन्ऱु मिन् उरु त्तोन्ऱुम् ।","निन् तनक्कु निगर् निन्नडि अडैवार् ।","निन् पाल् अन्ऱि अन्बाल् उय्यार् ।","वारणम् अऴैक्क वन्द कारणने ॥ १० ॥"],"d":["पॆट्रनै नीये","मट्रुऴदॆल्लाम् ।","पॆऱुवदु निन्नै","उऱुवदु कॊऴ्वार् ।","निन्नाल् अन्ऱि","मन्नार् इन्बम् ।","निन् पॊरुट्टु नी","ऎन् पॊरुट्टिल्लै ।","निन् उरुनिन्ऱु","मिन् उरु त्तोन्ऱुम् ।","निन् तनक्कु निगर्","निन्नडि अडैवार् ।","निन् पाल् अन्ऱि","अन्बाल् उय्यार् ।","वारणम् अऴैक्क","वन्द कारणने ॥"],"e":["peṭranai nīyē","maṭruḻadellām |","peṟuvadu ninnai","uṟuvadu koḻvār |","ninnāl anṟi","mannār inbam |","nin poruṭṭu nī","en poruṭṭillai |","nin uruninṟu","min uru ttōnṟum |","nin tanakku nigar","ninnaḍi aḍaivār |","nin pāl anṟi","anbāl uyyār |","vāraṇam azaikka","vanda kāraṇanē ||"],"s":["पॆट्रनै नीये मट्रु उऴदु ऎल्लाम् ।","पॆऱुवदु निन्नै उऱुवदु कॊऴ्वार् ।","निन्नाल् अन्ऱि मन्नार् इन्बम् ।","निन् पॊरुट्टु नी ऎन् पॊरुट्टु इल्लै ।","निन् उरु निन्ऱु मिन् उरु तोन्ऱुम् ।","निन् तनक्कु निगर् निन् अडि अडैवार् ।","निन् पाल् अन्ऱि अन्बाल् उय्यार् ।","वारणम् अऴैक्क वन्द कारणने ॥"],"me":"You alone possess all, and everything else that exists is yours. Those who reach you take you as the one thing to be gained. Without you no one gains lasting joy. All you do is for your own sake; nothing is for my own sake. From your form other forms flash out like lightning. Those who reach your feet become equal to you. No one is saved except by love for you. O First Cause, who came when the elephant called!","mk":"ಎಲ್ಲವನ್ನೂ ಹೊಂದಿರುವವನು ನೀನೊಬ್ಬನೇ; ಇರುವ ಬೇರೆಲ್ಲವೂ ನಿನ್ನದೇ. ನಿನ್ನನ್ನು ಸೇರುವವರು ನಿನ್ನನ್ನೇ ಪಡೆಯಬೇಕಾದ ಏಕೈಕ ವಸ್ತುವೆಂದು ಸ್ವೀಕರಿಸುತ್ತಾರೆ. ನಿನ್ನಿಂದಲ್ಲದೆ ಯಾರಿಗೂ ಶಾಶ್ವತ ಆನಂದ ದೊರೆಯದು. ನೀನು ಮಾಡುವುದೆಲ್ಲ ನಿನಗಾಗಿಯೇ; ನನಗಾಗಿ ಎಂಬುದು ಏನೂ ಇಲ್ಲ. ನಿನ್ನ ರೂಪದಿಂದ ಮಿಂಚಿನಂತೆ ಇತರ ರೂಪಗಳು ಹೊರಹೊಮ್ಮುತ್ತವೆ. ನಿನ್ನ ಪಾದಗಳನ್ನು ಸೇರುವವರು ನಿನಗೆ ಸಮಾನರಾಗುತ್ತಾರೆ. ನಿನ್ನ ಮೇಲಿನ ಪ್ರೀತಿಯಿಂದಲ್ಲದೆ ಯಾರೂ ಉದ್ಧಾರವಾಗರು. ಆನೆ ಕರೆದಾಗ ಓಡಿಬಂದ ಆದಿಕಾರಣನೇ!","vn":10,"k":["1","1","1","11","1","11","11","11","1","111","11","11","11","11","1","11"]},{"o":["अरुऴ् तिरुमाल् मॊऴिवार् मऴै तूमऱै आर्क्कुम् पयिन्मदि आरण ।","वॆऱ्बुडन् पॆट्रनै ऒरुमदि ॥"],"d":["अरुऴ् तिरुमाल् मॊऴिवार् मऴै","तूमऱै आर्क्कुम् पयिन्मदि आरण ।","वॆऱ्बुडन्","पॆट्रनै ऒरुमदि ॥"],"e":["aruḻ tirumāl mozivār mazai","tūmaṟai ārkkum payinmadi āraṇa |","veṟbuḍan","peṭranai orumadi ||"],"s":["अरुऴ् तिरुमाल् मॊऴिवार् मऴै तूमऱै आर्क्कुम् पयिन्मदि आरण ।","वॆऱ्बुडन् पॆट्रनै ऒरुमदि ॥"],"me":"The index of opening words: arul, tirumal, mozhivar, mazhai, tumarai, arkkum, payinmadi, aranam, verpudan and petranai, the first words of the ten sections, followed by orumadi, the opening word of the work that comes next.","mk":"ಆರಂಭದ ಪದಗಳ ಸೂಚಿ: ಅರುಳ್, ತಿರುಮಾಲ್, ಮೊಳಿವಾರ್, ಮಳೈ, ತೂಮಱೈ, ಆರ್ಕ್ಕುಮ್, ಪಯಿನ್ಮದಿ, ಆರಣ, ವೆಱ್ಪುಡನ್, ಪೆಟ್ರನೈ ಎಂಬ ಹತ್ತು ಭಾಗಗಳ ಮೊದಲ ಪದಗಳು; ನಂತರ ಮುಂದಿನ ಕೃತಿಯ ಮೊದಲ ಪದವಾದ ಒರುಮದಿ.","vn":"","h":"अडिवरवु","k":["111","1111","","11"]},{"o":["मुम्मणिक्कोवै मुट्रिट्रु ।","शीरार् तूप्पुल् तिरुवेङ्गडमुडैयान् तिरुवडिगऴे शरणम् ॥"],"d":["मुम्मणिक्कोवै","मुट्रिट्रु ।","शीरार् तूप्पुल् तिरुवेङ्गड मुडैयान्","तिरुवडिगऴे शरणम् ॥"],"e":["mummaṇikkōvai","muṭriṭru |","śīrār tūppul tiruvēṅgaḍa muḍaiyān","tiruvaḍigaḻē śaraṇam ||"],"s":["मुम्मणिक्कोवै मुट्रिट्रु ।","शीर् आर् तूप्पुल् तिरुवेङ्गडम् उडैयान् तिरुवडिगऴे शरणम् ॥"],"me":"Here ends the Mummanikkovai. The holy feet of Tiruvenkatamudaiyan (Vedanta Desika) of glorious Thuppul are our refuge.","mk":"ಇಲ್ಲಿಗೆ ಮುಮ್ಮಣಿಕ್ಕೋವೈ ಮುಗಿಯಿತು. ಶ್ರೀಮಂತವಾದ ತೂಪ್ಪುಲ್‌ನ ತಿರುವೇಂಕಟಮುಡೈಯಾನರ (ವೇದಾಂತ ದೇಶಿಕರ) ಪವಿತ್ರ ಪಾದಗಳೇ ಶರಣು.","vn":"","k":["","1","110","11"]}]}];
+
+/* generators */
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const kn=t=>[...t.replace(/ऴ/g,'ೞ').replace(/ऩ/g,'न')].map(c=>{const o=c.codePointAt(0);return (o>=0x0901&&o<=0x094D)||(o>=0x0966&&o<=0x096F)?String.fromCodePoint(o+0x380):c}).join('');
+const ECHO={ai:'i',au:'u','ā':'a','ī':'i','ū':'u',a:'a',i:'i',u:'u',e:'e',o:'o','ṛ':'i'};
+const simple=t=>t.replace(/(ai|au|ā|ī|ū|a|i|u|e|o|ṛ)ḥ(\s*\|*\s*)$/,(m,v,s)=>v+'ḥ'+ECHO[v]+s).replace(/ch|c/g,m=>m==='ch'?'chh':'ch').replace(/ā/g,'aa').replace(/ī/g,'ee').replace(/ū/g,'oo').replace(/ṛ/g,'ru').replace(/ṣ/g,'Sh').replace(/ś/g,'sh').replace(/ṃ/g,'m').replace(/ḥ/g,'h').replace(/ṭ/g,'T').replace(/ḍ/g,'D').replace(/ṇ/g,'N').replace(/[ñṅ]/g,'n');
+const num=n=>String(n).replace(/\d/g,d=>String.fromCodePoint(0x0966+ +d));
+const nb=s=>s.replace(/ ([।॥|]+)/g,'\u00a0$1').replace(/([॥|]+) ([०-९0-9]+) ([॥|]+)/g,'$1\u00a0$2\u00a0$3');
+const pada=(t,m)=>{let j=0;return nb(esc(t).split(' ').reduce((a,w,i)=>i?a+(m&&m[j++]==='0'?'<span class="g"> </span>':' ')+w:w,''))};
+const lines=(p,f,k)=>Array.from({length:p.length>>1},(_,x)=>2*x).map(i=>`<p class="ln"><span class="pd">${pada(f(p[i]),k&&k[i])},</span> <span class="pd">${pada(f(p[i+1]),k&&k[i+1])}</span></p>`).join('');
+const plain=(arr)=>arr.map(l=>`<p>${nb(esc(l))}</p>`).join('');
+const verseHTML=(v,i,n,k=v.vn===undefined?i+1:v.vn)=>`<section class="verse" data-sarga="${n}" aria-label="${k===''?'Unnumbered line':`Verse ${k}`}">
+  <div class="num">${k===''?'':num(k)}<span>${k===''?'':`Verse ${k}`}${v.m?' · '+esc(v.m):''}</span></div>
+  <div>
+    ${v.h?`<p class="spk" lang="sa">${esc(v.h)} · <span lang="sa-Knda">${kn(v.h)}</span></p>`:''}
+    <div class="blk orig" lang="sa"><p class="lbl">Devanagari (as printed)</p>${plain(v.o)}</div>
+    <div class="blk dev" lang="sa"><p class="lbl">Devanagari (chanting split)</p>${lines(v.d,x=>x,v.k)}</div>
+    <div class="blk kan" lang="sa-Knda"><p class="lbl">Kannada (chanting split)</p>${lines(v.d,kn,v.k)}</div>
+    <div class="blk iast" lang="sa-Latn"><p class="lbl">English (IAST, exact)</p>${lines(v.e,x=>x,v.k)}</div>
+    <div class="blk simp" lang="sa-Latn"><p class="lbl">English (simple)</p>${lines(v.e,simple,v.k)}</div>
+    <div class="blk vib" lang="sa"><p class="lbl">Word split</p>${plain(v.s)}</div>
+    <div class="blk mean"><p class="me"><b>English</b>${esc(v.me)}</p><p class="mk" lang="kn"><b>ಕನ್ನಡ</b>${esc(v.mk)}</p></div>
+  </div>
+</section>`;
+
+/* render */
+$('verses').innerHTML=SARGAS.map(sg=>`<h2 class="sh" id="sarga-${sg.n}">${esc(sg.name)} · ${esc(sg.t)}</h2>`+sg.verses.map((v,i)=>verseHTML(v,i,sg.n)).join('')).join('');
+const opt=SARGAS.map(sg=>`<option value="${sg.n}">${esc(sg.t)} · ${(c=>c?c+' verses':sg.verses.length+' lines')(sg.verses.filter(v=>v.vn!=='').length)}</option>`).join('');
+$('goto').innerHTML=opt;$('sarga').innerHTML=opt;
+$('range').textContent="Ved\u0101nta De\u015bikan (De\u015bika Prabandham) \u00b7 10 verses";
+
+/* settings */
+const BLOCKS=[["orig","Devanagari"],["dev","Devanagari split"],["kan","Kannada split"],["iast","English split (IAST)"],["simp","English split (simple)"],["vib","Word split"],["me","English meaning"],["mk","Kannada meaning"]];
+const DEF_HIDE=["dev","kan","iast","simp","vib","mk"];
+let st={fs:1,hide:DEF_HIDE.slice(),mode:"auto",split:"full",v:2};
+try{const sv=JSON.parse(localStorage.getItem('sk-settings')||'{}');if(sv.v!==2){sv.hide=DEF_HIDE.slice();sv.v=2}st=Object.assign(st,sv)}catch(e){}
+if(st.hide.includes('mean'))st.hide=st.hide.filter(x=>x!=='mean').concat(['me','mk']);
+const keep=()=>{try{localStorage.setItem('sk-settings',JSON.stringify(st))}catch(e){}};
+const apply=()=>{const r=document.documentElement;if(st.mode==='light'||st.mode==='dark')r.setAttribute('data-mode',st.mode);else r.removeAttribute('data-mode');document.querySelectorAll('.mode button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===(st.mode||'auto'))));r.style.setProperty('--fs',st.fs);document.body.classList.toggle('mid',st.split==='mid');document.querySelectorAll('.seg [data-s]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.s===(st.split||'full'))));BLOCKS.forEach(([k])=>document.body.classList.toggle('no-'+k,st.hide.includes(k)))};
+$('chips').innerHTML=BLOCKS.map(([k,l])=>`<label><input type="checkbox" id="show-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
+/* the same three split scripts again in the sticky bar, so they can be switched while reading */
+const QS=[["dev","Devanagari"],["kan","Kannada"],["simp","English"]];
+$('qs').innerHTML='<span>Split</span>'+QS.map(([k,l])=>`<label><input type="checkbox" id="qs-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
+const navH=()=>document.querySelector('.jump').offsetHeight;
+/* hold an element at a height while verses above and around it take their real size (content-visibility, fonts) */
+let holdId=0;
+const hold=(el,y)=>{const id=++holdId;let ok=0,k=0;const step=()=>{if(id!==holdId)return;const d=el.getBoundingClientRect().top-y();if(Math.abs(d)>1){window.scrollBy(0,d);ok=0}else ok++;if(ok<10&&k++<120)requestAnimationFrame(step)};step()};
+['wheel','touchstart','mousedown','keydown'].forEach(ev=>window.addEventListener(ev,()=>{holdId++},{passive:true}));
+const show=(k,on)=>{
+  const stuck=document.querySelector('.jump').getBoundingClientRect().top<=0;
+  const at=stuck&&[...document.querySelectorAll('.verse')].find(v=>v.getBoundingClientRect().bottom>navH()+40);
+  const y=at&&at.getBoundingClientRect().top;
+  st.hide=st.hide.filter(x=>x!==k);if(!on)st.hide.push(k);
+  ['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=on});
+  apply();keep();
+  if(at)hold(at,()=>Math.max(y,navH()+8-at.offsetHeight/2));
+};
+BLOCKS.forEach(([k])=>$('show-'+k).addEventListener('change',e=>show(k,e.target.checked)));
+QS.forEach(([k])=>$('qs-'+k).addEventListener('change',e=>show(k,e.target.checked)));
+const size=d=>{st.fs=Math.min(1.8,Math.max(0.7,Math.round((st.fs+d)*10)/10));apply();keep()};
+$('smaller').addEventListener('click',()=>size(-0.1));
+$('bigger').addEventListener('click',()=>size(0.1));
+$('reset').addEventListener('click',()=>{st.fs=1;apply();keep()});
+document.querySelectorAll('.mode button').forEach(b=>b.addEventListener('click',()=>{st.mode=b.dataset.m;apply();keep()}));
+document.querySelectorAll('.seg [data-s]').forEach(b=>b.addEventListener('click',()=>{st.split=b.dataset.s;apply();keep()}));
+apply();
+/* Unselect all leaves one text on the page: the one chosen beside it, the same choice on every page */
+const BASE={sa:'orig',kn:'kan'};
+let base='sa';try{if(localStorage.getItem('sk-base')==='kn')base='kn'}catch(e){}
+const baseUi=()=>document.querySelectorAll('#baseSeg button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.k===base)));
+const onlyBase=()=>{st.hide=BLOCKS.map(([k])=>k).filter(k=>k!==BASE[base]);st.base=base;BLOCKS.forEach(([k])=>['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=!st.hide.includes(k)}));apply();keep()};
+const swapBase=()=>{const old=BASE[base==='kn'?'sa':'kn'];st.hide=st.hide.filter(k=>k!==BASE[base]&&k!==old).concat(old);st.base=base;[BASE[base],old].forEach(k=>['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=k!==old}));apply();keep()};
+$('clearBtn').addEventListener('click',onlyBase);
+document.querySelectorAll('#baseSeg button').forEach(x=>x.addEventListener('click',()=>{base=x.dataset.k;try{localStorage.setItem('sk-base',base)}catch(e){}baseUi();swapBase()}));
+baseUi();if((st.base||'sa')!==base)swapBase();
+/* typical verse height for off-screen verses, so scrolling stays steady (content-visibility) */
+const est=()=>{const H=innerHeight,vs=[...document.querySelectorAll('.verse')].map(v=>v.getBoundingClientRect()).filter(r=>r.bottom>-H&&r.top<4*H&&r.height>50).map(r=>r.height);if(vs.length)document.documentElement.style.setProperty('--vh',Math.round(vs.reduce((a,b)=>a+b,0)/vs.length)+'px')};
+const est2=()=>requestAnimationFrame(est);
+est2();let rt;window.addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(est2,300)});
+document.querySelectorAll('.tools button,.base button,#chips input,#qs input').forEach(x=>x.addEventListener(x.tagName==='INPUT'?'change':'click',est2));
+
+/* go to sarga */
+let at='';
+const jump=n=>{const t=$('sarga-'+n);if(!t)return;$('goto').value=String(n);at=String(n);hold(t,()=>navH()+8);try{history.replaceState(null,'','#sarga-'+n)}catch(e){}};
+const bar=()=>document.documentElement.style.setProperty('--nav',navH()+'px');
+bar();window.addEventListener('resize',bar);
+$('goto').addEventListener('change',()=>{mark();jump($('goto').value)});
+$('goBtn').addEventListener('click',()=>{const t=$('sarga-'+$('goto').value);if(t&&Math.abs(t.getBoundingClientRect().top-navH()-8)>20)mark();jump($('goto').value)});
+$('topBtn').addEventListener('click',()=>{mark();holdId++;window.scrollTo(0,0)});
+/* Back: after a Go or Top, to the place you were reading; otherwise to the page you came from */
+const trail=[];
+const mark=()=>{const h=navH(),v=[...document.querySelectorAll('.verse')].find(x=>x.getBoundingClientRect().bottom>h+40);
+  trail.push(scrollY<5||!v||v.getBoundingClientRect().top>innerHeight?null:[v,v.getBoundingClientRect().top,at])};
+$('backBtn').addEventListener('click',()=>{
+  if(trail.length){const t=trail.pop();if(t){hold(t[0],()=>t[1]);if(t[2])$('goto').value=at=t[2]}else{holdId++;window.scrollTo(0,0)}return}
+  let from='';try{const u=new URL(document.referrer);if(u.origin===location.origin&&u.pathname!==location.pathname)from=u.href}catch(e){}
+  if(from&&history.length>1)history.back();else location.href=from||'index.html'});
+
+const fromHash=()=>{const m=/^#sarga-(\d+)$/.exec(location.hash);if(m&&$('sarga-'+m[1])){$('goto').value=m[1];jump(m[1])}};
+window.addEventListener('hashchange',fromHash);fromHash();
+
+/* saving */
+const msg=t=>{$('saveMsg').textContent=t};
+const shownList=()=>BLOCKS.filter(([k])=>!st.hide.includes(k)).map(([,l])=>l).join(', ');
+const fname=(n,ext)=>`Mummanikkovai.${ext}`;
+const sargaBody=n=>{
+  const sg=SARGAS.find(x=>String(x.n)===String(n));
+  const wrap=document.createElement('div');
+  wrap.innerHTML=`<h2>${esc(sg.name)} · ${esc(sg.t)}</h2><p class="sub">Mummanikkovai · ${(c=>c?c+' verses':sg.verses.length+' lines')(sg.verses.filter(v=>v.vn!=='').length)} · ${esc(shownList())}</p>`+sg.verses.map((v,i)=>verseHTML(v,i,sg.n)).join('');
+  st.hide.forEach(k=>wrap.querySelectorAll('.'+k).forEach(el=>el.remove()));
+  wrap.querySelectorAll('.mean').forEach(el=>{if(!el.children.length)el.remove()});
+  if(st.split==='mid')wrap.querySelectorAll('.g').forEach(el=>el.remove());
+  return wrap;
+};
+const errText=e=>e&&e.code==='declined'?'Download cancelled.':e&&e.code==='rate_limited'?'A download is already waiting for your answer.':'This view cannot save files. Open the page on claude.ai in a browser to download.';
+let dl=null,lib=null;
+const loadLib=()=>lib||(lib=new Promise((res,rej)=>{const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js';sc.onload=()=>res(window.html2pdf);sc.onerror=()=>{lib=null;rej(new Error('load'))};document.head.appendChild(sc)}));
+const busy=async(btn,fn)=>{if(!dl){msg('Downloads work when the page is opened on claude.ai by a signed-in viewer.');return}btn.disabled=true;try{await fn()}catch(e){msg(e&&e.message==='load'?'Could not load the PDF maker. Check your connection and try again.':errText(e))}finally{btn.disabled=false}};
+const css=()=>[...document.querySelectorAll('style:not(#fonts)')].find(x=>x.textContent.includes('VOICE')).textContent;
+let FONTS='';fetch('fonts.css').then(r=>r.text()).then(t=>{FONTS=t}).catch(()=>{});
+const fontLink=()=>`<style id="fonts">${FONTS}</style>`;
+
+$('pdfBtn').addEventListener('click',()=>busy($('pdfBtn'),async()=>{
+  const n=$('sarga').value,paper=$('paper').value;
+  msg('Preparing the PDF…');
+  const h2p=await loadLib();await document.fonts.ready;
+  const box=sargaBody(n);box.className='print';
+  const stage=document.createElement('div');stage.className='offstage';stage.appendChild(box);document.body.appendChild(stage);
+  try{
+    const blob=await h2p().set({margin:[12,12,14,12],image:{type:'jpeg',quality:0.95},html2canvas:{scale:2,backgroundColor:'#ffffff',scrollX:0,scrollY:0,windowWidth:800},jsPDF:{unit:'mm',format:paper,orientation:'portrait'},pagebreak:{mode:['css'],avoid:'.verse'}}).from(box).outputPdf('blob');
+    msg('Confirm the download to save it.');
+    await dl.save({filename:fname(n,'pdf'),data:blob});
+    msg('PDF saved: '+fname(n,'pdf'));
+  }finally{stage.remove()}
+}));
+
+$('htmlBtn').addEventListener('click',()=>busy($('htmlBtn'),async()=>{
+  const n=$('sarga').value,paper=$('paper').value;
+  const doc=`<!DOCTYPE html><html lang="sa"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${fname(n,'html')}</title>${fontLink()}<style>${css()}
+:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--gold:#d99a22!important;--panel:#f6efe4!important;--fs:${st.fs}}
+body{max-width:760px;margin:24px auto;padding:0 16px}
+@page{size:${paper==='a4'?'A4':'letter'};margin:14mm}
+@media print{body{margin:0;max-width:none}}
+</style></head><body class="pdoc">${sargaBody(n).innerHTML}</body></html>`;
+  msg('Confirm the download to save it.');
+  await dl.save({filename:fname(n,'html'),data:doc});
+  msg('Saved '+fname(n,'html')+'. Open it and choose Print, then Save as PDF.');
+}));
+
+$('offBtn').addEventListener('click',()=>busy($('offBtn'),async()=>{
+  const strip=sel=>{const c=document.querySelector(sel).cloneNode(true);c.querySelectorAll('#chips,#qs,#verses,#goto,#sarga,#range').forEach(x=>x.innerHTML='');return c.outerHTML};
+  const doc=`<!DOCTYPE html>
+<html lang="sa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(document.title)}</title>
+${fontLink()}
+<style>${css()}</style>
+</head>
+<body>
+${strip('header')}
+${strip('nav.jump')}
+${strip('main')}
+${strip('footer')}
+<script>${$('app').textContent}<\/script>
+</body>
+</html>`;
+  msg('Confirm the download to save it.');
+  await dl.save({filename:'Mummanikkovai-chanting.html',data:doc});
+  msg('Saved Mummanikkovai-chanting.html. Share this one file; anyone can open it in a web browser, no sign-in needed.');
+}));
+
+const only=n=>{let s=$('printOnly');if(!s){s=document.createElement('style');s.id='printOnly';document.head.appendChild(s)}
+  s.textContent=n?`@media print{.verse:not([data-sarga="${n}"]),.sh:not(#sarga-${n}){display:none!important}#sarga-${n}{break-before:auto!important;page-break-before:auto!important}}`:''};
+window.addEventListener('afterprint',()=>only(''));
+$('printBtn').addEventListener('click',()=>{only($('sarga').value);window.print()});
+$('printAllBtn').addEventListener('click',()=>{
+  const n=SARGAS.reduce((a,s)=>a+s.verses.length,0);
+  if(n>300&&!confirm(`The whole text is ${n} verses, so the PDF will be very long. To make it shorter, untick the scripts you don't need first. Continue?`))return;
+  only('');window.print();
+});
+
+if(!(window.claude&&window.claude.use)){
+  ['pdfBtn','htmlBtn','offBtn','paper'].forEach(id=>$(id).hidden=true);
+}else{
+  (async()=>{try{dl=await window.claude.use('downloads')}catch(e){dl=null}
+    if(!dl)msg('Downloads work when the page is opened on claude.ai by a signed-in viewer.')})();
+}
+}
+</script>
+</body>
+</html>

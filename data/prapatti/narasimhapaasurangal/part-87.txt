@@ -1,0 +1,28 @@
+n: 87
+name: tiruvāymozi – ōrāyiramāy
+t: Tiruvaymozhi 9.3 (Orayiramay)
+source: https://www.prapatti.com/slokas/english/narasimhapaasurangal.pdf (Sunder Kidāmbi)
+lang: tamil
+
+@ 9.3.3
+aṟindana vēda / arum poruḻ nūlgaḻ / aṟindana koḻga / arum poruḻ ādal / aṟindanar ellām / ariyai vaṇaṅgi / aṟindanar / nōygaḻ aṟukkum marundē
+s: aṟindana vēda arum poruḷ nūlgaḷ // aṟindana koḷga arum poruḷ ādal // aṟindanar ellām ariyai vaṇaṅgi // aṟindanar nōygaḷ aṟukkum marundē
+me: The Vedas and the books of rare meaning have known it; take what they have known, that he is the rarest treasure. All who have known have bowed to Hari and come to know him as the medicine that cuts away all diseases.
+mk: ವೇದಗಳೂ ಅಪೂರ್ವ ಅರ್ಥದ ಗ್ರಂಥಗಳೂ ತಿಳಿದಿವೆ; ಅವನೇ ಅಪೂರ್ವ ನಿಧಿ ಎಂದು ಅವು ತಿಳಿದದ್ದನ್ನು ಸ್ವೀಕರಿಸಿರಿ. ತಿಳಿದವರೆಲ್ಲರೂ ಹರಿಗೆ ನಮಸ್ಕರಿಸಿ, ಅವನೇ ರೋಗಗಳನ್ನು ಕತ್ತರಿಸುವ ಔಷಧಿ ಎಂದು ತಿಳಿದಿದ್ದಾರೆ.
+
+@ 9.3.7
+āgam śēr / naraśiṅgam adāgi ōr / āgam vaḻḻugirāl / piḻandān uṟai / māga vaigundam / kāṇbadaṟku en manam / ēgam eṇṇum / irāppagal inṟiyē
+s: āgam śēr naraśiṅgam adu āgi ōr // āgam vaḷ ugirāl piḷandān uṟai // māga vaigundam kāṇbadaṟku en manam // ēgam eṇṇum irāppagal inṟiyē
+me: He became the man-lion, in whom the bodies of a man and a lion were joined, and with his strong sharp claws tore apart the body of one, Hiranyan. To see the great Vaikuntham where he dwells, my mind thinks of that one thing alone, without night or day.
+mk: ಮನುಷ್ಯ ಮತ್ತು ಸಿಂಹದ ದೇಹಗಳು ಸೇರಿದ ನರಸಿಂಹನಾಗಿ, ಹಿರಣ್ಯನ ದೇಹವನ್ನು ಚೂಪಾದ ಬಲವಾದ ಉಗುರುಗಳಿಂದ ಸೀಳಿದವನು ವಾಸಿಸುವ ಮಹಾ ವೈಕುಂಠವನ್ನು ಕಾಣಲು ನನ್ನ ಮನಸ್ಸು ಹಗಲು ರಾತ್ರಿ ಎನ್ನದೆ ಅದೊಂದನ್ನೇ ಚಿಂತಿಸುತ್ತದೆ.
+
+# Part 5: source lines 2534-3158. Line order follows the printed page. The plain text extraction displaces
+# some lines: in mudal tiruvandādi 17 "īrndān ⋆ iraṇiyanadāgam ..." (line 2648) is the third line and
+# "ūrndān ..." (line 2644) the fourth; in 90 "śirattāl vaṇaṅgānām ..." (line 2708) is the second line; in
+# iraṇḍām tiruvandādi 94 "irundānai ⋆ ēttum en neñju" (line 2770) is the last line of 94, before 95; in
+# nānmugan tiruvandādi 5 "togutta varattanāy ..." (line 2833) is the first line; the headings "nammāzvār
+# aruḻicceyda – periya tiruvandādi" (line 2889) and "tiruvaraṅgattamudanār aruḻicceyda – irāmānuja
+# nūṭrandādi" (line 3011) come before "ninṟum irundum ..." (line 2885) and "vaḻarnda veṅgōba ..." (line 3007).
+# The rotated watermark letters, the stray "i" marks, the running titles and the "‡" "⋆" marks are page
+# furniture and are left out. With those lines blanked and in printed order
+# (/tmp/claude-0/s/111125360083/scratchpad/w399/clean.txt), cmp2.py prints OK for lines 2534-3158.

@@ -1,0 +1,75 @@
+n: 1
+name: śrīmannārāyaṇīyē prathamaṃ daśakam
+t: Narayaniyam Dashaka 1
+source: https://www.prapatti.com/slokas/english/naaraayaniiyam/naaraayaniiyam.pdf (Sunder Kidāmbi)
+
+@ 1.1  h=bhagavanmahimānuvarṇanam  m=sragdhara
+sāndrā_nandāva_bōdhātmaka_manupamitaṃ / kāla_dēśāvadhi_bhyāṃ / nirmuktaṃ nitya_muktaṃ nigama_śata_sahas/rēṇa nirbhāsya_mānam / aspaṣṭaṃ dṛṣṭa_mātrē punaru_rupuruṣār/thātmakaṃ brahma tattvaṃ / tattāvad_bhāti sākṣād_guru_pavana_purē / hanta bhāgyaṃ janānām
+s: sāndra-ānanda-avabōdha-ātmakam anupamitam kāla-dēśa-avadhibhyām // nirmuktam nitya-muktam nigama-śata-sahasrēṇa nirbhāsyamānam // aspaṣṭam dṛṣṭa-mātrē punaḥ uru-puruṣa-artha-ātmakam brahma tattvam // tat tāvat bhāti sākṣāt guru-pavana-purē hanta bhāgyam janānām
+me: The Supreme Reality, Brahman, whose nature is dense bliss and knowledge, beyond compare, free from the limits of time and place, eternally free, revealed by hundreds of thousands of Vedic sayings, yet not clearly perceived, and which, the moment it is seen, is itself the greatest goal of human life: that very Reality now shines before our eyes in Guruvayur. Ah, how fortunate are the people!
+mk: ಘನವಾದ ಆನಂದ ಮತ್ತು ಜ್ಞಾನವೇ ಸ್ವರೂಪವಾದ, ಹೋಲಿಕೆಯಿಲ್ಲದ, ಕಾಲ ದೇಶಗಳ ಮಿತಿಯಿಂದ ಮುಕ್ತವಾದ, ನಿತ್ಯಮುಕ್ತವಾದ, ಲಕ್ಷಾಂತರ ವೇದವಾಕ್ಯಗಳಿಂದ ಪ್ರಕಾಶಿತವಾದರೂ ಸ್ಪಷ್ಟವಾಗಿ ಕಾಣದ, ಕಂಡ ಕೂಡಲೇ ಮನುಷ್ಯನ ಪರಮ ಪುರುಷಾರ್ಥವೇ ಆಗುವ ಆ ಬ್ರಹ್ಮತತ್ತ್ವವು ಈಗ ಗುರುವಾಯೂರಿನಲ್ಲಿ ಕಣ್ಣೆದುರೇ ಬೆಳಗುತ್ತಿದೆ. ಅಹಾ, ಜನರ ಭಾಗ್ಯವೇ ಭಾಗ್ಯ!
+
+# Part 2 (source lines 638-1065): daśakam 1 verses 1.2-1.10, daśakams 2, 3 and 4 complete, daśakam 5 verse 5.1.
+# Not transcribed (page furniture): the running titles "śrīmannārāyaṇīyē ... daśakam" at the top of pages
+# (lines 653, 689, 724, 772, 814, 879, 921, 970, 1014). cmp2.py reports these as differences, and also line 818,
+# where the PDF text prints "yadaupaniṣadaj~ nāna" (a broken ñ ligature); it is written jñāna here.
+
+@ 1.2  m=sragdhara
+ēvaṃ durlabhya_vastunyapi sulabha_tayā / hasta_labdhē yadanyat / tanvā vācā dhiyā vā bhajati bata janaḥ / kṣudra_taiva sphuṭēyam / ētē tāvad_vayaṃ tu sthira_tara_manasā / viśva_pīḍāpa_hatyai / niśśēṣātmāna_mēnaṃ guru_pavana_purā/dhīśa_mēvāśra_yāmaḥ
+s: ēvam durlabhya-vastuni api sulabhatayā hasta-labdhē yat anyat // tanvā vācā dhiyā vā bhajati bata janaḥ kṣudratā ēva sphuṭā iyam // ētē tāvat vayam tu sthiratara-manasā viśva-pīḍā-apahatyai // niśśēṣa-ātmānam ēnam guru-pavana-pura-adhīśam ēva āśrayāmaḥ
+me: Even when this rare treasure has thus become easy to reach, as if held in the hand, people still worship something else with body, speech or mind. Alas, this is plain pettiness. As for us, with a very steady mind, to be rid of the troubles of the world, we take refuge only in this Lord of Guruvayur, the Self of all.
+mk: ಹೀಗೆ ದುರ್ಲಭವಾದ ಈ ವಸ್ತುವು ಸುಲಭವಾಗಿ ಕೈಗೆ ಸಿಕ್ಕಿದ್ದರೂ, ಜನರು ದೇಹದಿಂದಲೋ ಮಾತಿನಿಂದಲೋ ಮನಸ್ಸಿನಿಂದಲೋ ಬೇರೆ ಯಾವುದನ್ನೋ ಭಜಿಸುತ್ತಾರೆ. ಅಯ್ಯೋ, ಇದು ಸ್ಪಷ್ಟವಾದ ಕ್ಷುದ್ರತೆಯೇ ಸರಿ. ನಾವಾದರೋ ಸ್ಥಿರವಾದ ಮನಸ್ಸಿನಿಂದ, ಲೋಕದ ಎಲ್ಲ ಕಷ್ಟಗಳನ್ನು ಕಳೆಯಲು, ಎಲ್ಲರ ಆತ್ಮನಾದ ಈ ಗುರುವಾಯೂರಪ್ಪನನ್ನೇ ಆಶ್ರಯಿಸುತ್ತೇವೆ.
+
+@ 1.3  m=sragdhara
+sattvaṃ yattat parābhyā_mapari_kalanatō / nirmalaṃ tēna tāvat / bhūtair_bhūtēndriyaistē vapuriti bahuśaḥ / śrūyatē vyāsa_vākyam / tat svacchatvād_yadacchādita_para_sukha_cid/garbha_nirbhāsa_rūpaṃ / tasmin dhanyā ramantē śruti_mati_madhurē / sugrahē vigrahē tē
+s: sattvam yat tat parābhyām aparikalanataḥ nirmalam tēna tāvat // bhūtaiḥ bhūta-indriyaiḥ tē vapuḥ iti bahuśaḥ śrūyatē vyāsa-vākyam // tat svacchatvāt yat acchādita-para-sukha-cit-garbha-nirbhāsa-rūpam // tasmin dhanyāḥ ramantē śruti-mati-madhurē sugrahē vigrahē tē
+me: That sattva, untouched by the other two qualities, rajas and tamas, is therefore pure. Vyasa's words often say that your body is made of elements and senses of that pure kind. Because it is so clear, that form shows openly the supreme bliss and consciousness within it. In that form of yours, sweet to the ears and to the mind and easy to hold in thought, the blessed ones delight.
+mk: ರಜಸ್ಸು ತಮಸ್ಸುಗಳೆಂಬ ಇತರ ಎರಡು ಗುಣಗಳ ಸೋಂಕಿಲ್ಲದ ಆ ಸತ್ತ್ವವು ಆದ್ದರಿಂದಲೇ ನಿರ್ಮಲವಾದುದು. ಅಂತಹ ಶುದ್ಧ ಭೂತಗಳಿಂದಲೂ ಇಂದ್ರಿಯಗಳಿಂದಲೂ ನಿನ್ನ ದೇಹವಾಗಿದೆ ಎಂದು ವ್ಯಾಸರ ವಾಕ್ಯವು ಅನೇಕ ಬಾರಿ ಹೇಳುತ್ತದೆ. ಸ್ವಚ್ಛವಾದ್ದರಿಂದ ಆ ರೂಪವು ಒಳಗಿನ ಪರಮ ಸುಖ ಮತ್ತು ಚೈತನ್ಯವನ್ನು ಮರೆಯಿಲ್ಲದೆ ತೋರಿಸುತ್ತದೆ. ಕಿವಿಗೂ ಮನಸ್ಸಿಗೂ ಮಧುರವಾದ, ಸುಲಭವಾಗಿ ಧ್ಯಾನಿಸಬಹುದಾದ ನಿನ್ನ ಆ ರೂಪದಲ್ಲಿ ಧನ್ಯರು ರಮಿಸುತ್ತಾರೆ.
+
+@ 1.4  m=sragdhara
+niṣkampē nitya_pūrṇē niravadhi_paramā/nanda_pīyūṣa_rūpē / nirlīnānēka_muktāvali_subhaga_tamē / nirmala_brahma_sindhau / kallōlōllāsa_tulyaṃ khalu vimala_taraṃ / sattva_māhus_tadātmā / kasmānnō niṣkalastvaṃ sakala iti vacas/tvatkalā_svēva bhūman
+s: niṣkampē nitya-pūrṇē niravadhi-parama-ānanda-pīyūṣa-rūpē // nirlīna-anēka-muktā-āvali-subhagatamē nirmala-brahma-sindhau // kallōla-ullāsa-tulyam khalu vimalataram sattvam āhuḥ tat-ātmā // kasmāt nō niṣkalaḥ tvam sakalaḥ iti vacaḥ tvat-kalāsu ēva bhūman
+me: In the pure ocean of Brahman, motionless, ever full, made of the nectar of boundless supreme bliss, made most lovely by the countless pearl-like freed souls merged in it, the purest sattva is said to be like the rising of a wave. You are of that nature. Why then should you not be without parts? O infinite Lord, the word "with parts" is said of your manifestations alone.
+mk: ಅಲುಗಾಡದ, ನಿತ್ಯಪೂರ್ಣವಾದ, ಅಪರಿಮಿತ ಪರಮಾನಂದವೆಂಬ ಅಮೃತವೇ ರೂಪವಾದ, ಅದರಲ್ಲಿ ಲೀನರಾದ ಅನೇಕ ಮುಕ್ತರೆಂಬ ಮುತ್ತುಗಳ ಸಾಲಿನಿಂದ ಅತ್ಯಂತ ಸುಂದರವಾದ ನಿರ್ಮಲ ಬ್ರಹ್ಮಸಾಗರದಲ್ಲಿ, ಅತಿ ನಿರ್ಮಲವಾದ ಸತ್ತ್ವವು ಅಲೆಯ ಉಕ್ಕಿನಂತೆ ಎಂದು ಹೇಳುತ್ತಾರೆ. ನೀನು ಅದೇ ಸ್ವರೂಪನು. ಹಾಗಿರುವಾಗ ನೀನು ನಿಷ್ಕಲನಲ್ಲವೇಕೆ? ಓ ಭೂಮನ್, "ಸಕಲ" ಎಂಬ ಮಾತು ನಿನ್ನ ಅಂಶಗಳ ವಿಷಯದಲ್ಲಿ ಮಾತ್ರ.
+
+@ 1.5  m=sragdhara
+nirvyāpārō’pi niṣkāraṇa_maja bhajasē / yatkriyā_mīkṣaṇākhyāṃ / tēnaivōdēti līnā prakṛti_rasati_kal/pā’pi kalpādi_kālē / tasyās_saṃśuddha_maṃśaṃ kamapi tamatirō/dhāyakaṃ sattva_rūpaṃ / sa tvaṃ dhṛtvā dadhāsi svamahima_vibhavā/kuṇṭha vaikuṇṭha rūpam
+s: nirvyāpāraḥ api niṣkāraṇam aja bhajasē yat kriyām īkṣaṇa-ākhyām // tēna ēva udēti līnā prakṛtiḥ asati-kalpā api kalpa-ādi-kālē // tasyāḥ saṃśuddham aṃśam kam api tam atirōdhāyakam sattva-rūpam // saḥ tvam dhṛtvā dadhāsi sva-mahima-vibhava-akuṇṭha vaikuṇṭha rūpam
+me: O unborn one, though you are free of all activity, you take up, without any cause, the act called seeing, your will. By that alone, at the start of each age, Prakriti, which lay merged and almost as if non-existent, arises again. Taking a certain pure portion of it, made of sattva, which does not hide you, you, O Vaikuntha, whose glory and splendour never fade, take on a form.
+mk: ಓ ಅಜನೇ, ನೀನು ಯಾವ ಕ್ರಿಯೆಯೂ ಇಲ್ಲದವನಾದರೂ, ಯಾವ ಕಾರಣವೂ ಇಲ್ಲದೆ "ಈಕ್ಷಣ" ಎಂಬ ಸಂಕಲ್ಪಕ್ರಿಯೆಯನ್ನು ಕೈಗೊಳ್ಳುತ್ತೀಯೆ. ಅದರಿಂದಲೇ ಕಲ್ಪದ ಆದಿಯಲ್ಲಿ, ಲೀನವಾಗಿ ಇಲ್ಲದಂತಿದ್ದ ಪ್ರಕೃತಿಯು ಮತ್ತೆ ಉದಯಿಸುತ್ತದೆ. ಅದರ ನಿನ್ನನ್ನು ಮರೆಮಾಡದ, ಸತ್ತ್ವಮಯವಾದ ಒಂದು ಶುದ್ಧ ಅಂಶವನ್ನು ಹಿಡಿದು, ಓ ವೈಕುಂಠನೇ, ಕುಂದದ ಮಹಿಮೆ ವೈಭವಗಳುಳ್ಳ ನೀನು ರೂಪವನ್ನು ಧರಿಸುತ್ತೀಯೆ.
+
+@ 1.6  m=sragdhara
+tattē pratyagra_dhārādhara_lalita_kalā/yāvalī_kēli_kāraṃ / lāvaṇya_syaika_sāraṃ sukṛti_jana_dṛśāṃ / pūrṇa_puṇyāva_tāram / lakṣmī_niśśaṅka_līlā_nilayana_mamṛta/syanda_sandōha_mantaḥ / siñcat sañcinta_kānāṃ vapura_nukalayē / māru_tāgāra_nātha
+s: tat tē pratyagra-dhārādhara-lalita-kalāya-āvalī-kēli-kāram // lāvaṇyasya ēka-sāram sukṛti-jana-dṛśām pūrṇa-puṇya-avatāram // lakṣmī-niśśaṅka-līlā-nilayanam amṛta-syanda-sandōham antaḥ // siñcat sañcintakānām vapuḥ anukalayē māruta-āgāra-nātha
+me: O Lord of Guruvayur, I meditate on that form of yours, which playfully rivals the charm of fresh rain clouds and of rows of kalaya flowers; which is the very essence of beauty; which, for the eyes of the virtuous, is their merit come in full form; which is the home where Lakshmi sports without fear; and which pours floods of nectar within those who think of it.
+mk: ಓ ಗುರುವಾಯೂರಪ್ಪನೇ, ಹೊಸ ಮಳೆಮೋಡಗಳ ಮತ್ತು ಕಲಾಯ ಹೂವಿನ ಸಾಲುಗಳ ಸೊಬಗಿನೊಡನೆ ಆಟವಾಡುವಂತಿರುವ, ಸೌಂದರ್ಯದ ಏಕೈಕ ಸಾರವಾದ, ಪುಣ್ಯಾತ್ಮರ ಕಣ್ಣುಗಳಿಗೆ ಪೂರ್ಣ ಪುಣ್ಯವೇ ಅವತರಿಸಿದಂತಿರುವ, ಲಕ್ಷ್ಮಿಯು ನಿಶ್ಶಂಕೆಯಿಂದ ವಿಹರಿಸುವ ನೆಲೆಯಾದ, ಧ್ಯಾನಿಸುವವರ ಒಳಗೆ ಅಮೃತಧಾರೆಯನ್ನು ಸುರಿಸುವ ನಿನ್ನ ಆ ದೇಹವನ್ನು ನಾನು ಧ್ಯಾನಿಸುತ್ತೇನೆ.
+
+@ 1.7  m=sragdhara
+kaṣṭā tē sṛṣṭi_cēṣṭā bahutara_bhava_khē/dāvahā jīva_bhājā/mityēvaṃ pūrva_mālōcita_majita mayā / naiva_madyābhi_jānē / nō cējjīvāḥ kathaṃ vā madhura_tara_midaṃ / tvadvapuś_cidra_sārdraṃ / nētraiḥ śrōtraiśca pītvā parama_rasa_sudhām/bhōdhi_pūrē ramēran
+s: kaṣṭā tē sṛṣṭi-cēṣṭā bahutara-bhava-khēda-āvahā jīva-bhājām // iti ēvam pūrvam ālōcitam ajita mayā na ēvam adya abhijānē // nō cēt jīvāḥ katham vā madhurataram idam tvat-vapuḥ cit-rasa-ārdram // nētraiḥ śrōtraiḥ ca pītvā parama-rasa-sudhā-ambhōdhi-pūrē ramēran
+me: O unconquered one, earlier I thought that your work of creation was cruel, since it brings the many sorrows of worldly life upon living beings. Now I do not see it so. For otherwise, how could souls drink in with their eyes and ears this sweetest form of yours, moist with the essence of consciousness, and revel in the flood of the ocean of supreme nectar?
+mk: ಓ ಅಜಿತನೇ, ನಿನ್ನ ಸೃಷ್ಟಿಕಾರ್ಯವು ಜೀವಿಗಳಿಗೆ ಸಂಸಾರದ ಅನೇಕ ದುಃಖಗಳನ್ನು ತರುವುದರಿಂದ ಕ್ರೂರವಾದುದು ಎಂದು ನಾನು ಹಿಂದೆ ಯೋಚಿಸಿದ್ದೆ. ಈಗ ಹಾಗೆ ತಿಳಿಯುವುದಿಲ್ಲ. ಇಲ್ಲದಿದ್ದರೆ, ಚೈತನ್ಯರಸದಿಂದ ತೊಯ್ದ, ಅತಿ ಮಧುರವಾದ ನಿನ್ನ ಈ ದೇಹವನ್ನು ಜೀವಿಗಳು ಕಣ್ಣುಗಳಿಂದಲೂ ಕಿವಿಗಳಿಂದಲೂ ಕುಡಿದು, ಪರಮರಸವೆಂಬ ಅಮೃತಸಾಗರದ ಪ್ರವಾಹದಲ್ಲಿ ಹೇಗೆ ತಾನೇ ರಮಿಸುತ್ತಿದ್ದರು?
+
+@ 1.8  m=sragdhara
+namrāṇāṃ sanni_dhattē satata_mapi puras/tairana_bhyarthitāna/pyarthān kāmā_najasraṃ vitarati paramā/nanda_sāndrāṃ gatiṃ ca / itthaṃ niśśēṣa_labhyō niravadhika_phalaḥ / pārijātō harē tvaṃ / kṣudraṃ taṃ śakra_vāṭī_druma_mabhi_laṣati / vyartha_marthi_vrajō’yam
+s: namrāṇām sannidhattē satatam api puraḥ taiḥ anabhyarthitān api // arthān kāmān ajasram vitarati parama-ānanda-sāndrām gatim ca // ittham niśśēṣa-labhyaḥ niravadhika-phalaḥ pārijātaḥ harē tvam // kṣudram tam śakra-vāṭī-drumam abhilaṣati vyartham arthi-vrajaḥ ayam
+me: O Hari, you are a wish-granting tree that stands always before those who bow to you; even unasked by them, you keep giving them wealth and their desires, and also the goal that is full of supreme bliss. Thus you are within reach of all and give boundless fruit. Yet this crowd of seekers longs in vain for that lesser tree in Indra's garden.
+mk: ಓ ಹರಿಯೇ, ನಮಸ್ಕರಿಸುವವರ ಮುಂದೆ ನೀನು ಸದಾ ಸನ್ನಿಹಿತನಾಗಿರುತ್ತೀಯೆ. ಅವರು ಕೇಳದಿದ್ದರೂ ಸಂಪತ್ತನ್ನೂ ಬಯಕೆಗಳನ್ನೂ ಪರಮಾನಂದದಿಂದ ತುಂಬಿದ ಗತಿಯನ್ನೂ ನಿರಂತರವಾಗಿ ಕೊಡುತ್ತೀಯೆ. ಹೀಗೆ ಎಲ್ಲರಿಗೂ ದೊರೆಯುವ, ಅಪಾರ ಫಲ ನೀಡುವ ಪಾರಿಜಾತವು ನೀನೇ. ಆದರೂ ಈ ಯಾಚಕರ ಗುಂಪು ಇಂದ್ರನ ತೋಟದ ಆ ಕ್ಷುದ್ರ ಮರವನ್ನು ವ್ಯರ್ಥವಾಗಿ ಬಯಸುತ್ತದೆ.
+
+@ 1.9  m=sragdhara
+kāruṇyāt_kāma_manyaṃ dadati khalu parē / svātma_dastvaṃ viśēṣā/daiśvaryā_dīśatē’nyē jagati para_janē / svātmanō’pīśva_rastvam / tvayyuccai_rāramanti prati_pada_madhurē / cētanāḥ sphīta_bhāgyā/stvaṃ cā’’tmā_rāma ēvētyatula_guṇa_gaṇā/dhāra śaurē namastē
+s: kāruṇyāt kāmam anyam dadati khalu parē sva-ātma-daḥ tvam viśēṣāt // aiśvaryāt īśatē anyē jagati para-janē sva-ātmanaḥ api īśvaraḥ tvam // tvayi uccaiḥ āramanti prati-pada-madhurē cētanāḥ sphīta-bhāgyāḥ // tvam ca ātmārāmaḥ ēva iti atula-guṇa-gaṇa-ādhāra śaurē namaḥ tē
+me: Others, out of kindness, give whatever else is wished for; you, above all, give your very self. Others, by their power, rule over other people in the world; you are master even of your own self. Souls rich in good fortune delight deeply in you, who are sweet at every step, and you delight in your own self alone. O Shauri, home of matchless virtues, salutations to you.
+mk: ಇತರರು ಕರುಣೆಯಿಂದ ಬೇರೆ ಬಯಕೆಗಳನ್ನು ಕೊಡುತ್ತಾರೆ; ನೀನಾದರೋ ವಿಶೇಷವಾಗಿ ನಿನ್ನನ್ನೇ ಕೊಡುತ್ತೀಯೆ. ಇತರರು ಐಶ್ವರ್ಯದಿಂದ ಲೋಕದಲ್ಲಿ ಪರರನ್ನು ಆಳುತ್ತಾರೆ; ನೀನು ನಿನಗೂ ಒಡೆಯನು. ಹೆಜ್ಜೆಹೆಜ್ಜೆಗೂ ಮಧುರನಾದ ನಿನ್ನಲ್ಲಿ ಭಾಗ್ಯಶಾಲಿಗಳಾದ ಜೀವರು ಬಹಳವಾಗಿ ರಮಿಸುತ್ತಾರೆ; ನೀನಾದರೋ ಆತ್ಮಾರಾಮನೇ. ಎಣೆಯಿಲ್ಲದ ಗುಣಗಳ ಆಧಾರನಾದ ಓ ಶೌರಿಯೇ, ನಿನಗೆ ನಮಸ್ಕಾರ.
+
+@ 1.10  m=sragdhara
+aiśvaryaṃ śaṅkarādīśvara_vini_yamanaṃ / viśva_tējō_harāṇāṃ / tējas_saṃhāri vīryaṃ vimala_mapi yaśō / nispṛhaiś_cōpa_gītam / aṅgāsaṅgā sadā śrīrakhila_vidasi na / kvāpi tē saṅga_vārtā / tadvātāgāra_vāsin murahara bhagavac/chabda_mukhyāśrayō’si
+s: aiśvaryam śaṅkara-ādi-īśvara-viniyamanam viśva-tējaḥ-harāṇām // tējaḥ-saṃhāri vīryam vimalam api yaśaḥ nispṛhaiḥ ca upagītam // aṅga-āsaṅgā sadā śrīḥ akhila-vit asi na kva api tē saṅga-vārtā // tat vāta-āgāra-vāsin mura-hara bhagavat-śabda-mukhya-āśrayaḥ asi
+me: Yours is the lordship that rules even Shiva and the other gods; yours the valour that crushes the might of those who rob the world of its brightness; yours the spotless fame sung even by those free of desire. Lakshmi always clings to your body; you know all; yet there is no trace of attachment in you anywhere. So, O dweller of Guruvayur, slayer of Mura, you are the true bearer of the name Bhagavan.
+mk: ಶಂಕರ ಮೊದಲಾದ ಈಶ್ವರರನ್ನೂ ನಿಯಮಿಸುವ ಐಶ್ವರ್ಯ, ಲೋಕದ ತೇಜಸ್ಸನ್ನು ಅಪಹರಿಸುವವರ ತೇಜಸ್ಸನ್ನು ಅಡಗಿಸುವ ವೀರ್ಯ, ಆಸೆಯಿಲ್ಲದವರೂ ಹಾಡುವ ನಿರ್ಮಲ ಯಶಸ್ಸು ನಿನ್ನವು. ಶ್ರೀದೇವಿಯು ಸದಾ ನಿನ್ನ ದೇಹಕ್ಕೆ ಅಂಟಿಕೊಂಡಿದ್ದಾಳೆ; ನೀನು ಸರ್ವಜ್ಞನು; ಆದರೂ ನಿನ್ನಲ್ಲಿ ಎಲ್ಲಿಯೂ ಆಸಕ್ತಿಯ ಸುದ್ದಿಯೇ ಇಲ್ಲ. ಆದ್ದರಿಂದ ಓ ಗುರುವಾಯೂರಿನಲ್ಲಿ ನೆಲೆಸಿರುವವನೇ, ಮುರಾರಿಯೇ, "ಭಗವಾನ್" ಎಂಬ ಶಬ್ದಕ್ಕೆ ನೀನೇ ಮುಖ್ಯ ಆಶ್ರಯನು.
+
+@ -
+iti śrīmannārāyaṇīyē / prathamaṃ daśakaṃ samāptam
+s: iti śrīmat-nārāyaṇīyē prathamam daśakam samāptam
+me: Here ends the first dashaka of the Sri Narayaniyam.
+mk: ಇಲ್ಲಿಗೆ ಶ್ರೀಮನ್ನಾರಾಯಣೀಯದ ಮೊದಲನೆಯ ದಶಕವು ಸಮಾಪ್ತವಾಯಿತು.

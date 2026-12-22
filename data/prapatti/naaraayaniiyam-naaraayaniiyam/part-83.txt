@@ -1,0 +1,77 @@
+n: 83
+name: śrīmannārāyaṇīyē tryaśītitamaṃ daśakam
+t: Dashaka 83
+source: https://www.prapatti.com/slokas/english/naaraayaniiyam/naaraayaniiyam.pdf (Sunder Kidāmbi)
+
+@ 83.1  h=pauṇḍrakavadhavarṇanaṃ kāśīpuridāhavarṇanaṃ vividavadhavarṇanaṃ lakṣaṇāsvayaṃvaraṃ ca  m=vasantatilaka
+rāmē’tha gōkula_gatē pramadā_prasaktē / hūtānupēta_yamunā_damanē madāndhē / svairaṃ samāramati sēvaka_vāda_mūḍhō / dūtaṃ nyayuṅkta tava pauṇḍraka_vāsudēvaḥ
+s: rāmē atha gōkula-gatē pramadā-prasaktē hūta-anupēta-yamunā-damanē mada-andhē // svairam samāramati sēvaka-vāda-mūḍhaḥ dūtam nyayuṅkta tava pauṇḍraka-vāsudēvaḥ
+me: Then Balarama had gone to Gokula. While he was freely enjoying himself there, devoted to the women, blind with wine, and taming the Yamuna, which had not come when he called it, Paundraka Vasudeva, deluded by the words of his servants who called him Vasudeva, sent a messenger to you.
+mk: ಆಗ ಬಲರಾಮನು ಗೋಕುಲಕ್ಕೆ ಹೋಗಿ, ಸ್ತ್ರೀಯರ ಸಂಗದಲ್ಲಿ ಮಗ್ನನಾಗಿ, ಮದದಿಂದ ಕುರುಡನಾಗಿ, ಕರೆದರೂ ಬಾರದ ಯಮುನೆಯನ್ನು ಎಳೆದು ದಮನಮಾಡುತ್ತಾ ಸ್ವಚ್ಛಂದವಾಗಿ ವಿಹರಿಸುತ್ತಿದ್ದಾಗ, ತನ್ನನ್ನು ವಾಸುದೇವನೆಂದು ಕರೆದ ಸೇವಕರ ಮಾತುಗಳಿಂದ ಮೂಢನಾದ ಪೌಂಡ್ರಕ ವಾಸುದೇವನು ನಿನ್ನ ಬಳಿಗೆ ದೂತನನ್ನು ಕಳುಹಿಸಿದನು.
+
+# Part 19: source lines 8159-8590 (verse 83.2 to verse 87.1). Each daśaka starts with a %part line holding its
+# "śrīmannārāyaṇīyē ... daśakam" heading; its subject line is in h= of its first verse. The running titles
+# ("śrīmannārāyaṇīyē ... daśakam" at each page top: lines 8182, 8227, 8280, 8327, 8376, 8419, 8467, 8504, 8543)
+# are page furniture and are not transcribed; cmp2.py counts them. With those blanked, cmp2.py prints OK.
+# The PDF text prints "dharaṇibharak. sēpa" (86.7) for dharaṇibharakṣēpa; the broken letters are rejoined as kṣē.
+# In 86.3 the print breaks "cakrē - ṇōtkṛttē" with a hyphen at the line end; the hyphen is not a letter and is left out.
+
+@ 83.2  m=vasantatilaka
+nārāyaṇō’ha_mavatīrṇa ihāsmi bhūmau / dhatsē kila tvamapi māmaka_lakṣaṇāni / utsṛjya tāni śaraṇaṃ vraja māmiti tvāṃ / dūtō jagāda sakalair_hasitaḥ sabhāyām
+s: nārāyaṇaḥ aham avatīrṇaḥ iha asmi bhūmau dhatsē kila tvam api māmaka-lakṣaṇāni // utsṛjya tāni śaraṇam vraja mām iti tvām dūtaḥ jagāda sakalaiḥ hasitaḥ sabhāyām
+me: "I am Narayana, come down here on earth. You, it seems, also bear my marks. Give them up and come to me for refuge." So the messenger spoke to you, and he was laughed at by everyone in the assembly.
+mk: "ನಾನೇ ನಾರಾಯಣ, ಈ ಭೂಮಿಯಲ್ಲಿ ಅವತರಿಸಿದ್ದೇನೆ. ನೀನೂ ನನ್ನ ಚಿಹ್ನೆಗಳನ್ನು ಧರಿಸಿರುವೆಯಂತೆ. ಅವುಗಳನ್ನು ಬಿಟ್ಟು ನನಗೆ ಶರಣಾಗು" ಎಂದು ಆ ದೂತನು ನಿನಗೆ ಹೇಳಿದನು; ಸಭೆಯಲ್ಲಿದ್ದ ಎಲ್ಲರೂ ಅವನನ್ನು ನೋಡಿ ನಕ್ಕರು.
+
+@ 83.3  m=vasantatilaka
+dūtē’tha yātavati yādava_sainikai_stvaṃ / yātō dadarśitha vapuḥ kila pauṇḍrakīyam / tāpēna vakṣasi kṛtāṅka_manalpa_mūlya / śrīkaustubhaṃ makara_kuṇḍala_pīta_cēlam
+s: dūtē atha yātavati yādava-sainikaiḥ tvam yātaḥ dadarśitha vapuḥ kila pauṇḍrakīyam // tāpēna vakṣasi kṛta-aṅkam analpa-mūlya-śrī-kaustubham makara-kuṇḍala-pīta-cēlam
+me: When the messenger had gone, you set out with the Yadava soldiers and saw the figure of Paundraka: on his chest a mark burnt in with heat, a costly imitation of the Kaustubha gem, earrings shaped like makaras, and yellow garments, all copied from you.
+mk: ದೂತನು ಹೊರಟುಹೋದ ಮೇಲೆ ನೀನು ಯಾದವ ಸೈನಿಕರೊಡನೆ ಹೊರಟು ಪೌಂಡ್ರಕನ ರೂಪವನ್ನು ಕಂಡೆ: ಅವನ ಎದೆಯ ಮೇಲೆ ಕಾಯಿಸಿ ಸುಟ್ಟ ಗುರುತು, ಬಹುಬೆಲೆಯ ನಕಲಿ ಕೌಸ್ತುಭಮಣಿ, ಮಕರಕುಂಡಲಗಳು, ಹಳದಿ ವಸ್ತ್ರ - ಎಲ್ಲವೂ ನಿನ್ನನ್ನು ಅನುಕರಿಸಿದವು.
+
+@ 83.4  m=vasantatilaka
+kālāyasaṃ nija_sudarśana_masyatō’sya / kālānalōtkara_kirēṇa sudarśanēna / śīrṣaṃ cakartitha mamarditha cāsya sēnāṃ / tanmitra_kāśipa_śirō’pi cakartha kāśyām
+s: kāla-āyasam nija-sudarśanam asyataḥ asya kāla-anala-utkara-kirēṇa sudarśanēna // śīrṣam cakartitha mamarditha ca asya sēnām tat-mitra-kāśipa-śiraḥ api cakartha kāśyām
+me: As he hurled his own "Sudarshana" made of black iron, you, with your true Sudarshana discus, which scatters showers of the fire of dissolution, cut off his head and crushed his army. You also cut off the head of his friend, the king of Kashi, and it fell in Kashi.
+mk: ಅವನು ಕಪ್ಪು ಕಬ್ಬಿಣದ ತನ್ನ "ಸುದರ್ಶನ"ವನ್ನು ಎಸೆಯುತ್ತಿರಲು, ಪ್ರಳಯಾಗ್ನಿಯ ರಾಶಿಯನ್ನು ಚೆಲ್ಲುವ ನಿಜವಾದ ಸುದರ್ಶನ ಚಕ್ರದಿಂದ ನೀನು ಅವನ ತಲೆಯನ್ನು ಕತ್ತರಿಸಿ ಅವನ ಸೈನ್ಯವನ್ನು ಧ್ವಂಸಮಾಡಿದೆ. ಅವನ ಗೆಳೆಯನಾದ ಕಾಶೀರಾಜನ ತಲೆಯನ್ನೂ ಕತ್ತರಿಸಿದೆ; ಅದು ಕಾಶಿಯಲ್ಲಿ ಬಿದ್ದಿತು.
+
+@ 83.5  m=vasantatilaka
+jālyēna bālaka_girā’pi kilāhamēva / śrīvāsudēva iti rūḍha_matiściraṃ saḥ / sāyujya_mēva bhava_daikya_dhiyā gatō’bhūt / kō nāma kasya sukṛtaṃ katha_mityavēyāt
+s: jālyēna bālaka-girā api kila aham ēva śrī-vāsudēvaḥ iti rūḍha-matiḥ ciram saḥ // sāyujyam ēva bhavat-aikya-dhiyā gataḥ abhūt kaḥ nāma kasya sukṛtam katham iti avēyāt
+me: Out of folly, and from the flattering talk of childish people, he had long held the firm belief, "I alone am Sri Vasudeva." By that very thought of being one with you he attained sayujya, union with you. Who can know whose merit works in what way?
+mk: ಮೂರ್ಖತನದಿಂದ, ಬಾಲಿಶರ ಮಾತುಗಳಿಂದಲೂ "ನಾನೇ ಶ್ರೀವಾಸುದೇವ" ಎಂಬ ದೃಢವಾದ ನಂಬಿಕೆಯನ್ನು ಅವನು ಬಹಳ ಕಾಲ ಹೊಂದಿದ್ದನು. ನಿನ್ನೊಡನೆ ಒಂದಾಗಿರುವ ಆ ಭಾವನೆಯಿಂದಲೇ ಅವನು ಸಾಯುಜ್ಯವನ್ನು ಪಡೆದನು. ಯಾರ ಪುಣ್ಯವು ಹೇಗೆ ಫಲಿಸುತ್ತದೆ ಎಂದು ಯಾರು ತಾನೇ ತಿಳಿಯಬಲ್ಲರು?
+
+@ 83.6  m=vasantatilaka
+kāśīśvarasya tanayō’tha sudakṣiṇākhyaḥ / śarvaṃ prapūjya bhavatē vihitābhicāraḥ / kṛtyānalaṃ kamapi bāṇa_raṇāti_bhītai / rbhūtaiḥ kathañcana vṛtaiḥ samamabhya_muñcat
+s: kāśī-īśvarasya tanayaḥ atha sudakṣiṇa-ākhyaḥ śarvam prapūjya bhavatē vihita-abhicāraḥ // kṛtyā-analam kam api bāṇa-raṇa-ati-bhītaiḥ bhūtaiḥ kathañcana vṛtaiḥ samam abhyamuñcat
+me: Then the son of the king of Kashi, named Sudakshina, worshipped Shiva and performed a sorcerer's rite against you. He let loose a strange fire-spirit, a kritya, together with Shiva's goblins, who had been terrified in the battle with Bana and agreed to come only with great difficulty.
+mk: ಆಮೇಲೆ ಕಾಶೀರಾಜನ ಮಗನಾದ ಸುದಕ್ಷಿಣನು ಶಿವನನ್ನು ಪೂಜಿಸಿ ನಿನ್ನ ವಿರುದ್ಧ ಮಾಟದ ಕ್ರಿಯೆಯನ್ನು ಮಾಡಿದನು. ಬಾಣಾಸುರನ ಯುದ್ಧದಲ್ಲಿ ಬಹಳ ಹೆದರಿದ್ದು, ಕಷ್ಟಪಟ್ಟು ಒಪ್ಪಿಕೊಂಡು ಬಂದ ಭೂತಗಣಗಳ ಜೊತೆಗೆ ಒಂದು ವಿಚಿತ್ರವಾದ ಕೃತ್ಯೆ ಎಂಬ ಅಗ್ನಿರೂಪದ ಶಕ್ತಿಯನ್ನು ಅವನು ಬಿಟ್ಟನು.
+
+@ 83.7  m=vasantatilaka
+tāla_pramāṇa_caraṇā_makhilaṃ dahantīṃ / kṛtyāṃ vilōkya cakitaiḥ kathitō’pi pauraiḥ / dyūtōtsavē kimapi nō calitō vibhō tvaṃ / pārśvastha_māśu visasarjitha kāla_cakram
+s: tāla-pramāṇa-caraṇām akhilam dahantīm kṛtyām vilōkya cakitaiḥ kathitaḥ api pauraiḥ // dyūta-utsavē kim api nō calitaḥ vibhō tvam pārśva-stham āśu visasarjitha kāla-cakram
+me: The frightened citizens saw the kritya, with feet as tall as palm trees, burning everything, and they told you. Yet, O Lord, you did not stir at all from your game of dice; you simply and swiftly sent forth the discus of time that lay at your side.
+mk: ತಾಳೆಮರದಷ್ಟು ಎತ್ತರದ ಕಾಲುಗಳುಳ್ಳ, ಎಲ್ಲವನ್ನೂ ಸುಡುತ್ತಿದ್ದ ಕೃತ್ಯೆಯನ್ನು ಕಂಡು ಹೆದರಿದ ಪುರಜನರು ನಿನಗೆ ಹೇಳಿದರೂ, ವಿಭುವೇ, ನೀನು ಪಗಡೆಯಾಟದಿಂದ ಸ್ವಲ್ಪವೂ ಕದಲಲಿಲ್ಲ; ನಿನ್ನ ಪಕ್ಕದಲ್ಲಿದ್ದ ಕಾಲಚಕ್ರವನ್ನು ಬೇಗನೆ ಕಳುಹಿಸಿದೆ.
+
+@ 83.8  m=vasantatilaka
+abhyāpata_tyamita_dhāmni bhavan_mahāstrē / hā hēti vidrutavatī khalu ghōra_kṛtyā / rōṣāt sudakṣiṇa_madakṣiṇa_cēṣṭitaṃ taṃ / puplōṣa cakramapi kāśi_purī_madhākṣīt
+s: abhyāpatati amita-dhāmni bhavat-mahā-astrē hā hā iti vidrutavatī khalu ghōra-kṛtyā // rōṣāt sudakṣiṇam adakṣiṇa-cēṣṭitam tam puplōṣa cakram api kāśi-purīm adhākṣīt
+me: As your great weapon of boundless splendour rushed upon her, the dreadful kritya fled crying "Alas, alas!" In her rage she burnt up Sudakshina himself, whose deeds were anything but upright; and the discus too burnt down the city of Kashi.
+mk: ಅಪಾರ ತೇಜಸ್ಸಿನ ನಿನ್ನ ಮಹಾಸ್ತ್ರವು ಎರಗಿ ಬರಲು, ಭಯಂಕರ ಕೃತ್ಯೆಯು "ಹಾ ಹಾ" ಎಂದು ಕೂಗುತ್ತಾ ಓಡಿಹೋದಳು. ಕೋಪದಿಂದ ಅವಳು ವಕ್ರ ನಡತೆಯ ಆ ಸುದಕ್ಷಿಣನನ್ನೇ ಸುಟ್ಟುಹಾಕಿದಳು; ಚಕ್ರವೂ ಕಾಶೀನಗರವನ್ನು ಸುಟ್ಟಿತು.
+
+@ 83.9  m=harini
+sa khalu vividō rakṣōghātē kṛtōpakṛtiḥ purā / tava tu kalayā mṛtyuṃ prāptuṃ tadā khalatāṃ gataḥ / naraka_sacivō dēśa_klēśaṃ sṛjan nagarāntikē / jhaṭiti halinā yudhya_nnaddhā papāta talāhataḥ
+s: saḥ khalu vividaḥ rakṣaḥ-ghātē kṛta-upakṛtiḥ purā tava tu kalayā mṛtyum prāptum tadā khalatām gataḥ // naraka-sacivaḥ dēśa-klēśam sṛjan nagara-antikē jhaṭiti halinā yudhyan addhā papāta tala-āhataḥ
+me: The monkey Vivida had once helped in the slaying of the rakshasas (in Rama's time). But later, so that he might meet his death at the hands of a part of you, he turned wicked. As Naraka's minister he troubled the land near the city; fighting with Balarama, the plough-bearer, he was struck by his palm and fell dead at once.
+mk: ಆ ವಿವಿದ ಎಂಬ ಕಪಿಯು ಹಿಂದೆ (ರಾಮಾವತಾರದಲ್ಲಿ) ರಾಕ್ಷಸರ ವಧೆಯಲ್ಲಿ ಸಹಾಯ ಮಾಡಿದ್ದನು. ಆದರೆ ನಿನ್ನ ಅಂಶದಿಂದ ಮರಣವನ್ನು ಪಡೆಯುವುದಕ್ಕಾಗಿ ಆಮೇಲೆ ದುಷ್ಟನಾದನು. ನರಕಾಸುರನ ಮಂತ್ರಿಯಾಗಿ ನಗರದ ಸಮೀಪದ ಪ್ರದೇಶಕ್ಕೆ ಕಷ್ಟ ಕೊಡುತ್ತಿದ್ದ ಅವನು, ಹಲಧರನಾದ ಬಲರಾಮನೊಡನೆ ಹೋರಾಡಿ ಅಂಗೈ ಏಟಿಗೆ ತಕ್ಷಣವೇ ಸತ್ತುಬಿದ್ದನು.
+
+@ 83.10  m=sragdhara
+sāmbaṃ kauravya_putrī_haraṇa niyamitaṃ / sāntvanārthī kurūṇāṃ / yāta_stadvākya_rōṣōd_dhṛta_kari_nagarō / mōcayāmāsa rāmaḥ / tē ghātyāḥ pāṇḍavēyairiti yadu_pṛtanāṃ / nāmuca_stvaṃ tadānīṃ / taṃ tvāṃ durbōdha_līlaṃ pavana_pura_patē / tāpa_śāntyai niṣēvē
+s: sāmbam kauravya-putrī-haraṇa-niyamitam sāntvana-arthī kurūṇām // yātaḥ tat-vākya-rōṣa-uddhṛta-kari-nagaraḥ mōcayāmāsa rāmaḥ // tē ghātyāḥ pāṇḍavēyaiḥ iti yadu-pṛtanām na amucaḥ tvam tadānīm // tam tvām durbōdha-līlam pavana-pura-patē tāpa-śāntyai niṣēvē
+me: Samba was held captive by the Kauravas for carrying off a Kaurava princess. Balarama went to the Kurus seeking a peaceful settlement; angered by their words, he lifted up the city of Hastinapura and got Samba released. Thinking, "They are to be killed by the Pandavas," you did not send the Yadava army against them then. O Lord of Pavanapura, whose ways are hard to understand, I serve you for relief from my suffering.
+mk: ಕೌರವನ ಮಗಳನ್ನು ಅಪಹರಿಸಿದ್ದಕ್ಕಾಗಿ ಸಾಂಬನು ಕೌರವರಿಂದ ಬಂಧಿಸಲ್ಪಟ್ಟನು. ಸಂಧಾನಕ್ಕಾಗಿ ಕುರುಗಳ ಬಳಿಗೆ ಹೋದ ಬಲರಾಮನು ಅವರ ಮಾತಿನಿಂದ ಕೋಪಗೊಂಡು ಹಸ್ತಿನಾಪುರವನ್ನೇ ಮೇಲೆತ್ತಿ ಸಾಂಬನನ್ನು ಬಿಡಿಸಿದನು. "ಅವರು ಪಾಂಡವರಿಂದ ಕೊಲ್ಲಲ್ಪಡಬೇಕಾದವರು" ಎಂದು ನೀನು ಆಗ ಯಾದವ ಸೈನ್ಯವನ್ನು ಕಳುಹಿಸಲಿಲ್ಲ. ತಿಳಿಯಲು ಕಷ್ಟವಾದ ಲೀಲೆಗಳುಳ್ಳ ಪವನಪುರಪತಿಯೇ, ನನ್ನ ತಾಪ ಶಮನಕ್ಕಾಗಿ ನಿನ್ನನ್ನು ಸೇವಿಸುತ್ತೇನೆ.
+
+@ -
+iti śrīman_nārāyaṇīyē / tryaśītitamaṃ daśakaṃ samāptam
+s: iti śrīmat-nārāyaṇīyē tryaśītitamam daśakam samāptam
+me: Here ends the eighty-third dashaka of Sriman Narayaniyam.
+mk: ಇಲ್ಲಿಗೆ ಶ್ರೀಮನ್ನಾರಾಯಣೀಯದ ಎಂಬತ್ತಮೂರನೆಯ ದಶಕವು ಸಮಾಪ್ತವಾಯಿತು.

@@ -1,0 +1,49 @@
+n: 102
+name: caupāī
+t: Doha 99
+source: https://www.prapatti.com/slokas/english/Raamacharitamaanasa/uttarakaanda.pdf (Sunder Kidambi)
+lang: awadhi
+
+@ 1
+nāri bibasa nara / sakala gōsāī̐ / nācahi̐ naṭa / markaṭa kī nāī̐ / sūdra dvijanha / upadēsahi̐ gyānā / mēli janēū / lēhi̐ kudānā
+s: nāri bibasa nara sakala gōsāī̐ // nācahi̐ naṭa markaṭa kī nāī̐ // sūdra dvijanha upadēsahi̐ gyānā // mēli janēū lēhi̐ kudānā
+me: Master, all men are under the sway of women and dance like a showman's monkey. Shudras teach spiritual knowledge to the twice-born, and putting on the sacred thread they accept improper gifts.
+mk: ಸ್ವಾಮೀ, ಗಂಡಸರೆಲ್ಲರೂ ಹೆಂಗಸರ ವಶರಾಗಿ ಆಟಗಾರನ ಕೋತಿಯಂತೆ ಕುಣಿಯುತ್ತಾರೆ. ಶೂದ್ರರು ದ್ವಿಜರಿಗೆ ಜ್ಞಾನೋಪದೇಶ ಮಾಡುತ್ತಾರೆ; ಜನಿವಾರ ಹಾಕಿಕೊಂಡು ಕೆಟ್ಟ ದಾನಗಳನ್ನು ಸ್ವೀಕರಿಸುತ್ತಾರೆ.
+
+# Part 10: from caupāī 2 after dōhā 98 to verse 6 of the Rudrāṣṭaka chanda after dōhā 107.
+# The print's vowel with a ring (nahı̊, laů, tē̊, rūpå) is a nasal vowel; it is written here with U+0310
+# (nahi̐, lau̐, tē̐, rūpa̐), as in the other parts, so the print's ı, ů and å are i, u and a here.
+# Spaces the PDF text puts inside a word (ka li, pat ha, mō ha, ma ti, ja rau̐, kac hu, apamā natā,
+# dvi ja, sva ra) are closed up. The caupāī verse 2 continues the caupāī of part 9 (its heading is there).
+# As in parts 1, 8 and 9, each dōhā with the caupāīs or chandas before it is one %part. In the Sanskrit
+# Rudrāṣṭaka the ring stands for the anusvara, so its "s:" lines write m (as part 11 does).
+
+@ 2
+saba nara kāma / lōbha rata krōdhī / dēva bipra / śruti santa birōdhī / guna mandira / sundara pati tyāgī / bhajahi̐ nāri / para puruṣa abhāgī
+s: saba nara kāma lōbha rata krōdhī // dēva bipra śruti santa birōdhī // guna mandira sundara pati tyāgī // bhajahi̐ nāri para puruṣa abhāgī
+me: All men are given to lust and greed and are full of anger; they oppose the gods, the brahmins, the Vedas and the saints. Unlucky women forsake their handsome husbands, who are homes of virtue, and court other men.
+mk: ಎಲ್ಲ ಮನುಷ್ಯರೂ ಕಾಮ ಲೋಭಗಳಲ್ಲಿ ಮುಳುಗಿ ಕೋಪಿಷ್ಠರಾಗಿದ್ದಾರೆ; ದೇವತೆಗಳು, ಬ್ರಾಹ್ಮಣರು, ವೇದಗಳು, ಸಂತರನ್ನು ವಿರೋಧಿಸುತ್ತಾರೆ. ದುರ್ಭಾಗ್ಯೆಯರಾದ ಸ್ತ್ರೀಯರು ಗುಣಗಳ ಮನೆಯಾದ ಸುಂದರ ಪತಿಯನ್ನು ತೊರೆದು ಪರಪುರುಷನನ್ನು ಭಜಿಸುತ್ತಾರೆ.
+
+@ 3
+saubhāginī̐ / bibhūṣana hīnā / bidhavanha kē / siṅgāra nabīnā / gura siṣa / badhira andha kā lēkhā / ēka na sunai / ēka nahi̐ dēkhā
+s: saubhāginī̐ bibhūṣana hīnā // bidhavanha kē siṅgāra nabīnā // gura siṣa badhira andha kā lēkhā // ēka na sunai ēka nahi̐ dēkhā
+me: Married women go without ornaments, while widows deck themselves in ever new finery. Teacher and pupil are like the deaf and the blind: one does not listen, the other does not see.
+mk: ಸೌಭಾಗ್ಯವತಿಯರು ಆಭರಣಗಳಿಲ್ಲದಿರುತ್ತಾರೆ; ವಿಧವೆಯರು ಹೊಸ ಹೊಸ ಶೃಂಗಾರ ಮಾಡಿಕೊಳ್ಳುತ್ತಾರೆ. ಗುರು ಶಿಷ್ಯರ ಸಂಬಂಧ ಕಿವುಡ ಕುರುಡರಂತಿದೆ: ಒಬ್ಬನು ಕೇಳುವುದಿಲ್ಲ, ಇನ್ನೊಬ್ಬನು ನೋಡುವುದಿಲ್ಲ.
+
+@ 4
+harai siṣya dhana / sōka na haraī / sō gura ghōra / naraka mahu̐ paraī / mātu pitā / bālakanhi bōlāvahi̐ / udara bharai / sōi dharma sikhāvahi̐
+s: harai siṣya dhana sōka na haraī // sō gura ghōra naraka mahu̐ paraī // mātu pitā bālakanhi bōlāvahi̐ // udara bharai sōi dharma sikhāvahi̐
+me: The teacher who takes away his pupil's wealth but does not take away his sorrow falls into a terrible hell. Mothers and fathers call their children and teach them only that duty which fills the belly.
+mk: ಶಿಷ್ಯನ ಧನವನ್ನು ಅಪಹರಿಸಿ ಅವನ ದುಃಖವನ್ನು ಹೋಗಲಾಡಿಸದ ಗುರುವು ಘೋರ ನರಕದಲ್ಲಿ ಬೀಳುತ್ತಾನೆ. ತಾಯಿತಂದೆಯರು ಮಕ್ಕಳನ್ನು ಕರೆದು ಹೊಟ್ಟೆ ತುಂಬಿಸುವುದನ್ನೇ ಧರ್ಮವೆಂದು ಕಲಿಸುತ್ತಾರೆ.
+
+@ 99(ka)  h=dōhā
+brahma gyāna binu nāri nara / kahahi̐ na dūsari bāta / kauḍ̣ī lāgi lōbha basa / karahi̐ bipra gura ghāta
+s: brahma gyāna binu nāri nara kahahi̐ na dūsari bāta // kauḍ̣ī lāgi lōbha basa karahi̐ bipra gura ghāta
+me: Men and women talk of nothing but the knowledge of Brahman, yet for the sake of a single cowrie, under the sway of greed, they will kill a brahmin or their own teacher.
+mk: ಸ್ತ್ರೀಪುರುಷರು ಬ್ರಹ್ಮಜ್ಞಾನವಲ್ಲದೆ ಬೇರೆ ಮಾತನ್ನೇ ಆಡುವುದಿಲ್ಲ; ಆದರೆ ಒಂದು ಕವಡೆಗಾಗಿ ಲೋಭಕ್ಕೆ ವಶರಾಗಿ ಬ್ರಾಹ್ಮಣನನ್ನೂ ಗುರುವನ್ನೂ ಕೊಲ್ಲುತ್ತಾರೆ.
+
+@ 99(kha)
+bādahi̐ sūdra dvijanha sana / hama tumha tē kachu ghāṭi / jānai brahma sō biprabara / ā̐khi dēkhāvahi̐ ḍāṭi
+s: bādahi̐ sūdra dvijanha sana hama tumha tē kachu ghāṭi // jānai brahma sō bipra-bara ā̐khi dēkhāvahi̐ ḍāṭi
+me: Shudras argue with the twice-born: Are we in any way less than you? He who knows Brahman is the best of brahmins. So they scold them and glare at them.
+mk: ಶೂದ್ರರು ದ್ವಿಜರೊಡನೆ ವಾದಿಸುತ್ತಾರೆ: ನಾವು ನಿಮಗಿಂತ ಯಾವುದರಲ್ಲಿ ಕಡಿಮೆ? ಬ್ರಹ್ಮವನ್ನು ಅರಿತವನೇ ಶ್ರೇಷ್ಠ ಬ್ರಾಹ್ಮಣ. ಹೀಗೆ ಹೇಳಿ ಅವರನ್ನು ಗದರಿಸಿ ಕಣ್ಣು ಕೆಂಪಗೆ ಮಾಡಿ ನೋಡುತ್ತಾರೆ.

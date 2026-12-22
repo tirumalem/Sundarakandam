@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="sa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nuttettu Tiruppati Namavali (108 Divya Desams) chanting text</title>
+<meta name="claude:search" content="A large-print chanting page for the Nuttettu Tiruppati Namavali (108 Divya Desams). Each verse shows the original printed text, then half-verse lines split for chanting in Devanagari, Kannada, exact IAST and simple English, a Sanskrit sandhi split and meanings in English and Kannada. Readers can enlarge text, hide scripts, jump to a sarga, and save a sarga as PDF or the whole text as an offline file. Looks like a printed parayana book.">
+<link rel="stylesheet" href="fonts.css">
+<style id="fonts"></style>
+<style>
+/* VOICE devotional and calm: a page to chant from
+   IDEA a printed parayana book, one verse per block, half-verse lines
+   PICTURE the verses themselves, set very large in several scripts
+   COLOUR white page, near-black ink, kumkum red band and numbers, turmeric hairlines
+   TYPE Noto Serif Devanagari / Kannada for verses, Noto Serif italic for IAST, Noto Sans for the rest
+   LAYOUT header band, sticky sarga bar, save panel, verses with a 72px number gutter; stacked on phones */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+:root{color-scheme:light;--bg:#ffffff;--ink:#1b1513;--soft:#5b4f4a;--red:#a8141a;--band:#8e1016;--gold:#e2a32a;--panel:#fbf4ea;--onred:#ffffff;--fs:1}
+:root[data-mode=dark],:root[data-theme=dark]:not([data-mode=light]){color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--onred:#1b0e0e}
+@media(prefers-color-scheme:dark){:root:not([data-mode]):not([data-theme=light]){color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--onred:#1b0e0e}}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+.band{padding-top:22px;padding-top:clamp(22px,3.5vw,44px);padding-bottom:22px;padding-bottom:clamp(22px,3.5vw,44px);padding-left:16px;padding-left:max(5vw,16px);padding-right:16px;padding-right:max(5vw,16px)}
+header{background:var(--band);color:#fff6ef}
+.hwrap,.chips,main,footer>p{max-width:980px;margin-left:auto;margin-right:auto}
+.hwrap{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:end;justify-content:space-between}
+h1{font:600 32px/1.05 "Noto Serif Devanagari","Noto Serif",serif;font:600 clamp(32px,5vw,48px)/1.05 "Noto Serif Devanagari","Noto Serif",serif;margin:0}
+.home{display:inline-block;margin-bottom:10px;color:#fff6ef;font:600 15px "Noto Sans",sans-serif;text-decoration:none;opacity:.85}.home:hover{opacity:1;text-decoration:underline}
+.mid .g{display:none}
+h1 small{display:block;font:500 17px/1.4 "Noto Sans",sans-serif;font:500 clamp(17px,2.2vw,21px)/1.4 "Noto Sans",sans-serif;margin-top:10px;opacity:.9}
+.size{display:flex;gap:10px}
+.size button{font:600 17px "Noto Sans",sans-serif;min-width:48px;height:44px;border-radius:22px;border:1.5px solid #fff6ef;background:transparent;color:#fff6ef;cursor:pointer}
+.size button:hover{background:rgba(255,255,255,.14)}
+.tools{display:flex;flex-wrap:wrap;gap:10px 18px}
+.mode,.seg{display:flex;border:1.5px solid #fff6ef;border-radius:22px;overflow:hidden;height:44px}
+.mode button,.seg button{font:600 15px "Noto Sans",sans-serif;min-width:64px;padding:0 12px;border:0;background:transparent;color:#fff6ef;cursor:pointer}
+.mode button+button,.seg button+button{border-left:1.5px solid rgba(255,246,239,.5)}
+.mode button[aria-pressed=true],.seg button[aria-pressed=true]{background:#fff6ef;color:#8e1016}
+.base{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;max-width:980px;margin:18px auto 0;font-size:15px}
+#clearBtn{font:600 15px "Noto Sans",sans-serif;height:44px;padding:0 16px;border-radius:22px;border:0;background:#fff6ef;color:#8e1016;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips label{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:20px;background:rgba(255,255,255,.12);font-size:15px;cursor:pointer;user-select:none}
+.chips input{width:18px;height:18px;margin:0;accent-color:var(--gold)}
+.jump{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:8px 16px;padding:8px max(5vw,16px);background:var(--bg);border-bottom:1.5px solid var(--gold)}
+.all{display:inline-flex;align-items:center;min-height:40px;margin-right:8px;color:var(--red);font-weight:600;font-size:15px;text-decoration:none;white-space:pre}.all:hover{text-decoration:underline}
+#goto{max-width:290px;text-overflow:ellipsis}
+.jump label,.save>label{font-weight:600;font-size:15px}
+select{font:16px "Noto Sans",sans-serif;height:44px;border-radius:8px;border:1.5px solid var(--soft);background:var(--bg);color:var(--ink);padding:0 10px;max-width:100%}
+.btn{font:600 16px/1.25 "Noto Sans",sans-serif;min-height:44px;padding:8px 18px;border-radius:22px;border:0;background:var(--red);color:var(--onred);cursor:pointer}
+.btn.alt{background:transparent;color:var(--red);border:1.5px solid var(--red)}
+.jump .btn{min-height:40px;padding-top:0;padding-bottom:0}
+.qs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:15px}
+.qs span{font-weight:600}
+.jump .qs label{display:flex;align-items:center;gap:7px;height:40px;padding:0 12px;border-radius:20px;background:var(--panel);font-weight:500;cursor:pointer;user-select:none}
+.qs input{width:18px;height:18px;margin:0;accent-color:var(--gold)}
+.btn:disabled{opacity:.55;cursor:progress}
+button:focus-visible,select:focus-visible,.chips label:focus-within,.qs label:focus-within{outline:3px solid var(--gold);outline-offset:2px}
+.note{font-size:15px;color:var(--soft);margin:0 0 8px;max-width:70ch}
+.save{display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:var(--panel);border-radius:12px;padding:14px 16px;margin:14px 0 8px}
+header .save{max-width:980px;margin:18px auto 0;color:var(--ink)}
+#saveMsg{flex-basis:100%;margin:0;font-size:14px;color:var(--soft)}
+.sh{font:600 calc(28px*var(--fs))/1.2 "Noto Serif Devanagari","Noto Serif",serif;color:var(--red);margin:26px 0 6px;scroll-margin-top:calc(var(--nav,64px) + 8px)}
+.verse{display:grid;grid-template-columns:72px minmax(0,1fr);gap:0 24px;padding:30px 0;border-top:1.5px solid var(--gold);scroll-margin-top:calc(var(--nav,64px) + 8px)}
+.num{font:600 calc(34px*var(--fs))/1.2 "Noto Serif Devanagari","Noto Serif",serif;color:var(--red)}
+.num span{display:block;font:500 13px "Noto Sans",sans-serif;color:var(--soft);margin-top:4px}
+.blk{margin:0 0 20px}
+.lbl{font:600 13px "Noto Sans",sans-serif;color:var(--soft);margin:0 0 4px}
+.spk{margin:0 0 10px;font:600 calc(20px*var(--fs))/1.4 "Noto Serif Devanagari","Noto Serif Kannada","Noto Serif",serif;color:var(--red)}
+.orig p:not(.lbl){overflow-wrap:break-word;margin:0;font:500 calc(27px*var(--fs))/1.6 "Noto Serif Devanagari","Noto Serif",serif;color:var(--soft)}
+.ln{margin:0;padding-left:1.2em;text-indent:-1.2em}
+.pd{display:inline-block;max-width:100%;text-indent:0;vertical-align:top;word-spacing:.25em}
+.pd+.pd{margin-left:.5em}
+.dev .ln{font:500 calc(32px*var(--fs))/1.55 "Noto Serif Devanagari","Noto Serif",serif}
+.kan .ln{font:500 calc(30px*var(--fs))/1.6 "Noto Serif Kannada","Noto Sans Kannada","Noto Serif",serif}
+.iast .ln{font:italic 400 calc(24px*var(--fs))/1.5 "Noto Serif",Georgia,serif}
+.simp .ln{font:500 calc(23px*var(--fs))/1.5 "Noto Sans",system-ui,sans-serif}
+.vib{background:var(--panel);border-radius:10px;padding:14px 18px}
+.vib p:not(.lbl){margin:0;font:500 calc(24px*var(--fs))/1.6 "Noto Serif Devanagari","Noto Serif",serif}
+.mean p{margin:0 0 10px;font-size:calc(19px*var(--fs));line-height:1.6;max-width:62ch}
+.mean p[lang=kn]{font-family:"Noto Sans Kannada","Noto Sans",sans-serif;font-size:calc(20px*var(--fs))}
+.mean b{font-size:14px;font-weight:600;color:var(--red);margin-right:8px;white-space:nowrap}
+footer{border-top:1.5px solid var(--gold);font-size:15px;color:var(--soft)}
+h1,.ln,.pl{overflow-wrap:anywhere}
+footer>p{overflow-wrap:anywhere;margin-top:0;margin-bottom:10px}
+.offstage{position:fixed;left:-10000px;top:0;width:760px;overflow:hidden}
+.print{width:740px;padding:0 10px;background:#fff;color:#111;--bg:#fff;--ink:#111;--soft:#555;--red:#a8141a;--gold:#d99a22;--panel:#f6efe4}
+.print h2,.pdoc h2{font:600 30px/1.2 "Noto Serif Devanagari","Noto Serif",serif;margin:0 0 4px;color:#8e1016}
+.print .sub,.pdoc .sub{font-size:14px;color:#555;margin:0 0 6px}
+.print .verse{grid-template-columns:60px minmax(0,1fr);padding:20px 0}
+.print .verse,.pdoc .verse{break-inside:avoid;page-break-inside:avoid}
+body.no-orig .orig,body.no-dev .dev,body.no-kan .kan,body.no-iast .iast,body.no-simp .simp,body.no-vib .vib,body.no-me .me,body.no-mk .mk,body.no-me.no-mk .mean{display:none}
+@media print{.home,header .tools,.base,.chips,.jump,.save,.note,footer{display:none!important}header{background:#fff!important;color:#8e1016!important;padding:0 0 8px!important}:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--panel:#f6efe4!important}body{background:#fff;color:#111}.band{padding-left:0;padding-right:0}.sh{break-before:page;page-break-before:always}.sh:first-child{break-before:auto;page-break-before:auto}.verse{break-inside:avoid;page-break-inside:avoid}}
+@media screen{.verse{content-visibility:auto;contain-intrinsic-size:auto var(--vh,1000px)}}
+@media(max-width:600px){.jump{gap:8px 6px}.all{margin-right:0}.all span{display:none}#goto{max-width:none}.jump>label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.jump select{flex:1 1 0;min-width:0;width:auto;padding:0 4px 0 8px}.qs{flex:1 0 100%;gap:5px;font-size:13px}.jump .qs label{height:36px;padding:0 8px;gap:5px;font-size:13px}.qs input{width:16px;height:16px}.jump .btn{padding:0 9px;flex:none;font-size:14px}.all{font-size:14px}.verse{grid-template-columns:minmax(0,1fr);padding:24px 0}.num{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="hwrap">
+    <div><a class="home" href="index.html">← All texts</a><h1>नूट्रॆट्टु त्तिरुप्पति नामावऴि · ನೂಟ್ರೆಟ್ಟು ತ್ತಿರುಪ್ಪತಿ ನಾಮಾವೞಿ<small id="range"></small></h1></div>
+    <div class="tools">
+    <div class="seg" role="group" aria-label="Chanting split" title="Full split: every word and compound part apart. Middle way: words joined by sandhi stay together.">
+      <button data-s="full" aria-pressed="true">Full split</button>
+      <button data-s="mid" aria-pressed="false">Middle way</button>
+    </div>
+    <div class="mode" role="group" aria-label="Colour mode">
+      <button data-m="auto" aria-pressed="true">Auto</button>
+      <button data-m="light" aria-pressed="false">Light</button>
+      <button data-m="dark" aria-pressed="false">Dark</button>
+    </div>
+    <div class="size" role="group" aria-label="Text size">
+      <button id="smaller" aria-label="Smaller text">A−</button>
+      <button id="reset" aria-label="Default text size">A</button>
+      <button id="bigger" aria-label="Larger text">A+</button>
+    </div>
+    </div>
+  </div>
+  <div class="save">
+    <label for="sarga">Print or save a part</label>
+    <select id="sarga"></select>
+    <select id="paper" aria-label="Paper size"><option value="a4">A4</option><option value="letter">Letter</option></select>
+    <button class="btn" id="pdfBtn">Download PDF</button>
+    <button class="btn alt" id="htmlBtn">Download print-ready page</button>
+    <button class="btn alt" id="offBtn">Download offline copy</button>
+    <button class="btn" id="printBtn">Print or save this part as PDF</button>
+    <button class="btn alt" id="printAllBtn">Print or save the whole text as PDF</button>
+    <p id="saveMsg">Prints the scripts, meanings, split and text size chosen on this page. In the print window, choose Save as PDF to make a PDF.</p>
+  </div>
+  <div class="base" role="group" aria-label="Text to show">
+    <button id="clearBtn" title="Untick everything except the one text chosen here">Unselect all</button>
+    <span>but keep</span>
+    <div class="seg" id="baseSeg">
+      <button data-k="sa" aria-pressed="true">Devanagari</button>
+      <button data-k="kn" aria-pressed="false">Kannada</button>
+    </div>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Show or hide"></div>
+</header>
+<nav class="jump" aria-label="Go to part">
+  <button class="btn alt" id="backBtn" title="Back to where you were reading, or to the page you came from">← Back</button>
+  <a class="all" href="index.html" aria-label="All texts">All<span> texts</span></a>
+  <label for="goto">Go to part</label>
+  <select id="goto"></select>
+  <button class="btn" id="goBtn">Go</button>
+  <button class="btn alt" id="topBtn">Top</button>
+  <div class="qs" id="qs" role="group" aria-label="Chanting split: show or hide"></div>
+</nav>
+<main class="band">
+  <p class="note">This text is in Tamil, written as prapatti.com writes it. Each line is half a verse, split into chanting chunks without changing any sound. e and o are short, ē and ō long; ḻ is ழ (ೞ), ḷ is ள (ಳ) and ṟ is ற (ಱ). The text follows the prapatti.com edition; the meanings are not yet reviewed by a scholar.</p>
+  <div id="verses"></div>
+</main>
+<footer class="band">
+  <p>Text from prapatti.com (https://www.prapatti.com/slokas/english/nuuttrettuttiruppati.pdf), prepared by Sunder Kidambi. Kannada lines are converted letter for letter from the Devanagari, so the sounds match exactly.</p>
+</footer>
+<script id="app">
+{
+const SARGAS=[{"n":1,"name":"नूट्रॆट्टु त्तिरुप्पति नामावऴि","t":"Nuttettu Tiruppati Namavali (108 Divya Desams)","verses":[{"o":["ओं अट्टबुयकरम् आदिकेशवप्पॆरुमाऴे पोट्रि"],"d":["ओं अट्टबुयकरम् आदिकेशव प्पॆरुमाऴे पोट्रि"],"e":["ōṃ aṭṭabuyakaram ādikēśava pperumāḻē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you, Adikesava Perumal of Ashtabhujakaram in Kanchi, the Lord with eight arms.","mk":"ಕಾಂಚಿಯ ಅಷ್ಟಭುಜಕರದಲ್ಲಿರುವ ಎಂಟು ತೋಳುಗಳ ಆದಿಕೇಶವ ಪೆರುಮಾಳೇ, ನಿನಗೆ ನಮನ.","vn":1},{"o":["ओं अत्तियूर् वरदराजप्पॆरुमाऴे पोट्रि"],"d":["ओं अत्तियूर् वरदराज प्पॆरुमाऴे पोट्रि"],"e":["ōṃ attiyūr varadarāja pperumāḻē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you, Varadaraja Perumal of Attiyur (Hastigiri in Kanchi), the giver of boons.","mk":"ಅತ್ತಿಯೂರಿನ (ಕಾಂಚಿಯ ಹಸ್ತಿಗಿರಿಯ) ವರಗಳನ್ನು ನೀಡುವ ವರದರಾಜ ಪೆರುಮಾಳೇ, ನಿನಗೆ ನಮನ.","vn":2},{"o":["ओं अनन्दपुरम् पद्मनाभने पोट्रि"],"d":["ओं अनन्दपुरम् पद्मनाभने पोट्रि"],"e":["ōṃ anandapuram padmanābhanē pōṭri"],"s":[],"k":["111"],"me":"Hail to you, Padmanabha of Anantapuram (Thiruvananthapuram), from whose navel the lotus rises.","mk":"ಅನಂತಪುರದ (ತಿರುವನಂತಪುರದ) ನಾಭಿಯಲ್ಲಿ ಕಮಲವುಳ್ಳ ಪದ್ಮನಾಭನೇ, ನಿನಗೆ ನಮನ.","vn":3},{"o":["ओं अयिन्दिरपुरम् देवनाथने पोट्रि"],"d":["ओं अयिन्दिरपुरम् देवनाथने पोट्रि"],"e":["ōṃ ayindirapuram dēvanāthanē pōṭri"],"s":[],"k":["111"],"me":"Hail to you, Devanatha of Tiruvahindrapuram, the Lord of the gods.","mk":"ತಿರುವಹೀಂದ್ರಪುರದ ದೇವತೆಗಳ ಒಡೆಯನಾದ ದೇವನಾಥನೇ, ನಿನಗೆ ನಮನ.","vn":4},{"o":["ओं अयोत्ति श्रीरामपिराने पोट्रि"],"d":["ओं अयोत्ति श्रीरामपिराने पोट्रि"],"e":["ōṃ ayōtti śrīrāmapirānē pōṭri"],"s":[],"k":["111"],"me":"Hail to you, Sri Rama, the Lord of Ayodhya.","mk":"ಅಯೋಧ್ಯೆಯ ಸ್ವಾಮಿಯಾದ ಶ್ರೀರಾಮನೇ, ನಿನಗೆ ನಮನ.","vn":5},{"o":["ओं अरङ्गम् पॆरिय पॆरुमाऴे पोट्रि"],"d":["ओं अरङ्गम् पॆरिय पॆरुमाऴे पोट्रि"],"e":["ōṃ araṅgam periya perumāḻē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you, Periya Perumal, the great Lord Ranganatha of Srirangam.","mk":"ಶ್ರೀರಂಗದ ಮಹಾಸ್ವಾಮಿಯಾದ ಪೆರಿಯ ಪೆರುಮಾಳೇ (ರಂಗನಾಥನೇ), ನಿನಗೆ ನಮನ.","vn":6},{"o":["ओं अरिमेय विण्णगरम् कुडमाडु कूत्तने पोट्रि"],"d":["ओं अरिमेय विण्णगरम् कुडमाडु कूत्तने पोट्रि"],"e":["ōṃ arimēya viṇṇagaram kuḍamāḍu kūttanē pōṭri"],"s":[],"k":["11111"],"me":"Hail to you of Arimeya Vinnagaram (Tirunangur), the dancer who danced with pots.","mk":"ಅರಿಮೇಯ ವಿಣ್ಣಗರದ (ತಿರುನಾಂಗೂರಿನ) ಕೊಡಗಳೊಡನೆ ನರ್ತಿಸಿದ ನರ್ತಕನೇ, ನಿನಗೆ ನಮನ.","vn":7},{"o":["ओं अल्लिक्केणि पार्त्थसारथिये पोट्रि"],"d":["ओं अल्लिक्केणि पार्त्थसारथिये पोट्रि"],"e":["ōṃ allikkēṇi pārtthasārathiyē pōṭri"],"s":[],"k":["111"],"me":"Hail to you, Parthasarathi of Tiruvallikkeni (Triplicane), the charioteer of Arjuna.","mk":"ತಿರುವಲ್ಲಿಕ್ಕೇಣಿಯ ಅರ್ಜುನನ ಸಾರಥಿಯಾದ ಪಾರ್ಥಸಾರಥಿಯೇ, ನಿನಗೆ ನಮನ.","vn":8},{"o":["ओं अऴुन्दूर् आमरुवियप्पने पोट्रि"],"d":["ओं अऴुन्दूर् आमरुवियप्पने पोट्रि"],"e":["ōṃ azundūr āmaruviyappanē pōṭri"],"s":[],"k":["111"],"me":"Hail to you, Amaruviyappan of Terazhundur, the Lord who dwells among the cows he tends.","mk":"ತೇರಳುಂದೂರಿನ ಹಸುಗಳನ್ನು ಕಾಯುತ್ತ ಅವುಗಳೊಡನೆ ನೆಲೆಸಿದ ಆಮರುವಿಯಪ್ಪನೇ, ನಿನಗೆ ನಮನ.","vn":9},{"o":["ओं अन्बिल् वडिवऴगिय नम्बिये पोट्रि"],"d":["ओं अन्बिल् वडिवऴगिय नम्बिये पोट्रि"],"e":["ōṃ anbil vaḍivazagiya nambiyē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you, Vadivazhagiya Nambi of Anbil, the Lord of beautiful form.","mk":"ಅನ್ಬಿಲ್‌ನ ಸುಂದರ ರೂಪದ ವಡಿವಳಗಿಯ ನಂಬಿಯೇ, ನಿನಗೆ ನಮನ.","vn":10},{"o":["ओं आदनूर् आण्डऴक्कुम् ऐयने पोट्रि"],"d":["ओं आदनूर् आण्डऴक्कुम् ऐयने पोट्रि"],"e":["ōṃ ādanūr āṇḍaḻakkum aiyanē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you of Adanur, the Lord who rules and measures out his grace.","mk":"ಆದನೂರಿನ ಆಳುತ್ತ ಕೃಪೆಯನ್ನು ಅಳೆದು ನೀಡುವ ಸ್ವಾಮಿಯೇ, ನಿನಗೆ ನಮನ.","vn":11},{"o":["ओं आय्प्पाडि नवमोहन किरुष्णने पोट्रि"],"d":["ओं आय्प्पाडि नवमोहन किरुष्णने पोट्रि"],"e":["ōṃ āyppāḍi navamōhana kiruṣṇanē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you, Navamohana Krishna of Ayppadi (Gokulam), ever freshly enchanting.","mk":"ಗೋಕುಲದ ಸದಾ ಹೊಸದಾಗಿ ಮನಮೋಹಿಸುವ ನವಮೋಹನ ಕೃಷ್ಣನೇ, ನಿನಗೆ ನಮನ.","vn":12},{"o":["ओं आलिनगर् मणवाऴने पोट्रि"],"d":["ओं आलिनगर् मणवाऴने पोट्रि"],"e":["ōṃ ālinagar maṇavāḻanē pōṭri"],"s":[],"k":["111"],"me":"Hail to you, the divine Bridegroom of Tiruvali-Tirunagari.","mk":"ತಿರುವಾಲಿ ತಿರುನಗರಿಯ ದಿವ್ಯ ವರನಾದ ಮಣವಾಳನೇ, ನಿನಗೆ ನಮನ.","vn":13},{"o":["ओं इडवॆन्दै नित्यकल्याणने पोट्रि"],"d":["ओं इडवॆन्दै नित्यकल्याणने पोट्रि"],"e":["ōṃ iḍavendai nityakalyāṇanē pōṭri"],"s":[],"k":["111"],"me":"Hail to you, Nityakalyana of Tiruvidandai, the Lord whose wedding is celebrated every day.","mk":"ತಿರುವಿಡವೆಂದೈಯ ನಿತ್ಯವೂ ಕಲ್ಯಾಣ ಮಾಡಿಕೊಳ್ಳುವ ನಿತ್ಯಕಲ್ಯಾಣನೇ, ನಿನಗೆ ನಮನ.","vn":14},{"o":["ओं इन्दऴूर् मरुविनियमैन्दने पोट्रि"],"d":["ओं इन्दऴूर् मरुविनिय मैन्दने पोट्रि"],"e":["ōṃ indaḻūr maruviniya maindanē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you of Tiru-Indalur, the sweet and youthful Lord who abides there.","mk":"ತಿರುಇಂದಳೂರಿನಲ್ಲಿ ನೆಲೆಸಿರುವ ಮಧುರನಾದ ತರುಣ ಸ್ವಾಮಿಯೇ, ನಿನಗೆ ನಮನ.","vn":15},{"o":["ओं ऊरगम् उलगऴन्द पॆरुमाऴे पोट्रि"],"d":["ओं ऊरगम् उलगऴन्द पॆरुमाऴे पोट्रि"],"e":["ōṃ ūragam ulagaḻanda perumāḻē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you of Tiru-Uragam in Kanchi, the Lord who measured the worlds (Trivikrama).","mk":"ಕಾಂಚಿಯ ತಿರುಊರಗದ ಲೋಕಗಳನ್ನು ಅಳೆದ ತ್ರಿವಿಕ್ರಮ ಪೆರುಮಾಳೇ, ನಿನಗೆ ನಮನ.","vn":16},{"o":["ओं ऎव्वुऴ् वीरराघवप्पॆरुमाऴे पोट्रि"],"d":["ओं ऎव्वुऴ् वीरराघव प्पॆरुमाऴे पोट्रि"],"e":["ōṃ evvuḻ vīrarāghava pperumāḻē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you, Viraraghava Perumal of Tiruevvul (Tiruvallur), the valiant Raghava.","mk":"ತಿರುಎವ್ವುಳ್‌ನ (ತಿರುವಳ್ಳೂರಿನ) ವೀರನಾದ ವೀರರಾಘವ ಪೆರುಮಾಳೇ, ನಿನಗೆ ನಮನ.","vn":17},{"o":["ओं कडल्मल्लै त्तलशयनप्पॆरुमाऴे पोट्रि"],"d":["ओं कडल्मल्लै त्तलशयन प्पॆरुमाऴे पोट्रि"],"e":["ōṃ kaḍalmallai ttalaśayana pperumāḻē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you, Talasayana Perumal of Kadalmallai (Mamallapuram), the Lord who lies on the bare ground.","mk":"ಕಡಲ್ಮಲ್ಲೈಯ (ಮಾಮಲ್ಲಪುರದ) ನೆಲದ ಮೇಲೆಯೇ ಮಲಗಿರುವ ಸ್ಥಲಶಯನ ಪೆರುಮಾಳೇ, ನಿನಗೆ ನಮನ.","vn":18},{"o":["ओं कडिगै अक्कारक्कनिप्पॆरुमाऴे पोट्रि"],"d":["ओं कडिगै अक्कारक्कनि प्पॆरुमाऴे पोट्रि"],"e":["ōṃ kaḍigai akkārakkani pperumāḻē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you of Tirukkadigai (Sholingur), the Lord sweet as a fruit steeped in jaggery.","mk":"ತಿರುಕ್ಕಡಿಗೈಯ (ಶೋಳಿಂಗೂರಿನ) ಬೆಲ್ಲದಲ್ಲಿ ನೆನೆದ ಹಣ್ಣಿನಂತೆ ಮಧುರನಾದ ಅಕ್ಕಾರಕ್ಕನಿ ಪೆರುಮಾಳೇ, ನಿನಗೆ ನಮನ.","vn":19},{"o":["ओं कडित्तानम् अऱ्बुदनारायणने पोट्रि"],"d":["ओं कडित्तानम् अऱ्बुद नारायणने पोट्रि"],"e":["ōṃ kaḍittānam aṟbuda nārāyaṇanē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you, Adbhuta Narayana of Tirukkadittanam, the wondrous Narayana.","mk":"ತಿರುಕ್ಕಡಿತ್ತಾನದ ಅದ್ಭುತನಾದ ಅದ್ಭುತನಾರಾಯಣನೇ, ನಿನಗೆ ನಮನ.","vn":20},{"o":["ओं कण्डङ्गडिनगर् नीलमेघप्पॆरुमाऴे पोट्रि"],"d":["ओं कण्डङ्गडिनगर् नीलमेघ प्पॆरुमाऴे पोट्रि"],"e":["ōṃ kaṇḍaṅgaḍinagar nīlamēgha pperumāḻē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you, Nilamegha Perumal of Kandam Kadinagar (Devaprayag), dark as a rain cloud.","mk":"ಕಂಡಂ ಕಡಿನಗರದ (ದೇವಪ್ರಯಾಗದ) ಕಪ್ಪು ಮೋಡದಂತಿರುವ ನೀಲಮೇಘ ಪೆರುಮಾಳೇ, ನಿನಗೆ ನಮನ.","vn":21},{"o":["ओं कण्डियूर् अरन्शापविमोचनप्पॆरुमाऴे पोट्रि"],"d":["ओं कण्डियूर् अरन्शाप विमोचन प्पॆरुमाऴे पोट्रि"],"e":["ōṃ kaṇḍiyūr aranśāpa vimōcana pperumāḻē pōṭri"],"s":[],"k":["11111"],"me":"Hail to you of Tirukkandiyur, the Lord who freed Shiva (Hara) from his curse.","mk":"ತಿರುಕ್ಕಂಡಿಯೂರಿನ ಶಿವನನ್ನು ಶಾಪದಿಂದ ಬಿಡುಗಡೆ ಮಾಡಿದ ಹರಶಾಪವಿಮೋಚನ ಪೆರುಮಾಳೇ, ನಿನಗೆ ನಮನ.","vn":22},{"o":["ओं कण्णङ्गुडि शियामऴमेनिप्पॆरुमाऴे पोट्रि"],"d":["ओं कण्णङ्गुडि शियामऴमेनि प्पॆरुमाऴे पोट्रि"],"e":["ōṃ kaṇṇaṅguḍi śiyāmaḻamēni pperumāḻē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you of Tirukkannangudi, the Lord with a dark, beautiful body.","mk":"ತಿರುಕ್ಕಣ್ಣಂಗುಡಿಯ ಶ್ಯಾಮಲ ವರ್ಣದ ದೇಹವುಳ್ಳ ಶ್ಯಾಮಳಮೇನಿ ಪೆರುಮಾಳೇ, ನಿನಗೆ ನಮನ.","vn":23},{"o":["ओं कण्णबुरम् शौरिराजप्पॆरुमाऴे पोट्रि"],"d":["ओं कण्णबुरम् शौरिराज प्पॆरुमाऴे पोट्रि"],"e":["ōṃ kaṇṇaburam śaurirāja pperumāḻē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you, Sauriraja Perumal of Tirukkannapuram, the valiant king.","mk":"ತಿರುಕ್ಕಣ್ಣಪುರದ ಶೌರಿರಾಜ ಪೆರುಮಾಳೇ, ನಿನಗೆ ನಮನ.","vn":24},{"o":["ओं कण्णमङ्गै भक्तवत्सलने पोट्रि"],"d":["ओं कण्णमङ्गै भक्तवत्सलने पोट्रि"],"e":["ōṃ kaṇṇamaṅgai bhaktavatsalanē pōṭri"],"s":[],"k":["111"],"me":"Hail to you, Bhaktavatsala of Tirukkannamangai, who is tender towards his devotees.","mk":"ತಿರುಕ್ಕಣ್ಣಮಂಗೈಯ ಭಕ್ತರ ಮೇಲೆ ವಾತ್ಸಲ್ಯವುಳ್ಳ ಭಕ್ತವತ್ಸಲನೇ, ನಿನಗೆ ನಮನ.","vn":25},{"o":["ओं कबित्तलम् गजेन्दिरवरदने पोट्रि"],"d":["ओं कबित्तलम् गजेन्दिर वरदने पोट्रि"],"e":["ōṃ kabittalam gajēndira varadanē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you of Kapisthalam, the Lord who granted his grace to Gajendra the elephant.","mk":"ಕಪಿಸ್ಥಲದ ಗಜೇಂದ್ರನಿಗೆ ವರ ನೀಡಿದ ಗಜೇಂದ್ರವರದನೇ, ನಿನಗೆ ನಮನ.","vn":26},{"o":["ओं करम्बनूर् पुरुषोत्तमने पोट्रि"],"d":["ओं करम्बनूर् पुरुषोत्तमने पोट्रि"],"e":["ōṃ karambanūr puruṣōttamanē pōṭri"],"s":[],"k":["111"],"me":"Hail to you, Purushottama of Tirukkarambanur (Uttamarkoil), the supreme person.","mk":"ತಿರುಕ್ಕರಂಬನೂರಿನ (ಉತ್ತಮರ್‌ಕೋಯಿಲ್‌ನ) ಪುರುಷೋತ್ತಮನೇ, ನಿನಗೆ ನಮನ.","vn":27},{"o":["ओं कऴ्वनूर् आदिवराहप्पॆरुमाऴे पोट्रि"],"d":["ओं कऴ्वनूर् आदिवराह प्पॆरुमाऴे पोट्रि"],"e":["ōṃ kaḻvanūr ādivarāha pperumāḻē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you, Adivaraha Perumal of Tirukkalvanur in Kanchi, the first Boar.","mk":"ಕಾಂಚಿಯ ತಿರುಕ್ಕಳ್ವನೂರಿನ ಆದಿವರಾಹ ಪೆರುಮಾಳೇ, ನಿನಗೆ ನಮನ.","vn":28},{"o":["ओं काड्गारै प्पॆरुञ्जॆल्वनायकिमणाऴने पोट्रि"],"d":["ओं काड्गारै प्पॆरुञ्जॆल्व नायकि मणाऴने पोट्रि"],"e":["ōṃ kāḍgārai pperuñjelva nāyaki maṇāḻanē pōṭri"],"s":[],"k":["11111"],"me":"Hail to you of Tirukkatkarai, the consort of Perunchelvanayaki, the lady of great wealth.","mk":"ತಿರುಕ್ಕಾಟ್ಕರೈಯ ಮಹಾಸಂಪತ್ತಿನ ಒಡತಿಯಾದ ಪೆರುಂಚೆಲ್ವನಾಯಕಿಯ ಪತಿಯೇ, ನಿನಗೆ ನಮನ.","vn":29},{"o":["ओं कार्वानम् कमलवल्लिमणाऴने पोट्रि"],"d":["ओं कार्वानम् कमलवल्लि मणाऴने पोट्रि"],"e":["ōṃ kārvānam kamalavalli maṇāḻanē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you of Tirukkarvanam in Kanchi, the consort of Kamalavalli.","mk":"ಕಾಂಚಿಯ ತಿರುಕ್ಕಾರ್ವಾನದ ಕಮಲವಲ್ಲಿಯ ಪತಿಯೇ, ನಿನಗೆ ನಮನ.","vn":30},{"o":["ओं कारगम् करुणाकरप्पॆरुमाऴे पोट्रि"],"d":["ओं कारगम् करुणाकर प्पॆरुमाऴे पोट्रि"],"e":["ōṃ kāragam karuṇākara pperumāḻē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you, Karunakara Perumal of Tirukkaragam in Kanchi, the maker of mercy.","mk":"ಕಾಂಚಿಯ ತಿರುಕ್ಕಾರಗದ ಕರುಣೆಯ ನಿಧಿಯಾದ ಕರುಣಾಕರ ಪೆರುಮಾಳೇ, ನಿನಗೆ ನಮನ.","vn":31},{"o":["ओं कावऴम्बाडि गोपालकिरुष्णने पोट्रि"],"d":["ओं कावऴम्बाडि गोपाल किरुष्णने पोट्रि"],"e":["ōṃ kāvaḻambāḍi gōpāla kiruṣṇanē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you, Gopalakrishna of Kavalampadi (Tirunangur), the protector of cows.","mk":"ತಿರುನಾಂಗೂರಿನ ಕಾವಳಂಬಾಡಿಯ ಗೋಪಾಲಕೃಷ್ಣನೇ, ನಿನಗೆ ನಮನ.","vn":32},{"o":["ओं काऴि च्चीराम विण्णगरम् ताडाऴने पोट्रि"],"d":["ओं काऴि च्चीराम विण्णगरम् ताडाऴने पोट्रि"],"e":["ōṃ kāzi ccīrāma viṇṇagaram tāḍāḻanē pōṭri"],"s":[],"k":["11111"],"me":"Hail to you of Sirkazhi's Srirama Vinnagaram, Tadalan, the Lord of the lifted foot who measured the worlds.","mk":"ಶೀರ್ಕಾಳಿಯ ಶ್ರೀರಾಮ ವಿಣ್ಣಗರದ, ಲೋಕವನ್ನಳೆಯಲು ಪಾದವೆತ್ತಿದ ತಾಡಾಳನೇ, ನಿನಗೆ ನಮನ.","vn":33},{"o":["ओं कुडन्दै शारङ्गपाणिये पोट्रि"],"d":["ओं कुडन्दै शारङ्गपाणिये पोट्रि"],"e":["ōṃ kuḍandai śāraṅgapāṇiyē pōṭri"],"s":[],"k":["111"],"me":"Hail to you, Sarangapani of Kudandai (Kumbakonam), who holds the bow Sarnga.","mk":"ಕುಡಂದೈಯ (ಕುಂಭಕೋಣದ) ಶಾರ್ಙ್ಗ ಧನುಸ್ಸನ್ನು ಹಿಡಿದ ಶಾರ್ಙ್ಗಪಾಣಿಯೇ, ನಿನಗೆ ನಮನ.","vn":34},{"o":["ओं कुरुगूर् आदिनाथप्पॆरुमाऴे पोट्रि"],"d":["ओं कुरुगूर् आदिनाथ प्पॆरुमाऴे पोट्रि"],"e":["ōṃ kurugūr ādinātha pperumāḻē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you, Adinatha Perumal of Tirukkurugur (Alvar Tirunagari), the first Lord.","mk":"ತಿರುಕ್ಕುರುಗೂರಿನ (ಆಳ್ವಾರ್ ತಿರುನಗರಿಯ) ಆದಿನಾಥ ಪೆರುಮಾಳೇ, ನಿನಗೆ ನಮನ.","vn":35},{"o":["ओं कुऴन्दै मायक्कूत्तने पोट्रि"],"d":["ओं कुऴन्दै मायक्कूत्तने पोट्रि"],"e":["ōṃ kuḻandai māyakkūttanē pōṭri"],"s":[],"k":["111"],"me":"Hail to you, Mayakkuttan of Tirukkulandai, the wondrous dancer.","mk":"ತಿರುಕ್ಕುಳಂದೈಯ ಮಾಯಾವಿಯಾದ ನರ್ತಕ ಮಾಯಕ್ಕೂತ್ತನೇ, ನಿನಗೆ ನಮನ.","vn":36},{"o":["ओं कुऱुङ्गुडि वैणवनम्बिये पोट्रि"],"d":["ओं कुऱुङ्गुडि वैणव नम्बिये पोट्रि"],"e":["ōṃ kuṟuṅguḍi vaiṇava nambiyē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you, Vaishnava Nambi of Tirukkurungudi, the perfect Lord of the Vaishnavas.","mk":"ತಿರುಕ್ಕುರುಂಗುಡಿಯ ವೈಷ್ಣವನಂಬಿಯೇ, ನಿನಗೆ ನಮನ.","vn":37},{"o":["ओं कूडल् मदुरवल्लित्तायार्मणाऴने पोट्रि"],"d":["ओं कूडल् मदुरवल्लि त्तायार् मणाऴने पोट्रि"],"e":["ōṃ kūḍal maduravalli ttāyār maṇāḻanē pōṭri"],"s":[],"k":["11111"],"me":"Hail to you of Tirukkudal (Madurai), the consort of Mother Maduravalli.","mk":"ತಿರುಕ್ಕೂಡಲಿನ (ಮಧುರೆಯ) ಮಧುರವಲ್ಲಿ ತಾಯಾರ್ ಅವರ ಪತಿಯೇ, ನಿನಗೆ ನಮನ.","vn":38},{"o":["ओं कूडलूर् वैयङ्गात्त पॆरुमाऴे पोट्रि"],"d":["ओं कूडलूर् वैयङ्गात्त पॆरुमाऴे पोट्रि"],"e":["ōṃ kūḍalūr vaiyaṅgātta perumāḻē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you of Tirukkudalur, the Lord who protected the world.","mk":"ತಿರುಕ್ಕೂಡಲೂರಿನ ಜಗತ್ತನ್ನು ಕಾಪಾಡಿದ ಪೆರುಮಾಳೇ, ನಿನಗೆ ನಮನ.","vn":39},{"o":["ओं कोट्टियूर् सौमियनारायणने पोट्रि"],"d":["ओं कोट्टियूर् सौमिय नारायणने पोट्रि"],"e":["ōṃ kōṭṭiyūr saumiya nārāyaṇanē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you, Saumya Narayana of Tirukkottiyur, the gentle Narayana.","mk":"ತಿರುಕ್ಕೋಟ್ಟಿಯೂರಿನ ಸೌಮ್ಯನಾದ ಸೌಮ್ಯನಾರಾಯಣನೇ, ನಿನಗೆ ನಮನ.","vn":40},{"o":["ओं कोवलूर् तिरिविक्किरमने पोट्रि"],"d":["ओं कोवलूर् तिरिविक्किरमने पोट्रि"],"e":["ōṃ kōvalūr tirivikkiramanē pōṭri"],"s":[],"k":["111"],"me":"Hail to you, Trivikrama of Tirukkovalur, who measured the worlds in three strides.","mk":"ತಿರುಕ್ಕೋವಲೂರಿನ ಮೂರು ಹೆಜ್ಜೆಗಳಲ್ಲಿ ಲೋಕಗಳನ್ನಳೆದ ತ್ರಿವಿಕ್ರಮನೇ, ನಿನಗೆ ನಮನ.","vn":41},{"o":["ओं कोऴियूर् वाशलक्ष्मिमणाऴने पोट्रि"],"d":["ओं कोऴियूर् वाशलक्ष्मि मणाऴने पोट्रि"],"e":["ōṃ kōziyūr vāśalakṣmi maṇāḻanē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you of Kozhiyur (Uraiyur), the consort of Vasalakshmi.","mk":"ಕೋಳಿಯೂರಿನ (ಉರೈಯೂರಿನ) ವಾಸಲಕ್ಷ್ಮಿಯ ಪತಿಯೇ, ನಿನಗೆ ನಮನ.","vn":42},{"o":["ओं कोऴूर् वैत्तमानिदिप्पॆरुमाऴे पोट्रि"],"d":["ओं कोऴूर् वैत्तमानिदि प्पॆरुमाऴे पोट्रि"],"e":["ōṃ kōḻūr vaittamānidi pperumāḻē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you of Tirukkolur, Vaittamanidhi Perumal, the treasure kept safe for his devotees.","mk":"ತಿರುಕ್ಕೋಳೂರಿನ ಭಕ್ತರಿಗಾಗಿ ಕಾಯ್ದಿಟ್ಟ ನಿಧಿಯಾದ ವೈತ್ತಮಾನಿಧಿ ಪೆರುಮಾಳೇ, ನಿನಗೆ ನಮನ.","vn":43},{"o":["ओं चाऴक्किरामम् तिरुमूर्त्तिये पोट्रि"],"d":["ओं चाऴक्किरामम् तिरुमूर्त्तिये पोट्रि"],"e":["ōṃ cāḻakkirāmam tirumūrttiyē pōṭri"],"s":[],"k":["111"],"me":"Hail to you of Salagramam (Muktinath), the holy form of the Lord.","mk":"ಸಾಲಗ್ರಾಮದ (ಮುಕ್ತಿನಾಥದ) ದಿವ್ಯಮೂರ್ತಿಯೇ, ನಿನಗೆ ನಮನ.","vn":44},{"o":["ओं चिङ्गवेऴ्कुन्ऱम् नरसिङ्गप्पॆरुमाऴे पोट्रि"],"d":["ओं चिङ्गवेऴ्कुन्ऱम् नरसिङ्ग प्पॆरुमाऴे पोट्रि"],"e":["ōṃ ciṅgavēḻkunṟam narasiṅga pperumāḻē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you, Narasimha Perumal of Singavelkunram (Ahobilam), the Man-Lion.","mk":"ಸಿಂಗವೇಳ್ಕುನ್ರದ (ಅಹೋಬಿಲದ) ನರಸಿಂಹ ಪೆರುಮಾಳೇ, ನಿನಗೆ ನಮನ.","vn":45},{"o":["ओं चित्तिरक्कूडम् गोविन्दराजने पोट्रि"],"d":["ओं चित्तिरक्कूडम् गोविन्दराजने पोट्रि"],"e":["ōṃ cittirakkūḍam gōvindarājanē pōṭri"],"s":[],"k":["111"],"me":"Hail to you, Govindaraja of Tiruchitrakutam (Chidambaram).","mk":"ತಿರುಚಿತ್ರಕೂಟದ (ಚಿದಂಬರದ) ಗೋವಿಂದರಾಜನೇ, ನಿನಗೆ ನಮನ.","vn":46},{"o":["ओं चिऱुपुलियूर् अरुऴ्माक्कडले पोट्रि"],"d":["ओं चिऱुपुलियूर् अरुऴ्माक्कडले पोट्रि"],"e":["ōṃ ciṟupuliyūr aruḻmākkaḍalē pōṭri"],"s":[],"k":["111"],"me":"Hail to you of Tirusirupuliyur, the great ocean of grace.","mk":"ತಿರುಸಿರುಪುಲಿಯೂರಿನ ಕೃಪೆಯ ಮಹಾಸಾಗರನೇ, ನಿನಗೆ ನಮನ.","vn":47},{"o":["ओं चीवरमङ्गै तोत्तात्तिरिनाथने पोट्रि"],"d":["ओं चीवरमङ्गै तोत्तात्तिरि नाथने पोट्रि"],"e":["ōṃ cīvaramaṅgai tōttāttiri nāthanē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you, Totadrinatha of Srivaramangai (Vanamamalai, Nanguneri), Lord of the garden hill.","mk":"ಶ್ರೀವರಮಂಗೈಯ (ವಾನಮಾಮಲೆಯ, ನಾಂಗುನೇರಿಯ) ತೋತಾದ್ರಿನಾಥನೇ, ನಿನಗೆ ನಮನ.","vn":48},{"o":["ओं चॆङ्गुन्ऱूर् इमैयवरप्पने पोट्रि"],"d":["ओं चॆङ्गुन्ऱूर् इमैयवरप्पने पोट्रि"],"e":["ōṃ ceṅgunṟūr imaiyavarappanē pōṭri"],"s":[],"k":["111"],"me":"Hail to you of Tiruchengunrur, Imaiyavarappan, the father of the celestials.","mk":"ತಿರುಚೆಂಗುನ್ರೂರಿನ ದೇವತೆಗಳ ತಂದೆಯಾದ ಇಮೈಯವರಪ್ಪನೇ, ನಿನಗೆ ನಮನ.","vn":49},{"o":["ओं चॆम्बॊन् शॆय्कोविल् पेररुऴाऴने पोट्रि"],"d":["ओं चॆम्बॊन् शॆय्कोविल् पेररुऴाऴने पोट्रि"],"e":["ōṃ cembon śeykōvil pēraruḻāḻanē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you of Sempon Seykoyil (Tirunangur), the Lord of great grace.","mk":"ತಿರುನಾಂಗೂರಿನ ಸೆಂಬೊನ್ ಸೆಯ್ಕೋಯಿಲ್‌ನ ಮಹಾಕೃಪಾಳುವಾದ ಪೇರರುಳಾಳನೇ, ನಿನಗೆ ನಮನ.","vn":50},{"o":["ओं चेऱै सारनाथप्पॆरुमाऴे पोट्रि"],"d":["ओं चेऱै सारनाथ प्पॆरुमाऴे पोट्रि"],"e":["ōṃ cēṟai sāranātha pperumāḻē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you, Saranatha Perumal of Tirucherai, the essence of all.","mk":"ತಿರುಚೇರೈಯ ಸಾರನಾಥ ಪೆರುಮಾಳೇ, ನಿನಗೆ ನಮನ.","vn":51},{"o":["ओं तञ्जै मणिक्कुन्ऱप्पॆरुमाऴे पोट्रि"],"d":["ओं तञ्जै मणिक्कुन्ऱ प्पॆरुमाऴे पोट्रि"],"e":["ōṃ tañjai maṇikkunṟa pperumāḻē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you of Tanjai (Thanjavur), Manikkunra Perumal, the Lord like a hill of gems.","mk":"ತಂಜೈಯ (ತಂಜಾವೂರಿನ) ರತ್ನದ ಬೆಟ್ಟದಂತಿರುವ ಮಣಿಕ್ಕುನ್ರ ಪೆರುಮಾಳೇ, ನಿನಗೆ ನಮನ.","vn":52},{"o":["ओं तण्काल् अन्ननायकिमणाऴने पोट्रि"],"d":["ओं तण्काल् अन्ननायकि मणाऴने पोट्रि"],"e":["ōṃ taṇkāl annanāyaki maṇāḻanē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you of Tiruttankal, the consort of Annanayaki.","mk":"ತಿರುತ್ತಣ್ಕಾಲಿನ ಅನ್ನನಾಯಕಿಯ ಪತಿಯೇ, ನಿನಗೆ ನಮನ.","vn":53},{"o":["ओं तण्गा विऴक्कॊऴिप्पॆरुमाऴे पोट्रि"],"d":["ओं तण्गा विऴक्कॊऴि प्पॆरुमाऴे पोट्रि"],"e":["ōṃ taṇgā viḻakkoḻi pperumāḻē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you of Tiruttanka in Kanchi, Vilakkoli Perumal, the Lord who is the light of the lamp.","mk":"ಕಾಂಚಿಯ ತಿರುತ್ತಣ್ಕಾದ ದೀಪದ ಬೆಳಕಾಗಿರುವ ವಿಳಕ್ಕೊಳಿ ಪೆರುಮಾಳೇ, ನಿನಗೆ ನಮನ.","vn":54},{"o":["ओं तलैच्चङ्ग नाण्मदियम् वॆण्शुडर्प्पॆरुमाऴे पोट्रि"],"d":["ओं तलैच्चङ्ग नाण्मदियम् वॆण्शुडर् प्पॆरुमाऴे पोट्रि"],"e":["ōṃ talaiccaṅga nāṇmadiyam veṇśuḍar pperumāḻē pōṭri"],"s":[],"k":["11111"],"me":"Hail to you of Talaichanga Nanmadiyam, the Lord of white, moonlike radiance.","mk":"ತಲೈಚ್ಚಂಗ ನಾಣ್ಮದಿಯದ ಬಿಳಿಯ ಚಂದ್ರಕಾಂತಿಯುಳ್ಳ ವೆಣ್ಸುಡರ್ ಪೆರುಮಾಳೇ, ನಿನಗೆ ನಮನ.","vn":55},{"o":["ओं तिरुनाडु पॆरियपिराट्टियार्मणाऴने पोट्रि"],"d":["ओं तिरुनाडु पॆरियपिराट्टियार् मणाऴने पोट्रि"],"e":["ōṃ tirunāḍu periyapirāṭṭiyār maṇāḻanē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you of Tirunadu (Paramapadam, the supreme abode), the consort of Periya Pirattiyar, Sri Mahalakshmi.","mk":"ತಿರುನಾಡಿನ (ಪರಮಪದದ) ಪೆರಿಯ ಪಿರಾಟ್ಟಿಯಾರ್ ಎಂಬ ಮಹಾಲಕ್ಷ್ಮಿಯ ಪತಿಯೇ, ನಿನಗೆ ನಮನ.","vn":56},{"o":["ओं तुवारगै कल्याणनारायणने पोट्रि"],"d":["ओं तुवारगै कल्याण नारायणने पोट्रि"],"e":["ōṃ tuvāragai kalyāṇa nārāyaṇanē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you, Kalyana Narayana of Dvaraka, the auspicious Narayana.","mk":"ದ್ವಾರಕೆಯ ಮಂಗಳಮಯನಾದ ಕಲ್ಯಾಣನಾರಾಯಣನೇ, ನಿನಗೆ ನಮನ.","vn":57},{"o":["ओं तॆट्रियम्बलम् शॆङ्गण्माले पोट्रि"],"d":["ओं तॆट्रियम्बलम् शॆङ्गण्माले पोट्रि"],"e":["ōṃ teṭriyambalam śeṅgaṇmālē pōṭri"],"s":[],"k":["111"],"me":"Hail to you of Tiruttetriyambalam (Tirunangur), Sengan Mal, the Lord with lotus-red eyes.","mk":"ತಿರುನಾಂಗೂರಿನ ತೆಟ್ರಿಯಂಬಲದ ಕೆಂದಾವರೆ ಕಣ್ಣುಗಳ ಸೆಂಗಣ್ಮಾಲನೇ, ನಿನಗೆ ನಮನ.","vn":58},{"o":["ओं तेवनार्तॊगै दॆय्वनायकप्पॆरुमाऴे पोट्रि"],"d":["ओं तेवनार्तॊगै दॆय्वनायक प्पॆरुमाऴे पोट्रि"],"e":["ōṃ tēvanārtogai deyvanāyaka pperumāḻē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you of Tiruttevanartogai, Deyvanayaka Perumal, the Lord of the gods.","mk":"ತಿರುತ್ತೇವನಾರ್ತೊಗೈಯ ದೇವತೆಗಳ ಒಡೆಯನಾದ ದೈವನಾಯಕ ಪೆರುಮಾಳೇ, ನಿನಗೆ ನಮನ.","vn":59},{"o":["ओं तॊलैविल्लिमङ्गलम् देवप्पिराने पोट्रि"],"d":["ओं तॊलैविल्लिमङ्गलम् देवप्पिराने पोट्रि"],"e":["ōṃ tolaivillimaṅgalam dēvappirānē pōṭri"],"s":[],"k":["111"],"me":"Hail to you, Devappiran of Tirutolaivillimangalam, the Lord of the gods.","mk":"ತಿರುತೊಲೈವಿಲ್ಲಿಮಂಗಲದ ದೇವತೆಗಳ ಸ್ವಾಮಿಯಾದ ದೇವಪ್ಪಿರಾನೇ, ನಿನಗೆ ನಮನ.","vn":60},{"o":["ओं नन्दिपुर विण्णगरम् जगन्नाथने पोट्रि"],"d":["ओं नन्दिपुर विण्णगरम् जगन्नाथने पोट्रि"],"e":["ōṃ nandipura viṇṇagaram jagannāthanē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you, Jagannatha of Nandipura Vinnagaram, the Lord of the universe.","mk":"ನಂದಿಪುರ ವಿಣ್ಣಗರದ ಜಗತ್ತಿನ ಒಡೆಯನಾದ ಜಗನ್ನಾಥನೇ, ನಿನಗೆ ನಮನ.","vn":61},{"o":["ओं नऱैयूर् नम्बिक्कैनाच्चियार्मणाऴने पोट्रि"],"d":["ओं नऱैयूर् नम्बिक्कै नाच्चियार् मणाऴने पोट्रि"],"e":["ōṃ naṟaiyūr nambikkai nācciyār maṇāḻanē pōṭri"],"s":[],"k":["11111"],"me":"Hail to you of Tirunaraiyur, the consort of Nambikkai Nachchiyar.","mk":"ತಿರುನರೈಯೂರಿನ ನಂಬಿಕ್ಕೈ ನಾಚ್ಚಿಯಾರ್ ಅವರ ಪತಿಯೇ, ನಿನಗೆ ನಮನ.","vn":62},{"o":["ओं नागै सौन्दरराजने पोट्रि"],"d":["ओं नागै सौन्दरराजने पोट्रि"],"e":["ōṃ nāgai saundararājanē pōṭri"],"s":[],"k":["111"],"me":"Hail to you, Saundararaja of Tirunagai (Nagapattinam), the king of beauty.","mk":"ತಿರುನಾಗೈಯ (ನಾಗಪಟ್ಟಣದ) ಸೌಂದರ್ಯದ ರಾಜನಾದ ಸೌಂದರರಾಜನೇ, ನಿನಗೆ ನಮನ.","vn":63},{"o":["ओं नावाय् मलर्मङ्गैमणाऴने पोट्रि"],"d":["ओं नावाय् मलर्मङ्गै मणाऴने पोट्रि"],"e":["ōṃ nāvāy malarmaṅgai maṇāḻanē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you of Tirunavay, the consort of Malarmangai, the lady of the lotus.","mk":"ತಿರುನಾವಾಯ್‌ನ ಕಮಲವಾಸಿನಿಯಾದ ಮಲರ್ಮಂಗೈಯ ಪತಿಯೇ, ನಿನಗೆ ನಮನ.","vn":64},{"o":["ओं निलात्तिङ्गऴ्तुण्डम् नेरॊरुवरिल्लावल्लिमणाऴने पोट्रि"],"d":["ओं निलात्तिङ्गऴ्तुण्डम् नेरॊरुवरिल्ला वल्लि मणाऴने पोट्रि"],"e":["ōṃ nilāttiṅgaḻtuṇḍam nēroruvarillā valli maṇāḻanē pōṭri"],"s":[],"k":["11111"],"me":"Hail to you of Nilattingaltundam in Kanchi, the consort of the lady who has no equal.","mk":"ಕಾಂಚಿಯ ನಿಲಾತ್ತಿಂಗಳ್ತುಂಡದ, ಸರಿಸಾಟಿಯಿಲ್ಲದ ನೇರೊರುವರಿಲ್ಲಾವಲ್ಲಿಯ ಪತಿಯೇ, ನಿನಗೆ ನಮನ.","vn":65},{"o":["ओं निन्ऱवूर् ऎन्नैप्पॆट्र तायार्मणाऴने पोट्रि"],"d":["ओं निन्ऱवूर् ऎन्नैप्पॆट्र तायार् मणाऴने पोट्रि"],"e":["ōṃ ninṟavūr ennaippeṭra tāyār maṇāḻanē pōṭri"],"s":[],"k":["11111"],"me":"Hail to you of Tiruninravur, the consort of Ennaipetra Tayar, \"the Mother who gave birth to me\".","mk":"ತಿರುನಿನ್ರವೂರಿನ \"ನನ್ನನ್ನು ಹೆತ್ತ ತಾಯಿ\" ಎಂಬ ಎನ್ನೈಪ್ಪೆಟ್ರ ತಾಯಾರ್ ಅವರ ಪತಿಯೇ, ನಿನಗೆ ನಮನ.","vn":66},{"o":["ओं नीर्मलै नीर्वण्णप्पॆरुमाऴे पोट्रि"],"d":["ओं नीर्मलै नीर्वण्ण प्पॆरुमाऴे पोट्रि"],"e":["ōṃ nīrmalai nīrvaṇṇa pperumāḻē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you of Tiruneermalai, Neervanna Perumal, the Lord with the hue of water.","mk":"ತಿರುನೀರ್ಮಲೆಯ ನೀರಿನ ಬಣ್ಣದ ನೀರ್ವಣ್ಣ ಪೆರುಮಾಳೇ, ನಿನಗೆ ನಮನ.","vn":67},{"o":["ओं नीरगम् जगदीशप्पॆरुमाऴे पोट्रि"],"d":["ओं नीरगम् जगदीश प्पॆरुमाऴे पोट्रि"],"e":["ōṃ nīragam jagadīśa pperumāḻē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you, Jagadisa Perumal of Tiruniragam in Kanchi, the Lord of the world.","mk":"ಕಾಂಚಿಯ ತಿರುನೀರಗದ ಜಗದೀಶ ಪೆರುಮಾಳೇ, ನಿನಗೆ ನಮನ.","vn":68},{"o":["ओं नैमिशारण्यम् देवराजने पोट्रि"],"d":["ओं नैमिशारण्यम् देवराजने पोट्रि"],"e":["ōṃ naimiśāraṇyam dēvarājanē pōṭri"],"s":[],"k":["111"],"me":"Hail to you, Devaraja of Naimisaranya, the king of the gods.","mk":"ನೈಮಿಶಾರಣ್ಯದ ದೇವತೆಗಳ ರಾಜನಾದ ದೇವರಾಜನೇ, ನಿನಗೆ ನಮನ.","vn":69},{"o":["ओं परमेच्चुर विण्णगरम् परमपदनाथने पोट्रि"],"d":["ओं परमेच्चुर विण्णगरम् परमपद नाथने पोट्रि"],"e":["ōṃ paramēccura viṇṇagaram paramapada nāthanē pōṭri"],"s":[],"k":["11111"],"me":"Hail to you of Paramesvara Vinnagaram in Kanchi, the Lord of the supreme abode.","mk":"ಕಾಂಚಿಯ ಪರಮೇಶ್ವರ ವಿಣ್ಣಗರದ ಪರಮಪದನಾಥನೇ, ನಿನಗೆ ನಮನ.","vn":70},{"o":["ओं पवऴवण्णम् पवऴवल्लिमणाऴने पोट्रि"],"d":["ओं पवऴवण्णम् पवऴवल्लि मणाऴने पोट्रि"],"e":["ōṃ pavaḻavaṇṇam pavaḻavalli maṇāḻanē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you of Tiruppavalavannam in Kanchi, the consort of Pavalavalli, the coral-hued lady.","mk":"ಕಾಂಚಿಯ ತಿರುಪ್ಪವಳವಣ್ಣದ ಹವಳದ ಬಣ್ಣದ ಪವಳವಲ್ಲಿಯ ಪತಿಯೇ, ನಿನಗೆ ನಮನ.","vn":71},{"o":["ओं पाडगम् पाण्डवर्दूतने पोट्रि"],"d":["ओं पाडगम् पाण्डवर्दूतने पोट्रि"],"e":["ōṃ pāḍagam pāṇḍavardūtanē pōṭri"],"s":[],"k":["111"],"me":"Hail to you of Tiruppadagam in Kanchi, Pandavadutha, who went as envoy of the Pandavas.","mk":"ಕಾಂಚಿಯ ತಿರುಪ್ಪಾಡಗದ ಪಾಂಡವರ ದೂತನಾಗಿ ಹೋದ ಪಾಂಡವದೂತನೇ, ನಿನಗೆ ನಮನ.","vn":72},{"o":["ओं पार्त्तन्पऴ्ऴि तामरैयाऴ्केऴ्वने पोट्रि"],"d":["ओं पार्त्तन्पऴ्ऴि तामरैयाऴ् केऴ्वने पोट्रि"],"e":["ōṃ pārttanpaḻḻi tāmaraiyāḻ kēḻvanē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you of Parthanpalli (Tirunangur), the husband of Tamaraiyal, the lady of the lotus.","mk":"ತಿರುನಾಂಗೂರಿನ ಪಾರ್ತ್ತನ್‌ಪಳ್ಳಿಯ ಕಮಲವಾಸಿನಿಯಾದ ತಾಮರೈಯಾಳ್ ಅವರ ಪತಿಯೇ, ನಿನಗೆ ನಮನ.","vn":73},{"o":["ओं पाऱ्कडल् कडल्मगऴ् नाच्चियार्मणाऴने पोट्रि"],"d":["ओं पाऱ्कडल् कडल्मगऴ् नाच्चियार् मणाऴने पोट्रि"],"e":["ōṃ pāṟkaḍal kaḍalmagaḻ nācciyār maṇāḻanē pōṭri"],"s":[],"k":["11111"],"me":"Hail to you of the Ocean of Milk, the consort of the daughter of the ocean, Lakshmi.","mk":"ಕ್ಷೀರಸಾಗರದ, ಸಾಗರದ ಮಗಳಾದ ಲಕ್ಷ್ಮೀ ನಾಚ್ಚಿಯಾರ್ ಅವರ ಪತಿಯೇ, ನಿನಗೆ ನಮನ.","vn":74},{"o":["ओं पिरिदि परमपुरुषने पोट्रि"],"d":["ओं पिरिदि परमपुरुषने पोट्रि"],"e":["ōṃ piridi paramapuruṣanē pōṭri"],"s":[],"k":["111"],"me":"Hail to you of Tiruppiridi (Joshimath), the Supreme Person.","mk":"ತಿರುಪ್ಪಿರಿದಿಯ (ಜೋಶೀಮಠದ) ಪರಮಪುರುಷನೇ, ನಿನಗೆ ನಮನ.","vn":75},{"o":["ओं पुड्गुऴि विजयराघवने पोट्रि"],"d":["ओं पुड्गुऴि विजयराघवने पोट्रि"],"e":["ōṃ puḍguzi vijayarāghavanē pōṭri"],"s":[],"k":["111"],"me":"Hail to you, Vijayaraghava of Tirupputkuzhi, the victorious Raghava who performed the last rites of Jatayu.","mk":"ತಿರುಪ್ಪುಟ್ಕುಳಿಯ ಜಟಾಯುವಿಗೆ ಅಂತ್ಯಸಂಸ್ಕಾರ ಮಾಡಿದ ವಿಜಯರಾಘವನೇ, ನಿನಗೆ ನಮನ.","vn":76},{"o":["ओं पुल्लणै दॆय्वच्चिलैयाने पोट्रि"],"d":["ओं पुल्लणै दॆय्वच्चिलैयाने पोट्रि"],"e":["ōṃ pullaṇai deyvaccilaiyānē pōṭri"],"s":[],"k":["111"],"me":"Hail to you of Tiruppullani, the Lord who holds the divine bow.","mk":"ತಿರುಪ್ಪುಲ್ಲಾಣಿಯ ದಿವ್ಯ ಧನುಸ್ಸನ್ನು ಹಿಡಿದ ದೈವಚ್ಚಿಲೈಯಾನನೇ, ನಿನಗೆ ನಮನ.","vn":77},{"o":["ओं पुलियूर् मायप्पिराने पोट्रि"],"d":["ओं पुलियूर् मायप्पिराने पोट्रि"],"e":["ōṃ puliyūr māyappirānē pōṭri"],"s":[],"k":["111"],"me":"Hail to you of Tiruppuliyur, Mayappiran, the Lord of wonders.","mk":"ತಿರುಪ್ಪುಲಿಯೂರಿನ ಅದ್ಭುತಗಳ ಸ್ವಾಮಿಯಾದ ಮಾಯಪ್ಪಿರಾನೇ, ನಿನಗೆ ನಮನ.","vn":78},{"o":["ओं पुऴ्ऴम् पूदङ्गुडि वल्विल् इरामने पोट्रि"],"d":["ओं पुऴ्ऴम् पूदङ्गुडि वल्विल् इरामने पोट्रि"],"e":["ōṃ puḻḻam pūdaṅguḍi valvil irāmanē pōṭri"],"s":[],"k":["11111"],"me":"Hail to you of Tiruppullam Bhutangudi, Rama with the mighty bow.","mk":"ತಿರುಪ್ಪುಳ್ಳಂ ಭೂತಂಗುಡಿಯ ಬಲಿಷ್ಠ ಧನುಸ್ಸಿನ ವಲ್ವಿಲ್ ರಾಮನೇ, ನಿನಗೆ ನಮನ.","vn":79},{"o":["ओं पुऴिङ्गुडि काय्चिनवेन्दने पोट्रि"],"d":["ओं पुऴिङ्गुडि काय्चिनवेन्दने पोट्रि"],"e":["ōṃ puḻiṅguḍi kāycinavēndanē pōṭri"],"s":[],"k":["111"],"me":"Hail to you of Tiruppulingudi, Kaychinavendan, the king whose anger burns against evil.","mk":"ತಿರುಪ್ಪುಳಿಂಗುಡಿಯ ದುಷ್ಟರ ಮೇಲೆ ಉರಿಯುವ ಕೋಪವುಳ್ಳ ರಾಜನಾದ ಕಾಯ್ಸಿನವೇಂದನೇ, ನಿನಗೆ ನಮನ.","vn":80},{"o":["ओं पेर्नगर् अप्पक्कुडत्ताने पोट्रि"],"d":["ओं पेर्नगर् अप्पक्कुडत्ताने पोट्रि"],"e":["ōṃ pērnagar appakkuḍattānē pōṭri"],"s":[],"k":["111"],"me":"Hail to you of Tiruppernagar (Koviladi), Appakkudattan, the Lord who holds the pot of sweet appam.","mk":"ತಿರುಪ್ಪೇರ್ನಗರದ (ಕೋವಿಲಡಿಯ) ಅಪ್ಪದ ಕೊಡವನ್ನು ಹಿಡಿದ ಅಪ್ಪಕ್ಕುಡತ್ತಾನನೇ, ನಿನಗೆ ನಮನ.","vn":81},{"o":["ओं पेरॆयिल् मगर नॆडुङ्गुऴैक्कादने पोट्रि"],"d":["ओं पेरॆयिल् मगर नॆडुङ्गुऴैक्कादने पोट्रि"],"e":["ōṃ pēreyil magara neḍuṅguzaikkādanē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you of Ten Tirupperai, the Lord with long ears that wear fish-shaped earrings.","mk":"ತೆನ್ ತಿರುಪ್ಪೇರೈಯ ಮಕರಕುಂಡಲಗಳನ್ನು ಧರಿಸಿದ ಉದ್ದವಾದ ಕಿವಿಗಳುಳ್ಳ ಸ್ವಾಮಿಯೇ, ನಿನಗೆ ನಮನ.","vn":82},{"o":["ओं मणिक्कूडम् तिरुमामगऴ् नाच्चियार् मणाऴने पोट्रि"],"d":["ओं मणिक्कूडम् तिरुमामगऴ् नाच्चियार् मणाऴने पोट्रि"],"e":["ōṃ maṇikkūḍam tirumāmagaḻ nācciyār maṇāḻanē pōṭri"],"s":[],"k":["11111"],"me":"Hail to you of Tirumanikkudam (Tirunangur), the consort of Tirumamagal Nachchiyar, Sri Lakshmi.","mk":"ತಿರುನಾಂಗೂರಿನ ತಿರುಮಣಿಕ್ಕೂಡದ ತಿರುಮಾಮಗಳ್ ನಾಚ್ಚಿಯಾರ್ ಅವರ ಪತಿಯೇ, ನಿನಗೆ ನಮನ.","vn":83},{"o":["ओं मणिमाडक्कोयिल् नन्दाविऴक्कुप्पॆरुमाऴे पोट्रि"],"d":["ओं मणिमाडक्कोयिल् नन्दाविऴक्कु प्पॆरुमाऴे पोट्रि"],"e":["ōṃ maṇimāḍakkōyil nandāviḻakku pperumāḻē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you of Manimadakkoyil (Tirunangur), Nandavilakku Perumal, the Lord who is a lamp that never goes out.","mk":"ತಿರುನಾಂಗೂರಿನ ಮಣಿಮಾಡಕ್ಕೋಯಿಲ್‌ನ ಎಂದೂ ಆರದ ದೀಪವಾಗಿರುವ ನಂದಾವಿಳಕ್ಕು ಪೆರುಮಾಳೇ, ನಿನಗೆ ನಮನ.","vn":84},{"o":["ओं मालिरुञ्जोलै अऴगने पोट्रि"],"d":["ओं मालिरुञ्जोलै अऴगने पोट्रि"],"e":["ōṃ māliruñjōlai azaganē pōṭri"],"s":[],"k":["111"],"me":"Hail to you of Tirumaliruncholai, Azhagar, the beautiful Lord.","mk":"ತಿರುಮಾಲಿರುಂಜೋಲೈಯ ಸುಂದರನಾದ ಅಳಗರನೇ, ನಿನಗೆ ನಮನ.","vn":85},{"o":["ओं मूऴिक्कऴम् अप्पने पोट्रि"],"d":["ओं मूऴिक्कऴम् अप्पने पोट्रि"],"e":["ōṃ mūzikkaḻam appanē pōṭri"],"s":[],"k":["111"],"me":"Hail to you, the Father (Appan) of Tirumuzhikkalam.","mk":"ತಿರುಮೂಳಿಕ್ಕಳದ ತಂದೆಯಾದ ಅಪ್ಪನೇ, ನಿನಗೆ ನಮನ.","vn":86},{"o":["ओं मॆय्यम् सत्तियमूर्त्तिये पोट्रि"],"d":["ओं मॆय्यम् सत्तियमूर्त्तिये पोट्रि"],"e":["ōṃ meyyam sattiyamūrttiyē pōṭri"],"s":[],"k":["111"],"me":"Hail to you, Satyamurti of Tirumeyyam, the embodiment of truth.","mk":"ತಿರುಮೆಯ್ಯದ ಸತ್ಯಸ್ವರೂಪನಾದ ಸತ್ಯಮೂರ್ತಿಯೇ, ನಿನಗೆ ನಮನ.","vn":87},{"o":["ओं मोगूर् काऴमेघप्पॆरुमाऴे पोट्रि"],"d":["ओं मोगूर् काऴमेघ प्पॆरुमाऴे पोट्रि"],"e":["ōṃ mōgūr kāḻamēgha pperumāḻē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you of Tirumogur, Kalamegha Perumal, dark as a rain-laden cloud.","mk":"ತಿರುಮೋಗೂರಿನ ಮಳೆಮೋಡದಂತೆ ಕಪ್ಪಾದ ಕಾಳಮೇಘ ಪೆರುಮಾಳೇ, ನಿನಗೆ ನಮನ.","vn":88},{"o":["ओं वडमदुरै गोवर्द्धनेशने पोट्रि"],"d":["ओं वडमदुरै गोवर्द्धनेशने पोट्रि"],"e":["ōṃ vaḍamadurai gōvarddhanēśanē pōṭri"],"s":[],"k":["111"],"me":"Hail to you of Vadamadurai (Mathura), the Lord of Govardhana who lifted the hill.","mk":"ವಡಮದುರೈಯ (ಮಥುರೆಯ) ಗೋವರ್ಧನಗಿರಿಯನ್ನೆತ್ತಿದ ಗೋವರ್ಧನೇಶನೇ, ನಿನಗೆ ನಮನ.","vn":89},{"o":["ओं वण्परिशारम् तिरुक्कुऱऴप्पने पोट्रि"],"d":["ओं वण्परिशारम् तिरुक्कुऱऴप्पने पोट्रि"],"e":["ōṃ vaṇpariśāram tirukkuṟaḻappanē pōṭri"],"s":[],"k":["111"],"me":"Hail to you of Tiruvanparisaram, Tirukkuralappan, the holy Father who came as Vamana the dwarf.","mk":"ತಿರುವಣ್ಪರಿಶಾರದ ವಾಮನನಾಗಿ ಬಂದ ತಿರುಕ್ಕುರಳಪ್ಪನೇ, ನಿನಗೆ ನಮನ.","vn":90},{"o":["ओं वण्पुरुषोत्तमम् पुरुषोत्तमनायगिमणाऴने पोट्रि"],"d":["ओं वण्पुरुषोत्तमम् पुरुषोत्तम नायगि मणाऴने पोट्रि"],"e":["ōṃ vaṇpuruṣōttamam puruṣōttama nāyagi maṇāḻanē pōṭri"],"s":[],"k":["11111"],"me":"Hail to you of Tiruvanpurushottamam (Tirunangur), the consort of Purushottama Nayaki.","mk":"ತಿರುನಾಂಗೂರಿನ ತಿರುವಣ್ಪುರುಷೋತ್ತಮದ ಪುರುಷೋತ್ತಮನಾಯಕಿಯ ಪತಿಯೇ, ನಿನಗೆ ನಮನ.","vn":91},{"o":["ओं वण्वण्डूर् पाम्बणैयप्पने पोट्रि"],"d":["ओं वण्वण्डूर् पाम्बणैयप्पने पोट्रि"],"e":["ōṃ vaṇvaṇḍūr pāmbaṇaiyappanē pōṭri"],"s":[],"k":["111"],"me":"Hail to you of Tiruvanvandur, Pambanaiyappan, the Father who rests on the serpent bed.","mk":"ತಿರುವಣ್ವಂಡೂರಿನ ಸರ್ಪಶಯ್ಯೆಯ ಮೇಲೆ ಪವಡಿಸಿರುವ ಪಾಂಬಣೈಯಪ್ಪನೇ, ನಿನಗೆ ನಮನ.","vn":92},{"o":["ओं वदरियाच्चिरमम् बद्रिनारायणने पोट्रि"],"d":["ओं वदरियाच्चिरमम् बद्रिनारायणने पोट्रि"],"e":["ōṃ vadariyācciramam badrinārāyaṇanē pōṭri"],"s":[],"k":["111"],"me":"Hail to you, Badrinarayana of the Badari ashrama.","mk":"ಬದರಿಕಾಶ್ರಮದ ಬದರೀನಾರಾಯಣನೇ, ನಿನಗೆ ನಮನ.","vn":93},{"o":["ओं वरगुणमङ्गै विजयाशनने पोट्रि"],"d":["ओं वरगुणमङ्गै विजयाशनने पोट्रि"],"e":["ōṃ varaguṇamaṅgai vijayāśananē pōṭri"],"s":[],"k":["111"],"me":"Hail to you, Vijayasana of Varagunamangai, the Lord seated in victory.","mk":"ವರಗುಣಮಂಗೈಯ ವಿಜಯದ ಆಸನದಲ್ಲಿ ಕುಳಿತಿರುವ ವಿಜಯಾಸನನೇ, ನಿನಗೆ ನಮನ.","vn":94},{"o":["ओं वल्लवाऴ् कोलप्पिराने पोट्रि"],"d":["ओं वल्लवाऴ् कोलप्पिराने पोट्रि"],"e":["ōṃ vallavāz kōlappirānē pōṭri"],"s":[],"k":["111"],"me":"Hail to you of Tiruvallavazh, Kolappiran, the beautiful Lord.","mk":"ತಿರುವಲ್ಲವಾಳಿನ ಸುಂದರ ಸ್ವಾಮಿಯಾದ ಕೋಲಪ್ಪಿರಾನೇ, ನಿನಗೆ ನಮನ.","vn":95},{"o":["ओं वट्टाऱु मरगदवल्लि नाच्चियार् मणाऴने पोट्रि"],"d":["ओं वट्टाऱु मरगदवल्लि नाच्चियार् मणाऴने पोट्रि"],"e":["ōṃ vaṭṭāṟu maragadavalli nācciyār maṇāḻanē pōṭri"],"s":[],"k":["11111"],"me":"Hail to you of Tiruvattaru, the consort of Maragadavalli Nachchiyar, the emerald-hued lady.","mk":"ತಿರುವಟ್ಟಾರಿನ ಮರಕತವರ್ಣದ ಮರಗದವಲ್ಲಿ ನಾಚ್ಚಿಯಾರ್ ಅವರ ಪತಿಯೇ, ನಿನಗೆ ನಮನ.","vn":96},{"o":["ओं वाऱन्विऴै पद्मासन नाच्चियार् मणाऴने पोट्रि"],"d":["ओं वाऱन्विऴै पद्मासन नाच्चियार् मणाऴने पोट्रि"],"e":["ōṃ vāṟanviḻai padmāsana nācciyār maṇāḻanē pōṭri"],"s":[],"k":["11111"],"me":"Hail to you of Tiruvaranvilai (Aranmula), the consort of Padmasana Nachchiyar, seated on the lotus.","mk":"ತಿರುವಾರನ್ವಿಳೈಯ (ಆರನ್ಮುಳದ) ಕಮಲದ ಮೇಲೆ ಕುಳಿತ ಪದ್ಮಾಸನ ನಾಚ್ಚಿಯಾರ್ ಅವರ ಪತಿಯೇ, ನಿನಗೆ ನಮನ.","vn":97},{"o":["ओं विण्णगर् ऒप्पिलियप्पने पोट्रि"],"d":["ओं विण्णगर् ऒप्पिलियप्पने पोट्रि"],"e":["ōṃ viṇṇagar oppiliyappanē pōṭri"],"s":[],"k":["111"],"me":"Hail to you of Tiruvinnagar, Oppiliyappan, the Father who has no equal.","mk":"ತಿರುವಿಣ್ಣಗರದ ಸರಿಸಾಟಿಯಿಲ್ಲದ ಒಪ್ಪಿಲಿಯಪ್ಪನೇ, ನಿನಗೆ ನಮನ.","vn":98},{"o":["ओं वित्तुवक्कोडु उय्यवन्द पॆरुमाऴे पोट्रि"],"d":["ओं वित्तुवक्कोडु उय्यवन्द पॆरुमाऴे पोट्रि"],"e":["ōṃ vittuvakkōḍu uyyavanda perumāḻē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you of Tiruvittuvakkodu, the Lord who came so that we might be saved.","mk":"ತಿರುವಿತ್ತುವಕ್ಕೋಡಿನ ನಾವು ಉದ್ಧಾರವಾಗಲೆಂದು ಬಂದ ಉಯ್ಯವಂದ ಪೆರುಮಾಳೇ, ನಿನಗೆ ನಮನ.","vn":99},{"o":["ओं विल्लिपुत्तूर् वटपत्रशयनने पोट्रि"],"d":["ओं विल्लिपुत्तूर् वटपत्र शयनने पोट्रि"],"e":["ōṃ villiputtūr vaṭapatra śayananē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you of Srivilliputtur, Vatapatrasayana, who lies on a banyan leaf.","mk":"ಶ್ರೀವಿಲ್ಲಿಪುತ್ತೂರಿನ ಆಲದೆಲೆಯ ಮೇಲೆ ಮಲಗಿರುವ ವಟಪತ್ರಶಯನನೇ, ನಿನಗೆ ನಮನ.","vn":100},{"o":["ओं वॆग्का शॊन्नवण्णम्शॆय्द पॆरुमाऴे पोट्रि"],"d":["ओं वॆग्का शॊन्नवण्णम् शॆय्द पॆरुमाऴे पोट्रि"],"e":["ōṃ vegkā śonnavaṇṇam śeyda perumāḻē pōṭri"],"s":[],"k":["11111"],"me":"Hail to you of Tiruvehka in Kanchi, the Lord who did just as he was told (Yathoktakari).","mk":"ಕಾಂಚಿಯ ತಿರುವೆಹ್ಕಾದ ಹೇಳಿದಂತೆಯೇ ಮಾಡಿದ ಸೊನ್ನವಣ್ಣಂ ಸೆಯ್ದ ಪೆರುಮಾಳೇ (ಯಥೋಕ್ತಕಾರಿಯೇ), ನಿನಗೆ ನಮನ.","vn":101},{"o":["ओं वॆऴ्ऴक्कुऴम् पूवार् तिरुमगऴ् नाच्चियार् मणाऴने पोट्रि"],"d":["ओं वॆऴ्ऴक्कुऴम् पूवार् तिरुमगऴ् नाच्चियार् मणाऴने पोट्रि"],"e":["ōṃ veḻḻakkuḻam pūvār tirumagaḻ nācciyār maṇāḻanē pōṭri"],"s":[],"k":["111111"],"me":"Hail to you of Tiruvellakkulam, the consort of Puvar Tirumagal Nachchiyar, Sri who dwells in the flower.","mk":"ತಿರುವೆಳ್ಳಕ್ಕುಳದ ಹೂವಿನಲ್ಲಿ ನೆಲೆಸಿರುವ ಪೂವಾರ್ ತಿರುಮಗಳ್ ನಾಚ್ಚಿಯಾರ್ ಅವರ ಪತಿಯೇ, ನಿನಗೆ ನಮನ.","vn":102},{"o":["ओं वॆऴ्ऴऱै तामरैक्कण्णने पोट्रि"],"d":["ओं वॆऴ्ऴऱै तामरैक्कण्णने पोट्रि"],"e":["ōṃ veḻḻaṟai tāmaraikkaṇṇanē pōṭri"],"s":[],"k":["111"],"me":"Hail to you, the lotus-eyed Lord of Tiruvellarai.","mk":"ತಿರುವೆಳ್ಳರೈಯ ಕಮಲನಯನನಾದ ತಾಮರೈಕ್ಕಣ್ಣನೇ, ನಿನಗೆ ನಮನ.","vn":103},{"o":["ओं वॆऴ्ऴियङ्गुडि कोलविल्लिरामने पोट्रि"],"d":["ओं वॆऴ्ऴियङ्गुडि कोलविल्लिरामने पोट्रि"],"e":["ōṃ veḻḻiyaṅguḍi kōlavillirāmanē pōṭri"],"s":[],"k":["111"],"me":"Hail to you of Tiruvelliyangudi, Rama with the beautiful bow.","mk":"ತಿರುವೆಳ್ಳಿಯಂಗುಡಿಯ ಸುಂದರ ಧನುಸ್ಸಿನ ಕೋಲವಿಲ್ಲಿರಾಮನೇ, ನಿನಗೆ ನಮನ.","vn":104},{"o":["ओं वेङ्गडम् श्रीनिवासप्पॆरुमाऴे पोट्रि"],"d":["ओं वेङ्गडम् श्रीनिवास प्पॆरुमाऴे पोट्रि"],"e":["ōṃ vēṅgaḍam śrīnivāsa pperumāḻē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you, Srinivasa Perumal of Tiruvengadam (Tirumala), in whom Sri dwells.","mk":"ತಿರುವೇಂಗಡದ (ತಿರುಮಲೆಯ) ಶ್ರೀನಿವಾಸ ಪೆರುಮಾಳೇ, ನಿನಗೆ ನಮನ.","vn":105},{"o":["ओं वेऴुक्कै मुकुन्दनायगने पोट्रि"],"d":["ओं वेऴुक्कै मुकुन्द नायगने पोट्रि"],"e":["ōṃ vēḻukkai mukunda nāyaganē pōṭri"],"s":[],"k":["1111"],"me":"Hail to you of Tiruvelukkai in Kanchi, Mukunda Nayaka, the giver of liberation.","mk":"ಕಾಂಚಿಯ ತಿರುವೇಳುಕ್ಕೈಯ ಮೋಕ್ಷದಾಯಕನಾದ ಮುಕುಂದನಾಯಕನೇ, ನಿನಗೆ ನಮನ.","vn":106},{"o":["ओं वैगुण्डम् कऴ्ऴप्पिराने पोट्रि"],"d":["ओं वैगुण्डम् कऴ्ऴप्पिराने पोट्रि"],"e":["ōṃ vaiguṇḍam kaḻḻappirānē pōṭri"],"s":[],"k":["111"],"me":"Hail to you of Srivaikuntam, Kallappiran, the Lord who steals the hearts of his devotees.","mk":"ಶ್ರೀವೈಕುಂಠದ ಭಕ್ತರ ಮನಸ್ಸನ್ನು ಕದಿಯುವ ಕಳ್ಳಪ್ಪಿರಾನನೇ, ನಿನಗೆ ನಮನ.","vn":107},{"o":["ओं वैगुन्द विण्णगरम् वैगुन्दनाथने पोट्रि"],"d":["ओं वैगुन्द विण्णगरम् वैगुन्द नाथने पोट्रि"],"e":["ōṃ vaigunda viṇṇagaram vaigunda nāthanē pōṭri"],"s":[],"k":["11111"],"me":"Hail to you, Vaikunthanatha of Vaikuntha Vinnagaram (Tirunangur), the Lord of Vaikuntha.","mk":"ತಿರುನಾಂಗೂರಿನ ವೈಕುಂಠ ವಿಣ್ಣಗರದ ವೈಕುಂಠನಾಥನೇ, ನಿನಗೆ ನಮನ.","vn":108},{"o":["नूट्रॆट्टु त्तिरुप्पति नामावऴि मुट्रिट्रु"],"d":["नूट्रॆट्टु त्तिरुप्पति नामावऴि मुट्रिट्रु"],"e":["nūṭreṭṭu ttiruppati nāmāvaḻi muṭriṭru"],"s":[],"k":["111"],"me":"Here ends the list of names of the hundred and eight holy abodes (divya desams).","mk":"ನೂರೆಂಟು ದಿವ್ಯದೇಶಗಳ ನಾಮಾವಳಿ ಇಲ್ಲಿಗೆ ಮುಗಿಯಿತು.","vn":""},{"o":["शीरार् तूप्पुल् तिरुवेङ्गडमुडैयान् तिरुवडिगऴे शरणम्"],"d":["शीरार् तूप्पुल् तिरुवेङ्गडमुडैयान् तिरुवडिगऴे शरणम्"],"e":["śīrār tūppul tiruvēṅgaḍamuḍaiyān tiruvaḍigaḻē śaraṇam"],"s":[],"k":["1111"],"me":"The holy feet of Tiruvengadamudaiyan (Vedanta Desika) of glorious Tooppul are my refuge.","mk":"ಮಹಿಮಾನ್ವಿತವಾದ ತೂಪ್ಪುಲ್‌ನ ತಿರುವೇಂಗಡಮುಡೈಯಾನರ (ವೇದಾಂತ ದೇಶಿಕರ) ದಿವ್ಯ ಪಾದಗಳೇ ಶರಣು.","vn":""}]}];
+
+/* generators */
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const kn=t=>[...t.replace(/ऴ/g,'ೞ').replace(/ऩ/g,'न')].map(c=>{const o=c.codePointAt(0);return (o>=0x0901&&o<=0x094D)||(o>=0x0966&&o<=0x096F)?String.fromCodePoint(o+0x380):c}).join('');
+const ECHO={ai:'i',au:'u','ā':'a','ī':'i','ū':'u',a:'a',i:'i',u:'u',e:'e',o:'o','ṛ':'i'};
+const simple=t=>t.replace(/(ai|au|ā|ī|ū|a|i|u|e|o|ṛ)ḥ(,?\s*\|*\s*)$/,(m,v,s)=>v+'ḥ'+ECHO[v]+s).replace(/ch|c/g,m=>m==='ch'?'chh':'ch').replace(/ā/g,'aa').replace(/ī/g,'ee').replace(/ū/g,'oo').replace(/ṛ/g,'ru').replace(/ṣ/g,'Sh').replace(/ś/g,'sh').replace(/ṃ/g,'m').replace(/ḥ/g,'h').replace(/ṭ/g,'T').replace(/ḍ/g,'D').replace(/ṇ/g,'N').replace(/[ñṅ]/g,'n');
+const num=n=>String(n).replace(/\d/g,d=>String.fromCodePoint(0x0966+ +d));
+const nb=s=>s.replace(/ ([।॥|]+)/g,'\u00a0$1').replace(/([॥|]+) ([०-९0-9]+) ([॥|]+)/g,'$1\u00a0$2\u00a0$3');
+const pada=(t,m)=>{let j=0;return nb(esc(t).split(' ').reduce((a,w,i)=>i?a+(m&&m[j++]==='0'?'<span class="g"> </span>':' ')+w:w,''))};
+const lines=(p,f,k)=>p.map((l,i)=>`<p class="ln">${pada(f(l),k&&k[i])}</p>`).join('');
+const plain=(arr)=>arr.map(l=>`<p>${nb(esc(l))}</p>`).join('');
+const verseHTML=(v,i,n,k=v.vn===undefined?i+1:v.vn)=>`<section class="verse" data-sarga="${n}" aria-label="${k===''?'Unnumbered line':`Passage ${k}`}">
+  <div class="num">${k===''?'':num(k)}<span>${k===''?'':`Passage ${k}`}${v.m?' · '+esc(v.m):''}</span></div>
+  <div>
+    ${v.h?`<p class="spk" lang="sa">${esc(v.h)} · <span lang="sa-Knda">${kn(v.h)}</span></p>`:''}
+    <div class="blk orig" lang="sa"><p class="lbl">Devanagari (as printed)</p>${plain(v.o)}</div>
+    <div class="blk dev" lang="sa"><p class="lbl">Devanagari (chanting split)</p>${lines(v.d,x=>x,v.k)}</div>
+    <div class="blk kan" lang="sa-Knda"><p class="lbl">Kannada (chanting split)</p>${lines(v.d,kn,v.k)}</div>
+    <div class="blk iast" lang="sa-Latn"><p class="lbl">English (IAST, exact)</p>${lines(v.e,x=>x,v.k)}</div>
+    <div class="blk simp" lang="sa-Latn"><p class="lbl">English (simple)</p>${lines(v.e,simple,v.k)}</div>
+    <div class="blk mean"><p class="me"><b>English</b>${esc(v.me)}</p><p class="mk" lang="kn"><b>ಕನ್ನಡ</b>${esc(v.mk)}</p></div>
+  </div>
+</section>`;
+
+/* render */
+$('verses').innerHTML=SARGAS.map(sg=>`<h2 class="sh" id="sarga-${sg.n}">${esc(sg.name)} · ${esc(sg.t)}</h2>`+sg.verses.map((v,i)=>verseHTML(v,i,sg.n)).join('')).join('');
+const opt=SARGAS.map(sg=>`<option value="${sg.n}">${esc(sg.t)} · ${(c=>c?c+' passages':sg.verses.length+' lines')(sg.verses.filter(v=>v.vn!=='').length)}</option>`).join('');
+$('goto').innerHTML=opt;$('sarga').innerHTML=opt;
+$('range').textContent="A\u1e63\u1e6dottara\u015bata N\u0101m\u0101vali \u00b7 108 verses";
+
+/* settings */
+const BLOCKS=[["orig","Devanagari"],["dev","Devanagari split"],["kan","Kannada split"],["iast","English split (IAST)"],["simp","English split (simple)"],["me","English meaning"],["mk","Kannada meaning"]];
+const DEF_HIDE=["dev","kan","iast","simp","vib","mk"];
+let st={fs:1,hide:DEF_HIDE.slice(),mode:"auto",split:"full",v:2};
+try{const sv=JSON.parse(localStorage.getItem('sk-settings')||'{}');if(sv.v!==2){sv.hide=DEF_HIDE.slice();sv.v=2}st=Object.assign(st,sv)}catch(e){}
+if(st.hide.includes('mean'))st.hide=st.hide.filter(x=>x!=='mean').concat(['me','mk']);
+const keep=()=>{try{localStorage.setItem('sk-settings',JSON.stringify(st))}catch(e){}};
+const apply=()=>{const r=document.documentElement;if(st.mode==='light'||st.mode==='dark')r.setAttribute('data-mode',st.mode);else r.removeAttribute('data-mode');document.querySelectorAll('.mode button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===(st.mode||'auto'))));r.style.setProperty('--fs',st.fs);document.body.classList.toggle('mid',st.split==='mid');document.querySelectorAll('.seg [data-s]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.s===(st.split||'full'))));BLOCKS.forEach(([k])=>document.body.classList.toggle('no-'+k,st.hide.includes(k)))};
+$('chips').innerHTML=BLOCKS.map(([k,l])=>`<label><input type="checkbox" id="show-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
+/* the same three split scripts again in the sticky bar, so they can be switched while reading */
+const QS=[["dev","Devanagari"],["kan","Kannada"],["simp","English"]];
+$('qs').innerHTML='<span>Split</span>'+QS.map(([k,l])=>`<label><input type="checkbox" id="qs-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
+const navH=()=>document.querySelector('.jump').offsetHeight;
+/* hold an element at a height while verses above and around it take their real size (content-visibility, fonts) */
+let holdId=0;
+const hold=(el,y)=>{const id=++holdId;let ok=0,k=0;const step=()=>{if(id!==holdId)return;const d=el.getBoundingClientRect().top-y();if(Math.abs(d)>1){window.scrollBy(0,d);ok=0}else ok++;if(ok<10&&k++<120)requestAnimationFrame(step)};step()};
+['wheel','touchstart','mousedown','keydown'].forEach(ev=>window.addEventListener(ev,()=>{holdId++},{passive:true}));
+const show=(k,on)=>{
+  const stuck=document.querySelector('.jump').getBoundingClientRect().top<=0;
+  const at=stuck&&[...document.querySelectorAll('.verse')].find(v=>v.getBoundingClientRect().bottom>navH()+40);
+  const y=at&&at.getBoundingClientRect().top;
+  st.hide=st.hide.filter(x=>x!==k);if(!on)st.hide.push(k);
+  ['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=on});
+  apply();keep();
+  if(at)hold(at,()=>Math.max(y,navH()+8-at.offsetHeight/2));
+};
+BLOCKS.forEach(([k])=>$('show-'+k).addEventListener('change',e=>show(k,e.target.checked)));
+QS.forEach(([k])=>$('qs-'+k).addEventListener('change',e=>show(k,e.target.checked)));
+const size=d=>{st.fs=Math.min(1.8,Math.max(0.7,Math.round((st.fs+d)*10)/10));apply();keep()};
+$('smaller').addEventListener('click',()=>size(-0.1));
+$('bigger').addEventListener('click',()=>size(0.1));
+$('reset').addEventListener('click',()=>{st.fs=1;apply();keep()});
+document.querySelectorAll('.mode button').forEach(b=>b.addEventListener('click',()=>{st.mode=b.dataset.m;apply();keep()}));
+document.querySelectorAll('.seg [data-s]').forEach(b=>b.addEventListener('click',()=>{st.split=b.dataset.s;apply();keep()}));
+apply();
+/* Unselect all leaves one text on the page: the one chosen beside it, the same choice on every page */
+const BASE={sa:'orig',kn:'kan'};
+let base='sa';try{if(localStorage.getItem('sk-base')==='kn')base='kn'}catch(e){}
+const baseUi=()=>document.querySelectorAll('#baseSeg button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.k===base)));
+const onlyBase=()=>{st.hide=BLOCKS.map(([k])=>k).filter(k=>k!==BASE[base]);st.base=base;BLOCKS.forEach(([k])=>['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=!st.hide.includes(k)}));apply();keep()};
+const swapBase=()=>{const old=BASE[base==='kn'?'sa':'kn'];st.hide=st.hide.filter(k=>k!==BASE[base]&&k!==old).concat(old);st.base=base;[BASE[base],old].forEach(k=>['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=k!==old}));apply();keep()};
+$('clearBtn').addEventListener('click',onlyBase);
+document.querySelectorAll('#baseSeg button').forEach(x=>x.addEventListener('click',()=>{base=x.dataset.k;try{localStorage.setItem('sk-base',base)}catch(e){}baseUi();swapBase()}));
+baseUi();if((st.base||'sa')!==base)swapBase();
+/* typical verse height for off-screen verses, so scrolling stays steady (content-visibility) */
+const est=()=>{const H=innerHeight,vs=[...document.querySelectorAll('.verse')].map(v=>v.getBoundingClientRect()).filter(r=>r.bottom>-H&&r.top<4*H&&r.height>50).map(r=>r.height);if(vs.length)document.documentElement.style.setProperty('--vh',Math.round(vs.reduce((a,b)=>a+b,0)/vs.length)+'px')};
+const est2=()=>requestAnimationFrame(est);
+est2();let rt;window.addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(est2,300)});
+document.querySelectorAll('.tools button,.base button,#chips input,#qs input').forEach(x=>x.addEventListener(x.tagName==='INPUT'?'change':'click',est2));
+
+/* go to sarga */
+let at='';
+const jump=n=>{const t=$('sarga-'+n);if(!t)return;$('goto').value=String(n);at=String(n);hold(t,()=>navH()+8);try{history.replaceState(null,'','#sarga-'+n)}catch(e){}};
+const bar=()=>document.documentElement.style.setProperty('--nav',navH()+'px');
+bar();window.addEventListener('resize',bar);
+$('goto').addEventListener('change',()=>{mark();jump($('goto').value)});
+$('goBtn').addEventListener('click',()=>{const t=$('sarga-'+$('goto').value);if(t&&Math.abs(t.getBoundingClientRect().top-navH()-8)>20)mark();jump($('goto').value)});
+$('topBtn').addEventListener('click',()=>{mark();holdId++;window.scrollTo(0,0)});
+/* Back: after a Go or Top, to the place you were reading; otherwise to the page you came from */
+const trail=[];
+const mark=()=>{const h=navH(),v=[...document.querySelectorAll('.verse')].find(x=>x.getBoundingClientRect().bottom>h+40);
+  trail.push(scrollY<5||!v||v.getBoundingClientRect().top>innerHeight?null:[v,v.getBoundingClientRect().top,at])};
+$('backBtn').addEventListener('click',()=>{
+  if(trail.length){const t=trail.pop();if(t){hold(t[0],()=>t[1]);if(t[2])$('goto').value=at=t[2]}else{holdId++;window.scrollTo(0,0)}return}
+  let from='';try{const u=new URL(document.referrer);if(u.origin===location.origin&&u.pathname!==location.pathname)from=u.href}catch(e){}
+  if(from&&history.length>1)history.back();else location.href=from||'index.html'});
+
+const fromHash=()=>{const m=/^#sarga-(\d+)$/.exec(location.hash);if(m&&$('sarga-'+m[1])){$('goto').value=m[1];jump(m[1])}};
+window.addEventListener('hashchange',fromHash);fromHash();
+
+/* saving */
+const msg=t=>{$('saveMsg').textContent=t};
+const shownList=()=>BLOCKS.filter(([k])=>!st.hide.includes(k)).map(([,l])=>l).join(', ');
+const fname=(n,ext)=>`Nuttettu-Tiruppati-Namavali-108-Divya-Desams.${ext}`;
+const sargaBody=n=>{
+  const sg=SARGAS.find(x=>String(x.n)===String(n));
+  const wrap=document.createElement('div');
+  wrap.innerHTML=`<h2>${esc(sg.name)} · ${esc(sg.t)}</h2><p class="sub">Nuttettu Tiruppati Namavali (108 Divya Desams) · ${(c=>c?c+' passages':sg.verses.length+' lines')(sg.verses.filter(v=>v.vn!=='').length)} · ${esc(shownList())}</p>`+sg.verses.map((v,i)=>verseHTML(v,i,sg.n)).join('');
+  st.hide.forEach(k=>wrap.querySelectorAll('.'+k).forEach(el=>el.remove()));
+  wrap.querySelectorAll('.mean').forEach(el=>{if(!el.children.length)el.remove()});
+  if(st.split==='mid')wrap.querySelectorAll('.g').forEach(el=>el.remove());
+  return wrap;
+};
+const errText=e=>e&&e.code==='declined'?'Download cancelled.':e&&e.code==='rate_limited'?'A download is already waiting for your answer.':'This view cannot save files. Open the page on claude.ai in a browser to download.';
+let dl=null,lib=null;
+const loadLib=()=>lib||(lib=new Promise((res,rej)=>{const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js';sc.onload=()=>res(window.html2pdf);sc.onerror=()=>{lib=null;rej(new Error('load'))};document.head.appendChild(sc)}));
+const busy=async(btn,fn)=>{if(!dl){msg('Downloads work when the page is opened on claude.ai by a signed-in viewer.');return}btn.disabled=true;try{await fn()}catch(e){msg(e&&e.message==='load'?'Could not load the PDF maker. Check your connection and try again.':errText(e))}finally{btn.disabled=false}};
+const css=()=>[...document.querySelectorAll('style:not(#fonts)')].find(x=>x.textContent.includes('VOICE')).textContent;
+let FONTS='';fetch('fonts.css').then(r=>r.text()).then(t=>{FONTS=t}).catch(()=>{});
+const fontLink=()=>`<style id="fonts">${FONTS}</style>`;
+
+$('pdfBtn').addEventListener('click',()=>busy($('pdfBtn'),async()=>{
+  const n=$('sarga').value,paper=$('paper').value;
+  msg('Preparing the PDF…');
+  const h2p=await loadLib();await document.fonts.ready;
+  const box=sargaBody(n);box.className='print';
+  const stage=document.createElement('div');stage.className='offstage';stage.appendChild(box);document.body.appendChild(stage);
+  try{
+    const blob=await h2p().set({margin:[12,12,14,12],image:{type:'jpeg',quality:0.95},html2canvas:{scale:2,backgroundColor:'#ffffff',scrollX:0,scrollY:0,windowWidth:800},jsPDF:{unit:'mm',format:paper,orientation:'portrait'},pagebreak:{mode:['css'],avoid:'.verse'}}).from(box).outputPdf('blob');
+    msg('Confirm the download to save it.');
+    await dl.save({filename:fname(n,'pdf'),data:blob});
+    msg('PDF saved: '+fname(n,'pdf'));
+  }finally{stage.remove()}
+}));
+
+$('htmlBtn').addEventListener('click',()=>busy($('htmlBtn'),async()=>{
+  const n=$('sarga').value,paper=$('paper').value;
+  const doc=`<!DOCTYPE html><html lang="sa"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${fname(n,'html')}</title>${fontLink()}<style>${css()}
+:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--gold:#d99a22!important;--panel:#f6efe4!important;--fs:${st.fs}}
+body{max-width:760px;margin:24px auto;padding:0 16px}
+@page{size:${paper==='a4'?'A4':'letter'};margin:14mm}
+@media print{body{margin:0;max-width:none}}
+</style></head><body class="pdoc">${sargaBody(n).innerHTML}</body></html>`;
+  msg('Confirm the download to save it.');
+  await dl.save({filename:fname(n,'html'),data:doc});
+  msg('Saved '+fname(n,'html')+'. Open it and choose Print, then Save as PDF.');
+}));
+
+$('offBtn').addEventListener('click',()=>busy($('offBtn'),async()=>{
+  const strip=sel=>{const c=document.querySelector(sel).cloneNode(true);c.querySelectorAll('#chips,#qs,#verses,#goto,#sarga,#range').forEach(x=>x.innerHTML='');return c.outerHTML};
+  const doc=`<!DOCTYPE html>
+<html lang="sa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(document.title)}</title>
+${fontLink()}
+<style>${css()}</style>
+</head>
+<body>
+${strip('header')}
+${strip('nav.jump')}
+${strip('main')}
+${strip('footer')}
+<script>${$('app').textContent}<\/script>
+</body>
+</html>`;
+  msg('Confirm the download to save it.');
+  await dl.save({filename:'Nuttettu-Tiruppati-Namavali-108-Divya-Desams-chanting.html',data:doc});
+  msg('Saved Nuttettu-Tiruppati-Namavali-108-Divya-Desams-chanting.html. Share this one file; anyone can open it in a web browser, no sign-in needed.');
+}));
+
+const only=n=>{let s=$('printOnly');if(!s){s=document.createElement('style');s.id='printOnly';document.head.appendChild(s)}
+  s.textContent=n?`@media print{.verse:not([data-sarga="${n}"]),.sh:not(#sarga-${n}){display:none!important}#sarga-${n}{break-before:auto!important;page-break-before:auto!important}}`:''};
+window.addEventListener('afterprint',()=>only(''));
+$('printBtn').addEventListener('click',()=>{only($('sarga').value);window.print()});
+$('printAllBtn').addEventListener('click',()=>{
+  const n=SARGAS.reduce((a,s)=>a+s.verses.length,0);
+  if(n>300&&!confirm(`The whole text is ${n} verses, so the PDF will be very long. To make it shorter, untick the scripts you don't need first. Continue?`))return;
+  only('');window.print();
+});
+
+if(!(window.claude&&window.claude.use)){
+  ['pdfBtn','htmlBtn','offBtn','paper'].forEach(id=>$(id).hidden=true);
+}else{
+  (async()=>{try{dl=await window.claude.use('downloads')}catch(e){dl=null}
+    if(!dl)msg('Downloads work when the page is opened on claude.ai by a signed-in viewer.')})();
+}
+}
+</script>
+</body>
+</html>

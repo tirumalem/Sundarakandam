@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="sa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sudarshana Gadyam chanting text</title>
+<meta name="claude:search" content="A large-print chanting page for the Sudarshana Gadyam. Each verse shows the original printed text, then half-verse lines split for chanting in Devanagari, Kannada, exact IAST and simple English, a Sanskrit sandhi split and meanings in English and Kannada. Readers can enlarge text, hide scripts, jump to a sarga, and save a sarga as PDF or the whole text as an offline file. Looks like a printed parayana book.">
+<link rel="stylesheet" href="fonts.css">
+<style id="fonts"></style>
+<style>
+/* VOICE devotional and calm: a page to chant from
+   IDEA a printed parayana book, one verse per block, half-verse lines
+   PICTURE the verses themselves, set very large in several scripts
+   COLOUR white page, near-black ink, kumkum red band and numbers, turmeric hairlines
+   TYPE Noto Serif Devanagari / Kannada for verses, Noto Serif italic for IAST, Noto Sans for the rest
+   LAYOUT header band, sticky sarga bar, save panel, verses with a 72px number gutter; stacked on phones */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+:root{color-scheme:light;--bg:#ffffff;--ink:#1b1513;--soft:#5b4f4a;--red:#a8141a;--band:#8e1016;--gold:#e2a32a;--panel:#fbf4ea;--onred:#ffffff;--fs:1}
+:root[data-mode=dark],:root[data-theme=dark]:not([data-mode=light]){color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--onred:#1b0e0e}
+@media(prefers-color-scheme:dark){:root:not([data-mode]):not([data-theme=light]){color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--onred:#1b0e0e}}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+.band{padding-top:22px;padding-top:clamp(22px,3.5vw,44px);padding-bottom:22px;padding-bottom:clamp(22px,3.5vw,44px);padding-left:16px;padding-left:max(5vw,16px);padding-right:16px;padding-right:max(5vw,16px)}
+header{background:var(--band);color:#fff6ef}
+.hwrap,.chips,main,footer>p{max-width:980px;margin-left:auto;margin-right:auto}
+.hwrap{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:end;justify-content:space-between}
+h1{font:600 32px/1.05 "Noto Serif Devanagari","Noto Serif",serif;font:600 clamp(32px,5vw,48px)/1.05 "Noto Serif Devanagari","Noto Serif",serif;margin:0}
+.home{display:inline-block;margin-bottom:10px;color:#fff6ef;font:600 15px "Noto Sans",sans-serif;text-decoration:none;opacity:.85}.home:hover{opacity:1;text-decoration:underline}
+.mid .g{display:none}
+h1 small{display:block;font:500 17px/1.4 "Noto Sans",sans-serif;font:500 clamp(17px,2.2vw,21px)/1.4 "Noto Sans",sans-serif;margin-top:10px;opacity:.9}
+.size{display:flex;gap:10px}
+.size button{font:600 17px "Noto Sans",sans-serif;min-width:48px;height:44px;border-radius:22px;border:1.5px solid #fff6ef;background:transparent;color:#fff6ef;cursor:pointer}
+.size button:hover{background:rgba(255,255,255,.14)}
+.tools{display:flex;flex-wrap:wrap;gap:10px 18px}
+.mode,.seg{display:flex;border:1.5px solid #fff6ef;border-radius:22px;overflow:hidden;height:44px}
+.mode button,.seg button{font:600 15px "Noto Sans",sans-serif;min-width:64px;padding:0 12px;border:0;background:transparent;color:#fff6ef;cursor:pointer}
+.mode button+button,.seg button+button{border-left:1.5px solid rgba(255,246,239,.5)}
+.mode button[aria-pressed=true],.seg button[aria-pressed=true]{background:#fff6ef;color:#8e1016}
+.base{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;max-width:980px;margin:18px auto 0;font-size:15px}
+#clearBtn{font:600 15px "Noto Sans",sans-serif;height:44px;padding:0 16px;border-radius:22px;border:0;background:#fff6ef;color:#8e1016;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips label{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:20px;background:rgba(255,255,255,.12);font-size:15px;cursor:pointer;user-select:none}
+.chips input{width:18px;height:18px;margin:0;accent-color:var(--gold)}
+.jump{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:8px 16px;padding:8px max(5vw,16px);background:var(--bg);border-bottom:1.5px solid var(--gold)}
+.all{display:inline-flex;align-items:center;min-height:40px;margin-right:8px;color:var(--red);font-weight:600;font-size:15px;text-decoration:none;white-space:pre}.all:hover{text-decoration:underline}
+#goto{max-width:290px;text-overflow:ellipsis}
+.jump label,.save>label{font-weight:600;font-size:15px}
+select{font:16px "Noto Sans",sans-serif;height:44px;border-radius:8px;border:1.5px solid var(--soft);background:var(--bg);color:var(--ink);padding:0 10px;max-width:100%}
+.btn{font:600 16px/1.25 "Noto Sans",sans-serif;min-height:44px;padding:8px 18px;border-radius:22px;border:0;background:var(--red);color:var(--onred);cursor:pointer}
+.btn.alt{background:transparent;color:var(--red);border:1.5px solid var(--red)}
+.jump .btn{min-height:40px;padding-top:0;padding-bottom:0}
+.qs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:15px}
+.qs span{font-weight:600}
+.jump .qs label{display:flex;align-items:center;gap:7px;height:40px;padding:0 12px;border-radius:20px;background:var(--panel);font-weight:500;cursor:pointer;user-select:none}
+.qs input{width:18px;height:18px;margin:0;accent-color:var(--gold)}
+.btn:disabled{opacity:.55;cursor:progress}
+button:focus-visible,select:focus-visible,.chips label:focus-within,.qs label:focus-within{outline:3px solid var(--gold);outline-offset:2px}
+.note{font-size:15px;color:var(--soft);margin:0 0 8px;max-width:70ch}
+.save{display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:var(--panel);border-radius:12px;padding:14px 16px;margin:14px 0 8px}
+header .save{max-width:980px;margin:18px auto 0;color:var(--ink)}
+#saveMsg{flex-basis:100%;margin:0;font-size:14px;color:var(--soft)}
+.sh{font:600 calc(28px*var(--fs))/1.2 "Noto Serif Devanagari","Noto Serif",serif;color:var(--red);margin:26px 0 6px;scroll-margin-top:calc(var(--nav,64px) + 8px)}
+.verse{display:grid;grid-template-columns:72px minmax(0,1fr);gap:0 24px;padding:30px 0;border-top:1.5px solid var(--gold);scroll-margin-top:calc(var(--nav,64px) + 8px)}
+.num{font:600 calc(34px*var(--fs))/1.2 "Noto Serif Devanagari","Noto Serif",serif;color:var(--red)}
+.num span{display:block;font:500 13px "Noto Sans",sans-serif;color:var(--soft);margin-top:4px}
+.blk{margin:0 0 20px}
+.lbl{font:600 13px "Noto Sans",sans-serif;color:var(--soft);margin:0 0 4px}
+.spk{margin:0 0 10px;font:600 calc(20px*var(--fs))/1.4 "Noto Serif Devanagari","Noto Serif Kannada","Noto Serif",serif;color:var(--red)}
+.orig p:not(.lbl){overflow-wrap:break-word;margin:0;font:500 calc(27px*var(--fs))/1.6 "Noto Serif Devanagari","Noto Serif",serif;color:var(--soft)}
+.ln{margin:0;padding-left:1.2em;text-indent:-1.2em}
+.pd{display:inline-block;max-width:100%;text-indent:0;vertical-align:top;word-spacing:.25em}
+.pd+.pd{margin-left:.5em}
+.dev .ln{font:500 calc(32px*var(--fs))/1.55 "Noto Serif Devanagari","Noto Serif",serif}
+.kan .ln{font:500 calc(30px*var(--fs))/1.6 "Noto Serif Kannada","Noto Sans Kannada","Noto Serif",serif}
+.iast .ln{font:italic 400 calc(24px*var(--fs))/1.5 "Noto Serif",Georgia,serif}
+.simp .ln{font:500 calc(23px*var(--fs))/1.5 "Noto Sans",system-ui,sans-serif}
+.vib{background:var(--panel);border-radius:10px;padding:14px 18px}
+.vib p:not(.lbl){margin:0;font:500 calc(24px*var(--fs))/1.6 "Noto Serif Devanagari","Noto Serif",serif}
+.mean p{margin:0 0 10px;font-size:calc(19px*var(--fs));line-height:1.6;max-width:62ch}
+.mean p[lang=kn]{font-family:"Noto Sans Kannada","Noto Sans",sans-serif;font-size:calc(20px*var(--fs))}
+.mean b{font-size:14px;font-weight:600;color:var(--red);margin-right:8px;white-space:nowrap}
+footer{border-top:1.5px solid var(--gold);font-size:15px;color:var(--soft)}
+h1,.ln,.pl{overflow-wrap:anywhere}
+footer>p{overflow-wrap:anywhere;margin-top:0;margin-bottom:10px}
+.offstage{position:fixed;left:-10000px;top:0;width:760px;overflow:hidden}
+.print{width:740px;padding:0 10px;background:#fff;color:#111;--bg:#fff;--ink:#111;--soft:#555;--red:#a8141a;--gold:#d99a22;--panel:#f6efe4}
+.print h2,.pdoc h2{font:600 30px/1.2 "Noto Serif Devanagari","Noto Serif",serif;margin:0 0 4px;color:#8e1016}
+.print .sub,.pdoc .sub{font-size:14px;color:#555;margin:0 0 6px}
+.print .verse{grid-template-columns:60px minmax(0,1fr);padding:20px 0}
+.print .verse,.pdoc .verse{break-inside:avoid;page-break-inside:avoid}
+body.no-orig .orig,body.no-dev .dev,body.no-kan .kan,body.no-iast .iast,body.no-simp .simp,body.no-vib .vib,body.no-me .me,body.no-mk .mk,body.no-me.no-mk .mean{display:none}
+@media print{.home,header .tools,.base,.chips,.jump,.save,.note,footer{display:none!important}header{background:#fff!important;color:#8e1016!important;padding:0 0 8px!important}:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--panel:#f6efe4!important}body{background:#fff;color:#111}.band{padding-left:0;padding-right:0}.sh{break-before:page;page-break-before:always}.sh:first-child{break-before:auto;page-break-before:auto}.verse{break-inside:avoid;page-break-inside:avoid}}
+@media screen{.verse{content-visibility:auto;contain-intrinsic-size:auto var(--vh,1000px)}}
+@media(max-width:600px){.jump{gap:8px 6px}.all{margin-right:0}.all span{display:none}#goto{max-width:none}.jump>label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.jump select{flex:1 1 0;min-width:0;width:auto;padding:0 4px 0 8px}.qs{flex:1 0 100%;gap:5px;font-size:13px}.jump .qs label{height:36px;padding:0 8px;gap:5px;font-size:13px}.qs input{width:16px;height:16px}.jump .btn{padding:0 9px;flex:none;font-size:14px}.all{font-size:14px}.verse{grid-template-columns:minmax(0,1fr);padding:24px 0}.num{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="hwrap">
+    <div><a class="home" href="index.html">← All texts</a><h1>श्रीसुदर्शन गद्यम् · ಶ್ರೀಸುದರ್ಶನ ಗದ್ಯಮ್<small id="range"></small></h1></div>
+    <div class="tools">
+    <div class="seg" role="group" aria-label="Chanting split" title="Full split: every word and compound part apart. Middle way: words joined by sandhi stay together.">
+      <button data-s="full" aria-pressed="true">Full split</button>
+      <button data-s="mid" aria-pressed="false">Middle way</button>
+    </div>
+    <div class="mode" role="group" aria-label="Colour mode">
+      <button data-m="auto" aria-pressed="true">Auto</button>
+      <button data-m="light" aria-pressed="false">Light</button>
+      <button data-m="dark" aria-pressed="false">Dark</button>
+    </div>
+    <div class="size" role="group" aria-label="Text size">
+      <button id="smaller" aria-label="Smaller text">A−</button>
+      <button id="reset" aria-label="Default text size">A</button>
+      <button id="bigger" aria-label="Larger text">A+</button>
+    </div>
+    </div>
+  </div>
+  <div class="save">
+    <label for="sarga">Print or save a part</label>
+    <select id="sarga"></select>
+    <select id="paper" aria-label="Paper size"><option value="a4">A4</option><option value="letter">Letter</option></select>
+    <button class="btn" id="pdfBtn">Download PDF</button>
+    <button class="btn alt" id="htmlBtn">Download print-ready page</button>
+    <button class="btn alt" id="offBtn">Download offline copy</button>
+    <button class="btn" id="printBtn">Print or save this part as PDF</button>
+    <button class="btn alt" id="printAllBtn">Print or save the whole text as PDF</button>
+    <p id="saveMsg">Prints the scripts, meanings, split and text size chosen on this page. In the print window, choose Save as PDF to make a PDF.</p>
+  </div>
+  <div class="base" role="group" aria-label="Text to show">
+    <button id="clearBtn" title="Untick everything except the one text chosen here">Unselect all</button>
+    <span>but keep</span>
+    <div class="seg" id="baseSeg">
+      <button data-k="sa" aria-pressed="true">Devanagari</button>
+      <button data-k="kn" aria-pressed="false">Kannada</button>
+    </div>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Show or hide"></div>
+</header>
+<nav class="jump" aria-label="Go to part">
+  <button class="btn alt" id="backBtn" title="Back to where you were reading, or to the page you came from">← Back</button>
+  <a class="all" href="index.html" aria-label="All texts">All<span> texts</span></a>
+  <label for="goto">Go to part</label>
+  <select id="goto"></select>
+  <button class="btn" id="goBtn">Go</button>
+  <button class="btn alt" id="topBtn">Top</button>
+  <div class="qs" id="qs" role="group" aria-label="Chanting split: show or hide"></div>
+</nav>
+<main class="band">
+  <p class="note">This text is prose, not verse. Each line is one phrase or part of a phrase, split into chanting chunks without changing any sound. Take a short breath at a comma (a star in the print) and a full breath at the danda. A line with no mark at its end runs on into the next. The text follows the prapatti.com edition; the meanings are not yet reviewed by a scholar.</p>
+  <div id="verses"></div>
+</main>
+<footer class="band">
+  <p>Text from prapatti.com (https://www.prapatti.com/slokas/english/sudarshanagadyam.pdf), prepared by Sunder Kidambi. Kannada lines are converted letter for letter from the Devanagari, so the sounds match exactly.</p>
+</footer>
+<script id="app">
+{
+const SARGAS=[{"n":1,"name":"श्रीसुदर्शन गद्यम्","t":"Sudarshana Gadyam","verses":[{"o":["बहिरन्तस्तमश्छेदि ज्योतिर्वन्दे सुदर्शनम् ।","येनाव्याहतसङ्कल्पं वस्तु लक्ष्मीधरं विदुः ॥"],"d":["बहिरन्तस् तमश् छेदि ज्योतिर् वन्दे सुदर्शनम् ।","येना व्याहत सङ्कल्पं वस्तु लक्ष्मीधरं विदुः ॥"],"e":["bahirantas tamaś chedi jyotir vande sudarśanam |","yenā vyāhata saṅkalpaṃ vastu lakṣmīdharaṃ viduḥ ||"],"s":[],"k":["11111","01111"],"me":"I worship Sudarshana, the light that cuts away darkness both outside and within, through whom the wise know the Lord who bears Lakshmi as the One whose will is never thwarted.","mk":"ಹೊರಗಿನ ಮತ್ತು ಒಳಗಿನ ಕತ್ತಲೆಯನ್ನು ಕತ್ತರಿಸುವ ಸುದರ್ಶನವೆಂಬ ಜ್ಯೋತಿಯನ್ನು ವಂದಿಸುತ್ತೇನೆ. ಅದರಿಂದಲೇ ಜ್ಞಾನಿಗಳು ಲಕ್ಷ್ಮೀಧರನಾದ ಭಗವಂತನನ್ನು ತಡೆಯಿಲ್ಲದ ಸಂಕಲ್ಪವುಳ್ಳವನೆಂದು ತಿಳಿಯುತ್ತಾರೆ.","vn":""},{"o":["जय जय श्रीसुदर्शन ब्रह्ममहाचक्रभूपाल ⋆ देवदेव ⋆ सन्ततसाहित्यसुधामाधुरीझरीधुरीण स्वान्तोल्लासरसिककविजननिकर श्रवणमनोहारि गुणाभिधसुधास्यन्दि सन्दोहसुन्दर मतिविश्राणनपरायण"],"d":["जय जय श्रीसुदर्शन ब्रह्म महाचक्र भूपाल,","देवदेव,","सन्तत साहित्य सुधा माधुरी झरी धुरीण स्वान्तो ल्लास रसिक कवि जन निकर","श्रवण मनोहारि गुणा भिध सुधा स्यन्दि सन्दोह सुन्दर","मति विश्राणन परायण,"],"e":["jaya jaya śrīsudarśana brahma mahācakra bhūpāla,","devadeva,","santata sāhitya sudhā mādhurī jharī dhurīṇa svānto llāsa rasika kavi jana nikara","śravaṇa manohāri guṇā bhidha sudhā syandi sandoha sundara","mati viśrāṇana parāyaṇa,"],"s":[],"k":["11111","","11111101111","1101111","11"],"me":"Victory, victory to you, glorious Sudarshana, the great wheel of Brahman, king among weapons! God of gods! You are devoted to granting a fine intellect, beautiful with a flood of nectar, the names of your virtues, that charms the ears of the many discerning poets whose hearts rejoice in the ever-flowing sweetness of poetry.","mk":"ಶ್ರೀಸುದರ್ಶನನೇ, ಬ್ರಹ್ಮಮಹಾಚಕ್ರರಾಜನೇ, ಜಯ ಜಯ! ದೇವದೇವನೇ! ಸದಾ ಹರಿಯುವ ಸಾಹಿತ್ಯಾಮೃತದ ಮಾಧುರ್ಯದಲ್ಲಿ ಮನಸ್ಸು ಉಲ್ಲಾಸಗೊಳ್ಳುವ ರಸಿಕ ಕವಿಗಳ ಕಿವಿಗಳಿಗೆ ಮನೋಹರವಾದ, ನಿನ್ನ ಗುಣನಾಮಗಳೆಂಬ ಅಮೃತಪ್ರವಾಹದಿಂದ ಸುಂದರವಾದ ಬುದ್ಧಿಯನ್ನು ಕರುಣಿಸುವುದರಲ್ಲಿ ನಿರತನೇ!","vn":""},{"o":["तिलशश्शकलितशत्रुशरीर वैकल्यसन्दर्शन सञ्जातसम्मोद परम्पराकलित सम्पातसन्दर्भ निर्झरीघसम्पूजितारसञ्चय ⋆ प्रकाशमान नवीनविद्रुमवल्लीमतल्लिका वेल्लितपरिसर तरङ्गितज्वालाषण्ड मण्डितनेमिमण्डल निजनेम्यञ्चल ज्वलदनलज्वाला लीलाविलास्य पल्लवितकोरकितकुसुमित फलित मल्लिकामतल्लिकाजाल वेल्लित सल्लकीभल्लातकी फालतमालसालप्रमुख विविधविचित्रतरुषण्ड मण्डितवन विजृम्भणदवदहन करालज्वालावलीविलास वक्त्र ज्वलदरमण्डलपरिमण्डित"],"d":["तिलशश् शकलित शत्रु शरीर वैकल्य सन्दर्शन सञ्जात सम्मोद परम्परा कलित","सम्पात सन्दर्भ निर्झरीघ सम्पूजिता र सञ्चय,","प्रकाशमान नवीन विद्रुम वल्ली मतल्लिका वेल्लित परिसर तरङ्गित ज्वाला षण्ड","मण्डित नेमि मण्डल निज नेम्य् अञ्चल ज्वलद् अनल ज्वाला लीला विलास्य","पल्लवित कोरकित कुसुमित फलित मल्लिका मतल्लिका जाल वेल्लित","सल्लकी भल्लातकी फाल तमाल साल प्रमुख विविध विचित्र तरु षण्ड मण्डित वन","विजृम्भण दव दहन कराल ज्वालावली विलास वक्त्र","ज्वलद् अर मण्डल परिमण्डित,"],"e":["tilaśaś śakalita śatru śarīra vaikalya sandarśana sañjāta sammoda paramparā kalita","sampāta sandarbha nirjharīgha sampūjitā ra sañcaya,","prakāśamāna navīna vidruma vallī matallikā vellita parisara taraṅgita jvālā ṣaṇḍa","maṇḍita nemi maṇḍala nija nemy añcala jvalad anala jvālā līlā vilāsya","pallavita korakita kusumita phalita mallikā matallikā jāla vellita","sallakī bhallātakī phāla tamāla sāla pramukha vividha vicitra taru ṣaṇḍa maṇḍita vana","vijṛmbhaṇa dava dahana karāla jvālāvalī vilāsa vaktra","jvalad ara maṇḍala parimaṇḍita,"],"s":[],"k":["111111111","11101","111111111","1111010111","1111111","11111111111","111111","011"],"me":"Your many spokes are worshipped by streams of joy that rise again and again at the sight of enemy bodies cut into pieces as small as sesame seeds. You are adorned with a ring of blazing spokes. Your rim is circled by waves of flame like shining creepers of fresh coral, and the fire dancing on its edge is like a fearsome forest fire spreading through woods of jasmine, sallaki, bhallataki, tamala, sala and many other trees in leaf, bud, flower and fruit.","mk":"ಶತ್ರುಗಳ ದೇಹಗಳು ಎಳ್ಳಿನಷ್ಟು ಚೂರಾಗುವುದನ್ನು ಕಂಡು ಮತ್ತೆ ಮತ್ತೆ ಉಕ್ಕುವ ಆನಂದಪ್ರವಾಹಗಳಿಂದ ಪೂಜಿತವಾದ ಅರಗಳ ಸಮೂಹವುಳ್ಳವನೇ! ಹೊಸ ಹವಳದ ಬಳ್ಳಿಗಳಂತೆ ಹೊಳೆಯುವ ಜ್ವಾಲೆಗಳ ಅಲೆಗಳಿಂದ ಸುತ್ತುವರಿದ ನೇಮಿಮಂಡಲವುಳ್ಳವನೇ! ನಿನ್ನ ನೇಮಿಯ ಅಂಚಿನಲ್ಲಿ ನರ್ತಿಸುವ ಅಗ್ನಿಜ್ವಾಲೆಗಳು ಚಿಗುರು, ಮೊಗ್ಗು, ಹೂವು, ಹಣ್ಣುಗಳಿಂದ ಕೂಡಿದ ಮಲ್ಲಿಗೆ, ಸಲ್ಲಕೀ, ಭಲ್ಲಾತಕೀ, ತಮಾಲ, ಸಾಲ ಮೊದಲಾದ ಮರಗಳ ಕಾಡಿನಲ್ಲಿ ಹರಡುವ ಭಯಂಕರ ಕಾಡ್ಗಿಚ್ಚಿನಂತಿವೆ. ಉರಿಯುವ ಅರಮಂಡಲದಿಂದ ಶೋಭಿಸುವವನೇ!","vn":""},{"o":["निखिलसलिलनिधिसलिलसम्भार सारम्भपरिरम्भणनिपुण बडबानलघुमुघुमितप्रभापटल सदृशज्वालाकलाप ⋆ निर्मर्यादविजृम्भमाण विमितप्रतापातप प्रोद्यत्तापसमृद्धिद त्रिभुवनत्राणपण्डित"],"d":["निखिल सलिल निधि सलिल सम्भार सारम्भ परिरम्भण निपुण","बडबानल घुमुघुमित प्रभा पटल सदृश ज्वाला कलाप,","निर्मर्याद विजृम्भमाण विमित प्रतापा तप प्रोद्यत् ताप समृद्धिद","त्रिभुवन त्राण पण्डित,"],"e":["nikhila salila nidhi salila sambhāra sārambha parirambhaṇa nipuṇa","baḍabānala ghumughumita prabhā paṭala sadṛśa jvālā kalāpa,","nirmaryāda vijṛmbhamāṇa vimita pratāpā tapa prodyat tāpa samṛddhida","tribhuvana trāṇa paṇḍita,"],"s":[],"k":["1111111","111111","1110111","11"],"me":"Your mass of flames is like the roaring blaze of the undersea fire, eager and skilled to embrace the whole store of water in all the oceans. The heat of your valour spreads without limit, and its rising warmth brings abundance; you are expert in protecting the three worlds.","mk":"ಎಲ್ಲ ಸಮುದ್ರಗಳ ಜಲರಾಶಿಯನ್ನು ಉತ್ಸಾಹದಿಂದ ಅಪ್ಪಿಕೊಳ್ಳಬಲ್ಲ, ಘುಮುಘುಮಿಸುವ ಬಡಬಾನಲದ ಕಾಂತಿಗೆ ಸಮಾನವಾದ ಜ್ವಾಲಾಸಮೂಹವುಳ್ಳವನೇ! ಎಲ್ಲೆಯಿಲ್ಲದೆ ಹರಡುವ ಪರಾಕ್ರಮದ ಬಿಸಿಲಿನಿಂದ ಏಳುವ ತಾಪದಿಂದ ಸಮೃದ್ಧಿಯನ್ನು ಕೊಡುವವನೇ, ಮೂರು ಲೋಕಗಳನ್ನು ರಕ್ಷಿಸುವುದರಲ್ಲಿ ಪಂಡಿತನೇ!","vn":""},{"o":["परितःप्रवृत्तलोलार्चिष्पटली विस्पष्टिताष्टापदीरेखाचिह्नित लम्बमान विलसत्पट्टांशकालिङ्गन ⋆ स्वर्लोकद्रुमशाखिकाप्रतिभट मधुरिपूल्लसद्बाहादण्ड विलग्नवैभव"],"d":["परितः प्रवृत्त लोला र्चिष् पटली विस्पष्टिता ष्टापदी रेखा चिह्नित","लम्बमान विलसत् पट्टांशका लिङ्गन,","स्वर्लोक द्रुम शाखिका प्रतिभट मधुरिपू ल्लसद् बाहा दण्ड","विलग्न वैभव,"],"e":["paritaḥ pravṛtta lolā rciṣ paṭalī vispaṣṭitā ṣṭāpadī rekhā cihnita","lambamāna vilasat paṭṭāṃśakā liṅgana,","svarloka druma śākhikā pratibhaṭa madhuripū llasad bāhā daṇḍa","vilagna vaibhava,"],"s":[],"k":["11011011","110","1111011","1"],"me":"You are embraced by a hanging, shining silk cloth marked with lines of gold made bright by the quivering flames that play all around you. Your glory rests on the shining staff-like arm of Vishnu, the foe of Madhu, an arm that rivals the branches of the wish-granting tree of heaven.","mk":"ಸುತ್ತಲೂ ಹರಡುವ ಚಂಚಲ ಜ್ವಾಲೆಗಳಿಂದ ಸ್ಪಷ್ಟವಾಗಿ ಕಾಣುವ ಚಿನ್ನದ ಗೆರೆಗಳಿಂದ ಗುರುತಾದ, ಇಳಿಬಿದ್ದ ಹೊಳೆಯುವ ರೇಷ್ಮೆವಸ್ತ್ರದ ಆಲಿಂಗನವುಳ್ಳವನೇ! ಸ್ವರ್ಗದ ಕಲ್ಪವೃಕ್ಷದ ಕೊಂಬೆಗಳಿಗೆ ಸ್ಪರ್ಧಿಯಾದ, ಮಧುವೈರಿಯಾದ ವಿಷ್ಣುವಿನ ಹೊಳೆಯುವ ಭುಜದಂಡದಲ್ಲಿ ನೆಲೆಸಿದ ವೈಭವವುಳ್ಳವನೇ!","vn":""},{"o":["कनकविरचितकमनीयशलाकवद् दृश्यमानारावपरम्परालङ्कृतदिव्यविग्रह समाश्रितजनविषयविश्राणित कनककाहल कलाचितका मुक्ताछत्र चामर पीठिका काञ्चनभृङ्गार कनककिरीट केयूर कर्णिका कुण्डल त्रिसर पञ्चसर हार हीराङ्गुलीयक कनकोपवीत काञ्ची नूपुर गज तुरग सुरसुन्दरी सकाश परिचारिका प्रमुखानेक वस्तु निस्तुलैश्वर्यसम्पान"],"d":["कनक विरचित कमनीय शलाकवद् दृश्यमाना राव परम्परा लङ्कृत दिव्य विग्रह","समाश्रित जन विषय विश्राणित कनक काहल कलाचितका मुक्ता छत्र चामर पीठिका","काञ्चन भृङ्गार कनक किरीट केयूर कर्णिका कुण्डल त्रिसर पञ्चसर हार","हीराङ्गुलीयक कनको पवीत काञ्ची नूपुर गज तुरग सुरसुन्दरी सकाश परिचारिका","प्रमुखा नेक वस्तु निस्तुलै श्वर्य सम्पान,"],"e":["kanaka viracita kamanīya śalākavad dṛśyamānā rāva paramparā laṅkṛta divya vigraha","samāśrita jana viṣaya viśrāṇita kanaka kāhala kalācitakā muktā chatra cāmara pīṭhikā","kāñcana bhṛṅgāra kanaka kirīṭa keyūra karṇikā kuṇḍala trisara pañcasara hāra","hīrāṅgulīyaka kanako pavīta kāñcī nūpura gaja turaga surasundarī sakāśa paricārikā","pramukhā neka vastu nistulai śvarya sampāna,"],"s":[],"k":["111101011","1111111111","111111111","101111111","01101"],"me":"Your divine form is adorned with rows of spokes that look like lovely rods made of gold. You possess unequalled wealth, which you give to those who take refuge in you: golden trumpets, pearl umbrellas, chamaras, seats, golden water vessels, golden crowns, armlets, ear ornaments, earrings, necklaces of three and five strands, diamond rings, golden sacred threads, girdles, anklets, elephants, horses, heavenly maidens as attendants, and many other things.","mk":"ಸುಂದರವಾದ ಚಿನ್ನದ ಸಲಾಕೆಗಳಂತೆ ಕಾಣುವ ಅರಗಳ ಸಾಲಿನಿಂದ ಅಲಂಕೃತವಾದ ದಿವ್ಯವಿಗ್ರಹವುಳ್ಳವನೇ! ಆಶ್ರಿತರಿಗೆ ನೀನು ಕೊಡುವ ಚಿನ್ನದ ಕಹಳೆ, ಮುತ್ತಿನ ಛತ್ರ, ಚಾಮರ, ಪೀಠ, ಚಿನ್ನದ ಕಲಶ, ಚಿನ್ನದ ಕಿರೀಟ, ಕೇಯೂರ, ಕರ್ಣಾಭರಣ, ಕುಂಡಲ, ಮೂರೆಳೆ ಐದೆಳೆಯ ಹಾರಗಳು, ವಜ್ರದ ಉಂಗುರ, ಚಿನ್ನದ ಯಜ್ಞೋಪವೀತ, ಒಡ್ಯಾಣ, ಕಾಲ್ಗೆಜ್ಜೆ, ಆನೆ, ಕುದುರೆ, ಸೇವಕಿಯರಾದ ದೇವಸುಂದರಿಯರು ಮೊದಲಾದ ಅನೇಕ ವಸ್ತುಗಳ ಅಸಮಾನ ಐಶ್ವರ್ಯವುಳ್ಳವನೇ!","vn":""},{"o":["स्वकीयतेजःपटल तिरस्कृतचण्डकिरणमण्डल प्रचण्डभुजदण्डकण्डूकृत समयजलधरघोरघोषाटोप लोभकृद् गर्जनतर्जनादि करणचण निर्जररिपुवधू वैधव्यविधानसन्नद्ध ज्वालामालापरिवृताग्रप्रतीक ⋆ प्रतिपक्षपक्षविक्षेपदक्ष"],"d":["स्वकीय तेजः पटल तिरस्कृत चण्ड किरण मण्डल प्रचण्ड भुज दण्ड कण्डू कृत","समय जलधर घोर घोषा टोप लोभ कृद् गर्जन तर्जनादि करण चण","निर्जर रिपु वधू वैधव्य विधान सन्नद्ध ज्वाला माला परिवृता ग्र प्रतीक,","प्रतिपक्ष पक्ष विक्षेप दक्ष,"],"e":["svakīya tejaḥ paṭala tiraskṛta caṇḍa kiraṇa maṇḍala pracaṇḍa bhuja daṇḍa kaṇḍū kṛta","samaya jaladhara ghora ghoṣā ṭopa lobha kṛd garjana tarjanādi karaṇa caṇa","nirjara ripu vadhū vaidhavya vidhāna sannaddha jvālā mālā parivṛtā gra pratīka,","pratipakṣa pakṣa vikṣepa dakṣa,"],"s":[],"k":["11111111111","1110111111","1111111101","111"],"me":"The mass of your radiance puts to shame the orb of the fierce-rayed sun. Your mighty arms itch for battle, and you are skilled in roaring and threatening like the dreadful thunder of the clouds at the end of time. Your front, ringed with garlands of flame, is ready to make widows of the wives of the enemies of the gods. You are skilled in scattering the ranks of your opponents.","mk":"ನಿನ್ನ ತೇಜಸ್ಸಿನ ರಾಶಿಯಿಂದ ಪ್ರಖರ ಸೂರ್ಯಮಂಡಲವನ್ನೇ ತಿರಸ್ಕರಿಸಿದವನೇ! ಯುದ್ಧಕ್ಕಾಗಿ ತುರಿಸುವ ಪ್ರಚಂಡ ಭುಜದಂಡಗಳುಳ್ಳ, ಪ್ರಳಯಕಾಲದ ಮೋಡಗಳ ಘೋರ ಗರ್ಜನೆಯಂತೆ ಗರ್ಜಿಸಿ ಬೆದರಿಸುವುದರಲ್ಲಿ ಸಮರ್ಥನೇ! ದೇವಶತ್ರುಗಳ ಪತ್ನಿಯರನ್ನು ವಿಧವೆಯರನ್ನಾಗಿಸಲು ಸಿದ್ಧವಾದ, ಜ್ವಾಲಾಮಾಲೆಗಳಿಂದ ಸುತ್ತುವರಿದ ಮುಂಭಾಗವುಳ್ಳವನೇ! ಶತ್ರುಪಕ್ಷವನ್ನು ಚದುರಿಸುವುದರಲ್ಲಿ ದಕ್ಷನೇ!","vn":""},{"o":["मधुरतरसरससुधारसपरिवाहपरिपूर्ण महत्तरसुधाकरालवाल लसत्स्वकीयवपुः कल्पज्योतिःप्रवालसुमनस्सम्पद्विश्रुत ⋆ बाहाशाखासहस्रावृति लसदवनिव्योमनाकादिसीम ⋆ दिङ्मुखमण्डलमण्डनायित बन्धूकप्रभापटल सुगगकान्तिमण्डलमण्डित जलधरशकलमेदुरज्वालावतंस"],"d":["मधुरतर सरस सुधारस परिवाह परिपूर्ण महत्तर सुधाकरा लवाल","लसत् स्वकीय वपुः कल्प ज्योतिः प्रवाल सुमनस् सम्पद् विश्रुत,","बाहा शाखा सहस्रा वृति लसद् अवनि व्योम नाकादि सीम,","दिङ्मुख मण्डल मण्डनायित बन्धूक प्रभा पटल सुगग कान्ति मण्डल मण्डित","जलधर शकल मेदुर ज्वाला वतंस,"],"e":["madhuratara sarasa sudhārasa parivāha paripūrṇa mahattara sudhākarā lavāla","lasat svakīya vapuḥ kalpa jyotiḥ pravāla sumanas sampad viśruta,","bāhā śākhā sahasrā vṛti lasad avani vyoma nākādi sīma,","diṅmukha maṇḍala maṇḍanāyita bandhūka prabhā paṭala sugaga kānti maṇḍala maṇḍita","jaladhara śakala medura jvālā vataṃsa,"],"s":[],"k":["1111110","11111111","11010111","111111111","1111"],"me":"Your body is like a wish-granting tree shining in the basin of the great moon, which is full of streams of very sweet nectar; you are famed for its wealth of shoots and blossoms of light. Your thousand arms, like branches, cover the earth, the sky and heaven to their very limits. Your crest of flames, glowing like bandhuka flowers, adorned with halos and thick like pieces of cloud, has become the ornament of all the directions.","mk":"ಅತಿಮಧುರವಾದ ಅಮೃತರಸಪ್ರವಾಹದಿಂದ ತುಂಬಿದ ಮಹಾಚಂದ್ರನೆಂಬ ಪಾತಿಯಲ್ಲಿ ಹೊಳೆಯುವ ಕಲ್ಪವೃಕ್ಷದಂತಿರುವ ನಿನ್ನ ದೇಹದ ಕಾಂತಿಯ ಚಿಗುರು-ಹೂವುಗಳ ಸಂಪತ್ತಿನಿಂದ ಪ್ರಸಿದ್ಧನೇ! ಸಾವಿರ ಭುಜಗಳೆಂಬ ಕೊಂಬೆಗಳಿಂದ ಭೂಮಿ, ಆಕಾಶ, ಸ್ವರ್ಗಗಳ ಎಲ್ಲೆಯವರೆಗೂ ಆವರಿಸಿ ಹೊಳೆಯುವವನೇ! ದಿಕ್ಕುಗಳ ಮಂಡಲಕ್ಕೆ ಅಲಂಕಾರವಾದ, ಬಂಧೂಕ ಹೂವಿನ ಕಾಂತಿಯುಳ್ಳ, ಮೋಡದ ತುಂಡುಗಳಂತೆ ದಟ್ಟವಾದ ಜ್ವಾಲೆಗಳ ಶಿರೋಭೂಷಣವುಳ್ಳವನೇ!","vn":""},{"o":["किङ्करीकृतशङ्कर ⋆ ज्ञानशक्त्यादिगुणगणप्रसिद्ध ⋆ सकलशत्रुविनाशक ⋆ पावकपरितापितकनकरसरमणीय किरणश्रेणीरञ्जितदशदिश ⋆ दवदहनशिखावद् दीर्घतरज्वालावली प्रचण्डप्रताप"],"d":["किङ्करी कृत शङ्कर,","ज्ञान शक्त्य् आदि गुण गण प्रसिद्ध,","सकल शत्रु विनाशक,","पावक परितापित कनक रस रमणीय किरण श्रेणी रञ्जित दश दिश,","दव दहन शिखावद् दीर्घतर ज्वालावली प्रचण्ड प्रताप,"],"e":["kiṅkarī kṛta śaṅkara,","jñāna śakty ādi guṇa gaṇa prasiddha,","sakala śatru vināśaka,","pāvaka paritāpita kanaka rasa ramaṇīya kiraṇa śreṇī rañjita daśa diśa,","dava dahana śikhāvad dīrghatara jvālāvalī pracaṇḍa pratāpa,"],"s":[],"k":["11","10111","11","111111111","111111"],"me":"You made even Shiva your servant. You are renowned for knowledge, strength and all your other virtues. You destroy every enemy. You colour the ten directions with rows of rays lovely as gold melted in fire. Your fierce valour shows in long rows of flames like the tongues of a forest fire.","mk":"ಶಂಕರನನ್ನೂ ಕಿಂಕರನನ್ನಾಗಿಸಿದವನೇ! ಜ್ಞಾನ, ಶಕ್ತಿ ಮೊದಲಾದ ಗುಣಸಮೂಹಗಳಿಂದ ಪ್ರಸಿದ್ಧನೇ! ಎಲ್ಲ ಶತ್ರುಗಳನ್ನು ನಾಶಮಾಡುವವನೇ! ಬೆಂಕಿಯಲ್ಲಿ ಕರಗಿದ ಚಿನ್ನದಂತೆ ಸುಂದರವಾದ ಕಿರಣಗಳ ಸಾಲಿನಿಂದ ಹತ್ತು ದಿಕ್ಕುಗಳನ್ನು ಬಣ್ಣಗೊಳಿಸಿದವನೇ! ಕಾಡ್ಗಿಚ್ಚಿನ ಜ್ವಾಲೆಗಳಂತೆ ಉದ್ದವಾದ ಜ್ವಾಲಾವಳಿಗಳುಳ್ಳ ಪ್ರಚಂಡ ಪರಾಕ್ರಮಿಯೇ!","vn":""},{"o":["सुमनस्सीमन्तिनीपक्ष्मलपङ्क्तिन्यञ्चनकर तुहिनजल निरसनपटुतरकिरणनिकराकार ⋆ अज्ञानतिमिरपटलजनित विचिन्तिताकरजनिरजनीभञ्जन व्यञ्जनवैभव ⋆ ग्रहनक्षत्रतारकानलप्रकाश प्रतारणनिपुणप्रताप"],"d":["सुमनस् सीमन्तिनी पक्ष्मल पङ्क्ति न्यञ्चन कर तुहिन जल","निरसन पटुतर किरण निकरा कार,","अज्ञान तिमिर पटल जनित विचिन्तिता कर जनि रजनी भञ्जन","व्यञ्जन वैभव,","ग्रह नक्षत्र तारका नल प्रकाश प्रतारण निपुण प्रताप,"],"e":["sumanas sīmantinī pakṣmala paṅkti nyañcana kara tuhina jala","nirasana paṭutara kiraṇa nikarā kāra,","ajñāna timira paṭala janita vicintitā kara jani rajanī bhañjana","vyañjana vaibhava,","graha nakṣatra tārakā nala prakāśa pratāraṇa nipuṇa pratāpa,"],"s":[],"k":["1111111","1110","11110111","1","1101111"],"me":"Your form is a mass of rays well able to dry the cold water that weighs down the rows of eyelashes of the heavenly women. Your glory is seen in breaking the night of repeated births that comes from the thick darkness of ignorance. Your splendour easily outshines the light of the planets, the constellations, the stars and fire.","mk":"ದೇವಸ್ತ್ರೀಯರ ರೆಪ್ಪೆಗೂದಲುಗಳನ್ನು ಬಾಗಿಸುವ ತಣ್ಣೀರನ್ನು ಒಣಗಿಸುವುದರಲ್ಲಿ ಸಮರ್ಥವಾದ ಕಿರಣರಾಶಿಯ ರೂಪವುಳ್ಳವನೇ! ಅಜ್ಞಾನವೆಂಬ ಕತ್ತಲೆಯ ಪದರದಿಂದ ಉಂಟಾಗುವ ಜನ್ಮಗಳೆಂಬ ರಾತ್ರಿಯನ್ನು ಭಂಗಿಸುವುದರಲ್ಲಿ ವ್ಯಕ್ತವಾಗುವ ವೈಭವವುಳ್ಳವನೇ! ಗ್ರಹ, ನಕ್ಷತ್ರ, ತಾರೆ, ಅಗ್ನಿಗಳ ಪ್ರಕಾಶವನ್ನು ಮೀರಿಸುವುದರಲ್ಲಿ ನಿಪುಣವಾದ ಪ್ರತಾಪವುಳ್ಳವನೇ!","vn":""},{"o":["निखिलसुरवरनिकर परिचरितचरणनलिनयुगल ⋆ असुरप्रतापानलप्रतप्त चतुराननशङ्करपुरन्दरषडाननप्रमुख विबुधगणपरिविनुत ज्वालाकलाप ⋆ त्रुटितदितिसुत कठिनतरकण्ठखण्ड निरन्तरनिस्सरद् रुधिरधारा हविष्परम्परास्वाददचञ्चु चञ्चत्समञ्चल करालज्वालाजिह्वा वह्निलप्रथिक प्रथितप्रभाव"],"d":["निखिल सुर वर निकर परिचरित चरण नलिन युगल,","असुर प्रतापा नल प्रतप्त चतुरानन शङ्कर पुरन्दर षडानन प्रमुख","विबुध गण परिविनुत ज्वाला कलाप,","त्रुटित दितिसुत कठिनतर कण्ठ खण्ड निरन्तर निस्सरद् रुधिर धारा","हविष् परम्परा स्वादद चञ्चु चञ्चत् समञ्चल कराल ज्वाला जिह्वा","वह्निल प्रथिक प्रथित प्रभाव,"],"e":["nikhila sura vara nikara paricarita caraṇa nalina yugala,","asura pratāpā nala pratapta caturānana śaṅkara purandara ṣaḍānana pramukha","vibudha gaṇa parivinuta jvālā kalāpa,","truṭita ditisuta kaṭhinatara kaṇṭha khaṇḍa nirantara nissarad rudhira dhārā","haviṣ paramparā svādada cañcu cañcat samañcala karāla jvālā jihvā","vahnila prathika prathita prabhāva,"],"s":[],"k":["1111111","10111111","1111","11111111","10111111","111"],"me":"Your pair of lotus feet is served by the whole host of the foremost gods. Your mass of flames is praised by four-faced Brahma, Shiva, Indra, six-faced Skanda and the other gods, who were scorched by the fire of the demons' might. Your power is famed for your fearsome tongues of flame that eagerly taste, as offerings, the endless streams of blood that flow from the hard, severed necks of the sons of Diti.","mk":"ಎಲ್ಲ ಶ್ರೇಷ್ಠ ದೇವತೆಗಳ ಸಮೂಹದಿಂದ ಸೇವಿತವಾದ ಪಾದಕಮಲಗಳ ಜೋಡಿಯುಳ್ಳವನೇ! ಅಸುರರ ಪ್ರತಾಪಾಗ್ನಿಯಿಂದ ಬೆಂದ ಚತುರ್ಮುಖ ಬ್ರಹ್ಮ, ಶಂಕರ, ಇಂದ್ರ, ಷಣ್ಮುಖ ಮೊದಲಾದ ದೇವಗಣಗಳಿಂದ ಸ್ತುತಿಸಲ್ಪಟ್ಟ ಜ್ವಾಲಾಸಮೂಹವುಳ್ಳವನೇ! ಕತ್ತರಿಸಲ್ಪಟ್ಟ ದಿತಿಪುತ್ರರ ಕಠಿಣ ಕಂಠಗಳಿಂದ ನಿರಂತರ ಹರಿಯುವ ರಕ್ತಧಾರೆಯನ್ನು ಹವಿಸ್ಸಿನಂತೆ ಸವಿಯುವ ಭಯಂಕರ ಜ್ವಾಲಾಜಿಹ್ವೆಗಳಿಂದ ಪ್ರಸಿದ್ಧ ಪ್ರಭಾವವುಳ್ಳವನೇ!","vn":""},{"o":["युद्धसिद्धान्तसन्नद्ध विरुद्धासुरप्रत्यायकालातकल्प सहस्रारसुपञ्जर ⋆ उत्करुणाव्रतधारासम्प्लावित समाश्रितजनौघसङ्घात ⋆ अधरीकृतसुधाकरपूर्णमण्डल यन्त्रतन्त्रित"],"d":["युद्ध सिद्धान्त सन्नद्ध विरुद्धा सुर प्रत्याय काला तकल्प","सहस्रार सुपञ्जर,","उत्करुणा व्रत धारा सम्प्लावित समाश्रित जनौघ सङ्घात,","अधरी कृत सुधाकर पूर्ण मण्डल यन्त्र तन्त्रित,"],"e":["yuddha siddhānta sannaddha viruddhā sura pratyāya kālā takalpa","sahasrāra supañjara,","utkaruṇā vrata dhārā samplāvita samāśrita janaugha saṅghāta,","adharī kṛta sudhākara pūrṇa maṇḍala yantra tantrita,"],"s":[],"k":["1110110","1","111111","111111"],"me":"You are a fine cage of a thousand spokes, like the god of death to the hostile demons armed and ready by the rules of war. You flood the whole crowd of those who take refuge in you with the stream of your vow of great compassion. You are worshipped through the yantra, and you outshine the full orb of the moon.","mk":"ಯುದ್ಧಶಾಸ್ತ್ರದಂತೆ ಸನ್ನದ್ಧರಾದ ವಿರೋಧಿ ಅಸುರರಿಗೆ ಯಮನಂತಿರುವ ಸಾವಿರ ಅರಗಳ ಸುಂದರ ಪಂಜರವೇ! ಮಹಾಕರುಣೆಯ ವ್ರತದ ಧಾರೆಯಿಂದ ಆಶ್ರಿತಜನರ ಸಮೂಹವನ್ನೆಲ್ಲ ತೋಯಿಸಿದವನೇ! ಪೂರ್ಣಚಂದ್ರಮಂಡಲವನ್ನೂ ಮೀರಿಸಿದ, ಯಂತ್ರದ ಮೂಲಕ ಆರಾಧಿಸಲ್ಪಡುವವನೇ!","vn":""},{"o":["विविधविचित्रप्रहरणमण्डितभुजमण्डल कृशानुज्वालावली विलासोपलालिताननपङ्कज ⋆ निजनेमिविक्रमक्रमाक्रान्तचक्रवालाचल प्रचलितभूचक्र निष्पीडितशेषफणामण्डल प्रयाणपुराण ⋆ खण्डितविविधविचित्राशेषास्त्रगर्वसम्पन्न"],"d":["विविध विचित्र प्रहरण मण्डित भुज मण्डल कृशानु ज्वालावली","विलासो पलालिता नन पङ्कज,","निज नेमि विक्रम क्रमा क्रान्त चक्रवाला चल प्रचलित भूचक्र","निष्पीडित शेष फणा मण्डल प्रयाण पुराण,","खण्डित विविध विचित्रा शेषा स्त्र गर्व सम्पन्न,"],"e":["vividha vicitra praharaṇa maṇḍita bhuja maṇḍala kṛśānu jvālāvalī","vilāso palālitā nana paṅkaja,","nija nemi vikrama kramā krānta cakravālā cala pracalita bhūcakra","niṣpīḍita śeṣa phaṇā maṇḍala prayāṇa purāṇa,","khaṇḍita vividha vicitrā śeṣā stra garva sampanna,"],"s":[],"k":["1111111","001","11101011","11111","110011"],"me":"Your circle of arms is adorned with many wonderful weapons, and your lotus face is caressed by the play of rows of fiery flames. Your ancient march is famed: the stride of your rim overruns the Chakravala mountains at the world's edge, the disc of the earth shakes, and the circle of Adisesha's hoods is pressed down. You are filled with the pride of having broken every kind of wonderful weapon.","mk":"ವಿವಿಧ ವಿಚಿತ್ರ ಆಯುಧಗಳಿಂದ ಅಲಂಕೃತವಾದ ಭುಜಮಂಡಲವುಳ್ಳ, ಅಗ್ನಿಜ್ವಾಲೆಗಳ ಸಾಲಿನ ವಿಲಾಸದಿಂದ ಲಾಲಿತವಾದ ಮುಖಕಮಲವುಳ್ಳವನೇ! ನಿನ್ನ ನೇಮಿಯ ಪರಾಕ್ರಮದ ಹೆಜ್ಜೆಯಿಂದ ಚಕ್ರವಾಳಪರ್ವತವನ್ನು ಆಕ್ರಮಿಸಿ, ಭೂಚಕ್ರವನ್ನು ನಡುಗಿಸಿ, ಆದಿಶೇಷನ ಹೆಡೆಗಳ ಮಂಡಲವನ್ನು ಒತ್ತಿದ ಪುರಾತನ ಪ್ರಯಾಣವುಳ್ಳವನೇ! ವಿವಿಧ ವಿಚಿತ್ರ ಅಸ್ತ್ರಗಳೆಲ್ಲವನ್ನೂ ಮುರಿದ ಗರ್ವದಿಂದ ಕೂಡಿದವನೇ!","vn":""},{"o":["रथचरणनायक पुरन्दरभयसंहारक प्रत्यर्थिमारणकालदण्ड भुजदण्डमण्डित मालिनामधेयराक्षस गदाप्रहरण सञ्जनितनिर्वेद पराङ्मुख विनतानन्दन मांसलांसपीठाध्यासन वैकुण्ठप्रयुक्त स्वतेजःप्रभावभस्मीकृत रथगजतुरगपदाति समाकीर्णशत्रुसैन्य विदलितपक्ष विनिर्यद्रुधिरधाराभ्यक्त मुक्ताफल तुङ्गतरङ्गपरम्परा संवलितसागरविहारकुतूहल"],"d":["रथचरण नायक पुरन्दर भय संहारक प्रत्यर्थि मारण काल दण्ड","भुज दण्ड मण्डित मालिनामधेय राक्षस गदा प्रहरण सञ्जनित निर्वेद","पराङ्मुख विनतानन्दन मांसला ंस पीठा ध्यासन वैकुण्ठ प्रयुक्त","स्वतेजः प्रभाव भस्मी कृत रथ गज तुरग पदाति समाकीर्ण शत्रु सैन्य","विदलित पक्ष विनिर्यद् रुधिर धारा भ्यक्त मुक्ताफल तुङ्ग तरङ्ग परम्परा","संवलित सागर विहार कुतूहल,"],"e":["rathacaraṇa nāyaka purandara bhaya saṃhāraka pratyarthi māraṇa kāla daṇḍa","bhuja daṇḍa maṇḍita mālināmadheya rākṣasa gadā praharaṇa sañjanita nirveda","parāṅmukha vinatānandana māṃsalā ṃsa pīṭhā dhyāsana vaikuṇṭha prayukta","svatejaḥ prabhāva bhasmī kṛta ratha gaja turaga padāti samākīrṇa śatru sainya","vidalita pakṣa viniryad rudhira dhārā bhyakta muktāphala tuṅga taraṅga paramparā","saṃvalita sāgara vihāra kutūhala,"],"s":[],"k":["11111111","11111111","1101011","1111111111","111101111","111"],"me":"You are the chief of wheel-weapons, the remover of Indra's fear. When the rakshasa named Mali, whose mighty arm was like the staff of Death for killing enemies, struck Garuda with his mace and Garuda turned back in dismay, the Lord of Vaikuntha, seated on Garuda's strong shoulders, sent you forth. The power of your splendour burnt to ashes the enemy army crowded with chariots, elephants, horses and foot soldiers, and you delighted in sporting in the ocean, whose high waves of pearls were smeared with the blood streaming from their torn sides.","mk":"ರಥಚಕ್ರಗಳ ನಾಯಕನೇ, ಇಂದ್ರನ ಭಯವನ್ನು ನಿವಾರಿಸುವವನೇ! ಶತ್ರುಗಳನ್ನು ಕೊಲ್ಲುವ ಕಾಲದಂಡದಂತಹ ಭುಜದಂಡವುಳ್ಳ ಮಾಲಿ ಎಂಬ ರಾಕ್ಷಸನ ಗದಾಪ್ರಹಾರದಿಂದ ಖಿನ್ನನಾಗಿ ಗರುಡನು ಹಿಂದಿರುಗಿದಾಗ, ಅವನ ಬಲಿಷ್ಠ ಹೆಗಲ ಮೇಲೆ ಕುಳಿತ ವೈಕುಂಠನಾಥನು ನಿನ್ನನ್ನು ಪ್ರಯೋಗಿಸಿದನು. ನಿನ್ನ ತೇಜಸ್ಸಿನ ಪ್ರಭಾವದಿಂದ ರಥ, ಆನೆ, ಕುದುರೆ, ಕಾಲಾಳುಗಳಿಂದ ತುಂಬಿದ ಶತ್ರುಸೈನ್ಯವನ್ನು ಭಸ್ಮಮಾಡಿ, ಅವರ ಸೀಳಿದ ಪಾರ್ಶ್ವಗಳಿಂದ ಹರಿದ ರಕ್ತದಿಂದ ತೋಯ್ದ ಮುತ್ತುಗಳ ಎತ್ತರದ ಅಲೆಗಳುಳ್ಳ ಸಮುದ್ರದಲ್ಲಿ ವಿಹರಿಸುವ ಕುತೂಹಲವುಳ್ಳವನೇ!","vn":""},{"o":["स्वकीयप्रभापटलकबलित द्वादशादित्यतेजस्क ⋆ स्वकीयविक्रमसन्दर्शनसञ्जनित दुर्वाराखर्वगर्वतारूढ सुपर्वसुभट भुजास्फोटनसम्भूत घोरघोषाटोप भयङ्कर सङ्गररङ्ग चतुरतरसञ्चार ⋆ ज्वालाजटाल प्रलयसमयपावक प्रतापप्रतिमप्रभाव"],"d":["स्वकीय प्रभा पटल कबलित द्वादशा दित्य तेजस्क,","स्वकीय विक्रम सन्दर्शन सञ्जनित दुर्वारा खर्व गर्व तारूढ","सुपर्व सुभट भुजा स्फोटन सम्भूत घोर घोषा टोप भयङ्कर","सङ्गर रङ्ग चतुरतर सञ्चार,","ज्वाला जटाल प्रलय समय पावक प्रताप प्रतिम प्रभाव,"],"e":["svakīya prabhā paṭala kabalita dvādaśā ditya tejaska,","svakīya vikrama sandarśana sañjanita durvārā kharva garva tārūḍha","suparva subhaṭa bhujā sphoṭana sambhūta ghora ghoṣā ṭopa bhayaṅkara","saṅgara raṅga caturatara sañcāra,","jvālā jaṭāla pralaya samaya pāvaka pratāpa pratima prabhāva,"],"s":[],"k":["111101","1111011","11011101","111","1111111"],"me":"The mass of your light swallows the brilliance of the twelve suns. Your movement is most skilful on the battlefield, made fearful by the terrible din of the slapping of arms by the heroic gods, who are swollen with great, unstoppable pride at seeing your valour. Your power equals the heat of the fire of dissolution, matted with flames.","mk":"ನಿನ್ನ ಕಾಂತಿರಾಶಿಯಿಂದ ಹನ್ನೆರಡು ಆದಿತ್ಯರ ತೇಜಸ್ಸನ್ನೂ ನುಂಗಿದವನೇ! ನಿನ್ನ ಪರಾಕ್ರಮವನ್ನು ಕಂಡು ತಡೆಯಲಾಗದ ಮಹಾಗರ್ವವೇರಿದ ವೀರ ದೇವತೆಗಳು ಭುಜ ತಟ್ಟುವುದರಿಂದ ಉಂಟಾದ ಘೋರಧ್ವನಿಯಿಂದ ಭಯಂಕರವಾದ ಯುದ್ಧರಂಗದಲ್ಲಿ ಅತಿಚತುರವಾಗಿ ಸಂಚರಿಸುವವನೇ! ಜ್ವಾಲೆಗಳಿಂದ ಜಟಿಲವಾದ ಪ್ರಳಯಾಗ್ನಿಯ ಪ್ರತಾಪಕ್ಕೆ ಸಮಾನವಾದ ಪ್ರಭಾವವುಳ್ಳವನೇ!","vn":""},{"o":["सुरवरनिकर निबिडतरविपिन विलसनदहनचतुरस्वभाव स्वकीययशोवैभवधवलितवसीय ⋆ नक्रविक्रमक्रमाक्रान्त निर्विक्रमगजेन्द्ररक्षण निपुणव्यापार"],"d":["सुर वर निकर निबिडतर विपिन विलसन दहन चतुर स्वभाव","स्वकीय यशो वैभव धवलित वसीय,","नक्र विक्रम क्रमा क्रान्त निर्विक्रम गजेन्द्र रक्षण निपुण व्यापार,"],"e":["sura vara nikara nibiḍatara vipina vilasana dahana catura svabhāva","svakīya yaśo vaibhava dhavalita vasīya,","nakra vikrama kramā krānta nirvikrama gajendra rakṣaṇa nipuṇa vyāpāra,"],"s":[],"k":["11111111","1111","11011111"],"me":"By nature you are skilled in burning down, like a dense forest, the hosts that trouble the gods, and the glory of your fame makes everything white. Your deeds were skilful in saving Gajendra, the king of elephants, when he was overpowered by the crocodile's strength and had no strength left.","mk":"ದೇವಶ್ರೇಷ್ಠರ ಶತ್ರುಸಮೂಹವೆಂಬ ದಟ್ಟ ಕಾಡನ್ನು ಸುಡುವುದರಲ್ಲಿ ಚತುರವಾದ ಸ್ವಭಾವವುಳ್ಳವನೇ! ನಿನ್ನ ಕೀರ್ತಿವೈಭವದಿಂದ ಎಲ್ಲವನ್ನೂ ಬೆಳ್ಳಗಾಗಿಸಿದವನೇ! ಮೊಸಳೆಯ ಬಲದಿಂದ ಆಕ್ರಮಿತನಾಗಿ ಶಕ್ತಿಗುಂದಿದ ಗಜೇಂದ್ರನನ್ನು ರಕ್ಷಿಸುವುದರಲ್ಲಿ ನಿಪುಣವಾದ ಕಾರ್ಯವುಳ್ಳವನೇ!","vn":""},{"o":["निशिततरखड्गनिकृत्त शत्रुशरीरखण्ड निरन्तरनिःसरद् रक्तधारापरम्परा प्रकटितसन्ध्याराग समग्रस्वकीय विविधविचित्रविहाराखण्डित कीकसनिकुरुव प्रत्यर्थितनक्षत्र समुन्मेष विजृम्भित मधुरसास्वाद सञ्जातसमुल्लास विवशविबुधविलासिनी निश्शङ्कहासकोलाहल प्रदर्शित शिशिरकरनिकर प्रधित महासङ्गरप्रवीण प्रत्यर्थिराजपरम्परा विजयसमासादित वीरलक्ष्मी विलासोपलालित शारीरभाव"],"d":["निशिततर खड्ग निकृत्त शत्रु शरीर खण्ड निरन्तर निःसरद् रक्त धारा परम्परा","प्रकटित सन्ध्या राग समग्र स्वकीय विविध विचित्र विहारा खण्डित","कीकस निकुरुव प्रत्यर्थित नक्षत्र समुन्मेष विजृम्भित मधुरसा स्वाद","सञ्जात समुल्लास विवश विबुध विलासिनी निश्शङ्क हास कोलाहल प्रदर्शित","शिशिर कर निकर प्रधित महा सङ्गर प्रवीण प्रत्यर्थि राज परम्परा","विजय समासादित वीर लक्ष्मी विलासो पलालित शारीर भाव,"],"e":["niśitatara khaḍga nikṛtta śatru śarīra khaṇḍa nirantara niḥsarad rakta dhārā paramparā","prakaṭita sandhyā rāga samagra svakīya vividha vicitra vihārā khaṇḍita","kīkasa nikuruva pratyarthita nakṣatra samunmeṣa vijṛmbhita madhurasā svāda","sañjāta samullāsa vivaśa vibudha vilāsinī niśśaṅka hāsa kolāhala pradarśita","śiśira kara nikara pradhita mahā saṅgara pravīṇa pratyarthi rāja paramparā","vijaya samāsādita vīra lakṣmī vilāso palālita śārīra bhāva,"],"s":[],"k":["1111111111","11111110","1111110","11111111","111111111","1111011"],"me":"Your bodily form is caressed by the playful Lakshmi of heroism, won by victory over line after line of enemy kings skilled in great battles. Your sharp sword cuts enemy bodies to pieces, and the endless streams of blood from them show the red glow of twilight. In your many wonderful sports the heaps of shattered bones shine like rising stars; and the heavenly women, overcome with joy at tasting sweetness, laugh freely and loudly, their laughter like the rays of the moon.","mk":"ಮಹಾಯುದ್ಧಗಳಲ್ಲಿ ನಿಪುಣರಾದ ಶತ್ರುರಾಜರ ಸಾಲುಗಳನ್ನು ಗೆದ್ದು ಪಡೆದ ವೀರಲಕ್ಷ್ಮಿಯ ವಿಲಾಸದಿಂದ ಲಾಲಿತವಾದ ದೇಹವುಳ್ಳವನೇ! ಅತಿ ಹರಿತವಾದ ಖಡ್ಗದಿಂದ ಕತ್ತರಿಸಿದ ಶತ್ರುದೇಹಗಳ ತುಂಡುಗಳಿಂದ ನಿರಂತರ ಹರಿಯುವ ರಕ್ತಧಾರೆಗಳು ಸಂಧ್ಯಾರಾಗವನ್ನು ತೋರಿಸುತ್ತವೆ; ನಿನ್ನ ವಿವಿಧ ವಿಚಿತ್ರ ವಿಹಾರಗಳಲ್ಲಿ ಚೂರಾದ ಎಲುಬುಗಳ ರಾಶಿ ಉದಯಿಸುವ ನಕ್ಷತ್ರಗಳಂತೆ ಹೊಳೆಯುತ್ತದೆ; ಮಾಧುರ್ಯವನ್ನು ಸವಿದು ಆನಂದದಿಂದ ಪರವಶರಾದ ದೇವಸ್ತ್ರೀಯರ ನಿಶ್ಶಂಕ ನಗುವಿನ ಕೋಲಾಹಲ ಚಂದ್ರಕಿರಣಗಳಂತೆ ತೋರುತ್ತದೆ.","vn":""},{"o":["अतिघोरभयङ्कर महासुरपरिपन्थि संहनननिरसन समधिगत निरर्गलविनिर्गलद् रुधिरपललविस्र प्रध्वंसनपटुतर मधुरबहुल गलदमल मधुरतरकुसुमरस परिमलघुमुघुमित रुचिरविविधमाला परिमण्डितोद्दण्ड कुण्डलितपिण्डिका खण्डित प्रचण्डसंवर्तमार्ताण्डमण्डल ⋆ शोणमणिद्रवसपक्ष प्रभाव्याप्तान्तराल ⋆ परिहसितविकसिताशोककुसुमरागारुणतरविग्रह"],"d":["अतिघोर भयङ्कर महासुर परिपन्थि संहनन निरसन समधिगत","निरर्गल विनिर्गलद् रुधिर पलल विस्र प्रध्वंसन पटुतर मधुर बहुल","गलद् अमल मधुरतर कुसुम रस परिमल घुमुघुमित रुचिर विविध माला","परिमण्डितो द्दण्ड कुण्डलित पिण्डिका खण्डित प्रचण्ड संवर्त मार्ताण्ड मण्डल,","शोण मणि द्रव सपक्ष प्रभा व्याप्ता न्तराल,","परिहसित विकसिता शोक कुसुम रागा रुणतर विग्रह,"],"e":["atighora bhayaṅkara mahāsura paripanthi saṃhanana nirasana samadhigata","nirargala vinirgalad rudhira palala visra pradhvaṃsana paṭutara madhura bahula","galad amala madhuratara kusuma rasa parimala ghumughumita rucira vividha mālā","parimaṇḍito ddaṇḍa kuṇḍalita piṇḍikā khaṇḍita pracaṇḍa saṃvarta mārtāṇḍa maṇḍala,","śoṇa maṇi drava sapakṣa prabhā vyāptā ntarāla,","parihasita vikasitā śoka kusuma rāgā ruṇatara vigraha,"],"s":[],"k":["111111","11111111","011111111","01111111","111110","101101"],"me":"After destroying the bodies of the most dreadful and terrible great demons, your enemies, you are adorned with lovely garlands buzzing with the fragrance of pure, very sweet flower nectar flowing in plenty, which is well able to remove the smell of the blood and flesh that pours out freely. Your raised and coiled hub outshines the orb of the fierce sun at the dissolution. Your radiance, like molten rubies, fills all space between. Your form is redder than the blossoming ashoka flower, which it laughs to scorn.","mk":"ಅತಿಘೋರ ಭಯಂಕರ ಮಹಾಸುರ ಶತ್ರುಗಳ ದೇಹಗಳನ್ನು ನಾಶಮಾಡಿದ ಮೇಲೆ, ಅಡೆತಡೆಯಿಲ್ಲದೆ ಹರಿಯುವ ರಕ್ತಮಾಂಸಗಳ ದುರ್ಗಂಧವನ್ನು ಹೋಗಲಾಡಿಸಬಲ್ಲ, ಹೇರಳವಾಗಿ ಸುರಿಯುವ ಶುದ್ಧ ಮಧುರ ಹೂವಿನ ಮಕರಂದದ ಪರಿಮಳದಿಂದ ಘಮಘಮಿಸುವ ಸುಂದರ ಮಾಲೆಗಳಿಂದ ಅಲಂಕೃತನೇ! ನಿನ್ನ ಎತ್ತರದ ಸುರುಳಿಯಾದ ನಾಭಿ ಪ್ರಳಯಕಾಲದ ಪ್ರಚಂಡ ಸೂರ್ಯಮಂಡಲವನ್ನೂ ಮೀರಿಸುತ್ತದೆ. ಕರಗಿದ ಮಾಣಿಕ್ಯದಂತಹ ಕಾಂತಿಯಿಂದ ಅಂತರಾಳವನ್ನೆಲ್ಲ ತುಂಬಿದವನೇ! ಅರಳಿದ ಅಶೋಕಪುಷ್ಪದ ಬಣ್ಣವನ್ನೂ ಹಾಸ್ಯಮಾಡುವ ಕೆಂಪಾದ ದೇಹವುಳ್ಳವನೇ!","vn":""},{"o":["खण्डितविपक्षराज कठोरकण्ठधमनीमुख निरन्तरनिर्यात रुधिरप्रवाह विरचितातिरक्त रक्तवर्णाक्षधिष्ण्य ⋆ रणक्षितिविचक्षण रक्षःपक्ष परीक्षित सालक्षितवैलक्ष्य सहस्राक्षपक्ष सुरक्षणदीक्षिताक्षप्रभाव"],"d":["खण्डित विपक्ष राज कठोर कण्ठ धमनी मुख निरन्तर निर्यात","रुधिर प्रवाह विरचिता तिरक्त रक्त वर्णा क्ष धिष्ण्य,","रण क्षिति विचक्षण रक्षः पक्ष परीक्षित सालक्षित वैलक्ष्य","सहस्राक्ष पक्ष सुरक्षण दीक्षिता क्ष प्रभाव,"],"e":["khaṇḍita vipakṣa rāja kaṭhora kaṇṭha dhamanī mukha nirantara niryāta","rudhira pravāha viracitā tirakta rakta varṇā kṣa dhiṣṇya,","raṇa kṣiti vicakṣaṇa rakṣaḥ pakṣa parīkṣita sālakṣita vailakṣya","sahasrākṣa pakṣa surakṣaṇa dīkṣitā kṣa prabhāva,"],"s":[],"k":["11111111","1101101","1111111","11101"],"me":"Your axle-seat is deep red, coloured by the streams of blood that flow without end from the mouths of the veins in the hard necks of the enemy kings you have cut down. On the battlefield you put to the test the demon side, skilled in war, and leave them clearly ashamed; and the power of your axle is pledged to the full protection of the side of thousand-eyed Indra.","mk":"ಕತ್ತರಿಸಲ್ಪಟ್ಟ ಶತ್ರುರಾಜರ ಕಠಿಣ ಕಂಠಗಳ ನಾಡಿಗಳ ಬಾಯಿಂದ ನಿರಂತರ ಹರಿಯುವ ರಕ್ತಪ್ರವಾಹದಿಂದ ಅತಿಕೆಂಪಾದ ಅಕ್ಷಪೀಠವುಳ್ಳವನೇ! ರಣಭೂಮಿಯಲ್ಲಿ ನಿಪುಣರಾದ ರಾಕ್ಷಸಪಕ್ಷವನ್ನು ಪರೀಕ್ಷಿಸಿ ಸ್ಪಷ್ಟವಾಗಿ ನಾಚಿಕೆಗೊಳಿಸಿದ, ಸಹಸ್ರಾಕ್ಷನಾದ ಇಂದ್ರನ ಪಕ್ಷವನ್ನು ಚೆನ್ನಾಗಿ ರಕ್ಷಿಸುವ ದೀಕ್ಷೆ ತೊಟ್ಟ ಅಕ್ಷಪ್ರಭಾವವುಳ್ಳವನೇ!","vn":""},{"o":["स्वकीयज्वालाविलासतृणीकृत प्रतिभटप्रयुक्तप्रहरणप्रकार घुमुघुमायमानघोरघोषाटोप विघटित भगवद्योगनिद्रा समुद्रसङ्क्षोभनविचक्षण स्वकीयप्रलयसमयजलधरघोरघोषातिभीषण रक्षोवक्षोविक्षोभसमर्थन प्रचण्डसञ्चार भञ्चित कङ्कालकशेरुका क्षुण्णदैतेयसङ्घात"],"d":["स्वकीय ज्वाला विलास तृणी कृत प्रतिभट प्रयुक्त प्रहरण प्रकार","घुमुघुमायमान घोर घोषा टोप विघटित भगवद् योग निद्रा","समुद्र सङ्क्षोभन विचक्षण स्वकीय प्रलय समय जलधर घोर घोषा तिभीषण","रक्षो वक्षो विक्षोभ समर्थन प्रचण्ड सञ्चार भञ्चित कङ्काल कशेरुका","क्षुण्ण दैतेय सङ्घात,"],"e":["svakīya jvālā vilāsa tṛṇī kṛta pratibhaṭa prayukta praharaṇa prakāra","ghumughumāyamāna ghora ghoṣā ṭopa vighaṭita bhagavad yoga nidrā","samudra saṅkṣobhana vicakṣaṇa svakīya pralaya samaya jaladhara ghora ghoṣā tibhīṣaṇa","rakṣo vakṣo vikṣobha samarthana pracaṇḍa sañcāra bhañcita kaṅkāla kaśerukā","kṣuṇṇa daiteya saṅghāta,"],"s":[],"k":["11111111","1101111","111111110","11111111","11"],"me":"The play of your flames turns to straw every kind of weapon the enemy hurls. The dreadful din of your roaring, which breaks into the Lord's yogic sleep, is able to stir up the ocean. Your fierce movement, more terrible than the dreadful thunder of the clouds at the end of time, is able to shake the chests of the rakshasas; it breaks their skeletons and spines and crushes the hosts of the sons of Diti.","mk":"ನಿನ್ನ ಜ್ವಾಲೆಗಳ ವಿಲಾಸದಿಂದ ಶತ್ರುಗಳು ಪ್ರಯೋಗಿಸಿದ ಎಲ್ಲ ಆಯುಧಗಳನ್ನು ಹುಲ್ಲಿನಂತೆ ಮಾಡಿದವನೇ! ಭಗವಂತನ ಯೋಗನಿದ್ರೆಯನ್ನೂ ಭಂಗಿಸುವ ನಿನ್ನ ಘುಮುಘುಮಿಸುವ ಘೋರ ಗರ್ಜನೆ ಸಮುದ್ರವನ್ನು ಕಲಕಬಲ್ಲದು. ಪ್ರಳಯಕಾಲದ ಮೋಡಗಳ ಘೋರ ಗರ್ಜನೆಗಿಂತಲೂ ಭೀಕರವಾದ, ರಾಕ್ಷಸರ ಎದೆಗಳನ್ನು ನಡುಗಿಸಬಲ್ಲ ನಿನ್ನ ಪ್ರಚಂಡ ಸಂಚಾರದಿಂದ ಅವರ ಅಸ್ಥಿಪಂಜರ, ಬೆನ್ನೆಲುಬುಗಳು ಮುರಿದು, ದೈತ್ಯಸಮೂಹ ಜಜ್ಜಿಹೋಯಿತು.","vn":""},{"o":["सलिलनिधिसलिलविलयक्वथन समुदितध्वनिपिशुनित निरर्गल रसातलप्रयाणवैचित्र्य ⋆ कुलाचलकूटतटविपाटनरटन प्रकटित वसुधामण्डलोद्दण्डगमन विलक्षण स्वसञ्चरित भुवनजनदुरितपटल विलयनपटीयमाहात्म्य ⋆ स्वाश्रितजनसुधासारा निजधाराव्यापार"],"d":["सलिल निधि सलिल विलय क्वथन समुदित ध्वनि पिशुनित निरर्गल","रसातल प्रयाण वैचित्र्य,","कुलाचल कूट तट विपाटन रटन प्रकटित वसुधा मण्डलो द्दण्ड गमन","विलक्षण स्व सञ्चरित भुवन जन दुरित पटल विलयन पटीय माहात्म्य,","स्वाश्रित जन सुधासारा निज धारा व्यापार,"],"e":["salila nidhi salila vilaya kvathana samudita dhvani piśunita nirargala","rasātala prayāṇa vaicitrya,","kulācala kūṭa taṭa vipāṭana raṭana prakaṭita vasudhā maṇḍalo ddaṇḍa gamana","vilakṣaṇa sva sañcarita bhuvana jana durita paṭala vilayana paṭīya māhātmya,","svāśrita jana sudhāsārā nija dhārā vyāpāra,"],"s":[],"k":["11111111","11","111111101","111111111","11111"],"me":"The wonder of your free passage down to Rasatala, the nether world, is told by the sound that rises as you boil and dry up the waters of the ocean. Your greatness is clever in dissolving the mass of sins of the people of the worlds through which you move; your lofty course over the earth is made known by the crash of the peaks and slopes of the great mountains you split. The work of your edge is a shower of nectar for those who take refuge in you.","mk":"ಸಮುದ್ರದ ನೀರನ್ನು ಕುದಿಸಿ ಇಂಗಿಸುವಾಗ ಏಳುವ ಧ್ವನಿಯಿಂದ ಸೂಚಿತವಾದ, ತಡೆಯಿಲ್ಲದ ರಸಾತಲ ಪ್ರಯಾಣದ ವೈಚಿತ್ರ್ಯವುಳ್ಳವನೇ! ಕುಲಪರ್ವತಗಳ ಶಿಖರ-ತಟಗಳನ್ನು ಸೀಳುವ ಶಬ್ದದಿಂದ ಪ್ರಕಟವಾದ ಭೂಮಂಡಲದ ಮೇಲಿನ ಉನ್ನತ ಗಮನದಿಂದ ವಿಶಿಷ್ಟನಾಗಿ, ನೀನು ಸಂಚರಿಸಿದ ಲೋಕಗಳ ಜನರ ಪಾಪರಾಶಿಯನ್ನು ಕರಗಿಸುವುದರಲ್ಲಿ ಸಮರ್ಥವಾದ ಮಹಿಮೆಯುಳ್ಳವನೇ! ನಿನ್ನ ಅಲಗಿನ ಕಾರ್ಯವು ಆಶ್ರಿತರಿಗೆ ಅಮೃತದ ಮಳೆಯಾಗಿರುವವನೇ!","vn":""},{"o":["निजगमनकृत सकलभुवनसंरक्षण प्रख्यापित पाशपाणित्रास मुद्रितसमुद्र ⋆ सगरुदगप्रकम्पनप्रदानक त्रिजगन्निन्द्यदानव विचित्रविनाशकरी प्रतापप्रभाव ⋆ निजकपिशकिरणविभवव्याप्त सज्जककुसुम बन्धूकृत प्रभाकरसुधाकरमण्डल पद्मरागमणिषण्ड समनक्षत्रगण प्रकाशिताकाशसञ्चार"],"d":["निज गमन कृत सकल भुवन संरक्षण प्रख्यापित पाशपाणि त्रास","मुद्रित समुद्र,","सगरुदग प्रकम्पन प्रदानक त्रिजगन् निन्द्य दानव विचित्र विनाश करी","प्रताप प्रभाव,","निज कपिश किरण विभव व्याप्त सज्जक कुसुम बन्धू कृत प्रभाकर सुधाकर मण्डल","पद्मराग मणि षण्ड समनक्षत्र गण प्रकाशिता काश सञ्चार,"],"e":["nija gamana kṛta sakala bhuvana saṃrakṣaṇa prakhyāpita pāśapāṇi trāsa","mudrita samudra,","sagarudaga prakampana pradānaka trijagan nindya dānava vicitra vināśa karī","pratāpa prabhāva,","nija kapiśa kiraṇa vibhava vyāpta sajjaka kusuma bandhū kṛta prabhākara sudhākara maṇḍala","padmarāga maṇi ṣaṇḍa samanakṣatra gaṇa prakāśitā kāśa sañcāra,"],"s":[],"k":["11111111","1","11111111","1","11111111111","1111101"],"me":"By your movement you protect all the worlds; you sealed up the ocean and struck fear into Varuna, who holds the noose. Your fiery might makes the mountains tremble and works the wondrous destruction of the demons whom the three worlds condemn. Your path through the sky shines with the wealth of your tawny rays, which make the orbs of the sun and the moon look like red bandhuka flowers, and the hosts of stars look like clusters of rubies.","mk":"ನಿನ್ನ ಸಂಚಾರದಿಂದ ಎಲ್ಲ ಲೋಕಗಳನ್ನು ರಕ್ಷಿಸುವವನೇ! ಪಾಶಧಾರಿಯಾದ ವರುಣನಿಗೆ ಭಯವನ್ನುಂಟುಮಾಡಿ ಸಮುದ್ರವನ್ನೇ ಮುಚ್ಚಿದವನೇ! ಪರ್ವತಗಳನ್ನು ನಡುಗಿಸುವ, ಮೂರು ಲೋಕಗಳೂ ನಿಂದಿಸುವ ದಾನವರನ್ನು ವಿಚಿತ್ರವಾಗಿ ನಾಶಮಾಡುವ ಪ್ರತಾಪಪ್ರಭಾವವುಳ್ಳವನೇ! ನಿನ್ನ ಕಪಿಲವರ್ಣದ ಕಿರಣಗಳ ವೈಭವದಿಂದ ಸೂರ್ಯಚಂದ್ರಮಂಡಲಗಳನ್ನು ಕೆಂಪು ಬಂಧೂಕ ಹೂವುಗಳಂತೆಯೂ, ನಕ್ಷತ್ರಸಮೂಹವನ್ನು ಪದ್ಮರಾಗಮಣಿಗಳ ರಾಶಿಯಂತೆಯೂ ಮಾಡಿ, ಆಕಾಶದಲ್ಲಿ ಪ್ರಕಾಶಿಸುತ್ತಾ ಸಂಚರಿಸುವವನೇ!","vn":""},{"o":["प्रतिभटपरम्परादिधक्षाकृत पातालप्रवेशसमय निजज्वालावली लास्यविलासस्पन्दन दंदह्यमान मुक्ताफलादिरत्नप्रकर चूर्णनिकुरुम्ब शतगुणित चुलकितज्जलजलनिधे ⋆ हतरमणदनुजरमणी हृदयवमित रसातलकुहरसञ्चार निरर्गलविनिर्गलत् स्वप्रभाप्रभाव निगीर्णतिमिरनिकुरम्ब"],"d":["प्रतिभट परम्परा दिधक्षा कृत पाताल प्रवेश समय निज ज्वालावली","लास्य विलास स्पन्दन दंदह्यमान मुक्ताफलादि रत्न प्रकर चूर्ण निकुरुम्ब","शतगुणित चुलकितज् जल जलनिधे,","हत रमण दनुज रमणी हृदय वमित रसातल कुहर सञ्चार","निरर्गल विनिर्गलत् स्व प्रभा प्रभाव निगीर्ण तिमिर निकुरम्ब,"],"e":["pratibhaṭa paramparā didhakṣā kṛta pātāla praveśa samaya nija jvālāvalī","lāsya vilāsa spandana daṃdahyamāna muktāphalādi ratna prakara cūrṇa nikurumba","śataguṇita culakitaj jala jalanidhe,","hata ramaṇa danuja ramaṇī hṛdaya vamita rasātala kuhara sañcāra","nirargala vinirgalat sva prabhā prabhāva nigīrṇa timira nikuramba,"],"s":[],"k":["11111111","11111111","111","11111111","1111111"],"me":"When you entered the nether world wishing to burn up line after line of enemies, the dancing play of your rows of flames burnt the heaps of pearls and other gems, and their powder, multiplied a hundredfold, made the ocean look as if its water had been sipped up. As you moved through the caverns of Rasatala, dark as if poured out from the hearts of the demon women whose husbands were slain, the power of your own light, pouring out freely, swallowed the whole mass of darkness.","mk":"ಶತ್ರುಗಳ ಸಾಲುಗಳನ್ನು ಸುಡುವ ಬಯಕೆಯಿಂದ ಪಾತಾಳವನ್ನು ಪ್ರವೇಶಿಸಿದಾಗ, ನಿನ್ನ ಜ್ವಾಲಾವಳಿಗಳ ನರ್ತನದ ಕಂಪನದಿಂದ ಸುಟ್ಟುಹೋದ ಮುತ್ತು ಮೊದಲಾದ ರತ್ನರಾಶಿಗಳ ಪುಡಿ ನೂರುಪಟ್ಟು ಹೆಚ್ಚಿ, ಸಮುದ್ರದ ನೀರನ್ನೇ ಆಪೋಶನ ಮಾಡಿದಂತೆ ಮಾಡಿದವನೇ! ಗಂಡಂದಿರನ್ನು ಕಳೆದುಕೊಂಡ ದಾನವಸ್ತ್ರೀಯರ ಹೃದಯಗಳು ಹೊರಚೆಲ್ಲಿದಂತೆ ಕತ್ತಲಾದ ರಸಾತಲದ ಗುಹೆಗಳಲ್ಲಿ ಸಂಚರಿಸುವಾಗ ತಡೆಯಿಲ್ಲದೆ ಹೊರಹೊಮ್ಮುವ ನಿನ್ನ ಕಾಂತಿಯ ಪ್ರಭಾವದಿಂದ ಕತ್ತಲೆಯ ರಾಶಿಯನ್ನೆಲ್ಲ ನುಂಗಿದವನೇ!","vn":""},{"o":["स्वकीयधाराघोरविघट्टनक्षुण्ण नक्षत्रगण शशिधवल क्षोदनभसितनिचयविकरण धवलितदिगन्तविवरपरिकर ⋆ निखिलजगज्जन्मरक्षाशिक्षा पक्षपातेकदीक्ष ⋆ मार्गामार्गविज्ञाननिरसनचतुर तिमिरपटलविघटन पटुचटुलप्रदीपप्रतिमारसाहस्र"],"d":["स्वकीय धारा घोर विघट्टन क्षुण्ण नक्षत्र गण शशि धवल","क्षोदन भसित निचय विकरण धवलित दिगन्त विवर परिकर,","निखिल जगज् जन्म रक्षा शिक्षा पक्षपाते कदीक्ष,","मार्गा मार्ग विज्ञान निरसन चतुर तिमिर पटल विघटन","पटु चटुल प्रदीप प्रतिमा र साहस्र,"],"e":["svakīya dhārā ghora vighaṭṭana kṣuṇṇa nakṣatra gaṇa śaśi dhavala","kṣodana bhasita nicaya vikaraṇa dhavalita diganta vivara parikara,","nikhila jagaj janma rakṣā śikṣā pakṣapāte kadīkṣa,","mārgā mārga vijñāna nirasana catura timira paṭala vighaṭana","paṭu caṭula pradīpa pratimā ra sāhasra,"],"s":[],"k":["11111111","1111111","111110","0111111","11101"],"me":"The terrible blows of your edge crush the hosts of stars, and the scattering of their moon-white powder, like heaps of ash, whitens all the spaces up to the ends of the directions. You have taken a single vow: to favour the creation, protection and discipline of the whole world. Your thousand spokes are like bright, flickering lamps, able to break up the thick darkness that is clever at hiding the knowledge of the right path from the wrong.","mk":"ನಿನ್ನ ಅಲಗಿನ ಘೋರ ಹೊಡೆತಗಳಿಂದ ಜಜ್ಜಿದ ನಕ್ಷತ್ರಗಣಗಳ ಚಂದ್ರನಂತೆ ಬೆಳ್ಳಗಿನ ಪುಡಿ ಬೂದಿಯ ರಾಶಿಯಂತೆ ಚೆಲ್ಲಿ, ದಿಗಂತಗಳ ಅಂತರಾಳವನ್ನೆಲ್ಲ ಬೆಳ್ಳಗಾಗಿಸಿದವನೇ! ಇಡೀ ಜಗತ್ತಿನ ಸೃಷ್ಟಿ, ರಕ್ಷಣೆ, ಶಿಕ್ಷಣಗಳ ಪಕ್ಷಪಾತವೆಂಬ ಏಕದೀಕ್ಷೆಯುಳ್ಳವನೇ! ಸರಿದಾರಿ-ತಪ್ಪುದಾರಿಗಳ ಅರಿವನ್ನು ಮರೆಸುವ ಕತ್ತಲೆಯ ಪದರವನ್ನು ಭೇದಿಸುವುದರಲ್ಲಿ ಸಮರ್ಥವಾದ, ಚಂಚಲ ದೀಪಗಳಂತಿರುವ ಸಾವಿರ ಅರಗಳುಳ್ಳವನೇ!","vn":""},{"o":["त्रिभुवनभवनभारभरणनिपुणमणिस्तम्भ संरम्भ सखारनिकरालङ्कार प्रकटितनिजपराक्रम समाक्रान्तसकलदिङ्मण्डल यशोवितान धवलीकृतभुवनत्रय ⋆ प्रचण्डचण्डकूश्माण्डखण्डन ⋆ ज्वालाविलासचूडालमौले ⋆ उद्दण्डप्रचण्डपूर्वगीर्वाण गर्वापहारक ⋆ चन्द्रधाराधार षट्कोणमध्यग"],"d":["त्रिभुवन भवन भार भरण निपुण मणि स्तम्भ संरम्भ सखा र निकरा लङ्कार","प्रकटित निज पराक्रम समाक्रान्त सकल दिङ्मण्डल यशो वितान","धवली कृत भुवन त्रय,","प्रचण्ड चण्ड कूश्माण्ड खण्डन,","ज्वाला विलास चूडाल मौले,","उद्दण्ड प्रचण्ड पूर्व गीर्वाण गर्वा पहारक,","चन्द्र धारा धार षट्कोण मध्यग,"],"e":["tribhuvana bhavana bhāra bharaṇa nipuṇa maṇi stambha saṃrambha sakhā ra nikarā laṅkāra","prakaṭita nija parākrama samākrānta sakala diṅmaṇḍala yaśo vitāna","dhavalī kṛta bhuvana traya,","pracaṇḍa caṇḍa kūśmāṇḍa khaṇḍana,","jvālā vilāsa cūḍāla maule,","uddaṇḍa pracaṇḍa pūrva gīrvāṇa garvā pahāraka,","candra dhārā dhāra ṣaṭkoṇa madhyaga,"],"s":[],"k":["11111111010","1111111","111","111","111","11110","1111"],"me":"Your ornament of spokes is like jewelled pillars, able to bear the weight of the house of the three worlds; it shows your own valour, which has overrun every quarter, and the canopy of your fame has made the three worlds white. You cut down the fierce and cruel Kushmanda demons. Your head is crested with the play of flames. You take away the pride of the haughty and violent asuras, the elder gods. You stand in the middle of the six-pointed star that holds the stream of the moon.","mk":"ಮೂರು ಲೋಕಗಳೆಂಬ ಮನೆಯ ಭಾರವನ್ನು ಹೊರಲು ಸಮರ್ಥವಾದ ಮಣಿಸ್ತಂಭಗಳಂತಿರುವ ಅರಗಳ ಅಲಂಕಾರದಿಂದ ನಿನ್ನ ಪರಾಕ್ರಮವನ್ನು ತೋರಿಸಿ, ಎಲ್ಲ ದಿಕ್ಕುಗಳನ್ನೂ ಆಕ್ರಮಿಸಿ, ಕೀರ್ತಿಯ ಚಪ್ಪರದಿಂದ ಮೂರು ಲೋಕಗಳನ್ನು ಬೆಳ್ಳಗಾಗಿಸಿದವನೇ! ಪ್ರಚಂಡರೂ ಕ್ರೂರರೂ ಆದ ಕೂಷ್ಮಾಂಡರನ್ನು ಕತ್ತರಿಸಿದವನೇ! ಜ್ವಾಲೆಗಳ ವಿಲಾಸವೇ ಶಿಖೆಯಾಗಿರುವ ಶಿರಸ್ಸುಳ್ಳವನೇ! ಉದ್ಧಟರೂ ಪ್ರಚಂಡರೂ ಆದ ಪೂರ್ವದೇವತೆಗಳ (ಅಸುರರ) ಗರ್ವವನ್ನು ಹರಿಸುವವನೇ! ಚಂದ್ರಧಾರೆಯನ್ನು ಧರಿಸಿದ ಷಟ್ಕೋಣದ ಮಧ್ಯದಲ್ಲಿರುವವನೇ!","vn":""},{"o":["शङ्खचक्रगदाखड्गशूलपाशवज्रखेट हलमुसलचापबाण कुन्तपरशुदण्डानल प्रमुखानेक प्रहरणमण्डलपरिमण्डित प्रचण्डोद्दण्डदोर्दण्ड विलसच्छ्रीमच्छ्री महासुदर्शनचक्राधीश नमो नमस्ते ॥"],"d":["शङ्ख चक्र गदा खड्ग शूल पाश वज्र खेट हल मुसल चाप बाण","कुन्त परशु दण्डा नल प्रमुखा नेक प्रहरण मण्डल परिमण्डित","प्रचण्डो द्दण्ड दोर्दण्ड विलसच् छ्रीमच् छ्री महासुदर्शन चक्रा धीश","नमो नमस्ते ॥"],"e":["śaṅkha cakra gadā khaḍga śūla pāśa vajra kheṭa hala musala cāpa bāṇa","kunta paraśu daṇḍā nala pramukhā neka praharaṇa maṇḍala parimaṇḍita","pracaṇḍo ddaṇḍa dordaṇḍa vilasac chrīmac chrī mahāsudarśana cakrā dhīśa","namo namaste ||"],"s":[],"k":["11111111111","11010111","01111110","1"],"me":"O glorious Sri Mahasudarshana, lord of the chakra, whose fierce, upraised arms shine adorned with a circle of many weapons: the conch, the discus, the mace, the sword, the trident, the noose, the thunderbolt, the shield, the plough, the pestle, the bow, the arrow, the spear, the axe, the staff, fire and others! Salutations, salutations to you!","mk":"ಶಂಖ, ಚಕ್ರ, ಗದೆ, ಖಡ್ಗ, ಶೂಲ, ಪಾಶ, ವಜ್ರ, ಗುರಾಣಿ, ನೇಗಿಲು, ಒನಕೆ, ಬಿಲ್ಲು, ಬಾಣ, ಈಟಿ, ಕೊಡಲಿ, ದಂಡ, ಅಗ್ನಿ ಮೊದಲಾದ ಅನೇಕ ಆಯುಧಗಳ ಮಂಡಲದಿಂದ ಅಲಂಕೃತವಾದ ಪ್ರಚಂಡ ಉನ್ನತ ಭುಜದಂಡಗಳಿಂದ ಶೋಭಿಸುವ ಶ್ರೀಮಾನ್ ಶ್ರೀಮಹಾಸುದರ್ಶನ ಚಕ್ರಾಧೀಶನೇ, ನಿನಗೆ ನಮಸ್ಕಾರ, ನಮಸ್ಕಾರ!","vn":""},{"o":["इति श्रीसुदर्शनगद्यं समाप्तम् ॥"],"d":["इति श्रीसुदर्शन गद्यं समाप्तम् ॥"],"e":["iti śrīsudarśana gadyaṃ samāptam ||"],"s":[],"k":["111"],"me":"Thus ends the Sri Sudarshana Gadyam.","mk":"ಹೀಗೆ ಶ್ರೀಸುದರ್ಶನ ಗದ್ಯವು ಮುಗಿಯಿತು.","vn":""}]}];
+
+/* generators */
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const kn=t=>[...t].map(c=>{const o=c.codePointAt(0);return (o>=0x0901&&o<=0x094D)||(o>=0x0966&&o<=0x096F)?String.fromCodePoint(o+0x380):c}).join('');
+const ECHO={ai:'i',au:'u','ā':'a','ī':'i','ū':'u',a:'a',i:'i',u:'u',e:'e',o:'o','ṛ':'i'};
+const simple=t=>t.replace(/(ai|au|ā|ī|ū|a|i|u|e|o|ṛ)ḥ(,?\s*\|*\s*)$/,(m,v,s)=>v+'ḥ'+ECHO[v]+s).replace(/ch|c/g,m=>m==='ch'?'chh':'ch').replace(/ā/g,'aa').replace(/ī/g,'ee').replace(/ū/g,'oo').replace(/ṛ/g,'ru').replace(/ṣ/g,'Sh').replace(/ś/g,'sh').replace(/ṃ/g,'m').replace(/ḥ/g,'h').replace(/ṭ/g,'T').replace(/ḍ/g,'D').replace(/ṇ/g,'N').replace(/[ñṅ]/g,'n');
+const num=n=>String(n).replace(/\d/g,d=>String.fromCodePoint(0x0966+ +d));
+const nb=s=>s.replace(/ ([।॥|]+)/g,'\u00a0$1').replace(/([॥|]+) ([०-९0-9]+) ([॥|]+)/g,'$1\u00a0$2\u00a0$3');
+const pada=(t,m)=>{let j=0;return nb(esc(t).split(' ').reduce((a,w,i)=>i?a+(m&&m[j++]==='0'?'<span class="g"> </span>':' ')+w:w,''))};
+const lines=(p,f,k)=>p.map((l,i)=>`<p class="ln">${pada(f(l),k&&k[i])}</p>`).join('');
+const plain=(arr)=>arr.map(l=>`<p>${nb(esc(l))}</p>`).join('');
+const verseHTML=(v,i,n,k=v.vn===undefined?i+1:v.vn)=>`<section class="verse" data-sarga="${n}" aria-label="${k===''?'Unnumbered line':`Passage ${k}`}">
+  <div class="num">${k===''?'':num(k)}<span>${k===''?'':`Passage ${k}`}${v.m?' · '+esc(v.m):''}</span></div>
+  <div>
+    ${v.h?`<p class="spk" lang="sa">${esc(v.h)} · <span lang="sa-Knda">${kn(v.h)}</span></p>`:''}
+    <div class="blk orig" lang="sa"><p class="lbl">Devanagari (as printed)</p>${plain(v.o)}</div>
+    <div class="blk dev" lang="sa"><p class="lbl">Devanagari (chanting split)</p>${lines(v.d,x=>x,v.k)}</div>
+    <div class="blk kan" lang="sa-Knda"><p class="lbl">Kannada (chanting split)</p>${lines(v.d,kn,v.k)}</div>
+    <div class="blk iast" lang="sa-Latn"><p class="lbl">English (IAST, exact)</p>${lines(v.e,x=>x,v.k)}</div>
+    <div class="blk simp" lang="sa-Latn"><p class="lbl">English (simple)</p>${lines(v.e,simple,v.k)}</div>
+    <div class="blk mean"><p class="me"><b>English</b>${esc(v.me)}</p><p class="mk" lang="kn"><b>ಕನ್ನಡ</b>${esc(v.mk)}</p></div>
+  </div>
+</section>`;
+
+/* render */
+$('verses').innerHTML=SARGAS.map(sg=>`<h2 class="sh" id="sarga-${sg.n}">${esc(sg.name)} · ${esc(sg.t)}</h2>`+sg.verses.map((v,i)=>verseHTML(v,i,sg.n)).join('')).join('');
+const opt=SARGAS.map(sg=>`<option value="${sg.n}">${esc(sg.t)} · ${(c=>c?c+' passages':sg.verses.length+' lines')(sg.verses.filter(v=>v.vn!=='').length)}</option>`).join('');
+$('goto').innerHTML=opt;$('sarga').innerHTML=opt;
+$('range').textContent="\u015ar\u012b K\u016bran\u0101r\u0101ya\u1e47a J\u012byar \u00b7 27 passages";
+
+/* settings */
+const BLOCKS=[["orig","Devanagari"],["dev","Devanagari split"],["kan","Kannada split"],["iast","English split (IAST)"],["simp","English split (simple)"],["me","English meaning"],["mk","Kannada meaning"]];
+const DEF_HIDE=["dev","kan","iast","simp","vib","mk"];
+let st={fs:1,hide:DEF_HIDE.slice(),mode:"auto",split:"full",v:2};
+try{const sv=JSON.parse(localStorage.getItem('sk-settings')||'{}');if(sv.v!==2){sv.hide=DEF_HIDE.slice();sv.v=2}st=Object.assign(st,sv)}catch(e){}
+if(st.hide.includes('mean'))st.hide=st.hide.filter(x=>x!=='mean').concat(['me','mk']);
+const keep=()=>{try{localStorage.setItem('sk-settings',JSON.stringify(st))}catch(e){}};
+const apply=()=>{const r=document.documentElement;if(st.mode==='light'||st.mode==='dark')r.setAttribute('data-mode',st.mode);else r.removeAttribute('data-mode');document.querySelectorAll('.mode button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===(st.mode||'auto'))));r.style.setProperty('--fs',st.fs);document.body.classList.toggle('mid',st.split==='mid');document.querySelectorAll('.seg [data-s]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.s===(st.split||'full'))));BLOCKS.forEach(([k])=>document.body.classList.toggle('no-'+k,st.hide.includes(k)))};
+$('chips').innerHTML=BLOCKS.map(([k,l])=>`<label><input type="checkbox" id="show-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
+/* the same three split scripts again in the sticky bar, so they can be switched while reading */
+const QS=[["dev","Devanagari"],["kan","Kannada"],["simp","English"]];
+$('qs').innerHTML='<span>Split</span>'+QS.map(([k,l])=>`<label><input type="checkbox" id="qs-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
+const navH=()=>document.querySelector('.jump').offsetHeight;
+/* hold an element at a height while verses above and around it take their real size (content-visibility, fonts) */
+let holdId=0;
+const hold=(el,y)=>{const id=++holdId;let ok=0,k=0;const step=()=>{if(id!==holdId)return;const d=el.getBoundingClientRect().top-y();if(Math.abs(d)>1){window.scrollBy(0,d);ok=0}else ok++;if(ok<10&&k++<120)requestAnimationFrame(step)};step()};
+['wheel','touchstart','mousedown','keydown'].forEach(ev=>window.addEventListener(ev,()=>{holdId++},{passive:true}));
+const show=(k,on)=>{
+  const stuck=document.querySelector('.jump').getBoundingClientRect().top<=0;
+  const at=stuck&&[...document.querySelectorAll('.verse')].find(v=>v.getBoundingClientRect().bottom>navH()+40);
+  const y=at&&at.getBoundingClientRect().top;
+  st.hide=st.hide.filter(x=>x!==k);if(!on)st.hide.push(k);
+  ['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=on});
+  apply();keep();
+  if(at)hold(at,()=>Math.max(y,navH()+8-at.offsetHeight/2));
+};
+BLOCKS.forEach(([k])=>$('show-'+k).addEventListener('change',e=>show(k,e.target.checked)));
+QS.forEach(([k])=>$('qs-'+k).addEventListener('change',e=>show(k,e.target.checked)));
+const size=d=>{st.fs=Math.min(1.8,Math.max(0.7,Math.round((st.fs+d)*10)/10));apply();keep()};
+$('smaller').addEventListener('click',()=>size(-0.1));
+$('bigger').addEventListener('click',()=>size(0.1));
+$('reset').addEventListener('click',()=>{st.fs=1;apply();keep()});
+document.querySelectorAll('.mode button').forEach(b=>b.addEventListener('click',()=>{st.mode=b.dataset.m;apply();keep()}));
+document.querySelectorAll('.seg [data-s]').forEach(b=>b.addEventListener('click',()=>{st.split=b.dataset.s;apply();keep()}));
+apply();
+/* Unselect all leaves one text on the page: the one chosen beside it, the same choice on every page */
+const BASE={sa:'orig',kn:'kan'};
+let base='sa';try{if(localStorage.getItem('sk-base')==='kn')base='kn'}catch(e){}
+const baseUi=()=>document.querySelectorAll('#baseSeg button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.k===base)));
+const onlyBase=()=>{st.hide=BLOCKS.map(([k])=>k).filter(k=>k!==BASE[base]);st.base=base;BLOCKS.forEach(([k])=>['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=!st.hide.includes(k)}));apply();keep()};
+const swapBase=()=>{const old=BASE[base==='kn'?'sa':'kn'];st.hide=st.hide.filter(k=>k!==BASE[base]&&k!==old).concat(old);st.base=base;[BASE[base],old].forEach(k=>['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=k!==old}));apply();keep()};
+$('clearBtn').addEventListener('click',onlyBase);
+document.querySelectorAll('#baseSeg button').forEach(x=>x.addEventListener('click',()=>{base=x.dataset.k;try{localStorage.setItem('sk-base',base)}catch(e){}baseUi();swapBase()}));
+baseUi();if((st.base||'sa')!==base)swapBase();
+/* typical verse height for off-screen verses, so scrolling stays steady (content-visibility) */
+const est=()=>{const H=innerHeight,vs=[...document.querySelectorAll('.verse')].map(v=>v.getBoundingClientRect()).filter(r=>r.bottom>-H&&r.top<4*H&&r.height>50).map(r=>r.height);if(vs.length)document.documentElement.style.setProperty('--vh',Math.round(vs.reduce((a,b)=>a+b,0)/vs.length)+'px')};
+const est2=()=>requestAnimationFrame(est);
+est2();let rt;window.addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(est2,300)});
+document.querySelectorAll('.tools button,.base button,#chips input,#qs input').forEach(x=>x.addEventListener(x.tagName==='INPUT'?'change':'click',est2));
+
+/* go to sarga */
+let at='';
+const jump=n=>{const t=$('sarga-'+n);if(!t)return;$('goto').value=String(n);at=String(n);hold(t,()=>navH()+8);try{history.replaceState(null,'','#sarga-'+n)}catch(e){}};
+const bar=()=>document.documentElement.style.setProperty('--nav',navH()+'px');
+bar();window.addEventListener('resize',bar);
+$('goto').addEventListener('change',()=>{mark();jump($('goto').value)});
+$('goBtn').addEventListener('click',()=>{const t=$('sarga-'+$('goto').value);if(t&&Math.abs(t.getBoundingClientRect().top-navH()-8)>20)mark();jump($('goto').value)});
+$('topBtn').addEventListener('click',()=>{mark();holdId++;window.scrollTo(0,0)});
+/* Back: after a Go or Top, to the place you were reading; otherwise to the page you came from */
+const trail=[];
+const mark=()=>{const h=navH(),v=[...document.querySelectorAll('.verse')].find(x=>x.getBoundingClientRect().bottom>h+40);
+  trail.push(scrollY<5||!v||v.getBoundingClientRect().top>innerHeight?null:[v,v.getBoundingClientRect().top,at])};
+$('backBtn').addEventListener('click',()=>{
+  if(trail.length){const t=trail.pop();if(t){hold(t[0],()=>t[1]);if(t[2])$('goto').value=at=t[2]}else{holdId++;window.scrollTo(0,0)}return}
+  let from='';try{const u=new URL(document.referrer);if(u.origin===location.origin&&u.pathname!==location.pathname)from=u.href}catch(e){}
+  if(from&&history.length>1)history.back();else location.href=from||'index.html'});
+
+const fromHash=()=>{const m=/^#sarga-(\d+)$/.exec(location.hash);if(m&&$('sarga-'+m[1])){$('goto').value=m[1];jump(m[1])}};
+window.addEventListener('hashchange',fromHash);fromHash();
+
+/* saving */
+const msg=t=>{$('saveMsg').textContent=t};
+const shownList=()=>BLOCKS.filter(([k])=>!st.hide.includes(k)).map(([,l])=>l).join(', ');
+const fname=(n,ext)=>`Sudarshana-Gadyam.${ext}`;
+const sargaBody=n=>{
+  const sg=SARGAS.find(x=>String(x.n)===String(n));
+  const wrap=document.createElement('div');
+  wrap.innerHTML=`<h2>${esc(sg.name)} · ${esc(sg.t)}</h2><p class="sub">Sudarshana Gadyam · ${(c=>c?c+' passages':sg.verses.length+' lines')(sg.verses.filter(v=>v.vn!=='').length)} · ${esc(shownList())}</p>`+sg.verses.map((v,i)=>verseHTML(v,i,sg.n)).join('');
+  st.hide.forEach(k=>wrap.querySelectorAll('.'+k).forEach(el=>el.remove()));
+  wrap.querySelectorAll('.mean').forEach(el=>{if(!el.children.length)el.remove()});
+  if(st.split==='mid')wrap.querySelectorAll('.g').forEach(el=>el.remove());
+  return wrap;
+};
+const errText=e=>e&&e.code==='declined'?'Download cancelled.':e&&e.code==='rate_limited'?'A download is already waiting for your answer.':'This view cannot save files. Open the page on claude.ai in a browser to download.';
+let dl=null,lib=null;
+const loadLib=()=>lib||(lib=new Promise((res,rej)=>{const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js';sc.onload=()=>res(window.html2pdf);sc.onerror=()=>{lib=null;rej(new Error('load'))};document.head.appendChild(sc)}));
+const busy=async(btn,fn)=>{if(!dl){msg('Downloads work when the page is opened on claude.ai by a signed-in viewer.');return}btn.disabled=true;try{await fn()}catch(e){msg(e&&e.message==='load'?'Could not load the PDF maker. Check your connection and try again.':errText(e))}finally{btn.disabled=false}};
+const css=()=>[...document.querySelectorAll('style:not(#fonts)')].find(x=>x.textContent.includes('VOICE')).textContent;
+let FONTS='';fetch('fonts.css').then(r=>r.text()).then(t=>{FONTS=t}).catch(()=>{});
+const fontLink=()=>`<style id="fonts">${FONTS}</style>`;
+
+$('pdfBtn').addEventListener('click',()=>busy($('pdfBtn'),async()=>{
+  const n=$('sarga').value,paper=$('paper').value;
+  msg('Preparing the PDF…');
+  const h2p=await loadLib();await document.fonts.ready;
+  const box=sargaBody(n);box.className='print';
+  const stage=document.createElement('div');stage.className='offstage';stage.appendChild(box);document.body.appendChild(stage);
+  try{
+    const blob=await h2p().set({margin:[12,12,14,12],image:{type:'jpeg',quality:0.95},html2canvas:{scale:2,backgroundColor:'#ffffff',scrollX:0,scrollY:0,windowWidth:800},jsPDF:{unit:'mm',format:paper,orientation:'portrait'},pagebreak:{mode:['css'],avoid:'.verse'}}).from(box).outputPdf('blob');
+    msg('Confirm the download to save it.');
+    await dl.save({filename:fname(n,'pdf'),data:blob});
+    msg('PDF saved: '+fname(n,'pdf'));
+  }finally{stage.remove()}
+}));
+
+$('htmlBtn').addEventListener('click',()=>busy($('htmlBtn'),async()=>{
+  const n=$('sarga').value,paper=$('paper').value;
+  const doc=`<!DOCTYPE html><html lang="sa"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${fname(n,'html')}</title>${fontLink()}<style>${css()}
+:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--gold:#d99a22!important;--panel:#f6efe4!important;--fs:${st.fs}}
+body{max-width:760px;margin:24px auto;padding:0 16px}
+@page{size:${paper==='a4'?'A4':'letter'};margin:14mm}
+@media print{body{margin:0;max-width:none}}
+</style></head><body class="pdoc">${sargaBody(n).innerHTML}</body></html>`;
+  msg('Confirm the download to save it.');
+  await dl.save({filename:fname(n,'html'),data:doc});
+  msg('Saved '+fname(n,'html')+'. Open it and choose Print, then Save as PDF.');
+}));
+
+$('offBtn').addEventListener('click',()=>busy($('offBtn'),async()=>{
+  const strip=sel=>{const c=document.querySelector(sel).cloneNode(true);c.querySelectorAll('#chips,#qs,#verses,#goto,#sarga,#range').forEach(x=>x.innerHTML='');return c.outerHTML};
+  const doc=`<!DOCTYPE html>
+<html lang="sa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(document.title)}</title>
+${fontLink()}
+<style>${css()}</style>
+</head>
+<body>
+${strip('header')}
+${strip('nav.jump')}
+${strip('main')}
+${strip('footer')}
+<script>${$('app').textContent}<\/script>
+</body>
+</html>`;
+  msg('Confirm the download to save it.');
+  await dl.save({filename:'Sudarshana-Gadyam-chanting.html',data:doc});
+  msg('Saved Sudarshana-Gadyam-chanting.html. Share this one file; anyone can open it in a web browser, no sign-in needed.');
+}));
+
+const only=n=>{let s=$('printOnly');if(!s){s=document.createElement('style');s.id='printOnly';document.head.appendChild(s)}
+  s.textContent=n?`@media print{.verse:not([data-sarga="${n}"]),.sh:not(#sarga-${n}){display:none!important}#sarga-${n}{break-before:auto!important;page-break-before:auto!important}}`:''};
+window.addEventListener('afterprint',()=>only(''));
+$('printBtn').addEventListener('click',()=>{only($('sarga').value);window.print()});
+$('printAllBtn').addEventListener('click',()=>{
+  const n=SARGAS.reduce((a,s)=>a+s.verses.length,0);
+  if(n>300&&!confirm(`The whole text is ${n} verses, so the PDF will be very long. To make it shorter, untick the scripts you don't need first. Continue?`))return;
+  only('');window.print();
+});
+
+if(!(window.claude&&window.claude.use)){
+  ['pdfBtn','htmlBtn','offBtn','paper'].forEach(id=>$(id).hidden=true);
+}else{
+  (async()=>{try{dl=await window.claude.use('downloads')}catch(e){dl=null}
+    if(!dl)msg('Downloads work when the page is opened on claude.ai by a signed-in viewer.')})();
+}
+}
+</script>
+</body>
+</html>

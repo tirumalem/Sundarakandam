@@ -1,0 +1,592 @@
+n: 1
+name: śrī nāmarāmāyaṇam
+t: Nama Ramayanam
+source: https://www.prapatti.com/slokas/english/naamaraamaayana.pdf (Sunder Kidambi)
+mode: prose
+
+@ -
+ōṃ śrī_sītā_lakṣmaṇa_bharata_śatrughna_hanumat_samēta
+śrī_rāmacandra_parabrahmaṇē namaḥ
+me: Om. Salutations to Sri Ramachandra, the Supreme Brahman, together with Sita, Lakshmana, Bharata, Shatrughna and Hanuman.
+mk: ಓಂ. ಸೀತೆ, ಲಕ್ಷ್ಮಣ, ಭರತ, ಶತ್ರುಘ್ನ, ಹನುಮಂತರೊಡನೆ ಕೂಡಿರುವ ಪರಬ್ರಹ್ಮನಾದ ಶ್ರೀರಾಮಚಂದ್ರನಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 1  h=bālakāṇḍam
+śuddha_brahma_parātpara rāma
+me: O Rama, the pure Brahman, higher than the highest!
+mk: ಶುದ್ಧ ಬ್ರಹ್ಮನೇ, ಶ್ರೇಷ್ಠರಿಗಿಂತ ಶ್ರೇಷ್ಠನೇ, ರಾಮ!
+
+@ 2
+kālātmaka_paramēśvara rāma
+me: O Rama, the Supreme Lord who is the very self of Time!
+mk: ಕಾಲಸ್ವರೂಪನಾದ ಪರಮೇಶ್ವರನೇ, ರಾಮ!
+
+@ 3
+śēṣa_talpa_sukha_nidrita rāma
+me: O Rama, who sleeps happily on the couch of Adishesha!
+mk: ಆದಿಶೇಷನ ಹಾಸಿಗೆಯ ಮೇಲೆ ಸುಖವಾಗಿ ಮಲಗಿರುವವನೇ, ರಾಮ!
+
+@ 4
+brahmādyamara_prārthita rāma
+me: O Rama, who was prayed to by Brahma and the other gods (to come down to earth)!
+mk: ಬ್ರಹ್ಮಾದಿ ದೇವತೆಗಳಿಂದ ಪ್ರಾರ್ಥಿಸಲ್ಪಟ್ಟವನೇ, ರಾಮ!
+
+@ 5
+caṇḍa_kiraṇa_kula_maṇḍana rāma
+me: O Rama, the ornament of the dynasty of the Sun, whose rays are fierce!
+mk: ಸೂರ್ಯವಂಶದ ಅಲಂಕಾರನೇ, ರಾಮ!
+
+@ 6
+śrīmad_daśaratha_nandana rāma
+me: O Rama, the son and delight of the glorious Dasharatha!
+mk: ಶ್ರೀಮಾನ್ ದಶರಥನ ಮಗನೇ, ಆನಂದನೇ, ರಾಮ!
+
+@ 7
+kausalyā_sukha_vardhana rāma
+me: O Rama, who increased the happiness of Kausalya!
+mk: ಕೌಸಲ್ಯೆಯ ಸುಖವನ್ನು ಹೆಚ್ಚಿಸಿದವನೇ, ರಾಮ!
+
+@ 8
+viśvāmitra_priya_dhana rāma
+me: O Rama, the beloved treasure of Vishvamitra!
+mk: ವಿಶ್ವಾಮಿತ್ರರ ಪ್ರಿಯ ಸಂಪತ್ತೇ, ರಾಮ!
+
+@ 9
+ghōra_tāṭakā_ghātaka rāma
+me: O Rama, slayer of the dreadful Tataka!
+mk: ಭಯಂಕರಿ ತಾಟಕೆಯನ್ನು ಕೊಂದವನೇ, ರಾಮ!
+
+@ 10
+mārīcādi_nipātaka rāma
+me: O Rama, who struck down Maricha and the other rakshasas!
+mk: ಮಾರೀಚಾದಿ ರಾಕ್ಷಸರನ್ನು ಉರುಳಿಸಿದವನೇ, ರಾಮ!
+
+@ 11
+kauśika_makha_saṃrakṣaka rāma
+me: O Rama, protector of the sacrifice of Kaushika (Vishvamitra)!
+mk: ಕೌಶಿಕರ (ವಿಶ್ವಾಮಿತ್ರರ) ಯಜ್ಞವನ್ನು ರಕ್ಷಿಸಿದವನೇ, ರಾಮ!
+
+@ 12
+śrīmad_ahalyōddhāraka rāma
+me: O Rama, who raised up and redeemed the noble Ahalya!
+mk: ಪೂಜ್ಯಳಾದ ಅಹಲ್ಯೆಯನ್ನು ಉದ್ಧರಿಸಿದವನೇ, ರಾಮ!
+
+@ 13
+gautama_muni_sampūjita rāma
+me: O Rama, honoured with worship by the sage Gautama!
+mk: ಗೌತಮ ಮುನಿಯಿಂದ ಪೂಜಿಸಲ್ಪಟ್ಟವನೇ, ರಾಮ!
+
+@ 14
+sura_muni_vara_gaṇa_saṃstuta rāma
+me: O Rama, praised by the hosts of gods and great sages!
+mk: ದೇವತೆಗಳ ಹಾಗೂ ಶ್ರೇಷ್ಠ ಮುನಿಗಳ ಗುಂಪುಗಳಿಂದ ಸ್ತುತಿಸಲ್ಪಟ್ಟವನೇ, ರಾಮ!
+
+@ 15
+nāvika_dhāvita_mṛdu_pada rāma
+me: O Rama, whose soft feet were washed by the boatman!
+mk: ಅಂಬಿಗನಿಂದ ತೊಳೆಯಲ್ಪಟ್ಟ ಮೃದುವಾದ ಪಾದಗಳುಳ್ಳವನೇ, ರಾಮ!
+
+@ 16
+mithilā_pura_jana_mōhaka rāma
+me: O Rama, who charmed the people of the city of Mithila!
+mk: ಮಿಥಿಲಾನಗರದ ಜನರನ್ನು ಮೋಹಗೊಳಿಸಿದವನೇ, ರಾಮ!
+
+@ 17
+vidēha_mānasa_rañjaka rāma
+me: O Rama, who delighted the heart of the king of Videha (Janaka)!
+mk: ವಿದೇಹರಾಜನ (ಜನಕನ) ಮನಸ್ಸನ್ನು ಸಂತೋಷಪಡಿಸಿದವನೇ, ರಾಮ!
+
+@ 18
+tryambaka_kārmuka_bhañjaka rāma
+me: O Rama, who broke the bow of Tryambaka (Shiva)!
+mk: ತ್ರ್ಯಂಬಕನ (ಶಿವನ) ಧನುಸ್ಸನ್ನು ಮುರಿದವನೇ, ರಾಮ!
+
+@ 19
+sītārpita_vara_mālika rāma
+me: O Rama, on whom Sita placed the wedding garland!
+mk: ಸೀತೆಯಿಂದ ವರಮಾಲೆಯನ್ನು ಹಾಕಿಸಿಕೊಂಡವನೇ, ರಾಮ!
+
+@ 20
+kṛta_vaivāhika_kautuka rāma
+me: O Rama, who joyfully went through the wedding rites!
+mk: ವಿವಾಹದ ಮಂಗಳಕಾರ್ಯವನ್ನು ಸಂಭ್ರಮದಿಂದ ನೆರವೇರಿಸಿಕೊಂಡವನೇ, ರಾಮ!
+
+@ 21
+bhārgava_darpa_vināśaka rāma
+me: O Rama, who destroyed the pride of Bhargava (Parashurama)!
+mk: ಭಾರ್ಗವನ (ಪರಶುರಾಮನ) ಗರ್ವವನ್ನು ನಾಶಮಾಡಿದವನೇ, ರಾಮ!
+
+@ 22
+śrīmad_ayōdhyā_pālaka rāma
+me: O Rama, protector of the glorious Ayodhya!
+mk: ವೈಭವಯುತ ಅಯೋಧ್ಯೆಯನ್ನು ಪಾಲಿಸುವವನೇ, ರಾಮ!
+
+@ -
+rāma rāma jaya rājā rāma
+rāma rāma jaya sītā rāma
+me: Rama, Rama, victory to King Rama! Rama, Rama, victory to Sita's Rama!
+mk: ರಾಮ ರಾಮ, ರಾಜಾ ರಾಮನಿಗೆ ಜಯವಾಗಲಿ! ರಾಮ ರಾಮ, ಸೀತಾ ರಾಮನಿಗೆ ಜಯವಾಗಲಿ!
+
+@ 23  h=ayōdhyākāṇḍam
+agaṇita_guṇa_gaṇa_bhūṣita rāma
+me: O Rama, adorned with countless hosts of virtues!
+mk: ಎಣಿಸಲಾಗದ ಗುಣಗಳ ಸಮೂಹದಿಂದ ಅಲಂಕೃತನಾದವನೇ, ರಾಮ!
+
+@ 24
+avanī_tanayā_kāmita rāma
+me: O Rama, beloved of Sita, the daughter of the Earth!
+mk: ಭೂಮಿಪುತ್ರಿ ಸೀತೆಯಿಂದ ಪ್ರೀತಿಸಲ್ಪಟ್ಟವನೇ, ರಾಮ!
+
+@ 25
+rākā_candra_samānana rāma
+me: O Rama, whose face is like the full moon!
+mk: ಹುಣ್ಣಿಮೆಯ ಚಂದ್ರನಂತಹ ಮುಖವುಳ್ಳವನೇ, ರಾಮ!
+
+@ 26
+pitṛ_vākyāśrita_kānana rāma
+me: O Rama, who went to the forest to keep his father's word!
+mk: ತಂದೆಯ ಮಾತನ್ನು ನಡೆಸಲು ಕಾಡನ್ನು ಸೇರಿದವನೇ, ರಾಮ!
+
+@ 27
+priya_guha_vinivēdita_pada rāma
+me: O Rama, who offered his feet to his dear friend Guha!
+mk: ಪ್ರಿಯ ಗೆಳೆಯ ಗುಹನಿಗೆ ತನ್ನ ಪಾದಗಳನ್ನು ಒಪ್ಪಿಸಿದವನೇ, ರಾಮ!
+
+@ 28
+tat_kṣālita_nija_mṛdu_pada rāma
+me: O Rama, whose own soft feet were washed by him (Guha)!
+mk: ಅವನಿಂದ (ಗುಹನಿಂದ) ತೊಳೆಯಲ್ಪಟ್ಟ ಮೃದುವಾದ ಪಾದಗಳುಳ್ಳವನೇ, ರಾಮ!
+
+@ 29
+bharadvāja_mukhānandaka rāma
+me: O Rama, who gave joy to Bharadvaja and the other sages!
+mk: ಭರದ್ವಾಜರೇ ಮೊದಲಾದ ಮುನಿಗಳಿಗೆ ಆನಂದವನ್ನು ನೀಡಿದವನೇ, ರಾಮ!
+
+@ 30
+citrakūṭādri_nikētana rāma
+me: O Rama, who made his home on the Chitrakuta hill!
+mk: ಚಿತ್ರಕೂಟ ಪರ್ವತದಲ್ಲಿ ಮನೆ ಮಾಡಿಕೊಂಡವನೇ, ರಾಮ!
+
+@ 31
+daśaratha_santata_cintita rāma
+me: O Rama, constantly thought of by Dasharatha!
+mk: ದಶರಥನಿಂದ ಸದಾ ಚಿಂತಿಸಲ್ಪಟ್ಟವನೇ, ರಾಮ!
+
+@ 32
+kaikēyī_tanayārthita rāma
+me: O Rama, entreated (to return) by Bharata, the son of Kaikeyi!
+mk: ಕೈಕೇಯಿಯ ಮಗನಾದ ಭರತನಿಂದ (ಹಿಂತಿರುಗಲು) ಬೇಡಲ್ಪಟ್ಟವನೇ, ರಾಮ!
+
+@ 33
+viracita_nija_pitṛ_karmaka rāma
+me: O Rama, who performed the last rites for his own father!
+mk: ತನ್ನ ತಂದೆಯ ಪಿತೃಕರ್ಮವನ್ನು ನೆರವೇರಿಸಿದವನೇ, ರಾಮ!
+
+@ 34
+bharatārpita_nija_pāduka rāma
+me: O Rama, who gave his own sandals to Bharata!
+mk: ತನ್ನ ಪಾದುಕೆಗಳನ್ನು ಭರತನಿಗೆ ನೀಡಿದವನೇ, ರಾಮ!
+
+@ -
+rāma rāma jaya rājā rāma
+rāma rāma jaya sītā rāma
+me: Rama, Rama, victory to King Rama! Rama, Rama, victory to Sita's Rama!
+mk: ರಾಮ ರಾಮ, ರಾಜಾ ರಾಮನಿಗೆ ಜಯವಾಗಲಿ! ರಾಮ ರಾಮ, ಸೀತಾ ರಾಮನಿಗೆ ಜಯವಾಗಲಿ!
+
+@ 35  h=araṇyakāṇḍam
+daṇḍakā_vana_jana_pāvana rāma
+me: O Rama, who purified the people of the Dandaka forest!
+mk: ದಂಡಕಾರಣ್ಯದ ಜನರನ್ನು ಪಾವನಗೊಳಿಸಿದವನೇ, ರಾಮ!
+
+@ 36
+duṣṭa_virādha_vināśana rāma
+me: O Rama, destroyer of the wicked Viradha!
+mk: ದುಷ್ಟ ವಿರಾಧನನ್ನು ನಾಶಮಾಡಿದವನೇ, ರಾಮ!
+
+@ 37
+śarabhaṅga_sutīkṣṇārcita rāma
+me: O Rama, worshipped by the sages Sharabhanga and Sutikshna!
+mk: ಶರಭಂಗ ಮತ್ತು ಸುತೀಕ್ಷ್ಣ ಮುನಿಗಳಿಂದ ಪೂಜಿಸಲ್ಪಟ್ಟವನೇ, ರಾಮ!
+
+@ 38
+agastyānugraha_vardhita rāma
+me: O Rama, whose strength grew by the blessing of Agastya!
+mk: ಅಗಸ್ತ್ಯರ ಅನುಗ್ರಹದಿಂದ ವೃದ್ಧಿಗೊಂಡವನೇ, ರಾಮ!
+
+@ 39
+gṛdhrādhipa_saṃsēvita rāma
+me: O Rama, served by Jatayu, the king of vultures!
+mk: ಹದ್ದುಗಳ ರಾಜನಾದ ಜಟಾಯುವಿನಿಂದ ಸೇವಿಸಲ್ಪಟ್ಟವನೇ, ರಾಮ!
+
+@ 40
+pañcavaṭī_taṭa_susthita rāma
+me: O Rama, who lived happily on the riverbank at Panchavati!
+mk: ಪಂಚವಟಿಯ ನದಿತೀರದಲ್ಲಿ ಸುಖವಾಗಿ ನೆಲೆಸಿದವನೇ, ರಾಮ!
+
+@ 41
+śūrpaṇakhārti_vidhāyaka rāma
+me: O Rama, who brought distress upon Shurpanakha!
+mk: ಶೂರ್ಪಣಖೆಗೆ ಸಂಕಟವನ್ನು ಉಂಟುಮಾಡಿದವನೇ, ರಾಮ!
+
+@ 42
+khara_dūṣaṇa_mukha_sūdaka rāma
+me: O Rama, slayer of Khara, Dushana and the others!
+mk: ಖರ, ದೂಷಣ ಮೊದಲಾದವರನ್ನು ಸಂಹರಿಸಿದವನೇ, ರಾಮ!
+
+@ 43
+sītā_priya_hariṇānuga rāma
+me: O Rama, who followed the deer that Sita loved!
+mk: ಸೀತೆಗೆ ಪ್ರಿಯವಾದ ಜಿಂಕೆಯನ್ನು ಹಿಂಬಾಲಿಸಿದವನೇ, ರಾಮ!
+
+@ 44
+mārīcārti_kṛd_āśuga rāma
+me: O Rama, whose arrow brought agony to Maricha!
+mk: ಮಾರೀಚನಿಗೆ ಸಂಕಟ ತಂದ ಬಾಣವುಳ್ಳವನೇ, ರಾಮ!
+
+@ 45
+vinaṣṭa_sītānvēṣaka rāma
+me: O Rama, who searched for the lost Sita!
+mk: ಕಳೆದುಹೋದ ಸೀತೆಯನ್ನು ಹುಡುಕಿದವನೇ, ರಾಮ!
+
+@ 46
+gṛdhrādhipa_gati_dāyaka rāma
+me: O Rama, who gave the highest state to Jatayu, the king of vultures!
+mk: ಹದ್ದುಗಳ ರಾಜನಾದ ಜಟಾಯುವಿಗೆ ಉತ್ತಮ ಗತಿಯನ್ನು ನೀಡಿದವನೇ, ರಾಮ!
+
+@ 47
+śabarī_datta_phalāśana rāma
+me: O Rama, who ate the fruits offered by Shabari!
+mk: ಶಬರಿ ನೀಡಿದ ಹಣ್ಣುಗಳನ್ನು ತಿಂದವನೇ, ರಾಮ!
+
+@ 48
+kabandha_bāhu_cchēdana rāma
+me: O Rama, who cut off the arms of Kabandha!
+mk: ಕಬಂಧನ ತೋಳುಗಳನ್ನು ಕತ್ತರಿಸಿದವನೇ, ರಾಮ!
+
+@ -
+rāma rāma jaya rājā rāma
+rāma rāma jaya sītā rāma
+me: Rama, Rama, victory to King Rama! Rama, Rama, victory to Sita's Rama!
+mk: ರಾಮ ರಾಮ, ರಾಜಾ ರಾಮನಿಗೆ ಜಯವಾಗಲಿ! ರಾಮ ರಾಮ, ಸೀತಾ ರಾಮನಿಗೆ ಜಯವಾಗಲಿ!
+
+@ 49  h=kiṣkindhākāṇḍam
+hanumat_sēvita_nija_pada rāma
+me: O Rama, whose feet were served by Hanuman!
+mk: ಹನುಮಂತನಿಂದ ಸೇವಿಸಲ್ಪಟ್ಟ ಪಾದಗಳುಳ್ಳವನೇ, ರಾಮ!
+
+@ 50
+nata_sugrīvābhīṣṭa_da rāma
+me: O Rama, who granted the wishes of Sugriva, who bowed to him!
+mk: ತನಗೆ ನಮಿಸಿದ ಸುಗ್ರೀವನ ಇಷ್ಟಾರ್ಥವನ್ನು ನೀಡಿದವನೇ, ರಾಮ!
+
+@ 51
+garvita_vāli_saṃhāraka rāma
+me: O Rama, slayer of the proud Vali!
+mk: ಗರ್ವಿಷ್ಠ ವಾಲಿಯನ್ನು ಸಂಹರಿಸಿದವನೇ, ರಾಮ!
+
+@ 52
+vānara_dūta_prēṣaka rāma
+me: O Rama, who sent out the monkeys as messengers (to find Sita)!
+mk: ವಾನರ ದೂತರನ್ನು (ಸೀತೆಯನ್ನು ಹುಡುಕಲು) ಕಳುಹಿಸಿದವನೇ, ರಾಮ!
+
+@ 53
+hitakara_lakṣmaṇa_saṃyuta rāma
+me: O Rama, ever accompanied by Lakshmana, who did him good!
+mk: ಹಿತವನ್ನು ಮಾಡುವ ಲಕ್ಷ್ಮಣನೊಡನೆ ಕೂಡಿರುವವನೇ, ರಾಮ!
+
+@ -
+rāma rāma jaya rājā rāma
+rāma rāma jaya sītā rāma
+me: Rama, Rama, victory to King Rama! Rama, Rama, victory to Sita's Rama!
+mk: ರಾಮ ರಾಮ, ರಾಜಾ ರಾಮನಿಗೆ ಜಯವಾಗಲಿ! ರಾಮ ರಾಮ, ಸೀತಾ ರಾಮನಿಗೆ ಜಯವಾಗಲಿ!
+
+@ 54  h=sundarakāṇḍam
+kapi_vara_santata_saṃsmṛta rāma
+me: O Rama, constantly remembered by Hanuman, the best of monkeys!
+mk: ಕಪಿಶ್ರೇಷ್ಠ ಹನುಮಂತನಿಂದ ಸದಾ ಸ್ಮರಿಸಲ್ಪಡುವವನೇ, ರಾಮ!
+
+@ 55
+tad_gati_vighna_dhvaṃsaka rāma
+me: O Rama, who destroyed the obstacles on his (Hanuman's) path!
+mk: ಅವನ (ಹನುಮಂತನ) ಪಯಣದ ವಿಘ್ನಗಳನ್ನು ನಾಶಮಾಡಿದವನೇ, ರಾಮ!
+
+@ 56
+sītā_prāṇādhāraka rāma
+me: O Rama, the support of Sita's very life!
+mk: ಸೀತೆಯ ಪ್ರಾಣಕ್ಕೆ ಆಧಾರನಾದವನೇ, ರಾಮ!
+
+@ 57
+duṣṭa_daśānana_dūṣita rāma
+me: O Rama, reviled by the wicked ten-headed Ravana!
+mk: ದುಷ್ಟ ದಶಮುಖ ರಾವಣನಿಂದ ನಿಂದಿಸಲ್ಪಟ್ಟವನೇ, ರಾಮ!
+
+@ 58
+śiṣṭa_hanūmad_bhūṣita rāma
+me: O Rama, extolled by the noble Hanuman!
+mk: ಸಜ್ಜನ ಹನುಮಂತನಿಂದ ಹೊಗಳಲ್ಪಟ್ಟವನೇ, ರಾಮ!
+
+@ 59
+sītā_vēdita_kākāvana rāma
+me: O Rama, whose protection of the crow (Kakasura) Sita recalled (to Hanuman)!
+mk: ನೀನು ಕಾಗೆಯನ್ನು (ಕಾಕಾಸುರನನ್ನು) ಕಾಪಾಡಿದ ಕಥೆಯನ್ನು ಸೀತೆಯು (ಹನುಮಂತನಿಗೆ) ನೆನಪಿಸಿ ಹೇಳಿದಳು; ಅಂಥ ರಾಮನೇ!
+
+@ 60
+kṛta_cūḍāmaṇi_darśana rāma
+me: O Rama, who looked upon the crest jewel (sent by Sita)!
+mk: (ಸೀತೆ ಕಳುಹಿಸಿದ) ಚೂಡಾಮಣಿಯನ್ನು ನೋಡಿದವನೇ, ರಾಮ!
+
+@ 61
+kapi_vara_vacanāśvāsita rāma
+me: O Rama, comforted by the words of Hanuman, the best of monkeys!
+mk: ಕಪಿಶ್ರೇಷ್ಠನ ಮಾತುಗಳಿಂದ ಸಮಾಧಾನಗೊಂಡವನೇ, ರಾಮ!
+
+@ -
+rāma rāma jaya rājā rāma
+rāma rāma jaya sītā rāma
+me: Rama, Rama, victory to King Rama! Rama, Rama, victory to Sita's Rama!
+mk: ರಾಮ ರಾಮ, ರಾಜಾ ರಾಮನಿಗೆ ಜಯವಾಗಲಿ! ರಾಮ ರಾಮ, ಸೀತಾ ರಾಮನಿಗೆ ಜಯವಾಗಲಿ!
+
+@ 62  h=yuddhakāṇḍam
+rāvaṇa_nidhana_prasthita rāma
+me: O Rama, who set out to destroy Ravana!
+mk: ರಾವಣನನ್ನು ಕೊಲ್ಲಲು ಹೊರಟವನೇ, ರಾಮ!
+
+@ 63
+vānara_sainya_samāvṛta rāma
+me: O Rama, surrounded by the army of monkeys!
+mk: ವಾನರ ಸೈನ್ಯದಿಂದ ಸುತ್ತುವರಿಯಲ್ಪಟ್ಟವನೇ, ರಾಮ!
+
+@ 64
+śōṣita_sarid_īśārthita rāma
+me: O Rama, entreated by the lord of rivers (the Ocean) when he was about to dry him up!
+mk: ಒಣಗಿಸಲು ಮುಂದಾದಾಗ ನದಿಗಳ ಒಡೆಯನಾದ ಸಮುದ್ರನಿಂದ ಬೇಡಲ್ಪಟ್ಟವನೇ, ರಾಮ!
+
+@ 65
+vibhīṣaṇābhaya_dāyaka rāma
+me: O Rama, who gave Vibhishana the assurance of protection!
+mk: ವಿಭೀಷಣನಿಗೆ ಅಭಯವನ್ನು ನೀಡಿದವನೇ, ರಾಮ!
+
+@ 66
+parvata_sētu_nibandhaka rāma
+me: O Rama, who built the bridge of rocks across the sea!
+mk: ಬಂಡೆಗಳಿಂದ ಸಮುದ್ರಕ್ಕೆ ಸೇತುವೆ ಕಟ್ಟಿಸಿದವನೇ, ರಾಮ!
+
+@ 67
+kumbhakarṇa_śira_cchēdaka rāma
+me: O Rama, who cut off the head of Kumbhakarna!
+mk: ಕುಂಭಕರ್ಣನ ತಲೆಯನ್ನು ಕತ್ತರಿಸಿದವನೇ, ರಾಮ!
+
+@ 68
+rākṣasa_saṅgha_vimardaka rāma
+me: O Rama, who crushed the hosts of rakshasas!
+mk: ರಾಕ್ಷಸರ ಗುಂಪುಗಳನ್ನು ಮರ್ದಿಸಿದವನೇ, ರಾಮ!
+
+@ 69
+ahi_mahi_rāvaṇa_cāraṇa rāma
+me: O Rama, who overcame Ahiravana and Mahiravana!
+mk: ಅಹಿರಾವಣ, ಮಹಿರಾವಣರನ್ನು ಮಣಿಸಿದವನೇ, ರಾಮ!
+
+@ 70
+saṃhṛta_daśa_mukha_rāvaṇa rāma
+me: O Rama, who slew the ten-faced Ravana!
+mk: ಹತ್ತು ತಲೆಯ ರಾವಣನನ್ನು ಸಂಹರಿಸಿದವನೇ, ರಾಮ!
+
+@ 71
+vidhi_bhava_mukha_sura_saṃstuta rāma
+me: O Rama, praised by Brahma, Shiva and the other gods!
+mk: ಬ್ರಹ್ಮ, ಶಿವ ಮೊದಲಾದ ದೇವತೆಗಳಿಂದ ಸ್ತುತಿಸಲ್ಪಟ್ಟವನೇ, ರಾಮ!
+
+@ 72
+kha_sthita_daśaratha_vīkṣita rāma
+me: O Rama, beheld by Dasharatha standing in the sky!
+mk: ಆಕಾಶದಲ್ಲಿ ನಿಂತಿದ್ದ ದಶರಥನಿಂದ ನೋಡಲ್ಪಟ್ಟವನೇ, ರಾಮ!
+
+@ 73
+sītā_darśana_mōdita rāma
+me: O Rama, overjoyed at seeing Sita!
+mk: ಸೀತೆಯನ್ನು ಕಂಡು ಸಂತೋಷಗೊಂಡವನೇ, ರಾಮ!
+
+@ 74
+abhiṣikta_vibhīṣaṇa_nata rāma
+me: O Rama, to whom Vibhishana bowed after being crowned king!
+mk: ಪಟ್ಟಾಭಿಷಿಕ್ತನಾದ ವಿಭೀಷಣನಿಂದ ನಮಿಸಲ್ಪಟ್ಟವನೇ, ರಾಮ!
+
+@ 75
+puṣpaka_yānārōhaṇa rāma
+me: O Rama, who mounted the Pushpaka chariot!
+mk: ಪುಷ್ಪಕ ವಿಮಾನವನ್ನು ಏರಿದವನೇ, ರಾಮ!
+
+@ 76
+bharadvājābhiniṣēvaṇa rāma
+me: O Rama, who was honoured and served by Bharadvaja (on the way back)!
+mk: (ಹಿಂತಿರುಗುವಾಗ) ಭರದ್ವಾಜರಿಂದ ಸತ್ಕರಿಸಲ್ಪಟ್ಟವನೇ, ರಾಮ!
+
+@ 77
+bharata_prāṇa_priyakara rāma
+me: O Rama, who brought joy to Bharata, dear as life to him!
+mk: ಪ್ರಾಣಪ್ರಿಯನಾದ ಭರತನಿಗೆ ಸಂತೋಷ ತಂದವನೇ, ರಾಮ!
+
+@ 78
+sākēta_purī_bhūṣaṇa rāma
+me: O Rama, the ornament of the city of Saketa (Ayodhya)!
+mk: ಸಾಕೇತನಗರದ (ಅಯೋಧ್ಯೆಯ) ಅಲಂಕಾರನೇ, ರಾಮ!
+
+@ 79
+sakala_svīya_samānata rāma
+me: O Rama, honoured by all his own people!
+mk: ತನ್ನವರೆಲ್ಲರಿಂದ ಗೌರವಿಸಲ್ಪಟ್ಟವನೇ, ರಾಮ!
+
+@ 80
+ratna_lasat_pīṭhāsthita rāma
+me: O Rama, seated on the throne shining with gems!
+mk: ರತ್ನಗಳಿಂದ ಹೊಳೆಯುವ ಸಿಂಹಾಸನದಲ್ಲಿ ಕುಳಿತವನೇ, ರಾಮ!
+
+@ 81
+paṭṭābhiṣēkālaṅkṛta rāma
+me: O Rama, adorned by the coronation!
+mk: ಪಟ್ಟಾಭಿಷೇಕದಿಂದ ಅಲಂಕೃತನಾದವನೇ, ರಾಮ!
+
+@ 82
+pārthiva_kula_sammānita rāma
+me: O Rama, honoured by all the kings!
+mk: ರಾಜರ ಸಮೂಹದಿಂದ ಸನ್ಮಾನಿಸಲ್ಪಟ್ಟವನೇ, ರಾಮ!
+
+@ 83
+vibhīṣaṇārpita_raṅgaka rāma
+me: O Rama, who gave Sri Ranganatha to Vibhishana!
+mk: ವಿಭೀಷಣನಿಗೆ ಶ್ರೀರಂಗನಾಥನನ್ನು ನೀಡಿದವನೇ, ರಾಮ!
+
+@ 84
+kīśa_kulānugraha_kara rāma
+me: O Rama, who showed grace to the whole race of monkeys!
+mk: ವಾನರ ಕುಲಕ್ಕೆ ಅನುಗ್ರಹ ತೋರಿದವನೇ, ರಾಮ!
+
+@ 85
+sakala_jīva_saṃrakṣaka rāma
+me: O Rama, protector of all living beings!
+mk: ಎಲ್ಲ ಜೀವಿಗಳ ರಕ್ಷಕನೇ, ರಾಮ!
+
+@ 86
+samasta_lōkādhāraka rāma
+me: O Rama, support of all the worlds!
+mk: ಸಮಸ್ತ ಲೋಕಗಳಿಗೆ ಆಧಾರನೇ, ರಾಮ!
+
+@ -
+rāma rāma jaya rājā rāma
+rāma rāma jaya sītā rāma
+me: Rama, Rama, victory to King Rama! Rama, Rama, victory to Sita's Rama!
+mk: ರಾಮ ರಾಮ, ರಾಜಾ ರಾಮನಿಗೆ ಜಯವಾಗಲಿ! ರಾಮ ರಾಮ, ಸೀತಾ ರಾಮನಿಗೆ ಜಯವಾಗಲಿ!
+
+@ 87  h=uttarakāṇḍam
+āgata_muni_gaṇa_saṃstuta rāma
+me: O Rama, praised by the hosts of sages who came to visit him!
+mk: ಭೇಟಿಗೆ ಬಂದ ಮುನಿಗಣಗಳಿಂದ ಸ್ತುತಿಸಲ್ಪಟ್ಟವನೇ, ರಾಮ!
+
+@ 88
+viśruta_daśakaṇṭhōdbhava rāma
+me: O Rama, who heard the story of the origin of the ten-headed Ravana!
+mk: ದಶಕಂಠ ರಾವಣನ ಹುಟ್ಟಿನ ಕಥೆಯನ್ನು ಕೇಳಿದವನೇ, ರಾಮ!
+
+@ 89
+sītāliṅgana_nirvṛta rāma
+me: O Rama, filled with bliss in the embrace of Sita!
+mk: ಸೀತೆಯ ಆಲಿಂಗನದಿಂದ ಆನಂದಗೊಂಡವನೇ, ರಾಮ!
+
+@ 90
+nīti_surakṣita_jana_pada rāma
+me: O Rama, who guarded the people of the land well by just rule!
+mk: ನೀತಿಯಿಂದ ನಾಡಿನ ಜನರನ್ನು ಚೆನ್ನಾಗಿ ರಕ್ಷಿಸಿದವನೇ, ರಾಮ!
+
+@ 91
+vipina_tyājita_janakaja rāma
+me: O Rama, who had Sita, the daughter of Janaka, left in the forest!
+mk: ಜನಕನ ಮಗಳಾದ ಸೀತೆಯನ್ನು ಕಾಡಿನಲ್ಲಿ ಬಿಡಿಸಿದವನೇ, ರಾಮ!
+
+@ 92
+kārita_lavaṇāsura_vadha rāma
+me: O Rama, who had the demon Lavana slain (by Shatrughna)!
+mk: (ಶತ್ರುಘ್ನನ ಮೂಲಕ) ಲವಣಾಸುರನನ್ನು ಕೊಲ್ಲಿಸಿದವನೇ, ರಾಮ!
+
+@ 93
+svargata_śambuka_saṃstuta rāma
+me: O Rama, praised by Shambuka, who attained heaven!
+mk: ಸ್ವರ್ಗವನ್ನು ಸೇರಿದ ಶಂಬುಕನಿಂದ ಸ್ತುತಿಸಲ್ಪಟ್ಟವನೇ, ರಾಮ!
+
+@ 94
+sva_tanaya_kuśa_lava_nandita rāma
+me: O Rama, delighted by his own sons, Kusha and Lava!
+mk: ತನ್ನ ಮಕ್ಕಳಾದ ಕುಶ-ಲವರಿಂದ ಸಂತೋಷಗೊಂಡವನೇ, ರಾಮ!
+
+@ 95
+aśvamēdha_kratu_dīkṣita rāma
+me: O Rama, who undertook the Ashvamedha sacrifice!
+mk: ಅಶ್ವಮೇಧ ಯಾಗದ ದೀಕ್ಷೆ ಪಡೆದವನೇ, ರಾಮ!
+
+@ 96
+kālāvēdita_sura_pada rāma
+me: O Rama, who was reminded by Kala (Time) of his divine abode!
+mk: ದಿವ್ಯಧಾಮಕ್ಕೆ ಮರಳುವ ಸಮಯವನ್ನು ಕಾಲಪುರುಷನಿಂದ ತಿಳಿದುಕೊಂಡವನೇ, ರಾಮ!
+
+@ 97
+āyōdhyaka_jana_muktida rāma
+me: O Rama, who gave liberation to the people of Ayodhya!
+mk: ಅಯೋಧ್ಯೆಯ ಜನರಿಗೆ ಮುಕ್ತಿಯನ್ನು ನೀಡಿದವನೇ, ರಾಮ!
+
+@ 98
+vidhi_mukha_vibudhānandaka rāma
+me: O Rama, who gave joy to Brahma and the other gods!
+mk: ಬ್ರಹ್ಮನೇ ಮೊದಲಾದ ದೇವತೆಗಳಿಗೆ ಆನಂದ ನೀಡಿದವನೇ, ರಾಮ!
+
+@ 99
+tējōmaya_nija_rūpaka rāma
+me: O Rama, whose own form is full of radiance!
+mk: ತೇಜೋಮಯವಾದ ತನ್ನ ರೂಪವುಳ್ಳವನೇ, ರಾಮ!
+
+@ 100
+saṃsṛti_bandha_vimōcaka rāma
+me: O Rama, who frees souls from the bondage of worldly life!
+mk: ಸಂಸಾರದ ಬಂಧನದಿಂದ ಬಿಡುಗಡೆ ಮಾಡುವವನೇ, ರಾಮ!
+
+@ 101
+dharma_sthāpana_tatpara rāma
+me: O Rama, devoted to establishing dharma!
+mk: ಧರ್ಮವನ್ನು ಸ್ಥಾಪಿಸುವುದರಲ್ಲಿ ತತ್ಪರನೇ, ರಾಮ!
+
+@ 102
+bhakti_parāyaṇa_muktida rāma
+me: O Rama, who gives liberation to those devoted to him!
+mk: ಭಕ್ತಿಪರಾಯಣರಿಗೆ ಮುಕ್ತಿಯನ್ನು ನೀಡುವವನೇ, ರಾಮ!
+
+@ 103
+sarva_carācara_pālaka rāma
+me: O Rama, protector of all beings, moving and unmoving!
+mk: ಚರಾಚರ ಎಲ್ಲವನ್ನೂ ಪಾಲಿಸುವವನೇ, ರಾಮ!
+
+@ 104
+sarva_bhavāmaya_vāraka rāma
+me: O Rama, who wards off every ill of worldly existence!
+mk: ಸಂಸಾರದ ಎಲ್ಲ ರೋಗಗಳನ್ನು ತಡೆಯುವವನೇ, ರಾಮ!
+
+@ 105
+vaikuṇṭhālaya_saṃsthita rāma
+me: O Rama, who dwells in the abode of Vaikuntha!
+mk: ವೈಕುಂಠಧಾಮದಲ್ಲಿ ನೆಲೆಸಿರುವವನೇ, ರಾಮ!
+
+@ 106
+nityānanda_pada_sthita rāma
+me: O Rama, who abides in the state of eternal bliss!
+mk: ನಿತ್ಯಾನಂದದ ಪದದಲ್ಲಿ ನೆಲೆಸಿರುವವನೇ, ರಾಮ!
+
+@ 107
+rāma rāma jaya rājā rāma
+me: Rama, Rama, victory to King Rama!
+mk: ರಾಮ ರಾಮ, ರಾಜಾ ರಾಮನಿಗೆ ಜಯವಾಗಲಿ!
+
+@ 108
+rāma rāma jaya sītā rāma
+me: Rama, Rama, victory to Sita's Rama!
+mk: ರಾಮ ರಾಮ, ಸೀತಾ ರಾಮನಿಗೆ ಜಯವಾಗಲಿ!
+
+@ -
+iti śrī nāmarāmāyaṇaṃ samāptam
+me: Thus ends the Sri Nama Ramayanam.
+mk: ಹೀಗೆ ಶ್ರೀ ನಾಮರಾಮಾಯಣವು ಮುಗಿಯಿತು.

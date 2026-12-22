@@ -1,0 +1,576 @@
+n: 1
+name: śrī śrīnivāsamahādēśika aṣṭōttaraśatanāmāvaliḥ
+t: Srinivasa Mahadesika Ashtottara Shata Namavali
+source: https://www.prapatti.com/slokas/english/sriinivaasamahaadeshikaashtottarashatanaamaavali.pdf (Sunder Kidāmbi)
+mode: prose
+
+@ 1
+ōṃ śrīmatē namaḥ
+me: Salutations to the glorious one, rich in every auspicious wealth.
+mk: ಮಂಗಳಕರ ಸಂಪತ್ತುಳ್ಳ ಶ್ರೀಮಂತರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 2
+ōṃ yōgīśvarāya namaḥ
+me: Salutations to the lord among yogis.
+mk: ಯೋಗಿಗಳ ಒಡೆಯರಾದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 3
+ōṃ divya_śarīrāya namaḥ
+me: Salutations to him whose body is divine.
+mk: ದಿವ್ಯವಾದ ಶರೀರವುಳ್ಳವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 4
+ōṃ sādhu_vatsalāya namaḥ
+me: Salutations to him who is loving towards good people.
+mk: ಸಜ್ಜನರಲ್ಲಿ ವಾತ್ಸಲ್ಯವುಳ್ಳವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 5
+ōṃ śrīraṅga_vāsa_rasikāya namaḥ
+me: Salutations to him who delighted in living at Srirangam.
+mk: ಶ್ರೀರಂಗದಲ್ಲಿ ವಾಸಿಸುವುದರಲ್ಲಿ ಆನಂದಪಡುವವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 6
+ōṃ śritārtic_chidē namaḥ
+me: Salutations to him who cuts away the suffering of those who seek his shelter.
+mk: ಆಶ್ರಯಿಸಿದವರ ದುಃಖವನ್ನು ಕತ್ತರಿಸುವವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 7
+ōṃ guṇākarāya namaḥ
+me: Salutations to him who is a mine of good qualities.
+mk: ಸದ್ಗುಣಗಳ ಗಣಿಯಾದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 8
+ōṃ sarva_bhūta_suhṛdē namaḥ
+me: Salutations to him who is a friend to all beings.
+mk: ಎಲ್ಲ ಜೀವಿಗಳಿಗೂ ಸ್ನೇಹಿತರಾದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 9
+ōṃ śāntāya namaḥ
+me: Salutations to him who is calm and at peace.
+mk: ಶಾಂತಸ್ವಭಾವದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 10
+ōṃ sānukrōśāya namaḥ
+me: Salutations to him who is full of compassion.
+mk: ಕರುಣೆಯಿಂದ ಕೂಡಿದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 11
+ōṃ jitēndriyāya namaḥ
+me: Salutations to him who has conquered his senses.
+mk: ಇಂದ್ರಿಯಗಳನ್ನು ಗೆದ್ದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 12
+ōṃ nirmamāya namaḥ
+me: Salutations to him who is free from the sense of "mine".
+mk: "ನನ್ನದು" ಎಂಬ ಮಮಕಾರವಿಲ್ಲದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 13
+ōṃ nirahaṅkārāya namaḥ
+me: Salutations to him who is free from ego.
+mk: ಅಹಂಕಾರವಿಲ್ಲದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 14
+ōṃ nirmala_jñānavatē namaḥ
+me: Salutations to him who has pure, spotless knowledge.
+mk: ನಿರ್ಮಲವಾದ ಜ್ಞಾನವುಳ್ಳವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 15
+ōṃ śucayē namaḥ
+me: Salutations to him who is pure.
+mk: ಪರಿಶುದ್ಧರಾದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 16
+ōṃ sarva_saṅga_parityāginē namaḥ
+me: Salutations to him who has given up all attachments.
+mk: ಎಲ್ಲ ಆಸಕ್ತಿಗಳನ್ನೂ ತ್ಯಜಿಸಿದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 17
+ōṃ samalōṣṭāśma_kāñcanāya namaḥ
+me: Salutations to him to whom a clod of earth, a stone and gold are all the same.
+mk: ಮಣ್ಣಿನ ಹೆಂಟೆ, ಕಲ್ಲು, ಚಿನ್ನ ಎಲ್ಲವನ್ನೂ ಸಮವಾಗಿ ಕಾಣುವವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 18
+ōṃ paramahaṃsa_patayē namaḥ
+me: Salutations to him who is the chief among the paramahamsa ascetics.
+mk: ಪರಮಹಂಸ ಸಂನ್ಯಾಸಿಗಳ ಒಡೆಯರಾದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 19
+ōṃ tīrtha_pādāya namaḥ
+me: Salutations to him whose feet are holy and purifying like a sacred river.
+mk: ಪುಣ್ಯತೀರ್ಥದಂತೆ ಪವಿತ್ರಗೊಳಿಸುವ ಪಾದಗಳುಳ್ಳವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 20
+ōṃ pāvana_darśanāya namaḥ
+me: Salutations to him whose very sight purifies.
+mk: ದರ್ಶನಮಾತ್ರದಿಂದಲೇ ಪವಿತ್ರಗೊಳಿಸುವವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 21
+ōṃ bhāṣya_pravacana_svāntāya namaḥ
+me: Salutations to him whose heart is set on teaching the Sri Bhashya.
+mk: ಶ್ರೀಭಾಷ್ಯದ ಪ್ರವಚನದಲ್ಲಿ ಮನಸ್ಸನ್ನು ತೊಡಗಿಸಿದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 22
+ōṃ bhāṣyakārāparākṛtayē namaḥ
+me: Salutations to him who is like another form of Ramanuja, the author of the Sri Bhashya.
+mk: ಭಾಷ್ಯಕಾರರಾದ ರಾಮಾನುಜರ ಇನ್ನೊಂದು ರೂಪದಂತಿರುವವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 23
+ōṃ vēdāntābdhi_tala_sparśinē namaḥ
+me: Salutations to him who has touched the very floor of the ocean of Vedanta.
+mk: ವೇದಾಂತ ಸಾಗರದ ತಳವನ್ನು ಮುಟ್ಟಿದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 24
+ōṃ vēdāntōktyaika_kaṇṭhya_kṛtē namaḥ
+me: Salutations to him who shows that all the sayings of the Upanishads speak with one voice.
+mk: ಉಪನಿಷತ್ತುಗಳ ಎಲ್ಲ ವಾಕ್ಯಗಳಿಗೂ ಏಕಾಭಿಪ್ರಾಯವನ್ನು ತೋರಿಸುವವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 25
+ōṃ bhaktānukampinē namaḥ
+me: Salutations to him who is tender towards devotees.
+mk: ಭಕ್ತರಲ್ಲಿ ಅನುಕಂಪವುಳ್ಳವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 26
+ōṃ bhāvajñāya namaḥ
+me: Salutations to him who knows the inner feelings of others.
+mk: ಇತರರ ಮನದ ಭಾವವನ್ನು ಅರಿಯುವವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 27
+ōṃ bhagavad_bhakta_sādarāya namaḥ
+me: Salutations to him who treats the devotees of the Lord with respect.
+mk: ಭಗವದ್ಭಕ್ತರನ್ನು ಆದರದಿಂದ ಕಾಣುವವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 28
+ōṃ śiṣya_kalpataravē namaḥ
+me: Salutations to him who is a wish-giving tree to his disciples.
+mk: ಶಿಷ್ಯರಿಗೆ ಕಲ್ಪವೃಕ್ಷದಂತಿರುವವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 29
+ōṃ svāminē namaḥ
+me: Salutations to the master.
+mk: ಸ್ವಾಮಿಗಳಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 30
+ōṃ śiṣya_śikṣā_viśāradāya namaḥ
+me: Salutations to him who is skilled in teaching and guiding disciples.
+mk: ಶಿಷ್ಯರಿಗೆ ಶಿಕ್ಷಣ ನೀಡುವುದರಲ್ಲಿ ನಿಪುಣರಾದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 31
+ōṃ drāviḍāmnāya tatvajñāya namaḥ
+me: Salutations to him who knows the true meaning of the Tamil Veda, the hymns of the Alvars.
+mk: ದ್ರಾವಿಡ ವೇದದ (ಆಳ್ವಾರರ ಪ್ರಬಂಧಗಳ) ತತ್ತ್ವವನ್ನು ಅರಿತವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 32
+ōṃ dṛḍha_cittāya namaḥ
+me: Salutations to him whose mind is firm.
+mk: ದೃಢವಾದ ಮನಸ್ಸುಳ್ಳವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 33
+ōṃ durāsadāya namaḥ
+me: Salutations to him whom opponents cannot overcome.
+mk: ವಿರೋಧಿಗಳಿಗೆ ಸಮೀಪಿಸಲೂ ಅಸಾಧ್ಯರಾದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 34
+ōṃ vairāgya_śēvadhayē namaḥ
+me: Salutations to him who is a treasure of detachment.
+mk: ವೈರಾಗ್ಯದ ನಿಧಿಯಾದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 35
+ōṃ jñātrē namaḥ
+me: Salutations to him who knows the truth.
+mk: ತತ್ತ್ವವನ್ನು ಅರಿತವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 36
+ōṃ vaikuṇṭha_pada_mānasāya namaḥ
+me: Salutations to him whose mind is set on reaching Vaikuntha.
+mk: ವೈಕುಂಠಪದದಲ್ಲಿ ಮನಸ್ಸನ್ನಿಟ್ಟವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 37
+ōṃ tṛṇīkṛta_suraiśvaryāya namaḥ
+me: Salutations to him who counts the riches of the gods as no more than a blade of grass.
+mk: ದೇವತೆಗಳ ಐಶ್ವರ್ಯವನ್ನೂ ಹುಲ್ಲುಕಡ್ಡಿಯಂತೆ ಕಾಣುವವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 38
+ōṃ tridaṇḍinē namaḥ
+me: Salutations to him who carries the triple staff of a Srivaishnava ascetic.
+mk: ತ್ರಿದಂಡವನ್ನು ಧರಿಸಿದ ಸಂನ್ಯಾಸಿಗಳಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 39
+ōṃ sōrdhva_puṇḍrāya namaḥ
+me: Salutations to him who wears the upright mark, the urdhva pundra, on his forehead.
+mk: ಊರ್ಧ್ವಪುಂಡ್ರವನ್ನು ಧರಿಸಿದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 40
+ōṃ vēdāntadēśika_pada_dvandva saṃsakta mānasāya namaḥ
+me: Salutations to him whose mind clings to the two feet of Vedanta Desika.
+mk: ವೇದಾಂತ ದೇಶಿಕರ ಪಾದಯುಗಳದಲ್ಲಿ ಮನಸ್ಸನ್ನು ಅಂಟಿಸಿದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 41
+ōṃ śatadūṣaṇī_dakṣāya namaḥ
+me: Salutations to him who is expert in the Shatadushani, Desika's work refuting rival doctrines.
+mk: ದೇಶಿಕರ ಶತದೂಷಣೀ ಗ್ರಂಥದಲ್ಲಿ ನಿಪುಣರಾದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 42
+ōṃ caṇḍamāruta_paṇḍitāya namaḥ
+me: Salutations to him who is learned in the Chandamaruta, the commentary on the Shatadushani.
+mk: ಶತದೂಷಣಿಯ ವ್ಯಾಖ್ಯಾನವಾದ ಚಂಡಮಾರುತದಲ್ಲಿ ಪಂಡಿತರಾದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 43
+ōṃ tatva_jñānōpadēṣṭrē namaḥ
+me: Salutations to him who teaches the knowledge of the true principles.
+mk: ತತ್ತ್ವಜ್ಞಾನವನ್ನು ಉಪದೇಶಿಸುವವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 44
+ōṃ tatvaṭīkā_viśāradāya namaḥ
+me: Salutations to him who is skilled in the Tattvatika of Vedanta Desika.
+mk: ದೇಶಿಕರ ತತ್ತ್ವಟೀಕೆಯಲ್ಲಿ ನಿಪುಣರಾದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 45
+ōṃ sākṣāt_svāmi_prabandha_prāṇāya namaḥ
+me: Salutations to him for whom the works of Swami Desika himself are his very life.
+mk: ಸಾಕ್ಷಾತ್ ಸ್ವಾಮಿ ದೇಶಿಕರ ಪ್ರಬಂಧಗಳೇ ಪ್ರಾಣವಾಗಿರುವವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 46
+ōṃ śrīmad_gōpāla_dēśika grantha_jīvanāya namaḥ
+me: Salutations to him whose life is the works of the revered Gopala Desika.
+mk: ಶ್ರೀಮದ್ ಗೋಪಾಲ ದೇಶಿಕರ ಗ್ರಂಥಗಳನ್ನೇ ಜೀವನವಾಗಿಸಿಕೊಂಡವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 47
+ōṃ rahasya_traya_sārajñāya namaḥ
+me: Salutations to him who knows the Rahasya Traya Sara, Desika's essence of the three secret mantras.
+mk: ರಹಸ್ಯತ್ರಯಸಾರವನ್ನು ಅರಿತವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 48
+ōṃ rājīva_sama_lōcanāya namaḥ
+me: Salutations to him whose eyes are like lotuses.
+mk: ಕಮಲದಂತಹ ಕಣ್ಣುಗಳುಳ್ಳವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 49
+ōṃ parāśara_matābhijñāya namaḥ
+me: Salutations to him who knows well the doctrine of the sage Parashara.
+mk: ಪರಾಶರ ಮಹರ್ಷಿಗಳ ಮತವನ್ನು ಚೆನ್ನಾಗಿ ಅರಿತವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 50
+ōṃ pārāśarya_mudavahāya namaḥ
+me: Salutations to him who brings joy to Vyasa, the son of Parashara.
+mk: ಪರಾಶರಪುತ್ರರಾದ ವ್ಯಾಸರಿಗೆ ಆನಂದವನ್ನುಂಟುಮಾಡುವವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 51
+ōṃ śukaśaunaka saṅkāśāya namaḥ
+me: Salutations to him who is like the sages Shuka and Shaunaka.
+mk: ಶುಕ ಮತ್ತು ಶೌನಕ ಮಹರ್ಷಿಗಳಿಗೆ ಸಮಾನರಾದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 52
+ōṃ śrī_vibhutva_prasādhakāya namaḥ
+me: Salutations to him who establishes that Sri, Lakshmi, is all-pervading like the Lord.
+mk: ಶ್ರೀದೇವಿಯ ವಿಭುತ್ವವನ್ನು (ಸರ್ವವ್ಯಾಪಿತ್ವವನ್ನು) ಸ್ಥಾಪಿಸುವವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 53
+ōṃ vēda_prāmāṇya nirvōḍhrē namaḥ
+me: Salutations to him who upholds the authority of the Vedas.
+mk: ವೇದಗಳ ಪ್ರಾಮಾಣ್ಯವನ್ನು ಎತ್ತಿಹಿಡಿಯುವವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 54
+ōṃ śrī_vaidikācāra_sādhakāya namaḥ
+me: Salutations to him who practises and establishes the sacred conduct laid down in the Vedas.
+mk: ವೈದಿಕ ಆಚಾರವನ್ನು ಸಾಧಿಸುವವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 55
+ōṃ dēvatā_pāramārthyajñāya namaḥ
+me: Salutations to him who knows the truth about which deity is supreme.
+mk: ದೇವತೆಗಳಲ್ಲಿ ಪರಮಾರ್ಥ ಯಾರೆಂಬ ಸತ್ಯವನ್ನು ಅರಿತವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 56
+ōṃ dvandvātītāya namaḥ
+me: Salutations to him who is beyond the pairs of opposites, such as heat and cold, joy and sorrow.
+mk: ಸುಖ ದುಃಖ ಮೊದಲಾದ ದ್ವಂದ್ವಗಳನ್ನು ಮೀರಿದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 57
+ōṃ vimatsarāya namaḥ
+me: Salutations to him who is free from envy.
+mk: ಮಾತ್ಸರ್ಯವಿಲ್ಲದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 58
+ōṃ bauddha_vidhvaṃsanāya namaḥ
+me: Salutations to him who destroys the arguments of the Buddhists.
+mk: ಬೌದ್ಧರ ವಾದಗಳನ್ನು ಧ್ವಂಸಮಾಡುವವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 59
+ōṃ sāṅkhya_samaya_druhē namaḥ
+me: Salutations to him who opposes the Sankhya doctrine.
+mk: ಸಾಂಖ್ಯ ಮತವನ್ನು ಖಂಡಿಸುವವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 60
+ōṃ bahuśrutāya namaḥ
+me: Salutations to him who has heard and learned much.
+mk: ಬಹಳ ಶಾಸ್ತ್ರಗಳನ್ನು ಕೇಳಿ ಕಲಿತವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 61
+ōṃ kṣīṇīkṛta_kaṇādādhvanē namaḥ
+me: Salutations to him who has weakened the path of Kanada, the Vaisheshika school.
+mk: ಕಣಾದರ (ವೈಶೇಷಿಕರ) ಮಾರ್ಗವನ್ನು ಕ್ಷೀಣಗೊಳಿಸಿದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 62
+ōṃ pāṣaṇḍa_mata_khaṇḍanāya namaḥ
+me: Salutations to him who refutes the doctrines that go against the Vedas.
+mk: ವೇದವಿರುದ್ಧವಾದ ಪಾಷಂಡ ಮತಗಳನ್ನು ಖಂಡಿಸುವವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 63
+ōṃ cārvāka_matac_chētrē namaḥ
+me: Salutations to him who cuts down the doctrine of the Charvaka materialists.
+mk: ಚಾರ್ವಾಕ ಮತವನ್ನು ಛೇದಿಸುವವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 64
+ōṃ chinna_pāśupatāgamāya namaḥ
+me: Salutations to him who has cut down the Pashupata scriptures.
+mk: ಪಾಶುಪತ ಆಗಮವನ್ನು ಖಂಡಿಸಿದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 65
+ōṃ jaiminyāśaya_jñāya namaḥ
+me: Salutations to him who knows the true intent of Jaimini, author of the Mimamsa Sutras.
+mk: ಮೀಮಾಂಸಾಸೂತ್ರಕಾರ ಜೈಮಿನಿಯ ನಿಜವಾದ ಆಶಯವನ್ನು ಅರಿತವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 66
+ōṃ jaina_mata_bhidē namaḥ
+me: Salutations to him who breaks the Jaina doctrine.
+mk: ಜೈನ ಮತವನ್ನು ಭೇದಿಸುವವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 67
+ōṃ kaumārilādhvac_chidē namaḥ
+me: Salutations to him who cuts down the path of Kumarila Bhatta.
+mk: ಕುಮಾರಿಲಭಟ್ಟರ ಮಾರ್ಗವನ್ನು ಖಂಡಿಸುವವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 68
+ōṃ viśiṣṭādvaita siddhānta_sthāpakāya namaḥ
+me: Salutations to him who establishes the doctrine of Vishishtadvaita.
+mk: ವಿಶಿಷ್ಟಾದ್ವೈತ ಸಿದ್ಧಾಂತವನ್ನು ಸ್ಥಾಪಿಸುವವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 69
+ōṃ brahmavittamāya namaḥ
+me: Salutations to him who is the foremost among the knowers of Brahman.
+mk: ಬ್ರಹ್ಮಜ್ಞಾನಿಗಳಲ್ಲಿ ಶ್ರೇಷ್ಠರಾದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 70
+ōṃ pāñcarātra_pratiṣṭhāpakāya namaḥ
+me: Salutations to him who establishes the authority of the Pancharatra scriptures.
+mk: ಪಾಂಚರಾತ್ರ ಆಗಮದ ಪ್ರಾಮಾಣ್ಯವನ್ನು ಪ್ರತಿಷ್ಠಾಪಿಸುವವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 71
+ōṃ paṇḍitīkṛta_pāmarāya namaḥ
+me: Salutations to him who makes scholars even of simple, unlearned people.
+mk: ಅಜ್ಞರನ್ನೂ ಪಂಡಿತರನ್ನಾಗಿ ಮಾಡುವವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 72
+ōṃ pañca_saṃskāra_kalpajñāya namaḥ
+me: Salutations to him who knows the rite of the five sacraments, the pancha samskara.
+mk: ಪಂಚಸಂಸ್ಕಾರದ ವಿಧಿಯನ್ನು ಅರಿತವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 73
+ōṃ pañcakāla parāyaṇāya namaḥ
+me: Salutations to him who is devoted to the five daily periods of worship.
+mk: ಪಂಚಕಾಲ ಉಪಾಸನೆಯಲ್ಲಿ ನಿರತರಾದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 74
+ōṃ śrī_muni_traya_siddhānta_sthāpakāya namaḥ
+me: Salutations to him who establishes the doctrine of the three great sages, Nathamuni, Yamunamuni and Ramanuja.
+mk: ನಾಥಮುನಿ, ಯಾಮುನಮುನಿ, ರಾಮಾನುಜಮುನಿ ಎಂಬ ಮೂವರು ಮುನಿಗಳ ಸಿದ್ಧಾಂತವನ್ನು ಸ್ಥಾಪಿಸುವವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 75
+ōṃ śiṣṭa_sēvitāya namaḥ
+me: Salutations to him who is served by cultured, virtuous people.
+mk: ಸಜ್ಜನರಿಂದ ಸೇವಿಸಲ್ಪಡುವವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 76
+ōṃ sat_sampradāya nirvōḍhrē namaḥ
+me: Salutations to him who carries forward the true tradition.
+mk: ಸತ್ಸಂಪ್ರದಾಯವನ್ನು ಮುನ್ನಡೆಸುವವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 77
+ōṃ sarvācāryāśaya_vidē namaḥ
+me: Salutations to him who knows the mind of all the teachers.
+mk: ಎಲ್ಲ ಆಚಾರ್ಯರ ಆಶಯವನ್ನು ಅರಿತವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 78
+ōṃ kūlaṅkaṣa_matayē namaḥ
+me: Salutations to him whose intellect is vast like a river that overflows its banks.
+mk: ದಡಗಳನ್ನು ಮೀರಿ ಹರಿಯುವ ನದಿಯಂತೆ ವಿಶಾಲ ಬುದ್ಧಿಯುಳ್ಳವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 79
+ōṃ prājñāya namaḥ
+me: Salutations to the wise one.
+mk: ಪ್ರಾಜ್ಞರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 80
+ōṃ kumbha_puṣya_samudbhavāya namaḥ
+me: Salutations to him who was born under the star Pushya in the month of Kumbha (Masi).
+mk: ಕುಂಭಮಾಸದ ಪುಷ್ಯ ನಕ್ಷತ್ರದಲ್ಲಿ ಅವತರಿಸಿದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 81
+ōṃ śiṣyīkṛtānēka_yatayē namaḥ
+me: Salutations to him who made many ascetics his disciples.
+mk: ಅನೇಕ ಯತಿಗಳನ್ನು ಶಿಷ್ಯರನ್ನಾಗಿ ಮಾಡಿಕೊಂಡವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 82
+ōṃ śiṣya_bṛnda_vṛtāya namaḥ
+me: Salutations to him who is surrounded by crowds of disciples.
+mk: ಶಿಷ್ಯವೃಂದದಿಂದ ಸುತ್ತುವರಿದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 83
+ōṃ prapatti_śāstra_marmajñāya namaḥ
+me: Salutations to him who knows the inmost secrets of the teaching on surrender, prapatti.
+mk: ಪ್ರಪತ್ತಿ ಶಾಸ್ತ್ರದ ಮರ್ಮವನ್ನು ಅರಿತವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 84
+ōṃ prakhyāta_mahimārṇavāya namaḥ
+me: Salutations to him who is an ocean of well-known greatness.
+mk: ಪ್ರಸಿದ್ಧವಾದ ಮಹಿಮೆಯ ಸಾಗರರಾದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 85
+ōṃ gītācāryāśaya_jñāya namaḥ
+me: Salutations to him who knows the intent of Krishna, the teacher of the Gita.
+mk: ಗೀತಾಚಾರ್ಯನಾದ ಶ್ರೀಕೃಷ್ಣನ ಆಶಯವನ್ನು ಅರಿತವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 86
+ōṃ gītā_bhāṣya_sāra_vidē namaḥ
+me: Salutations to him who knows the essence of Ramanuja's commentary on the Gita.
+mk: ಗೀತಾಭಾಷ್ಯದ ಸಾರವನ್ನು ಅರಿತವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 87
+ōṃ gōptṛtva_varaṇa_jñāya namaḥ
+me: Salutations to him who knows what it means to choose the Lord as one's protector, a part of surrender.
+mk: ಭಗವಂತನನ್ನೇ ರಕ್ಷಕನನ್ನಾಗಿ ವರಿಸುವ (ಗೋಪ್ತೃತ್ವವರಣ) ತತ್ತ್ವವನ್ನು ಅರಿತವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 88
+ōṃ kārpaṇya_śōdhakāya namaḥ
+me: Salutations to him who explains clearly karpanya, the humble sense of one's own helplessness.
+mk: ತನ್ನ ಅಸಹಾಯಕತೆಯ ವಿನಮ್ರ ಭಾವವಾದ ಕಾರ್ಪಣ್ಯವನ್ನು ಸ್ಪಷ್ಟಪಡಿಸುವವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 89
+ōṃ tīvra_viśvāsa nirṇētrē namaḥ
+me: Salutations to him who settles the meaning of intense faith in the Lord, mahavishvasa.
+mk: ಭಗವಂತನಲ್ಲಿ ತೀವ್ರವಾದ ವಿಶ್ವಾಸದ (ಮಹಾವಿಶ್ವಾಸದ) ಅರ್ಥವನ್ನು ನಿರ್ಣಯಿಸುವವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 90
+ōṃ upāyatva_prārthanā_svarūpa_jñāya namaḥ
+me: Salutations to him who knows the true nature of praying to the Lord to be the means of salvation.
+mk: ಭಗವಂತನೇ ಉಪಾಯವಾಗಬೇಕೆಂಬ ಪ್ರಾರ್ಥನೆಯ ಸ್ವರೂಪವನ್ನು ಅರಿತವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 91
+ōṃ nyāsānuṣṭhāna nistulāya namaḥ
+me: Salutations to him who is matchless in performing surrender, nyasa.
+mk: ನ್ಯಾಸದ (ಶರಣಾಗತಿಯ) ಅನುಷ್ಠಾನದಲ್ಲಿ ಸರಿಸಾಟಿಯಿಲ್ಲದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 92
+ōṃ śrēyō_nidhayē namaḥ
+me: Salutations to him who is a treasure of all that is good.
+mk: ಶ್ರೇಯಸ್ಸಿನ ನಿಧಿಯಾದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 93
+ōṃ udārātmanē namaḥ
+me: Salutations to him who is noble and generous at heart.
+mk: ಉದಾರ ಮನಸ್ಸಿನವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 94
+ōṃ muktīkṛta bahuprajāya namaḥ
+me: Salutations to him who led many people to liberation.
+mk: ಅನೇಕ ಜನರಿಗೆ ಮೋಕ್ಷವನ್ನು ದೊರಕಿಸಿದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 95
+ōṃ khyāti_lābha_saparyā_dviṣē namaḥ
+me: Salutations to him who shunned fame, gain and the honours paid by others.
+mk: ಕೀರ್ತಿ, ಲಾಭ, ಪೂಜೆಗಳನ್ನು ದ್ವೇಷಿಸುವವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 96
+ōṃ naika_śāstra_viśāradāya namaḥ
+me: Salutations to him who is expert in many branches of learning.
+mk: ಅನೇಕ ಶಾಸ್ತ್ರಗಳಲ್ಲಿ ನಿಪುಣರಾದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 97
+ōṃ mīmāṃsā_pādukābhijñāya namaḥ
+me: Salutations to him who knows well the Mimamsa Paduka of Vedanta Desika.
+mk: ದೇಶಿಕರ ಮೀಮಾಂಸಾಪಾದುಕೆಯನ್ನು ಚೆನ್ನಾಗಿ ಅರಿತವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 98
+ōṃ mahā_tējasē namaḥ
+me: Salutations to him of great radiance.
+mk: ಮಹಾ ತೇಜಸ್ಸುಳ್ಳವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 99
+ōṃ mahā_manasē namaḥ
+me: Salutations to him who is great-minded.
+mk: ಮಹಾ ಮನಸ್ಸುಳ್ಳವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 100
+ōṃ nistandrāya namaḥ
+me: Salutations to him who is never lazy or careless.
+mk: ಆಲಸ್ಯವಿಲ್ಲದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 101
+ōṃ sadā_grantha_kālakṣēpa_kutūhalāya namaḥ
+me: Salutations to him who always delighted in teaching the sacred works in kalakshepam sessions.
+mk: ಸದಾ ಗ್ರಂಥಗಳ ಕಾಲಕ್ಷೇಪದಲ್ಲಿ ಉತ್ಸಾಹವುಳ್ಳವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 102
+ōṃ vipralambha_vidēśīyāya namaḥ
+me: Salutations to him who is a stranger to deceit.
+mk: ವಂಚನೆಯನ್ನು ಅರಿಯದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 103
+ōṃ puṇya_ślōkāya namaḥ
+me: Salutations to him whose fame is holy and worth praising.
+mk: ಪುಣ್ಯಕೀರ್ತಿಯುಳ್ಳವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 104
+ōṃ purāṇa_vidē namaḥ
+me: Salutations to him who knows the Puranas.
+mk: ಪುರಾಣಗಳನ್ನು ಅರಿತವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 105
+ōṃ kṛtīkṛta_kalayē namaḥ
+me: Salutations to him who turned the age of Kali into an age of good deeds, like the Krita age.
+mk: ಕಲಿಯುಗವನ್ನೂ ಕೃತಯುಗದಂತೆ ಮಾಡಿದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 106
+ōṃ kīrti_pavitrīkṛta bhūtalāya namaḥ
+me: Salutations to him whose fame has made the whole earth holy.
+mk: ತಮ್ಮ ಕೀರ್ತಿಯಿಂದ ಭೂಮಿಯನ್ನು ಪವಿತ್ರಗೊಳಿಸಿದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 107
+ōṃ pūrvācāryādhva_pariṣkartrē namaḥ
+me: Salutations to him who renewed and adorned the path of the earlier teachers.
+mk: ಪೂರ್ವಾಚಾರ್ಯರ ಮಾರ್ಗವನ್ನು ಪರಿಷ್ಕರಿಸಿ ಬೆಳಗಿಸಿದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 108
+ōṃ pūrṇa_saṃnyāsa_lakṣaṇāya namaḥ
+me: Salutations to him who has all the marks of complete renunciation.
+mk: ಪೂರ್ಣ ಸಂನ್ಯಾಸದ ಎಲ್ಲ ಲಕ್ಷಣಗಳುಳ್ಳವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 109
+ōṃ sarvajñāya namaḥ
+me: Salutations to him who knows everything.
+mk: ಸರ್ವಜ್ಞರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 110
+ōṃ saṃyami_śrēṣṭhāya namaḥ
+me: Salutations to him who is the best among the self-controlled ascetics.
+mk: ಸಂಯಮಿಗಳಲ್ಲಿ ಶ್ರೇಷ್ಠರಾದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 111
+ōṃ dēśikēndrāya namaḥ
+me: Salutations to him who is the king among teachers.
+mk: ದೇಶಿಕರಲ್ಲಿ ಇಂದ್ರರಾದವರಿಗೆ (ಶ್ರೇಷ್ಠರಾದವರಿಗೆ) ನಮಸ್ಕಾರ.
+
+@ 112
+ōṃ dayā_nidhayē namaḥ
+me: Salutations to him who is a treasure of compassion.
+mk: ದಯೆಯ ನಿಧಿಯಾದವರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ 113
+ōṃ jñāna_vairāgyānuṣṭhāna_śēvadhayē
+śrīmatē śrīnivāsa_mahādēśikāya namaḥ
+me: Salutations to the glorious Srinivasa Mahadesika, a treasure of knowledge, detachment and right practice.
+mk: ಜ್ಞಾನ, ವೈರಾಗ್ಯ, ಅನುಷ್ಠಾನಗಳ ನಿಧಿಯಾದ ಶ್ರೀಮಾನ್ ಶ್ರೀನಿವಾಸ ಮಹಾದೇಶಿಕರಿಗೆ ನಮಸ್ಕಾರ.
+
+@ -
+iti śrī śrīnivāsa_mahādēśika aṣṭōttara_śata_nāmāvaliḥ samāptā
+me: Here ends the Ashtottara Shata Namavali of Sri Srinivasa Mahadesika.
+mk: ಇಲ್ಲಿಗೆ ಶ್ರೀ ಶ್ರೀನಿವಾಸ ಮಹಾದೇಶಿಕ ಅಷ್ಟೋತ್ತರಶತನಾಮಾವಳಿ ಸಮಾಪ್ತವಾಯಿತು.

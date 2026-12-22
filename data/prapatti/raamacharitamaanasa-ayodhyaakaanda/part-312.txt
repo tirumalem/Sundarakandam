@@ -1,0 +1,40 @@
+n: 312
+name: caupāī
+t: Doha 311
+source: https://www.prapatti.com/slokas/english/Raamacharitamaanasa/ayodhyaakaanda.pdf (Sunder Kidambi)
+lang: awadhi
+
+@ 1
+kahata dharama / itihāsa saprītī / bhayau bhōru / nisi sō sukha bītī / nitya nibāhi / bharata dōu bhāī / rāma atri gura / āyasu pāī
+s: kahata dharama itihāsa sa-prītī // bhayau bhōru nisi sō sukha bītī // nitya nibāhi bharata dōu bhāī // rāma atri gura āyasu pāī
+me: As they lovingly told stories of dharma and old histories, dawn came; that night passed in happiness. Having finished their daily rites, Bharata and his brother, with the leave of Rama, Atri and the guru,
+mk: ಪ್ರೀತಿಯಿಂದ ಧರ್ಮ ಮತ್ತು ಇತಿಹಾಸಗಳ ಕಥೆಗಳನ್ನು ಹೇಳುತ್ತಿರುವಾಗಲೇ ಬೆಳಗಾಯಿತು; ಆ ರಾತ್ರಿ ಸುಖವಾಗಿ ಕಳೆಯಿತು. ಭರತನೂ ಅವನ ತಮ್ಮನೂ ನಿತ್ಯಕರ್ಮಗಳನ್ನು ಮುಗಿಸಿ, ರಾಮ, ಅತ್ರಿ ಮತ್ತು ಗುರುವಿನ ಅಪ್ಪಣೆ ಪಡೆದು,
+
+@ 2
+sahita samāja / sāja saba sādē̐ / calē rāma bana / aṭana payādē̐ / kōmala carana / calata binu panahī̐ / bhai mṛdu bhūmi / sakuci mana manahī̐
+s: sahita samāja sāja saba sādē̐ // calē rāma bana aṭana payādē̐ // kōmala carana calata binu panahī̐ // bhai mṛdu bhūmi sakuci mana manahī̐
+me: set out on foot with their company, all in simple dress, to wander through Rama's forest. As their tender feet walked without sandals, the earth, abashed in her heart, made herself soft.
+mk: ತಮ್ಮ ಜನರೊಡನೆ ಸರಳ ವೇಷದಲ್ಲಿ ರಾಮನ ಕಾಡಿನಲ್ಲಿ ಸಂಚರಿಸಲು ಕಾಲ್ನಡಿಗೆಯಲ್ಲಿ ಹೊರಟರು. ಅವರ ಕೋಮಲ ಪಾದಗಳು ಪಾದರಕ್ಷೆಯಿಲ್ಲದೆ ನಡೆಯುತ್ತಿರುವುದನ್ನು ಕಂಡು ಭೂಮಿಯು ಮನಸ್ಸಿನಲ್ಲೇ ಸಂಕೋಚಪಟ್ಟು ಮೃದುವಾದಳು.
+
+@ 3
+kusa kaṇṭaka / kā̐karī̐ kurāī̐ / kaṭuka kaṭhōra / kubastu durāī̐ / mahi mañjula / mṛdu māraga kīnhē / bahata samīra / tribidha sukha līnhē
+s: kusa kaṇṭaka kā̐karī̐ kurāī̐ // kaṭuka kaṭhōra ku-bastu durāī̐ // mahi mañjula mṛdu māraga kīnhē // bahata samīra tribidha sukha līnhē
+me: Kusha grass, thorns, pebbles and rough places, and every sharp, hard and unpleasant thing, the earth hid away. She made the paths lovely and soft, and a breeze of three kinds, cool, gentle and fragrant, blew, bringing comfort.
+mk: ದರ್ಭೆ, ಮುಳ್ಳು, ಕಲ್ಲುಹರಳು, ಕೊರಕಲುಗಳು ಮತ್ತು ಚುಚ್ಚುವ, ಕಠಿಣವಾದ ಎಲ್ಲ ಕೆಟ್ಟ ವಸ್ತುಗಳನ್ನು ಭೂಮಿಯು ಮರೆಮಾಡಿದಳು. ದಾರಿಗಳನ್ನು ಸುಂದರವಾಗಿಯೂ ಮೃದುವಾಗಿಯೂ ಮಾಡಿದಳು; ತಂಪಾದ, ಮಂದವಾದ, ಸುಗಂಧಭರಿತವಾದ ಮೂರು ಬಗೆಯ ಗಾಳಿ ಸುಖವನ್ನು ಹೊತ್ತು ಬೀಸತೊಡಗಿತು.
+
+# Part 25 of 25: from caupāī 4 before dōhā 311 to the end of the Ayodhyā Kāṇḍa (sōraṭhā 326 and the colophon).
+# The print's vowel with a ring (sēvahı̊, chāhī̊, sēvaů) is a nasal vowel; it is written here with
+# U+0310 (sēvahi̐, chāhī̐, sēvau̐) as in the other Tulasidasa files, so the print's ı and ů are i and u here.
+# The caupāī numbers start again after each dōhā: each caupāī group with the dōhā after it is one %part.
+
+@ 4
+sumana baraṣi / sura ghana kari chāhī̐ / biṭapa phūli phali / tṛna mṛdutāhī̐ / mṛga bilōki / khaga bōli subānī / sēvahi̐ sakala / rāma priya jānī
+s: sumana baraṣi sura ghana kari chāhī̐ // biṭapa phūli phali tṛna mṛdutāhī̐ // mṛga bilōki khaga bōli su-bānī // sēvahi̐ sakala rāma priya jānī
+me: The gods rained flowers and the clouds gave shade; the trees blossomed and bore fruit, and the grass became soft under foot. The deer with their gentle looks and the birds with their sweet songs, all served Bharata, knowing him to be dear to Rama.
+mk: ದೇವತೆಗಳು ಹೂಮಳೆ ಸುರಿಸಿದರು, ಮೋಡಗಳು ನೆರಳು ನೀಡಿದವು; ಮರಗಳು ಹೂಬಿಟ್ಟು ಹಣ್ಣು ತಳೆದವು, ಹುಲ್ಲು ಮೃದುವಾಯಿತು. ಜಿಂಕೆಗಳು ಪ್ರೀತಿಯ ನೋಟದಿಂದ, ಪಕ್ಷಿಗಳು ಸವಿಯಾದ ಕೂಗಿನಿಂದ, ಎಲ್ಲವೂ ಭರತನು ರಾಮನಿಗೆ ಪ್ರಿಯನೆಂದು ತಿಳಿದು ಅವನ ಸೇವೆ ಮಾಡಿದವು.
+
+@ 311  h=dōhā
+sulabha siddhi saba prākṛtahu / rāma kahata jamuhāta / rāma prānapriya bharata kahu̐ / yaha na hōi baḍ̣i bāta
+s: sulabha siddhi saba prākṛtahu rāma kahata jamuhāta // rāma prāna-priya bharata kahu̐ yaha na hōi baḍ̣i bāta
+me: All the powers of yoga come easily even to an ordinary man who says "Rama" while he yawns. For Bharata, who is as dear to Rama as his own life, this is no great thing.
+mk: ಆಕಳಿಸುವಾಗ "ರಾಮ" ಎಂದು ಹೇಳುವ ಸಾಮಾನ್ಯ ಮನುಷ್ಯನಿಗೂ ಎಲ್ಲ ಸಿದ್ಧಿಗಳು ಸುಲಭವಾಗಿ ದೊರೆಯುತ್ತವೆ. ರಾಮನಿಗೆ ಪ್ರಾಣದಂತೆ ಪ್ರಿಯನಾದ ಭರತನಿಗೆ ಇದು ದೊಡ್ಡ ವಿಷಯವೇನಲ್ಲ.

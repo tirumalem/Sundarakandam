@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="sa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Narayaniyam Dashaka 35 chanting text</title>
+<meta name="claude:search" content="A large-print chanting page for the Narayaniyam Dashaka 35. Each verse shows the original printed text, then half-verse lines split for chanting in Devanagari, Kannada, exact IAST and simple English, a Sanskrit sandhi split and meanings in English and Kannada. Readers can enlarge text, hide scripts, jump to a sarga, and save a sarga as PDF or the whole text as an offline file. Looks like a printed parayana book.">
+<link rel="stylesheet" href="fonts.css">
+<style id="fonts"></style>
+<style>
+/* VOICE devotional and calm: a page to chant from
+   IDEA a printed parayana book, one verse per block, half-verse lines
+   PICTURE the verses themselves, set very large in several scripts
+   COLOUR white page, near-black ink, kumkum red band and numbers, turmeric hairlines
+   TYPE Noto Serif Devanagari / Kannada for verses, Noto Serif italic for IAST, Noto Sans for the rest
+   LAYOUT header band, sticky sarga bar, save panel, verses with a 72px number gutter; stacked on phones */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+:root{color-scheme:light;--bg:#ffffff;--ink:#1b1513;--soft:#5b4f4a;--red:#a8141a;--band:#8e1016;--gold:#e2a32a;--panel:#fbf4ea;--onred:#ffffff;--fs:1}
+:root[data-mode=dark],:root[data-theme=dark]:not([data-mode=light]){color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--onred:#1b0e0e}
+@media(prefers-color-scheme:dark){:root:not([data-mode]):not([data-theme=light]){color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--onred:#1b0e0e}}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+.band{padding-top:22px;padding-top:clamp(22px,3.5vw,44px);padding-bottom:22px;padding-bottom:clamp(22px,3.5vw,44px);padding-left:16px;padding-left:max(5vw,16px);padding-right:16px;padding-right:max(5vw,16px)}
+header{background:var(--band);color:#fff6ef}
+.hwrap,.chips,main,footer>p{max-width:980px;margin-left:auto;margin-right:auto}
+.hwrap{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:end;justify-content:space-between}
+h1{font:600 32px/1.05 "Noto Serif Devanagari","Noto Serif",serif;font:600 clamp(32px,5vw,48px)/1.05 "Noto Serif Devanagari","Noto Serif",serif;margin:0}
+.home{display:inline-block;margin-bottom:10px;color:#fff6ef;font:600 15px "Noto Sans",sans-serif;text-decoration:none;opacity:.85}.home:hover{opacity:1;text-decoration:underline}
+.mid .g{display:none}
+h1 small{display:block;font:500 17px/1.4 "Noto Sans",sans-serif;font:500 clamp(17px,2.2vw,21px)/1.4 "Noto Sans",sans-serif;margin-top:10px;opacity:.9}
+.size{display:flex;gap:10px}
+.size button{font:600 17px "Noto Sans",sans-serif;min-width:48px;height:44px;border-radius:22px;border:1.5px solid #fff6ef;background:transparent;color:#fff6ef;cursor:pointer}
+.size button:hover{background:rgba(255,255,255,.14)}
+.tools{display:flex;flex-wrap:wrap;gap:10px 18px}
+.mode,.seg{display:flex;border:1.5px solid #fff6ef;border-radius:22px;overflow:hidden;height:44px}
+.mode button,.seg button{font:600 15px "Noto Sans",sans-serif;min-width:64px;padding:0 12px;border:0;background:transparent;color:#fff6ef;cursor:pointer}
+.mode button+button,.seg button+button{border-left:1.5px solid rgba(255,246,239,.5)}
+.mode button[aria-pressed=true],.seg button[aria-pressed=true]{background:#fff6ef;color:#8e1016}
+.base{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;max-width:980px;margin:18px auto 0;font-size:15px}
+#clearBtn{font:600 15px "Noto Sans",sans-serif;height:44px;padding:0 16px;border-radius:22px;border:0;background:#fff6ef;color:#8e1016;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips label{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:20px;background:rgba(255,255,255,.12);font-size:15px;cursor:pointer;user-select:none}
+.chips input{width:18px;height:18px;margin:0;accent-color:var(--gold)}
+.jump{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:8px 16px;padding:8px max(5vw,16px);background:var(--bg);border-bottom:1.5px solid var(--gold)}
+.all{display:inline-flex;align-items:center;min-height:40px;margin-right:8px;color:var(--red);font-weight:600;font-size:15px;text-decoration:none;white-space:pre}.all:hover{text-decoration:underline}
+#goto{max-width:290px;text-overflow:ellipsis}
+.jump label,.save>label{font-weight:600;font-size:15px}
+select{font:16px "Noto Sans",sans-serif;height:44px;border-radius:8px;border:1.5px solid var(--soft);background:var(--bg);color:var(--ink);padding:0 10px;max-width:100%}
+.btn{font:600 16px/1.25 "Noto Sans",sans-serif;min-height:44px;padding:8px 18px;border-radius:22px;border:0;background:var(--red);color:var(--onred);cursor:pointer}
+.btn.alt{background:transparent;color:var(--red);border:1.5px solid var(--red)}
+.jump .btn{min-height:40px;padding-top:0;padding-bottom:0}
+.qs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:15px}
+.qs span{font-weight:600}
+.jump .qs label{display:flex;align-items:center;gap:7px;height:40px;padding:0 12px;border-radius:20px;background:var(--panel);font-weight:500;cursor:pointer;user-select:none}
+.qs input{width:18px;height:18px;margin:0;accent-color:var(--gold)}
+.btn:disabled{opacity:.55;cursor:progress}
+button:focus-visible,select:focus-visible,.chips label:focus-within,.qs label:focus-within{outline:3px solid var(--gold);outline-offset:2px}
+.note{font-size:15px;color:var(--soft);margin:0 0 8px;max-width:70ch}
+.save{display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:var(--panel);border-radius:12px;padding:14px 16px;margin:14px 0 8px}
+header .save{max-width:980px;margin:18px auto 0;color:var(--ink)}
+#saveMsg{flex-basis:100%;margin:0;font-size:14px;color:var(--soft)}
+.sh{font:600 calc(28px*var(--fs))/1.2 "Noto Serif Devanagari","Noto Serif",serif;color:var(--red);margin:26px 0 6px;scroll-margin-top:calc(var(--nav,64px) + 8px)}
+.verse{display:grid;grid-template-columns:72px minmax(0,1fr);gap:0 24px;padding:30px 0;border-top:1.5px solid var(--gold);scroll-margin-top:calc(var(--nav,64px) + 8px)}
+.num{font:600 calc(34px*var(--fs))/1.2 "Noto Serif Devanagari","Noto Serif",serif;color:var(--red)}
+.num span{display:block;font:500 13px "Noto Sans",sans-serif;color:var(--soft);margin-top:4px}
+.blk{margin:0 0 20px}
+.lbl{font:600 13px "Noto Sans",sans-serif;color:var(--soft);margin:0 0 4px}
+.spk{margin:0 0 10px;font:600 calc(20px*var(--fs))/1.4 "Noto Serif Devanagari","Noto Serif Kannada","Noto Serif",serif;color:var(--red)}
+.orig p:not(.lbl){overflow-wrap:break-word;margin:0;font:500 calc(27px*var(--fs))/1.6 "Noto Serif Devanagari","Noto Serif",serif;color:var(--soft)}
+.ln{margin:0;padding-left:1.2em;text-indent:-1.2em}
+.pd{display:inline-block;max-width:100%;text-indent:0;vertical-align:top;word-spacing:.25em}
+.pd+.pd{margin-left:.5em}
+.dev .ln{font:500 calc(32px*var(--fs))/1.55 "Noto Serif Devanagari","Noto Serif",serif}
+.kan .ln{font:500 calc(30px*var(--fs))/1.6 "Noto Serif Kannada","Noto Sans Kannada","Noto Serif",serif}
+.iast .ln{font:italic 400 calc(24px*var(--fs))/1.5 "Noto Serif",Georgia,serif}
+.simp .ln{font:500 calc(23px*var(--fs))/1.5 "Noto Sans",system-ui,sans-serif}
+.vib{background:var(--panel);border-radius:10px;padding:14px 18px}
+.vib p:not(.lbl){margin:0;font:500 calc(24px*var(--fs))/1.6 "Noto Serif Devanagari","Noto Serif",serif}
+.mean p{margin:0 0 10px;font-size:calc(19px*var(--fs));line-height:1.6;max-width:62ch}
+.mean p[lang=kn]{font-family:"Noto Sans Kannada","Noto Sans",sans-serif;font-size:calc(20px*var(--fs))}
+.mean b{font-size:14px;font-weight:600;color:var(--red);margin-right:8px;white-space:nowrap}
+footer{border-top:1.5px solid var(--gold);font-size:15px;color:var(--soft)}
+h1,.ln,.pl{overflow-wrap:anywhere}
+footer>p{overflow-wrap:anywhere;margin-top:0;margin-bottom:10px}
+.offstage{position:fixed;left:-10000px;top:0;width:760px;overflow:hidden}
+.print{width:740px;padding:0 10px;background:#fff;color:#111;--bg:#fff;--ink:#111;--soft:#555;--red:#a8141a;--gold:#d99a22;--panel:#f6efe4}
+.print h2,.pdoc h2{font:600 30px/1.2 "Noto Serif Devanagari","Noto Serif",serif;margin:0 0 4px;color:#8e1016}
+.print .sub,.pdoc .sub{font-size:14px;color:#555;margin:0 0 6px}
+.print .verse{grid-template-columns:60px minmax(0,1fr);padding:20px 0}
+.print .verse,.pdoc .verse{break-inside:avoid;page-break-inside:avoid}
+body.no-orig .orig,body.no-dev .dev,body.no-kan .kan,body.no-iast .iast,body.no-simp .simp,body.no-vib .vib,body.no-me .me,body.no-mk .mk,body.no-me.no-mk .mean{display:none}
+@media print{.home,header .tools,.base,.chips,.jump,.save,.note,footer{display:none!important}header{background:#fff!important;color:#8e1016!important;padding:0 0 8px!important}:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--panel:#f6efe4!important}body{background:#fff;color:#111}.band{padding-left:0;padding-right:0}.sh{break-before:page;page-break-before:always}.sh:first-child{break-before:auto;page-break-before:auto}.verse{break-inside:avoid;page-break-inside:avoid}}
+@media screen{.verse{content-visibility:auto;contain-intrinsic-size:auto var(--vh,1000px)}}
+@media(max-width:600px){.jump{gap:8px 6px}.all{margin-right:0}.all span{display:none}#goto{max-width:none}.jump>label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.jump select{flex:1 1 0;min-width:0;width:auto;padding:0 4px 0 8px}.qs{flex:1 0 100%;gap:5px;font-size:13px}.jump .qs label{height:36px;padding:0 8px;gap:5px;font-size:13px}.qs input{width:16px;height:16px}.jump .btn{padding:0 9px;flex:none;font-size:14px}.all{font-size:14px}.verse{grid-template-columns:minmax(0,1fr);padding:24px 0}.num{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="hwrap">
+    <div><a class="home" href="index.html">← All texts</a><h1>श्रीमन्नारायणीये पञ्चत्रिंशं दशकम् · ಶ್ರೀಮನ್ನಾರಾಯಣೀಯೇ ಪಞ್ಚತ್ರಿಂಶಂ ದಶಕಮ್<small id="range"></small></h1></div>
+    <div class="tools">
+    <div class="seg" role="group" aria-label="Chanting split" title="Full split: every word and compound part apart. Middle way: words joined by sandhi stay together.">
+      <button data-s="full" aria-pressed="true">Full split</button>
+      <button data-s="mid" aria-pressed="false">Middle way</button>
+    </div>
+    <div class="mode" role="group" aria-label="Colour mode">
+      <button data-m="auto" aria-pressed="true">Auto</button>
+      <button data-m="light" aria-pressed="false">Light</button>
+      <button data-m="dark" aria-pressed="false">Dark</button>
+    </div>
+    <div class="size" role="group" aria-label="Text size">
+      <button id="smaller" aria-label="Smaller text">A−</button>
+      <button id="reset" aria-label="Default text size">A</button>
+      <button id="bigger" aria-label="Larger text">A+</button>
+    </div>
+    </div>
+  </div>
+  <div class="save">
+    <label for="sarga">Print or save a part</label>
+    <select id="sarga"></select>
+    <select id="paper" aria-label="Paper size"><option value="a4">A4</option><option value="letter">Letter</option></select>
+    <button class="btn" id="pdfBtn">Download PDF</button>
+    <button class="btn alt" id="htmlBtn">Download print-ready page</button>
+    <button class="btn alt" id="offBtn">Download offline copy</button>
+    <button class="btn" id="printBtn">Print or save this part as PDF</button>
+    <button class="btn alt" id="printAllBtn">Print or save the whole text as PDF</button>
+    <p id="saveMsg">Prints the scripts, meanings, split and text size chosen on this page. In the print window, choose Save as PDF to make a PDF.</p>
+  </div>
+  <div class="base" role="group" aria-label="Text to show">
+    <button id="clearBtn" title="Untick everything except the one text chosen here">Unselect all</button>
+    <span>but keep</span>
+    <div class="seg" id="baseSeg">
+      <button data-k="sa" aria-pressed="true">Devanagari</button>
+      <button data-k="kn" aria-pressed="false">Kannada</button>
+    </div>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Show or hide"></div>
+</header>
+<nav class="jump" aria-label="Go to part">
+  <button class="btn alt" id="backBtn" title="Back to where you were reading, or to the page you came from">← Back</button>
+  <a class="all" href="index.html" aria-label="All texts">All<span> texts</span></a>
+  <label for="goto">Go to part</label>
+  <select id="goto"></select>
+  <button class="btn" id="goBtn">Go</button>
+  <button class="btn alt" id="topBtn">Top</button>
+  <div class="qs" id="qs" role="group" aria-label="Chanting split: show or hide"></div>
+</nav>
+<main class="band">
+  <p class="note">Each line is half a verse (two padas), split into chanting chunks without changing any sound. Take a short pause at the comma and a full breath at the end of the line. Sandhi vibhajanam is for understanding only; chant from the lines above it. The text follows the prapatti.com edition; the meanings are not yet reviewed by a scholar.</p>
+  <div id="verses"></div>
+</main>
+<footer class="band">
+  <p>Text from prapatti.com (https://www.prapatti.com/slokas/english/naaraayaniiyam/dashaka_035.pdf), prepared by Sunder Kidambi. Kannada lines are converted letter for letter from the Devanagari, so the sounds match exactly.</p>
+</footer>
+<script id="app">
+{
+const SARGAS=[{"n":1,"name":"श्रीमन्नारायणीये पञ्चत्रिंशं दशकम्","t":"Narayaniyam Dashaka 35","verses":[{"o":["नीतस्सुग्रीवमैत्रीं तदनु हनुमता दुन्दुभेः कायमुच्चैः क्षिप्त्वाङ्गुष्ठेन भूयो लुलुविथ युगपत् पत्रिणा सप्त सालान् ।","हत्वा सुग्रीवघातोद्यतमतुलबलं बालिनं व्याजवृत्त्या वर्षावेलामनैषीर्विरहतरलितस्त् वं मतङ्गाश्रमान्ते ॥ १ ॥"],"d":["नीतस्सुग्रीव मैत्रीं तदनु हनुमता दुन्दुभेः कायमुच्चैः","क्षिप्त्वाङ्गुष्ठेन भूयो लुलुविथ युगपत् पत्रिणा सप्त सालान् ।","हत्वा सुग्रीव घातोद्यत मतुल बलं बालिनं व्याजवृत्त्या","वर्षावेलामनैषीर् विरह तरलितस्त् वं मतङ्गाश्रमान्ते ॥"],"e":["nītassugrīva maitrīṃ tadanu hanumatā dundubheḥ kāyamuccaiḥ","kṣiptvāṅguṣṭhena bhūyo luluvitha yugapat patriṇā sapta sālān |","hatvā sugrīva ghātodyata matula balaṃ bālinaṃ vyājavṛttyā","varṣāvelāmanaiṣīr viraha taralitast vaṃ mataṅgāśramānte ||"],"s":["नीतः सुग्रीव-मैत्रीम् तदनु हनुमता दुन्दुभेः कायम् उच्चैः क्षिप्त्वा अङ्गुष्ठेन भूयः लुलुविथ युगपत् पत्रिणा सप्त सालान् ।","हत्वा सुग्रीव-घात-उद्यतम् अतुल-बलम् बालिनम् व्याज-वृत्त्या वर्षा-वेलाम् अनैषीः विरह-तरलितः त्वम् मतङ्ग-आश्रम-अन्ते ॥"],"me":"Brought by Hanuman into friendship with Sugriva, you flung the body of Dundubhi high with your big toe, and with a single arrow pierced the seven sala trees at once. By a stratagem you killed Vali, of matchless strength, who was bent on killing Sugriva. Then, shaken by separation from Sita, you passed the rainy season near the hermitage of Matanga.","mk":"ಹನುಮಂತನಿಂದ ಸುಗ್ರೀವನ ಸ್ನೇಹಕ್ಕೆ ಕರೆತರಲ್ಪಟ್ಟ ನೀನು, ದುಂದುಭಿಯ ದೇಹವನ್ನು ಕಾಲಿನ ಹೆಬ್ಬೆರಳಿನಿಂದ ಎತ್ತರಕ್ಕೆ ಎಸೆದು, ಒಂದೇ ಬಾಣದಿಂದ ಏಳು ಸಾಲವೃಕ್ಷಗಳನ್ನು ಒಮ್ಮೆಲೇ ಭೇದಿಸಿದೆ. ಸುಗ್ರೀವನನ್ನು ಕೊಲ್ಲಲು ಹೊರಟಿದ್ದ ಅಪ್ರತಿಮ ಬಲಶಾಲಿ ವಾಲಿಯನ್ನು ಉಪಾಯದಿಂದ ಕೊಂದೆ. ಆಮೇಲೆ ಸೀತೆಯ ವಿರಹದಿಂದ ತಳಮಳಗೊಂಡು ಮತಂಗಾಶ್ರಮದ ಬಳಿ ಮಳೆಗಾಲವನ್ನು ಕಳೆದೆ.","vn":1,"h":"श्रीरामचरितवर्णनम्","m":"sragdhara","k":["11111","1111111","110111","01111"]},{"o":["सुग्रीवेणानुजोक्त्या सभयमभियता व्यूहितां वाहिनीं ता मृक्षाणां वीक्ष्य दिक्षु द्रुतमथ दयिता मार्गणायावनम्राम् ।","सन्देशं चाङ्गुलीयं पवनसुतकरे प्रादिशो मोदशाली मार्गे मार्गे ममार्गे कपिभिरपि तदा त्वत्प्रिया सप्रयासैः ॥ २ ॥"],"d":["सुग्रीवेणानुजोक्त्या सभय मभियता व्यूहितां वाहिनीं ता","मृक्षाणां वीक्ष्य दिक्षु द्रुतमथ दयिता मार्गणायावनम्राम् ।","सन्देशं चाङ्गुलीयं पवनसुत करे प्रादिशो मोदशाली","मार्गे मार्गे ममार्गे कपिभिरपि तदा त्वत्प्रिया सप्रयासैः ॥"],"e":["sugrīveṇānujoktyā sabhaya mabhiyatā vyūhitāṃ vāhinīṃ tā","mṛkṣāṇāṃ vīkṣya dikṣu drutamatha dayitā mārgaṇāyāvanamrām |","sandeśaṃ cāṅgulīyaṃ pavanasuta kare prādiśo modaśālī","mārge mārge mamārge kapibhirapi tadā tvatpriyā saprayāsaiḥ ||"],"s":["सुग्रीवेण अनुज-उक्त्या सभयम् अभियता व्यूहिताम् वाहिनीम् ताम् ऋक्षाणाम् वीक्ष्य दिक्षु द्रुतम् अथ दयिता-मार्गणाय अवनम्राम् ।","सन्देशम् च अङ्गुलीयम् पवन-सुत-करे प्रादिशः मोदशाली मार्गे मार्गे ममार्गे कपिभिः अपि तदा त्वत्-प्रिया सप्रयासैः ॥"],"me":"At your brother's warning Sugriva came to you in fear. Seeing the army of monkeys and bears he had marshalled, bowing low and ready to search every quarter for your beloved, you joyfully gave your message and your ring into the hand of the Wind's son. Then on path after path the monkeys searched for your beloved with great effort.","mk":"ನಿನ್ನ ತಮ್ಮನ ಎಚ್ಚರಿಕೆಯ ಮಾತಿನಿಂದ ಸುಗ್ರೀವನು ಭಯದಿಂದ ನಿನ್ನ ಬಳಿಗೆ ಬಂದನು. ಅವನು ಸಜ್ಜುಗೊಳಿಸಿದ, ನಿನ್ನ ಪ್ರಿಯೆಯನ್ನು ಎಲ್ಲ ದಿಕ್ಕುಗಳಲ್ಲೂ ಹುಡುಕಲು ಸಿದ್ಧವಾಗಿ ತಲೆಬಾಗಿ ನಿಂತ ಕಪಿ-ಕರಡಿಗಳ ಸೈನ್ಯವನ್ನು ಕಂಡು, ನೀನು ಸಂತೋಷದಿಂದ ಸಂದೇಶವನ್ನೂ ಉಂಗುರವನ್ನೂ ವಾಯುಪುತ್ರನ ಕೈಗೆ ಕೊಟ್ಟೆ. ಆಗ ಕಪಿಗಳು ದಾರಿದಾರಿಯಲ್ಲೂ ಬಹಳ ಶ್ರಮದಿಂದ ನಿನ್ನ ಪ್ರಿಯೆಯನ್ನು ಹುಡುಕಿದರು.","vn":2,"m":"sragdhara","k":["10111","111111","11111","1111111"]},{"o":["त्वद्वार्ताकर्णनोद्यद्गरुदुरुजवसम् पातिसम्पातिवाक्यप्रोत्तीर्णार्णोधिरन्तर्नगरि जनकजां वीक्ष्य दत्वाऽङ्गुलीयम् ।","प्रक्षुद्योद्यानमक्षक्षपणचणरणः सोढबन्धो दशास्यं दृष्ट्वा प्लुष्ट्वा च लङ्कां झटिति स हनुमान् मौलिरत्नं ददौ ते ॥ ३ ॥"],"d":["त्वद्वार्ताकर्णनोद्यद् गरुदुरु जवसम् पातिसम्पाति वाक्य","प्रोत्तीर्णार्णोधि रन्तर्नगरि जनकजां वीक्ष्य दत्वाऽङ्गुलीयम् ।","प्रक्षुद्योद्यान मक्ष क्षपण चणरणः सोढबन्धो दशास्यं","दृष्ट्वा प्लुष्ट्वा च लङ्कां झटिति स हनुमान् मौलिरत्नं ददौ ते ॥"],"e":["tvadvārtākarṇanodyad garuduru javasam pātisampāti vākya","prottīrṇārṇodhi rantarnagari janakajāṃ vīkṣya datvā'ṅgulīyam |","prakṣudyodyāna makṣa kṣapaṇa caṇaraṇaḥ soḍhabandho daśāsyaṃ","dṛṣṭvā pluṣṭvā ca laṅkāṃ jhaṭiti sa hanumān mauliratnaṃ dadau te ||"],"s":["त्वत्-वार्ता-आकर्णन-उद्यत्-गरुत्-उरु-जव-सम्पाति-सम्पाति-वाक्य-प्रोत्तीर्ण-अर्णोधिः अन्तः-नगरि जनक-जाम् वीक्ष्य दत्वा अङ्गुलीयम् ।","प्रक्षुद्य उद्यानम् अक्ष-क्षपण-चण-रणः सोढ-बन्धः दशास्यम् दृष्ट्वा प्लुष्ट्वा च लङ्काम् झटिति सः हनुमान् मौलि-रत्नम् ददौ ते ॥"],"me":"Sampati's wings grew again when he heard news of you, and he flew up with great speed; following Sampati's words, Hanuman leapt across the ocean. Inside the city he found Janaka's daughter and gave her the ring. He wrecked the garden, fought skilfully and killed Aksha, let himself be bound, faced Ravana, set Lanka on fire, and swiftly brought you her crest-jewel.","mk":"ನಿನ್ನ ಸುದ್ದಿಯನ್ನು ಕೇಳಿದೊಡನೆ ಸಂಪಾತಿಗೆ ಮತ್ತೆ ರೆಕ್ಕೆಗಳು ಬೆಳೆದು ಅವನು ಮಹಾವೇಗದಿಂದ ಹಾರಿದನು; ಆ ಸಂಪಾತಿಯ ಮಾತಿನಂತೆ ಹನುಮಂತನು ಸಮುದ್ರವನ್ನು ದಾಟಿದನು. ಪಟ್ಟಣದೊಳಗೆ ಜಾನಕಿಯನ್ನು ಕಂಡು ಉಂಗುರವನ್ನು ಕೊಟ್ಟನು. ಉದ್ಯಾನವನ್ನು ಧ್ವಂಸಮಾಡಿ, ಯುದ್ಧಕೌಶಲದಿಂದ ಅಕ್ಷನನ್ನು ಕೊಂದು, ಬಂಧನವನ್ನು ಸಹಿಸಿ, ರಾವಣನನ್ನು ಕಂಡು, ಲಂಕೆಯನ್ನು ಸುಟ್ಟು, ಬೇಗನೆ ನಿನಗೆ ಚೂಡಾಮಣಿಯನ್ನು ತಂದುಕೊಟ್ಟನು.","vn":3,"m":"sragdhara","k":["0011","01111","01111","1111111111"]},{"o":["त्वं सुग्रीवाङ्गदादिप्रबलकपिचमू चक्रविक्रान्तभूमी चक्रोऽभिक्रम्य पारेजलधि निशिचरेन्द् रानुजाश्रीयमाणः ।","तत्प्रोक्तां शत्रुवार्तां रहसि निशमयन् प्रार्थनापार्थ्यरोष प्रास्ताग्नेयास्त्रतेजस्त्रसदुदधिगिरा लब्धवान् मध्यमार्गम् ॥ ४ ॥"],"d":["त्वं सुग्रीवाङ्गदादि प्रबल कपिचमू चक्र विक्रान्त भूमी","चक्रोऽभिक्रम्य पारेजलधि निशिचरेन्द् रानुजाश्रीयमाणः ।","तत्प्रोक्तां शत्रुवार्तां रहसि निशमयन् प्रार्थनापार्थ्य रोष","प्रास्ताग्नेयास्त्र तेजस् त्रस दुदधि गिरा लब्धवान् मध्यमार्गम् ॥"],"e":["tvaṃ sugrīvāṅgadādi prabala kapicamū cakra vikrānta bhūmī","cakro'bhikramya pārejaladhi niśicarend rānujāśrīyamāṇaḥ |","tatproktāṃ śatruvārtāṃ rahasi niśamayan prārthanāpārthya roṣa","prāstāgneyāstra tejas trasa dudadhi girā labdhavān madhyamārgam ||"],"s":["त्वम् सुग्रीव-अङ्गद-आदि-प्रबल-कपि-चमू-चक्र-विक्रान्त-भूमी-चक्रः अभिक्रम्य पारे-जलधि निशिचर-इन्द्र-अनुज-आश्रीयमाणः ।","तत्-प्रोक्ताम् शत्रु-वार्ताम् रहसि निशमयन् प्रार्थना-अपार्थ्य-रोष-प्रास्त-आग्नेय-अस्त्र-तेजः-त्रसत्-उदधि-गिरा लब्धवान् मध्य-मार्गम् ॥"],"me":"With your mighty monkey army led by Sugriva, Angada and others, you crossed the circle of the earth and reached the ocean shore, where Vibhishana, brother of the demon king, took refuge in you. You heard in private the news of the enemy he told you. Your prayer to the ocean went unheeded, and in anger you aimed the fire weapon; trembling at its blaze, the ocean spoke and showed you the way across.","mk":"ಸುಗ್ರೀವ, ಅಂಗದರೇ ಮೊದಲಾದ ಬಲಿಷ್ಠ ಕಪಿಸೈನ್ಯದೊಡನೆ ಭೂಮಂಡಲವನ್ನು ದಾಟಿ ನೀನು ಸಮುದ್ರತೀರವನ್ನು ತಲುಪಿದೆ; ಅಲ್ಲಿ ರಾಕ್ಷಸರಾಜನ ತಮ್ಮನಾದ ವಿಭೀಷಣನು ನಿನ್ನನ್ನು ಆಶ್ರಯಿಸಿದನು. ಅವನು ಹೇಳಿದ ಶತ್ರುವಿನ ಸುದ್ದಿಯನ್ನು ಏಕಾಂತದಲ್ಲಿ ಕೇಳಿದೆ. ಪ್ರಾರ್ಥನೆ ವ್ಯರ್ಥವಾದಾಗ ಕೋಪದಿಂದ ಆಗ್ನೇಯಾಸ್ತ್ರವನ್ನು ಹೂಡಿದೆ; ಅದರ ತೇಜಸ್ಸಿಗೆ ನಡುಗಿದ ಸಮುದ್ರನ ಮಾತಿನಿಂದ ದಾಟುವ ಮಧ್ಯಮಾರ್ಗವನ್ನು ಪಡೆದೆ.","vn":4,"m":"sragdhara","k":["101111","1111","11111","1001111"]},{"o":["कीशैराशान्तरोपाहृतगिरिनिकरैः सेतुमाधाप्य यातो यातून्यामर्द्य दंष्ट्रानखशिखरिशिला सालशस्त्रैः स्वसैन्यैः ।","व्याकुर्वन् सानुजस्त्वं समरभुवि परं विक्रमं शक्रजेत्रा वेगान्नागास्त्रबद्धः पतगपतिगरुन् मारुतैर्मोचितोऽभूः ॥ ५ ॥"],"d":["कीशैराशान्तरोपाहृत गिरि निकरैः सेतुमाधाप्य यातो","यातून्यामर्द्य दंष्ट्रा नख शिखरि शिला सालशस्त्रैः स्वसैन्यैः ।","व्याकुर्वन् सानुजस्त्वं समरभुवि परं विक्रमं शक्रजेत्रा","वेगान्नागास्त्रबद्धः पतगपति गरुन् मारुतैर्मोचितोऽभूः ॥"],"e":["kīśairāśāntaropāhṛta giri nikaraiḥ setumādhāpya yāto","yātūnyāmardya daṃṣṭrā nakha śikhari śilā sālaśastraiḥ svasainyaiḥ |","vyākurvan sānujastvaṃ samarabhuvi paraṃ vikramaṃ śakrajetrā","vegānnāgāstrabaddhaḥ patagapati garun mārutairmocito'bhūḥ ||"],"s":["कीशैः आशा-अन्तर-उपाहृत-गिरि-निकरैः सेतुम् आधाप्य यातः यातूनि आमर्द्य दंष्ट्रा-नख-शिखरि-शिला-साल-शस्त्रैः स्व-सैन्यैः ।","व्याकुर्वन् स-अनुजः त्वम् समर-भुवि परम् विक्रमम् शक्र-जेत्रा वेगात् नाग-अस्त्र-बद्धः पतगपति-गरुत्-मारुतैः मोचितः अभूः ॥"],"me":"You had the monkeys build a bridge with heaps of mountains brought from every quarter, and crossed over. With your own troops, whose weapons were teeth, claws, peaks, rocks and sala trees, you crushed the demons. As you and your brother showed great valour on the battlefield, Indrajit, conqueror of Indra, swiftly bound you with the serpent weapon, and you were freed by the wind of Garuda's wings.","mk":"ಎಲ್ಲ ದಿಕ್ಕುಗಳಿಂದ ತಂದ ಬೆಟ್ಟಗಳ ರಾಶಿಯಿಂದ ಕಪಿಗಳ ಮೂಲಕ ಸೇತುವೆ ಕಟ್ಟಿಸಿ ನೀನು ದಾಟಿದೆ. ಹಲ್ಲು, ಉಗುರು, ಬೆಟ್ಟದ ಶಿಖರ, ಬಂಡೆ, ಸಾಲವೃಕ್ಷಗಳೇ ಆಯುಧಗಳಾದ ನಿನ್ನ ಸೈನ್ಯದಿಂದ ರಾಕ್ಷಸರನ್ನು ಜಜ್ಜಿದೆ. ತಮ್ಮನೊಡನೆ ರಣಭೂಮಿಯಲ್ಲಿ ಮಹಾಪರಾಕ್ರಮ ತೋರುತ್ತಿದ್ದಾಗ ಇಂದ್ರಜಿತ್ತು ವೇಗವಾಗಿ ನಾಗಾಸ್ತ್ರದಿಂದ ನಿನ್ನನ್ನು ಕಟ್ಟಿದನು; ಗರುಡನ ರೆಕ್ಕೆಗಳ ಗಾಳಿಯಿಂದ ನೀನು ಬಿಡುಗಡೆಯಾದೆ.","vn":5,"m":"sragdhara","k":["1111","1111111","11111","1111"]},{"o":["सौमित्रिस्त्वत्र शक्तिप्रहृतिगलदसुर् वातजानीतशैलघ्राणात् प्राणानुपेतो व्यकृणुत कुसृतिश् लाघिनं मेघनादम् ।","मायाक्षोभेषु वैभीषणवचनहृतस् तम्भनः कुम्भकर्णं सम्प्राप्तं कम्पितोर्वीतलमखिलचमूब् हक्षिणं व्यक्षिणोस्त्वम् ॥ ६ ॥"],"d":["सौमित्रिस्त्वत्र शक्ति प्रहृति गलदसुर् वातजानीत शैल","घ्राणात् प्राणानुपेतो व्यकृणुत कुसृतिश् लाघिनं मेघनादम् ।","मायाक्षोभेषु वैभीषण वचन हृतस् तम्भनः कुम्भकर्णं","सम्प्राप्तं कम्पितोर्वीतल मखिल चमूब् हक्षिणं व्यक्षिणोस्त्वम् ॥"],"e":["saumitristvatra śakti prahṛti galadasur vātajānīta śaila","ghrāṇāt prāṇānupeto vyakṛṇuta kusṛtiś lāghinaṃ meghanādam |","māyākṣobheṣu vaibhīṣaṇa vacana hṛtas tambhanaḥ kumbhakarṇaṃ","samprāptaṃ kampitorvītala makhila camūb hakṣiṇaṃ vyakṣiṇostvam ||"],"s":["सौमित्रिः तु अत्र शक्ति-प्रहृति-गलत्-असुः वातज-आनीत-शैल-घ्राणात् प्राणान् उपेतः व्यकृणुत कुसृति-श्लाघिनम् मेघनादम् ।","माया-क्षोभेषु वैभीषण-वचन-हृत-स्तम्भनः कुम्भकर्णम् सम्प्राप्तम् कम्पित-उर्वी-तलम् अखिल-चमू-भक्षिणम् व्यक्षिणोः त्वम् ॥"],"me":"Here Lakshmana, his life ebbing from the blow of the spear, regained his breath by smelling the herbs of the mountain brought by Hanuman, and he cut down Meghanada, who prided himself on his tricks. When illusions bewildered you, Vibhishana's words removed your confusion; and you destroyed Kumbhakarna, who came shaking the earth and devouring the whole army.","mk":"ಇಲ್ಲಿ ಶಕ್ತ್ಯಾಯುಧದ ಹೊಡೆತದಿಂದ ಪ್ರಾಣ ಹೋಗುತ್ತಿದ್ದ ಲಕ್ಷ್ಮಣನು ಹನುಮಂತನು ತಂದ ಬೆಟ್ಟದ ಮೂಲಿಕೆಗಳನ್ನು ಮೂಸಿ ಪ್ರಾಣವನ್ನು ಮರಳಿ ಪಡೆದು, ಕುತಂತ್ರಗಳಿಂದ ಹೆಮ್ಮೆಪಡುತ್ತಿದ್ದ ಮೇಘನಾದನನ್ನು ಕೊಂದನು. ಮಾಯೆಗಳಿಂದ ನೀನು ಕಳವಳಗೊಂಡಾಗ ವಿಭೀಷಣನ ಮಾತು ನಿನ್ನ ಗೊಂದಲವನ್ನು ನಿವಾರಿಸಿತು; ಭೂಮಿಯನ್ನು ನಡುಗಿಸುತ್ತಾ ಸಮಸ್ತ ಸೈನ್ಯವನ್ನು ತಿನ್ನುತ್ತಾ ಬಂದ ಕುಂಭಕರ್ಣನನ್ನು ನೀನು ಸಂಹರಿಸಿದೆ.","vn":6,"m":"sragdhara","k":["11111","111111","11111","101111"]},{"o":["गृह्णन् जम्भारिसम्प्रेषितरथकवचौ रावणेनाभियुध्यन् ब्रह्मास्त्रेणास्य भिन्दन् गलततिमबला मग्निशुद्धां प्रगृह्णन् ।","देवश्रेणीवरोज्जीवितसमरमृतै रक्षतैरृक्षसङ्घै र्लङ्काभर्त्रा च साकं निजनगरमगाः सप्रियः पुष्पकेण ॥ ७ ॥"],"d":["गृह्णन् जम्भारि सम्प्रेषित रथ कवचौ रावणेनाभियुध्यन्","ब्रह्मास्त्रेणास्य भिन्दन् गलततिमबला मग्निशुद्धां प्रगृह्णन् ।","देवश्रेणी वरोज्जीवित समरमृतै रक्षतैरृक्षसङ्घै","र्लङ्काभर्त्रा च साकं निजनगरमगाः सप्रियः पुष्पकेण ॥"],"e":["gṛhṇan jambhāri sampreṣita ratha kavacau rāvaṇenābhiyudhyan","brahmāstreṇāsya bhindan galatatimabalā magniśuddhāṃ pragṛhṇan |","devaśreṇī varojjīvita samaramṛtai rakṣatairṛkṣasaṅghai","rlaṅkābhartrā ca sākaṃ nijanagaramagāḥ sapriyaḥ puṣpakeṇa ||"],"s":["गृह्णन् जम्भ-अरि-सम्प्रेषित-रथ-कवचौ रावणेन अभियुध्यन् ब्रह्म-अस्त्रेण अस्य भिन्दन् गल-ततिम् अबलाम् अग्नि-शुद्धाम् प्रगृह्णन् ।","देव-श्रेणी-वर-उज्जीवित-समर-मृतैः अक्षतैः ऋक्ष-सङ्घैः लङ्का-भर्त्रा च साकम् निज-नगरम् अगाः स-प्रियः पुष्पकेण ॥"],"me":"You accepted the chariot and armour sent by Indra, fought Ravana, and with the Brahma weapon split his row of necks. You received your beloved, proved pure by fire. Then, with the hosts of monkeys and bears who had fallen in battle and were revived, unhurt, by the boon of the gods, and with Vibhishana, the new lord of Lanka, you went to your own city with your beloved in the Pushpaka.","mk":"ಇಂದ್ರನು ಕಳುಹಿಸಿದ ರಥವನ್ನೂ ಕವಚವನ್ನೂ ಸ್ವೀಕರಿಸಿ, ರಾವಣನೊಡನೆ ಯುದ್ಧಮಾಡಿ, ಬ್ರಹ್ಮಾಸ್ತ್ರದಿಂದ ಅವನ ಕೊರಳುಗಳ ಸಾಲನ್ನು ಕತ್ತರಿಸಿದೆ. ಅಗ್ನಿಯಿಂದ ಶುದ್ಧಳೆಂದು ತೋರಿದ ಪ್ರಿಯೆಯನ್ನು ಸ್ವೀಕರಿಸಿದೆ. ಯುದ್ಧದಲ್ಲಿ ಮಡಿದು ದೇವತೆಗಳ ವರದಿಂದ ಗಾಯವಿಲ್ಲದೆ ಮತ್ತೆ ಬದುಕಿದ ಕಪಿ-ಕರಡಿಗಳ ಗುಂಪುಗಳೊಡನೆಯೂ ಲಂಕಾಧಿಪತಿ ವಿಭೀಷಣನೊಡನೆಯೂ, ಪ್ರಿಯೆಯೊಂದಿಗೆ ಪುಷ್ಪಕವಿಮಾನದಲ್ಲಿ ನಿನ್ನ ನಗರಕ್ಕೆ ಹೋದೆ.","vn":7,"m":"sragdhara","k":["10111","11111","111","111111"]},{"o":["प्रीतो दिव्याभिषेकैरयुतसमधिकान् वत्सरान् पर्यरंसी र्मैथिल्यां पापवाचा शिव शिव किल तां गर्भिणीमभ्यहासीः ।","शत्रुघ्नेनार्दयित्वा लवणनिशिचरं प्रार्दयः शूद्रपाशं तावद्वाल्मीकिगेहे कृतवसतिरुपा सूत सीता सुतौ ते ॥ ८ ॥"],"d":["प्रीतो दिव्याभिषेकै रयुत समधिकान् वत्सरान् पर्यरंसी","र्मैथिल्यां पापवाचा शिव शिव किल तां गर्भिणीमभ्यहासीः ।","शत्रुघ्नेनार्दयित्वा लवण निशिचरं प्रार्दयः शूद्रपाशं","तावद्वाल्मीकि गेहे कृतवसतिरुपा सूत सीता सुतौ ते ॥"],"e":["prīto divyābhiṣekai rayuta samadhikān vatsarān paryaraṃsī","rmaithilyāṃ pāpavācā śiva śiva kila tāṃ garbhiṇīmabhyahāsīḥ |","śatrughnenārdayitvā lavaṇa niśicaraṃ prārdayaḥ śūdrapāśaṃ","tāvadvālmīki gehe kṛtavasatirupā sūta sītā sutau te ||"],"s":["प्रीतः दिव्य-अभिषेकैः अयुत-समधिकान् वत्सरान् पर्यरंसीः मैथिल्याम् पाप-वाचा शिव शिव किल ताम् गर्भिणीम् अभ्यहासीः ।","शत्रुघ्नेन अर्दयित्वा लवण-निशिचरम् प्रार्दयः शूद्र-पाशम् तावत् वाल्मीकि-गेहे कृत-वसतिः उपासूत सीता सुतौ ते ॥"],"me":"Pleased with your divine coronation, you rejoiced with Maithili for more than ten thousand years. Then, alas, Shiva, Shiva, because of slanderous talk you abandoned her while she was with child. You had Shatrughna destroy the demon Lavana, and you yourself struck down the wicked Shudra. Meanwhile Sita, living in Valmiki's hermitage, bore you two sons.","mk":"ದಿವ್ಯ ಪಟ್ಟಾಭಿಷೇಕದಿಂದ ಸಂತುಷ್ಟನಾಗಿ ನೀನು ಹತ್ತು ಸಾವಿರಕ್ಕೂ ಹೆಚ್ಚು ವರ್ಷಗಳ ಕಾಲ ಮೈಥಿಲಿಯೊಡನೆ ಆನಂದಿಸಿದೆ. ಆಮೇಲೆ — ಶಿವ ಶಿವಾ — ಕೆಟ್ಟ ಜನಾಪವಾದದಿಂದಾಗಿ ಗರ್ಭಿಣಿಯಾದ ಅವಳನ್ನು ತ್ಯಜಿಸಿದೆ. ಶತ್ರುಘ್ನನಿಂದ ಲವಣಾಸುರನನ್ನು ಕೊಲ್ಲಿಸಿದೆ; ನೀನೇ ದುಷ್ಟ ಶೂದ್ರನನ್ನು ಕೊಂದೆ. ಅಷ್ಟರಲ್ಲಿ ವಾಲ್ಮೀಕಿಯ ಆಶ್ರಮದಲ್ಲಿ ವಾಸಿಸುತ್ತಿದ್ದ ಸೀತೆಯು ನಿನಗೆ ಇಬ್ಬರು ಮಕ್ಕಳನ್ನು ಹೆತ್ತಳು.","vn":8,"m":"sragdhara","k":["10111","1111111","1111","1111111"]},{"o":["वाल्मीकेस्त्वत्सुतोद्गापितमधुरकृते राज्ञया यज्ञवाटे सीतां त्वय्याप्तुकामे क्षितिमविशदसौ त्वं च कालार्थितोऽभूः ।","हेतोः सौमित्रिघाती स्वयमथ सरयू मग्ननिश्शेषभृत्यैः साकं नाकं प्रयातो निजपदमगमो देव वैकुण्ठमाद्यम् ॥ ९ ॥"],"d":["वाल्मीकेस्त्वत्सुतोद्गापित मधुर कृते राज्ञया यज्ञवाटे","सीतां त्वय्याप्तुकामे क्षितिमविशदसौ त्वं च कालार्थितोऽभूः ।","हेतोः सौमित्रिघाती स्वयमथ सरयू मग्न निश्शेष भृत्यैः","साकं नाकं प्रयातो निजपदमगमो देव वैकुण्ठमाद्यम् ॥"],"e":["vālmīkestvatsutodgāpita madhura kṛte rājñayā yajñavāṭe","sītāṃ tvayyāptukāme kṣitimaviśadasau tvaṃ ca kālārthito'bhūḥ |","hetoḥ saumitrighātī svayamatha sarayū magna niśśeṣa bhṛtyaiḥ","sākaṃ nākaṃ prayāto nijapadamagamo deva vaikuṇṭhamādyam ||"],"s":["वाल्मीकेः त्वत्-सुत-उद्गापित-मधुर-कृतेः आज्ञया यज्ञ-वाटे सीताम् त्वयि आप्तु-कामे क्षितिम् अविशत् असौ त्वम् च काल-अर्थितः अभूः ।","हेतोः सौमित्रि-घाती स्वयम् अथ सरयू-मग्न-निश्शेष-भृत्यैः साकम् नाकम् प्रयातः निज-पदम् अगमः देव वैकुण्ठम् आद्यम् ॥"],"me":"At the sacrificial ground your sons sang the sweet poem of Valmiki by his command. When you wished to take Sita back, she entered the earth. Then Time came and made a request of you, and for that reason you became the cause of Lakshmana's death. At last, with all your followers who plunged into the Sarayu, you went to heaven and returned, O Lord, to your own primeval abode, Vaikuntha.","mk":"ವಾಲ್ಮೀಕಿಯ ಆಜ್ಞೆಯಂತೆ ಯಜ್ಞಶಾಲೆಯಲ್ಲಿ ನಿನ್ನ ಮಕ್ಕಳು ಅವನ ಮಧುರ ಕಾವ್ಯವನ್ನು ಹಾಡಿದರು. ನೀನು ಸೀತೆಯನ್ನು ಮರಳಿ ಪಡೆಯಲು ಬಯಸಿದಾಗ ಅವಳು ಭೂಮಿಯನ್ನು ಪ್ರವೇಶಿಸಿದಳು. ಆಮೇಲೆ ಕಾಲನು ಬಂದು ನಿನ್ನನ್ನು ಬೇಡಿದನು; ಆ ಕಾರಣದಿಂದ ನೀನು ಲಕ್ಷ್ಮಣನ ಮರಣಕ್ಕೆ ಕಾರಣನಾದೆ. ಕೊನೆಗೆ ಸರಯೂ ನದಿಯಲ್ಲಿ ಮುಳುಗಿದ ಎಲ್ಲ ಸೇವಕರೊಡನೆ ಸ್ವರ್ಗಕ್ಕೆ ಹೋಗಿ, ದೇವಾ, ನಿನ್ನ ಆದಿಸ್ಥಾನವಾದ ವೈಕುಂಠವನ್ನು ಸೇರಿದೆ.","vn":9,"m":"sragdhara","k":["1111","111111","111111","111111"]},{"o":["सोऽयं मर्त्यावतारस्तव खलु नियतं मर्त्यशिक्षार्थमेवं विश्लेषार्तिर्निरागस्त्यजनमपि भवेत् कामधर्मातिसक्त्या ।","नो चेत् स्वात्मानुभूतेः क्व नु तव मनसो विक्रिया चक्रपाणे स त्वं सत्त्वैकमूर्ते पवनपुरपते व्याधुनु व्याधितापान् ॥ १० ॥"],"d":["सोऽयं मर्त्यावतारस्तव खलु नियतं मर्त्य शिक्षार्थमेवं","विश्लेषार्तिर्निराग स्त्यजनमपि भवेत् काम धर्माति सक्त्या ।","नो चेत् स्वात्मानुभूतेः क्व नु तव मनसो विक्रिया चक्रपाणे","स त्वं सत्त्वैक मूर्ते पवनपुर पते व्याधुनु व्याधितापान् ॥"],"e":["so'yaṃ martyāvatārastava khalu niyataṃ martya śikṣārthamevaṃ","viśleṣārtirnirāga styajanamapi bhavet kāma dharmāti saktyā |","no cet svātmānubhūteḥ kva nu tava manaso vikriyā cakrapāṇe","sa tvaṃ sattvaika mūrte pavanapura pate vyādhunu vyādhitāpān ||"],"s":["सः अयम् मर्त्य-अवतारः तव खलु नियतम् मर्त्य-शिक्षा-अर्थम् एवम् विश्लेष-आर्तिः निरागः-त्यजनम् अपि भवेत् काम-धर्म-अति-सक्त्या ।","नो चेत् स्व-आत्म-अनुभूतेः क्व नु तव मनसः विक्रिया चक्रपाणे सः त्वम् सत्त्व-एक-मूर्ते पवनपुर-पते व्याधुनु व्याधि-तापान् ॥"],"me":"This human incarnation of yours was surely meant to teach mortals: that too much attachment to desire, or even to duty, brings the pain of separation and the abandoning of the innocent. Otherwise, O bearer of the discus, how could your mind, which rests in the bliss of the Self, be disturbed at all? O form of pure goodness, Lord of Guruvayur, drive away my ailments and sorrows.","mk":"ನಿನ್ನ ಈ ಮಾನವಾವತಾರವು ನಿಶ್ಚಯವಾಗಿ ಮನುಷ್ಯರಿಗೆ ಬೋಧಿಸಲೆಂದೇ ಇತ್ತು: ಕಾಮದಲ್ಲಿಯೂ ಧರ್ಮದಲ್ಲಿಯೂ ಅತಿಯಾದ ಆಸಕ್ತಿಯಿಂದ ವಿರಹದುಃಖವೂ ನಿರಪರಾಧಿಗಳನ್ನು ತ್ಯಜಿಸುವುದೂ ಉಂಟಾಗುತ್ತದೆ ಎಂದು. ಇಲ್ಲದಿದ್ದರೆ, ಚಕ್ರಪಾಣಿಯೇ, ಆತ್ಮಾನಂದದಲ್ಲೇ ನೆಲೆಸಿದ ನಿನ್ನ ಮನಸ್ಸಿಗೆ ವಿಕಾರವೆಲ್ಲಿಯದು? ಶುದ್ಧಸತ್ತ್ವಮೂರ್ತಿಯೇ, ಪವನಪುರಪತಿಯೇ, ನನ್ನ ರೋಗಗಳನ್ನೂ ತಾಪಗಳನ್ನೂ ದೂರಮಾಡು.","vn":10,"m":"sragdhara","k":["11111","011101","11111111","11011111"]},{"o":["इति श्रीमन्नारायणीये पञ्चत्रिंशं दशकं समाप्तम् ॥"],"d":["इति श्रीमन्नारायणीये","पञ्चत्रिंशं दशकं समाप्तम् ॥"],"e":["iti śrīmannārāyaṇīye","pañcatriṃśaṃ daśakaṃ samāptam ||"],"s":["इति श्रीमत्-नारायणीये पञ्चत्रिंशम् दशकम् समाप्तम् ॥"],"me":"Thus ends the thirty-fifth dashaka of the Narayaniyam.","mk":"ಹೀಗೆ ಶ್ರೀಮನ್ನಾರಾಯಣೀಯದ ಮೂವತ್ತೈದನೆಯ ದಶಕವು ಮುಗಿಯಿತು.","vn":"","k":["1","111"]}]}];
+
+/* generators */
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const kn=t=>[...t].map(c=>{const o=c.codePointAt(0);return (o>=0x0901&&o<=0x094D)||(o>=0x0966&&o<=0x096F)?String.fromCodePoint(o+0x380):c}).join('');
+const ECHO={ai:'i',au:'u','ā':'a','ī':'i','ū':'u',a:'a',i:'i',u:'u',e:'e',o:'o','ṛ':'i'};
+const simple=t=>t.replace(/(ai|au|ā|ī|ū|a|i|u|e|o|ṛ)ḥ(\s*\|*\s*)$/,(m,v,s)=>v+'ḥ'+ECHO[v]+s).replace(/ch|c/g,m=>m==='ch'?'chh':'ch').replace(/ā/g,'aa').replace(/ī/g,'ee').replace(/ū/g,'oo').replace(/ṛ/g,'ru').replace(/ṣ/g,'Sh').replace(/ś/g,'sh').replace(/ṃ/g,'m').replace(/ḥ/g,'h').replace(/ṭ/g,'T').replace(/ḍ/g,'D').replace(/ṇ/g,'N').replace(/[ñṅ]/g,'n');
+const num=n=>String(n).replace(/\d/g,d=>String.fromCodePoint(0x0966+ +d));
+const nb=s=>s.replace(/ ([।॥|]+)/g,'\u00a0$1').replace(/([॥|]+) ([०-९0-9]+) ([॥|]+)/g,'$1\u00a0$2\u00a0$3');
+const pada=(t,m)=>{let j=0;return nb(esc(t).split(' ').reduce((a,w,i)=>i?a+(m&&m[j++]==='0'?'<span class="g"> </span>':' ')+w:w,''))};
+const lines=(p,f,k)=>Array.from({length:p.length>>1},(_,x)=>2*x).map(i=>`<p class="ln"><span class="pd">${pada(f(p[i]),k&&k[i])},</span> <span class="pd">${pada(f(p[i+1]),k&&k[i+1])}</span></p>`).join('');
+const plain=(arr)=>arr.map(l=>`<p>${nb(esc(l))}</p>`).join('');
+const verseHTML=(v,i,n,k=v.vn===undefined?i+1:v.vn)=>`<section class="verse" data-sarga="${n}" aria-label="${k===''?'Unnumbered line':`Verse ${k}`}">
+  <div class="num">${k===''?'':num(k)}<span>${k===''?'':`Verse ${k}`}${v.m?' · '+esc(v.m):''}</span></div>
+  <div>
+    ${v.h?`<p class="spk" lang="sa">${esc(v.h)} · <span lang="sa-Knda">${kn(v.h)}</span></p>`:''}
+    <div class="blk orig" lang="sa"><p class="lbl">Devanagari (as printed)</p>${plain(v.o)}</div>
+    <div class="blk dev" lang="sa"><p class="lbl">Devanagari (chanting split)</p>${lines(v.d,x=>x,v.k)}</div>
+    <div class="blk kan" lang="sa-Knda"><p class="lbl">Kannada (chanting split)</p>${lines(v.d,kn,v.k)}</div>
+    <div class="blk iast" lang="sa-Latn"><p class="lbl">English (IAST, exact)</p>${lines(v.e,x=>x,v.k)}</div>
+    <div class="blk simp" lang="sa-Latn"><p class="lbl">English (simple)</p>${lines(v.e,simple,v.k)}</div>
+    <div class="blk vib" lang="sa"><p class="lbl">Sandhi vibhajanam</p>${plain(v.s)}</div>
+    <div class="blk mean"><p class="me"><b>English</b>${esc(v.me)}</p><p class="mk" lang="kn"><b>ಕನ್ನಡ</b>${esc(v.mk)}</p></div>
+  </div>
+</section>`;
+
+/* render */
+$('verses').innerHTML=SARGAS.map(sg=>`<h2 class="sh" id="sarga-${sg.n}">${esc(sg.name)} · ${esc(sg.t)}</h2>`+sg.verses.map((v,i)=>verseHTML(v,i,sg.n)).join('')).join('');
+const opt=SARGAS.map(sg=>`<option value="${sg.n}">${esc(sg.t)} · ${(c=>c?c+' verses':sg.verses.length+' lines')(sg.verses.filter(v=>v.vn!=='').length)}</option>`).join('');
+$('goto').innerHTML=opt;$('sarga').innerHTML=opt;
+$('range').textContent="N\u0101r\u0101ya\u1e47a Bha\u1e6d\u1e6datiri \u00b7 10 verses";
+
+/* settings */
+const BLOCKS=[["orig","Devanagari"],["dev","Devanagari split"],["kan","Kannada split"],["iast","English split (IAST)"],["simp","English split (simple)"],["vib","Sandhi vibhajanam"],["me","English meaning"],["mk","Kannada meaning"]];
+const DEF_HIDE=["dev","kan","iast","simp","vib","mk"];
+let st={fs:1,hide:DEF_HIDE.slice(),mode:"auto",split:"full",v:2};
+try{const sv=JSON.parse(localStorage.getItem('sk-settings')||'{}');if(sv.v!==2){sv.hide=DEF_HIDE.slice();sv.v=2}st=Object.assign(st,sv)}catch(e){}
+if(st.hide.includes('mean'))st.hide=st.hide.filter(x=>x!=='mean').concat(['me','mk']);
+const keep=()=>{try{localStorage.setItem('sk-settings',JSON.stringify(st))}catch(e){}};
+const apply=()=>{const r=document.documentElement;if(st.mode==='light'||st.mode==='dark')r.setAttribute('data-mode',st.mode);else r.removeAttribute('data-mode');document.querySelectorAll('.mode button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===(st.mode||'auto'))));r.style.setProperty('--fs',st.fs);document.body.classList.toggle('mid',st.split==='mid');document.querySelectorAll('.seg [data-s]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.s===(st.split||'full'))));BLOCKS.forEach(([k])=>document.body.classList.toggle('no-'+k,st.hide.includes(k)))};
+$('chips').innerHTML=BLOCKS.map(([k,l])=>`<label><input type="checkbox" id="show-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
+/* the same three split scripts again in the sticky bar, so they can be switched while reading */
+const QS=[["dev","Devanagari"],["kan","Kannada"],["simp","English"]];
+$('qs').innerHTML='<span>Split</span>'+QS.map(([k,l])=>`<label><input type="checkbox" id="qs-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
+const navH=()=>document.querySelector('.jump').offsetHeight;
+/* hold an element at a height while verses above and around it take their real size (content-visibility, fonts) */
+let holdId=0;
+const hold=(el,y)=>{const id=++holdId;let ok=0,k=0;const step=()=>{if(id!==holdId)return;const d=el.getBoundingClientRect().top-y();if(Math.abs(d)>1){window.scrollBy(0,d);ok=0}else ok++;if(ok<10&&k++<120)requestAnimationFrame(step)};step()};
+['wheel','touchstart','mousedown','keydown'].forEach(ev=>window.addEventListener(ev,()=>{holdId++},{passive:true}));
+const show=(k,on)=>{
+  const stuck=document.querySelector('.jump').getBoundingClientRect().top<=0;
+  const at=stuck&&[...document.querySelectorAll('.verse')].find(v=>v.getBoundingClientRect().bottom>navH()+40);
+  const y=at&&at.getBoundingClientRect().top;
+  st.hide=st.hide.filter(x=>x!==k);if(!on)st.hide.push(k);
+  ['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=on});
+  apply();keep();
+  if(at)hold(at,()=>Math.max(y,navH()+8-at.offsetHeight/2));
+};
+BLOCKS.forEach(([k])=>$('show-'+k).addEventListener('change',e=>show(k,e.target.checked)));
+QS.forEach(([k])=>$('qs-'+k).addEventListener('change',e=>show(k,e.target.checked)));
+const size=d=>{st.fs=Math.min(1.8,Math.max(0.7,Math.round((st.fs+d)*10)/10));apply();keep()};
+$('smaller').addEventListener('click',()=>size(-0.1));
+$('bigger').addEventListener('click',()=>size(0.1));
+$('reset').addEventListener('click',()=>{st.fs=1;apply();keep()});
+document.querySelectorAll('.mode button').forEach(b=>b.addEventListener('click',()=>{st.mode=b.dataset.m;apply();keep()}));
+document.querySelectorAll('.seg [data-s]').forEach(b=>b.addEventListener('click',()=>{st.split=b.dataset.s;apply();keep()}));
+apply();
+/* Unselect all leaves one text on the page: the one chosen beside it, the same choice on every page */
+const BASE={sa:'orig',kn:'kan'};
+let base='sa';try{if(localStorage.getItem('sk-base')==='kn')base='kn'}catch(e){}
+const baseUi=()=>document.querySelectorAll('#baseSeg button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.k===base)));
+const onlyBase=()=>{st.hide=BLOCKS.map(([k])=>k).filter(k=>k!==BASE[base]);st.base=base;BLOCKS.forEach(([k])=>['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=!st.hide.includes(k)}));apply();keep()};
+const swapBase=()=>{const old=BASE[base==='kn'?'sa':'kn'];st.hide=st.hide.filter(k=>k!==BASE[base]&&k!==old).concat(old);st.base=base;[BASE[base],old].forEach(k=>['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=k!==old}));apply();keep()};
+$('clearBtn').addEventListener('click',onlyBase);
+document.querySelectorAll('#baseSeg button').forEach(x=>x.addEventListener('click',()=>{base=x.dataset.k;try{localStorage.setItem('sk-base',base)}catch(e){}baseUi();swapBase()}));
+baseUi();if((st.base||'sa')!==base)swapBase();
+/* typical verse height for off-screen verses, so scrolling stays steady (content-visibility) */
+const est=()=>{const H=innerHeight,vs=[...document.querySelectorAll('.verse')].map(v=>v.getBoundingClientRect()).filter(r=>r.bottom>-H&&r.top<4*H&&r.height>50).map(r=>r.height);if(vs.length)document.documentElement.style.setProperty('--vh',Math.round(vs.reduce((a,b)=>a+b,0)/vs.length)+'px')};
+const est2=()=>requestAnimationFrame(est);
+est2();let rt;window.addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(est2,300)});
+document.querySelectorAll('.tools button,.base button,#chips input,#qs input').forEach(x=>x.addEventListener(x.tagName==='INPUT'?'change':'click',est2));
+
+/* go to sarga */
+let at='';
+const jump=n=>{const t=$('sarga-'+n);if(!t)return;$('goto').value=String(n);at=String(n);hold(t,()=>navH()+8);try{history.replaceState(null,'','#sarga-'+n)}catch(e){}};
+const bar=()=>document.documentElement.style.setProperty('--nav',navH()+'px');
+bar();window.addEventListener('resize',bar);
+$('goto').addEventListener('change',()=>{mark();jump($('goto').value)});
+$('goBtn').addEventListener('click',()=>{const t=$('sarga-'+$('goto').value);if(t&&Math.abs(t.getBoundingClientRect().top-navH()-8)>20)mark();jump($('goto').value)});
+$('topBtn').addEventListener('click',()=>{mark();holdId++;window.scrollTo(0,0)});
+/* Back: after a Go or Top, to the place you were reading; otherwise to the page you came from */
+const trail=[];
+const mark=()=>{const h=navH(),v=[...document.querySelectorAll('.verse')].find(x=>x.getBoundingClientRect().bottom>h+40);
+  trail.push(scrollY<5||!v||v.getBoundingClientRect().top>innerHeight?null:[v,v.getBoundingClientRect().top,at])};
+$('backBtn').addEventListener('click',()=>{
+  if(trail.length){const t=trail.pop();if(t){hold(t[0],()=>t[1]);if(t[2])$('goto').value=at=t[2]}else{holdId++;window.scrollTo(0,0)}return}
+  let from='';try{const u=new URL(document.referrer);if(u.origin===location.origin&&u.pathname!==location.pathname)from=u.href}catch(e){}
+  if(from&&history.length>1)history.back();else location.href=from||'index.html'});
+
+const fromHash=()=>{const m=/^#sarga-(\d+)$/.exec(location.hash);if(m&&$('sarga-'+m[1])){$('goto').value=m[1];jump(m[1])}};
+window.addEventListener('hashchange',fromHash);fromHash();
+
+/* saving */
+const msg=t=>{$('saveMsg').textContent=t};
+const shownList=()=>BLOCKS.filter(([k])=>!st.hide.includes(k)).map(([,l])=>l).join(', ');
+const fname=(n,ext)=>`Narayaniyam-Dashaka-35.${ext}`;
+const sargaBody=n=>{
+  const sg=SARGAS.find(x=>String(x.n)===String(n));
+  const wrap=document.createElement('div');
+  wrap.innerHTML=`<h2>${esc(sg.name)} · ${esc(sg.t)}</h2><p class="sub">Narayaniyam Dashaka 35 · ${(c=>c?c+' verses':sg.verses.length+' lines')(sg.verses.filter(v=>v.vn!=='').length)} · ${esc(shownList())}</p>`+sg.verses.map((v,i)=>verseHTML(v,i,sg.n)).join('');
+  st.hide.forEach(k=>wrap.querySelectorAll('.'+k).forEach(el=>el.remove()));
+  wrap.querySelectorAll('.mean').forEach(el=>{if(!el.children.length)el.remove()});
+  if(st.split==='mid')wrap.querySelectorAll('.g').forEach(el=>el.remove());
+  return wrap;
+};
+const errText=e=>e&&e.code==='declined'?'Download cancelled.':e&&e.code==='rate_limited'?'A download is already waiting for your answer.':'This view cannot save files. Open the page on claude.ai in a browser to download.';
+let dl=null,lib=null;
+const loadLib=()=>lib||(lib=new Promise((res,rej)=>{const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js';sc.onload=()=>res(window.html2pdf);sc.onerror=()=>{lib=null;rej(new Error('load'))};document.head.appendChild(sc)}));
+const busy=async(btn,fn)=>{if(!dl){msg('Downloads work when the page is opened on claude.ai by a signed-in viewer.');return}btn.disabled=true;try{await fn()}catch(e){msg(e&&e.message==='load'?'Could not load the PDF maker. Check your connection and try again.':errText(e))}finally{btn.disabled=false}};
+const css=()=>[...document.querySelectorAll('style:not(#fonts)')].find(x=>x.textContent.includes('VOICE')).textContent;
+let FONTS='';fetch('fonts.css').then(r=>r.text()).then(t=>{FONTS=t}).catch(()=>{});
+const fontLink=()=>`<style id="fonts">${FONTS}</style>`;
+
+$('pdfBtn').addEventListener('click',()=>busy($('pdfBtn'),async()=>{
+  const n=$('sarga').value,paper=$('paper').value;
+  msg('Preparing the PDF…');
+  const h2p=await loadLib();await document.fonts.ready;
+  const box=sargaBody(n);box.className='print';
+  const stage=document.createElement('div');stage.className='offstage';stage.appendChild(box);document.body.appendChild(stage);
+  try{
+    const blob=await h2p().set({margin:[12,12,14,12],image:{type:'jpeg',quality:0.95},html2canvas:{scale:2,backgroundColor:'#ffffff',scrollX:0,scrollY:0,windowWidth:800},jsPDF:{unit:'mm',format:paper,orientation:'portrait'},pagebreak:{mode:['css'],avoid:'.verse'}}).from(box).outputPdf('blob');
+    msg('Confirm the download to save it.');
+    await dl.save({filename:fname(n,'pdf'),data:blob});
+    msg('PDF saved: '+fname(n,'pdf'));
+  }finally{stage.remove()}
+}));
+
+$('htmlBtn').addEventListener('click',()=>busy($('htmlBtn'),async()=>{
+  const n=$('sarga').value,paper=$('paper').value;
+  const doc=`<!DOCTYPE html><html lang="sa"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${fname(n,'html')}</title>${fontLink()}<style>${css()}
+:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--gold:#d99a22!important;--panel:#f6efe4!important;--fs:${st.fs}}
+body{max-width:760px;margin:24px auto;padding:0 16px}
+@page{size:${paper==='a4'?'A4':'letter'};margin:14mm}
+@media print{body{margin:0;max-width:none}}
+</style></head><body class="pdoc">${sargaBody(n).innerHTML}</body></html>`;
+  msg('Confirm the download to save it.');
+  await dl.save({filename:fname(n,'html'),data:doc});
+  msg('Saved '+fname(n,'html')+'. Open it and choose Print, then Save as PDF.');
+}));
+
+$('offBtn').addEventListener('click',()=>busy($('offBtn'),async()=>{
+  const strip=sel=>{const c=document.querySelector(sel).cloneNode(true);c.querySelectorAll('#chips,#qs,#verses,#goto,#sarga,#range').forEach(x=>x.innerHTML='');return c.outerHTML};
+  const doc=`<!DOCTYPE html>
+<html lang="sa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(document.title)}</title>
+${fontLink()}
+<style>${css()}</style>
+</head>
+<body>
+${strip('header')}
+${strip('nav.jump')}
+${strip('main')}
+${strip('footer')}
+<script>${$('app').textContent}<\/script>
+</body>
+</html>`;
+  msg('Confirm the download to save it.');
+  await dl.save({filename:'Narayaniyam-Dashaka-35-chanting.html',data:doc});
+  msg('Saved Narayaniyam-Dashaka-35-chanting.html. Share this one file; anyone can open it in a web browser, no sign-in needed.');
+}));
+
+const only=n=>{let s=$('printOnly');if(!s){s=document.createElement('style');s.id='printOnly';document.head.appendChild(s)}
+  s.textContent=n?`@media print{.verse:not([data-sarga="${n}"]),.sh:not(#sarga-${n}){display:none!important}#sarga-${n}{break-before:auto!important;page-break-before:auto!important}}`:''};
+window.addEventListener('afterprint',()=>only(''));
+$('printBtn').addEventListener('click',()=>{only($('sarga').value);window.print()});
+$('printAllBtn').addEventListener('click',()=>{
+  const n=SARGAS.reduce((a,s)=>a+s.verses.length,0);
+  if(n>300&&!confirm(`The whole text is ${n} verses, so the PDF will be very long. To make it shorter, untick the scripts you don't need first. Continue?`))return;
+  only('');window.print();
+});
+
+if(!(window.claude&&window.claude.use)){
+  ['pdfBtn','htmlBtn','offBtn','paper'].forEach(id=>$(id).hidden=true);
+}else{
+  (async()=>{try{dl=await window.claude.use('downloads')}catch(e){dl=null}
+    if(!dl)msg('Downloads work when the page is opened on claude.ai by a signed-in viewer.')})();
+}
+}
+</script>
+</body>
+</html>

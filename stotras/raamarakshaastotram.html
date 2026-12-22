@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="sa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rama Raksha Stotram chanting text</title>
+<meta name="claude:search" content="A large-print chanting page for the Rama Raksha Stotram. Each verse shows the original printed text, then half-verse lines split for chanting in Devanagari, Kannada, exact IAST and simple English, a Sanskrit sandhi split and meanings in English and Kannada. Readers can enlarge text, hide scripts, jump to a sarga, and save a sarga as PDF or the whole text as an offline file. Looks like a printed parayana book.">
+<link rel="stylesheet" href="fonts.css">
+<style id="fonts"></style>
+<style>
+/* VOICE devotional and calm: a page to chant from
+   IDEA a printed parayana book, one verse per block, half-verse lines
+   PICTURE the verses themselves, set very large in several scripts
+   COLOUR white page, near-black ink, kumkum red band and numbers, turmeric hairlines
+   TYPE Noto Serif Devanagari / Kannada for verses, Noto Serif italic for IAST, Noto Sans for the rest
+   LAYOUT header band, sticky sarga bar, save panel, verses with a 72px number gutter; stacked on phones */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+:root{color-scheme:light;--bg:#ffffff;--ink:#1b1513;--soft:#5b4f4a;--red:#a8141a;--band:#8e1016;--gold:#e2a32a;--panel:#fbf4ea;--onred:#ffffff;--fs:1}
+:root[data-mode=dark],:root[data-theme=dark]:not([data-mode=light]){color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--onred:#1b0e0e}
+@media(prefers-color-scheme:dark){:root:not([data-mode]):not([data-theme=light]){color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--onred:#1b0e0e}}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+.band{padding-top:22px;padding-top:clamp(22px,3.5vw,44px);padding-bottom:22px;padding-bottom:clamp(22px,3.5vw,44px);padding-left:16px;padding-left:max(5vw,16px);padding-right:16px;padding-right:max(5vw,16px)}
+header{background:var(--band);color:#fff6ef}
+.hwrap,.chips,main,footer>p{max-width:980px;margin-left:auto;margin-right:auto}
+.hwrap{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:end;justify-content:space-between}
+h1{font:600 32px/1.05 "Noto Serif Devanagari","Noto Serif",serif;font:600 clamp(32px,5vw,48px)/1.05 "Noto Serif Devanagari","Noto Serif",serif;margin:0}
+.home{display:inline-block;margin-bottom:10px;color:#fff6ef;font:600 15px "Noto Sans",sans-serif;text-decoration:none;opacity:.85}.home:hover{opacity:1;text-decoration:underline}
+.mid .g{display:none}
+h1 small{display:block;font:500 17px/1.4 "Noto Sans",sans-serif;font:500 clamp(17px,2.2vw,21px)/1.4 "Noto Sans",sans-serif;margin-top:10px;opacity:.9}
+.size{display:flex;gap:10px}
+.size button{font:600 17px "Noto Sans",sans-serif;min-width:48px;height:44px;border-radius:22px;border:1.5px solid #fff6ef;background:transparent;color:#fff6ef;cursor:pointer}
+.size button:hover{background:rgba(255,255,255,.14)}
+.tools{display:flex;flex-wrap:wrap;gap:10px 18px}
+.mode,.seg{display:flex;border:1.5px solid #fff6ef;border-radius:22px;overflow:hidden;height:44px}
+.mode button,.seg button{font:600 15px "Noto Sans",sans-serif;min-width:64px;padding:0 12px;border:0;background:transparent;color:#fff6ef;cursor:pointer}
+.mode button+button,.seg button+button{border-left:1.5px solid rgba(255,246,239,.5)}
+.mode button[aria-pressed=true],.seg button[aria-pressed=true]{background:#fff6ef;color:#8e1016}
+.base{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;max-width:980px;margin:18px auto 0;font-size:15px}
+#clearBtn{font:600 15px "Noto Sans",sans-serif;height:44px;padding:0 16px;border-radius:22px;border:0;background:#fff6ef;color:#8e1016;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips label{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:20px;background:rgba(255,255,255,.12);font-size:15px;cursor:pointer;user-select:none}
+.chips input{width:18px;height:18px;margin:0;accent-color:var(--gold)}
+.jump{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:8px 16px;padding:8px max(5vw,16px);background:var(--bg);border-bottom:1.5px solid var(--gold)}
+.all{display:inline-flex;align-items:center;min-height:40px;margin-right:8px;color:var(--red);font-weight:600;font-size:15px;text-decoration:none;white-space:pre}.all:hover{text-decoration:underline}
+#goto{max-width:290px;text-overflow:ellipsis}
+.jump label,.save>label{font-weight:600;font-size:15px}
+select{font:16px "Noto Sans",sans-serif;height:44px;border-radius:8px;border:1.5px solid var(--soft);background:var(--bg);color:var(--ink);padding:0 10px;max-width:100%}
+.btn{font:600 16px/1.25 "Noto Sans",sans-serif;min-height:44px;padding:8px 18px;border-radius:22px;border:0;background:var(--red);color:var(--onred);cursor:pointer}
+.btn.alt{background:transparent;color:var(--red);border:1.5px solid var(--red)}
+.jump .btn{min-height:40px;padding-top:0;padding-bottom:0}
+.qs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:15px}
+.qs span{font-weight:600}
+.jump .qs label{display:flex;align-items:center;gap:7px;height:40px;padding:0 12px;border-radius:20px;background:var(--panel);font-weight:500;cursor:pointer;user-select:none}
+.qs input{width:18px;height:18px;margin:0;accent-color:var(--gold)}
+.btn:disabled{opacity:.55;cursor:progress}
+button:focus-visible,select:focus-visible,.chips label:focus-within,.qs label:focus-within{outline:3px solid var(--gold);outline-offset:2px}
+.note{font-size:15px;color:var(--soft);margin:0 0 8px;max-width:70ch}
+.save{display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:var(--panel);border-radius:12px;padding:14px 16px;margin:14px 0 8px}
+header .save{max-width:980px;margin:18px auto 0;color:var(--ink)}
+#saveMsg{flex-basis:100%;margin:0;font-size:14px;color:var(--soft)}
+.sh{font:600 calc(28px*var(--fs))/1.2 "Noto Serif Devanagari","Noto Serif",serif;color:var(--red);margin:26px 0 6px;scroll-margin-top:calc(var(--nav,64px) + 8px)}
+.verse{display:grid;grid-template-columns:72px minmax(0,1fr);gap:0 24px;padding:30px 0;border-top:1.5px solid var(--gold);scroll-margin-top:calc(var(--nav,64px) + 8px)}
+.num{font:600 calc(34px*var(--fs))/1.2 "Noto Serif Devanagari","Noto Serif",serif;color:var(--red)}
+.num span{display:block;font:500 13px "Noto Sans",sans-serif;color:var(--soft);margin-top:4px}
+.blk{margin:0 0 20px}
+.lbl{font:600 13px "Noto Sans",sans-serif;color:var(--soft);margin:0 0 4px}
+.spk{margin:0 0 10px;font:600 calc(20px*var(--fs))/1.4 "Noto Serif Devanagari","Noto Serif Kannada","Noto Serif",serif;color:var(--red)}
+.orig p:not(.lbl){overflow-wrap:break-word;margin:0;font:500 calc(27px*var(--fs))/1.6 "Noto Serif Devanagari","Noto Serif",serif;color:var(--soft)}
+.ln{margin:0;padding-left:1.2em;text-indent:-1.2em}
+.pd{display:inline-block;max-width:100%;text-indent:0;vertical-align:top;word-spacing:.25em}
+.pd+.pd{margin-left:.5em}
+.dev .ln{font:500 calc(32px*var(--fs))/1.55 "Noto Serif Devanagari","Noto Serif",serif}
+.kan .ln{font:500 calc(30px*var(--fs))/1.6 "Noto Serif Kannada","Noto Sans Kannada","Noto Serif",serif}
+.iast .ln{font:italic 400 calc(24px*var(--fs))/1.5 "Noto Serif",Georgia,serif}
+.simp .ln{font:500 calc(23px*var(--fs))/1.5 "Noto Sans",system-ui,sans-serif}
+.vib{background:var(--panel);border-radius:10px;padding:14px 18px}
+.vib p:not(.lbl){margin:0;font:500 calc(24px*var(--fs))/1.6 "Noto Serif Devanagari","Noto Serif",serif}
+.mean p{margin:0 0 10px;font-size:calc(19px*var(--fs));line-height:1.6;max-width:62ch}
+.mean p[lang=kn]{font-family:"Noto Sans Kannada","Noto Sans",sans-serif;font-size:calc(20px*var(--fs))}
+.mean b{font-size:14px;font-weight:600;color:var(--red);margin-right:8px;white-space:nowrap}
+footer{border-top:1.5px solid var(--gold);font-size:15px;color:var(--soft)}
+h1,.ln,.pl{overflow-wrap:anywhere}
+footer>p{overflow-wrap:anywhere;margin-top:0;margin-bottom:10px}
+.offstage{position:fixed;left:-10000px;top:0;width:760px;overflow:hidden}
+.print{width:740px;padding:0 10px;background:#fff;color:#111;--bg:#fff;--ink:#111;--soft:#555;--red:#a8141a;--gold:#d99a22;--panel:#f6efe4}
+.print h2,.pdoc h2{font:600 30px/1.2 "Noto Serif Devanagari","Noto Serif",serif;margin:0 0 4px;color:#8e1016}
+.print .sub,.pdoc .sub{font-size:14px;color:#555;margin:0 0 6px}
+.print .verse{grid-template-columns:60px minmax(0,1fr);padding:20px 0}
+.print .verse,.pdoc .verse{break-inside:avoid;page-break-inside:avoid}
+body.no-orig .orig,body.no-dev .dev,body.no-kan .kan,body.no-iast .iast,body.no-simp .simp,body.no-vib .vib,body.no-me .me,body.no-mk .mk,body.no-me.no-mk .mean{display:none}
+@media print{.home,header .tools,.base,.chips,.jump,.save,.note,footer{display:none!important}header{background:#fff!important;color:#8e1016!important;padding:0 0 8px!important}:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--panel:#f6efe4!important}body{background:#fff;color:#111}.band{padding-left:0;padding-right:0}.sh{break-before:page;page-break-before:always}.sh:first-child{break-before:auto;page-break-before:auto}.verse{break-inside:avoid;page-break-inside:avoid}}
+@media screen{.verse{content-visibility:auto;contain-intrinsic-size:auto var(--vh,1000px)}}
+@media(max-width:600px){.jump{gap:8px 6px}.all{margin-right:0}.all span{display:none}#goto{max-width:none}.jump>label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.jump select{flex:1 1 0;min-width:0;width:auto;padding:0 4px 0 8px}.qs{flex:1 0 100%;gap:5px;font-size:13px}.jump .qs label{height:36px;padding:0 8px;gap:5px;font-size:13px}.qs input{width:16px;height:16px}.jump .btn{padding:0 9px;flex:none;font-size:14px}.all{font-size:14px}.verse{grid-template-columns:minmax(0,1fr);padding:24px 0}.num{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="hwrap">
+    <div><a class="home" href="index.html">← All texts</a><h1>श्रीरामरक्षास्तोत्रम् · ಶ್ರೀರಾಮರಕ್ಷಾಸ್ತೋತ್ರಮ್<small id="range"></small></h1></div>
+    <div class="tools">
+    <div class="seg" role="group" aria-label="Chanting split" title="Full split: every word and compound part apart. Middle way: words joined by sandhi stay together.">
+      <button data-s="full" aria-pressed="true">Full split</button>
+      <button data-s="mid" aria-pressed="false">Middle way</button>
+    </div>
+    <div class="mode" role="group" aria-label="Colour mode">
+      <button data-m="auto" aria-pressed="true">Auto</button>
+      <button data-m="light" aria-pressed="false">Light</button>
+      <button data-m="dark" aria-pressed="false">Dark</button>
+    </div>
+    <div class="size" role="group" aria-label="Text size">
+      <button id="smaller" aria-label="Smaller text">A−</button>
+      <button id="reset" aria-label="Default text size">A</button>
+      <button id="bigger" aria-label="Larger text">A+</button>
+    </div>
+    </div>
+  </div>
+  <div class="save">
+    <label for="sarga">Print or save a part</label>
+    <select id="sarga"></select>
+    <select id="paper" aria-label="Paper size"><option value="a4">A4</option><option value="letter">Letter</option></select>
+    <button class="btn" id="pdfBtn">Download PDF</button>
+    <button class="btn alt" id="htmlBtn">Download print-ready page</button>
+    <button class="btn alt" id="offBtn">Download offline copy</button>
+    <button class="btn" id="printBtn">Print or save this part as PDF</button>
+    <button class="btn alt" id="printAllBtn">Print or save the whole text as PDF</button>
+    <p id="saveMsg">Prints the scripts, meanings, split and text size chosen on this page. In the print window, choose Save as PDF to make a PDF.</p>
+  </div>
+  <div class="base" role="group" aria-label="Text to show">
+    <button id="clearBtn" title="Untick everything except the one text chosen here">Unselect all</button>
+    <span>but keep</span>
+    <div class="seg" id="baseSeg">
+      <button data-k="sa" aria-pressed="true">Devanagari</button>
+      <button data-k="kn" aria-pressed="false">Kannada</button>
+    </div>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Show or hide"></div>
+</header>
+<nav class="jump" aria-label="Go to part">
+  <button class="btn alt" id="backBtn" title="Back to where you were reading, or to the page you came from">← Back</button>
+  <a class="all" href="index.html" aria-label="All texts">All<span> texts</span></a>
+  <label for="goto">Go to part</label>
+  <select id="goto"></select>
+  <button class="btn" id="goBtn">Go</button>
+  <button class="btn alt" id="topBtn">Top</button>
+  <div class="qs" id="qs" role="group" aria-label="Chanting split: show or hide"></div>
+</nav>
+<main class="band">
+  <p class="note">Each line is half a verse (two padas), split into chanting chunks without changing any sound. Take a short pause at the comma and a full breath at the end of the line. Sandhi vibhajanam is for understanding only; chant from the lines above it. The text follows the prapatti.com edition; the meanings are not yet reviewed by a scholar.</p>
+  <div id="verses"></div>
+</main>
+<footer class="band">
+  <p>Text from prapatti.com (https://www.prapatti.com/slokas/english/raamarakshaastotram.pdf), prepared by Sunder Kidambi. Kannada lines are converted letter for letter from the Devanagari, so the sounds match exactly.</p>
+</footer>
+<script id="app">
+{
+const SARGAS=[{"n":1,"name":"श्रीरामरक्षास्तोत्रम्","t":"Rama Raksha Stotram","verses":[{"o":["अस्य श्रीरामरक्षास्तोत्रमन्त्रस्य बुधकौशिक ऋषिः ।","श्रीसीतारामचन्द्रो देवता अनुष्टुप् छन्दः ।","सीता शक्तिः श्रीमद् हनुमान् कीलकम् ।","श्रीरामचन्द्रप्रीत्यर्थे रामरक्षास्तोत्रजपे विनियोगः ॥"],"d":["अस्य श्रीराम रक्षा स्तोत्र मन्त्रस्य","बुध कौशिक ऋषिः ।","श्री सीता राम चन्द्रो देवता","अनुष्टुप् छन्दः ।","सीता शक्तिः","श्रीमद् हनुमान् कीलकम् ।","श्री राम चन्द्र प्रीत्यर्थे","राम रक्षा स्तोत्र जपे विनियोगः ॥"],"e":["asya śrīrāma rakṣā stotra mantrasya","budha kauśika ṛṣiḥ |","śrī sītā rāma candro devatā","anuṣṭup chandaḥ |","sītā śaktiḥ","śrīmad hanumān kīlakam |","śrī rāma candra prītyarthe","rāma rakṣā stotra jape viniyogaḥ ||"],"s":["अस्य श्री-राम-रक्षा-स्तोत्र-मन्त्रस्य बुध-कौशिकः ऋषिः ।","श्री-सीता-रामचन्द्रः देवता अनुष्टुप् छन्दः ।","सीता शक्तिः श्रीमान् हनुमान् कीलकम् ।","श्री-रामचन्द्र-प्रीति-अर्थे राम-रक्षा-स्तोत्र-जपे विनियोगः ॥"],"me":"Of this mantra, the Rama Raksha Stotra, the seer is Budha Kaushika, the deity is Sri Sita and Ramachandra, the metre is anushtup, the power is Sita and the pin that holds it is the glorious Hanuman. It is recited for the pleasure of Sri Ramachandra.","mk":"ಈ ಶ್ರೀರಾಮರಕ್ಷಾ ಸ್ತೋತ್ರ ಮಂತ್ರಕ್ಕೆ ಬುಧಕೌಶಿಕರು ಋಷಿ, ಶ್ರೀಸೀತಾರಾಮಚಂದ್ರರು ದೇವತೆ, ಅನುಷ್ಟುಪ್ ಛಂದಸ್ಸು, ಸೀತೆ ಶಕ್ತಿ, ಶ್ರೀಮಾನ್ ಹನುಮಂತನು ಕೀಲಕ. ಶ್ರೀರಾಮಚಂದ್ರನ ಪ್ರೀತಿಗಾಗಿ ರಾಮರಕ್ಷಾ ಸ್ತೋತ್ರದ ಜಪದಲ್ಲಿ ವಿನಿಯೋಗ.","vn":"","k":["1111","111","1101","11","1","111","101","11111"]},{"o":["ध्यायेदाजानुबाहुं धृतशरधनुषं बद्धपद्मासनस्थं पीतं वासो वसानं नवकमलदल स्पर्धिनेत्रं प्रसन्नम् ।","वामाङ्कारूढ सीतामुखकमलमिल ल्लोचनं नीरदाभं नानालङ्कारदीप्तं दधतमुरुजटा मण्डनं रामचन्द्रम् ॥"],"d":["ध्याये दाजानु बाहुं धृत शर धनुषं बद्ध पद्मासनस्थं","पीतं वासो वसानं नव कमल दल स्पर्धि नेत्रं प्रसन्नम् ।","वामाङ्कारूढ सीता मुख कमल मिल ल्लोचनं नीरदाभं","नानालङ्कार दीप्तं दधत मुरु जटा मण्डनं रामचन्द्रम् ॥"],"e":["dhyāye dājānu bāhuṃ dhṛta śara dhanuṣaṃ baddha padmāsanasthaṃ","pītaṃ vāso vasānaṃ nava kamala dala spardhi netraṃ prasannam |","vāmāṅkārūḍha sītā mukha kamala mila llocanaṃ nīradābhaṃ","nānālaṅkāra dīptaṃ dadhata muru jaṭā maṇḍanaṃ rāmacandram ||"],"s":["ध्यायेत् आजानु-बाहुम् धृत-शर-धनुषम् बद्ध-पद्म-आसन-स्थम् पीतम् वासः वसानम् नव-कमल-दल-स्पर्धि-नेत्रम् प्रसन्नम् ।","वाम-अङ्क-आरूढ-सीता-मुख-कमल-मिलत्-लोचनम् नीरद-आभम् नाना-अलङ्कार-दीप्तम् दधतम् उरु-जटा-मण्डनम् रामचन्द्रम् ॥"],"me":"One should meditate on Ramachandra, whose arms reach to his knees, who holds bow and arrows, seated in the lotus posture, wearing yellow garments, with eyes that rival fresh lotus petals, serene; whose eyes meet the lotus face of Sita seated on his left lap, dark like a rain cloud, shining with many ornaments and adorned with a great mass of matted hair.","mk":"ಮೊಣಕಾಲಿನವರೆಗೂ ಚಾಚಿದ ತೋಳುಗಳುಳ್ಳವನೂ, ಬಿಲ್ಲುಬಾಣಗಳನ್ನು ಹಿಡಿದವನೂ, ಪದ್ಮಾಸನದಲ್ಲಿ ಕುಳಿತವನೂ, ಹಳದಿ ವಸ್ತ್ರ ಧರಿಸಿದವನೂ, ಹೊಸ ಕಮಲದ ದಳಗಳನ್ನು ಮೀರಿಸುವ ಕಣ್ಣುಗಳುಳ್ಳ ಪ್ರಸನ್ನನೂ, ಎಡತೊಡೆಯ ಮೇಲೆ ಕುಳಿತ ಸೀತೆಯ ಮುಖಕಮಲದೊಡನೆ ಕಣ್ಣು ಕೂಡಿಸಿದವನೂ, ಮೋಡದಂತೆ ಕಪ್ಪಾದವನೂ, ನಾನಾ ಆಭರಣಗಳಿಂದ ಹೊಳೆಯುವವನೂ, ದೊಡ್ಡ ಜಟೆಯ ಅಲಂಕಾರವುಳ್ಳವನೂ ಆದ ರಾಮಚಂದ್ರನನ್ನು ಧ್ಯಾನಿಸಬೇಕು.","vn":"","h":"अथ ध्यानम्","m":"sragdhara","k":["0111111","111111111","111111","1100111"]},{"o":["चरितं रघुनाथस्य शतकोटिप्रविस्तरम् ।","एकैकमक्षरं पुंसां महापातकनाशनम् ॥ १ ॥"],"d":["चरितं रघु नाथस्य","शत कोटि प्रविस्तरम् ।","एकैक मक्षरं पुंसां","महा पातक नाशनम् ॥"],"e":["caritaṃ raghu nāthasya","śata koṭi pravistaram |","ekaika makṣaraṃ puṃsāṃ","mahā pātaka nāśanam ||"],"s":["चरितम् रघु-नाथस्य शत-कोटि-प्रविस्तरम् ।","एक-एकम् अक्षरम् पुंसाम् महा-पातक-नाशनम् ॥"],"me":"The story of Raghunatha spreads over a hundred crore verses, and every single letter of it destroys the greatest sins of men.","mk":"ರಘುನಾಥನ ಚರಿತ್ರೆಯು ನೂರು ಕೋಟಿ ಶ್ಲೋಕಗಳಷ್ಟು ವಿಸ್ತಾರವಾದದ್ದು; ಅದರ ಒಂದೊಂದು ಅಕ್ಷರವೂ ಮನುಷ್ಯರ ಮಹಾಪಾತಕಗಳನ್ನು ನಾಶಮಾಡುತ್ತದೆ.","vn":1,"h":"अथ स्तोत्रम्","k":["11","111","01","111"]},{"o":["ध्यात्वा नीलोत्पलश्यामं रामं राजीवलोचनम् ।","जानकीलक्ष्मणोपेतं जटामुकुटमण्डितम् ॥ २ ॥"],"d":["ध्यात्वा नीलोत्पल श्यामं","रामं राजीव लोचनम् ।","जानकी लक्ष्मणो पेतं","जटा मुकुट मण्डितम् ॥"],"e":["dhyātvā nīlotpala śyāmaṃ","rāmaṃ rājīva locanam |","jānakī lakṣmaṇo petaṃ","jaṭā mukuṭa maṇḍitam ||"],"s":["ध्यात्वा नील-उत्पल-श्यामम् रामम् राजीव-लोचनम् ।","जानकी-लक्ष्मण-उपेतम् जटा-मुकुट-मण्डितम् ॥"],"me":"Meditating on Rama, dark like the blue lily, lotus-eyed, accompanied by Janaki and Lakshmana, adorned with a crown of matted hair,","mk":"ನೀಲಕಮಲದಂತೆ ಶ್ಯಾಮಲನೂ, ಕಮಲದಂತಹ ಕಣ್ಣುಗಳುಳ್ಳವನೂ, ಜಾನಕಿ ಲಕ್ಷ್ಮಣರೊಡನೆ ಕೂಡಿದವನೂ, ಜಟೆಯ ಕಿರೀಟದಿಂದ ಅಲಂಕೃತನೂ ಆದ ರಾಮನನ್ನು ಧ್ಯಾನಿಸಿ,","vn":2,"k":["11","111","10","111"]},{"o":["सासितूणधनुर्बाणपाणिं नक्तञ्चरान्तकम् ।","स्वलीलया जगत्त्रातुमाविर्भूतमजं विभुम् ॥ ३ ॥"],"d":["सासि तूण धनुर् बाण","पाणिं नक्तञ् चरान्तकम् ।","स्वलीलया जगत् त्रातु","माविर् भूत मजं विभुम् ॥"],"e":["sāsi tūṇa dhanur bāṇa","pāṇiṃ naktañ carāntakam |","svalīlayā jagat trātu","māvir bhūta majaṃ vibhum ||"],"s":["स-असि-तूण-धनुः-बाण-पाणिम् नक्तम्-चर-अन्तकम् ।","स्व-लीलया जगत् त्रातुम् आविर्भूतम् अजम् विभुम् ॥"],"me":"who holds sword, quiver, bow and arrows in his hands, the destroyer of the night-roaming demons, the unborn all-pervading Lord who has appeared by his own play to protect the world,","mk":"ಖಡ್ಗ, ಬತ್ತಳಿಕೆ, ಬಿಲ್ಲು, ಬಾಣಗಳನ್ನು ಕೈಯಲ್ಲಿ ಹಿಡಿದವನೂ, ನಿಶಾಚರರನ್ನು ಕೊಂದವನೂ, ಜಗತ್ತನ್ನು ರಕ್ಷಿಸಲು ತನ್ನ ಲೀಲೆಯಿಂದ ಅವತರಿಸಿದ ಹುಟ್ಟಿಲ್ಲದ ಸರ್ವವ್ಯಾಪಿ ಪ್ರಭುವನ್ನು (ಧ್ಯಾನಿಸಿ),","vn":3,"k":["010","101","11","0011"]},{"o":["रामरक्षां पठेत्प्राज्ञः पापघ्नीं सर्वकामदाम् ।","शिरो मे राघवः पातु फालं दशरथात्मजः ॥ ४ ॥"],"d":["राम रक्षां पठेत् प्राज्ञः","पापघ्नीं सर्व कामदाम् ।","शिरो मे राघवः पातु","फालं दशरथात्मजः ॥"],"e":["rāma rakṣāṃ paṭhet prājñaḥ","pāpaghnīṃ sarva kāmadām |","śiro me rāghavaḥ pātu","phālaṃ daśarathātmajaḥ ||"],"s":["राम-रक्षाम् पठेत् प्राज्ञः पाप-घ्नीम् सर्व-काम-दाम् ।","शिरः मे राघवः पातु फालम् दशरथ-आत्मजः ॥"],"me":"the wise one should recite the Rama Raksha, which destroys sins and grants every wish. May Raghava protect my head, and the son of Dasharatha my forehead.","mk":"ಪಾಪನಾಶಕವೂ ಎಲ್ಲ ಇಷ್ಟಗಳನ್ನು ಕೊಡುವಂಥದೂ ಆದ ರಾಮರಕ್ಷೆಯನ್ನು ಜ್ಞಾನಿಯು ಪಠಿಸಬೇಕು. ರಾಘವನು ನನ್ನ ತಲೆಯನ್ನು ಕಾಪಾಡಲಿ, ದಶರಥನ ಮಗನು ಹಣೆಯನ್ನು ಕಾಪಾಡಲಿ.","vn":4,"k":["111","111","111","11"]},{"o":["कौसल्येयो दृशौ पातु विश्वामित्रप्रियः श्रुती ।","घ्राणं पातु मखत्राता मुखं सौमित्रिवत्सलः ॥ ५ ॥"],"d":["कौसल्येयो दृशौ पातु","विश्वामित्र प्रियः श्रुती ।","घ्राणं पातु मख त्राता","मुखं सौमित्रि वत्सलः ॥"],"e":["kausalyeyo dṛśau pātu","viśvāmitra priyaḥ śrutī |","ghrāṇaṃ pātu makha trātā","mukhaṃ saumitri vatsalaḥ ||"],"s":["कौसल्येयः दृशौ पातु विश्वामित्र-प्रियः श्रुती ।","घ्राणम् पातु मख-त्राता मुखम् सौमित्रि-वत्सलः ॥"],"me":"May the son of Kausalya protect my eyes, and the beloved of Vishvamitra my ears. May the protector of the sacrifice guard my nose, and he who loves Lakshmana my mouth.","mk":"ಕೌಸಲ್ಯೆಯ ಮಗನು ನನ್ನ ಕಣ್ಣುಗಳನ್ನು ಕಾಪಾಡಲಿ, ವಿಶ್ವಾಮಿತ್ರರಿಗೆ ಪ್ರಿಯನಾದವನು ಕಿವಿಗಳನ್ನು ಕಾಪಾಡಲಿ. ಯಜ್ಞರಕ್ಷಕನು ಮೂಗನ್ನು, ಲಕ್ಷ್ಮಣನಲ್ಲಿ ವಾತ್ಸಲ್ಯವುಳ್ಳವನು ಮುಖವನ್ನು ಕಾಪಾಡಲಿ.","vn":5,"k":["11","111","111","111"]},{"o":["जिह्वां विद्यानिधिः पातु कण्ठं भरतवन्दितः ।","स्कन्धौ दिव्यायुधः पातु भुजौ भग्नेशकार्मुकः ॥ ६ ॥"],"d":["जिह्वां विद्या निधिः पातु","कण्ठं भरत वन्दितः ।","स्कन्धौ दिव्यायुधः पातु","भुजौ भग्नेश कार्मुकः ॥"],"e":["jihvāṃ vidyā nidhiḥ pātu","kaṇṭhaṃ bharata vanditaḥ |","skandhau divyāyudhaḥ pātu","bhujau bhagneśa kārmukaḥ ||"],"s":["जिह्वाम् विद्या-निधिः पातु कण्ठम् भरत-वन्दितः ।","स्कन्धौ दिव्य-आयुधः पातु भुजौ भग्न-ईश-कार्मुकः ॥"],"me":"May the treasure of learning protect my tongue, and he who is worshipped by Bharata my throat. May he of divine weapons protect my shoulders, and he who broke Shiva's bow my arms.","mk":"ವಿದ್ಯಾನಿಧಿಯು ನನ್ನ ನಾಲಗೆಯನ್ನು, ಭರತನಿಂದ ವಂದಿತನಾದವನು ಕಂಠವನ್ನು ಕಾಪಾಡಲಿ. ದಿವ್ಯಾಯುಧಧಾರಿಯು ಹೆಗಲುಗಳನ್ನು, ಶಿವಧನುಸ್ಸನ್ನು ಮುರಿದವನು ತೋಳುಗಳನ್ನು ಕಾಪಾಡಲಿ.","vn":6,"k":["111","111","11","101"]},{"o":["करौ सीतापतिः पातु हृदयं जामदग्न्यजित् ।","मध्यं पातु खरध्वंसी नाभिं जाम्बवदाश्रयः ॥ ७ ॥"],"d":["करौ सीता पतिः पातु","हृदयं जामदग्न्य जित् ।","मध्यं पातु खर ध्वंसी","नाभिं जाम्बव दाश्रयः ॥"],"e":["karau sītā patiḥ pātu","hṛdayaṃ jāmadagnya jit |","madhyaṃ pātu khara dhvaṃsī","nābhiṃ jāmbava dāśrayaḥ ||"],"s":["करौ सीता-पतिः पातु हृदयम् जामदग्न्य-जित् ।","मध्यम् पातु खर-ध्वंसी नाभिम् जाम्बवत्-आश्रयः ॥"],"me":"May the husband of Sita protect my hands, and the conqueror of Parashurama my heart. May the slayer of Khara protect my waist, and the refuge of Jambavan my navel.","mk":"ಸೀತಾಪತಿಯು ನನ್ನ ಕೈಗಳನ್ನು, ಪರಶುರಾಮನನ್ನು ಗೆದ್ದವನು ಹೃದಯವನ್ನು ಕಾಪಾಡಲಿ. ಖರನನ್ನು ಕೊಂದವನು ನಡುವನ್ನು, ಜಾಂಬವಂತನಿಗೆ ಆಶ್ರಯನಾದವನು ಹೊಕ್ಕುಳನ್ನು ಕಾಪಾಡಲಿ.","vn":7,"k":["111","111","111","101"]},{"o":["सुग्रीवेशः कटी पातु सक्थिनी हनुमत्प्रभुः ।","ऊरू रघूत्तमः पातु रक्षः कुलविनाशकृत् ॥ ८ ॥"],"d":["सुग्रीवेशः कटी पातु","सक्थिनी हनुमत् प्रभुः ।","ऊरू रघूत्तमः पातु","रक्षः कुल विनाशकृत् ॥"],"e":["sugrīveśaḥ kaṭī pātu","sakthinī hanumat prabhuḥ |","ūrū raghūttamaḥ pātu","rakṣaḥ kula vināśakṛt ||"],"s":["सुग्रीव-ईशः कटी पातु सक्थिनी हनुमत्-प्रभुः ।","ऊरू रघु-उत्तमः पातु रक्षः-कुल-विनाश-कृत् ॥"],"me":"May the lord of Sugriva protect my hips, and the master of Hanuman my thighs. May the best of the Raghus, who destroyed the race of demons, protect my upper legs.","mk":"ಸುಗ್ರೀವನ ಒಡೆಯನು ನನ್ನ ಸೊಂಟವನ್ನು, ಹನುಮಂತನ ಪ್ರಭುವು ತೊಡೆಸಂಧಿಗಳನ್ನು ಕಾಪಾಡಲಿ. ರಾಕ್ಷಸಕುಲವನ್ನು ನಾಶಮಾಡಿದ ರಘೂತ್ತಮನು ತೊಡೆಗಳನ್ನು ಕಾಪಾಡಲಿ.","vn":8,"k":["11","111","11","111"]},{"o":["जानुनी सेतुकृत्पातु जङ्घे दशमुखान्तकः ।","पादौ विभीषणश्रीदः पातु रामोऽखिलं वपुः ॥ ९ ॥"],"d":["जानुनी सेतु कृत् पातु","जङ्घे दश मुखान्तकः ।","पादौ विभीषण श्रीदः","पातु रामोऽखिलं वपुः ॥"],"e":["jānunī setu kṛt pātu","jaṅghe daśa mukhāntakaḥ |","pādau vibhīṣaṇa śrīdaḥ","pātu rāmo'khilaṃ vapuḥ ||"],"s":["जानुनी सेतु-कृत् पातु जङ्घे दश-मुख-अन्तकः ।","पादौ विभीषण-श्री-दः पातु रामः अखिलम् वपुः ॥"],"me":"May the builder of the bridge protect my knees, and the slayer of ten-headed Ravana my shanks. May he who gave Vibhishana his fortune protect my feet, and may Rama protect my whole body.","mk":"ಸೇತುವೆ ಕಟ್ಟಿದವನು ನನ್ನ ಮೊಣಕಾಲುಗಳನ್ನು, ಹತ್ತು ತಲೆಯವನನ್ನು ಕೊಂದವನು ಕಣಕಾಲುಗಳನ್ನು ಕಾಪಾಡಲಿ. ವಿಭೀಷಣನಿಗೆ ಐಶ್ವರ್ಯ ಕೊಟ್ಟವನು ಪಾದಗಳನ್ನು ಕಾಪಾಡಲಿ; ರಾಮನು ನನ್ನ ಇಡೀ ದೇಹವನ್ನು ಕಾಪಾಡಲಿ.","vn":9,"k":["111","111","11","111"]},{"o":["एतां रामबलोपेतां रक्षां यः सुकृती पठेत् ।","स चिरायुः सुखी पुत्री विजयी विनयी भवेत् ॥ १० ॥"],"d":["एतां राम बलो पेतां","रक्षां यः सुकृती पठेत् ।","स चिरायुः सुखी पुत्री","विजयी विनयी भवेत् ॥"],"e":["etāṃ rāma balo petāṃ","rakṣāṃ yaḥ sukṛtī paṭhet |","sa cirāyuḥ sukhī putrī","vijayī vinayī bhavet ||"],"s":["एताम् राम-बल-उपेताम् रक्षाम् यः सुकृती पठेत् ।","सः चिर-आयुः सुखी पुत्री विजयी विनयी भवेत् ॥"],"me":"The virtuous one who recites this protective hymn, filled with the strength of Rama, will live long and be happy, blessed with children, victorious and humble.","mk":"ರಾಮನ ಬಲದಿಂದ ಕೂಡಿದ ಈ ರಕ್ಷೆಯನ್ನು ಯಾವ ಪುಣ್ಯವಂತನು ಪಠಿಸುವನೋ, ಅವನು ದೀರ್ಘಾಯುಷಿಯೂ ಸುಖಿಯೂ ಮಕ್ಕಳುಳ್ಳವನೂ ವಿಜಯಿಯೂ ವಿನಯವಂತನೂ ಆಗುವನು.","vn":10,"k":["110","1111","111","111"]},{"o":["पातालभूतलव्योमचारिणश्छद्मचारिणः ।","न द्रष्टुमपि शक्तास्ते रक्षितं रामनामभिः ॥ ११ ॥"],"d":["पाताल भूतल व्योम","चारिण श्छद्म चारिणः ।","न द्रष्टु मपि शक्तास्ते","रक्षितं राम नामभिः ॥"],"e":["pātāla bhūtala vyoma","cāriṇa śchadma cāriṇaḥ |","na draṣṭu mapi śaktāste","rakṣitaṃ rāma nāmabhiḥ ||"],"s":["पाताल-भूतल-व्योम-चारिणः छद्म-चारिणः ।","न द्रष्टुम् अपि शक्ताः ते रक्षितम् राम-नामभिः ॥"],"me":"Those who move in the nether world, on the earth and in the sky, and those who go about in disguise, cannot even look at one who is protected by the names of Rama.","mk":"ಪಾತಾಳ, ಭೂಮಿ, ಆಕಾಶಗಳಲ್ಲಿ ಸಂಚರಿಸುವವರೂ, ಮಾರುವೇಷದಲ್ಲಿ ಓಡಾಡುವವರೂ ರಾಮನಾಮಗಳಿಂದ ರಕ್ಷಿತನಾದವನನ್ನು ನೋಡಲೂ ಶಕ್ತರಾಗುವುದಿಲ್ಲ.","vn":11,"k":["11","011","101","111"]},{"o":["रामेति रामभद्रेति रामचन्द्रेति वा स्मरन् ।","नरो न लिप्यते पापैर्भुक्तिं मुक्तिञ्च विन्दति ॥ १२ ॥"],"d":["रामेति राम भद्रेति","राम चन्द्रेति वा स्मरन् ।","नरो न लिप्यते पापै","र्भुक्तिं मुक्तिञ्च विन्दति ॥"],"e":["rāmeti rāma bhadreti","rāma candreti vā smaran |","naro na lipyate pāpai","rbhuktiṃ muktiñca vindati ||"],"s":["राम इति राम-भद्र इति रामचन्द्र इति वा स्मरन् ।","नरः न लिप्यते पापैः भुक्तिम् मुक्तिम् च विन्दति ॥"],"me":"A man who remembers him as Rama, Ramabhadra or Ramachandra is not touched by sins; he gains both the enjoyments of this world and liberation.","mk":"\"ರಾಮ\", \"ರಾಮಭದ್ರ\", \"ರಾಮಚಂದ್ರ\" ಎಂದು ಸ್ಮರಿಸುವ ಮನುಷ್ಯನಿಗೆ ಪಾಪಗಳು ಅಂಟುವುದಿಲ್ಲ; ಅವನು ಭೋಗವನ್ನೂ ಮೋಕ್ಷವನ್ನೂ ಪಡೆಯುತ್ತಾನೆ.","vn":12,"k":["11","0111","111","111"]},{"o":["जगज्जैत्रैकमन्त्रेण रामनाम्नाऽभिरक्षितम् ।","यः कण्ठे धारयेत्तस्य करस्थाः सर्वसिद्धयः ॥ १३ ॥"],"d":["जगज् जैत्रैक मन्त्रेण","राम नाम्नाऽभिरक्षितम् ।","यः कण्ठे धारयेत् तस्य","करस्थाः सर्व सिद्धयः ॥"],"e":["jagaj jaitraika mantreṇa","rāma nāmnā'bhirakṣitam |","yaḥ kaṇṭhe dhārayet tasya","karasthāḥ sarva siddhayaḥ ||"],"s":["जगत्-जैत्र-एक-मन्त्रेण राम-नाम्ना अभिरक्षितम् ।","यः कण्ठे धारयेत् तस्य कर-स्थाः सर्व-सिद्धयः ॥"],"me":"Whoever wears on his throat this hymn, guarded by the name of Rama, the one mantra that conquers the world, has every attainment in the palm of his hand.","mk":"ಜಗತ್ತನ್ನು ಗೆಲ್ಲುವ ಏಕೈಕ ಮಂತ್ರವಾದ ರಾಮನಾಮದಿಂದ ರಕ್ಷಿತವಾದ ಇದನ್ನು ಯಾರು ಕಂಠದಲ್ಲಿ ಧರಿಸುವನೋ, ಅವನ ಕೈಯಲ್ಲೇ ಎಲ್ಲ ಸಿದ್ಧಿಗಳು ಇರುತ್ತವೆ.","vn":13,"k":["00","11","111","111"]},{"o":["वज्रपञ्जरनामेदं यो रामकवचं स्मरेत् ।","अव्याहताज्ञः सर्वत्र लभते जयमङ्गळम् ॥ १४ ॥"],"d":["वज्र पञ्जर नामेदं","यो राम कवचं स्मरेत् ।","अव्याहताज्ञः सर्वत्र","लभते जय मङ्गळम् ॥"],"e":["vajra pañjara nāmedaṃ","yo rāma kavacaṃ smaret |","avyāhatājñaḥ sarvatra","labhate jaya maṅgaḷam ||"],"s":["वज्र-पञ्जर-नाम इदम् यः राम-कवचम् स्मरेत् ।","अव्याहत-आज्ञः सर्वत्र लभते जय-मङ्गळम् ॥"],"me":"He who remembers this armour of Rama, called the Diamond Cage, finds his command unopposed everywhere and gains victory and good fortune.","mk":"\"ವಜ್ರಪಂಜರ\" ಎಂಬ ಹೆಸರಿನ ಈ ರಾಮಕವಚವನ್ನು ಯಾರು ಸ್ಮರಿಸುವನೋ, ಅವನ ಆಜ್ಞೆಗೆ ಎಲ್ಲಿಯೂ ತಡೆಯಿರುವುದಿಲ್ಲ; ಅವನು ಜಯವನ್ನೂ ಮಂಗಳವನ್ನೂ ಪಡೆಯುತ್ತಾನೆ.","vn":14,"k":["11","1111","1","111"]},{"o":["आदिष्टवान् यथा स्वप्ने रामरक्षामिमां हरः ।","तथा लिखितवान् प्रातः प्रबुद्धो बुधकौशिकः ॥ १५ ॥"],"d":["आदिष्टवान् यथा स्वप्ने","राम रक्षा मिमां हरः ।","तथा लिखितवान् प्रातः","प्रबुद्धो बुध कौशिकः ॥"],"e":["ādiṣṭavān yathā svapne","rāma rakṣā mimāṃ haraḥ |","tathā likhitavān prātaḥ","prabuddho budha kauśikaḥ ||"],"s":["आदिष्टवान् यथा स्वप्ने राम-रक्षाम् इमाम् हरः ।","तथा लिखितवान् प्रातः प्रबुद्धः बुध-कौशिकः ॥"],"me":"Just as Shiva taught this Rama Raksha to him in a dream, so Budha Kaushika wrote it down in the morning when he awoke.","mk":"ಕನಸಿನಲ್ಲಿ ಶಿವನು ಈ ರಾಮರಕ್ಷೆಯನ್ನು ಹೇಗೆ ಉಪದೇಶಿಸಿದನೋ, ಹಾಗೆಯೇ ಬೆಳಿಗ್ಗೆ ಎಚ್ಚರಗೊಂಡ ಬುಧಕೌಶಿಕರು ಇದನ್ನು ಬರೆದರು.","vn":15,"k":["11","1011","11","111"]},{"o":["आरामः कल्पवृक्षाणां विरामः सकलापदाम् ।","अभिरामस्त्रिलोकानां रामः श्रीमान् स नः प्रभुः ॥ १६ ॥"],"d":["आरामः कल्प वृक्षाणां","विरामः सकलापदाम् ।","अभिराम स्त्रिलोकानां","रामः श्रीमान् स नः प्रभुः ॥"],"e":["ārāmaḥ kalpa vṛkṣāṇāṃ","virāmaḥ sakalāpadām |","abhirāma strilokānāṃ","rāmaḥ śrīmān sa naḥ prabhuḥ ||"],"s":["आरामः कल्प-वृक्षाणाम् विरामः सकल-आपदाम् ।","अभिरामः त्रि-लोकानाम् रामः श्रीमान् सः नः प्रभुः ॥"],"me":"He is a garden of wish-fulfilling trees, the end of all calamities, the delight of the three worlds; that glorious Rama is our Lord.","mk":"ಕಲ್ಪವೃಕ್ಷಗಳ ಉದ್ಯಾನವೂ, ಎಲ್ಲ ಆಪತ್ತುಗಳ ಅಂತ್ಯವೂ, ಮೂರು ಲೋಕಗಳಿಗೆ ಆನಂದದಾಯಕನೂ ಆದ ಆ ಶ್ರೀಮಾನ್ ರಾಮನೇ ನಮ್ಮ ಪ್ರಭು.","vn":16,"k":["11","11","0","11111"]},{"o":["तरुणौ रूपसंपन्नौ सुकुमारौ महाबलौ ।","पुण्डरीकविशालाक्षौ चीरकृष्णाजिनाम्बरौ ॥ १७ ॥"],"d":["तरुणौ रूप संपन्नौ","सुकुमारौ महाबलौ ।","पुण्डरीक विशालाक्षौ","चीर कृष्णाजिनाम्बरौ ॥"],"e":["taruṇau rūpa saṃpannau","sukumārau mahābalau |","puṇḍarīka viśālākṣau","cīra kṛṣṇājināmbarau ||"],"s":["तरुणौ रूप-संपन्नौ सुकुमारौ महा-बलौ ।","पुण्डरीक-विशाल-अक्षौ चीर-कृष्ण-अजिन-अम्बरौ ॥"],"me":"Young, full of beauty, tender and yet very strong, with large eyes like white lotuses, clothed in bark garments and black deerskin,","mk":"ತರುಣರೂ, ರೂಪಸಂಪನ್ನರೂ, ಸುಕುಮಾರರೂ, ಮಹಾಬಲರೂ, ಬಿಳಿಯ ಕಮಲದಂತೆ ವಿಶಾಲವಾದ ಕಣ್ಣುಗಳುಳ್ಳವರೂ, ನಾರುಮಡಿ ಮತ್ತು ಕೃಷ್ಣಾಜಿನವನ್ನು ಉಟ್ಟವರೂ,","vn":17,"k":["11","11","1","11"]},{"o":["फलमूलाशिनौ दान्तौ तापसौ ब्रह्मचारिणौ ।","पुत्रौ दशरथस्यैतौ भ्रातरौ रामलक्ष्मणौ ॥ १८ ॥"],"d":["फल मूलाशिनौ दान्तौ","तापसौ ब्रह्म चारिणौ ।","पुत्रौ दशरथस्यैतौ","भ्रातरौ राम लक्ष्मणौ ॥"],"e":["phala mūlāśinau dāntau","tāpasau brahma cāriṇau |","putrau daśarathasyaitau","bhrātarau rāma lakṣmaṇau ||"],"s":["फल-मूल-आशिनौ दान्तौ तापसौ ब्रह्म-चारिणौ ।","पुत्रौ दशरथस्य एतौ भ्रातरौ राम-लक्ष्मणौ ॥"],"me":"living on fruits and roots, self-controlled, ascetics, observing celibacy, these two sons of Dasharatha, the brothers Rama and Lakshmana,","mk":"ಹಣ್ಣು ಗೆಡ್ಡೆಗಳನ್ನು ತಿನ್ನುವವರೂ, ಇಂದ್ರಿಯನಿಗ್ರಹವುಳ್ಳವರೂ, ತಪಸ್ವಿಗಳೂ, ಬ್ರಹ್ಮಚಾರಿಗಳೂ ಆದ ದಶರಥನ ಮಕ್ಕಳಾದ ಈ ಸಹೋದರರು ರಾಮಲಕ್ಷ್ಮಣರು,","vn":18,"k":["11","111","1","111"]},{"o":["शरण्यौ सर्वसत्त्वानां श्रेष्ठौ सर्वधनुष्मताम् ।","रक्षः कुलनिहन्तारौ त्रायेतां नो रघूत्तमौ ॥ १९ ॥"],"d":["शरण्यौ सर्व सत्त्वानां","श्रेष्ठौ सर्व धनुष्मताम् ।","रक्षः कुल निहन्तारौ","त्रायेतां नो रघूत्तमौ ॥"],"e":["śaraṇyau sarva sattvānāṃ","śreṣṭhau sarva dhanuṣmatām |","rakṣaḥ kula nihantārau","trāyetāṃ no raghūttamau ||"],"s":["शरण्यौ सर्व-सत्त्वानाम् श्रेष्ठौ सर्व-धनुष्मताम् ।","रक्षः-कुल-निहन्तारौ त्रायेताम् नः रघु-उत्तमौ ॥"],"me":"the refuge of all beings, the best of all archers, the destroyers of the race of demons, may these two foremost of the Raghus protect us.","mk":"ಎಲ್ಲ ಜೀವಿಗಳಿಗೆ ಶರಣ್ಯರೂ, ಎಲ್ಲ ಬಿಲ್ಲುಗಾರರಲ್ಲಿ ಶ್ರೇಷ್ಠರೂ, ರಾಕ್ಷಸಕುಲವನ್ನು ಸಂಹರಿಸಿದವರೂ ಆದ ಆ ಇಬ್ಬರು ರಘೂತ್ತಮರು ನಮ್ಮನ್ನು ಕಾಪಾಡಲಿ.","vn":19,"k":["11","111","11","111"]},{"o":["आत्तसज्जधनुषाविषुस्पृशा वक्षयाशुगनिषङ्गसङ्गिनौ ।","रक्षणाय मम रामलक्ष्मणा वग्रतः पथि सदैव गच्छताम् ॥ २० ॥"],"d":["आत्त सज्ज धनुषा विषु स्पृशा","वक्षयाशुग निषङ्ग सङ्गिनौ ।","रक्षणाय मम राम लक्ष्मणा","वग्रतः पथि सदैव गच्छताम् ॥"],"e":["ātta sajja dhanuṣā viṣu spṛśā","vakṣayāśuga niṣaṅga saṅginau |","rakṣaṇāya mama rāma lakṣmaṇā","vagrataḥ pathi sadaiva gacchatām ||"],"s":["आत्त-सज्ज-धनुषौ इषु-स्पृशौ अक्षय-आशुग-निषङ्ग-सङ्गिनौ ।","रक्षणाय मम राम-लक्ष्मणौ अग्रतः पथि सदा एव गच्छताम् ॥"],"me":"Holding their strung bows, their hands touching the arrows, bearing quivers of unfailing arrows, may Rama and Lakshmana always walk ahead of me on the path to protect me.","mk":"ಹೆದೆಯೇರಿಸಿದ ಬಿಲ್ಲುಗಳನ್ನು ಹಿಡಿದು, ಬಾಣಗಳನ್ನು ಮುಟ್ಟುತ್ತಾ, ಎಂದೂ ಬರಿದಾಗದ ಬಾಣಗಳ ಬತ್ತಳಿಕೆಗಳನ್ನು ಧರಿಸಿದ ರಾಮಲಕ್ಷ್ಮಣರು ನನ್ನನ್ನು ರಕ್ಷಿಸಲು ದಾರಿಯಲ್ಲಿ ಸದಾ ನನ್ನ ಮುಂದೆಯೇ ನಡೆಯಲಿ.","vn":20,"m":"rathoddhata","k":["1100","111","111","1111"]},{"o":["सन्नद्धः कवची खड्गी चापबाणधरो युवा ।","गच्छन्मनोरथान्नश्च रामः पातु सलक्ष्मणः ॥ २१ ॥"],"d":["सन्नद्धः कवची खड्गी","चाप बाण धरो युवा ।","गच्छन् मनोरथान्नश्च","रामः पातु सलक्ष्मणः ॥"],"e":["sannaddhaḥ kavacī khaḍgī","cāpa bāṇa dharo yuvā |","gacchan manorathānnaśca","rāmaḥ pātu salakṣmaṇaḥ ||"],"s":["सन्नद्धः कवची खड्गी चाप-बाण-धरः युवा ।","गच्छन् मनोरथान् नः च रामः पातु स-लक्ष्मणः ॥"],"me":"Ready for battle, wearing armour, bearing a sword, holding bow and arrows, youthful, may Rama together with Lakshmana go before us and protect our desires.","mk":"ಯುದ್ಧಸನ್ನದ್ಧನೂ, ಕವಚಧಾರಿಯೂ, ಖಡ್ಗಧಾರಿಯೂ, ಬಿಲ್ಲುಬಾಣಗಳನ್ನು ಹಿಡಿದ ಯುವಕನೂ ಆದ ರಾಮನು ಲಕ್ಷ್ಮಣನೊಡನೆ ಮುಂದೆ ನಡೆಯುತ್ತಾ ನಮ್ಮ ಮನೋರಥಗಳನ್ನು ಕಾಪಾಡಲಿ.","vn":21,"k":["11","1111","1","111"]},{"o":["रामो दाशरथिः शूरो लक्ष्मणानुचरो बली ।","काकुत्स्थः पुरुषः पूर्णः कौसल्येयो रघूत्तमः ॥ २२ ॥"],"d":["रामो दाशरथिः शूरो","लक्ष्मणानुचरो बली ।","काकुत्स्थः पुरुषः पूर्णः","कौसल्येयो रघूत्तमः ॥"],"e":["rāmo dāśarathiḥ śūro","lakṣmaṇānucaro balī |","kākutsthaḥ puruṣaḥ pūrṇaḥ","kausalyeyo raghūttamaḥ ||"],"s":["रामः दाशरथिः शूरः लक्ष्मण-अनुचरः बली ।","काकुत्स्थः पुरुषः पूर्णः कौसल्येयः रघु-उत्तमः ॥"],"me":"Rama, the son of Dasharatha, the hero, followed by Lakshmana, the mighty one, the descendant of Kakutstha, the complete Person, the son of Kausalya, the best of the Raghus,","mk":"ರಾಮ, ದಶರಥನ ಮಗ, ಶೂರ, ಲಕ್ಷ್ಮಣನು ಹಿಂಬಾಲಿಸುವವನು, ಬಲಶಾಲಿ, ಕಾಕುತ್ಸ್ಥ, ಪೂರ್ಣಪುರುಷ, ಕೌಸಲ್ಯೆಯ ಮಗ, ರಘೂತ್ತಮ,","vn":22,"k":["11","11","11","11"]},{"o":["वेदान्तवेद्यो यज्ञेशः पुराणपुरुषोत्तमः ।","जानकीवल्लभः श्रीमानप्रमेयपराक्रमः ॥ २३ ॥"],"d":["वेदान्त वेद्यो यज्ञेशः","पुराण पुरुषोत्तमः ।","जानकी वल्लभः श्रीमा","नप्रमेय पराक्रमः ॥"],"e":["vedānta vedyo yajñeśaḥ","purāṇa puruṣottamaḥ |","jānakī vallabhaḥ śrīmā","naprameya parākramaḥ ||"],"s":["वेदान्त-वेद्यः यज्ञ-ईशः पुराण-पुरुष-उत्तमः ।","जानकी-वल्लभः श्रीमान् अप्रमेय-पराक्रमः ॥"],"me":"he who is known through the Vedanta, the lord of sacrifice, the ancient Supreme Person, the beloved of Janaki, the glorious one of immeasurable valour,","mk":"ವೇದಾಂತಗಳಿಂದ ತಿಳಿಯಲ್ಪಡುವವನು, ಯಜ್ಞಗಳ ಒಡೆಯ, ಪುರಾತನ ಪುರುಷೋತ್ತಮ, ಜಾನಕೀವಲ್ಲಭ, ಶ್ರೀಮಾನ್, ಅಳೆಯಲಾಗದ ಪರಾಕ್ರಮವುಳ್ಳವನು,","vn":23,"k":["11","11","11","11"]},{"o":["इत्येतानि जपेन्नित्यं मद्भक्तः श्रद्धयान्वितः ।","अश्वमेधाधिकं पुण्यं संप्राप्नोति न संशयः ॥ २४ ॥"],"d":["इत्येतानि जपेन् नित्यं","मद् भक्तः श्रद्धयान्वितः ।","अश्वमेधाधिकं पुण्यं","संप्राप्नोति न संशयः ॥"],"e":["ityetāni japen nityaṃ","mad bhaktaḥ śraddhayānvitaḥ |","aśvamedhādhikaṃ puṇyaṃ","saṃprāpnoti na saṃśayaḥ ||"],"s":["इति एतानि जपेत् नित्यम् मत्-भक्तः श्रद्धया अन्वितः ।","अश्वमेध-अधिकम् पुण्यम् संप्राप्नोति न संशयः ॥"],"me":"My devotee who, full of faith, chants these names every day gains merit greater than that of the horse sacrifice; there is no doubt.","mk":"ನನ್ನ ಭಕ್ತನು ಶ್ರದ್ಧೆಯಿಂದ ಈ ಹೆಸರುಗಳನ್ನು ನಿತ್ಯವೂ ಜಪಿಸಿದರೆ ಅಶ್ವಮೇಧಕ್ಕಿಂತ ಹೆಚ್ಚಿನ ಪುಣ್ಯವನ್ನು ಪಡೆಯುತ್ತಾನೆ; ಇದರಲ್ಲಿ ಸಂಶಯವಿಲ್ಲ.","vn":24,"k":["10","011","1","111"]},{"o":["रामं दूर्वादलश्यामं पद्माक्षं पीतवाससम् ।","स्तुवन्ति नामभिर्दिव्यैर्न ते संसारिणो नराः ॥ २५ ॥"],"d":["रामं दूर्वा दल श्यामं","पद्माक्षं पीत वाससम् ।","स्तुवन्ति नामभिर् दिव्यै","र्न ते संसारिणो नराः ॥"],"e":["rāmaṃ dūrvā dala śyāmaṃ","padmākṣaṃ pīta vāsasam |","stuvanti nāmabhir divyai","rna te saṃsāriṇo narāḥ ||"],"s":["रामम् दूर्वा-दल-श्यामम् पद्म-अक्षम् पीत-वाससम् ।","स्तुवन्ति नामभिः दिव्यैः न ते संसारिणः नराः ॥"],"me":"Those men who praise with divine names Rama, dark like a blade of durva grass, lotus-eyed and clad in yellow, are no longer bound to the cycle of birth and death.","mk":"ಗರಿಕೆಯ ಎಲೆಯಂತೆ ಶ್ಯಾಮಲನೂ, ಕಮಲದ ಕಣ್ಣುಗಳುಳ್ಳವನೂ, ಹಳದಿ ವಸ್ತ್ರಧಾರಿಯೂ ಆದ ರಾಮನನ್ನು ದಿವ್ಯನಾಮಗಳಿಂದ ಸ್ತುತಿಸುವ ಮನುಷ್ಯರು ಸಂಸಾರಿಗಳಾಗಿ ಉಳಿಯುವುದಿಲ್ಲ.","vn":25,"k":["111","111","10","1111"]},{"o":["रामं लक्ष्मणपूर्वजं रघुवरं सीतापतिं सुन्दरं काकुत्स्थं करुणार्णवं गुणनिधिं विप्रप्रियं धार्मिकम् ।","राजेन्द्रं सत्यसन्धं दशरथतनयं श्यामलं शान्तमूर्तिं वन्दे लोकाभिरामं रघुकुलतिलकं राघवं रावणारिम् ॥ २६ ॥"],"d":["रामं लक्ष्मण पूर्वजं रघु वरं सीता पतिं सुन्दरं","काकुत्स्थं करुणार्णवं गुण निधिं विप्र प्रियं धार्मिकम् ।","राजेन्द्रं सत्य सन्धं दशरथ तनयं श्यामलं शान्त मूर्तिं","वन्दे लोकाभिरामं रघु कुल तिलकं राघवं रावणारिम् ॥"],"e":["rāmaṃ lakṣmaṇa pūrvajaṃ raghu varaṃ sītā patiṃ sundaraṃ","kākutsthaṃ karuṇārṇavaṃ guṇa nidhiṃ vipra priyaṃ dhārmikam |","rājendraṃ satya sandhaṃ daśaratha tanayaṃ śyāmalaṃ śānta mūrtiṃ","vande lokābhirāmaṃ raghu kula tilakaṃ rāghavaṃ rāvaṇārim ||"],"s":["रामम् लक्ष्मण-पूर्व-जम् रघु-वरम् सीता-पतिम् सुन्दरम् काकुत्स्थम् करुणा-अर्णवम् गुण-निधिम् विप्र-प्रियम् धार्मिकम् ।","राज-इन्द्रम् सत्य-सन्धम् दशरथ-तनयम् श्यामलम् शान्त-मूर्तिम् वन्दे लोक-अभिरामम् रघु-कुल-तिलकम् राघवम् रावण-अरिम् ॥"],"me":"I bow to Rama, the elder brother of Lakshmana, the best of the Raghus, the husband of Sita, the beautiful one, the descendant of Kakutstha, an ocean of compassion, a treasure of virtues, dear to the brahmins, righteous; the king of kings, true to his word, the son of Dasharatha, dark in hue, of peaceful form, the delight of the world, the jewel of the Raghu race, Raghava, the enemy of Ravana.","mk":"ಲಕ್ಷ್ಮಣನ ಅಣ್ಣನೂ, ರಘುಶ್ರೇಷ್ಠನೂ, ಸೀತಾಪತಿಯೂ, ಸುಂದರನೂ, ಕಾಕುತ್ಸ್ಥನೂ, ಕರುಣಾಸಾಗರನೂ, ಗುಣನಿಧಿಯೂ, ವಿಪ್ರಪ್ರಿಯನೂ, ಧರ್ಮಿಷ್ಠನೂ, ರಾಜಾಧಿರಾಜನೂ, ಸತ್ಯಸಂಧನೂ, ದಶರಥನ ಮಗನೂ, ಶ್ಯಾಮಲವರ್ಣನೂ, ಶಾಂತಮೂರ್ತಿಯೂ, ಲೋಕಾಭಿರಾಮನೂ, ರಘುಕುಲತಿಲಕನೂ, ರಾವಣನ ಶತ್ರುವೂ ಆದ ರಾಘವನಿಗೆ ವಂದಿಸುತ್ತೇನೆ.","vn":26,"k":["1111111","1111111","1111111","1111111"]},{"o":["रामाय रामभद्राय रामचन्द्राय वेधसे ।","रघुनाथाय नाथाय सीतायाः पतये नमः ॥ २७ ॥"],"d":["रामाय राम भद्राय","राम चन्द्राय वेधसे ।","रघु नाथाय नाथाय","सीतायाः पतये नमः ॥"],"e":["rāmāya rāma bhadrāya","rāma candrāya vedhase |","raghu nāthāya nāthāya","sītāyāḥ pataye namaḥ ||"],"s":["रामाय राम-भद्राय रामचन्द्राय वेधसे ।","रघु-नाथाय नाथाय सीतायाः पतये नमः ॥"],"me":"Salutations to Rama, to Ramabhadra, to Ramachandra, the creator, to Raghunatha, the Lord, the husband of Sita.","mk":"ರಾಮನಿಗೆ, ರಾಮಭದ್ರನಿಗೆ, ಸೃಷ್ಟಿಕರ್ತನಾದ ರಾಮಚಂದ್ರನಿಗೆ, ರಘುನಾಥನಿಗೆ, ಒಡೆಯನಿಗೆ, ಸೀತೆಯ ಪತಿಗೆ ನಮಸ್ಕಾರ.","vn":27,"k":["11","011","11","111"]},{"o":["श्रीराम राम रघुनन्दन राम राम श्रीराम राम भरताग्रज राम राम ।","श्रीराम राम रणकर्कश राम राम श्रीराम राम शरणं भव राम राम ॥ २८ ॥"],"d":["श्रीराम राम रघु नन्दन राम राम","श्रीराम राम भरताग्रज राम राम ।","श्रीराम राम रण कर्कश राम राम","श्रीराम राम शरणं भव राम राम ॥"],"e":["śrīrāma rāma raghu nandana rāma rāma","śrīrāma rāma bharatāgraja rāma rāma |","śrīrāma rāma raṇa karkaśa rāma rāma","śrīrāma rāma śaraṇaṃ bhava rāma rāma ||"],"s":["श्री-राम राम रघु-नन्दन राम राम श्री-राम राम भरत-अग्रज राम राम ।","श्री-राम राम रण-कर्कश राम राम श्री-राम राम शरणम् भव राम राम ॥"],"me":"O Sri Rama, Rama, joy of the Raghus, Rama, Rama! O Sri Rama, Rama, elder brother of Bharata, Rama, Rama! O Sri Rama, Rama, fierce in battle, Rama, Rama! O Sri Rama, Rama, be my refuge, Rama, Rama!","mk":"ಶ್ರೀರಾಮ ರಾಮ, ರಘುಕುಲಕ್ಕೆ ಆನಂದ ನೀಡುವವನೇ, ರಾಮ ರಾಮ! ಶ್ರೀರಾಮ ರಾಮ, ಭರತನ ಅಣ್ಣನೇ, ರಾಮ ರಾಮ! ಶ್ರೀರಾಮ ರಾಮ, ಯುದ್ಧದಲ್ಲಿ ಕಠೋರನೇ, ರಾಮ ರಾಮ! ಶ್ರೀರಾಮ ರಾಮ, ನನಗೆ ಆಶ್ರಯನಾಗು, ರಾಮ ರಾಮ!","vn":28,"m":"vasantatilaka","k":["11111","11111","11111","111111"]},{"o":["श्रीरामचन्द्रचरणौ मनसा स्मरामि श्रीरामचन्द्रचरणौ वचसा गृणामि ।","श्रीरामचन्द्रचरणौ शिरसा नमामि श्रीरामचन्द्रचरणौ शरणं प्रपद्ये ॥ २९ ॥"],"d":["श्रीराम चन्द्र चरणौ मनसा स्मरामि","श्रीराम चन्द्र चरणौ वचसा गृणामि ।","श्रीराम चन्द्र चरणौ शिरसा नमामि","श्रीराम चन्द्र चरणौ शरणं प्रपद्ये ॥"],"e":["śrīrāma candra caraṇau manasā smarāmi","śrīrāma candra caraṇau vacasā gṛṇāmi |","śrīrāma candra caraṇau śirasā namāmi","śrīrāma candra caraṇau śaraṇaṃ prapadye ||"],"s":["श्री-रामचन्द्र-चरणौ मनसा स्मरामि श्री-रामचन्द्र-चरणौ वचसा गृणामि ।","श्री-रामचन्द्र-चरणौ शिरसा नमामि श्री-रामचन्द्र-चरणौ शरणम् प्रपद्ये ॥"],"me":"I remember the feet of Sri Ramachandra with my mind; I praise the feet of Sri Ramachandra with my speech; I bow my head to the feet of Sri Ramachandra; I take refuge in the feet of Sri Ramachandra.","mk":"ಶ್ರೀರಾಮಚಂದ್ರನ ಪಾದಗಳನ್ನು ಮನಸ್ಸಿನಿಂದ ಸ್ಮರಿಸುತ್ತೇನೆ; ಶ್ರೀರಾಮಚಂದ್ರನ ಪಾದಗಳನ್ನು ಮಾತಿನಿಂದ ಹೊಗಳುತ್ತೇನೆ; ಶ್ರೀರಾಮಚಂದ್ರನ ಪಾದಗಳಿಗೆ ತಲೆಬಾಗಿ ನಮಿಸುತ್ತೇನೆ; ಶ್ರೀರಾಮಚಂದ್ರನ ಪಾದಗಳನ್ನು ಶರಣು ಹೊಂದುತ್ತೇನೆ.","vn":29,"m":"vasantatilaka","k":["0111","01111","0111","01111"]},{"o":["माता रामो मत्पिता रामचन्द्रः स्वामी रामो मत्सखा रामचन्द्रः ।","सर्वस्वं मे रामचन्द्रो दयालुः नान्यं जाने नैव जाने न जाने ॥ ३० ॥"],"d":["माता रामो मत् पिता राम चन्द्रः","स्वामी रामो मत् सखा राम चन्द्रः ।","सर्वस्वं मे राम चन्द्रो दयालुः","नान्यं जाने नैव जाने न जाने ॥"],"e":["mātā rāmo mat pitā rāma candraḥ","svāmī rāmo mat sakhā rāma candraḥ |","sarvasvaṃ me rāma candro dayāluḥ","nānyaṃ jāne naiva jāne na jāne ||"],"s":["माता रामः मत्-पिता रामचन्द्रः स्वामी रामः मत्-सखा रामचन्द्रः ।","सर्वस्वम् मे रामचन्द्रः दयालुः न अन्यम् जाने न एव जाने न जाने ॥"],"me":"Rama is my mother, Ramachandra my father; Rama is my master, Ramachandra my friend. The compassionate Ramachandra is my all; I know no other, I truly know none, I know none.","mk":"ರಾಮನೇ ನನ್ನ ತಾಯಿ, ರಾಮಚಂದ್ರನೇ ನನ್ನ ತಂದೆ; ರಾಮನೇ ನನ್ನ ಒಡೆಯ, ರಾಮಚಂದ್ರನೇ ನನ್ನ ಗೆಳೆಯ. ದಯಾಳುವಾದ ರಾಮಚಂದ್ರನೇ ನನ್ನ ಸರ್ವಸ್ವ; ಬೇರೆ ಯಾರನ್ನೂ ನಾನು ಅರಿಯೆನು, ಅರಿಯೆನು, ಅರಿಯೆನು.","vn":30,"m":"shalini","k":["11110","111101","1101","111111"]},{"o":["दक्षिणे लक्ष्मणो यस्य वामे च जनकात्मजा ।","पुरतो मारुतिर्यस्य तं वन्दे रघुनन्दनम् ॥ ३१ ॥"],"d":["दक्षिणे लक्ष्मणो यस्य","वामे च जनकात्मजा ।","पुरतो मारुति र्यस्य","तं वन्दे रघु नन्दनम् ॥"],"e":["dakṣiṇe lakṣmaṇo yasya","vāme ca janakātmajā |","purato māruti ryasya","taṃ vande raghu nandanam ||"],"s":["दक्षिणे लक्ष्मणः यस्य वामे च जनक-आत्मजा ।","पुरतः मारुतिः यस्य तम् वन्दे रघु-नन्दनम् ॥"],"me":"I bow to the joy of the Raghus, who has Lakshmana on his right, the daughter of Janaka on his left, and Hanuman, the son of the Wind, in front of him.","mk":"ಯಾರ ಬಲಭಾಗದಲ್ಲಿ ಲಕ್ಷ್ಮಣನೂ, ಎಡಭಾಗದಲ್ಲಿ ಜನಕನ ಮಗಳೂ, ಎದುರಿನಲ್ಲಿ ವಾಯುಪುತ್ರನೂ ಇರುವರೋ, ಆ ರಘುನಂದನನಿಗೆ ವಂದಿಸುತ್ತೇನೆ.","vn":31,"k":["11","111","10","1111"]},{"o":["लोकाभिरामं रणरङ्गधीरं राजीवनेत्रं रघुवंशनाथम् ।","कारुण्यरूपं करुणाकरं तं श्रीरामचन्द्रं शरणं प्रपद्ये ॥ ३२ ॥"],"d":["लोकाभिरामं रण रङ्ग धीरं","राजीव नेत्रं रघु वंश नाथम् ।","कारुण्य रूपं करुणाकरं तं","श्रीराम चन्द्रं शरणं प्रपद्ये ॥"],"e":["lokābhirāmaṃ raṇa raṅga dhīraṃ","rājīva netraṃ raghu vaṃśa nātham |","kāruṇya rūpaṃ karuṇākaraṃ taṃ","śrīrāma candraṃ śaraṇaṃ prapadye ||"],"s":["लोक-अभिरामम् रण-रङ्ग-धीरम् राजीव-नेत्रम् रघु-वंश-नाथम् ।","कारुण्य-रूपम् करुणा-आकरम् तम् श्री-रामचन्द्रम् शरणम् प्रपद्ये ॥"],"me":"I take refuge in Sri Ramachandra, the delight of the world, steadfast on the field of battle, lotus-eyed, lord of the Raghu dynasty, compassion in form and a mine of mercy.","mk":"ಲೋಕಕ್ಕೆ ಆನಂದದಾಯಕನೂ, ರಣರಂಗದಲ್ಲಿ ಧೀರನೂ, ಕಮಲನೇತ್ರನೂ, ರಘುವಂಶದ ಒಡೆಯನೂ, ಕಾರುಣ್ಯದ ರೂಪನೂ, ಕರುಣೆಯ ಆಗರನೂ ಆದ ಆ ಶ್ರೀರಾಮಚಂದ್ರನನ್ನು ಶರಣು ಹೊಂದುತ್ತೇನೆ.","vn":32,"m":"upajati","k":["111","11111","111","0111"]},{"o":["मनोजवं मारुततुल्यवेगं जितेन्द्रियं बुद्धिमतां वरिष्ठम् ।","वातात्मजं वानरयूथमुख्यं श्रीरामदूतं शिरसा नमामि ॥ ३३ ॥"],"d":["मनो जवं मारुत तुल्य वेगं","जितेन्द्रियं बुद्धिमतां वरिष्ठम् ।","वातात्मजं वानर यूथ मुख्यं","श्रीराम दूतं शिरसा नमामि ॥"],"e":["mano javaṃ māruta tulya vegaṃ","jitendriyaṃ buddhimatāṃ variṣṭham |","vātātmajaṃ vānara yūtha mukhyaṃ","śrīrāma dūtaṃ śirasā namāmi ||"],"s":["मनः-जवम् मारुत-तुल्य-वेगम् जित-इन्द्रियम् बुद्धिमताम् वरिष्ठम् ।","वात-आत्मजम् वानर-यूथ-मुख्यम् श्री-राम-दूतम् शिरसा नमामि ॥"],"me":"I bow my head to the messenger of Sri Rama, swift as the mind and fast as the wind, master of his senses, the foremost of the wise, the son of the Wind god, the chief among the monkey hosts.","mk":"ಮನಸ್ಸಿನಷ್ಟು ವೇಗಿಯೂ, ಗಾಳಿಗೆ ಸಮಾನ ವೇಗವುಳ್ಳವನೂ, ಇಂದ್ರಿಯಗಳನ್ನು ಗೆದ್ದವನೂ, ಬುದ್ಧಿವಂತರಲ್ಲಿ ಶ್ರೇಷ್ಠನೂ, ವಾಯುಪುತ್ರನೂ, ವಾನರ ಸಮೂಹದ ಮುಖ್ಯನೂ ಆದ ಶ್ರೀರಾಮದೂತನಿಗೆ ತಲೆಬಾಗಿ ನಮಿಸುತ್ತೇನೆ.","vn":33,"m":"upajati","k":["0111","111","111","1111"]},{"o":["कूजन्तं रामरामेति मधुरं मधुराक्षरम् ।","आरुह्य कविताशाखां वन्दे वाल्मीकिकोकिलम् ॥ ३४ ॥"],"d":["कूजन्तं राम रामेति","मधुरं मधुराक्षरम् ।","आरुह्य कविता शाखां","वन्दे वाल्मीकि कोकिलम् ॥"],"e":["kūjantaṃ rāma rāmeti","madhuraṃ madhurākṣaram |","āruhya kavitā śākhāṃ","vande vālmīki kokilam ||"],"s":["कूजन्तम् राम-राम इति मधुरम् मधुर-अक्षरम् ।","आरुह्य कविता-शाखाम् वन्दे वाल्मीकि-कोकिलम् ॥"],"me":"I bow to Valmiki, the cuckoo who, perched on the branch of poetry, sweetly sings \"Rama, Rama\", a word of sweet syllables.","mk":"ಕಾವ್ಯವೆಂಬ ಕೊಂಬೆಯನ್ನೇರಿ, ಮಧುರ ಅಕ್ಷರಗಳುಳ್ಳ \"ರಾಮ ರಾಮ\" ಎಂಬುದನ್ನು ಮಧುರವಾಗಿ ಕೂಗುವ ವಾಲ್ಮೀಕಿಯೆಂಬ ಕೋಗಿಲೆಗೆ ವಂದಿಸುತ್ತೇನೆ.","vn":34,"k":["11","11","11","111"]},{"o":["आपदामपहर्तारं दातारं सर्वसंपदाम् ।","लोकाभिरामं श्रीरामं भूयो भूयो नमाम्यहम् ॥ ३५ ॥"],"d":["आपदा मपहर्तारं","दातारं सर्व संपदाम् ।","लोकाभिरामं श्रीरामं","भूयो भूयो नमाम्यहम् ॥"],"e":["āpadā mapahartāraṃ","dātāraṃ sarva saṃpadām |","lokābhirāmaṃ śrīrāmaṃ","bhūyo bhūyo namāmyaham ||"],"s":["आपदाम् अपहर्तारम् दातारम् सर्व-संपदाम् ।","लोक-अभिरामम् श्री-रामम् भूयः भूयः नमामि अहम् ॥"],"me":"Again and again I bow to Sri Rama, the delight of the world, who takes away all dangers and gives every kind of wealth.","mk":"ಆಪತ್ತುಗಳನ್ನು ಹೋಗಲಾಡಿಸುವವನೂ, ಎಲ್ಲ ಸಂಪತ್ತುಗಳನ್ನು ಕೊಡುವವನೂ, ಲೋಕಾಭಿರಾಮನೂ ಆದ ಶ್ರೀರಾಮನಿಗೆ ಮತ್ತೆ ಮತ್ತೆ ನಮಿಸುತ್ತೇನೆ.","vn":35,"k":["0","111","1","111"]},{"o":["भर्जनं भवबीजानामर्जनं सुखसंपदाम् ।","तर्जनं यमदूतानां रामरामेति गर्जनम् ॥ ३६ ॥"],"d":["भर्जनं भव बीजाना","मर्जनं सुख संपदाम् ।","तर्जनं यम दूतानां","राम रामेति गर्जनम् ॥"],"e":["bharjanaṃ bhava bījānā","marjanaṃ sukha saṃpadām |","tarjanaṃ yama dūtānāṃ","rāma rāmeti garjanam ||"],"s":["भर्जनम् भव-बीजानाम् अर्जनम् सुख-संपदाम् ।","तर्जनम् यम-दूतानाम् राम-राम इति गर्जनम् ॥"],"me":"The loud cry \"Rama, Rama\" roasts the seeds of worldly existence, earns happiness and wealth, and frightens away the messengers of Yama.","mk":"\"ರಾಮ ರಾಮ\" ಎಂಬ ಗರ್ಜನೆಯು ಸಂಸಾರದ ಬೀಜಗಳನ್ನು ಹುರಿದುಬಿಡುತ್ತದೆ, ಸುಖಸಂಪತ್ತುಗಳನ್ನು ಗಳಿಸಿಕೊಡುತ್ತದೆ, ಯಮದೂತರನ್ನು ಬೆದರಿಸುತ್ತದೆ.","vn":36,"k":["11","111","11","111"]},{"o":["रामो राजमणिः सदा विजयते रामं रमेशं भजे रामेणाभिहता निशाचरचमू रामाय तस्मै नमः ।","रामान्नास्ति परायणं परतरं रामस्य दासोऽस्म्यहं रामे चित्तलयः सदा भवतु मे भो राम मामुद्धर ॥ ३७ ॥"],"d":["रामो राज मणिः सदा विजयते रामं रमेशं भजे","रामेणाभिहता निशा चर चमू रामाय तस्मै नमः ।","रामान्नास्ति परायणं परतरं रामस्य दासोऽस्म्यहं","रामे चित्त लयः सदा भवतु मे भो राम मामुद्धर ॥"],"e":["rāmo rāja maṇiḥ sadā vijayate rāmaṃ rameśaṃ bhaje","rāmeṇābhihatā niśā cara camū rāmāya tasmai namaḥ |","rāmānnāsti parāyaṇaṃ parataraṃ rāmasya dāso'smyahaṃ","rāme citta layaḥ sadā bhavatu me bho rāma māmuddhara ||"],"s":["रामः राज-मणिः सदा विजयते रामम् रमा-ईशम् भजे रामेण अभिहता निशा-चर-चमूः रामाय तस्मै नमः ।","रामात् न अस्ति परायणम् परतरम् रामस्य दासः अस्मि अहम् रामे चित्त-लयः सदा भवतु मे भोः राम माम् उद्धर ॥"],"me":"Rama, the jewel among kings, is ever victorious; I worship Rama, the lord of Lakshmi. By Rama the army of the night-roamers was slain; salutations to that Rama. There is no refuge higher than Rama; I am the servant of Rama. May my mind always be absorbed in Rama. O Rama, lift me up.","mk":"ರಾಜರಲ್ಲಿ ರತ್ನದಂತಿರುವ ರಾಮನು ಸದಾ ಜಯಿಸುತ್ತಾನೆ; ಲಕ್ಷ್ಮೀಪತಿಯಾದ ರಾಮನನ್ನು ಭಜಿಸುತ್ತೇನೆ. ರಾಮನಿಂದ ನಿಶಾಚರರ ಸೈನ್ಯ ಹತವಾಯಿತು; ಆ ರಾಮನಿಗೆ ನಮಸ್ಕಾರ. ರಾಮನಿಗಿಂತ ಮಿಗಿಲಾದ ಆಶ್ರಯವಿಲ್ಲ; ನಾನು ರಾಮನ ದಾಸ. ನನ್ನ ಮನಸ್ಸು ಸದಾ ರಾಮನಲ್ಲಿ ಲೀನವಾಗಿರಲಿ. ಓ ರಾಮ, ನನ್ನನ್ನು ಉದ್ಧರಿಸು.","vn":37,"m":"shardulavikridita","k":["1111111","1111111","1111","111111111"]},{"o":["राम रामेति रामेति रमे रामे मनोरमे ।","सहस्रनाम तत्तुल्यं रामनाम वरानने ॥ ३८ ॥"],"d":["राम रामेति रामेति","रमे रामे मनोरमे ।","सहस्र नाम तत्तुल्यं","राम नाम वरानने ॥"],"e":["rāma rāmeti rāmeti","rame rāme manorame |","sahasra nāma tattulyaṃ","rāma nāma varānane ||"],"s":["राम राम इति राम इति रमे रामे मनः-रमे ।","सहस्र-नाम तत्-तुल्यम् राम-नाम वर-आनने ॥"],"me":"O lovely-faced one, chanting \"Rama, Rama, Rama\", I delight in Rama, who charms the mind. The name of Rama is equal to the thousand names.","mk":"ಸುಂದರ ಮುಖದವಳೇ, \"ರಾಮ ರಾಮ ರಾಮ\" ಎಂದು ಜಪಿಸುತ್ತಾ ಮನಸ್ಸಿಗೆ ಆನಂದ ನೀಡುವ ರಾಮನಲ್ಲಿ ನಾನು ರಮಿಸುತ್ತೇನೆ. ರಾಮನಾಮವು ಸಹಸ್ರನಾಮಕ್ಕೆ ಸಮಾನವಾದುದು.","vn":38,"k":["11","111","11","111"]},{"o":["इति श्रीरामरक्षास्तोत्रं समाप्तम् ॥"],"d":["इति श्री राम रक्षा स्तोत्रं","समाप्तम् ॥"],"e":["iti śrī rāma rakṣā stotraṃ","samāptam ||"],"s":["इति श्री-राम-रक्षा-स्तोत्रम् समाप्तम् ॥"],"me":"Thus ends the Rama Raksha Stotra.","mk":"ಇಲ್ಲಿಗೆ ಶ್ರೀರಾಮರಕ್ಷಾ ಸ್ತೋತ್ರವು ಮುಗಿಯಿತು.","vn":"","k":["1111","1"]}]}];
+
+/* generators */
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const kn=t=>[...t].map(c=>{const o=c.codePointAt(0);return (o>=0x0901&&o<=0x094D)||(o>=0x0966&&o<=0x096F)?String.fromCodePoint(o+0x380):c}).join('');
+const ECHO={ai:'i',au:'u','ā':'a','ī':'i','ū':'u',a:'a',i:'i',u:'u',e:'e',o:'o','ṛ':'i'};
+const simple=t=>t.replace(/(ai|au|ā|ī|ū|a|i|u|e|o|ṛ)ḥ(\s*\|*\s*)$/,(m,v,s)=>v+'ḥ'+ECHO[v]+s).replace(/ch|c/g,m=>m==='ch'?'chh':'ch').replace(/ā/g,'aa').replace(/ī/g,'ee').replace(/ū/g,'oo').replace(/ṛ/g,'ru').replace(/ṣ/g,'Sh').replace(/ś/g,'sh').replace(/ṃ/g,'m').replace(/ḥ/g,'h').replace(/ṭ/g,'T').replace(/ḍ/g,'D').replace(/ṇ/g,'N').replace(/[ñṅ]/g,'n');
+const num=n=>String(n).replace(/\d/g,d=>String.fromCodePoint(0x0966+ +d));
+const nb=s=>s.replace(/ ([।॥|]+)/g,'\u00a0$1').replace(/([॥|]+) ([०-९0-9]+) ([॥|]+)/g,'$1\u00a0$2\u00a0$3');
+const pada=(t,m)=>{let j=0;return nb(esc(t).split(' ').reduce((a,w,i)=>i?a+(m&&m[j++]==='0'?'<span class="g"> </span>':' ')+w:w,''))};
+const lines=(p,f,k)=>Array.from({length:p.length>>1},(_,x)=>2*x).map(i=>`<p class="ln"><span class="pd">${pada(f(p[i]),k&&k[i])},</span> <span class="pd">${pada(f(p[i+1]),k&&k[i+1])}</span></p>`).join('');
+const plain=(arr)=>arr.map(l=>`<p>${nb(esc(l))}</p>`).join('');
+const verseHTML=(v,i,n,k=v.vn===undefined?i+1:v.vn)=>`<section class="verse" data-sarga="${n}" aria-label="${k===''?'Unnumbered line':`Verse ${k}`}">
+  <div class="num">${k===''?'':num(k)}<span>${k===''?'':`Verse ${k}`}${v.m?' · '+esc(v.m):''}</span></div>
+  <div>
+    ${v.h?`<p class="spk" lang="sa">${esc(v.h)} · <span lang="sa-Knda">${kn(v.h)}</span></p>`:''}
+    <div class="blk orig" lang="sa"><p class="lbl">Devanagari (as printed)</p>${plain(v.o)}</div>
+    <div class="blk dev" lang="sa"><p class="lbl">Devanagari (chanting split)</p>${lines(v.d,x=>x,v.k)}</div>
+    <div class="blk kan" lang="sa-Knda"><p class="lbl">Kannada (chanting split)</p>${lines(v.d,kn,v.k)}</div>
+    <div class="blk iast" lang="sa-Latn"><p class="lbl">English (IAST, exact)</p>${lines(v.e,x=>x,v.k)}</div>
+    <div class="blk simp" lang="sa-Latn"><p class="lbl">English (simple)</p>${lines(v.e,simple,v.k)}</div>
+    <div class="blk vib" lang="sa"><p class="lbl">Sandhi vibhajanam</p>${plain(v.s)}</div>
+    <div class="blk mean"><p class="me"><b>English</b>${esc(v.me)}</p><p class="mk" lang="kn"><b>ಕನ್ನಡ</b>${esc(v.mk)}</p></div>
+  </div>
+</section>`;
+
+/* render */
+$('verses').innerHTML=SARGAS.map(sg=>`<h2 class="sh" id="sarga-${sg.n}">${esc(sg.name)} · ${esc(sg.t)}</h2>`+sg.verses.map((v,i)=>verseHTML(v,i,sg.n)).join('')).join('');
+const opt=SARGAS.map(sg=>`<option value="${sg.n}">${esc(sg.t)} · ${(c=>c?c+' verses':sg.verses.length+' lines')(sg.verses.filter(v=>v.vn!=='').length)}</option>`).join('');
+$('goto').innerHTML=opt;$('sarga').innerHTML=opt;
+$('range').textContent="Budha Kau\u015bika \u00b7 38 verses";
+
+/* settings */
+const BLOCKS=[["orig","Devanagari"],["dev","Devanagari split"],["kan","Kannada split"],["iast","English split (IAST)"],["simp","English split (simple)"],["vib","Sandhi vibhajanam"],["me","English meaning"],["mk","Kannada meaning"]];
+const DEF_HIDE=["dev","kan","iast","simp","vib","mk"];
+let st={fs:1,hide:DEF_HIDE.slice(),mode:"auto",split:"full",v:2};
+try{const sv=JSON.parse(localStorage.getItem('sk-settings')||'{}');if(sv.v!==2){sv.hide=DEF_HIDE.slice();sv.v=2}st=Object.assign(st,sv)}catch(e){}
+if(st.hide.includes('mean'))st.hide=st.hide.filter(x=>x!=='mean').concat(['me','mk']);
+const keep=()=>{try{localStorage.setItem('sk-settings',JSON.stringify(st))}catch(e){}};
+const apply=()=>{const r=document.documentElement;if(st.mode==='light'||st.mode==='dark')r.setAttribute('data-mode',st.mode);else r.removeAttribute('data-mode');document.querySelectorAll('.mode button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===(st.mode||'auto'))));r.style.setProperty('--fs',st.fs);document.body.classList.toggle('mid',st.split==='mid');document.querySelectorAll('.seg [data-s]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.s===(st.split||'full'))));BLOCKS.forEach(([k])=>document.body.classList.toggle('no-'+k,st.hide.includes(k)))};
+$('chips').innerHTML=BLOCKS.map(([k,l])=>`<label><input type="checkbox" id="show-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
+/* the same three split scripts again in the sticky bar, so they can be switched while reading */
+const QS=[["dev","Devanagari"],["kan","Kannada"],["simp","English"]];
+$('qs').innerHTML='<span>Split</span>'+QS.map(([k,l])=>`<label><input type="checkbox" id="qs-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
+const navH=()=>document.querySelector('.jump').offsetHeight;
+/* hold an element at a height while verses above and around it take their real size (content-visibility, fonts) */
+let holdId=0;
+const hold=(el,y)=>{const id=++holdId;let ok=0,k=0;const step=()=>{if(id!==holdId)return;const d=el.getBoundingClientRect().top-y();if(Math.abs(d)>1){window.scrollBy(0,d);ok=0}else ok++;if(ok<10&&k++<120)requestAnimationFrame(step)};step()};
+['wheel','touchstart','mousedown','keydown'].forEach(ev=>window.addEventListener(ev,()=>{holdId++},{passive:true}));
+const show=(k,on)=>{
+  const stuck=document.querySelector('.jump').getBoundingClientRect().top<=0;
+  const at=stuck&&[...document.querySelectorAll('.verse')].find(v=>v.getBoundingClientRect().bottom>navH()+40);
+  const y=at&&at.getBoundingClientRect().top;
+  st.hide=st.hide.filter(x=>x!==k);if(!on)st.hide.push(k);
+  ['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=on});
+  apply();keep();
+  if(at)hold(at,()=>Math.max(y,navH()+8-at.offsetHeight/2));
+};
+BLOCKS.forEach(([k])=>$('show-'+k).addEventListener('change',e=>show(k,e.target.checked)));
+QS.forEach(([k])=>$('qs-'+k).addEventListener('change',e=>show(k,e.target.checked)));
+const size=d=>{st.fs=Math.min(1.8,Math.max(0.7,Math.round((st.fs+d)*10)/10));apply();keep()};
+$('smaller').addEventListener('click',()=>size(-0.1));
+$('bigger').addEventListener('click',()=>size(0.1));
+$('reset').addEventListener('click',()=>{st.fs=1;apply();keep()});
+document.querySelectorAll('.mode button').forEach(b=>b.addEventListener('click',()=>{st.mode=b.dataset.m;apply();keep()}));
+document.querySelectorAll('.seg [data-s]').forEach(b=>b.addEventListener('click',()=>{st.split=b.dataset.s;apply();keep()}));
+apply();
+/* Unselect all leaves one text on the page: the one chosen beside it, the same choice on every page */
+const BASE={sa:'orig',kn:'kan'};
+let base='sa';try{if(localStorage.getItem('sk-base')==='kn')base='kn'}catch(e){}
+const baseUi=()=>document.querySelectorAll('#baseSeg button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.k===base)));
+const onlyBase=()=>{st.hide=BLOCKS.map(([k])=>k).filter(k=>k!==BASE[base]);st.base=base;BLOCKS.forEach(([k])=>['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=!st.hide.includes(k)}));apply();keep()};
+const swapBase=()=>{const old=BASE[base==='kn'?'sa':'kn'];st.hide=st.hide.filter(k=>k!==BASE[base]&&k!==old).concat(old);st.base=base;[BASE[base],old].forEach(k=>['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=k!==old}));apply();keep()};
+$('clearBtn').addEventListener('click',onlyBase);
+document.querySelectorAll('#baseSeg button').forEach(x=>x.addEventListener('click',()=>{base=x.dataset.k;try{localStorage.setItem('sk-base',base)}catch(e){}baseUi();swapBase()}));
+baseUi();if((st.base||'sa')!==base)swapBase();
+/* typical verse height for off-screen verses, so scrolling stays steady (content-visibility) */
+const est=()=>{const H=innerHeight,vs=[...document.querySelectorAll('.verse')].map(v=>v.getBoundingClientRect()).filter(r=>r.bottom>-H&&r.top<4*H&&r.height>50).map(r=>r.height);if(vs.length)document.documentElement.style.setProperty('--vh',Math.round(vs.reduce((a,b)=>a+b,0)/vs.length)+'px')};
+const est2=()=>requestAnimationFrame(est);
+est2();let rt;window.addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(est2,300)});
+document.querySelectorAll('.tools button,.base button,#chips input,#qs input').forEach(x=>x.addEventListener(x.tagName==='INPUT'?'change':'click',est2));
+
+/* go to sarga */
+let at='';
+const jump=n=>{const t=$('sarga-'+n);if(!t)return;$('goto').value=String(n);at=String(n);hold(t,()=>navH()+8);try{history.replaceState(null,'','#sarga-'+n)}catch(e){}};
+const bar=()=>document.documentElement.style.setProperty('--nav',navH()+'px');
+bar();window.addEventListener('resize',bar);
+$('goto').addEventListener('change',()=>{mark();jump($('goto').value)});
+$('goBtn').addEventListener('click',()=>{const t=$('sarga-'+$('goto').value);if(t&&Math.abs(t.getBoundingClientRect().top-navH()-8)>20)mark();jump($('goto').value)});
+$('topBtn').addEventListener('click',()=>{mark();holdId++;window.scrollTo(0,0)});
+/* Back: after a Go or Top, to the place you were reading; otherwise to the page you came from */
+const trail=[];
+const mark=()=>{const h=navH(),v=[...document.querySelectorAll('.verse')].find(x=>x.getBoundingClientRect().bottom>h+40);
+  trail.push(scrollY<5||!v||v.getBoundingClientRect().top>innerHeight?null:[v,v.getBoundingClientRect().top,at])};
+$('backBtn').addEventListener('click',()=>{
+  if(trail.length){const t=trail.pop();if(t){hold(t[0],()=>t[1]);if(t[2])$('goto').value=at=t[2]}else{holdId++;window.scrollTo(0,0)}return}
+  let from='';try{const u=new URL(document.referrer);if(u.origin===location.origin&&u.pathname!==location.pathname)from=u.href}catch(e){}
+  if(from&&history.length>1)history.back();else location.href=from||'index.html'});
+
+const fromHash=()=>{const m=/^#sarga-(\d+)$/.exec(location.hash);if(m&&$('sarga-'+m[1])){$('goto').value=m[1];jump(m[1])}};
+window.addEventListener('hashchange',fromHash);fromHash();
+
+/* saving */
+const msg=t=>{$('saveMsg').textContent=t};
+const shownList=()=>BLOCKS.filter(([k])=>!st.hide.includes(k)).map(([,l])=>l).join(', ');
+const fname=(n,ext)=>`Rama-Raksha-Stotram.${ext}`;
+const sargaBody=n=>{
+  const sg=SARGAS.find(x=>String(x.n)===String(n));
+  const wrap=document.createElement('div');
+  wrap.innerHTML=`<h2>${esc(sg.name)} · ${esc(sg.t)}</h2><p class="sub">Rama Raksha Stotram · ${(c=>c?c+' verses':sg.verses.length+' lines')(sg.verses.filter(v=>v.vn!=='').length)} · ${esc(shownList())}</p>`+sg.verses.map((v,i)=>verseHTML(v,i,sg.n)).join('');
+  st.hide.forEach(k=>wrap.querySelectorAll('.'+k).forEach(el=>el.remove()));
+  wrap.querySelectorAll('.mean').forEach(el=>{if(!el.children.length)el.remove()});
+  if(st.split==='mid')wrap.querySelectorAll('.g').forEach(el=>el.remove());
+  return wrap;
+};
+const errText=e=>e&&e.code==='declined'?'Download cancelled.':e&&e.code==='rate_limited'?'A download is already waiting for your answer.':'This view cannot save files. Open the page on claude.ai in a browser to download.';
+let dl=null,lib=null;
+const loadLib=()=>lib||(lib=new Promise((res,rej)=>{const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js';sc.onload=()=>res(window.html2pdf);sc.onerror=()=>{lib=null;rej(new Error('load'))};document.head.appendChild(sc)}));
+const busy=async(btn,fn)=>{if(!dl){msg('Downloads work when the page is opened on claude.ai by a signed-in viewer.');return}btn.disabled=true;try{await fn()}catch(e){msg(e&&e.message==='load'?'Could not load the PDF maker. Check your connection and try again.':errText(e))}finally{btn.disabled=false}};
+const css=()=>[...document.querySelectorAll('style:not(#fonts)')].find(x=>x.textContent.includes('VOICE')).textContent;
+let FONTS='';fetch('fonts.css').then(r=>r.text()).then(t=>{FONTS=t}).catch(()=>{});
+const fontLink=()=>`<style id="fonts">${FONTS}</style>`;
+
+$('pdfBtn').addEventListener('click',()=>busy($('pdfBtn'),async()=>{
+  const n=$('sarga').value,paper=$('paper').value;
+  msg('Preparing the PDF…');
+  const h2p=await loadLib();await document.fonts.ready;
+  const box=sargaBody(n);box.className='print';
+  const stage=document.createElement('div');stage.className='offstage';stage.appendChild(box);document.body.appendChild(stage);
+  try{
+    const blob=await h2p().set({margin:[12,12,14,12],image:{type:'jpeg',quality:0.95},html2canvas:{scale:2,backgroundColor:'#ffffff',scrollX:0,scrollY:0,windowWidth:800},jsPDF:{unit:'mm',format:paper,orientation:'portrait'},pagebreak:{mode:['css'],avoid:'.verse'}}).from(box).outputPdf('blob');
+    msg('Confirm the download to save it.');
+    await dl.save({filename:fname(n,'pdf'),data:blob});
+    msg('PDF saved: '+fname(n,'pdf'));
+  }finally{stage.remove()}
+}));
+
+$('htmlBtn').addEventListener('click',()=>busy($('htmlBtn'),async()=>{
+  const n=$('sarga').value,paper=$('paper').value;
+  const doc=`<!DOCTYPE html><html lang="sa"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${fname(n,'html')}</title>${fontLink()}<style>${css()}
+:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--gold:#d99a22!important;--panel:#f6efe4!important;--fs:${st.fs}}
+body{max-width:760px;margin:24px auto;padding:0 16px}
+@page{size:${paper==='a4'?'A4':'letter'};margin:14mm}
+@media print{body{margin:0;max-width:none}}
+</style></head><body class="pdoc">${sargaBody(n).innerHTML}</body></html>`;
+  msg('Confirm the download to save it.');
+  await dl.save({filename:fname(n,'html'),data:doc});
+  msg('Saved '+fname(n,'html')+'. Open it and choose Print, then Save as PDF.');
+}));
+
+$('offBtn').addEventListener('click',()=>busy($('offBtn'),async()=>{
+  const strip=sel=>{const c=document.querySelector(sel).cloneNode(true);c.querySelectorAll('#chips,#qs,#verses,#goto,#sarga,#range').forEach(x=>x.innerHTML='');return c.outerHTML};
+  const doc=`<!DOCTYPE html>
+<html lang="sa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(document.title)}</title>
+${fontLink()}
+<style>${css()}</style>
+</head>
+<body>
+${strip('header')}
+${strip('nav.jump')}
+${strip('main')}
+${strip('footer')}
+<script>${$('app').textContent}<\/script>
+</body>
+</html>`;
+  msg('Confirm the download to save it.');
+  await dl.save({filename:'Rama-Raksha-Stotram-chanting.html',data:doc});
+  msg('Saved Rama-Raksha-Stotram-chanting.html. Share this one file; anyone can open it in a web browser, no sign-in needed.');
+}));
+
+const only=n=>{let s=$('printOnly');if(!s){s=document.createElement('style');s.id='printOnly';document.head.appendChild(s)}
+  s.textContent=n?`@media print{.verse:not([data-sarga="${n}"]),.sh:not(#sarga-${n}){display:none!important}#sarga-${n}{break-before:auto!important;page-break-before:auto!important}}`:''};
+window.addEventListener('afterprint',()=>only(''));
+$('printBtn').addEventListener('click',()=>{only($('sarga').value);window.print()});
+$('printAllBtn').addEventListener('click',()=>{
+  const n=SARGAS.reduce((a,s)=>a+s.verses.length,0);
+  if(n>300&&!confirm(`The whole text is ${n} verses, so the PDF will be very long. To make it shorter, untick the scripts you don't need first. Continue?`))return;
+  only('');window.print();
+});
+
+if(!(window.claude&&window.claude.use)){
+  ['pdfBtn','htmlBtn','offBtn','paper'].forEach(id=>$(id).hidden=true);
+}else{
+  (async()=>{try{dl=await window.claude.use('downloads')}catch(e){dl=null}
+    if(!dl)msg('Downloads work when the page is opened on claude.ai by a signed-in viewer.')})();
+}
+}
+</script>
+</body>
+</html>

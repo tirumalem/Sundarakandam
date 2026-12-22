@@ -1,0 +1,74 @@
+n: 29
+name: śrīmannārāyaṇīyē ēkōnatriṃśaṃ daśakam
+t: Dashaka 29
+source: https://www.prapatti.com/slokas/english/naaraayaniiyam/naaraayaniiyam.pdf (Sunder Kidāmbi)
+
+@ 29.1  h=dēvānāmamṛtōpalabdhiprakāravarṇanam  m=vasantatilaka
+udgacchatastava karādamṛtaṃ haratsu / daityēṣu tānaśaraṇā_nanunīya dēvān / sadyastirōdadhitha dēva bhavat_prabhāvā / dudyat_svayūthya_kalahā ditijā babhūvuḥ
+s: udgacchataḥ tava karāt amṛtam haratsu daityēṣu tān aśaraṇān anunīya dēvān // sadyaḥ tirōdadhitha dēva bhavat-prabhāvāt udyat-sva-yūthya-kalahāḥ ditijāḥ babhūvuḥ
+me: O Lord, as you rose from the ocean, the demons snatched the nectar from your hand. You consoled the helpless gods and at once vanished from sight. Then, by your power, the sons of Diti began to quarrel among themselves.
+mk: ಓ ದೇವನೇ, ಸಮುದ್ರದಿಂದ ಮೇಲೆದ್ದ ನಿನ್ನ ಕೈಯಿಂದ ದೈತ್ಯರು ಅಮೃತವನ್ನು ಕಸಿದುಕೊಂಡಾಗ, ಅಸಹಾಯಕರಾದ ದೇವತೆಗಳನ್ನು ನೀನು ಸಮಾಧಾನಪಡಿಸಿ ತಕ್ಷಣ ಮರೆಯಾದೆ. ನಿನ್ನ ಪ್ರಭಾವದಿಂದ ದಿತಿಯ ಮಕ್ಕಳು ತಮ್ಮತಮ್ಮಲ್ಲೇ ಜಗಳವಾಡತೊಡಗಿದರು.
+
+# Part 8: source lines 3262-3681 (29.2 to 34.1). Each new dashaka starts with a %part line (its title heading); its subtitle is in h=.
+# The running titles "śrīmannārāyaṇīyē ... daśakam" at page tops (lines 3287, 3368, 3446, 3489, 3539, 3621) are page furniture and are not
+# transcribed; cmp2.py counts them, and with those six lines blanked in the source it prints OK.
+
+@ 29.2  m=vasantatilaka
+śyāmāṃ rucā’pi vayasā’pi tanuṃ tadānīṃ / prāptō’si tuṅga_kuca_maṇḍala_bhaṅgurāṃ tvam / pīyūṣa_kumbha_kalahaṃ parimucya sarvē / tṛṣṇākulāḥ pratiyayustvadurōja_kumbhē
+s: śyāmām rucā api vayasā api tanum tadānīm prāptaḥ asi tuṅga-kuca-maṇḍala-bhaṅgurām tvam // pīyūṣa-kumbha-kalaham parimucya sarvē tṛṣṇā-ākulāḥ pratiyayuḥ tvat-urōja-kumbhē
+me: Then you took on the form of a woman, dark in hue and in the bloom of youth, gracefully bending under the weight of a full bosom. All the demons gave up their quarrel over the pot of nectar and, overcome with longing, turned towards you.
+mk: ಆಗ ನೀನು ಕಾಂತಿಯಲ್ಲೂ ವಯಸ್ಸಿನಲ್ಲೂ ಶ್ಯಾಮೆಯಾದ, ಎತ್ತರವಾದ ಸ್ತನಮಂಡಲದ ಭಾರದಿಂದ ಬಾಗಿದ ಸುಂದರ ಸ್ತ್ರೀರೂಪವನ್ನು (ಮೋಹಿನಿಯನ್ನು) ಧರಿಸಿದೆ. ಆಗ ದೈತ್ಯರೆಲ್ಲರೂ ಅಮೃತಕಲಶಕ್ಕಾಗಿ ನಡೆಸುತ್ತಿದ್ದ ಜಗಳವನ್ನು ಬಿಟ್ಟು, ಆಸೆಯಿಂದ ತಳಮಳಗೊಂಡು ನಿನ್ನ ಕಡೆಗೆ ತಿರುಗಿದರು.
+
+@ 29.3  m=vasantatilaka
+kā tvaṃ mṛgākṣi vibhajasva sudhāmimāmi / tyārūḍha_rāga_vivaśā_nabhiyācatō’mūn / viśvasyatē mayi kathaṃ kulaṭā’smi daityā / ityālapannapi suviśvasitā_natānīḥ
+s: kā tvam mṛga-akṣi vibhajasva sudhām imām iti ārūḍha-rāga-vivaśān abhiyācataḥ amūn // viśvasyatē mayi katham kulaṭā asmi daityāḥ iti ālapan api su-viśvasitān atānīḥ
+me: Overcome by rising passion, the demons begged you: "Who are you, fawn-eyed one? Share out this nectar among us." Though you answered, "Demons, how can you trust me? I am a fickle woman," you only made them trust you all the more.
+mk: ಉಕ್ಕಿದ ಕಾಮದಿಂದ ಪರವಶರಾದ ದೈತ್ಯರು "ಜಿಂಕೆಯ ಕಣ್ಣಿನವಳೇ, ನೀನು ಯಾರು? ಈ ಅಮೃತವನ್ನು ನಮಗೆ ಹಂಚಿಕೊಡು" ಎಂದು ಬೇಡಿದರು. "ದೈತ್ಯರೇ, ನನ್ನನ್ನು ಹೇಗೆ ನಂಬುತ್ತೀರಿ? ನಾನು ಚಂಚಲೆಯಾದ ಸ್ತ್ರೀ" ಎಂದು ಹೇಳಿದರೂ ನೀನು ಅವರು ನಿನ್ನನ್ನು ಇನ್ನೂ ಹೆಚ್ಚು ನಂಬುವಂತೆ ಮಾಡಿದೆ.
+
+@ 29.4  m=vasantatilaka
+mōdāt sudhā_kalaśamēṣu dadatsu sā tvaṃ / duścēṣṭitaṃ mama sahadhvamiti bruvāṇā / paṅkti_prabhēda_vinivēśita_dēva_daityā / līlā_vilāsa_gatibhiḥ samadāḥ sudhāṃ tām
+s: mōdāt sudhā-kalaśam ēṣu dadatsu sā tvam duścēṣṭitam mama sahadhvam iti bruvāṇā // paṅkti-prabhēda-vinivēśita-dēva-daityā līlā-vilāsa-gatibhiḥ samadāḥ sudhām tām
+me: When they gladly handed you the pot of nectar, you, in that woman's form, said, "Bear with whatever I do." You seated the gods and the demons in separate rows, and moving about with playful, graceful steps, you served out that nectar.
+mk: ಅವರು ಸಂತೋಷದಿಂದ ಅಮೃತಕಲಶವನ್ನು ನಿನ್ನ ಕೈಗೆ ಕೊಟ್ಟಾಗ, ಆ ಸ್ತ್ರೀರೂಪದ ನೀನು "ನಾನು ಏನು ಮಾಡಿದರೂ ಸಹಿಸಿಕೊಳ್ಳಿ" ಎಂದು ಹೇಳಿ, ದೇವತೆಗಳನ್ನೂ ದೈತ್ಯರನ್ನೂ ಬೇರೆ ಬೇರೆ ಸಾಲುಗಳಲ್ಲಿ ಕುಳ್ಳಿರಿಸಿ, ವಿಲಾಸದ ಲೀಲಾನಡಿಗೆಯೊಂದಿಗೆ ಆ ಅಮೃತವನ್ನು ಬಡಿಸಿದೆ.
+
+@ 29.5  m=vasantatilaka
+asmāsviyaṃ praṇayinītyasurēṣu tēṣu / jōṣaṃ sthitēṣvatha samāpya sudhāṃ surēṣu / tvaṃ bhakta_lōka_vaśagō nija_rūpamētya / svarbhānu_mardha_paripīta_sudhaṃ vyalāvīḥ
+s: asmāsu iyam praṇayinī iti asurēṣu tēṣu jōṣam sthitēṣu atha samāpya sudhām surēṣu // tvam bhakta-lōka-vaśagaḥ nija-rūpam ētya svarbhānum ardha-paripīta-sudham vyalāvīḥ
+me: The demons sat silent, thinking, "She loves us," while you gave all the nectar to the gods. Then you, who are ever under the sway of your devotees, took back your own form and cut off the head of Svarbhanu (Rahu), who had drunk only part of the nectar.
+mk: "ಇವಳು ನಮ್ಮನ್ನು ಪ್ರೀತಿಸುತ್ತಾಳೆ" ಎಂದು ಆ ಅಸುರರು ಸುಮ್ಮನೆ ಕುಳಿತಿರಲು, ನೀನು ಅಮೃತವನ್ನೆಲ್ಲಾ ದೇವತೆಗಳಿಗೇ ಬಡಿಸಿ ಮುಗಿಸಿದೆ. ಭಕ್ತಜನರಿಗೆ ವಶನಾಗಿರುವ ನೀನು ನಿನ್ನ ಸ್ವರೂಪವನ್ನು ಮತ್ತೆ ಹೊಂದಿ, ಅರ್ಧ ಅಮೃತವನ್ನು ಕುಡಿದಿದ್ದ ಸ್ವರ್ಭಾನುವನ್ನು (ರಾಹುವನ್ನು) ಕತ್ತರಿಸಿದೆ.
+
+@ 29.6  m=vasantatilaka
+tvattaḥ sudhā_haraṇa_yōgya_phalaṃ parēṣu / datvā gatē tvayi suraiḥ khalu tē vyagṛhṇan / ghōrē’tha mūrchati raṇē bali_daitya_māyā / vyāmōhitē sura_gaṇē tvamihāvirāsīḥ
+s: tvattaḥ sudhā-haraṇa-yōgya-phalam parēṣu datvā gatē tvayi suraiḥ khalu tē vyagṛhṇan // ghōrē atha mūrchati raṇē bali-daitya-māyā-vyāmōhitē sura-gaṇē tvam iha āvirāsīḥ
+me: You gave the enemies the fruit they deserved for stealing the nectar, and went away. Then the demons fought with the gods. As that terrible battle raged and the hosts of gods were bewildered by the magic of the demon Bali, you appeared there once more.
+mk: ಅಮೃತವನ್ನು ಕದ್ದದ್ದಕ್ಕೆ ತಕ್ಕ ಫಲವನ್ನು ಶತ್ರುಗಳಿಗೆ ಕೊಟ್ಟು ನೀನು ಹೊರಟುಹೋದ ಮೇಲೆ, ಅವರು ದೇವತೆಗಳೊಡನೆ ಯುದ್ಧಕ್ಕೆ ನಿಂತರು. ಆ ಭಯಂಕರ ಯುದ್ಧವು ಉಗ್ರವಾಗಿ ನಡೆಯುತ್ತಿರಲು, ಬಲಿ ದೈತ್ಯನ ಮಾಯೆಯಿಂದ ದೇವತೆಗಳ ಸಮೂಹವು ಮೋಹಗೊಂಡಾಗ ನೀನು ಅಲ್ಲಿ ಮತ್ತೆ ಪ್ರತ್ಯಕ್ಷನಾದೆ.
+
+@ 29.7  m=vasantatilaka
+tvaṃ kālanēmimatha mālimukhāñjaghantha / śakrō jaghāna bali_jambha_valān sapākān / śuṣkārdra_duṣkara_vadhē namucau ca lūnē / phēnēna nārada_girā nyaruṇō raṇaṃ tvam
+s: tvam kālanēmim atha māli-mukhān jaghantha śakraḥ jaghāna bali-jambha-valān sa-pākān // śuṣka-ārdra-duṣkara-vadhē namucau ca lūnē phēnēna nārada-girā nyaruṇaḥ raṇam tvam
+me: You then slew Kalanemi, Mali and the others, and Indra struck down Bali, Jambha and Vala, together with Paka. Namuci, who could not be killed by anything dry or wet, was cut down with foam. Then, at Narada's word, you brought the battle to an end.
+mk: ನೀನು ಕಾಲನೇಮಿಯನ್ನೂ ಮಾಲಿ ಮೊದಲಾದವರನ್ನೂ ಕೊಂದೆ; ಇಂದ್ರನು ಬಲಿ, ಜಂಭ, ವಲ ಮತ್ತು ಪಾಕರನ್ನು ಸಂಹರಿಸಿದನು. ಒಣಗಿದ್ದರಿಂದಾಗಲೀ ಹಸಿಯಾದುದರಿಂದಾಗಲೀ ಕೊಲ್ಲಲಾಗದ ನಮುಚಿಯನ್ನು ನೊರೆಯಿಂದ ಕತ್ತರಿಸಲಾಯಿತು. ಆಗ ನಾರದರ ಮಾತಿನಂತೆ ನೀನು ಯುದ್ಧವನ್ನು ನಿಲ್ಲಿಸಿದೆ.
+
+@ 29.8  m=vasantatilaka
+yōṣā_vapurdanuja_mōhana_māhitaṃ tē / śrutvā vilōkana_kutūhalavān mahēśaḥ / bhūtaissamaṃ girijayā ca gataḥ padaṃ tē / stutvā’bravīdabhimataṃ tvamathō tirōdhāḥ
+s: yōṣā-vapuḥ danuja-mōhanam āhitam tē śrutvā vilōkana-kutūhalavān mahā-īśaḥ // bhūtaiḥ samam girijayā ca gataḥ padam tē stutvā abravīt abhimatam tvam athō tirōdhāḥ
+me: Mahesha (Shiva) heard of the woman's form you had taken to bewitch the demons, and longed to see it. With his attendant spirits and with Parvati he came to your abode, praised you and told you his wish. Then you vanished from his sight.
+mk: ದಾನವರನ್ನು ಮೋಹಗೊಳಿಸಲು ನೀನು ಧರಿಸಿದ್ದ ಸ್ತ್ರೀರೂಪದ ಬಗ್ಗೆ ಕೇಳಿ, ಅದನ್ನು ನೋಡುವ ಕುತೂಹಲದಿಂದ ಮಹೇಶ್ವರನು ಭೂತಗಣಗಳೊಡನೆಯೂ ಪಾರ್ವತಿಯೊಡನೆಯೂ ನಿನ್ನ ಸ್ಥಾನಕ್ಕೆ ಬಂದನು. ನಿನ್ನನ್ನು ಸ್ತುತಿಸಿ ತನ್ನ ಬಯಕೆಯನ್ನು ಹೇಳಿದನು; ಆಗ ನೀನು ಮರೆಯಾದೆ.
+
+@ 29.9  m=vasantatilaka
+ārāma_sīmani ca kanduka_ghāta_līlā / lōlāyamāna_nayanāṃ kamanīṃ manōjñām / tvāmēṣa vīkṣya vigalad_vasanāṃ manōbhū / vēgādanaṅga_ripuraṅga samāliliṅga
+s: ārāma-sīmani ca kanduka-ghāta-līlā-lōlāyamāna-nayanām kamanīm manōjñām // tvām ēṣaḥ vīkṣya vigalat-vasanām manōbhū-vēgāt anaṅga-ripuḥ aṅga samāliliṅga
+me: At the edge of a garden he saw you as a lovely, enchanting woman playing with a ball, your eyes darting as you struck it, your garment slipping loose. Seeing you so, O Lord, even Shiva, the enemy of Kama, was swept away by the force of desire and embraced you.
+mk: ಒಂದು ಉದ್ಯಾನದ ಅಂಚಿನಲ್ಲಿ ಚೆಂಡಾಟದ ಲೀಲೆಯಲ್ಲಿ ಚಂಚಲವಾಗಿ ಓಡಾಡುವ ಕಣ್ಣುಗಳುಳ್ಳ, ಸುಂದರಿಯಾದ, ಮನೋಹರಳಾದ, ಜಾರುತ್ತಿರುವ ವಸ್ತ್ರವುಳ್ಳ ನಿನ್ನನ್ನು ಕಂಡು, ಓ ಪ್ರಭುವೇ, ಮನ್ಮಥನ ಶತ್ರುವಾದ ಶಿವನೂ ಕಾಮದ ವೇಗಕ್ಕೆ ಒಳಗಾಗಿ ನಿನ್ನನ್ನು ಆಲಿಂಗಿಸಿದನು.
+
+@ 29.10  m=vasantatilaka
+bhūyō’pi vidrutavatī_mupadhāvya dēvō / vīrya_pramōkṣa_vikasat_paramārtha_bōdhaḥ / tvanmānitastava mahattvamuvāca dēvyai / tattādṛśastvamava vāta_nikētanātha
+s: bhūyaḥ api vidrutavatīm upadhāvya dēvaḥ vīrya-pramōkṣa-vikasat-parama-artha-bōdhaḥ // tvat-mānitaḥ tava mahattvam uvāca dēvyai tat tādṛśaḥ tvam ava vāta-nikētana-nātha
+me: When you fled, the god ran after you again, until his seed was spent; then the knowledge of the highest truth dawned on him. Honoured by you, he told the goddess Parvati of your greatness. O Lord of Guruvayur (Vatanikētana), you who are so great, protect me.
+mk: ನೀನು ಓಡಿಹೋದಾಗ ಆ ದೇವನು ಮತ್ತೆ ನಿನ್ನನ್ನು ಹಿಂಬಾಲಿಸಿ ಓಡಿದನು; ವೀರ್ಯಸ್ಖಲನವಾದ ಮೇಲೆ ಅವನಲ್ಲಿ ಪರಮಾರ್ಥದ ಜ್ಞಾನವು ಅರಳಿತು. ನಿನ್ನಿಂದ ಸನ್ಮಾನಿತನಾದ ಅವನು ಪಾರ್ವತಿದೇವಿಗೆ ನಿನ್ನ ಮಹಿಮೆಯನ್ನು ಹೇಳಿದನು. ಓ ವಾತನಿಕೇತನನಾಥನೇ (ಗುರುವಾಯೂರಪ್ಪನೇ), ಅಂತಹ ನೀನು ನನ್ನನ್ನು ಕಾಪಾಡು.
+
+@ -
+iti śrīmannārāyaṇīyē / ēkōnatriṃśaṃ daśakaṃ samāptam
+s: iti śrīmat-nārāyaṇīyē ēkōnatriṃśam daśakam samāptam
+me: Here ends the twenty-ninth dashaka (canto of ten verses) of the Sriman Narayaniyam.
+mk: ಇಲ್ಲಿಗೆ ಶ್ರೀಮನ್ನಾರಾಯಣೀಯದ ಇಪ್ಪತ್ತೊಂಬತ್ತನೆಯ ದಶಕವು ಮುಗಿಯಿತು.

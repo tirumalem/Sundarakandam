@@ -1,0 +1,39 @@
+n: 156
+name: caupāī
+t: Doha 155
+source: https://www.prapatti.com/slokas/english/Raamacharitamaanasa/ayodhyaakaanda.pdf (Sunder Kidambi)
+lang: awadhi
+
+@ 1
+dhari dhīraju uṭhi / baiṭha bhuālū / kahu sumantra kaha̐ / rāma kṛpālū / kahā̐ lakhanu kaha̐ / rāmu sanēhī / kaha̐ priya / putra_badhū baidēhī
+s: dhari dhīraju uṭhi baiṭha bhuālū // kahu sumantra kaha̐ rāma kṛpālū // kahā̐ lakhanu kaha̐ rāmu sanēhī // kaha̐ priya putra-badhū baidēhī
+me: Gathering his strength, the king rose and sat up. "Tell me, Sumantra, where is the gracious Rama? Where is Lakshmana, where is my loving Rama, and where is my dear daughter-in-law Vaidehi?"
+mk: ಧೈರ್ಯ ತಂದುಕೊಂಡು ರಾಜನು ಎದ್ದು ಕುಳಿತನು. "ಸುಮಂತ್ರ, ಹೇಳು, ಕೃಪಾಳು ರಾಮನೆಲ್ಲಿ? ಲಕ್ಷ್ಮಣನೆಲ್ಲಿ, ಪ್ರೀತಿಯ ರಾಮನೆಲ್ಲಿ, ನನ್ನ ಪ್ರಿಯ ಸೊಸೆ ವೈದೇಹಿ ಎಲ್ಲಿ?"
+
+@ 2
+bilapata rāu / bikala bahu bhā̐tī / bhai juga sarisa / sirāti na rātī / tāpasa andha / sāpa sudhi āī / kausalyahi saba / kathā sunāī
+s: bilapata rāu bikala bahu bhā̐tī // bhai juga sarisa sirāti na rātī // tāpasa andha sāpa sudhi āī // kausalyahi saba kathā sunāī
+me: So the king lamented in great distress in many ways. The night seemed as long as an age and would not pass. Then he remembered the curse of the blind ascetic, and told Kausalya the whole story.
+mk: ಹೀಗೆ ರಾಜನು ಬಹಳ ವಿಕಲನಾಗಿ ಅನೇಕ ರೀತಿಯಲ್ಲಿ ಗೋಳಾಡಿದನು. ರಾತ್ರಿಯು ಒಂದು ಯುಗದಂತೆ ದೀರ್ಘವಾಗಿ ಕಳೆಯುತ್ತಲೇ ಇರಲಿಲ್ಲ. ಆಗ ಅವನಿಗೆ ಕುರುಡ ತಪಸ್ವಿಯ ಶಾಪದ ನೆನಪಾಯಿತು; ಅವನು ಆ ಕಥೆಯನ್ನೆಲ್ಲ ಕೌಸಲ್ಯೆಗೆ ಹೇಳಿದನು.
+
+# Part 13: from caupai 3 after doha 154 to caupai 3 after doha 167. As in the other Ramacharitamanasa
+# parts, the print's vowel with a ring (maı̊, jaů, tē̊, dēhī̊) is a nasal vowel and is written here with
+# U+0310 (mai̐, jau̐, tē̐, dēhī̐); the print's ı and ů are i and u here.
+# Each dōhā with the caupāīs before it is one %part.
+@ 3
+bhayau bikala / baranata itihāsā / rāma rahita / dhiga jīvana āsā / sō tanu rākhi / karaba mai̐ kāhā / jēhi̐ na prēma / panu mōra nibāhā
+s: bhayau bikala baranata itihāsā // rāma rahita dhiga jīvana āsā // sō tanu rākhi karaba mai̐ kāhā // jēhi̐ na prēma panu mōra nibāhā
+me: Telling the old story, the king grew distraught: Shame on the hope of living without Rama! What shall I do by keeping this body, which has not kept my vow of love?
+mk: ಹಳೆಯ ಕಥೆಯನ್ನು ಹೇಳುತ್ತ ರಾಜನು ವಿಕಲನಾದನು: ರಾಮನಿಲ್ಲದೆ ಬದುಕುವ ಆಸೆಗೆ ಧಿಕ್ಕಾರ! ನನ್ನ ಪ್ರೇಮದ ಪ್ರತಿಜ್ಞೆಯನ್ನು ನಡೆಸದ ಈ ದೇಹವನ್ನು ಉಳಿಸಿಕೊಂಡು ನಾನು ಏನು ಮಾಡಲಿ?
+
+@ 4
+hā raghu_nandana / prāna pirītē / tumha binu jiata / bahuta dina bītē / hā jānakī lakhana / hā raghu_bara / hā pitu hita cita / cātaka jala_dhara
+s: hā raghu-nandana prāna pirītē // tumha binu jiata bahuta dina bītē // hā jānakī lakhana hā raghu-bara // hā pitu hita cita cātaka jala-dhara
+me: Ah, Raghunandana, dearer than life! Without you I have lived on too many days. Ah Janaki, ah Lakshmana, ah best of the Raghus! Ah, you who are the rain cloud to the chataka bird of your father's loving heart!
+mk: ಹಾ ರಘುನಂದನ, ಪ್ರಾಣಕ್ಕಿಂತ ಪ್ರಿಯನೇ! ನೀನಿಲ್ಲದೆ ನಾನು ಬಹಳ ದಿನಗಳು ಬದುಕಿದ್ದೇನೆ. ಹಾ ಜಾನಕಿ, ಹಾ ಲಕ್ಷ್ಮಣ, ಹಾ ರಘುವರ! ತಂದೆಯ ಪ್ರೀತಿಯ ಮನಸ್ಸೆಂಬ ಚಾತಕಪಕ್ಷಿಗೆ ಮಳೆಮೋಡವಾದವನೇ!
+
+@ 155  h=dōhā
+rāma rāma kahi rāma kahi / rāma rāma kahi rāma / tanu parihari raghu_bara biraha̐ / rāu gayau sura_dhāma
+s: rāma rāma kahi rāma kahi rāma rāma kahi rāma // tanu parihari raghu-bara biraha̐ rāu gayau sura-dhāma
+me: Crying Rama, Rama, saying Rama, Rama, Rama, Rama, the king gave up his body in the grief of separation from the best of the Raghus and went to the abode of the gods.
+mk: ರಾಮ ರಾಮ ಎನ್ನುತ್ತ, ರಾಮ ಎನ್ನುತ್ತ, ರಾಮ ರಾಮ ರಾಮ ಎನ್ನುತ್ತ, ರಘುವರನ ವಿರಹದಲ್ಲಿ ರಾಜನು ದೇಹವನ್ನು ತೊರೆದು ದೇವಲೋಕಕ್ಕೆ ಹೋದನು.

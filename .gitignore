@@ -8,3 +8,4 @@ pdfpages/
 .venv/
 # PDFs saved from the pages (rebuild them from the HTML)
 *chanting text.pdf
+data/prapatti/*/part-*.json

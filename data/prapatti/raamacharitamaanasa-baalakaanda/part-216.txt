@@ -1,0 +1,39 @@
+n: 216
+name: caupāī
+t: Doha 214
+source: https://www.prapatti.com/slokas/english/Raamacharitamaanasa/baalakaanda.pdf (Sunder Kidambi)
+lang: awadhi
+
+@ 1
+subhaga dvāra / saba kulisa kapāṭā / bhūpa bhīra / naṭa māgadha bhāṭā / banī bisāla / bāji gaja sālā / haya gaya ratha / saṅkula saba kālā
+s: subhaga dvāra saba kulisa kapāṭā // bhūpa bhīra naṭa māgadha bhāṭā // banī bisāla bāji gaja sālā // haya gaya ratha saṅkula saba kālā
+me: All the beautiful gateways had doors as hard as diamond, crowded with kings, actors, heralds and bards. Large stables for horses and elephants were built there, always crowded with horses, elephants and chariots.
+mk: ಎಲ್ಲ ಸುಂದರ ದ್ವಾರಗಳಿಗೂ ವಜ್ರದಂತೆ ಗಟ್ಟಿಯಾದ ಬಾಗಿಲುಗಳಿದ್ದವು; ಅಲ್ಲಿ ರಾಜರು, ನಟರು, ಮಾಗಧರು, ಭಟ್ಟರು ತುಂಬಿದ್ದರು. ಕುದುರೆ ಆನೆಗಳಿಗಾಗಿ ವಿಶಾಲವಾದ ಲಾಯಗಳನ್ನು ಕಟ್ಟಲಾಗಿತ್ತು; ಅವು ಸದಾ ಕುದುರೆ, ಆನೆ, ರಥಗಳಿಂದ ತುಂಬಿರುತ್ತಿದ್ದವು.
+
+# Part 19 (from caupāī 2 before dōhā 214 to caupāī 3 before dōhā 227). The print's vowel with a ring (bhalēhı̊, jaů, tē̊,
+# sakucāhī̊) is a nasal vowel; it is written here with U+0310 (bhalēhi̐, jau̐, tē̐, sakucāhī̐), as in the other parts.
+# The caupāī heading of the first section (Doha 214) is printed before this stretch, in part 18.
+
+@ 2
+sūra saciva / sēnapa bahutērē / nṛpa_gṛha sarisa / sadana saba kērē / pura bāhēra / sara sarita samīpā / utarē jaha̐ taha̐ / bipula mahīpā
+s: sūra saciva sēnapa bahutērē // nṛpa-gṛha sarisa sadana saba kērē // pura bāhēra sara sarita samīpā // utarē jaha̐ taha̐ bipula mahīpā
+me: There were many warriors, ministers and generals, and the houses of all of them were like royal palaces. Outside the city, near the lakes and rivers, a great many kings had pitched their camps here and there.
+mk: ಅಲ್ಲಿ ಅನೇಕ ಶೂರರು, ಮಂತ್ರಿಗಳು, ಸೇನಾಪತಿಗಳು ಇದ್ದರು; ಅವರೆಲ್ಲರ ಮನೆಗಳೂ ರಾಜಭವನಗಳಂತೆಯೇ ಇದ್ದವು. ನಗರದ ಹೊರಗೆ ಸರೋವರಗಳ ಮತ್ತು ನದಿಗಳ ಬಳಿ ಅಲ್ಲಲ್ಲಿ ಬಹಳಷ್ಟು ರಾಜರು ಬೀಡುಬಿಟ್ಟಿದ್ದರು.
+
+@ 3
+dēkhi anūpa / ēka a̐varāī / saba supāsa saba / bhā̐ti suhāī / kausika kahēu / mōra manu mānā / ihā̐ rahia / raghu_bīra sujānā
+s: dēkhi anūpa ēka a̐varāī // saba supāsa saba bhā̐ti suhāī // kausika kahēu mōra manu mānā // ihā̐ rahia raghu-bīra sujānā
+me: Seeing a matchless mango grove, with every comfort and lovely in every way, Kaushika (Vishvamitra) said: "My mind is pleased with this place. Let us stay here, wise hero of the Raghus."
+mk: ಎಲ್ಲ ಅನುಕೂಲಗಳೂ ಇರುವ, ಎಲ್ಲ ರೀತಿಯಿಂದಲೂ ಸುಂದರವಾದ ಒಂದು ಅನುಪಮವಾದ ಮಾವಿನ ತೋಪನ್ನು ಕಂಡು ಕೌಶಿಕನು (ವಿಶ್ವಾಮಿತ್ರನು) ಹೇಳಿದನು: "ನನ್ನ ಮನಸ್ಸಿಗೆ ಇದು ಒಪ್ಪಿತು. ಜಾಣನಾದ ರಘುವೀರನೇ, ಇಲ್ಲಿಯೇ ತಂಗೋಣ."
+
+@ 4
+bhalēhi̐ nātha / kahi kṛpā_nikētā / utarē taha̐ / muni_bṛnda samētā / bisvāmitra / mahā_muni āē / samācāra / mithilā_pati pāē
+s: bhalēhi̐ nātha kahi kṛpā-nikētā // utarē taha̐ muni-bṛnda samētā // bisvāmitra mahā-muni āē // samācāra mithilā-pati pāē
+me: Saying "Very well, lord", Rama, the abode of compassion, halted there together with the band of sages. The king of Mithila received the news that the great sage Vishvamitra had arrived.
+mk: "ಒಳ್ಳೆಯದು, ಸ್ವಾಮಿ" ಎಂದು ಹೇಳಿ ಕೃಪೆಯ ನೆಲೆಯಾದ ರಾಮನು ಮುನಿಗಳ ಗುಂಪಿನೊಡನೆ ಅಲ್ಲಿ ಬೀಡುಬಿಟ್ಟನು. ಮಹಾಮುನಿ ವಿಶ್ವಾಮಿತ್ರರು ಬಂದಿದ್ದಾರೆ ಎಂಬ ಸಮಾಚಾರ ಮಿಥಿಲಾಧಿಪತಿ ಜನಕನಿಗೆ ತಲುಪಿತು.
+
+@ 214  h=dōhā
+saṅga saciva suci bhūri bhaṭa / bhūsura bara gura gyāti / calē milana muni_nāyakahi / mudita rāu ēhi bhā̐ti
+s: saṅga saciva suci bhūri bhaṭa bhū-sura bara gura gyāti // calē milana muni-nāyakahi mudita rāu ēhi bhā̐ti
+me: Taking with him his ministers, many trusty warriors, excellent Brahmins, his guru and his kinsmen, the king set out joyfully in this way to meet the chief of sages.
+mk: ತನ್ನ ಮಂತ್ರಿಗಳು, ಅನೇಕ ಪ್ರಾಮಾಣಿಕ ಯೋಧರು, ಶ್ರೇಷ್ಠ ಬ್ರಾಹ್ಮಣರು, ಗುರು ಮತ್ತು ಬಂಧುಗಳನ್ನು ಜೊತೆಗೆ ಕರೆದುಕೊಂಡು ರಾಜನು ಹೀಗೆ ಸಂತೋಷದಿಂದ ಮುನಿನಾಯಕನನ್ನು ಭೇಟಿಯಾಗಲು ಹೊರಟನು.

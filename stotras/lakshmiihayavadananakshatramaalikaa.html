@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="sa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lakshmi Hayavadana Nakshatramalika chanting text</title>
+<meta name="claude:search" content="A large-print chanting page for the Lakshmi Hayavadana Nakshatramalika. Each verse shows the original printed text, then half-verse lines split for chanting in Devanagari, Kannada, exact IAST and simple English, a Sanskrit sandhi split and meanings in English and Kannada. Readers can enlarge text, hide scripts, jump to a sarga, and save a sarga as PDF or the whole text as an offline file. Looks like a printed parayana book.">
+<link rel="stylesheet" href="fonts.css">
+<style id="fonts"></style>
+<style>
+/* VOICE devotional and calm: a page to chant from
+   IDEA a printed parayana book, one verse per block, half-verse lines
+   PICTURE the verses themselves, set very large in several scripts
+   COLOUR white page, near-black ink, kumkum red band and numbers, turmeric hairlines
+   TYPE Noto Serif Devanagari / Kannada for verses, Noto Serif italic for IAST, Noto Sans for the rest
+   LAYOUT header band, sticky sarga bar, save panel, verses with a 72px number gutter; stacked on phones */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+:root{color-scheme:light;--bg:#ffffff;--ink:#1b1513;--soft:#5b4f4a;--red:#a8141a;--band:#8e1016;--gold:#e2a32a;--panel:#fbf4ea;--onred:#ffffff;--fs:1}
+:root[data-mode=dark],:root[data-theme=dark]:not([data-mode=light]){color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--onred:#1b0e0e}
+@media(prefers-color-scheme:dark){:root:not([data-mode]):not([data-theme=light]){color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--onred:#1b0e0e}}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+.band{padding-top:22px;padding-top:clamp(22px,3.5vw,44px);padding-bottom:22px;padding-bottom:clamp(22px,3.5vw,44px);padding-left:16px;padding-left:max(5vw,16px);padding-right:16px;padding-right:max(5vw,16px)}
+header{background:var(--band);color:#fff6ef}
+.hwrap,.chips,main,footer>p{max-width:980px;margin-left:auto;margin-right:auto}
+.hwrap{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:end;justify-content:space-between}
+h1{font:600 32px/1.05 "Noto Serif Devanagari","Noto Serif",serif;font:600 clamp(32px,5vw,48px)/1.05 "Noto Serif Devanagari","Noto Serif",serif;margin:0}
+.home{display:inline-block;margin-bottom:10px;color:#fff6ef;font:600 15px "Noto Sans",sans-serif;text-decoration:none;opacity:.85}.home:hover{opacity:1;text-decoration:underline}
+.mid .g{display:none}
+h1 small{display:block;font:500 17px/1.4 "Noto Sans",sans-serif;font:500 clamp(17px,2.2vw,21px)/1.4 "Noto Sans",sans-serif;margin-top:10px;opacity:.9}
+.size{display:flex;gap:10px}
+.size button{font:600 17px "Noto Sans",sans-serif;min-width:48px;height:44px;border-radius:22px;border:1.5px solid #fff6ef;background:transparent;color:#fff6ef;cursor:pointer}
+.size button:hover{background:rgba(255,255,255,.14)}
+.tools{display:flex;flex-wrap:wrap;gap:10px 18px}
+.mode,.seg{display:flex;border:1.5px solid #fff6ef;border-radius:22px;overflow:hidden;height:44px}
+.mode button,.seg button{font:600 15px "Noto Sans",sans-serif;min-width:64px;padding:0 12px;border:0;background:transparent;color:#fff6ef;cursor:pointer}
+.mode button+button,.seg button+button{border-left:1.5px solid rgba(255,246,239,.5)}
+.mode button[aria-pressed=true],.seg button[aria-pressed=true]{background:#fff6ef;color:#8e1016}
+.base{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;max-width:980px;margin:18px auto 0;font-size:15px}
+#clearBtn{font:600 15px "Noto Sans",sans-serif;height:44px;padding:0 16px;border-radius:22px;border:0;background:#fff6ef;color:#8e1016;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips label{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:20px;background:rgba(255,255,255,.12);font-size:15px;cursor:pointer;user-select:none}
+.chips input{width:18px;height:18px;margin:0;accent-color:var(--gold)}
+.jump{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:8px 16px;padding:8px max(5vw,16px);background:var(--bg);border-bottom:1.5px solid var(--gold)}
+.all{display:inline-flex;align-items:center;min-height:40px;margin-right:8px;color:var(--red);font-weight:600;font-size:15px;text-decoration:none;white-space:pre}.all:hover{text-decoration:underline}
+#goto{max-width:290px;text-overflow:ellipsis}
+.jump label,.save>label{font-weight:600;font-size:15px}
+select{font:16px "Noto Sans",sans-serif;height:44px;border-radius:8px;border:1.5px solid var(--soft);background:var(--bg);color:var(--ink);padding:0 10px;max-width:100%}
+.btn{font:600 16px/1.25 "Noto Sans",sans-serif;min-height:44px;padding:8px 18px;border-radius:22px;border:0;background:var(--red);color:var(--onred);cursor:pointer}
+.btn.alt{background:transparent;color:var(--red);border:1.5px solid var(--red)}
+.jump .btn{min-height:40px;padding-top:0;padding-bottom:0}
+.qs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:15px}
+.qs span{font-weight:600}
+.jump .qs label{display:flex;align-items:center;gap:7px;height:40px;padding:0 12px;border-radius:20px;background:var(--panel);font-weight:500;cursor:pointer;user-select:none}
+.qs input{width:18px;height:18px;margin:0;accent-color:var(--gold)}
+.btn:disabled{opacity:.55;cursor:progress}
+button:focus-visible,select:focus-visible,.chips label:focus-within,.qs label:focus-within{outline:3px solid var(--gold);outline-offset:2px}
+.note{font-size:15px;color:var(--soft);margin:0 0 8px;max-width:70ch}
+.save{display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:var(--panel);border-radius:12px;padding:14px 16px;margin:14px 0 8px}
+header .save{max-width:980px;margin:18px auto 0;color:var(--ink)}
+#saveMsg{flex-basis:100%;margin:0;font-size:14px;color:var(--soft)}
+.sh{font:600 calc(28px*var(--fs))/1.2 "Noto Serif Devanagari","Noto Serif",serif;color:var(--red);margin:26px 0 6px;scroll-margin-top:calc(var(--nav,64px) + 8px)}
+.verse{display:grid;grid-template-columns:72px minmax(0,1fr);gap:0 24px;padding:30px 0;border-top:1.5px solid var(--gold);scroll-margin-top:calc(var(--nav,64px) + 8px)}
+.num{font:600 calc(34px*var(--fs))/1.2 "Noto Serif Devanagari","Noto Serif",serif;color:var(--red)}
+.num span{display:block;font:500 13px "Noto Sans",sans-serif;color:var(--soft);margin-top:4px}
+.blk{margin:0 0 20px}
+.lbl{font:600 13px "Noto Sans",sans-serif;color:var(--soft);margin:0 0 4px}
+.spk{margin:0 0 10px;font:600 calc(20px*var(--fs))/1.4 "Noto Serif Devanagari","Noto Serif Kannada","Noto Serif",serif;color:var(--red)}
+.orig p:not(.lbl){overflow-wrap:break-word;margin:0;font:500 calc(27px*var(--fs))/1.6 "Noto Serif Devanagari","Noto Serif",serif;color:var(--soft)}
+.ln{margin:0;padding-left:1.2em;text-indent:-1.2em}
+.pd{display:inline-block;max-width:100%;text-indent:0;vertical-align:top;word-spacing:.25em}
+.pd+.pd{margin-left:.5em}
+.dev .ln{font:500 calc(32px*var(--fs))/1.55 "Noto Serif Devanagari","Noto Serif",serif}
+.kan .ln{font:500 calc(30px*var(--fs))/1.6 "Noto Serif Kannada","Noto Sans Kannada","Noto Serif",serif}
+.iast .ln{font:italic 400 calc(24px*var(--fs))/1.5 "Noto Serif",Georgia,serif}
+.simp .ln{font:500 calc(23px*var(--fs))/1.5 "Noto Sans",system-ui,sans-serif}
+.vib{background:var(--panel);border-radius:10px;padding:14px 18px}
+.vib p:not(.lbl){margin:0;font:500 calc(24px*var(--fs))/1.6 "Noto Serif Devanagari","Noto Serif",serif}
+.mean p{margin:0 0 10px;font-size:calc(19px*var(--fs));line-height:1.6;max-width:62ch}
+.mean p[lang=kn]{font-family:"Noto Sans Kannada","Noto Sans",sans-serif;font-size:calc(20px*var(--fs))}
+.mean b{font-size:14px;font-weight:600;color:var(--red);margin-right:8px;white-space:nowrap}
+footer{border-top:1.5px solid var(--gold);font-size:15px;color:var(--soft)}
+h1,.ln,.pl{overflow-wrap:anywhere}
+footer>p{overflow-wrap:anywhere;margin-top:0;margin-bottom:10px}
+.offstage{position:fixed;left:-10000px;top:0;width:760px;overflow:hidden}
+.print{width:740px;padding:0 10px;background:#fff;color:#111;--bg:#fff;--ink:#111;--soft:#555;--red:#a8141a;--gold:#d99a22;--panel:#f6efe4}
+.print h2,.pdoc h2{font:600 30px/1.2 "Noto Serif Devanagari","Noto Serif",serif;margin:0 0 4px;color:#8e1016}
+.print .sub,.pdoc .sub{font-size:14px;color:#555;margin:0 0 6px}
+.print .verse{grid-template-columns:60px minmax(0,1fr);padding:20px 0}
+.print .verse,.pdoc .verse{break-inside:avoid;page-break-inside:avoid}
+body.no-orig .orig,body.no-dev .dev,body.no-kan .kan,body.no-iast .iast,body.no-simp .simp,body.no-vib .vib,body.no-me .me,body.no-mk .mk,body.no-me.no-mk .mean{display:none}
+@media print{.home,header .tools,.base,.chips,.jump,.save,.note,footer{display:none!important}header{background:#fff!important;color:#8e1016!important;padding:0 0 8px!important}:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--panel:#f6efe4!important}body{background:#fff;color:#111}.band{padding-left:0;padding-right:0}.sh{break-before:page;page-break-before:always}.sh:first-child{break-before:auto;page-break-before:auto}.verse{break-inside:avoid;page-break-inside:avoid}}
+@media screen{.verse{content-visibility:auto;contain-intrinsic-size:auto var(--vh,1000px)}}
+@media(max-width:600px){.jump{gap:8px 6px}.all{margin-right:0}.all span{display:none}#goto{max-width:none}.jump>label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.jump select{flex:1 1 0;min-width:0;width:auto;padding:0 4px 0 8px}.qs{flex:1 0 100%;gap:5px;font-size:13px}.jump .qs label{height:36px;padding:0 8px;gap:5px;font-size:13px}.qs input{width:16px;height:16px}.jump .btn{padding:0 9px;flex:none;font-size:14px}.all{font-size:14px}.verse{grid-template-columns:minmax(0,1fr);padding:24px 0}.num{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="hwrap">
+    <div><a class="home" href="index.html">← All texts</a><h1>श्रीलक्ष्मीहयवदननक्षत्रमालिका · ಶ್ರೀಲಕ್ಷ್ಮೀಹಯವದನನಕ್ಷತ್ರಮಾಲಿಕಾ<small id="range"></small></h1></div>
+    <div class="tools">
+    <div class="seg" role="group" aria-label="Chanting split" title="Full split: every word and compound part apart. Middle way: words joined by sandhi stay together.">
+      <button data-s="full" aria-pressed="true">Full split</button>
+      <button data-s="mid" aria-pressed="false">Middle way</button>
+    </div>
+    <div class="mode" role="group" aria-label="Colour mode">
+      <button data-m="auto" aria-pressed="true">Auto</button>
+      <button data-m="light" aria-pressed="false">Light</button>
+      <button data-m="dark" aria-pressed="false">Dark</button>
+    </div>
+    <div class="size" role="group" aria-label="Text size">
+      <button id="smaller" aria-label="Smaller text">A−</button>
+      <button id="reset" aria-label="Default text size">A</button>
+      <button id="bigger" aria-label="Larger text">A+</button>
+    </div>
+    </div>
+  </div>
+  <div class="save">
+    <label for="sarga">Print or save a part</label>
+    <select id="sarga"></select>
+    <select id="paper" aria-label="Paper size"><option value="a4">A4</option><option value="letter">Letter</option></select>
+    <button class="btn" id="pdfBtn">Download PDF</button>
+    <button class="btn alt" id="htmlBtn">Download print-ready page</button>
+    <button class="btn alt" id="offBtn">Download offline copy</button>
+    <button class="btn" id="printBtn">Print or save this part as PDF</button>
+    <button class="btn alt" id="printAllBtn">Print or save the whole text as PDF</button>
+    <p id="saveMsg">Prints the scripts, meanings, split and text size chosen on this page. In the print window, choose Save as PDF to make a PDF.</p>
+  </div>
+  <div class="base" role="group" aria-label="Text to show">
+    <button id="clearBtn" title="Untick everything except the one text chosen here">Unselect all</button>
+    <span>but keep</span>
+    <div class="seg" id="baseSeg">
+      <button data-k="sa" aria-pressed="true">Devanagari</button>
+      <button data-k="kn" aria-pressed="false">Kannada</button>
+    </div>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Show or hide"></div>
+</header>
+<nav class="jump" aria-label="Go to part">
+  <button class="btn alt" id="backBtn" title="Back to where you were reading, or to the page you came from">← Back</button>
+  <a class="all" href="index.html" aria-label="All texts">All<span> texts</span></a>
+  <label for="goto">Go to part</label>
+  <select id="goto"></select>
+  <button class="btn" id="goBtn">Go</button>
+  <button class="btn alt" id="topBtn">Top</button>
+  <div class="qs" id="qs" role="group" aria-label="Chanting split: show or hide"></div>
+</nav>
+<main class="band">
+  <p class="note">Each line is half a verse (two padas), split into chanting chunks without changing any sound. Take a short pause at the comma and a full breath at the end of the line. Sandhi vibhajanam is for understanding only; chant from the lines above it. The text follows the prapatti.com edition; the meanings are not yet reviewed by a scholar.</p>
+  <div id="verses"></div>
+</main>
+<footer class="band">
+  <p>Text from prapatti.com (https://www.prapatti.com/slokas/english/lakshmiihayavadananakshatramaalikaa.pdf), prepared by Sunder Kidambi. Kannada lines are converted letter for letter from the Devanagari, so the sounds match exactly.</p>
+</footer>
+<script id="app">
+{
+const SARGAS=[{"n":1,"name":"श्रीलक्ष्मीहयवदननक्षत्रमालिका","t":"Lakshmi Hayavadana Nakshatramalika","verses":[{"o":["हयग्रीवकृपापात्रम् आत्रेयकुलभूषणम् ।","सेवाख्यस्वामिनं सेवे बुधन्न्वपरदेशिकम् ॥"],"d":["हयग्रीव कृपा पात्रम्","आत्रेय कुल भूषणम् ।","सेवाख्य स्वामिनं सेवे","बुधन्न्व पर देशिकम् ॥"],"e":["hayagrīva kṛpā pātram","ātreya kula bhūṣaṇam |","sevākhya svāminaṃ seve","budhannva para deśikam ||"],"s":["हयग्रीव-कृपा-पात्रम् आत्रेय-कुल-भूषणम् ।","सेवा-आख्य-स्वामिनम् सेवे बुधन्न्व-पर-देशिकम् ॥"],"me":"I serve the Swami known as Seva, the great teacher of the line of the wise, who is a vessel of Lord Hayagriva's grace and the ornament of the family of Atri.","mk":"ಹಯಗ್ರೀವನ ಕೃಪೆಗೆ ಪಾತ್ರರಾದ, ಆತ್ರೇಯ ಕುಲಕ್ಕೆ ಭೂಷಣರಾದ, ಜ್ಞಾನಿಗಳ ಪರಂಪರೆಯ ಶ್ರೇಷ್ಠ ಆಚಾರ್ಯರಾದ ಸೇವಾ ಸ್ವಾಮಿಗಳೆಂಬ ಗುರುಗಳನ್ನು ನಾನು ಸೇವಿಸುತ್ತೇನೆ.","vn":"","k":["11","111","11","111"]},{"o":["अश्वपूर्वया श्रिया समेतमश्वकन्धरं ।","अश्विनीसमानरूपमश्वभोग्यमुत्तमम् ।","विश्वसुन्दरं विशुद्धरत्नशोभिवक्षसं ।","विश्वमश्ववेगतो विभावये मम प्रभुम् ॥ १ ॥"],"d":["अश्वपूर्वया श्रिया","समेत मश्व कन्धरं ।","अश्विनी समान रूप","मश्व भोग्य मुत्तमम् ।","विश्व सुन्दरं विशुद्ध","रत्न शोभि वक्षसं ।","विश्व मश्व वेगतो","विभावये मम प्रभुम् ॥"],"e":["aśvapūrvayā śriyā","sameta maśva kandharaṃ |","aśvinī samāna rūpa","maśva bhogya muttamam |","viśva sundaraṃ viśuddha","ratna śobhi vakṣasaṃ |","viśva maśva vegato","vibhāvaye mama prabhum ||"],"s":["अश्व-पूर्वया श्रिया समेतम् अश्व-कन्धरम् ।","अश्विनी-समान-रूपम् अश्व-भोग्यम् उत्तमम् ।","विश्व-सुन्दरम् विशुद्ध-रत्न-शोभि-वक्षसम् ।","विश्वम् अश्व-वेगतः विभावये मम प्रभुम् ॥"],"me":"With the speed of a horse I meditate on my Lord, the horse-necked one, who is united with Lakshmi, called Ashvapurva. His form is as handsome as the Ashvin twins; he is supreme and is enjoyed as the Horse. He is the beauty of the whole world, his chest shines with pure gems, and he is everything.","mk":"ಅಶ್ವಪೂರ್ವಾ ಎಂಬ ಹೆಸರಿನ ಲಕ್ಷ್ಮಿಯೊಡನೆ ಕೂಡಿರುವ, ಅಶ್ವಿನೀ ದೇವತೆಗಳಿಗೆ ಸಮಾನವಾದ ಸುಂದರ ರೂಪವುಳ್ಳ, ಅಶ್ವರೂಪದಿಂದ ಅನುಭವಿಸಲ್ಪಡುವ ಶ್ರೇಷ್ಠನಾದ, ಜಗತ್ತಿಗೇ ಸುಂದರನಾದ, ಶುದ್ಧ ರತ್ನಗಳಿಂದ ಶೋಭಿಸುವ ಎದೆಯುಳ್ಳ, ಸರ್ವಸ್ವರೂಪನಾದ ಹಯಗ್ರೀವನಾದ ನನ್ನ ಪ್ರಭುವನ್ನು ಕುದುರೆಯ ವೇಗದಿಂದ ಧ್ಯಾನಿಸುತ್ತೇನೆ.","vn":1,"h":"अश्विनी","k":["1","011","11","101","11","111","01","111"]},{"o":["भारते सभारते विभातवैभवं विभुं ।","भारदूरकारि-वारितारि-वारिजेक्षणम् ।","सारभारतारवादिहेतुहेषितं हयं ।","सारतस्समाश्रये भरण्यतो ममोरसि ॥ २ ॥"],"d":["भारते सभारते","विभात वैभवं विभुं ।","भार दूर कारि-वारि","तारि-वारिजेक्षणम् ।","सार भारता रवादि","हेतु हेषितं हयं ।","सारत स्समाश्रये","भरण्यतो ममोरसि ॥"],"e":["bhārate sabhārate","vibhāta vaibhavaṃ vibhuṃ |","bhāra dūra kāri-vāri","tāri-vārijekṣaṇam |","sāra bhāratā ravādi","hetu heṣitaṃ hayaṃ |","sārata ssamāśraye","bharaṇyato mamorasi ||"],"s":["भारते स-भारते विभात-वैभवम् विभुम् ।","भार-दूर-कारि-वारित-अरि-वारिज-ईक्षणम् ।","सार-भारत-आरव-आदि-हेतु-हेषितम् हयम् ।","सारतः समाश्रये भरण्यतः मम उरसि ॥"],"me":"I take refuge earnestly in the Horse, bearing him in my heart. He is the all-pervading Lord whose glory shines in the Bharata together with Bharati, the goddess of speech. He removes our burdens far away, he keeps off enemies, and his eyes are like lotuses. His neighing is the source of the sounds of the essential Bharata and of all sacred lore.","mk":"ಭಾರತೀ ದೇವಿಯೊಡನೆ ಭಾರತದಲ್ಲಿ ಮಹಿಮೆಯು ಬೆಳಗುವ ವ್ಯಾಪಕನಾದ, ಭಾರವನ್ನು ದೂರ ಮಾಡುವ, ಶತ್ರುಗಳನ್ನು ತಡೆಯುವ, ಕಮಲದಂತಹ ಕಣ್ಣುಳ್ಳ, ಸಾರವಾದ ಭಾರತವೇ ಮೊದಲಾದ ಪವಿತ್ರ ವಾಣಿಯ ನಾದಕ್ಕೆ ಕಾರಣವಾದ ಹೇಷಾರವವುಳ್ಳ ಆ ಕುದುರೆಯನ್ನು ನನ್ನ ಎದೆಯಲ್ಲಿ ಧರಿಸುತ್ತಾ ಮನಃಪೂರ್ವಕವಾಗಿ ಆಶ್ರಯಿಸುತ್ತೇನೆ.","vn":2,"h":"अपभरणी","k":["1","111","11","1","10","111","0","11"]},{"o":["कृत्तिकाजमुख्यदेववन्दिताङ्घ्रिपङ्कजं ।","वृत्तिकारणं विशां विवर्णवादवारणम् ।","भृत्यकामितार्थदानकृत्यजातमद्भुतं ।","सत्यकाममन्वहं भजे तुरङ्गकन्धरम् ॥ ३ ॥"],"d":["कृत्तिकाज मुख्य देव","वन्दिताङ्घ्रि पङ्कजं ।","वृत्ति कारणं विशां","विवर्ण वाद वारणम् ।","भृत्य कामितार्थ दान","कृत्य जात मद्भुतं ।","सत्य काम मन्वहं","भजे तुरङ्ग कन्धरम् ॥"],"e":["kṛttikāja mukhya deva","vanditāṅghri paṅkajaṃ |","vṛtti kāraṇaṃ viśāṃ","vivarṇa vāda vāraṇam |","bhṛtya kāmitārtha dāna","kṛtya jāta madbhutaṃ |","satya kāma manvahaṃ","bhaje turaṅga kandharam ||"],"s":["कृत्तिका-ज-मुख्य-देव-वन्दित-अङ्घ्रि-पङ्कजम् ।","वृत्ति-कारणम् विशाम् विवर्ण-वाद-वारणम् ।","भृत्य-कामित-अर्थ-दान-कृत्य-जातम् अद्भुतम् ।","सत्य-कामम् अन्वहम् भजे तुरङ्ग-कन्धरम् ॥"],"me":"Every day I worship the horse-necked Lord, whose lotus feet are worshipped by Skanda, the son of the Krittikas, and the other chief gods. He is the cause of people's livelihood and he stops false and faulty arguments. He is wonderful, and all his acts are for giving his servants what they desire. Every wish of his comes true.","mk":"ಕೃತ್ತಿಕೆಯರ ಮಗನಾದ ಸ್ಕಂದನೇ ಮೊದಲಾದ ಮುಖ್ಯ ದೇವತೆಗಳಿಂದ ವಂದಿತವಾದ ಪಾದಕಮಲಗಳುಳ್ಳ, ಜನರ ಜೀವನಕ್ಕೆ ಕಾರಣನಾದ, ದೋಷಪೂರ್ಣ ವಾದಗಳನ್ನು ತಡೆಯುವ, ಸೇವಕರು ಬಯಸಿದ್ದನ್ನು ಕೊಡುವುದೇ ಕೆಲಸವಾಗಿರುವ ಅದ್ಭುತನಾದ, ಸತ್ಯಸಂಕಲ್ಪನಾದ ಕುದುರೆಯ ಕೊರಳುಳ್ಳ ಪ್ರಭುವನ್ನು ಪ್ರತಿದಿನವೂ ಭಜಿಸುತ್ತೇನೆ.","vn":3,"h":"कृत्तिका","k":["01","11","11","111","11","101","10","111"]},{"o":["रोहिणीशभासमानभासमेतवल्लभारोहणेन भासमानदोर्युगान्तर प्रभो ।","त्वत्कृपा प्ररोहणी तुरङ्गवक्त्र नम्रतारोहणी विभातु ते कटाक्षसन्ततिस्सदा ॥ ४ ॥"],"d":["रोहिणीश भासमान भासमेत वल्लभा","रोहणेन भासमान दोर्युगान्तर प्रभो ।","त्वत्कृपा प्ररोहणी तुरङ्ग वक्त्र नम्रता","रोहणी विभातु ते कटाक्ष सन्तति स्सदा ॥"],"e":["rohiṇīśa bhāsamāna bhāsameta vallabhā","rohaṇena bhāsamāna doryugāntara prabho |","tvatkṛpā prarohaṇī turaṅga vaktra namratā","rohaṇī vibhātu te kaṭākṣa santati ssadā ||"],"s":["रोहिणी-ईश-भासमान-भा-समेत-वल्लभा-आरोहणेन भासमान-दोः-युग-अन्तर प्रभो ।","त्वत्-कृपा प्ररोहणी तुरङ्ग-वक्त्र नम्रता-आरोहणी विभातु ते कटाक्ष-सन्ततिः सदा ॥"],"me":"O Lord, the space between your two arms, your chest, shines because your beloved Lakshmi, bright as the moon, the lord of Rohini, is seated there. O horse-faced one, may your grace, which grows and rises in those who are humble, the stream of your glances, always shine upon me.","mk":"ರೋಹಿಣೀಪತಿಯಾದ ಚಂದ್ರನಂತೆ ಹೊಳೆಯುವ ಕಾಂತಿಯುಳ್ಳ ಪ್ರಿಯೆ ಲಕ್ಷ್ಮಿಯು ಏರಿ ಕುಳಿತಿರುವುದರಿಂದ ಬೆಳಗುವ ಎರಡು ತೋಳುಗಳ ನಡುವಿನ ಎದೆಯುಳ್ಳ ಪ್ರಭುವೇ! ಹಯಮುಖನೇ, ವಿನಯವುಳ್ಳವರಲ್ಲಿ ಬೆಳೆದು ಏರುವ ನಿನ್ನ ಕೃಪೆಯಾದ ಕಟಾಕ್ಷಗಳ ಪ್ರವಾಹವು ಸದಾ ನನ್ನ ಮೇಲೆ ಬೆಳಗಲಿ.","vn":4,"h":"रोहिणी","k":["011","1111","1111","111101"]},{"o":["मेध्यतां मृगेषु याति सैन्धवो हि केवलं ।","शीर्षतो मृग प्रभो विराजसे महीतले ।","काममस्तु केसरी तथैव यापि कापि वा ।","देवता मुदे न मे विभाति शीर्षभेदतः ॥ ५ ॥"],"d":["मेध्यतां मृगेषु याति","सैन्धवो हि केवलं ।","शीर्षतो मृग प्रभो","विराजसे महीतले ।","काम मस्तु केसरी","तथैव यापि कापि वा ।","देवता मुदे न मे","विभाति शीर्ष भेदतः ॥"],"e":["medhyatāṃ mṛgeṣu yāti","saindhavo hi kevalaṃ |","śīrṣato mṛga prabho","virājase mahītale |","kāma mastu kesarī","tathaiva yāpi kāpi vā |","devatā mude na me","vibhāti śīrṣa bhedataḥ ||"],"s":["मेध्यताम् मृगेषु याति सैन्धवः हि केवलम् ।","शीर्षतः मृग प्रभो विराजसे मही-तले ।","कामम् अस्तु केसरी तथा एव या अपि का अपि वा ।","देवता मुदे न मे विभाति शीर्ष-भेदतः ॥"],"me":"Among all animals, only the horse of the Sindhu land is fit for the sacrifice. O Lord, you shine on earth with that animal as your head. Granted, there is the lion-headed one, and likewise any other deity with a different head; but because of that difference of head, none of them shines for my joy as you do.","mk":"ಪ್ರಾಣಿಗಳಲ್ಲಿ ಸಿಂಧೂದೇಶದ ಕುದುರೆಯೊಂದೇ ಯಜ್ಞಕ್ಕೆ ಯೋಗ್ಯವಾಗುತ್ತದೆ. ಪ್ರಭುವೇ, ಆ ಪ್ರಾಣಿಯನ್ನೇ ತಲೆಯನ್ನಾಗಿ ಹೊಂದಿ ನೀನು ಭೂಮಿಯಲ್ಲಿ ಬೆಳಗುತ್ತೀಯೆ. ಸಿಂಹಮುಖನಿರಲಿ, ಹಾಗೆಯೇ ಬೇರೆ ಯಾವುದೇ ದೇವತೆಯಿರಲಿ, ತಲೆಯ ಭೇದದಿಂದಾಗಿ ಅವರಾರೂ ನನಗೆ ಆನಂದವನ್ನು ನೀಡುವಂತೆ ಬೆಳಗುವುದಿಲ್ಲ.","vn":5,"h":"मृगशीर्षम्","k":["11","111","11","11","01","1111","111","111"]},{"o":["आर्द्रया दृशा विलोकय त्वमक्षिसुन्दर ।","प्रार्थये त्वराभिराम दिव्यवाजिकन्धर ।","अर्दितोऽहमस्मि भूरिकर्मदाववह्निना ।","बन्धुराङ्ग संसृतौ विभासि बन्धुरेव मे ॥ ६ ॥"],"d":["आर्द्रया दृशा विलोक","य त्वमक्षि सुन्दर ।","प्रार्थये त्वराभिरा","म दिव्य वाजि कन्धर ।","अर्दितोऽहमस्मि भूरि","कर्म दाव वह्निना ।","बन्धुराङ्ग संसृतौ","विभासि बन्धुरेव मे ॥"],"e":["ārdrayā dṛśā viloka","ya tvamakṣi sundara |","prārthaye tvarābhirā","ma divya vāji kandhara |","ardito'hamasmi bhūri","karma dāva vahninā |","bandhurāṅga saṃsṛtau","vibhāsi bandhureva me ||"],"s":["आर्द्रया दृशा विलोकय त्वम् अक्षि-सुन्दर ।","प्रार्थये त्वरा अभिराम दिव्य-वाजि-कन्धर ।","अर्दितः अहम् अस्मि भूरि-कर्म-दाव-वह्निना ।","बन्धुर-अङ्ग संसृतौ विभासि बन्धुः एव मे ॥"],"me":"O Lord with beautiful eyes, look at me with a glance moist with compassion. O charming one with the neck of a divine horse, I pray to you to come quickly. I am tormented by the forest fire of my many past deeds. O Lord of lovely limbs, in this round of births you alone shine as my true kinsman.","mk":"ಸುಂದರ ಕಣ್ಣುಳ್ಳವನೇ, ಕರುಣೆಯಿಂದ ಆರ್ದ್ರವಾದ ನೋಟದಿಂದ ನನ್ನನ್ನು ನೋಡು. ದಿವ್ಯ ಅಶ್ವದ ಕೊರಳುಳ್ಳ ಮನೋಹರನೇ, ಬೇಗನೆ ಬಾ ಎಂದು ಪ್ರಾರ್ಥಿಸುತ್ತೇನೆ. ಅಪಾರ ಕರ್ಮಗಳೆಂಬ ಕಾಡ್ಗಿಚ್ಚಿನಿಂದ ನಾನು ಪೀಡಿತನಾಗಿದ್ದೇನೆ. ಸುಂದರ ಅಂಗಗಳುಳ್ಳವನೇ, ಈ ಸಂಸಾರದಲ್ಲಿ ನೀನೊಬ್ಬನೇ ನನ್ನ ಬಂಧುವಾಗಿ ಬೆಳಗುತ್ತೀಯೆ.","vn":6,"h":"आर्द्रा","k":["11","111","1","1111","1","111","1","111"]},{"o":["वेदराशिमात्मजाय नाभिजन्मने ददौ ।","वेदलोपतः पुनर्वसु प्रदाय दुःखिने ।","बोधनावनादिना पुनः पुनः कृपानिधे ।","देहि मेऽपि वाजिवक्त्र सर्वदा पुनर्वसु ॥ ७ ॥"],"d":["वेद राशि मात्मजा","य नाभि जन्मने ददौ ।","वेद लोपतः पुनर्","वसु प्रदाय दुःखिने ।","बोधनावनादिना","पुनः पुनः कृपानिधे ।","देहि मेऽपि वाजि वक्त्र","सर्वदा पुनर्वसु ॥"],"e":["veda rāśi mātmajā","ya nābhi janmane dadau |","veda lopataḥ punar","vasu pradāya duḥkhine |","bodhanāvanādinā","punaḥ punaḥ kṛpānidhe |","dehi me'pi vāji vaktra","sarvadā punarvasu ||"],"s":["वेद-राशिम् आत्मजाय नाभि-जन्मने ददौ ।","वेद-लोपतः पुनः वसु प्रदाय दुःखिने ।","बोधन-अवन-आदिना पुनः पुनः कृपा-निधे ।","देहि मे अपि वाजि-वक्त्र सर्वदा पुनः वसु ॥"],"me":"You gave the whole treasure of the Vedas to your son Brahma, born from your navel. When the Vedas were lost and he was in grief, you gave that wealth back to him again. O ocean of mercy, O horse-faced Lord, by teaching, protecting and the like, again and again, give me too that wealth once more, always.","mk":"ನಿನ್ನ ನಾಭಿಯಿಂದ ಹುಟ್ಟಿದ ಮಗನಾದ ಬ್ರಹ್ಮನಿಗೆ ವೇದರಾಶಿಯನ್ನು ಕೊಟ್ಟೆ. ವೇದಗಳು ಕಳೆದುಹೋದಾಗ ದುಃಖಿತನಾದ ಅವನಿಗೆ ಆ ಸಂಪತ್ತನ್ನು ಮತ್ತೆ ಕೊಟ್ಟೆ. ಕೃಪಾನಿಧಿಯೇ, ಹಯಮುಖನೇ, ಉಪದೇಶ, ರಕ್ಷಣೆ ಮೊದಲಾದವುಗಳಿಂದ ಮತ್ತೆ ಮತ್ತೆ ನನಗೂ ಆ ಸಂಪತ್ತನ್ನು ಸದಾ ಪುನಃ ಕೊಡು.","vn":7,"h":"पुनर्वसु","k":["10","1111","11","111","","111","111","11"]},{"o":["पोष्यवर्गमेतदेव भूतलं तव प्रभो ।","पोषकस्त्वमात्मनां विराजसे हयानन ।","पुष्टमस्तु सेवनं तथार्चनं सुकीर्तनं ।","पुष्यजातसात्विकोपमं विधेहि सेवकम् ॥ ८ ॥"],"d":["पोष्य वर्ग मेतदे","व भूतलं तव प्रभो ।","पोषक स्त्वमात्मनां","विराजसे हयानन ।","पुष्ट मस्तु सेवनं","तथार्चनं सुकीर्तनं ।","पुष्य जात सात्विको","पमं विधेहि सेवकम् ॥"],"e":["poṣya varga metade","va bhūtalaṃ tava prabho |","poṣaka stvamātmanāṃ","virājase hayānana |","puṣṭa mastu sevanaṃ","tathārcanaṃ sukīrtanaṃ |","puṣya jāta sātviko","pamaṃ vidhehi sevakam ||"],"s":["पोष्य-वर्गम् एतत् एव भू-तलम् तव प्रभो ।","पोषकः त्वम् आत्मनाम् विराजसे हय-आनन ।","पुष्टम् अस्तु सेवनम् तथा अर्चनम् सु-कीर्तनम् ।","पुष्य-जात-सात्विक-उपमम् विधेहि सेवकम् ॥"],"me":"O Lord, this whole earth is the family you nourish. O horse-faced one, you shine as the nourisher of all souls. Let my service, my worship and my praise of you grow rich and full. Make me your servant, pure in nature like one born under the star Pushya.","mk":"ಪ್ರಭುವೇ, ಈ ಭೂಮಿಯೆಲ್ಲವೂ ನೀನು ಪೋಷಿಸುವ ಪರಿವಾರವೇ. ಹಯಮುಖನೇ, ನೀನು ಎಲ್ಲ ಜೀವಾತ್ಮರ ಪೋಷಕನಾಗಿ ಬೆಳಗುತ್ತೀಯೆ. ನನ್ನ ಸೇವೆಯೂ ಅರ್ಚನೆಯೂ ಕೀರ್ತನೆಯೂ ಪುಷ್ಟವಾಗಲಿ. ಪುಷ್ಯ ನಕ್ಷತ್ರದಲ್ಲಿ ಹುಟ್ಟಿದ ಸಾತ್ತ್ವಿಕನಂತೆ ನನ್ನನ್ನು ನಿನ್ನ ಸೇವಕನನ್ನಾಗಿ ಮಾಡು.","vn":8,"h":"पुष्यम्","k":["10","1111","0","11","01","11","11","111"]},{"o":["श्लेष एष आसमन्ततः श्रिया धिया तवाश्लेषमेव कर्मणां तनोति पाप्मनां नृणाम् ।","श्लक्ष्णमस्तु दर्शनं विशिष्टमस्तु रक्षणं ।","क्लिष्टताविदूर वाजिकन्धराव मां प्रभो ॥ ९ ॥"],"d":["श्लेष एष आसमन्ततः श्रिया धिया तवा","श्लेषमेव कर्मणां तनोति पाप्मनां नृणाम् ।","श्लक्ष्ण मस्तु दर्शनं","विशिष्ट मस्तु रक्षणं ।","क्लिष्टता विदूर वाजि","कन्धराव मां प्रभो ॥"],"e":["śleṣa eṣa āsamantataḥ śriyā dhiyā tavā","śleṣameva karmaṇāṃ tanoti pāpmanāṃ nṛṇām |","ślakṣṇa mastu darśanaṃ","viśiṣṭa mastu rakṣaṇaṃ |","kliṣṭatā vidūra vāji","kandharāva māṃ prabho ||"],"s":["श्लेषः एषः आसमन्ततः श्रिया धिया तव अश्लेषम् एव कर्मणाम् तनोति पाप्मनाम् नृणाम् ।","श्लक्ष्णम् अस्तु दर्शनम् विशिष्टम् अस्तु रक्षणम् ।","क्लिष्टता-विदूर वाजि-कन्धर अव माम् प्रभो ॥"],"me":"This close union of yours on every side, with Lakshmi and with wisdom, brings about the non-clinging of men's sinful deeds: they no longer stick to them. May your look upon me be gentle, and may your protection of me be special. O Lord with the neck of a horse, you who are far from all distress, protect me.","mk":"ಲಕ್ಷ್ಮಿಯೊಡನೆಯೂ ಜ್ಞಾನದೊಡನೆಯೂ ಎಲ್ಲೆಡೆಯಿಂದ ಕೂಡಿರುವ ನಿನ್ನ ಈ ಆಲಿಂಗನವೇ ಮನುಷ್ಯರ ಪಾಪಕರ್ಮಗಳು ಅವರಿಗೆ ಅಂಟದಂತೆ ಮಾಡುತ್ತದೆ. ನಿನ್ನ ದರ್ಶನವು ಮೃದುವಾಗಿರಲಿ, ನಿನ್ನ ರಕ್ಷಣೆಯು ವಿಶೇಷವಾಗಿರಲಿ. ಕ್ಲೇಶಗಳಿಂದ ದೂರನಾದ ಹಯಗ್ರೀವ ಪ್ರಭುವೇ, ನನ್ನನ್ನು ಕಾಪಾಡು.","vn":9,"h":"आश्लेषा","k":["11111","11111","01","011","11","111"]},{"o":["वाजिमेधतो विशिष्टतां प्रयान्ति सन्मखाः ।","वाजिवक्त्र दिव्यरूपसेवनं सुखप्रदम् ।","वाजपेयमुख्ययागकर्तृशिष्टसन्नुतं ।","वाजिसंहितादिगीतमाश्रये जयप्रदम् ॥ १० ॥"],"d":["वाजिमेधतो विशिष्","टतां प्रयान्ति सन्मखाः ।","वाजि वक्त्र दिव्य रूप","सेवनं सुख प्रदम् ।","वाजपेय मुख्य याग","कर्तृ शिष्ट सन्नुतं ।","वाजि संहितादि गीत","माश्रये जय प्रदम् ॥"],"e":["vājimedhato viśiṣ","ṭatāṃ prayānti sanmakhāḥ |","vāji vaktra divya rūpa","sevanaṃ sukha pradam |","vājapeya mukhya yāga","kartṛ śiṣṭa sannutaṃ |","vāji saṃhitādi gīta","māśraye jaya pradam ||"],"s":["वाजि-मेधतः विशिष्टताम् प्रयान्ति सत्-मखाः ।","वाजि-वक्त्र दिव्य-रूप-सेवनम् सुख-प्रदम् ।","वाजपेय-मुख्य-याग-कर्तृ-शिष्ट-सन्नुतम् ।","वाजि-संहिता-आदि-गीतम् आश्रये जय-प्रदम् ॥"],"me":"Good sacrifices gain their greatness through the horse sacrifice. O horse-faced Lord, the service of your divine form gives happiness. I take refuge in the Lord who grants victory, who is praised by the learned who perform the Vajapeya and the other chief sacrifices, and who is sung of in the Vaji Samhita and other scriptures.","mk":"ಉತ್ತಮ ಯಜ್ಞಗಳು ಅಶ್ವಮೇಧದಿಂದ ಶ್ರೇಷ್ಠತೆಯನ್ನು ಪಡೆಯುತ್ತವೆ. ಹಯಮುಖನೇ, ನಿನ್ನ ದಿವ್ಯರೂಪದ ಸೇವೆಯು ಸುಖವನ್ನು ಕೊಡುತ್ತದೆ. ವಾಜಪೇಯವೇ ಮೊದಲಾದ ಮುಖ್ಯ ಯಾಗಗಳನ್ನು ಮಾಡುವ ಶಿಷ್ಟರಿಂದ ಸ್ತುತಿಸಲ್ಪಟ್ಟ, ವಾಜಿಸಂಹಿತೆಯೇ ಮೊದಲಾದವುಗಳಲ್ಲಿ ಹಾಡಲ್ಪಟ್ಟ, ಜಯವನ್ನು ಕೊಡುವ ಪ್ರಭುವನ್ನು ಆಶ್ರಯಿಸುತ್ತೇನೆ.","vn":10,"h":"मखा","k":["1","111","111","111","11","111","10","111"]},{"o":["पूर्वफल्गुनीतिमोहविक्लवाय निश्चितं ।","फल्गुनाय सर्वसारगीतमाह माधवः ।","नीरपूरदिव्यपद्मसद्मना त्वया विभो ।","पूर्वमेव भाषितं बभाण पार्थसारथिः ॥ ११ ॥"],"d":["पूर्व फल्गुनीति मोह","विक्लवाय निश्चितं ।","फल्गुनाय सर्व सार","गीत माह माधवः ।","नीर पूर दिव्य पद्म","सद्मना त्वया विभो ।","पूर्व मेव भाषितं","बभाण पार्थ सारथिः ॥"],"e":["pūrva phalgunīti moha","viklavāya niścitaṃ |","phalgunāya sarva sāra","gīta māha mādhavaḥ |","nīra pūra divya padma","sadmanā tvayā vibho |","pūrva meva bhāṣitaṃ","babhāṇa pārtha sārathiḥ ||"],"s":["पूर्व-फल्गुनी-इति-मोह-विक्लवाय निश्चितम् ।","फल्गुनाय सर्व-सार-गीतम् आह माधवः ।","नीर-पूर-दिव्य-पद्म-सद्मना त्वया विभो ।","पूर्वम् एव भाषितम् बभाण पार्थ-सारथिः ॥"],"me":"To Phalguna, Arjuna, who was shaken by delusion, Madhava firmly taught the Gita, the essence of everything. O Lord, what the charioteer of Partha spoke there had already been spoken by you long before, when you appeared on the divine lotus amid the flood of waters.","mk":"ಮೋಹದಿಂದ ಕಳವಳಗೊಂಡ ಫಲ್ಗುನನಿಗೆ (ಅರ್ಜುನನಿಗೆ) ಮಾಧವನು ಎಲ್ಲದರ ಸಾರವಾದ ಗೀತೆಯನ್ನು ನಿಶ್ಚಯವಾಗಿ ಉಪದೇಶಿಸಿದನು. ಪ್ರಭುವೇ, ಪಾರ್ಥಸಾರಥಿಯು ಹೇಳಿದುದನ್ನು ಜಲಪ್ರವಾಹದ ನಡುವಿನ ದಿವ್ಯ ಕಮಲದಲ್ಲಿ ನೆಲೆಸಿದ್ದ ನೀನು ಮೊದಲೇ ಹೇಳಿದ್ದೆ.","vn":11,"h":"पूर्वफल्गुनी","k":["10","11","11","011","111","111","01","111"]},{"o":["फल्गुनी यदुत्तरा बभूव तारका श्रियः ।","सर्वदोत्तमो भवान् विराजते श्रिया तथा ।","दिव्यभव्यनव्यभोग्यधीवरप्रदानतः ।","साधवो भवन्ति सर्व एव भूतलोत्तमाः ॥ १२ ॥"],"d":["फल्गुनी यदुत्तरा","बभूव तारका श्रियः ।","सर्वदोत्तमो भवान्","विराजते श्रिया तथा ।","दिव्य भव्य नव्य भोग्य","धीवर प्रदानतः ।","साधवो भवन्ति सर्व","एव भूतलोत्तमाः ॥"],"e":["phalgunī yaduttarā","babhūva tārakā śriyaḥ |","sarvadottamo bhavān","virājate śriyā tathā |","divya bhavya navya bhogya","dhīvara pradānataḥ |","sādhavo bhavanti sarva","eva bhūtalottamāḥ ||"],"s":["फल्गुनी यत् उत्तरा बभूव तारका श्रियः ।","सर्वदा उत्तमः भवान् विराजते श्रिया तथा ।","दिव्य-भव्य-नव्य-भोग्य-धी-वर-प्रदानतः ।","साधवः भवन्ति सर्वे एव भूतल-उत्तमाः ॥"],"me":"Since Uttara Phalguni became the star of Lakshmi, so too you, ever supreme, shine with Lakshmi. Because you grant the boon of a wisdom that is divine, auspicious, ever new and delightful, all good people become the best on earth.","mk":"ಉತ್ತರಾ ಫಲ್ಗುನಿಯು ಲಕ್ಷ್ಮಿಯ ನಕ್ಷತ್ರವಾದ್ದರಿಂದ, ಸದಾ ಉತ್ತಮನಾದ ನೀನೂ ಹಾಗೆಯೇ ಲಕ್ಷ್ಮಿಯೊಡನೆ ಬೆಳಗುತ್ತೀಯೆ. ದಿವ್ಯವೂ ಮಂಗಳಕರವೂ ಹೊಸತೂ ಸವಿಯಾದುದೂ ಆದ ಜ್ಞಾನವೆಂಬ ವರವನ್ನು ನೀನು ಕೊಡುವುದರಿಂದ ಸಜ್ಜನರೆಲ್ಲರೂ ಭೂಮಿಯಲ್ಲಿ ಶ್ರೇಷ್ಠರಾಗುತ್ತಾರೆ.","vn":12,"h":"उत्तरफल्गुनी","k":["1","111","1","111","111","01","11","11"]},{"o":["अस्तदोषसञ्चयस्समस्तमङ्गलप्रदः ।","हस्त एव शोभनः सुदर्शनः सुधासितः ।","अस्तु सूक्तिबन्धुरस्सुबन्धनोऽभयप्रदः ।","श्रेयसे महीयसे तनीयसो ममानिशम् ॥ १३ ॥"],"d":["अस्तदोष सञ्चय","स्समस्त मङ्गल प्रदः ।","हस्त एव शोभनः","सुदर्शनः सुधासितः ।","अस्तु सूक्ति बन्धुर","स्सुबन्धनोऽभय प्रदः ।","श्रेयसे महीयसे","तनीयसो ममानिशम् ॥"],"e":["astadoṣa sañcaya","ssamasta maṅgala pradaḥ |","hasta eva śobhanaḥ","sudarśanaḥ sudhāsitaḥ |","astu sūkti bandhura","ssubandhano'bhaya pradaḥ |","śreyase mahīyase","tanīyaso mamāniśam ||"],"s":["अस्त-दोष-सञ्चयः समस्त-मङ्गल-प्रदः ।","हस्तः एव शोभनः सु-दर्शनः सुधा-सितः ।","अस्तु सूक्ति-बन्धुरः सु-बन्धनः अभय-प्रदः ।","श्रेयसे महीयसे तनीयसः मम अनिशम् ॥"],"me":"Your hand, which has destroyed the heap of faults and gives every blessing, is itself beautiful, lovely to see and white as nectar. May that hand, graceful with good teaching, well formed and granting freedom from fear, always bring great good to me, small as I am.","mk":"ದೋಷಗಳ ರಾಶಿಯನ್ನು ನಾಶಮಾಡಿದ, ಸಕಲ ಮಂಗಳಗಳನ್ನು ಕೊಡುವ ನಿನ್ನ ಹಸ್ತವೇ ಸುಂದರವಾದುದು, ನೋಡಲು ಮನೋಹರವಾದುದು, ಅಮೃತದಂತೆ ಬೆಳ್ಳಗಿರುವುದು. ಸೂಕ್ತಿಗಳಿಂದ ಸುಂದರವಾದ, ಚೆನ್ನಾಗಿ ರೂಪುಗೊಂಡ, ಅಭಯವನ್ನು ಕೊಡುವ ಆ ಹಸ್ತವು ಅಲ್ಪನಾದ ನನಗೆ ಸದಾ ಮಹತ್ತಾದ ಶ್ರೇಯಸ್ಸನ್ನು ಉಂಟುಮಾಡಲಿ.","vn":13,"h":"हस्तः","k":["1","111","11","11","11","01","1","11"]},{"o":["अश्वमेधमानमद्य चित्रकर्मणा युतं ।","लोकसङ्ग्रहाय साधु भासमानमद्भुतम् ।","भातिभातचित्रया विचित्रया मया युतं ।","शीतभानुमन्वहं श्रयेऽश्वकन्धरं महः ॥ १४ ॥"],"d":["अश्वमेध मानम","द्य चित्र कर्मणा युतं ।","लोक सङ्ग्रहाय साधु","भासमान मद्भुतम् ।","भाति भात चित्रया","विचित्रया मया युतं ।","शीत भानु मन्वहं","श्रयेऽश्व कन्धरं महः ॥"],"e":["aśvamedha mānama","dya citra karmaṇā yutaṃ |","loka saṅgrahāya sādhu","bhāsamāna madbhutam |","bhāti bhāta citrayā","vicitrayā mayā yutaṃ |","śīta bhānu manvahaṃ","śraye'śva kandharaṃ mahaḥ ||"],"s":["अश्व-मेध-मानम् अद्य चित्र-कर्मणा युतम् ।","लोक-सङ्ग्रहाय साधु भासमानम् अद्भुतम् ।","भाति-भात-चित्रया विचित्रया मया युतम् ।","शीत-भानुम् अन्वहम् श्रये अश्व-कन्धरम् महः ॥"],"me":"Every day I resort to the horse-necked Light, who is honoured in the horse sacrifice and full of wonderful deeds, who shines well and wondrously for the good of the world. United with Lakshmi, bright and many-hued like the star Chitra, he is like the cool-rayed moon.","mk":"ಅಶ್ವಮೇಧದಲ್ಲಿ ಪೂಜಿತನಾದ, ಅದ್ಭುತ ಕರ್ಮಗಳಿಂದ ಕೂಡಿದ, ಲೋಕಹಿತಕ್ಕಾಗಿ ಚೆನ್ನಾಗಿ ಬೆಳಗುವ ಅದ್ಭುತನಾದ, ಚಿತ್ರಾ ನಕ್ಷತ್ರದಂತೆ ಕಾಂತಿಯಿಂದ ಹೊಳೆಯುವ ವಿಚಿತ್ರಳಾದ ಲಕ್ಷ್ಮಿಯೊಡನೆ ಕೂಡಿದ, ತಂಪಾದ ಕಿರಣಗಳ ಚಂದ್ರನಂತಿರುವ ಹಯಗ್ರೀವನೆಂಬ ತೇಜಸ್ಸನ್ನು ಪ್ರತಿದಿನವೂ ಆಶ್ರಯಿಸುತ್ತೇನೆ.","vn":14,"h":"चित्रा","k":["1","1111","11","01","11","111","10","111"]},{"o":["दिव्यधाम सोमभासि सामगीतमद्भुतं ।","स्वातिभूतिमन्महत्स्वभावभूतिकारणम् ।","स्वातिदानतो विराजमानमस्वदेहिनां ।","स्वातिशायिधीप्रदं समाश्रये हयाननम् ॥ १५ ॥"],"d":["दिव्य धाम सोमभासि","साम गीत मद्भुतं ।","स्वाति भूतिमन् महत्","स्वभाव भूति कारणम् ।","स्वाति दानतो विराज","मान मस्व देहिनां ।","स्वातिशायि धी प्रदं","समाश्रये हयाननम् ॥"],"e":["divya dhāma somabhāsi","sāma gīta madbhutaṃ |","svāti bhūtiman mahat","svabhāva bhūti kāraṇam |","svāti dānato virāja","māna masva dehināṃ |","svātiśāyi dhī pradaṃ","samāśraye hayānanam ||"],"s":["दिव्य-धाम सोम-भासि साम-गीतम् अद्भुतम् ।","स्वाति-भूतिमत्-महत्-स्वभाव-भूति-कारणम् ।","स्वाति-दानतः विराजमानम् अस्व-देहिनाम् ।","स्व-अतिशायि-धी-प्रदम् समाश्रये हय-आननम् ॥"],"me":"I take refuge in the horse-faced Lord, the divine Light that shines like the moon, wonderful, sung in the Sama Veda. He is the cause of the noble nature and the wealth of the great and prosperous. He shines by giving, like the rain of the Svati star, to embodied beings who have nothing of their own, and he grants a wisdom that surpasses all.","mk":"ದಿವ್ಯ ತೇಜಸ್ಸಾದ, ಚಂದ್ರನಂತೆ ಹೊಳೆಯುವ, ಸಾಮವೇದದಲ್ಲಿ ಹಾಡಲ್ಪಟ್ಟ ಅದ್ಭುತನಾದ, ಐಶ್ವರ್ಯವುಳ್ಳ ಮಹಾತ್ಮರ ಸ್ವಭಾವಕ್ಕೂ ಸಂಪತ್ತಿಗೂ ಕಾರಣನಾದ, ಏನೂ ಇಲ್ಲದ ಜೀವಿಗಳಿಗೆ ಸ್ವಾತಿ ಮಳೆಯಂತೆ ದಾನಮಾಡಿ ಬೆಳಗುವ, ಎಲ್ಲವನ್ನೂ ಮೀರಿಸುವ ಬುದ್ಧಿಯನ್ನು ಕೊಡುವ ಹಯಮುಖನನ್ನು ಆಶ್ರಯಿಸುತ್ತೇನೆ.","vn":15,"h":"स्वाति","k":["11","101","10","111","11","011","11","11"]},{"o":["तारकाधिनाथया विशाखया गृणन्ति ये ।","तारयामि तानहं स्वशाखया कुतूहलात् ।","कारयामि सत्कृतिं निवारयाम्यघादमुं ।","तारवाचमेवमेव भावये हयाननम् ॥ १६ ॥"],"d":["तारकाधिनाथया","विशाखया गृणन्ति ये ।","तारयामि तानहं","स्वशाखया कुतूहलात् ।","कारयामि सत्कृतिं","निवारयाम्यघादमुं ।","तार वाच मेवमे","व भावये हयाननम् ॥"],"e":["tārakādhināthayā","viśākhayā gṛṇanti ye |","tārayāmi tānahaṃ","svaśākhayā kutūhalāt |","kārayāmi satkṛtiṃ","nivārayāmyaghādamuṃ |","tāra vāca mevame","va bhāvaye hayānanam ||"],"s":["तारका-अधिनाथया विशाखया गृणन्ति ये ।","तारयामि तान् अहम् स्व-शाखया कुतूहलात् ।","कारयामि सत्-कृतिम् निवारयामि अघात् अमुम् ।","तार-वाचम् एवम् एव भावये हय-आननम् ॥"],"me":"\"Those who praise me through Vishakha, the lord among stars, I carry across with joy by my own branch of the Veda. I make them do good deeds and I keep each of them away from sin.\" I meditate on the horse-faced Lord, who speaks thus in a clear, ringing voice.","mk":"\"ನಕ್ಷತ್ರಗಳ ಒಡತಿಯಾದ ವಿಶಾಖೆಯ ಮೂಲಕ ಯಾರು ನನ್ನನ್ನು ಸ್ತುತಿಸುತ್ತಾರೋ, ಅವರನ್ನು ನನ್ನ ವೇದಶಾಖೆಯಿಂದ ಸಂತೋಷದಿಂದ ದಾಟಿಸುತ್ತೇನೆ. ಅವರಿಂದ ಸತ್ಕರ್ಮಗಳನ್ನು ಮಾಡಿಸುತ್ತೇನೆ, ಪಾಪದಿಂದ ಅವರನ್ನು ತಡೆಯುತ್ತೇನೆ\" ಎಂದು ಸ್ಪಷ್ಟವಾದ ಗಂಭೀರ ವಾಣಿಯಿಂದ ನುಡಿಯುವ ಹಯಮುಖನನ್ನು ಧ್ಯಾನಿಸುತ್ತೇನೆ.","vn":16,"h":"विशाखा","k":["","111","1","11","1","1","10","111"]},{"o":["तारयानुराधयानुभूतमात्मशर्मदं ।","धारया समाधिसङ्गियोगिभिर्विलोकितम् ।","धारया हयाननं हृदापराधनाशनं ।","धारयामि धीविलासकारिधातृदेशिकम् ॥ १७ ॥"],"d":["तारयानुराधया","नुभूत मात्म शर्मदं ।","धारया समाधि सङ्गि","योगिभिर् विलोकितम् ।","धारया हयाननं","हृदापराध नाशनं ।","धारयामि धी विलास","कारि धातृ देशिकम् ॥"],"e":["tārayānurādhayā","nubhūta mātma śarmadaṃ |","dhārayā samādhi saṅgi","yogibhir vilokitam |","dhārayā hayānanaṃ","hṛdāparādha nāśanaṃ |","dhārayāmi dhī vilāsa","kāri dhātṛ deśikam ||"],"s":["तारया अनुराधया अनुभूतम् आत्म-शर्म-दम् ।","धारया समाधि-सङ्गि-योगिभिः विलोकितम् ।","धारया हय-आननम् हृदा अपराध-नाशनम् ।","धारयामि धी-विलास-कारि-धातृ-देशिकम् ॥"],"me":"He is experienced through the star Anuradha and gives the self its joy. Yogis absorbed in deep meditation see him through an unbroken stream of thought. With such a stream of thought in my heart I hold on to the horse-faced Lord, who destroys offences, the teacher of Brahma, who makes the intellect bloom.","mk":"ಅನುರಾಧಾ ನಕ್ಷತ್ರದ ಮೂಲಕ ಅನುಭವಿಸಲ್ಪಡುವ, ಆತ್ಮಕ್ಕೆ ಸುಖವನ್ನು ಕೊಡುವ, ಸಮಾಧಿಯಲ್ಲಿ ನೆಲೆಸಿದ ಯೋಗಿಗಳಿಂದ ಅವಿಚ್ಛಿನ್ನ ಧ್ಯಾನಧಾರೆಯ ಮೂಲಕ ಕಾಣಲ್ಪಡುವ, ಅಪರಾಧಗಳನ್ನು ನಾಶಮಾಡುವ, ಬುದ್ಧಿಯನ್ನು ಅರಳಿಸುವ, ಬ್ರಹ್ಮನಿಗೆ ಆಚಾರ್ಯನಾದ ಹಯಮುಖನನ್ನು ಹೃದಯದಲ್ಲಿ ಧ್ಯಾನಧಾರೆಯಿಂದ ಧರಿಸುತ್ತೇನೆ.","vn":17,"h":"अनुराधा","k":["","011","11","01","1","11","11","111"]},{"o":["ज्येष्ठया विलोकितो न शर्मणा समेधते ।","श्रेष्ठतां समश्नुते न चैव साधु भूतले ।","श्रेष्ठमिष्टदैवतं प्रकृष्टवेदबोधकं ।","ज्येष्ठमेव वाजिकन्धरं महस्समाश्रये ॥ १८ ॥"],"d":["ज्येष्ठया विलोकितो","न शर्मणा समेधते ।","श्रेष्ठतां समश्नुते","न चैव साधु भूतले ।","श्रेष्ठ मिष्ट दैवतं","प्रकृष्ट वेद बोधकं ।","ज्येष्ठ मेव वाजि","कन्धरं मह स्समाश्रये ॥"],"e":["jyeṣṭhayā vilokito","na śarmaṇā samedhate |","śreṣṭhatāṃ samaśnute","na caiva sādhu bhūtale |","śreṣṭha miṣṭa daivataṃ","prakṛṣṭa veda bodhakaṃ |","jyeṣṭha meva vāji","kandharaṃ maha ssamāśraye ||"],"s":["ज्येष्ठया विलोकितः न शर्मणा समेधते ।","श्रेष्ठताम् समश्नुते न च एव साधु भूतले ।","श्रेष्ठम् इष्ट-दैवतम् प्रकृष्ट-वेद-बोधकम् ।","ज्येष्ठम् एव वाजि-कन्धरम् महः समाश्रये ॥"],"me":"One on whom Jyeshtha, the goddess of misfortune, has cast her eye does not grow in happiness, nor does he rightly gain excellence on earth. So I take refuge in the eldest Light, the horse-necked Lord, the best, my chosen deity, the teacher of the exalted Vedas.","mk":"ಜ್ಯೇಷ್ಠಾದೇವಿಯು (ಅಲಕ್ಷ್ಮಿಯು) ನೋಡಿದವನು ಸುಖದಿಂದ ಏಳಿಗೆ ಹೊಂದುವುದಿಲ್ಲ, ಭೂಮಿಯಲ್ಲಿ ಸರಿಯಾಗಿ ಶ್ರೇಷ್ಠತೆಯನ್ನೂ ಪಡೆಯುವುದಿಲ್ಲ. ಆದ್ದರಿಂದ ಶ್ರೇಷ್ಠನಾದ, ನನ್ನ ಇಷ್ಟದೇವತೆಯಾದ, ಉತ್ಕೃಷ್ಟ ವೇದಗಳನ್ನು ಬೋಧಿಸುವ, ಹಿರಿಯನಾದ ಹಯಗ್ರೀವನೆಂಬ ತೇಜಸ್ಸನ್ನೇ ಆಶ್ರಯಿಸುತ್ತೇನೆ.","vn":18,"h":"ज्येष्ठा","k":["1","111","1","1111","01","111","01","101"]},{"o":["मूलकारणी परावरा वरेण्यदेवता ।","कूलयापिनी भवाब्धितो निमज्जतो जनान् ।","स्थूलसूक्ष्मदृष्टितः पदाश्रितावनी सतां ।","कापि भाति काञ्चनी हयाननाभिधा सदा ॥ १९ ॥"],"d":["मूल कारणी परा","वरा वरेण्य देवता ।","कूल यापिनी भवा","ब्धितो निमज्जतो जनान् ।","स्थूल सूक्ष्म दृष्टितः","पदाश्रितावनी सतां ।","कापि भाति काञ्चनी","हयाननाभिधा सदा ॥"],"e":["mūla kāraṇī parā","varā vareṇya devatā |","kūla yāpinī bhavā","bdhito nimajjato janān |","sthūla sūkṣma dṛṣṭitaḥ","padāśritāvanī satāṃ |","kāpi bhāti kāñcanī","hayānanābhidhā sadā ||"],"s":["मूल-कारणी पर-अवरा वरेण्य-देवता ।","कूल-यापिनी भव-अब्धितः निमज्जतः जनान् ।","स्थूल-सूक्ष्म-दृष्टितः पद-आश्रित-अवनी सताम् ।","का अपि भाति काञ्चनी हय-आनन-अभिधा सदा ॥"],"me":"A golden Light called Hayanana always shines. It is the root cause of all, the higher and the lower, the deity worthy to be chosen. It brings to the shore people sinking in the ocean of worldly life, and with its gross and subtle sight it protects the good who take shelter at its feet.","mk":"ಎಲ್ಲದಕ್ಕೂ ಮೂಲಕಾರಣವಾದ, ಮೇಲಿನ ಮತ್ತು ಕೆಳಗಿನ ಎಲ್ಲವೂ ಆಗಿರುವ, ವರಿಸಲು ಯೋಗ್ಯವಾದ ದೇವತೆಯಾದ, ಸಂಸಾರಸಾಗರದಲ್ಲಿ ಮುಳುಗುತ್ತಿರುವ ಜನರನ್ನು ದಡಕ್ಕೆ ಸೇರಿಸುವ, ಸ್ಥೂಲ ಸೂಕ್ಷ್ಮ ದೃಷ್ಟಿಯಿಂದ ತನ್ನ ಪಾದಗಳನ್ನು ಆಶ್ರಯಿಸಿದ ಸಜ್ಜನರನ್ನು ರಕ್ಷಿಸುವ, ಹಯಾನನನೆಂಬ ಹೆಸರಿನ ಯಾವುದೋ ಒಂದು ಸುವರ್ಣ ತೇಜಸ್ಸು ಸದಾ ಬೆಳಗುತ್ತದೆ.","vn":19,"h":"मूलम्","k":["11","111","11","111","11","11","11","11"]},{"o":["पूर्वभद्रतारया समर्थिते पराक्रमे ।","सर्वभद्रवाचमेव नाशृणोत् कपिर्हतः ।","शर्वमुख्यसर्वदेवशर्मजालदायिने ।","सर्वभद्रवाजिवक्त्रदैवताय ते नमः ॥ २० ॥"],"d":["पूर्व भद्र तारया","समर्थिते पराक्रमे ।","सर्व भद्र वाचमे","व नाशृणोत् कपिर्हतः ।","शर्व मुख्य सर्व देव","शर्म जाल दायिने ।","सर्व भद्र वाजि वक्त्र","दैवताय ते नमः ॥"],"e":["pūrva bhadra tārayā","samarthite parākrame |","sarva bhadra vācame","va nāśṛṇot kapirhataḥ |","śarva mukhya sarva deva","śarma jāla dāyine |","sarva bhadra vāji vaktra","daivatāya te namaḥ ||"],"s":["पूर्व-भद्र-तारया समर्थिते पराक्रमे ।","सर्व-भद्र-वाचम् एव न अशृणोत् कपिः हतः ।","शर्व-मुख्य-सर्व-देव-शर्म-जाल-दायिने ।","सर्व-भद्र-वाजि-वक्त्र-दैवताय ते नमः ॥"],"me":"When Tara, ever auspicious, spoke in support of the valour of Rama, the monkey Vali did not listen to her wholly good words, and he was slain. Salutations to you, the all-auspicious horse-faced deity, who gives a host of joys to all the gods headed by Shiva.","mk":"ಹಿಂದೆ ಮಂಗಳಕರಳಾದ ತಾರೆಯು ಶ್ರೀರಾಮನ ಪರಾಕ್ರಮವನ್ನು ಸಮರ್ಥಿಸಿ ಹೇಳಿದ ಸರ್ವಮಂಗಳಕರವಾದ ಮಾತನ್ನು ಕೇಳದೆ ವಾನರನಾದ ವಾಲಿಯು ಹತನಾದನು. ಶಿವನೇ ಮೊದಲಾದ ಎಲ್ಲ ದೇವತೆಗಳಿಗೆ ಸುಖಸಮೂಹವನ್ನು ಕೊಡುವ, ಸರ್ವಮಂಗಳನಾದ ಹಯಮುಖ ದೇವನೇ, ನಿನಗೆ ನಮಸ್ಕಾರ.","vn":20,"h":"पूर्वाषाढा","k":["11","11","11","111","111","111","111","111"]},{"o":["वैश्वदेवदेवताकतारकोदयश्रियं ।","विश्वमङ्गलं विशुद्धधीविलासकारणम् ।","उत्तरोत्तराभिवृद्धिकारिवारिजेक्षणं ।","भावये तदुत्तमाभिसंस्तुतं हयाननम् ॥ २१ ॥"],"d":["वैश्वदेव देवताक","तारकोदय श्रियं ।","विश्व मङ्गलं विशुद्ध","धी विलास कारणम् ।","उत्तरोत्तराभिवृद्धि","कारि वारिजेक्षणं ।","भावये तदुत्तमा","भिसंस्तुतं हयाननम् ॥"],"e":["vaiśvadeva devatāka","tārakodaya śriyaṃ |","viśva maṅgalaṃ viśuddha","dhī vilāsa kāraṇam |","uttarottarābhivṛddhi","kāri vārijekṣaṇaṃ |","bhāvaye taduttamā","bhisaṃstutaṃ hayānanam ||"],"s":["वैश्वदेव-देवताक-तारक-उदय-श्रियम् ।","विश्व-मङ्गलम् विशुद्ध-धी-विलास-कारणम् ।","उत्तर-उत्तर-अभिवृद्धि-कारि-वारिज-ईक्षणम् ।","भावये तत् उत्तम-अभिसंस्तुतम् हय-आननम् ॥"],"me":"I meditate on that horse-faced Lord, praised by the best of beings. He has the splendour of the rising of the star whose deities are the Vishvedevas. He is the good of the whole world and the cause of the bloom of a pure intellect. His lotus eyes make us grow higher and higher.","mk":"ವಿಶ್ವೇದೇವತೆಗಳು ಅಧಿದೇವತೆಗಳಾಗಿರುವ ನಕ್ಷತ್ರದ ಉದಯದ ಕಾಂತಿಯುಳ್ಳ, ಜಗತ್ತಿಗೆ ಮಂಗಳಕರನಾದ, ಶುದ್ಧವಾದ ಬುದ್ಧಿಯ ವಿಕಾಸಕ್ಕೆ ಕಾರಣನಾದ, ಮೇಲೆ ಮೇಲೆ ಏಳಿಗೆಯನ್ನು ಉಂಟುಮಾಡುವ ಕಮಲನಯನನಾದ, ಉತ್ತಮರಿಂದ ಸ್ತುತಿಸಲ್ಪಟ್ಟ ಆ ಹಯಮುಖನನ್ನು ಧ್ಯಾನಿಸುತ್ತೇನೆ.","vn":21,"h":"उत्तराषाढा","k":["1","01","11","111","","11","1","11"]},{"o":["तारका हरेर्यया यदीयनामकीर्तनं ।","तारकं सतामभीष्टकारकं श्रुतिप्रियम् ।","पूरकं त्रिवर्गिणां मनोरथस्य यत्पदं ।","तारकं तुरङ्गमास्यदैवतं तदाश्रये ॥ २२ ॥"],"d":["तारका हरेर्यया","यदीय नाम कीर्तनं ।","तारकं सतामभी","ष्ट कारकं श्रुति प्रियम् ।","पूरकं त्रिवर्गिणां","मनोरथस्य यत्पदं ।","तारकं तुरङ्गमा","स्य दैवतं तदाश्रये ॥"],"e":["tārakā hareryayā","yadīya nāma kīrtanaṃ |","tārakaṃ satāmabhī","ṣṭa kārakaṃ śruti priyam |","pūrakaṃ trivargiṇāṃ","manorathasya yatpadaṃ |","tārakaṃ turaṅgamā","sya daivataṃ tadāśraye ||"],"s":["तारका हरेः यया यदीय-नाम-कीर्तनम् ।","तारकम् सताम् अभीष्ट-कारकम् श्रुति-प्रियम् ।","पूरकम् त्रि-वर्गिणाम् मनोरथस्य यत्-पदम् ।","तारकम् तुरङ्गम-आस्य-दैवतम् तत् आश्रये ॥"],"me":"Shravana is the star of Hari, through hearing. I take refuge in the horse-faced deity who saves: the singing of his name carries us across, fulfils the wishes of the good and is dear to the Vedas, and his feet fulfil the hopes of those who seek the three aims of life.","mk":"ಶ್ರವಣವು ಹರಿಯ ನಕ್ಷತ್ರ. ಯಾರ ನಾಮಸಂಕೀರ್ತನೆಯು ಸಂಸಾರವನ್ನು ದಾಟಿಸುವುದೋ, ಸಜ್ಜನರ ಇಷ್ಟಾರ್ಥಗಳನ್ನು ನೆರವೇರಿಸುವುದೋ, ವೇದಗಳಿಗೆ ಪ್ರಿಯವಾದುದೋ, ಯಾರ ಪಾದವು ಧರ್ಮಾರ್ಥಕಾಮಗಳನ್ನು ಬಯಸುವವರ ಮನೋರಥವನ್ನು ಪೂರೈಸುವುದೋ, ಆ ರಕ್ಷಕನಾದ ಹಯಮುಖ ದೇವನನ್ನು ಆಶ್ರಯಿಸುತ್ತೇನೆ.","vn":22,"h":"श्रवणम्","k":["1","111","1","1111","1","11","1","111"]},{"o":["वारुणीयधोरणीं सभासु लब्धुमुत्तमां ।","वारुणश्रविष्ठया गरिष्ठतां यदीच्छसि ।","कारणं द्रढिष्ठमस्ति सैन्धवाननं महत् ।","तारणं भवाम्बुधेर्भजस्व साधु सन्ततम् ॥ २३ ॥"],"d":["वारुणीय धोरणीं","सभासु लब्धु मुत्तमां ।","वारुण श्रविष्ठया","गरिष्ठतां यदीच्छसि ।","कारणं द्रढिष्ठ मस्ति","सैन्धवाननं महत् ।","तारणं भवाम्बुधेर्","भजस्व साधु सन्ततम् ॥"],"e":["vāruṇīya dhoraṇīṃ","sabhāsu labdhu muttamāṃ |","vāruṇa śraviṣṭhayā","gariṣṭhatāṃ yadīcchasi |","kāraṇaṃ draḍhiṣṭha masti","saindhavānanaṃ mahat |","tāraṇaṃ bhavāmbudher","bhajasva sādhu santatam ||"],"s":["वारुणीय-धोरणीम् सभासु लब्धुम् उत्तमाम् ।","वारुण-श्रविष्ठया गरिष्ठताम् यदि इच्छसि ।","कारणम् द्रढिष्ठम् अस्ति सैन्धव-आननम् महत् ।","तारणम् भव-अम्बुधेः भजस्व साधु सन्ततम् ॥"],"me":"If you wish to win in assemblies an excellent, flowing stream of speech, and greatness through fame as wide as the waters, the firmest means is the great Light with the face of a Sindhu horse. He is the boat across the ocean of worldly life; worship him well and always.","mk":"ಸಭೆಗಳಲ್ಲಿ ಉತ್ತಮವಾದ ವಾಕ್ಪ್ರವಾಹವನ್ನೂ, ಸಾಗರದಷ್ಟು ವಿಸ್ತಾರವಾದ ಕೀರ್ತಿಯಿಂದ ಹಿರಿಮೆಯನ್ನೂ ಪಡೆಯಲು ನೀನು ಬಯಸಿದರೆ, ಅದಕ್ಕೆ ಅತ್ಯಂತ ದೃಢವಾದ ಕಾರಣವು ಸಿಂಧೂದೇಶದ ಅಶ್ವಮುಖವುಳ್ಳ ಮಹಾ ತೇಜಸ್ಸು. ಸಂಸಾರಸಾಗರವನ್ನು ದಾಟಿಸುವ ಅವನನ್ನು ಸದಾ ಚೆನ್ನಾಗಿ ಭಜಿಸು.","vn":23,"h":"श्रविष्ठा","k":["1","101","1","11","10","11","1","111"]},{"o":["शातकुम्भलग्नशोभितारहारवक्षसं ।","शातिताघसञ्चयं शताभिधानशोभितम् ।","आधिशातनं शतं भिषग्वरं समा वयं ।","संश्रयेम वाजिवक्त्रमक्षमेण शाश्वतम् ॥ २४ ॥"],"d":["शातकुम्भ लग्न शो","भि तार हार वक्षसं ।","शातिताघ सञ्चयं","शताभिधान शोभितम् ।","आधि शातनं शतं","भिषग्वरं समा वयं ।","संश्रयेम वाजि वक्त्र","मक्षमेण शाश्वतम् ॥"],"e":["śātakumbha lagna śo","bhi tāra hāra vakṣasaṃ |","śātitāgha sañcayaṃ","śatābhidhāna śobhitam |","ādhi śātanaṃ śataṃ","bhiṣagvaraṃ samā vayaṃ |","saṃśrayema vāji vaktra","makṣameṇa śāśvatam ||"],"s":["शातकुम्भ-लग्न-शोभि-तार-हार-वक्षसम् ।","शातित-अघ-सञ्चयम् शत-अभिधान-शोभितम् ।","आधि-शातनम् शतम् भिषक्-वरम् समाः वयम् ।","संश्रयेम वाजि-वक्त्रम् अक्षमेण शाश्वतम् ॥"],"me":"For a hundred years let us eagerly take refuge in the eternal horse-faced Lord, the best of physicians, who destroys the ills of the mind. His chest shines with a pearl necklace set in gold; he has destroyed the mass of sins, and he is adorned with a hundred names.","mk":"ಚಿನ್ನದಲ್ಲಿ ಕೂಡಿಸಿದ ಹೊಳೆಯುವ ಮುತ್ತಿನ ಹಾರದಿಂದ ಶೋಭಿಸುವ ಎದೆಯುಳ್ಳ, ಪಾಪರಾಶಿಯನ್ನು ನಾಶಮಾಡಿದ, ನೂರಾರು ನಾಮಗಳಿಂದ ಶೋಭಿಸುವ, ಮಾನಸಿಕ ವ್ಯಥೆಗಳನ್ನು ನಾಶಮಾಡುವ ವೈದ್ಯಶ್ರೇಷ್ಠನಾದ ಶಾಶ್ವತ ಹಯಮುಖನನ್ನು ನಾವು ನೂರು ವರ್ಷಗಳ ಕಾಲ ಉತ್ಸಾಹದಿಂದ ಆಶ್ರಯಿಸೋಣ.","vn":24,"h":"शतभिषक्","k":["11","1111","0","11","11","111","11","11"]},{"o":["पूर्वदेवनाशनं सुधीवरप्रियं हितं ।","श्रेष्ठवेदसारभूतमद्भुतं रसालयम् ।","प्रौष्ठपद्यमस्तु संस्तुवानमानवप्रियं ।","हेषितं तुरङ्गमास्यदैवतस्य काङ्क्षितम् ॥ २५ ॥"],"d":["पूर्व देव नाशनं","सुधी वर प्रियं हितं ।","श्रेष्ठ वेद सार भूत","मद्भुतं रसालयम् ।","प्रौष्ठपद्य मस्तु सं","स्तुवान मानव प्रियं ।","हेषितं तुरङ्गमा","स्य दैवतस्य काङ्क्षितम् ॥"],"e":["pūrva deva nāśanaṃ","sudhī vara priyaṃ hitaṃ |","śreṣṭha veda sāra bhūta","madbhutaṃ rasālayam |","prauṣṭhapadya mastu saṃ","stuvāna mānava priyaṃ |","heṣitaṃ turaṅgamā","sya daivatasya kāṅkṣitam ||"],"s":["पूर्व-देव-नाशनम् सुधी-वर-प्रियम् हितम् ।","श्रेष्ठ-वेद-सार-भूतम् अद्भुतम् रस-आलयम् ।","प्रौष्ठपद्यम् अस्तु संस्तुवान-मानव-प्रियम् ।","हेषितम् तुरङ्गम-आस्य-दैवतस्य काङ्क्षितम् ॥"],"me":"May the longed-for neigh of the horse-faced deity be ours, as auspicious as the star Proshthapada. That neigh destroyed the demons; it is dear and good to the best of the wise; it is the essence of the best Vedas, wonderful, a home of sweetness, and dear to the people who praise him.","mk":"ಅಸುರರನ್ನು ನಾಶಮಾಡಿದ, ಜ್ಞಾನಿಶ್ರೇಷ್ಠರಿಗೆ ಪ್ರಿಯವೂ ಹಿತವೂ ಆದ, ಶ್ರೇಷ್ಠ ವೇದಗಳ ಸಾರವಾದ, ಅದ್ಭುತವಾದ, ರಸಕ್ಕೆ ಆಲಯವಾದ, ಸ್ತುತಿಸುವ ಜನರಿಗೆ ಪ್ರಿಯವಾದ, ಎಲ್ಲರೂ ಬಯಸುವ ಹಯಮುಖ ದೇವನ ಹೇಷಾರವವು ಪ್ರೋಷ್ಠಪದಾ ನಕ್ಷತ್ರದಂತೆ ನಮಗೆ ಮಂಗಳಕರವಾಗಲಿ.","vn":25,"h":"पूर्वप्रोष्ठपदा","k":["11","1111","111","11","01","111","1","111"]},{"o":["प्रौष्ठपद्यमुत्तरं सदा लभेय भूतले ।","शिष्टसंहितं लघिष्ठजन्तुजाततारकम् ।","सौष्ठवादियुक्तमार्गनिष्ठशिष्टतुष्टिदं ।","प्रेष्ठमन्यदस्ति नैव वागधीश्वरादहो ॥ २६ ॥"],"d":["प्रौष्ठपद्य मुत्तरं","सदा लभेय भूतले ।","शिष्ट संहितं लघिष्ठ","जन्तु जात तारकम् ।","सौष्ठवादि युक्त मार्ग","निष्ठ शिष्ट तुष्टिदं ।","प्रेष्ठ मन्यदस्ति नैव","वागधीश्वरादहो ॥"],"e":["prauṣṭhapadya muttaraṃ","sadā labheya bhūtale |","śiṣṭa saṃhitaṃ laghiṣṭha","jantu jāta tārakam |","sauṣṭhavādi yukta mārga","niṣṭha śiṣṭa tuṣṭidaṃ |","preṣṭha manyadasti naiva","vāgadhīśvarādaho ||"],"s":["प्रौष्ठपद्यम् उत्तरम् सदा लभेय भूतले ।","शिष्ट-संहितम् लघिष्ठ-जन्तु-जात-तारकम् ।","सौष्ठव-आदि-युक्त-मार्ग-निष्ठ-शिष्ट-तुष्टि-दम् ।","प्रेष्ठम् अन्यत् अस्ति न एव वाक्-अधीश्वरात् अहो ॥"],"me":"May I always gain on this earth the blessing of the later Proshthapada star, honoured by the learned, which saves even the lowliest of creatures and gives joy to the learned who stand firm on the path of excellence. Ah, there is nothing dearer than the Lord of speech.","mk":"ಶಿಷ್ಟರಿಂದ ಮಾನ್ಯವಾದ, ಅತ್ಯಂತ ಕೀಳಾದ ಜೀವಿಗಳನ್ನೂ ದಾಟಿಸುವ, ಶ್ರೇಷ್ಠತೆಯೇ ಮೊದಲಾದವುಗಳಿಂದ ಕೂಡಿದ ಮಾರ್ಗದಲ್ಲಿ ನಿಷ್ಠರಾದ ಶಿಷ್ಟರಿಗೆ ಸಂತೋಷವನ್ನು ಕೊಡುವ ಉತ್ತರ ಪ್ರೋಷ್ಠಪದಾ ನಕ್ಷತ್ರದ ಅನುಗ್ರಹವನ್ನು ನಾನು ಭೂಮಿಯಲ್ಲಿ ಸದಾ ಪಡೆಯುವಂತಾಗಲಿ. ಆಹಾ, ವಾಗೀಶ್ವರನಾದ ಹಯಗ್ರೀವನಿಗಿಂತ ಪ್ರಿಯವಾದುದು ಬೇರೊಂದಿಲ್ಲ.","vn":26,"h":"उत्तरप्रोष्ठपदा","k":["0","111","11","111","01","111","01","1"]},{"o":["रेवतीभरङ्गराजराजमानतारकं ।","साधुबृन्दसन्नुतं वरप्रदानविश्रुतम् ।","गार्गिरीशसन्नुतं रमानिधिं हयाननं ।","सेवितुं यतेऽधुनैव गोप्तुमात्मसन्ततिम् ॥ २७ ॥"],"d":["रेवतीभ रङ्ग राज","राजमान तारकं ।","साधु बृन्द सन्नुतं","वर प्रदान विश्रुतम् ।","गार्गिरीश सन्नुतं","रमा निधिं हयाननं ।","सेवितुं यतेऽधुनै","व गोप्तु मात्म सन्ततिम् ॥"],"e":["revatībha raṅga rāja","rājamāna tārakaṃ |","sādhu bṛnda sannutaṃ","vara pradāna viśrutam |","gārgirīśa sannutaṃ","ramā nidhiṃ hayānanaṃ |","sevituṃ yate'dhunai","va goptu mātma santatim ||"],"s":["रेवती-भ-रङ्गराज-राजमान-तारकम् ।","साधु-बृन्द-सन्नुतम् वर-प्रदान-विश्रुतम् ।","गार्गिरीश-सन्नुतम् रमा-निधिम् हय-आननम् ।","सेवितुम् यते अधुना एव गोप्तुम् आत्म-सन्ततिम् ॥"],"me":"Even now I strive to serve the horse-faced Lord, the treasure of Lakshmi, so that he may protect my line. His star is Revati, the star made glorious by Ranganatha. He is praised by the hosts of the good, famed for granting boons, and praised by sages such as Gargi.","mk":"ರಂಗರಾಜನಿಂದ ಬೆಳಗುವ ರೇವತೀ ನಕ್ಷತ್ರವುಳ್ಳ, ಸಜ್ಜನರ ಸಮೂಹದಿಂದ ಸ್ತುತಿಸಲ್ಪಟ್ಟ, ವರಗಳನ್ನು ಕೊಡುವುದರಲ್ಲಿ ಪ್ರಸಿದ್ಧನಾದ, ಗಾರ್ಗಿಯೇ ಮೊದಲಾದ ಋಷಿಗಳಿಂದ ಸ್ತುತನಾದ, ಲಕ್ಷ್ಮಿಗೆ ನಿಧಿಯಾದ ಹಯಮುಖನನ್ನು ನನ್ನ ವಂಶವನ್ನು ರಕ್ಷಿಸುವುದಕ್ಕಾಗಿ ಈಗಲೇ ಸೇವಿಸಲು ಪ್ರಯತ್ನಿಸುತ್ತೇನೆ.","vn":27,"h":"रेवती","k":["00","11","11","111","1","111","1","1011"]},{"o":["शश्वदश्वकन्धरस्य सेवनं ततोऽभिजित् ।","पश्वपत्यगेन दारपोषणं ततोऽभिजित् ।","विश्वबन्धुरश्वबन्धुराशु कीर्त्यते यदा ।","विश्वतो जयं लभेत निश्चितं स विश्वजित् ॥ २८ ॥"],"d":["शश्वदश्व कन्धर","स्य सेवनं ततोऽभिजित् ।","पश्वपत्यगेन दार","पोषणं ततोऽभिजित् ।","विश्व बन्धु रश्व बन्धु","राशु कीर्त्यते यदा ।","विश्वतो जयं लभे","त निश्चितं स विश्वजित् ॥"],"e":["śaśvadaśva kandhara","sya sevanaṃ tato'bhijit |","paśvapatyagena dāra","poṣaṇaṃ tato'bhijit |","viśva bandhu raśva bandhu","rāśu kīrtyate yadā |","viśvato jayaṃ labhe","ta niścitaṃ sa viśvajit ||"],"s":["शश्वत् अश्व-कन्धरस्य सेवनम् ततः अभिजित् ।","पशु-अपत्य-अगेन दार-पोषणम् ततः अभिजित् ।","विश्व-बन्धुः अश्व-बन्धुः आशु कीर्त्यते यदा ।","विश्वतः जयम् लभेत निश्चितम् सः विश्वजित् ॥"],"me":"Constant service of the horse-necked Lord brings victory; from it also comes success in supporting one's wife with cattle, children and a home. But when the friend of the world, the horse-faced kinsman, is quickly praised, one surely wins victory on every side, and becomes a conqueror of all.","mk":"ಹಯಗ್ರೀವನ ನಿರಂತರ ಸೇವೆಯಿಂದ ಜಯವು ಲಭಿಸುತ್ತದೆ. ಪಶುಗಳು, ಮಕ್ಕಳು, ಮನೆ ಇವುಗಳಿಂದ ಪತ್ನಿಯನ್ನು ಪೋಷಿಸುವುದೂ ಅದರಿಂದಲೇ ಜಯವಾಗುತ್ತದೆ. ಜಗದ್ಬಂಧುವಾದ ಅಶ್ವಮುಖ ಬಂಧುವನ್ನು ಬೇಗನೆ ಕೀರ್ತಿಸಿದಾಗ, ಅವನು ನಿಶ್ಚಯವಾಗಿ ಎಲ್ಲೆಡೆಯಿಂದ ಜಯವನ್ನು ಪಡೆಯುತ್ತಾನೆ; ಅವನೇ ವಿಶ್ವಜಿತ್ ಆಗುತ್ತಾನೆ.","vn":28,"h":"अभिजित्","k":["1","111","1","11","101","111","11","1111"]},{"o":["श्रीनिवासराघवेण दिव्यदृष्टिमिच्छता ।","श्रीहयाननस्य पादपङ्कजं समर्चता ।","चापलादियं कृतात्रिवंशजेन शोभना ।","भातु वाजिवक्त्रतारमालिका सतां मुदे ॥ २९ ॥"],"d":["श्रीनिवास राघवेण","दिव्य दृष्टि मिच्छता ।","श्रीहयाननस्य पाद","पङ्कजं समर्चता ।","चापलादियं कृता","त्रि वंशजेन शोभना ।","भातु वाजि वक्त्र तार","मालिका सतां मुदे ॥"],"e":["śrīnivāsa rāghaveṇa","divya dṛṣṭi micchatā |","śrīhayānanasya pāda","paṅkajaṃ samarcatā |","cāpalādiyaṃ kṛtā","tri vaṃśajena śobhanā |","bhātu vāji vaktra tāra","mālikā satāṃ mude ||"],"s":["श्रीनिवास-राघवेण दिव्य-दृष्टिम् इच्छता ।","श्री-हय-आननस्य पाद-पङ्कजम् समर्चता ।","चापलात् इयम् कृता अत्रि-वंशजेन शोभना ।","भातु वाजि-वक्त्र-तार-मालिका सताम् मुदे ॥"],"me":"This lovely garland of stars for the horse-faced Lord was made, out of eagerness, by Srinivasa Raghava, born in the line of Atri, who longs for the Lord's divine glance and worships the lotus feet of Sri Hayanana. May it shine for the joy of the good.","mk":"ದಿವ್ಯ ಕಟಾಕ್ಷವನ್ನು ಬಯಸುವ, ಶ್ರೀ ಹಯಾನನನ ಪಾದಕಮಲಗಳನ್ನು ಅರ್ಚಿಸುವ, ಅತ್ರಿವಂಶದಲ್ಲಿ ಜನಿಸಿದ ಶ್ರೀನಿವಾಸರಾಘವನು ಉತ್ಸಾಹದಿಂದ ರಚಿಸಿದ ಈ ಸುಂದರವಾದ ಹಯಮುಖನ ನಕ್ಷತ್ರಮಾಲಿಕೆಯು ಸಜ್ಜನರ ಸಂತೋಷಕ್ಕಾಗಿ ಬೆಳಗಲಿ.","vn":29,"k":["1","101","1","11","1","111","111","111"]},{"o":["इति श्रीलक्ष्मीहयवदननक्षत्रमालिका समाप्ता ॥"],"d":["इति श्री लक्ष्मी हयवदन","नक्षत्र मालिका समाप्ता ॥"],"e":["iti śrī lakṣmī hayavadana","nakṣatra mālikā samāptā ||"],"s":["इति श्री-लक्ष्मी-हयवदन-नक्षत्र-मालिका समाप्ता ॥"],"me":"Here ends the Sri Lakshmi Hayavadana Nakshatramalika.","mk":"ಇಲ್ಲಿಗೆ ಶ್ರೀ ಲಕ್ಷ್ಮೀಹಯವದನ ನಕ್ಷತ್ರಮಾಲಿಕೆಯು ಸಮಾಪ್ತವಾಯಿತು.","vn":"","k":["111","111"]}]}];
+
+/* generators */
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const kn=t=>[...t].map(c=>{const o=c.codePointAt(0);return (o>=0x0901&&o<=0x094D)||(o>=0x0966&&o<=0x096F)?String.fromCodePoint(o+0x380):c}).join('');
+const ECHO={ai:'i',au:'u','ā':'a','ī':'i','ū':'u',a:'a',i:'i',u:'u',e:'e',o:'o','ṛ':'i'};
+const simple=t=>t.replace(/(ai|au|ā|ī|ū|a|i|u|e|o|ṛ)ḥ(\s*\|*\s*)$/,(m,v,s)=>v+'ḥ'+ECHO[v]+s).replace(/ch|c/g,m=>m==='ch'?'chh':'ch').replace(/ā/g,'aa').replace(/ī/g,'ee').replace(/ū/g,'oo').replace(/ṛ/g,'ru').replace(/ṣ/g,'Sh').replace(/ś/g,'sh').replace(/ṃ/g,'m').replace(/ḥ/g,'h').replace(/ṭ/g,'T').replace(/ḍ/g,'D').replace(/ṇ/g,'N').replace(/[ñṅ]/g,'n');
+const num=n=>String(n).replace(/\d/g,d=>String.fromCodePoint(0x0966+ +d));
+const nb=s=>s.replace(/ ([।॥|]+)/g,'\u00a0$1').replace(/([॥|]+) ([०-९0-9]+) ([॥|]+)/g,'$1\u00a0$2\u00a0$3');
+const pada=(t,m)=>{let j=0;return nb(esc(t).split(' ').reduce((a,w,i)=>i?a+(m&&m[j++]==='0'?'<span class="g"> </span>':' ')+w:w,''))};
+const lines=(p,f,k)=>Array.from({length:p.length>>1},(_,x)=>2*x).map(i=>`<p class="ln"><span class="pd">${pada(f(p[i]),k&&k[i])},</span> <span class="pd">${pada(f(p[i+1]),k&&k[i+1])}</span></p>`).join('');
+const plain=(arr)=>arr.map(l=>`<p>${nb(esc(l))}</p>`).join('');
+const verseHTML=(v,i,n,k=v.vn===undefined?i+1:v.vn)=>`<section class="verse" data-sarga="${n}" aria-label="${k===''?'Unnumbered line':`Verse ${k}`}">
+  <div class="num">${k===''?'':num(k)}<span>${k===''?'':`Verse ${k}`}${v.m?' · '+esc(v.m):''}</span></div>
+  <div>
+    ${v.h?`<p class="spk" lang="sa">${esc(v.h)} · <span lang="sa-Knda">${kn(v.h)}</span></p>`:''}
+    <div class="blk orig" lang="sa"><p class="lbl">Devanagari (as printed)</p>${plain(v.o)}</div>
+    <div class="blk dev" lang="sa"><p class="lbl">Devanagari (chanting split)</p>${lines(v.d,x=>x,v.k)}</div>
+    <div class="blk kan" lang="sa-Knda"><p class="lbl">Kannada (chanting split)</p>${lines(v.d,kn,v.k)}</div>
+    <div class="blk iast" lang="sa-Latn"><p class="lbl">English (IAST, exact)</p>${lines(v.e,x=>x,v.k)}</div>
+    <div class="blk simp" lang="sa-Latn"><p class="lbl">English (simple)</p>${lines(v.e,simple,v.k)}</div>
+    <div class="blk vib" lang="sa"><p class="lbl">Sandhi vibhajanam</p>${plain(v.s)}</div>
+    <div class="blk mean"><p class="me"><b>English</b>${esc(v.me)}</p><p class="mk" lang="kn"><b>ಕನ್ನಡ</b>${esc(v.mk)}</p></div>
+  </div>
+</section>`;
+
+/* render */
+$('verses').innerHTML=SARGAS.map(sg=>`<h2 class="sh" id="sarga-${sg.n}">${esc(sg.name)} · ${esc(sg.t)}</h2>`+sg.verses.map((v,i)=>verseHTML(v,i,sg.n)).join('')).join('');
+const opt=SARGAS.map(sg=>`<option value="${sg.n}">${esc(sg.t)} · ${(c=>c?c+' verses':sg.verses.length+' lines')(sg.verses.filter(v=>v.vn!=='').length)}</option>`).join('');
+$('goto').innerHTML=opt;$('sarga').innerHTML=opt;
+$('range').textContent="\u015ar\u012b Sev\u0101 Sw\u0101mi \u00b7 29 verses";
+
+/* settings */
+const BLOCKS=[["orig","Devanagari"],["dev","Devanagari split"],["kan","Kannada split"],["iast","English split (IAST)"],["simp","English split (simple)"],["vib","Sandhi vibhajanam"],["me","English meaning"],["mk","Kannada meaning"]];
+const DEF_HIDE=["dev","kan","iast","simp","vib","mk"];
+let st={fs:1,hide:DEF_HIDE.slice(),mode:"auto",split:"full",v:2};
+try{const sv=JSON.parse(localStorage.getItem('sk-settings')||'{}');if(sv.v!==2){sv.hide=DEF_HIDE.slice();sv.v=2}st=Object.assign(st,sv)}catch(e){}
+if(st.hide.includes('mean'))st.hide=st.hide.filter(x=>x!=='mean').concat(['me','mk']);
+const keep=()=>{try{localStorage.setItem('sk-settings',JSON.stringify(st))}catch(e){}};
+const apply=()=>{const r=document.documentElement;if(st.mode==='light'||st.mode==='dark')r.setAttribute('data-mode',st.mode);else r.removeAttribute('data-mode');document.querySelectorAll('.mode button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===(st.mode||'auto'))));r.style.setProperty('--fs',st.fs);document.body.classList.toggle('mid',st.split==='mid');document.querySelectorAll('.seg [data-s]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.s===(st.split||'full'))));BLOCKS.forEach(([k])=>document.body.classList.toggle('no-'+k,st.hide.includes(k)))};
+$('chips').innerHTML=BLOCKS.map(([k,l])=>`<label><input type="checkbox" id="show-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
+/* the same three split scripts again in the sticky bar, so they can be switched while reading */
+const QS=[["dev","Devanagari"],["kan","Kannada"],["simp","English"]];
+$('qs').innerHTML='<span>Split</span>'+QS.map(([k,l])=>`<label><input type="checkbox" id="qs-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
+const navH=()=>document.querySelector('.jump').offsetHeight;
+/* hold an element at a height while verses above and around it take their real size (content-visibility, fonts) */
+let holdId=0;
+const hold=(el,y)=>{const id=++holdId;let ok=0,k=0;const step=()=>{if(id!==holdId)return;const d=el.getBoundingClientRect().top-y();if(Math.abs(d)>1){window.scrollBy(0,d);ok=0}else ok++;if(ok<10&&k++<120)requestAnimationFrame(step)};step()};
+['wheel','touchstart','mousedown','keydown'].forEach(ev=>window.addEventListener(ev,()=>{holdId++},{passive:true}));
+const show=(k,on)=>{
+  const stuck=document.querySelector('.jump').getBoundingClientRect().top<=0;
+  const at=stuck&&[...document.querySelectorAll('.verse')].find(v=>v.getBoundingClientRect().bottom>navH()+40);
+  const y=at&&at.getBoundingClientRect().top;
+  st.hide=st.hide.filter(x=>x!==k);if(!on)st.hide.push(k);
+  ['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=on});
+  apply();keep();
+  if(at)hold(at,()=>Math.max(y,navH()+8-at.offsetHeight/2));
+};
+BLOCKS.forEach(([k])=>$('show-'+k).addEventListener('change',e=>show(k,e.target.checked)));
+QS.forEach(([k])=>$('qs-'+k).addEventListener('change',e=>show(k,e.target.checked)));
+const size=d=>{st.fs=Math.min(1.8,Math.max(0.7,Math.round((st.fs+d)*10)/10));apply();keep()};
+$('smaller').addEventListener('click',()=>size(-0.1));
+$('bigger').addEventListener('click',()=>size(0.1));
+$('reset').addEventListener('click',()=>{st.fs=1;apply();keep()});
+document.querySelectorAll('.mode button').forEach(b=>b.addEventListener('click',()=>{st.mode=b.dataset.m;apply();keep()}));
+document.querySelectorAll('.seg [data-s]').forEach(b=>b.addEventListener('click',()=>{st.split=b.dataset.s;apply();keep()}));
+apply();
+/* Unselect all leaves one text on the page: the one chosen beside it, the same choice on every page */
+const BASE={sa:'orig',kn:'kan'};
+let base='sa';try{if(localStorage.getItem('sk-base')==='kn')base='kn'}catch(e){}
+const baseUi=()=>document.querySelectorAll('#baseSeg button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.k===base)));
+const onlyBase=()=>{st.hide=BLOCKS.map(([k])=>k).filter(k=>k!==BASE[base]);st.base=base;BLOCKS.forEach(([k])=>['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=!st.hide.includes(k)}));apply();keep()};
+const swapBase=()=>{const old=BASE[base==='kn'?'sa':'kn'];st.hide=st.hide.filter(k=>k!==BASE[base]&&k!==old).concat(old);st.base=base;[BASE[base],old].forEach(k=>['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=k!==old}));apply();keep()};
+$('clearBtn').addEventListener('click',onlyBase);
+document.querySelectorAll('#baseSeg button').forEach(x=>x.addEventListener('click',()=>{base=x.dataset.k;try{localStorage.setItem('sk-base',base)}catch(e){}baseUi();swapBase()}));
+baseUi();if((st.base||'sa')!==base)swapBase();
+/* typical verse height for off-screen verses, so scrolling stays steady (content-visibility) */
+const est=()=>{const H=innerHeight,vs=[...document.querySelectorAll('.verse')].map(v=>v.getBoundingClientRect()).filter(r=>r.bottom>-H&&r.top<4*H&&r.height>50).map(r=>r.height);if(vs.length)document.documentElement.style.setProperty('--vh',Math.round(vs.reduce((a,b)=>a+b,0)/vs.length)+'px')};
+const est2=()=>requestAnimationFrame(est);
+est2();let rt;window.addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(est2,300)});
+document.querySelectorAll('.tools button,.base button,#chips input,#qs input').forEach(x=>x.addEventListener(x.tagName==='INPUT'?'change':'click',est2));
+
+/* go to sarga */
+let at='';
+const jump=n=>{const t=$('sarga-'+n);if(!t)return;$('goto').value=String(n);at=String(n);hold(t,()=>navH()+8);try{history.replaceState(null,'','#sarga-'+n)}catch(e){}};
+const bar=()=>document.documentElement.style.setProperty('--nav',navH()+'px');
+bar();window.addEventListener('resize',bar);
+$('goto').addEventListener('change',()=>{mark();jump($('goto').value)});
+$('goBtn').addEventListener('click',()=>{const t=$('sarga-'+$('goto').value);if(t&&Math.abs(t.getBoundingClientRect().top-navH()-8)>20)mark();jump($('goto').value)});
+$('topBtn').addEventListener('click',()=>{mark();holdId++;window.scrollTo(0,0)});
+/* Back: after a Go or Top, to the place you were reading; otherwise to the page you came from */
+const trail=[];
+const mark=()=>{const h=navH(),v=[...document.querySelectorAll('.verse')].find(x=>x.getBoundingClientRect().bottom>h+40);
+  trail.push(scrollY<5||!v||v.getBoundingClientRect().top>innerHeight?null:[v,v.getBoundingClientRect().top,at])};
+$('backBtn').addEventListener('click',()=>{
+  if(trail.length){const t=trail.pop();if(t){hold(t[0],()=>t[1]);if(t[2])$('goto').value=at=t[2]}else{holdId++;window.scrollTo(0,0)}return}
+  let from='';try{const u=new URL(document.referrer);if(u.origin===location.origin&&u.pathname!==location.pathname)from=u.href}catch(e){}
+  if(from&&history.length>1)history.back();else location.href=from||'index.html'});
+
+const fromHash=()=>{const m=/^#sarga-(\d+)$/.exec(location.hash);if(m&&$('sarga-'+m[1])){$('goto').value=m[1];jump(m[1])}};
+window.addEventListener('hashchange',fromHash);fromHash();
+
+/* saving */
+const msg=t=>{$('saveMsg').textContent=t};
+const shownList=()=>BLOCKS.filter(([k])=>!st.hide.includes(k)).map(([,l])=>l).join(', ');
+const fname=(n,ext)=>`Lakshmi-Hayavadana-Nakshatramalika.${ext}`;
+const sargaBody=n=>{
+  const sg=SARGAS.find(x=>String(x.n)===String(n));
+  const wrap=document.createElement('div');
+  wrap.innerHTML=`<h2>${esc(sg.name)} · ${esc(sg.t)}</h2><p class="sub">Lakshmi Hayavadana Nakshatramalika · ${(c=>c?c+' verses':sg.verses.length+' lines')(sg.verses.filter(v=>v.vn!=='').length)} · ${esc(shownList())}</p>`+sg.verses.map((v,i)=>verseHTML(v,i,sg.n)).join('');
+  st.hide.forEach(k=>wrap.querySelectorAll('.'+k).forEach(el=>el.remove()));
+  wrap.querySelectorAll('.mean').forEach(el=>{if(!el.children.length)el.remove()});
+  if(st.split==='mid')wrap.querySelectorAll('.g').forEach(el=>el.remove());
+  return wrap;
+};
+const errText=e=>e&&e.code==='declined'?'Download cancelled.':e&&e.code==='rate_limited'?'A download is already waiting for your answer.':'This view cannot save files. Open the page on claude.ai in a browser to download.';
+let dl=null,lib=null;
+const loadLib=()=>lib||(lib=new Promise((res,rej)=>{const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js';sc.onload=()=>res(window.html2pdf);sc.onerror=()=>{lib=null;rej(new Error('load'))};document.head.appendChild(sc)}));
+const busy=async(btn,fn)=>{if(!dl){msg('Downloads work when the page is opened on claude.ai by a signed-in viewer.');return}btn.disabled=true;try{await fn()}catch(e){msg(e&&e.message==='load'?'Could not load the PDF maker. Check your connection and try again.':errText(e))}finally{btn.disabled=false}};
+const css=()=>[...document.querySelectorAll('style:not(#fonts)')].find(x=>x.textContent.includes('VOICE')).textContent;
+let FONTS='';fetch('fonts.css').then(r=>r.text()).then(t=>{FONTS=t}).catch(()=>{});
+const fontLink=()=>`<style id="fonts">${FONTS}</style>`;
+
+$('pdfBtn').addEventListener('click',()=>busy($('pdfBtn'),async()=>{
+  const n=$('sarga').value,paper=$('paper').value;
+  msg('Preparing the PDF…');
+  const h2p=await loadLib();await document.fonts.ready;
+  const box=sargaBody(n);box.className='print';
+  const stage=document.createElement('div');stage.className='offstage';stage.appendChild(box);document.body.appendChild(stage);
+  try{
+    const blob=await h2p().set({margin:[12,12,14,12],image:{type:'jpeg',quality:0.95},html2canvas:{scale:2,backgroundColor:'#ffffff',scrollX:0,scrollY:0,windowWidth:800},jsPDF:{unit:'mm',format:paper,orientation:'portrait'},pagebreak:{mode:['css'],avoid:'.verse'}}).from(box).outputPdf('blob');
+    msg('Confirm the download to save it.');
+    await dl.save({filename:fname(n,'pdf'),data:blob});
+    msg('PDF saved: '+fname(n,'pdf'));
+  }finally{stage.remove()}
+}));
+
+$('htmlBtn').addEventListener('click',()=>busy($('htmlBtn'),async()=>{
+  const n=$('sarga').value,paper=$('paper').value;
+  const doc=`<!DOCTYPE html><html lang="sa"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${fname(n,'html')}</title>${fontLink()}<style>${css()}
+:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--gold:#d99a22!important;--panel:#f6efe4!important;--fs:${st.fs}}
+body{max-width:760px;margin:24px auto;padding:0 16px}
+@page{size:${paper==='a4'?'A4':'letter'};margin:14mm}
+@media print{body{margin:0;max-width:none}}
+</style></head><body class="pdoc">${sargaBody(n).innerHTML}</body></html>`;
+  msg('Confirm the download to save it.');
+  await dl.save({filename:fname(n,'html'),data:doc});
+  msg('Saved '+fname(n,'html')+'. Open it and choose Print, then Save as PDF.');
+}));
+
+$('offBtn').addEventListener('click',()=>busy($('offBtn'),async()=>{
+  const strip=sel=>{const c=document.querySelector(sel).cloneNode(true);c.querySelectorAll('#chips,#qs,#verses,#goto,#sarga,#range').forEach(x=>x.innerHTML='');return c.outerHTML};
+  const doc=`<!DOCTYPE html>
+<html lang="sa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(document.title)}</title>
+${fontLink()}
+<style>${css()}</style>
+</head>
+<body>
+${strip('header')}
+${strip('nav.jump')}
+${strip('main')}
+${strip('footer')}
+<script>${$('app').textContent}<\/script>
+</body>
+</html>`;
+  msg('Confirm the download to save it.');
+  await dl.save({filename:'Lakshmi-Hayavadana-Nakshatramalika-chanting.html',data:doc});
+  msg('Saved Lakshmi-Hayavadana-Nakshatramalika-chanting.html. Share this one file; anyone can open it in a web browser, no sign-in needed.');
+}));
+
+const only=n=>{let s=$('printOnly');if(!s){s=document.createElement('style');s.id='printOnly';document.head.appendChild(s)}
+  s.textContent=n?`@media print{.verse:not([data-sarga="${n}"]),.sh:not(#sarga-${n}){display:none!important}#sarga-${n}{break-before:auto!important;page-break-before:auto!important}}`:''};
+window.addEventListener('afterprint',()=>only(''));
+$('printBtn').addEventListener('click',()=>{only($('sarga').value);window.print()});
+$('printAllBtn').addEventListener('click',()=>{
+  const n=SARGAS.reduce((a,s)=>a+s.verses.length,0);
+  if(n>300&&!confirm(`The whole text is ${n} verses, so the PDF will be very long. To make it shorter, untick the scripts you don't need first. Continue?`))return;
+  only('');window.print();
+});
+
+if(!(window.claude&&window.claude.use)){
+  ['pdfBtn','htmlBtn','offBtn','paper'].forEach(id=>$(id).hidden=true);
+}else{
+  (async()=>{try{dl=await window.claude.use('downloads')}catch(e){dl=null}
+    if(!dl)msg('Downloads work when the page is opened on claude.ai by a signed-in viewer.')})();
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+n: 92
+name: caupāī
+t: Doha 91
+source: https://www.prapatti.com/slokas/english/Raamacharitamaanasa/ayodhyaakaanda.pdf (Sunder Kidambi)
+lang: awadhi
+
+@ 1
+bibidha basana / upadhāna turāī̐ / chīra phēna / mṛdu bisada suhāī̐ / taha̐ siya rāmu / sayana nisi karahī̐ / nija chabi rati / manōja madu harahī̐
+s: bibidha basana upadhāna turāī̐ // chīra phēna mṛdu bisada suhāī̐ // taha̐ siya rāmu sayana nisi karahī̐ // nija chabi rati manōja madu harahī̐
+me: "There are coverlets of many kinds, pillows and quilts, soft, white and lovely as the foam of milk. There Sita and Rama used to sleep at night, outshining with their beauty the pride of Rati and Kama."
+mk: "ಅಲ್ಲಿ ಹಾಲಿನ ನೊರೆಯಂತೆ ಮೃದುವಾದ, ಬೆಳ್ಳಗಿನ, ಸುಂದರವಾದ ಬಗೆಬಗೆಯ ಹೊದಿಕೆಗಳು, ದಿಂಬುಗಳು, ಹಾಸುಗಳು ಇವೆ. ಅಲ್ಲಿ ಸೀತಾರಾಮರು ರಾತ್ರಿ ಮಲಗುತ್ತಿದ್ದರು; ತಮ್ಮ ಸೌಂದರ್ಯದಿಂದ ರತಿ ಮನ್ಮಥರ ಗರ್ವವನ್ನು ಅಡಗಿಸುತ್ತಿದ್ದರು."
+
+@ 2
+tē siya rāmu / sātharī̐ sōē / śramita basana binu / jāhi̐ na jōē / mātu pitā / parijana purabāsī / sakhā susīla / dāsa aru dāsī
+s: tē siya rāmu sātharī̐ sōē // śramita basana binu jāhi̐ na jōē // mātu pitā parijana pura-bāsī // sakhā susīla dāsa aru dāsī
+me: "That same Sita and Rama now sleep on a bed of grass, weary and without proper coverings; one cannot bear to look at them. Their mother and father, their kinsfolk, the people of the city, their good-natured friends, the men and women who serve them,"
+mk: "ಅದೇ ಸೀತಾರಾಮರು ಈಗ ಆಯಾಸಗೊಂಡು, ಹೊದಿಕೆಯೂ ಇಲ್ಲದೆ ಹುಲ್ಲಿನ ಹಾಸಿನ ಮೇಲೆ ಮಲಗಿದ್ದಾರೆ; ಅವರನ್ನು ನೋಡಲಾಗುತ್ತಿಲ್ಲ. ತಾಯಿ, ತಂದೆ, ಬಂಧುಗಳು, ಪುರವಾಸಿಗಳು, ಸುಶೀಲರಾದ ಮಿತ್ರರು, ದಾಸರು ದಾಸಿಯರು,"
+
+# Part 8: from caupāī 3 before dōhā 91 to caupāī 1 after dōhā 103 (source lines 2890-3305).
+# The print's vowel with a ring (jōgavahı̊, jaů, maikē̊, gōsāı̐) is a nasal vowel; it is written here with
+# U+0310 (jōgavahi̐, jau̐, maikē̐, gōsāi̐), as in the other Tulasidasa files, so the print's ı and ů are i and u here.
+# The caupāī numbers start again after each dōhā: each caupāī group with the dōhā after it is one %part.
+# Each printed half-line of a caupāī is split into two padas.
+
+@ 3
+jōgavahi̐ jinhahi / prāna kī nāī̐ / mahi sōvata tēi / rāma gōsāī̐ / pitā janaka / jaga bidita prabhāū / sasura surēsa / sakhā raghurāū
+s: jōgavahi̐ jinhahi prāna kī nāī̐ // mahi sōvata tēi rāma gōsāī̐ // pitā janaka jaga bidita prabhāū // sasura sura-īsa sakhā raghu-rāū
+me: Guha said: That same Lord Rama, whom his mother, father, kinsmen, townsfolk, friends and servants guard like their own life, now sleeps on the bare ground. Sita's father is Janaka, whose glory the world knows, and her father-in-law is the king of the Raghus, a friend of Indra, lord of the gods.
+mk: ಗುಹನು ಹೇಳಿದನು: ತಾಯಿ, ತಂದೆ, ಬಂಧುಗಳು, ಪುರಜನರು, ಸ್ನೇಹಿತರು, ಸೇವಕರು ಯಾರನ್ನು ತಮ್ಮ ಪ್ರಾಣದಂತೆ ಕಾಪಾಡುತ್ತಾರೋ, ಆ ಪ್ರಭು ರಾಮನೇ ಇಂದು ನೆಲದ ಮೇಲೆ ಮಲಗಿದ್ದಾನೆ. ಸೀತೆಯ ತಂದೆ ಜಗತ್ಪ್ರಸಿದ್ಧ ಪ್ರಭಾವವುಳ್ಳ ಜನಕ; ಮಾವ ದೇವೇಂದ್ರನ ಸ್ನೇಹಿತನಾದ ರಘುರಾಜ.
+
+@ 4
+rāmacandu pati / sō baidēhī / sōvata mahi / bidhi bāma na kēhī / siya raghubīra ki / kānana jōgū / karama pradhāna / satya kaha lōgū
+s: rāma-candu pati sō baidēhī // sōvata mahi bidhi bāma na kēhī // siya raghu-bīra ki kānana jōgū // karama pradhāna satya kaha lōgū
+me: And that Vaidehi, whose husband is Ramachandra, sleeps on the ground. To whom is fate not unkind? Are Sita and the hero of the Raghus fit for the forest? People say truly that one's karma is what rules.
+mk: ರಾಮಚಂದ್ರನೇ ಪತಿಯಾಗಿರುವ ಆ ವೈದೇಹಿಯು ನೆಲದ ಮೇಲೆ ಮಲಗಿದ್ದಾಳೆ. ವಿಧಿ ಯಾರಿಗೆ ಪ್ರತಿಕೂಲವಾಗುವುದಿಲ್ಲ? ಸೀತೆ ಮತ್ತು ರಘುವೀರರು ಕಾಡಿಗೆ ತಕ್ಕವರೇ? ಕರ್ಮವೇ ಪ್ರಧಾನ ಎಂದು ಜನರು ಹೇಳುವುದು ಸತ್ಯ.
+
+@ 91  h=dōhā
+kaikayanandini mandamati / kaṭhina kuṭilapanu kīnha / jēhi̐ raghunandana jānakihi / sukha avasara dukhu dīnha
+s: kaikaya-nandini manda-mati kaṭhina kuṭila-panu kīnha // jēhi̐ raghu-nandana jānakihi sukha avasara dukhu dīnha
+me: The dull-witted daughter of the Kekaya king has done a cruel and crooked deed, by which she has given sorrow to the delight of the Raghus and to Janaki at the very time meant for their joy.
+mk: ಕೇಕಯರಾಜನ ಮಗಳಾದ ಮಂದಬುದ್ಧಿಯ ಕೈಕೇಯಿ ಕಠಿಣವಾದ ಕುಟಿಲ ಕೃತ್ಯವನ್ನು ಮಾಡಿದಳು; ಅದರಿಂದ ಸುಖದ ಸಮಯದಲ್ಲೇ ರಘುನಂದನನಿಗೂ ಜಾನಕಿಗೂ ದುಃಖವನ್ನು ಕೊಟ್ಟಳು.

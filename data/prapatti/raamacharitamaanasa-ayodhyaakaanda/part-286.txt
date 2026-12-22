@@ -1,0 +1,41 @@
+n: 286
+name: caupāī
+t: Doha 285
+source: https://www.prapatti.com/slokas/english/Raamacharitamaanasa/ayodhyaakaanda.pdf (Sunder Kidambi)
+lang: awadhi
+
+@ 1
+lakhi sanēha / suni bacana binītā / janakapriyā gaha / pāya punītā / dēbi ucita asi / binaya tumhārī / dasaratha gharini / rāma mahatārī
+s: lakhi sanēha suni bacana binītā // janaka-priyā gaha pāya punītā // dēbi ucita asi binaya tumhārī // dasaratha gharini rāma mahatārī
+me: Seeing her love and hearing her humble words, Janaka's beloved queen clasped Kausalya's holy feet and said: "O queen, such humility is fitting for you, the wife of Dasharatha and the mother of Rama."
+mk: ಅವಳ ಪ್ರೇಮವನ್ನು ಕಂಡು, ವಿನಯದ ಮಾತುಗಳನ್ನು ಕೇಳಿ ಜನಕನ ಪ್ರಿಯಪತ್ನಿ ಕೌಸಲ್ಯೆಯ ಪವಿತ್ರ ಪಾದಗಳನ್ನು ಹಿಡಿದು ಹೇಳಿದಳು: "ದೇವಿ, ದಶರಥನ ಪತ್ನಿ, ರಾಮನ ತಾಯಿಯಾದ ನಿನಗೆ ಇಂತಹ ವಿನಯ ಉಚಿತವೇ."
+
+@ 2
+prabhu apanē / nīcahu ādarahī̐ / agini dhūma / giri sira tinu dharahī̐ / sēvaku rāu / karama mana bānī / sadā sahāya / mahēsu bhavānī
+me: "The great honour even the lowly who are their own: fire carries smoke and a mountain bears grass upon its head. The king is your servant in deed, thought and word, and Mahesha and Bhavani are always your helpers."
+mk: "ದೊಡ್ಡವರು ತಮ್ಮವರಲ್ಲಿ ಕೀಳಾದವರನ್ನೂ ಆದರಿಸುತ್ತಾರೆ; ಬೆಂಕಿ ಹೊಗೆಯನ್ನು, ಬೆಟ್ಟ ಹುಲ್ಲನ್ನು ತಲೆಯ ಮೇಲೆ ಹೊರುತ್ತವೆ. ರಾಜನು ಕರ್ಮ, ಮನಸ್ಸು, ಮಾತುಗಳಿಂದ ನಿನ್ನ ಸೇವಕ; ಮಹೇಶ್ವರ ಭವಾನಿಯರು ಸದಾ ನಿನಗೆ ಸಹಾಯಕರು."
+
+
+# The print's vowel with a ring (karahı̊, apanē̊, nāhī̊) is a nasal vowel; it is written here with
+# U+0310 (karahi̐, apanē̐, nāhī̐) as in the other Tulasidasa files, so the print's ı is i here.
+# Part 23: from caupāī 3 before dōhā 285 to caupāī 3 before dōhā 298 (Janaka, Bharata and the gods at Citrakūṭa).
+# The caupāī numbers start again after each dōhā: each caupāī group with the dōhā after it is one %part.
+# Words the PDF text splits with a stray space (nirupa ma) are joined; the doha 288 line broken over two print lines is one line here.
+
+@ 3
+raurē aṅga jōgu / jaga kō hai / dīpa sahāya / ki dinakara sōhai / rāmu jāi banu / kari sura kājū / acala avadha_pura / karihahi̐ rājū
+s: raurē aṅga jōgu jaga kō hai // dīpa sahāya ki dina-kara sōhai // rāmu jāi banu kari sura kājū // acala avadha-pura karihahi̐ rājū
+me: Sunayana said to Kausalya: "Who in the world is fit to help you? Does the sun need the help of a lamp to shine? Rama will go to the forest, do the work of the gods, and then rule steadily in the city of Avadh."
+mk: ಸುನಯನೆಯು ಕೌಸಲ್ಯೆಗೆ ಹೇಳಿದಳು: "ಲೋಕದಲ್ಲಿ ನಿಮಗೆ ಸಹಾಯಕರಾಗಲು ಯಾರು ಯೋಗ್ಯರು? ಸೂರ್ಯನು ದೀಪದ ಸಹಾಯದಿಂದ ಬೆಳಗುವನೇ? ರಾಮನು ಕಾಡಿಗೆ ಹೋಗಿ ದೇವತೆಗಳ ಕಾರ್ಯವನ್ನು ಮಾಡಿ, ಆಮೇಲೆ ಅಯೋಧ್ಯೆಯಲ್ಲಿ ಸ್ಥಿರವಾಗಿ ರಾಜ್ಯವಾಳುವನು."
+
+@ 4
+amara nāga nara / rāma bāhubala / sukha basihahi̐ / apanē̐ apanē̐ thala / yaha saba jāga_balika / kahi rākhā / dēbi na hōi / mudhā muni bhāṣā
+s: amara nāga nara rāma bāhu-bala // sukha basihahi̐ apanē̐ apanē̐ thala // yaha saba jāgabalika kahi rākhā // dēbi na hōi mudhā muni bhāṣā
+me: "By the strength of Rama's arms, gods, Nagas and men will live happily, each in their own place. The sage Yajnavalkya has foretold all this, and, O queen, the words of a sage never prove false."
+mk: "ರಾಮನ ಭುಜಬಲದಿಂದ ದೇವತೆಗಳು, ನಾಗರು, ಮನುಷ್ಯರು ತಮ್ಮ ತಮ್ಮ ಸ್ಥಳಗಳಲ್ಲಿ ಸುಖವಾಗಿ ವಾಸಿಸುವರು. ಇದೆಲ್ಲವನ್ನೂ ಯಾಜ್ಞವಲ್ಕ್ಯ ಮುನಿಗಳು ಮೊದಲೇ ಹೇಳಿದ್ದಾರೆ; ದೇವಿ, ಮುನಿಯ ಮಾತು ಎಂದಿಗೂ ಸುಳ್ಳಾಗುವುದಿಲ್ಲ."
+
+@ 285  h=dōhā
+asa kahi paga pari pēma ati / siya hita binaya sunāi / siya samēta siya_mātu taba / calī suāyasu pāi
+s: asa kahi paga pari pēma ati siya hita binaya sunāi // siya samēta siya-mātu taba calī su-āyasu pāi
+me: Saying this, Sita's mother fell at Kausalya's feet with great love and made a humble request on Sita's behalf. Then, having received gracious leave, she went away together with Sita.
+mk: ಹೀಗೆ ಹೇಳಿ, ಸೀತೆಯ ತಾಯಿಯು ಅತಿ ಪ್ರೇಮದಿಂದ ಕೌಸಲ್ಯೆಯ ಕಾಲಿಗೆ ಬಿದ್ದು ಸೀತೆಗಾಗಿ ವಿನಯದಿಂದ ಬೇಡಿಕೊಂಡಳು. ಆಮೇಲೆ ಒಳ್ಳೆಯ ಅನುಮತಿಯನ್ನು ಪಡೆದು ಸೀತೆಯೊಡನೆ ಹೊರಟಳು.

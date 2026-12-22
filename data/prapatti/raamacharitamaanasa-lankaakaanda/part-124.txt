@@ -1,0 +1,58 @@
+n: 124
+name: caupāī
+t: Doha 119
+source: https://www.prapatti.com/slokas/english/Raamacharitamaanasa/lankaakaanda.pdf (Sunder Kidāmbi)
+lang: awadhi
+
+@ 1
+atisaya prīti / dēkhi raghurāī / līnhē sakala / bimāna caḍ̣hāī / mana mahu̐ bipra / carana siru nāyō / uttara disihi / bimāna calāyō
+me: Seeing their great love, Raghurai took them all up into the aerial car. Bowing his head in his mind at the feet of the Brahmins, he sent the car on its way towards the north.
+mk: ಅವರ ಅತಿಶಯ ಪ್ರೀತಿಯನ್ನು ಕಂಡು ರಘುರಾಯನು ಎಲ್ಲರನ್ನೂ ವಿಮಾನದಲ್ಲಿ ಏರಿಸಿಕೊಂಡನು. ಮನಸ್ಸಿನಲ್ಲೇ ಬ್ರಾಹ್ಮಣರ ಪಾದಗಳಿಗೆ ತಲೆಬಾಗಿ, ವಿಮಾನವನ್ನು ಉತ್ತರ ದಿಕ್ಕಿನತ್ತ ನಡೆಸಿದನು.
+
+# Part 13 of the Lanka Kanda: from the flight of the Pushpaka (doha 118, caupai 2) to the end of the kanda.
+# The print's vowel with a ring (hōhı̊, kē̊, jyō̊) is a nasal vowel, written here with U+0310 (hōhi̐, kē̐, jyō̐).
+# The print's dotless ı is written i (cmp2.py does not count ı as a letter), and the "( ka )", "( kha )"
+# of the doha numbers are kept in the verse numbers (cmp2.py counts those letters but does not compare numbers).
+# Words the PDF text breaks with a space (ka hu̐, pu lakita, raghubī ra) are joined again.
+
+@ 2
+calata bimāna / kōlāhala hōī / jaya raghubīra / kahai sabu kōī / siṃhāsana / ati ucca manōhara / śrī samēta prabhu / baiṭhē tā para
+s: calata bimāna kōlāhala hōī // jaya raghu-bīra kahai sabu kōī // siṃha-āsana ati ucca manōhara // śrī samēta prabhu baiṭhē tā para
+me: As the aerial car moved off there was a great joyful clamour, and everyone shouted, "Victory to Rama, the hero of the Raghus!" In it was a very high and lovely throne, and on it the Lord was seated together with Sita, who is Lakshmi herself.
+mk: ವಿಮಾನವು ಹೊರಡುತ್ತಿದ್ದಂತೆ ದೊಡ್ಡ ಹರ್ಷದ ಕೋಲಾಹಲವಾಯಿತು; ಎಲ್ಲರೂ "ರಘುವೀರನಿಗೆ ಜಯ!" ಎಂದು ಘೋಷಿಸಿದರು. ಅದರಲ್ಲಿ ಬಹಳ ಎತ್ತರವಾದ ಮನೋಹರ ಸಿಂಹಾಸನವಿತ್ತು; ಅದರ ಮೇಲೆ ಪ್ರಭುವು ಶ್ರೀ ಸ್ವರೂಪಳಾದ ಸೀತೆಯೊಡನೆ ಕುಳಿತಿದ್ದನು.
+
+@ 3
+rājata rāmu / sahita bhāminī / mēru sṛṅga janu / ghana dāminī / rucira bimānu / calēu ati ātura / kīnhī sumana bṛṣṭi / haraṣē sura
+s: rājata rāmu sahita bhāminī // mēru sṛṅga janu ghana dāminī // rucira bimānu calēu ati ātura // kīnhī sumana bṛṣṭi haraṣē sura
+me: Rama shone there with his beautiful wife, like a dark rain cloud with a streak of lightning on a peak of Mount Meru. The lovely aerial car sped on very swiftly, and the gods, filled with joy, rained down flowers.
+mk: ಸುಂದರಿಯಾದ ಪತ್ನಿಯೊಡನೆ ರಾಮನು ಶೋಭಿಸುತ್ತಿದ್ದನು, ಮೇರು ಪರ್ವತದ ಶಿಖರದ ಮೇಲೆ ಮಿಂಚಿನೊಡನೆ ಇರುವ ಕಪ್ಪು ಮೋಡದಂತೆ. ಸುಂದರವಾದ ವಿಮಾನವು ಬಹಳ ವೇಗವಾಗಿ ಸಾಗಿತು; ದೇವತೆಗಳು ಹರ್ಷಗೊಂಡು ಹೂಮಳೆಗರೆದರು.
+
+@ 4
+parama sukhada / cali tribidha bayārī / sāgara sara sari / nirmala bārī / saguna hōhi̐ / sundara cahu̐ pāsā / mana prasanna / nirmala nabha āsā
+s: parama sukha-da cali tri-bidha bayārī // sāgara sara sari nirmala bārī // saguna hōhi̐ sundara cahu̐ pāsā // mana prasanna nirmala nabha āsā
+me: A most pleasant breeze began to blow, cool, gentle and fragrant. The waters of the sea, the lakes and the rivers became clear. Good omens appeared on all four sides; every heart was glad, and the sky and all the quarters were bright and clear.
+mk: ತಂಪಾದ, ಮಂದವಾದ, ಸುಗಂಧಭರಿತವಾದ ಮೂರು ಬಗೆಯ ಬಹಳ ಸುಖಕರವಾದ ಗಾಳಿ ಬೀಸತೊಡಗಿತು. ಸಮುದ್ರ, ಸರೋವರ, ನದಿಗಳ ನೀರು ನಿರ್ಮಲವಾಯಿತು. ನಾಲ್ಕೂ ದಿಕ್ಕುಗಳಲ್ಲಿ ಸುಂದರವಾದ ಶುಭಶಕುನಗಳಾದವು; ಎಲ್ಲರ ಮನಸ್ಸು ಪ್ರಸನ್ನವಾಯಿತು, ಆಕಾಶ ಮತ್ತು ದಿಕ್ಕುಗಳು ನಿರ್ಮಲವಾದವು.
+
+@ 5
+kaha raghubīra / dēkhu rana sītā / lachimana ihā̐ / hatyō i̐drajītā / hanūmāna / aṅgada kē mārē / rana mahi parē / nisācara bhārē
+s: kaha raghu-bīra dēkhu rana sītā // lachimana ihā̐ hatyō i̐dra-jītā // hanūmāna aṅgada kē mārē // rana mahi parē nisā-cara bhārē
+me: Rama, the hero of the Raghus, said, "Sita, look at the battlefield. Here Lakshmana killed Indrajit. Struck down by Hanuman and Angada, the mighty demons lie fallen on the field of battle."
+mk: ರಘುವೀರನು ಹೇಳಿದನು: "ಸೀತೆ, ರಣಭೂಮಿಯನ್ನು ನೋಡು. ಇಲ್ಲಿ ಲಕ್ಷ್ಮಣನು ಇಂದ್ರಜಿತುವನ್ನು ಕೊಂದನು. ಹನುಮಂತ ಮತ್ತು ಅಂಗದರ ಹೊಡೆತಕ್ಕೆ ಸಿಕ್ಕಿದ ಮಹಾಬಲಶಾಲಿ ರಾಕ್ಷಸರು ಇಲ್ಲಿ ಯುದ್ಧಭೂಮಿಯಲ್ಲಿ ಬಿದ್ದಿದ್ದಾರೆ."
+
+@ 6
+kuṃbhakarana / rāvana dvau bhāī / ihā̐ hatē / sura muni dukhadāī
+s: kuṃbha-karana rāvana dvau bhāī // ihā̐ hatē sura muni dukha-dāī
+me: "And here the two brothers Kumbhakarna and Ravana, who brought suffering to the gods and the sages, were slain."
+mk: "ದೇವತೆಗಳಿಗೂ ಮುನಿಗಳಿಗೂ ದುಃಖವನ್ನು ಕೊಡುತ್ತಿದ್ದ ಕುಂಭಕರ್ಣ ಮತ್ತು ರಾವಣರೆಂಬ ಇಬ್ಬರು ಸಹೋದರರು ಇಲ್ಲಿ ಹತರಾದರು."
+
+@ 119(ka)  h=dōhā
+ihā̐ sētu bā̐dhyō̐ aru / thāpēu̐ siva sukha dhāma / sītā sahita kṛpānidhi / saṃbhuhi kīnha pranāma
+s: ihā̐ sētu bā̐dhyō̐ aru thāpēu̐ siva sukha-dhāma // sītā sahita kṛpā-nidhi saṃbhuhi kīnha pranāma
+me: "Here I built the bridge and installed Shiva, the home of bliss." Saying this, Rama, the treasure of compassion, bowed down to Shambhu together with Sita.
+mk: "ಇಲ್ಲಿ ನಾನು ಸೇತುವೆಯನ್ನು ಕಟ್ಟಿದೆನು ಮತ್ತು ಸುಖದ ನೆಲೆಯಾದ ಶಿವನನ್ನು ಪ್ರತಿಷ್ಠಾಪಿಸಿದೆನು." ಹೀಗೆ ಹೇಳಿ ಕೃಪಾನಿಧಿಯಾದ ರಾಮನು ಸೀತೆಯೊಡನೆ ಶಂಭುವಿಗೆ ನಮಸ್ಕರಿಸಿದನು.
+
+@ 119(kha)
+jaha̐ jaha̐ kṛpāsindhu bana / kīnha bāsa biśrāma / sakala dēkhāē jānakihi / kahē sabanhi kē nāma
+s: jaha̐ jaha̐ kṛpā-sindhu bana kīnha bāsa biśrāma // sakala dēkhāē jānakihi kahē sabanhi kē nāma
+me: Wherever in the forest the ocean of compassion had stayed and rested, he showed all those places to Janaki and told her the name of each one.
+mk: ಕೃಪಾಸಾಗರನಾದ ರಾಮನು ಕಾಡಿನಲ್ಲಿ ಎಲ್ಲೆಲ್ಲಿ ವಾಸಮಾಡಿ ವಿಶ್ರಮಿಸಿದ್ದನೋ, ಆ ಎಲ್ಲ ಸ್ಥಳಗಳನ್ನೂ ಜಾನಕಿಗೆ ತೋರಿಸಿ, ಅವುಗಳೆಲ್ಲದರ ಹೆಸರನ್ನೂ ಹೇಳಿದನು.

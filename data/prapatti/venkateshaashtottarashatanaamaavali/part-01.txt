@@ -1,0 +1,550 @@
+n: 1
+name: śrī vēṅkaṭēśāṣṭōttaraśatanāmāvaliḥ
+t: Venkatesha Ashtottara Shata Namavali
+source: https://www.prapatti.com/slokas/english/venkateshaashtottarashatanaamaavali.pdf (Sunder Kidambi)
+mode: prose
+
+@ 1
+ōṃ vēṅkaṭēśāya namaḥ
+me: Salutations to the Lord of the Venkata hill.
+mk: ವೇಂಕಟಗಿರಿಯ ಒಡೆಯ. ನಮಸ್ಕಾರ.
+
+@ 2
+ōṃ śēṣādri_nilayāya namaḥ
+me: Salutations to him who dwells on the Seshadri hill.
+mk: ಶೇಷಾದ್ರಿಯಲ್ಲಿ ನೆಲೆಸಿರುವವನು. ನಮಸ್ಕಾರ.
+
+@ 3
+ōṃ vṛṣa_dṛg_gōcarāya namaḥ
+me: Salutations to him who appeared before the eyes of Vrisha (Dharma).
+mk: ವೃಷನ (ಧರ್ಮದೇವನ) ಕಣ್ಣಿಗೆ ಕಾಣಿಸಿಕೊಂಡವನು. ನಮಸ್ಕಾರ.
+
+@ 4
+ōṃ viṣṇavē namaḥ
+me: Salutations to Vishnu, who pervades all.
+mk: ಎಲ್ಲೆಡೆ ವ್ಯಾಪಿಸಿರುವ ವಿಷ್ಣು. ನಮಸ್ಕಾರ.
+
+@ 5
+ōṃ sadañjana_girīśāya namaḥ
+me: Salutations to the Lord of the holy Anjana hill.
+mk: ಪವಿತ್ರವಾದ ಅಂಜನಗಿರಿಯ ಒಡೆಯ. ನಮಸ್ಕಾರ.
+
+@ 6
+ōṃ vṛṣādri_patayē namaḥ
+me: Salutations to the Lord of the Vrishadri hill.
+mk: ವೃಷಾದ್ರಿಯ ಒಡೆಯ. ನಮಸ್ಕಾರ.
+
+@ 7
+ōṃ mēru_putra_girīśāya namaḥ
+me: Salutations to the Lord of the hill that is the son of Mount Meru.
+mk: ಮೇರುಪರ್ವತದ ಮಗನಾದ ಗಿರಿಯ ಒಡೆಯ. ನಮಸ್ಕಾರ.
+
+@ 8
+ōṃ saraḥ svāmi_taṭī_juṣē namaḥ
+me: Salutations to him who lives on the bank of the Swami Pushkarini lake.
+mk: ಸ್ವಾಮಿಪುಷ್ಕರಿಣಿ ಸರೋವರದ ದಡದಲ್ಲಿ ನೆಲೆಸಿರುವವನು. ನಮಸ್ಕಾರ.
+
+@ 9
+ōṃ kumārākalpa_sēvyāya namaḥ
+me: Salutations to him who is worshipped by Kumara (Skanda).
+mk: ಕುಮಾರನಿಂದ (ಸ್ಕಂದನಿಂದ) ಸೇವಿಸಲ್ಪಡುವವನು. ನಮಸ್ಕಾರ.
+
+@ 10
+ōṃ vajri_dṛg_viṣayāya namaḥ
+me: Salutations to him who came within the sight of Indra, the wielder of the thunderbolt.
+mk: ವಜ್ರಧಾರಿ ಇಂದ್ರನ ಕಣ್ಣಿಗೆ ಕಾಣಿಸಿಕೊಂಡವನು. ನಮಸ್ಕಾರ.
+
+@ 11
+ōṃ suvarcalā_suta_nyasta_saināpatya_bharāya namaḥ
+me: Salutations to him who placed the charge of commanding his army on the son of Suvarchala.
+mk: ತನ್ನ ಸೇನಾಪತಿತ್ವದ ಭಾರವನ್ನು ಸುವರ್ಚಲೆಯ ಮಗನಿಗೆ ಒಪ್ಪಿಸಿದವನು. ನಮಸ್ಕಾರ.
+
+@ 12
+ōṃ rāmāya namaḥ
+me: Salutations to Rama, who delights all.
+mk: ಎಲ್ಲರನ್ನೂ ಆನಂದಗೊಳಿಸುವ ರಾಮ. ನಮಸ್ಕಾರ.
+
+@ 13
+ōṃ padmanābhāya namaḥ
+me: Salutations to him from whose navel the lotus springs.
+mk: ನಾಭಿಯಲ್ಲಿ ಕಮಲವುಳ್ಳ ಪದ್ಮನಾಭ. ನಮಸ್ಕಾರ.
+
+@ 14
+ōṃ sadā vāyu_stutāya namaḥ
+me: Salutations to him who is always praised by Vayu, the wind god.
+mk: ವಾಯುದೇವನಿಂದ ಸದಾ ಸ್ತುತಿಸಲ್ಪಡುವವನು. ನಮಸ್ಕಾರ.
+
+@ 15
+ōṃ tyakta_vaikuṇṭha_lōkāya namaḥ
+me: Salutations to him who left the world of Vaikuntha to dwell on this hill.
+mk: ವೈಕುಂಠಲೋಕವನ್ನು ಬಿಟ್ಟು ಈ ಗಿರಿಗೆ ಬಂದವನು. ನಮಸ್ಕಾರ.
+
+@ 16
+ōṃ giri_kuñja_vihāriṇē namaḥ
+me: Salutations to him who roams in the groves of the hill.
+mk: ಗಿರಿಯ ಪೊದೆ-ತೋಪುಗಳಲ್ಲಿ ವಿಹರಿಸುವವನು. ನಮಸ್ಕಾರ.
+
+@ 17
+ōṃ hari_candana_gōtrēndra_svāminē namaḥ
+me: Salutations to the master of the king of mountains, rich with harichandana (sandal) trees.
+mk: ಹರಿಚಂದನ ಮರಗಳಿಂದ ಕೂಡಿದ ಪರ್ವತರಾಜನ ಒಡೆಯ. ನಮಸ್ಕಾರ.
+
+@ 18
+ōṃ śaṅkha_rājanya_nētrābja_viṣayāya namaḥ
+me: Salutations to him who was seen by the lotus eyes of King Shankha.
+mk: ಶಂಖರಾಜನ ಕಮಲದಂತಹ ಕಣ್ಣುಗಳಿಗೆ ಕಾಣಿಸಿಕೊಂಡವನು. ನಮಸ್ಕಾರ.
+
+@ 19
+ōṃ vasūparicara_trātrē namaḥ
+me: Salutations to the protector of King Vasu Uparichara.
+mk: ವಸು ಉಪರಿಚರ ರಾಜನನ್ನು ಕಾಪಾಡಿದವನು. ನಮಸ್ಕಾರ.
+
+@ 20
+ōṃ kṛṣṇāya namaḥ
+me: Salutations to Krishna, the dark and all-attractive one.
+mk: ಕಪ್ಪುಬಣ್ಣದ, ಎಲ್ಲರನ್ನೂ ಸೆಳೆಯುವ ಕೃಷ್ಣ. ನಮಸ್ಕಾರ.
+
+@ 21
+ōṃ abdhi_kanyā_pariṣvakta_vakṣasē namaḥ
+me: Salutations to him whose chest is embraced by Lakshmi, the daughter of the ocean.
+mk: ಸಮುದ್ರರಾಜನ ಮಗಳಾದ ಲಕ್ಷ್ಮಿಯಿಂದ ಆಲಿಂಗಿತವಾದ ಎದೆಯುಳ್ಳವನು. ನಮಸ್ಕಾರ.
+
+@ 22
+ōṃ vēṅkaṭāya namaḥ
+me: Salutations to Venkata, who burns away sins.
+mk: ಪಾಪಗಳನ್ನು ಸುಡುವ ವೇಂಕಟ. ನಮಸ್ಕಾರ.
+
+@ 23
+ōṃ sanakādi_mahā_yōgi_pūjitāya namaḥ
+me: Salutations to him who is worshipped by Sanaka and the other great yogis.
+mk: ಸನಕಾದಿ ಮಹಾಯೋಗಿಗಳಿಂದ ಪೂಜಿಸಲ್ಪಡುವವನು. ನಮಸ್ಕಾರ.
+
+@ 24
+ōṃ dēvajit_pramukhānanta_daitya_saṅgha_praṇāśinē namaḥ
+me: Salutations to the destroyer of the countless hosts of demons led by those who had conquered the gods.
+mk: ದೇವತೆಗಳನ್ನು ಗೆದ್ದವರೇ ಮೊದಲಾದ ಅಸಂಖ್ಯ ರಾಕ್ಷಸರ ಗುಂಪುಗಳನ್ನು ನಾಶಮಾಡಿದವನು. ನಮಸ್ಕಾರ.
+
+@ 25
+ōṃ śvēta_dvīpa_vasan_mukta pūjitāṅghri_yugāya namaḥ
+me: Salutations to him whose two feet are worshipped by the liberated souls who live in Shvetadvipa.
+mk: ಶ್ವೇತದ್ವೀಪದಲ್ಲಿ ವಾಸಿಸುವ ಮುಕ್ತರಿಂದ ಪೂಜಿಸಲ್ಪಡುವ ಪಾದಯುಗಳವುಳ್ಳವನು. ನಮಸ್ಕಾರ.
+
+@ 26
+ōṃ śēṣa_parvata_rūpatva_prakāśana_parāya namaḥ
+me: Salutations to him who is intent on revealing that this hill is the very form of Shesha.
+mk: ಈ ಪರ್ವತವು ಆದಿಶೇಷನದೇ ರೂಪವೆಂದು ತೋರಿಸಿಕೊಡುವುದರಲ್ಲಿ ಆಸಕ್ತನು. ನಮಸ್ಕಾರ.
+
+@ 27
+ōṃ sānu_sthāpita_tārkṣyāya namaḥ
+me: Salutations to him who placed Garuda on the slopes of the hill.
+mk: ಗಿರಿಯ ತಪ್ಪಲಲ್ಲಿ ಗರುಡನನ್ನು ನೆಲೆಗೊಳಿಸಿದವನು. ನಮಸ್ಕಾರ.
+
+@ 28
+ōṃ tārkṣyācala_nivāsinē namaḥ
+me: Salutations to him who dwells on Garudachala, the hill of Garuda.
+mk: ಗರುಡಾಚಲದಲ್ಲಿ ವಾಸಿಸುವವನು. ನಮಸ್ಕಾರ.
+
+@ 29
+ōṃ māyā_gūḍha_vimānāya namaḥ
+me: Salutations to him whose shrine (vimana) is hidden by his wondrous power.
+mk: ತನ್ನ ಮಾಯೆಯಿಂದ ಮರೆಯಾದ ವಿಮಾನವುಳ್ಳವನು. ನಮಸ್ಕಾರ.
+
+@ 30
+ōṃ garuḍa_skandha_vāsinē namaḥ
+me: Salutations to him who sits on the shoulders of Garuda.
+mk: ಗರುಡನ ಹೆಗಲ ಮೇಲೆ ಕುಳಿತಿರುವವನು. ನಮಸ್ಕಾರ.
+
+@ 31
+ōṃ ananta_śirasē namaḥ
+me: Salutations to him who has endless heads.
+mk: ಅನಂತ ತಲೆಗಳುಳ್ಳವನು. ನಮಸ್ಕಾರ.
+
+@ 32
+ōṃ anantākṣāya namaḥ
+me: Salutations to him who has endless eyes.
+mk: ಅನಂತ ಕಣ್ಣುಗಳುಳ್ಳವನು. ನಮಸ್ಕಾರ.
+
+@ 33
+ōṃ ananta_caraṇāya namaḥ
+me: Salutations to him who has endless feet.
+mk: ಅನಂತ ಪಾದಗಳುಳ್ಳವನು. ನಮಸ್ಕಾರ.
+
+@ 34
+ōṃ śrīśaila_nilayāya namaḥ
+me: Salutations to him who dwells on the sacred hill, Srishaila.
+mk: ಶ್ರೀಶೈಲದಲ್ಲಿ (ಪವಿತ್ರ ಗಿರಿಯಲ್ಲಿ) ನೆಲೆಸಿರುವವನು. ನಮಸ್ಕಾರ.
+
+@ 35
+ōṃ dāmōdarāya namaḥ
+me: Salutations to Damodara, who was bound with a rope round his waist.
+mk: ಹೊಟ್ಟೆಗೆ ಹಗ್ಗದಿಂದ ಕಟ್ಟಲ್ಪಟ್ಟ ದಾಮೋದರ. ನಮಸ್ಕಾರ.
+
+@ 36
+ōṃ nīla_mēgha_nibhāya namaḥ
+me: Salutations to him who is like a dark rain cloud.
+mk: ಕಪ್ಪು ಮಳೆಮೋಡದಂತಿರುವವನು. ನಮಸ್ಕಾರ.
+
+@ 37
+ōṃ brahmādi_dēva_durdarśa_viśva_rūpāya namaḥ
+me: Salutations to him whose cosmic form is hard to see even for Brahma and the other gods.
+mk: ಬ್ರಹ್ಮಾದಿ ದೇವತೆಗಳಿಗೂ ನೋಡಲು ಕಷ್ಟವಾದ ವಿಶ್ವರೂಪವುಳ್ಳವನು. ನಮಸ್ಕಾರ.
+
+@ 38
+ōṃ vaikuṇṭhāgata_saddhēma_vimānāntargatāya namaḥ
+me: Salutations to him who stays within the fine golden vimana that came from Vaikuntha.
+mk: ವೈಕುಂಠದಿಂದ ಬಂದ ಶ್ರೇಷ್ಠ ಚಿನ್ನದ ವಿಮಾನದೊಳಗೆ ನೆಲೆಸಿರುವವನು. ನಮಸ್ಕಾರ.
+
+@ 39
+ōṃ agastyābhyarthitāśēṣa_jana_dṛg_gōcarāya namaḥ
+me: Salutations to him who, at the request of the sage Agastya, became visible to the eyes of all people.
+mk: ಅಗಸ್ತ್ಯ ಮುನಿಯ ಪ್ರಾರ್ಥನೆಯಂತೆ ಎಲ್ಲ ಜನರ ಕಣ್ಣಿಗೆ ಕಾಣಿಸಿಕೊಂಡವನು. ನಮಸ್ಕಾರ.
+
+@ 40
+ōṃ vāsudēvāya namaḥ
+me: Salutations to Vasudeva, who dwells in all beings.
+mk: ಎಲ್ಲ ಜೀವಿಗಳಲ್ಲಿ ನೆಲೆಸಿರುವ ವಾಸುದೇವ. ನಮಸ್ಕಾರ.
+
+@ 41
+ōṃ harayē namaḥ
+me: Salutations to Hari, who takes away sins and sorrows.
+mk: ಪಾಪ-ದುಃಖಗಳನ್ನು ಹರಿಸುವ ಹರಿ. ನಮಸ್ಕಾರ.
+
+@ 42
+ōṃ tīrtha_pañcaka_vāsinē namaḥ
+me: Salutations to him who dwells amid the five sacred tirthas (holy waters).
+mk: ಐದು ಪವಿತ್ರ ತೀರ್ಥಗಳ ನಡುವೆ ನೆಲೆಸಿರುವವನು. ನಮಸ್ಕಾರ.
+
+@ 43
+ōṃ vāmadēva_priyāya namaḥ
+me: Salutations to him who is dear to Vamadeva (Shiva).
+mk: ವಾಮದೇವನಿಗೆ (ಶಿವನಿಗೆ) ಪ್ರಿಯನಾದವನು. ನಮಸ್ಕಾರ.
+
+@ 44
+ōṃ janakēṣṭa_pradāya namaḥ
+me: Salutations to him who granted the wishes of King Janaka.
+mk: ಜನಕರಾಜನ ಇಷ್ಟಾರ್ಥಗಳನ್ನು ನೀಡಿದವನು. ನಮಸ್ಕಾರ.
+
+@ 45
+ōṃ mārkaṇḍēya_mahā_tīrtha_jāta_puṇya_pradāya namaḥ
+me: Salutations to him who grants the merit that comes from the great Markandeya tirtha.
+mk: ಮಾರ್ಕಂಡೇಯ ಮಹಾತೀರ್ಥದಿಂದ ಉಂಟಾಗುವ ಪುಣ್ಯವನ್ನು ನೀಡುವವನು. ನಮಸ್ಕಾರ.
+
+@ 46
+ōṃ vākpati_brahma_dātrē namaḥ
+me: Salutations to him who granted Vakpati (Brihaspati) the knowledge of Brahman.
+mk: ವಾಕ್ಪತಿಗೆ (ಬೃಹಸ್ಪತಿಗೆ) ಬ್ರಹ್ಮಜ್ಞಾನವನ್ನು ನೀಡಿದವನು. ನಮಸ್ಕಾರ.
+
+@ 47
+ōṃ candra_lāvaṇya_dāyinē namaḥ
+me: Salutations to him who gave the Moon his beauty.
+mk: ಚಂದ್ರನಿಗೆ ಸೌಂದರ್ಯವನ್ನು ನೀಡಿದವನು. ನಮಸ್ಕಾರ.
+
+@ 48
+ōṃ nārāyaṇa_nagēśāya namaḥ
+me: Salutations to the Lord of the Narayana hill (Narayanadri).
+mk: ನಾರಾಯಣಾದ್ರಿಯ ಒಡೆಯ. ನಮಸ್ಕಾರ.
+
+@ 49
+ōṃ brahma_kḷptōtsavāya namaḥ
+me: Salutations to him whose festival (the Brahmotsavam) was arranged by Brahma.
+mk: ಬ್ರಹ್ಮನಿಂದ ಏರ್ಪಡಿಸಲ್ಪಟ್ಟ ಉತ್ಸವವುಳ್ಳವನು (ಬ್ರಹ್ಮೋತ್ಸವ). ನಮಸ್ಕಾರ.
+
+@ 50
+ōṃ śaṅkha_cakra_varānamra_lasat_kara_talāya namaḥ
+me: Salutations to him whose shining hands hold the conch and the discus, one hand granting boons and one bent down.
+mk: ಶಂಖ-ಚಕ್ರಗಳನ್ನು ಹಿಡಿದ, ವರ ನೀಡುವ ಹಾಗೂ ಕೆಳಗೆ ಬಾಗಿದ ಹೊಳೆಯುವ ಕೈಗಳುಳ್ಳವನು. ನಮಸ್ಕಾರ.
+
+@ 51
+ōṃ dravan_mṛgamadāsakta_vigrahāya namaḥ
+me: Salutations to him whose body is anointed with moist musk.
+mk: ಹಸಿ ಕಸ್ತೂರಿಯನ್ನು ಲೇಪಿಸಿಕೊಂಡ ದೇಹವುಳ್ಳವನು. ನಮಸ್ಕಾರ.
+
+@ 52
+ōṃ kēśavāya namaḥ
+me: Salutations to Keshava, who has beautiful locks of hair.
+mk: ಸುಂದರ ಕೇಶಗಳುಳ್ಳ ಕೇಶವ. ನಮಸ್ಕಾರ.
+
+@ 53
+ōṃ nitya_yauvana_mūrtayē namaḥ
+me: Salutations to him whose form is ever youthful.
+mk: ನಿತ್ಯ ಯೌವನದ ರೂಪವುಳ್ಳವನು. ನಮಸ್ಕಾರ.
+
+@ 54
+ōṃ arthitārtha_pradātrē namaḥ
+me: Salutations to him who gives whatever is asked of him.
+mk: ಬೇಡಿದುದನ್ನು ಕೊಡುವವನು. ನಮಸ್ಕಾರ.
+
+@ 55
+ōṃ viśva_tīrthāgha_hāriṇē namaḥ
+me: Salutations to him who removes sins through all the holy waters.
+mk: ಎಲ್ಲ ಪುಣ್ಯತೀರ್ಥಗಳ ಮೂಲಕ ಪಾಪಗಳನ್ನು ಹೋಗಲಾಡಿಸುವವನು. ನಮಸ್ಕಾರ.
+
+@ 56
+ōṃ tīrtha_svāmi_saraḥ snāta_janābhīṣṭa_pradāyinē namaḥ
+me: Salutations to him who grants the wishes of those who bathe in the Swami Pushkarini tank.
+mk: ಸ್ವಾಮಿಪುಷ್ಕರಿಣಿ ತೀರ್ಥದಲ್ಲಿ ಸ್ನಾನಮಾಡಿದ ಜನರ ಇಷ್ಟಾರ್ಥಗಳನ್ನು ನೀಡುವವನು. ನಮಸ್ಕಾರ.
+
+@ 57
+ōṃ kumāra_dhārikā_vāsa_skandābhīṣṭa_pradāya namaḥ
+me: Salutations to him who granted the wishes of Skanda, who lived at the Kumaradhara tirtha.
+mk: ಕುಮಾರಧಾರಾ ತೀರ್ಥದಲ್ಲಿ ನೆಲೆಸಿದ್ದ ಸ್ಕಂದನ ಇಷ್ಟಾರ್ಥಗಳನ್ನು ನೀಡಿದವನು. ನಮಸ್ಕಾರ.
+
+@ 58
+ōṃ jānu_daghna_samudbhūta_pōtriṇē namaḥ
+me: Salutations to the Boar who rose up from the waters that reached only to his knees.
+mk: ಮೊಣಕಾಲುದ್ದದ ನೀರಿನಿಂದ ಮೇಲೆದ್ದ ವರಾಹ. ನಮಸ್ಕಾರ.
+
+@ 59
+ōṃ kūrma_mūrtayē namaḥ
+me: Salutations to him who took the form of the Tortoise.
+mk: ಕೂರ್ಮ (ಆಮೆ) ರೂಪ ತಾಳಿದವನು. ನಮಸ್ಕಾರ.
+
+@ 60
+ōṃ kinnara_dvandva_śāpānta_pradātrē namaḥ
+me: Salutations to him who ended the curse of a pair of Kinnaras.
+mk: ಕಿನ್ನರ ದಂಪತಿಗಳ ಶಾಪವನ್ನು ಕೊನೆಗೊಳಿಸಿದವನು. ನಮಸ್ಕಾರ.
+
+@ 61
+ōṃ vibhavē namaḥ
+me: Salutations to the all-pervading, mighty Lord.
+mk: ಎಲ್ಲೆಡೆ ವ್ಯಾಪಿಸಿರುವ ಸಮರ್ಥ ಪ್ರಭು. ನಮಸ್ಕಾರ.
+
+@ 62
+ōṃ vaikhānasa_muni_śrēṣṭha_pūjitāya namaḥ
+me: Salutations to him who is worshipped by the best of the Vaikhanasa sages.
+mk: ಶ್ರೇಷ್ಠ ವೈಖಾನಸ ಮುನಿಗಳಿಂದ ಪೂಜಿಸಲ್ಪಡುವವನು. ನಮಸ್ಕಾರ.
+
+@ 63
+ōṃ siṃhācala_nivāsāya namaḥ
+me: Salutations to him who dwells on the Simhachala hill.
+mk: ಸಿಂಹಾಚಲದಲ್ಲಿ ನೆಲೆಸಿರುವವನು. ನಮಸ್ಕಾರ.
+
+@ 64
+ōṃ śrīmannārāyaṇāya namaḥ
+me: Salutations to Sriman Narayana, the Lord together with Sri.
+mk: ಶ್ರೀಯೊಡನೆ ಕೂಡಿರುವ ಶ್ರೀಮನ್ನಾರಾಯಣ. ನಮಸ್ಕಾರ.
+
+@ 65
+ōṃ sadbhakta_nīlakaṇṭhārcya_nṛsiṃhāya namaḥ
+me: Salutations to Narasimha, worshipped by Nilakantha (Shiva), his true devotee.
+mk: ಸದ್ಭಕ್ತನಾದ ನೀಲಕಂಠನಿಂದ (ಶಿವನಿಂದ) ಪೂಜಿಸಲ್ಪಡುವ ನರಸಿಂಹ. ನಮಸ್ಕಾರ.
+
+@ 66
+ōṃ kumudākṣa_gaṇa_śrēṣṭha_saināpatya_pradāya namaḥ
+me: Salutations to him who gave the command of his army to Kumudaksha, the best of his attendants.
+mk: ತನ್ನ ಗಣಗಳಲ್ಲಿ ಶ್ರೇಷ್ಠನಾದ ಕುಮುದಾಕ್ಷನಿಗೆ ಸೇನಾಪತಿತ್ವವನ್ನು ನೀಡಿದವನು. ನಮಸ್ಕಾರ.
+
+@ 67
+ōṃ durmēdhaḥ prāṇa_hartrē namaḥ
+me: Salutations to him who takes away the life of the evil-minded.
+mk: ದುರ್ಬುದ್ಧಿಯುಳ್ಳವರ ಪ್ರಾಣವನ್ನು ಹರಿಸುವವನು. ನಮಸ್ಕಾರ.
+
+@ 68
+ōṃ śrīdharāya namaḥ
+me: Salutations to him who bears Sri (Lakshmi) on his chest.
+mk: ಎದೆಯಲ್ಲಿ ಶ್ರೀಯನ್ನು (ಲಕ್ಷ್ಮಿಯನ್ನು) ಧರಿಸಿರುವವನು. ನಮಸ್ಕಾರ.
+
+@ 69
+ōṃ kṣatriyāntaka_rāmāya namaḥ
+me: Salutations to Rama (Parashurama), who brought an end to the arrogant kshatriyas.
+mk: ಕ್ಷತ್ರಿಯರನ್ನು ಕೊನೆಗೊಳಿಸಿದ ರಾಮ (ಪರಶುರಾಮ). ನಮಸ್ಕಾರ.
+
+@ 70
+ōṃ matsya_rūpāya namaḥ
+me: Salutations to him who took the form of the Fish.
+mk: ಮತ್ಸ್ಯ (ಮೀನಿನ) ರೂಪ ತಾಳಿದವನು. ನಮಸ್ಕಾರ.
+
+@ 71
+ōṃ pāṇḍavāri_prahartrē namaḥ
+me: Salutations to him who struck down the enemies of the Pandavas.
+mk: ಪಾಂಡವರ ಶತ್ರುಗಳನ್ನು ಸಂಹರಿಸಿದವನು. ನಮಸ್ಕಾರ.
+
+@ 72
+ōṃ śrīkarāya namaḥ
+me: Salutations to him who bestows prosperity and auspiciousness.
+mk: ಸಂಪತ್ತು-ಮಂಗಳವನ್ನು ಉಂಟುಮಾಡುವವನು. ನಮಸ್ಕಾರ.
+
+@ 73
+ōṃ upatyakā_pradēśastha_śaṅkara_dhyāta_mūrtayē namaḥ
+me: Salutations to him whose form was meditated upon by Shankara (Shiva), who stayed in the valley at the foot of the hill.
+mk: ಗಿರಿಯ ತಪ್ಪಲಿನ ಕಣಿವೆಯಲ್ಲಿದ್ದ ಶಂಕರನಿಂದ (ಶಿವನಿಂದ) ಧ್ಯಾನಿಸಲ್ಪಟ್ಟ ರೂಪವುಳ್ಳವನು. ನಮಸ್ಕಾರ.
+
+@ 74
+ōṃ rukmābja_sarasī_kūla_lakṣmī_kṛta_tapasvinē namaḥ
+me: Salutations to him for whose sake Lakshmi performed penance on the bank of the lake of golden lotuses.
+mk: ಚಿನ್ನದ ಕಮಲಗಳ ಸರೋವರದ ದಡದಲ್ಲಿ ಲಕ್ಷ್ಮಿಯು ಯಾರಿಗಾಗಿ ತಪಸ್ಸು ಮಾಡಿದಳೋ ಅವನು. ನಮಸ್ಕಾರ.
+
+@ 75
+ōṃ lasal_lakṣmī_karāmbhōja_datta_kalhāraka_srajē namaḥ
+me: Salutations to him who wears the garland of white lotuses given by the shining lotus hands of Lakshmi.
+mk: ಹೊಳೆಯುವ ಲಕ್ಷ್ಮಿಯ ಕರಕಮಲಗಳಿಂದ ನೀಡಲ್ಪಟ್ಟ ಬಿಳಿ ತಾವರೆಗಳ ಮಾಲೆಯನ್ನು ಧರಿಸಿರುವವನು. ನಮಸ್ಕಾರ.
+
+@ 76
+ōṃ śālagrāma_nivāsāya namaḥ
+me: Salutations to him who dwells in the Saligrama.
+mk: ಸಾಲಿಗ್ರಾಮದಲ್ಲಿ ನೆಲೆಸಿರುವವನು. ನಮಸ್ಕಾರ.
+
+@ 77
+ōṃ śuka_dṛg_gōcarāya namaḥ
+me: Salutations to him who appeared before the eyes of the sage Shuka.
+mk: ಶುಕಮುನಿಯ ಕಣ್ಣಿಗೆ ಕಾಣಿಸಿಕೊಂಡವನು. ನಮಸ್ಕಾರ.
+
+@ 78
+ōṃ nārāyaṇārthitāśēṣa_jana_dṛg_viṣayāya namaḥ
+me: Salutations to him who, at the request of the sage Narayana, became visible to all people.
+mk: ನಾರಾಯಣ ಮುನಿಯ ಪ್ರಾರ್ಥನೆಯಂತೆ ಎಲ್ಲ ಜನರ ಕಣ್ಣಿಗೆ ಕಾಣಿಸಿಕೊಂಡವನು. ನಮಸ್ಕಾರ.
+
+@ 79
+ōṃ mṛgayā_rasikāya namaḥ
+me: Salutations to him who delights in hunting.
+mk: ಬೇಟೆಯಲ್ಲಿ ಆನಂದಿಸುವವನು. ನಮಸ್ಕಾರ.
+
+@ 80
+ōṃ vṛṣabhāsura_hāriṇē namaḥ
+me: Salutations to him who slew the demon Vrishabha.
+mk: ವೃಷಭಾಸುರನನ್ನು ಸಂಹರಿಸಿದವನು. ನಮಸ್ಕಾರ.
+
+@ 81
+ōṃ añjanā_gōtra_patayē namaḥ
+me: Salutations to the Lord of the Anjana mountain.
+mk: ಅಂಜನಾದ್ರಿಯ ಒಡೆಯ. ನಮಸ್ಕಾರ.
+
+@ 82
+ōṃ vṛṣabhācala_vāsinē namaḥ
+me: Salutations to him who dwells on the Vrishabhachala hill.
+mk: ವೃಷಭಾಚಲದಲ್ಲಿ ವಾಸಿಸುವವನು. ನಮಸ್ಕಾರ.
+
+@ 83
+ōṃ añjanā_suta_dātrē namaḥ
+me: Salutations to him who blessed Anjana with a son (Hanuman).
+mk: ಅಂಜನಾದೇವಿಗೆ ಮಗನನ್ನು (ಹನುಮಂತನನ್ನು) ಕರುಣಿಸಿದವನು. ನಮಸ್ಕಾರ.
+
+@ 84
+ōṃ mādhavīyāgha_hāriṇē namaḥ
+me: Salutations to him who washed away the sins of Madhava.
+mk: ಮಾಧವನ ಪಾಪಗಳನ್ನು ಹೋಗಲಾಡಿಸಿದವನು. ನಮಸ್ಕಾರ.
+
+@ 85
+ōṃ priyaṅgu_priya_bhakṣāya namaḥ
+me: Salutations to him who loves offerings of priyangu (millet).
+mk: ಪ್ರಿಯಂಗು (ನವಣೆ) ನೈವೇದ್ಯವನ್ನು ಪ್ರೀತಿಸುವವನು. ನಮಸ್ಕಾರ.
+
+@ 86
+ōṃ śvēta_kōla_varāya namaḥ
+me: Salutations to the noble White Boar (Shveta Varaha).
+mk: ಶ್ರೇಷ್ಠನಾದ ಶ್ವೇತವರಾಹ. ನಮಸ್ಕಾರ.
+
+@ 87
+ōṃ nīla_dhēnu_payō_dhārā_sēka_dēhōdbhavāya namaḥ
+me: Salutations to him whose form came to light when it was bathed by the streams of milk of a dark cow.
+mk: ಕಪ್ಪು ಹಸುವಿನ ಹಾಲಿನ ಧಾರೆಯಿಂದ ಅಭಿಷಿಕ್ತವಾಗಿ ಪ್ರಕಟವಾದ ದೇಹವುಳ್ಳವನು. ನಮಸ್ಕಾರ.
+
+@ 88
+ōṃ śaṅkara_priya_mitrāya namaḥ
+me: Salutations to the dear friend of Shankara (Shiva).
+mk: ಶಂಕರನ (ಶಿವನ) ಪ್ರಿಯ ಮಿತ್ರ. ನಮಸ್ಕಾರ.
+
+@ 89
+ōṃ cōḻa_putra_priyāya namaḥ
+me: Salutations to him who is dear to the Chola prince.
+mk: ಚೋಳ ರಾಜಕುಮಾರನಿಗೆ ಪ್ರಿಯನಾದವನು. ನಮಸ್ಕಾರ.
+
+@ 90
+ōṃ sudharmiṇī_sucaitanya_pradātrē namaḥ
+me: Salutations to him who gave Sudharmini a good and awakened mind.
+mk: ಸುಧರ್ಮಿಣಿಗೆ ಒಳ್ಳೆಯ ಚೈತನ್ಯವನ್ನು (ಜ್ಞಾನವನ್ನು) ನೀಡಿದವನು. ನಮಸ್ಕಾರ.
+
+@ 91
+ōṃ madhu_ghātinē namaḥ
+me: Salutations to the slayer of the demon Madhu.
+mk: ಮಧು ಎಂಬ ರಾಕ್ಷಸನನ್ನು ಕೊಂದವನು. ನಮಸ್ಕಾರ.
+
+@ 92
+ōṃ kṛṣṇākhya_vipra_vēdānta_dēśikatva_pradāya namaḥ
+me: Salutations to him who made the brahmin named Krishna a teacher of Vedanta.
+mk: ಕೃಷ್ಣನೆಂಬ ಬ್ರಾಹ್ಮಣನನ್ನು ವೇದಾಂತದ ಆಚಾರ್ಯನನ್ನಾಗಿ ಮಾಡಿದವನು. ನಮಸ್ಕಾರ.
+
+@ 93
+ōṃ varāhācala_nāthāya namaḥ
+me: Salutations to the Lord of the Varaha hill.
+mk: ವರಾಹಾಚಲದ ಒಡೆಯ. ನಮಸ್ಕಾರ.
+
+@ 94
+ōṃ balabhadrāya namaḥ
+me: Salutations to Balabhadra (Balarama), blessed with strength.
+mk: ಬಲಶಾಲಿಯಾದ ಬಲಭದ್ರ (ಬಲರಾಮ). ನಮಸ್ಕಾರ.
+
+@ 95
+ōṃ trivikramāya namaḥ
+me: Salutations to Trivikrama, who measured the worlds in three strides.
+mk: ಮೂರು ಹೆಜ್ಜೆಗಳಲ್ಲಿ ಲೋಕಗಳನ್ನು ಅಳೆದ ತ್ರಿವಿಕ್ರಮ. ನಮಸ್ಕಾರ.
+
+@ 96
+ōṃ mahatē namaḥ
+me: Salutations to the great one.
+mk: ಮಹಾತ್ಮನು, ಶ್ರೇಷ್ಠನು. ನಮಸ್ಕಾರ.
+
+@ 97
+ōṃ hṛṣīkēśāya namaḥ
+me: Salutations to Hrishikesha, the master of the senses.
+mk: ಇಂದ್ರಿಯಗಳ ಒಡೆಯನಾದ ಹೃಷೀಕೇಶ. ನಮಸ್ಕಾರ.
+
+@ 98
+ōṃ acyutāya namaḥ
+me: Salutations to Achyuta, who never falls and never lets his devotees fall.
+mk: ಎಂದೂ ಚ್ಯುತನಾಗದ, ಭಕ್ತರನ್ನು ಕೈಬಿಡದ ಅಚ್ಯುತ. ನಮಸ್ಕಾರ.
+
+@ 99
+ōṃ nīlādri_nilayāya namaḥ
+me: Salutations to him who dwells on the Niladri hill.
+mk: ನೀಲಾದ್ರಿಯಲ್ಲಿ ನೆಲೆಸಿರುವವನು. ನಮಸ್ಕಾರ.
+
+@ 100
+ōṃ kṣīrābdhi_nāthāya namaḥ
+me: Salutations to the Lord of the ocean of milk.
+mk: ಕ್ಷೀರಸಾಗರದ ಒಡೆಯ. ನಮಸ್ಕಾರ.
+
+@ 101
+ōṃ vaikuṇṭhācala_vāsinē namaḥ
+me: Salutations to him who dwells on the Vaikuntha hill.
+mk: ವೈಕುಂಠಾಚಲದಲ್ಲಿ ವಾಸಿಸುವವನು. ನಮಸ್ಕಾರ.
+
+@ 102
+ōṃ mukundāya namaḥ
+me: Salutations to Mukunda, the giver of liberation.
+mk: ಮೋಕ್ಷವನ್ನು ನೀಡುವ ಮುಕುಂದ. ನಮಸ್ಕಾರ.
+
+@ 103
+ōṃ anantāya namaḥ
+me: Salutations to the endless one.
+mk: ಕೊನೆಯಿಲ್ಲದ ಅನಂತ. ನಮಸ್ಕಾರ.
+
+@ 104
+ōṃ viriñcābhyarthitānīta_saumya_rūpāya namaḥ
+me: Salutations to him who took on a gentle form at the request of Brahma.
+mk: ಬ್ರಹ್ಮನ ಪ್ರಾರ್ಥನೆಯಂತೆ ಸೌಮ್ಯವಾದ ರೂಪವನ್ನು ತಾಳಿದವನು. ನಮಸ್ಕಾರ.
+
+@ 105
+ōṃ suvarṇa_mukharī_snāta_manujābhīṣṭa_dāyinē namaḥ
+me: Salutations to him who grants the wishes of people who bathe in the Suvarnamukhari river.
+mk: ಸುವರ್ಣಮುಖರೀ ನದಿಯಲ್ಲಿ ಸ್ನಾನಮಾಡಿದ ಜನರ ಇಷ್ಟಾರ್ಥಗಳನ್ನು ನೀಡುವವನು. ನಮಸ್ಕಾರ.
+
+@ 106
+ōṃ halāyudha_jagat_tīrtha_samasta_phala_dāyinē namaḥ
+me: Salutations to him who granted Halayudha (Balarama) the fruit of all the holy places of the world.
+mk: ಹಲಾಯುಧನಿಗೆ (ಬಲರಾಮನಿಗೆ) ಲೋಕದ ಎಲ್ಲ ತೀರ್ಥಗಳ ಫಲವನ್ನು ನೀಡಿದವನು. ನಮಸ್ಕಾರ.
+
+@ 107
+ōṃ gōvindāya namaḥ
+me: Salutations to Govinda, the protector of cows and knower of the Vedas.
+mk: ಗೋವುಗಳ ರಕ್ಷಕನಾದ ಗೋವಿಂದ. ನಮಸ್ಕಾರ.
+
+@ 108
+ōṃ śrīnivāsāya namaḥ
+me: Salutations to Srinivasa, in whom Sri (Lakshmi) dwells.
+mk: ಶ್ರೀ (ಲಕ್ಷ್ಮಿ) ನೆಲೆಸಿರುವ ಶ್ರೀನಿವಾಸ. ನಮಸ್ಕಾರ.
+
+@ -
+iti śrī vēṅkaṭēśāṣṭōttaraśata_nāmāvaliḥ samāptā
+me: Thus ends the hundred and eight names of Sri Venkatesha.
+mk: ಹೀಗೆ ಶ್ರೀ ವೇಂಕಟೇಶ ಅಷ್ಟೋತ್ತರಶತ ನಾಮಾವಳಿ ಮುಗಿಯಿತು.

@@ -1,0 +1,315 @@
+n: 2
+name: brahmānandavallī dvitīyā
+t: Brahmananda Valli (Part 2)
+source: https://www.prapatti.com/slokas/english/taittiriiyopanishat.pdf (Sunder Kidāmbi)
+mode: prose
+
+@ 1
+hariḥ ōm |
+saha nāv=avatu |
+saha nau bhunaktu |
+saha vīryaṃ karavāvahai |
+tējasvi nāv=adhītam=astu mā vidviṣāvahai |
+ōṃ śāntiś=śāntiś=śāntiḥ ||
+saha pañca ||
+me: Hari Om. May he protect us both together; may he nourish us both together. May we work together with strength. May our study be full of light, and may we never bear ill will towards each other. Om, peace, peace, peace.
+mk: ಹರಿಃ ಓಂ. ಅವನು ನಮ್ಮಿಬ್ಬರನ್ನೂ ಒಟ್ಟಿಗೆ ರಕ್ಷಿಸಲಿ; ನಮ್ಮಿಬ್ಬರನ್ನೂ ಒಟ್ಟಿಗೆ ಪೋಷಿಸಲಿ. ನಾವು ಒಟ್ಟಾಗಿ ಶಕ್ತಿಯಿಂದ ಕಾರ್ಯ ಮಾಡೋಣ. ನಮ್ಮ ಅಧ್ಯಯನವು ತೇಜಸ್ವಿಯಾಗಲಿ; ನಾವು ಪರಸ್ಪರ ದ್ವೇಷಿಸದಿರೋಣ. ಓಂ ಶಾಂತಿಃ ಶಾಂತಿಃ ಶಾಂತಿಃ.
+
+# Written for mode: prose (the header of part 1 must say "mode: prose"). With that header both checks print OK
+# (cmp2.py with the running-title lines blanked and ġ/ņ/ŗ read as gṃ/n/r in the source; tryjson.py with a prose part 1).
+# Part 2: brahmānandavallī anuvākas 1-9 (from "brahmavidāpnōti param"), its closing śānti, anukramaṇī and
+# "iti" line, and bhṛguvallī up to anuvāka 5. The PDF's svara marks (udatta, anudatta, double svarita) cannot be
+# written in this format and are left out. The PDF text writes the Vedic anusvara sign as "ġ"; it is written "gṃ"
+# here (ग्ं), as in panchasuuktam. Its "ņ" (vidvāņ, vyōmaņ) and "ŗ" (yajuŗṛ) are font forms of n and r and are
+# written n and r. The pluta marks "(3)" (gacchatī(3), samaśnutā(3)) and the "(4)" of ō(4)m cannot be written
+# and are left out. "spṛṇ / utē", split over two lines by the PDF, is joined. The running titles
+# "brahmānandavallī dvitīyā" / "bhṛguvallī tṛtīyā" at the page tops are page furniture and are left out; cmp2.py
+# reports them as its only differences. The PDF prints "śrōtriyasya cākāmahatasya" twice after "sa ēkō mānuṣa
+# ānandaḥ"; both are kept as printed.
+
+@ 1
+brahma_vid=āpnōti param |
+tad=ēṣā=bhyuktā |
+satyaṃ jñānam=anantaṃ brahma |
+yō vēda nihitaṃ guhāyāṃ paramē vyōman |
+sō’śnutē sarvān kāmānth_saha |
+brahmaṇā vipaścitēti |
+tasmādvā ētasmād=ātmana ākāśas=saṃbhūtaḥ |
+ākāśād=vāyuḥ |
+vāyōr=agniḥ |
+agnēr=āpaḥ |
+adbhyaḥ pṛthivī |
+pṛthivyā ōṣadhayaḥ |
+ōṣadhībhyō=nnam |
+annāt puruṣaḥ |
+sa vā ēṣa puruṣō’nna_rasa_mayaḥ |
+tasyēdam=ēva śiraḥ |
+ayaṃ dakṣiṇaḥ pakṣaḥ |
+ayam=uttaraḥ pakṣaḥ |
+ayam=ātmā |
+idaṃ pucchaṃ pratiṣṭhā |
+tadapyēṣa ślōkō bhavati ||
+me: The knower of Brahman reaches the highest. On this it is said: Brahman is truth, knowledge and the infinite. He who knows it as set in the cave of the heart, in the highest space, enjoys all desires together with Brahman, the all-knowing. From this Self space came forth; from space air, from air fire, from fire water, from water earth, from earth the plants, from plants food, and from food man. This man is made of the essence of food. This is his head, this the right side, this the left side, this the body, and this the tail, the support. On this there is this verse.
+mk: ಬ್ರಹ್ಮವನ್ನು ಅರಿತವನು ಪರಮವನ್ನು ಹೊಂದುತ್ತಾನೆ. ಇದರ ಬಗ್ಗೆ ಹೀಗೆ ಹೇಳಲಾಗಿದೆ: ಬ್ರಹ್ಮವು ಸತ್ಯ, ಜ್ಞಾನ, ಅನಂತ. ಹೃದಯದ ಗುಹೆಯಲ್ಲಿ, ಪರಮಾಕಾಶದಲ್ಲಿ ನೆಲೆಸಿರುವ ಅದನ್ನು ಯಾರು ಅರಿಯುತ್ತಾನೋ, ಅವನು ಸರ್ವಜ್ಞನಾದ ಬ್ರಹ್ಮನೊಡನೆ ಎಲ್ಲ ಬಯಕೆಗಳನ್ನೂ ಅನುಭವಿಸುತ್ತಾನೆ. ಈ ಆತ್ಮನಿಂದ ಆಕಾಶ ಹುಟ್ಟಿತು; ಆಕಾಶದಿಂದ ವಾಯು, ವಾಯುವಿನಿಂದ ಅಗ್ನಿ, ಅಗ್ನಿಯಿಂದ ನೀರು, ನೀರಿನಿಂದ ಭೂಮಿ, ಭೂಮಿಯಿಂದ ಸಸ್ಯಗಳು, ಸಸ್ಯಗಳಿಂದ ಅನ್ನ, ಅನ್ನದಿಂದ ಮನುಷ್ಯ. ಈ ಮನುಷ್ಯನು ಅನ್ನರಸಮಯನು. ಇದೇ ಅವನ ತಲೆ, ಇದು ಬಲಭಾಗ, ಇದು ಎಡಭಾಗ, ಇದು ದೇಹ, ಇದು ಬಾಲ, ಆಧಾರ. ಇದರ ಬಗ್ಗೆ ಈ ಶ್ಲೋಕವಿದೆ.
+
+@ 2
+annādvai prajāḥ prajāyantē |
+yāḥ kāśca pṛthivīg śritāḥ |
+athō annēnaiva jīvanti |
+athainad=apiyanty=antataḥ |
+annagṃ hi bhūtānāṃ jyēṣṭham |
+tasmāth=sarvauṣadham=ucyatē |
+sarvaṃ vai tē’nnam=āpnuvanti |
+yē’nnaṃ brahmōpāsatē |
+annagṃ hi bhūtānāṃ jyēṣṭham |
+tasmāth=sarvauṣadham=ucyatē |
+annād=bhūtāni jāyantē |
+jātāny=annēna vardhantē |
+adyatē’tti ca bhūtāni |
+tasmād=annaṃ tad=ucyata iti |
+tasmādvā ētasmād=anna_rasa_mayāt |
+anyō’ntara ātmā prāṇa_mayaḥ |
+tēnaiṣa pūrṇaḥ |
+sa vā ēṣa puruṣa_vidha ēva |
+tasya puruṣa_vidhatām |
+anvayaṃ puruṣa_vidhaḥ |
+tasya prāṇa ēva śiraḥ |
+vyānō dakṣiṇaḥ pakṣaḥ |
+apāna uttaraḥ pakṣaḥ |
+ākāśa ātmā |
+pṛthivī pucchaṃ pratiṣṭhā |
+tadapyēṣa ślōkō bhavati ||
+me: From food indeed are born all creatures that dwell on the earth; by food alone they live, and into it they go in the end. Food is the first-born of beings, so it is called the medicine of all. Those who worship food as Brahman obtain all food. Beings are born from food, and once born they grow by food. It is eaten and it eats beings, so it is called food. Different from this self made of the essence of food, and within it, is the self made of breath, which fills it. It too has the shape of a man, following the shape of the other. Prana is its head, vyana the right side, apana the left side, space the body, and the earth the tail, the support. On this there is this verse.
+mk: ಭೂಮಿಯನ್ನು ಆಶ್ರಯಿಸಿರುವ ಎಲ್ಲ ಜೀವಿಗಳೂ ಅನ್ನದಿಂದಲೇ ಹುಟ್ಟುತ್ತವೆ; ಅನ್ನದಿಂದಲೇ ಬದುಕುತ್ತವೆ; ಕೊನೆಗೆ ಅದರಲ್ಲೇ ಸೇರುತ್ತವೆ. ಅನ್ನವು ಜೀವಿಗಳಲ್ಲಿ ಮೊದಲು ಹುಟ್ಟಿದುದು; ಆದ್ದರಿಂದ ಅದನ್ನು ಸರ್ವೌಷಧವೆನ್ನುತ್ತಾರೆ. ಅನ್ನವನ್ನು ಬ್ರಹ್ಮವೆಂದು ಉಪಾಸಿಸುವವರು ಎಲ್ಲ ಅನ್ನವನ್ನೂ ಪಡೆಯುತ್ತಾರೆ. ಜೀವಿಗಳು ಅನ್ನದಿಂದ ಹುಟ್ಟುತ್ತವೆ, ಹುಟ್ಟಿದ ಮೇಲೆ ಅನ್ನದಿಂದ ಬೆಳೆಯುತ್ತವೆ. ಅದು ತಿನ್ನಲ್ಪಡುತ್ತದೆ, ಜೀವಿಗಳನ್ನು ತಿನ್ನುತ್ತದೆ; ಆದ್ದರಿಂದ ಅದು ಅನ್ನ. ಈ ಅನ್ನರಸಮಯ ಆತ್ಮನಿಗಿಂತ ಬೇರೆಯಾಗಿ ಒಳಗಿರುವುದು ಪ್ರಾಣಮಯ ಆತ್ಮ; ಅದರಿಂದ ಇದು ತುಂಬಿದೆ. ಅದೂ ಪುರುಷಾಕಾರವುಳ್ಳದ್ದು. ಪ್ರಾಣವೇ ಅದರ ತಲೆ, ವ್ಯಾನ ಬಲಭಾಗ, ಅಪಾನ ಎಡಭಾಗ, ಆಕಾಶ ದೇಹ, ಭೂಮಿ ಬಾಲ, ಆಧಾರ. ಇದರ ಬಗ್ಗೆ ಈ ಶ್ಲೋಕವಿದೆ.
+
+@ 3
+prāṇaṃ dēvā anuprāṇanti |
+manuṣyāḥ paśavaśca yē |
+prāṇō hi bhūtānām=āyuḥ |
+tasmāth=sarvāyuṣam=ucyatē |
+sarvam=ēva ta āyur=yanti |
+yē prāṇaṃ brahmōpāsatē |
+prāṇō hi bhūtānām=āyuḥ |
+tasmāth=sarvāyuṣam=ucyata iti |
+tasyaiṣa ēva śārīra ātmā |
+yaḥ pūrvasya |
+tasmādvā ētasmāt prāṇa_mayāt |
+anyō’ntara ātmā manō_mayaḥ |
+tēnaiṣa pūrṇaḥ |
+sa vā ēṣa puruṣa_vidha ēva |
+tasya puruṣa_vidhatām |
+anvayaṃ puruṣa_vidhaḥ |
+tasya yajur=ēva śiraḥ |
+ṛg=dakṣiṇaḥ pakṣaḥ |
+sāmōttaraḥ pakṣaḥ |
+ādēśa ātmā |
+atharvāṅgirasaḥ pucchaṃ pratiṣṭhā |
+tadapyēṣa ślōkō bhavati ||
+me: Following breath the gods breathe, and so do men and beasts. Breath is the life of beings, so it is called the life of all. Those who worship breath as Brahman reach the full span of life. Its embodied self is the very one that is the self of the former, the self of food. Different from this self made of breath, and within it, is the self made of mind, which fills it. It too has the shape of a man, following the shape of the other. The Yajus is its head, the Rik the right side, the Saman the left side, the teaching the body, and the Atharvangirasa hymns the tail, the support. On this there is this verse.
+mk: ದೇವತೆಗಳೂ ಮನುಷ್ಯರೂ ಪಶುಗಳೂ ಪ್ರಾಣವನ್ನು ಅನುಸರಿಸಿಯೇ ಉಸಿರಾಡುತ್ತಾರೆ. ಪ್ರಾಣವೇ ಜೀವಿಗಳ ಆಯುಸ್ಸು; ಆದ್ದರಿಂದ ಅದನ್ನು ಸರ್ವಾಯುಷವೆನ್ನುತ್ತಾರೆ. ಪ್ರಾಣವನ್ನು ಬ್ರಹ್ಮವೆಂದು ಉಪಾಸಿಸುವವರು ಪೂರ್ಣ ಆಯುಸ್ಸನ್ನು ಪಡೆಯುತ್ತಾರೆ. ಹಿಂದಿನದರ ಶರೀರಸ್ಥ ಆತ್ಮವೇ ಇದರದೂ ಆತ್ಮ. ಈ ಪ್ರಾಣಮಯ ಆತ್ಮನಿಗಿಂತ ಬೇರೆಯಾಗಿ ಒಳಗಿರುವುದು ಮನೋಮಯ ಆತ್ಮ; ಅದರಿಂದ ಇದು ತುಂಬಿದೆ. ಅದೂ ಪುರುಷಾಕಾರವುಳ್ಳದ್ದು. ಯಜುಸ್ಸೇ ಅದರ ತಲೆ, ಋಕ್ಕು ಬಲಭಾಗ, ಸಾಮ ಎಡಭಾಗ, ಉಪದೇಶ ದೇಹ, ಅಥರ್ವಾಂಗಿರಸ ಮಂತ್ರಗಳು ಬಾಲ, ಆಧಾರ. ಇದರ ಬಗ್ಗೆ ಈ ಶ್ಲೋಕವಿದೆ.
+
+@ 4
+yatō vācō nivartantē |
+aprāpya manasā saha |
+ānandaṃ brahmaṇō vidvān |
+na bibhēti kadācanēti |
+tasyaiṣa ēva śārīra ātmā |
+yaḥ pūrvasya |
+tasmādvā ētasmān=manō_mayāt |
+anyō’ntara ātmā vijñāna_mayaḥ |
+tēnaiṣa pūrṇaḥ |
+sa vā ēṣa puruṣa_vidha ēva |
+tasya puruṣa_vidhatām |
+anvayaṃ puruṣa_vidhaḥ |
+tasya śraddhaiva śiraḥ |
+ṛtaṃ dakṣiṇaḥ pakṣaḥ |
+satyam=uttaraḥ pakṣaḥ |
+yōga ātmā |
+mahaḥ pucchaṃ pratiṣṭhā |
+tadapyēṣa ślōkō bhavati ||
+me: Words turn back from it, together with the mind, without reaching it. He who knows the bliss of Brahman is never afraid. Its embodied self is the very one that is the self of the former, the self of breath. Different from this self made of mind, and within it, is the self made of understanding, which fills it. It too has the shape of a man, following the shape of the other. Faith is its head, right conduct the right side, truth the left side, yoga the body, and the great one the tail, the support. On this there is this verse.
+mk: ಮನಸ್ಸಿನೊಡನೆ ಮಾತುಗಳು ಅದನ್ನು ತಲುಪದೆ ಹಿಂದಿರುಗುತ್ತವೆ. ಬ್ರಹ್ಮದ ಆನಂದವನ್ನು ಅರಿತವನು ಎಂದಿಗೂ ಹೆದರುವುದಿಲ್ಲ. ಹಿಂದಿನದರ ಶರೀರಸ್ಥ ಆತ್ಮವೇ ಇದರದೂ ಆತ್ಮ. ಈ ಮನೋಮಯ ಆತ್ಮನಿಗಿಂತ ಬೇರೆಯಾಗಿ ಒಳಗಿರುವುದು ವಿಜ್ಞಾನಮಯ ಆತ್ಮ; ಅದರಿಂದ ಇದು ತುಂಬಿದೆ. ಅದೂ ಪುರುಷಾಕಾರವುಳ್ಳದ್ದು. ಶ್ರದ್ಧೆಯೇ ಅದರ ತಲೆ, ಋತ ಬಲಭಾಗ, ಸತ್ಯ ಎಡಭಾಗ, ಯೋಗ ದೇಹ, ಮಹತ್ತು ಬಾಲ, ಆಧಾರ. ಇದರ ಬಗ್ಗೆ ಈ ಶ್ಲೋಕವಿದೆ.
+
+@ 5
+vijñānaṃ yajñaṃ tanutē |
+karmāṇi tanutē’pi ca |
+vijñānaṃ dēvās=sarvē |
+brahma jyēṣṭham=upāsatē |
+vijñānaṃ brahma cēd=vēda |
+tasmāc=cēnna pramādyati |
+śarīrē pāpmanō hitvā |
+sarvān kāmānth_samaśnuta iti |
+tasyaiṣa ēva śārīra ātmā |
+yaḥ pūrvasya |
+tasmādvā ētasmād=vijñāna_mayāt |
+anyō’ntara ātmā’’nanda_mayaḥ |
+tēnaiṣa pūrṇaḥ |
+sa vā ēṣa puruṣa_vidha ēva |
+tasya puruṣa_vidhatām |
+anvayaṃ puruṣa_vidhaḥ |
+tasya priyam=ēva śiraḥ |
+mōdō dakṣiṇaḥ pakṣaḥ |
+pramōda uttaraḥ pakṣaḥ |
+ānanda ātmā |
+brahma pucchaṃ pratiṣṭhā |
+tadapyēṣa ślōkō bhavati ||
+me: Understanding performs the sacrifice and performs all rites. All the gods worship understanding as Brahman, the eldest. If one knows understanding as Brahman and does not swerve from it, he leaves his sins in the body and attains all desires. Its embodied self is the very one that is the self of the former, the self of mind. Different from this self made of understanding, and within it, is the self made of bliss, which fills it. It too has the shape of a man, following the shape of the other. Love is its head, joy the right side, delight the left side, bliss the body, and Brahman the tail, the support. On this there is this verse.
+mk: ವಿಜ್ಞಾನವು ಯಜ್ಞವನ್ನು ನಡೆಸುತ್ತದೆ, ಕರ್ಮಗಳನ್ನೂ ನಡೆಸುತ್ತದೆ. ಎಲ್ಲ ದೇವತೆಗಳೂ ವಿಜ್ಞಾನವನ್ನು ಜ್ಯೇಷ್ಠವಾದ ಬ್ರಹ್ಮವೆಂದು ಉಪಾಸಿಸುತ್ತಾರೆ. ವಿಜ್ಞಾನವನ್ನು ಬ್ರಹ್ಮವೆಂದು ಅರಿತು ಅದರಿಂದ ತಪ್ಪದಿದ್ದರೆ, ಅವನು ಪಾಪಗಳನ್ನು ಶರೀರದಲ್ಲೇ ಬಿಟ್ಟು ಎಲ್ಲ ಬಯಕೆಗಳನ್ನೂ ಪಡೆಯುತ್ತಾನೆ. ಹಿಂದಿನದರ ಶರೀರಸ್ಥ ಆತ್ಮವೇ ಇದರದೂ ಆತ್ಮ. ಈ ವಿಜ್ಞಾನಮಯ ಆತ್ಮನಿಗಿಂತ ಬೇರೆಯಾಗಿ ಒಳಗಿರುವುದು ಆನಂದಮಯ ಆತ್ಮ; ಅದರಿಂದ ಇದು ತುಂಬಿದೆ. ಅದೂ ಪುರುಷಾಕಾರವುಳ್ಳದ್ದು. ಪ್ರಿಯವೇ ಅದರ ತಲೆ, ಮೋದ ಬಲಭಾಗ, ಪ್ರಮೋದ ಎಡಭಾಗ, ಆನಂದ ದೇಹ, ಬ್ರಹ್ಮ ಬಾಲ, ಆಧಾರ. ಇದರ ಬಗ್ಗೆ ಈ ಶ್ಲೋಕವಿದೆ.
+
+@ 6
+asannēva sa bhavati |
+asad=brahmēti vēda cēt |
+asti brahmēti cēd=vēda |
+santam=ēnaṃ tatō vidur=iti |
+tasyaiṣa ēva śārīra ātmā |
+yaḥ pūrvasya |
+athātō’nu praśnāḥ |
+utāvidvān=amuṃ lōkaṃ prētya |
+kaścana gacchatī |
+āhō vidvān=amuṃ lōkaṃ prētya |
+kaścit=samaśnutā u |
+sō’kāmayata |
+bahu_syāṃ prajāyēyēti |
+sa tapō’tapyata |
+sa tapas=taptvā |
+idagṃ sarvam=asṛjata |
+yad=idaṃ kiṃ ca |
+tath_sṛṣṭvā |
+tad=ēvānuprāviśat |
+tad=anupraviśya |
+sac=ca tyac=cābhavat |
+niruktaṃ cāniruktaṃ ca |
+nilayanaṃ cānilayanaṃ ca |
+vijñānaṃ cāvijñānaṃ ca |
+satyaṃ cānṛtaṃ ca satyam=abhavat |
+yad=idaṃ kiṃ ca |
+tath=satyam=ity=ācakṣatē |
+tadapyēṣa ślōkō bhavati ||
+me: If one knows Brahman as non-existent, he himself becomes as one non-existent; if one knows that Brahman exists, then people know him as one who exists. Its embodied self is the very one that is the self of the former, the self of understanding. Now the questions that follow: does one who does not know go to that world after death, or does one who knows reach it? He (Brahman) wished, "May I be many, may I be born." He performed austerity, and having done so he created all this, whatever there is. Having created it, he entered into it. Having entered it, he became the formed and the formless, the defined and the undefined, the supported and the unsupported, the conscious and the unconscious, the true and the untrue. He became the Truth, all that is here; so they call it the Truth. On this there is this verse.
+mk: ಬ್ರಹ್ಮವು ಇಲ್ಲವೆಂದು ತಿಳಿದರೆ ಅವನೇ ಇಲ್ಲದವನಂತಾಗುತ್ತಾನೆ; ಬ್ರಹ್ಮವು ಇದೆ ಎಂದು ತಿಳಿದರೆ ಜನರು ಅವನನ್ನು ಇರುವವನೆಂದು ತಿಳಿಯುತ್ತಾರೆ. ಹಿಂದಿನದರ ಶರೀರಸ್ಥ ಆತ್ಮವೇ ಇದರದೂ ಆತ್ಮ. ಈಗ ಮುಂದಿನ ಪ್ರಶ್ನೆಗಳು: ಅರಿಯದವನು ಸತ್ತ ಮೇಲೆ ಆ ಲೋಕಕ್ಕೆ ಹೋಗುವನೇ? ಅಥವಾ ಅರಿತವನು ಅದನ್ನು ಹೊಂದುವನೇ? ಅವನು "ನಾನು ಅನೇಕನಾಗುವೆ, ಹುಟ್ಟುವೆ" ಎಂದು ಬಯಸಿದನು. ತಪಸ್ಸು ಮಾಡಿ, ಇಲ್ಲಿರುವ ಇದೆಲ್ಲವನ್ನೂ ಸೃಷ್ಟಿಸಿದನು. ಸೃಷ್ಟಿಸಿ ಅದರೊಳಗೆ ಪ್ರವೇಶಿಸಿದನು. ಪ್ರವೇಶಿಸಿ ಮೂರ್ತವೂ ಅಮೂರ್ತವೂ, ನಿರೂಪಿತವೂ ಅನಿರೂಪಿತವೂ, ಆಧಾರವುಳ್ಳದ್ದೂ ಇಲ್ಲದ್ದೂ, ಚೇತನವೂ ಅಚೇತನವೂ, ಸತ್ಯವೂ ಅನೃತವೂ ಆದನು. ಇಲ್ಲಿರುವ ಎಲ್ಲವೂ ಆದ ಸತ್ಯನಾದನು; ಆದ್ದರಿಂದ ಅದನ್ನು ಸತ್ಯವೆನ್ನುತ್ತಾರೆ. ಇದರ ಬಗ್ಗೆ ಈ ಶ್ಲೋಕವಿದೆ.
+
+@ 7
+asadvā idam=agra āsīt |
+tatō vai sad=ajāyata |
+tad=ātmānagg svayam=akuruta |
+tasmāt tat_sukṛtam=ucyata iti |
+yadvai tath_sukṛtam |
+rasō vai saḥ |
+rasagg hyēvāyaṃ labdhvā’’nandī bhavati |
+kō hyēvānyāt kaḥ prāṇyāt |
+yad=ēṣa ākāśa ānandō na syāt |
+ēṣa hyēvānandayāti |
+yadā hyēvaiṣa ētasminn=adṛśyē’nātmyē
+niruktē=nilayanē=bhayaṃ pratiṣṭhāṃ vindatē |
+atha sō’bhayaṃ gatō bhavati |
+yadā hyēvaiṣa ētasminn=udaram=antaraṃ kurutē |
+atha tasya bhayaṃ bhavati |
+tatvēva bhayaṃ viduṣō’manvānasya |
+tadapyēṣa ślōkō bhavati ||
+me: In the beginning this was non-existent; from it the existent was born. It made itself by itself, so it is called the well-made. That which is well-made is indeed the essence. Gaining this essence one becomes blissful. Who could breathe out, who could breathe in, if this bliss were not there in space? It is he who gives bliss. When one finds fearless rest in this unseen, bodiless, undefined and unsupported one, he has gone to fearlessness. But when he makes even the smallest gap in it, fear comes to him. That same one is fear to the learned man who does not reflect. On this there is this verse.
+mk: ಆದಿಯಲ್ಲಿ ಇದು ಅಸತ್ತಾಗಿತ್ತು; ಅದರಿಂದ ಸತ್ತು ಹುಟ್ಟಿತು. ಅದು ತನ್ನನ್ನು ತಾನೇ ಮಾಡಿಕೊಂಡಿತು; ಆದ್ದರಿಂದ ಅದನ್ನು ಸುಕೃತವೆನ್ನುತ್ತಾರೆ. ಯಾವುದು ಸುಕೃತವೋ ಅದೇ ರಸ. ಈ ರಸವನ್ನು ಪಡೆದು ಮನುಷ್ಯನು ಆನಂದಿಯಾಗುತ್ತಾನೆ. ಆಕಾಶದಲ್ಲಿ ಈ ಆನಂದವಿಲ್ಲದಿದ್ದರೆ ಯಾರು ಉಸಿರು ಬಿಡುತ್ತಿದ್ದರು, ಯಾರು ಉಸಿರು ಎಳೆಯುತ್ತಿದ್ದರು? ಅವನೇ ಆನಂದವನ್ನು ಕೊಡುವವನು. ಕಾಣದ, ಶರೀರವಿಲ್ಲದ, ನಿರೂಪಿಸಲಾಗದ, ಆಧಾರವಿಲ್ಲದ ಅವನಲ್ಲಿ ನಿರ್ಭಯವಾದ ನೆಲೆಯನ್ನು ಪಡೆದಾಗ ಅವನು ಅಭಯವನ್ನು ಹೊಂದುತ್ತಾನೆ. ಆದರೆ ಅವನಲ್ಲಿ ಸ್ವಲ್ಪ ಅಂತರವನ್ನಿಟ್ಟರೂ ಅವನಿಗೆ ಭಯವುಂಟಾಗುತ್ತದೆ. ಚಿಂತಿಸದ ವಿದ್ವಾಂಸನಿಗೆ ಅವನೇ ಭಯವಾಗುತ್ತಾನೆ. ಇದರ ಬಗ್ಗೆ ಈ ಶ್ಲೋಕವಿದೆ.
+
+@ 8
+bhīṣā’smād=vātaḥ pavatē |
+bhīṣōdēti sūryaḥ |
+bhīṣā’smād=agniś=cēndraśca |
+mṛtyur=dhāvati pañcama iti |
+saiṣā’’nandasya mīmāgṃsā bhavati |
+yuvā syāth=sādhu yuvādhyāyakaḥ |
+āśiṣṭhō dṛḍhiṣṭhō baliṣṭhaḥ |
+tasyēyaṃ pṛthivī sarvā vittasya pūrṇā_syāt |
+sa ēkō mānuṣa ānandaḥ |
+śrōtriyasya cākāma_hatasya |
+śrōtriyasya cākāma_hatasya |
+tē yē śataṃ mānuṣā ānandāḥ |
+sa ēkō manuṣya_gandharvāṇām=ānandaḥ |
+śrōtriyasya cākāma_hatasya |
+tē yē śataṃ manuṣya_gandharvāṇām=ānandāḥ |
+sa ēkō dēva_gandharvāṇām=ānandaḥ |
+śrōtriyasya cākāma_hatasya |
+tē yē śataṃ dēva_gandharvāṇām=ānandāḥ |
+sa ēkaḥ pitṛṇāṃ cira_lōka_lōkānām=ānandaḥ |
+śrōtriyasya cākāma_hatasya |
+tē yē śataṃ pitṛṇāṃ cira_lōka_lōkānām=ānandāḥ |
+sa ēka ājānajānāṃ dēvānām=ānandaḥ |
+śrōtriyasya cākāma_hatasya |
+tē yē śatam=ājānajānāṃ dēvānām=ānandāḥ |
+sa ēkaḥ karma_dēvānāṃ dēvānām=ānandaḥ |
+yē karmaṇā dēvān=apiyanti |
+śrōtriyasya cākāma_hatasya |
+tē yē śataṃ karma_dēvānāṃ dēvānām=ānandāḥ |
+sa ēkō dēvānām=ānandaḥ |
+śrōtriyasya cākāma_hatasya |
+tē yē śataṃ dēvānām=ānandāḥ |
+sa ēka indrasyānandaḥ |
+śrōtriyasya cākāma_hatasya |
+tē yē śatam=indrasyānandāḥ |
+sa ēkō bṛhaspatēr=ānandaḥ |
+śrōtriyasya cākāma_hatasya |
+tē yē śataṃ bṛhaspatēr=ānandāḥ |
+sa ēkaḥ prajāpatēr=ānandaḥ |
+śrōtriyasya cākāma_hatasya |
+tē yē śataṃ prajāpatēr=ānandāḥ |
+sa ēkō brahmaṇa ānandaḥ |
+śrōtriyasya cākāma_hatasya |
+sa yaś=cāyaṃ puruṣē |
+yaś=cāsāv=ādityē |
+sa ēkaḥ |
+sa ya ēvaṃvit |
+asmāl=lōkāt prētya |
+ētam=anna_mayam=ātmānam=upasaṅkrāmati |
+ētaṃ prāṇa_mayam=ātmānam=upasaṅkrāmati |
+ētaṃ manō_mayam=ātmānam=upasaṅkrāmati |
+ētaṃ vijñāna_mayam=ātmānam=upasaṅkrāmati |
+ētam=ānanda_mayam=ātmānam=upasaṅkrāmati |
+tadapyēṣa ślōkō bhavati ||
+me: From fear of him the wind blows, from fear of him the sun rises, from fear of him Agni and Indra, and Death the fifth, run their course. Now this is the measuring of bliss. Let there be a youth, good and learned, quick, firm and strong, and let this whole earth full of wealth be his: that is one human bliss. A hundred times that is one bliss of the human gandharvas; a hundred times that, of the divine gandharvas; then of the ancestors in their lasting world; of the gods born as gods; of the gods who became gods by their deeds; of the gods; of Indra; of Brihaspati; of Prajapati; and of Brahma, each a hundred times the one before. Each of these is also the bliss of the learned man who is not struck by desire. He who is in man and he who is in the sun are one. He who knows this, on leaving this world, reaches the self made of food, of breath, of mind, of understanding and of bliss. On this there is this verse.
+mk: ಅವನ ಭಯದಿಂದ ಗಾಳಿ ಬೀಸುತ್ತದೆ, ಅವನ ಭಯದಿಂದ ಸೂರ್ಯನು ಉದಯಿಸುತ್ತಾನೆ, ಅವನ ಭಯದಿಂದ ಅಗ್ನಿ, ಇಂದ್ರ ಮತ್ತು ಐದನೆಯವನಾದ ಮೃತ್ಯು ಓಡುತ್ತಾರೆ. ಈಗ ಆನಂದದ ಮೀಮಾಂಸೆ. ಸದ್ಗುಣಿಯೂ ವೇದಾಧ್ಯಯನ ಮಾಡಿದವನೂ ಚುರುಕೂ ದೃಢನೂ ಬಲಿಷ್ಠನೂ ಆದ ಯುವಕನಿಗೆ ಸಂಪತ್ತಿನಿಂದ ತುಂಬಿದ ಈ ಇಡೀ ಭೂಮಿ ಸೇರಿದರೆ ಅದು ಒಂದು ಮಾನುಷ ಆನಂದ. ಅದರ ನೂರರಷ್ಟು ಮನುಷ್ಯಗಂಧರ್ವರ ಒಂದು ಆನಂದ; ಅದರ ನೂರರಷ್ಟು ದೇವಗಂಧರ್ವರದು; ನಂತರ ಚಿರಲೋಕದ ಪಿತೃಗಳದು, ಆಜಾನಜ ದೇವತೆಗಳದು, ಕರ್ಮದಿಂದ ದೇವತೆಗಳಾದವರದು, ದೇವತೆಗಳದು, ಇಂದ್ರನದು, ಬೃಹಸ್ಪತಿಯದು, ಪ್ರಜಾಪತಿಯದು, ಬ್ರಹ್ಮನದು, ಪ್ರತಿಯೊಂದೂ ಹಿಂದಿನದರ ನೂರರಷ್ಟು. ಇವೆಲ್ಲವೂ ಕಾಮದಿಂದ ಪೀಡಿತನಾಗದ ಶ್ರೋತ್ರಿಯನ ಆನಂದವೂ ಹೌದು. ಮನುಷ್ಯನಲ್ಲಿರುವವನೂ ಸೂರ್ಯನಲ್ಲಿರುವವನೂ ಒಬ್ಬನೇ. ಇದನ್ನು ಅರಿತವನು ಈ ಲೋಕವನ್ನು ಬಿಟ್ಟು ಅನ್ನಮಯ, ಪ್ರಾಣಮಯ, ಮನೋಮಯ, ವಿಜ್ಞಾನಮಯ, ಆನಂದಮಯ ಆತ್ಮಗಳನ್ನು ಸೇರುತ್ತಾನೆ. ಇದರ ಬಗ್ಗೆ ಈ ಶ್ಲೋಕವಿದೆ.
+
+@ 9
+yatō vācō nivartantē |
+aprāpya manasā saha |
+ānandaṃ brahmaṇō vidvān |
+na bibhēti kutaścanēti |
+ētagṃ ha vāva na tapati |
+kimahagṃ sādhu nākaravam |
+kimahaṃ pāpam=akaravam=iti |
+sa ya ēvaṃ vidvān=ētē ātmānagg spṛṇutē |
+ubhē hyēvaiṣa ētē ātmānagg spṛṇutē |
+ya ēvaṃ vēda |
+ityupaniṣat ||
+me: Words turn back from it, together with the mind, without reaching it. He who knows the bliss of Brahman fears nothing from anywhere. Such a man is not troubled by the thought, "Why did I not do good? Why did I do wrong?" He who knows this, knowing both of these as the Self, keeps his self safe; indeed he who knows thus keeps his self safe from both. Such is the secret teaching.
+mk: ಮನಸ್ಸಿನೊಡನೆ ಮಾತುಗಳು ಅದನ್ನು ತಲುಪದೆ ಹಿಂದಿರುಗುತ್ತವೆ. ಬ್ರಹ್ಮದ ಆನಂದವನ್ನು ಅರಿತವನು ಯಾವುದರಿಂದಲೂ ಹೆದರುವುದಿಲ್ಲ. "ನಾನು ಒಳ್ಳೆಯದನ್ನು ಏಕೆ ಮಾಡಲಿಲ್ಲ? ಪಾಪವನ್ನು ಏಕೆ ಮಾಡಿದೆ?" ಎಂಬ ಚಿಂತೆ ಅವನನ್ನು ಕಾಡುವುದಿಲ್ಲ. ಇದನ್ನು ಅರಿತವನು ಇವೆರಡನ್ನೂ ಆತ್ಮವೆಂದು ತಿಳಿದು ತನ್ನನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳುತ್ತಾನೆ; ಹೀಗೆ ಅರಿತವನು ಇವೆರಡರಿಂದಲೂ ತನ್ನನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳುತ್ತಾನೆ. ಇದೇ ಉಪನಿಷತ್ತು.
+
+@ -
+saha nāvavatu |
+saha nau bhunaktu |
+saha vīryaṃ karavāvahai |
+tējasvi_nāv=adhītam=astu mā vidviṣāvahai |
+ōṃ śāntiś=śāntiś=śāntiḥ ||
+me: May he protect us both together; may he nourish us both together. May we work together with strength. May our study be full of light, and may we never bear ill will towards each other. Om, peace, peace, peace.
+mk: ಅವನು ನಮ್ಮಿಬ್ಬರನ್ನೂ ಒಟ್ಟಿಗೆ ರಕ್ಷಿಸಲಿ; ನಮ್ಮಿಬ್ಬರನ್ನೂ ಒಟ್ಟಿಗೆ ಪೋಷಿಸಲಿ. ನಾವು ಒಟ್ಟಾಗಿ ಶಕ್ತಿಯಿಂದ ಕಾರ್ಯ ಮಾಡೋಣ. ನಮ್ಮ ಅಧ್ಯಯನವು ತೇಜಸ್ವಿಯಾಗಲಿ; ನಾವು ಪರಸ್ಪರ ದ್ವೇಷಿಸದಿರೋಣ. ಓಂ ಶಾಂತಿಃ ಶಾಂತಿಃ ಶಾಂತಿಃ.
+
+@ 9
+brahma_vid=idam=ayam=idam=ēka_vigṃśatiḥ |
+annād=anna_rasa_mayāt_prāṇō vyānō’pāna ākāśaḥ pṛthivī
+pucchagṃ ṣaḍ_vigṃśatiḥ |
+prāṇaṃ prāṇa_mayātmanō yajurṛ ksāmādēśō’tharvāṅgirasaḥ
+pucchaṃ dvā_vigṃśatiḥ |
+yataś=śraddhartagṃ satyaṃ yōgō mahō’ṣṭādaśa |
+vijñānaṃ priyaṃ mōdaḥ pramōda ānandō brahma pucchaṃ
+dvā_vigṃśatiḥ |
+asannēvāthāṣṭā_vigṃśatiḥ |
+asath_ṣōḍaśa |
+bhīṣā’smān=mānuṣō manuṣya_gandharvāṇāṃ dēva_gandharvāṇāṃ
+pitṛṇāṃ cira_lōka_lōkānām=ājānajānāṃ yē karmaṇā
+dēvānām=indrasya bṛhaspatēḥ prajāpatēr=brahmaṇas=sa yaśca
+saṅkrāmaty=ēka_pañcāśat |
+yataḥ kutaścanaitam=ēkādaśa nava ||
+me: The index of this chapter, giving each anuvaka by its first words and the number of its parts: "brahmavid" twenty-one; "annat" with food, breath, vyana, apana, space, earth and tail, twenty-six; "pranam" with breath, Yajus, Rik, Saman, teaching, Atharvangirasa and tail, twenty-two; "yatah" with faith, right, truth, yoga and the great one, eighteen; "vijnanam" with love, joy, delight, bliss and Brahman the tail, twenty-two; "asanneva" twenty-eight; "asat" sixteen; "bhisha" with the blisses of men, gandharvas, ancestors, gods, Indra, Brihaspati, Prajapati and Brahma, up to "upasankramati", fifty-one; "yatah kutashcana" eleven. Nine anuvakas.
+mk: ಈ ವಲ್ಲಿಯ ಅನುಕ್ರಮಣಿಕೆ; ಪ್ರತಿಯೊಂದು ಅನುವಾಕವನ್ನು ಅದರ ಮೊದಲ ಪದಗಳಿಂದಲೂ ಅದರ ಭಾಗಗಳ ಸಂಖ್ಯೆಯಿಂದಲೂ ಹೇಳುತ್ತದೆ: "ಬ್ರಹ್ಮವಿತ್" ಇಪ್ಪತ್ತೊಂದು; ಅನ್ನ, ಪ್ರಾಣ, ವ್ಯಾನ, ಅಪಾನ, ಆಕಾಶ, ಭೂಮಿ, ಬಾಲಗಳೊಡನೆ "ಅನ್ನಾತ್" ಇಪ್ಪತ್ತಾರು; ಪ್ರಾಣ, ಯಜುಸ್ಸು, ಋಕ್ಕು, ಸಾಮ, ಆದೇಶ, ಅಥರ್ವಾಂಗಿರಸ, ಬಾಲಗಳೊಡನೆ "ಪ್ರಾಣಂ" ಇಪ್ಪತ್ತೆರಡು; ಶ್ರದ್ಧೆ, ಋತ, ಸತ್ಯ, ಯೋಗ, ಮಹತ್ತುಗಳೊಡನೆ "ಯತಃ" ಹದಿನೆಂಟು; ಪ್ರಿಯ, ಮೋದ, ಪ್ರಮೋದ, ಆನಂದ, ಬ್ರಹ್ಮಪುಚ್ಛಗಳೊಡನೆ "ವಿಜ್ಞಾನಂ" ಇಪ್ಪತ್ತೆರಡು; "ಅಸನ್ನೇವ" ಇಪ್ಪತ್ತೆಂಟು; "ಅಸತ್" ಹದಿನಾರು; ಮನುಷ್ಯ, ಗಂಧರ್ವ, ಪಿತೃ, ದೇವ, ಇಂದ್ರ, ಬೃಹಸ್ಪತಿ, ಪ್ರಜಾಪತಿ, ಬ್ರಹ್ಮರ ಆನಂದಗಳೊಡನೆ "ಭೀಷಾ" ಐವತ್ತೊಂದು; "ಯತಃ ಕುತಶ್ಚನ" ಹನ್ನೊಂದು. ಒಂಬತ್ತು ಅನುವಾಕಗಳು.
+
+@ -
+iti brahmānandavallī samāptā ||
+me: Thus ends the Brahmananda Valli, the chapter on the bliss of Brahman.
+mk: ಇಲ್ಲಿಗೆ ಬ್ರಹ್ಮಾನಂದವಲ್ಲಿ ಮುಗಿಯಿತು.

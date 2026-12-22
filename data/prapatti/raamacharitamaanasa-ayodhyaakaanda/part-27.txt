@@ -1,0 +1,39 @@
+n: 27
+name: caupāī
+t: Doha 26
+source: https://www.prapatti.com/slokas/english/Raamacharitamaanasa/ayodhyaakaanda.pdf (Sunder Kidambi)
+lang: awadhi
+
+@ 1
+anahita tōra / priyā kēi̐ kīnhā / kēhi dui sira / kēhi jamu caha līnhā / kahu kēhi raṅkahi / karau̐ narēsū / kahu kēhi nṛpahi / nikāsau̐ dēsū
+s: anahita tōra priyā kēi̐ kīnhā // kēhi dui sira kēhi jamu caha līnhā // kahu kēhi raṅkahi karau̐ narēsū // kahu kēhi nṛpahi nikāsau̐ dēsū
+me: "Beloved, who has done you wrong? Who has two heads? Whom does Yama wish to carry off? Tell me, which beggar shall I make a king? Tell me, which king shall I drive out of his country?"
+mk: "ಪ್ರಿಯೇ, ನಿನಗೆ ಯಾರು ಕೆಡುಕು ಮಾಡಿದರು? ಯಾರಿಗೆ ಎರಡು ತಲೆಗಳಿವೆ? ಯಮನು ಯಾರನ್ನು ಕೊಂಡೊಯ್ಯಲು ಬಯಸಿದ್ದಾನೆ? ಹೇಳು, ಯಾವ ಬಡವನನ್ನು ರಾಜನನ್ನಾಗಿ ಮಾಡಲಿ? ಹೇಳು, ಯಾವ ರಾಜನನ್ನು ಅವನ ದೇಶದಿಂದ ಹೊರಗಟ್ಟಲಿ?"
+
+# Part 3 (from caupāī 2 before dōhā 26 to caupāī 2 before dōhā 39). The print's vowel with a ring (maı̊, karaů, mōrē̊)
+# is a nasal vowel, written here with U+0310 (mai̐, karau̐, mōrē̐), as in the other parts. Each dōhā with the caupāīs before it is one %part.
+# The caupāī heading of the first section (Doha 26) is printed before this stretch, in part 2.
+
+@ 2
+sakau̐ tōra ari / amarau mārī / kāha kīṭa / bapurē nara nārī / jānasi mōra / subhāu barōrū / manu tava ānana / canda cakōrū
+s: sakau̐ tōra ari amarau mārī // kāha kīṭa bapurē nara nārī // jānasi mōra subhāu barōrū // manu tava ānana canda cakōrū
+me: The king said: "I can kill your enemy even if he were an immortal god; what then of poor worms of men and women? O fair one, you know my nature: my mind is a chakora bird that lives on the moon of your face."
+mk: ರಾಜನು ಹೇಳಿದನು: "ನಿನ್ನ ಶತ್ರು ಅಮರನಾದ ದೇವತೆಯಾಗಿದ್ದರೂ ಅವನನ್ನು ನಾನು ಕೊಲ್ಲಬಲ್ಲೆ; ಹುಳುಗಳಂತಿರುವ ಬಡಪಾಯಿ ಗಂಡಸರು ಹೆಂಗಸರು ಯಾವ ಲೆಕ್ಕ? ಸುಂದರಿಯೇ, ನನ್ನ ಸ್ವಭಾವ ನಿನಗೆ ಗೊತ್ತು: ನನ್ನ ಮನಸ್ಸು ನಿನ್ನ ಮುಖವೆಂಬ ಚಂದ್ರನನ್ನು ನೋಡುವ ಚಕೋರ ಪಕ್ಷಿ."
+
+@ 3
+priyā prāna suta / sarabasu mōrē̐ / parijana prajā / sakala basa tōrē̐ / jau̐ kachu kahau̐ / kapaṭu kari tōhī / bhāmini rāma / sapatha sata mōhī
+s: priyā prāna suta sarabasu mōrē̐ // parijana prajā sakala basa tōrē̐ // jau̐ kachu kahau̐ kapaṭu kari tōhī // bhāmini rāma sapatha sata mōhī
+me: "Beloved, my life, my sons, all that I have, my household and all my subjects are under your control. If I say anything to you with deceit, O lady, then let me be bound by a hundred oaths on Rama."
+mk: "ಪ್ರಿಯೆ, ನನ್ನ ಪ್ರಾಣ, ಮಕ್ಕಳು, ನನ್ನ ಸರ್ವಸ್ವ, ಪರಿವಾರ, ಪ್ರಜೆಗಳು ಎಲ್ಲರೂ ನಿನ್ನ ವಶದಲ್ಲಿದ್ದಾರೆ. ನಾನು ನಿನಗೆ ಏನನ್ನಾದರೂ ಕಪಟದಿಂದ ಹೇಳಿದರೆ, ಓ ಭಾಮಿನಿ, ನನಗೆ ರಾಮನ ನೂರು ಆಣೆಗಳು."
+
+@ 4
+bihasi māgu / manabhāvati bātā / bhūṣana sajahi / manōhara gātā / gharī kugharī / samujhi jiya̐ dēkhū / bēgi priyā / pariharahi kubēṣū
+s: bihasi māgu mana-bhāvati bātā // bhūṣana sajahi manōhara gātā // gharī ku-gharī samujhi jiya̐ dēkhū // bēgi priyā pariharahi ku-bēṣū
+me: "Smile, and ask for whatever your heart desires; adorn your lovely limbs with jewels. Think in your heart whether this is a fit hour or an evil one, and quickly, beloved, put away this unseemly dress."
+mk: "ನಗುತ್ತಾ ನಿನ್ನ ಮನಸ್ಸಿಗೆ ಇಷ್ಟವಾದುದನ್ನು ಕೇಳು; ನಿನ್ನ ಸುಂದರವಾದ ಅಂಗಗಳನ್ನು ಆಭರಣಗಳಿಂದ ಅಲಂಕರಿಸಿಕೋ. ಇದು ಶುಭ ಘಳಿಗೆಯೋ ಅಶುಭ ಘಳಿಗೆಯೋ ಎಂದು ಮನಸ್ಸಿನಲ್ಲಿ ಯೋಚಿಸಿ ನೋಡು; ಪ್ರಿಯೆ, ಬೇಗನೆ ಈ ಕೆಟ್ಟ ವೇಷವನ್ನು ಬಿಟ್ಟುಬಿಡು."
+
+@ 26  h=dōhā
+yaha suni mana guni sapatha baḍ̣i / bihasi uṭhī matimanda / bhūṣana sajati bilōki mṛgu / manahu̐ kirātini phanda
+s: yaha suni mana guni sapatha baḍ̣i bihasi uṭhī mati-manda // bhūṣana sajati bilōki mṛgu manahu̐ kirātini phanda
+me: Hearing this and weighing in her mind the great oath he had sworn, the dull-witted queen rose up smiling and began to put on her ornaments, like a huntress who has seen the deer and sets her snare.
+mk: ಇದನ್ನು ಕೇಳಿ, ರಾಜನು ಮಾಡಿದ ದೊಡ್ಡ ಆಣೆಯನ್ನು ಮನಸ್ಸಿನಲ್ಲಿ ಯೋಚಿಸಿ, ಮಂದಬುದ್ಧಿಯ ರಾಣಿಯು ನಗುತ್ತಾ ಎದ್ದು ಆಭರಣಗಳನ್ನು ತೊಡತೊಡಗಿದಳು; ಜಿಂಕೆಯನ್ನು ಕಂಡ ಬೇಡತಿ ಬಲೆಯನ್ನು ಸಿದ್ಧಪಡಿಸುವಂತೆ.

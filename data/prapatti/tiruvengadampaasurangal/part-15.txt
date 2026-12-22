@@ -1,0 +1,21 @@
+n: 15
+name: nācciyār tirumozi - kārkkōḍal pūkkāḻ
+t: Nachchiyar Tirumozhi 10 (Karkkodal Pukkal)
+source: https://www.prapatti.com/slokas/english/tiruvengadampaasurangal.pdf (Sunder Kidāmbi)
+lang: tamil
+
+@ 10.5
+pāḍum kuyilgāḻ / īdenna pāḍal / nal vēṅgaḍa nāḍar namakkoru vāzvu tandāl / vandu pāḍumin / āḍum karuḻa kkoḍi uḍaiyār / vandaruḻ śeydu / kūḍuvar āyiḍil / kūvi num pāṭṭukkaḻ kēṭṭumē
+s: pāḍum kuyilgāḷ īdu enna pāḍal // nal vēṅgaḍa-nāḍar namakku oru vāḻvu tandāl vandu pāḍumin // āḍum karuḷa-kkoḍi uḍaiyār vandu aruḷ śeydu // kūḍuvar āyiḍil kūvi num pāṭṭukkaḷ kēṭṭumē
+me: O singing cuckoos! What song is this? Come and sing when the Lord of the good land of Venkatam gives us a life. If he who bears the flag of the dancing Garuda comes graciously and unites with us, then we will call you and listen to your songs.
+mk: ಹಾಡುವ ಕೋಗಿಲೆಗಳೇ! ಇದು ಎಂತಹ ಹಾಡು? ಒಳ್ಳೆಯ ವೇಂಗಡ ನಾಡಿನ ಒಡೆಯನು ನಮಗೆ ಒಂದು ಬಾಳನ್ನು ಕೊಟ್ಟಾಗ ಬಂದು ಹಾಡಿರಿ. ಕುಣಿಯುವ ಗರುಡನ ಧ್ವಜವುಳ್ಳವನು ಕೃಪೆಯಿಂದ ಬಂದು ನಮ್ಮನ್ನು ಸೇರಿದರೆ, ಆಗ ನಿಮ್ಮನ್ನು ಕರೆದು ನಿಮ್ಮ ಹಾಡುಗಳನ್ನು ಕೇಳುತ್ತೇವೆ.
+
+# Part 2 of tiruvengadampaasurangal, source lines 434-909. The running title "divya pirabandam pōṭrum tiruvēṅgaḍam"
+# at each page top is page furniture and is left out (cmp2.py does not know it as furniture); "‡", "⋆" and "!" are left out.
+# Meanings taken from prabandham/meanings/ (checked against the Tamil, a few revised).
+
+@ 10.8
+mazaiyē mazaiyē maṇ puṟam pūśi / uḻḻāy ninṟu / mezugūṭrināṟ pōl / ūṭrunal vēṅgaḍattuḻ ninṟa / azaga ppirānār tammai / en neñjattagappaḍattazuvi ninṟu / ennai ttadartti kkoṇḍu / ūṭravum vallaiyē
+s: mazaiyē mazaiyē maṇ puṟam pūśi uḻḻāy ninṟu // mezugu ūṭrināl pōl ūṭru nal vēṅgaḍattuḻ ninṟa // azaga pirānār tammai en neñjattu agappaḍa tazuvi ninṟu // ennai tadartti koṇḍu ūṭravum vallaiyē
+me: O rain, O rain! As a caster smears clay on the outside of a mould and pours molten wax within, can you make the beautiful Lord who stands in Venkatam of good springs enter deep into my heart, embrace me there and overwhelm me, and then pour yourself down?
+mk: ಮಳೆಯೇ, ಮಳೆಯೇ! ಅಚ್ಚಿನ ಹೊರಗೆ ಮಣ್ಣು ಮೆತ್ತಿ ಒಳಗೆ ಕರಗಿದ ಮೇಣವನ್ನು ಸುರಿಯುವಂತೆ, ಒಳ್ಳೆಯ ಚಿಲುಮೆಗಳ ವೇಂಕಟದಲ್ಲಿ ನಿಂತಿರುವ ಸುಂದರ ಸ್ವಾಮಿಯು ನನ್ನ ಹೃದಯದೊಳಗೆ ಸೇರಿ ನನ್ನನ್ನು ಅಪ್ಪಿಕೊಂಡು ಮೈಮರೆಸುವಂತೆ ಮಾಡಿ, ಆಮೇಲೆ ನೀನು ಸುರಿಯಬಲ್ಲೆಯಾ?

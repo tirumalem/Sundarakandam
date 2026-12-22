@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="sa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sri Hanumat Tandava Stotram chanting text</title>
+<meta name="claude:search" content="A large-print chanting page for the Sri Hanumat Tandava Stotram. Each verse shows the original printed text, then half-verse lines split for chanting in Devanagari, Kannada, exact IAST and simple English, a Sanskrit sandhi split and meanings in English and Kannada. Readers can enlarge text, hide scripts, jump to a sarga, and save a sarga as PDF or the whole text as an offline file. Looks like a printed parayana book.">
+<link rel="stylesheet" href="fonts.css">
+<style id="fonts"></style>
+<style>
+/* VOICE devotional and calm: a page to chant from
+   IDEA a printed parayana book, one verse per block, half-verse lines
+   PICTURE the verses themselves, set very large in several scripts
+   COLOUR white page, near-black ink, kumkum red band and numbers, turmeric hairlines
+   TYPE Noto Serif Devanagari / Kannada for verses, Noto Serif italic for IAST, Noto Sans for the rest
+   LAYOUT header band, sticky sarga bar, save panel, verses with a 72px number gutter; stacked on phones */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+:root{color-scheme:light;--bg:#ffffff;--ink:#1b1513;--soft:#5b4f4a;--red:#a8141a;--band:#8e1016;--gold:#e2a32a;--panel:#fbf4ea;--onred:#ffffff;--fs:1}
+:root[data-mode=dark],:root[data-theme=dark]:not([data-mode=light]){color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--onred:#1b0e0e}
+@media(prefers-color-scheme:dark){:root:not([data-mode]):not([data-theme=light]){color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--onred:#1b0e0e}}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+.band{padding-top:22px;padding-top:clamp(22px,3.5vw,44px);padding-bottom:22px;padding-bottom:clamp(22px,3.5vw,44px);padding-left:16px;padding-left:max(5vw,16px);padding-right:16px;padding-right:max(5vw,16px)}
+header{background:var(--band);color:#fff6ef}
+.hwrap,.chips,main,footer>p{max-width:980px;margin-left:auto;margin-right:auto}
+.hwrap{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:end;justify-content:space-between}
+h1{font:600 32px/1.05 "Noto Serif Devanagari","Noto Serif",serif;font:600 clamp(32px,5vw,48px)/1.05 "Noto Serif Devanagari","Noto Serif",serif;margin:0}
+.home{display:inline-block;margin-bottom:10px;color:#fff6ef;font:600 15px "Noto Sans",sans-serif;text-decoration:none;opacity:.85}.home:hover{opacity:1;text-decoration:underline}
+.mid .g{display:none}
+h1 small{display:block;font:500 17px/1.4 "Noto Sans",sans-serif;font:500 clamp(17px,2.2vw,21px)/1.4 "Noto Sans",sans-serif;margin-top:10px;opacity:.9}
+.size{display:flex;gap:10px}
+.size button{font:600 17px "Noto Sans",sans-serif;min-width:48px;height:44px;border-radius:22px;border:1.5px solid #fff6ef;background:transparent;color:#fff6ef;cursor:pointer}
+.size button:hover{background:rgba(255,255,255,.14)}
+.tools{display:flex;flex-wrap:wrap;gap:10px 18px}
+.mode,.seg{display:flex;border:1.5px solid #fff6ef;border-radius:22px;overflow:hidden;height:44px}
+.mode button,.seg button{font:600 15px "Noto Sans",sans-serif;min-width:64px;padding:0 12px;border:0;background:transparent;color:#fff6ef;cursor:pointer}
+.mode button+button,.seg button+button{border-left:1.5px solid rgba(255,246,239,.5)}
+.mode button[aria-pressed=true],.seg button[aria-pressed=true]{background:#fff6ef;color:#8e1016}
+.base{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;max-width:980px;margin:18px auto 0;font-size:15px}
+#clearBtn{font:600 15px "Noto Sans",sans-serif;height:44px;padding:0 16px;border-radius:22px;border:0;background:#fff6ef;color:#8e1016;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips label{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:20px;background:rgba(255,255,255,.12);font-size:15px;cursor:pointer;user-select:none}
+.chips input{width:18px;height:18px;margin:0;accent-color:var(--gold)}
+.jump{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:8px 16px;padding:8px max(5vw,16px);background:var(--bg);border-bottom:1.5px solid var(--gold)}
+.all{display:inline-flex;align-items:center;min-height:40px;margin-right:8px;color:var(--red);font-weight:600;font-size:15px;text-decoration:none;white-space:pre}.all:hover{text-decoration:underline}
+#goto{max-width:290px;text-overflow:ellipsis}
+.jump label,.save>label{font-weight:600;font-size:15px}
+select{font:16px "Noto Sans",sans-serif;height:44px;border-radius:8px;border:1.5px solid var(--soft);background:var(--bg);color:var(--ink);padding:0 10px;max-width:100%}
+.btn{font:600 16px/1.25 "Noto Sans",sans-serif;min-height:44px;padding:8px 18px;border-radius:22px;border:0;background:var(--red);color:var(--onred);cursor:pointer}
+.btn.alt{background:transparent;color:var(--red);border:1.5px solid var(--red)}
+.jump .btn{min-height:40px;padding-top:0;padding-bottom:0}
+.qs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:15px}
+.qs span{font-weight:600}
+.jump .qs label{display:flex;align-items:center;gap:7px;height:40px;padding:0 12px;border-radius:20px;background:var(--panel);font-weight:500;cursor:pointer;user-select:none}
+.qs input{width:18px;height:18px;margin:0;accent-color:var(--gold)}
+.btn:disabled{opacity:.55;cursor:progress}
+button:focus-visible,select:focus-visible,.chips label:focus-within,.qs label:focus-within{outline:3px solid var(--gold);outline-offset:2px}
+.note{font-size:15px;color:var(--soft);margin:0 0 8px;max-width:70ch}
+.save{display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:var(--panel);border-radius:12px;padding:14px 16px;margin:14px 0 8px}
+header .save{max-width:980px;margin:18px auto 0;color:var(--ink)}
+#saveMsg{flex-basis:100%;margin:0;font-size:14px;color:var(--soft)}
+.sh{font:600 calc(28px*var(--fs))/1.2 "Noto Serif Devanagari","Noto Serif",serif;color:var(--red);margin:26px 0 6px;scroll-margin-top:calc(var(--nav,64px) + 8px)}
+.verse{display:grid;grid-template-columns:72px minmax(0,1fr);gap:0 24px;padding:30px 0;border-top:1.5px solid var(--gold);scroll-margin-top:calc(var(--nav,64px) + 8px)}
+.num{font:600 calc(34px*var(--fs))/1.2 "Noto Serif Devanagari","Noto Serif",serif;color:var(--red)}
+.num span{display:block;font:500 13px "Noto Sans",sans-serif;color:var(--soft);margin-top:4px}
+.blk{margin:0 0 20px}
+.lbl{font:600 13px "Noto Sans",sans-serif;color:var(--soft);margin:0 0 4px}
+.spk{margin:0 0 10px;font:600 calc(20px*var(--fs))/1.4 "Noto Serif Devanagari","Noto Serif Kannada","Noto Serif",serif;color:var(--red)}
+.orig p:not(.lbl){overflow-wrap:break-word;margin:0;font:500 calc(27px*var(--fs))/1.6 "Noto Serif Devanagari","Noto Serif",serif;color:var(--soft)}
+.ln{margin:0;padding-left:1.2em;text-indent:-1.2em}
+.pd{display:inline-block;max-width:100%;text-indent:0;vertical-align:top;word-spacing:.25em}
+.pd+.pd{margin-left:.5em}
+.dev .ln{font:500 calc(32px*var(--fs))/1.55 "Noto Serif Devanagari","Noto Serif",serif}
+.kan .ln{font:500 calc(30px*var(--fs))/1.6 "Noto Serif Kannada","Noto Sans Kannada","Noto Serif",serif}
+.iast .ln{font:italic 400 calc(24px*var(--fs))/1.5 "Noto Serif",Georgia,serif}
+.simp .ln{font:500 calc(23px*var(--fs))/1.5 "Noto Sans",system-ui,sans-serif}
+.vib{background:var(--panel);border-radius:10px;padding:14px 18px}
+.vib p:not(.lbl){margin:0;font:500 calc(24px*var(--fs))/1.6 "Noto Serif Devanagari","Noto Serif",serif}
+.mean p{margin:0 0 10px;font-size:calc(19px*var(--fs));line-height:1.6;max-width:62ch}
+.mean p[lang=kn]{font-family:"Noto Sans Kannada","Noto Sans",sans-serif;font-size:calc(20px*var(--fs))}
+.mean b{font-size:14px;font-weight:600;color:var(--red);margin-right:8px;white-space:nowrap}
+footer{border-top:1.5px solid var(--gold);font-size:15px;color:var(--soft)}
+h1,.ln,.pl{overflow-wrap:anywhere}
+footer>p{overflow-wrap:anywhere;margin-top:0;margin-bottom:10px}
+.offstage{position:fixed;left:-10000px;top:0;width:760px;overflow:hidden}
+.print{width:740px;padding:0 10px;background:#fff;color:#111;--bg:#fff;--ink:#111;--soft:#555;--red:#a8141a;--gold:#d99a22;--panel:#f6efe4}
+.print h2,.pdoc h2{font:600 30px/1.2 "Noto Serif Devanagari","Noto Serif",serif;margin:0 0 4px;color:#8e1016}
+.print .sub,.pdoc .sub{font-size:14px;color:#555;margin:0 0 6px}
+.print .verse{grid-template-columns:60px minmax(0,1fr);padding:20px 0}
+.print .verse,.pdoc .verse{break-inside:avoid;page-break-inside:avoid}
+body.no-orig .orig,body.no-dev .dev,body.no-kan .kan,body.no-iast .iast,body.no-simp .simp,body.no-vib .vib,body.no-me .me,body.no-mk .mk,body.no-me.no-mk .mean{display:none}
+@media print{.home,header .tools,.base,.chips,.jump,.save,.note,footer{display:none!important}header{background:#fff!important;color:#8e1016!important;padding:0 0 8px!important}:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--panel:#f6efe4!important}body{background:#fff;color:#111}.band{padding-left:0;padding-right:0}.sh{break-before:page;page-break-before:always}.sh:first-child{break-before:auto;page-break-before:auto}.verse{break-inside:avoid;page-break-inside:avoid}}
+@media screen{.verse{content-visibility:auto;contain-intrinsic-size:auto var(--vh,1000px)}}
+@media(max-width:600px){.jump{gap:8px 6px}.all{margin-right:0}.all span{display:none}#goto{max-width:none}.jump>label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.jump select{flex:1 1 0;min-width:0;width:auto;padding:0 4px 0 8px}.qs{flex:1 0 100%;gap:5px;font-size:13px}.jump .qs label{height:36px;padding:0 8px;gap:5px;font-size:13px}.qs input{width:16px;height:16px}.jump .btn{padding:0 9px;flex:none;font-size:14px}.all{font-size:14px}.verse{grid-template-columns:minmax(0,1fr);padding:24px 0}.num{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="hwrap">
+    <div><a class="home" href="index.html">← All texts</a><h1>श्री हनुमत्ताण्डवस्तोत्रम् · ಶ್ರೀ ಹನುಮತ್ತಾಣ್ಡವಸ್ತೋತ್ರಮ್<small id="range"></small></h1></div>
+    <div class="tools">
+    <div class="seg" role="group" aria-label="Chanting split" title="Full split: every word and compound part apart. Middle way: words joined by sandhi stay together.">
+      <button data-s="full" aria-pressed="true">Full split</button>
+      <button data-s="mid" aria-pressed="false">Middle way</button>
+    </div>
+    <div class="mode" role="group" aria-label="Colour mode">
+      <button data-m="auto" aria-pressed="true">Auto</button>
+      <button data-m="light" aria-pressed="false">Light</button>
+      <button data-m="dark" aria-pressed="false">Dark</button>
+    </div>
+    <div class="size" role="group" aria-label="Text size">
+      <button id="smaller" aria-label="Smaller text">A−</button>
+      <button id="reset" aria-label="Default text size">A</button>
+      <button id="bigger" aria-label="Larger text">A+</button>
+    </div>
+    </div>
+  </div>
+  <div class="save">
+    <label for="sarga">Print or save a part</label>
+    <select id="sarga"></select>
+    <select id="paper" aria-label="Paper size"><option value="a4">A4</option><option value="letter">Letter</option></select>
+    <button class="btn" id="pdfBtn">Download PDF</button>
+    <button class="btn alt" id="htmlBtn">Download print-ready page</button>
+    <button class="btn alt" id="offBtn">Download offline copy</button>
+    <button class="btn" id="printBtn">Print or save this part as PDF</button>
+    <button class="btn alt" id="printAllBtn">Print or save the whole text as PDF</button>
+    <p id="saveMsg">Prints the scripts, meanings, split and text size chosen on this page. In the print window, choose Save as PDF to make a PDF.</p>
+  </div>
+  <div class="base" role="group" aria-label="Text to show">
+    <button id="clearBtn" title="Untick everything except the one text chosen here">Unselect all</button>
+    <span>but keep</span>
+    <div class="seg" id="baseSeg">
+      <button data-k="sa" aria-pressed="true">Devanagari</button>
+      <button data-k="kn" aria-pressed="false">Kannada</button>
+    </div>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Show or hide"></div>
+</header>
+<nav class="jump" aria-label="Go to part">
+  <button class="btn alt" id="backBtn" title="Back to where you were reading, or to the page you came from">← Back</button>
+  <a class="all" href="index.html" aria-label="All texts">All<span> texts</span></a>
+  <label for="goto">Go to part</label>
+  <select id="goto"></select>
+  <button class="btn" id="goBtn">Go</button>
+  <button class="btn alt" id="topBtn">Top</button>
+  <div class="qs" id="qs" role="group" aria-label="Chanting split: show or hide"></div>
+</nav>
+<main class="band">
+  <p class="note">Each line is half a verse (two padas), split into chanting chunks without changing any sound. Take a short pause at the comma and a full breath at the end of the line. Sandhi vibhajanam is for understanding only; chant from the lines above it. The text follows the prapatti.com edition; the meanings are not yet reviewed by a scholar.</p>
+  <div id="verses"></div>
+</main>
+<footer class="band">
+  <p>Text from prapatti.com (https://www.prapatti.com/slokas/english/hanumattaandavastotram.pdf), prepared by Sunder Kidambi. Kannada lines are converted letter for letter from the Devanagari, so the sounds match exactly.</p>
+</footer>
+<script id="app">
+{
+const SARGAS=[{"n":1,"name":"श्री हनुमत्ताण्डवस्तोत्रम्","t":"Sri Hanumat Tandava Stotram","verses":[{"o":["वन्दे सिन्दूरवर्णाभं लोहिताम्बरभूषितम् ।","रक्ताङ्गरागशोभाढ्यं शोणपुच्छं कपीश्वरम् ॥ १ ॥"],"d":["वन्दे सिन्दूर वर्णाभं","लोहिताम्बर भूषितम् ।","रक्ताङ्गराग शोभाढ्यं","शोण पुच्छं कपीश्वरम् ॥"],"e":["vande sindūra varṇābhaṃ","lohitāmbara bhūṣitam |","raktāṅgarāga śobhāḍhyaṃ","śoṇa pucchaṃ kapīśvaram ||"],"s":["वन्दे सिन्दूर-वर्ण-आभम् लोहित-अम्बर-भूषितम् ।","रक्त-अङ्गराग-शोभा-आढ्यम् शोण-पुच्छम् कपि-ईश्वरम् ॥"],"me":"I salute the lord of the monkeys, who shines with the colour of vermilion, who is adorned with red garments, who is rich in the beauty of the red paste on his body, and who has a reddish tail.","mk":"ಸಿಂಧೂರದ ಬಣ್ಣದಿಂದ ಹೊಳೆಯುವವನೂ, ಕೆಂಪು ವಸ್ತ್ರಗಳಿಂದ ಅಲಂಕೃತನೂ, ಮೈಗೆ ಹಚ್ಚಿದ ಕೆಂಪು ಲೇಪನದ ಶೋಭೆಯಿಂದ ಕೂಡಿದವನೂ, ಕೆಂಬಣ್ಣದ ಬಾಲವುಳ್ಳವನೂ ಆದ ಕಪೀಶ್ವರನಿಗೆ ವಂದಿಸುತ್ತೇನೆ.","vn":1,"k":["11","11","1","111"]},{"o":["भजे समीरनन्दनं सुभक्तचित्तरञ्जनं दिनेशरूपभक्षकं समस्तभक्तरक्षकम् ।","सुकण्ठकार्यसाधकं विपक्षपक्षबाधकं समुद्रपारगामिनं नमामि सिद्धकामिनम् ॥ २ ॥"],"d":["भजे समीर नन्दनं सुभक्त चित्त रञ्जनं","दिनेश रूप भक्षकं समस्त भक्त रक्षकम् ।","सुकण्ठ कार्य साधकं विपक्ष पक्ष बाधकं","समुद्र पार गामिनं नमामि सिद्ध कामिनम् ॥"],"e":["bhaje samīra nandanaṃ subhakta citta rañjanaṃ","dineśa rūpa bhakṣakaṃ samasta bhakta rakṣakam |","sukaṇṭha kārya sādhakaṃ vipakṣa pakṣa bādhakaṃ","samudra pāra gāminaṃ namāmi siddha kāminam ||"],"s":["भजे समीर-नन्दनम् सु-भक्त-चित्त-रञ्जनम् दिन-ईश-रूप-भक्षकम् समस्त-भक्त-रक्षकम् ।","सुकण्ठ-कार्य-साधकम् विपक्ष-पक्ष-बाधकम् समुद्र-पार-गामिनम् नमामि सिद्ध-कामिनम् ॥"],"me":"I worship the son of the Wind, who delights the hearts of his true devotees, who tried to swallow the sun, and who protects all devotees. I bow to him who accomplished Sugriva's purpose, who troubles the side of the enemy, who crossed to the far shore of the ocean, and whose wishes are always fulfilled.","mk":"ಉತ್ತಮ ಭಕ್ತರ ಮನಸ್ಸನ್ನು ಸಂತೋಷಪಡಿಸುವ, ಸೂರ್ಯನನ್ನು ನುಂಗಲು ಹೋದ, ಎಲ್ಲ ಭಕ್ತರನ್ನು ರಕ್ಷಿಸುವ ವಾಯುಪುತ್ರನನ್ನು ಭಜಿಸುತ್ತೇನೆ. ಸುಗ್ರೀವನ ಕಾರ್ಯವನ್ನು ಸಾಧಿಸಿದ, ಶತ್ರುಪಕ್ಷವನ್ನು ಬಾಧಿಸುವ, ಸಮುದ್ರದ ಆಚೆ ದಡಕ್ಕೆ ಹೋದ, ಸಿದ್ಧಿಸಿದ ಬಯಕೆಯುಳ್ಳವನಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.","vn":2,"m":"panchachamara","k":["11111","011111","11111","111111"]},{"o":["सुशङ्कितं सुकण्ठभुक्तवान् हि यो हितं वच स्त्वमाशु धैर्यमाश्रयात्र वो भयं कदापि न ।","इति प्लवङ्गनाथभाषितं निशम्य वानराधिनाथ आप शं तदा स रामदूत आश्रयः ॥ ३ ॥"],"d":["सुशङ्कितं सुकण्ठ भुक्तवान् हि यो हितं वच","स्त्वमाशु धैर्य माश्रयात्र वो भयं कदापि न ।","इति प्लवङ्ग नाथ भाषितं निशम्य वानरा","धिनाथ आप शं तदा स राम दूत आश्रयः ॥"],"e":["suśaṅkitaṃ sukaṇṭha bhuktavān hi yo hitaṃ vaca","stvamāśu dhairya māśrayātra vo bhayaṃ kadāpi na |","iti plavaṅga nātha bhāṣitaṃ niśamya vānarā","dhinātha āpa śaṃ tadā sa rāma dūta āśrayaḥ ||"],"s":["सु-शङ्कितम् सुकण्ठम् उक्तवान् हि यः हितम् वचः त्वम् आशु धैर्यम् आश्रय अत्र वः भयम् कदापि न ।","इति प्लवङ्ग-नाथ-भाषितम् निशम्य वानर-अधिनाथः आप शम् तदा सः राम-दूतः आश्रयः ॥"],"me":"When Sugriva was gripped by fear, Hanuman spoke these helpful words to him: \"Take courage at once; here there is never any fear for you.\" Hearing these words of the chief among the monkeys, the king of the monkeys found peace. That messenger of Rama is my refuge.","mk":"ಸುಗ್ರೀವನು ಬಹಳ ಭಯಗೊಂಡಾಗ \"ಬೇಗನೆ ಧೈರ್ಯವನ್ನು ತಾಳು, ಇಲ್ಲಿ ನಿಮಗೆ ಎಂದಿಗೂ ಭಯವಿಲ್ಲ\" ಎಂದು ಹಿತವಾದ ಮಾತನ್ನು ಹೇಳಿದವನು ಹನುಮಂತ. ಕಪಿಶ್ರೇಷ್ಠನ ಈ ಮಾತನ್ನು ಕೇಳಿ ವಾನರರಾಜನು ಆಗ ಶಾಂತಿಯನ್ನು ಪಡೆದನು. ಆ ರಾಮದೂತನೇ ನನಗೆ ಆಶ್ರಯ.","vn":3,"m":"panchachamara","k":["101111","1011111","11111","11111111"]},{"o":["सुदीर्घबाहुलोचनेन पुच्छगुच्छशोभिना भुजद्वयेन सोदरीं निजांसयुग्ममास्थितौ ।","कृतौ हि कोसलाधिपौ कपीशराजसन्निधौ विदेहजेशलक्ष्मणौ स मे शिवं करोत्त्वरम् ॥ ४ ॥"],"d":["सुदीर्घ बाहु लोचनेन पुच्छ गुच्छ शोभिना","भुज द्वयेन सोदरीं निजांस युग्म मास्थितौ ।","कृतौ हि कोसलाधिपौ कपीश राज सन्निधौ","विदेहजेश लक्ष्मणौ स मे शिवं करोत्त्वरम् ॥"],"e":["sudīrgha bāhu locanena puccha guccha śobhinā","bhuja dvayena sodarīṃ nijāṃsa yugma māsthitau |","kṛtau hi kosalādhipau kapīśa rāja sannidhau","videhajeśa lakṣmaṇau sa me śivaṃ karottvaram ||"],"s":["सु-दीर्घ-बाहु-लोचनेन पुच्छ-गुच्छ-शोभिना भुज-द्वयेन सोदरीम् निज-अंस-युग्मम् आस्थितौ ।","कृतौ हि कोसल-अधिपौ कपि-ईश-राज-सन्निधौ विदेहजा-ईश-लक्ष्मणौ सः मे शिवम् करोतु त्वरम् ॥"],"me":"With long arms and long eyes, splendid with his bushy tail, he carried the two brothers seated on his two shoulders and brought the princes of Kosala, Rama the husband of Sita and Lakshmana, into the presence of the monkey king. May he quickly bring me good.","mk":"ಉದ್ದವಾದ ಬಾಹುಗಳೂ ಕಣ್ಣುಗಳೂ ಉಳ್ಳ, ದಟ್ಟವಾದ ಬಾಲದಿಂದ ಶೋಭಿಸುವ ಹನುಮಂತನು ತನ್ನ ಎರಡು ಭುಜಗಳ ಮೇಲೆ ಕುಳಿತ ಸೋದರರಾದ ಕೋಸಲರಾಜಕುಮಾರರನ್ನು - ಸೀತಾಪತಿ ರಾಮನನ್ನೂ ಲಕ್ಷ್ಮಣನನ್ನೂ - ವಾನರರಾಜನ ಬಳಿಗೆ ತಂದನು. ಅವನು ನನಗೆ ಬೇಗನೆ ಮಂಗಳವನ್ನು ಮಾಡಲಿ.","vn":4,"m":"panchachamara","k":["11111","111001","11101","011111"]},{"o":["सुशब्दशास्त्रपारगं विलोक्य रामचन्द्रमाः कपीशनाथसेवकं समस्तनीतिमार्गगम् ।","प्रशंस्य लक्ष्मणं प्रति प्रलम्बबाहुभूषितः कपीन्द्रसख्यमाकरोत् स्वकार्यसाधकः प्रभुः ॥ ५ ॥"],"d":["सुशब्द शास्त्र पारगं विलोक्य रामचन्द्रमाः","कपीश नाथ सेवकं समस्त नीति मार्गगम् ।","प्रशंस्य लक्ष्मणं प्रति प्रलम्ब बाहु भूषितः","कपीन्द्र सख्य माकरोत् स्वकार्य साधकः प्रभुः ॥"],"e":["suśabda śāstra pāragaṃ vilokya rāmacandramāḥ","kapīśa nātha sevakaṃ samasta nīti mārgagam |","praśaṃsya lakṣmaṇaṃ prati pralamba bāhu bhūṣitaḥ","kapīndra sakhya mākarot svakārya sādhakaḥ prabhuḥ ||"],"s":["सु-शब्द-शास्त्र-पारगम् विलोक्य राम-चन्द्रमाः कपि-ईश-नाथ-सेवकम् समस्त-नीति-मार्गगम् ।","प्रशंस्य लक्ष्मणम् प्रति प्रलम्ब-बाहु-भूषितः कपि-इन्द्र-सख्यम् आकरोत् स्व-कार्य-साधकः प्रभुः ॥"],"me":"Ramachandra, adorned with long arms, saw the servant of the monkey king, who had mastered the science of grammar and walked every path of right conduct. He praised him to Lakshmana, and the Lord, to accomplish his own purpose, made friendship with the king of the monkeys.","mk":"ವ್ಯಾಕರಣ ಶಾಸ್ತ್ರದಲ್ಲಿ ಪಾರಂಗತನೂ, ಎಲ್ಲ ನೀತಿಮಾರ್ಗಗಳನ್ನು ಅನುಸರಿಸುವವನೂ ಆದ ಕಪಿರಾಜನ ಸೇವಕನನ್ನು ನೋಡಿ, ನೀಳ ಬಾಹುಗಳಿಂದ ಶೋಭಿಸುವ ರಾಮಚಂದ್ರನು ಲಕ್ಷ್ಮಣನ ಬಳಿ ಅವನನ್ನು ಹೊಗಳಿ, ತನ್ನ ಕಾರ್ಯ ಸಾಧನೆಗಾಗಿ ಕಪೀಂದ್ರನೊಡನೆ ಸ್ನೇಹ ಮಾಡಿಕೊಂಡನು.","vn":5,"m":"panchachamara","k":["1111","011111","11111","101111"]},{"o":["प्रचण्डवेगधारिणं नगेन्द्रगर्वहारिणं फणीशमातृगर्वहृद्दशास्यवासनाशकृत् ।","विभीषणेन सख्यकृद्विदेहजातितापहृत् सुकण्ठकार्यसाधकं नमामि यातुघातकम् ॥ ६ ॥"],"d":["प्रचण्ड वेग धारिणं नगेन्द्र गर्व हारिणं","फणीश मातृ गर्व हृद् दशास्य वास नाशकृत् ।","विभीषणेन सख्य कृद् विदेहजाति ताप हृत्","सुकण्ठ कार्य साधकं नमामि यातु घातकम् ॥"],"e":["pracaṇḍa vega dhāriṇaṃ nagendra garva hāriṇaṃ","phaṇīśa mātṛ garva hṛd daśāsya vāsa nāśakṛt |","vibhīṣaṇena sakhya kṛd videhajāti tāpa hṛt","sukaṇṭha kārya sādhakaṃ namāmi yātu ghātakam ||"],"s":["प्रचण्ड-वेग-धारिणम् नग-इन्द्र-गर्व-हारिणम् फणि-ईश-मातृ-गर्व-हृत् दश-आस्य-वास-नाश-कृत् ।","विभीषणेन सख्य-कृत् विदेहजा-अति-ताप-हृत् सुकण्ठ-कार्य-साधकम् नमामि यातु-घातकम् ॥"],"me":"I bow to the slayer of demons, who has tremendous speed, who humbled the pride of the great mountain, who broke the pride of Surasa, the mother of serpents, and who destroyed the city of ten-headed Ravana. He made friendship with Vibhishana, removed the burning grief of Sita, and accomplished Sugriva's purpose.","mk":"ಪ್ರಚಂಡ ವೇಗವುಳ್ಳವನೂ, ಪರ್ವತರಾಜನ ಗರ್ವವನ್ನು ಅಡಗಿಸಿದವನೂ, ಸರ್ಪಗಳ ತಾಯಿಯಾದ ಸುರಸೆಯ ಗರ್ವವನ್ನು ಮುರಿದವನೂ, ರಾವಣನ ನಗರವನ್ನು ನಾಶಮಾಡಿದವನೂ, ವಿಭೀಷಣನೊಡನೆ ಸ್ನೇಹ ಬೆಳೆಸಿದವನೂ, ಸೀತೆಯ ತೀವ್ರ ಸಂತಾಪವನ್ನು ಹೋಗಲಾಡಿಸಿದವನೂ, ಸುಗ್ರೀವನ ಕಾರ್ಯವನ್ನು ಸಾಧಿಸಿದವನೂ ಆದ ರಾಕ್ಷಸಸಂಹಾರಕನಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.","vn":6,"m":"panchachamara","k":["11111","0110111","11001","111111"]},{"o":["नमामि पुष्पमौलिनं सुवर्णवर्णधारिणं गदायुधेन भूषितं किरीटकुण्डलान्वितम् ।","सुपुच्छगुच्छतुच्छलङ्कदाहकं सुनायकं विपक्षपक्षराक्षसेन्द्रसर्ववंशनाशकम् ॥ ७ ॥"],"d":["नमामि पुष्प मौलिनं सुवर्ण वर्ण धारिणं","गदायुधेन भूषितं किरीट कुण्डलान्वितम् ।","सुपुच्छ गुच्छ तुच्छ लङ्क दाहकं सुनायकं","विपक्ष पक्ष राक्षसेन्द्र सर्व वंश नाशकम् ॥"],"e":["namāmi puṣpa maulinaṃ suvarṇa varṇa dhāriṇaṃ","gadāyudhena bhūṣitaṃ kirīṭa kuṇḍalānvitam |","supuccha guccha tuccha laṅka dāhakaṃ sunāyakaṃ","vipakṣa pakṣa rākṣasendra sarva vaṃśa nāśakam ||"],"s":["नमामि पुष्प-मौलिनम् सुवर्ण-वर्ण-धारिणम् गदा-आयुधेन भूषितम् किरीट-कुण्डल-अन्वितम् ।","सु-पुच्छ-गुच्छ-तुच्छ-लङ्क-दाहकम् सु-नायकम् विपक्ष-पक्ष-राक्षस-इन्द्र-सर्व-वंश-नाशकम् ॥"],"me":"I bow to him whose head is decked with flowers, who has a golden colour, who is adorned with the mace as his weapon, and who wears a crown and earrings. He is the noble leader who burned wretched Lanka with his fine bushy tail and destroyed the whole race of the demon king on the enemy's side.","mk":"ತಲೆಯಲ್ಲಿ ಹೂವುಗಳನ್ನು ಧರಿಸಿದವನೂ, ಚಿನ್ನದ ಬಣ್ಣವುಳ್ಳವನೂ, ಗದಾಯುಧದಿಂದ ಅಲಂಕೃತನೂ, ಕಿರೀಟ ಕುಂಡಲಗಳಿಂದ ಕೂಡಿದವನೂ, ತನ್ನ ಸುಂದರ ದಟ್ಟ ಬಾಲದಿಂದ ಹೀನವಾದ ಲಂಕೆಯನ್ನು ಸುಟ್ಟವನೂ, ಉತ್ತಮ ನಾಯಕನೂ, ಶತ್ರುಪಕ್ಷದ ರಾಕ್ಷಸರಾಜನ ಇಡೀ ವಂಶವನ್ನು ನಾಶಮಾಡಿದವನೂ ಆದವನಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.","vn":7,"m":"panchachamara","k":["11111","1111","11111","111111"]},{"o":["रघूत्तमस्य सेवकं नमामि लक्ष्मणप्रियं दिनेशवंशभूषणस्य मुद्रिकाप्रदर्शकम् ।","विदेहजातिशोकतापहारिणं प्रहारिणं सुसूक्ष्मरूपधारिणं नमामि दीर्घरूपिणम् ॥ ८ ॥"],"d":["रघूत्तमस्य सेवकं नमामि लक्ष्मण प्रियं","दिनेश वंश भूषणस्य मुद्रिका प्रदर्शकम् ।","विदेहजाति शोक ताप हारिणं प्रहारिणं","सुसूक्ष्म रूप धारिणं नमामि दीर्घ रूपिणम् ॥"],"e":["raghūttamasya sevakaṃ namāmi lakṣmaṇa priyaṃ","dineśa vaṃśa bhūṣaṇasya mudrikā pradarśakam |","videhajāti śoka tāpa hāriṇaṃ prahāriṇaṃ","susūkṣma rūpa dhāriṇaṃ namāmi dīrgha rūpiṇam ||"],"s":["रघु-उत्तमस्य सेवकम् नमामि लक्ष्मण-प्रियम् दिन-ईश-वंश-भूषणस्य मुद्रिका-प्रदर्शकम् ।","विदेहजा-अति-शोक-ताप-हारिणम् प्रहारिणम् सु-सूक्ष्म-रूप-धारिणम् नमामि दीर्घ-रूपिणम् ॥"],"me":"I bow to the servant of Rama, the best of the Raghus, who is dear to Lakshmana and who showed Sita the ring of Rama, the jewel of the solar race. I bow to the mighty fighter who removed Sita's deep sorrow and pain, who takes a very tiny form and also a gigantic one.","mk":"ರಘುಶ್ರೇಷ್ಠನ ಸೇವಕನೂ, ಲಕ್ಷ್ಮಣನಿಗೆ ಪ್ರಿಯನೂ, ಸೂರ್ಯವಂಶದ ಆಭರಣನಾದ ರಾಮನ ಉಂಗುರವನ್ನು ಸೀತೆಗೆ ತೋರಿಸಿದವನೂ ಆದವನಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ. ಸೀತೆಯ ತೀವ್ರ ಶೋಕ ಸಂತಾಪವನ್ನು ಹೋಗಲಾಡಿಸಿದ, ಪರಾಕ್ರಮಿಯಾದ, ಅತಿ ಸೂಕ್ಷ್ಮ ರೂಪವನ್ನೂ ಬೃಹತ್ ರೂಪವನ್ನೂ ಧರಿಸುವವನಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.","vn":8,"m":"panchachamara","k":["1111","01111","0111","111111"]},{"o":["नभस्वदात्मजेन भास्वता त्वया कृता महा सहायता यया द्वयोर्हितं ह्यभूत्स्वकृत्यतः ।","सुकण्ठ आप तारकां रघूत्तमो विदेहजां निपात्य वालिनं प्रभुस्ततो दशाननं खलम् ॥ ९ ॥"],"d":["नभस्वदात्मजेन भास्वता त्वया कृता महा","सहायता यया द्वयोर् हितं ह्यभूत् स्वकृत्यतः ।","सुकण्ठ आप तारकां रघूत्तमो विदेहजां","निपात्य वालिनं प्रभु स्ततो दशाननं खलम् ॥"],"e":["nabhasvadātmajena bhāsvatā tvayā kṛtā mahā","sahāyatā yayā dvayor hitaṃ hyabhūt svakṛtyataḥ |","sukaṇṭha āpa tārakāṃ raghūttamo videhajāṃ","nipātya vālinaṃ prabhu stato daśānanaṃ khalam ||"],"s":["नभस्वत्-आत्मजेन भास्वता त्वया कृता महा-सहायता यया द्वयोः हितम् हि अभूत् स्व-कृत्यतः ।","सुकण्ठः आप तारकाम् रघु-उत्तमः विदेहजाम् निपात्य वालिनम् प्रभुः ततः दश-आननम् खलम् ॥"],"me":"O radiant son of the Wind, you gave great help, and through it both of them gained their own ends. After the Lord struck down Vali, Sugriva won back Tara; and then, after striking down the wicked ten-faced Ravana, Rama, the best of the Raghus, won back Sita.","mk":"ಓ ತೇಜಸ್ವಿಯಾದ ವಾಯುಪುತ್ರನೇ, ನೀನು ಮಾಡಿದ ಮಹಾ ಸಹಾಯದಿಂದ ಇಬ್ಬರಿಗೂ ತಮ್ಮ ಕಾರ್ಯ ಸಿದ್ಧಿಯಾಯಿತು. ಪ್ರಭುವು ವಾಲಿಯನ್ನು ಕೊಂದ ಮೇಲೆ ಸುಗ್ರೀವನು ತಾರೆಯನ್ನು ಪಡೆದನು; ಅನಂತರ ದುಷ್ಟ ರಾವಣನನ್ನು ಕೊಂದು ರಘುಶ್ರೇಷ್ಠನು ಸೀತೆಯನ್ನು ಪಡೆದನು.","vn":9,"m":"panchachamara","k":["1111","110111","1111","110111"]},{"o":["इमं स्तवं कुजेऽह्नि यः पठेत्सुचेतसा नरः कपीशनाथसेवको भुनक्ति सर्वसम्पदः ।","प्लवङ्गराजसत्कृपाकटाक्षभाजनस्सदा न शत्रुतो भयं भवेत्कदापि तस्य नुस्त्विह ॥ १० ॥"],"d":["इमं स्तवं कुजेऽह्नि यः पठेत् सुचेतसा नरः","कपीश नाथ सेवको भुनक्ति सर्व सम्पदः ।","प्लवङ्ग राज सत्कृपा कटाक्ष भाजन स्सदा","न शत्रुतो भयं भवेत् कदापि तस्य नुस्त्विह ॥"],"e":["imaṃ stavaṃ kuje'hni yaḥ paṭhet sucetasā naraḥ","kapīśa nātha sevako bhunakti sarva sampadaḥ |","plavaṅga rāja satkṛpā kaṭākṣa bhājana ssadā","na śatruto bhayaṃ bhavet kadāpi tasya nustviha ||"],"s":["इमम् स्तवम् कुजे अह्नि यः पठेत् सु-चेतसा नरः कपि-ईश-नाथ-सेवकः भुनक्ति सर्व-सम्पदः ।","प्लवङ्ग-राज-सत्-कृपा-कटाक्ष-भाजनः सदा न शत्रुतः भयम् भवेत् कदापि तस्य नुः तु इह ॥"],"me":"The person who recites this hymn with a pure mind on Tuesday, the day of Mars, becomes a servant of the lord of monkeys and enjoys all kinds of wealth. Always receiving the kind and gracious glance of the king of monkeys, he never has any fear from enemies in this world.","mk":"ಮಂಗಳವಾರದಂದು ಶುದ್ಧ ಮನಸ್ಸಿನಿಂದ ಈ ಸ್ತೋತ್ರವನ್ನು ಪಠಿಸುವ ಮನುಷ್ಯನು ಕಪೀಶ್ವರನ ಸೇವಕನಾಗಿ ಎಲ್ಲ ಸಂಪತ್ತುಗಳನ್ನು ಅನುಭವಿಸುತ್ತಾನೆ. ವಾನರರಾಜನ ಕೃಪಾಕಟಾಕ್ಷಕ್ಕೆ ಸದಾ ಪಾತ್ರನಾದ ಅವನಿಗೆ ಈ ಲೋಕದಲ್ಲಿ ಶತ್ರುಗಳಿಂದ ಎಂದಿಗೂ ಭಯವಿರುವುದಿಲ್ಲ.","vn":10,"m":"panchachamara","k":["111111","011111","11110","1111111"]},{"o":["श्री हनुमत्ताण्डवस्तोत्रं समाप्तम् ॥"],"d":["श्री हनुमत्ताण्डव स्तोत्रं","समाप्तम् ॥"],"e":["śrī hanumattāṇḍava stotraṃ","samāptam ||"],"s":["श्री-हनुमत्-ताण्डव-स्तोत्रम् समाप्तम् ॥"],"me":"Here ends the Sri Hanumat Tandava Stotram.","mk":"ಇಲ್ಲಿಗೆ ಶ್ರೀ ಹನುಮತ್ತಾಂಡವ ಸ್ತೋತ್ರ ಸಮಾಪ್ತವಾಯಿತು.","vn":"","k":["11","1"]}]}];
+
+/* generators */
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const kn=t=>[...t].map(c=>{const o=c.codePointAt(0);return (o>=0x0901&&o<=0x094D)||(o>=0x0966&&o<=0x096F)?String.fromCodePoint(o+0x380):c}).join('');
+const ECHO={ai:'i',au:'u','ā':'a','ī':'i','ū':'u',a:'a',i:'i',u:'u',e:'e',o:'o','ṛ':'i'};
+const simple=t=>t.replace(/(ai|au|ā|ī|ū|a|i|u|e|o|ṛ)ḥ(\s*\|*\s*)$/,(m,v,s)=>v+'ḥ'+ECHO[v]+s).replace(/ch|c/g,m=>m==='ch'?'chh':'ch').replace(/ā/g,'aa').replace(/ī/g,'ee').replace(/ū/g,'oo').replace(/ṛ/g,'ru').replace(/ṣ/g,'Sh').replace(/ś/g,'sh').replace(/ṃ/g,'m').replace(/ḥ/g,'h').replace(/ṭ/g,'T').replace(/ḍ/g,'D').replace(/ṇ/g,'N').replace(/[ñṅ]/g,'n');
+const num=n=>String(n).replace(/\d/g,d=>String.fromCodePoint(0x0966+ +d));
+const nb=s=>s.replace(/ ([।॥|]+)/g,'\u00a0$1').replace(/([॥|]+) ([०-९0-9]+) ([॥|]+)/g,'$1\u00a0$2\u00a0$3');
+const pada=(t,m)=>{let j=0;return nb(esc(t).split(' ').reduce((a,w,i)=>i?a+(m&&m[j++]==='0'?'<span class="g"> </span>':' ')+w:w,''))};
+const lines=(p,f,k)=>Array.from({length:p.length>>1},(_,x)=>2*x).map(i=>`<p class="ln"><span class="pd">${pada(f(p[i]),k&&k[i])},</span> <span class="pd">${pada(f(p[i+1]),k&&k[i+1])}</span></p>`).join('');
+const plain=(arr)=>arr.map(l=>`<p>${nb(esc(l))}</p>`).join('');
+const verseHTML=(v,i,n,k=v.vn===undefined?i+1:v.vn)=>`<section class="verse" data-sarga="${n}" aria-label="${k===''?'Unnumbered line':`Verse ${k}`}">
+  <div class="num">${k===''?'':num(k)}<span>${k===''?'':`Verse ${k}`}${v.m?' · '+esc(v.m):''}</span></div>
+  <div>
+    ${v.h?`<p class="spk" lang="sa">${esc(v.h)} · <span lang="sa-Knda">${kn(v.h)}</span></p>`:''}
+    <div class="blk orig" lang="sa"><p class="lbl">Devanagari (as printed)</p>${plain(v.o)}</div>
+    <div class="blk dev" lang="sa"><p class="lbl">Devanagari (chanting split)</p>${lines(v.d,x=>x,v.k)}</div>
+    <div class="blk kan" lang="sa-Knda"><p class="lbl">Kannada (chanting split)</p>${lines(v.d,kn,v.k)}</div>
+    <div class="blk iast" lang="sa-Latn"><p class="lbl">English (IAST, exact)</p>${lines(v.e,x=>x,v.k)}</div>
+    <div class="blk simp" lang="sa-Latn"><p class="lbl">English (simple)</p>${lines(v.e,simple,v.k)}</div>
+    <div class="blk vib" lang="sa"><p class="lbl">Sandhi vibhajanam</p>${plain(v.s)}</div>
+    <div class="blk mean"><p class="me"><b>English</b>${esc(v.me)}</p><p class="mk" lang="kn"><b>ಕನ್ನಡ</b>${esc(v.mk)}</p></div>
+  </div>
+</section>`;
+
+/* render */
+$('verses').innerHTML=SARGAS.map(sg=>`<h2 class="sh" id="sarga-${sg.n}">${esc(sg.name)} · ${esc(sg.t)}</h2>`+sg.verses.map((v,i)=>verseHTML(v,i,sg.n)).join('')).join('');
+const opt=SARGAS.map(sg=>`<option value="${sg.n}">${esc(sg.t)} · ${(c=>c?c+' verses':sg.verses.length+' lines')(sg.verses.filter(v=>v.vn!=='').length)}</option>`).join('');
+$('goto').innerHTML=opt;$('sarga').innerHTML=opt;
+$('range').textContent="prapatti.com \u00b7 10 verses";
+
+/* settings */
+const BLOCKS=[["orig","Devanagari"],["dev","Devanagari split"],["kan","Kannada split"],["iast","English split (IAST)"],["simp","English split (simple)"],["vib","Sandhi vibhajanam"],["me","English meaning"],["mk","Kannada meaning"]];
+const DEF_HIDE=["dev","kan","iast","simp","vib","mk"];
+let st={fs:1,hide:DEF_HIDE.slice(),mode:"auto",split:"full",v:2};
+try{const sv=JSON.parse(localStorage.getItem('sk-settings')||'{}');if(sv.v!==2){sv.hide=DEF_HIDE.slice();sv.v=2}st=Object.assign(st,sv)}catch(e){}
+if(st.hide.includes('mean'))st.hide=st.hide.filter(x=>x!=='mean').concat(['me','mk']);
+const keep=()=>{try{localStorage.setItem('sk-settings',JSON.stringify(st))}catch(e){}};
+const apply=()=>{const r=document.documentElement;if(st.mode==='light'||st.mode==='dark')r.setAttribute('data-mode',st.mode);else r.removeAttribute('data-mode');document.querySelectorAll('.mode button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===(st.mode||'auto'))));r.style.setProperty('--fs',st.fs);document.body.classList.toggle('mid',st.split==='mid');document.querySelectorAll('.seg [data-s]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.s===(st.split||'full'))));BLOCKS.forEach(([k])=>document.body.classList.toggle('no-'+k,st.hide.includes(k)))};
+$('chips').innerHTML=BLOCKS.map(([k,l])=>`<label><input type="checkbox" id="show-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
+/* the same three split scripts again in the sticky bar, so they can be switched while reading */
+const QS=[["dev","Devanagari"],["kan","Kannada"],["simp","English"]];
+$('qs').innerHTML='<span>Split</span>'+QS.map(([k,l])=>`<label><input type="checkbox" id="qs-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
+const navH=()=>document.querySelector('.jump').offsetHeight;
+/* hold an element at a height while verses above and around it take their real size (content-visibility, fonts) */
+let holdId=0;
+const hold=(el,y)=>{const id=++holdId;let ok=0,k=0;const step=()=>{if(id!==holdId)return;const d=el.getBoundingClientRect().top-y();if(Math.abs(d)>1){window.scrollBy(0,d);ok=0}else ok++;if(ok<10&&k++<120)requestAnimationFrame(step)};step()};
+['wheel','touchstart','mousedown','keydown'].forEach(ev=>window.addEventListener(ev,()=>{holdId++},{passive:true}));
+const show=(k,on)=>{
+  const stuck=document.querySelector('.jump').getBoundingClientRect().top<=0;
+  const at=stuck&&[...document.querySelectorAll('.verse')].find(v=>v.getBoundingClientRect().bottom>navH()+40);
+  const y=at&&at.getBoundingClientRect().top;
+  st.hide=st.hide.filter(x=>x!==k);if(!on)st.hide.push(k);
+  ['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=on});
+  apply();keep();
+  if(at)hold(at,()=>Math.max(y,navH()+8-at.offsetHeight/2));
+};
+BLOCKS.forEach(([k])=>$('show-'+k).addEventListener('change',e=>show(k,e.target.checked)));
+QS.forEach(([k])=>$('qs-'+k).addEventListener('change',e=>show(k,e.target.checked)));
+const size=d=>{st.fs=Math.min(1.8,Math.max(0.7,Math.round((st.fs+d)*10)/10));apply();keep()};
+$('smaller').addEventListener('click',()=>size(-0.1));
+$('bigger').addEventListener('click',()=>size(0.1));
+$('reset').addEventListener('click',()=>{st.fs=1;apply();keep()});
+document.querySelectorAll('.mode button').forEach(b=>b.addEventListener('click',()=>{st.mode=b.dataset.m;apply();keep()}));
+document.querySelectorAll('.seg [data-s]').forEach(b=>b.addEventListener('click',()=>{st.split=b.dataset.s;apply();keep()}));
+apply();
+/* Unselect all leaves one text on the page: the one chosen beside it, the same choice on every page */
+const BASE={sa:'orig',kn:'kan'};
+let base='sa';try{if(localStorage.getItem('sk-base')==='kn')base='kn'}catch(e){}
+const baseUi=()=>document.querySelectorAll('#baseSeg button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.k===base)));
+const onlyBase=()=>{st.hide=BLOCKS.map(([k])=>k).filter(k=>k!==BASE[base]);st.base=base;BLOCKS.forEach(([k])=>['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=!st.hide.includes(k)}));apply();keep()};
+const swapBase=()=>{const old=BASE[base==='kn'?'sa':'kn'];st.hide=st.hide.filter(k=>k!==BASE[base]&&k!==old).concat(old);st.base=base;[BASE[base],old].forEach(k=>['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=k!==old}));apply();keep()};
+$('clearBtn').addEventListener('click',onlyBase);
+document.querySelectorAll('#baseSeg button').forEach(x=>x.addEventListener('click',()=>{base=x.dataset.k;try{localStorage.setItem('sk-base',base)}catch(e){}baseUi();swapBase()}));
+baseUi();if((st.base||'sa')!==base)swapBase();
+/* typical verse height for off-screen verses, so scrolling stays steady (content-visibility) */
+const est=()=>{const H=innerHeight,vs=[...document.querySelectorAll('.verse')].map(v=>v.getBoundingClientRect()).filter(r=>r.bottom>-H&&r.top<4*H&&r.height>50).map(r=>r.height);if(vs.length)document.documentElement.style.setProperty('--vh',Math.round(vs.reduce((a,b)=>a+b,0)/vs.length)+'px')};
+const est2=()=>requestAnimationFrame(est);
+est2();let rt;window.addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(est2,300)});
+document.querySelectorAll('.tools button,.base button,#chips input,#qs input').forEach(x=>x.addEventListener(x.tagName==='INPUT'?'change':'click',est2));
+
+/* go to sarga */
+let at='';
+const jump=n=>{const t=$('sarga-'+n);if(!t)return;$('goto').value=String(n);at=String(n);hold(t,()=>navH()+8);try{history.replaceState(null,'','#sarga-'+n)}catch(e){}};
+const bar=()=>document.documentElement.style.setProperty('--nav',navH()+'px');
+bar();window.addEventListener('resize',bar);
+$('goto').addEventListener('change',()=>{mark();jump($('goto').value)});
+$('goBtn').addEventListener('click',()=>{const t=$('sarga-'+$('goto').value);if(t&&Math.abs(t.getBoundingClientRect().top-navH()-8)>20)mark();jump($('goto').value)});
+$('topBtn').addEventListener('click',()=>{mark();holdId++;window.scrollTo(0,0)});
+/* Back: after a Go or Top, to the place you were reading; otherwise to the page you came from */
+const trail=[];
+const mark=()=>{const h=navH(),v=[...document.querySelectorAll('.verse')].find(x=>x.getBoundingClientRect().bottom>h+40);
+  trail.push(scrollY<5||!v||v.getBoundingClientRect().top>innerHeight?null:[v,v.getBoundingClientRect().top,at])};
+$('backBtn').addEventListener('click',()=>{
+  if(trail.length){const t=trail.pop();if(t){hold(t[0],()=>t[1]);if(t[2])$('goto').value=at=t[2]}else{holdId++;window.scrollTo(0,0)}return}
+  let from='';try{const u=new URL(document.referrer);if(u.origin===location.origin&&u.pathname!==location.pathname)from=u.href}catch(e){}
+  if(from&&history.length>1)history.back();else location.href=from||'index.html'});
+
+const fromHash=()=>{const m=/^#sarga-(\d+)$/.exec(location.hash);if(m&&$('sarga-'+m[1])){$('goto').value=m[1];jump(m[1])}};
+window.addEventListener('hashchange',fromHash);fromHash();
+
+/* saving */
+const msg=t=>{$('saveMsg').textContent=t};
+const shownList=()=>BLOCKS.filter(([k])=>!st.hide.includes(k)).map(([,l])=>l).join(', ');
+const fname=(n,ext)=>`Sri-Hanumat-Tandava-Stotram.${ext}`;
+const sargaBody=n=>{
+  const sg=SARGAS.find(x=>String(x.n)===String(n));
+  const wrap=document.createElement('div');
+  wrap.innerHTML=`<h2>${esc(sg.name)} · ${esc(sg.t)}</h2><p class="sub">Sri Hanumat Tandava Stotram · ${(c=>c?c+' verses':sg.verses.length+' lines')(sg.verses.filter(v=>v.vn!=='').length)} · ${esc(shownList())}</p>`+sg.verses.map((v,i)=>verseHTML(v,i,sg.n)).join('');
+  st.hide.forEach(k=>wrap.querySelectorAll('.'+k).forEach(el=>el.remove()));
+  wrap.querySelectorAll('.mean').forEach(el=>{if(!el.children.length)el.remove()});
+  if(st.split==='mid')wrap.querySelectorAll('.g').forEach(el=>el.remove());
+  return wrap;
+};
+const errText=e=>e&&e.code==='declined'?'Download cancelled.':e&&e.code==='rate_limited'?'A download is already waiting for your answer.':'This view cannot save files. Open the page on claude.ai in a browser to download.';
+let dl=null,lib=null;
+const loadLib=()=>lib||(lib=new Promise((res,rej)=>{const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js';sc.onload=()=>res(window.html2pdf);sc.onerror=()=>{lib=null;rej(new Error('load'))};document.head.appendChild(sc)}));
+const busy=async(btn,fn)=>{if(!dl){msg('Downloads work when the page is opened on claude.ai by a signed-in viewer.');return}btn.disabled=true;try{await fn()}catch(e){msg(e&&e.message==='load'?'Could not load the PDF maker. Check your connection and try again.':errText(e))}finally{btn.disabled=false}};
+const css=()=>[...document.querySelectorAll('style:not(#fonts)')].find(x=>x.textContent.includes('VOICE')).textContent;
+let FONTS='';fetch('fonts.css').then(r=>r.text()).then(t=>{FONTS=t}).catch(()=>{});
+const fontLink=()=>`<style id="fonts">${FONTS}</style>`;
+
+$('pdfBtn').addEventListener('click',()=>busy($('pdfBtn'),async()=>{
+  const n=$('sarga').value,paper=$('paper').value;
+  msg('Preparing the PDF…');
+  const h2p=await loadLib();await document.fonts.ready;
+  const box=sargaBody(n);box.className='print';
+  const stage=document.createElement('div');stage.className='offstage';stage.appendChild(box);document.body.appendChild(stage);
+  try{
+    const blob=await h2p().set({margin:[12,12,14,12],image:{type:'jpeg',quality:0.95},html2canvas:{scale:2,backgroundColor:'#ffffff',scrollX:0,scrollY:0,windowWidth:800},jsPDF:{unit:'mm',format:paper,orientation:'portrait'},pagebreak:{mode:['css'],avoid:'.verse'}}).from(box).outputPdf('blob');
+    msg('Confirm the download to save it.');
+    await dl.save({filename:fname(n,'pdf'),data:blob});
+    msg('PDF saved: '+fname(n,'pdf'));
+  }finally{stage.remove()}
+}));
+
+$('htmlBtn').addEventListener('click',()=>busy($('htmlBtn'),async()=>{
+  const n=$('sarga').value,paper=$('paper').value;
+  const doc=`<!DOCTYPE html><html lang="sa"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${fname(n,'html')}</title>${fontLink()}<style>${css()}
+:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--gold:#d99a22!important;--panel:#f6efe4!important;--fs:${st.fs}}
+body{max-width:760px;margin:24px auto;padding:0 16px}
+@page{size:${paper==='a4'?'A4':'letter'};margin:14mm}
+@media print{body{margin:0;max-width:none}}
+</style></head><body class="pdoc">${sargaBody(n).innerHTML}</body></html>`;
+  msg('Confirm the download to save it.');
+  await dl.save({filename:fname(n,'html'),data:doc});
+  msg('Saved '+fname(n,'html')+'. Open it and choose Print, then Save as PDF.');
+}));
+
+$('offBtn').addEventListener('click',()=>busy($('offBtn'),async()=>{
+  const strip=sel=>{const c=document.querySelector(sel).cloneNode(true);c.querySelectorAll('#chips,#qs,#verses,#goto,#sarga,#range').forEach(x=>x.innerHTML='');return c.outerHTML};
+  const doc=`<!DOCTYPE html>
+<html lang="sa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(document.title)}</title>
+${fontLink()}
+<style>${css()}</style>
+</head>
+<body>
+${strip('header')}
+${strip('nav.jump')}
+${strip('main')}
+${strip('footer')}
+<script>${$('app').textContent}<\/script>
+</body>
+</html>`;
+  msg('Confirm the download to save it.');
+  await dl.save({filename:'Sri-Hanumat-Tandava-Stotram-chanting.html',data:doc});
+  msg('Saved Sri-Hanumat-Tandava-Stotram-chanting.html. Share this one file; anyone can open it in a web browser, no sign-in needed.');
+}));
+
+const only=n=>{let s=$('printOnly');if(!s){s=document.createElement('style');s.id='printOnly';document.head.appendChild(s)}
+  s.textContent=n?`@media print{.verse:not([data-sarga="${n}"]),.sh:not(#sarga-${n}){display:none!important}#sarga-${n}{break-before:auto!important;page-break-before:auto!important}}`:''};
+window.addEventListener('afterprint',()=>only(''));
+$('printBtn').addEventListener('click',()=>{only($('sarga').value);window.print()});
+$('printAllBtn').addEventListener('click',()=>{
+  const n=SARGAS.reduce((a,s)=>a+s.verses.length,0);
+  if(n>300&&!confirm(`The whole text is ${n} verses, so the PDF will be very long. To make it shorter, untick the scripts you don't need first. Continue?`))return;
+  only('');window.print();
+});
+
+if(!(window.claude&&window.claude.use)){
+  ['pdfBtn','htmlBtn','offBtn','paper'].forEach(id=>$(id).hidden=true);
+}else{
+  (async()=>{try{dl=await window.claude.use('downloads')}catch(e){dl=null}
+    if(!dl)msg('Downloads work when the page is opened on claude.ai by a signed-in viewer.')})();
+}
+}
+</script>
+</body>
+</html>

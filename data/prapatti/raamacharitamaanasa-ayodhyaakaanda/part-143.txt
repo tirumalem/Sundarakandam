@@ -1,0 +1,39 @@
+n: 143
+name: caupāī
+t: Doha 142
+source: https://www.prapatti.com/slokas/english/Raamacharitamaanasa/ayodhyaakaanda.pdf (Sunder Kidambi)
+lang: awadhi
+
+@ 1
+jōgavahi̐ prabhu / siya lakhanahi kaisē̐ / palaka bilōcana / gōlaka jaisē̐ / sēvahi̐ lakhanu / sīya raghubīrahi / jimi abibēkī / puruṣa sarīrahi
+s: jōgavahi̐ prabhu siya lakhanahi kaisē̐ // palaka bilōcana gōlaka jaisē̐ // sēvahi̐ lakhanu sīya raghu-bīrahi // jimi abibēkī puruṣa sarīrahi
+me: How does the Lord watch over Sita and Lakshmana? As the eyelids guard the eyeballs. And Lakshmana serves Sita and the hero of the Raghus as an undiscerning man tends his own body.
+mk: ಪ್ರಭುವು ಸೀತೆ ಲಕ್ಷ್ಮಣರನ್ನು ಹೇಗೆ ಕಾಪಾಡುತ್ತಾನೆ? ಕಣ್ಣುರೆಪ್ಪೆಗಳು ಕಣ್ಣುಗುಡ್ಡೆಗಳನ್ನು ಕಾಪಾಡುವಂತೆ. ಲಕ್ಷ್ಮಣನು ಸೀತೆಯನ್ನೂ ರಘುವೀರನನ್ನೂ ಸೇವಿಸುತ್ತಾನೆ; ವಿವೇಕವಿಲ್ಲದ ಮನುಷ್ಯನು ತನ್ನ ದೇಹವನ್ನು ಪೋಷಿಸುವಂತೆ.
+
+@ 2
+ēhi bidhi prabhu / bana basahi̐ sukhārī / khaga mṛga sura / tāpasa hitakārī / kahēu̐ rāma bana / gavanu suhāvā / sunahu sumantra / avadha jimi āvā
+s: ēhi bidhi prabhu bana basahi̐ sukhārī // khaga mṛga sura tāpasa hita-kārī // kahēu̐ rāma bana gavanu suhāvā // sunahu sumantra avadha jimi āvā
+me: In this way the Lord lived happily in the forest, doing good to birds, beasts, gods and ascetics. I have told of Rama's lovely journey to the forest; now hear how Sumantra came back to Ayodhya.
+mk: ಹೀಗೆ ಪಕ್ಷಿಗಳಿಗೂ ಮೃಗಗಳಿಗೂ ದೇವತೆಗಳಿಗೂ ತಪಸ್ವಿಗಳಿಗೂ ಹಿತವನ್ನು ಮಾಡುತ್ತ ಪ್ರಭುವು ಕಾಡಿನಲ್ಲಿ ಸುಖವಾಗಿ ವಾಸಿಸುತ್ತಿದ್ದನು. ರಾಮನ ಸುಂದರವಾದ ವನಗಮನವನ್ನು ಹೇಳಿದೆನು; ಈಗ ಸುಮಂತ್ರನು ಅಯೋಧ್ಯೆಗೆ ಹೇಗೆ ಬಂದನೆಂಬುದನ್ನು ಕೇಳು.
+
+@ 3
+phirēu niṣādu / prabhuhi pahu̐cāī / saciva sahita ratha / dēkhēsi āī / mantrī bikala / bilōki niṣādū / kahi na jāi / jasa bhayau biṣādū
+s: phirēu niṣādu prabhuhi pahu̐cāī // saciva sahita ratha dēkhēsi āī // mantrī bikala bilōki niṣādū // kahi na jāi jasa bhayau biṣādū
+me: Having escorted the Lord, Guha the Nishada turned back, and when he came he saw the chariot with the minister. Seeing the minister in distress, the Nishada felt a grief that cannot be told.
+mk: ಪ್ರಭುವನ್ನು ಕಳುಹಿಸಿಕೊಟ್ಟು ನಿಷಾದ ಗುಹನು ಹಿಂದಿರುಗಿದನು; ಬಂದಾಗ ಮಂತ್ರಿಯೊಡನೆ ರಥವನ್ನು ಕಂಡನು. ಮಂತ್ರಿಯು ವ್ಯಾಕುಲನಾಗಿರುವುದನ್ನು ನೋಡಿ ನಿಷಾದನಿಗೆ ಉಂಟಾದ ದುಃಖವನ್ನು ಹೇಳಲಾಗದು.
+
+# Part 12: from caupāī 4 after dōhā 141 to caupāī 2 after dōhā 154. As in the other parts, the print's vowel
+# with a ring (nahı̊, haů, pīchē̊, gaī̊) is a nasal vowel, written here with U+0310 (nahi̐, hau̐, pīchē̐, gaī̐),
+# so the print's ı and ů are i and u here. Each dōhā with the caupāīs before it is one %part.
+
+@ 4
+rāma rāma siya / lakhana pukārī / parēu dharani_tala / byākula bhārī / dēkhi dakhina disi / haya hihināhī̐ / janu binu paṅkha / bihaga akulāhī̐
+s: rāma rāma siya lakhana pukārī // parēu dharani-tala byākula bhārī // dēkhi dakhina disi haya hihināhī̐ // janu binu paṅkha bihaga akulāhī̐
+me: (Sumantra) cried out "Rama, Rama, Sita, Lakshmana!" and fell to the ground, greatly distressed. The horses, looking towards the south where Rama had gone, kept neighing, as restless as birds without wings.
+mk: (ಸುಮಂತ್ರನು) "ರಾಮ, ರಾಮ, ಸೀತೆ, ಲಕ್ಷ್ಮಣ!" ಎಂದು ಕೂಗಿ ಬಹಳ ವ್ಯಾಕುಲನಾಗಿ ನೆಲದ ಮೇಲೆ ಬಿದ್ದನು. ಕುದುರೆಗಳು ರಾಮನು ಹೋದ ದಕ್ಷಿಣ ದಿಕ್ಕಿನ ಕಡೆ ನೋಡುತ್ತ ಕೆನೆಯುತ್ತಿದ್ದವು; ರೆಕ್ಕೆಯಿಲ್ಲದ ಹಕ್ಕಿಗಳಂತೆ ತಳಮಳಗೊಂಡಿದ್ದವು.
+
+@ 142  h=dōhā
+nahi̐ tṛna carahi̐ piahi̐ jalu / mōcahi̐ lōcana bāri / byākula bhaē niṣāda saba / raghu_bara bāji nihāri
+s: nahi̐ tṛna carahi̐ piahi̐ jalu mōcahi̐ lōcana bāri // byākula bhaē niṣāda saba raghu-bara bāji nihāri
+me: The horses would not graze on grass or drink water, and tears flowed from their eyes. Seeing the steeds of the best of the Raghus in this state, all the Nishadas became distressed.
+mk: ಕುದುರೆಗಳು ಹುಲ್ಲು ಮೇಯುತ್ತಿರಲಿಲ್ಲ, ನೀರು ಕುಡಿಯುತ್ತಿರಲಿಲ್ಲ; ಅವುಗಳ ಕಣ್ಣುಗಳಿಂದ ನೀರು ಸುರಿಯುತ್ತಿತ್ತು. ರಘುವರನ ಕುದುರೆಗಳ ಈ ಸ್ಥಿತಿಯನ್ನು ಕಂಡು ಎಲ್ಲ ನಿಷಾದರೂ ವ್ಯಾಕುಲರಾದರು.

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="sa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paraga Paddhati (Paduka Sahasram, Thirteenth Section) chanting text</title>
+<meta name="claude:search" content="A large-print chanting page for the Paraga Paddhati (Paduka Sahasram, Thirteenth Section). Each verse shows the original printed text, then half-verse lines split for chanting in Devanagari, Kannada, exact IAST and simple English, a Sanskrit sandhi split and meanings in English and Kannada. Readers can enlarge text, hide scripts, jump to a sarga, and save a sarga as PDF or the whole text as an offline file. Looks like a printed parayana book.">
+<link rel="stylesheet" href="fonts.css">
+<style id="fonts"></style>
+<style>
+/* VOICE devotional and calm: a page to chant from
+   IDEA a printed parayana book, one verse per block, half-verse lines
+   PICTURE the verses themselves, set very large in several scripts
+   COLOUR white page, near-black ink, kumkum red band and numbers, turmeric hairlines
+   TYPE Noto Serif Devanagari / Kannada for verses, Noto Serif italic for IAST, Noto Sans for the rest
+   LAYOUT header band, sticky sarga bar, save panel, verses with a 72px number gutter; stacked on phones */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+:root{color-scheme:light;--bg:#ffffff;--ink:#1b1513;--soft:#5b4f4a;--red:#a8141a;--band:#8e1016;--gold:#e2a32a;--panel:#fbf4ea;--onred:#ffffff;--fs:1}
+:root[data-mode=dark],:root[data-theme=dark]:not([data-mode=light]){color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--onred:#1b0e0e}
+@media(prefers-color-scheme:dark){:root:not([data-mode]):not([data-theme=light]){color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--onred:#1b0e0e}}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+.band{padding-top:22px;padding-top:clamp(22px,3.5vw,44px);padding-bottom:22px;padding-bottom:clamp(22px,3.5vw,44px);padding-left:16px;padding-left:max(5vw,16px);padding-right:16px;padding-right:max(5vw,16px)}
+header{background:var(--band);color:#fff6ef}
+.hwrap,.chips,main,footer>p{max-width:980px;margin-left:auto;margin-right:auto}
+.hwrap{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:end;justify-content:space-between}
+h1{font:600 32px/1.05 "Noto Serif Devanagari","Noto Serif",serif;font:600 clamp(32px,5vw,48px)/1.05 "Noto Serif Devanagari","Noto Serif",serif;margin:0}
+.home{display:inline-block;margin-bottom:10px;color:#fff6ef;font:600 15px "Noto Sans",sans-serif;text-decoration:none;opacity:.85}.home:hover{opacity:1;text-decoration:underline}
+.mid .g{display:none}
+h1 small{display:block;font:500 17px/1.4 "Noto Sans",sans-serif;font:500 clamp(17px,2.2vw,21px)/1.4 "Noto Sans",sans-serif;margin-top:10px;opacity:.9}
+.size{display:flex;gap:10px}
+.size button{font:600 17px "Noto Sans",sans-serif;min-width:48px;height:44px;border-radius:22px;border:1.5px solid #fff6ef;background:transparent;color:#fff6ef;cursor:pointer}
+.size button:hover{background:rgba(255,255,255,.14)}
+.tools{display:flex;flex-wrap:wrap;gap:10px 18px}
+.mode,.seg{display:flex;border:1.5px solid #fff6ef;border-radius:22px;overflow:hidden;height:44px}
+.mode button,.seg button{font:600 15px "Noto Sans",sans-serif;min-width:64px;padding:0 12px;border:0;background:transparent;color:#fff6ef;cursor:pointer}
+.mode button+button,.seg button+button{border-left:1.5px solid rgba(255,246,239,.5)}
+.mode button[aria-pressed=true],.seg button[aria-pressed=true]{background:#fff6ef;color:#8e1016}
+.base{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;max-width:980px;margin:18px auto 0;font-size:15px}
+#clearBtn{font:600 15px "Noto Sans",sans-serif;height:44px;padding:0 16px;border-radius:22px;border:0;background:#fff6ef;color:#8e1016;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips label{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:20px;background:rgba(255,255,255,.12);font-size:15px;cursor:pointer;user-select:none}
+.chips input{width:18px;height:18px;margin:0;accent-color:var(--gold)}
+.jump{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:8px 16px;padding:8px max(5vw,16px);background:var(--bg);border-bottom:1.5px solid var(--gold)}
+.all{display:inline-flex;align-items:center;min-height:40px;margin-right:8px;color:var(--red);font-weight:600;font-size:15px;text-decoration:none;white-space:pre}.all:hover{text-decoration:underline}
+#goto{max-width:290px;text-overflow:ellipsis}
+.jump label,.save>label{font-weight:600;font-size:15px}
+select{font:16px "Noto Sans",sans-serif;height:44px;border-radius:8px;border:1.5px solid var(--soft);background:var(--bg);color:var(--ink);padding:0 10px;max-width:100%}
+.btn{font:600 16px/1.25 "Noto Sans",sans-serif;min-height:44px;padding:8px 18px;border-radius:22px;border:0;background:var(--red);color:var(--onred);cursor:pointer}
+.btn.alt{background:transparent;color:var(--red);border:1.5px solid var(--red)}
+.jump .btn{min-height:40px;padding-top:0;padding-bottom:0}
+.qs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:15px}
+.qs span{font-weight:600}
+.jump .qs label{display:flex;align-items:center;gap:7px;height:40px;padding:0 12px;border-radius:20px;background:var(--panel);font-weight:500;cursor:pointer;user-select:none}
+.qs input{width:18px;height:18px;margin:0;accent-color:var(--gold)}
+.btn:disabled{opacity:.55;cursor:progress}
+button:focus-visible,select:focus-visible,.chips label:focus-within,.qs label:focus-within{outline:3px solid var(--gold);outline-offset:2px}
+.note{font-size:15px;color:var(--soft);margin:0 0 8px;max-width:70ch}
+.save{display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:var(--panel);border-radius:12px;padding:14px 16px;margin:14px 0 8px}
+header .save{max-width:980px;margin:18px auto 0;color:var(--ink)}
+#saveMsg{flex-basis:100%;margin:0;font-size:14px;color:var(--soft)}
+.sh{font:600 calc(28px*var(--fs))/1.2 "Noto Serif Devanagari","Noto Serif",serif;color:var(--red);margin:26px 0 6px;scroll-margin-top:calc(var(--nav,64px) + 8px)}
+.verse{display:grid;grid-template-columns:72px minmax(0,1fr);gap:0 24px;padding:30px 0;border-top:1.5px solid var(--gold);scroll-margin-top:calc(var(--nav,64px) + 8px)}
+.num{font:600 calc(34px*var(--fs))/1.2 "Noto Serif Devanagari","Noto Serif",serif;color:var(--red)}
+.num span{display:block;font:500 13px "Noto Sans",sans-serif;color:var(--soft);margin-top:4px}
+.blk{margin:0 0 20px}
+.lbl{font:600 13px "Noto Sans",sans-serif;color:var(--soft);margin:0 0 4px}
+.spk{margin:0 0 10px;font:600 calc(20px*var(--fs))/1.4 "Noto Serif Devanagari","Noto Serif Kannada","Noto Serif",serif;color:var(--red)}
+.orig p:not(.lbl){overflow-wrap:break-word;margin:0;font:500 calc(27px*var(--fs))/1.6 "Noto Serif Devanagari","Noto Serif",serif;color:var(--soft)}
+.ln{margin:0;padding-left:1.2em;text-indent:-1.2em}
+.pd{display:inline-block;max-width:100%;text-indent:0;vertical-align:top;word-spacing:.25em}
+.pd+.pd{margin-left:.5em}
+.dev .ln{font:500 calc(32px*var(--fs))/1.55 "Noto Serif Devanagari","Noto Serif",serif}
+.kan .ln{font:500 calc(30px*var(--fs))/1.6 "Noto Serif Kannada","Noto Sans Kannada","Noto Serif",serif}
+.iast .ln{font:italic 400 calc(24px*var(--fs))/1.5 "Noto Serif",Georgia,serif}
+.simp .ln{font:500 calc(23px*var(--fs))/1.5 "Noto Sans",system-ui,sans-serif}
+.vib{background:var(--panel);border-radius:10px;padding:14px 18px}
+.vib p:not(.lbl){margin:0;font:500 calc(24px*var(--fs))/1.6 "Noto Serif Devanagari","Noto Serif",serif}
+.mean p{margin:0 0 10px;font-size:calc(19px*var(--fs));line-height:1.6;max-width:62ch}
+.mean p[lang=kn]{font-family:"Noto Sans Kannada","Noto Sans",sans-serif;font-size:calc(20px*var(--fs))}
+.mean b{font-size:14px;font-weight:600;color:var(--red);margin-right:8px;white-space:nowrap}
+footer{border-top:1.5px solid var(--gold);font-size:15px;color:var(--soft)}
+h1,.ln,.pl{overflow-wrap:anywhere}
+footer>p{overflow-wrap:anywhere;margin-top:0;margin-bottom:10px}
+.offstage{position:fixed;left:-10000px;top:0;width:760px;overflow:hidden}
+.print{width:740px;padding:0 10px;background:#fff;color:#111;--bg:#fff;--ink:#111;--soft:#555;--red:#a8141a;--gold:#d99a22;--panel:#f6efe4}
+.print h2,.pdoc h2{font:600 30px/1.2 "Noto Serif Devanagari","Noto Serif",serif;margin:0 0 4px;color:#8e1016}
+.print .sub,.pdoc .sub{font-size:14px;color:#555;margin:0 0 6px}
+.print .verse{grid-template-columns:60px minmax(0,1fr);padding:20px 0}
+.print .verse,.pdoc .verse{break-inside:avoid;page-break-inside:avoid}
+body.no-orig .orig,body.no-dev .dev,body.no-kan .kan,body.no-iast .iast,body.no-simp .simp,body.no-vib .vib,body.no-me .me,body.no-mk .mk,body.no-me.no-mk .mean{display:none}
+@media print{.home,header .tools,.base,.chips,.jump,.save,.note,footer{display:none!important}header{background:#fff!important;color:#8e1016!important;padding:0 0 8px!important}:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--panel:#f6efe4!important}body{background:#fff;color:#111}.band{padding-left:0;padding-right:0}.sh{break-before:page;page-break-before:always}.sh:first-child{break-before:auto;page-break-before:auto}.verse{break-inside:avoid;page-break-inside:avoid}}
+@media screen{.verse{content-visibility:auto;contain-intrinsic-size:auto var(--vh,1000px)}}
+@media(max-width:600px){.jump{gap:8px 6px}.all{margin-right:0}.all span{display:none}#goto{max-width:none}.jump>label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.jump select{flex:1 1 0;min-width:0;width:auto;padding:0 4px 0 8px}.qs{flex:1 0 100%;gap:5px;font-size:13px}.jump .qs label{height:36px;padding:0 8px;gap:5px;font-size:13px}.qs input{width:16px;height:16px}.jump .btn{padding:0 9px;flex:none;font-size:14px}.all{font-size:14px}.verse{grid-template-columns:minmax(0,1fr);padding:24px 0}.num{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="hwrap">
+    <div><a class="home" href="index.html">← All texts</a><h1>परागपद्धतिः त्रयोदशी · ಪರಾಗಪದ್ಧತಿಃ ತ್ರಯೋದಶೀ<small id="range"></small></h1></div>
+    <div class="tools">
+    <div class="seg" role="group" aria-label="Chanting split" title="Full split: every word and compound part apart. Middle way: words joined by sandhi stay together.">
+      <button data-s="full" aria-pressed="true">Full split</button>
+      <button data-s="mid" aria-pressed="false">Middle way</button>
+    </div>
+    <div class="mode" role="group" aria-label="Colour mode">
+      <button data-m="auto" aria-pressed="true">Auto</button>
+      <button data-m="light" aria-pressed="false">Light</button>
+      <button data-m="dark" aria-pressed="false">Dark</button>
+    </div>
+    <div class="size" role="group" aria-label="Text size">
+      <button id="smaller" aria-label="Smaller text">A−</button>
+      <button id="reset" aria-label="Default text size">A</button>
+      <button id="bigger" aria-label="Larger text">A+</button>
+    </div>
+    </div>
+  </div>
+  <div class="save">
+    <label for="sarga">Print or save a part</label>
+    <select id="sarga"></select>
+    <select id="paper" aria-label="Paper size"><option value="a4">A4</option><option value="letter">Letter</option></select>
+    <button class="btn" id="pdfBtn">Download PDF</button>
+    <button class="btn alt" id="htmlBtn">Download print-ready page</button>
+    <button class="btn alt" id="offBtn">Download offline copy</button>
+    <button class="btn" id="printBtn">Print or save this part as PDF</button>
+    <button class="btn alt" id="printAllBtn">Print or save the whole text as PDF</button>
+    <p id="saveMsg">Prints the scripts, meanings, split and text size chosen on this page. In the print window, choose Save as PDF to make a PDF.</p>
+  </div>
+  <div class="base" role="group" aria-label="Text to show">
+    <button id="clearBtn" title="Untick everything except the one text chosen here">Unselect all</button>
+    <span>but keep</span>
+    <div class="seg" id="baseSeg">
+      <button data-k="sa" aria-pressed="true">Devanagari</button>
+      <button data-k="kn" aria-pressed="false">Kannada</button>
+    </div>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Show or hide"></div>
+</header>
+<nav class="jump" aria-label="Go to part">
+  <button class="btn alt" id="backBtn" title="Back to where you were reading, or to the page you came from">← Back</button>
+  <a class="all" href="index.html" aria-label="All texts">All<span> texts</span></a>
+  <label for="goto">Go to part</label>
+  <select id="goto"></select>
+  <button class="btn" id="goBtn">Go</button>
+  <button class="btn alt" id="topBtn">Top</button>
+  <div class="qs" id="qs" role="group" aria-label="Chanting split: show or hide"></div>
+</nav>
+<main class="band">
+  <p class="note">Each line is half a verse (two padas), split into chanting chunks without changing any sound. Take a short pause at the comma and a full breath at the end of the line. Sandhi vibhajanam is for understanding only; chant from the lines above it. The text follows the prapatti.com edition; the meanings are not yet reviewed by a scholar.</p>
+  <div id="verses"></div>
+</main>
+<footer class="band">
+  <p>Text from prapatti.com (https://www.prapatti.com/slokas/english/paadukaasahasram/paraagapaddhati.pdf), prepared by Sunder Kidambi. Kannada lines are converted letter for letter from the Devanagari, so the sounds match exactly.</p>
+</footer>
+<script id="app">
+{
+const SARGAS=[{"n":1,"name":"परागपद्धतिः त्रयोदशी","t":"Paraga Paddhati (Paduka Sahasram, Thirteenth Section)","verses":[{"o":["श्रीमान् वेङ्कटनाथार्यः कवितार्किककेसरी ।","वेदान्ताचार्यवर्यो मे सन्निधत्तां सदा हृदि ॥"],"d":["श्रीमान् वेङ्कट नाथार्यः","कवि तार्किक केसरी ।","वेदान्ता चार्य वर्यो मे","सन्निधत्तां सदा हृदि ॥"],"e":["śrīmān veṅkaṭa nāthāryaḥ","kavi tārkika kesarī |","vedāntā cārya varyo me","sannidhattāṃ sadā hṛdi ||"],"s":["श्रीमान् वेङ्कट-नाथ-आर्यः कवि-तार्किक-केसरी ।","वेदान्त-आचार्य-वर्यः मे सन्निधत्ताम् सदा हृदि ॥"],"me":"May the glorious Venkatanatha, a lion among poets and logicians, the foremost teacher of Vedanta, always dwell in my heart.","mk":"ಕವಿಗಳಿಗೂ ತಾರ್ಕಿಕರಿಗೂ ಸಿಂಹದಂತಿರುವ, ವೇದಾಂತಾಚಾರ್ಯರಲ್ಲಿ ಶ್ರೇಷ್ಠರಾದ ಶ್ರೀ ವೇಂಕಟನಾಥರು ಸದಾ ನನ್ನ ಹೃದಯದಲ್ಲಿ ನೆಲೆಸಲಿ.","vn":"","k":["11","111","011","111"]},{"o":["पान्तु वः पद्मनाभस्य पादुकाकेळिपांसवः ।","अहल्यादेहनिर्माण पर्यायपरमाणवः ॥ १३.१ ॥"],"d":["पान्तु वः पद्मनाभस्य","पादुका केळि पांसवः ।","अहल्या देह निर्माण","पर्याय परमाणवः ॥"],"e":["pāntu vaḥ padmanābhasya","pādukā keḷi pāṃsavaḥ |","ahalyā deha nirmāṇa","paryāya paramāṇavaḥ ||"],"s":["पान्तु वः पद्मनाभस्य पादुका-केळि-पांसवः ।","अहल्या-देह-निर्माण-पर्याय-परमाणवः ॥"],"me":"May the specks of dust raised by the playful movement of Padmanabha's Paduka protect you. Those very specks served as the atoms out of which the body of Ahalya was formed once again.","mk":"ಪದ್ಮನಾಭನ ಪಾದುಕೆಯ ವಿಹಾರದಿಂದ ಏಳುವ ಧೂಳಿನ ಕಣಗಳು ನಿಮ್ಮನ್ನು ರಕ್ಷಿಸಲಿ. ಅಹಲ್ಯೆಯ ದೇಹವನ್ನು ಮತ್ತೆ ನಿರ್ಮಿಸಲು ಪರಮಾಣುಗಳಾಗಿ ಒದಗಿದವು ಅದೇ ಧೂಳಿನ ಕಣಗಳು.","vn":"13.1","m":"anushtubh","k":["11","111","11","11"]},{"o":["तव सञ्चरणाद्रजो विधूतं यदिदं रङ्गनरेन्द्रपादरक्षे ।","अलमेतदनाविलानि कर्तुं कतकक्षोद इवाशु मानसानि ॥ १३.२ ॥"],"d":["तव सञ्चरणा द्रजो विधूतं","यदिदं रङ्ग नरेन्द्र पाद रक्षे ।","अलमेत दनाविलानि कर्तुं","कतक क्षोद इवाशु मानसानि ॥"],"e":["tava sañcaraṇā drajo vidhūtaṃ","yadidaṃ raṅga narendra pāda rakṣe |","alameta danāvilāni kartuṃ","kataka kṣoda ivāśu mānasāni ||"],"s":["तव सञ्चरणात् रजः विधूतम् यत् इदम् रङ्ग-नरेन्द्र-पाद-रक्षे ।","अलम् एतत् अनाविलानि कर्तुम् कतक-क्षोदः इव आशु मानसानि ॥"],"me":"O Paduka of the King of Ranga, this dust that is shaken off as you move about is able to make minds clear very quickly, just as the powder of the kataka nut quickly makes muddy water clear.","mk":"ಓ ರಂಗರಾಜನ ಪಾದುಕೆಯೇ, ನೀನು ಸಂಚರಿಸುವಾಗ ಉದುರುವ ಈ ಧೂಳು, ಕತಕ ಬೀಜದ ಪುಡಿಯು ಕಲಕಿದ ನೀರನ್ನು ಬೇಗನೆ ತಿಳಿಗೊಳಿಸುವಂತೆ, ಮನಸ್ಸುಗಳನ್ನು ಬೇಗನೆ ನಿರ್ಮಲಗೊಳಿಸಲು ಸಮರ್ಥವಾಗಿದೆ.","vn":"13.2","m":"aupacchandasika","k":["101","11111","01","1111"]},{"o":["पुनरुक्तपितामहानुभावाः पुरुषाः केचिदमी पुनन्ति विश्वम् ।","मधुवैरिपदारविन्दबन्धोः अपरागास्तव पादुके परागैः ॥ १३.३ ॥"],"d":["पुनरुक्त पितामहानुभावाः","पुरुषाः केचिदमी पुनन्ति विश्वम् ।","मधु वैरि पदारविन्द बन्धोः","अपरागा स्तव पादुके परागैः ॥"],"e":["punarukta pitāmahānubhāvāḥ","puruṣāḥ kecidamī punanti viśvam |","madhu vairi padāravinda bandhoḥ","aparāgā stava pāduke parāgaiḥ ||"],"s":["पुनर्-उक्त-पितामह-अनुभावाः पुरुषाः केचित् अमी पुनन्ति विश्वम् ।","मधु-वैरि-पद-अरविन्द-बन्धोः अपरागाः तव पादुके परागैः ॥"],"me":"O Paduka, friend of the lotus feet of Madhu's foe, there are some men who have become free of passion through your dust. Their greatness is like that of Brahma the Grandfather born again, and they purify the whole world.","mk":"ಓ ಮಧುವೈರಿಯ ಪಾದಕಮಲಗಳ ಬಂಧುವಾದ ಪಾದುಕೆಯೇ, ನಿನ್ನ ಧೂಳಿನಿಂದ ರಾಗರಹಿತರಾದ ಕೆಲವು ಪುರುಷರು, ಬ್ರಹ್ಮನೇ ಮತ್ತೆ ಹುಟ್ಟಿಬಂದಂತಹ ಮಹಿಮೆಯುಳ್ಳವರಾಗಿ, ಇಡೀ ಜಗತ್ತನ್ನು ಪವಿತ್ರಗೊಳಿಸುತ್ತಾರೆ.","vn":"13.3","m":"aupacchandasika","k":["1","1111","111","0111"]},{"o":["अभियुक्तजनो निजार्भकाणां बहुशो रङ्गनरेन्द्रपादरक्षे ।","अवलेपपिशाचमोचनार्थं रजसा लिम्पति तावकेन देहान् ॥ १३.४ ॥"],"d":["अभियुक्त जनो निजार्भकाणां","बहुशो रङ्ग नरेन्द्र पाद रक्षे ।","अवलेप पिशाच मोचनार्थं","रजसा लिम्पति तावकेन देहान् ॥"],"e":["abhiyukta jano nijārbhakāṇāṃ","bahuśo raṅga narendra pāda rakṣe |","avalepa piśāca mocanārthaṃ","rajasā limpati tāvakena dehān ||"],"s":["अभियुक्त-जनः निज-अर्भकाणाम् बहुशः रङ्ग-नरेन्द्र-पाद-रक्षे ।","अवलेप-पिशाच-मोचन-अर्थम् रजसा लिम्पति तावकेन देहान् ॥"],"me":"O Paduka of the King of Ranga, wise and careful people often smear the bodies of their own children with your dust, so as to free them from the demon of pride.","mk":"ಓ ರಂಗರಾಜನ ಪಾದುಕೆಯೇ, ವಿವೇಕಿಗಳಾದ ಜನರು ತಮ್ಮ ಮಕ್ಕಳನ್ನು ಅಹಂಕಾರವೆಂಬ ಪಿಶಾಚದಿಂದ ಬಿಡಿಸುವುದಕ್ಕಾಗಿ ಆಗಾಗ ಅವರ ದೇಹಗಳಿಗೆ ನಿನ್ನ ಧೂಳನ್ನು ಲೇಪಿಸುತ್ತಾರೆ.","vn":"13.4","m":"aupacchandasika","k":["11","11111","11","1111"]},{"o":["शिरसा परिगृह्य लोकपालाः तव रङ्गेश्वरपादुके रजांसि ।","विषमेषु बलेषु दानवानां व्यपनीतान्यशिरस्त्रमाविशन्ति ॥ १३.५ ॥"],"d":["शिरसा परिगृह्य लोक पालाः","तव रङ्गेश्वर पादुके रजांसि ।","विषमेषु बलेषु दानवानां","व्यपनीतान्य शिरस्त्र माविशन्ति ॥"],"e":["śirasā parigṛhya loka pālāḥ","tava raṅgeśvara pāduke rajāṃsi |","viṣameṣu baleṣu dānavānāṃ","vyapanītānya śirastra māviśanti ||"],"s":["शिरसा परिगृह्य लोक-पालाः तव रङ्ग-ईश्वर-पादुके रजांसि ।","विषमेषु बलेषु दानवानाम् व्यपनीत-अन्य-शिरस्त्रम् आविशन्ति ॥"],"me":"O Paduka of the Lord of Ranga, the guardians of the worlds take your dust upon their heads. Then, setting aside every other helmet, they boldly enter the fierce armies of the demons.","mk":"ಓ ರಂಗೇಶ್ವರನ ಪಾದುಕೆಯೇ, ಲೋಕಪಾಲಕರು ನಿನ್ನ ಧೂಳನ್ನು ತಲೆಯ ಮೇಲೆ ಧರಿಸಿ, ಬೇರೆ ಯಾವ ಶಿರಸ್ತ್ರಾಣವನ್ನೂ ಧರಿಸದೆ, ದಾನವರ ಭಯಂಕರ ಸೈನ್ಯಗಳನ್ನು ಪ್ರವೇಶಿಸುತ್ತಾರೆ.","vn":"13.5","m":"aupacchandasika","k":["111","1111","11","101"]},{"o":["कृतिनः शिरसा समुद्वहन्तः कतिचित्केशवपादुके रजस्ते ।","रजसस्तमसोऽपि दूरभूतं परिपश्यन्ति विशुद्धमेव सत्त्वम् ॥ १३.६ ॥"],"d":["कृतिनः शिरसा समुद्वहन्तः","कतिचित् केशव पादुके रजस्ते ।","रजस स्तमसोऽपि दूर भूतं","परिपश्यन्ति विशुद्ध मेव सत्त्वम् ॥"],"e":["kṛtinaḥ śirasā samudvahantaḥ","katicit keśava pāduke rajaste |","rajasa stamaso'pi dūra bhūtaṃ","paripaśyanti viśuddha meva sattvam ||"],"s":["कृतिनः शिरसा समुद्वहन्तः कतिचित् केशव-पादुके रजः ते ।","रजसः तमसः अपि दूर-भूतम् परिपश्यन्ति विशुद्धम् एव सत्त्वम् ॥"],"me":"O Paduka of Keshava, a few blessed souls bear your dust (rajas) upon their heads. Wonderfully, they then see only pure sattva, far removed from both rajas (passion) and tamas (darkness).","mk":"ಓ ಕೇಶವನ ಪಾದುಕೆಯೇ, ಕೆಲವು ಪುಣ್ಯಶಾಲಿಗಳು ನಿನ್ನ ಧೂಳನ್ನು (ರಜಸ್ಸನ್ನು) ತಲೆಯ ಮೇಲೆ ಹೊರುತ್ತಾರೆ. ಆಶ್ಚರ್ಯವೆಂದರೆ, ಅವರು ರಜಸ್ಸಿನಿಂದಲೂ ತಮಸ್ಸಿನಿಂದಲೂ ದೂರವಾದ ಶುದ್ಧಸತ್ತ್ವವನ್ನೇ ಕಾಣುತ್ತಾರೆ.","vn":"13.6","m":"aupacchandasika","k":["11","1111","011","1011"]},{"o":["अधिकं पदमाश्रितोऽपि वेधाः प्रयतो रङ्गधुरीणपादरक्षे ।","अभिवाञ्छति सङ्गमं परागैः अभिजातैस्तव देवि नाभिजातः ॥ १३.७ ॥"],"d":["अधिकं पद माश्रितोऽपि वेधाः","प्रयतो रङ्ग धुरीण पाद रक्षे ।","अभिवाञ्छति सङ्गमं परागैः","अभिजातै स्तव देवि नाभिजातः ॥"],"e":["adhikaṃ pada māśrito'pi vedhāḥ","prayato raṅga dhurīṇa pāda rakṣe |","abhivāñchati saṅgamaṃ parāgaiḥ","abhijātai stava devi nābhijātaḥ ||"],"s":["अधिकम् पदम् आश्रितः अपि वेधाः प्रयतः रङ्ग-धुरीण-पाद-रक्षे ।","अभिवाञ्छति सङ्गमम् परागैः अभिजातैः तव देवि नाभि-जातः ॥"],"me":"O divine Paduka of the chief of Ranga, Brahma, born from the Lord's navel, holds a high place, yet he devoutly longs to come in touch with your noble dust, as if he, navel-born, were not of noble birth.","mk":"ಓ ರಂಗನಾಯಕನ ದಿವ್ಯಪಾದುಕೆಯೇ, ಭಗವಂತನ ನಾಭಿಯಿಂದ ಹುಟ್ಟಿದ ಬ್ರಹ್ಮನು ಉನ್ನತ ಪದವಿಯಲ್ಲಿದ್ದರೂ, ತಾನು ನಾಭಿಜಾತನಾದ್ದರಿಂದ ಸತ್ಕುಲದಲ್ಲಿ ಹುಟ್ಟದವನೋ ಎಂಬಂತೆ, ಭಕ್ತಿಯಿಂದ ನಿನ್ನ ಶ್ರೇಷ್ಠ ಧೂಳಿನ ಸಂಪರ್ಕವನ್ನು ಬಯಸುತ್ತಾನೆ.","vn":"13.7","m":"aupacchandasika","k":["101","11111","11","0111"]},{"o":["शुद्धसत्त्ववपुषैव भवत्या पादुके विरजसौ हरिपादौ ।","अस्तु किं पुनरिदं रजसा ते शुद्धसत्त्वमयता मनुजानाम् ॥ १३.८ ॥"],"d":["शुद्ध सत्त्व वपुषैव भवत्या","पादुके विरजसौ हरि पादौ ।","अस्तु किं पुनरिदं रजसा ते","शुद्ध सत्त्व मयता मनुजानाम् ॥"],"e":["śuddha sattva vapuṣaiva bhavatyā","pāduke virajasau hari pādau |","astu kiṃ punaridaṃ rajasā te","śuddha sattva mayatā manujānām ||"],"s":["शुद्ध-सत्त्व-वपुषा एव भवत्या पादुके विरजसौ हरि-पादौ ।","अस्तु किम् पुनः इदम् रजसा ते शुद्ध-सत्त्व-मयता मनुजानाम् ॥"],"me":"O Paduka, your very form is pure sattva, and by you alone Hari's feet are kept free of dust (rajas). What wonder is it, then, that by your dust men become full of pure sattva?","mk":"ಓ ಪಾದುಕೆಯೇ, ಶುದ್ಧಸತ್ತ್ವವೇ ದೇಹವಾಗಿರುವ ನಿನ್ನಿಂದಲೇ ಹರಿಯ ಪಾದಗಳು ಧೂಳಿಲ್ಲದವು (ರಜಸ್ಸಿಲ್ಲದವು) ಆಗಿವೆ. ಹೀಗಿರುವಾಗ ನಿನ್ನ ಧೂಳಿನಿಂದ ಮನುಷ್ಯರು ಶುದ್ಧಸತ್ತ್ವಮಯರಾಗುವುದರಲ್ಲಿ ಏನು ಆಶ್ಚರ್ಯ?","vn":"13.8","m":"svagata","k":["111","1111","1111","1111"]},{"o":["तद्रजस्तव तनोति पादुके मानसान्यकठिनानि देहिनाम् ।","प्रस्तरस्य पदवीगतस्य यत् व्याचकार मुनिधर्मदारताम् ॥ १३.९ ॥"],"d":["तद् रज स्तव तनोति पादुके","मानसान्य कठिनानि देहिनाम् ।","प्रस्तरस्य पदवी गतस्य यत्","व्याचकार मुनि धर्म दारताम् ॥"],"e":["tad raja stava tanoti pāduke","mānasānya kaṭhināni dehinām |","prastarasya padavī gatasya yat","vyācakāra muni dharma dāratām ||"],"s":["तत् रजः तव तनोति पादुके मानसानि अकठिनानि देहिनाम् ।","प्रस्तरस्य पदवी-गतस्य यत् व्याचकार मुनि-धर्म-दारताम् ॥"],"me":"O Paduka, your dust made a stone lying on the road into the lawful wife of the sage Gautama once again. That same dust makes the minds of embodied beings soft and free of hardness.","mk":"ಓ ಪಾದುಕೆಯೇ, ದಾರಿಯಲ್ಲಿ ಬಿದ್ದಿದ್ದ ಕಲ್ಲನ್ನು ಮತ್ತೆ ಗೌತಮಮುನಿಯ ಧರ್ಮಪತ್ನಿಯನ್ನಾಗಿ ಮಾಡಿದ ನಿನ್ನ ಆ ಧೂಳು, ದೇಹಧಾರಿಗಳ ಮನಸ್ಸುಗಳನ್ನು ಕಠಿಣವಿಲ್ಲದ ಮೃದುವಾದವುಗಳನ್ನಾಗಿ ಮಾಡುತ್ತದೆ.","vn":"13.9","m":"rathoddhata","k":["0011","011","111","1111"]},{"o":["रङ्गेशयस्य पुरुषस्य जगद्विभूत्यै रथ्यापरिक्रमविधौ मणिपादरक्षे ।","सीमन्तदेशमनवद्यसरस्वतीनां सिन्दूरयन्ति भवतीचलिताः परागाः ॥ १३.१० ॥"],"d":["रङ्गेशयस्य पुरुषस्य जगद् विभूत्यै","रथ्या परिक्रम विधौ मणि पाद रक्षे ।","सीमन्त देश मनवद्य सरस्वतीनां","सिन्दूरयन्ति भवती चलिताः परागाः ॥"],"e":["raṅgeśayasya puruṣasya jagad vibhūtyai","rathyā parikrama vidhau maṇi pāda rakṣe |","sīmanta deśa manavadya sarasvatīnāṃ","sindūrayanti bhavatī calitāḥ parāgāḥ ||"],"s":["रङ्गे-शयस्य पुरुषस्य जगत्-विभूत्यै रथ्या-परिक्रम-विधौ मणि-पाद-रक्षे ।","सीमन्त-देशम् अनवद्य-सरस्वतीनाम् सिन्दूरयन्ति भवती-चलिताः परागाः ॥"],"me":"O jewelled Paduka, when the Supreme Person who reclines in Ranga goes round the streets in procession for the good of the world, the dust stirred up by you colours, like sacred vermilion, the parting of the hair of the flawless Vedas.","mk":"ಓ ರತ್ನಪಾದುಕೆಯೇ, ರಂಗದಲ್ಲಿ ಪವಡಿಸಿರುವ ಪರಮಪುರುಷನು ಜಗತ್ತಿನ ಕ್ಷೇಮಕ್ಕಾಗಿ ಬೀದಿಗಳಲ್ಲಿ ಉತ್ಸವವಾಗಿ ಸಂಚರಿಸುವಾಗ, ನಿನ್ನಿಂದ ಏಳುವ ಧೂಳು ದೋಷರಹಿತವಾದ ವೇದವಾಣಿಗಳ ಬೈತಲೆಗೆ ಸಿಂಧೂರವನ್ನು ಹಚ್ಚುತ್ತದೆ.","vn":"13.10","m":"vasantatilaka","k":["110","111111","101","1111"]},{"o":["मान्येन रङ्गनृपतेर्मणिपादरक्षे चूडापदानि रजसा तव भूषयन्तः ।","कालक्रमेण भजतां कमलासनत्वं नाभीसरोजरजसां निवसन्ति मध्ये ॥ १३.११ ॥"],"d":["मान्येन रङ्ग नृपतेर् मणि पाद रक्षे","चूडा पदानि रजसा तव भूषयन्तः ।","काल क्रमेण भजतां कमलासनत्वं","नाभी सरोज रजसां निवसन्ति मध्ये ॥"],"e":["mānyena raṅga nṛpater maṇi pāda rakṣe","cūḍā padāni rajasā tava bhūṣayantaḥ |","kāla krameṇa bhajatāṃ kamalāsanatvaṃ","nābhī saroja rajasāṃ nivasanti madhye ||"],"s":["मान्येन रङ्ग-नृपतेः मणि-पाद-रक्षे चूडा-पदानि रजसा तव भूषयन्तः ।","काल-क्रमेण भजताम् कमल-आसनत्वम् नाभी-सरोज-रजसाम् निवसन्ति मध्ये ॥"],"me":"O jewelled Paduka of the King of Ranga, those who adorn their heads with your honoured dust in course of time attain the position of Brahma, the lotus-seated, and come to dwell amid the pollen of the lotus in the Lord's navel.","mk":"ಓ ರಂಗರಾಜನ ರತ್ನಪಾದುಕೆಯೇ, ಗೌರವಾರ್ಹವಾದ ನಿನ್ನ ಧೂಳಿನಿಂದ ತಮ್ಮ ತಲೆಗಳನ್ನು ಅಲಂಕರಿಸಿಕೊಳ್ಳುವವರು ಕಾಲಕ್ರಮದಲ್ಲಿ ಕಮಲಾಸನನಾದ ಬ್ರಹ್ಮನ ಪದವಿಯನ್ನು ಪಡೆದು, ಭಗವಂತನ ನಾಭಿಕಮಲದ ಪರಾಗದ ನಡುವೆ ವಾಸಿಸುತ್ತಾರೆ.","vn":"13.11","m":"vasantatilaka","k":["11011","11111","111","11111"]},{"o":["मातर्मुकुन्दचरणावनि तावकीनाः चिन्तावशीकरणचूर्णविशेषकल्पाः ।","सञ्चारपांसुकणिकाः शिरसा वहन्तो विश्वं पुनन्ति पदपद्मपरागलेशैः ॥ १३.१२ ॥"],"d":["मातर् मुकुन्द चरणावनि तावकीनाः","चिन्ता वशीकरण चूर्ण विशेष कल्पाः ।","सञ्चार पांसु कणिकाः शिरसा वहन्तो","विश्वं पुनन्ति पद पद्म पराग लेशैः ॥"],"e":["mātar mukunda caraṇāvani tāvakīnāḥ","cintā vaśīkaraṇa cūrṇa viśeṣa kalpāḥ |","sañcāra pāṃsu kaṇikāḥ śirasā vahanto","viśvaṃ punanti pada padma parāga leśaiḥ ||"],"s":["मातः मुकुन्द-चरण-अवनि तावकीनाः चिन्ता-वशीकरण-चूर्ण-विशेष-कल्पाः ।","सञ्चार-पांसु-कणिकाः शिरसा वहन्तः विश्वम् पुनन्ति पद-पद्म-पराग-लेशैः ॥"],"me":"O Mother, Paduka of Mukunda's feet, the specks of dust from your movement are like a special charm-powder that wins over the mind. Those who carry them on their heads purify the whole world with mere traces of the dust of their own lotus feet.","mk":"ಓ ತಾಯೇ, ಮುಕುಂದನ ಪಾದುಕೆಯೇ, ನಿನ್ನ ಸಂಚಾರದ ಧೂಳಿನ ಕಣಗಳು ಮನಸ್ಸನ್ನು ವಶಪಡಿಸುವ ವಿಶೇಷ ಮಂತ್ರಚೂರ್ಣದಂತಿವೆ. ಅವುಗಳನ್ನು ತಲೆಯ ಮೇಲೆ ಹೊರುವವರು ತಮ್ಮ ಪಾದಕಮಲಗಳ ಧೂಳಿನ ಲೇಶದಿಂದಲೇ ಜಗತ್ತನ್ನು ಪವಿತ್ರಗೊಳಿಸುತ್ತಾರೆ.","vn":"13.12","m":"vasantatilaka","k":["011","11111","1111","111111"]},{"o":["आयोजितान्यमलधीभिरनन्यलभ्ये पादावनि श्रुतिवधूपटवासकृत्ये ।","त्वत्सञ्चरप्रचलितानि रजांसि शौरेः प्रख्यापयन्ति पदपद्मपरागशोभाम् ॥ १३.१३ ॥"],"d":["आयोजिता न्यमल धीभि रनन्य लभ्ये","पादावनि श्रुति वधू पट वास कृत्ये ।","त्वत् सञ्चर प्रचलितानि रजांसि शौरेः","प्रख्यापयन्ति पद पद्म पराग शोभाम् ॥"],"e":["āyojitā nyamala dhībhi rananya labhye","pādāvani śruti vadhū paṭa vāsa kṛtye |","tvat sañcara pracalitāni rajāṃsi śaureḥ","prakhyāpayanti pada padma parāga śobhām ||"],"s":["आयोजितानि अमल-धीभिः अनन्य-लभ्ये पाद-अवनि श्रुति-वधू-पट-वास-कृत्ये ।","त्वत्-सञ्चर-प्रचलितानि रजांसि शौरेः प्रख्यापयन्ति पद-पद्म-पराग-शोभाम् ॥"],"me":"O Paduka, the pure-minded use the dust stirred up by your movement as scented powder for the garments of the Veda, the bride, a service nothing else can render. That dust proclaims the beauty of the pollen of Shauri's lotus feet.","mk":"ಓ ಪಾದುಕೆಯೇ, ನಿನ್ನ ಸಂಚಾರದಿಂದ ಏಳುವ ಧೂಳನ್ನು ನಿರ್ಮಲಬುದ್ಧಿಯವರು ವೇದವೆಂಬ ವಧುವಿನ ವಸ್ತ್ರಕ್ಕೆ ಸುಗಂಧಚೂರ್ಣವಾಗಿ ಬಳಸುತ್ತಾರೆ; ಆ ಕಾರ್ಯ ಬೇರೆ ಯಾವುದರಿಂದಲೂ ಸಾಧ್ಯವಿಲ್ಲ. ಆ ಧೂಳು ಶೌರಿಯ ಪಾದಕಮಲದ ಪರಾಗದ ಸೊಬಗನ್ನು ಸಾರುತ್ತದೆ.","vn":"13.13","m":"vasantatilaka","k":["0001","111111","1111","11111"]},{"o":["मूर्धानमम्ब मुरभिन्मणिपादरक्षे येषां कदाऽपि रजसा भवती पुनाति ।","त्वामेव ते सुकृतिनः स्नपयन्ति काले मन्दारदामरजसा मकुटच्युतेन ॥ १३.१४ ॥"],"d":["मूर्धान मम्ब मुरभिन् मणि पाद रक्षे","येषां कदाऽपि रजसा भवती पुनाति ।","त्वामेव ते सुकृतिनः स्नपयन्ति काले","मन्दार दाम रजसा मकुट च्युतेन ॥"],"e":["mūrdhāna mamba murabhin maṇi pāda rakṣe","yeṣāṃ kadā'pi rajasā bhavatī punāti |","tvāmeva te sukṛtinaḥ snapayanti kāle","mandāra dāma rajasā makuṭa cyutena ||"],"s":["मूर्धानम् अम्ब मुरभित्-मणि-पाद-रक्षे येषाम् कदा अपि रजसा भवती पुनाति ।","त्वाम् एव ते सुकृतिनः स्नपयन्ति काले मन्दार-दाम-रजसा मकुट-च्युतेन ॥"],"me":"O Mother, jewelled Paduka of the slayer of Mura, those whose heads you purify with your dust even once become so blessed that in time they themselves bathe you with the pollen of the mandara garlands falling from their crowns.","mk":"ಓ ತಾಯೇ, ಮುರಾರಿಯ ರತ್ನಪಾದುಕೆಯೇ, ಯಾರ ತಲೆಗಳನ್ನು ನೀನು ಒಮ್ಮೆಯಾದರೂ ನಿನ್ನ ಧೂಳಿನಿಂದ ಪವಿತ್ರಗೊಳಿಸುತ್ತೀಯೋ, ಆ ಪುಣ್ಯಶಾಲಿಗಳು ಕಾಲಾಂತರದಲ್ಲಿ ತಮ್ಮ ಕಿರೀಟಗಳಿಂದ ಉದುರುವ ಮಂದಾರಮಾಲೆಗಳ ಪರಾಗದಿಂದ ನಿನ್ನನ್ನೇ ಅಭಿಷೇಕಿಸುತ್ತಾರೆ.","vn":"13.14","m":"vasantatilaka","k":["01011","11111","1111","11111"]},{"o":["रथ्याविहाररजसा परिधूसराङ्गीं रङ्गेश्वरस्य लळितेषु महोत्सवेषु ।","प्रस्फोटयत्यवनतो मणिपादुके त्वां गौरीपतिः स्वयमिभाजिनपल्लवेन ॥ १३.१५ ॥"],"d":["रथ्या विहार रजसा परिधूसराङ्गीं","रङ्गेश्वरस्य लळितेषु महोत्सवेषु ।","प्रस्फोटय त्यवनतो मणि पादुके त्वां","गौरीपतिः स्वय मिभाजिन पल्लवेन ॥"],"e":["rathyā vihāra rajasā paridhūsarāṅgīṃ","raṅgeśvarasya laḷiteṣu mahotsaveṣu |","prasphoṭaya tyavanato maṇi pāduke tvāṃ","gaurīpatiḥ svaya mibhājina pallavena ||"],"s":["रथ्या-विहार-रजसा परिधूसर-अङ्गीम् रङ्ग-ईश्वरस्य लळितेषु महा-उत्सवेषु ।","प्रस्फोटयति अवनतः मणि-पादुके त्वाम् गौरी-पतिः स्वयम् इभ-अजिन-पल्लवेन ॥"],"me":"O jewelled Paduka, in the charming great festivals of the Lord of Ranga your form becomes grey with the dust of the streets. Then Shiva, the lord of Gauri, bowing low, himself dusts you clean with the edge of his elephant-hide garment.","mk":"ಓ ರತ್ನಪಾದುಕೆಯೇ, ರಂಗೇಶ್ವರನ ಮನೋಹರ ಮಹೋತ್ಸವಗಳಲ್ಲಿ ಬೀದಿಗಳ ಸಂಚಾರದ ಧೂಳಿನಿಂದ ನಿನ್ನ ಅಂಗವು ಬೂದುಬಣ್ಣವಾಗುತ್ತದೆ. ಆಗ ಗೌರೀಪತಿಯಾದ ಶಿವನು ತಾನೇ ಬಾಗಿ ತನ್ನ ಗಜಚರ್ಮದ ಅಂಚಿನಿಂದ ನಿನ್ನನ್ನು ಒರೆಸುತ್ತಾನೆ.","vn":"13.15","m":"vasantatilaka","k":["111","111","0111","1011"]},{"o":["नेदीयसां निजपरागनिवेशपूर्वं स्पृष्ट्वा शिरांसि भवती भवरोगभाजाम् ।","गाढं निपीड्य गरुडध्वजपादरक्षे मानग्रहं शमयतीव परैरसाध्यम् ॥ १३.१६ ॥"],"d":["नेदीयसां निज पराग निवेश पूर्वं","स्पृष्ट्वा शिरांसि भवती भव रोग भाजाम् ।","गाढं निपीड्य गरुड ध्वज पाद रक्षे","मान ग्रहं शमयतीव परै रसाध्यम् ॥"],"e":["nedīyasāṃ nija parāga niveśa pūrvaṃ","spṛṣṭvā śirāṃsi bhavatī bhava roga bhājām |","gāḍhaṃ nipīḍya garuḍa dhvaja pāda rakṣe","māna grahaṃ śamayatīva parai rasādhyam ||"],"s":["नेदीयसाम् निज-पराग-निवेश-पूर्वम् स्पृष्ट्वा शिरांसि भवती भव-रोग-भाजाम् ।","गाढम् निपीड्य गरुड-ध्वज-पाद-रक्षे मान-ग्रहम् शमयति इव परैः असाध्यम् ॥"],"me":"O Paduka of the Lord whose banner bears Garuda, you first place your dust on the heads of those near you who suffer from the disease of worldly life. Then you touch and press them firmly, as if driving out the demon of pride that no one else can subdue.","mk":"ಓ ಗರುಡಧ್ವಜನ ಪಾದುಕೆಯೇ, ಸಂಸಾರರೋಗದಿಂದ ಬಳಲುತ್ತಿರುವ ಹತ್ತಿರದವರ ತಲೆಗಳ ಮೇಲೆ ಮೊದಲು ನಿನ್ನ ಧೂಳನ್ನು ಇರಿಸಿ, ಅನಂತರ ಮುಟ್ಟಿ ಗಟ್ಟಿಯಾಗಿ ಒತ್ತಿ, ಬೇರೆ ಯಾರಿಂದಲೂ ಸಾಧ್ಯವಾಗದ ಅಹಂಕಾರವೆಂಬ ಗ್ರಹವನ್ನು ನೀನು ಶಮನಗೊಳಿಸುವಂತಿದೆ.","vn":"13.16","m":"vasantatilaka","k":["1111","111111","11111","11101"]},{"o":["आपातवल्लवतनोरकुमारयूनः पादावनि प्रविशतो यमुनानिकुञ्जान् ।","आसीदनङ्गसमरात्पुरतः प्रवृत्तः सेनापराग इव ते पदवीपरागः ॥ १३.१७ ॥"],"d":["आपात वल्लव तनोर कुमार यूनः","पादावनि प्रविशतो यमुना निकुञ्जान् ।","आसीद नङ्ग समरात् पुरतः प्रवृत्तः","सेना पराग इव ते पदवी परागः ॥"],"e":["āpāta vallava tanora kumāra yūnaḥ","pādāvani praviśato yamunā nikuñjān |","āsīda naṅga samarāt purataḥ pravṛttaḥ","senā parāga iva te padavī parāgaḥ ||"],"s":["आपात-वल्लव-तनोः अकुमार-यूनः पाद-अवनि प्रविशतः यमुना-निकुञ्जान् ।","आसीत् अनङ्ग-समरात् पुरतः प्रवृत्तः सेना-परागः इव ते पदवी-परागः ॥"],"me":"O Paduka, when the youthful Lord, who for a time took the form of a cowherd, entered the bowers on the Yamuna's banks, the dust of your path rose before him like the dust raised by an army ahead of the battle of love.","mk":"ಓ ಪಾದುಕೆಯೇ, ಕೆಲಕಾಲ ಗೋಪಾಲನ ರೂಪವನ್ನು ತಾಳಿದ ಯುವಕನಾದ ಭಗವಂತನು ಯಮುನಾತೀರದ ಲತಾಕುಂಜಗಳನ್ನು ಪ್ರವೇಶಿಸುವಾಗ, ನಿನ್ನ ದಾರಿಯ ಧೂಳು ಮನ್ಮಥಯುದ್ಧಕ್ಕೆ ಮುಂಚೆ ಮುಂದೆ ಏಳುವ ಸೈನ್ಯದ ಧೂಳಿನಂತೆ ಆಯಿತು.","vn":"13.17","m":"vasantatilaka","k":["1101","1111","0111","111111"]},{"o":["गङ्गापगातटलतागृहमाश्रयन्त्याः पादावनि प्रचलितं पदवीरजस्ते ।","प्रायेण पावनतमं प्रणतस्य शम्भोः उद्धूळनं किमपि नूतनमातनोति ॥ १३.१८ ॥"],"d":["गङ्गापगा तट लता गृह माश्रयन्त्याः","पादावनि प्रचलितं पदवी रज स्ते ।","प्रायेण पावनतमं प्रणतस्य शम्भोः","उद्धूळनं किमपि नूतन मातनोति ॥"],"e":["gaṅgāpagā taṭa latā gṛha māśrayantyāḥ","pādāvani pracalitaṃ padavī raja ste |","prāyeṇa pāvanatamaṃ praṇatasya śambhoḥ","uddhūḷanaṃ kimapi nūtana mātanoti ||"],"s":["गङ्गा-आपगा-तट-लता-गृहम् आश्रयन्त्याः पाद-अवनि प्रचलितम् पदवी-रजः ते ।","प्रायेण पावनतमम् प्रणतस्य शम्भोः उद्धूळनम् किम् अपि नूतनम् आतनोति ॥"],"me":"O Paduka, when you go to the bowers of creepers on the banks of the river Ganga, the dust stirred up on your path falls on Shambhu as he bows to you. It becomes for him, as it were, a new and most purifying smearing of sacred ash.","mk":"ಓ ಪಾದುಕೆಯೇ, ನೀನು ಗಂಗಾನದಿಯ ತೀರದ ಲತಾಗೃಹಗಳಿಗೆ ಹೋದಾಗ, ನಿನ್ನ ದಾರಿಯಿಂದ ಏಳುವ ಧೂಳು ನಮಸ್ಕರಿಸುತ್ತಿರುವ ಶಂಭುವಿಗೆ ಅತ್ಯಂತ ಪವಿತ್ರವಾದ ಹೊಸದೊಂದು ವಿಭೂತಿಲೇಪನವನ್ನು ಮಾಡುವಂತಿದೆ.","vn":"13.18","m":"vasantatilaka","k":["1110","11101","111","1101"]},{"o":["अन्ते तदा त्वमविळम्बितमानयन्ती रङ्गाद्भुजङ्गशयनं मणिपादरक्षे ।","कामं निवर्तयितुमर्हसि सञ्ज्वरं मे कर्पूरचूर्णपटलैरिव धूळिभिस्ते ॥ १३.१९ ॥"],"d":["अन्ते तदा त्व मविळम्बित मानयन्ती","रङ्गाद् भुजङ्ग शयनं मणि पाद रक्षे ।","कामं निवर्तयितु मर्हसि सञ्ज्वरं मे","कर्पूर चूर्ण पटलैरिव धूळिभिस्ते ॥"],"e":["ante tadā tva maviḷambita mānayantī","raṅgād bhujaṅga śayanaṃ maṇi pāda rakṣe |","kāmaṃ nivartayitu marhasi sañjvaraṃ me","karpūra cūrṇa paṭalairiva dhūḷibhiste ||"],"s":["अन्ते तदा त्वम् अविळम्बितम् आनयन्ती रङ्गात् भुजङ्ग-शयनम् मणि-पाद-रक्षे ।","कामम् निवर्तयितुम् अर्हसि सञ्ज्वरम् मे कर्पूर-चूर्ण-पटलैः इव धूळिभिः ते ॥"],"me":"O jewelled Paduka, at my last moment, bring without delay from Ranga the Lord who reclines on the serpent. Then you should surely remove my burning fever with your dust, as if with showers of cooling camphor powder.","mk":"ಓ ರತ್ನಪಾದುಕೆಯೇ, ನನ್ನ ಅಂತ್ಯಕಾಲದಲ್ಲಿ ಶೇಷಶಾಯಿಯಾದ ಭಗವಂತನನ್ನು ರಂಗದಿಂದ ತಡಮಾಡದೆ ಕರೆತಂದು, ಕರ್ಪೂರದ ಪುಡಿಯ ರಾಶಿಗಳಿಂದಲೋ ಎಂಬಂತೆ ನಿನ್ನ ಧೂಳಿನಿಂದ ನನ್ನ ತಾಪಜ್ವರವನ್ನು ನೀನು ನಿಶ್ಚಯವಾಗಿ ಹೋಗಲಾಡಿಸಬೇಕು.","vn":"13.19","m":"vasantatilaka","k":["1100","011111","1011","1111"]},{"o":["रङ्गेशपादसहधर्मचरि त्वदीयान् मौळौ निवेश्य महितान् पदवीपरागान् ।","सन्तस्त्रिवर्गपदवीमतिलङ्घयन्तो मौळौ पदं विदधते विबुधेश्वराणाम् ॥ १३.२० ॥"],"d":["रङ्गेश पाद सहधर्म चरि त्वदीयान्","मौळौ निवेश्य महितान् पदवी परागान् ।","सन्त स्त्रिवर्ग पदवी मति लङ्घयन्तो","मौळौ पदं विदधते विबुधेश्वराणाम् ॥"],"e":["raṅgeśa pāda sahadharma cari tvadīyān","mauḷau niveśya mahitān padavī parāgān |","santa strivarga padavī mati laṅghayanto","mauḷau padaṃ vidadhate vibudheśvarāṇām ||"],"s":["रङ्ग-ईश-पाद-सहधर्म-चरि त्वदीयान् मौळौ निवेश्य महितान् पदवी-परागान् ।","सन्तः त्रिवर्ग-पदवीम् अतिलङ्घयन्तः मौळौ पदम् विदधते विबुध-ईश्वराणाम् ॥"],"me":"O Paduka, partner in duty of the feet of Ranga's Lord, the good who place your honoured path-dust on their heads go beyond the path of the three worldly aims, righteousness, wealth and pleasure, and set their feet upon the heads of the lords of the gods.","mk":"ಓ ರಂಗೇಶನ ಪಾದಗಳ ಸಹಧರ್ಮಚಾರಿಣಿಯೇ, ಪೂಜ್ಯವಾದ ನಿನ್ನ ದಾರಿಯ ಧೂಳನ್ನು ತಲೆಯ ಮೇಲೆ ಇರಿಸಿಕೊಳ್ಳುವ ಸತ್ಪುರುಷರು ಧರ್ಮ ಅರ್ಥ ಕಾಮಗಳೆಂಬ ತ್ರಿವರ್ಗದ ಮಾರ್ಗವನ್ನು ದಾಟಿ, ದೇವೇಂದ್ರರ ತಲೆಗಳ ಮೇಲೆ ಕಾಲಿಡುತ್ತಾರೆ.","vn":"13.20","m":"vasantatilaka","k":["0111","11111","0100","1111"]},{"o":["मातस्तदा माधवपादरक्षे त्वयि प्रसक्तं त्वरयोपयान्त्याम् ।","परामृशेयं पदवीपरागं प्राणैः प्रयाणाय समुज्जिहानैः ॥ १३.२१ ॥"],"d":["मातस्तदा माधव पाद रक्षे","त्वयि प्रसक्तं त्वरयोपयान्त्याम् ।","परामृशेयं पदवी परागं","प्राणैः प्रयाणाय समुज्जिहानैः ॥"],"e":["mātastadā mādhava pāda rakṣe","tvayi prasaktaṃ tvarayopayāntyām |","parāmṛśeyaṃ padavī parāgaṃ","prāṇaiḥ prayāṇāya samujjihānaiḥ ||"],"s":["मातः तदा माधव-पाद-रक्षे त्वयि प्रसक्तम् त्वरया उपयान्त्याम् ।","परामृशेयम् पदवी-परागम् प्राणैः प्रयाणाय समुज्जिहानैः ॥"],"me":"O Mother, Paduka of Madhava, at that last hour, when you come swiftly to me, may I, with my life-breaths rising up to depart, touch the dust of the path that clings to you.","mk":"ಓ ತಾಯೇ, ಮಾಧವನ ಪಾದುಕೆಯೇ, ಆ ಅಂತ್ಯಕಾಲದಲ್ಲಿ ನೀನು ತ್ವರೆಯಿಂದ ನನ್ನ ಬಳಿಗೆ ಬರುವಾಗ, ಪ್ರಯಾಣಕ್ಕೆ ಮೇಲೇಳುತ್ತಿರುವ ಪ್ರಾಣಗಳೊಡನೆ ನಿನಗೆ ಅಂಟಿಕೊಂಡಿರುವ ದಾರಿಯ ಧೂಳನ್ನು ನಾನು ಸ್ಪರ್ಶಿಸುವಂತಾಗಲಿ.","vn":"13.21","m":"upajati","k":["111","111","11","111"]},{"o":["तथागता राघवपादरक्षे सम्पश्यमानेषु तपोधनेषु ।","आसीदहल्या तव पांसुलेशैः अपांसुलानां स्वयमग्रगण्या ॥ १३.२२ ॥"],"d":["तथागता राघव पाद रक्षे","सम्पश्यमानेषु तपोधनेषु ।","आसीदहल्या तव पांसु लेशैः","अपांसुलानां स्वय मग्र गण्या ॥"],"e":["tathāgatā rāghava pāda rakṣe","sampaśyamāneṣu tapodhaneṣu |","āsīdahalyā tava pāṃsu leśaiḥ","apāṃsulānāṃ svaya magra gaṇyā ||"],"s":["तथा-गता राघव-पाद-रक्षे सम्पश्यमानेषु तपोधनेषु ।","आसीत् अहल्या तव पांसु-लेशैः अपांसुलानाम् स्वयम् अग्र-गण्या ॥"],"me":"O Paduka of Raghava, Ahalya had fallen into that sorry state. Yet by mere traces of your dust, while the ascetics looked on, she herself became the foremost among chaste women.","mk":"ಓ ರಾಘವನ ಪಾದುಕೆಯೇ, ಅಂತಹ ದುಃಸ್ಥಿತಿಗೆ ಬಿದ್ದಿದ್ದ ಅಹಲ್ಯೆಯು, ತಪಸ್ವಿಗಳು ನೋಡುತ್ತಿರುವಂತೆಯೇ, ನಿನ್ನ ಧೂಳಿನ ಲೇಶಗಳಿಂದ ಪತಿವ್ರತೆಯರಲ್ಲಿ ಅಗ್ರಗಣ್ಯಳಾದಳು.","vn":"13.22","m":"upajati","k":["111","11","111","1011"]},{"o":["पश्यामि पद्मेक्षणपादरक्षे भवाम्बुधिं पातुमिव प्रवृत्तान् ।","भक्तोपयानत्वरया भवत्या पर्यस्यमानान् पदवीपरागान् ॥ १३.२३ ॥"],"d":["पश्यामि पद्मेक्षण पाद रक्षे","भवाम्बुधिं पातुमिव प्रवृत्तान् ।","भक्तोपयान त्वरया भवत्या","पर्यस्यमानान् पदवी परागान् ॥"],"e":["paśyāmi padmekṣaṇa pāda rakṣe","bhavāmbudhiṃ pātumiva pravṛttān |","bhaktopayāna tvarayā bhavatyā","paryasyamānān padavī parāgān ||"],"s":["पश्यामि पद्म-ईक्षण-पाद-रक्षे भव-अम्बुधिम् पातुम् इव प्रवृत्तान् ।","भक्त-उपयान-त्वरया भवत्या पर्यस्यमानान् पदवी-परागान् ॥"],"me":"O Paduka of the lotus-eyed Lord, in your haste to go to the devotees you scatter the dust of the path. I see that dust as if it had set out to drink up and dry the ocean of worldly life.","mk":"ಓ ಕಮಲನಯನನ ಪಾದುಕೆಯೇ, ಭಕ್ತರ ಬಳಿಗೆ ಹೋಗುವ ತ್ವರೆಯಲ್ಲಿ ನೀನು ಚೆಲ್ಲುವ ದಾರಿಯ ಧೂಳು ಸಂಸಾರಸಾಗರವನ್ನು ಕುಡಿದು ಒಣಗಿಸಲು ಹೊರಟಂತೆ ನನಗೆ ಕಾಣುತ್ತದೆ.","vn":"13.23","m":"upajati","k":["111","111","11","111"]},{"o":["पञ्चायुधी भूषणमेव शौरेः यतस्तवैते मणिपादरक्षे ।","वितन्वते व्याप्तदिशः परागाः शान्तोदयान् शत्रुचमूपरागान् ॥ १३.२४ ॥"],"d":["पञ्चायुधी भूषण मेव शौरेः","यत स्तवैते मणि पाद रक्षे ।","वितन्वते व्याप्त दिशः परागाः","शान्तोदयान् शत्रु चमू परागान् ॥"],"e":["pañcāyudhī bhūṣaṇa meva śaureḥ","yata stavaite maṇi pāda rakṣe |","vitanvate vyāpta diśaḥ parāgāḥ","śāntodayān śatru camū parāgān ||"],"s":["पञ्च-आयुधी भूषणम् एव शौरेः यतः तव एते मणि-पाद-रक्षे ।","वितन्वते व्याप्त-दिशः परागाः शान्त-उदयान् शत्रु-चमू-परागान् ॥"],"me":"O jewelled Paduka, the five weapons of Shauri are only ornaments for him, because these particles of your dust, spreading in all directions, by themselves make the dust raised by enemy armies settle down.","mk":"ಓ ರತ್ನಪಾದುಕೆಯೇ, ಶೌರಿಯ ಐದು ಆಯುಧಗಳು ಅವನಿಗೆ ಕೇವಲ ಆಭರಣಗಳು ಮಾತ್ರ; ಏಕೆಂದರೆ ದಿಕ್ಕುಗಳೆಲ್ಲೆಡೆ ಹರಡುವ ನಿನ್ನ ಈ ಧೂಳಿನ ಕಣಗಳೇ ಶತ್ರುಸೈನ್ಯಗಳ ಧೂಳು ಏಳದಂತೆ ಶಮನಗೊಳಿಸುತ್ತವೆ.","vn":"13.24","m":"upajati","k":["101","01111","111","1111"]},{"o":["परिणतिमकठोरां प्राप्तया यत्प्रभावात् अलभत शिलया स्वान् गौतमो धर्मदारान् ।","पुनरुपजनिशङ्कावारकं पादुके तत् प्रशमयति रजस्ते रागयोगं प्रजानाम् ॥ १३.२५ ॥"],"d":["परिणति मकठोरां प्राप्तया यत् प्रभावात्","अलभत शिलया स्वान् गौतमो धर्म दारान् ।","पुनरुपजनि शङ्का वारकं पादुके तत्","प्रशमयति रज स्ते राग योगं प्रजानाम् ॥"],"e":["pariṇati makaṭhorāṃ prāptayā yat prabhāvāt","alabhata śilayā svān gautamo dharma dārān |","punarupajani śaṅkā vārakaṃ pāduke tat","praśamayati raja ste rāga yogaṃ prajānām ||"],"s":["परिणतिम् अकठोराम् प्राप्तया यत्-प्रभावात् अलभत शिलया स्वान् गौतमः धर्म-दारान् ।","पुनः उपजनि-शङ्का-वारकम् पादुके तत् प्रशमयति रजः ते राग-योगम् प्रजानाम् ॥"],"me":"O Paduka, by the power of your dust a stone was changed into a soft form, and through it Gautama regained his own lawful wife. That same dust of yours calms the attachment of people and so removes all fear of being born again.","mk":"ಓ ಪಾದುಕೆಯೇ, ಯಾವುದರ ಪ್ರಭಾವದಿಂದ ಕಲ್ಲು ಮೃದುವಾದ ರೂಪವನ್ನು ಹೊಂದಿ, ಅದರಿಂದ ಗೌತಮನು ತನ್ನ ಧರ್ಮಪತ್ನಿಯನ್ನು ಮತ್ತೆ ಪಡೆದನೋ, ನಿನ್ನ ಆ ಧೂಳು ಜನರ ರಾಗಬಂಧವನ್ನು ಶಮನಗೊಳಿಸಿ ಮತ್ತೆ ಹುಟ್ಟುವ ಭಯವನ್ನು ದೂರಮಾಡುತ್ತದೆ.","vn":"13.25","m":"malini","k":["0111","111111","1111","101111"]},{"o":["रजनिविगमकाले रामगाथां पठन्तः कुशिकतनयमुख्याः पादुके भावयन्ते ।","उपलशकलसक्तैस्त्वत्परागैरकाण्डे जनितमुनिकळत्रान् दण्डकारण्यभागान् ॥ १३.२६ ॥"],"d":["रजनि विगम काले राम गाथां पठन्तः","कुशिक तनय मुख्याः पादुके भावयन्ते ।","उपल शकल सक्तै स्त्वत् परागै रकाण्डे","जनित मुनि कळत्रान् दण्डकारण्य भागान् ॥"],"e":["rajani vigama kāle rāma gāthāṃ paṭhantaḥ","kuśika tanaya mukhyāḥ pāduke bhāvayante |","upala śakala saktai stvat parāgai rakāṇḍe","janita muni kaḷatrān daṇḍakāraṇya bhāgān ||"],"s":["रजनि-विगम-काले राम-गाथाम् पठन्तः कुशिक-तनय-मुख्याः पादुके भावयन्ते ।","उपल-शकल-सक्तैः त्वत्-परागैः अकाण्डे जनित-मुनि-कळत्रान् दण्डक-अरण्य-भागान् ॥"],"me":"O Paduka, Vishvamitra of Kushika's line and other sages, reciting the story of Rama at the close of night, picture the regions of the Dandaka forest, where your dust, clinging to bits of stone, suddenly brought forth wives for the sages.","mk":"ಓ ಪಾದುಕೆಯೇ, ರಾತ್ರಿ ಕಳೆಯುವ ಹೊತ್ತಿನಲ್ಲಿ ರಾಮಕಥೆಯನ್ನು ಪಠಿಸುವ ವಿಶ್ವಾಮಿತ್ರರೇ ಮೊದಲಾದ ಮುನಿಗಳು, ಕಲ್ಲಿನ ಚೂರುಗಳಿಗೆ ಅಂಟಿದ ನಿನ್ನ ಧೂಳಿನಿಂದ ಅನಿರೀಕ್ಷಿತವಾಗಿ ಮುನಿಪತ್ನಿಯರು ಹುಟ್ಟಿದ ದಂಡಕಾರಣ್ಯದ ಪ್ರದೇಶಗಳನ್ನು ಮನಸ್ಸಿನಲ್ಲಿ ಚಿತ್ರಿಸಿಕೊಳ್ಳುತ್ತಾರೆ.","vn":"13.26","m":"malini","k":["11111","11111","11010","11111"]},{"o":["शुभसरणिरजोभिः शोभयन्ती धरित्रीं परिणतिरमणीयान् प्रक्षरन्ती पुमर्थान् ।","भवसि भुवनवन्द्या पादुके रङ्गभर्तुः शरणमुपगतानां शाश्वती कामधेनुः ॥ १३.२७ ॥"],"d":["शुभ सरणि रजोभिः शोभयन्ती धरित्रीं","परिणति रमणीयान् प्रक्षरन्ती पुमर्थान् ।","भवसि भुवन वन्द्या पादुके रङ्ग भर्तुः","शरण मुपगतानां शाश्वती कामधेनुः ॥"],"e":["śubha saraṇi rajobhiḥ śobhayantī dharitrīṃ","pariṇati ramaṇīyān prakṣarantī pumarthān |","bhavasi bhuvana vandyā pāduke raṅga bhartuḥ","śaraṇa mupagatānāṃ śāśvatī kāmadhenuḥ ||"],"s":["शुभ-सरणि-रजोभिः शोभयन्ती धरित्रीम् परिणति-रमणीयान् प्रक्षरन्ती पुम्-अर्थान् ।","भवसि भुवन-वन्द्या पादुके रङ्ग-भर्तुः शरणम् उपगतानाम् शाश्वती कामधेनुः ॥"],"me":"O Paduka of Ranga's Lord, you adorn the earth with the dust of your auspicious path and pour forth the goals of human life, which are delightful in their fruit. Revered by all the worlds, you are an eternal wish-granting cow for those who come to you for refuge.","mk":"ಓ ರಂಗನಾಥನ ಪಾದುಕೆಯೇ, ನಿನ್ನ ಮಂಗಳಮಾರ್ಗದ ಧೂಳಿನಿಂದ ಭೂಮಿಯನ್ನು ಅಲಂಕರಿಸುತ್ತಾ, ಫಲದಲ್ಲಿ ರಮಣೀಯವಾದ ಪುರುಷಾರ್ಥಗಳನ್ನು ಸುರಿಸುತ್ತಾ, ಲೋಕವಂದ್ಯಳಾದ ನೀನು ಶರಣು ಬಂದವರಿಗೆ ಶಾಶ್ವತವಾದ ಕಾಮಧೇನುವಾಗಿರುವೆ.","vn":"13.27","m":"malini","k":["1111","1111","11111","0111"]},{"o":["पवनतरळितस्ते पादुके रङ्गभर्तुः विहरणसमयेषु व्याप्तविश्वः परागः ।","विषमविषयवर्त्मव्याकुलानामजस्रं व्यपनयति जनानां वासनारेणुजालम् ॥ १३.२८ ॥"],"d":["पवन तरळित स्ते पादुके रङ्ग भर्तुः","विहरण समयेषु व्याप्त विश्वः परागः ।","विषम विषय वर्त्म व्याकुलाना मजस्रं","व्यपनयति जनानां वासना रेणु जालम् ॥"],"e":["pavana taraḷita ste pāduke raṅga bhartuḥ","viharaṇa samayeṣu vyāpta viśvaḥ parāgaḥ |","viṣama viṣaya vartma vyākulānā majasraṃ","vyapanayati janānāṃ vāsanā reṇu jālam ||"],"s":["पवन-तरळितः ते पादुके रङ्ग-भर्तुः विहरण-समयेषु व्याप्त-विश्वः परागः ।","विषम-विषय-वर्त्म-व्याकुलानाम् अजस्रम् व्यपनयति जनानाम् वासना-रेणु-जालम् ॥"],"me":"O Paduka of Ranga's Lord, your dust, tossed by the wind at the times of the Lord's processions, spreads over the whole world. It constantly sweeps away the mass of dust of old tendencies from people who are bewildered on the rough paths of sense pleasures.","mk":"ಓ ರಂಗನಾಥನ ಪಾದುಕೆಯೇ, ಉತ್ಸವ ಸಂಚಾರದ ಸಮಯಗಳಲ್ಲಿ ಗಾಳಿಯಿಂದ ಹಾರಿ ಜಗತ್ತೆಲ್ಲ ಹರಡುವ ನಿನ್ನ ಧೂಳು, ವಿಷಯಸುಖಗಳ ಕಠಿಣ ಮಾರ್ಗಗಳಲ್ಲಿ ಕಂಗೆಟ್ಟಿರುವ ಜನರ ವಾಸನೆಗಳೆಂಬ ಧೂಳಿನ ರಾಶಿಯನ್ನು ಸದಾ ಹೋಗಲಾಡಿಸುತ್ತದೆ.","vn":"13.28","m":"malini","k":["10111","11111","1110","11111"]},{"o":["निष्प्रत्यूहमुपासिषीमहि मुहुर्निश्शेषदोषच्छिदो नित्यं रङ्गधुरन्धरस्य निगमस्तोमार्चिते पादुके ।","धत्ते मूर्धभिरादिपद्मजनिता तत्तादृशी सन्ततिः यत्सञ्चारपवित्रितक्षितिरजः पङ्क्तिं चतुष्पञ्चषैः ॥ १३.२९ ॥"],"d":["निष्प्रत्यूह मुपासिषीमहि मुहुर् निश्शेष दोष च्छिदो","नित्यं रङ्ग धुरन्धरस्य निगम स्तोमार्चिते पादुके ।","धत्ते मूर्धभि रादि पद्म जनिता तत्तादृशी सन्ततिः","यत् सञ्चार पवित्रित क्षिति रजः पङ्क्तिं चतुष् पञ्च षैः ॥"],"e":["niṣpratyūha mupāsiṣīmahi muhur niśśeṣa doṣa cchido","nityaṃ raṅga dhurandharasya nigama stomārcite pāduke |","dhatte mūrdhabhi rādi padma janitā tattādṛśī santatiḥ","yat sañcāra pavitrita kṣiti rajaḥ paṅktiṃ catuṣ pañca ṣaiḥ ||"],"s":["निष्प्रत्यूहम् उपासिषीमहि मुहुः निश्शेष-दोष-छिदः नित्यम् रङ्ग-धुरन्धरस्य निगम-स्तोम-अर्चिते पादुके ।","धत्ते मूर्धभिः आदि-पद्म-जनिता तत्-तादृशी सन्ततिः यत्-सञ्चार-पवित्रित-क्षिति-रजः-पङ्क्तिम् चतुष्-पञ्च-षैः ॥"],"me":"Again and again, without hindrance, may we worship the Padukas of the Lord of Ranga, who cuts away every fault, the Padukas honoured by all the Vedas. The line born from the first lotus, Brahma, Shiva and Skanda, bears on its four, five and six heads the row of earth's dust made holy by their movement.","mk":"ಎಲ್ಲ ದೋಷಗಳನ್ನು ಕತ್ತರಿಸುವ ರಂಗನಾಥನ, ವೇದಸಮೂಹಗಳಿಂದ ಪೂಜಿತವಾದ ಪಾದುಕೆಗಳನ್ನು ನಾವು ಯಾವ ಅಡ್ಡಿಯೂ ಇಲ್ಲದೆ ಮತ್ತೆ ಮತ್ತೆ ಉಪಾಸಿಸೋಣ. ಆದಿಕಮಲದಿಂದ ಹುಟ್ಟಿದ ಬ್ರಹ್ಮ, ಶಿವ, ಷಣ್ಮುಖರೆಂಬ ಆ ಪರಂಪರೆಯು ಅವುಗಳ ಸಂಚಾರದಿಂದ ಪವಿತ್ರವಾದ ಭೂಮಿಯ ಧೂಳಿನ ಸಾಲನ್ನು ತಮ್ಮ ನಾಲ್ಕು, ಐದು, ಆರು ತಲೆಗಳಿಂದ ಧರಿಸುತ್ತದೆ.","vn":"13.29","m":"shardulavikridita","k":["01010","111111","100111","111111111"]},{"o":["रजसा परोरजस्तत् न खलु न लङ्घ्येत भगवतोऽपि पदम् ।","किमुत हृदयं मदीयं भवती यदि नाम पादुके न स्यात् ॥ १३.३० ॥"],"d":["रजसा परोरज स्तत्","न खलु न लङ्घ्येत भगवतोऽपि पदम् ।","किमुत हृदयं मदीयं","भवती यदि नाम पादुके न स्यात् ॥"],"e":["rajasā paroraja stat","na khalu na laṅghyeta bhagavato'pi padam |","kimuta hṛdayaṃ madīyaṃ","bhavatī yadi nāma pāduke na syāt ||"],"s":["रजसा परोरजः तत् न खलु न लङ्घ्येत भगवतः अपि पदम् ।","किम् उत हृदयम् मदीयम् भवती यदि नाम पादुके न स्यात् ॥"],"me":"O Paduka, if you were not there, would not even the Lord's foot, which is beyond rajas, be overrun by dust (rajas)? How much more, then, would my heart be overcome by rajas without you!","mk":"ಓ ಪಾದುಕೆಯೇ, ನೀನು ಇಲ್ಲದಿದ್ದರೆ ರಜಸ್ಸಿಗೆ ಅತೀತವಾದ ಭಗವಂತನ ಪಾದವೂ ಧೂಳಿನಿಂದ (ರಜಸ್ಸಿನಿಂದ) ಆವರಿಸಲ್ಪಡುತ್ತಿರಲಿಲ್ಲವೇ? ಹಾಗಿರುವಾಗ ನನ್ನ ಹೃದಯದ ಮಾತೇನು!","vn":"13.30","m":"giti","k":["10","111111","11","111111"]},{"o":["इति श्रीकवितार्किकसिंहस्य सर्वतन्त्रस्वतन्त्रस्य ।","श्रीमद्वेङ्कटनाथस्य वेदान्ताचार्यस्य कृतिषु ।","श्रीरङ्गनाथपादुकासहस्रे परागपद्धतिः त्रयोदशी ॥"],"d":["इति श्री कवि तार्किक सिंहस्य","सर्व तन्त्र स्वतन्त्रस्य ।","श्रीमद् वेङ्कट नाथस्य","वेदान्ता चार्यस्य कृतिषु ।","श्री रङ्गनाथ पादुका सहस्रे","पराग पद्धतिः त्रयोदशी ॥"],"e":["iti śrī kavi tārkika siṃhasya","sarva tantra svatantrasya |","śrīmad veṅkaṭa nāthasya","vedāntā cāryasya kṛtiṣu |","śrī raṅganātha pādukā sahasre","parāga paddhatiḥ trayodaśī ||"],"s":["इति श्री-कवि-तार्किक-सिंहस्य सर्व-तन्त्र-स्वतन्त्रस्य ।","श्रीमत्-वेङ्कट-नाथस्य वेदान्त-आचार्यस्य कृतिषु ।","श्री-रङ्गनाथ-पादुका-सहस्रे पराग-पद्धतिः त्रयोदशी ॥"],"me":"Thus ends the thirteenth chapter, the Paraga Paddhati (chapter on the dust), of the Sri Ranganatha Paduka Sahasram, among the works of the glorious Venkatanatha, Vedantacharya, a lion among poets and logicians, master of all branches of learning.","mk":"ಹೀಗೆ ಕವಿತಾರ್ಕಿಕಸಿಂಹರೂ ಸರ್ವತಂತ್ರಸ್ವತಂತ್ರರೂ ಆದ ಶ್ರೀಮದ್ವೇಂಕಟನಾಥರೆಂಬ ವೇದಾಂತಾಚಾರ್ಯರ ಕೃತಿಗಳಲ್ಲಿ ಒಂದಾದ ಶ್ರೀರಂಗನಾಥಪಾದುಕಾಸಹಸ್ರದ ಹದಿಮೂರನೆಯ ಪರಾಗಪದ್ಧತಿ ಮುಗಿಯಿತು.","vn":"","k":["1111","111","01","011","111","111"]},{"o":["कवितार्किकसिंहाय कल्याणगुणशालिने ।","श्रीमते वेङ्कटेशाय वेदान्तगुरवे नमः ॥"],"d":["कवि तार्किक सिंहाय","कल्याण गुण शालिने ।","श्रीमते वेङ्कटेशाय","वेदान्त गुरवे नमः ॥"],"e":["kavi tārkika siṃhāya","kalyāṇa guṇa śāline |","śrīmate veṅkaṭeśāya","vedānta gurave namaḥ ||"],"s":["कवि-तार्किक-सिंहाय कल्याण-गुण-शालिने ।","श्रीमते वेङ्कट-ईशाय वेदान्त-गुरवे नमः ॥"],"me":"Salutations to the glorious Venkatesha, the teacher of Vedanta, a lion among poets and logicians, rich in good qualities.","mk":"ಕವಿತಾರ್ಕಿಕಸಿಂಹರೂ ಕಲ್ಯಾಣಗುಣಶಾಲಿಗಳೂ ವೇದಾಂತಗುರುಗಳೂ ಆದ ಶ್ರೀಮದ್ವೇಂಕಟೇಶರಿಗೆ ನಮಸ್ಕಾರ.","vn":"","k":["11","111","1","111"]}]}];
+
+/* generators */
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const kn=t=>[...t].map(c=>{const o=c.codePointAt(0);return (o>=0x0901&&o<=0x094D)||(o>=0x0966&&o<=0x096F)?String.fromCodePoint(o+0x380):c}).join('');
+const ECHO={ai:'i',au:'u','ā':'a','ī':'i','ū':'u',a:'a',i:'i',u:'u',e:'e',o:'o','ṛ':'i'};
+const simple=t=>t.replace(/(ai|au|ā|ī|ū|a|i|u|e|o|ṛ)ḥ(\s*\|*\s*)$/,(m,v,s)=>v+'ḥ'+ECHO[v]+s).replace(/ch|c/g,m=>m==='ch'?'chh':'ch').replace(/ā/g,'aa').replace(/ī/g,'ee').replace(/ū/g,'oo').replace(/ṛ/g,'ru').replace(/ṣ/g,'Sh').replace(/ś/g,'sh').replace(/ṃ/g,'m').replace(/ḥ/g,'h').replace(/ṭ/g,'T').replace(/ḍ/g,'D').replace(/ṇ/g,'N').replace(/[ñṅ]/g,'n');
+const num=n=>String(n).replace(/\d/g,d=>String.fromCodePoint(0x0966+ +d));
+const nb=s=>s.replace(/ ([।॥|]+)/g,'\u00a0$1').replace(/([॥|]+) ([०-९0-9]+) ([॥|]+)/g,'$1\u00a0$2\u00a0$3');
+const pada=(t,m)=>{let j=0;return nb(esc(t).split(' ').reduce((a,w,i)=>i?a+(m&&m[j++]==='0'?'<span class="g"> </span>':' ')+w:w,''))};
+const lines=(p,f,k)=>Array.from({length:p.length>>1},(_,x)=>2*x).map(i=>`<p class="ln"><span class="pd">${pada(f(p[i]),k&&k[i])},</span> <span class="pd">${pada(f(p[i+1]),k&&k[i+1])}</span></p>`).join('');
+const plain=(arr)=>arr.map(l=>`<p>${nb(esc(l))}</p>`).join('');
+const verseHTML=(v,i,n,k=v.vn===undefined?i+1:v.vn)=>`<section class="verse" data-sarga="${n}" aria-label="${k===''?'Unnumbered line':`Verse ${k}`}">
+  <div class="num">${k===''?'':num(k)}<span>${k===''?'':`Verse ${k}`}${v.m?' · '+esc(v.m):''}</span></div>
+  <div>
+    ${v.h?`<p class="spk" lang="sa">${esc(v.h)} · <span lang="sa-Knda">${kn(v.h)}</span></p>`:''}
+    <div class="blk orig" lang="sa"><p class="lbl">Devanagari (as printed)</p>${plain(v.o)}</div>
+    <div class="blk dev" lang="sa"><p class="lbl">Devanagari (chanting split)</p>${lines(v.d,x=>x,v.k)}</div>
+    <div class="blk kan" lang="sa-Knda"><p class="lbl">Kannada (chanting split)</p>${lines(v.d,kn,v.k)}</div>
+    <div class="blk iast" lang="sa-Latn"><p class="lbl">English (IAST, exact)</p>${lines(v.e,x=>x,v.k)}</div>
+    <div class="blk simp" lang="sa-Latn"><p class="lbl">English (simple)</p>${lines(v.e,simple,v.k)}</div>
+    <div class="blk vib" lang="sa"><p class="lbl">Sandhi vibhajanam</p>${plain(v.s)}</div>
+    <div class="blk mean"><p class="me"><b>English</b>${esc(v.me)}</p><p class="mk" lang="kn"><b>ಕನ್ನಡ</b>${esc(v.mk)}</p></div>
+  </div>
+</section>`;
+
+/* render */
+$('verses').innerHTML=SARGAS.map(sg=>`<h2 class="sh" id="sarga-${sg.n}">${esc(sg.name)} · ${esc(sg.t)}</h2>`+sg.verses.map((v,i)=>verseHTML(v,i,sg.n)).join('')).join('');
+const opt=SARGAS.map(sg=>`<option value="${sg.n}">${esc(sg.t)} · ${(c=>c?c+' verses':sg.verses.length+' lines')(sg.verses.filter(v=>v.vn!=='').length)}</option>`).join('');
+$('goto').innerHTML=opt;$('sarga').innerHTML=opt;
+$('range').textContent="Ved\u0101nta De\u015bikan \u00b7 30 verses";
+
+/* settings */
+const BLOCKS=[["orig","Devanagari"],["dev","Devanagari split"],["kan","Kannada split"],["iast","English split (IAST)"],["simp","English split (simple)"],["vib","Sandhi vibhajanam"],["me","English meaning"],["mk","Kannada meaning"]];
+const DEF_HIDE=["dev","kan","iast","simp","vib","mk"];
+let st={fs:1,hide:DEF_HIDE.slice(),mode:"auto",split:"full",v:2};
+try{const sv=JSON.parse(localStorage.getItem('sk-settings')||'{}');if(sv.v!==2){sv.hide=DEF_HIDE.slice();sv.v=2}st=Object.assign(st,sv)}catch(e){}
+if(st.hide.includes('mean'))st.hide=st.hide.filter(x=>x!=='mean').concat(['me','mk']);
+const keep=()=>{try{localStorage.setItem('sk-settings',JSON.stringify(st))}catch(e){}};
+const apply=()=>{const r=document.documentElement;if(st.mode==='light'||st.mode==='dark')r.setAttribute('data-mode',st.mode);else r.removeAttribute('data-mode');document.querySelectorAll('.mode button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===(st.mode||'auto'))));r.style.setProperty('--fs',st.fs);document.body.classList.toggle('mid',st.split==='mid');document.querySelectorAll('.seg [data-s]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.s===(st.split||'full'))));BLOCKS.forEach(([k])=>document.body.classList.toggle('no-'+k,st.hide.includes(k)))};
+$('chips').innerHTML=BLOCKS.map(([k,l])=>`<label><input type="checkbox" id="show-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
+/* the same three split scripts again in the sticky bar, so they can be switched while reading */
+const QS=[["dev","Devanagari"],["kan","Kannada"],["simp","English"]];
+$('qs').innerHTML='<span>Split</span>'+QS.map(([k,l])=>`<label><input type="checkbox" id="qs-${k}" ${st.hide.includes(k)?'':'checked'}>${l}</label>`).join('');
+const navH=()=>document.querySelector('.jump').offsetHeight;
+/* hold an element at a height while verses above and around it take their real size (content-visibility, fonts) */
+let holdId=0;
+const hold=(el,y)=>{const id=++holdId;let ok=0,k=0;const step=()=>{if(id!==holdId)return;const d=el.getBoundingClientRect().top-y();if(Math.abs(d)>1){window.scrollBy(0,d);ok=0}else ok++;if(ok<10&&k++<120)requestAnimationFrame(step)};step()};
+['wheel','touchstart','mousedown','keydown'].forEach(ev=>window.addEventListener(ev,()=>{holdId++},{passive:true}));
+const show=(k,on)=>{
+  const stuck=document.querySelector('.jump').getBoundingClientRect().top<=0;
+  const at=stuck&&[...document.querySelectorAll('.verse')].find(v=>v.getBoundingClientRect().bottom>navH()+40);
+  const y=at&&at.getBoundingClientRect().top;
+  st.hide=st.hide.filter(x=>x!==k);if(!on)st.hide.push(k);
+  ['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=on});
+  apply();keep();
+  if(at)hold(at,()=>Math.max(y,navH()+8-at.offsetHeight/2));
+};
+BLOCKS.forEach(([k])=>$('show-'+k).addEventListener('change',e=>show(k,e.target.checked)));
+QS.forEach(([k])=>$('qs-'+k).addEventListener('change',e=>show(k,e.target.checked)));
+const size=d=>{st.fs=Math.min(1.8,Math.max(0.7,Math.round((st.fs+d)*10)/10));apply();keep()};
+$('smaller').addEventListener('click',()=>size(-0.1));
+$('bigger').addEventListener('click',()=>size(0.1));
+$('reset').addEventListener('click',()=>{st.fs=1;apply();keep()});
+document.querySelectorAll('.mode button').forEach(b=>b.addEventListener('click',()=>{st.mode=b.dataset.m;apply();keep()}));
+document.querySelectorAll('.seg [data-s]').forEach(b=>b.addEventListener('click',()=>{st.split=b.dataset.s;apply();keep()}));
+apply();
+/* Unselect all leaves one text on the page: the one chosen beside it, the same choice on every page */
+const BASE={sa:'orig',kn:'kan'};
+let base='sa';try{if(localStorage.getItem('sk-base')==='kn')base='kn'}catch(e){}
+const baseUi=()=>document.querySelectorAll('#baseSeg button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.k===base)));
+const onlyBase=()=>{st.hide=BLOCKS.map(([k])=>k).filter(k=>k!==BASE[base]);st.base=base;BLOCKS.forEach(([k])=>['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=!st.hide.includes(k)}));apply();keep()};
+const swapBase=()=>{const old=BASE[base==='kn'?'sa':'kn'];st.hide=st.hide.filter(k=>k!==BASE[base]&&k!==old).concat(old);st.base=base;[BASE[base],old].forEach(k=>['show-','qs-'].forEach(p=>{const c=$(p+k);if(c)c.checked=k!==old}));apply();keep()};
+$('clearBtn').addEventListener('click',onlyBase);
+document.querySelectorAll('#baseSeg button').forEach(x=>x.addEventListener('click',()=>{base=x.dataset.k;try{localStorage.setItem('sk-base',base)}catch(e){}baseUi();swapBase()}));
+baseUi();if((st.base||'sa')!==base)swapBase();
+/* typical verse height for off-screen verses, so scrolling stays steady (content-visibility) */
+const est=()=>{const H=innerHeight,vs=[...document.querySelectorAll('.verse')].map(v=>v.getBoundingClientRect()).filter(r=>r.bottom>-H&&r.top<4*H&&r.height>50).map(r=>r.height);if(vs.length)document.documentElement.style.setProperty('--vh',Math.round(vs.reduce((a,b)=>a+b,0)/vs.length)+'px')};
+const est2=()=>requestAnimationFrame(est);
+est2();let rt;window.addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(est2,300)});
+document.querySelectorAll('.tools button,.base button,#chips input,#qs input').forEach(x=>x.addEventListener(x.tagName==='INPUT'?'change':'click',est2));
+
+/* go to sarga */
+let at='';
+const jump=n=>{const t=$('sarga-'+n);if(!t)return;$('goto').value=String(n);at=String(n);hold(t,()=>navH()+8);try{history.replaceState(null,'','#sarga-'+n)}catch(e){}};
+const bar=()=>document.documentElement.style.setProperty('--nav',navH()+'px');
+bar();window.addEventListener('resize',bar);
+$('goto').addEventListener('change',()=>{mark();jump($('goto').value)});
+$('goBtn').addEventListener('click',()=>{const t=$('sarga-'+$('goto').value);if(t&&Math.abs(t.getBoundingClientRect().top-navH()-8)>20)mark();jump($('goto').value)});
+$('topBtn').addEventListener('click',()=>{mark();holdId++;window.scrollTo(0,0)});
+/* Back: after a Go or Top, to the place you were reading; otherwise to the page you came from */
+const trail=[];
+const mark=()=>{const h=navH(),v=[...document.querySelectorAll('.verse')].find(x=>x.getBoundingClientRect().bottom>h+40);
+  trail.push(scrollY<5||!v||v.getBoundingClientRect().top>innerHeight?null:[v,v.getBoundingClientRect().top,at])};
+$('backBtn').addEventListener('click',()=>{
+  if(trail.length){const t=trail.pop();if(t){hold(t[0],()=>t[1]);if(t[2])$('goto').value=at=t[2]}else{holdId++;window.scrollTo(0,0)}return}
+  let from='';try{const u=new URL(document.referrer);if(u.origin===location.origin&&u.pathname!==location.pathname)from=u.href}catch(e){}
+  if(from&&history.length>1)history.back();else location.href=from||'index.html'});
+
+const fromHash=()=>{const m=/^#sarga-(\d+)$/.exec(location.hash);if(m&&$('sarga-'+m[1])){$('goto').value=m[1];jump(m[1])}};
+window.addEventListener('hashchange',fromHash);fromHash();
+
+/* saving */
+const msg=t=>{$('saveMsg').textContent=t};
+const shownList=()=>BLOCKS.filter(([k])=>!st.hide.includes(k)).map(([,l])=>l).join(', ');
+const fname=(n,ext)=>`Paraga-Paddhati-Paduka-Sahasram-Thirteenth-Section.${ext}`;
+const sargaBody=n=>{
+  const sg=SARGAS.find(x=>String(x.n)===String(n));
+  const wrap=document.createElement('div');
+  wrap.innerHTML=`<h2>${esc(sg.name)} · ${esc(sg.t)}</h2><p class="sub">Paraga Paddhati (Paduka Sahasram, Thirteenth Section) · ${(c=>c?c+' verses':sg.verses.length+' lines')(sg.verses.filter(v=>v.vn!=='').length)} · ${esc(shownList())}</p>`+sg.verses.map((v,i)=>verseHTML(v,i,sg.n)).join('');
+  st.hide.forEach(k=>wrap.querySelectorAll('.'+k).forEach(el=>el.remove()));
+  wrap.querySelectorAll('.mean').forEach(el=>{if(!el.children.length)el.remove()});
+  if(st.split==='mid')wrap.querySelectorAll('.g').forEach(el=>el.remove());
+  return wrap;
+};
+const errText=e=>e&&e.code==='declined'?'Download cancelled.':e&&e.code==='rate_limited'?'A download is already waiting for your answer.':'This view cannot save files. Open the page on claude.ai in a browser to download.';
+let dl=null,lib=null;
+const loadLib=()=>lib||(lib=new Promise((res,rej)=>{const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js';sc.onload=()=>res(window.html2pdf);sc.onerror=()=>{lib=null;rej(new Error('load'))};document.head.appendChild(sc)}));
+const busy=async(btn,fn)=>{if(!dl){msg('Downloads work when the page is opened on claude.ai by a signed-in viewer.');return}btn.disabled=true;try{await fn()}catch(e){msg(e&&e.message==='load'?'Could not load the PDF maker. Check your connection and try again.':errText(e))}finally{btn.disabled=false}};
+const css=()=>[...document.querySelectorAll('style:not(#fonts)')].find(x=>x.textContent.includes('VOICE')).textContent;
+let FONTS='';fetch('fonts.css').then(r=>r.text()).then(t=>{FONTS=t}).catch(()=>{});
+const fontLink=()=>`<style id="fonts">${FONTS}</style>`;
+
+$('pdfBtn').addEventListener('click',()=>busy($('pdfBtn'),async()=>{
+  const n=$('sarga').value,paper=$('paper').value;
+  msg('Preparing the PDF…');
+  const h2p=await loadLib();await document.fonts.ready;
+  const box=sargaBody(n);box.className='print';
+  const stage=document.createElement('div');stage.className='offstage';stage.appendChild(box);document.body.appendChild(stage);
+  try{
+    const blob=await h2p().set({margin:[12,12,14,12],image:{type:'jpeg',quality:0.95},html2canvas:{scale:2,backgroundColor:'#ffffff',scrollX:0,scrollY:0,windowWidth:800},jsPDF:{unit:'mm',format:paper,orientation:'portrait'},pagebreak:{mode:['css'],avoid:'.verse'}}).from(box).outputPdf('blob');
+    msg('Confirm the download to save it.');
+    await dl.save({filename:fname(n,'pdf'),data:blob});
+    msg('PDF saved: '+fname(n,'pdf'));
+  }finally{stage.remove()}
+}));
+
+$('htmlBtn').addEventListener('click',()=>busy($('htmlBtn'),async()=>{
+  const n=$('sarga').value,paper=$('paper').value;
+  const doc=`<!DOCTYPE html><html lang="sa"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${fname(n,'html')}</title>${fontLink()}<style>${css()}
+:root,:root[data-mode],:root[data-theme]{color-scheme:light!important;--bg:#fff!important;--ink:#111!important;--soft:#555!important;--red:#a8141a!important;--gold:#d99a22!important;--panel:#f6efe4!important;--fs:${st.fs}}
+body{max-width:760px;margin:24px auto;padding:0 16px}
+@page{size:${paper==='a4'?'A4':'letter'};margin:14mm}
+@media print{body{margin:0;max-width:none}}
+</style></head><body class="pdoc">${sargaBody(n).innerHTML}</body></html>`;
+  msg('Confirm the download to save it.');
+  await dl.save({filename:fname(n,'html'),data:doc});
+  msg('Saved '+fname(n,'html')+'. Open it and choose Print, then Save as PDF.');
+}));
+
+$('offBtn').addEventListener('click',()=>busy($('offBtn'),async()=>{
+  const strip=sel=>{const c=document.querySelector(sel).cloneNode(true);c.querySelectorAll('#chips,#qs,#verses,#goto,#sarga,#range').forEach(x=>x.innerHTML='');return c.outerHTML};
+  const doc=`<!DOCTYPE html>
+<html lang="sa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(document.title)}</title>
+${fontLink()}
+<style>${css()}</style>
+</head>
+<body>
+${strip('header')}
+${strip('nav.jump')}
+${strip('main')}
+${strip('footer')}
+<script>${$('app').textContent}<\/script>
+</body>
+</html>`;
+  msg('Confirm the download to save it.');
+  await dl.save({filename:'Paraga-Paddhati-Paduka-Sahasram-Thirteenth-Section-chanting.html',data:doc});
+  msg('Saved Paraga-Paddhati-Paduka-Sahasram-Thirteenth-Section-chanting.html. Share this one file; anyone can open it in a web browser, no sign-in needed.');
+}));
+
+const only=n=>{let s=$('printOnly');if(!s){s=document.createElement('style');s.id='printOnly';document.head.appendChild(s)}
+  s.textContent=n?`@media print{.verse:not([data-sarga="${n}"]),.sh:not(#sarga-${n}){display:none!important}#sarga-${n}{break-before:auto!important;page-break-before:auto!important}}`:''};
+window.addEventListener('afterprint',()=>only(''));
+$('printBtn').addEventListener('click',()=>{only($('sarga').value);window.print()});
+$('printAllBtn').addEventListener('click',()=>{
+  const n=SARGAS.reduce((a,s)=>a+s.verses.length,0);
+  if(n>300&&!confirm(`The whole text is ${n} verses, so the PDF will be very long. To make it shorter, untick the scripts you don't need first. Continue?`))return;
+  only('');window.print();
+});
+
+if(!(window.claude&&window.claude.use)){
+  ['pdfBtn','htmlBtn','offBtn','paper'].forEach(id=>$(id).hidden=true);
+}else{
+  (async()=>{try{dl=await window.claude.use('downloads')}catch(e){dl=null}
+    if(!dl)msg('Downloads work when the page is opened on claude.ai by a signed-in viewer.')})();
+}
+}
+</script>
+</body>
+</html>

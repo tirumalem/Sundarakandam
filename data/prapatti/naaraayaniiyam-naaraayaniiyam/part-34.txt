@@ -1,0 +1,75 @@
+n: 34
+name: śrīmannārāyaṇīyē catustriṃśaṃ daśakam
+t: Dashaka 34
+source: https://www.prapatti.com/slokas/english/naaraayaniiyam/naaraayaniiyam.pdf (Sunder Kidāmbi)
+
+@ 34.1  h=śrīrāmacaritavarṇanam  m=sragdhara
+gīrvāṇai_rarthyamānō daśamukha_nidhanaṃ kōsalē’ṣvṛśya_śṛṅgē / putrīyā_miṣṭi_miṣṭvā daduṣi daśaratha_kṣmābhṛtē pāyasāgryam / tadbhuktyā tatpurandhrī_ṣvapi tisṛṣu samaṃ jāta_garbhāsu jātō / rāmastvaṃ lakṣmaṇēna svayamatha bharatēnāpi śatrughna_nāmnā
+s: gīrvāṇaiḥ arthyamānaḥ daśamukha-nidhanam kōsalēṣu ṛśyaśṛṅgē putrīyām iṣṭim iṣṭvā daduṣi daśaratha-kṣmābhṛtē pāyasa-agryam // tat-bhuktyā tat-purandhrīṣu api tisṛṣu samam jāta-garbhāsu jātaḥ rāmaḥ tvam lakṣmaṇēna svayam atha bharatēna api śatrughna-nāmnā
+me: The gods begged for the death of ten-headed Ravana. In Kosala the sage Rishyashringa performed the sacrifice for a son and gave the best payasa to King Dasharatha. By eating it his three queens all conceived together, and You yourself were born as Rama, along with Lakshmana, Bharata and the one named Shatrughna.
+mk: ದೇವತೆಗಳು ದಶಮುಖನಾದ ರಾವಣನ ಸಂಹಾರವನ್ನು ಬೇಡಿಕೊಂಡರು. ಕೋಸಲದಲ್ಲಿ ಋಷ್ಯಶೃಂಗರು ಪುತ್ರಕಾಮೇಷ್ಟಿ ಯಾಗವನ್ನು ಮಾಡಿ ದಶರಥ ರಾಜನಿಗೆ ಶ್ರೇಷ್ಠವಾದ ಪಾಯಸವನ್ನು ಕೊಟ್ಟರು. ಅದನ್ನು ಸೇವಿಸಿ ಅವನ ಮೂವರು ರಾಣಿಯರೂ ಒಟ್ಟಿಗೆ ಗರ್ಭವತಿಯರಾದರು; ನೀನೇ ರಾಮನಾಗಿ ಲಕ್ಷ್ಮಣ, ಭರತ ಮತ್ತು ಶತ್ರುಘ್ನ ಎಂಬುವರೊಂದಿಗೆ ಜನಿಸಿದೆ.
+
+# Part 9: source lines 3682-4099 (34.2 to 37.7). Each new dashaka starts with a %part line (its title heading); its subtitle is in h=.
+# The running titles "śrīmannārāyaṇīyē ... daśakam" at page tops are page furniture and are not transcribed, nor is the
+# "www.prapatti.com" that the PDF text runs onto the end of the first line of 36.8; cmp2.py counts these, and with them
+# blanked in the source it prints OK.
+
+@ 34.2  m=sragdhara
+kōdaṇḍī kauśikasya kratuvara_mavituṃ lakṣmaṇēnānuyātō / yātō’bhū_stātavācā munikathita_manu_dvandva_śāntādhva_khēdaḥ / nṝṇāṃ trāṇāya bāṇai_rmunivacana_balāt tāṭakāṃ pāṭayitvā / labdhvāsmā_dastrajālaṃ munivana_magamō dēva siddhāśramākhyam
+s: kōdaṇḍī kauśikasya kratu-varam avitum lakṣmaṇēna anuyātaḥ yātaḥ abhūḥ tāta-vācā muni-kathita-manu-dvandva-śānta-adhva-khēdaḥ // nṝṇām trāṇāya bāṇaiḥ muni-vacana-balāt tāṭakām pāṭayitvā labdhvā asmāt astra-jālam muni-vanam agamaḥ dēva siddhāśrama-ākhyam
+me: At your father's word you went, bow in hand and followed by Lakshmana, to guard the great sacrifice of Vishvamitra; the pair of mantras the sage taught you took away the weariness of the road. At the sage's word you struck down Tataka with your arrows to protect the people, received from him a host of divine weapons, and reached the sage's forest called Siddhashrama, O Lord.
+mk: ತಂದೆಯ ಮಾತಿನಂತೆ ನೀನು ಬಿಲ್ಲನ್ನು ಹಿಡಿದು, ಲಕ್ಷ್ಮಣನು ಹಿಂಬಾಲಿಸುತ್ತಿರಲು, ವಿಶ್ವಾಮಿತ್ರನ ಶ್ರೇಷ್ಠ ಯಾಗವನ್ನು ರಕ್ಷಿಸಲು ಹೊರಟೆ; ಮುನಿಯು ಉಪದೇಶಿಸಿದ ಎರಡು ಮಂತ್ರಗಳಿಂದ ದಾರಿಯ ಆಯಾಸ ಶಮನವಾಯಿತು. ಮುನಿಯ ಮಾತಿನ ಬಲದಿಂದ ಜನರ ರಕ್ಷಣೆಗಾಗಿ ಬಾಣಗಳಿಂದ ತಾಟಕೆಯನ್ನು ಸೀಳಿ, ಅವನಿಂದ ದಿವ್ಯಾಸ್ತ್ರಗಳ ಸಮೂಹವನ್ನು ಪಡೆದು, ಓ ದೇವನೇ, ಸಿದ್ಧಾಶ್ರಮವೆಂಬ ಮುನಿವನವನ್ನು ತಲುಪಿದೆ.
+
+@ 34.3  m=sragdhara
+mārīcaṃ drāvayitvā makhaśirasi śarai_ranya_rakṣāṃsi nighnan / kalyāṃ kurva_nnahalyāṃ pathi padarajasā prāpya vaidēha_gēham / bhindāna_ścāndracūḍaṃ dhanu_ravanisutā_mindirāmēva labdhvā / rājyaṃ prātiṣṭhathā_stvaṃ tribhirapi ca samaṃ bhrātṛvīrai_ssadāraiḥ
+s: mārīcam drāvayitvā makha-śirasi śaraiḥ anya-rakṣāṃsi nighnan kalyām kurvan ahalyām pathi pada-rajasā prāpya vaidēha-gēham // bhindānaḥ cāndracūḍam dhanuḥ avani-sutām indirām ēva labdhvā rājyam prātiṣṭhathāḥ tvam tribhiḥ api ca samam bhrātṛ-vīraiḥ sa-dāraiḥ
+me: At the start of the sacrifice you drove Maricha far away with your arrows and slew the other demons. On the way, with the dust of your feet you made Ahalya whole again, and reached the home of Janaka. Breaking Shiva's bow, you won the daughter of the earth, Lakshmi herself, and set out for your kingdom together with your three heroic brothers and their wives.
+mk: ಯಾಗದ ಆರಂಭದಲ್ಲಿ ಬಾಣಗಳಿಂದ ಮಾರೀಚನನ್ನು ದೂರ ಓಡಿಸಿ ಇತರ ರಾಕ್ಷಸರನ್ನು ಕೊಂದೆ. ದಾರಿಯಲ್ಲಿ ನಿನ್ನ ಪಾದಧೂಳಿಯಿಂದ ಅಹಲ್ಯೆಯನ್ನು ಉದ್ಧರಿಸಿ ಜನಕನ ಮನೆಯನ್ನು ತಲುಪಿದೆ. ಶಿವನ ಧನುಸ್ಸನ್ನು ಮುರಿದು ಭೂಮಿಪುತ್ರಿಯಾದ ಲಕ್ಷ್ಮಿಯನ್ನೇ ಪಡೆದು, ಪತ್ನಿಯರೊಂದಿಗಿದ್ದ ನಿನ್ನ ಮೂವರು ವೀರ ಸಹೋದರರ ಜೊತೆಗೆ ರಾಜ್ಯಕ್ಕೆ ಹೊರಟೆ.
+
+@ 34.4  m=sragdhara
+ārundhānē ruṣāndhē bhṛgukulatilakē saṅkramayya svatējō / yātē yātō’syayōdhyāṃ sukhamiha nivasan kāntayā kāntamūrtē / śatrughnēnaikadāthō gatavati bharatē mātulasyādhivāsaṃ / tātārabdhō’bhiṣēka_stava kila vihataḥ kēkayādhīśa_putryā
+s: ārundhānē ruṣā-andhē bhṛgu-kula-tilakē saṅkramayya sva-tējaḥ yātē yātaḥ asi ayōdhyām sukham iha nivasan kāntayā kānta-mūrtē // śatrughnēna ēkadā athō gatavati bharatē mātulasya adhivāsam tāta-ārabdhaḥ abhiṣēkaḥ tava kila vihataḥ kēkaya-adhīśa-putryā
+me: When Parashurama, the ornament of the Bhrigu race, blind with anger, blocked your way, you drew his power into yourself and he went away. Then you came to Ayodhya and lived happily there with your beloved, O Lord of lovely form. Once, when Bharata had gone with Shatrughna to his uncle's home, the coronation your father had begun for you was stopped by the daughter of the Kekaya king.
+mk: ಕೋಪದಿಂದ ಕುರುಡನಾದ ಭೃಗುಕುಲತಿಲಕ ಪರಶುರಾಮನು ದಾರಿಯನ್ನು ತಡೆದಾಗ, ನೀನು ಅವನ ತೇಜಸ್ಸನ್ನು ನಿನ್ನಲ್ಲಿ ಸೆಳೆದುಕೊಂಡೆ, ಅವನು ಹೊರಟುಹೋದನು. ಆಮೇಲೆ ಅಯೋಧ್ಯೆಗೆ ಬಂದು ಪ್ರಿಯೆಯೊಂದಿಗೆ ಸುಖವಾಗಿ ವಾಸಿಸಿದೆ, ಓ ಸುಂದರ ರೂಪನೇ. ಒಮ್ಮೆ ಭರತನು ಶತ್ರುಘ್ನನೊಂದಿಗೆ ಸೋದರಮಾವನ ಮನೆಗೆ ಹೋಗಿದ್ದಾಗ, ತಂದೆ ಆರಂಭಿಸಿದ್ದ ನಿನ್ನ ಪಟ್ಟಾಭಿಷೇಕವನ್ನು ಕೇಕಯರಾಜನ ಮಗಳು ತಡೆದಳು.
+
+@ 34.5  m=sragdhara
+tātōktyā yātukāmō vanamanujavadhū_saṃyuta_ścāpadhāraḥ / paurā_nārudhya mārgē guhanilayagata_stvaṃ jaṭācīradhārī / nāvā santīrya gaṅgā_madhipadavi puna_staṃ bharadvāja_mārā/nnatvā tadvākyahētō_ratisukha_mavasa_ścitrakūṭē girīndrē
+s: tāta-uktyā yātu-kāmaḥ vanam anuja-vadhū-saṃyutaḥ cāpa-dhāraḥ paurān ārudhya mārgē guha-nilaya-gataḥ tvam jaṭā-cīra-dhārī // nāvā santīrya gaṅgām adhipadavi punaḥ tam bharadvājam ārāt natvā tat-vākya-hētōḥ ati-sukham avasaḥ citrakūṭē giri-indrē
+me: At your father's word you set out for the forest, bow in hand, with your brother and your wife. Holding back the citizens on the road, you reached Guha's dwelling and put on matted hair and bark garments. Crossing the Ganga by boat, you bowed on the way to Bharadvaja, and at his word you lived very happily on Chitrakuta, the best of hills.
+mk: ತಂದೆಯ ಮಾತಿನಂತೆ ತಮ್ಮ ಮತ್ತು ಪತ್ನಿಯೊಂದಿಗೆ ಬಿಲ್ಲನ್ನು ಹಿಡಿದು ಕಾಡಿಗೆ ಹೊರಟೆ. ದಾರಿಯಲ್ಲಿ ಪುರಜನರನ್ನು ತಡೆದು ಗುಹನ ನಿವಾಸಕ್ಕೆ ಬಂದು ಜಟೆ ಮತ್ತು ನಾರುಮಡಿಯನ್ನು ಧರಿಸಿದೆ. ದೋಣಿಯಿಂದ ಗಂಗೆಯನ್ನು ದಾಟಿ, ದಾರಿಯಲ್ಲಿ ಭರದ್ವಾಜರಿಗೆ ನಮಸ್ಕರಿಸಿ, ಅವರ ಮಾತಿನಂತೆ ಪರ್ವತಶ್ರೇಷ್ಠವಾದ ಚಿತ್ರಕೂಟದಲ್ಲಿ ಬಹಳ ಸುಖವಾಗಿ ವಾಸಿಸಿದೆ.
+
+@ 34.6  m=sragdhara
+śrutvā putrārtikhinnaṃ khalu bharatamukhāt svargayātaṃ svatātaṃ / taptō datvā’mbu tasmai nidadhitha bharatē pādukāṃ mēdinīṃ ca / atriṃ natvā’tha gatvā vanamativipulaṃ daṇḍakaṃ caṇḍakāyaṃ / hatvā daityaṃ virādhaṃ sugati_makalaya_ścāru bhōḥ śārabhaṅgīm
+s: śrutvā putra-ārti-khinnam khalu bharata-mukhāt svarga-yātam sva-tātam taptaḥ datvā ambu tasmai nidadhitha bharatē pādukām mēdinīm ca // atrim natvā atha gatvā vanam ati-vipulam daṇḍakam caṇḍa-kāyam hatvā daityam virādham sugatim akalayaḥ cāru bhōḥ śārabhaṅgīm
+me: Hearing from Bharata that your father, grieving for his son, had gone to heaven, you were filled with sorrow and offered him water. You gave Bharata your sandals and the earth to rule. Then, bowing to Atri, you went into the vast Dandaka forest, killed the fierce-bodied demon Viradha, and granted the sage Sharabhanga a blessed end.
+mk: ಮಗನ ಅಗಲಿಕೆಯ ದುಃಖದಿಂದ ನೊಂದ ನಿನ್ನ ತಂದೆ ಸ್ವರ್ಗಸ್ಥನಾದನೆಂದು ಭರತನ ಬಾಯಿಂದ ಕೇಳಿ, ದುಃಖಿತನಾಗಿ ಅವನಿಗೆ ಜಲತರ್ಪಣವನ್ನು ಕೊಟ್ಟೆ. ಭರತನಿಗೆ ನಿನ್ನ ಪಾದುಕೆಗಳನ್ನೂ ಭೂಮಿಯನ್ನೂ ಒಪ್ಪಿಸಿದೆ. ಆಮೇಲೆ ಅತ್ರಿಗೆ ನಮಸ್ಕರಿಸಿ ವಿಶಾಲವಾದ ದಂಡಕಾರಣ್ಯಕ್ಕೆ ಹೋಗಿ, ಭಯಂಕರ ದೇಹದ ವಿರಾಧನೆಂಬ ರಾಕ್ಷಸನನ್ನು ಕೊಂದು, ಶರಭಂಗ ಮುನಿಗೆ ಸುಂದರವಾದ ಸದ್ಗತಿಯನ್ನು ಕೊಟ್ಟೆ.
+
+@ 34.7  m=sragdhara
+natvā’gastyaṃ samastā_śaranikara_sapat_rākṛtiṃ tāpasēbhyaḥ / pratyaśrauṣīḥ priyaiṣī tadanu ca muninā vaiṣṇavē divyacāpē / brahmāstrē cāpi dattē pathi pitṛsuhṛdaṃ vīkṣya bhūyō jaṭāyuṃ / mōdāt gōdātaṭāntē pariramasi purā pañcavaṭyāṃ vadhūṭyā
+s: natvā agastyam samasta-āśara-nikara-sapatrākṛtim tāpasēbhyaḥ pratyaśrauṣīḥ priya-ēṣī tadanu ca muninā vaiṣṇavē divya-cāpē // brahma-astrē ca api dattē pathi pitṛ-suhṛdam vīkṣya bhūyaḥ jaṭāyum mōdāt gōdā-taṭa-antē pariramasi purā pañcavaṭyām vadhūṭyā
+me: You bowed to Agastya and, wishing to please the ascetics, promised them that you would pierce the whole host of demons with your arrows. Then the sage gave you Vishnu's divine bow and the Brahma weapon. On the way you met Jatayu, your father's friend, and long ago you lived joyfully with your young wife at Panchavati on the bank of the Godavari.
+mk: ಅಗಸ್ತ್ಯರಿಗೆ ನಮಸ್ಕರಿಸಿ, ತಪಸ್ವಿಗಳಿಗೆ ಪ್ರಿಯವನ್ನು ಬಯಸಿ, ಎಲ್ಲ ರಾಕ್ಷಸರ ಸಮೂಹವನ್ನು ಬಾಣಗಳಿಂದ ಚುಚ್ಚುವೆನೆಂದು ಅವರಿಗೆ ಮಾತುಕೊಟ್ಟೆ. ಅನಂತರ ಮುನಿಯು ವಿಷ್ಣುವಿನ ದಿವ್ಯ ಧನುಸ್ಸನ್ನೂ ಬ್ರಹ್ಮಾಸ್ತ್ರವನ್ನೂ ಕೊಟ್ಟನು. ದಾರಿಯಲ್ಲಿ ತಂದೆಯ ಸ್ನೇಹಿತನಾದ ಜಟಾಯುವನ್ನು ಕಂಡು, ಗೋದಾವರಿಯ ತೀರದ ಪಂಚವಟಿಯಲ್ಲಿ ಯುವ ಪತ್ನಿಯೊಂದಿಗೆ ಸಂತೋಷದಿಂದ ವಿಹರಿಸಿದೆ.
+
+@ 34.8  m=sragdhara
+prāptāyāḥ śūrpaṇakhyā madanacaladhṛtē_rarthanai_rnissahātmā / tāṃ saumitrau visṛjya prabalatama_ruṣā tēna nirlūna_nāsām / dṛṣṭvaināṃ ruṣṭacittaṃ khara_mabhipatitaṃ dūṣaṇaṃ ca trimūrdhaṃ / vyāhiṃsī_rāśarā_napyayuta_samadhikāṃ_statkṣaṇā_dakṣatōṣmā
+s: prāptāyāḥ śūrpaṇakhyāḥ madana-cala-dhṛtēḥ arthanaiḥ nissaha-ātmā tām saumitrau visṛjya prabalatama-ruṣā tēna nirlūna-nāsām // dṛṣṭvā ēnām ruṣṭa-cittam kharam abhipatitam dūṣaṇam ca trimūrdham vyāhiṃsīḥ āśarān api ayuta-samadhikān tat-kṣaṇāt akṣata-ūṣmā
+me: Shurpanakha came, her mind shaken by desire, and you could not bear her pleading. You sent her to Lakshmana, and he in fierce anger cut off her nose. Seeing her, the furious Khara rushed at you with Dushana and Trishiras; in a moment, your strength undimmed, you slew them and more than ten thousand demons.
+mk: ಕಾಮದಿಂದ ಚಂಚಲ ಮನಸ್ಸಿನವಳಾದ ಶೂರ್ಪಣಖಿಯು ಬಂದಾಗ ಅವಳ ಬೇಡಿಕೆಗಳನ್ನು ನೀನು ಸಹಿಸಲಿಲ್ಲ. ಅವಳನ್ನು ಲಕ್ಷ್ಮಣನ ಬಳಿಗೆ ಕಳುಹಿಸಿದೆ; ಅವನು ಉಗ್ರ ಕೋಪದಿಂದ ಅವಳ ಮೂಗನ್ನು ಕತ್ತರಿಸಿದನು. ಅವಳನ್ನು ಕಂಡು ಕೋಪಗೊಂಡು ಎರಗಿದ ಖರನನ್ನೂ, ದೂಷಣನನ್ನೂ, ತ್ರಿಶಿರನನ್ನೂ, ಹತ್ತು ಸಾವಿರಕ್ಕೂ ಹೆಚ್ಚು ರಾಕ್ಷಸರನ್ನೂ ಕ್ಷಣಮಾತ್ರದಲ್ಲಿ, ನಿನ್ನ ತೇಜಸ್ಸು ಕುಂದದೆ, ಸಂಹರಿಸಿದೆ.
+
+@ 34.9  m=sragdhara
+sōdaryā prōktavārtā_vivaśa_daśamukhā_diṣṭa_mārīca_māyā/sāraṅgaṃ sārasākṣyā spṛhita_manugataḥ prāvadhī_rbāṇaghātam / tanmāyākranda_niryāpita_bhavadanujāṃ rāvaṇa_stāmahārṣī/ttēnārtō’pi tvamantaḥ kimapi muda_madhā_stadvadhōpāya_lābhāt
+s: sōdaryā prōkta-vārtā-vivaśa-daśamukha-ādiṣṭa-mārīca-māyā-sāraṅgam sārasa-akṣyā spṛhitam anugataḥ prāvadhīḥ bāṇa-ghātam // tat-māyā-ākranda-niryāpita-bhavat-anujām rāvaṇaḥ tām ahārṣīt tēna ārtaḥ api tvam antaḥ kim api mudam adhāḥ tat-vadha-upāya-lābhāt
+me: Ravana, overcome by the news his sister told him, sent Maricha in the form of a magic deer. The lotus-eyed Sita longed for it, and you followed it and killed it with an arrow. Its false cry drew your brother away, and Ravana carried Sita off. Though grieved by this, you felt a secret joy within, for you had found the means of killing him.
+mk: ತಂಗಿ ಹೇಳಿದ ಸುದ್ದಿಯಿಂದ ಪರವಶನಾದ ರಾವಣನು ಕಳುಹಿಸಿದ ಮಾರೀಚನ ಮಾಯಾಜಿಂಕೆಯನ್ನು ಕಮಲಾಕ್ಷಿ ಸೀತೆಯು ಬಯಸಿದಳು; ನೀನು ಅದನ್ನು ಹಿಂಬಾಲಿಸಿ ಬಾಣದಿಂದ ಹೊಡೆದು ಕೊಂದೆ. ಅದರ ಮಾಯಾ ಕೂಗಿನಿಂದ ನಿನ್ನ ತಮ್ಮನು ಹೊರಟುಹೋದಾಗ ರಾವಣನು ಸೀತೆಯನ್ನು ಅಪಹರಿಸಿದನು. ಅದರಿಂದ ದುಃಖಿತನಾದರೂ, ಅವನನ್ನು ಕೊಲ್ಲುವ ಉಪಾಯ ದೊರೆಯಿತೆಂದು ನೀನು ಒಳಗೊಳಗೇ ಏನೋ ಸಂತೋಷಪಟ್ಟೆ.
+
+@ 34.10  m=sragdhara
+bhūyastanvīṃ vicinva_nnahṛta daśamukha_stvadvadhūṃ madvadhēnē/tyuktvā yātē jaṭāyau diva_matha suhṛdaḥ prātanōḥ prētakāryam / gṛhṇānaṃ taṃ kabandhaṃ jaghanitha śabarīṃ prēkṣya pampātaṭē tvaṃ / samprāptō vātasūnuṃ bhṛśa_mudita_manāḥ pāhi vātālayēśa
+s: bhūyaḥ tanvīm vicinvan ahṛta daśamukhaḥ tvat-vadhūm mat-vadhēna iti uktvā yātē jaṭāyau divam atha suhṛdaḥ prātanōḥ prēta-kāryam // gṛhṇānam tam kabandham jaghanitha śabarīm prēkṣya pampā-taṭē tvam samprāptaḥ vāta-sūnum bhṛśa-mudita-manāḥ pāhi vāta-ālaya-īśa
+me: As you searched again for your slender wife, Jatayu told you that ten-headed Ravana had carried her off, struck him down and gone; when he went to heaven you performed the last rites for your friend. You killed Kabandha, who had seized you, saw Shabari, and on the bank of the Pampa met Hanuman, the son of the Wind, with great joy. O Lord of Guruvayur, protect me.
+mk: ಮತ್ತೆ ಸುಕೋಮಲೆಯಾದ ಪತ್ನಿಯನ್ನು ಹುಡುಕುತ್ತಿರುವಾಗ, "ನನ್ನನ್ನು ಹೊಡೆದುರುಳಿಸಿ ದಶಮುಖನು ನಿನ್ನ ಪತ್ನಿಯನ್ನು ಅಪಹರಿಸಿದನು" ಎಂದು ಹೇಳಿ ಜಟಾಯು ಸ್ವರ್ಗಕ್ಕೆ ಹೋದನು; ನೀನು ಆ ಸ್ನೇಹಿತನಿಗೆ ಅಂತ್ಯಕ್ರಿಯೆಯನ್ನು ಮಾಡಿದೆ. ನಿನ್ನನ್ನು ಹಿಡಿದ ಕಬಂಧನನ್ನು ಕೊಂದು, ಶಬರಿಯನ್ನು ಕಂಡು, ಪಂಪಾತೀರದಲ್ಲಿ ವಾಯುಪುತ್ರ ಹನುಮಂತನನ್ನು ಬಹಳ ಸಂತೋಷದಿಂದ ಸೇರಿದೆ. ಓ ಗುರುವಾಯೂರಪ್ಪನೇ, ನನ್ನನ್ನು ಕಾಪಾಡು.
+
+@ -
+iti śrīmannārāyaṇīyē / catustriṃśaṃ daśakaṃ samāptam
+s: iti śrīmat-nārāyaṇīyē catustriṃśam daśakam samāptam
+me: Here ends the thirty-fourth dashaka of the Sri Narayaniyam.
+mk: ಇಲ್ಲಿಗೆ ಶ್ರೀಮನ್ನಾರಾಯಣೀಯದ ಮೂವತ್ತನಾಲ್ಕನೆಯ ದಶಕವು ಸಮಾಪ್ತವಾಯಿತು.

@@ -108,7 +108,7 @@ def main():
         a, b = f'<!--dm:{g}-->\n', f'    <!--/dm:{g}-->'
         i, j = s.index(a) + len(a), s.index(b)
         s = s[:i] + ''.join(card(r) for r in DHANUR + HANUMAN + DESIKA if r[6] == g) + s[j:]
-    total = len(re.findall(r'<a class="card"', s)) - 5            # the Sundarakandam, Dhanur Masam, Hanuman, Desika and Naalaayiram cards are lists
+    total = len(re.findall(r'<a class="card"', s)) - 6            # the Sundarakandam, Dhanur Masam, Hanuman, Desika, Naalaayiram and Stotras cards are lists
     s = re.sub(r'(<b id="count">)\d+', rf'\g<1>{total}', s)
     open(p, 'w', encoding='utf-8').write(s)
     listing('dhanur-masam.html', DHANUR, style, script, 'Dhanur Masam chanting texts',

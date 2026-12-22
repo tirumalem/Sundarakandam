@@ -1,0 +1,47 @@
+n: 31
+name: caupāī
+t: Doha 28
+source: https://www.prapatti.com/slokas/english/Raamacharitamaanasa/uttarakaanda.pdf (Sunder Kidambi)
+lang: awadhi
+
+@ 1
+sumana bāṭikā / sabahi̐ lagāī̐ / bibidha bhā̐ti kari / jatana banāī̐ / latā lalita bahu / jāti suhāī̐ / phūlahi̐ sadā / basanta ki nāī̐
+s: sumana bāṭikā sabahi̐ lagāī̐ // bibidha bhā̐ti kari jatana banāī̐ // latā lalita bahu jāti suhāī̐ // phūlahi̐ sadā basanta ki nāī̐
+me: Everyone had planted flower gardens, laid out with care in many ways. Graceful creepers of many kinds looked lovely there, always in flower as if it were spring.
+mk: ಎಲ್ಲರೂ ಹೂದೋಟಗಳನ್ನು ಬೆಳೆಸಿದ್ದರು; ಅವನ್ನು ಅನೇಕ ಬಗೆಯಲ್ಲಿ ಶ್ರಮವಹಿಸಿ ರಚಿಸಿದ್ದರು. ಅನೇಕ ಜಾತಿಯ ಸುಂದರ ಬಳ್ಳಿಗಳು ಶೋಭಿಸುತ್ತಿದ್ದವು; ವಸಂತಕಾಲದಲ್ಲಿರುವಂತೆ ಅವು ಸದಾ ಹೂಬಿಡುತ್ತಿದ್ದವು.
+
+@ 2
+guñjata madhukara / mukhara manōhara / māruta tribidhi / sadā baha sundara / nānā khaga / bālakanhi jiāē / bōlata madhura / uḍ̣āta suhāē
+s: guñjata madhu-kara mukhara manōhara // māruta tribidhi sadā baha sundara // nānā khaga bālakanhi jiāē // bōlata madhura uḍ̣āta suhāē
+me: Charming bees hummed loudly, and a lovely breeze, cool, fragrant and gentle, always blew. Birds of many kinds, reared by the children, sang sweetly and looked lovely as they flew.
+mk: ಮನೋಹರವಾದ ದುಂಬಿಗಳು ಜೋರಾಗಿ ಝೇಂಕರಿಸುತ್ತಿದ್ದವು; ತಂಪಾದ, ಸುಗಂಧಭರಿತ, ಮಂದವಾದ ಸುಂದರ ಗಾಳಿ ಸದಾ ಬೀಸುತ್ತಿತ್ತು. ಮಕ್ಕಳು ಸಾಕಿದ ಅನೇಕ ಬಗೆಯ ಪಕ್ಷಿಗಳು ಮಧುರವಾಗಿ ಹಾಡುತ್ತ ಹಾರಾಡುತ್ತ ಶೋಭಿಸುತ್ತಿದ್ದವು.
+
+
+# Part 4: from caupāī 3 after dōhā 27 to caupāī 3 after dōhā 39.
+# The print's vowel with a ring (nahı̊, jaů, lagāī̊) is a nasal vowel; it is written here with U+0310
+# (nahi̐, jau̐, lagāī̐), so the print's ı and ů are i and u here (cmp2.py does not count ı and ů as letters).
+# Caupāīs are numbered afresh after each dōhā, as printed.
+
+@ 3
+mōra haṃsa / sārasa pārāvata / bhavanani para / sōbhā ati pāvata / jaha̐ taha̐ dēkhahi̐ / nija parichāhī̐ / bahu bidhi kūjahi̐ / nṛtya karāhī̐
+s: mōra haṃsa sārasa pārāvata // bhavanani para sōbhā ati pāvata // jaha̐ taha̐ dēkhahi̐ nija parichāhī̐ // bahu bidhi kūjahi̐ nṛtya karāhī̐
+me: Peacocks, swans, cranes and pigeons look very beautiful on the roofs of the houses. Wherever they see their own reflections (in the polished walls and floors), they coo in many ways and dance about.
+mk: ನವಿಲು, ಹಂಸ, ಸಾರಸ, ಪಾರಿವಾಳಗಳು ಮನೆಗಳ ಮೇಲೆ ಬಹಳ ಶೋಭಿಸುತ್ತವೆ. ಎಲ್ಲೆಲ್ಲಿ ತಮ್ಮ ಪ್ರತಿಬಿಂಬವನ್ನು ಕಾಣುತ್ತವೋ ಅಲ್ಲಿ ಬಗೆಬಗೆಯಾಗಿ ಕೂಗುತ್ತಾ ನರ್ತಿಸುತ್ತವೆ.
+
+@ 4
+suka sārikā / paḍ̣hāvahi̐ bālaka / kahahu rāma / raghupati janapālaka / rāja duāra / sakala bidhi cārū / bīthī̐ cauhaṭa / rucira bajārū
+s: suka sārikā paḍ̣hāvahi̐ bālaka // kahahu rāma raghupati jana-pālaka // rāja duāra sakala bidhi cārū // bīthī̐ cauhaṭa rucira bajārū
+me: The children teach the parrots and mynas to say: "Rama, lord of the Raghus, protector of his people." The royal gate is lovely in every way, and so are the lanes, the crossroads and the handsome market streets.
+mk: ಮಕ್ಕಳು ಗಿಳಿ, ಮೈನಾ ಹಕ್ಕಿಗಳಿಗೆ "ರಾಮ, ರಘುಪತಿ, ಜನಪಾಲಕ" ಎಂದು ಹೇಳಲು ಕಲಿಸುತ್ತಾರೆ. ಅರಮನೆಯ ಹೆಬ್ಬಾಗಿಲು ಎಲ್ಲ ರೀತಿಯಲ್ಲೂ ಸುಂದರವಾಗಿದೆ; ಬೀದಿಗಳು, ಚೌಕಗಳು, ಪೇಟೆಗಳು ಮನೋಹರವಾಗಿವೆ.
+
+@ -  h=chanda
+bājāra rucira na banai baranata / bastu binu gatha pāiē / jaha̐ bhūpa ramānivāsa taha̐ kī / saṃpadā kimi gāiē / baiṭhē bajāja sarāpha banika / anēka manahu̐ kubēra tē / saba sukhī saba saccarita sundara / nāri nara sisu jaraṭha jē
+s: bājāra rucira na banai baranata bastu binu gatha pāiē // jaha̐ bhūpa ramā-nivāsa taha̐ kī saṃpadā kimi gāiē // baiṭhē bajāja sarāpha banika anēka manahu̐ kubēra tē // saba sukhī saba sat-carita sundara nāri nara sisu jaraṭha jē
+me: The lovely market cannot be described; goods are had there without price. How can one sing of the wealth of a city whose king is Lord Vishnu himself, the abode of Lakshmi? Cloth merchants, money-changers and traders sit there like so many Kuberas. All the people, women and men, children and the old, are happy, of good conduct and handsome.
+mk: ಆ ಸುಂದರ ಪೇಟೆಯನ್ನು ವರ್ಣಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ; ಅಲ್ಲಿ ವಸ್ತುಗಳು ಬೆಲೆಯಿಲ್ಲದೆಯೇ ದೊರೆಯುತ್ತವೆ. ಲಕ್ಷ್ಮೀನಿವಾಸನಾದ ಪ್ರಭುವೇ ರಾಜನಾಗಿರುವ ಊರಿನ ಸಂಪತ್ತನ್ನು ಹೇಗೆ ಹಾಡಲಿ? ಬಟ್ಟೆ ವ್ಯಾಪಾರಿಗಳು, ಸರಾಫರು, ವರ್ತಕರು ಅನೇಕ ಕುಬೇರರಂತೆ ಕುಳಿತಿದ್ದಾರೆ. ಹೆಂಗಸರು, ಗಂಡಸರು, ಮಕ್ಕಳು, ಮುದುಕರು ಎಲ್ಲರೂ ಸುಖಿಗಳು, ಸದಾಚಾರಿಗಳು, ಸುಂದರರು.
+
+@ 28  h=dōhā
+uttara disi sarajū baha / nirmala jala gaṃbhīra / bā̐dhē ghāṭa manōhara / svalpa paṅka nahi̐ tīra
+s: uttara disi sarajū baha nirmala jala gaṃbhīra // bā̐dhē ghāṭa manōhara svalpa paṅka nahi̐ tīra
+me: On the north side flows the Sarayu, its water pure and deep. Its bathing ghats are built of stone and are charming, and there is not even a little mud on its banks.
+mk: ಉತ್ತರ ದಿಕ್ಕಿನಲ್ಲಿ ನಿರ್ಮಲವಾದ ಆಳವಾದ ನೀರಿನ ಸರಯೂ ನದಿ ಹರಿಯುತ್ತದೆ. ಅದರ ಸ್ನಾನಘಟ್ಟಗಳು ಕಲ್ಲಿನಿಂದ ಕಟ್ಟಲ್ಪಟ್ಟು ಮನೋಹರವಾಗಿವೆ; ದಡದಲ್ಲಿ ಸ್ವಲ್ಪವೂ ಕೆಸರಿಲ್ಲ.

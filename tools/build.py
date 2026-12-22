@@ -46,7 +46,8 @@ PROSE = (
 
 def unit(one, many):
     """Call the sections of a text something other than verses."""
-    return PROSE + (('`Verse ${k}`', f'`{one} ${{k}}`'), ("c+' verses'", f"c+' {many}'"),)
+    return PROSE + ((r're:`Verse \$\{(?:n\}\.\$\{)?k\}`', f'`{one} ${{k}}`'),  # one part or several
+                    ("c+' verses'", f"c+' {many}'"),)
 
 
 PROSE_NOTE = ('This text is prose, not verse. Each line is one phrase or part of a phrase, split into chanting chunks without '
@@ -408,9 +409,10 @@ PAGES = [
                 'https://www.prapatti.com/slokas/english/desika-stotramaala/desikamangalam.pdf', single=True),
 ]
 
-for pg in PAGES:
+def build(pg, root=ROOT):
+    """Write one page: pg is a PAGES entry (data glob, out file, template swaps)."""
     sargas = []
-    for f in sorted(glob.glob(os.path.join(ROOT, pg['data']))):
+    for f in sorted(glob.glob(os.path.join(root, pg['data']))):
         sg = json.load(open(f, encoding='utf-8'))
         if sg.get('verses'):
             for v in sg['verses']:
@@ -431,6 +433,11 @@ for pg in PAGES:
         assert n >= 1, f'{pg["out"]}: template text not found: {old}'
     data = json.dumps(sargas, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     assert tpl.count('/*SARGAS*/[]') == 1
-    out = os.path.join(ROOT, pg['out'])
+    out = os.path.join(root, pg['out'])
     open(out, 'w', encoding='utf-8').write(tpl.replace('/*SARGAS*/[]', data))
     print(f'Built {pg["out"]}: {len(sargas)} sargas, {sum(len(s["verses"]) for s in sargas)} verses')
+
+
+if __name__ == '__main__':
+    for pg in PAGES:
+        build(pg)

@@ -1,0 +1,41 @@
+n: 260
+name: caupāī
+t: Doha 259
+source: https://www.prapatti.com/slokas/english/Raamacharitamaanasa/ayodhyaakaanda.pdf (Sunder Kidambi)
+lang: awadhi
+
+@ 1
+gura anurāgu / bharata para dēkhī / rāma hṛdaya̐ / ānandu bisēṣī / bharatahi dharama / dhurandhara jānī / nija sēvaka / tana mānasa bānī
+s: gura anurāgu bharata para dēkhī // rāma hṛdaya̐ ānandu bisēṣī // bharatahi dharama dhurandhara jānī // nija sēvaka tana mānasa bānī
+me: Seeing the guru's love for Bharata, Rama felt a special joy in his heart, knowing Bharata to be the upholder of dharma and his own servant in body, mind and speech.
+mk: ಭರತನ ಮೇಲೆ ಗುರುವಿಗಿರುವ ಅನುರಾಗವನ್ನು ಕಂಡು ರಾಮನ ಹೃದಯದಲ್ಲಿ ವಿಶೇಷ ಆನಂದವುಂಟಾಯಿತು; ಭರತನು ಧರ್ಮಧುರಂಧರನೆಂದೂ ದೇಹ, ಮನಸ್ಸು, ಮಾತುಗಳಿಂದ ತನ್ನ ಸೇವಕನೆಂದೂ ಅವನು ಅರಿತಿದ್ದನು.
+
+# Part 21: from caupāī 2 after dōhā 258 to caupāī 2 after dōhā 271 (Bharata speaks in the assembly at
+# Citrakūṭa; Janaka's messengers arrive). The print's vowel with a ring (maı̊, kahaů, tē̊, nahı̊) is a nasal
+# vowel, written here with U+0310 (mai̐, kahau̐, tē̐, nahi̐), as in the other parts, so the print's ı and ů
+# are i and u here. Each dōhā with the caupāīs before it is one %part; the caupāī heading of the first
+# section (dōhā 259) is printed before this stretch, in part 20.
+
+@ 2
+bōlē gura / āyasa anukūlā / bacana mañju mṛdu / maṅgala_mūlā / nātha sapatha pitu / carana dōhāī / bhayau na bhuana / bharata sama bhāī
+s: bōlē gura āyasa anukūlā // bacana mañju mṛdu maṅgala-mūlā // nātha sapatha pitu carana dōhāī // bhayau na bhuana bharata sama bhāī
+me: Rama spoke words in keeping with the Guru's bidding, lovely, gentle and the root of all good: "Lord, I swear by you and by my father's feet, there has never been in all the world a brother like Bharata."
+mk: ಗುರುವಿನ ಆಜ್ಞೆಗೆ ಅನುಗುಣವಾದ, ಸುಂದರವೂ ಮೃದುವೂ ಮಂಗಳದ ಮೂಲವೂ ಆದ ಮಾತುಗಳನ್ನು ರಾಮನು ಆಡಿದನು: "ಸ್ವಾಮಿ, ನಿಮ್ಮ ಮೇಲೂ ತಂದೆಯ ಪಾದಗಳ ಮೇಲೂ ಆಣೆಯಿಟ್ಟು ಹೇಳುತ್ತೇನೆ, ಭರತನಂತಹ ಸಹೋದರನು ಈ ಜಗತ್ತಿನಲ್ಲಿ ಎಂದೂ ಹುಟ್ಟಿಲ್ಲ."
+
+@ 3
+jē gura pada / aṃbuja anurāgī / tē lōkahu̐ / bēdahu̐ baḍ̣a_bhāgī / rāura jā para / asa anurāgū / kō kahi sakai / bharata kara bhāgū
+s: jē gura pada aṃbuja anurāgī // tē lōkahu̐ bēdahu̐ baḍ̣a-bhāgī // rāura jā para asa anurāgū // kō kahi sakai bharata kara bhāgū
+me: "Those who love the lotus feet of the Guru are counted most fortunate both in the world and in the Vedas. Who then can describe the good fortune of Bharata, on whom you have such affection?"
+mk: "ಗುರುವಿನ ಪಾದಕಮಲಗಳಲ್ಲಿ ಅನುರಾಗವುಳ್ಳವರು ಲೋಕದಲ್ಲೂ ವೇದದಲ್ಲೂ ಮಹಾಭಾಗ್ಯಶಾಲಿಗಳು. ನಿಮಗೆ ಇಷ್ಟು ಪ್ರೀತಿಯಿರುವ ಭರತನ ಭಾಗ್ಯವನ್ನು ಯಾರು ತಾನೆ ವರ್ಣಿಸಬಲ್ಲರು?"
+
+@ 4
+lakhi laghu bandhu / buddhi sakucāī / karata badana para / bharata baḍ̣āī / bharatu kahahi̐ sōi / kiē̐ bhalāī / asa kahi rāma / rahē aragāī
+s: lakhi laghu bandhu buddhi sakucāī // karata badana para bharata baḍ̣āī // bharatu kahahi̐ sōi kiē̐ bhalāī // asa kahi rāma rahē aragāī
+me: Knowing that he was his younger brother, Rama's mind shrank from praising Bharata to his face. "Whatever Bharata says, to do that is best," he said, and fell silent.
+mk: ಭರತನು ತನ್ನ ತಮ್ಮನೆಂದು ತಿಳಿದು, ಅವನ ಮುಖದೆದುರೇ ಅವನನ್ನು ಹೊಗಳಲು ರಾಮನ ಮನಸ್ಸು ಸಂಕೋಚಪಟ್ಟಿತು. "ಭರತನು ಏನು ಹೇಳುವನೋ ಅದನ್ನು ಮಾಡುವುದೇ ಒಳಿತು" ಎಂದು ಹೇಳಿ ರಾಮನು ಮೌನವಾದನು.
+
+@ 259  h=dōhā
+taba muni bōlē bharata sana / saba sa̐kōcu taji tāta / kṛpā_sindhu priya bandhu sana / kahahu hṛdaya kai bāta
+s: taba muni bōlē bharata sana saba sa̐kōcu taji tāta // kṛpā-sindhu priya bandhu sana kahahu hṛdaya kai bāta
+me: Then the sage said to Bharata: "Dear son, put aside all hesitation, and tell your beloved brother, the ocean of mercy, what is in your heart."
+mk: ಆಗ ಮುನಿಯು ಭರತನಿಗೆ ಹೇಳಿದನು: "ಮಗೂ, ಎಲ್ಲ ಸಂಕೋಚವನ್ನೂ ಬಿಟ್ಟು, ಕರುಣಾಸಾಗರನಾದ ನಿನ್ನ ಪ್ರಿಯ ಸಹೋದರನಿಗೆ ನಿನ್ನ ಹೃದಯದ ಮಾತನ್ನು ಹೇಳು."
