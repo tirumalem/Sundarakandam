@@ -170,25 +170,30 @@ def ac_work(src, w):
 
 VERSE_END = re.compile(r'\s*Á\s*Á\s*(\d+(?:\.\d+)*)\s*Á\s*Á\s*$')
 DEC_HEAD = re.compile(r'^(\d+(?:\.\d+)*) – (.*)$')
-JUNK = re.compile(r'^(www\.prapatti\.com|Sunder Kidāmbi|\d+|śrīḥ|śrīmatē .*|ஶ்ரீ:|ஶ்ரீமதே .*|'
-                  r'.*taniya(n|ṅgaḻ|ngaḻ)|.*தனியன்(கள்)?|.*(muṭriṭru|முற்றிற்று)|.*(śaraṇam|சரணம்))$')
-ADIVARAVU = ('aḍivaravu', 'அடிவரவு')
+JUNK = re.compile(r'^(www\.prapatti\.com|Sunder Kidāmbi|\d+|śrīḥ|śrīmatē .*|ஶ்ரீ:|ஶ்ரீமதே .*|ಶ್ರೀಃ|ಶ್ರೀಮತೇ .*|'
+                  r'.*taniya(n|ṅgaḻ|ngaḻ)|.*தனியன்(கள்)?|.*ತನಿಯನ್(ಗಳ್)?|.*(muṭriṭru|முற்றிற்று|ಮುಟ್ರಿಟ್ರು)|'
+                  r'.*(śaraṇam|சரணம்|ಶರಣಂ))$')
+ADIVARAVU = ('aḍivaravu', 'அடிவரவு', 'ಅಡಿವರವು')
+SARANAM = ('śaraṇam', 'சரணம்', 'ಶರಣಂ')
 
 
-def pp_rows(path, tamil):
+def pp_rows(path, tamil, L=None, with_lines=False):
     """The text rows of a prapatti.com PDF, cut at ⋆, without the title page, contents, running
-    heads, decad headings and aḍivaravu. Also returns the decad names by number."""
-    L = pdflines(path)
-    if tamil:
-        L = [tamil_decode(l) for l in L]
+    heads, decad headings and aḍivaravu. Also returns the decad names by number.
+    L: the PDF's lines, already read (printed.py passes the decoded Kannada lines).
+    with_lines: also return, for each row, the number of the PDF line it came from."""
+    if L is None:
+        L = pdflines(path)
+        if tamil:
+            L = [tamil_decode(l) for l in L]
     start = next(i for i, l in enumerate(L) if l.startswith('His Holiness')) + 1
     dots = [i for i, l in enumerate(L) if '. . .' in l]
     if dots:
         start = dots[-1] + 1
-    L = L[start:]
-    counts = Counter(L)
+    counts = Counter(L[start:])
     names, keep, skip = {}, [], False
-    for l in L:
+    for li in range(start, len(L)):
+        l = L[li]
         m = DEC_HEAD.match(l)
         if m:
             names.setdefault(m.group(1), m.group(2))
@@ -196,21 +201,23 @@ def pp_rows(path, tamil):
         if l.startswith(ADIVARAVU):
             skip = True
         if skip:
-            if l.endswith(('śaraṇam', 'சரணம்')):
+            if l.endswith(SARANAM):
                 skip = False
             continue
         if JUNK.match(l):
             continue
         if counts[l] >= 3 and '⋆' not in l and 'Á' not in l:     # a running head
             continue
-        keep.append(l)
-    rows = []
-    for l in keep:
+        keep.append((l, li))
+    rows, ids = [], []
+    for l, li in keep:
         parts = l.split('⋆')
-        rows += [x.strip() + ' ⋆' for x in parts[:-1] if x.strip()]
+        got = [x.strip() + ' ⋆' for x in parts[:-1] if x.strip()]
         if parts[-1].strip():
-            rows.append(parts[-1].strip())
-    return rows, names
+            got.append(parts[-1].strip())
+        rows += got
+        ids += [li] * len(got)
+    return (rows, names, ids) if with_lines else (rows, names)
 
 
 def pp_items(rows):

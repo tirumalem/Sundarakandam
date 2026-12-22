@@ -43,6 +43,15 @@ acharya.org, 5 on prapatti.com) and Raamaanusa Nootrandhaadhi (3 and 4).
 
 Under each pāsuram there is its verse meaning in English and in Kannada, with switches to hide them (section 9).
 
+Above the split text each pāsuram is also shown **as printed**: the source's own lines, words and breath marks
+(⋆ or *, in grey), not split and not cut into chanting lines (section 10). Like every other block, each one has a
+switch at the top, and they are shown at first, as the Devanagari (as printed) block is on the stotra pages.
+
+| Page | As printed blocks |
+|---|---|
+| prapatti.com | தமிழ் (as printed): the prapatti.com Tamil PDF. ಕನ್ನಡ (as printed): the prapatti.com Kannada PDF. |
+| acharya.org | தமிழ் (as printed, acharya.org): the acharya.org Tamil book. acharya.org has no Kannada book. |
+
 ## 2. The rules
 
 `tools/naalayiram/convert.py` holds all of them. Every script on a page is made from one **sound
@@ -102,6 +111,8 @@ They are other people's work, so **never commit them**.
 | `ac-dp1-en.pdf` … `ac-dp4-en.pdf` | acharya.org, the four books, in English letters | `https://acharya.org/bk/eb/dp/dp<N>-gr-en.pdf` |
 | `pp-english-<file>.pdf` | prapatti.com, one whole work in Roman letters | `https://www.prapatti.com/slokas/english/naalaayiram/<aazhvaar>/<file>.pdf` |
 | `pp-tamil-<file>.pdf` | prapatti.com, the same work in Tamil letters | `https://www.prapatti.com/slokas/tamil/naalaayiram/<aazhvaar>/<file>.pdf` |
+| `pp-kannada-<file>.pdf` | prapatti.com, the same work in Kannada letters (only for the as printed block) | `https://www.prapatti.com/slokas/kannada/naalaayiram/<aazhvaar>/<file>.pdf` |
+| `ac-dp1-ta.pdf` … `ac-dp4-ta.pdf` | acharya.org, the four books in Tamil letters (only for the as printed block) | `https://acharya.org/bk/eb/dp/dp<N>-gr-ta.pdf` |
 
 - Every address is in `naalayiram/works.json` (`sources`). That is 4 acharya.org books and
   2 × 25 prapatti.com files, plus Thiruppallaandu's taniyan file
@@ -109,8 +120,9 @@ They are other people's work, so **never commit them**.
 - acharya.org's book 3 holds the Iyarpaa without Raamaanusa Nootrandhaadhi. Book 4 holds
   Raamaanusa Nootrandhaadhi and Thiruvaaymozhi. `ac_book` says which book a work is in.
 - prapatti.com has one PDF per work, the big works included.
-- The prapatti.com Kannada PDFs are not used, because their text copies out scrambled. The Kannada
-  is made from the Roman text instead.
+- The split Kannada is made from the Roman text, not from the prapatti.com Kannada PDFs, whose text copies
+  out scrambled. The Kannada PDFs are decoded only for the as printed block (section 10). Their addresses are the
+  Tamil ones with `/slokas/kannada/`; the acharya.org Tamil books' are the English ones with `-ta.pdf`.
 
 Download each file from its direct address, a second or two apart. Don't crawl the sites' folder
 pages: acharya.org's are behind a bot check.
@@ -131,6 +143,11 @@ pages: acharya.org's are behind a bot check.
 | `tools/naalayiram/convert.py` | All the letter, spelling, joining and split rules. |
 | `tools/naalayiram/check.py` | Checks the data before building. |
 | `tools/naalayiram/build.py` | Builds the pages and the index from the data, using `template.html`. |
+| `naalayiram/data/printed/<work>.json` | Each pāsuram as printed: `pp_ta`, `pp_kn` (prapatti.com Tamil and Kannada) and `ac_ta` (acharya.org Tamil), lists of the source's lines. Made by `printed.py` (section 10). |
+| `naalayiram/data/printed/check.txt` | The report of `printed.py`'s checks. |
+| `tools/naalayiram/printed.py` | Makes `data/printed/` from the PDFs, and checks each text against another source. |
+| `tools/naalayiram/knpdf.py` | Reads the prapatti.com Kannada PDFs in reading order (section 10). |
+| `tools/naalayiram/actamil.py` | Reads the acharya.org Tamil books (TAB font to Unicode) and finds each pāsuram in them (section 10). |
 | `tools/naalayiram/sample.py` | Writes a Markdown sample showing how each line becomes Kannada. |
 | `samples/tiruppalliyezhuchchi/kannada-sample.md` | That sample for Thiruppalliyezhuchchi 1 and 2. |
 
@@ -148,6 +165,9 @@ $PY tools/naalayiram/mkworks.py ~/naalayiram-source
 # 1. Extract the text (all works, or name some; about a minute for all)
 $PY tools/naalayiram/extract.py ~/naalayiram-source
 $PY tools/naalayiram/extract.py ~/naalayiram-source thiruvaaymozhi
+
+# 1b. The as printed text (about 1.5 minutes; needs the Kannada and acharya.org Tamil PDFs too)
+$PY tools/naalayiram/printed.py ~/naalayiram-source
 
 # 2. Check (exit code 1 if anything is wrong). -v lists every note and "look" line.
 python3 tools/naalayiram/check.py
@@ -268,4 +288,60 @@ Five works keep the file names of their older pages: `thiruppallaandu`, `thirupp
   `python3 tools/prabandham/build.py periya-thirumozhi` for that page). To add word and line meanings, put
   `1:` / `le:` / `lk:` lines under the pāsuram, as in Periya Thirumozhi 1.1.1.
 - Have someone who knows the text read them, the Kannada especially, before relying on them.
+
+## 10. The as printed text
+
+`printed.py` writes `naalayiram/data/printed/<work>.json` and `check.txt`. It needs the Tamil, Roman and Kannada
+PDFs of prapatti.com and the English and Tamil books of acharya.org, and `data/<work>.json` (it finds each
+pāsuram by the lines already there). `build.py` reads only the JSON, so the pages rebuild from the repository.
+
+**prapatti.com Tamil** (`pp_ta`). The Tamil PDF is read as for `extract.py` (same page heads dropped, same
+pāsuram ends), but the PDF's own lines are kept instead of being cut at ⋆. The ‡ and the number are left out
+(the page puts ‡ back for chanted-twice pāsurams, and the number at the end). A word broken with a hyphen
+at a line end is put back on the first line. Check: the letters equal the Tamil in `data/<work>.json`
+(4,000 of 4,000).
+
+**prapatti.com Kannada** (`pp_kn`), read by `knpdf.py` from the glyphs PyMuPDF gives (`get_texttrace`):
+
+- About 40 glyphs have no Unicode value (copied text shows stand-in letters such as ĝ ě ă). They are the
+  consonant forms used before ಾ (ĝ+ಾ = ರಾ) and the consonant + o-sign glyphs (Å = ಪೊ; with ೕ, ಪೋ), and one
+  subjoined ತ with the ai mark. `GLYPH` in `knpdf.py` lists each by its glyph number; the numbers are the same
+  in every PDF and in the Regular and SemiBold fonts.
+- The glyphs are stored in the order they are drawn. A syllable is drawn as its base consonant (often joined
+  with ಿ or ೆ), its vowel signs, the consonants under it (್ತ, ್ರ…), the length marks ೕ ೖ, and last the reph
+  (glyph 94, a ರ್ written after the letter). `knpdf.py` writes them back in reading order: reph, consonant,
+  the consonants under it, vowel signs, ಂ ಃ (so ಕಣಿ್ಣನ್ → ಕಣ್ಣಿನ್, ಮಧೆ್ಯೕ → ಮಧ್ಯೇ, ದುಹಿತುಮುರ್ದಿ →
+  ದುಹಿತುರ್ಮುದಿ). The glyph tells a reph from a ರ್ in full (329), so nothing is guessed. A letter with a
+  visible ್ and a consonant under it (ಯ್ + ್ನ) is ಯ್ನ್.
+- Spaces are gaps wider than 2.2 pt, never before a glyph of the same syllable. The running heads of the
+  Kannada PDFs carry the work's name (`ಪೆರಿಯ ತಿರುಮೊೞಿ ೧೦.೧೦ – …`) and are dropped.
+- Check: the Roman PDF's text is written in Kannada letter by letter (`roman_kannada`: ḻ = ಳ, z = ೞ, ṟ = ಱ,
+  ṭr = ಟ್ರ), and the whole pāsuram must be the same as the decoded Kannada after `kn_norm`: ಂ before a stop is
+  the class nasal with ್, any other ಂ is ಮ್, and ಂಶ / ಂಜ (prapatti.com's Kannada for ஞ்ச) are ಞ್ಜ; ⋆, ‡ and
+  spaces are not compared. The Kannada is kept only for pāsurams that pass: **4,000 of 4,000**. The word
+  counts of the two PDFs are also the same in every pāsuram. The two PDFs wrap a few long lines at different
+  words, so each block keeps its own PDF's lines. The taniyans are not decoded; a few glyphs that occur only
+  in them (270 ಖ, 291 ಷ, 301 ಭ) are therefore not checked.
+
+**acharya.org Tamil** (`ac_ta`), read by `actamil.py`:
+
+- The books are set in BRHTamilTabRN, an 8-bit TAB-encoded font: one byte per glyph, so the text copies out as
+  Latin-1 (ðô¢ô£í¢´ = பல்லாண்டு). `TAB` maps every code: consonants, vowels, signs, the consonant + u/ū glyphs
+  (´ = டு, Ë = நூ), ® ¯ = டி டீ, ÿ = ஸ்ரீ, Ÿ = ஶ, þ = க்ஷ, § ¨ = ு ூ after grantha letters. The signs ெ ே ை come
+  before their consonant and are moved after it; ெ/ே + consonant + ா is ொ/ோ; ெ + consonant + ள is ௌ unless a
+  sign follows the ள (மெள்ள). The page heads are dropped. (The superscript digits of the Sanskrit taniyans
+  are in another font; no pāsuram has one.)
+- Finding the pāsurams: the English and Tamil books are the same text with the same words and * marks. The
+  words of the two books are lined up by their sound skeletons (`compare.py`; where the books split a word
+  differently, pala kODi / பலகோடி, by letters), and the English words of each pāsuram (its `ac` lines) are
+  found in the English book. That gives the pāsuram's Tamil words and the Tamil book's own lines, with its
+  `*` and `**` marks; a `**` at the start of the first line is the chanted-twice mark.
+- Check 1, the converter: 103,677 of 103,975 words (99.7%) say the same sounds as the English book's word;
+  the rest are words split differently in the two books, and a few real differences between them
+  (`check.txt` lists the 17 pāsurams under 90%).
+- Check 2, the text: letter by letter against prapatti.com's Tamil, the median pāsuram is 98.3% the same and
+  3,998 of 4,000 are 90% or more. The differences counted are sandhi spellings (acharya.org writes back
+  vowels: நின்று இலங்கு / நின்றிலங்கு, ங்கு / ம்கு) and a few misprints in the book (என சிந்தனையே). The two
+  under 90% are the last kannis of the two Madals, where acharya.org's text runs on past prapatti.com's last
+  number (section 6). All 4,000 pāsurams have the block.
 

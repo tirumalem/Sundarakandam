@@ -7,6 +7,8 @@ For each work with a data file, two pages in the Sundarakandam reading format:
 and naalayiram/index.html, listing every work in naalayiram/works.json.
 
 Under each pāsuram both pages show its verse meaning in English and Kannada, from prabandham/meanings/.
+Above the split blocks each pāsuram is shown as its source prints it, from naalayiram/data/printed/
+(made by printed.py): Tamil and Kannada on the prapatti.com page, Tamil on the acharya.org page.
 
 Both pages use acharya.org's chanting lines (its * marks), half-verse gaps (its ** in the middle)
 and chanted-twice marks. Every script is made by the rules in convert.py; nothing is typed by hand
@@ -16,6 +18,7 @@ Usage: python3 tools/naalayiram/build.py [work ...]   (default: every work that 
 import html
 import json
 import os
+import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -76,18 +79,21 @@ VERSIONS = {
         'hide': ['iast'],
         'end': {'dev': lambda n: f' ॥ {str(n).translate(DEV_DIGITS)} ॥', 'kan': lambda n: f' ॥ {str(n).translate(KN_DIGITS)} ॥',
                 'iast': lambda n: f' || {n} ||', 'simp': lambda n: f' || {n} ||'},
+        'printed': [('ata', 'தமிழ் (as printed, acharya.org)', 'ac_ta', 'ta')],
         'title': 'acharya.org text',
         'note': ('Each line is one chanting part, as marked with * in the acharya.org text. Full split: the words '
                  'as acharya.org writes them apart. Middle way: a doubled sound split across two words is joined '
                  '(green). Take a breath at the end of each line; the small gap is the half-verse. Devanagari, '
                  'Kannada and English are made from the acharya.org letters by fixed rules, so every script says '
-                 'the same sounds. Sample for checking: not yet compared with a printed book.'),
+                 'the same sounds. Sample for checking: not yet compared with a printed book. '
+                 'தமிழ் (as printed): the acharya.org Tamil book, its own lines, words and * marks, not split.'),
     },
     'prapatti': {
         'src': 'pp', 'other': 'ac', 'lang': 'ta',
         'blocks': [('tam', 'தமிழ் · Tamil'), ('kan', 'ಕನ್ನಡ · Kannada'), ('simp', 'English')],
         'hide': [],
         'end': {k: (lambda n: f' ‖ {n} ‖') for k in ('tam', 'kan', 'simp')},
+        'printed': [('pta', 'தமிழ் (as printed)', 'pp_ta', 'ta'), ('pkn', 'ಕನ್ನಡ (as printed)', 'pp_kn', 'kn')],
         'title': 'prapatti.com text',
         'note': ('The prapatti.com text, cut into the same chanting lines as the acharya.org text (its * marks). '
                  'Full split: long words are cut into chunks where acharya.org has a word break, without changing '
@@ -95,7 +101,9 @@ VERSIONS = {
                  'a word that starts with a doubled sound joined to the word before (green). Take a breath at the '
                  'end of each line; the small gap is the half-verse. The chanted-twice marks are prapatti.com\'s own. '
                  'Kannada and English follow TIRUPPAAVAI-RULES.md. '
-                 'Sample for checking: not yet compared with a printed book.'),
+                 'Sample for checking: not yet compared with a printed book. '
+                 'தமிழ் / ಕನ್ನಡ (as printed): the prapatti.com Tamil and Kannada editions, their own lines, words '
+                 'and ⋆ marks, not split.'),
     },
 }
 
@@ -170,6 +178,11 @@ def verse_html(ver, w, p):
     gnum = w['first_number'] + p['n'] - 1
     tw2 = twice(ver, p)
     blocks = []
+    pr = p.get('printed') or {}
+    for key, lbl, field, lang in V['printed']:
+        if pr.get(field):
+            blocks.append(printed_html(key, lbl, lang, pr[field], tw2 and ver == 'prapatti',
+                                       f'‖ {p["dn"] if "dn" in p else p["n"]} ‖'))
     for key, lbl in V['blocks']:
         rows = []
         n = len(p[V['src']])
@@ -190,6 +203,22 @@ def verse_html(ver, w, p):
     tw = '<span class="tw">chanted twice</span>' if tw2 else ''
     return (f'<section class="verse" id="p{p["n"]}"><div class="num">{label(p)}<span>Naalaayiram {gnum}</span>{tw}</div>'
             f'<div>{"".join(blocks)}</div></section>')
+
+
+def printed_html(key, lbl, lang, lines, twice_mark, end):
+    """A pāsuram as its source prints it (naalayiram/data/printed/): its own lines and words, not
+    split; the source's chanting marks (⋆ or *) in grey. prapatti.com's ‡ (chanted twice) is put
+    back on the first line; acharya.org's ** is in its text."""
+    rows = []
+    for k, l in enumerate(lines):
+        h = re.sub(r'(\*+|⋆)', r'<span class="mk">\1</span>', html.escape(l))
+        h = re.sub(r'^<span class="mk">\*\*</span>', '<span class="rep">**</span>', h)
+        if k == 0 and twice_mark:
+            h = '<span class="rep">‡</span> ' + h
+        if k == len(lines) - 1:
+            h += ' <span class="vend">' + end.strip() + '</span>'
+        rows.append(f'<p class="ln">{h}</p>')
+    return f'<div class="blk {key}" lang="{lang}"><p class="lbl">{lbl}</p>{"".join(rows)}</div>'
 
 
 def decad_html(ver, d, p):
@@ -298,18 +327,21 @@ def page(ver, w, d, part, pas, nparts):
     s = w['sources']
     if ver == 'acharya':
         foot = (f'<p>Text and chanting marks: Nalayira DivyaPrabandham, {BOOK[w["ac_book"]]}, '
-                f'<a href="{s["acharya"]}">acharya.org</a> (TCA Venkatesan). Two readings in orange are from the '
+                f'<a href="{s["acharya"]}">acharya.org</a> (TCA Venkatesan); as printed in Tamil: the same book in '
+                f'<a href="{s["acharya"].replace("-en.pdf", "-ta.pdf")}">Tamil</a>. Two readings in orange are from the '
                 f'prapatti.com text (Sunder Kidāmbi).</p>')
     else:
-        foot = (f'<p>Text: <a href="{s["roman"]}">prapatti.com Roman</a> and <a href="{s["tamil"]}">Tamil</a> '
+        foot = (f'<p>Text: <a href="{s["roman"]}">prapatti.com Roman</a>, <a href="{s["tamil"]}">Tamil</a> and '
+                f'<a href="{s["tamil"].replace("/slokas/tamil/", "/slokas/kannada/")}">Kannada</a> '
                 f'editions (Sunder Kidāmbi). Chanting lines: <a href="{s["acharya"]}">acharya.org</a>. '
                 f'Two readings in orange: the second is the acharya.org reading.</p>')
+    has_pr = {key for key, _, field, _ in V['printed'] if any((p.get('printed') or {}).get(field) for p in pas)}
     has_m = any(p.get('mean') for p in pas)
     foot += ('<p>Built by tools/naalayiram/build.py from naalayiram/data/'
-             f'{w["work"]}.json' + (' and prabandham/meanings. The verse meanings were written by Claude as simple '
+             f'{w["work"]}.json' + (', naalayiram/data/printed (the as printed text)' if has_pr else '') + (' and prabandham/meanings. The verse meanings were written by Claude as simple '
              'helps for chanting, not taken from a vyaakhyaanam; they are to be read by someone who knows the text, '
              'the Kannada especially.</p>' if has_m else '.</p>'))
-    blks = V['blocks'] + (MEANING_BLOCKS if has_m else [])
+    blks = [(k, l) for k, l, _, _ in V['printed'] if k in has_pr] + V['blocks'] + (MEANING_BLOCKS if has_m else [])
     hide_css = '\n'.join(f'body.no-{k} .{k}{{display:none}}' for k, _ in blks)
     sub = f'{d["aazhvaar_en"]} · {V["title"]} · ' + (
         f'Paththu {part} of {nparts} · {len(pas)} of {len(d["pasurams"])} pāsurams' if part else f'{len(pas)} pāsurams')
@@ -429,7 +461,10 @@ def main(names):
             continue
         d = json.load(open(path, encoding='utf-8'))
         M = meanings(w['work'])
+        ppath = os.path.join(NDIR, 'data', 'printed', w['work'] + '.json')
+        PR = {q['n']: q for q in json.load(open(ppath, encoding='utf-8'))['pasurams']} if os.path.exists(ppath) else {}
         for p in d['pasurams']:
+            p['printed'] = PR.get(p['n'])
             p['mean'] = M.get(label(p))
             p['variants'] = [v for v in VARIANTS if v['work'] == w['work'] and v['n'] == p['n']]
         P = parts_of(w, d)
