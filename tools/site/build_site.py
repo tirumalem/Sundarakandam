@@ -23,7 +23,7 @@ ROOT = os.path.dirname(os.path.dirname(HERE))
 OUT = os.path.join(ROOT, 'preview')
 sys.path[:0] = [os.path.join(ROOT, 'tools')]
 sys.path.append(os.path.join(ROOT, 'tools/naalayiram'))   # last: it has a build.py of its own
-import build, prapatti_site, stotra
+import build, prapatti_site, stotra, vedic
 import convert
 DEC = json.JSONDecoder()
 read = lambda p: open(os.path.join(ROOT, p), encoding='utf-8').read()
@@ -355,6 +355,33 @@ def stotra_lists(works, own):
     return lists, heads
 
 
+def vedic_texts(works):
+    """The Vedic texts of prapatti.com, in its order: a page for each text in data/vedic, else its PDF."""
+    items = []
+    for t in json.load(open(os.path.join(ROOT, 'data/vedic/catalog.json'), encoding='utf-8')):
+        slug = t['file']
+        src = os.path.join(ROOT, 'data/vedic', slug, 'text.txt')
+        if not os.path.exists(src):
+            items.append(dict(url=f'https://www.prapatti.com/slokas/sanskrit/{slug}.pdf', en=t['name'], what='Devanagari PDF on prapatti.com'))
+            continue
+        head, verses = vedic.read(src)
+        for v in verses:
+            v['h2'] = together(v)
+        name = vedic.dv(head['name'])
+        kn = ''.join(chr(ord(c) + 0x380) if 'ँ' <= c <= '्' else c for c in name)
+        info = dict(note='The lines are the printed lines of the source, with their svara marks. The print numbers groups of about ten lines; here the '
+                         'lines are grouped by mantra, and the printed number stays at the end of its line. The sandhi lines show the words '
+                         'without svaras, because each word alone has a different accent. ग्ं is the Yajurveda sound said “gum”. '
+                         'The meanings were written by Claude and are not reviewed by a scholar; svaras are best learnt from a teacher.',
+                    foot=f'Text: <a href="{html.escape(head["pdf"])}" target="_blank" rel="noopener">prapatti.com PDF</a>, prepared by Sunder Kidambi.')
+        n = sum(v['vn'] != '' for v in verses)
+        put(slug, 'sk', f'{name} · {kn}', [(head['title'], dict(n=1, name=name, verses=verses), n)], info, head['sub'], count='mantras',
+            prose=True, verse='Mantra', hy=True, numbered=False, bare=False, nasal=False, tamil=False, words=False, col=False, dot=False, first=1, svara=True)
+        works[slug] = dict(h=name, kn=kn, en=head['title'], what=head['what'], group='Vedic texts', docs=[[slug, '']])
+        items.append(slug)
+    return dict(name='Vedic texts', items=items)
+
+
 def main():
     shutil.rmtree(OUT, ignore_errors=True)
     # shared fonts, once
@@ -437,6 +464,7 @@ def main():
     lists, heads = stotra_lists(works, own)
     listed = {i for l in lists.values() for i in l['items'] if isinstance(i, str)}
     assert set(stotras) <= listed, set(stotras) - listed
+    lists['vedic'] = vedic_texts(works)
     write('catalog.js', f'const DOCS={js(DOCS)};\nconst WORKS={js(works)};\nconst COLLECTIONS={js(coll)};\nconst LISTS={js(lists)};\nconst HEADS={js(heads)};\n')
     size = lambda d: sum(os.path.getsize(os.path.join(a, f)) for a, _, fs in os.walk(d) for f in fs)
     print(len(works), 'texts,', len(DOCS), 'versions,', sum(len(d['parts']) for d in DOCS.values()), 'parts;',

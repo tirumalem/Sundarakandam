@@ -12,8 +12,8 @@ const block=(name,ids,num)=>ids.length?`<h2 class="grp">${esc(name)}<small>${ids
 const by=(ids,f)=>{const m=new Map();ids.forEach(id=>{const k=f(WORKS[id]);m.set(k,[...(m.get(k)||[]),id])});return [...m].map(([k,v])=>block(k,v)).join('')};
 const RAMAYANA=COLLECTIONS.find(c=>c[0]==='sundara')[2];
 /* the views after "All texts": the stotras by category come right after the Sundara Kandam */
-const VIEWS=[COLLECTIONS[0],['stotras','Stotras'],...COLLECTIONS.slice(1)];
-const cards=ks=>`<div class="cats">${ks.map(k=>`<a href="#stotras/${k}"><b>${esc(LISTS[k].name)}</b><span>${LISTS[k].items.length} ${LISTS[k].items.length===1?'text':'texts'}</span></a>`).join('')}</div>`;
+const VIEWS=[COLLECTIONS[0],['stotras','Stotras'],['vedic','Vedic texts'],...COLLECTIONS.slice(1)];
+const cards=ks=>`<div class="cats">${ks.map(k=>`<a href="${k==='vedic'?'#vedic':'#stotras/'+k}"><b>${esc(LISTS[k].name)}</b><span>${LISTS[k].items.length} ${LISTS[k].items.length===1?'text':'texts'}</span></a>`).join('')}</div>`;
 const grid=()=>HEADS.map(([h,ks])=>`<h2 class="grp">${esc(h)}</h2>${cards(ks)}`).join('');
 const upTo='<a class="pill up" href="#stotras">← All categories</a>';
 let cat='';
@@ -27,8 +27,9 @@ const draw=()=>{
   document.querySelectorAll('#colls button').forEach(b=>b.setAttribute('aria-pressed',String(!q&&b.dataset.c===coll)));
   if(q){const f=fold(q).split(/\s+/),rank=id=>{const n=fold(WORKS[id].en);return n.startsWith(f[0])?2:n.includes(f[0])?1:0},hit=Object.keys(WORKS).filter(id=>f.every(x=>words[id].includes(x))||words[id].includes(q)).sort((a,b)=>rank(b)-rank(a));
     const d=direct(q),lists=Object.keys(LISTS).filter(k=>f.every(x=>fold(LISTS[k].name).includes(x)));$('out').innerHTML=d+(lists.length?`<h2 class="grp">Categories</h2>${cards(lists)}`:'')+block('Results',hit)||`<p class="foot">No text matches “${esc(q)}”. Try part of a name, or a sarga number such as 19.5.</p>`;return}
-  if(coll==='all')$('out').innerHTML=block('Ramayana parayana',RAMAYANA)+`<h2 class="grp">Stotras by category</h2>${cards(HEADS.flatMap(h=>h[1]))}`+block('Divya Prabandham',COLLECTIONS.find(c=>c[0]==='prabandham')[2]);
+  if(coll==='all')$('out').innerHTML=block('Ramayana parayana',RAMAYANA)+`<h2 class="grp">Stotras by category</h2>${cards(HEADS.flatMap(h=>h[1]))}<h2 class="grp">Vedic texts</h2>${cards(['vedic'])}`+block('Divya Prabandham',COLLECTIONS.find(c=>c[0]==='prabandham')[2]);
   else if(coll==='stotras')$('out').innerHTML=cat?upTo+block(LISTS[cat].name,LISTS[cat].items):grid();
+  else if(coll==='vedic'){const l=LISTS.vedic.items;$('out').innerHTML=block('Split for chanting, with meanings',l.filter(x=>typeof x==='string'))+block('To be added (PDFs on prapatti.com)',l.filter(x=>typeof x!=='string'))}
   else{const c=COLLECTIONS.find(x=>x[0]===coll);$('out').innerHTML=coll==='prabandham'?by(c[2],w=>w.sec||'Recited with it'):block(c[1],c[2],true)}
 };
 const pick=k=>{const [a,b='']=k.split('/');coll=VIEWS.some(c=>c[0]===a)?a:'all';cat=coll==='stotras'&&LISTS[b]?b:'';draw()};

@@ -1,0 +1,234 @@
+[
+ {
+  "name": "Aghamarṣaṇa Sūktam (Drāviḍa Pāṭha)",
+  "file": "aghamarshanasuuktam_dp"
+ },
+ {
+  "name": "Anna Sūktam",
+  "file": "annasuuktam"
+ },
+ {
+  "name": "Taittirīya Āraṇyakam 1 (a.k.a. Aruṇa Praśna)",
+  "file": "aaranyakam_01"
+ },
+ {
+  "name": "Taittirīya Āraṇyakam 2",
+  "file": "aaranyakam_02"
+ },
+ {
+  "name": "Taittirīya Āraṇyakam 3",
+  "file": "aaranyakam_03"
+ },
+ {
+  "name": "Taittirīya Āraṇyakam 4",
+  "file": "aaranyakam_04"
+ },
+ {
+  "name": "Taittirīya Āraṇyakam 5",
+  "file": "aaranyakam_05"
+ },
+ {
+  "name": "Yajurveda Ekāgnikāṇḍam 1",
+  "file": "ekaagnikaandam_01"
+ },
+ {
+  "name": "Yajurveda Ekāgnikāṇḍam 2",
+  "file": "ekaagnikaandam_02"
+ },
+ {
+  "name": "Ghoṣa Śānti",
+  "file": "ghoshashaanti"
+ },
+ {
+  "name": "Taittirīya Brāhmaṇa 1-01",
+  "file": "braahmanam_1_01"
+ },
+ {
+  "name": "Taittirīya Brāhmaṇa 1-02",
+  "file": "braahmanam_1_02"
+ },
+ {
+  "name": "Taittirīya Brāhmaṇa 1-03",
+  "file": "braahmanam_1_03"
+ },
+ {
+  "name": "Taittirīya Brāhmaṇa 1-04",
+  "file": "braahmanam_1_04"
+ },
+ {
+  "name": "Taittirīya Brāhmaṇa 1-05",
+  "file": "braahmanam_1_05"
+ },
+ {
+  "name": "Taittirīya Brāhmaṇa 1-06",
+  "file": "braahmanam_1_06"
+ },
+ {
+  "name": "Taittirīya Brāhmaṇa 1-07",
+  "file": "braahmanam_1_07"
+ },
+ {
+  "name": "Taittirīya Brāhmaṇa 1-08",
+  "file": "braahmanam_1_08"
+ },
+ {
+  "name": "Taittirīya Brāhmaṇa 2-01",
+  "file": "braahmanam_2_01"
+ },
+ {
+  "name": "Taittirīya Brāhmaṇa 2-02",
+  "file": "braahmanam_2_02"
+ },
+ {
+  "name": "Taittirīya Brāhmaṇa 2-03",
+  "file": "braahmanam_2_03"
+ },
+ {
+  "name": "Taittirīya Brāhmaṇa 2-04",
+  "file": "braahmanam_2_04"
+ },
+ {
+  "name": "Taittirīya Brāhmaṇa 2-05",
+  "file": "braahmanam_2_05"
+ },
+ {
+  "name": "Taittirīya Brāhmaṇa 2-06",
+  "file": "braahmanam_2_06"
+ },
+ {
+  "name": "Taittirīya Brāhmaṇa 2-07",
+  "file": "braahmanam_2_07"
+ },
+ {
+  "name": "Taittirīya Brāhmaṇa 2-08",
+  "file": "braahmanam_2_08"
+ },
+ {
+  "name": "Taittirīya Brāhmaṇa 3-01",
+  "file": "braahmanam_3_01"
+ },
+ {
+  "name": "Taittirīya Brāhmaṇa 3-02",
+  "file": "braahmanam_3_02"
+ },
+ {
+  "name": "Taittirīya Brāhmaṇa 3-03",
+  "file": "braahmanam_3_03"
+ },
+ {
+  "name": "Taittirīya Brāhmaṇa 3-04",
+  "file": "braahmanam_3_04"
+ },
+ {
+  "name": "Taittirīya Brāhmaṇa 3-05",
+  "file": "braahmanam_3_05"
+ },
+ {
+  "name": "Taittirīya Brāhmaṇa 3-06",
+  "file": "braahmanam_3_06"
+ },
+ {
+  "name": "Taittirīya Brāhmaṇa 3-07 (a.k.a. Acchidram)",
+  "file": "braahmanam_3_07"
+ },
+ {
+  "name": "Taittirīya Brāhmaṇa 3-08 (a.k.a. Aśvamedham - 1)",
+  "file": "braahmanam_3_08"
+ },
+ {
+  "name": "Taittirīya Brāhmaṇa 3-09 (a.k.a. Aśvamedham - 2)",
+  "file": "braahmanam_3_09"
+ },
+ {
+  "name": "Taittirīya Brāhmaṇa 3-10 (a.k.a. Kāṭhakam - 1)",
+  "file": "braahmanam_3_10"
+ },
+ {
+  "name": "Taittirīya Brāhmaṇa 3-11 (a.k.a. Kāṭhakam - 2)",
+  "file": "braahmanam_3_11"
+ },
+ {
+  "name": "Taittirīya Brāhmaṇa 3-12 (a.k.a. Kāṭhakam - 3)",
+  "file": "braahmanam_3_12"
+ },
+ {
+  "name": "Bhāgya Sūktam",
+  "file": "bhaagyasuuktam"
+ },
+ {
+  "name": "Bhū Sūktam",
+  "file": "bhuusuuktam"
+ },
+ {
+  "name": "Krimidhvaṃsanamantrā",
+  "file": "krimidhvamsanamantraa"
+ },
+ {
+  "name": "Mantrapuṣpam",
+  "file": "mantrapushpam"
+ },
+ {
+  "name": "Mahānārāyaṇopaniṣat (Drāviḍa Pāṭha)",
+  "file": "mahaanaaraayanopanishat_dra"
+ },
+ {
+  "name": "Nārāyaṇa Sūktam",
+  "file": "naaraayanasuuktam"
+ },
+ {
+  "name": "Nāsadīya Sūktam",
+  "file": "naasadiiyasuuktam"
+ },
+ {
+  "name": "Nārāyaṇopaniṣat",
+  "file": "naaraayanopanishat"
+ },
+ {
+  "name": "Nakṣatra Sūktam",
+  "file": "nakshatrasuuktam"
+ },
+ {
+  "name": "Nīḷā Sūktam",
+  "file": "niilaasuuktam"
+ },
+ {
+  "name": "Śānti Pañcakam (Pañca Śānti)",
+  "file": "shaantipanchakam"
+ },
+ {
+  "name": "Pañca Sūktam",
+  "file": "panchasuuktam"
+ },
+ {
+  "name": "Pavamāna Sūktam",
+  "file": "pavamaanasuuktam"
+ },
+ {
+  "name": "Puruṣa Sūktam",
+  "file": "purushasuuktam"
+ },
+ {
+  "name": "Śrī Sūktam",
+  "file": "sriisuuktam"
+ },
+ {
+  "name": "Svastivācanam",
+  "file": "svastivaachanam"
+ },
+ {
+  "name": "Taittirīyopaniṣat",
+  "file": "taittiriiyopanishat"
+ },
+ {
+  "name": "Udakaśānti Mantras",
+  "file": "udakashaanti"
+ },
+ {
+  "name": "Viṣṇu Sūktam",
+  "file": "vishnusuuktam"
+ },
+ {
+  "name": "Viśvakarma Sūktam",
+  "file": "vishvakarmasuuktam"
+ }
+]
