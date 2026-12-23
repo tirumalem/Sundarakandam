@@ -43,7 +43,7 @@ as one chanting line. A line ends in "," where the print has a star (⋆), in "|
 danda, or in nothing when the phrase goes on in the next line. "_" is a chanting break, and "=" is a
 break at a sandhi, which the Middle way joins again. There is no "s:".
 """
-import json, os, re, sys
+import difflib, json, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from iast import iast
@@ -139,6 +139,31 @@ def parse(path):
     return head, verses
 
 
+def zha_as_printed(s, printed):
+    """The word split of a Tamil verse with ழ as z and ள as ḻ, as in the printed line. Some word splits were written
+    with ழ as ḻ and ள as ḷ. Each letter is lined up with the printed line and takes its ழ or ள from there; a letter
+    with no partner follows the spelling of the rest of its verse."""
+    L = 'zḻḷ'
+    lower = lambda t: [(c, i) for i, c in enumerate(t) if c.isalpha()]
+    a, b = lower(s), lower(printed)
+    same = lambda c: 'l' if c in L else c
+    out, left = list(s), {i for c, i in a if c in L}
+    for x, y, n in difflib.SequenceMatcher(None, [same(c) for c, _ in a], [same(c) for c, _ in b], False).get_matching_blocks():
+        for k in range(n):
+            (c, i), (d, _) = a[x + k], b[y + k]
+            if c in L and d in L:
+                out[i] = 'z' if d == 'z' else 'ḻ'
+                left.discard(i)
+    other = 'z' not in s and 'ḷ' in s
+    for i in left:
+        out[i] = {'ḷ': 'ḻ', 'ḻ': 'z' if other else 'ḻ'}.get(s[i], s[i])
+        UNPAIRED.append((s, printed, i, out[i]))
+    return ''.join(out)
+
+
+UNPAIRED = []
+
+
 def build_verse(v, path, lang=''):
     raw = v['p']
     dv = (lambda t: awadhi(deva(t))) if lang == 'awadhi' else (lambda t: deva(t, lang))
@@ -169,6 +194,8 @@ def build_verse(v, path, lang=''):
             e.append(lat + end.replace('॥', '||').replace('।', '|'))
     if lang == 'awadhi' and 's' not in v:
         v['s'] = ' // '.join(f'{padas[2 * k]} {padas[2 * k + 1]}'.replace('_', '-') for k in range(h))
+    if lang == 'tamil' and 's' in v:
+        v['s'] = zha_as_printed(v['s'], raw)
     sl = [x.strip() for x in v.get('s', '').split('//')]
     if len(sl) != h:
         raise ValueError(f'{path} verse {v["num"]}: "s" has {len(sl)} lines, padas make {h}')
