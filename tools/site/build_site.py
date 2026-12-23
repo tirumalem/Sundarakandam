@@ -16,7 +16,7 @@ Families of text, after the template the current page was made with:
   sk  tools/template.html (Sanskrit)      tv  tools/tiruppaavai/template.html (word meanings, upanyasam)
   nl  tools/naalayiram/template.html      tx  shown exactly as typed
 """
-import ast, atexit, base64, contextlib, glob, hashlib, html, io, json, os, re, shutil, sys, tempfile
+import ast, atexit, base64, contextlib, glob, hashlib, html, io, json, os, re, shutil, sys, tempfile, urllib.parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
@@ -366,6 +366,31 @@ def stotra_lists(works, own):
     return lists, heads
 
 
+def text_links(works):
+    """data/links: upanyasams and written meanings by Sri Vaishnava speakers and authors, as [kind, title, by, language, address]."""
+    src = os.path.join(ROOT, 'data/links')
+    books = json.load(open(os.path.join(src, 'sadagopan.json'), encoding='utf-8'))
+    at = None
+    for line in open(os.path.join(src, 'links.txt'), encoding='utf-8'):
+        k, _, rest = line.strip().partition(' ')
+        if k in ('', '#'):
+            continue
+        if k == '@':
+            at = [DOCS[d] for d, _ in works[rest]['docs']]
+            continue
+        if k == 's':
+            by, lang = books[rest]
+            by = by.replace('V.Sadagopan', 'V. Sadagopan').replace('V.Sridhar', 'V. Sridhar')
+            x = ['PDF', re.sub(r' - (VS|KKST|NS|ASR|VVS)$', '', rest) + ', text with meaning', by + ' · sadagopan.org', lang or '',
+                 'https://www.sadagopan.org/ebook/pdf/' + urllib.parse.quote(rest) + '.pdf']
+        else:
+            url, what, by, lang = [t.strip() for t in rest.split('|')]
+            url = {'v': 'https://www.youtube.com/watch?v=', 'p': 'https://www.youtube.com/playlist?list=', 'w': ''}[k] + url
+            x = [{'v': 'Video', 'p': 'Videos', 'w': 'Page'}[k], what, by, lang, url]
+        for d in at:
+            d.setdefault('links', []).append(x)
+
+
 def vedic_texts(works):
     """The Vedic texts of prapatti.com, in its order: a page for each text in data/vedic, else its PDF."""
     items = []
@@ -476,6 +501,7 @@ def main():
     listed = {i for l in lists.values() for i in l['items'] if isinstance(i, str)}
     assert set(stotras) <= listed, set(stotras) - listed
     lists['vedic'] = vedic_texts(works)
+    text_links(works)
     texts = hashlib.sha256()
     for f in sorted(glob.glob(OUT + '/texts/**/*.js', recursive=True)):
         texts.update(open(f, 'rb').read())

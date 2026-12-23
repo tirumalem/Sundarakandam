@@ -154,6 +154,9 @@ const partName=(d,n)=>{const p=d.parts[n-1];return d.f==='sk'&&d.unit==='Sarga'?
 const place=v=>{const i=v[0]==='~'?+v.slice(1):cur.list.findIndex(x=>x.k===v);return i>=0&&$('i'+i)};
 let turn=0;
 const redraw=()=>{const at=top_(),y=at&&at.getBoundingClientRect().top;cur.list=items(cur.id,cur.n,DATA[`${cur.id}/${cur.n}`]);$('verses').innerHTML=draw(cur.list);apply();if(at&&scrollY>5)hold($(at.id),y)};
+/* upanyasams and written meanings elsewhere, closed until tapped */
+const more_=l=>{if(!l)return'';const pdf=x=>x[0]==='PDF'||x[0]==='Page',ul=(h,a)=>a.length?`<h3>${h}</h3><ul>${a.map(([t,w,by,lang,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(w)}</a><span class="src">${esc([by,lang,t==='Page'?'':t==='PDF'?t:t+' on YouTube'].filter(Boolean).join(' · '))}</span></li>`).join('')}</ul>`:'';
+  return `<details class="upl"><summary>Upanyasam and meanings<span>${l.length}</span></summary>${ul('Upanyasam',l.filter(x=>!pdf(x)))}${ul('Written meanings',l.filter(pdf))}</details>`};
 async function route(){
   const {id,n,v}=parse(),d=DOCS[id],my=++turn;
   if(id!==cur.id||n!==cur.n){
@@ -165,7 +168,7 @@ async function route(){
     $('verses').innerHTML=draw(cur.list);
     const nm=d.f==='sk'&&data.name&&d.unit==='Sarga'?`${data.name} · ${num(d.first+n-1,0x966).length?partName(d,n):''}`:d.parts.length>1?d.parts[n-1][0]:d.title;
     const c=d.parts[n-1][1];
-    $('ttl').innerHTML=`<h2>${esc(nm)}</h2><p>${[d.parts.length>1?esc(d.title):'',c?`${c} ${d.count}`:'',esc(d.sub)].filter(Boolean).join(' · ')}</p>`;
+    $('ttl').innerHTML=`<h2>${esc(nm)}</h2><p>${[d.parts.length>1?esc(d.title):'',c?`${c} ${d.count}`:'',esc(d.sub)].filter(Boolean).join(' · ')}</p>${more_(d.links)}`;
     const opts=cur.list.map((x,i)=>x.html===undefined?`<option value="~${i}">${esc(x.name)}</option>`:x.k?`<option value="${esc(x.k)}">${esc(d.f==='sk'?d.verse+' '+x.k:/^T/.test(x.k)?'Taniyan '+x.k.slice(1):'Pāsuram '+x.k)}</option>`:'').join('');
     $('verse').innerHTML=opts;$('verse').hidden=!opts;
     const step=(m,l)=>m<1||m>d.parts.length?'<span></span>':`<button class="pill" data-go="${m}">${l==='<'?'‹ ':''}${esc(partName(d,m))}${l==='>'?' ›':''}</button>`;
