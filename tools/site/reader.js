@@ -13,10 +13,10 @@ const nb=s=>s.replace(/ ([।॥|]+)/g,'\u00a0$1').replace(/([॥|]+) ([०-९0
 const pada=(t,m,h)=>nb(esc(t).split(' ').reduce((a,w,i)=>{if(!i)return w;const gap=h&&h[i-1]==='1'?'<span class="hy">-</span><span class="ns"> </span>':' ';return a+(m&&m[i-1]==='0'?`<span class="g">${gap}</span>`:gap)+w},''));
 const more='<button class="more" aria-expanded="false">Show all</button>';
 const sk=(v,i,data,d)=>{
-  const kn=d.nasal?t=>knBase(t.replace(/([िीेैोौई])ं(?=[\s,]|$)/g,'$1ँ')):knBase;
+  const kn=d.tamil?t=>knBase(t.replace(/ऴ/g,'\u0cde').replace(/ऩ/g,'न')):d.nasal?t=>knBase(t.replace(/([िीेैोौई])ं(?=[\s,]|$)/g,'$1ँ')):knBase;
   const lines=(p,f,k)=>d.prose?p.map((l,i)=>`<p class="ln">${pada(f(l),k&&k[i],v.h2&&v.h2[i])}</p>`).join(''):Array.from({length:p.length>>1},(_,x)=>2*x).map(i=>`<p class="ln"><span class="pd">${pada(f(p[i]),k&&k[i],v.h2&&v.h2[i])},</span> <span class="pd">${pada(f(p[i+1]),k&&k[i+1],v.h2&&v.h2[i+1])}</span></p>`).join('');
   const plain=a=>a.map(l=>`<p>${nb(esc(l))}</p>`).join(''),same=x=>x;
-  const k=v.vn===undefined?i+1:v.vn,label=k===''?(d.numbered?`Part ${data.n}`:''):`${d.verse} ${d.numbered?data.n+'.':''}${k}`;
+  const k=v.vn===undefined?i+1:v.vn,label=k===''?(d.numbered?`Part ${data.n}`:''):`${d.verse} ${d.numbered&&!d.bare?data.n+'.':''}${k}`;
   return {k:k===''?'':String(k),html:`<div class="num">${k===''?'':num(k,0x966)}<span>${label}${v.m?' · '+esc(v.m):''}</span>${more}</div><div>
 ${v.h?`<p class="spk" lang="sa">${esc(v.h)} · <span lang="sa-Knda">${kn(v.h)}</span></p>`:''}
 <div class="blk orig" lang="sa"><p class="lbl">Devanagari (as printed)</p>${plain(v.o)}</div>
@@ -24,7 +24,7 @@ ${v.h?`<p class="spk" lang="sa">${esc(v.h)} · <span lang="sa-Knda">${kn(v.h)}</
 <div class="blk kan" lang="sa-Knda"><p class="lbl">Kannada (chanting split)</p>${lines(v.d,kn,v.k)}</div>
 <div class="blk iast" lang="sa-Latn"><p class="lbl">English (IAST, exact)</p>${lines(v.e,same,v.k)}</div>
 <div class="blk simp" lang="sa-Latn"><p class="lbl">English (simple)</p>${lines(v.e,x=>simple(x,d),v.k)}</div>
-${d.prose?'':`<div class="blk vib" lang="sa"><p class="lbl">Sandhi vibhajanam</p>${plain(v.s)}</div>`}
+${d.prose?'':`<div class="blk vib" lang="sa"><p class="lbl">${d.words?'Word split':'Sandhi vibhajanam'}</p>${plain(v.s)}</div>`}
 <div class="blk mean"><p class="me"><b>English</b>${esc(v.me)}</p><p class="mk" lang="kn"><b>ಕನ್ನಡ</b>${esc(v.mk)}</p></div></div>`}};
 const yt=s=>'https://www.youtube.com/results?search_query='+encodeURIComponent(s).replace(/%20/g,'+');
 const UPA=(p,W)=>{const fill=t=>String(t).replace(/\{n\}/g,p.n).replace(/\{i\}/g,p.acharya_idx);
@@ -62,7 +62,7 @@ const items=(id,n,data)=>{const d=DOCS[id];
   if(d.f==='nl')return data.items.filter(x=>!x.includes('id="pasurams"')).map(x=>{
     if(!x.startsWith('<section')){const t=x.replace(/<[^>]+>/g,'');return {head:x.replace(/ id="[^"]*"/,''),name:t}}
     const k=/<div class="num">([^<]*)/.exec(x)[1].trim();
-    return {k,html:x.replace(/^<section[^>]*>/,'').replace(/<\/section>$/,'').replace('</div>',more+'</div>').replace(/class="blk mng men"/g,'class="blk mng me"').replace(/class="blk mng mkn"/g,'class="blk mng mk"')}});
+    return {k,html:x.replace(/^<section[^>]*>/,'').replace(/<\/section>$/,'').replace('</div>',more+'</div>').replace(/<span class="mk">/g,'<span class="bm">').replace(/class="blk mng men"/g,'class="blk mng me"').replace(/class="blk mng mkn"/g,'class="blk mng mk"')}});
   return [{k:'',html:`<div></div><div>${data.html}</div>`}]};
 const draw=list=>list.map((x,i)=>x.html===undefined?x.head.replace(/^<h(\d)/,`<h$1 id="i${i}"`):`<section class="verse" id="i${i}">${x.html}</section>`).join('');
 
@@ -93,9 +93,12 @@ const load=(id,n)=>{const k=`${id}/${n}`;if(DATA[k])return Promise.resolve(DATA[
 const FAM={
  sk:{base:['orig','kan'],hide:['dev','kan','iast','simp','vib','mk'],groups:[['Text',[['orig','Devanagari, as printed'],['dev','Devanagari, split'],['kan','Kannada, split'],['simp','English, split'],['iast','English IAST, split']]],['Understand',[['vib','Sandhi vibhajanam'],['me','Meaning in English'],['mk','Meaning in Kannada']]]],quick:[['orig','Original'],['dev','देवनागरी'],['kan','ಕನ್ನಡ'],['simp','English'],['vib','Sandhi'],['me','Meaning'],['mk','ಅರ್ಥ']]},
  tv:{base:['orig','korig'],hide:['iast','wm','lm','mk'],groups:[['Text',[['orig','Tamil, original'],['korig','Kannada, original'],['kan','Kannada, split'],['simp','English, split'],['iast','English IAST']]],['Understand',[['wm','Word by word'],['lm','Line by line'],['vm','Verse meaning'],['me','Meanings in English'],['mk','Meanings in Kannada'],['upa','Upanyāsam links']]]],quick:[['orig','தமிழ்'],['kan','ಕನ್ನಡ'],['simp','English'],['wm','Word meaning'],['lm','Line meaning'],['vm','Verse meaning']]},
- nl:{hide:['iast'],groups:[],quick:[]},tx:{hide:[],groups:[],quick:[]}};
-const fam=()=>{const d=DOCS[cur.id];if(d.f!=='nl')return FAM[d.f];const s=d.script==='dev'?['dev','Devanagari','देवनागरी']:['tam','Tamil','தமிழ்'];
-  return {base:[s[0],'kan'],hide:['iast'],groups:[['Text',[[s[0],s[1]],['kan','Kannada'],['simp','English'],...(s[0]==='dev'?[['iast','English IAST']]:[])]],['Understand',[['me','Meaning in English'],['mk','Meaning in Kannada']]]],quick:[[s[0],s[2]],['kan','ಕನ್ನಡ'],['simp','English'],['me','Meaning'],['mk','ಅರ್ಥ']]}};
+ nl:{hide:[],groups:[],quick:[]},tx:{hide:[],groups:[],quick:[]}};
+const fam=()=>{const d=DOCS[cur.id];if(d.f!=='nl')return FAM[d.f];const ac=d.script==='dev';
+  /* the printed text, then the split lines; the split Tamil or Devanagari is one tap away, like the split Devanagari of the stotras */
+  const T=ac?[['ata','Tamil, as printed'],['dev','Devanagari, split']]:[['pta','Tamil, as printed'],['pkn','Kannada, as printed'],['tam','Tamil, split']];
+  return {base:[T[0][0],'kan'],hide:['iast','pkn','tam','dev'],groups:[['Text',[...T,['kan','Kannada, split'],['simp','English, split'],...(ac?[['iast','English IAST']]:[])]],['Understand',[['me','Meaning in English'],['mk','Meaning in Kannada']]]],
+    quick:[[T[0][0],'தமிழ்'],ac?['dev','देवनागरी']:['tam','தமிழ் split'],['kan','ಕನ್ನಡ'],['simp','English'],['me','Meaning'],['mk','ಅರ್ಥ']]}};
 const all=()=>fam().groups.flatMap(g=>g[1].map(x=>x[0]));
 /* the Sanskrit choices made on the older pages carry over */
 if(!prefs.hide.sk){const o=store.get('sk-settings',null);if(o&&o.v===2&&Array.isArray(o.hide))prefs.hide.sk=o.hide.filter(k=>k!=='mean')}

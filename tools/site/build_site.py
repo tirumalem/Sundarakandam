@@ -16,7 +16,7 @@ Families of text, after the template the current page was made with:
   sk  tools/template.html (Sanskrit)      tv  tools/tiruppaavai/template.html (word meanings, upanyasam)
   nl  tools/naalayiram/template.html      tx  shown exactly as typed
 """
-import ast, base64, html, json, os, re, shutil
+import ast, atexit, base64, contextlib, glob, html, io, json, os, re, shutil, sys, tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
@@ -37,7 +37,7 @@ def js(o):
     return json.dumps(o, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
 
 
-def lists():
+def index_lists():
     out = {}
     for n in ast.parse(read('tools/index_pages.py')).body:
         if isinstance(n, ast.Assign) and isinstance(n.value, ast.List):
@@ -45,34 +45,14 @@ def lists():
     return out
 
 
-# The stotras by category: key, name, texts. Every stotra is in exactly one category of DEITY (checked in main);
-# KIND lists some of them again by the kind of text. To move a stotra, move its page name here.
-DEITY = [
-    ('rama', 'Rama', 'raghuvira-gadyam paramartha-stuti'),
-    ('hanuman', 'Hanuman', 'hanuman-chalisa hanuman-ashtottara hanuman-prarthana anjaneya-mangalashtakam hanuman-dvadasha-nama '
-                           'hanumat-pancharatnam apaduddharana-hanumat-stotram maaruti-raaya dehi-mangalam'),
-    ('vishnu', 'Vishnu and his avataras', 'vishnu-sahasranamam dashavatara-stotram hayagriva-stotram kamasika-ashtakam '
-                                          'mangalashasanam divyadesha-mangalashasanam'),
-    ('krishna', 'Krishna', 'krishna-ashtottara gopala-vimshati'),
-    ('lakshmi', 'Lakshmi and Bhudevi', 'sri-stuti chatusloki bhu-stuti'),
-    ('goda', 'Goda (Andal)', 'goda-stuti goda-ashtottara goda-chatusloki'),
-    ('ranganatha', 'Ranganatha of Srirangam', 'ranganatha-stotram sriranga-gadyam bhagavad-dhyana-sopanam abhiti-stavam nyasa-tilakam'),
-    ('srinivasa', 'Srinivasa of Tirumala', 'srinivasa-gadyam daya-shatakam'),
-    ('kshetra', 'Kanchi and other divya desams', 'varadaraja-panchashat nyasa-dashakam ashtabhuja-ashtakam vegasetu-stotram '
-                                                 'saranagati-dipika devanayaka-panchashat achyuta-shatakam dehalisha-stuti'),
-    ('sudarshana', 'Sudarshana and Garuda', 'sudarshanashtakam shodashayudha-stotram garuda-panchashat garuda-dandakam'),
-    ('surya', 'Surya', 'aditya-hridayam'),
-    ('acharya', 'Alvars and acharyas', 'parankusha-ashtakam yatiraja-saptati desika-mangalam'),
-    ('surrender', 'Surrender and detachment', 'saranagati-gadyam vaikuntha-gadyam nyasa-vimshati vairagya-panchakam'),
-]
-KIND = [
-    ('names', 'Sacred names', 'vishnu-sahasranamam krishna-ashtottara goda-ashtottara hanuman-ashtottara hanuman-dvadasha-nama'),
-    ('gadyams', 'Gadyams and prose', 'saranagati-gadyam sriranga-gadyam vaikuntha-gadyam raghuvira-gadyam srinivasa-gadyam garuda-dandakam'),
-    ('saranagati', 'Saranagati', 'saranagati-gadyam nyasa-dashakam nyasa-vimshati nyasa-tilakam saranagati-dipika'),
-    ('mangalam', 'Mangalam', 'mangalashasanam divyadesha-mangalashasanam anjaneya-mangalashtakam desika-mangalam dehi-mangalam'),
-]
+# The stotras by category are the prapatti.com lists in stotras/. The headings the 36 categories stand under here,
+# each with the first category of its run, and this site's own texts that prapatti.com does not list:
+HEADS = [('Deities', 'hayagriva'), ('Alvars', 'poigai-azhvar'), ('Acharyas, ashrams and poets', 'ramanuja'), ('Kinds of stotra', 'suprabhatam')]
+EXTRA = {'rama': 'sankshepa-ramayanam sundarakandam rama-pattabhishekam', 'hanuman': 'hanuman-prarthana maaruti-raaya dehi-mangalam'}
+MORE = ('more', 'Other stotras', 'vishnu-sahasranamam aditya-hridayam')
 
 DOCS = {}
+PLAIN = []  # verses shown without hyphens, because the split does not match the print letter for letter
 
 
 def put(id, fam, title, parts, info, sub='', unit='Part', count='verses', **more):
@@ -91,13 +71,14 @@ def note_foot(h):
 
 # The split lines show a hyphen where the printed text has no space ("say it together")
 MARKS = re.compile(r'[।॥|०-९0-9,]')
-VOWEL = dict(zip('आइईउऊऋॠएऐओऔ', 'ािीुूृॄेैोौ'), अ='')
+VOWEL = dict(zip('आइईउऊऋॠएऐओऔ', 'ािीुूृॄेैोौ'), अ='', ऎ='ॆ', ऒ='ॊ')
 
 
 def together(v):
     """For each pada, one mark per gap of the split: '1' if the printed verse has no space there, else '0'."""
-    clean = lambda t: squash(MARKS.sub('', t))
-    printed = clean(' '.join(v['o']).replace('⋆', ' '))  # the star is a breath in the gadyams
+    clean = lambda t: squash(MARKS.sub('', t).replace('.', ''))
+    # the star is a breath in the gadyams; (ka), (kha) number the dohas of the Ramacharitamanasa
+    printed = clean(re.sub(r'\([a-zṅñ]+\)', '', ' '.join(v['o']).replace('⋆', ' ')))
     spaces, x = set(), 0
     for ch in printed:
         if ch == ' ': spaces.add(x)
@@ -119,7 +100,7 @@ def together(v):
     return out
 
 
-def sk_page(file, id):
+def sk_page(file, id, strict=True):
     h = read(file)
     data, _ = DEC.raw_decode(h[h.index('const SARGAS=') + 13:])
     h1 = untag(re.search(r'<h1>(.*?)<small', h, re.S).group(1))
@@ -129,7 +110,12 @@ def sk_page(file, id):
     prose = 'p.map((l,i)' in h
     for s in data:
         for v in s['verses']:
-            v['h2'] = together(v)
+            try:
+                v['h2'] = together(v)
+            except AssertionError:
+                if strict: raise
+                PLAIN.append(f"{id} {s['n']}.{v.get('vn')}")
+                continue
             for d, e, k in zip(v['d'], v['e'], v['h2']):  # the English lines have the same gaps
                 assert re.sub(r' [।॥]+$', '', d).count(' ') == re.sub(r' \|+$', '', e).count(' ') == len(k), d
     verse = re.search(r"\$\{k===''\?[^:]*:`(\w+) \$\{", h).group(1)
@@ -141,7 +127,7 @@ def sk_page(file, id):
         label = f"Sarga {s['n']}" if sarga else s['t']
         parts.append((label, dict(n=s['n'], name=s['name'], verses=s['verses']), c))
     put(id, 'sk', h1, parts, info, sub, unit='Sarga' if sarga else 'Part', count=many, prose=prose, verse=verse, hy=True,
-        numbered=sarga or len(data) > 1, nasal=file == 'hanuman-chalisa.html',
+        numbered=sarga or len(data) > 1, bare=f'<span>${{k===\'\'?`Part ${{n}}`:`{verse} ${{k}}`}}' in h, nasal="$1ँ'" in h, tamil='ऴ/g' in h, words='>Word split<' in h,
         dot="ḥ(,?" in h, first=data[0]['n'])
 
 
@@ -195,6 +181,94 @@ def tx_page(file, id):
     f = re.search(r'<footer>(.*?)</footer>', h, re.S)
     title = untag(re.search(r'<h1>(.*?)</h1>', h, re.S).group(1))
     put(id, 'tx', title, [(title, dict(html=body.strip()), 0)], dict(note='', foot=squash(f.group(1)) if f else ''), count='lines')
+
+
+def page_again(slug):
+    """Build the page of one text of data/prapatti in a temporary folder, as tools/prapatti_site.py does."""
+    sys.path.insert(0, os.path.join(ROOT, 'tools'))
+    import build, prapatti_site, stotra
+    tmp = tempfile.mkdtemp()
+    atexit.register(shutil.rmtree, tmp, True)
+    d = os.path.join(tmp, 'data/prapatti', slug)
+    shutil.copytree(os.path.join(ROOT, 'data/prapatti', slug), d)
+    os.makedirs(os.path.join(tmp, 'stotras'))
+    P = []
+    for t in sorted(glob.glob(d + '/part-*.txt')):
+        with contextlib.redirect_stdout(io.StringIO()):
+            stotra.convert(t)
+        P.append(json.load(open(t[:-4] + '.json', encoding='utf-8')))
+    meta = json.load(open(d + '/text.json', encoding='utf-8'))
+    meta.update(slug=slug, parts=len(P), verses=sum(v.get('vn') != '' for p in P for v in p['verses']),
+                lines=sum(len(p['verses']) for p in P))
+    with contextlib.redirect_stdout(io.StringIO()):
+        build.build(prapatti_site.page_for(meta), tmp)
+    print('built again from data/prapatti:', slug)
+    return os.path.join(tmp, 'stotras', slug + '.html')
+
+
+def stotra_lists(works, own):
+    """The prapatti.com categories and folders: {key: {name, items}}; builds the texts they list.
+    An item is a text id, or {to: page} into a text, {list: folder} or {url: PDF}, with en and what."""
+    lists, folders = {}, []
+
+    def spot(u):
+        """../naalayiram/WORK-prapatti-2.html#p151 is part 2, at the number printed beside that pasuram"""
+        f, _, p = u.partition('#')
+        if f == '../naalayiram/index.html': return 'index.html#prabandham'
+        if f == '../sundarakandam-index.html': return 'index.html#sundara'
+        m = re.fullmatch(r'\.\./naalayiram/(.+)-(acharya|prapatti)(?:-(\d+))?\.html', f)
+        id, part = f'{m.group(1)}.{m.group(2)}', int(m.group(3) or 1)
+        assert part <= len(DOCS[id]['parts']), u
+        if not p: return f'read.html#{id}/{part}'
+        k = re.search(rf'<section class="verse" id="{p}"><div class="num">([^<]*)', read(f[3:])).group(1).strip()
+        return f'read.html#{id}/{part}/{k}'
+
+    def add(key, name):
+        h = read(f'stotras/{key}.html')
+        m = h[h.index('<main'):h.index('</main>')]
+        cards = re.findall(r'<a class="card([^"]*)" href="([^"]+)"[^>]*>(.*?)</a>', m, re.S)
+        assert len(cards) == m.count('class="card'), key
+        items = []
+        for cls, u, c in cards:
+            g = lambda k: (lambda x: untag(x.group(1)) if x else '')(re.search(k, c, re.S))
+            h2, kn, en, what = g(r'<h2>(.*?)</h2>'), g(r'class="kn">(.*?)</p>'), g(r'class="en">(.*?)</p>'), g(r'class="what">(.*?)</p>')
+            if 'folder' in cls:
+                items.append(dict(list=u[:-5], en=h2, what=what))
+                if u[:-5] not in lists and u[:-5] not in folders: folders.append(u[:-5])
+            elif u.startswith('http'):
+                items.append(dict(url=u, en=h2, what=what))
+            elif u.startswith('../') and u[3:-5] in own:
+                items.append(u[3:-5])
+            elif u.startswith('../'):
+                items.append(dict(to=spot(u), en=h2, what=re.sub(r' · (Naalaayiram|chanting) page$', '', what)))
+            else:
+                id = u[:-5]
+                if id not in works:
+                    page = 'stotras/' + u
+                    if 'const SARGAS=' not in read(page):  # a list with the same name was written over it
+                        page = page_again(id)
+                    sk_page(page, id, strict=False)
+                    works[id] = dict(h=h2 if en else '', kn=kn, en=en or h2, what=what, group='Stotras', docs=[[id, '']])
+                items.append(id)
+        lists[key] = dict(name=name or untag(re.search(r'<h1>(.*?)</h1>', h, re.S).group(1)), items=items)
+
+    first = {k: head for head, k in HEADS}
+    heads = []
+    for f, name in re.findall(r'<a class="card" href="([^"]+)">\s*<h2>(.*?)</h2>', read('stotras/index.html')):
+        k = f[:-5]
+        if k in first: heads.append([first[k], []])
+        heads[-1][1].append(k)
+        add(k, html.unescape(name))
+    while folders:
+        add(folders.pop(0), '')
+    for k, t in EXTRA.items():
+        lists[k]['items'] += t.split()
+    lists[MORE[0]] = dict(name=MORE[1], items=MORE[2].split())
+    heads[-1][1].append(MORE[0])
+    listed = {i for l in lists.values() for i in l['items'] if isinstance(i, str)}
+    built = {f[:-5] for f in os.listdir(os.path.join(ROOT, 'stotras')) if f.endswith('.html')} - {'index'} - set(lists)
+    assert built <= listed, built - listed
+    return lists, heads
 
 
 def main():
@@ -267,22 +341,23 @@ def main():
     built = {os.path.basename(p) for p in os.listdir(os.path.join(ROOT, 'naalayiram')) if p.endswith('.html')} - {'index.html'}
     assert used == built, built ^ used
 
-    L = lists()
+    L = index_lists()
     ids = lambda name: [r[1][:-5] for r in L[name]]
     coll = [['sundara', 'Sundara Kandam', ids('SUNDARA')], ['dhanur', 'Dhanur Masam', ids('DHANUR')],
             ['hanuman', 'Hanuman', ids('HANUMAN')], ['desika', 'Swami Desika', ids('DESIKA')],
             ['prabandham', 'Divya Prabandham', order + [i for i, w in works.items() if w['group'] == 'Divya Prabandham' and i not in order]]]
     for c in coll:
         assert all(i in works for i in c[2]), c
-    cats = [[[k, name, t.split()] for k, name, t in group] for group in (DEITY, KIND)]
-    placed = [i for c in cats[0] for i in c[2]]
+    own = set(works)
     stotras = [i for i, w in works.items() if w['group'] != 'Divya Prabandham' and i not in ids('SUNDARA')]
-    assert sorted(placed) == sorted(stotras), set(placed) ^ set(stotras)
-    assert all(i in stotras for c in cats[1] for i in c[2])
-    write('catalog.js', f'const DOCS={js(DOCS)};\nconst WORKS={js(works)};\nconst COLLECTIONS={js(coll)};\nconst CATEGORIES={js(cats)};\n')
+    lists, heads = stotra_lists(works, own)
+    listed = {i for l in lists.values() for i in l['items'] if isinstance(i, str)}
+    assert set(stotras) <= listed, set(stotras) - listed
+    write('catalog.js', f'const DOCS={js(DOCS)};\nconst WORKS={js(works)};\nconst COLLECTIONS={js(coll)};\nconst LISTS={js(lists)};\nconst HEADS={js(heads)};\n')
     size = lambda d: sum(os.path.getsize(os.path.join(a, f)) for a, _, fs in os.walk(d) for f in fs)
     print(len(works), 'texts,', len(DOCS), 'versions,', sum(len(d['parts']) for d in DOCS.values()), 'parts;',
           round(size(OUT) / 1e6, 1), 'MB; fonts', round(size(os.path.join(OUT, 'assets/fonts')) / 1e6, 2), 'MB')
+    print(len(lists), 'lists; no hyphens in', len(PLAIN), 'verses:', ', '.join(PLAIN))
 
 
 if __name__ == '__main__':
