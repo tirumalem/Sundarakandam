@@ -154,12 +154,23 @@ const parse=()=>{let [id,n,v]=decodeURIComponent(location.hash.slice(1)).split('
 const go=(id,n,v,push=true)=>{const h=`#${id}/${n}${v?'/'+v:''}`;if(location.hash===h)return route();if(push)history.pushState(null,'',h);else history.replaceState(null,'',h);route()};
 const short=id=>{const w=Object.values(WORKS).find(w=>w.docs.some(x=>x[0]===id));return w?w.en:DOCS[id].title};
 const partName=(d,n)=>{const p=d.parts[n-1];return d.f==='sk'&&d.unit==='Sarga'?`Sarga ${d.first+n-1}`:p[0]};
-const place=v=>{const i=v[0]==='~'?+v.slice(1):cur.list.findIndex(x=>x.k===v);return i>=0&&$('i'+i)};
+/* d2.1 is the heading of decad 2.1: the heading just before pasuram 2.1.1 */
+const place=v=>{if(v[0]==='d'){let i=cur.list.findIndex(x=>x.k===v.slice(1)+'.1');if(i>0&&cur.list[i-1].html===undefined)i--;return i>=0&&$('i'+i)}const i=v[0]==='~'?+v.slice(1):cur.list.findIndex(x=>x.k===v);return i>=0&&$('i'+i)};
 let turn=0;
 const redraw=()=>{const at=top_(),y=at&&at.getBoundingClientRect().top;cur.list=items(cur.id,cur.n,DATA[`${cur.id}/${cur.n}`]);$('verses').innerHTML=draw(cur.list);apply();if(at&&scrollY>5)hold($(at.id),y)};
 /* upanyasams and written meanings elsewhere, closed until tapped */
 const more_=l=>{if(!l)return'';const pdf=x=>x[0]==='PDF'||x[0]==='Page',ul=(h,a)=>a.length?`<h3>${h}</h3><ul>${a.map(([t,w,by,lang,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(w)}</a><span class="src">${esc([by,lang,t==='Page'?'':t==='PDF'?t:t+' on YouTube'].filter(Boolean).join(' · '))}</span></li>`).join('')}</ul>`:'';
   return `<details class="upl"><summary>Upanyasam and meanings<span>${l.length}</span></summary>${ul('Upanyasam',l.filter(x=>!pdf(x)))}${ul('Written meanings',l.filter(pdf))}</details>`};
+/* the versions of this text (acharya.org, prapatti.com, word meanings), beside its title; a switch keeps the pasuram.
+   The word-meaning page of Periya Thirumozhi has a part for each decad, the other two a part for each paththu */
+const versions=()=>{const w=Object.values(WORKS).find(w=>w.docs.some(x=>x[0]===cur.id));return w&&w.docs.length>1?w.docs:[]};
+const verPills=()=>{const v=versions();return v.length?`<div class="verp" role="group" aria-label="Version of the text"><span>Version</span>${v.map(([i,l])=>`<button class="pill" data-ver="${esc(i)}" aria-pressed="${i===cur.id}">${esc(l||'Text')}</button>`).join('')}</div>`:''};
+const toVersion=id=>{if(id===cur.id)return;const v=top_(),x=v&&scrollY>5&&cur.list[+v.id.slice(1)],a=DOCS[cur.id],b=DOCS[id];let k=x?x.k||(cur.list[+v.id.slice(1)+1]||{}).k||'':'',n=cur.n;
+  const w=Object.keys(WORKS).find(i=>WORKS[i].docs.some(d=>d[0]===id)),dec=typeof PRAB!=='undefined'&&PRAB[w]?PRAB[w].dec:[];
+  if(typeof PRAB!=='undefined'&&PRAB[w])store.set('ct-prab',(/\.\w+$/.exec(id)||[id])[0]);
+  if(a.parts.length!==b.parts.length){const at=k&&dec.findIndex(d=>k.startsWith(d[0]+'.'));
+    if(k&&at>=0)n=b.f==='tv'?at+1:dec[at][4];else n=a.f==='tv'&&dec[n-1]?(k=dec[n-1][0]+'.1',dec[n-1][4]):b.f==='tv'&&dec.length?dec.findIndex(d=>d[4]===n)+1:1}
+  go(id,Math.min(n,b.parts.length),k)};
 async function route(){
   const {id,n,v}=parse(),d=DOCS[id],my=++turn;
   if(id!==cur.id||n!==cur.n){
@@ -171,7 +182,7 @@ async function route(){
     $('verses').innerHTML=draw(cur.list);
     const nm=d.f==='sk'&&data.name&&d.unit==='Sarga'?`${data.name} · ${num(d.first+n-1,0x966).length?partName(d,n):''}`:d.parts.length>1?d.parts[n-1][0]:d.title;
     const c=d.parts[n-1][1];
-    $('ttl').innerHTML=`<h2>${esc(nm)}</h2><p>${[d.parts.length>1?esc(d.title):'',c?`${c} ${d.count}`:'',esc(d.sub)].filter(Boolean).join(' · ')}</p>${more_(d.links)}`;
+    $('ttl').innerHTML=`<h2>${esc(nm)}</h2><p>${[d.parts.length>1?esc(d.title):'',c?`${c} ${d.count}`:'',esc(d.sub)].filter(Boolean).join(' · ')}</p>${verPills()}${more_(d.links)}`;
     const opts=cur.list.map((x,i)=>x.html===undefined?`<option value="~${i}">${esc(x.name)}</option>`:x.k?`<option value="${esc(x.k)}">${esc(d.f==='sk'?d.verse+' '+x.k:/^T/.test(x.k)?'Taniyan '+x.k.slice(1):'Pāsuram '+x.k)}</option>`:'').join('');
     $('verse').innerHTML=opts;$('verse').hidden=!opts;
     const step=(m,l)=>m<1||m>d.parts.length?'<span></span>':`<button class="pill" data-go="${m}">${l==='<'?'‹ ':''}${esc(partName(d,m))}${l==='>'?' ›':''}</button>`;
@@ -199,7 +210,7 @@ function shell(d){
   const w=Object.values(WORKS).find(w=>w.docs.some(x=>x[0]===cur.id)),tamil=d.f==='tv'||d.f==='nl'||d.col;
   const b=F.base?F.base.map(k=>F.groups.flatMap(g=>g[1]).find(x=>x[0]===k)):[];
   $('disp').innerHTML=`<div class="dh1"><b>Display</b><button class="pill" data-close>Done</button></div><div class="dp">
-${w&&w.docs.length>1?`<h3>Version of the text</h3><div class="seg">${w.docs.map(([i,l])=>`<a class="pill${i===cur.id?' solid':''}" href="#${i}/1">${esc(l)}</a>`).join('')}</div>`:''}
+${versions().length?`<h3>Version of the text</h3><div class="seg">${versions().map(([i,l])=>`<button class="pill" data-ver="${esc(i)}" aria-pressed="${i===cur.id}">${esc(l||'Text')}</button>`).join('')}</div>`:''}
 <h3>Text size</h3><div class="seg"><button class="pill" data-fs="-0.1" aria-label="Smaller text">A−</button><button class="pill" data-fs="0" id="fs" aria-label="Default text size"></button><button class="pill" data-fs="0.1" aria-label="Larger text">A+</button></div>
 ${split?`<h3>Pronunciation help</h3><label class="ck"><input type="checkbox" data-lay>English right below each Kannada line</label><p>Pairs the split lines, so each Kannada phrase has its simple English under it.</p>`:''}
 ${F.groups.map(([g,l])=>`<h3>${g}</h3>${l.map(([k,t])=>`<label class="ck"><input type="checkbox" data-k="${k}">${t}</label>`).join('')}`).join('')}
@@ -291,6 +302,7 @@ document.addEventListener('change',e=>{const t=e.target;
   else if(t.id==='verse'){leave();const v=t.value;t.blur();go(cur.id,cur.n,v)}});
 addEventListener('keydown',e=>{if(e.target.closest('input,select,dialog')||e.metaKey||e.ctrlKey||e.altKey||document.querySelector('dialog[open]'))return;
   if(e.key==='ArrowRight'&&!$('next').disabled&&!$('next').hidden)go(cur.id,cur.n+1);if(e.key==='ArrowLeft'&&!$('prev').disabled&&!$('prev').hidden)go(cur.id,cur.n-1)});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-ver]');if(b){$('disp').close();toVersion(b.dataset.ver)}});
 addEventListener('popstate',route);addEventListener('hashchange',()=>{const p=parse();if(p.id!==cur.id||p.n!==cur.n)route()});
 addEventListener('resize',bar);
 if('scrollRestoration' in history)history.scrollRestoration='manual';

@@ -305,6 +305,36 @@ def nl_page(files, id):
     put(id, 'nl', title, parts, info, sub, unit='Paththu', count='pāsurams', script='dev' if 'acharya' in id else 'tam')
 
 
+def prabandham_map(works, order):
+    """For the Divya Prabandham section: each work with its author, its numbers in the 4,000 and its decads
+    [number, Kannada name, Tamil name, English name, part of the text, number in the 4,000 of its first pasuram]."""
+    out, after = {}, 1
+    for id in order:
+        versions = {}
+        for doc in [d[0] for d in works[id]['docs'] if d[0].endswith(('.acharya', '.prapatti'))]:
+            decads, seen = [], []
+            for n in range(1, len(DOCS[doc]['parts']) + 1):
+                t = open(os.path.join(OUT, 'texts', doc, f'{n}.js'), encoding='utf-8').read()
+                for x in json.loads(t[t.index(',') + 1:t.rindex(')')])['items']:
+                    h = re.match(r'<h3 class="dh" id="d[\d.]+">(.*?)</h3>', x)
+                    v = re.match(r'<section class="verse" id="p\d+"><div class="num">([\d.]+)<span>Naalaayiram (\d+)', x)
+                    if h:
+                        no, ta, kn, en = untag(h.group(1)).split(' · ')
+                        decads.append([no, kn, ta, en, n, after + len(seen)])
+                    elif v:
+                        seen.append(int(v.group(2)))
+                        want = f'{decads[-1][0]}.{seen[-1] - decads[-1][5] + 1}' if decads else str(seen[-1] - after + 1)
+                        assert v.group(1) == want, (doc, v.group(1), want)   # the start page works the address out this way
+            assert seen == list(range(after, after + len(seen))), doc
+            versions[doc] = (decads, len(seen))
+        a, b = versions.values()
+        assert [d[0] + str(d[4:]) for d in a[0]] == [d[0] + str(d[4:]) for d in b[0]] and a[1] == b[1], id
+        out[id] = dict(by=works[id]['what'].split(' · ')[0], nos=[after, after + b[1] - 1], dec=b[0])
+        after += b[1]
+    assert after == 4001, after
+    return out
+
+
 def tx_page(file, id):
     h = read(file)
     body = h[h.index('<main'):h.index('</main>')]
@@ -528,7 +558,7 @@ def main():
         used.update(files)
         base = re.sub(r'-(acharya|prapatti)(-\d+)?\.html$', '', files[0])
         docs = []
-        for ver, label in (('acharya', 'acharya.org text'), ('prapatti', 'prapatti.com text')):
+        for ver, label in (('acharya', 'acharya.org (Devanagari)'), ('prapatti', 'prapatti.com (Tamil)')):
             fs = ['naalayiram/' + f for f in files if f'-{ver}' in f]
             if fs:
                 nl_page(fs, f'{base}.{ver}')
@@ -538,7 +568,7 @@ def main():
         en, _, rest = line.partition(' · ')
         w = works.get(id) or dict(h=ta, kn=kn, en=en, docs=[])
         w['en'] = re.sub(r' \d+\.\d+–\d+\.\d+$', '', w['en'])
-        w.update(group='Divya Prabandham', sec=sec, what=rest, docs=w['docs'] + docs)
+        w.update(h=kn, kn=ta, group='Divya Prabandham', sec=sec, what=rest, docs=w['docs'] + docs)
         works.pop(id, None); works[id] = w; order.append(id)
     built = {os.path.basename(p) for p in os.listdir(os.path.join(ROOT, 'naalayiram')) if p.endswith('.html')} - {'index.html'}
     assert used == built, built ^ used
@@ -560,7 +590,8 @@ def main():
     texts = hashlib.sha256()
     for f in sorted(glob.glob(OUT + '/texts/**/*.js', recursive=True)):
         texts.update(open(f, 'rb').read())
-    write('catalog.js', f'const V="{texts.hexdigest()[:8]}";\nconst DOCS={js(DOCS)};\nconst WORKS={js(works)};\nconst COLLECTIONS={js(coll)};\nconst LISTS={js(lists)};\nconst HEADS={js(heads)};\n')
+    prab = prabandham_map(works, order)
+    write('catalog.js', f'const PRAB={js(prab)};\nconst V="{texts.hexdigest()[:8]}";\nconst DOCS={js(DOCS)};\nconst WORKS={js(works)};\nconst COLLECTIONS={js(coll)};\nconst LISTS={js(lists)};\nconst HEADS={js(heads)};\n')
     stamp()
     size = lambda d: sum(os.path.getsize(os.path.join(a, f)) for a, _, fs in os.walk(d) for f in fs)
     print(len(works), 'texts,', len(DOCS), 'versions,', sum(len(d['parts']) for d in DOCS.values()), 'parts;',

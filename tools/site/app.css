@@ -46,6 +46,15 @@ a{color:var(--red)}
 .list em{display:block;font-style:normal;font-size:15px;color:var(--soft)}
 .vers{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;position:relative;z-index:1}
 .vers .pill{min-height:44px;padding:0 14px;font-weight:500}
+.goto{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:16px 0 0}.goto label{font-weight:600}
+.goto input{width:8em;height:44px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);padding:0 12px;font-size:17px}
+.nb{white-space:nowrap}.tabs{margin-top:16px}.four{margin-top:16px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.thou{scroll-margin-top:80px;margin-top:34px}
+.thou h2{margin:0;background:var(--panel);border-left:5px solid var(--red);border-radius:0 12px 12px 0;padding:12px 16px;font:600 24px/1.35 var(--deva);overflow-wrap:anywhere}
+.thou h2 span,.thou h2 small{display:block;font:600 15px/1.5 var(--ui);color:var(--red)}.thou h2 small{font-weight:400;color:var(--soft)}
+.list.one{grid-template-columns:minmax(0,1fr)}
+.verp{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0 0}.verp span{font-size:15px;color:var(--soft)}
+.pth{font:600 17px/1.3 var(--ui);margin:22px 0 8px}
 .foot{color:var(--soft);font-size:15px;padding-top:30px;padding-bottom:50px}
 
 /* reader */
@@ -142,7 +151,7 @@ dialog::backdrop{background:#0003}
 #sheet{display:none}
 @media(max-width:900px){.r1{flex-wrap:wrap;gap:6px 8px}.r1 h1{text-align:left}.r1 .nav{flex:1 0 100%}.r1 .nav select{flex:1;max-width:none}}
 @media(max-width:640px){
- .cats{grid-template-columns:1fr 1fr}.cats a{padding:10px 12px}
+ .cats,.four{grid-template-columns:1fr 1fr}.cats a{padding:10px 12px}
  .r1 h1{font-size:17px}.r1 .ib{padding:0 10px}.r1 .home{font-size:22px;min-width:32px}.r1 .home span{display:none}
  .verse{grid-template-columns:minmax(0,1fr);padding:20px 0}.num{display:flex;align-items:baseline;gap:12px;margin-bottom:8px}.num .more{margin-left:auto}.num span{margin:0}
  dialog{height:auto;max-height:78dvh;margin:auto 0 0;width:100vw;border-radius:18px 18px 0 0}
