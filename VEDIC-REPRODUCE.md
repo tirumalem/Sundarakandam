@@ -33,5 +33,5 @@ The format of an annotated piece is described at the top of `tools/vedic_check.p
 `tools/vedic.py`. Edit `data/vedic/SLUG/text.txt` to correct a text, then run the site builder.
 
 Long texts are split into sections at the print's summary lines, labelled by the anuvaka numbers those carry. Bhu
-Suktam, Pancha Suktam and Taittiriya Upanishad are also in the stotra lists (without svara marks); the Vedic pages of
-these three have the ID `veda-SLUG`.
+Suktam, Pancha Suktam and Taittiriya Upanishad are also in the stotra lists (without svara marks); the site shows the
+page with the marks in every list.

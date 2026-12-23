@@ -440,7 +440,8 @@ def text_links(works):
 
 
 def vedic_texts(works):
-    """The Vedic texts of prapatti.com, in its order: a page for each text in data/vedic, else its PDF."""
+    """The Vedic texts of prapatti.com, in its order: a page for each text in data/vedic, else its PDF. A few are in the
+    stotra lists too, without svara marks: the page made here takes that one's place, so every link has the marks."""
     items = []
     for t in json.load(open(os.path.join(ROOT, 'data/vedic/catalog.json'), encoding='utf-8')):
         slug = t['file']
@@ -449,8 +450,6 @@ def vedic_texts(works):
             items.append(dict(url=f'https://www.prapatti.com/slokas/sanskrit/{slug}.pdf', en=t['name'], what='Devanagari PDF on prapatti.com'))
             continue
         head, verses = vedic.read(src)
-        # a few of these are also in the stotra lists, without svara marks: that page keeps the plain name
-        doc = f'veda-{slug}' if os.path.isdir(os.path.join(ROOT, 'data/prapatti', slug)) else slug
         for v in verses:
             v['h2'] = together(v)
         name = vedic.dv(head['name'])
@@ -467,10 +466,10 @@ def vedic_texts(works):
             vs = [{k: x for k, x in v.items() if k != 'pt'} for v in verses if v['pt'] == i]
             parts.append((label, dict(n=i + 1, name=name, verses=vs), sum(v['vn'] != '' for v in vs)))
         unit = 'Anuvaka' if any('Anuvaka' in label for label in labels) else 'Part'
-        put(doc, 'sk', f'{name} · {kn}', parts, info, head['sub'], unit=unit, count='mantras', prose=True, verse='Mantra', hy=True,
+        put(slug, 'sk', f'{name} · {kn}', parts, info, head['sub'], unit=unit, count='mantras', prose=True, verse='Mantra', hy=True,
             numbered=False, bare=False, nasal=False, tamil=False, words=False, col=False, dot=False, first=1, svara=True)
-        works[doc] = dict(h=name, kn=kn, en=head['title'], what=head['what'], group='Vedic texts', docs=[[doc, '']])
-        items.append(doc)
+        works[slug] = dict(h=name, kn=kn, en=head['title'], what=head['what'], group='Vedic texts', docs=[[slug, '']])
+        items.append(slug)
     return dict(name='Vedic texts', items=items)
 
 
