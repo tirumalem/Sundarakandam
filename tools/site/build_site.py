@@ -16,7 +16,7 @@ Families of text, after the template the current page was made with:
   sk  tools/template.html (Sanskrit)      tv  tools/tiruppaavai/template.html (word meanings, upanyasam)
   nl  tools/naalayiram/template.html      tx  shown exactly as typed
 """
-import ast, atexit, base64, contextlib, glob, html, io, json, os, re, shutil, sys, tempfile
+import ast, atexit, base64, contextlib, glob, hashlib, html, io, json, os, re, shutil, sys, tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
@@ -35,6 +35,17 @@ def write(path, text):
     p = os.path.join(OUT, path)
     os.makedirs(os.path.dirname(p), exist_ok=True)
     open(p, 'w', encoding='utf-8').write(text)
+
+
+def stamp():
+    """Add ?v=... to the addresses of the scripts and styles, from their content, so that a browser that saved the
+    files of an earlier version loads the new ones."""
+    def v(m):
+        data = open(os.path.join(OUT, m.group(2)), 'rb').read()
+        return f'{m.group(1)}"{m.group(2)}?v={hashlib.sha256(data).hexdigest()[:8]}"'
+    for f in glob.glob(OUT + '/*.html'):
+        s = open(f, encoding='utf-8').read()
+        write(os.path.basename(f), re.sub(r'(src=|href=)"((?:assets/)?[\w-]+\.(?:js|css))"', v, s))
 
 
 def js(o):
@@ -465,7 +476,11 @@ def main():
     listed = {i for l in lists.values() for i in l['items'] if isinstance(i, str)}
     assert set(stotras) <= listed, set(stotras) - listed
     lists['vedic'] = vedic_texts(works)
-    write('catalog.js', f'const DOCS={js(DOCS)};\nconst WORKS={js(works)};\nconst COLLECTIONS={js(coll)};\nconst LISTS={js(lists)};\nconst HEADS={js(heads)};\n')
+    texts = hashlib.sha256()
+    for f in sorted(glob.glob(OUT + '/texts/**/*.js', recursive=True)):
+        texts.update(open(f, 'rb').read())
+    write('catalog.js', f'const V="{texts.hexdigest()[:8]}";\nconst DOCS={js(DOCS)};\nconst WORKS={js(works)};\nconst COLLECTIONS={js(coll)};\nconst LISTS={js(lists)};\nconst HEADS={js(heads)};\n')
+    stamp()
     size = lambda d: sum(os.path.getsize(os.path.join(a, f)) for a, _, fs in os.walk(d) for f in fs)
     print(len(works), 'texts,', len(DOCS), 'versions,', sum(len(d['parts']) for d in DOCS.values()), 'parts;',
           round(size(OUT) / 1e6, 1), 'MB; fonts', round(size(os.path.join(OUT, 'assets/fonts')) / 1e6, 2), 'MB')

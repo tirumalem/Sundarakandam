@@ -151,9 +151,6 @@ dialog::backdrop{background:#0003}
  body>*:not(#sheet){display:none!important}#sheet{display:block}
  .more,.upa{display:none!important}.verse{break-inside:avoid;grid-template-columns:72px minmax(0,1fr)}.sheet-part+.sheet-part{break-before:page}
  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
-.pdf{width:740px;padding:0 10px;background:#fff;color:#111;--bg:#fff;--ink:#111;--soft:#555;--red:#a8141a;--panel:#f6efe4;--line:#d9c9b5}
-.pdf .more,.pdf .upa{display:none}.pdf .verse{content-visibility:visible;break-inside:avoid}
-.offstage{position:fixed;left:-10000px;top:0;width:760px;overflow:hidden}
 /* compact print: no headings, small gaps, short lines side by side */
 .cp.cp.cp .ttl{margin:0 0 4px}.cp.cp.cp .ttl h2{font-size:22px}.cp.cp.cp .ttl p{font-size:12px;margin:0}
 .cp.cp.cp .verse{grid-template-columns:34px minmax(0,1fr);gap:0 8px;padding:5px 0;margin:0}

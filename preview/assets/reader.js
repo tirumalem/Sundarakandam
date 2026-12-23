@@ -94,7 +94,7 @@ const weave=root=>root.querySelectorAll('.verse').forEach(v=>{
 const DATA=window.OFFLINE||{},wait={};
 window.T=(k,v)=>{DATA[k]=v};
 const load=(id,n)=>{const k=`${id}/${n}`;if(DATA[k])return Promise.resolve(DATA[k]);
-  return wait[k]||(wait[k]=new Promise((ok,no)=>{const s=document.createElement('script');s.src=`texts/${k}.js`;s.onload=()=>{s.remove();ok(DATA[k])};s.onerror=()=>{s.remove();delete wait[k];no(new Error('load'))};document.head.append(s)}))};
+  return wait[k]||(wait[k]=new Promise((ok,no)=>{const s=document.createElement('script');s.src=`texts/${k}.js?v=${V}`;s.onload=()=>{s.remove();ok(DATA[k])};s.onerror=()=>{s.remove();delete wait[k];no(new Error('load'))};document.head.append(s)}))};
 
 /* ---- what can be shown ---- */
 const FAM={
@@ -212,7 +212,7 @@ ${tamil?`<h3>Sound colours</h3>${set('col',[['on','Colours'],['off','Plain']])}`
 <h3>Layout</h3>${set('pr',[['normal','Normal'],['compact','Compact']])}<p>Compact: smaller text, small gaps and no heading above each block, so more fits on a page.</p>
 <p>Both use the scripts, meanings, split and text size now on the page.</p>
 <div class="stack"><button class="pill solid" id="doPrint">Print, or save as PDF</button>
-<button class="pill" id="doPdf">Download PDF</button><button class="pill" id="doHtml"${file?' hidden':''}>Download print-ready page</button><button class="pill" id="doOff"${file||window.OFFLINE?' hidden':''}>Download offline copy</button></div>
+<p>To get a PDF, choose “Save as PDF” in the print window. On an iPhone, tap Share there, then Save to Files.</p><button class="pill" id="doHtml"${file?' hidden':''}>Download print-ready page</button><button class="pill" id="doOff"${file||window.OFFLINE?' hidden':''}>Download offline copy</button></div>
 <p id="msg" role="status">The offline copy is one file with this whole text and every option. It opens in any browser without internet.</p></div>`;
 }
 
@@ -249,11 +249,6 @@ const jobs={
     if(scope==='all'&&n>300&&!confirm(`The whole text is ${n.toLocaleString('en')} ${DOCS[cur.id].count}, so the PDF will be very long. To make it shorter, turn off the scripts you do not need first. Continue?`))return;
     const s=$('sheet');s.replaceChildren(await sheet(scope));let p=$('page');if(!p){p=document.createElement('style');p.id='page';document.head.append(p)}p.textContent=PAGE();
     await document.fonts.ready;$('save').close();window.print()},
-  async doPdf(scope){if(scope==='all'&&DOCS[cur.id].parts.length>1){msg('A PDF download holds one part at a time. For the whole text, use Print and choose Save as PDF.');return}
-    msg('Preparing the PDF…');
-    if(!window.html2pdf)await new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js';s.onload=ok;s.onerror=()=>no(new Error('pdf'));document.head.append(s)});
-    const box=await sheet(scope);box.className='pdf';const st=document.createElement('div');st.className='offstage';st.append(box);document.body.append(st);await document.fonts.ready;
-    try{const blob=await html2pdf().set({margin:[12,12,14,12],image:{type:'jpeg',quality:0.95},html2canvas:{scale:2,backgroundColor:'#ffffff',scrollX:0,scrollY:0,windowWidth:800},jsPDF:{unit:'mm',format:$('paper').value.toLowerCase(),orientation:'portrait'},pagebreak:{mode:['css'],avoid:'.verse'}}).from(box).outputPdf('blob');file(fname(scope,'pdf'),blob);msg('Saved '+fname(scope,'pdf')+'.')}finally{st.remove()}},
   async doHtml(scope){msg('Preparing the page…');const b=await sheet(scope);file(fname(scope,'html'),`${HEAD(short(cur.id))}${await styles()}<style>${PAGE()}:root{--fs:${prefs.fs}}body{max-width:780px;margin:24px auto;padding:0 16px}@media print{body>*:not(#sheet){display:block!important}body{margin:0;padding:0;max-width:none}}</style></head><body class="${document.body.className}">${b.outerHTML}</body></html>`,'text/html;charset=utf-8');msg('Saved. Open it and choose Print, then Save as PDF.')},
   async doOff(){msg('Preparing the offline copy…');const id=cur.id,d=DOCS[id],o={};for(let i=1;i<=d.parts.length;i++)o[`${id}/${i}`]=await load(id,i);
     const w=Object.entries(WORKS).find(([,w])=>w.docs.some(x=>x[0]===id));const J=x=>JSON.stringify(x).replace(/</g,'\\u003c');
@@ -280,7 +275,7 @@ document.addEventListener('click',e=>{
   else if(b.id==='prev')go(cur.id,cur.n-1);
   else if(b.id==='next')go(cur.id,cur.n+1);
   else if(b.id==='back'){const t=trail.pop();$('back').hidden=!trail.length;if(t)go(...t)}
-  else if(jobs[b.id]){b.disabled=true;jobs[b.id]($('scope').value).catch(x=>msg(x.message==='pdf'?'The PDF maker did not load. Check your connection, or use Print and choose Save as PDF.':'That did not work. Check your connection and try again.')).finally(()=>b.disabled=false)}
+  else if(jobs[b.id]){b.disabled=true;jobs[b.id]($('scope').value).catch(()=>msg('That did not work. Check your connection and try again.')).finally(()=>b.disabled=false)}
   else if(b.matches('a.pill'))$('disp').close();
 });
 document.addEventListener('change',e=>{const t=e.target;
