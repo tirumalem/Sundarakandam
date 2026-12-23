@@ -449,20 +449,28 @@ def vedic_texts(works):
             items.append(dict(url=f'https://www.prapatti.com/slokas/sanskrit/{slug}.pdf', en=t['name'], what='Devanagari PDF on prapatti.com'))
             continue
         head, verses = vedic.read(src)
+        # a few of these are also in the stotra lists, without svara marks: that page keeps the plain name
+        doc = f'veda-{slug}' if os.path.isdir(os.path.join(ROOT, 'data/prapatti', slug)) else slug
         for v in verses:
             v['h2'] = together(v)
         name = vedic.dv(head['name'])
-        kn = ''.join(chr(ord(c) + 0x380) if 'ँ' <= c <= '्' else c for c in name)
-        info = dict(note='The lines are the printed lines of the source, with their svara marks. The print numbers groups of about ten lines; here the '
+        kn = ''.join(chr(ord(c) + 0x380) if 'ँ' <= c <= '्' or '०' <= c <= '९' else c for c in name)
+        info = dict(note='The lines are the printed lines of the source, with their svara marks; the Devanagari and Kannada are written out '
+                         'from the transliteration in its English PDF. The print numbers groups of about ten lines; here the '
                          'lines are grouped by mantra, and the printed number stays at the end of its line. The sandhi lines show the words '
                          'without svaras, because each word alone has a different accent. ग्ं is the Yajurveda sound said “gum”. '
                          'The meanings were written by Claude and are not reviewed by a scholar; svaras are best learnt from a teacher.',
                     foot=f'Text: <a href="{html.escape(head["pdf"])}" target="_blank" rel="noopener">prapatti.com PDF</a>, prepared by Sunder Kidambi.')
-        n = sum(v['vn'] != '' for v in verses)
-        put(slug, 'sk', f'{name} · {kn}', [(head['title'], dict(n=1, name=name, verses=verses), n)], info, head['sub'], count='mantras',
-            prose=True, verse='Mantra', hy=True, numbered=False, bare=False, nasal=False, tamil=False, words=False, col=False, dot=False, first=1, svara=True)
-        works[slug] = dict(h=name, kn=kn, en=head['title'], what=head['what'], group='Vedic texts', docs=[[slug, '']])
-        items.append(slug)
+        labels = head['parts'] or [head['title']]
+        parts = []
+        for i, label in enumerate(labels):
+            vs = [{k: x for k, x in v.items() if k != 'pt'} for v in verses if v['pt'] == i]
+            parts.append((label, dict(n=i + 1, name=name, verses=vs), sum(v['vn'] != '' for v in vs)))
+        unit = 'Anuvaka' if any('Anuvaka' in label for label in labels) else 'Part'
+        put(doc, 'sk', f'{name} · {kn}', parts, info, head['sub'], unit=unit, count='mantras', prose=True, verse='Mantra', hy=True,
+            numbered=False, bare=False, nasal=False, tamil=False, words=False, col=False, dot=False, first=1, svara=True)
+        works[doc] = dict(h=name, kn=kn, en=head['title'], what=head['what'], group='Vedic texts', docs=[[doc, '']])
+        items.append(doc)
     return dict(name='Vedic texts', items=items)
 
 
