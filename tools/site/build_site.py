@@ -25,6 +25,7 @@ sys.path[:0] = [os.path.join(ROOT, 'tools')]
 sys.path.append(os.path.join(ROOT, 'tools/naalayiram'))   # last: it has a build.py of its own
 import build, prapatti_site, stotra, vedic
 import convert
+from printed import roman_kannada
 DEC = json.JSONDecoder()
 read = lambda p: open(os.path.join(ROOT, p), encoding='utf-8').read()
 squash = lambda s: re.sub(r'\s+', ' ', s).strip()
@@ -186,6 +187,11 @@ def sk_page(file, id, strict=True, tamil=None):
     sub = json.loads(m.group(1)) if m else ''
     info = dict(zip(('note', 'foot'), note_foot(h)))
     prose = 'p.map((l,i)' in h
+    if tamil is not None:  # the Sanskrit word कॢप्त in a text read by the Tamil letters
+        for s in data:
+            for v in s['verses']:
+                for k in 'ods':
+                    v[k] = [x.replace('क्ळ्प्त', 'कॢप्त') for x in v[k]]
     for s in data:
         for v in s['verses']:
             try:
@@ -242,6 +248,41 @@ def tv_page(file, id):
 SEC = re.compile(r'<h2 class="sh".*?</h2>|<h3 class="dh".*?</h3>|<section class="verse".*?</section>', re.S)
 
 
+def printed_kannada(roman):
+    """A line of the prapatti.com Roman print as their Kannada print writes it: ಂ for a final m and for a nasal
+    before a consonant of its own class, except after ರ್ and ೞ್ (ನೇರ್ನ್ದ, ವಾೞ್ನ್ದ)."""
+    t = roman_kannada(roman.replace('kḷp', 'kṛp')).replace('ಕೃಪ್ತ', 'ಕೢಪ್ತ') if 'kḷp' in roman else roman_kannada(roman)
+    return re.sub('(?<!ರ್)(?<!ೞ್)(?:ಮ್(?=[^\u0c80-\u0cff]|$)|ಙ್(?=[ಕ-ಘ])|ಞ್(?=[ಚ-ಝ])|ಣ್(?=[ಟ-ಢ])|ನ್(?=[ತ-ಧ])|ಮ್(?=[ಪ-ಭ]))', 'ಂ', t)
+
+
+def original_kannada(items, id):
+    """The original Kannada (block pkn) for every verse: prapatti.com prints it for the pasurams; the acharya.org
+    text gets the same print, and the taniyans get theirs from the Roman print."""
+    work, ver = id.split('.')
+    tan = json.loads(read(f'naalayiram/data/{work}.json'))
+    pp = tan.get('taniyans_pp') or []
+    print_ = {}
+    if ver == 'acharya':
+        for f in glob.glob(os.path.join(ROOT, f'naalayiram/{work}-prapatti*.html')):
+            for n, b in re.findall(r'<section class="verse" id="(p\d+)">.*?(<div class="blk pkn".*?</div>)', open(f, encoding='utf-8').read(), re.S):
+                print_[n] = b.replace('(as printed)', '(as printed, prapatti.com)')
+    out = []
+    for x in items:
+        m = re.match(r'<section class="verse" id="([pt])(\d+)"', x)
+        if m and m.group(1) == 't':
+            i = int(m.group(2)) - 1
+            if ver == 'acharya': i = tan['taniyans_ac'][i]['pp']
+            b = ''.join(f'<p class="ln">{html.escape(printed_kannada(l))}</p>' for l in pp[i]['pp'])
+            x = re.sub(r'(?=<div class="blk (?:tam|dev)")', f'<div class="blk pkn" lang="kn"><p class="lbl">ಕನ್ನಡ (original)</p>{b}</div>', x, count=1)
+        elif m and ver == 'acharya':
+            x = re.sub(r'(?=<div class="blk dev")', lambda _: print_['p' + m.group(2)], x, count=1)
+        elif m:  # their print has ಜೊ here (the Roman print has ñj); it was read as ಶೊ
+            x = re.sub(r'<div class="blk pkn".*?</div>', lambda b: re.sub('ಂಶ(?=[ೊೋ])', 'ಂಜ', b.group()), x, count=1, flags=re.S)
+        assert not m or x.count('class="blk pkn"') == 1, (id, x[:60])
+        out.append(re.sub('ಂಶ(?=[ೊೋ])', 'ಂಜ', x) if m and ver == 'acharya' else x)
+    return out
+
+
 def nl_page(files, id):
     parts, info, title, sub = [], None, '', ''
     for i, f in enumerate(files, 1):
@@ -253,7 +294,7 @@ def nl_page(files, id):
             info = dict(note=note, foot=foot)
             a = re.search(r'<h1>(.*?)<small>(.*?)</small>', h, re.S)
             title, sub = untag(a.group(1)), untag(a.group(2))
-        items = SEC.findall(m)
+        items = original_kannada(SEC.findall(m), id)
         # nothing of the text may be left behind
         assert sum(x.startswith('<section') for x in items) == m.count('<section'), f
         n = sum('id="p' in x[:60] for x in items if x.startswith('<section'))
@@ -268,6 +309,13 @@ def tx_page(file, id):
     h = read(file)
     body = h[h.index('<main'):h.index('</main>')]
     body = body[body.index('>') + 1:]
+    kn = json.loads(read('data/kannada/typed.json'))[id]
+
+    def both(m):
+        lines = [untag(l) for l in m.group(1).split('<br>')]
+        return (f'<div class="blk eng">{m.group()}</div><div class="blk korig" lang="kn"><p class="lbl">Kannada</p>'
+                + ''.join(f'<p>{kn[l]}</p>' for l in lines) + '</div>')
+    body = re.sub(r'<p class="st">(.*?)</p>', both, body, flags=re.S)
     f = re.search(r'<footer>(.*?)</footer>', h, re.S)
     title = untag(re.search(r'<h1>(.*?)</h1>', h, re.S).group(1))
     put(id, 'tx', title, [(title, dict(html=body.strip()), 0)], dict(note='', foot=squash(f.group(1)) if f else ''), count='lines')
