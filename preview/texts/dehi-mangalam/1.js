@@ -1,0 +1,1 @@
+T("dehi-mangalam/1",{"html":"<div class=\"wrap\">\n    <h2 class=\"hd\">Dehi Mangalam<\/h2>\n    <p class=\"st\">Dehi Mangalam, Vaidehi Mangalam (×2)<br>\nAkrura Varada, Dehi Mangalam<br>\nAnjaneya Varada, Dehi Mangalam<br>\nPanduranga Vittala, Dehi Mangalam<br>\nDehi Mangalam, Vaidehi Mangalam<\/p>\n  <\/div>","info":{"note":"","foot":""}});

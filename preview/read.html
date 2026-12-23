@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chanting text</title>
+<link rel="stylesheet" href="assets/fonts.css"><link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<header class="bar">
+  <div class="in r1">
+    <a class="home" href="index.html" aria-label="All texts">←<span>&nbsp;All texts</span></a>
+    <h1 id="name"></h1>
+    <button class="ib" id="dispBtn">Display</button>
+    <button class="ib" id="saveBtn">Print</button>
+    <div class="nav">
+      <button class="ib" id="prev" aria-label="Previous part">‹</button>
+      <select id="part" aria-label="Go to part"></select>
+      <select id="verse" aria-label="Go to verse"></select>
+      <button class="ib" id="next" aria-label="Next part">›</button>
+      <button class="ib" id="back" hidden>Back</button>
+    </div>
+  </div>
+  <div class="r2"><div class="in scroll" id="quick" role="group" aria-label="Show or hide"></div></div>
+</header>
+<main class="in">
+  <div class="ttl" id="ttl"></div>
+  <div class="key" id="key"></div>
+  <div id="verses"></div>
+  <div class="ends" id="ends"></div>
+  <div class="about" id="about"></div>
+</main>
+<dialog id="disp" aria-label="Display"></dialog>
+<dialog id="save" aria-label="Print or save"></dialog>
+<div id="sheet"></div>
+<script src="catalog.js"></script><script src="assets/common.js"></script><script id="app" src="assets/reader.js"></script>
+</body>
+</html>

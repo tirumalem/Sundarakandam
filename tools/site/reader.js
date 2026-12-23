@@ -1,0 +1,279 @@
+/* One reader for every text. Address: #TEXT/PART/VERSE, e.g. #sundarakandam/19/5 */
+{
+/* ---- text to HTML: the same rules as tools/template.html and tools/tiruppaavai/template.html ---- */
+const knBase=t=>[...t].map(c=>{const o=c.codePointAt(0);return (o>=0x0901&&o<=0x094D)||(o>=0x0966&&o<=0x096F)?String.fromCodePoint(o+0x380):c}).join('');
+const ECHO={ai:'i',au:'u','ā':'a','ī':'i','ū':'u',a:'a',i:'i',u:'u',e:'e',o:'o','ṛ':'i'};
+const simple=(t,d)=>{
+  t=t.replace(d.dot?/(ai|au|ā|ī|ū|a|i|u|e|o|ṛ)ḥ(,?\s*\|*\s*)$/:/(ai|au|ā|ī|ū|a|i|u|e|o|ṛ)ḥ(\s*\|*\s*)$/,(m,v,s)=>v+'ḥ'+ECHO[v]+s).replace(/ch|c/g,m=>m==='ch'?'chh':'ch').replace(/ā/g,'aa').replace(/ī/g,'ee').replace(/ū/g,'oo').replace(/ṛ/g,'ru').replace(/ṣ/g,'Sh').replace(/ś/g,'sh').replace(/ṃ/g,'m').replace(/ḥ/g,'h').replace(/ṭ/g,'T');
+  t=d.nasal?t.replace(/ḍ\u0323?/g,'D').replace(/\u0310/g,'n'):t.replace(/ḍ/g,'D');
+  return t.replace(/ṇ/g,'N').replace(/[ñṅ]/g,'n')};
+const num=(n,z)=>String(n).replace(/\d/g,d=>String.fromCodePoint(z+ +d));
+const nb=s=>s.replace(/ ([।॥|]+)/g,'\u00a0$1').replace(/([॥|]+) ([०-९0-9]+) ([॥|]+)/g,'$1\u00a0$2\u00a0$3');
+/* m: '0' where the Middle way closes the gap. h: '1' where the printed verse has no space, so the parts are said together */
+const pada=(t,m,h)=>nb(esc(t).split(' ').reduce((a,w,i)=>{if(!i)return w;const gap=h&&h[i-1]==='1'?'<span class="hy">-</span><span class="ns"> </span>':' ';return a+(m&&m[i-1]==='0'?`<span class="g">${gap}</span>`:gap)+w},''));
+const more='<button class="more" aria-expanded="false">Show all</button>';
+const sk=(v,i,data,d)=>{
+  const kn=d.nasal?t=>knBase(t.replace(/([िीेैोौई])ं(?=[\s,]|$)/g,'$1ँ')):knBase;
+  const lines=(p,f,k)=>d.prose?p.map((l,i)=>`<p class="ln">${pada(f(l),k&&k[i],v.h2&&v.h2[i])}</p>`).join(''):Array.from({length:p.length>>1},(_,x)=>2*x).map(i=>`<p class="ln"><span class="pd">${pada(f(p[i]),k&&k[i],v.h2&&v.h2[i])},</span> <span class="pd">${pada(f(p[i+1]),k&&k[i+1],v.h2&&v.h2[i+1])}</span></p>`).join('');
+  const plain=a=>a.map(l=>`<p>${nb(esc(l))}</p>`).join(''),same=x=>x;
+  const k=v.vn===undefined?i+1:v.vn,label=k===''?(d.numbered?`Part ${data.n}`:''):`${d.verse} ${d.numbered?data.n+'.':''}${k}`;
+  return {k:k===''?'':String(k),html:`<div class="num">${k===''?'':num(k,0x966)}<span>${label}${v.m?' · '+esc(v.m):''}</span>${more}</div><div>
+${v.h?`<p class="spk" lang="sa">${esc(v.h)} · <span lang="sa-Knda">${kn(v.h)}</span></p>`:''}
+<div class="blk orig" lang="sa"><p class="lbl">Devanagari (as printed)</p>${plain(v.o)}</div>
+<div class="blk dev" lang="sa"><p class="lbl">Devanagari (chanting split)</p>${lines(v.d,same,v.k)}</div>
+<div class="blk kan" lang="sa-Knda"><p class="lbl">Kannada (chanting split)</p>${lines(v.d,kn,v.k)}</div>
+<div class="blk iast" lang="sa-Latn"><p class="lbl">English (IAST, exact)</p>${lines(v.e,same,v.k)}</div>
+<div class="blk simp" lang="sa-Latn"><p class="lbl">English (simple)</p>${lines(v.e,x=>simple(x,d),v.k)}</div>
+${d.prose?'':`<div class="blk vib" lang="sa"><p class="lbl">Sandhi vibhajanam</p>${plain(v.s)}</div>`}
+<div class="blk mean"><p class="me"><b>English</b>${esc(v.me)}</p><p class="mk" lang="kn"><b>ಕನ್ನಡ</b>${esc(v.mk)}</p></div></div>`}};
+const yt=s=>'https://www.youtube.com/results?search_query='+encodeURIComponent(s).replace(/%20/g,'+');
+const UPA=(p,W)=>{const fill=t=>String(t).replace(/\{n\}/g,p.n).replace(/\{i\}/g,p.acharya_idx);
+  return W.links?W.links.map(([t,l,s,u])=>[t,fill(l),s,u==='koyil'?p.koyil:u.startsWith('yt:')?yt(fill(u.slice(3))):fill(u)]).filter(x=>x[3]):[
+  ['Text','Commentary on this pāsuram (English, from vyākhyānams and upanyāsams)','Raghuram Srinivasa Dāsan · divyaprabandham.koyil.org',p.koyil],
+  ['PDF',`Thiruppāvai commentary by Poundarikapuram Srīmad Āṇḍavan (whole book; find pāsuram ${p.n} in its contents)`,'English by Sri C.G. Balaji · sadagopan.org','https://www.sadagopan.org/ebook/pdf/Thiruppavai%20-%20CGB.pdf'],
+  ['PDF',`Thiruppāvai lectures by Sri U.Ve. Anbil Rāmaswāmy (whole book; find pāsuram ${p.n} in its contents)`,'sadagopan.org','https://sadagopan.org/ebook/pdf/Thiruppavai%20-%20AR%20Swamy.pdf'],
+  ['Video',`Velukkudi Krishnan upanyāsam, pāsuram ${p.n} (Tamil)`,'YouTube search, not one checked video',yt(`Velukkudi Krishnan Thiruppavai pasuram ${p.n}`)],
+  ['Video',`Dushyanth Sridhar upanyāsam, pāsuram ${p.n}`,'YouTube search, not one checked video',yt(`Dushyanth Sridhar Thiruppavai pasuram ${p.n}`)]]};
+const tv=(p,W)=>{
+  const mk=(a,b)=>`<span class="ac">${a}</span><span class="pp">${b}</span>`;
+  const marked=(cls,text)=>p.lines.map((l,i)=>{const last=i===p.lines.length-1,half=i+1===p.half;
+    const start=i===0&&p.twice?`<span class="rep">${mk('**','‡')}</span>`:'';
+    const end=last?` <span class="end">${mk(String(p.n),`‖ ${p.n} ‖`)}</span>`:` <span class="star">${half?mk('**','⋆'):mk('*','⋆')}</span>`;
+    return `<p class="${cls}${i%2?' ev':''}">${start}${text(l)}${end}</p>`+(half?'<div class="half"></div>':'')}).join('');
+  const chant=k=>marked('ln',l=>l[k].trim()),plain=k=>marked('pl',l=>esc(l[k]));
+  const none='<p class="src">Not written yet for this pāsuram. See the verse meaning and the links below.</p>';
+  const w=!p.lines[0].w?none:p.lines.map((l,i)=>`<div class="row"><span class="n">${i+1}</span><div>${l.w.map(([e,k,ge,gk])=>`<span class="w"><span class="k">${esc(k)}</span><span class="e">${esc(e)}</span><span class="ge">${esc(ge)}</span><span class="gk">${esc(gk)}</span></span>`).join('')}</div></div>`).join('');
+  const m=!p.lines[0].le?none:p.lines.map((l,i)=>`<div class="row"><span class="n">${i+1}</span><div><span class="le">${esc(l.le)}</span><span class="lk" lang="kn">${esc(l.lk)}</span></div></div>`).join('');
+  return {k:String(p.n),html:`<div class="num">${num(p.n,0xCE6)}<span>Pāsuram ${p.n}${p.twice?' · chanted twice':''}</span>${more}</div><div>
+<div class="blk orig ta" lang="ta"><p class="lbl">${p.sa?'Sanskrit':'Tamil'} (original)</p>${plain('ta')}</div>
+<div class="blk korig" lang="kn"><p class="lbl">Kannada (original, as printed)</p>${plain('ko')}</div>
+<div class="blk kan" lang="kn"><p class="lbl">Kannada (chanting split)</p>${chant('kn')}</div>
+<div class="blk simp" lang="ta-Latn"><p class="lbl">English (chanting split)</p>${chant('en')}</div>
+<div class="blk iast" lang="ta-Latn"><p class="lbl">English (IAST, as printed)</p>${plain('iast')}</div>
+<div class="blk wm"><p class="lbl">Word by word meaning</p>${w}</div>
+<div class="blk lm"><p class="lbl">Line by line meaning</p>${m}</div>
+<div class="blk mean vm"><p class="lbl">Verse meaning</p><p class="me"><b>English</b>${esc(p.me)}</p><p class="mk" lang="kn"><b>ಕನ್ನಡ</b>${esc(p.mk)}</p></div>
+<div class="blk upa"><p class="lbl">Upanyāsam</p><ul>${UPA(p,W).map(([t,l,s,u])=>`<li><span class="typ">${t}</span><a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a><span class="src">${esc(s)}</span></li>`).join('')}</ul></div></div>`}};
+/* a part as a list: {head} or {k, html} */
+const items=(id,n,data)=>{const d=DOCS[id];
+  if(d.f==='sk')return data.verses.map((v,i)=>sk(v,i,data,d));
+  if(d.f==='tv'){const W=data.info.work,few=d.parts.length===1&&data.heads.length>1;
+    return data.verses.flatMap((p,i)=>[...(few&&(i===0||data.verses[i-1].part!==p.part)?[{head:`<h3 class="sh">${esc(data.heads[p.part])}</h3>`,name:data.heads[p.part]}]:[]),tv(p,W)])}
+  if(d.f==='nl')return data.items.filter(x=>!x.includes('id="pasurams"')).map(x=>{
+    if(!x.startsWith('<section')){const t=x.replace(/<[^>]+>/g,'');return {head:x.replace(/ id="[^"]*"/,''),name:t}}
+    const k=/<div class="num">([^<]*)/.exec(x)[1].trim();
+    return {k,html:x.replace(/^<section[^>]*>/,'').replace(/<\/section>$/,'').replace('</div>',more+'</div>').replace(/class="blk mng men"/g,'class="blk mng me"').replace(/class="blk mng mkn"/g,'class="blk mng mk"')}});
+  return [{k:'',html:`<div></div><div>${data.html}</div>`}]};
+const draw=list=>list.map((x,i)=>x.html===undefined?x.head.replace(/^<h(\d)/,`<h$1 id="i${i}"`):`<section class="verse" id="i${i}">${x.html}</section>`).join('');
+
+/* "Kannada + English": the split line in Kannada with the simple English right below it, to help with pronunciation.
+   Where a line has two padas, each pada gets its own pair. Built from the two blocks, so the text is the same. */
+const weave=root=>root.querySelectorAll('.verse').forEach(v=>{
+  if(v.querySelector('.inter'))return;
+  const kan=v.querySelector('.blk.kan'),en=v.querySelector('.blk.simp');if(!kan||!en)return;
+  const ps=b=>[...b.querySelectorAll('p:not(.lbl)')],K=ps(kan),E=ps(en);if(K.length!==E.length)return;
+  const box=document.createElement('div');box.className='blk inter';box.innerHTML='<p class="lbl">Kannada and English (chanting split)</p>';
+  const cell=(b,s,kids,cls)=>{const d=document.createElement('div'),p=document.createElement('p');d.className=s;d.lang=b.lang;p.className=cls;p.append(...kids.map(x=>x.cloneNode(true)));d.append(p);return d};
+  K.forEach((k,i)=>{const g=document.createElement('div');g.className='lg'+(k.nextElementSibling?.className==='half'?' hv':'');
+    /* the comma after the first pada is a text node: keep it with its pada */
+    const cut=p=>{const out=[];[...p.childNodes].forEach(n=>{if(n.className==='pd'||!out.length)out.push([n]);else if(n.textContent.trim())out[out.length-1].push(n)});return out};
+    const two=k.querySelector(':scope>.pd')&&k.querySelectorAll('.pd').length===E[i].querySelectorAll('.pd').length;
+    const kc=two?cut(k):[[...k.childNodes]],ec=two?cut(E[i]):[[...E[i].childNodes]];
+    kc.forEach((x,j)=>{const c=document.createElement('div');c.className='pr';c.append(cell(kan,'kan',x,k.className),cell(en,'simp',ec[j],E[i].className));g.append(c)});
+    box.append(g)});
+  kan.before(box);kan.classList.add('wv');en.classList.add('wv')});
+
+/* ---- loading: each part is one small script, so pages also open straight from a folder ---- */
+const DATA=window.OFFLINE||{},wait={};
+window.T=(k,v)=>{DATA[k]=v};
+const load=(id,n)=>{const k=`${id}/${n}`;if(DATA[k])return Promise.resolve(DATA[k]);
+  return wait[k]||(wait[k]=new Promise((ok,no)=>{const s=document.createElement('script');s.src=`texts/${k}.js`;s.onload=()=>{s.remove();ok(DATA[k])};s.onerror=()=>{s.remove();delete wait[k];no(new Error('load'))};document.head.append(s)}))};
+
+/* ---- what can be shown ---- */
+const FAM={
+ sk:{base:['orig','kan'],hide:['dev','kan','iast','simp','vib','mk'],groups:[['Text',[['orig','Devanagari, as printed'],['dev','Devanagari, split'],['kan','Kannada, split'],['simp','English, split'],['iast','English IAST, split']]],['Understand',[['vib','Sandhi vibhajanam'],['me','Meaning in English'],['mk','Meaning in Kannada']]]],quick:[['orig','Original'],['dev','देवनागरी'],['kan','ಕನ್ನಡ'],['simp','English'],['vib','Sandhi'],['me','Meaning'],['mk','ಅರ್ಥ']]},
+ tv:{base:['orig','korig'],hide:['iast','wm','lm','mk'],groups:[['Text',[['orig','Tamil, original'],['korig','Kannada, original'],['kan','Kannada, split'],['simp','English, split'],['iast','English IAST']]],['Understand',[['wm','Word by word'],['lm','Line by line'],['vm','Verse meaning'],['me','Meanings in English'],['mk','Meanings in Kannada'],['upa','Upanyāsam links']]]],quick:[['orig','தமிழ்'],['kan','ಕನ್ನಡ'],['simp','English'],['wm','Word meaning'],['lm','Line meaning'],['vm','Verse meaning']]},
+ nl:{hide:['iast'],groups:[],quick:[]},tx:{hide:[],groups:[],quick:[]}};
+const fam=()=>{const d=DOCS[cur.id];if(d.f!=='nl')return FAM[d.f];const s=d.script==='dev'?['dev','Devanagari','देवनागरी']:['tam','Tamil','தமிழ்'];
+  return {base:[s[0],'kan'],hide:['iast'],groups:[['Text',[[s[0],s[1]],['kan','Kannada'],['simp','English'],...(s[0]==='dev'?[['iast','English IAST']]:[])]],['Understand',[['me','Meaning in English'],['mk','Meaning in Kannada']]]],quick:[[s[0],s[2]],['kan','ಕನ್ನಡ'],['simp','English'],['me','Meaning'],['mk','ಅರ್ಥ']]}};
+const all=()=>fam().groups.flatMap(g=>g[1].map(x=>x[0]));
+/* the Sanskrit choices made on the older pages carry over */
+if(!prefs.hide.sk){const o=store.get('sk-settings',null);if(o&&o.v===2&&Array.isArray(o.hide))prefs.hide.sk=o.hide.filter(k=>k!=='mean')}
+const hidden=()=>prefs.hide[DOCS[cur.id].f]||fam().hide;
+const css=document.createElement('style');document.head.append(css);
+const rule=()=>{const h=hidden(),a=all();const off=a.filter(k=>h.includes(k)).map(k=>'.'+k);
+  if(a.includes('wm')){if(h.includes('me'))off.push('.ge','.le');if(h.includes('mk'))off.push('.gk','.lk');if(h.includes('me')&&h.includes('mk'))off.push('.lm','.vm')}
+  else if(h.includes('me')&&h.includes('mk'))off.push('.mean');
+  if(h.includes('kan')&&h.includes('simp'))off.push('.inter');
+  return off};
+const apply=()=>{theme();const r=rule();
+  css.textContent=r.length?r.map(s=>`#verses .verse:not(.open) ${s}`).join(',')+'{display:none}':'';
+  const c=document.body.classList;c.toggle('mid',prefs.split==='mid');c.toggle('plain',prefs.col==='off');c.toggle('brk-pp',prefs.brk==='pp');c.toggle('no-hy',prefs.hy==='off');c.toggle('lay',prefs.lay==='line');if(prefs.lay==='line')weave($('verses'));
+  document.querySelectorAll('[data-lay]').forEach(b=>b.type==='checkbox'?b.checked=prefs.lay==='line':b.setAttribute('aria-pressed',String(prefs.lay==='line')));
+  const h=hidden();
+  document.querySelectorAll('[data-k]').forEach(b=>b.type==='checkbox'?b.checked=!h.includes(b.dataset.k):b.setAttribute('aria-pressed',String(!h.includes(b.dataset.k))));
+  document.querySelectorAll('[data-hy]').forEach(b=>b.setAttribute('aria-pressed',String(prefs.hy!=='off')));
+  document.querySelectorAll('[data-set]').forEach(b=>{const [k,v]=b.dataset.set.split(':');b.setAttribute('aria-pressed',String(prefs[k]===v))});
+  if($('fs'))$('fs').textContent=Math.round(prefs.fs*100)+'%'};
+
+/* ---- keeping your place ---- */
+const nav=()=>document.querySelector('.bar').offsetHeight;
+const bar=()=>document.documentElement.style.setProperty('--nav',nav()+'px');
+let holdId=0;
+const hold=(el,y)=>{const id=++holdId;let ok=0,k=0;const step=()=>{if(id!==holdId)return;const d=el.getBoundingClientRect().top-y;if(Math.abs(d)>1){scrollBy(0,d);ok=0}else ok++;if(ok<10&&k++<120)requestAnimationFrame(step)};step()};
+['wheel','touchstart','mousedown','keydown'].forEach(e=>addEventListener(e,()=>{holdId++},{passive:true}));
+const top_=()=>[...document.querySelectorAll('#verses .verse')].find(v=>v.getBoundingClientRect().bottom>nav()+40);
+const still=fn=>{const v=scrollY>5&&top_(),y=v&&v.getBoundingClientRect().top;fn();bar();if(v)hold(v,Math.max(y,nav()+8-v.offsetHeight/2))};
+const toggle=(k,on)=>still(()=>{const f=DOCS[cur.id].f;let h=hidden().filter(x=>x!==k);if(!on)h.push(k);
+  /* word and line meanings need a language, and a language needs a meaning to show */
+  if(f==='tv'&&on){if(['wm','lm','vm'].includes(k)&&h.includes('me')&&h.includes('mk'))h=h.filter(x=>x!=='me');
+    if(['me','mk'].includes(k)&&['wm','lm','vm'].every(x=>h.includes(x)))h=h.filter(x=>x!=='vm')}
+  prefs.hide[f]=h;apply();keep()});
+
+/* turning it on also turns on the two scripts it is for */
+const lay=on=>still(()=>{prefs.lay=on?'line':'block';if(on)prefs.hide[DOCS[cur.id].f]=hidden().filter(k=>k!=='kan'&&k!=='simp');apply();keep()});
+
+/* ---- pages ---- */
+let cur={id:'',n:0,list:[]},trail=[];
+const parse=()=>{let [id,n,v]=decodeURIComponent(location.hash.slice(1)).split('/');if(!DOCS[id])id='sundarakandam';const d=DOCS[id];n=Math.min(d.parts.length,Math.max(1,parseInt(n)||1));return {id,n,v:v||''}};
+const go=(id,n,v,push=true)=>{const h=`#${id}/${n}${v?'/'+v:''}`;if(location.hash===h)return route();if(push)history.pushState(null,'',h);else history.replaceState(null,'',h);route()};
+const short=id=>{const w=Object.values(WORKS).find(w=>w.docs.some(x=>x[0]===id));return w?w.en:DOCS[id].title};
+const partName=(d,n)=>{const p=d.parts[n-1];return d.f==='sk'&&d.unit==='Sarga'?`Sarga ${d.first+n-1}`:p[0]};
+const place=v=>{const i=v[0]==='~'?+v.slice(1):cur.list.findIndex(x=>x.k===v);return i>=0&&$('i'+i)};
+let turn=0;
+async function route(){
+  const {id,n,v}=parse(),d=DOCS[id],my=++turn;
+  if(id!==cur.id||n!==cur.n){
+    let data;try{data=await load(id,n)}catch{if(my===turn)$('verses').innerHTML='<p>This part did not load. Check your connection, then choose it again.</p>';return}
+    if(my!==turn)return;
+    const fresh=id!==cur.id;cur={id,n,list:items(id,n,data)};
+    if(fresh)shell(d);
+    $('part').value=n;
+    $('verses').innerHTML=draw(cur.list);
+    const nm=d.f==='sk'&&data.name&&d.unit==='Sarga'?`${data.name} · ${num(d.first+n-1,0x966).length?partName(d,n):''}`:d.parts.length>1?d.parts[n-1][0]:d.title;
+    const c=d.parts[n-1][1];
+    $('ttl').innerHTML=`<h2>${esc(nm)}</h2><p>${[d.parts.length>1?esc(d.title):'',c?`${c} ${d.count}`:'',esc(d.sub)].filter(Boolean).join(' · ')}</p>`;
+    const opts=cur.list.map((x,i)=>x.html===undefined?`<option value="~${i}">${esc(x.name)}</option>`:x.k?`<option value="${esc(x.k)}">${esc(d.f==='sk'?d.verse+' '+x.k:/^T/.test(x.k)?'Taniyan '+x.k.slice(1):'Pāsuram '+x.k)}</option>`:'').join('');
+    $('verse').innerHTML=opts;$('verse').hidden=!opts;
+    const step=(m,l)=>m<1||m>d.parts.length?'<span></span>':`<button class="pill" data-go="${m}">${l==='<'?'‹ ':''}${esc(partName(d,m))}${l==='>'?' ›':''}</button>`;
+    $('ends').innerHTML=d.parts.length>1?step(n-1,'<')+step(n+1,'>'):'';$('ends').hidden=d.parts.length<2;
+    const I=data.info;$('about').innerHTML=(I.note?`<p>${I.note}</p>`:'')+I.foot;
+    $('prev').disabled=n<2;$('next').disabled=n>=d.parts.length;
+    document.title=(d.parts.length>1?partName(d,n)+' · ':'')+short(id);
+    document.body.dataset.at=`${id}/${n}`;
+    if(n<d.parts.length)setTimeout(()=>load(id,n+1).catch(()=>{}),800);
+  }
+  apply();bar();
+  const el=v&&place(v);if(el){$('verse').value=v;hold(el,nav()+6)}else{holdId++;scrollTo(0,0);$('verse').selectedIndex=0}
+  mark();
+}
+function shell(d){
+  $('name').textContent=short(cur.id);
+  const many=d.parts.length>1;
+  ['part','prev','next'].forEach(i=>$(i).hidden=!many);
+  $('part').innerHTML=d.parts.map((p,i)=>`<option value="${i+1}">${esc(partName(d,i+1))}</option>`).join('');
+  const F=fam(),split=d.f!=='tx';
+  const set=(k,o)=>`<div class="seg">${o.map(([v,l])=>`<button class="pill" data-set="${k}:${v}">${l}</button>`).join('')}</div>`;
+  const SPLIT=set('split',[['full','Full split'],['mid','Middle way']]);
+  $('quick').innerHTML=(split?'<button class="pill" data-lay>ಕನ್ನಡ + English</button>'+(d.hy?'<button class="pill" data-hy>- Hyphens</button>':'')+'<i></i>':'')+F.quick.map(([k,l])=>`<button class="pill" data-k="${k}">${l}</button>`).join('')+(split?`<i></i>${SPLIT}`:'');
+  document.querySelector('.r2').hidden=!split;
+  const w=Object.values(WORKS).find(w=>w.docs.some(x=>x[0]===cur.id)),tamil=d.f==='tv'||d.f==='nl';
+  const b=F.base?F.base.map(k=>F.groups.flatMap(g=>g[1]).find(x=>x[0]===k)):[];
+  $('disp').innerHTML=`<div class="dh1"><b>Display</b><button class="pill" data-close>Done</button></div><div class="dp">
+${w&&w.docs.length>1?`<h3>Version of the text</h3><div class="seg">${w.docs.map(([i,l])=>`<a class="pill${i===cur.id?' solid':''}" href="#${i}/1">${esc(l)}</a>`).join('')}</div>`:''}
+<h3>Text size</h3><div class="seg"><button class="pill" data-fs="-0.1" aria-label="Smaller text">A−</button><button class="pill" data-fs="0" id="fs" aria-label="Default text size"></button><button class="pill" data-fs="0.1" aria-label="Larger text">A+</button></div>
+${split?`<h3>Pronunciation help</h3><label class="ck"><input type="checkbox" data-lay>English right below each Kannada line</label><p>Pairs the split lines, so each Kannada phrase has its simple English under it.</p>`:''}
+${F.groups.map(([g,l])=>`<h3>${g}</h3>${l.map(([k,t])=>`<label class="ck"><input type="checkbox" data-k="${k}">${t}</label>`).join('')}`).join('')}
+${b.length?`<h3>Show only one text</h3><div class="seg">${b.map(x=>`<button class="pill" data-only="${x[0]}">${x[1]}</button>`).join('')}</div>`:''}
+${split?`<h3>Chanting split</h3>${SPLIT}<p>Full split: every word and compound part apart. Middle way: words joined by sandhi stay together.</p>`:''}
+${d.hy?`<h3>Say-together hyphens</h3>${set('hy',[['on','Hyphens'],['off','Spaces']])}<p>A hyphen joins parts of one printed word: say them together, with no pause. A space starts a new word.</p>`:''}
+${d.f==='tv'?`<h3>Break marks</h3>${set('brk',[['ac','acharya.org'],['pp','prapatti.com']])}`:''}
+${tamil?`<h3>Sound colours</h3>${set('col',[['on','Colours'],['off','Plain']])}`:''}
+<h3>Page colour</h3>${set('mode',[['auto','Auto'],['light','Light'],['dark','Dark']])}</div>`;
+  $('key').innerHTML=tamil?`<span class="c"><span class="zh">ಯ · zh</span> = ழ</span><span class="c"><span class="r">ರ · r</span> = ற</span><span class="c"><span class="j">green</span> = joined sound</span><span><b>${d.f==='tv'?'<span class="ac">**</span><span class="pp">‡</span>':'**'}</b> chanted twice</span>${d.f==='nl'?'<span><span class="alt">orange</span> = two readings</span>':''}`:d.hy?'<span class="hk"><b>-</b> say together, no pause (in the split lines)</span>':'';$('key').hidden=!tamil&&!d.hy;
+  const unit=d.unit.toLowerCase(),file=location.protocol==='file:';
+  $('save').innerHTML=`<div class="dh1"><b>Print or save</b><button class="pill" data-close>Done</button></div><div class="dp">
+<h3>How much</h3><div class="stack"><select id="scope" aria-label="How much to print">${many?`<option value="part">This ${unit}</option>`:''}<option value="all">Whole text</option>${d.f==='tx'?'':'<option value="one">Only the verse I am reading</option>'}</select>
+<select id="paper" aria-label="Paper size"><option value="A4">A4</option><option value="letter">Letter</option></select></div>
+<p>Uses the scripts, meanings, split and text size now on the page.</p>
+<div class="stack"><button class="pill solid" id="doPrint">Print, or save as PDF</button>
+<button class="pill" id="doPdf">Download PDF</button><button class="pill" id="doHtml"${file?' hidden':''}>Download print-ready page</button><button class="pill" id="doOff"${file||window.OFFLINE?' hidden':''}>Download offline copy</button></div>
+<p id="msg" role="status">The offline copy is one file with this whole text and every option. It opens in any browser without internet.</p></div>`;
+}
+
+/* ---- the last place read, for the start page ---- */
+let mt;
+const mark=()=>{const v=top_();if(!v)return;const x=cur.list[+v.id.slice(1)],d=DOCS[cur.id];if(!x)return;
+  if(x.k&&document.activeElement!==$('verse'))$('verse').value=x.k;
+  store.set('ct-last',{hash:`${cur.id}/${cur.n}${x.k&&scrollY>5?'/'+x.k:''}`,name:short(cur.id),at:[d.parts.length>1?partName(d,cur.n):'',x.k?`${d.verse||(d.f==='sk'?'Verse':'Pāsuram')} ${x.k}`:''].filter(Boolean).join(', ')})};
+addEventListener('scroll',()=>{clearTimeout(mt);mt=setTimeout(mark,250)},{passive:true});
+const leave=()=>{const v=top_();trail.push([cur.id,cur.n,v&&scrollY>5?cur.list[+v.id.slice(1)].k:'']);$('back').hidden=false};
+
+/* ---- print and save ---- */
+const msg=t=>{$('msg').textContent=t};
+const sheet=async scope=>{
+  const d=DOCS[cur.id],box=document.createElement('div'),here=top_();
+  const ns=scope==='all'?d.parts.map((_,i)=>i+1):[cur.n];
+  for(const n of ns){const data=await load(cur.id,n);let l=items(cur.id,n,data);if(scope==='one')l=[l[here?+here.id.slice(1):0]];
+    const p=document.createElement('div');p.className='sheet-part';
+    p.innerHTML=`<div class="ttl"><h2>${esc(d.title)}</h2><p>${esc([d.parts.length>1?partName(d,n):'',d.sub].filter(Boolean).join(' · '))}</p></div>`+draw(l).replace(/ id="i\d+"/g,'');box.append(p)}
+  if(prefs.lay==='line'){weave(box);box.querySelectorAll('.wv').forEach(e=>e.remove())}
+  const off=rule();if(off.length)box.querySelectorAll(off.join(',')).forEach(e=>e.remove());
+  box.querySelectorAll('.more,.upa').forEach(e=>e.remove());
+  return box};
+const PAGE=()=>`@page{size:${$('paper').value};margin:14mm}`;
+const file=(name,data,type)=>{const a=document.createElement('a');a.href=URL.createObjectURL(data instanceof Blob?data:new Blob([data],{type}));a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),6e4)};
+const fname=(scope,ext)=>`${short(cur.id).replace(/[^\w]+/g,'-')}${scope==='all'?'':'-'+partName(DOCS[cur.id],cur.n).replace(/[^\w.]+/g,'-').replace(/^-|-$/g,'')}.${ext}`;
+const b64=async u=>{const b=await (await fetch(u)).blob();return new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.result);f.readAsDataURL(b)})};
+const styles=async()=>{let f=await (await fetch('assets/fonts.css')).text();for(const u of new Set([...f.matchAll(/url\((fonts\/[^)]+)\)/g)].map(m=>m[1])))f=f.split(`url(${u})`).join(`url(${await b64('assets/'+u)})`);return `<style>${f}</style><style>${await (await fetch('assets/app.css')).text()}</style>`};
+const HEAD=t=>`<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(t)}</title>`;
+const jobs={
+  async doPrint(scope){const n=DOCS[cur.id].parts.reduce((a,p)=>a+p[1],0);
+    if(scope==='all'&&n>300&&!confirm(`The whole text is ${n.toLocaleString('en')} ${DOCS[cur.id].count}, so the PDF will be very long. To make it shorter, turn off the scripts you do not need first. Continue?`))return;
+    const s=$('sheet');s.replaceChildren(await sheet(scope));let p=$('page');if(!p){p=document.createElement('style');p.id='page';document.head.append(p)}p.textContent=PAGE();
+    await document.fonts.ready;$('save').close();window.print()},
+  async doPdf(scope){if(scope==='all'&&DOCS[cur.id].parts.length>1){msg('A PDF download holds one part at a time. For the whole text, use Print and choose Save as PDF.');return}
+    msg('Preparing the PDF…');
+    if(!window.html2pdf)await new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js';s.onload=ok;s.onerror=()=>no(new Error('pdf'));document.head.append(s)});
+    const box=await sheet(scope);box.className='pdf';const st=document.createElement('div');st.className='offstage';st.append(box);document.body.append(st);await document.fonts.ready;
+    try{const blob=await html2pdf().set({margin:[12,12,14,12],image:{type:'jpeg',quality:0.95},html2canvas:{scale:2,backgroundColor:'#ffffff',scrollX:0,scrollY:0,windowWidth:800},jsPDF:{unit:'mm',format:$('paper').value.toLowerCase(),orientation:'portrait'},pagebreak:{mode:['css'],avoid:'.verse'}}).from(box).outputPdf('blob');file(fname(scope,'pdf'),blob);msg('Saved '+fname(scope,'pdf')+'.')}finally{st.remove()}},
+  async doHtml(scope){msg('Preparing the page…');const b=await sheet(scope);file(fname(scope,'html'),`${HEAD(short(cur.id))}${await styles()}<style>${PAGE()}:root{--fs:${prefs.fs}}body{max-width:780px;margin:24px auto;padding:0 16px}@media print{body>*:not(#sheet){display:block!important}body{margin:0;padding:0;max-width:none}}</style></head><body class="${document.body.className}">${b.outerHTML}</body></html>`,'text/html;charset=utf-8');msg('Saved. Open it and choose Print, then Save as PDF.')},
+  async doOff(){msg('Preparing the offline copy…');const id=cur.id,d=DOCS[id],o={};for(let i=1;i<=d.parts.length;i++)o[`${id}/${i}`]=await load(id,i);
+    const w=Object.entries(WORKS).find(([,w])=>w.docs.some(x=>x[0]===id));const J=x=>JSON.stringify(x).replace(/</g,'\\u003c');
+    const src=async u=>(await (await fetch(u)).text()).replace(/<\/script/g,'<\\/script');
+    const body=await (await fetch('read.html')).text();const part=body.slice(body.indexOf('<body>'),body.indexOf('<script'));
+    file(short(id).replace(/[^\w]+/g,'-')+'-offline.html',`${HEAD(short(id))}${await styles()}</head>${part.replace(/<a class="home"[^>]*>.*?<\/a>/,'')}<script>window.OFFLINE=${J(o)};const DOCS=${J({[id]:d})};const WORKS=${J({[w[0]]:{...w[1],docs:w[1].docs.filter(x=>x[0]===id)}})};if(!location.hash)location.replace('#${id}/1')<\/script><script>${await src('assets/common.js')}<\/script><script>${await src('assets/reader.js')}<\/script></body></html>`,'text/html;charset=utf-8');msg('Saved. Share this one file; it needs no internet.')}};
+
+/* ---- events ---- */
+document.addEventListener('click',e=>{
+  if(e.target.nodeName==='DIALOG'){e.target.close();return}
+  const b=e.target.closest('button,a.pill');if(!b)return;const s=b.dataset;
+  if('close' in s)b.closest('dialog').close();
+  else if('hy' in s)still(()=>{prefs.hy=prefs.hy==='off'?'on':'off';apply();keep()});
+  else if('lay' in s){if(b.type!=='checkbox')lay(prefs.lay!=='line')}
+  else if(s.k)toggle(s.k,b.getAttribute('aria-pressed')!=='true');
+  else if(s.set)still(()=>{const [k,v]=s.set.split(':');prefs[k]=v;apply();keep()});
+  else if(s.fs)still(()=>{prefs.fs=+s.fs?Math.min(1.8,Math.max(.7,Math.round((prefs.fs+ +s.fs)*10)/10)):1;apply();keep()});
+  else if(s.only)still(()=>{prefs.hide[DOCS[cur.id].f]=all().filter(k=>k!==s.only);apply();keep()});
+  else if(s.go)go(cur.id,+s.go);
+  else if(b.classList.contains('more')){const v=b.closest('.verse'),o=v.classList.toggle('open');b.textContent=o?'Show less':'Show all';b.setAttribute('aria-expanded',o);hold(v,Math.max(v.getBoundingClientRect().top,nav()+6))}
+  else if(b.id==='dispBtn')$('disp').showModal();
+  else if(b.id==='saveBtn'){$('save').showModal()}
+  else if(b.id==='prev')go(cur.id,cur.n-1);
+  else if(b.id==='next')go(cur.id,cur.n+1);
+  else if(b.id==='back'){const t=trail.pop();$('back').hidden=!trail.length;if(t)go(...t)}
+  else if(jobs[b.id]){b.disabled=true;jobs[b.id]($('scope').value).catch(x=>msg(x.message==='pdf'?'The PDF maker did not load. Check your connection, or use Print and choose Save as PDF.':'That did not work. Check your connection and try again.')).finally(()=>b.disabled=false)}
+  else if(b.matches('a.pill'))$('disp').close();
+});
+document.addEventListener('change',e=>{const t=e.target;
+  if('lay' in t.dataset)lay(t.checked);
+  else if(t.type==='checkbox'&&t.dataset.k)toggle(t.dataset.k,t.checked);
+  else if(t.id==='part'){leave();go(cur.id,+t.value)}
+  else if(t.id==='verse'){leave();const v=t.value;t.blur();go(cur.id,cur.n,v)}});
+addEventListener('keydown',e=>{if(e.target.closest('input,select,dialog')||e.metaKey||e.ctrlKey||e.altKey||document.querySelector('dialog[open]'))return;
+  if(e.key==='ArrowRight'&&!$('next').disabled&&!$('next').hidden)go(cur.id,cur.n+1);if(e.key==='ArrowLeft'&&!$('prev').disabled&&!$('prev').hidden)go(cur.id,cur.n-1)});
+addEventListener('popstate',route);addEventListener('hashchange',()=>{const p=parse();if(p.id!==cur.id||p.n!==cur.n)route()});
+addEventListener('resize',bar);
+if('scrollRestoration' in history)history.scrollRestoration='manual';
+route();
+}
