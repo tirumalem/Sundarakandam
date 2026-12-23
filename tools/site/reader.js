@@ -10,10 +10,12 @@ const simple=(t,d)=>{
 const num=(n,z)=>String(n).replace(/\d/g,d=>String.fromCodePoint(z+ +d));
 const nb=s=>s.replace(/ ([।॥|]+)/g,'\u00a0$1').replace(/([॥|]+) ([०-९0-9]+) ([॥|]+)/g,'$1\u00a0$2\u00a0$3');
 /* m: '0' where the Middle way closes the gap. h: '1' where the printed verse has no space, so the parts are said together */
-const pada=(t,m,h)=>nb(esc(t).split(' ').reduce((a,w,i)=>{if(!i)return w;const gap=h&&h[i-1]==='1'?'<span class="hy">-</span><span class="ns"> </span>':' ';return a+(m&&m[i-1]==='0'?`<span class="g">${gap}</span>`:gap)+w},''));
+const pada=(t,m,h)=>nb(esc(t).split(' ').reduce((a,w,i)=>{if(!i)return w;const gap=h&&h[i-1]==='1'?'<span class="hy">-</span><span class="ns"> </span>':' ';return w[0]==='+'?a+w.slice(1):a+(m&&m[i-1]==='0'?`<span class="g">${gap}</span>`:gap)+w},''));
 const more='<button class="more" aria-expanded="false">Show all</button>';
+/* the owner's sound rules, marked by build_site.py: <z> ழ, <r> ற, <j> joined to the word before */
+const SOUND={z:'zh',r:'r',j:'j'},sound=h=>h.replace(/&lt;([zrj])&gt;/g,(m,c)=>`<span class="${SOUND[c]}">`).replace(/&lt;\/[zrj]&gt;/g,'</span>');
 const sk=(v,i,data,d)=>{
-  const kn=d.tamil?t=>knBase(t.replace(/ऴ/g,'\u0cde').replace(/ऩ/g,'न')):d.nasal?t=>knBase(t.replace(/([िीेैोौई])ं(?=[\s,]|$)/g,'$1ँ')):knBase;
+  const kn=d.tamil?t=>knBase(t.replace(/ऴ/g,'य').replace(/ऱ/g,'र').replace(/ऩ/g,'न')):d.nasal?t=>knBase(t.replace(/([िीेैोौई])ं(?=[\s,]|$)/g,'$1ँ')):knBase;
   const lines=(p,f,k)=>d.prose?p.map((l,i)=>`<p class="ln">${pada(f(l),k&&k[i],v.h2&&v.h2[i])}</p>`).join(''):Array.from({length:p.length>>1},(_,x)=>2*x).map(i=>`<p class="ln"><span class="pd">${pada(f(p[i]),k&&k[i],v.h2&&v.h2[i])},</span> <span class="pd">${pada(f(p[i+1]),k&&k[i+1],v.h2&&v.h2[i+1])}</span></p>`).join('');
   const plain=a=>a.map(l=>`<p>${nb(esc(l))}</p>`).join(''),same=x=>x;
   const k=v.vn===undefined?i+1:v.vn,label=k===''?(d.numbered?`Part ${data.n}`:''):`${d.verse} ${d.numbered&&!d.bare?data.n+'.':''}${k}`;
@@ -21,9 +23,9 @@ const sk=(v,i,data,d)=>{
 ${v.h?`<p class="spk" lang="sa">${esc(v.h)} · <span lang="sa-Knda">${kn(v.h)}</span></p>`:''}
 <div class="blk orig" lang="sa"><p class="lbl">Devanagari (as printed)</p>${plain(v.o)}</div>
 <div class="blk dev" lang="sa"><p class="lbl">Devanagari (chanting split)</p>${lines(v.d,same,v.k)}</div>
-<div class="blk kan" lang="sa-Knda"><p class="lbl">Kannada (chanting split)</p>${lines(v.d,kn,v.k)}</div>
+<div class="blk kan" lang="sa-Knda"><p class="lbl">Kannada (chanting split)</p>${v.kt?sound(lines(v.d.map((x,i)=>v.kt[i]||kn(x)),same,v.k)):lines(v.d,kn,v.k)}</div>
 <div class="blk iast" lang="sa-Latn"><p class="lbl">English (IAST, exact)</p>${lines(v.e,same,v.k)}</div>
-<div class="blk simp" lang="sa-Latn"><p class="lbl">English (simple)</p>${lines(v.e,x=>simple(x,d),v.k)}</div>
+<div class="blk simp" lang="sa-Latn"><p class="lbl">English (simple)</p>${v.et?sound(lines(v.e.map((x,i)=>v.et[i]||simple(x,d)),same,v.k)):lines(v.e,x=>simple(x,d),v.k)}</div>
 ${d.prose?'':`<div class="blk vib" lang="sa"><p class="lbl">${d.words?'Word split':'Sandhi vibhajanam'}</p>${plain(v.s)}</div>`}
 <div class="blk mean"><p class="me"><b>English</b>${esc(v.me)}</p><p class="mk" lang="kn"><b>ಕನ್ನಡ</b>${esc(v.mk)}</p></div></div>`}};
 const yt=s=>'https://www.youtube.com/results?search_query='+encodeURIComponent(s).replace(/%20/g,'+');
@@ -180,7 +182,7 @@ function shell(d){
   const SPLIT=set('split',[['full','Full split'],['mid','Middle way']]);
   $('quick').innerHTML=(split?'<button class="pill" data-lay>ಕನ್ನಡ + English</button>'+(d.hy?'<button class="pill" data-hy>- Hyphens</button>':'')+'<i></i>':'')+F.quick.map(([k,l])=>`<button class="pill" data-k="${k}">${l}</button>`).join('')+(split?`<i></i>${SPLIT}`:'');
   document.querySelector('.r2').hidden=!split;
-  const w=Object.values(WORKS).find(w=>w.docs.some(x=>x[0]===cur.id)),tamil=d.f==='tv'||d.f==='nl';
+  const w=Object.values(WORKS).find(w=>w.docs.some(x=>x[0]===cur.id)),tamil=d.f==='tv'||d.f==='nl'||d.col;
   const b=F.base?F.base.map(k=>F.groups.flatMap(g=>g[1]).find(x=>x[0]===k)):[];
   $('disp').innerHTML=`<div class="dh1"><b>Display</b><button class="pill" data-close>Done</button></div><div class="dp">
 ${w&&w.docs.length>1?`<h3>Version of the text</h3><div class="seg">${w.docs.map(([i,l])=>`<a class="pill${i===cur.id?' solid':''}" href="#${i}/1">${esc(l)}</a>`).join('')}</div>`:''}
@@ -193,7 +195,7 @@ ${d.hy?`<h3>Say-together hyphens</h3>${set('hy',[['on','Hyphens'],['off','Spaces
 ${d.f==='tv'?`<h3>Break marks</h3>${set('brk',[['ac','acharya.org'],['pp','prapatti.com']])}`:''}
 ${tamil?`<h3>Sound colours</h3>${set('col',[['on','Colours'],['off','Plain']])}`:''}
 <h3>Page colour</h3>${set('mode',[['auto','Auto'],['light','Light'],['dark','Dark']])}</div>`;
-  $('key').innerHTML=tamil?`<span class="c"><span class="zh">ಯ · zh</span> = ழ</span><span class="c"><span class="r">ರ · r</span> = ற</span><span class="c"><span class="j">green</span> = joined sound</span><span><b>${d.f==='tv'?'<span class="ac">**</span><span class="pp">‡</span>':'**'}</b> chanted twice</span>${d.f==='nl'?'<span><span class="alt">orange</span> = two readings</span>':''}`:d.hy?'<span class="hk"><b>-</b> say together, no pause (in the split lines)</span>':'';$('key').hidden=!tamil&&!d.hy;
+  $('key').innerHTML=tamil?`<span class="c"><span class="zh">ಯ · zh</span> = ழ</span><span class="c"><span class="r">ರ · r</span> = ற</span><span class="c"><span class="j">green</span> = joined sound</span>${d.f==='sk'?'<span class="hk"><b>-</b> say together, no pause</span>':`<span><b>${d.f==='tv'?'<span class="ac">**</span><span class="pp">‡</span>':'**'}</b> chanted twice</span>`}${d.f==='nl'?'<span><span class="alt">orange</span> = two readings</span>':''}`:d.hy?'<span class="hk"><b>-</b> say together, no pause (in the split lines)</span>':'';$('key').hidden=!tamil&&!d.hy;
   const unit=d.unit.toLowerCase(),file=location.protocol==='file:';
   $('save').innerHTML=`<div class="dh1"><b>Print or save</b><button class="pill" data-close>Done</button></div><div class="dp">
 <h3>How much</h3><div class="stack"><select id="scope" aria-label="How much to print">${many?`<option value="part">This ${unit}</option>`:''}<option value="all">Whole text</option>${d.f==='tx'?'':'<option value="one">Only the verse I am reading</option>'}</select>

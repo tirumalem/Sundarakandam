@@ -33,7 +33,10 @@ _TOK = sorted(VOW + CON + MARK, key=len, reverse=True)
 
 
 def tokens(word, sanskrit=False):
-    """Split one word of the sound form into letters. In Tamil text 'ai' is one vowel."""
+    """Split one word of the sound form into letters. In Tamil text 'ai' is one vowel.
+    A list of letters is taken as it is."""
+    if not isinstance(word, str):
+        return list(word)
     out, i = [], 0
     toks = _TOK if sanskrit else [t for t in _TOK if len(t) == 1 or t in ('ai', 'au')]
     while i < len(word):
@@ -230,7 +233,7 @@ EN_V = {'a': 'a', 'ā': 'aa', 'i': 'i', 'ī': 'ee', 'u': 'u', 'ū': 'oo', 'e': '
         'ai': 'ai', 'o': 'o', 'ō': 'o', 'au': 'au', 'ṛ': 'ru'}
 EN_C = {'k': 'k', 'g': 'g', 'c': 'ch', 'j': 'j', 'ṭ': 't', 'ḍ': 'd', 'ṇ': 'n', 't': 'th', 'd': 'dh',
         'n': 'n', 'p': 'p', 'b': 'b', 'm': 'm', 'y': 'y', 'r': 'r', 'l': 'l', 'v': 'v', 'ḷ': 'l',
-        'ś': 's', 'ṣ': 'sh', 's': 's', 'h': 'h', 'ḻ': 'zh', 'ṟ': 'r'}
+        'ś': 's', 'ṣ': 'sh', 's': 's', 'h': 'h', 'ḻ': 'zh', 'ṟ': 'r', 'ch': 'chh', 'ṭh': 'th', 'ḍh': 'dh', 'ṝ': 'ru'}
 
 
 def _english_word(word):
@@ -247,9 +250,9 @@ def _english_word(word):
             out.append(('tr', ''))
             i += 2
             continue
-        elif t == 't' and nxt == 't':            # tt -> tth (the second t is the soft th)
+        elif t == 't' and nxt in ('t', 'th'):            # tt -> tth (the second t is the soft th)
             out.append(('t', ''))
-        elif t == 'c' and nxt == 'c':            # cc -> cch
+        elif t == 'c' and nxt in ('c', 'ch'):            # cc -> cch
             out.append(('c', ''))
         elif t == 'ṅ':
             out.append(('n' if nxt in ('k', 'g') else 'ng', ''))

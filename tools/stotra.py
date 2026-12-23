@@ -35,7 +35,8 @@ prapatti.com Devanagari PDF (अंजनि, संत, मोहिं) and th
 mohi̐). "s:" may be left out; it is then made from the padas.
 
 Header "lang: tamil" (Tamil texts as prapatti.com writes them in Roman letters): e and o are the short
-vowels (ऎ ॆ, ऒ ॊ) and ē, ō the long ones; ṟ is ऱ, ṉ is ऩ, ḻ is ऴ (ழ) and ḷ is ळ (ள). "s:" is the word split.
+vowels (ऎ ॆ, ऒ ॊ) and ē, ō the long ones; ṟ is ऱ, ṉ is ऩ, z is ऴ (ழ), ḻ and ḷ are ळ (ள). A few texts have no z
+and write ழ as ḻ and ள as ḷ: "lang: tamil" with "zha: ḻ". "s:" is the word split.
 
 Header "mode: prose" (the gadyams and the lists of names): a verse may have many text lines, each shown
 as one chanting line. A line ends in "," where the print has a star (⋆), in "|" or "||" where it has a
@@ -60,18 +61,20 @@ OTHER = {'ṃ': 'ं', 'ṁ': 'ं', 'ḥ': 'ः', "'": 'ऽ', '’': 'ऽ', '-'
 
 TA_VOW = [x for x in VOW if x[0] not in ('e', 'o')] + [('e', 'ऎ', 'ॆ'), ('o', 'ऒ', 'ॊ')]
 TA_VOW.sort(key=lambda x: -len(x[0]))
-TA_CON = [x for x in CON if x[0] not in ('ḻ', 'ṟ', 'ṉ')] + [('ṟ', 'ऱ'), ('ṉ', 'ऩ'), ('ḻ', 'ऴ'), ('ḷ', 'ळ')]
+TA_CON = [x for x in CON if x[0] not in ('ḻ', 'ṟ', 'ṉ')] + [('ṟ', 'ऱ'), ('ṉ', 'ऩ'), ('ḻ', 'ळ'), ('ḷ', 'ळ')]
 
 
 def deva(t, lang=''):
     """IAST (prapatti.com style allowed) -> Devanagari. Spaces, '_' and '-' are kept."""
-    tamil = lang == 'tamil'
+    tamil = lang.startswith('tamil')
+    if lang == 'tamil-ḻ':                                     # ழ is written ḻ in this text
+        t = t.replace('ḻ', 'z')
     vow, con = (TA_VOW, TA_CON) if tamil else (VOW, CON)
     if not tamil:
         t = t.replace('ḷ', 'ḻ')  # ळ; the vowel ऌ (only in kḷpta) is handled below
     out, i, after_con = [], 0, False
     while i < len(t):
-        if t[i] == 'ḻ' and after_con and not tamil:          # क्लृप्त: vowel ḷ after a consonant
+        if t[i] == 'ḻ' and after_con and not tamil and out[-1] != 'ळ्':          # क्लृप्त: vowel ḷ after a consonant
             out[-1] = out[-1][:-1] + 'ॢ'; after_con = False; i += 1; continue
         if t[i] == 'ḹ' and not tamil:                         # the long vowel ḹ (ॡ, ॣ after a consonant)
             if after_con:
@@ -162,7 +165,7 @@ def build_verse(v, path, lang=''):
             chunk = dv(p.replace('_', ' '))
             end = '' if j == 0 else (' ॥' if last else ' ।')
             d.append(chunk + end)
-            lat = p.replace('_', ' ').replace('·', '') if lang in ('awadhi', 'tamil') else iast(chunk)
+            lat = p.replace('_', ' ').replace('·', '') if lang == 'awadhi' or lang.startswith('tamil') else iast(chunk)
             e.append(lat + end.replace('॥', '||').replace('।', '|'))
     if lang == 'awadhi' and 's' not in v:
         v['s'] = ' // '.join(f'{padas[2 * k]} {padas[2 * k + 1]}'.replace('_', '-') for k in range(h))
@@ -189,7 +192,7 @@ def build_prose(v, path, lang=''):
         danda = {'||': ' ॥', '|': ' ।'}.get(end, end)
         chunk = deva(re.sub('[_=]', ' ', body), lang)
         d.append(chunk + danda)
-        e.append((re.sub('[_=]', ' ', body) if lang == 'tamil' else iast(chunk)) + (' ' + end if '|' in end else end))
+        e.append((re.sub('[_=]', ' ', body) if lang.startswith('tamil') else iast(chunk)) + (' ' + end if '|' in end else end))
         k.append(re.sub('[^ _=]', '', body).replace('=', '0').replace('_', '1').replace(' ', '1'))
         cur += ('' if not cur else ' ') + deva(re.sub('[_=]', '', body), lang) + {',': ' ⋆'}.get(end, danda)
         if '|' in end:
@@ -205,11 +208,11 @@ def build_prose(v, path, lang=''):
 
 def convert(path):
     head, verses = parse(path)
-    lang = head.get('lang', '')
+    lang = head.get('lang', '') + ('-ḻ' if head.get('zha') == 'ḻ' else '')
     part = {'n': int(head['n']), 'name': deva(head['name'], lang), 't': head.get('t', ''),
             'source': head.get('source', ''), 'complete': True,
             'verses': [build_prose(v, path, lang) if head.get('mode') == 'prose'
-                       else build_verse(v, path, head.get('lang', '')) for v in verses]}
+                       else build_verse(v, path, lang) for v in verses]}
     part['total'] = len(part['verses'])
     out = path[:-4] + '.json'
     with open(out, 'w', encoding='utf-8') as f:

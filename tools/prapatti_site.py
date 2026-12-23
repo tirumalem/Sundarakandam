@@ -48,7 +48,7 @@ def our_texts():
         meta = json.load(open(d, encoding='utf-8'))
         for t in sorted(glob.glob(os.path.join(os.path.dirname(d), 'part-*.txt'))):   # the .json are made here, not kept
             j = t[:-4] + '.json'
-            if not os.path.exists(j) or os.path.getmtime(j) < os.path.getmtime(t):
+            if not os.path.exists(j) or os.path.getmtime(j) < max(os.path.getmtime(t), os.path.getmtime(stotra.__file__)):
                 with contextlib.redirect_stdout(io.StringIO()):
                     stotra.convert(t)
         parts = sorted(glob.glob(os.path.join(os.path.dirname(d), 'part-*.json')))
@@ -89,7 +89,7 @@ SAME_TEXT = {'/slokas/english/aanjaneyamangalaashtakam.pdf': 'anjaneya-mangalash
 def page_for(meta):
     """The PAGES entry for one of our texts."""
     slug, lang, mode = meta['slug'], meta.get('lang', ''), meta.get('mode', '')
-    name = deva(meta['name'], lang)
+    name = deva(meta['name'], lang + ('-ḻ' if meta.get('zha') == 'ḻ' else ''))
     names = mode == 'prose' and meta.get('kind') == 'names'
     count = (f'{meta["verses"]} names' if names else f'{meta["verses"]} verses') if meta['verses'] else f'{meta["lines"]} passages'
     note, swap = '', []
@@ -97,7 +97,7 @@ def page_for(meta):
         note, swap = (build.NAMES_NOTE, build.unit('Name', 'names')) if names else (build.PROSE_NOTE, build.unit('Passage', 'passages'))
     if lang == 'tamil':
         note = ('This text is in Tamil, written as prapatti.com writes it. Each line is half a verse, split into chanting chunks '
-                'without changing any sound. e and o are short, ē and ō long; ḻ is ழ (ೞ), ḷ is ள (ಳ) and ṟ is ற (ಱ).')
+                'without changing any sound. e and o are short, ē and ō long; ' + ('ḻ is ழ (ೞ), ḷ is ள (ಳ)' if meta.get('zha') == 'ḻ' else 'z is ழ (ೞ), ḻ is ள (ಳ)') + ' and ṟ is ற (ಱ).')
         swap = list(swap) + [('const kn=t=>[...t]', "const kn=t=>[...t.replace(/ऴ/g,'\u0cde').replace(/ऩ/g,'न')]")]
         if mode != 'prose':
             swap.append(('Sandhi vibhajanam', 'Word split'))

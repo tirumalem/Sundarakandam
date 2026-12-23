@@ -21,6 +21,10 @@ import ast, atexit, base64, contextlib, glob, html, io, json, os, re, shutil, sy
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 OUT = os.path.join(ROOT, 'preview')
+sys.path[:0] = [os.path.join(ROOT, 'tools')]
+sys.path.append(os.path.join(ROOT, 'tools/naalayiram'))   # last: it has a build.py of its own
+import build, prapatti_site, stotra
+import convert
 DEC = json.JSONDecoder()
 read = lambda p: open(os.path.join(ROOT, p), encoding='utf-8').read()
 squash = lambda s: re.sub(r'\s+', ' ', s).strip()
@@ -51,7 +55,11 @@ HEADS = [('Deities', 'hayagriva'), ('Alvars', 'poigai-azhvar'), ('Acharyas, ashr
 EXTRA = {'rama': 'sankshepa-ramayanam sundarakandam rama-pattabhishekam', 'hanuman': 'hanuman-prarthana maaruti-raaya dehi-mangalam'}
 MORE = ('more', 'Other stotras', 'vishnu-sahasranamam aditya-hridayam')
 
+# Sanskrit texts with some Tamil verses or words in them
+MIXED = {'deshikamangalaashaasanakrama', 'aachaaryavaibhavashatakam'}
+
 DOCS = {}
+AGAIN, RULED = [], {True: [], False: []}
 PLAIN = []  # verses shown without hyphens, because the split does not match the print letter for letter
 
 
@@ -100,7 +108,66 @@ def together(v):
     return out
 
 
-def sk_page(file, id, strict=True):
+# ---- the owner's sound rules (TIRUPPAAVAI-RULES.md) for the Tamil stotras, drawn by tools/naalayiram/convert.py ----
+TA_LETTER = {**{c: r for r, c in convert.DV['con'].items()}, 'ऴ': 'ḻ', 'ऩ': 'n'}
+TA_SIGN = {s: r for r, s in convert.DV['sign'].items() if s}
+TA_VOWEL = {s: r for r, s in convert.DV['ind'].items()}
+TAMIL = re.compile('[ऴऱऩऎऒॆॊ]')
+# grantha letters show a Sanskrit verse, but a Tamil verse may have a few, and always these words
+SANSKRIT = re.compile('[खघछझठढथधफभषसहृःं]|ज्ञ')
+CLOSING = re.compile('तिरुवडिगळ|मुट्रिट्रु|पोट्रि')
+
+
+def tamil_letters(word):
+    out = []
+    for i, c in enumerate(word):
+        nxt = word[i + 1:i + 2]
+        if c in TA_LETTER:
+            out.append(TA_LETTER[c])
+            if nxt != '्' and nxt not in TA_SIGN: out.append('a')
+        elif c in TA_SIGN: out.append(TA_SIGN[c])
+        elif c in TA_VOWEL: out.append(TA_VOWEL[c])
+        elif c != '्': out.append({'ं': 'ṃ', 'ः': 'ḥ', 'ऽ': '’'}.get(c, c))
+    return out
+
+
+def tamil_line(line, join=True):
+    """A split line in Kannada and in simple English by the rules: colours as <z> ழ, <r> ற, <j> joined;
+    a word joined to the one before starts with '+'."""
+    kn, en, before = [], [], []
+    for w in line.split(' '):
+        if re.search('[।॥]', w):
+            kn.append(w); en.append(w.replace('॥', '||').replace('।', '|')); continue
+        t = tamil_letters(w)
+        joined = join and len(t) > 2 and t[0] == t[1] and t[0] in ('k', 'c', 't', 'p', 'ṭ', 'ñ') and before and before[-1][-1:].isalpha()
+        k, e = convert._indic(t, convert.KN), convert._english_word(t)[0]
+        if joined:
+            k[0], e = (k[0][0], 'j'), [(e[0][0] + e[1][0], 'j')] + e[2:]
+        for out, x in ((kn, k), (en, e)):
+            out.append(('+' if joined else '') + ''.join(f'<{c[0]}>{s}</{c[0]}>' if c else s for s, c in convert._merge(x)))
+        before = t
+    return ' '.join(kn), ' '.join(en)
+
+
+def tamil_name(t):
+    return re.sub(r'</?[zrj]>', '', tamil_line(t, False)[0])
+
+
+def sound_rules(v, all_tamil):
+    """Kannada and simple English (v['kt'], v['et']) for a verse in Tamil. In a text that is mostly Sanskrit
+    (all_tamil False) only the verses with a Tamil letter are Tamil."""
+    d = ' '.join(v['d'])
+    t, s = len(TAMIL.findall(d)), len(SANSKRIT.findall(d))
+    if not ((t or not s or CLOSING.search(d)) if all_tamil else t > s / 8):
+        if not t: return False
+        # a Tamil word inside a Sanskrit verse: only its letters follow the rules
+        v['kt'], v['et'] = zip(*(tamil_line(x, False) if TAMIL.search(x) else ('', '') for x in v['d']))
+        return True
+    v['kt'], v['et'] = zip(*map(tamil_line, v['d']))
+    return True
+
+
+def sk_page(file, id, strict=True, tamil=None):
     h = read(file)
     data, _ = DEC.raw_decode(h[h.index('const SARGAS=') + 13:])
     h1 = untag(re.search(r'<h1>(.*?)<small', h, re.S).group(1))
@@ -118,16 +185,28 @@ def sk_page(file, id, strict=True):
                 continue
             for d, e, k in zip(v['d'], v['e'], v['h2']):  # the English lines have the same gaps
                 assert re.sub(r' [।॥]+$', '', d).count(' ') == re.sub(r' \|+$', '', e).count(' ') == len(k), d
+    marked = 0
+    if tamil is not None:
+        for s in data:
+            for v in s['verses']:
+                hit = sound_rules(v, tamil)
+                marked += hit
+                RULED[hit].append((id, v))
     verse = re.search(r"\$\{k===''\?[^:]*:`(\w+) \$\{", h).group(1)
     sarga = 't' not in data[0]
     many = {'Name': 'names', 'Passage': 'passages'}.get(verse, 'verses')
+    if marked:
+        dev, dot, _ = h1.partition(' · ')
+        if tamil and dot: h1 = f'{dev} · {tamil_name(dev)}'
+        info['note'] += (' In the Tamil lines, Kannada and simple English follow TIRUPPAAVAI-RULES.md: ழ is ಯ · zh in red, ற is ರ · r in blue, '
+                         'and a word starting with a doubled sound is joined to the word before, in green.')
     parts = []
     for s in data:
         c = sum(v.get('vn', 1) != '' for v in s['verses'])
         label = f"Sarga {s['n']}" if sarga else s['t']
         parts.append((label, dict(n=s['n'], name=s['name'], verses=s['verses']), c))
     put(id, 'sk', h1, parts, info, sub, unit='Sarga' if sarga else 'Part', count=many, prose=prose, verse=verse, hy=True,
-        numbered=sarga or len(data) > 1, bare=f'<span>${{k===\'\'?`Part ${{n}}`:`{verse} ${{k}}`}}' in h, nasal="$1ँ'" in h, tamil='ऴ/g' in h, words='>Word split<' in h,
+        numbered=sarga or len(data) > 1, bare=f'<span>${{k===\'\'?`Part ${{n}}`:`{verse} ${{k}}`}}' in h, nasal="$1ँ'" in h, tamil='ऴ/g' in h, words='>Word split<' in h, col=marked > 0,
         dot="ḥ(,?" in h, first=data[0]['n'])
 
 
@@ -185,8 +264,6 @@ def tx_page(file, id):
 
 def page_again(slug):
     """Build the page of one text of data/prapatti in a temporary folder, as tools/prapatti_site.py does."""
-    sys.path.insert(0, os.path.join(ROOT, 'tools'))
-    import build, prapatti_site, stotra
     tmp = tempfile.mkdtemp()
     atexit.register(shutil.rmtree, tmp, True)
     d = os.path.join(tmp, 'data/prapatti', slug)
@@ -202,7 +279,7 @@ def page_again(slug):
                 lines=sum(len(p['verses']) for p in P))
     with contextlib.redirect_stdout(io.StringIO()):
         build.build(prapatti_site.page_for(meta), tmp)
-    print('built again from data/prapatti:', slug)
+    AGAIN.append(slug)
     return os.path.join(tmp, 'stotras', slug + '.html')
 
 
@@ -245,9 +322,16 @@ def stotra_lists(works, own):
                 id = u[:-5]
                 if id not in works:
                     page = 'stotras/' + u
-                    if 'const SARGAS=' not in read(page):  # a list with the same name was written over it
+                    meta = os.path.join(ROOT, 'data/prapatti', id, 'text.json')
+                    meta = json.load(open(meta, encoding='utf-8')) if os.path.exists(meta) else {}
+                    tamil = True if meta.get('lang') == 'tamil' else False if id in MIXED else None
+                    # built again: a list with the same name was written over it, or it was built when tools/stotra.py
+                    # still read the prapatti.com ḻ (ள) as ழ
+                    if tamil is not None or 'const SARGAS=' not in read(page):
                         page = page_again(id)
-                    sk_page(page, id, strict=False)
+                    sk_page(page, id, strict=False, tamil=tamil)
+                    if tamil:
+                        kn = tamil_name(stotra.deva(meta['name'], 'tamil' + ('-ḻ' if 'zha' in meta else '')))
                     works[id] = dict(h=h2 if en else '', kn=kn, en=en or h2, what=what, group='Stotras', docs=[[id, '']])
                 items.append(id)
         lists[key] = dict(name=name or untag(re.search(r'<h1>(.*?)</h1>', h, re.S).group(1)), items=items)
@@ -357,6 +441,7 @@ def main():
     size = lambda d: sum(os.path.getsize(os.path.join(a, f)) for a, _, fs in os.walk(d) for f in fs)
     print(len(works), 'texts,', len(DOCS), 'versions,', sum(len(d['parts']) for d in DOCS.values()), 'parts;',
           round(size(OUT) / 1e6, 1), 'MB; fonts', round(size(os.path.join(OUT, 'assets/fonts')) / 1e6, 2), 'MB')
+    print('built again from data/prapatti:', len(AGAIN), 'texts; sound rules in', len(RULED[True]), 'verses, Sanskrit verses in the same texts', len(RULED[False]))
     print(len(lists), 'lists; no hyphens in', len(PLAIN), 'verses:', ', '.join(PLAIN))
 
 
