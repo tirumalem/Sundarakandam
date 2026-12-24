@@ -23,7 +23,7 @@ ROOT = os.path.dirname(os.path.dirname(HERE))
 OUT = os.path.join(ROOT, 'preview')
 sys.path[:0] = [os.path.join(ROOT, 'tools')]
 sys.path.append(os.path.join(ROOT, 'tools/naalayiram'))   # last: it has a build.py of its own
-import build, epic, prapatti_site, stotra, vedic
+import build, epic, joinmerger, prapatti_site, stotra, vedic
 from middle import middle
 import convert
 from printed import roman_kannada
@@ -504,6 +504,9 @@ def vedic_texts(works):
     return dict(name='Vedic texts', items=items)
 
 
+JOINED = []
+
+
 def epic_deva(t):
     """stotra.deva for an epic's words, which may have a danda inside a printed line."""
     return '।'.join(stotra.deva(x) for x in t.split('|'))
@@ -535,6 +538,8 @@ def epic_verse(n, src, got):
         words = got['s'].split('//')
         s = [epic_deva(x.strip()) + (' ॥' if k == len(words) - 1 else ' ।') for k, x in enumerate(words)]
     v = dict(o=o, d=d, e=e, s=s, me=got['me'], mk=got['mk'], vn=n)
+    joinmerger.fix_verse(v, JOINED)   # half a consonant left by a merger stays with the chunk before it
+    d = v['d']
     if src['h']:
         v['h'] = epic_deva(epic.clean(re.sub(r'\s*\|+$', '', src['h'])))
     if 'prose' in src:

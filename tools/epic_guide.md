@@ -27,7 +27,7 @@ Lines starting with `#` are notes (who is speaking): do not copy them into your 
 2. **Put a space wherever a chanter can take the words apart** (the script keeps the print's own spaces):
    - between members of a compound: `muni puṅgavam`;
    - a consonant joined by sandhi moves with the following vowel: `pada manveṣṭuṃ`;
-   - a merged long vowel stays on the first part: `cāraṇā carite`, `mahā rṇavaḥ`;
+   - a merged long vowel stays on the first part: `cāraṇā carite`, `sūryasyā stamayaṃ`;
    - an r that stands for a visarga stays with its own word: `vālmīkir muni`, `vihitair divyaiḥ`;
      the same for s, ś, ṣ that stand for a visarga: `rāmas tu`, `sālāś cānye`;
    - after a vowel merger the half consonant stays with the part before it: `mahātmanām`, `rāmārthaṃ`,

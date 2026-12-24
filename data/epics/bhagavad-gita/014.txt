@@ -9,7 +9,7 @@ idaṃ śarīraṃ kaunteya / kṣetra_mityabhidhīyate |
 etad_yo vetti taṃ prāhuḥ / kṣetrajña iti tad_vidaḥ ||
 s: idam śarīram kaunteya kṣetram iti abhidhīyate // etat yaḥ vetti tam prāhuḥ kṣetrajñaḥ iti tat-vidaḥ
 me: The Lord said: This body, O son of Kunti, is called the field; he who knows it is called the knower of the field by those who understand them.
-mk: ಶ್ರೀಭಗವಂತನು ಹೇಳಿದನು: ಕುಂತೀಪುತ್ರನೇ, ಈ ಶರೀರವನ್ನು ಕ್ಷೇತ್ರವೆಂದು ಕರೆಯುತ್ತಾರೆ; ಇದನ್ನು ತಿಳಿಯುವವನನ್ನು ಅವುಗಳನ್ನು ಬಲ್ಲವರು ಕ್ಷೇತ್ರಜ್ಞನೆನ್ನುತ್ತಾರೆ.
+mk: ಶ್ರೀಭಗವಂತನು ಹೇಳಿದನು: ಕುಂತೀಪುತ್ರನೇ, ಈ ಶರೀರವನ್ನು ಕ್ಷೇತ್ರವೆಂದು ಕರೆಯುತ್ತಾರೆ; ಇದನ್ನು ತಿಳಿದಿರುವವನನ್ನು ಕ್ಷೇತ್ರ ಮತ್ತು ಕ್ಷೇತ್ರಜ್ಞರನ್ನು ಬಲ್ಲವರು ಕ್ಷೇತ್ರಜ್ಞನೆನ್ನುತ್ತಾರೆ.
 @ 3
 kṣetrajñaṃ cāpi māṃ viddhi / sarva_kṣetreṣu bhārata |
 kṣetra_kṣetrajñayor_jñānaṃ / yat_taj_jñānaṃ mataṃ mama ||
@@ -17,7 +17,7 @@ s: kṣetrajñam ca api mām viddhi sarva-kṣetreṣu bhārata // kṣetra-kṣ
 me: Know me also to be the knower of the field in all fields, O Bharata. The knowledge of the field and its knower is, in my view, true knowledge.
 mk: ಭಾರತನೇ, ಎಲ್ಲ ಕ್ಷೇತ್ರಗಳಲ್ಲಿಯೂ ಕ್ಷೇತ್ರಜ್ಞನು ನಾನೇ ಎಂದು ತಿಳಿ. ಕ್ಷೇತ್ರ ಮತ್ತು ಕ್ಷೇತ್ರಜ್ಞರ ಜ್ಞಾನವೇ ನಿಜವಾದ ಜ್ಞಾನವೆಂದು ನನ್ನ ಅಭಿಪ್ರಾಯ.
 @ 4
-tat_kṣetraṃ yacca yādṛk_ca / yad_vikāri yataś_ca yat |
+tat_kṣetraṃ yac_ca yādṛk_ca / yad_vikāri yataś_ca yat |
 sa ca yo yat_prabhāvaś_ca / tat_samāsena me śṛṇu ||
 s: tat kṣetram yat ca yādṛk ca yat vikāri yataḥ ca yat // saḥ ca yaḥ yat-prabhāvaḥ ca tat samāsena me śṛṇu
 me: What that field is, what it is like, what changes it undergoes, whence it comes, and who the knower is and what his powers are: hear that from me in brief.
@@ -53,7 +53,7 @@ s: indriya-artheṣu vairāgyam anahaṅkāraḥ eva ca // janma-mṛtyu-jarā-v
 me: dispassion towards the objects of the senses, and also absence of egoism; keeping in view the pain and evil of birth, death, old age and disease;
 mk: ಇಂದ್ರಿಯವಿಷಯಗಳಲ್ಲಿ ವೈರಾಗ್ಯ, ಅಹಂಕಾರವಿಲ್ಲದಿರುವಿಕೆ, ಹುಟ್ಟು, ಸಾವು, ಮುಪ್ಪು, ರೋಗಗಳಲ್ಲಿರುವ ದುಃಖ ಮತ್ತು ದೋಷಗಳನ್ನು ಮತ್ತೆ ಮತ್ತೆ ಮನಗಾಣುವುದು;
 @ 10
-asaktir_anabhiṣvaṅgaḥ / putra_dāra_gṛhādiṣu |
+asaktir_anabhiṣvaṅgaḥ / putra_dāra_gṛhā_diṣu |
 nityaṃ ca sama_cittatvam/iṣṭā_niṣṭo_papattiṣu ||
 s: asaktiḥ anabhiṣvaṅgaḥ putra-dāra-gṛha-ādiṣu // nityam ca sama-cittatvam iṣṭa-aniṣṭa-upapattiṣu
 me: non-attachment, freedom from clinging to son, wife, home and the like; constant evenness of mind when the desired and the undesired come;
@@ -126,7 +126,7 @@ me: Prakriti is said to be the cause in the producing of the body and the senses
 mk: ದೇಹ ಮತ್ತು ಇಂದ್ರಿಯಗಳ ಉತ್ಪತ್ತಿಗೆ ಪ್ರಕೃತಿಯು ಕಾರಣವೆಂದು ಹೇಳಲಾಗಿದೆ; ಸುಖದುಃಖಗಳ ಅನುಭವಕ್ಕೆ ಪುರುಷನು ಕಾರಣನೆಂದು ಹೇಳಲಾಗಿದೆ.
 @ 22
 puruṣaḥ prakṛtistho hi / bhuṅkte prakṛtijān_guṇān |
-kāraṇaṃ guṇa_saṅgo_’sya / sada_sadyoni_janmasu ||
+kāraṇaṃ guṇa_saṅgo_’sya / sada_sad_yoni_janmasu ||
 s: puruṣaḥ prakṛti-sthaḥ hi bhuṅkte prakṛti-jān guṇān // kāraṇam guṇa-saṅgaḥ asya sat-asat-yoni-janmasu
 me: Purusha, dwelling in Prakriti, experiences the gunas born of Prakriti. His attachment to the gunas is the cause of his birth in good and evil wombs.
 mk: ಪ್ರಕೃತಿಯಲ್ಲಿರುವ ಪುರುಷನು ಪ್ರಕೃತಿಯಿಂದ ಹುಟ್ಟಿದ ಗುಣಗಳನ್ನು ಅನುಭವಿಸುತ್ತಾನೆ. ಗುಣಗಳ ಮೇಲಿನ ಅವನ ಆಸಕ್ತಿಯೇ ಉತ್ತಮ ಮತ್ತು ಅಧಮ ಯೋನಿಗಳಲ್ಲಿ ಅವನ ಜನ್ಮಕ್ಕೆ ಕಾರಣ.
@@ -150,7 +150,7 @@ me: Some see the Self within themselves by the mind through meditation, others t
 mk: ಕೆಲವರು ಧ್ಯಾನದಿಂದ ತಮ್ಮಲ್ಲಿಯೇ ಆತ್ಮನನ್ನು ಮನಸ್ಸಿನ ಮೂಲಕ ಕಾಣುತ್ತಾರೆ; ಬೇರೆಯವರು ಸಾಂಖ್ಯಯೋಗದಿಂದ, ಇನ್ನು ಕೆಲವರು ಕರ್ಮಯೋಗದಿಂದ ಕಾಣುತ್ತಾರೆ.
 @ 26
 anye tveva_majānantaḥ / śrutvānyebhya upāsate |
-te_’pi cātitarantyeva / mṛtyuṃ śruti_parāyaṇāḥ ||
+te_’pi cā_titarantyeva / mṛtyuṃ śruti_parāyaṇāḥ ||
 s: anye tu evam ajānantaḥ śrutvā anyebhyaḥ upāsate // te api ca atitaranti eva mṛtyum śruti-parāyaṇāḥ
 me: Yet others, not knowing this, worship as they have heard from others; they too, devoted to what they hear, surely cross beyond death.
 mk: ಇನ್ನು ಕೆಲವರು ಹೀಗೆ ತಿಳಿಯದೆ ಇತರರಿಂದ ಕೇಳಿ ಉಪಾಸಿಸುತ್ತಾರೆ; ಕೇಳಿದುದರಲ್ಲಿ ನಿಷ್ಠರಾದ ಅವರೂ ಮೃತ್ಯುವನ್ನು ದಾಟುತ್ತಾರೆ.
@@ -176,7 +176,7 @@ mk: ಎಲ್ಲೆಡೆಯೂ ಸಮನಾಗಿ ನೆಲೆಸಿರುವ �
 prakṛtyaiva ca karmāṇi / kriyamāṇāni sarvaśaḥ |
 yaḥ paśyati tathātmānam/akartāraṃ sa paśyati ||
 s: prakṛtyā eva ca karmāṇi kriyamāṇāni sarvaśaḥ // yaḥ paśyati tathā ātmānam akartāram saḥ paśyati
-me: He truly sees who sees that all actions are done by Prakriti alone, and that the Self is not the doer.
+me: He truly sees who sees that all actions are done in every way by Prakriti alone, and that the Self is not the doer.
 mk: ಎಲ್ಲ ಕರ್ಮಗಳೂ ಎಲ್ಲ ರೀತಿಯಲ್ಲಿ ಪ್ರಕೃತಿಯಿಂದಲೇ ನಡೆಯುತ್ತವೆ ಮತ್ತು ಆತ್ಮನು ಕರ್ತನಲ್ಲ ಎಂದು ಕಾಣುವವನೇ ನಿಜವಾಗಿ ಕಾಣುವವನು.
 @ 31
 yadā bhūta_pṛthag_bhāvam/ekastha_manupaśyati |
@@ -185,11 +185,11 @@ s: yadā bhūta-pṛthak-bhāvam eka-stham anupaśyati // tataḥ eva ca vistār
 me: When one sees the separate existence of beings as resting in the One, and their expansion as coming from that alone, then one attains Brahman.
 mk: ಪ್ರಾಣಿಗಳ ಬೇರೆ ಬೇರೆ ಭಾವಗಳು ಒಂದರಲ್ಲಿಯೇ ನೆಲೆಸಿವೆ ಮತ್ತು ಅದರಿಂದಲೇ ಅವುಗಳ ವಿಸ್ತಾರವಾಗಿದೆ ಎಂದು ಕಂಡಾಗ ಮನುಷ್ಯನು ಬ್ರಹ್ಮವನ್ನು ಪಡೆಯುತ್ತಾನೆ.
 @ 32
-anāditvān_nirguṇatvāt/paramātmāya_mavyayaḥ |
+anāditvān_nirguṇatvāt/paramātmā_ya_mavyayaḥ |
 śarīrastho_’pi kaunteya / na karoti na lipyate ||
 s: anāditvāt nirguṇatvāt paramātmā ayam avyayaḥ // śarīra-sthaḥ api kaunteya na karoti na lipyate
 me: Being without beginning and free from the gunas, this imperishable supreme Self, O son of Kunti, neither acts nor is tainted, though dwelling in the body.
-mk: ಕುಂತೀಪುತ್ರನೇ, ಆದಿಯಿಲ್ಲದವನೂ ನಿರ್ಗುಣನೂ ಆದುದರಿಂದ ಅವಿನಾಶಿಯಾದ ಈ ಪರಮಾತ್ಮನು ಶರೀರದಲ್ಲಿದ್ದರೂ ಏನನ್ನೂ ಮಾಡುವುದಿಲ್ಲ, ಯಾವುದರ ಲೇಪವನ್ನೂ ಹೊಂದುವುದಿಲ್ಲ.
+mk: ಕುಂತೀಪುತ್ರನೇ, ಆದಿಯಿಲ್ಲದವನೂ ನಿರ್ಗುಣನೂ ಆಗಿರುವುದರಿಂದ, ಅವಿನಾಶಿಯಾದ ಈ ಪರಮಾತ್ಮನು ಶರೀರದಲ್ಲಿದ್ದರೂ ಏನನ್ನೂ ಮಾಡುವುದಿಲ್ಲ, ಯಾವುದರ ಲೇಪವನ್ನೂ ಹೊಂದುವುದಿಲ್ಲ.
 @ 33
 yathā sarva_gataṃ saukṣmyād/ākāśaṃ nopalipyate |
 sarvatrā_vasthito dehe / tathātmā nopalipyate ||
