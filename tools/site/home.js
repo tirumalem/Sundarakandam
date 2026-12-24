@@ -63,7 +63,7 @@ const draw=()=>{
   document.querySelectorAll('#colls button').forEach(b=>{const on=!q&&b.dataset.c===coll;b.setAttribute('aria-pressed',String(on));if(on){const c=$('colls');c.scrollLeft=b.offsetLeft-c.offsetLeft-(c.clientWidth-b.offsetWidth)/2}});
   if(q){const f=fold(q).split(/\s+/),rank=id=>{const n=fold(WORKS[id].en);return n.startsWith(f[0])?2:n.includes(f[0])?1:0},hit=Object.keys(WORKS).filter(id=>f.every(x=>words[id].includes(x))||words[id].includes(q)).sort((a,b)=>rank(b)-rank(a));
     const d=direct(q),lists=Object.keys(LISTS).filter(k=>f.every(x=>fold(LISTS[k].name).includes(x)));$('out').innerHTML=d+(lists.length?`<h2 class="grp">Categories</h2>${cards(lists)}`:'')+block('Results',hit)||`<p class="foot">No text matches “${esc(q)}”. Try part of a name, or a sarga number such as 19.5.</p>`;return}
-  if(coll==='all')$('out').innerHTML=overview();
+  if(coll==='all'){const l=marks();$('out').innerHTML=(l.length?`<h2 class="grp">Bookmarks<small>${l.length} kept on this device</small></h2>${markList(l,'read.html#')}`:'')+overview()}
   else if(coll==='stotras')$('out').innerHTML=cat?upTo+block(LISTS[cat].name,LISTS[cat].items):grid();
   else if(coll==='vedic'){const l=LISTS.vedic.items;$('out').innerHTML=block('Split for chanting, with meanings',l.filter(x=>typeof x==='string'))+block('To be added (PDFs on prapatti.com)',l.filter(x=>typeof x!=='string'))}
   else if(coll==='prabandham')$('out').innerHTML=pView(cat);
@@ -73,6 +73,9 @@ const pick=k=>{const [a,b='']=k.split('/');coll=VIEWS.some(c=>c[0]===a)?a:'all';
 const to=k=>{$('q').value='';if(location.hash.slice(1)===k)pick(k);else location.hash=k};
 $('colls').addEventListener('click',e=>{const b=e.target.closest('button');if(b)to(b.dataset.c)});
 $('q').addEventListener('input',draw);
+$('out').addEventListener('click',e=>{const b=e.target.closest('[data-unmark]');if(b){unmark(b.dataset.unmark);draw()}});
+/* coming back from the reader, show the bookmarks as they are now */
+addEventListener('pageshow',e=>{if(e.persisted)draw()});
 $('out').addEventListener('submit',e=>{e.preventDefault();const p=pasuram(+$('pn').value);if(p)location.href=p.url});
 /* a card of one thousand goes down to its section, also when tapped a second time */
 const toThousand=()=>{const t=coll==='prabandham'&&$('th'+cat);if(t)t.scrollIntoView();return !!t};

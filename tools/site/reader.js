@@ -76,24 +76,24 @@ const items=(id,n,data)=>{const d=DOCS[id];
     const k=/<div class="num">([^<]*)/.exec(x)[1].trim();
     return {k,html:x.replace(/^<section[^>]*>/,'').replace(/<\/section>$/,'').replace('</div>',more+'</div>').replace(/<span class="mk">/g,'<span class="bm">').replace(/class="blk mng men"/g,'class="blk mng me"').replace(/class="blk mng mkn"/g,'class="blk mng mk"')}});
   return [{k:'',html:`<div></div><div>${data.html}</div>`}]};
-const draw=list=>list.map((x,i)=>x.html===undefined?x.head.replace(/^<h(\d)/,`<h$1 id="i${i}"`):`<section class="verse" id="i${i}">${x.html}</section>`).join('');
+const draw=list=>list.map((x,i)=>x.html===undefined?x.head.replace(/^<h(\d)/,`<h$1 id="i${i}"`):`<section class="verse" id="i${i}">${x.html.replace(more,`<button class="mark" data-mk="${esc(x.k||'~'+i)}" aria-pressed="false" aria-label="Bookmark this verse">☆</button>`+more)}</section>`).join('');
 
-/* "Kannada + English": the split line in Kannada with the simple English right below it, to help with pronunciation.
+/* Top and bottom: each split line in the top language with the same line in the bottom one right below it.
    Where a line has two padas, each pada gets its own pair. Built from the two blocks, so the text is the same. */
-const weave=root=>root.querySelectorAll('.verse').forEach(v=>{
+const weave=(root,[top,low])=>root.querySelectorAll('.verse').forEach(v=>{
   if(v.querySelector('.inter'))return;
-  const kan=v.querySelector('.blk.kan'),en=v.querySelector('.blk.simp');if(!kan||!en)return;
-  const ps=b=>[...b.querySelectorAll('p:not(.lbl)')],K=ps(kan),E=ps(en);if(K.length!==E.length)return;
-  const box=document.createElement('div');box.className='blk inter';box.innerHTML='<p class="lbl">Kannada and English (chanting split)</p>';
+  const A=v.querySelector('.blk.'+top),B=v.querySelector('.blk.'+low);if(!A||!B)return;
+  const ps=b=>[...b.querySelectorAll('p:not(.lbl)')],K=ps(A),E=ps(B);if(K.length!==E.length){A.after(B);return}
+  const box=document.createElement('div');box.className='blk inter';box.innerHTML=`<p class="lbl">${SPLITS[top]} and ${SPLITS[low]} (chanting split)</p>`;
   const cell=(b,s,kids,cls)=>{const d=document.createElement('div'),p=document.createElement('p');d.className=s;d.lang=b.lang;p.className=cls;p.append(...kids.map(x=>x.cloneNode(true)));d.append(p);return d};
   K.forEach((k,i)=>{const g=document.createElement('div');g.className='lg'+(k.nextElementSibling?.className==='half'?' hv':'');
     /* the comma after the first pada is a text node: keep it with its pada */
     const cut=p=>{const out=[];[...p.childNodes].forEach(n=>{if(n.className==='pd'||!out.length)out.push([n]);else if(n.textContent.trim())out[out.length-1].push(n)});return out};
     const two=k.querySelector(':scope>.pd')&&k.querySelectorAll('.pd').length===E[i].querySelectorAll('.pd').length;
     const kc=two?cut(k):[[...k.childNodes]],ec=two?cut(E[i]):[[...E[i].childNodes]];
-    kc.forEach((x,j)=>{const c=document.createElement('div');c.className='pr';c.append(cell(kan,'kan',x,k.className),cell(en,'simp',ec[j],E[i].className));g.append(c)});
+    kc.forEach((x,j)=>{const c=document.createElement('div');c.className='pr';c.append(cell(A,top,x,k.className),cell(B,low,ec[j],E[i].className));g.append(c)});
     box.append(g)});
-  kan.before(box);kan.classList.add('wv');en.classList.add('wv')});
+  A.before(box);A.classList.add('wv');B.classList.add('wv')});
 
 /* ---- loading: each part is one small script, so pages also open straight from a folder ---- */
 const DATA=window.OFFLINE||{},wait={};
@@ -112,24 +112,34 @@ const fam=()=>{const d=DOCS[cur.id];if(d.f!=='nl')return FAM[d.f];const ac=d.scr
   return {base:[T[0][0],'pkn','kan'],hide:['iast','pkn','tam','dev'],groups:[['Text',[...T,['kan','Kannada, split'],['simp','English, split'],...(ac?[['iast','English IAST']]:[])]],['Understand',[['me','Meaning in English'],['mk','Meaning in Kannada']]]],
     quick:[[T[0][0],'தமிழ்'],['pkn','Original ಕನ್ನಡ'],ac?['dev','देवनागरी']:['tam','தமிழ் split'],['kan','ಕನ್ನಡ'],['simp','English'],['me','Meaning'],['mk','ಅರ್ಥ']]}};
 const all=()=>fam().groups.flatMap(g=>g[1].map(x=>x[0]));
+/* The split lines are chosen as a top and a bottom language; everything else is shown or hidden one by one */
+const SPLITS={dev:'Devanagari',tam:'Tamil',kan:'Kannada',simp:'English',iast:'English IAST'};
+const OWN={dev:'देवनागरी',tam:'தமிழ்',kan:'ಕನ್ನಡ',simp:'English',iast:'IAST'};
+const splits=()=>Object.keys(SPLITS).filter(k=>all().includes(k));
+/* [top, bottom], '' for none. Until one is chosen: what the older choices showed */
+const pair=()=>{const have=splits(),h=prefs.hide[DOCS[cur.id].f]||fam().hide;
+  let p=prefs.pair[DOCS[cur.id].f]||(prefs.lay==='line'?['kan','simp']:have.filter(k=>!h.includes(k)));
+  /* the two Prabandham versions split different scripts: Devanagari in one stands for Tamil in the other */
+  p=p.map(k=>have.includes(k)?k:({dev:'tam',tam:'dev'})[k]).filter((k,i,a)=>have.includes(k)&&a.indexOf(k)===i);
+  return [p[0]||'',p[1]||'']};
 /* the Sanskrit choices made on the older pages carry over */
 if(!prefs.hide.sk){const o=store.get('sk-settings',null);if(o&&o.v===2&&Array.isArray(o.hide))prefs.hide.sk=o.hide.filter(k=>k!=='mean')}
 const hidden=()=>prefs.hide[DOCS[cur.id].f]||fam().hide;
 const css=document.createElement('style');document.head.append(css);
-const rule=()=>{const h=hidden(),a=all();const off=a.filter(k=>h.includes(k)).map(k=>'.'+k);
+const rule=()=>{const a=all(),p=pair(),h=[...hidden().filter(k=>!(k in SPLITS)),...splits().filter(k=>!p.includes(k))];const off=a.filter(k=>h.includes(k)).map(k=>'.'+k);
   if(a.includes('wm')){if(h.includes('me'))off.push('.ge','.le');if(h.includes('mk'))off.push('.gk','.lk');if(h.includes('me')&&h.includes('mk'))off.push('.lm','.vm')}
   else if(h.includes('me')&&h.includes('mk'))off.push('.mean');
-  if(h.includes('kan')&&h.includes('simp'))off.push('.inter');
   return off};
 const apply=()=>{theme();const r=rule();
   css.textContent=r.length?r.map(s=>`#verses .verse:not(.open) ${s}`).join(',')+'{display:none}':'';
-  const c=document.body.classList;c.toggle('mid',prefs.split==='mid');c.toggle('plain',prefs.col==='off');c.toggle('brk-pp',prefs.brk==='pp');c.toggle('no-hy',prefs.hy==='off');c.toggle('svara',!!DOCS[cur.id].svara&&prefs.sv!=='off');c.toggle('lay',prefs.lay==='line');if(prefs.lay==='line')weave($('verses'));
-  document.querySelectorAll('[data-lay]').forEach(b=>b.type==='checkbox'?b.checked=prefs.lay==='line':b.setAttribute('aria-pressed',String(prefs.lay==='line')));
+  const c=document.body.classList;c.toggle('mid',prefs.split==='mid');c.toggle('plain',prefs.col==='off');c.toggle('brk-pp',prefs.brk==='pp');c.toggle('no-hy',prefs.hy==='off');c.toggle('svara',!!DOCS[cur.id].svara&&prefs.sv!=='off');const p=pair();c.toggle('lay',!!p[1]);if(p[1])weave($('verses'),p);
+  document.querySelectorAll('[data-pos]').forEach(s=>s.value=p[+s.dataset.pos]);
   const h=hidden();
   document.querySelectorAll('[data-k]').forEach(b=>b.type==='checkbox'?b.checked=!h.includes(b.dataset.k):b.setAttribute('aria-pressed',String(!h.includes(b.dataset.k))));
   document.querySelectorAll('[data-hy]').forEach(b=>b.setAttribute('aria-pressed',String(prefs.hy!=='off')));
   document.querySelectorAll('[data-set]').forEach(b=>{const [k,v]=b.dataset.set.split(':');b.setAttribute('aria-pressed',String(prefs[k]===v))});
-  if($('fs'))$('fs').textContent=Math.round(prefs.fs*100)+'%'};
+  if($('fs'))$('fs').textContent=Math.round(prefs.fs*100)+'%';
+  paint()};
 
 /* ---- keeping your place ---- */
 const nav=()=>document.querySelector('.bar').offsetHeight;
@@ -145,8 +155,9 @@ const toggle=(k,on)=>still(()=>{const f=DOCS[cur.id].f;let h=hidden().filter(x=>
     if(['me','mk'].includes(k)&&['wm','lm','vm'].every(x=>h.includes(x)))h=h.filter(x=>x!=='vm')}
   prefs.hide[f]=h;apply();keep()});
 
-/* turning it on also turns on the two scripts it is for */
-const lay=on=>still(()=>{prefs.lay=on?'line':'block';if(on)prefs.hide[DOCS[cur.id].f]=hidden().filter(k=>k!=='kan'&&k!=='simp');apply();keep()});
+/* the same language in both places swaps the two */
+const setPair=(pos,val)=>{const p=pair();if(val&&p[1-pos]===val)p[1-pos]=p[pos];p[pos]=val;prefs.pair[DOCS[cur.id].f]=p;redraw();keep()};
+const picks=()=>['Top','Bottom'].map((l,i)=>`<label class="pick"><span>${l}</span><select data-pos="${i}" aria-label="${l} language"><option value="">None</option>${splits().map(k=>`<option value="${k}">${OWN[k]}</option>`).join('')}</select></label>`).join('');
 
 /* ---- pages ---- */
 let cur={id:'',n:0,list:[]},trail=[];
@@ -205,15 +216,18 @@ function shell(d){
   const F=fam(),split=d.f!=='tx';
   const set=(k,o)=>`<div class="seg">${o.map(([v,l])=>`<button class="pill" data-set="${k}:${v}">${l}</button>`).join('')}</div>`;
   const SPLIT=set('split',[['full','Full split'],['mid','Middle way']]);
-  $('quick').innerHTML=(split?'<button class="pill" data-lay>ಕನ್ನಡ + English</button>'+(d.hy?'<button class="pill" data-hy>- Hyphens</button>':'')+'<i></i>':'')+F.quick.map(([k,l])=>`<button class="pill" data-k="${k}">${l}</button>`).join('')+(split?`<i></i>${SPLIT}`:'');
+  const chosen=splits().length,checks=F.groups.map(([g,l])=>[g,l.filter(([k])=>!(k in SPLITS))]).filter(g=>g[1].length).map(([g,l])=>`<h3>${g}</h3>${l.map(([k,t])=>`<label class="ck"><input type="checkbox" data-k="${k}">${t}</label>`).join('')}`).join('');
+  $('quick').innerHTML=chosen?picks()+'<button class="pill" id="showBtn" aria-haspopup="dialog">Show ▾</button>':F.quick.map(([k,l])=>`<button class="pill" data-k="${k}">${l}</button>`).join('');
+  $('quick').classList.toggle('picks',!!chosen);
+  $('pickd').innerHTML=`<div class="dh1"><b>Show</b><button class="pill" data-close>Done</button></div><div class="dp">${checks}</div>`;
   
   const w=Object.values(WORKS).find(w=>w.docs.some(x=>x[0]===cur.id)),tamil=d.f==='tv'||d.f==='nl'||d.col;
   const b=F.base?F.base.map(k=>F.groups.flatMap(g=>g[1]).find(x=>x[0]===k)):[];
   $('disp').innerHTML=`<div class="dh1"><b>Display</b><button class="pill" data-close>Done</button></div><div class="dp">
 ${versions().length?`<h3>Version of the text</h3><div class="seg">${versions().map(([i,l])=>`<button class="pill" data-ver="${esc(i)}" aria-pressed="${i===cur.id}">${esc(l||'Text')}</button>`).join('')}</div>`:''}
 <h3>Text size</h3><div class="seg"><button class="pill" data-fs="-0.1" aria-label="Smaller text">A−</button><button class="pill" data-fs="0" id="fs" aria-label="Default text size"></button><button class="pill" data-fs="0.1" aria-label="Larger text">A+</button></div>
-${split?`<h3>Pronunciation help</h3><label class="ck"><input type="checkbox" data-lay>English right below each Kannada line</label><p>Pairs the split lines, so each Kannada phrase has its simple English under it.</p>`:''}
-${F.groups.map(([g,l])=>`<h3>${g}</h3>${l.map(([k,t])=>`<label class="ck"><input type="checkbox" data-k="${k}">${t}</label>`).join('')}`).join('')}
+${chosen?`<h3>Split lines</h3><div class="seg">${picks()}</div><p>The bottom language is written right below each line of the top one.</p>`:''}
+${checks}
 ${b.length?`<h3>Show only one text</h3><div class="seg">${b.map(x=>`<button class="pill" data-only="${x[0]}">${x[1]}</button>`).join('')}</div>`:''}
 ${split?`<h3>Chanting split</h3>${SPLIT}<p>Full split: every word and compound part apart. Middle way: words joined by sandhi stay together.</p>`:''}
 ${d.hy?`<h3>Say-together hyphens</h3>${set('hy',[['on','Hyphens'],['off','Spaces']])}<p>A hyphen joins parts of one printed word: say them together, with no pause. A space starts a new word.</p>`:''}
@@ -241,6 +255,16 @@ const mark=()=>{const v=top_();if(!v)return;const x=cur.list[+v.id.slice(1)],d=D
 addEventListener('scroll',()=>{clearTimeout(mt);mt=setTimeout(mark,250)},{passive:true});
 const leave=()=>{const v=top_();trail.push([cur.id,cur.n,v&&scrollY>5?cur.list[+v.id.slice(1)].k:'']);$('back').hidden=false};
 
+/* ---- bookmarks ---- */
+const address=k=>`${cur.id}/${cur.n}/${k}`;
+const paint=()=>{const on=new Set(marks().map(m=>m[0]));document.querySelectorAll('#verses .mark').forEach(b=>{const y=on.has(address(b.dataset.mk));b.setAttribute('aria-pressed',String(y));b.textContent=y?'★':'☆'})};
+/* the offline copy holds one text, so it lists only the places in that one */
+const listMarks=()=>{const l=marks().filter(m=>DOCS[m[0].split('/')[0]]);$('marks').innerHTML=`<div class="dh1"><b>Bookmarks</b><button class="pill" data-close>Done</button></div><div class="dp">${l.length?markList(l,'#'):'<p>No bookmarks yet. Tap ☆ beside a verse to keep your place here.</p>'}</div>`};
+const flip=k=>{const h=address(k),d=DOCS[cur.id];if(marks().some(m=>m[0]===h))unmark(h);else{
+    const x=k[0]==='~'?null:k,at=[d.parts.length>1?partName(d,cur.n):'',!x?`Card ${+k.slice(1)+1}`:/^T/.test(x)&&d.f!=='sk'?'Taniyan '+x.slice(1):`${d.verse||(d.f==='sk'?'Verse':'Pāsuram')} ${x}`].filter(Boolean).join(', ');
+    store.set('ct-marks',[[h,short(cur.id),at],...marks()])}
+  paint()};
+
 /* ---- print and save ---- */
 const msg=t=>{$('msg').textContent=t};
 const sheet=async scope=>{
@@ -249,9 +273,9 @@ const sheet=async scope=>{
   for(const n of ns){const data=await load(cur.id,n);let l=items(cur.id,n,data);if(scope==='one')l=[l[here?+here.id.slice(1):0]];
     const p=document.createElement('div');p.className='sheet-part'+(prefs.pr==='compact'?' cp':'');
     p.innerHTML=`<div class="ttl"><h2>${esc(d.title)}</h2><p>${esc([d.parts.length>1?partName(d,n):'',d.sub].filter(Boolean).join(' · '))}</p></div>`+draw(l).replace(/ id="i\d+"/g,'');box.append(p)}
-  if(prefs.lay==='line'){weave(box);box.querySelectorAll('.wv').forEach(e=>e.remove())}
+  const p=pair();if(p[1]){weave(box,p);box.querySelectorAll('.wv').forEach(e=>e.remove())}
   const off=rule();if(off.length)box.querySelectorAll(off.join(',')).forEach(e=>e.remove());
-  box.querySelectorAll('.more,.upa').forEach(e=>e.remove());
+  box.querySelectorAll('.more,.mark,.upa').forEach(e=>e.remove());
   if(prefs.pr==='compact')box.querySelectorAll('.lbl,.by,.num span,.mean b,.half').forEach(e=>e.remove());
   if(prefs.pr==='compact')box.querySelectorAll('.num').forEach(e=>{if(e.textContent.trim().length>3)e.parentNode.classList.add('wn')});
   return box};
@@ -279,16 +303,19 @@ document.addEventListener('click',e=>{
   const b=e.target.closest('button,a.pill');if(!b)return;const s=b.dataset;
   if('close' in s)b.closest('dialog').close();
   else if('hy' in s)still(()=>{prefs.hy=prefs.hy==='off'?'on':'off';apply();keep()});
-  else if('lay' in s){if(b.type!=='checkbox')lay(prefs.lay!=='line')}
   else if(s.k)toggle(s.k,b.getAttribute('aria-pressed')!=='true');
   else if(s.set==='sv:on'||s.set==='sv:off'){prefs.sv=s.set.slice(3);redraw();keep()}
   else if(s.set)still(()=>{const [k,v]=s.set.split(':');prefs[k]=v;apply();keep()});
   else if(s.fs)still(()=>{prefs.fs=+s.fs?Math.min(1.8,Math.max(.7,Math.round((prefs.fs+ +s.fs)*10)/10)):1;apply();keep()});
-  else if(s.only)still(()=>{prefs.hide[DOCS[cur.id].f]=all().filter(k=>k!==s.only);apply();keep()});
+  else if(s.only){const f=DOCS[cur.id].f;prefs.pair[f]=[s.only in SPLITS?s.only:'',''];prefs.hide[f]=all().filter(k=>!(k in SPLITS)&&k!==s.only);redraw();keep()}
   else if(s.go)go(cur.id,+s.go);
   else if(b.classList.contains('more')){const v=b.closest('.verse'),o=v.classList.toggle('open');b.textContent=o?'Show less':'Show all';b.setAttribute('aria-expanded',o);hold(v,Math.max(v.getBoundingClientRect().top,nav()+6))}
   else if(b.id==='dispBtn')$('disp').showModal();
+  else if(b.id==='marksBtn'){listMarks();$('marks').showModal()}
+  else if(b.classList.contains('mark'))flip(b.dataset.mk);
+  else if(s.unmark){unmark(s.unmark);listMarks();paint()}
   else if(b.id==='saveBtn'){$('save').showModal()}
+  else if(b.id==='showBtn')$('pickd').showModal();
   else if(b.id==='prev')go(cur.id,cur.n-1);
   else if(b.id==='next')go(cur.id,cur.n+1);
   else if(b.id==='back'){const t=trail.pop();$('back').hidden=!trail.length;if(t)go(...t)}
@@ -296,13 +323,15 @@ document.addEventListener('click',e=>{
   else if(b.matches('a.pill'))$('disp').close();
 });
 document.addEventListener('change',e=>{const t=e.target;
-  if('lay' in t.dataset)lay(t.checked);
+  if(t.dataset.pos)setPair(+t.dataset.pos,t.value);
   else if(t.type==='checkbox'&&t.dataset.k)toggle(t.dataset.k,t.checked);
   else if(t.id==='part'){leave();go(cur.id,+t.value)}
   else if(t.id==='verse'){leave();const v=t.value;t.blur();go(cur.id,cur.n,v)}});
 addEventListener('keydown',e=>{if(e.target.closest('input,select,dialog')||e.metaKey||e.ctrlKey||e.altKey||document.querySelector('dialog[open]'))return;
   if(e.key==='ArrowRight'&&!$('next').disabled&&!$('next').hidden)go(cur.id,cur.n+1);if(e.key==='ArrowLeft'&&!$('prev').disabled&&!$('prev').hidden)go(cur.id,cur.n-1)});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-ver]');if(b){$('disp').close();toVersion(b.dataset.ver)}});
+/* a bookmark tapped in the reader: go there, and let Back return */
+document.addEventListener('click',e=>{const a=e.target.closest('#marks a');if(!a)return;e.preventDefault();$('marks').close();const [id,n,k]=a.dataset.mark.split('/');leave();go(id,+n,k)});
 addEventListener('popstate',route);addEventListener('hashchange',()=>{const p=parse();if(p.id!==cur.id||p.n!==cur.n)route()});
 addEventListener('resize',bar);
 if('scrollRestoration' in history)history.scrollRestoration='manual';
