@@ -25,7 +25,7 @@ from difflib import SequenceMatcher
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from compare import ac_skel, pp_skel
-from convert import (devanagari, english, from_acharya, from_prapatti, full_split, iast, kannada, middle_acharya,
+from convert import (devanagari, double_on_second, english, from_acharya, from_prapatti, full_split, iast, kannada, middle_acharya,
                      sanskrit_devanagari, sanskrit_english, sanskrit_kannada, tamil_from_sound, tamil_join, tamil_split)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -65,7 +65,7 @@ OR = {'dev': 'अथवा', 'kan': 'ಅಥವಾ', 'tam': 'அல்லது',
 
 def _ac_sound(s, mode):
     snd = from_acharya(s)
-    return (snd, False) if mode == 'full' else (middle_acharya(snd), True)
+    return (double_on_second(snd), False) if mode == 'full' else (middle_acharya(snd), True)
 
 
 def _pp_sound(s, mode, ac_line):
@@ -85,7 +85,7 @@ VERSIONS = {
         'printed': [('ata', 'தமிழ் (as printed, acharya.org)', 'ac_ta', 'ta')],
         'title': 'acharya.org text',
         'note': ('Each line is one chanting part, as marked with * in the acharya.org text. Full split: the words '
-                 'as acharya.org writes them apart. Middle way: a doubled sound split across two words is joined '
+                 'as acharya.org writes them apart, a doubled sound whole on the second word. Middle way: a doubled sound split across two words is joined '
                  '(green). Take a breath at the end of each line; the small gap is the half-verse. Devanagari, '
                  'Kannada and English are made from the acharya.org letters by fixed rules, so every script says '
                  'the same sounds. Sample for checking: not yet compared with a printed book. '
@@ -100,7 +100,7 @@ VERSIONS = {
         'title': 'prapatti.com text',
         'note': ('The prapatti.com text, cut into the same chanting lines as the acharya.org text (its * marks). '
                  'Full split: long words are cut into chunks where acharya.org has a word break, without changing '
-                 'any letter (as on the Sundarakandam page). Middle way: the words as prapatti.com writes them, with '
+                 'any letter; a doubled sound is written whole on the second word, as in the Kannada print. Middle way: the words as prapatti.com writes them, with '
                  'a word that starts with a doubled sound joined to the word before (green). Take a breath at the '
                  'end of each line; the small gap is the half-verse. The chanted-twice marks are prapatti.com\'s own. '
                  'Kannada and English follow TIRUPPAAVAI-RULES.md. '
@@ -123,6 +123,8 @@ def piece(ver, key, text, ta, mode, ac_line):
         t = tamil_split(snd, ta)
         return html.escape(t) if t else tamil_join(ta, join=False)
     snd, join = _pp_sound(text, mode, ac_line)
+    if mode == 'full':            # the Tamil line above keeps the halves apart, as Tamil is printed
+        snd = double_on_second(snd)
     return SCRIPT[key](snd, join)
 
 
@@ -132,7 +134,7 @@ def alt_piece(ver, key, text):
         return SCRIPT[key](from_prapatti(text))
     if key == 'tam':
         return html.escape(tamil_from_sound(from_acharya(text)))
-    return SCRIPT[key](from_acharya(text))
+    return SCRIPT[key](double_on_second(from_acharya(text)))
 
 
 def line_mode(ver, key, p, k, mode):

@@ -66,7 +66,8 @@ def from_acharya(s):
     for a, b in _AC:
         s = s.replace(a, b)
     s = s.replace('q', 'ḵ').replace('z', 'ḻ')      # q = ஃ; a lone z is a misprint of zh
-    return ' '.join(s.split())
+    # a doubled ச is said chch, so its second half is ch too: sinaththuch serunar -> sinattuc cerunar
+    return re.sub(r'c [sś](?=[aāiīuūeēoō])', 'c c', ' '.join(s.split()))
 
 
 def from_prapatti(s):
@@ -502,6 +503,18 @@ def middle_acharya(ac):
         a, b = tokens(ws[i - 1]), tokens(ws[i])
         if len(a) > 1 and a[-1] in 'kcṭtpṟ' and b and b[0] == a[-1] and a[-2] in VOW:
             ws[i - 1], ws[i] = ''.join(a[:-1]), a[-1] + ws[i]
+    return ' '.join(ws)
+
+
+def double_on_second(sound):
+    """Full split: a doubled consonant that stands half on each word (tiruk kaṇḍēn, nīrk kaḍal) is written
+    whole on the second word, as the printed Kannada has it (tiru kkaṇḍēn, nīr kkaḍal)."""
+    ws = sound.split()
+    for i in range(1, len(ws)):
+        x = ws[i][0]
+        first = ws[i - 1].rstrip(x)
+        if x in 'kctpṭ' and first != ws[i - 1] and any(t in VOW for t in tokens(first)) and ws[i][1:2] != x:
+            ws[i - 1], ws[i] = first, x + ws[i]
     return ' '.join(ws)
 
 

@@ -230,7 +230,7 @@ mk: ಸೂತ್ರಗಳು ಘರ್ಜಿಸುವ ಸಮುದ್ರದಂ�
 # cmp2.py on the raw source reports differences that are all page furniture: the running title "śrī dēśika prabandham / paramatabhaṅgam" at the top of pages 13-20 (not transcribed by rule). With those 14 source lines blanked (chk276_src.txt) cmp2.py prints OK.
 @ 36
 mukkuṇamāy ninṟa / mūla ppiragirutikkaziyā / akkuṇam aṭra aru ttuṇai / maṭradaṟkīśan ilai / ikkaṇanaippaḍi aiyaindum eṇṇil / mun mutti ennum / pakkaṇavīṇar / pazam pagaṭṭai ppazudākkuvamē
-s: mukkuṇam āy ninṟa mūla piragirutikku aziyā // akkuṇam aṭra aru tuṇai maṭru adaṟku īśan ilai // ik kaṇanaip paḍi aiyaindum eṇṇil mun mutti ennum // pakkaṇa vīṇar pazam pagaṭṭai pazudu ākkuvamē
+s: mukkuṇam āy ninṟa mūla piragirutikku aziyā // akkuṇam aṭra aru tuṇai maṭru adaṟku īśan ilai // i kkaṇanai ppaḍi aiyaindum eṇṇil mun mutti ennum // pakkaṇa vīṇar pazam pagaṭṭai pazudu ākkuvamē
 me: The Sankhyas say: root Prakriti stands as the three gunas; its rare companion is the imperishable soul, free of those gunas; besides these there is no Lord; and if one counts the twenty-five principles by this reckoning, liberation follows at once. We shall make worthless the old boasting of these empty men of the outskirts.
 mk: ಸಾಂಖ್ಯರು ಹೇಳುತ್ತಾರೆ: ಮೂಲಪ್ರಕೃತಿಯು ಮೂರು ಗುಣಗಳಾಗಿ ನಿಂತಿದೆ; ಆ ಗುಣಗಳಿಲ್ಲದ ನಾಶವಿಲ್ಲದ ಜೀವನೇ ಅದಕ್ಕೆ ಅಪರೂಪದ ಜೊತೆಗಾರ; ಇವುಗಳ ಹೊರತು ಈಶ್ವರನಿಲ್ಲ; ಈ ಲೆಕ್ಕದಂತೆ ಇಪ್ಪತ್ತೈದು ತತ್ತ್ವಗಳನ್ನು ಎಣಿಸಿದರೆ ಕೂಡಲೇ ಮುಕ್ತಿ. ಊರಂಚಿನ ಈ ಪೊಳ್ಳು ಜನರ ಹಳೆಯ ಜಂಬವನ್ನು ನಾವು ನಿಷ್ಫಲಗೊಳಿಸುವೆವು.
 
