@@ -104,7 +104,7 @@ mk: ನೀನೂ ನಿನ್ನ ರಾಜ್ಯಾಂಗಗಳೂ ಆರೋಗ�
 ātmānaṃ prakṛtiṣ_vaddhā / nidhāya śreya āpnuyāt |
 rājñā tathā prakṛtayo / naradevā_hitā_dhayaḥ ||
 s: ātmānam prakṛtiṣu addhā nidhāya śreyaḥ āpnuyāt // rājñā tathā prakṛtayaḥ naradeva āhita-ādhayaḥ
-me: A king attains welfare only by truly entrusting himself to these limbs of state. Likewise, O king, they attain welfare through the king when they entrust their cares to him.
+me: A king attains welfare by truly entrusting himself to these limbs of state. Likewise, O king, they attain welfare through the king when they entrust their cares to him.
 mk: ರಾಜನು ತನ್ನನ್ನು ಈ ರಾಜ್ಯಾಂಗಗಳಿಗೆ ನಿಜವಾಗಿ ಒಪ್ಪಿಸಿಕೊಂಡರೆ ಶ್ರೇಯಸ್ಸನ್ನು ಪಡೆಯುತ್ತಾನೆ. ಹಾಗೆಯೇ, ನರದೇವನೇ, ಆ ಅಂಗಗಳೂ ತಮ್ಮ ಭಾರವನ್ನು ರಾಜನಿಗೆ ಒಪ್ಪಿಸಿ ಅವನಿಂದ ಶ್ರೇಯಸ್ಸನ್ನು ಪಡೆಯುತ್ತವೆ.
 @ 19
 api dārāḥ prajā_mātyā / bhṛtyāḥ śreṇyo_’tha mantriṇaḥ |
@@ -123,7 +123,7 @@ mk: ಯಾವನ ಮನಸ್ಸು ಅವನ ವಶದಲ್ಲಿರುವು�
 lakṣaye_’labdha_kāmaṃ tvāṃ / cintayā śabalaṃ mukham ||
 s: ātmanaḥ prīyate na ātmā parataḥ svataḥ eva vā // lakṣaye alabdha-kāmam tvām cintayā śabalam mukham
 me: Your mind is not happy, whether because of others or because of yourself. I see that you have not gained what you desire, for your face is clouded with worry.
-mk: ಬೇರೆಯವರಿಂದಲೋ ನಿನ್ನಿಂದಲೇ ಏನೋ ನಿನ್ನ ಮನಸ್ಸು ಸಂತೋಷವಾಗಿಲ್ಲ. ನಿನ್ನ ಮುಖವು ಚಿಂತೆಯಿಂದ ಕಳೆಗುಂದಿದೆ; ನಿನ್ನ ಬಯಕೆ ಈಡೇರಿಲ್ಲವೆಂದು ನನಗೆ ತೋರುತ್ತದೆ.
+mk: ಬೇರೆಯವರ ಕಾರಣದಿಂದಲೋ ನಿನ್ನ ಕಾರಣದಿಂದಲೋ ನಿನ್ನ ಮನಸ್ಸು ಸಂತೋಷವಾಗಿಲ್ಲ. ನಿನ್ನ ಮುಖವು ಚಿಂತೆಯಿಂದ ಕಳೆಗುಂದಿದೆ; ನಿನ್ನ ಬಯಕೆ ಈಡೇರಿಲ್ಲವೆಂದು ನನಗೆ ತೋರುತ್ತದೆ.
 @ 22
 evaṃ vikalpito rājan / viduṣā muninā_pi saḥ |
 praśrayā_vanato_’bhyāha / prajā_kāmas_tato_munim ||
@@ -230,7 +230,7 @@ mk: ದಿನವೂ ಮಗುವನ್ನು ಮುದ್ದಿಸುತ್ತ�
 tāḥ paryatapyan_nātmānaṃ / garhayantyo_’bhyasūyayā |
 ānapatyena duḥkhena / rājño_’nādaraṇena ca ||
 s: tāḥ paryatapyan ātmānam garhayantyaḥ abhyasūyayā // ānapatyena duḥkhena rājñaḥ anādaraṇena ca
-me: Those wives were tormented, blaming themselves in their jealousy, by the sorrow of childlessness and by the king's neglect.
+me: Those wives, blaming themselves, were tormented by jealousy, by the sorrow of childlessness and by the king's neglect.
 mk: ಆ ರಾಣಿಯರು ಅಸೂಯೆಯಿಂದ, ಮಕ್ಕಳಿಲ್ಲದ ದುಃಖದಿಂದ ಮತ್ತು ರಾಜನ ಅನಾದರದಿಂದ ತಮ್ಮನ್ನು ತಾವೇ ನಿಂದಿಸಿಕೊಳ್ಳುತ್ತಾ ಪರಿತಪಿಸಿದರು.
 @ 40
 dhi_gaprajāṃ striyaṃ pāpāṃ / patyuś_cā_gṛha_sammatām |
@@ -272,8 +272,8 @@ mk: ಮಗು ಬಹಳ ಹೊತ್ತಿನಿಂದ ಮಲಗಿರುವು�
 sā śayāna_mupavrajya / dṛṣṭvā co_ttāra_locanam |
 prāṇe_ndriyā_tmabhis_tyaktaṃ / hatā_smī_tyapatad_bhuvi ||
 s: sā śayānam upavrajya dṛṣṭvā ca uttāra-locanam // prāṇa-indriya-ātmabhiḥ tyaktam hatā asmi iti apatat bhuvi
-me: She went up to the sleeping child and saw that his eyes were rolled upward and that breath, senses and soul had left him. Crying "I am ruined!", she fell to the ground.
-mk: ಅವಳು ಮಲಗಿದ್ದ ಮಗುವಿನ ಬಳಿ ಹೋಗಿ, ಕಣ್ಣುಗಳು ಮೇಲಕ್ಕೆ ತಿರುಗಿರುವುದನ್ನೂ ಪ್ರಾಣ, ಇಂದ್ರಿಯಗಳು ಮತ್ತು ಆತ್ಮ ಅವನನ್ನು ತೊರೆದಿರುವುದನ್ನೂ ನೋಡಿ, "ನಾನು ಕೆಟ್ಟೆ" ಎನ್ನುತ್ತಾ ನೆಲಕ್ಕೆ ಬಿದ್ದಳು.
+me: The nurse went up to the sleeping child and saw that his eyes were rolled upward and that breath, senses and soul had left him. Crying "I am ruined!", she fell to the ground.
+mk: ದಾದಿಯು ಮಲಗಿದ್ದ ಮಗುವಿನ ಬಳಿ ಹೋಗಿ, ಕಣ್ಣುಗಳು ಮೇಲಕ್ಕೆ ತಿರುಗಿರುವುದನ್ನೂ ಪ್ರಾಣ, ಇಂದ್ರಿಯಗಳು ಮತ್ತು ಆತ್ಮ ಅವನನ್ನು ತೊರೆದಿರುವುದನ್ನೂ ನೋಡಿ, "ನಾನು ಕೆಟ್ಟೆ" ಎನ್ನುತ್ತಾ ನೆಲಕ್ಕೆ ಬಿದ್ದಳು.
 @ 47
 tasyās_tadā_’’karṇya bhṛśā_turaṃ svaraṃ / ghnantyāḥ karābhyā_mura uccakair_api |
 praviśya rājñī tvarayā_’’tmajā_ntikaṃ / dadarśa bālaṃ sahasā mṛtaṃ sutam ||
@@ -326,8 +326,8 @@ mk: "ಅಯ್ಯೋ ವಿಧಾತನೇ, ನೀನು ತುಂಬಾ ಮೂ�
 na hi kramaś_ced_iha mṛtyu_janmanoḥ / śarīriṇā_mastu tadā_’’tma_karmabhiḥ |
 yaḥ sneha_pāśo nija_sarga_vṛddhaye / svayaṃ kṛtas_te ta_mimaṃ vivṛścasi ||
 s: na hi kramaḥ cet iha mṛtyu-janmanoḥ śarīriṇām astu tadā ātma-karmabhiḥ // yaḥ sneha-pāśaḥ nija-sarga-vṛddhaye svayam kṛtaḥ te tam imam vivṛścasi
-me: "If there is no fixed order of birth and death for living beings here, and these happen only through their own deeds, then what need is there of you? The bond of love that you yourself made so that your creation might grow, you now cut apart."
-mk: "ಇಲ್ಲಿ ದೇಹಧಾರಿಗಳ ಜನನ ಮರಣಗಳಿಗೆ ಕ್ರಮವಿಲ್ಲದೆ, ಅವು ಅವರವರ ಕರ್ಮಗಳಿಂದಲೇ ಆಗುವುದಾದರೆ ನಿನ್ನ ಅಗತ್ಯವೇನು? ನಿನ್ನ ಸೃಷ್ಟಿ ಬೆಳೆಯಲೆಂದು ನೀನೇ ಮಾಡಿದ ಪ್ರೇಮಪಾಶವನ್ನು ಈಗ ನೀನೇ ಕತ್ತರಿಸುತ್ತಿರುವೆ."
+me: "If there is no fixed order of birth and death for living beings here, then let these happen through their own deeds. But the bond of love that you yourself made so that your creation might grow, you are now cutting apart."
+mk: "ಇಲ್ಲಿ ದೇಹಧಾರಿಗಳ ಜನನ ಮರಣಗಳಿಗೆ ಕ್ರಮವಿಲ್ಲದಿದ್ದರೆ, ಅವು ಅವರವರ ಕರ್ಮಗಳಿಂದಲೇ ಆಗಲಿ. ಆದರೆ ನಿನ್ನ ಸೃಷ್ಟಿ ಬೆಳೆಯಲೆಂದು ನೀನೇ ಮಾಡಿದ ಪ್ರೇಮಪಾಶವನ್ನು ಈಗ ನೀನೇ ಕತ್ತರಿಸುತ್ತಿರುವೆ."
 @ 56
 tvaṃ tāta nā_rhasi ca māṃ kṛpaṇā_manāthāṃ / tyaktuṃ vicakṣva pitaraṃ tava śoka_taptam |
 añjas_tarema bhavatā_praja_dustaraṃ yad / dhvāntaṃ na yāhyakaruṇena yamena dūram ||

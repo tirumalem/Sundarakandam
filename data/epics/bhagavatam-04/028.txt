@@ -11,7 +11,7 @@ s: te ekadā tu rabhasā purañjana-purīm nṛpa // rurudhuḥ bhauma-bhoga-ā�
 me: O king, once they violently besieged the city of Puranjana, which was rich in earthly pleasures and guarded by an aged serpent.
 mk: ರಾಜನೇ, ಒಮ್ಮೆ ಅವರು ಭೂಲೋಕದ ಭೋಗಗಳಿಂದ ಸಮೃದ್ಧವಾದ, ಮುದಿ ಸರ್ಪದಿಂದ ರಕ್ಷಿಸಲ್ಪಡುತ್ತಿದ್ದ ಪುರಂಜನನ ನಗರವನ್ನು ರಭಸದಿಂದ ಮುತ್ತಿದರು.
 @ 3
-kāla_kanyāpi bubhuje / purañjana_puraṃ balāt |
+kāla_kanyā_pi bubhuje / purañjana_puraṃ balāt |
 yayā_bhibhūtaḥ puruṣaḥ / sadyo niḥsāratā_miyāt ||
 s: kāla-kanyā api bubhuje purañjana-puram balāt // yayā abhibhūtaḥ puruṣaḥ sadyaḥ niḥsāratām iyāt
 me: The daughter of Time also forcibly took possession of Puranjana's city; a man overpowered by her at once loses all his vigour.
@@ -45,7 +45,7 @@ mk: ತನ್ನ ನಗರವು ಶಿಥಿಲವಾಗಿರುವುದನ�
 duranta_cintā_māpanno / na lebhe tat_pratikriyām ||
 s: ātmānam kanyayā grastam pañcālān ari-dūṣitān // duranta-cintām āpannaḥ na lebhe tat-pratikriyām
 me: and himself seized by the maiden and Panchala spoiled by enemies. Falling into endless anxiety, he found no remedy for it.
-mk: ತಾನು ಕನ್ಯೆಯಿಂದ ನುಂಗಲ್ಪಟ್ಟಿರುವುದನ್ನೂ ಪಾಂಚಾಲದೇಶವು ಶತ್ರುಗಳಿಂದ ಕೆಡಿಸಲ್ಪಟ್ಟಿರುವುದನ್ನೂ ನೋಡಿ, ಕೊನೆಯಿಲ್ಲದ ಚಿಂತೆಗೊಳಗಾದನು; ಅದಕ್ಕೆ ಯಾವ ಪರಿಹಾರವೂ ಅವನಿಗೆ ದೊರೆಯಲಿಲ್ಲ.
+mk: ತಾನು ಕನ್ಯೆಯಿಂದ ಆಕ್ರಮಿಸಲ್ಪಟ್ಟಿರುವುದನ್ನೂ ಪಾಂಚಾಲದೇಶವು ಶತ್ರುಗಳಿಂದ ಕೆಡಿಸಲ್ಪಟ್ಟಿರುವುದನ್ನೂ ನೋಡಿ, ಕೊನೆಯಿಲ್ಲದ ಚಿಂತೆಗೊಳಗಾದನು; ಅದಕ್ಕೆ ಯಾವ ಪರಿಹಾರವೂ ಅವನಿಗೆ ದೊರೆಯಲಿಲ್ಲ.
 @ 9
 kāmā_nabhilaṣan_dīno / yāta_yāmāṃśca kanyayā |
 vigatātma_gati_snehaḥ / putra_dārāṃśca lālayan ||
@@ -75,7 +75,7 @@ yavano_paruddhā_yatano / grastāyāṃ kāla_kanyayā |
 puryāṃ prajvāra_saṃsṛṣṭaḥ / pura_pālo’nvatapyata ||
 s: yavana-uparuddha-āyatanaḥ grastāyām kāla-kanyayā // puryām prajvāra-saṃsṛṣṭaḥ pura-pālaḥ anvatapyata
 me: With the city seized by the daughter of Time, the guardian of the city, his dwelling besieged by the Yavanas and himself attacked by Prajvara, was also in torment.
-mk: ನಗರವು ಕಾಲಕನ್ಯೆಯಿಂದ ನುಂಗಲ್ಪಡಲು, ಯವನರು ತನ್ನ ನೆಲೆಯನ್ನು ಮುತ್ತಿದ ಮತ್ತು ಪ್ರಜ್ವಾರನು ಆವರಿಸಿದ ನಗರಪಾಲಕನೂ ಪರಿತಪಿಸಿದನು.
+mk: ನಗರವನ್ನು ಕಾಲಕನ್ಯೆಯು ಆಕ್ರಮಿಸಿರಲು, ಯವನರು ತನ್ನ ನೆಲೆಯನ್ನು ಮುತ್ತಿರಲು ಮತ್ತು ಪ್ರಜ್ವಾರನು ತನ್ನನ್ನು ಆವರಿಸಿರಲು, ನಗರಪಾಲಕನೂ ಪರಿತಪಿಸಿದನು.
 @ 14
 na śeke so’vituṃ tatra / puru_kṛcchroru_vepathuḥ |
 gantu_maicchat_tato vṛkṣa/koṭarā_diva sānalāt ||
@@ -93,13 +93,13 @@ duhitṝḥ putra_pautrāṃśca / jāmi_jāmātṛ_pārṣadān |
 svatvā_vaśiṣṭaṃ yat_kiñcid / gṛha_kośa_paricchadam ||
 s: duhitṝḥ putra-pautrān ca jāmi-jāmātṛ-pārṣadān // svatva-avaśiṣṭam yat kiñcit gṛha-kośa-paricchadam
 me: His daughters, sons and grandsons, daughters-in-law, sons-in-law and attendants, and whatever remained as his own of house, treasury and belongings,
-mk: ಪುತ್ರಿಯರು, ಪುತ್ರಪೌತ್ರರು, ಸೊಸೆಯರು, ಅಳಿಯಂದಿರು, ಪರಿಜನರು ಹಾಗೂ ಮನೆ, ಭಂಡಾರ, ಸಾಮಗ್ರಿಗಳಲ್ಲಿ ತನ್ನದೆಂದು ಉಳಿದಿದ್ದ ಅಲ್ಪಸ್ವಲ್ಪವನ್ನೂ,
+mk: ಪುತ್ರಿಯರನ್ನು, ಪುತ್ರಪೌತ್ರರನ್ನು, ಸೊಸೆಯರನ್ನು, ಅಳಿಯಂದಿರನ್ನು, ಪರಿಜನರನ್ನು ಹಾಗೂ ಮನೆ, ಭಂಡಾರ, ಸಾಮಗ್ರಿಗಳಲ್ಲಿ ತನ್ನದೆಂದು ಉಳಿದಿದ್ದ ಅಲ್ಪಸ್ವಲ್ಪವನ್ನೂ,
 @ 17
 ahaṃ mameti svīkṛtya / gṛheṣu kumatir_gṛhī |
 dadhyau pramadayā dīno / viprayoga upasthite ||
 s: aham mama iti svīkṛtya gṛheṣu kumatiḥ gṛhī // dadhyau pramadayā dīnaḥ viprayoge upasthite
 me: all these the foolish householder had taken to be "I" and "mine" in his home. Now that separation from his wife was at hand, he grew wretched and brooded:
-mk: "ನಾನು, ನನ್ನದು" ಎಂದು ಭಾವಿಸಿಕೊಂಡಿದ್ದ, ಮನೆಯಲ್ಲಿ ಮೂಢಬುದ್ಧಿಯ ಆ ಗೃಹಸ್ಥನು, ಪತ್ನಿಯಿಂದ ಅಗಲುವ ಕಾಲ ಬಂದಾಗ ದೀನನಾಗಿ ಚಿಂತಿಸಿದನು:
+mk: ಇವೆಲ್ಲವನ್ನೂ ಮನೆಯಲ್ಲಿ "ನಾನು, ನನ್ನದು" ಎಂದು ಭಾವಿಸಿಕೊಂಡಿದ್ದ ಮೂಢಬುದ್ಧಿಯ ಆ ಗೃಹಸ್ಥನು, ಪತ್ನಿಯಿಂದ ಅಗಲುವ ಕಾಲ ಬಂದಾಗ ದೀನನಾಗಿ ಚಿಂತಿಸಿದನು:
 @ 18
 lokāntaraṃ gatavati / mayya_nāthā kuṭumbinī |
 vartiṣyate kathaṃ tveṣā / bālakā_nanu_śocatī ||
@@ -111,10 +111,10 @@ na mayya_nāśite bhuṅkte / nāsnāte snāti mat_parā |
 mayi ruṣṭe susantrastā / bhartsite yata_vāg_bhayāt ||
 s: na mayi anāśite bhuṅkte na asnāte snāti mat-parā // mayi ruṣṭe su-santrastā bhartsite yata-vāk bhayāt
 me: Devoted to me, she does not eat before I have eaten, nor bathe before I have bathed. When I am angry she is greatly frightened, and when I scold her she stays silent out of fear.
-mk: ನನ್ನಲ್ಲೇ ನಿಷ್ಠಳಾದ ಅವಳು ನಾನು ಊಟಮಾಡದೆ ಉಣ್ಣುವುದಿಲ್ಲ, ನಾನು ಸ್ನಾನಮಾಡದೆ ಸ್ನಾನಮಾಡುವುದಿಲ್ಲ. ನಾನು ಕೋಪಿಸಿದರೆ ಬಹಳ ಹೆದರುತ್ತಾಳೆ, ಗದರಿಸಿದರೆ ಭಯದಿಂದ ಮಾತಾಡದೆ ಸುಮ್ಮನಿರುತ್ತಾಳೆ.
+mk: ನನ್ನಲ್ಲೇ ನಿಷ್ಠಳಾದ ಅವಳು ನಾನು ಊಟಮಾಡದೆ ತಾನು ಉಣ್ಣುವುದಿಲ್ಲ, ನಾನು ಸ್ನಾನಮಾಡದೆ ತಾನು ಸ್ನಾನಮಾಡುವುದಿಲ್ಲ. ನಾನು ಕೋಪಿಸಿದರೆ ಬಹಳ ಹೆದರುತ್ತಾಳೆ, ಗದರಿಸಿದರೆ ಭಯದಿಂದ ಮಾತಾಡದೆ ಸುಮ್ಮನಿರುತ್ತಾಳೆ.
 @ 20
 prabodhayati māvijñaṃ / vyuṣite śoka_karśitā |
-vartmaitad gṛha_medhīyaṃ / vīra_sūrapi neṣyati ||
+vartmaitad gṛha_medhīyaṃ / vīra_sūr_api neṣyati ||
 s: prabodhayati mā avijñam vyuṣite śoka-karśitā // vartma etat gṛha-medhīyam vīra-sūḥ api neṣyati
 me: She advises me when I am ignorant, and when I am away she grows thin with sorrow. Though she is the mother of heroes, will she be able to carry on this path of household life?
 mk: ನಾನು ತಿಳಿಯದಿದ್ದಾಗ ಅವಳು ನನಗೆ ತಿಳಿಹೇಳುತ್ತಾಳೆ, ನಾನು ದೂರವಿದ್ದಾಗ ಶೋಕದಿಂದ ಕೃಶಳಾಗುತ್ತಾಳೆ. ವೀರಮಾತೆಯಾದರೂ ಅವಳು ಈ ಗೃಹಸ್ಥಧರ್ಮದ ದಾರಿಯನ್ನು ನಡೆಸಿಕೊಂಡು ಹೋಗಬಲ್ಲಳೇ?
@@ -126,12 +126,12 @@ me: How will my poor sons and daughters live, with no other refuge, once I am go
 mk: ನಾನು ಹೋದ ಮೇಲೆ ಬೇರೆ ಆಶ್ರಯವಿಲ್ಲದ ದೀನರಾದ ನನ್ನ ಗಂಡುಮಕ್ಕಳೂ ಹೆಣ್ಣುಮಕ್ಕಳೂ, ಸಮುದ್ರದಲ್ಲಿ ಹಡಗು ಒಡೆದವರಂತೆ, ಹೇಗೆ ತಾನೇ ಬದುಕುವರು?"
 @ 22
 evaṃ kṛpaṇayā buddhyā / śocanta_mata_darhaṇam |
-grahītuṃ kṛta_dhīrenaṃ / bhaya_nāmā_bhyapadyata ||
+grahītuṃ kṛta_dhīr_enaṃ / bhaya_nāmā_bhyapadyata ||
 s: evam kṛpaṇayā buddhyā śocantam atat-arhaṇam // grahītum kṛta-dhīḥ enam bhaya-nāmā abhyapadyata
 me: As he was lamenting like this in his wretched state of mind, though he should not have grieved so, the one named Bhaya, resolved to seize him, came up to him.
 mk: ಹೀಗೆ ದೀನಬುದ್ಧಿಯಿಂದ, ತನಗೆ ತಕ್ಕುದಲ್ಲದ ರೀತಿಯಲ್ಲಿ ಶೋಕಿಸುತ್ತಿದ್ದ ಅವನನ್ನು ಹಿಡಿಯಲು ನಿಶ್ಚಯಿಸಿದ ಭಯನೆಂಬುವನು ಅವನ ಬಳಿಗೆ ಬಂದನು.
 @ 23
-paśu_vad_yavanaireṣa / nīyamānaḥ svakaṃ kṣayam |
+paśu_vad_yavanair_eṣa / nīyamānaḥ svakaṃ kṣayam |
 anva_dravan_nanu_pathāḥ / śocanto bhṛśa_māturāḥ ||
 s: paśu-vat yavanaiḥ eṣaḥ nīyamānaḥ svakam kṣayam // anvadravan anupathāḥ śocantaḥ bhṛśam āturāḥ
 me: As the Yavanas led him away like an animal to their own abode, his followers ran after him, deeply distressed and grieving.
@@ -146,7 +146,7 @@ mk: ತಡೆಯಲ್ಪಟ್ಟಿದ್ದ ಸರ್ಪವು ನಗರವ�
 vikṛṣyamāṇaḥ prasabhaṃ / yavanena balīyasā |
 nāvindat_tamasā’’viṣṭaḥ / sakhāyaṃ suhṛdaṃ puraḥ ||
 s: vikṛṣyamāṇaḥ prasabham yavanena balīyasā // na avindat tamasā āviṣṭaḥ sakhāyam suhṛdam puraḥ
-me: Dragged away by force by the mighty Yavana and overcome by darkness, he did not remember his friend and well-wisher of old, even though he was before him.
+me: Dragged away by force by the mighty Yavana and overcome by darkness, he did not remember his friend and well-wisher, even though he was before him.
 mk: ಬಲಶಾಲಿಯಾದ ಯವನನು ಬಲವಂತವಾಗಿ ಎಳೆದೊಯ್ಯುತ್ತಿರಲು, ಅಜ್ಞಾನದಿಂದ ಆವೃತನಾದ ಅವನು ಎದುರಿಗೇ ಇದ್ದ ತನ್ನ ಹಿತೈಷಿ ಸಖನನ್ನು ಅರಿಯಲಿಲ್ಲ.
 @ 26
 taṃ yajña_paśavo’nena / saṃjñaptā ye’dayālunā |
@@ -156,7 +156,7 @@ me: The sacrificial animals which he had mercilessly slaughtered, remembering th
 mk: ದಯೆಯಿಲ್ಲದೆ ಅವನು ಯಜ್ಞದಲ್ಲಿ ಕೊಂದಿದ್ದ ಪಶುಗಳು ಅವನ ಆ ಪಾಪವನ್ನು ನೆನೆದು ಕೋಪದಿಂದ ಅವನನ್ನು ಕೊಡಲಿಗಳಿಂದ ಕಡಿದವು.
 @ 27
 ananta_pāre tamasi / magno naṣṭa_smṛtiḥ samāḥ |
-śāśvatī_ranu_bhūyārtiṃ / pramadā_saṅga_dūṣitaḥ ||
+śāśvatīr_anubhūyā_rtiṃ / pramadā_saṅga_dūṣitaḥ ||
 s: ananta-pāre tamasi magnaḥ naṣṭa-smṛtiḥ samāḥ // śāśvatīḥ anubhūya ārtim pramadā-saṅga-dūṣitaḥ
 me: Sunk in boundless darkness, his memory lost, he suffered misery for endless years, tainted by his attachment to a woman.
 mk: ಸ್ತ್ರೀಸಂಗದಿಂದ ಕಲುಷಿತನಾದ ಅವನು ಕೊನೆಯಿಲ್ಲದ ಅಂಧಕಾರದಲ್ಲಿ ಮುಳುಗಿ, ಸ್ಮೃತಿಯನ್ನು ಕಳೆದುಕೊಂಡು, ಅನೇಕಾನೇಕ ವರ್ಷಗಳ ಕಾಲ ಯಾತನೆಯನ್ನು ಅನುಭವಿಸಿದನು.
@@ -182,7 +182,7 @@ mk: ಅವನು ಅವಳಲ್ಲಿ ಕಪ್ಪುಕಣ್ಣುಗಳ ಒ�
 ekaikasyā_bhavat_teṣāṃ / rājan_narbuda_marbudam |
 bhokṣyate yad_vaṃśa_dharair/mahī manvantaraṃ param ||
 s: eka-ekasya abhavat teṣām rājan arbudam arbudam // bhokṣyate yat vaṃśa-dharaiḥ mahī manvantaram param
-me: O king, each of them had a hundred million sons upon sons, whose descendants will rule the earth for a whole Manvantara and beyond.
+me: O king, each of them had hundreds of millions of sons, whose descendants will rule the earth for a whole Manvantara and beyond.
 mk: ರಾಜನೇ, ಅವರಲ್ಲಿ ಒಬ್ಬೊಬ್ಬನಿಗೂ ಕೋಟ್ಯಂತರ ಮಕ್ಕಳಾದರು; ಅವರ ವಂಶಸ್ಥರು ಒಂದು ಮನ್ವಂತರ ಮತ್ತು ಅದರಾಚೆಗೂ ಭೂಮಿಯನ್ನು ಆಳುವರು.
 @ 32
 agastyaḥ prāg_duhitara/mupayeme dhṛta_vratām |
@@ -273,13 +273,13 @@ yadā nopalabhetā_ṅghrā/vūṣmāṇaṃ patyur_arcatī |
 āsīt_saṃvigna_hṛdayā / yūtha_bhraṣṭā mṛgī yathā ||
 s: yadā na upalabheta aṅghrau ūṣmāṇam patyuḥ arcatī // āsīt saṃvigna-hṛdayā yūtha-bhraṣṭā mṛgī yathā
 me: When, as she was serving her husband, she felt no warmth in his feet, her heart was filled with alarm, like a doe strayed from its herd.
-mk: ಪತಿಯ ಸೇವೆ ಮಾಡುತ್ತಿದ್ದಾಗ ಅವನ ಪಾದಗಳಲ್ಲಿ ಬಿಸಿ ಕಾಣದಿದ್ದಾಗ, ಹಿಂಡಿನಿಂದ ಬೇರ್ಪಟ್ಟ ಹೆಣ್ಣುಜಿಂಕೆಯಂತೆ ಅವಳ ಹೃದಯ ತಲ್ಲಣಗೊಂಡಿತು.
+mk: ಪತಿಯ ಸೇವೆ ಮಾಡುತ್ತಿದ್ದಾಗ ಅವನ ಪಾದಗಳಲ್ಲಿ ಉಷ್ಣತೆ ಕಾಣದಿದ್ದಾಗ, ಹಿಂಡಿನಿಂದ ಬೇರ್ಪಟ್ಟ ಹೆಣ್ಣುಜಿಂಕೆಯಂತೆ ಅವಳ ಹೃದಯ ತಲ್ಲಣಗೊಂಡಿತು.
 @ 47
 ātmānaṃ śocatī dīna/mabandhuṃ viklavā_śrubhiḥ |
 stanā_vāsicya vipine / susvaraṃ praruroda sā ||
 s: ātmānam śocatī dīnam abandhum viklava-aśrubhiḥ // stanau āsicya vipine susvaram praruroda sā
 me: Grieving for herself, wretched and without any kinsman, and drenching her breasts with tears of anguish, she wept aloud in the forest.
-mk: ದೀನಳೂ ಬಂಧುಗಳಿಲ್ಲದವಳೂ ಆದ ತನ್ನ ಸ್ಥಿತಿಗಾಗಿ ಶೋಕಿಸುತ್ತಾ, ದುಃಖದ ಕಣ್ಣೀರಿನಿಂದ ಎದೆಯನ್ನು ತೋಯಿಸುತ್ತಾ ಅವಳು ಕಾಡಿನಲ್ಲಿ ಗಟ್ಟಿಯಾಗಿ ಅತ್ತಳು.
+mk: ದೀನಳೂ ಬಂಧುಗಳಿಲ್ಲದವಳೂ ಆದ ತನಗಾಗಿ ಶೋಕಿಸುತ್ತಾ, ದುಃಖದ ಕಣ್ಣೀರಿನಿಂದ ಎದೆಯನ್ನು ತೋಯಿಸುತ್ತಾ ಅವಳು ಕಾಡಿನಲ್ಲಿ ಗಟ್ಟಿಯಾಗಿ ಅತ್ತಳು.
 @ 48
 uttiṣṭhot_tiṣṭha rājarṣe / imām_udadhi_mekhalām |
 dasyubhyaḥ kṣatra_bandhubhyo / bibhyatīṃ pātum_arhasi ||
@@ -302,8 +302,8 @@ mk: ಅವಳು ಕಟ್ಟಿಗೆಯ ಚಿತೆಯನ್ನು ಒಟ್�
 tatra pūrvataraḥ kaścit/sakhā brāhmaṇa ātmavān |
 sāntvayan valgunā sāmnā / tā_māha rudatīṃ prabho ||
 s: tatra pūrvataraḥ kaścit sakhā brāhmaṇaḥ ātmavān // sāntvayan valgunā sāmnā tām āha rudatīm prabho
-me: Then, O King, an old friend of his, a self-possessed brahmana, spoke to the weeping woman, consoling her with sweet and soothing words.
-mk: ರಾಜನೇ, ಆಗ ಅವನ ಹಳೆಯ ಮಿತ್ರನಾದ, ಆತ್ಮಜ್ಞಾನಿಯಾದ ಒಬ್ಬ ಬ್ರಾಹ್ಮಣನು ಅಳುತ್ತಿದ್ದ ಅವಳನ್ನು ಮಧುರವಾದ ಸಮಾಧಾನದ ಮಾತುಗಳಿಂದ ಸಂತೈಸುತ್ತಾ ಹೇಳಿದನು:
+me: Then, O King, a certain old friend, a self-possessed brahmana, spoke to the weeping woman, consoling her with sweet and soothing words.
+mk: ರಾಜನೇ, ಆಗ ಹಳೆಯ ಮಿತ್ರನಾದ, ಆತ್ಮಜ್ಞಾನಿಯಾದ ಒಬ್ಬ ಬ್ರಾಹ್ಮಣನು ಅಳುತ್ತಿದ್ದ ಅವಳನ್ನು ಮಧುರವಾದ ಸಮಾಧಾನದ ಮಾತುಗಳಿಂದ ಸಂತೈಸುತ್ತಾ ಹೇಳಿದನು:
 @ 52
 kā tvaṃ kasyā_si ko vā_yaṃ / śayāno yasya śocasi |
 jānāsi kiṃ sakhāyaṃ māṃ / yenā_gre vicacartha ha ||

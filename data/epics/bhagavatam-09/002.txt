@@ -29,7 +29,7 @@ s: ekām jagrāha balavān sā cukrośa bhaya-āturā // tasyāḥ tat kranditam
 me: The powerful tiger seized one of them, and she cried out, stricken with fear. Hearing her cry, Prishadhra rushed to the spot.
 mk: ಬಲಶಾಲಿಯಾದ ಹುಲಿಯು ಒಂದು ಹಸುವನ್ನು ಹಿಡಿಯಿತು; ಅದು ಭಯದಿಂದ ತತ್ತರಿಸಿ ಕೂಗಿಕೊಂಡಿತು. ಅದರ ಆರ್ತನಾದವನ್ನು ಕೇಳಿ ಪೃಷಧ್ರನು ಅಲ್ಲಿಗೆ ಧಾವಿಸಿದನು.
 @ 6
-khaḍga_mādāya tarasā / pralīno_ḍugaṇe niśi |
+khaḍga_mādāya tarasā / pralīno_ḍu_gaṇe niśi |
 ajānan_nahanad babhroḥ / śiraḥ śārdūla_śaṅkayā ||
 s: khaḍgam ādāya tarasā pralīna-uḍu-gaṇe niśi // ajānan ahanat babhroḥ śiraḥ śārdūla-śaṅkayā
 me: Taking up his sword, in the night when the stars were hidden, he swiftly and unknowingly struck off the head of a brown cow, mistaking it for the tiger.
@@ -53,7 +53,7 @@ s: tam śaśāpa kula-ācāryaḥ kṛta-āgasam akāmataḥ // na kṣatra-band
 me: Though he had done the wrong unintentionally, the family preceptor cursed him: "By this deed you will not even be a fallen kshatriya; you will become a shudra."
 mk: ಅವನು ಬೇಕೆಂದು ಮಾಡದ ತಪ್ಪಾದರೂ ಕುಲಗುರುವು ಅವನನ್ನು, "ಈ ಕರ್ಮದಿಂದ ನೀನು ಅಧಮ ಕ್ಷತ್ರಿಯನೂ ಆಗಿರದೆ ಶೂದ್ರನಾಗುವೆ" ಎಂದು ಶಪಿಸಿದನು.
 @ 10
-evaṃ śaptas_tu guruṇā / pratya_gṛhṇāt kṛtāñ_jaliḥ |
+evaṃ śaptas_tu guruṇā / pratyagṛhṇāt kṛtāñ_jaliḥ |
 adhārayad vrataṃ vīra / ūrdhva_retā muni_priyam ||
 s: evam śaptaḥ tu guruṇā pratyagṛhṇāt kṛta-añjaliḥ // adhārayat vratam vīraḥ ūrdhva-retāḥ muni-priyam
 me: Cursed thus by his preceptor, the hero accepted it with folded hands. He took up the vow of lifelong celibacy, which is dear to sages.
@@ -69,7 +69,7 @@ vimukta_saṅgaḥ śāntāt_mā / saṃyatā_kṣo’_parigrahaḥ |
 yadṛcchayo_papannena / kalpayan vṛtti_mātmanaḥ ||
 s: vimukta-saṅgaḥ śānta-ātmā saṃyata-akṣaḥ aparigrahaḥ // yadṛcchayā upapannena kalpayan vṛttim ātmanaḥ
 me: Free from attachment, calm in mind, with his senses restrained and owning nothing, he sustained himself on whatever came to him by chance.
-mk: ಸಂಗವನ್ನು ತೊರೆದು, ಶಾಂತಚಿತ್ತನಾಗಿ, ಇಂದ್ರಿಯಗಳನ್ನು ನಿಗ್ರಹಿಸಿ, ಏನನ್ನೂ ಸಂಗ್ರಹಿಸದೆ, ತಾನಾಗಿಯೇ ದೊರೆತದ್ದರಿಂದ ಜೀವನ ನಡೆಸುತ್ತಿದ್ದನು.
+mk: ಸಂಗವನ್ನು ತೊರೆದು, ಶಾಂತಚಿತ್ತನಾಗಿ, ಇಂದ್ರಿಯಗಳನ್ನು ನಿಗ್ರಹಿಸಿ, ಏನನ್ನೂ ಸಂಗ್ರಹಿಸದೆ, ತಾನಾಗಿಯೇ ದೊರೆತದ್ದರಿಂದ ಅವನು ಜೀವನ ನಡೆಸುತ್ತಿದ್ದನು.
 @ 13
 ātmany_ātmāna_mādhāya / jñāna_tṛptaḥ samāhitaḥ |
 vicacāra mahī_metāṃ / jaḍān_dha_badhirā_kṛtiḥ ||
@@ -99,9 +99,9 @@ dhṛṣṭād dhārṣṭa_mabhūt kṣatraṃ / brahma_bhūyaṃ gataṃ kṣi
 nṛgasya vaṃśaḥ sumatir/bhūta_jyotis_tato vasuḥ ||
 s: dhṛṣṭāt dhārṣṭam abhūt kṣatram brahma-bhūyam gatam kṣitau // nṛgasya vaṃśaḥ sumatiḥ bhūtajyotiḥ tataḥ vasuḥ
 me: From Dhrishta came the Dharshta clan of kshatriyas, who attained the state of brahmanas on earth. In Nriga's line came Sumati, then Bhutajyoti, and from him Vasu.
-mk: ಧೃಷ್ಟನಿಂದ ಧಾರ್ಷ್ಟರೆಂಬ ಕ್ಷತ್ರಿಯರು ಹುಟ್ಟಿದರು; ಅವರು ಭೂಮಿಯಲ್ಲಿ ಬ್ರಾಹ್ಮಣತ್ವವನ್ನು ಪಡೆದರು. ನೃಗನ ವಂಶದಲ್ಲಿ ಸುಮತಿ, ಭೂತಜ್ಯೋತಿ ಮತ್ತು ಅವನಿಂದ ವಸು ಹುಟ್ಟಿದರು.
+mk: ಧೃಷ್ಟನಿಂದ ಧಾರ್ಷ್ಟರೆಂಬ ಕ್ಷತ್ರಿಯರು ಹುಟ್ಟಿದರು; ಅವರು ಭೂಮಿಯಲ್ಲಿ ಬ್ರಾಹ್ಮಣತ್ವವನ್ನು ಪಡೆದರು. ನೃಗನ ವಂಶದಲ್ಲಿ ಸುಮತಿ, ಆಮೇಲೆ ಭೂತಜ್ಯೋತಿ, ಅವನಿಂದ ವಸು ಹುಟ್ಟಿದರು.
 @ 18
-vasoḥ pratīkas_tat_putra / oghavā_nogha_vat_pitā |
+vasoḥ pratīkas_tat_putra / oghavā_noghavat_pitā |
 kanyā cau_ghavatī nāma / sudarśana uvāha tām ||
 s: vasoḥ pratīkaḥ tat-putraḥ oghavān oghavat-pitā // kanyā ca oghavatī nāma sudarśanaḥ uvāha tām
 me: Vasu's son was Pratika, and Pratika's son was Oghavan, who was the father of another Oghavan and also of a daughter named Oghavati, whom Sudarshana married.
@@ -125,7 +125,7 @@ s: tataḥ agniveśyaḥ bhagavān agniḥ svayam abhūt sutaḥ // kānīnaḥ 
 me: To him was born a son, Agniveshya, who was the Lord Agni himself. He was also famous as Kanina and as the great sage Jatukarnya.
 mk: ದೇವದತ್ತನಿಗೆ ಸಾಕ್ಷಾತ್ ಭಗವಾನ್ ಅಗ್ನಿಯೇ ಅಗ್ನಿವೇಶ್ಯನೆಂಬ ಮಗನಾಗಿ ಹುಟ್ಟಿದನು. ಅವನು ಕಾನೀನನೆಂದೂ ಮಹರ್ಷಿ ಜಾತೂಕರ್ಣ್ಯನೆಂದೂ ಪ್ರಸಿದ್ಧನಾದನು.
 @ 22
-tato brahma_kulaṃ jāta/māgniveśyā_yanaṃ nṛpa |
+tato brahma_kulaṃ jāta/māgniveśyāyanaṃ nṛpa |
 nariṣyantān_vayaḥ prokto / diṣṭa_vaṃśa_mataḥ śṛṇu ||
 s: tataḥ brahma-kulam jātam āgniveśyāyanam nṛpa // nariṣyanta-anvayaḥ proktaḥ diṣṭa-vaṃśam ataḥ śṛṇu
 me: From him, O king, arose a brahmana lineage called the Agniveshyayanas. The line of Narishyanta has been told; now hear the line of Dishta.
@@ -209,8 +209,8 @@ s: kṛśāśvāt somadattaḥ abhūt yaḥ aśvamedhaiḥ iḍaḥ-patim // i�
 me: From Krishashva was born Somadatta, who worshipped the Supreme Person, the lord of sacrificial offerings, with horse sacrifices, and taking refuge in the masters of yoga, attained the highest state.
 mk: ಕೃಶಾಶ್ವನಿಂದ ಸೋಮದತ್ತನು ಹುಟ್ಟಿದನು. ಅವನು ಅಶ್ವಮೇಧ ಯಾಗಗಳಿಂದ ಯಜ್ಞಪತಿಯಾದ ಪರಮಪುರುಷನನ್ನು ಆರಾಧಿಸಿ, ಯೋಗೇಶ್ವರರನ್ನು ಆಶ್ರಯಿಸಿ ಶ್ರೇಷ್ಠ ಗತಿಯನ್ನು ಪಡೆದನು.
 @ 36
-saumadattis_tu sumatis/tat_suto janam_ejayaḥ |
+saumadattis_tu sumatis/tat_suto janamejayaḥ |
 ete vaiśāla_bhūpālās/tṛṇa_bindor_yaśo_dharāḥ ||
 s: saumadattiḥ tu sumatiḥ tat-sutaḥ janamejayaḥ // ete vaiśāla-bhūpālāḥ tṛṇabindoḥ yaśaḥ-dharāḥ
 me: Somadatta's son was Sumati, and Sumati's son was Janamejaya. These kings of the Vaishala line upheld the fame of Trinabindu.
-mk: ಸೋಮದತ್ತನ ಮಗ ಸುಮತಿ, ಅವನ ಮಗ ಜನಮೇಜಯ. ಈ ವೈಶಾಲ ವಂಶದ ರಾಜರು ತೃಣಬಿಂದುವಿನ ಕೀರ್ತಿಯನ್ನು ಉಳಿಸಿ ಬೆಳೆಸಿದರು.
+mk: ಸೋಮದತ್ತನ ಮಗ ಸುಮತಿ, ಅವನ ಮಗ ಜನಮೇಜಯ. ಈ ವೈಶಾಲ ವಂಶದ ರಾಜರು ತೃಣಬಿಂದುವಿನ ಕೀರ್ತಿಯನ್ನು ಉಳಿಸಿಕೊಂಡು ಬಂದರು.

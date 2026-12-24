@@ -1,0 +1,990 @@
+# Places to check against another edition
+
+Notes made while the verses of the Gita, Bhagavatam and Ramayana were written and reread: places where the printed Sanskrit looks wrong or obscure, or where a verse can be read in more than one way. They were written by Claude and are not checked by a scholar. The Sanskrit on the site is left as printed. Verse references are as each reader wrote them.
+
+- bhagavad-gita.002.1 @10: aparyāptam/paryāptam kept as unlimited/limited; some commentators read it as insufficient/sufficient
+- bhagavad-gita.003.1 verse 5: 'arthakāmān' is read as describing the elders (as the writer had it); some commentators take it with 'bhogān' instead.
+- bhagavad-gita.003.2 verse 58: the print has 'indriyārthe’bhyas' with an avagraha (verse 68 has 'indriyārthebhyas'), which looks like a print error; the letters were left as printed and the split reads indriya-arthebhyaḥ.
+- bhagavad-gita.004.1 v15: 'brahma' in 'karma brahmodbhavaṃ' is kept as Brahman; some commentators read it as the Veda.
+- bhagavad-gita.005.1 v42: 'ātmanaḥ' is rendered as 'doubt about the Self'; it can also be read as 'your own doubt' or 'the sword of knowledge of the Self'.
+- bhagavad-gita.006.1 verse 17: the break 'gacchantyapunar āvṛttiṃ'
+- bhagavad-gita.006.1 verse 24: the break 'sukho’ntar ārāmas' (r kept with 'antar') versus 'sukho’ntarā rāmas'
+- bhagavad-gita.007.1 verse 7: 'paramātmā samāhitaḥ' can be read as 'the supreme Self is steadily present' (now used) or 'his own self is highly composed' (Ramanuja-type reading)
+- bhagavad-gita.009.1 verse 13: left 'omityekā' unsplit so that Om is not broken, although the consonant rule would give 'o mityekā'
+- bhagavad-gita.009.1 verse 3: 'visargaḥ' is rendered as 'offering' (Kannada ಅರ್ಪಣೆ); commentators also read it as creative emission
+- bhagavad-gita.009.1 verses 12, 18 and 19: left 'mūrdhnyādhāyātmanaḥ' and 'rātryāgame' whole, as the break points there are unclear
+- bhagavad-gita.010.1 verse 19: split 'sadasaccāham' as 'sa dasac cāha', following the consonant-moves-to-the-vowel rule
+- bhagavad-gita.011.1 verse 40: I wrote 'tūd deśataḥ', matching 'mamṛtod bhavam' in verse 27; keeping 'tūddeśataḥ' unsplit would also be defensible.
+- bhagavad-gita.011.1 verse 6: the meanings read 'the four ancient ones and the Manus'. Shankara and Ramanuja, as I recall them, take 'catvāro manavaḥ' as four Manus. I left it unchanged; decide which reading you want.
+- bhagavad-gita.014.1 verse 21: 'kārya-kāraṇa' is rendered 'body and senses' (the Shankara reading); 'effect and cause' is also possible.
+- bhagavad-gita.014.1 verse 4: 'yataś ca yat' is rendered 'whence it comes'; it can also be read as 'what arises from what cause'.
+- bhagavad-gita.015.1 verse 20: 'deha-samudbhavān' is rendered as the gunas giving rise to the body; it can also mean the gunas arising in or from the body.
+- bhagavad-gita.015.1 verse 3: the English and Kannada keep the gloss 'primal Nature' for 'mahad brahma', which is commentary rather than the literal words.
+- bhagavad-gita.016.1 verse 4: me and mk take 'tam eva cādyaṃ puruṣaṃ prapadye' as the seeker's own thought (me adds 'thinking:'); left as it was
+- bhagavad-gita.017.1 verse 8: 'aparaspara-sambhūtam' is read as 'born of mutual union'; commentators differ, left as it was
+- bhagavad-gita.020.1 verse 20: 'gītā yātāḥ' is read as gītāḥ yātāḥ (sung of as having reached the supreme state); the split is not certain.
+- bhagavad-gita.020.1 verse 23: the print has 'prokta sanātanam' where 'proktaṃ' is expected; the letters were left as printed and s: gives proktam.
+- bhagavad-gita.020.1 verse 8: 'svānirvācya padātmikā' can be read more than one way; rendered as 'its own indescribable state'.
+- bhagavad-gita.020.1 verses 5-6: the sentence runs across both and the role of 'nāradoddhava pārṣadaiḥ' beside 'sahāyo jāyate' is loose; the existing reading (all these come to help, along with Narada, Uddhava and the attendants) was kept.
+- Mahatmya 5.19: 'acīkarat' is causative (had the shraddha performed), but 5.31 says Gokarna offered the pinda himself; the meaning keeps 'performed'.
+- Mahatmyam 2.42: the verse is printed as a single half-verse with 'pṛṣṭair ... uktam'. It is read as 'the sages who were asked concluded and said it is hard to attain'.
+- Mahatmyam 2.73: 'catuḥślokasamanvitam' has no noun. It is read as the teaching held in four verses (traditionally the catuhshloki Bhagavata), and the Kannada no longer adds the word 'Bhagavata'.
+- 7.8.51 (bhagavatam-07.008.2): 'sadhu-hrc-chayah' is rendered as a thorn lodged in the hearts of the good. The word only says 'lying in the heart'; 'thorn' is an interpretive reading, which I left in place.
+- Bhagavatam 1.1.2, 'kiṃ vā parairīśvaraḥ sadyo hṛdyavarudhyate’tra': it can also be read as one question ('is the Lord held in the heart so quickly by other works?'). I kept the writer's two-sentence reading.
+- Bhagavatam 1.11.38: sadā ''tmasthaiḥ and yathā buddhis tadāśrayā can be construed in more than one way (which self the qualities belong to); I kept the writer's sense.
+- Bhagavatam 1.12.20: dauṣyantir iva yajvanām may mean 'spread the fame of his kinsmen and of the sacrificers' or 'like Bharata among sacrificers'; I kept the former.
+- bhagavatam 1.14.14: 'pratyulūkaḥ' is kept as 'rival owl'; I recall that it can also mean the owl's enemy, the crow, but did not check a commentary.
+- bhagavatam 1.14.42: 'nottamair nāsamaiḥ' is kept as defeat by inferiors ('not your betters nor even your equals'); it can also be read as defeat by inferiors or equals.
+- bhagavatam 1.15.41: 'itare ca tam' is now read as the life breath merged into the downward breath (apāna), replacing 'the other senses'; this rests on my memory of the traditional reading.
+- bhagavatam 10.010 v35: the print reads 'avatīrṇoṃ’śabhāgena', with the anusvara and avagraha apparently misplaced (expected 'avatīrṇo ’ṃśabhāgena'). The letters are kept as printed; only the chanting space before ’śa was removed.
+- bhagavatam 10.011 v15: 'kṣutkṣāntaḥ' looks doubtful ('kṣutkṣāmaḥ', wasted by hunger, would be expected). The meaning given, 'faint with hunger', is left as it was.
+- bhagavatam 10.23.10-11 and 10.23.47: verse 47 repeats verse 10 word for word. This may belong to the print; both were kept.
+- bhagavatam 10.23.46: the print has 'pādasparśāśayā sakṛt', read as 'in the hope of touching his feet even once'. A reading 'asakṛt' (again and again, with the verb 'serves') may be intended; the letters were left as printed.
+- bhagavatam 10.82.39: 'prāpyoṣatur bhavati' can take 'bhavati' as a vocative ('noble lady', as written) or as a locative ('in you'). I kept the vocative reading.
+- bhagavatam 10.82.47: 'bhūteṣvātmātmanā tataḥ / ubhayaṃ' is terse and commentators' readings of which pair 'ubhayam' means may differ. The meaning was left general, as written.
+- bhagavatam 11.2.12: 'deva viśvadruho ’pi' is taken as a vocative (O lord) plus 'enemies of the world'; it can also be read as deva-viśva-druhaḥ, 'even those hostile to the gods and the world'. Left as written.
+- bhagavatam 11.2.38: the print has 'dvayordhyāturdhiyā'; the usual reading is 'dvayo dhyātur dhiyā' (dvayaḥ, duality), so the r looks like a print error. The chanting line keeps the print; s: and the meanings follow 'dvayaḥ'.
+- bhagavatam 11.9.25: 'tattvāny anena vimṛśāmi yathā tathāpi' is compressed. It is kept as 'though I reflect on the truths by means of it, (it belongs to others)', and 'yathā' may mean 'properly'.
+- bhagavatam 12.11.34 'pulaho'thaujāḥ': kept the writer's reading of a name Athaujas; it could also be 'atha ojāḥ' (the Vishnu Purana's corresponding Yaksha is Rathaujas).
+- Bhagavatam 12.9.13: printed 'śatahradābhīrupatāpitaṃ' has a long ī where 'śatahradābhirupatāpitaṃ' (śatahradābhiḥ upatāpitam) is expected. The letters were left as printed; s: reads śatahradābhiḥ.
+- Bhagavatam 12.9.28: 'āśramavarṇavṛttayaḥ' is nominative in a list of accusative objects of 'saw', where 'vṛttīḥ' would be expected. The meaning treats it as one more thing seen.
+- bhagavatam 2.1.36 'svara-smṛtīr asurānīka-vīryaḥ': the construction is unclear. I kept the reading that the Gandharvas and others are His memory of musical notes and the asura armies His prowess; commentators may divide it differently.
+- bhagavatam 2.1.8 'dvāparādau': literally 'at the beginning of Dvapara', but I changed the English and Kannada to 'at the close of the Dvapara age', following the traditional commentarial reading as I recall it (not checked against a source). Please confirm this is wanted.
+- bhagavatam 3.20.41: the syntax is loose; the meanings take 'nidrām' and 'unmādam' as two separate names, but it can also be read as the yawning body itself being called sleep.
+- bhagavatam 3.21.19: the print's 'sisṛkṣayā - ¦ dvitīyayā' can also be read as sisṛkṣayā + advitīyayā (yoga-maya without a second); the meanings keep 'a second within yourself', following the printed letters.
+- Bhagavatam 4.10.24: 'rudhiraughāsṛk' names blood twice if asṛk is read as blood (some renderings take it as mucus); I left the meaning as 'blood and gore'.
+- bhagavatam 4.13.15: 'sa cakṣuḥ sutam ākūtyāṃ patnyāṃ manum avāpa' is ambiguous. The work reads Sarvatejas as also called Chakshu, obtaining a son Manu; it can also be read as his obtaining a son Chakshus, who was Manu. Left unchanged.
+- bhagavatam 4.13.34: the print's 'ārādhito tathaivaiṣa yathā' looks wrong, since the sandhi before t should give 'ārādhitastathaiva'; the usual reading is, from memory, 'ārādhito yathaivaiṣa tathā puṃsāṃ phalodayaḥ'. Text and meaning left as they are.
+- bhagavatam 4.14.2: the print has 'vīra mātaram' with a space, so it is now read as the address 'O hero' plus 'the mother'. The writer had read it as the compound 'vīra-mātaram' (the hero's mother).
+- bhagavatam 4.24.49 'saubhaga-grīva-kaustubham': taken as the Kaustubha made lovely by the neck; it may instead mean the Kaustubha that lends beauty to the neck. Left unchanged.
+- bhagavatam 4.24.73 'sisṛkṣmo': the form is 'we wish to create', but the meaning gives it as past ('were able to create'). Left unchanged, unsure.
+- bhagavatam 4.31.16: the sense is very compressed ('sakṛd vibhātam', the waking-senses simile, 'bhidā-bhramātyayaḥ'); the existing commentary-guided reading was kept.
+- bhagavatam 4.31.20: 'ātmano’yan na sarati chidravat' was read as ayan = 'knowing' and chidravat = 'like space'; the construction remains difficult.
+- bhagavatam 4.7.31 and 4.7.40: the print gives the speaker label 'brahmovāca' as if it were a half-verse, so it is chanted as 'brahmo / vāca' (the check requires one '/' per line).
+- bhagavatam 4.7.40: the speaker line 'brahmovāca' is taken in the existing text as brahma uvāca (the Veda personified), not Brahma. I kept it, on recollection of the commentary tradition, which I did not check against a source.
+- bhagavatam 5.14 verse 1 ('vā ete ṣaḍindriyanāmānaḥ…') and 5.15 verse 1 ('svamanīṣayā pāpīyasyā kalau kalpayiṣyanti') look like only the tail of a longer prose sentence. The opening words seem to be missing from the printed text, so check data/epics/bhagavatam/book.json against the source.
+- bhagavatam 5.14 verse 33 ('evamadhvanyavarundhāno mṛtyugajabhayāttamasi girikandaraprāye') has no verb as printed. The meaning supplies 'he falls'.
+- bhagavatam 6.1.49 'tamasā yukta upāste vyaktam eva': 'tamas' may mean sleep here, with the man taking the dream body before him as himself. The general rendering 'wrapped in darkness' was left as it was.
+- bhagavatam 6.1.67 'aśucir malāt': the sense of 'malāt' is unsure. It is kept as 'impure with filth', but it may be read as 'eater of filth' (living on impure food).
+- bhagavatam 6.8.16: 'hāsāt' is rendered as 'pride and mockery'. The word itself means laughter or ridicule; the 'pride' sense rests on my memory of commentarial gloss, which I did not check.
+- bhagavatam 6.8.21: unsure how the night watches are shared. The output gives 'ardharātre' to Hrishikesha (as 'before midnight') and only 'niśīthe' to Padmanabha; 'uta ardharātre niśīthe' could instead both belong to Padmanabha. Left unchanged.
+- Bhagavatam 8.17.13: 'putrair icchasy upāsitum' is rendered as 'wish to be attended by your sons'. It may instead mean that Aditi wishes to worship together with her victorious sons; left as written.
+- bhagavatam 8.21.21: the verse says only 'bhagavān'; the meanings identify him as Time (kāla), taken from the context of 8.21.22 rather than from the verse itself.
+- bhagavatam 8.21.23: 'daivenarddhais' is instrumental, so I construed it with bhavadbhiḥ ('you, made strong by fate, defeated them'); the earlier text applied it to Hari's attendants.
+- bhagavatam-00.001 verse 47: 'vārtā me vitatāpyasti' is rendered 'my story is a long one'; 'vitatā' may instead mean 'widely known'.
+- bhagavatam-00.003.2 verse 48, 'śravaṇe nityaṃ māghe': kept as 'daily with faith, or in the month of Magha'; the print has no 'or', so it may mean daily hearing during Magha.
+- bhagavatam-00.004 v.18: 'bhikṣuko vittavā̐l loke' calls Atmadeva both a mendicant and wealthy; the meaning 'lived by alms though wealthy in the eyes of the world' was left as written.
+- bhagavatam-00.004 v.27: 'kavoṣṇam upabhuñjate' says only that the ancestors drink the water lukewarm; 'warmed by their sighs' is the traditional explanation, not in the text, and was kept.
+- bhagavatam-00.004 v.67: 'śavahastena bhojanam' has no verb and the sense is unsure (food touched by a corpse's hand, or eating with a corpse-like, unclean hand).
+- bhagavatam-00.006.1 v19: 'śrotṝṇāmāgame proktā' may mean 'declared for when the listeners arrive' rather than 'declared in the āgama for the listeners', which the translation keeps.
+- bhagavatam-00.006.2 v82: the print has 'pāramahaṃsyamevamamalaṃ'; 'evam' is probably a misprint for 'ekam' (the parallel verse I recall, Bhag. 12.13.18, reads 'ekam amalaṃ'; not checked against a source). Text left as printed.
+- bhagavatam-00.006.2 v90: 'taccaraṇeṣu' is now read as the feet of the Lord who has just vanished; it could also mean the feet of those present.
+- bhagavatam-00.006.3 @100: 'kupathe kutsitakathe' can be read as locative (on the wrong path of worthless tales, as kept) or with 'kutsitakathe' as a separate phrase; the last pada is also very compressed.
+- bhagavatam-01.003.1 verse 11: in 'vṛtaḥ prāpto 'nasūyayā' it is unclear whether Anasuya sought him as her son (as translated) or Atri sought him and obtained him through Anasuya.
+- bhagavatam-01.004.1 verse 31: 'ta eva hyacyuta priyāḥ' may mean that those practices are dear to Achyuta (as translated) or that the paramahamsas themselves are dear to him.
+- bhagavatam-01.010 verse 10 (striyo matsyasutādayaḥ): 'the Matsya princess' is kept, though Uttara is already named as virāṭatanayā in verse 9, so who is meant by matsyasutā is unsure.
+- bhagavatam-01.010 verse 36 (gaviṣṭho gāṃ gatas tadā): kept the reading 'the sun had sunk' and Hari turning west for the twilight worship; the line is compressed and can be construed differently.
+- bhagavatam-01.013.1 v13: the first half-verse (nanv apriyam ... svayam upasthitam) is read as 'bad news reaches people of itself'. It could also mean the painful event that had already happened, which Vidura did not report.
+- bhagavatam-01.013.1 v28: draḍhimnaḥ is rendered as 'firmly'. Its case and how it connects to sneha-pāśān are not certain.
+- bhagavatam-01.016.1 @35: 'kā vā saheta' is feminine, so I made it 'what woman could bear'; 'samānam' is taken as 'along with pride'.
+- bhagavatam-01.017.1 @19: the sense of 'vikalpa-vasanāḥ' (rendered 'who set aside all distinctions') rests on the traditional commentary reading and is not plain from the words.
+- bhagavatam-02.006.1 v18: the syntax of 'sthiti-pado' and 'tri-mūrdhno 'dhāyi mūrdhasu' is compressed and commentary-dependent. The existing rendering was left as it is.
+- bhagavatam-02.006.1 v35: 'yo hy ātma-māyā-vibhavaṃ sma paryagād' prints no negative. The meanings keep the other writer's reading ('has fathomed it only as the sky fathoms its own limit', which implies not at all).
+- bhagavatam-02.008.1 v14: the sense of 'karmasamāvāyo ... yenopagṛhyate / guṇānāṃ guṇinām' is compressed, and I kept the writer's reading without being sure of it.
+- bhagavatam-02.009.1 v1: 'parasyānubhavātmanaḥ' was rendered as the Supreme Self; I changed it to the self that is distinct from the body and is pure consciousness. This follows my recollection of the commentators, which I did not check against a text.
+- bhagavatam-03.005.1 verse 36: 'bhavyāvarāvaram' is taken as the vocative 'bhavya' (gentle one) plus 'avara-avaram' (each later element). This is plausible but not certain.
+- bhagavatam-03.005.1 verse 44: the print has 'padanyāsavilāsalakṣyāḥ'. I believe other editions read '-lakṣmyāḥ' (from memory, not checked). The sense of the second half is uncertain; I left the writer's reading (devotees marked by delight in the grace of your footsteps).
+- bhagavatam-03.005.2 verse 47: 'sisṛkṣayādya' can be read as 'ādya' (O First One), as the writer did, or as 'adya' (now). I left it as written.
+- bhagavatam-03.011.1 v18: the print says only 'dvādaśabhir varṣaiḥ' (twelve divine years). Both meanings read it as twelve thousand, taking 'thousand' from v19; left as is.
+- bhagavatam-03.011.1 v36: 'dvitīyasyāpi' with no noun is taken as this present first kalpa of the second parardha. 'First' is supplied from context, and I added it to the Kannada to match the English.
+- bhagavatam-03.012.2 v48: 'tasya ... paraḥ brahmāvabhāti' can be read in more than one way (the Supreme shines to him as Brahman, or as Brahma). Kept the writer's reading 'brahma avabhāti'.
+- bhagavatam-03.013.1 @ 31: 'sunābha-sandīpita-tīvra-manyuḥ' is rendered as anger blazing like the discus. Reading it as anger kindled with a discus-like fierceness is also possible.
+- bhagavatam-03.013.1 @ 9: the speaker label 'brahmovāca' is printed as a half-verse of the verse itself, not as a '# said by' note. It was kept as text, with 'Brahma said' in both meanings.
+- bhagavatam-03.018.1 @19: 'ilāyām iva śuṣmiṇoḥ' is taken as two bulls fighting over a cow; 'ilā' can also mean the earth.
+- bhagavatam-03.018.1 @27: 'abhijin nāma yogo mauhūrtiko hy agāt' is rendered 'has now arrived'; 'agāt' could also mean the Abhijit period has nearly passed.
+- bhagavatam-03.019.1 @28: 'padāhato' says the demon was struck by the Lord's foot, but @25 has the Lord striking him with his hand below the ear; the text is followed as printed.
+- bhagavatam-03.022.1 v16, kāmaḥ ... samāmnāyavidhau pratītaḥ and kṣipatīm iva śriyam: the sense of pratītaḥ, and whether śriyam means splendour in general, ornaments or Lakshmi, remains uncertain.
+- bhagavatam-03.023.1 v10, sakṛd aṅgasaṅgo: taken as 'let the promised union take place at least once' (first writer had 'once promised').
+- bhagavatam-03.023.1 v38, priyayānurakto: taken as 'loved by his beloved' because priyayā is instrumental (first writer had 'devoted to his beloved'); the other reading, attached to her company, is also possible.
+- bhagavatam-03.025.1 v37: 'vāspṛhayanti' can be read as vā aspṛhayanti (they do not long for) or vā spṛhayanti; the existing negative reading was kept.
+- bhagavatam-03.025.1 v38: 'śāntarūpe' may be a locative (in that realm of peace, as rendered) or a vocative addressed to Devahuti; left as it was.
+- bhagavatam-03.031.1 verse 19: in 'yatsṛṣṭayāsaṃ' and 'paśyatyayaṃ ... aparaḥ', the meaning depends on the commentary (other creatures versus the speaker, and 'by the understanding he gave').
+- bhagavatam-03.031.2 verse 46: the construction 'cakṣuṣo draṣṭur draṣṭṛtvāyogyatānayoḥ' is very compressed; the existing reading (the sense of sight fails, and then the seer too) is kept, but the sense is not certain.
+- bhagavatam-04.004.1 verse 21 (mā vaḥ padavyaḥ ... yā yajñaśālāsu na dhūmavartmabhiḥ): the construction of the two negatives and whether padavyaḥ means 'paths' or 'yogic powers' can be read more than one way; the existing meaning was kept.
+- bhagavatam-04.004.1 verse 27 (dadarśa deho hatakalmaṣā satī): masculine dehaḥ beside feminine hata-kalmaṣā is awkward; read as 'she saw nothing else; free of impurity, her body blazed'.
+- bhagavatam-04.006 @28: I changed the sense so that 'hitvā' governs both Alaka and the Saugandhika forest (the gods pass beyond both), not 'they came to the forest'. The grammar supports this, but verses 29-31 then describe the forest they have passed.
+- bhagavatam-04.006 @4: 'tejīyasi kṛtāgasi ... bubhūṣatām' is terse. I kept the writer's reading (retaliating even against a powerful offender rarely brings well-being). It could instead mean that those who offend a mighty being cannot expect to fare well.
+- bhagavatam-04.017.1 @35: 'payasi' is rendered 'for the sake of milk'. It could also mean 'on the water', with the earth resting on the waters, so the sense is not certain.
+- bhagavatam-04.020 v18: 'premna' may go with 'parisvajya' (Prithu embraced Indra with love) instead of 'sprsantam' (Indra lovingly touching his feet, kept as written).
+- bhagavatam-04.020 v27: 'apy avayoh ... kalir na syat' can be read as a hope ('may no quarrel arise', kept as written) or as a question ('will not a quarrel arise?'), which v28 'syad eva' seems to answer.
+- bhagavatam-04.026.1 v26, 'kā devaraṃ ... kṛtye': devaram is taken as husband or lover, and kṛtye as 'when duty calls'. I am not sure of either.
+- bhagavatam-04.026.1 v3, ekādaśa-camū-nāthaḥ: kept as 'accompanied by his eleventh army commander'; it could also be read as Puranjana being lord of eleven armies.
+- bhagavatam-04.028.1 v25, 'suhṛdaṃ puraḥ': kept as the friend standing before him; puraḥ could instead mean the friend from of old.
+- bhagavatam-05.002.1 @12: the print spaces 'sa rasarāsasudhādi', and the chanting line keeps that space, but s: and the meanings read it as the single compound 'sarasa-rāsa-sudhā-ādi'. The sense of this clause is not fully certain.
+- bhagavatam-05.003.1 @14: the print has 'viṣayaviṣarayaanāvṛtaprakṛtiḥ' with 'a a' left without sandhi, which looks like a misprint. Letters were left as printed, and the meaning follows the reading 'nature not covered by the rush of the poison of sense pleasures'.
+- bhagavatam-05.007.1 @14: the sense of 'haṃsaṃ gṛdhrāṇaṃ nṛṣadriṅgirām' is obscure. The existing rendering (the soul longing for enjoyment; the mover of the intellect) follows the traditional gloss as I recall it, not checked against a commentary.
+- bhagavatam-05.007.1 @1: only 'pañcajanīṃ viśvarūpaduhitaramupayeme' is printed, with no subject. The meaning says only 'he', which refers to Bharata.
+- bhagavatam-05.008.1 @13: 'viṣaktamatipraṇaya' can be split 'viṣaktam ati-praṇaya' (the fawn lingering, as kept here) or 'viṣakta-mati' (his mind attached).
+- bhagavatam-05.010.1 @21: 'yathāsatodānayanādyabhāvāt' is compressed. It was read as 'asatā (by a non-existent vessel) water cannot be fetched', and the existing meanings were kept.
+- bhagavatam-05.010.1 @9: 'bhartuḥ sa me syād yadi ... bhāraḥ' was taken as the load borne by the carrying body, following the traditional gloss as I recall it (not checked against a source).
+- bhagavatam-05.012.1 verse 5: the sense of 'yaḥ pārthivaḥ pārthiva kasya hetoḥ' is compressed. I rendered it as 'for what reason is this earthen thing that moves on the earth called a person?', which follows my recollection of the commentary, not a source I checked.
+- bhagavatam-05.012.1 verse 9: 'asannidhānāt' is taken as asat + nidhānāt (unreal, because it dissolves into atoms). The printed form is unusual and this reading rests on the commentarial gloss as I recall it.
+- bhagavatam-05.013.1 verse 6: 'yakṣair hṛtāsuḥ' is literally 'his life taken by yakshas'. The meaning given (robbed of what is as dear as life) is interpretive.
+- bhagavatam-05.019.1 @10: 'bhagavad-anubhāvopavarṇanam' is now rendered as the description of the Lord's glory (was 'realising the Lord'). Some readings take anubhāva here as realisation of the Lord, and how the instrumental 'sāṅkhya-yogābhyām' attaches is open.
+- bhagavatam-05.021.1 verse 1: the printed 'pramāṇalakṣato' looks like it should be 'pramāṇalakṣaṇato', and the start of the sentence appears to be missing. The text is kept as printed.
+- bhagavatam-05.022.1 verse 1 and bhagavatam-05.023.1 verse 1: both begin mid-sentence in the print ('bhagavatopavarṇitam...', 'kalpajīvinām ājīvya upāste'), so the subject and the opening of each sentence are missing. In 05.023.1 the unnamed subject is, from my knowledge of the full text, Dhruva; the meanings keep 'He'.
+- bhagavatam-06.010.1 verse 13: 'muneḥ śuktibhir utsikto'. Other editions, as I recall them (not checked here), read 'śaktibhir' (emboldened by the sage's powers). The current rendering takes 'śuktibhiḥ' as the bones from which the vajra was made. The Sanskrit is left as printed.
+- bhagavatam-06.011.1 verse 27: 'āsaktacittasya na nātha bhūyāt' is taken as 'no friendship with those whose minds are attached to body, home and so on'. It could also be read as qualifying the speaker.
+- bhagavatam-07.002.2 @53: 'striyā’’karuṇayā' is read as ā-karuṇayā (full of compassion), as the first writer had it. It could be mistaken for a-karuṇayā, so the sense rests on that reading of the double apostrophe.
+- bhagavatam-07.003.1 @17: the speaker label 'brahmovāca' is printed as a half-verse line of the verse. The check requires a '/', so it stays as the forced break 'brahmo / vāca'; the job or source should probably treat it as a '#' note.
+- bhagavatam-07.013.1 v20: 'īhoparamayor nṝṇāṃ padāni' could mean the states, results or destinations of activity and withdrawal; kept as 'where they lead' / ಫಲಗಳು.
+- bhagavatam-07.014.1 v23: 'tisṛṣvekādaśī vā''su janmarkṣaśroṇayogayuk' is very elliptical; the existing rendering (Ekadashi with one of the three Uttaras, or a day joined with the birth star or Shravana) was kept but is uncertain.
+- bhagavatam-07.014.1 v40: 'upāstāpi' is read as 'even the worshipped image or such worship brings no fruit to haters of people'; the exact grammar of upāstā is unsure.
+- bhagavatam-08.002.1 verse 14: 'vṛto' is masculine while the garden (udyānam) being described is neuter, so it is unclear whether the trees surround the garden or the mountain; the meaning keeps a vague 'it'.
+- bhagavatam-08.002.1 verse 21: it is unsure whether 'sagaurakṛṣṇāḥ' (white and black) goes with the sharabhas, as translated, or with the great serpents or yaks.
+- bhagavatam-08.003.1 verse 24: for 'na san na cāsat' the draft English had 'neither gross nor subtle', which may follow a commentary. It now reads 'neither existent nor non-existent', matching the Kannada.
+- bhagavatam-08.003.1 verse 33: the printed 'ustriyāṇām' looks wrong. From memory, other editions have 'usriyāṇām', read as 'of the gods' (not checked against a source). The letters were kept and the meaning follows 'the gods looked on'.
+- bhagavatam-08.005.1 v35: 'antaḥsamudre ’nupacan svadhātūn' may mean the ocean only or also the body's interior (the commentarial reading is uncertain to me). I removed 'and the body' from both meanings so they follow the printed words.
+- bhagavatam-08.006.1 v37: 'nirjarān nirvraṇān yathā' is unclear. It is read as 'ageless and unwounded as before', but 'nirjarān' could instead refer to the gods as distinct from the Danavas.
+- bhagavatam-08.013.1 v32: 'upahartā divaspateḥ' does not say what Yogeshvara brings Divaspati. The meanings now both say the position of Indra, which follows the traditional reading rather than the bare words.
+- bhagavatam-08.022.1 @15: 'upetya bhūmau śirasā ... nanāma mūrdhnā' says 'with the head' twice; it may be how the print reads, and it was left as it is.
+- bhagavatam-08.022.1 @20: 'tvad-avaropita-kartṛ-vādāḥ' can mean those on whom you have imposed the notion of being doers (as rendered), or those who set aside your doership; the first reading was kept.
+- bhagavatam-09.004.1 v11: 'dattaṃ matsatre pariśeṣitam' is unclear, since the sacrifice was the Angirasas'. I took 'mat' as 'by me' and split it 'mat satre' to match the meaning; reading it as the compound 'mat-satre' would mean 'at my sacrifice'.
+- bhagavatam-09.006.1 v10: in 'sa tu vipreṇa saṃvādaṃ jāpakena samācaran' the subject is taken to be Ikshvaku and the brahmin reciter is left unnamed; who the verse means rests on context, not on its words.
+- bhagavatam-09.006.1 v39: the printed 'parantapaḥ' is read as 'paraṃ tapaḥ' (supreme austerity, with the nasal assimilated) rather than the epithet 'parantapa'; the s: line was changed to match the meaning already given.
+- bhagavatam-09.007.1 v23: the printed compound 'yāsyasāmagaḥ' is understood as 'Ayasya (was) the Saman chanter'; the usual reading has 'ayāsyaḥ sāmagaḥ' as separate words.
+- bhagavatam-09.009.1 v31: 'yathā babhroḥ' is taken as 'like the killing of a cow' (babhru = a brown cow); the wording is terse and this reading is interpretive.
+- bhagavatam-09.009.1 v39: 'jaghne' has no stated subject; the meanings supply Vasishtha from the context.
+- bhagavatam-09.017 verse 9: the printed 'vītihotrasya bhargo' leaves Vitihotra's parentage unstated; the reading may be 'vītihotro 'sya' (Vitihotra was Sukumara's son). Translated as printed.
+- bhagavatam-09.023.1 verse 29: 'tasya putraśatam' and 'vṛṣṇijyeṣṭham yataḥ kulam' leave it open whether 'from whom the family came' means Madhu or Vrishni. The existing wording was kept.
+- bhagavatam-09.024.1 verses 15-17: verse 15 says twelve sons headed by Akrura, but verses 16-17 name twelve others without Akrura and then say 'dvādaśa'. The meanings follow the print.
+- bhagavatam-09.024.2 verse 58 (yanmāyāceṣṭitaṃ): the syntax is compressed. The kept reading takes grace as the means of ending the cycle or maya and attaining the Self; it can also be read as the maya activity itself being his grace to the living being.
+- bhagavatam-10.002.1 verse 21, 'yadarthatantro na vihanti vikramam': kept the writer's reading (one who pursues his own interest should not disgrace his valour). The other reading takes it as Hari, who is intent on his purpose and will not give up his prowess.
+- bhagavatam-10.003.1 verse 31, 'nṛlokasya viḍambanam': kept as 'you imitate the ways of the human world'. It could instead mean that the claim would be laughable or unbelievable to people.
+- bhagavatam-10.005.1 v12: printed 'siñcantyo janam ujjaguḥ' may lack an avagraha ('janam ujjaguḥ for ajanam, 'sang of the Unborn'). Left as printed, rendered as sprinkling people and singing aloud.
+- bhagavatam-10.006 v9: changed 'ativāmaceṣṭitām' from 'most crooked ways' to 'very sweet ways', since the sword-in-a-sheath image contrasts a cruel heart with a gentle manner. This rests on my memory of the traditional reading, not on a commentary I checked.
+- bhagavatam-10.007 v12: 'gopair balibhiḥ' is rendered as 'strong cowherds'; balibhiḥ could instead mean 'with offerings'. Left as it was.
+- bhagavatam-10.007 v16: 'te cānvayuñjata' is rendered as 'the brahmins accepted them'; it could instead mean that they then gave their blessings. Sense kept, only the subject was made explicit.
+- bhagavatam-10.009.1 @12: 'dāmnātadvīryakovidā' is taken as dāmnā + a-tat-vīrya-kovidā ('not knowing his power'), which the sense requires although the letters alone could suggest the opposite.
+- bhagavatam-10.012.1 @34: 'svakṛto 'kṛtārhaṇaṃ' is left as read by the first writer: sva-kṛtaḥ (of their benefactor) + akṛta arhaṇam (they offered worship). It is a compressed reading, though the meaning given fits.
+- bhagavatam-10.017.1 v3, 'parvaṇi parvaṇi': I changed the English from 'every new-moon and full-moon day' to 'every sacred lunar day', because v2 says the offering was monthly. Whether only the new moon is meant is not settled by the verse.
+- bhagavatam-10.018.1 v28, 'vihāya sārtham iva harantam ātmanaḥ': I kept the reading vihāya sārtham (taking him away from his companions, like treasure). It can also be split vihāyasā artham iva (carrying him through the sky like stolen wealth).
+- bhagavatam-10.021.1 v19: 'niryoga-pāśa-kṛta-lakṣaṇayoḥ' was taken to mean that the two carry the cow-tethering ropes as their mark, not that they bear rope marks.
+- bhagavatam-10.021.1 v9: 'avaśiṣṭa-rasam' can be read more than one way (the flute leaves only a remnant of taste, or enjoys what flavour remains); the existing rendering was kept.
+- bhagavatam-10.024.1 verses 4-5: the sense of 'asty asva-para-dṛṣṭīnām amitrodāsta-vidviṣām' is uncertain. It seems to complete verse 4's sentence, with 'a-mitra-udāsta-vidviṣām' meaning those who have no friend, neutral or enemy. The existing rendering follows this, and I left it.
+- bhagavatam-10.041.1 v39: 'śeṣāṇyādatta gopebhyo': ā-datta would normally mean 'took', but the sense with 'gopebhyaḥ' seems to be 'gave the rest to the cowherds' (perhaps śeṣāṇy adatta). The meanings keep 'gave'.
+- bhagavatam-10.049.1 v5: the printed 'na suhṛdbhiś cikīrṣitam' looks like an error for 'na sahadbhiś' (what those who could not bear them wished to do). The letters are unchanged, and the meaning given ('those who were no friends of theirs') covers it.
+- bhagavatam-10.049.1 v8, v18, v28: the running header 'śrīmadbhāgavatamahāpurāṇam daśamaskandhe ekonapañcāśattamo’dhyāyaḥ' is printed inside the verse text. It is therefore in the chanting lines and s: (correctly left out of the meanings), and should probably be removed at the source.
+- bhagavatam-10.054.1 verse 42: the syntax of durhṛdām / suhṛdām with sadābhadraṃ / bhadram is difficult. I left the existing reading of the sense unchanged.
+- bhagavatam-10.054.2 verse 46: the sun simile (dṛg-rūpābhyāṃ yathā raveḥ) is very compressed. I read it as: just as the sun has no union with or separation from sight and form, which it causes and reveals. I changed me: and mk: to say that.
+- bhagavatam-10.054: verses 19, 30, 38 (in 10.054.1) and 49, 58 (in 10.054.2) begin with the running title 'śrīmadbhāgavatamahāpurāṇam daśamaskandhe catuḥpañcāśattamo’dhyāyaḥ'. It looks like a page header that got into the printed verse text. I left it in the chanting lines and s:, as the letters must match the print; the meanings leave it out.
+- bhagavatam-10.068 verse 47: printed 'bibhrato bhagavan sattvaṃ sthitipālanatatparaḥ' joins a genitive 'bibhrataḥ' with a nominative 'tatparaḥ' (one would expect 'tatparasya', or agreement with 'kopaḥ'). The meaning as written takes both as referring to the Lord.
+- bhagavatam-10.069.1 verse 33: 'prasthāpanopānayanair apatyānām' is taken as sending off and bringing home the children (daughters to and from their in-laws); the verse itself does not say which children.
+- bhagavatam-10.070 verse 30: 'dvinavakṛtva ... bhagno ... jitvā sakṛt' reads literally as crushed eighteen times and then winning once, whereas the story suggests eighteen battles of which Jarasandha lost seventeen. The meanings follow the printed wording.
+- bhagavatam-10.074.1 v22: the syntax of 'yadavekṣayā ... īhate yadayaṃ sarvaḥ' is loose. The rendering 'by his glance the whole world performs actions and strives for dharma and the other goods' is kept, though 'yat' could be read in another way.
+- bhagavatam-10.077.1 v.36: the print has only 'nṛṇām' (of the people) for the cry of alas. The English and Kannada take these to be Shalva's men, which is an interpretation. Left as it was.
+- bhagavatam-10.077.1 v.7 and v.8: 'gadayā tāḍayan mūrdhni' is in 10.078.1 v.7, not here; its 's:' reads it as 'atāḍayat', though the printed form could also be the participle 'tāḍayan'. Left as it was.
+- bhagavatam-10.088.1 v10: 'tad brahma paramaṃ ... sad anantakam' has no verb, and a half-verse may be missing from the print (from memory, some editions have one like 'vijñāyātmatayā dhīraḥ saṃsārāt parimucyate'; not verified). The meaning 'Then he attains...' supplies the verb.
+- bhagavatam-10.089.1 v35: 'pārthavīryaṃ niśāmayan' means taking in or reflecting on Arjuna's prowess. It was changed from 'speaking of' to 'thinking of'; 'hearing of' is also possible.
+- bhagavatam-11.010.1 verse 35: 'anapāvṛtaḥ' is ambiguous (covered by the gunas, or uncovered like the sky); the existing reading 'not covered and bound' was left as it is.
+- bhagavatam-11.016.1 v37: 'ahaṃ' before 'mahān' was read as 'I'. I now render it also as the ego (ahaṅkāra), keeping 'I am'. This rests on my recollection of the traditional commentary, which I did not check against a source.
+- bhagavatam-11.017.1 v10: the print reads 'kṛtyakṛtyāḥ', probably a misprint for 'kṛtakṛtyāḥ' (fulfilled). The letters are left as printed and the meaning is given as 'fulfilled'.
+- bhagavatam-11.018.1 @2: 'vasīta valkalaṃ vāsas' was read as 'wear a garment of bark' (vāsaḥ as the garment). The first writer listed bark and cloth as separate items, which is also grammatically possible.
+- bhagavatam-11.031.1 verse 6: 'yogadhāraṇayā''gneyyādagdhvā' can be divided as 'dagdhvā' or 'adagdhvā'. I kept the writer's 'adagdhvā' (without burning the body), which I recall as the traditional commentators' reading but did not check against a source.
+- bhagavatam-12.001.1 v26: the sense of 'cakoro bahavo yatra' is unsure. It is rendered as Cakora and a group called the Bahus that includes Shivasvati.
+- bhagavatam-12.002.1 v26: the print gives 1115 years from Parikshit's birth to Nanda's coronation. This seems not to agree with the dynasty totals (from memory, about 1000 for the Barhadrathas, plus 138 and 360 in chapter 1). It was translated as printed.
+- bhagavatam-12.003.1 v3: 'sacivapaurāptakarīndrān asya kaṇṭakān' is compressed. The meaning takes 'asya' as 'having thrown off (the thorns)', and the list as further conquests; other readings are possible.
+- bhagavatam-12.004.1 v27-28: 'vinārthena pratīyeran' is terse. The meaning follows the usual sense that parts (threads) are perceived even without the whole (cloth), but the Sanskrit does not name what is absent.
+- bhagavatam-12.006.1 v29: in 'māyābādhyayālakṣaṇā yayā' the construction is unsure. The split 'abādhyayā alakṣaṇā' and the sense 'not to be overcome, beyond definition' were left as written.
+- bhagavatam-12.006.1 v35: the print has only 'kṛṣṇāya'; the English and Kannada read it as Krishna Dvaipayana (Vyasa). It could also mean Lord Krishna. Left as written.
+- bhagavatam-12.006.2 v78: 'tāṃś ca prācyān pracakṣate' says only that 'them' are called easterners, yet they were just called northerners. The meanings say 'some of them', which the print does not say. Left as written.
+- bhagavatam-12.008.1 verse 34, 'vedaṃ ca': I changed 'the Veda' to a bunch of darbha grass (the ritual sense of veda, matching the list of articles carried). This rests on my recollection of the usage and commentary, not on a source checked here.
+- bhagavatam-12.008.2 verse 46, 'śuklāṃ tanuṃ ... tāvakānāṃ' with 'loko yato ... na cānyat': the syntax is compressed, and whether 'na cānyat' means 'from nothing else' or 'they accept no other form' remains uncertain. I left the existing rendering.
+- bhagavatam-12.012.2 v55: 'bhajatāviveśya' has the form of an imperative ('worship Him'), but the meanings read it as a present ('you worship Him') following 'yat'. Left as it was.
+- bhagavatam-12.013.1 v1: the print begins mid-word at 'rvedaiḥ'. The whole first pada (the usual 'yaṃ brahmā varuṇendrarudramarutaḥ stunvanti divyaiḥ stavair') is missing, so the meaning covers only what is printed.
+- 10.15.5: I read 'devavara' as a vocative addressed to Balarama, with 'amarārcitam' describing the lotus feet. The earlier version took it as 'worshipped by the best of gods'; I changed s:, me: and mk: to the vocative reading.
+- 10.67.15-16: 'balam' at the end of verse 15 seems to be the object of 'kadarthīkṛtya' in verse 16, and 'vāsāṃsi' probably means the women's garments; the meanings leave the garments unspecified.
+- Bala 1.76: 'marṣayan ... yadṛcchayā' is rendered as Hanuman willingly putting up with his captors; 'yadṛcchayā' can also mean 'as chance had it'. Left as written.
+- Bala 1.77: the Kannada renders 'ṛte sītām' (except Sita) as 'leaving out the place where Sita was'. This is slightly interpretive; left as written.
+- bala 10.31: in 'vavre prasadam viprendran ma vipram manyur avisat', 'vipram' could mean Vibhandaka or Rishyashringa himself. The translation leaves it as 'the brahmin'.
+- bala 11.17-18: the syntax of 'akhyatam ... sakhyam sambandhakam caiva tada tam pratyapujayat' is loose, so who tells what and who honours whom is inferred.
+- bala 11.3-4: it is unclear whether 'asya' makes Shanta the daughter of Dasharatha or of the Anga king (11.19 calls her Romapada's daughter), and 11.4 'putras tv angasya rajnas tu' reads oddly. The English and Kannada keep the ambiguity.
+- bala 3.11: the printed 'viśvāmitrasahāyane' is an odd form. The split 'viśvāmitra-saha-ayane' (on the journey with Vishvamitra) was kept, but it could be meant as 'in helping Vishvamitra'.
+- bala 3.18: in 'anasūyāsamākhyāṃ' the sense of 'samākhyā' (conversation, account or company with Anasuya) is uncertain. It was left as 'conversation'.
+- bala 37.13: 'sa tasyā mahimāṃ dṛṣṭvā samantād avaśīryata' does not say clearly whether 'sa' is Agni or the seed. The existing rendering (Agni dissolving around her) was kept.
+- bala 37.18-19: the syntax of 'yad asyā nirgataṃ tasmāt' is unsure. I read tasmāt as 'from that embryo', not 'therefore', and changed both meanings in verse 18 to match.
+- bala 37.3: 'yena senāpatir deva datto bhagavatā purā' is compressed. 'He through whom you once granted us a commander' was kept, but 'he who once promised/gave a commander' is not clearly settled by the wording.
+- bala.023.1 v12: the print has 'durmate', which looks like 'durmateḥ' with the visarga lost. It is read as genitive in s: and in the meanings; the letters are unchanged.
+- bala.023.1 v20: in 'kathābhirabhirañjayan' the subject is not stated. I read it as the honoured guests delighting their hosts, not the other way round.
+- bala.025.1 v8: the giver in 'dadau bhāryāṃ' is not named. It is presumably Suketu, but after v7 the Kannada can read as Brahma; left unnamed as printed.
+- kishkindha 39.44: the syntax of 'niveśayitvā ... balajñaḥ pratipattum īṣṭe' is loose (who camps the forces, who takes stock of them); the given sense is plausible but not certain.
+- ramayana-bala.005.1 @20 (viviktam aparāparam ... vitatam): taken as a lone man, the last of his line, one hidden and known only by sound, and one in flight. This follows the traditional gloss as I recall it (not checked against a commentary).
+- ramayana-bala.006.1 @26 (sā yojane dve ca bhūyaḥ satyanāmā prakāśate): the translation says the city shone true to its name 'for two yojanas more'. The verse alone does not say more than what (probably an inner or outer stretch where Ayodhya is truly unassailable).
+- ramayana-bala.008.1 v20: the grammar of 'niśamya te / tathā dvijās te' is unclear. The reading that the ministers heard the words and the brahmins then blessed the king was kept, but it is not certain.
+- ramayana-bala.009.1 v20: printed 'socyatām' is read as 'saḥ ucyatām', which is an irregular double sandhi; the print or a variant reading may be worth checking.
+- ramayana-bala.009.1 v6: 'samabhivartata' is a past-tense form inside a prophecy; it is translated as future ('time will pass') to match the context.
+- ramayana-bala.013 verse 22: 'pūrvaṃ sambandhinaṃ' is rendered as Janaka being an old relation; the alliance with his family comes later in the story, so the intended sense is not certain.
+- ramayana-bala.014 verses 23: 'dvāveva tatra vihitau' is taken as two deodar posts after a singular 'devadārumayaḥ'; the printed wording is terse and the reference of the two is inferred.
+- ramayana-bala.015.1 v1: 'dhyātvā sa kiñcid idam uttaram' can mean 'having thought a little, he said this next (or in reply)' or 'having meditated for the answer'. The existing rendering uses the second and was left as is.
+- ramayana-bala.016.1 v9: the print has 'putriyām iṣṭim' with a short i, while elsewhere it has 'putrīyām'. It may be a misprint. The letters were left as printed.
+- ramayana-bala.018.1 v15: 'kulīre 'bhyudite ravau' is taken as 'Cancer rising, after sunrise'. The words could be read as the sun being in Cancer, which does not fit the month of Chaitra.
+- ramayana-bala.019.1 v17: the sense of 'abhipretam asaṃsaktam ātmajam' is unsure. It is rendered as 'give me the son I seek, without clinging to him', but asaṃsaktam may instead describe Rama as unattached.
+- ramayana-bala.026.1 verse 36: 'uvāsa tasmin ... prabhātavelāṃ pratibodhyamānaḥ' is taken as 'stayed until awakened at daybreak'. The accusative with the passive participle leaves the exact sense somewhat uncertain.
+- ramayana-bala.028.1 verses 20-21: the construction 'samprāptā yatra te pāpā ...' is loose. It can mean 'where those sinners come to obstruct your sacrifice' (kept) or 'we have arrived where those sinners are'.
+- ramayana-bala.031.1 verses 22-23: the print has kautūhalasamanvitam (accusative, agreeing with muniśārdūlam), but the sense suggests it is Rama who is curious (kautūhalasamanvitaḥ). The meanings follow that sense; the Sanskrit is unchanged.
+- ramayana-bala.032.1 verse 10: 'pūrvābhicaritā' is taken as 'flowing eastward'; I am not certain whether the direction meant is toward the east or from it.
+- ramayana-bala.032.1 verse 7: the print has 'vasunāma', where the sense calls for 'vasur nāma' (King Vasu); the letters are kept as printed and the split reads 'vasuḥ nāma'.
+- ramayana-bala.041.1 v20: the print has 'ṣaṣṭiṃ putrasahasrāṇi svargalokaṃ gamiṣyati', an accusative with a non-causative verb (one would expect 'gamayiṣyati'). Read as Ganga taking the sixty thousand sons to heaven; the print was left unchanged.
+- ramayana-bala.045.1 v19: 'yoktrasarpaśirāṃsi ... vamanto ... dadaṃśuḥ' has a neuter subject with a masculine participle. The sense (the rope-serpent's heads spewing venom and biting the rocks) was kept.
+- ramayana-bala.046.1 v14: 'yam ahaṃ tvatkṛte putra tam ādhāsye jayotsukam' is obscure. It was kept as 'the son I sought on your account I shall make eager for (your) victory'.
+- ramayana-bala.049 verse 13: the print has 'dyotitaprabhān', which looks like a misprint for 'dyotitaprabhām' (agreeing with mahābhāgām). The chanting line keeps the printed letters; s: reads -prabhām.
+- ramayana-bala.050 verse 15: 'dvādaśāhaṃ tu ... dīkṣām āhur manīṣiṇaḥ' is terse. It is rendered as 'twelve days of the consecration remain', but the word 'remain' is supplied by interpretation.
+- ramayana-bala.051.1 verse 7: the sense of 'rāmasandarśanāditaḥ' is uncertain. It is taken as 'after seeing Rama' (sandarśanāt itaḥ).
+- ramayana-bala.052.1 verse 18: the printed accusative 'vasiṣṭhaṃ punar eva hi' looks wrong, since Vasishtha is the one inviting (nominative 'vasiṣṭhaḥ' expected). The meaning takes it as 'spoke thus to Vasishtha'.
+- ramayana-bala.053.1 verse 4: 'bhojanāni supūrṇāni' looks as if it should read 'bhājanāni' (vessels). The meaning already takes it as well-filled food vessels.
+- ramayana-bala.058.1 v10: the print has 'nīlaḥ puruṣo' (a dark-blue man); 'paruṣo' (rough, harsh-looking) would fit better and may be the intended reading. The meaning follows the print.
+- ramayana-bala.060.1 v29: printed 'yat kṛtāni' looks likely to be 'matkṛtāni' ('made by me'). The meanings give the sense 'what I have created'; the Sanskrit was left as printed.
+- ramayana-bala.061.1 v3: 'mahātmanaḥ' has a genitive singular (or accusative plural) form, but the meanings take it as a vocative 'O great souls'. It may mean 'at the Pushkara of the great one (Brahma)', or it may be a metrical form of the vocative. Left as it was.
+- ramayana-bala.064.1 verse 15: 'sa ca nirgataḥ' is read as Indra leaving along with Kama; the verse does not name him, and 'sa' could simply refer back to Kandarpa.
+- ramayana-bala.065.1 v17: the printed 'tāvat prasādo bhagavan agnirūpo' looks like a misprint for 'prasādyo bhagavān' ('the venerable fire-like one must be appeased'). This is from my knowledge of the verse, not checked against another edition. The text is unchanged and the meaning follows the print.
+- ramayana-bala.067.1 v24: the print has a stray closing quote and dash after 'brahmañ'. It is left as printed.
+- ramayana-bala.068.1 verse 19: the print has 'ūcuḥ' (said), but the sense calls for 'ūṣuḥ' (stayed the night). The meanings already translate it as passing the night, and the letters are left as printed.
+- ramayana-bala.070.1 verse 36: 'patyā virahitā tasmāt' is ambiguous. 'tasmāt' may mean 'then' or 'therefore', as rendered now, or 'by his (Chyavana's) grace'.
+- ramayana-bala.070.1 verse 3: 'vāryāphalakaparyantām' is obscure. It is kept as 'ringed by defensive palisades'.
+- ramayana-bala.071.1 v5: the print has 'nandivardhasutaḥ' where the name is Nandivardhana, apparently a shortened form for the metre or a misprint. The text was left as printed and the meaning reads it as Nandivardhana.
+- ramayana-bala.073.1 v11: the printed 'naravaraśreṣṭho' describes Dasharatha; a vocative 'naravaraśreṣṭha' addressed to Janaka may have been intended. The nominative was kept.
+- ramayana-bala.075.1 v18: the print has 'sarṣisaṅghaḥ sacāraṇaiḥ', but the sense with 'devaiḥ' and 'sacāraṇaiḥ' calls for 'sarṣisaṅghaiḥ'. The letters and split follow the print, and the meaning takes it as 'with the hosts of sages'.
+- ramayana-bala.075.1 v22: 'putrasyāpratikarmaṇaḥ' is rendered 'son of matchless deeds', but it may instead mean a son who does not retaliate.
+- ramayana-bala.076.1 v19: the print has 'na ceyaṃ tava kākutstha vrīḍā'. 'mama' (no shame to me, Parashurama) would read more naturally. The meanings are worded neutrally.
+- ramayana-bala.077.1 v19: printed 'mātṛścāpi' has short ṛ where the accusative plural 'mātṝścāpi' is expected; s: already gives 'mātṝḥ'.
+- ramayana-bala.077.1 v24: 'teṣām' is taken as 'among the brothers', although the nearest plural before it is the people of the realm.
+- ramayana-bala.077.1 v7: printed 'siktarājapathāramyāṃ' looks wrong, probably for 'siktarājapathāṃ ramyāṃ'; the letters are kept as printed.
+- ramayana-yuddha.060 vv.14-15: I construed 'rakṣobalaṃ bhīmam ādideśa' as Ravana giving orders to the formidable rakshasa army, not as knowing its strength.
+- uttara 019.1 v11: 'śrutārthena nirjitaṃ sumahad balam' looks odd; 'nirjitam' can hardly mean 'conquered' here, so it is read as the army the king had already gathered (possibly a misprint for a word like 'niryātam' or 'sajjitam').
+- yuddha 053 verse 26: 'balavanto ’stra viduṣo' has the form 'viduṣaḥ' where a nominative plural is needed. It was read as 'skilled in weapons'.
+- yuddha 097 v34: 'tad balaṃ ... dṛṣṭvā tatra na dṛśyate' is odd (the army both sees and is not seen). It was kept as 'on seeing this, the army was no longer to be seen there'.
+- yuddha 1.6: the first half-verse (yo vīryabalasampanno na samaḥ syād dhanūmataḥ) seems to complete the question in verse 5, though it is printed with the next sentence. The current rendering as a standalone statement was left as it is.
+- yuddha 51.22: balam udyojayāmāsa ... bhṛśam is read as 'roused the army with great urgency'; bhṛśam could instead mean the army was mustered in large measure.
+- yuddha.085 v16: 'mahābalam' is taken as the mighty Lakshmana, but it could also mean a great army ('order a large force'). Kept as written.
+- ayodhya 010 v28 'krodham ātmani saṃśritam': I changed both meanings to 'anger directed at me' (ātmani referring to the speaker); 'anger that has settled in you' is the other possible reading.
+- ayodhya 011 v19 'jāgratyā yatamānāyās': 'jāgratyā' could be instrumental with 'mayā' or genitive with 'yatamānāyāḥ'; I left the word split's 'jāgratyāḥ' unchanged.
+- ayodhya 021.12: the print has 'vadhyatāṃ vadhyatāmapi'. The first word is probably meant as badhyatām (let him be bound). The meaning keeps 'restrained, or even killed'.
+- ayodhya 021.28: the allusion to the ocean incurring a sin like brahmin-killing through unrighteousness is obscure. It is translated literally.
+- ayodhya 021.2: 'striyā vākyavaśaṅgataḥ' grammatically describes Rama, so the meaning now says so instead of adding 'the king'. It could also be intended of Dasharatha.
+- ayodhya 027 v.2: 'tvayā yad apahāsyaṃ me śrutvā' is syntactically awkward; rendered as 'hearing it, I can only laugh at what you say'.
+- ayodhya 028 v.11: 'svayambhagnāsu' may mean leaves one breaks off oneself (as rendered) or leaves that have fallen of their own accord.
+- ayodhya 032 v20: 'bhadrakān' is unsure; it is rendered as bhadraka oxen, but it could mean a kind of grain.
+- ayodhya 032 v36: 'gavāṃ sahasram apy ekaṃ' is now read as 'not even a single thousand of my cows' (it was 'even one of my thousand cows').
+- ayodhya 032 v44: the printed 'suhṛjjane cirād' looks like it may be 'suhṛjjane ’cirād' (without delay) with the avagraha missing; the meanings were left as 'for a long while'.
+- ayodhya 040.1 v38: 'antaḥpurasamṛddhaṃ ca krośantaṃ paryadevayan' is unclear. It is read as lamenting over the king crying out amid the women of the inner palace.
+- ayodhya 041.1 v19: 'anarthinaḥ sutāḥ strīṇāṃ bhartāro bhrātaras tathā' is read as sons, husbands and brothers becoming indifferent to one another. It may instead mean that they became indifferent to the women and their own kin.
+- ayodhya 041.1 v6: 'jīvalokasya saṅkṣayam' looks suspect (perhaps 'saṃśrayam', refuge of the living world), and 'pravatsyati' is taken in a causative sense, 'is banishing'. The text is left as printed and the meaning follows 'ruin'.
+- ayodhya 052.1 v31: 'mama cāryasya vacanāl lakṣmaṇasya ca': it is unclear whether āryasya goes with 'mama' or with Lakshmana. The existing reading (noble Lakshmana) was kept.
+- ayodhya 052.1 v40: the first half 'sarāmam api ... dṛṣṭvā tadā janaḥ' has no finite verb as printed, so 'The people then saw my chariot with Rama in it' is a supplied sense.
+- ayodhya 054.37: 'uṣitāḥ smo’ha' splits as smaḥ + aha, with the particle aha adding little; 'iha' might be expected, but the print is kept.
+- ayodhya 055.16: in 'īṣat sa lajjamānāṃ', 'sa' could be saḥ (Rama), as the s: line has it, or part of sa-lajjamānām; the meaning is nearly the same.
+- ayodhya 055.5: 'pratisrotaḥsamāgatām' is read as the Kalindi with its current turned back where it meets the Ganga; the exact sense remains uncertain.
+- ayodhya 058.29: 'īśvarasya kṛte' is rendered as 'as the ruler pleased'; it could also be read as 'as ordained by the Lord'. Left as written.
+- ayodhya 060.10: 'sītābālacandranibhānanā' is read as sītā + abāla-candra (full moon). Sītā + bāla-candra (young moon) is also grammatically possible.
+- ayodhya 060.19: the compound 'tadrāgānyastabhūṣaṇā' is hard to resolve. It is read as tat-rāga-anyasta, 'who out of love for him has not put away her ornaments', and I am not certain of that sense. Left as written.
+- ayodhya 065 v20: the print has 'kareṇeva ivāraṇye', which looks like an error for 'kareṇava ivāraṇye' (kareṇavaḥ iva). The letters are kept, and s: and the meanings follow 'she-elephants'.
+- ayodhya 066 v28: the compound 'kaṇṭhāsrakaṇṭhākulamārgacatvarā' looks garbled in print. The sense 'roads and squares thronged with people choked with tears' is the likely one, but not certain.
+- ayodhya 067 v1: the print has 'sāstrakaṇṭha', which is probably 'sāsrakaṇṭha' (throats choked with tears). The meanings follow that sense, while s: keeps 'sāstra'.
+- ayodhya 069 v20: printed 'jugupsu iva' looks wrong (a form like 'jugupsa iva' or 'jugupsann iva' is expected). The split 'jugupsuḥ iva' and the sense 'I seem to loathe myself' are kept.
+- ayodhya 070 v5: it is unclear who gets which gifts in 'nṛpater mātulasya te / daśakoṭyas tu'. I read twenty crores' worth for the king and ten crores' worth for the maternal uncle, and changed me and mk to match; the earlier text left the ten crores unassigned.
+- ayodhya 074 v2, 'mā mṛtaṃ rudatī bhava': kept as 'do not weep for the dead one'. It could also be read as 'weep for me as one dead'.
+- ayodhya 074 v9, 'kulapradhvaṃsinī pituḥ': changed to 'my father's family' (Dasharatha's). It could be read as her own father Ashvapati's line, as the first writer had it.
+- ayodhya 074 vv27-28: verse 27 is a string of feminine genitive or instrumental phrases with no clear link to verse 28's 'yasyāḥ ... sāpi', so the syntax and sense there remain uncertain.
+- ayodhya 089 v18: the sense of 'nivṛttā kāṇḍacitrāṇi kriyante' is unsure. It was left as the boatmen putting the returning boats through wonderful manoeuvres.
+- ayodhya 089 v20: printed 'nāvaścāruruhastvanye' looks wrong, since the plural 'āruruhuḥ' is expected (the s: line already reads it so). The printed letters were left unchanged.
+- ayodhya 091 v25: 'ghanā divyāḥ' may mean that heavenly clouds rained flowers, not that thick heavenly showers fell. The existing rendering was kept.
+- ayodhya 096 verse 4: printed 'sayūthād dudruvur' (ablative) is odd for 'fled with their herds'; it may be a misprint. The existing split and meaning were left as they were.
+- ayodhya 099.30: the print has 'vacanamabruvan' where one expects the singular 'abravīt'. As printed it is a plural verb or 'not speaking'; the sense 'spoke these words' is kept.
+- ayodhya 1.27: 'vyāmiśrakeṣu' is taken as works in mixed languages; the sense is not certain.
+- ayodhya 100.26: the print has 'śreṣṭhācchreṣṭheṣu', probably for 'śreṣṭhāñchreṣṭheṣu' (the best ministers in the best tasks). The meaning follows the latter sense; the s: line reads 'śreṣṭhāt'.
+- ayodhya 100.28 and 100.29: the sense depends on the parse. In 28, 'ugrapratigrahītāraṃ' is now taken with the lustful man (it could instead go with the fallen man). In 29, it is now read as 'he who does not kill them is himself slain' (yaḥ hanti na, saḥ hanyate).
+- ayodhya 100.67: 'pratyutthānaṃ ca sarvataḥ' is rendered as marching against all sides at once; some readers take it as rising to honour everyone indiscriminately.
+- ayodhya 100.69: 'kṛtyam' is rendered as royal duties; it may instead mean the disaffected people on the enemy side who can be won over.
+- ayodhya 103.1 verse 25, 'tata etad bhavatv iti': the word split takes it as tataḥ etat, but it may be the vocative 'tata' (father, 'may this be yours'). Left as written.
+- ayodhya 104.1 verse 4, 'prāk kalanaṃ tīrthaṃ' with 'kliṣṭam': the sense is unclear (the bathing place first taken up, or one on the eastern side). The printed reading may be faulty, and the writer's interpretation was left as it is.
+- ayodhya 106.15: 'putro yaḥ sādhu manyate' literally says 'considers good'. It is kept in the commentators' sense of a son who sets the father's lapse right.
+- ayodhya 106.16: 'ati yat tat kṛtaṃ karma' looks corrupt (perhaps 'abhipat tat kṛtaṃ karma' or similar). The meaning given, 'do not uphold father's wrong; the deed went beyond all bounds', is left as it was.
+- ayodhya 108 verse 15: the sense of 'na tat pathyaśanaṃ bhavet' is uncertain. I read it as the traveller needing no food for the road if the shraddha reached him; it could also be taken as a question, 'would that not be his road food?'
+- ayodhya 109 verse 34: printed 'śakyatamaḥ' may be a misprint (a reading 'śaṅkyatamaḥ', 'most to be suspected', would fit; this is from my own recollection, not checked). The meanings follow the print: 'as far as ever he can'.
+- ayodhya 110.1 v25 'iṣṭvā parvaṇi vegena trāsayāna imāḥ prajāḥ': construction is obscure (whether the force that terrified people is Sagara's digging or the ocean's surge).
+- ayodhya 110.1 v30 'yas tu tadvīryam āsādya sahasainyo vyanīnaśat': whose valour 'tad' means is unclear from the printed text; kept as Shankhana met that valour and perished with his army.
+- ayodhya 112.1 v13 'sthāpaya pratipadya hi | śaktimān sa hi': kept as 'accept the kingdom, then entrust it to someone who will be able to protect the people'; who 'sa' refers to is uncertain.
+- ayodhya 119.1 verse 16: printed 'śaśinibhānanām' makes the night moon-faced; it is probably 'śaśinibhānanaḥ' (describing Rama). The meanings follow the print.
+- ayodhya 119.1 verse 7: printed 'alpavarṇā' (colours faded) may be a misreading of 'alpaparṇā' (sparse-leaved trees that look dense at dusk). The meanings follow the print.
+- ayodhya 13.6: 'pratyādeśād abhihitaṃ' is hard to construe. It is kept as the gods speaking reproachfully to Dasharatha about Rama's welfare.
+- ayodhya 14.14: 'santyajāmi svayaṃ caiva tava putraṃ' is rendered as printed ('I myself'). 'svayaṃ' may be a misprint for 'svajaṃ' ('your son born of me').
+- ayodhya 14.38: 'kesarī ca caturdaṃṣṭro hariśreṣṭho' is rendered as a four-fanged maned lion, but 'hari' and 'kesarī' can also point to a horse.
+- ayodhya 2.40: the print reads 'iti vaḥ ... abhibhāṣate', but the speakers are reporting what Rama says to them, so 'naḥ' would be expected. The existing 'to us' / 'ನಮ್ಮೊಂದಿಗೆ' was left as it is.
+- ayodhya 2.50: it is unclear whether devāsuramanuṣyeṣu goes with viditātmanaḥ (renowned among gods, asuras and others) or with the people who wish him well. I took the first, which removes a dangling 'among gods' in both meanings.
+- ayodhya 25.41: the printed 'sandhitaṃ rājavartmasu' is obscure; read as 'settled in the ways of a king', unsure.
+- ayodhya 25.45: 'suroragāḥ' is rendered as 'divine serpents'; it may instead mean 'gods and serpents'.
+- ayodhya 3.17: the print has tālāpacarāḥ; the expected word for musicians or performers is tālāvacarāḥ. The meaning 'musicians' was kept and the letters left as printed.
+- ayodhya 30.25: 'paryaśuṣyata vāṣpeṇa' is rendered as withering from the heat of grief. 'vāṣpa' more usually means tears, which sits oddly with drying up.
+- ayodhya 30.29: the print reads 'prītirātmavatā yathā'. The familiar reading is 'kīrtirātmavatā yathā' (as a self-possessed man cannot give up his good name). The translation follows the print.
+- ayodhya 30.4: 'anṛtaṃ bata loko'yam ajñānād yadi vakṣyati' can be construed more than one way. The current rendering (it would be a falsehood if people said Rama lacks supreme splendour) was left as it is.
+- ayodhya 35.20 'bhūrivarcasaḥ': it can agree with the jṛmbha creature (as rendered) or with 'pituste' (your very splendid father).
+- ayodhya 36.14 'dhuri māhite': read as 'mā ahite' (O harmful one) after 'māṃ', which leaves 'mā' redundant; the text or the split may be different.
+- ayodhya 37.18: printed 'kalyāṇi' (short i) in 'neyam arhati kalyāṇi' looks like it should be 'kalyāṇī', the subject (Sita); the meaning is written that way and the letters are unchanged.
+- ayodhya 38.7: 'tan mā dahed' is now read as 'it will burn me' (mā = me), not the earlier 'let it not burn me'; either grammar is arguable.
+- ayodhya 39.31: 'śreṣṭhā śrutadharmaparāvarā' is awkward; the meaning takes it as 'having heard the higher and lower duties from the best (elders)', but 'śreṣṭhā' may simply describe Sita.
+- Ayodhya 44.11: it is unclear whether 'brahmā', who gave Rama the divine weapons, means the god Brahma (as written now) or the brahmin sage Vishvamitra. The reference to the slain son of Timidhvaja is also obscure.
+- Ayodhya 44.7: the printed 'dharmaḥ satyavrataparaḥ' looks as if it may be a corruption of 'damasatyavrataparaḥ' (devoted to the vows of self-control and truth). This is from memory and not checked against another edition. The text and meaning follow the print.
+- ayodhya 52.62: 'viparīte tuṣṭihīnā ... nātiśaṅketa' is compressed, and the negation sits awkwardly with 'viparīte'. The existing rendering (otherwise she will not be satisfied; she must not suspect the king) was kept, but the print or its sense may be off.
+- ayodhya 53.18: 'paridadyāddhi dharmajña garaṃ te mama mātaram' looks suspect. It is rendered as poisoning your mother and mine; some readings have her mother being entrusted to Bharata here.
+- ayodhya 53.7: 'api na cyāvayet prāṇān' is read as a hope that Kaikeyi will not take the king's life. It could instead be a fear that she might.
+- ayodhya 64.20: the sense of 'nāśakat tīvram āyāsaṃ sa kartum' is uncertain. The draft's reading, that the sage could not bring himself to lay a harsh penalty on the king, is left as it was.
+- ayodhya 64.25: the printed 'api hyakuśalaṃ na syād rāghavāṇāṃ' reads oddly. The expected sense is that the whole Raghu line would have perished, and I suspect the text is corrupt. The meaning is kept as 'disaster would have befallen'.
+- ayodhya 64.43: 'yā gatiḥ sarvabhūtānāṃ' is unclear (possibly 'sarvasādhūnāṃ' was meant). I changed 'those who serve all beings', which added a word, to 'the goal of all beings'.
+- Ayodhya 76.14: the print's 'tam ūcuḥ paricārakāḥ' (the attendants spoke to him) looks like an error for 'tam ūhuḥ' (carried him). The meanings follow the print.
+- Ayodhya 76.20: 'agnicitaṃ nṛpam' is rendered as the king lying on the burning pyre. It could instead be the accusative of 'agnicit', the king who had performed the fire-altar (agnicayana) rite.
+- Ayodhya 76.3: 'bharato dharaṇīṃ gataḥ' is rendered as 'bowed to the ground'. It may instead mean he fell to the ground, and 'dhāraṇāṃ gataḥ' (regained composure) would be a plausible original reading.
+- ayodhya 9.51 'gamiṣyasi gatiṃ mukhyāṃ': may mean 'you will attain the foremost position' rather than 'walk with a queenly gait'. The writer's reading was left unchanged.
+- ayodhya 91.72-73: the genitives 'yauvanasthasya gaurasya kapitthasya sugandhinaḥ' may belong with 'hradāḥ pūrṇāḥ' of verse 73 (lakes of fresh buttermilk scented with wood apple) rather than with the pots of 72. The writer's reading was kept and only the Kannada grammar fixed.
+- ayodhya 91.75: printed 'samudreṣv avatiṣṭhataḥ' (in the seas) looks wrong for 'samudgeṣv' (in caskets). The translation already reads it as caskets; the Sanskrit is left as printed.
+- ayodhya.021.2 v57: the construction of 'ye tatra sarve syuḥ' (dharma, wealth and desire together in one act, like the three kinds of wife) is compressed, and the rendering remains somewhat uncertain.
+- ayodhya.022.1 v14: the referent of 'yena ... taṃ' (the father, fate or someone else who prompted the resolve) is unclear; the meaning keeps it unnamed.
+- ayodhya.023.1 v14: 'kuryāt tvāṃ kāmavṛttayoḥ' looks wrong in print (third-person verb with accusative 'tvāṃ'); the meaning was left as 'how could you fulfil their wish'.
+- ayodhya.078.1 v2: 'duḥkhe kiṃ punar ātmanaḥ' could mean 'how much more for his own people' (kept) or 'how much more in his own sorrow'.
+- ayodhya.079.1 v16: 'nṛpātmajaḥ' has no finite verb of its own, and it is unclear whether 'āryānana-netra-sambhavāḥ' tears come from the prince's noble face or from noble people's eyes. The existing rendering (noble people) was left as it is.
+- ayodhya.087.1 v16: 'pratyanujñāsīt' followed by 'na pratyagṛhṇāt' is kept as 'acknowledged it all but did not accept it'. It could also mean that Rama gave it back or declined it with leave.
+- ayodhya.087.1 v21: the print has 'vyapākrāmat salakṣmaṇaḥ'. It is read as 'saḥ lakṣmaṇaḥ' (Lakshmana moved away), since 'sa-lakṣmaṇaḥ' (with Lakshmana) does not fit Guha's narration.
+- ayodhya.088.1 v16: 'manye bhartuḥ sukhā śayyā yena...' is compressed. It is kept as 'any bed shared with a husband must be comfortable, since delicate Maithili feels no hardship'.
+- ayodhya.094 v6 (puṣpārkaketakābhāś ca): unsure whether puṣpa means flowers or the topaz-like gem (puṣparāga), and whether arka means the plant or crystal. The existing general rendering is kept.
+- ayodhya.095 v12 (adhikaṃ puravāsāc ca manye tava ca darśanāt): the ablative tava ca darśanāt can be read as part of what is better than city life (kept), or as a further thing compared against or the reason.
+- ayodhya.116.1 v5 prints 'na kaścid bhagavan', where 'na kaccid' ('I hope not') seems intended; the meanings follow the 'I hope' sense and the split keeps the printed word.
+- ayodhya.117.1 v12 'daśarātraṃ kṛtā rātriḥ': kept the writer's 'ten nights made into one'; it can also be read as one night made to last ten nights.
+- ayodhya.118.1 v33 'iṣṭavad devyai jyeṣṭhāyai puṇyakarmaṇe' looks irregular (dative form, and possibly 'to the queen who longed for a child'); the writer's 'as something cherished' is left as it was.
+- ramayana-ayodhya.004.1 @27: 'kiṃ nu' may be a misprint or variant of 'kintu', and the sense of 'kṛtaśobhi' is uncertain. The current rendering ('swayed by what has been done') was left as it is.
+- ramayana-ayodhya.007.1 v1: 'yato jātā' is obscure. It could mean a maid of unknown birthplace, rather than one living with Kaikeyi since her birth as the meaning now has it.
+- ramayana-ayodhya.008.1 v24: 'guṇavatsvitareṣvapi' is rendered 'even when the others are virtuous'. It could instead mean 'or on others, if they are virtuous'.
+- ramayana-ayodhya.008.1 v3: printed 'manasā prasahāmi tvāṃ' is odd; 'prahasāmi' (I laugh at you in my mind) may be intended, but this is unverified. The meaning follows the print.
+- ramayana-ayodhya.014.2 @67: 'ihāyāsyati dharmarāṭ' does not say who the righteous king is or why he would come 'here'. Kept as the king coming for Rama's consecration.
+- ramayana-ayodhya.015.1 @42: 'śuddhāntam upasthitau rathī' has a dual 'upasthitau' with the singular 'rathī'; it looks like a misprint for 'upasthito'. Translated as singular.
+- ramayana-ayodhya.015.1 @6: the sense of 'kṣīriṇaḥ', said of the waters, is uncertain. Taken as 'rich in water'.
+- ramayana-ayodhya.016.2 verse 47: the print has 'mahājanaudhaiḥ', which looks like a misprint for 'mahājanaughaiḥ'. The chanting line keeps the printed letters; the s: line and the meanings read it as ogha (crowd).
+- ramayana-ayodhya.018.1 verse 12: the print has 'dīnaḥ nahi' without the expected sandhi (dīno na hi); left as printed.
+- ramayana-ayodhya.018.1 verse 24: 'kupitas tvatkṛte yathā' is compressed; read as 'see that the king, angry with me, does not give up truth for your sake', which is not certain.
+- ramayana-ayodhya.046.1 v17: the print has 'tamasāyā vidūrataḥ' (literally 'far from'), but the sense needs 'not far'. The s: line reads it as 'avidūrataḥ'; I left that as it was.
+- ramayana-ayodhya.047.1 v19: the print's 'naiva prajagmuḥ svajanaṃ paraṃ vā' looks like it should be 'prajajñuḥ' (they could not tell their own people from others). The meanings follow the print as written ('did not go up to').
+- ramayana-ayodhya.048.1 verse 16: 'purā bhavati no’dūrād' reads oddly, since literally it is 'naḥ adūrāt' (from not far), while the sense needed is 'before he gets far from us'. The avagraha in the print may be wrong. The text is unchanged and the meaning follows the intended sense.
+- ramayana-ayodhya.056.1 verse 13: the verse has no main verb; 'Rama said' is supplied in both meanings to lead into verse 14.
+- ramayana-ayodhya.057.1 verse 22 (yathā ca manye durjīvam evaṃ na sukaraṃ dhruvam): elliptical; the reading that dying is no easier than living is an interpretation.
+- ramayana-ayodhya.057.1 verse 30 (śoke na syāt sahāyatā): the sense is unsure; kept as 'there is no help to be had in grief'.
+- ramayana-ayodhya.061.1 v2: 'rāghavaḥ' could mean Dasharatha or Rama. I changed me/mk to read it as the content of Dasharatha's fame ('this descendant of Raghu is compassionate...'); the earlier text took it as Rama.
+- ramayana-ayodhya.062.1 v12: 'yācitāsmi hatā deva kṣantavyāhaṃ nahi tvayā' is terse. It is rendered as 'you should not seek my pardon', though the literal words could also read 'I do not deserve your forgiveness'. I left it unchanged.
+- ramayana-ayodhya.071.1 verses 20-21: 'bhūyiṣṭham ṛddhaiḥ' was taken as describing the brahmins of verse 20 rather than other prosperous people; the syntax is somewhat loose.
+- ramayana-ayodhya.072.1 verse 32, 'tasya māṃ śīghram ākhyāhi': kept as 'announce me to Rama'; it could also mean 'tell me quickly about Rama'.
+- ramayana-ayodhya.083.1 v4: the print has 'ṣaṣṭhī ratha-sahasrāṇi'. The sense needs 'sixty thousand' (ṣaṣṭī / ṣaṣṭiḥ), so it looks like a misprint. The print is left as it is and the meaning says sixty thousand.
+- ramayana-ayodhya.084.1 v3: 'yadā na khalu' looks corrupt. It was read as 'Surely Bharata has come himself', and I am not certain of that sense.
+- ramayana-ayodhya.114.1 v10: 'prabhākarādyaiḥ' is taken as sunstone and other gems, the image being a new pearl string deprived of them; this reading is not certain.
+- ramayana-ayodhya.114.1 v29: the sense of 'sarvatra vibhaktam' and of 'surair ivotkṛṣṭam abhāskaraṃ dinam' (a sunless day forsaken by the gods) is uncertain; the existing rendering was kept.
+- aranya 006 v26: 'sahāryadattaḥ' is obscure and may be a corrupt reading. The meaning renders it only as 'the noble hero'.
+- aranya 007 v5: printed 'malapaṅkajadhāriṇam' looks corrupt (perhaps 'malapaṅkajaṭādhāriṇam', bearing matted locks caked with dirt). The meaning 'coated with dirt and grime' was left as it was.
+- aranya 008 v7: 'viśikhairiva pāvakaiḥ' is rendered 'smokeless fires', but 'viśikha' literally suggests fires without flames or crests. Left unchanged.
+- aranya 016.19: 'āgrāhyavīryaḥ' can mean that the sunshine's strength is hardly felt, or that it is just perceptible. The writer's 'hardly felt' was kept.
+- aranya 017.18: 'tvaṃ hi tāvan manojñāṅgī rākṣasī pratibhāsi me' calls the ugly Shurpanakha charming-limbed; the reading or the intended irony is uncertain. It is translated as printed.
+- aranya 024.1 v21: 'lokānāṃ ceti saṃsthitāḥ' is an awkward construction. It is taken as 'they stood saying, may it be well with cows, brahmins and the worlds'.
+- aranya 024.1 v6: 'agrato no 'bhayaṃ prāptaṃ saṃśayo jīvitasya ca' does not say whose life is in danger. The existing 'for the foe' follows the usual reading but is not in the text; left as it was.
+- aranya 032.11: 'ahatāṅgaiḥ samastais taṃ deva praharaṇais tadā' is grammatically awkward (instrumental epithet agreeing with the weapons); the existing sense, that his limbs stayed unbroken by all the gods' weapons, was kept.
+- aranya 032.25: 'mahātmanā ... virūpitā' does not name who disfigured her. The writer had 'Rama', but Lakshmana did the act (she says so in 034.22), so it is now left as 'that great soul' in both meanings.
+- aranya 035.1 v15: 'ājaiḥ ... māṣaiḥ' are obscure names of groups of sages (v30-31 adds 'dhūmrāḥ'); they were kept as names.
+- aranya 037.1 v10: 'satyavādinam kariṣyāmīti' could also be read with 'satyavādinam' simply describing the father; I changed it to the reading 'I will make him true to his word', which gives 'kariṣyāmi' an object.
+- aranya 037.1 v14: 'rakṣitāṃ svena tejasā' may mean Sita's own splendour or Rama's; the existing 'her own' was left.
+- aranya 039.23: 'api ... bhaved antakaro'pi hi' repeats 'api', which looks like loose or faulty text. The sense 'he could even end the whole race of demons' is kept.
+- aranya 040.3: in 'duṣkulaitadayuktārthaṃ', 'duṣkula' is taken as a vocative ('low-born one') addressed to Maricha. The print's form is unusual and could be a variant or faulty reading.
+- aranya 040.4: 'na tu māṃ śakyaṃ bhettuṃ rāmasya saṃyuge' is elliptical. It is kept as 'your words cannot shake me from fighting Rama'.
+- aranya 055 v35: the sense of 'ārṣo 'yaṃ devi niṣpando yas tvām abhibhaviṣyati' is uncertain; I kept the reading 'this course that will come upon you is sanctioned by the seers'.
+- aranya 055 v36: 'imāḥ śūnyā mayā vācaḥ' is rendered as printed ('these empty words'), but the line may originally have meant that the words should not be in vain.
+- aranya 074.1 v15: printed 'akṛśānaikakaṇṭakān' does not split cleanly. The writer's s: gives 'eka-kaṇṭakān' (a single bone), which does not account for the 'ai'; 'akṛśān naika' (many bones) with one n lost is also possible. Left unchanged.
+- aranya 074.1 v20: 'sthūlān pītān' may mean tawny (as translated) or 'having drunk water', following the thirst in v19.
+- aranya 074.1 v20: 'viṭapī mālyadhāriṇaḥ' looks faulty, since a nominative singular stands where an accusative plural object is expected. The sense 'trees wearing flower garlands' is uncertain.
+- aranya 13.12: the print has 'tatovāca' (tataḥ + uvāca with a double sandhi; 'tata uvāca' would be expected). It is read as tataḥ uvāca and the print is left unchanged.
+- aranya 14.25: in 'vānarāś ca tapasvinaḥ' the force of tapasvinaḥ is uncertain (spirited, ascetic or humble). The Kannada now matches the English 'spirited'.
+- aranya 14.2: the print's 'menāte rākṣasaṃ pakṣiṃ' has an irregular accusative 'pakṣim' (pakṣiṇam would be expected). The sense is clear.
+- aranya 29.17 'kathayanti na te kiñcit tejasā cātigarvitāḥ': I read it as 'however proud of their might, they do not speak of it'. It could also be taken as 'nor, proud as they are, do they say anything'.
+- aranya 29.5 'hṛṣṭaḥ paśyati tasyāntaṃ': unclear who is rejoicing. It can be the sinner, who sees his own end while still rejoicing (as the draft has it, kept), or onlookers who gladly see his end.
+- aranya 30.21: 'gireḥ prasravaṇasya' may mean Mount Prasravana (as translated) or simply a mountain cascade.
+- aranya 31.47: in 'raṇāntaḥsthitisandhivālo' the sense of 'vāla' (mane, hair or tail) is uncertain; the meaning keeps 'mane'.
+- aranya 31.48: printed 'cāpāpahāre' is read as 'bow is the crocodile', but the usual word for that is 'avahāra', so the print may be wrong.
+- aranya 4.1: printed 'pragṛhya sumahābhujau' looks suspect. As printed it is either the two mighty-armed princes or Sita raising her arms (kept, as the first reader had it); 'sumahābhujā' would be expected for Sita.
+- aranya 4.28: 'prākṣipat' is singular with no named subject (Lakshmana or Rama), so the English keeps 'he' and the Kannada leaves the subject implied.
+- aranya 44, verse 2: the print has 'kapālau dvau'; this looks like an error for 'kalāpau' (the two quivers). The existing rendering 'two quivers' is kept and the Sanskrit is unchanged.
+- aranya 44, verse 5: 'avekṣyāvekṣya dhāvantaṃ' is now read as the deer running while looking back again and again (not Rama repeatedly looking at it), since the gerund goes with 'dhāvantam'.
+- aranya 45, verses 8-9: the construction of 'kiṃ hi ... mayā bhavet / kartavyam iha tiṣṭhantyā yatpradhānas tvam āgataḥ' is compressed; the sense 'what can I do by staying here, when he is the one you chiefly came for' is retained but not certain.
+- aranya 5.7 and 5.14: 'haritaiḥ' / 'harayaḥ' for Indra's horses is rendered 'green' (ಹಸಿರು) and left so; 'tawny' or bay is also a likely sense.
+- aranya.002.1 v3: 'niṣkūjamāna-śakuni' is rendered as 'no birds sang', but it could also be read as birds crying out.
+- aranya.003.1 v17: 'sparśāt tu varadānena' is obscure in the print. The meaning kept is 'though the arrows had struck him, he held on to life by his boon'.
+- aranya.021.1 verse 18: 'jahi tvaṃ samare mūḍhānyathā tu' is hard to construe. It is split as 'mūḍha anyathā', so 'jahi' has no stated object; 'mūḍhān yathā' or a misprint is possible.
+- aranya.022.1 verse 16: 'kharas tu ... prekṣya dūṣaṇaḥ ... abravīt' has two nominative subjects with a singular verb. The meaning takes it as both Khara and Dushana giving the order.
+- aranya.065.1 v23: 'tasyāgamaḥ' can be split 'tasyāḥ gamaḥ' (trace of where she went, as written) or 'tasya āgamaḥ' (some clue about it). It was left unchanged.
+- aranya.065.1 v40: 'taptabindunikāśaiḥ' does not name the molten substance. The meanings take it as gold, which is an interpretation.
+- aranya.066.1 v6: printed 'nanu jānāmi kasyāyaṃ' looks like it should be 'na tu jānāmi' (I do not know whose chariot this is). The meaning was left as 'would find out', following the print.
+- ramayana-aranya.009.1 v24: 'smāraye tvāṃ tu śikṣaye' (I remind and counsel you) may be a misprint for 'na tu śikṣaye' (I only remind you, I do not teach you). The print was followed.
+- ramayana-aranya.009.1 v31: 'prāptaye nipuṇair dharmo' has no finite verb for dharmaḥ; it looks like a misprint for 'prāpyate'. The meaning was left as 'to attain dharma'.
+- ramayana-aranya.011.1 v5: 'taṭākaṃ yojanāyutam' could be read as ten thousand yojanas (yojana-ayuta); it is probably 'yojanāyatam' (a yojana long). The meaning follows the latter.
+- ramayana-aranya.011.2 v48: 'yathā hīme ... jñātāḥ' is compressed; it is read as 'these trees are just as we were told', which is left as written.
+- ramayana-aranya.012.1 v14: 'ko'sau rāmo' can mean 'Which one is Rama?' or 'Where is that Rama?'; the English now follows the Kannada ('Which one is Rama?').
+- ramayana-aranya.043.1 v18: 'bharatasyāryaputrasya' is taken as 'to Bharata, to you (my noble lord)'. It could also mean 'to the noble Bharata' alone.
+- ramayana-aranya.043.1 v34: 'prāhurarthyāḥ sulakṣmaṇa' is compressed. It is read here as 'the experts call that true wealth, O good Lakshmana'; the construction of arthakṛtya and arthyāḥ is not certain.
+- ramayana-aranya.046.1 verse 35: 'aśakyam uddveṣṭum upāya-darśanāt' is obscure. It is read as: his outward marks made it impossible to slight him.
+- ramayana-aranya.047.1 verse 10: 'na ca yāñcāṃ cakāra sā' literally reads as if she made no request. It is kept as: she did not heed the king's plea.
+- ramayana-aranya.047.1 verse 20: 'mayā saha' occurs twice, beside 'sahānujaḥ', so the printed line looks redundant or faulty.
+- ramayana-aranya.049.1 verse 10: 'asitakeśāntām' is now read as 'dark-tressed' (keśānta meaning the locks of hair), not 'dark-tipped hair'.
+- ramayana-aranya.049.1 verse 26: 'na tvaṃ śādhi hi rāvaṇam' has an imperative form after 'katham ... na'. It is read as 'why do you not punish Ravana?'.
+- ramayana-aranya.050.1 verse 8: 'dārā rakṣyā vimarśanāt' is translated as protecting wives from being touched or violated. 'vimarśana' usually means reflection or examination, so the print may be faulty (compare 'abhimarśanāt' in verse 7).
+- ramayana-aranya.051.1 v19: 'hatāśvo' says horses were killed, although v15 calls Ravana's draught animals kharas (mules or asses). The English now says 'steeds' and the Kannada keeps 'ಕುದುರೆಗಳು'.
+- ramayana-aranya.052.1 v34: the printed 'utpātavātābhiratā' (delighting in the ominous winds) looks suspect; the sense wanted is 'struck by' (perhaps 'abhihatā'). The Kannada and English keep 'caught or swaying in the winds'.
+- ramayana-aranya.057.1 @14: 'sa tvāṃ saṅgṛhya vaidehi āgataḥ' looks corrupt. 'saṅgṛhya' seems to take 'tvāṃ' as object, so the meaning keeps the loose sense 'I have brought this food and come to you'.
+- ramayana-aranya.057.1 @5: the sense of 'bahuśaḥ paridurlabhā' is unsure. It is kept as 'very hard to reach'.
+- ramayana-aranya.059.1 v9: 'saṃvṛttā yadi vṛttā sā' is obscure; it is kept as 'if she is no more', but the sense is not certain.
+- ramayana-aranya.061.1 v19: the print has 'niḥśaṅka kathayasva', where 'niḥśaṅkaṃ' would be expected; it is read as 'tell me without fear or hesitation'.
+- ramayana-aranya.063.1 v10: in 'sakāmādya kaikeyī devi me'dya', the vocative 'devi' is odd and may be a misprint for 'devī' (Queen Kaikeyi). The meanings keep the vocative as printed.
+- ramayana-aranya.064.1 v8: the printed 'nūnaṃ priyāyā mama nābhipātaḥ' looks wrong, perhaps for 'nābhibhātaḥ' (the breasts do not shine). The meanings follow that sense and the letters are left as printed.
+- ramayana-aranya.068.1 v24: 'mṛto dvijaḥ' literally says the bird is dead, though Jatayu is still alive at this point; it is rendered as 'is dying'.
+- ramayana-aranya.069.1 v18: printed 'sa nikṣipya śirau bhūmau' looks wrong ('śirau' where 'śiro' is expected); it was translated as 'laid his head on the ground' and the Sanskrit left as printed.
+- ramayana-aranya.069.1 v32: 'anutastāra taṃ dvijam' is taken as spreading grass for the bird's offering; the verb itself does not name the grass.
+- ramayana-aranya.070.1 verse 5: printed 'trikośaṃ' looks like a misprint for 'trikrośaṃ' (verse 8 has 'trikrośaṃ'). The letters were left as printed and translated as three kroshas.
+- ramayana-aranya.070.1 verses 29-30: the single eye is described as on the forehead (lalāṭasthena) and also on the chest (urasi). Both meanings follow the print as it stands.
+- ramayana-aranya.072.1 verse 6: the opening 'abhiśāpakṛtasyeti' hangs on 'śāpasyānto bhavet' from verse 5 and its syntax is awkward as printed.
+- ramayana-aranya.073.1 verse 21: 'vālinā kṛtakilbiṣaḥ' could mean wronged by Vali or guilty of an offence against him; I changed it to 'wronged by Vali'.
+- ramayana-aranya.073.1 verses 8-9: the sense of 'daśāntena parimṛṣṭo daśābhāgena sevyate' and 'daśābhāgagato' (the six expedients and shared ill fortune) is obscure; I kept the writer's reading apart from Kannada spelling.
+- ramayana-aranya.076.1 v14: the sense of 'dūrāt pānīyavāhinīm' is unsure. The current meaning (Rama coming from afar to Pampa, which bore drinking water) was kept; 'dūrāt' may instead go with the water-carrying.
+- kishkindha 009.1 v20: the print has 'me tat tvaṃ', but the sense needs 'me tattvaṃ' (the truth I was hiding). The chanting line keeps the print's space, and s: and both meanings read tattvam.
+- kishkindha 009.1 v4: 'pūrvajo dundubheḥ sutaḥ' is taken as Mayavi, elder brother of Dundubhi. It could also be read as Dundubhi's elder son, and 'sutaḥ' is left without a named father.
+- kishkindha 011.2 v81: 'pramāṇam' is taken as 'your word is authoritative'; it could also mean stature, one of the things that reveal Rama's power.
+- kishkindha 012.1 v36: 'mā māśaṅkīś ca' is rendered 'have no doubts'; it may mean 'do not doubt me'.
+- kishkindha 012.1 v3: the print joins 'saptabhūmiṃ'. The text keeps 'sapta bhūmiṃ' with sapta taken with sālān; it could instead be one word, the seven-layered earth.
+- kishkindha 014 v10: 'viparīta ivākāśe' can be read as viparītaḥ (the sun, unnaturally) or viparīte (in a topsy-turvy sky). I changed the s: line to viparītaḥ to match the existing meanings.
+- kishkindha 015 v8: 'śatrubāhulyaṃ phalgutā vā na vidyate' is terse. It is kept as 'it is not that your enemy is greater than you, or that you are weak'.
+- kishkindha 016 v22: 'tāḍitas tena taṃ kruddhaḥ samabhikramya' does not make clear who is struck and spouts blood (the next verse suggests Sugriva); 'sāpīḍa' may be a variant of 'sotpīḍa' (with gushing streams).
+- kishkindha 017 v49: 'aham ... ānītavān bhaveḥ' joins a first-person subject with a second-person verb; the printed form looks wrong ('bhaveyam' is the expected sense).
+- kishkindha 017 v51: the sense of 'śvetām aśvatarīm iva' is unsure (the white she-mule, or the lost Shvetashvatari scripture that was recovered, as commentators are said to take it).
+- kishkindha 029 v12: 'abhinītārtham' could mean the fitting or due task, or the promised one. I changed 'what you promised' to the 'duly owed task' sense.
+- kishkindha 030 v20: the second half, 'na tu pravṛddhasya durāsadasya … vīryasya phalaṃ ca cintyam', is obscure. The existing reading (no need to worry about the outcome where valour is great) is kept, with the Kannada wording made natural.
+- kishkindha 030 v30: 'darpaṃ vineṣyan' would ordinarily mean 'about to remove or tame the pride', but the rendering has 'stirring the pride' of rutting elephants. I left it as it was; the sense is unsure.
+- kishkindha 1.25: the print has plural 'pramuditāḥ' where the sense needs singular 'pramuditā' (Sita). The meaning treats it as singular, and the s: line keeps the printed form.
+- kishkindha 1.27: the construction of 'ātmavyūhābhinanditāḥ' and 'bhṛṅgarājapramuditāḥ' (female birds welcomed by their own flocks and gladdened by bhringarajas) is uncertain.
+- kishkindha 1.55-56: the sense of the crow as a sign (crying in the sky at the parting, now on a tree as a herald of reunion; 'pratihārakaḥ') follows a traditional reading and is not certain from the words alone.
+- kishkindha 19.12: 'kṣiptān vṛkṣān samāvidhya' does not say clearly who hurled or shattered the trees and rocks (Vali, or Rama's arrows). The meanings are left neutral.
+- kishkindha 19.15: 'athavā rucitaṃ sthānam' can be split as 'arucitam' (staying is not advisable, as written) or 'rucitam' (or stay where you like).
+- kishkindha 19.6: the print has 'yūthādeva paribhraṣṭān', but the simile needs 'yūthād iva'. The meanings read it as 'like deer' and the split still says 'yūthāt eva'.
+- kishkindha 26.36: the print has singular 'abhyaṣiñcata' although the subjects are the many monkeys named in 26.35; the plural 'abhyaṣiñcanta' would be expected. Left as printed, meaning given in the plural.
+- kishkindha 26.4-5: 'mahātmanām' is read as going with the monkeys of 26.4 (the kingdom of those great-souled monkeys). The earlier reading, 'hard to attain even for the great', was changed.
+- Kishkindha 27.15 'śvetam ivāmbaram': read as 'like a white garment'; ambara could also mean the sky or a cloud, so the image is not certain.
+- kishkindha 30.50: 'gargaragovṛṣāṇām' could mean churning pots and bulls (as rendered) or churns, cows and bulls.
+- kishkindha 30.76: in 'kāmam evaṅ gate ’pyasya parijñāte parākrame' it is unclear whose prowess 'asya' means and how the concession connects; the existing rendering is left as it was.
+- kishkindha 31.3: 'tava prasādāt pratikārabuddhiḥ' reads oddly; it is kept as 'such is his idea of repaying your favour', but the printed text may be faulty or mean that he has no thought of repayment.
+- kishkindha 32.6: 'svasthānakupitaṃ' is read as su-asthāna-kupitam (angry without good cause). The sense fits, but the print may have intended 'tvasthānakupitaṃ'.
+- kishkindha 33.50: 'gatārthe manujendrakārye' is taken as Tara having understood the purpose of King Rama's mission. The construction of 'gatārthe' is open to other readings.
+- kishkindha 33.53: 'harivīrabandhor' is taken as Rama, the friend of the monkey hero. The verse does not name whose anger is meant.
+- kishkindha 34.17: 'cen nāti jānīṣe' is odd ('cen nābhijānīṣe' would be expected); kept as printed, with the sense 'if you do not acknowledge the help done'.
+- kishkindha 35.15: the count of rakshasas (śatakoṭisahasrāṇi ... ayutāni ca ṣaṭtriṃśat sahasrāṇi śatāni ca) does not construe clearly; the existing rendering is literal and the way the figures group is uncertain.
+- kishkindha 37.24: 'aṅgāraka samānānām' is rendered 'like the planet Mars' (Kannada ಅಂಗಾರಕನಂತಿರುವ); it could instead mean 'like live coals'.
+- kishkindha 39.11-13: the instrumentals have no finite verb of their own; they probably depend on 39.10 ('the earth was covered'). The existing 'filled the land' in 39.12 is a supplied verb, which I left.
+- kishkindha 39.6: 'vañcayitvā tu paulomīm ... śacīm' names Shachi twice (Paulomi is Shachi); the print may intend her father Puloman as the one deceived. The meanings read the two names as one person.
+- kishkindha 41.19-20: 'samudramāsādya sampradhāryārthaniścayam' has no finite verb, and the next verse turns straight to Agastya and Mahendra. A line may be missing in the print; the meanings keep it as 'reach the ocean and decide your course'.
+- kishkindha 42.17-18: 'tāni nīḍāni siṃhānāṃ giriśṛṅgagatāśca ye ... mātaṅgāḥ' is loosely construed. It is taken as the elephants, carried to the lions' nests, roaming proud and contented over the water-filled expanse.
+- kishkindha 43.43 (piece 043.1): 'nagottamaiḥ' is kept as splendid mountains, but it could mean splendid trees made of gems and gold standing in the rivers.
+- kishkindha 44.6 (piece 044.1): printed 'tattvamevānucintaya' is now split as 'tat tvam eva anucintaya' (you yourself think it out); the other reading, 'tattvam eva', is also possible.
+- kishkindha 50.18 'niśāmya tasmāt siṃhāṃśca ...': the construction with 'tasmāt' is loose; taken as 'seeing lions, beasts and birds coming from that cave'.
+- kishkindha 51.16 'ahaṃ tasyāḥ svayamprabhā': 'tasyāḥ' has no clear referent in the verse (perhaps Hema, carrying into 51.17); both meanings leave it out.
+- kishkindha 53, verse 19: the print has 'suhadbhirvyasanaṃ', which looks like a misprint for 'suhṛdbhir'. The letters are kept as printed and the meaning reads it as 'friends'.
+- kishkindha 54, verse 13: 'yāṃ cemāṃ manyase dhātrīmetad bilamiti śrutam' is awkward. The present sense ('this cave we have heard of, which you regard as a mother's shelter') is left unchanged, but I am not sure of it.
+- Kishkindha 60.20: in 'jyeṣṭho'vitas tvaṃ sampāte', 'avitaḥ' looks corrupt or out of place. The meanings give only 'you are the elder' and leave it untranslated.
+- Kishkindha 61.12: the syntax of 'manaś ca me hataṃ bhūyaś cakṣuḥ prāpya tu saṃśrayam' is obscure. It is rendered as the mind, and the eyes it rests on, being overwhelmed again.
+- kishkindha 66.14: 'balādāyataśroṇīṃ' reads oddly. It is taken as 'balāt' (forcibly) going with 'kāmamohitaḥ'; the print may be corrupt here.
+- kishkindha 66.4: the syntax of 'vainateyo ... garutmāniva vikhyātaḥ' is loose. It is kept as 'You are renowned like Garuda', although the verse itself names no 'you'.
+- kishkindha.003.1 verse 2: 'śaṭhabuddhitayā' (from a crafty or suspicious mind) is rendered as 'being wary at heart'. The exact nuance is a matter of interpretation.
+- kishkindha.003.1 verse 39: 'sakhyaṃ ... kartum iyeṣa tābhyām' most likely means friendship between Sugriva and the two, but the verse does not name Sugriva, so both meanings keep just 'friendship with the two'.
+- kishkindha.004.1 verse 16: 'svargaṃ bhrājamāno divaṃ gataḥ' names heaven twice (svargam and divam); the print looks redundant or corrupt. The English says 'went to heaven' once.
+- kishkindha.005.30 'yathā na hiṃsyāt sa punar mamāgrajam' is syntactically awkward; taken as: deal with the enemy, my elder brother, so that he does not harm me again.
+- kishkindha.006.21 'tathā rūpaṃ hi dṛśyate' is terse; taken as: the ornament's shape is still intact, so it fell on grassy ground.
+- kishkindha.010.10-11: 'balād asmin ... rājabhāve niyukto' is unclear. 'asmin' was taken with 'rājabhāve' ('this kingship'), not with the kingless land.
+- kishkindha.010.19: in 'sthito 'yam iti matvā', 'ayam' was taken as Sugriva waiting at the cave mouth, not the demon standing inside.
+- kishkindha.010.22: the printed 'niṣkrāmaṃ naiva paśyāmi' is awkward (possibly 'niṣkrāman'). It was kept as printed and read as 'I could not see the way out'.
+- kishkindha.045 v15: 'ahaṃ yojanasaṅkhyāyāḥ plaveyaṃ' names no number of yojanas, so the sense of the first half is unsure (the text may be faulty).
+- kishkindha.048 v19: 'gāḍhaṃ parihitāḥ' is taken as 'girded themselves tightly'. The reading and sense are uncertain.
+- kishkindha.049 v8: 'nahi nonmīlanaṃ kṣamam' (literally, not opening the eyes is not proper) reads as a double negative. The meaning kept is that one should not sit with eyes shut in despair.
+- ramayana-kishkindha.001.3 v.119: the print has 'yadi yāti diter garbhaṃ rāvaṇaṃ saha sītayā'; the sense needs the nominative 'rāvaṇaḥ'. The meanings treat Ravana as the subject.
+- ramayana-kishkindha.001.3 v.120: the print's 'ayatnenādhigamyate' literally says the object is gained WITHOUT effort, but the context needs a negation ('not without effort'). The meanings follow the context; the printed text is unchanged.
+- ramayana-kishkindha.020.1 v4: the sense of 'purobhāgām' is uncertain. The draft has 'as I stand before you now' (left unchanged), but the word may mean 'me, the one at fault' or 'the fault-finder'.
+- ramayana-kishkindha.024.1 @18: the dross and gold simile (kiṭṭaṃ yathā jātarūpam) is compressed, and which side stands for the sin and which for good conduct is unclear; the existing rendering was left as it is.
+- ramayana-kishkindha.028 verse 39: printed 'nava-prāvṛta-pūrṇa-bhogāḥ' looks like an error for 'nava-prābhṛta' (new gifts). The existing meanings follow the 'gifts' sense; the Sanskrit is left as printed.
+- ramayana-kishkindha.028 verse 59: 'apāraḥ' agrees grammatically with the enemy Ravana, but the meanings spread 'without a farther shore' over grief, rains and Ravana together. Left as it was.
+- ramayana-kishkindha.058.1 v30 (garhitaṃ tu kṛtaṃ karma yena sma piśitāśinaḥ): I changed it to 'we are flesh-eaters because of a blameworthy deed we once did' (sma = smaḥ), since piśitāśinaḥ cannot agree with yena. The older rendering took it as Ravana's deed, and the line can be read loosely that way.
+- ramayana-yuddha.004 v33: the verb abhirakṣati is singular although Kesari, Panasa, Gaja and Arka seem to be its subjects. It is rendered as a plural.
+- ramayana-yuddha.004 v48: the sense of brahmarāśiḥ is unsure. It is rendered as the group of Brahma sages, but it could name a particular star or constellation.
+- ramayana-yuddha.004 v56: the print has vānaraiḥ after ṛkṣavānaraśārdūlaiḥ already names the monkeys, a redundancy that may point to a variant reading.
+- ramayana-yuddha.008.1 v18: 'anayam' and 'apanītena' may mean Rama and Lakshmana falling into a blunder through their own misjudgement, or into ruin through the Rakshasas' trick; the current rendering leans to the trick.
+- ramayana-yuddha.010.1 v24: 'ayaṃ hi doṣaḥ sarvasya janasyāsyopalakṣyate' can mean the evil is seen to affect all these people (as written) or that this fault is noticed by all of them; left as is.
+- ramayana-yuddha.012.1 v28: the simile 'bhajeta cittaṃ yamuneva yāmunam' is very compressed. It was kept as 'as the Yamuna first fills her own lake', a traditional gloss that the words themselves do not spell out.
+- ramayana-yuddha.012.1 v36-v38: the speaker is not named in the print. After Kumbhakarna's rebuke, v37 'my body as large as a mountain' is read as Kumbhakarna still speaking.
+- ramayana-yuddha.012.1 v38: 'punar māṃ sa dvitīyena śareṇa nihaniṣyati' literally says Rama will strike with a second arrow. The 'before he can, I will drink his blood' sense depends on context, so the existing 'by the time' rendering was kept.
+- ramayana-yuddha.016.1 verse 13: 'tathā tvam api tatraiva' is elliptical and the sense of the second half-verse is unsure; the existing 'you too behave just so' was kept.
+- ramayana-yuddha.016.1 verse 8: printed 'vihitaṃ ca naḥ' looks like it may be for 'viditaṃ ca naḥ' (the meaning given, 'we know', assumes that sense); letters left as printed.
+- ramayana-yuddha.017.2 verse 52: 'rāma gauravāt' may mean 'out of respect for you, Rama' rather than 'because of the gravity of the matter', which was left as written.
+- ramayana-yuddha.017.2 verse 57: 'puruṣāt puruṣaṃ prāpya tathā doṣaguṇāvapi' is terse. The reading kept (he has moved from one man to another, having weighed faults and virtues) is interpretive.
+- ramayana-yuddha.024.1 v14 'balādādāya vīryavān': it is unsure whether 'vīryavān' and 'taking from the army' refer to Rama or to Angada. I kept the writer's reading.
+- ramayana-yuddha.024.1 v18: 'ṛkṣamukhyā ... trayaḥ' calls Jambavan, Sushena and Vegadarshi chiefs of the bears, though the last two are usually monkeys. Translated as printed.
+- ramayana-yuddha.024.1 v25 'kimimau te sitau pakṣau': sita can mean 'white' or 'bound'. I changed the first writer's 'two white wings' to 'why are your wings tied', which fits Shuka having been seized; worth checking against a commentary.
+- ramayana-yuddha.035.1 v20: in 'diśo vipradrutāḥ sarvāḥ stanayitnur ivoṣṇage' the subject of the fleeing and the point of the summer thundercloud simile are unclear. The existing reading (the rakshasas flee like clouds) was left as it is.
+- ramayana-yuddha.035.1 v4: the printed 'krūro’garhayan' (without reproaching) may be a misprint for 'krūro garhayan' (reproaching). The meanings follow the print.
+- ramayana-yuddha.040.1 verse 16: the sense of 'pādakramād gopuravedilagnau' is uncertain. It was changed from 'reached the edge of the terrace' to 'by their footwork they stayed clinging to the terrace'.
+- ramayana-yuddha.041.1 verse 19: 'nakṣatrāṇyabhivartate' has a singular verb with no clear subject, so the printed text may be faulty. The existing sense (the stars do not appear or move as they should) was left.
+- ramayana-yuddha.042.1 verse 44: the second line ('... ityuktvā svasvanāmakathāṃ tataḥ') has no finite verb and does not clearly connect to verse 45, so something may be missing or wrong in the print.
+- ramayana-yuddha.042.1 verse 6: 'rāghavaḥ saha sainyena mudito nāma pupluve' is an odd phrase; it is kept as 'Rama moved forward joyfully with his army', but the force of 'nāma' and 'pupluve' is uncertain.
+- ramayana-yuddha.060 v.40: the print reads 'rakṣāsyudagrāṇi', apparently for 'rakṣāṃsyudagrāṇi' (anusvara missing). The chant line keeps the print and s: reads 'rakṣāṃsi'.
+- ramayana-yuddha.060 v.63: 'madyāṃśca' treats madya as masculine, which is unusual (expected 'madyāni'). It is left as printed.
+- ramayana-yuddha.063.1 verse 21: 'priyayā me'nujena ca' is taken as Ravana's wife and Kumbhakarna's younger brother; who is meant by 'priyayā' is not certain from these verses.
+- ramayana-yuddha.064.1 verses 7-9: Mahodara's argument on dharma, artha and kama (kāraṇānāṃ prayojanam, śreyaḥ pāpīyasām, aihalaukikapārakyam) is terse and obscure; the meanings given are one plausible reading.
+- ramayana-yuddha.066.1 verse 27: 'palāyanena coddiṣṭāḥ' is an odd phrase. The current 'men of renown ... by running away' may be wrong; it could mean 'we who will be pointed at for fleeing'.
+- ramayana-yuddha.068.1 v12: the print has 'dakṣiṇo’yaṃ samāśritya', but the sense needs a relative ('dakṣiṇo yaṃ', the arm relying on which). The print was kept; the meaning is translated with the relative.
+- ramayana-yuddha.068.1 v4: 'nikṛtta-nāsā-karṇena ... śarīreṇa' gives a body with nose and ears cut off blocking the gate, while v3 puts the body in the sea. These features belong to the head, so the reading may be faulty. It is translated as printed.
+- ramayana-yuddha.069.2 verse 63: the printed 'vikīrṇāḥ parvatāstaiśca drumacchinnaiśca' is grammatically rough (nominative 'parvatāḥ' among instrumentals) and looks like a faulty reading; the meaning takes it as strewn rocks, cut trees and the slain.
+- ramayana-yuddha.070.1 verse 23: it is not clear whose 'vijṛmbhita' (display of prowess) gladdens Devantaka, probably Trishiras's; the meaning leaves it unnamed.
+- ramayana-yuddha.070.2 v64: it is unclear who rushes at 'the mace of the great-souled one' (apparently Matta trying to get it back before Rishabha strikes him in v65); the meanings are left literal and ambiguous.
+- ramayana-yuddha.071.1 v21: printed 'dvau ca khaḍgī ca' looks like a misprint for 'dvau ca khaḍgau ca' (two swords); the meanings follow 'two swords' and the letters are left as printed.
+- ramayana-yuddha.071.1 v43: printed 'hariyauvanadarpitaḥ' looks like 'harir yauvanadarpitaḥ' (a lion proud of its youth); the meanings already take it that way, while the s: line keeps the printed compound.
+- ramayana-yuddha.071.3 @114: the printed 'tatas tat paritaṃ yātā' looks wrong, possibly for 'tvaritaṃ' (quickly); it was left as printed and the meanings read it as 'from there'.
+- ramayana-yuddha.072.1 @16: 'āpatat kiṃ sthitaṃ yathā' is terse; the existing reading (whether the enemy's army is making ready, advancing or staying as before) was kept, but it is not certain.
+- ramayana-yuddha.081.1 v12: 'abravīt tāṃ tu ...' has 'he said', but no words or addressee follow; v13 goes on to Hanuman wondering. The meaning 'he spoke of her' was kept, and the print may be at fault.
+- ramayana-yuddha.081.1 v21: 'vadhārha karmaṇā tena' could be a vocative 'vadhārha' (you who deserve death) or a compound 'by that death-deserving deed'. The compound reading was kept.
+- ramayana-yuddha.083.1 v24: 'kathaṃ śakyaṃ paraṃ prāptuṃ dharmeṇa' could mean attaining the highest good (as rendered) or getting at the enemy through dharma.
+- ramayana-yuddha.083.1 v28: 'anṛtaṃ tvayy akaraṇe kiṃ na baddhas tvayā vinā' is obscure as printed. It may refer to the father's unfulfilled promise of the crown; the existing literal rendering was left as it was.
+- ramayana-yuddha.087.1 v17: 'svajanena tvayā śakyaṃ pauruṣaṃ' is hard to construe; 'pauruṣaṃ' may be a misprint for 'pāruṣyaṃ' (harshness). The print was kept and the existing rendering 'manliness' was left.
+- ramayana-yuddha.087.1 v29: 'kākutsthaṃ' is rendered as Rama, but in this duel it could mean Lakshmana.
+- ramayana-yuddha.102.1 v5: printed 'rathasthasya sa rakṣasaḥ' looks like a misprint for 'ca rakṣasaḥ'; print and s: left as they are.
+- ramayana-yuddha.103.1 v11: 'ajñānāt' changed from 'in your ignorance' to 'without my knowledge', which fits Rama's charge of stealth; the other sense is grammatically possible.
+- ramayana-yuddha.103.1 v28: taken as Ravana no longer able to wield weapons or counter Rama; it could also be read as Rama holding back against the faltering Ravana.
+- ramayana-yuddha.123.1 verses 26-27: 'prāpya saṃsthāpya rāghavaḥ' has no object for saṃsthāpya in its own verse. It is read as halting the aerial car named at the start of verse 27.
+- ramayana-yuddha.126.1 v23 'ayaṃ manoharaḥ kānta āśramo no bhaviṣyati': I read it as 'our hermitage will become delightful (with it)'. The other writer took 'this charming creature' as the subject.
+- ramayana-yuddha.126.1 v36 'tayoḥ samāgamaḥ pūrvaṃ prītyā hārdo vyajāyata': the construction is strained. I changed 'even before they met' to 'their first meeting was warm with affection', but I am not certain of it.
+- ramayana-yuddha.126.1 v43: the printed 'tajjñātināṃ' has a short i where 'jñātīnāṃ' is expected. The letters are left as printed.
+- ramayana-yuddha.127.1 verses 26-28: the printed sentence about the fruit trees has no main verb, so 'the monkeys are lingering' is supplied. 'tasya' in 'tasya caiva varo datto vāsavena' is taken to mean Rama.
+- yuddha 018 v11: the point of 'eṣa prāyo narendrāṇāṃ śaṅkanīyastu śobhanaḥ' is compressed. It is read as 'kings usually suspect even a good kinsman'.
+- yuddha 018 v13: the sense of 'paṇḍitā hi bhaviṣyanti' is unsure. It is rendered 'there are surely wise ones among them'; other readings are possible.
+- yuddha 019 v2: the print has 'bhaktairanucaraḥ saha'; the syntax calls for 'anucaraiḥ saha'. The text is left as printed, and the meaning reads it as 'with his devoted followers'.
+- yuddha 031.1: 'laṅkāyāṃ nṛpateścarāḥ' is rendered literally as the king's spies in Lanka. The sense may be that the spies reported to the king in Lanka, as in the parallel 030.1 'laṅkādhipataye carāḥ'.
+- yuddha 031.45: 'sa vidyujjihvena sahaiva tacchiro dhanuśca bhūmau vinikīryamāṇaḥ' is irregular (a passive or middle participle used actively, and Vidyujjihva's role in the act is unclear). It is taken as Ravana, together with Vidyujjihva, casting down the head and bow.
+- yuddha 037.19: 'rākṣasāṃs tān adarśayat' (showed those rakshasas) does not say whom or what exactly is shown; possibly the four ministers or the enemy rakshasas. Left as translated.
+- yuddha 038.15: in 'dadṛśuḥ śikhare tasya', it is unclear whether the monkeys look from Suvela's summit or see Lanka on the summit of the mountain (Trikuta). Left as 'from its summit'.
+- yuddha 048 v12: for 'pratiṣṭhitāṃ dvādaśabhiḥ' the text names no twelve things. The gloss 'ten toes and two soles' in both meanings rests on commentary tradition as recalled, not on the verse, and was kept.
+- yuddha 048 v16: 'astraṃ brahmaśiraścaiva rāghavau pratyapadyata' has a singular verb beside the dual 'rāghavau'. It may mean the weapons came to the two brothers. The rendering 'the two had obtained the weapons' was kept.
+- yuddha 048 v33: 'rāmalakṣmaṇayorarthe nādya śakyamajīvitum' was kept as 'Rama and Lakshmana cannot be lifeless'. It could also be read as 'for their sake you must not give up living now'.
+- yuddha 053 verse 14: masculine 'vamantaḥ' (spitting flames) does not agree with feminine 'śivāḥ' (jackals). The meanings apply it to the jackals.
+- yuddha 053 verse 17: 'tāṃs tu vidravato dṛṣṭvā' normally means seeing them flee, but the battle has not yet begun. The meanings keep the other writer's 'rushing on'.
+- yuddha 054.29: 'puṣpaphalairyutaḥ' is nominative, so grammatically Angada is the one laden with flowers and fruit, though the sense intended is probably the tree.
+- yuddha 054.37: 'vajradharaḥ pratāpavān' looks like it may be a misprint for a compound such as 'vajradharapratāpavān' (as valiant as Indra). As printed it gives a second Indra simile beside 'sahasranetra ... iva'; the current rendering 'like the wielder of the thunderbolt' was kept.
+- yuddha 077 v8: 'nagaryā viṭapāvatyā' is kept as a city named Vitapavati. The verse does not say which city this is, so the reading or the name is uncertain.
+- yuddha 079 v26: 'kṛtapratikṛtānyonyaṃ kurutāṃ tau' is irregular in form. The sense (the two returned blow for blow) is clear, but the split 'kṛta-pratikṛta anyonyam' is uncertain.
+- yuddha 079 v31: 'tat tiṣṭhad vasudhāṃ rakṣaḥ' has the accusative 'vasudhāṃ' with 'standing', where a locative would be expected. It is read as 'standing on the ground'.
+- yuddha 091.1 v11: 'śalyasampīḍitaṃ śastaṃ ... rāmastu ... taṃ tu' has no finite verb and 'śastam' is odd. The existing rendering supplies 'Rama saw' and takes 'śastam' as 'wounded'.
+- yuddha 091.1 v5: it is unclear whether the 'vīraḥ' who reports Indrajit's death is Vibhishana (v6) or Lakshmana. The Kannada had named Vibhishana and now says only 'ಆ ವೀರನು', matching the English.
+- yuddha 092.2 v55: 'tadāyāsamanirjitā' is read as 'tadā ayāsam anirjitā' and taken to mean going on Hanuman's back without waiting for Rama to win her by conquest. The sense of 'anirjitā' is not certain.
+- yuddha 095 v48, 'vadhārthaṃ': it does not say whose death; it is rendered as Ravana going to meet his own death, but could mean he went out to kill. Left unchanged.
+- yuddha 096 v2, 'ekataḥ': its sense is unclear (at one spot, from one side, or all together); the English 'even once' is an interpretation and the Kannada leaves it out. Left unchanged.
+- yuddha 096 v27, 'padbhyām abhihato ’patat': now rendered as Sugriva being kicked and falling; it could also mean that, struck, he dropped onto his feet (the earlier rendering).
+- yuddha 097 v22: 'parighas tasya' does not say whose club broke. It was taken as Sugriva's, since Mahodara still has a mace to throw in v24.
+- yuddha 098 v19-20: the syntax of 'tena vāmāṃsaphalake bhṛśaṃ pratyavapātitam' is loose. It was read as the axe aimed hard at Angada's left shoulder blade, which Angada then evaded.
+- yuddha 100.59: 'varāṇāṃ ca śarāṇāṃ ca' has a doubled 'ca' that reads oddly; it was rendered as 'excellent arrows'.
+- yuddha 101.28-29: 'ākhyāti tu prasuptasya ... socchvāsaṃ hṛdayaṃ' was taken as the breathing, throbbing heart showing that the sleeping Lakshmana is alive.
+- yuddha 104.15: 'nahi te vīryasaumukhyaṃ prakarṣaṃ nopadhāraye' has a puzzling double negative ('copadhāraye' is expected). I now read it as 'I did not see in you heroic cheer or any upper hand', replacing the earlier 'it is not that I fail to recognise your eagerness'.
+- yuddha 106.26: 'sitāḥ śvetāḥ' says white twice ('asitāḥ', dark, may be intended). Both meanings follow the print as two shades of white.
+- yuddha 106.32: nominative-looking 'sphuliṅgāś ca' stands where 'mumucuḥ' needs an accusative ('sphuliṅgāṃś ca'). The s: line now keeps the printed form 'sphuliṅgāḥ'; the sense is unaffected.
+- Yuddha 107.60: 'krauñcāvaṭe virādhastu kabandho daṇḍakāvane' seems to swap the places (Viradha was slain in Dandaka, Kabandha near the Krauncha forest). The meaning follows the print.
+- Yuddha 108.32: in 'mahī cakampe na ca māruto vavau' the 'na' is read with the earth only (it stopped trembling and the wind blew again). This depends on context, since taken literally it could negate the wind too.
+- yuddha 109.23: the print reads 'eṣo’hitāgniś', where the sense calls for 'eṣa āhitāgniś' (keeper of the sacred fires). The split and meanings follow āhitāgni.
+- yuddha 109.5: 'kumbhakarṇo’tiratho' may mean 'Kumbhakarna the great chariot-warrior' rather than name a separate Atiratha. The existing reading as a list of names was left as it was.
+- yuddha 111.15: 'sa rākṣasa-parīvāraṃ devaśatruṃ bhayāvaham' has no finite verb, so a line may be missing from the print. The meanings supply 'has struck down'.
+- yuddha 112.1 v19: the print has 'sāntvayitvā prakṛtayas', a nominative where the sense needs an accusative (Vibhishana comforts his subjects). The letters are kept and the meaning follows that sense. Likewise v16 'abhyaṣiñcas tadā' looks like it should be 'abhyaṣiñcaṃs tadā'.
+- yuddha 113.1 v35: 'dantānāṃ pīḍanaiḥ' can mean crushing their teeth or biting with his own. I changed the writer's 'biting' to 'crushing their teeth', following the parallel genitives (their ears, noses, hair).
+- yuddha 113.1 v7: 'kuśalaṃ cāha' may mean Rama asks after Sita's welfare rather than sends word of his own. The writer's reading is left as it was.
+- yuddha 114 verse 36: 'samapanudan' is read as the augmentless verb samapanudat (she cast off), with the t nasalised before m; the s: line now says so.
+- yuddha 116 verse 28: the printed sentence ends at 'tathā cāritrasaṃyutām' with no main clause; a half-line such as 'tathā māṃ pātu pāvakaḥ' seems to be missing. The meanings supply 'so may Fire protect me' (left as written).
+- yuddha 116 verse 7: 'pṛthak strīṇāṃ' is taken as 'low women' (ordinary or vulgar women); it could also mean the conduct of certain other women.
+- yuddha 122.1 v13: 'sugrīvaṃ ca ... savibhīṣaṇam' can be read as the people Rama spoke to, or as more objects of 'pūjayan'. The existing rendering treats it as objects of honouring and was left.
+- yuddha 122.1 v19: the printed 'mudyuktā' is read as mud-yuktāḥ (joyful). It could be a misprint for mudā yuktāḥ or udyuktāḥ; the print was left as it is.
+- Yuddha 22, verse 45: 'viśvakarmaṇaḥ' ends both half-verses, and 'prītimān viśvakarmaṇaḥ' is awkward. It was rendered as 'dear to Vishvakarma', which is uncertain.
+- Yuddha 22, verse 54: 'utpetatur mahāraṇyaṃ' has a plural subject (hari-puṅgavāḥ), but utpetatuḥ is a dual form; plural utpetuḥ is expected. It was left as printed and translated as plural.
+- Yuddha 22, verse 62: 'nipatantaḥ samantataḥ' could refer to the falling hills or to the monkeys plunging in. The existing rendering takes it as the monkeys.
+- yuddha 26.24: the line 'eṣaivāśaṃsate laṅkāṃ' could close the previous monkey (Nala) or go with Shveta in the next line. I now take it as closing Nala, since the same line closes other descriptions.
+- yuddha 26.29 and 27.2: the printed 'sitāḥ śvetāḥ' names white twice (possibly a misprint for another colour). It is kept as printed and rendered as two shades of white.
+- yuddha 27.6: the sense of 'paraṃ pāram ivodadheḥ' is unclear (an endless mass stretching like the ocean's far shore is the reading used).
+- yuddha 32.19: the print reads 'samupekṣase', rendered as 'you are neglecting' the line of royal sages. After verse 18 (you have joined your forefathers in heaven), 'you are beholding' would fit better; other editions may read 'samavekṣase' (from memory, not checked). Left unchanged.
+- yuddha 4.118: print has 'anyonyairahatāḥ' (short a); the sense needs 'āhatāḥ' (struck against one another), which the split and meanings follow.
+- yuddha 4.120: 'pravalāntam iva ūrmibhiḥ' looks corrupt or very unusual; the rendering 'seeming to leap about with its waves' is uncertain.
+- yuddha 43.8: 'śatrughnena' is read as the name of a rakshasa who fought Vibhishana, not Rama's brother. The meanings give only the name Shatrughna, so a reader could confuse the two.
+- yuddha 44.18: 'udvarta iva' could be split as udvartaḥ or udvarte (s: has udvarte, 'as at the dissolution'). The overall sense is the same either way.
+- yuddha 44.29: printed 'mahātyastaḥ' looks suspect (likely 'mahāyastaḥ', sorely distressed). The letters are kept as printed, s: is now 'mahā-atyastaḥ', and the meaning stays 'in great distress'.
+- yuddha 45.24: printed śiśye ’vijyam looks wrong (vijyam, 'unstrung', is expected). me and mk now say the bow was unstrung, while s: still follows the print (avijyam).
+- yuddha 46.10: nominative saṃyutaḥ makes the splendour, fame and valour Vibhishana's, though saṃyutam (of Indrajit) would be expected. The translation follows the print.
+- yuddha 47.15: rāvaṇaś cārayām āsa patākā-dhvaja-mālinīm is unclear (perhaps kārayām āsa, and Lanka is only named in verse 16). It is taken as 'Ravana had Lanka decked with flags and banners'.
+- yuddha 50.22: garuḍādhiṣṭhitau is rendered 'with Garuda's help'; it could also mean presided over or borne by Garuda.
+- yuddha 57.11 (āpat saṃśayitā śreyo nātra niḥsaṃśayīkṛtā): kept the reading 'a danger of uncertain outcome is better than one made certain'; the line is terse and the sense is not certain.
+- yuddha 57.4 (uvācātmahitaṃ): 'ātmahitam' is taken as Prahasta being Ravana's well-wisher; it could also mean Ravana spoke words for his own good.
+- yuddha 6.15: print has 'sampratipadyantametat'; grammar expects the imperative 'sampratipadyantām etat', which the split follows.
+- yuddha 62.22: the print reads 'devāḥ ... nirjitāś cāsurā' with gods in the nominative, where the accusative or a passive reading is expected. It is rendered as Kumbhakarna having faced and defeated both gods and asuras.
+- yuddha 67, verse 11: the print reads oddly ('gajāṃścāpi ... gajottamān' repeats elephants, and 'tāni cānyāni rakṣāṃsi evaṃ cānyadgireḥ śiraḥ' does not construe cleanly), so the sense that another peak crushed the other rakshasas is uncertain.
+- Yuddha 74.12 'vallabhena svayambhuvaḥ': taken as Indrajit, Brahma's favourite (the Kannada names him); it could instead mean the Brahma weapon.
+- Yuddha 74.8 'prasravadbhiḥ samantataḥ' after 'sravadbhiḥ kṣatajam': unsure what is being discharged; the general rendering was left as it is.
+- Yuddha 75.61: 'bhūyaḥ paramaśobhata' is read as 'param aśobhata'; the chanting break and s: were changed to match.
+- Yuddha 75.67: in 'muṣṭiśūlāsikuntalam', 'kuntala' is taken as spear (normally it means hair), and the sense of 'vipralambhitaśastram' (weapons lost) is also uncertain.
+- yuddha 76.37: 'athotkṛṣṭaṃ mahāvīryair...' is kept as 'a shout went up from the monkeys' (utkṛṣṭa taken as utkruṣṭa); the printed form and how it joins the next verse are uncertain.
+- yuddha 76.81: 'gajāvivātītamadau' is kept as 'like two elephants in a frenzy'; it could instead mean elephants whose rut has passed.
+- Yuddha 99.40: the print has 'te bhittvā bāṇarūpāṇi', which reads oddly; 'hitvā' (giving up their arrow form, they entered the earth like five-headed serpents) may be intended. The meaning was left following the print.
+- Yuddha 99.49: 'jaghnuś caiva sahasraśaḥ' is an active verb (they struck) with no clear object. It is rendered as the arrows being destroyed in thousands, and the sense is uncertain.
+- yuddha.020.1 verse 27 (yāṃ tvaṃ gṛhya na budhyase): the object of 'na budhyase' seems to be supplied only by verse 28, so the last sentence of verse 27 reads as incomplete on its own.
+- yuddha.021.1 verse 7 (asyatā ca punaḥ savyaṃ ... dakṣiṇo dakṣiṇaṃ bāhuṃ): read as the skilful Rama's right arm, scarred by the bowstring from shooting left-handed too; the construction is difficult and the sense is not certain.
+- yuddha.028.1 v17: 'yena jājvalyate’sau vai dhūmaketustavādya vai laṅkāyāṃ nihitaścāpi' has loose syntax; the sense taken is that the fire Hanuman set in Lanka still blazes.
+- yuddha.028.1 v37: 'mahākharvasahasrāṇāṃ samudramabhidhīyate' lacks the 'śataṃ' that every other step of the number scale has; translated as printed ('thousands of mahakharvas').
+- yuddha.029.1 v15: in 'savrīḍau tau dṛṣṭvā śukasāraṇau rāvaṇaṃ' the object of 'dṛṣṭvā' is unclear; taken as Shuka and Sarana looking at Ravana, then hailing him and leaving.
+- yuddha.085 v34: the sense of 'samprāpya ... māyāyogam ... vijetum' is unsure (Indrajit as the user of magic, or his magic device). The existing reading, 'the one who relied on magic', was kept.
+- yuddha.128.3 v.103: nityamūlāḥ is taken as 'with lasting roots'; the reading is unusual and the sense is not certain.
+- ramayana-uttara.001.1 v.28 'saṅkhye tasya na kiñcit tu rāvaṇasya parābhavaḥ': read as 'the defeat of Ravana is as nothing (compared with slaying his son)', but the wording is terse.
+- ramayana-uttara.001.1 v.40 'śakro 'pi vijitas tena kathaṃ labdhavaraś ca saḥ': kathaṃ may also govern the first clause ('how was even Indra conquered?'). The existing rendering, a statement followed by a question, was left as it is.
+- ramayana-uttara.003.1 v4: 'prajānvīkṣikayā buddhyā śreyo hyasya vicintayan' is terse and 'asya' has no clear referent; taken as the good of the offspring to come.
+- ramayana-uttara.004.1 v12: 'bhuṅkṣitābhuṅkṣitaiḥ' is an irregular form (one would expect 'bubhukṣita'); kept the sense 'hungry and not hungry'.
+- ramayana-uttara.005.1 verse 32: the print's 'hyāsīddhīśrīkīrti' gives 'hī'. The sense needs 'hrī' (expected 'hyāsīddhrīśrī'), so this looks like a misprint. The text is left as printed and the meaning reads Hri.
+- ramayana-uttara.006.1 verse 41: 'tan no mṛtyukṛtaṃ bhayam' is rendered as a rhetorical question ('what fear of death can we have?'). It may instead be a plain statement, 'so we have no fear of death' (tat + no).
+- ramayana-uttara.006.1 verses 34-35: Malyavan's list of those Narayana has killed includes 'yamalārjunau' and 'hārdikya', which seem to belong to the later Krishna age. 'rādheya' and 'lokapāla' as names here are also unclear.
+- ramayana-uttara.008.1 v20: printed 'pakṣavātabalodbhūto' looks like a misprint for '-baloddhūto' (blown away). The meanings keep 'blown away'; the s: line now follows the print (udbhūtaḥ).
+- ramayana-uttara.009.1 v12: 'tejasā bhāskarasamo tādṛśo’yaṃ dhaneśvaraḥ' is grammatically odd (perhaps '-samā yādṛśo’yaṃ'). The meaning 'sons like this lord of wealth' is kept.
+- ramayana-uttara.012.1 verses 20-21: 'śāpābhijñas tapodhanāt ... viditvā' is compressed. It is read as: Maya knew of the curse on Ravana from the ascetic, yet gave his daughter because of Ravana's descent from Brahma. The 'yet' is interpretive.
+- ramayana-uttara.013.1 verse 19: in 'devatānāṃ samudyogas tvatto', 'tvattaḥ' is taken as 'on account of you, against you'. Read literally it could mean 'heard from you', which does not fit.
+- ramayana-uttara.023 v19: 'jihvayā saṃlihantaṃ ca rākṣasaṃ' is read as Vidyujjihva licking up rakshasas (object in the singular). It could instead describe him as 'the rakshasa licking with his tongue'.
+- ramayana-uttara.023 v28: 'gauś ca puṣkara eva ca' is taken as two of Varuna's descendants named Go and Pushkara. The names are not confirmed from the context.
+- ramayana-uttara.027.1 @38: the printed 'kruddhānāṃ rakṣasāṃ kīrtiṃ samareṣvanivartinām' has no clear grammatical link and looks defective. The existing reading (the gods angered at the Rakshasas' fame for never retreating) was kept but is uncertain.
+- ramayana-uttara.030.1 v18: 'śatakrato kimu purā karoti sma suduṣkṛtam' has a third-person verb with a vocative to Indra. It is read as 'why did you formerly commit a very wicked deed?', but the printed form looks irregular.
+- ramayana-uttara.031.1 v3: 'kiṃ tadā nātra kaścana / dharṣaṇaṃ yatra na prāpto' has a double negative. It is read as 'was there no king at whose hands Ravana met defeat?', which fits the context better than the literal wording.
+- ramayana-uttara.032 v.59: 'vṛṣāyudhyan' looks irregular (double sandhi of 'vṛṣāḥ ayudhyan', with a plural for a pair); the split is kept as written.
+- ramayana-uttara.032 v.69: the plural 'bhāṣantaḥ' beside the singular 'sotsasarja' (saḥ utsasarja) leaves unclear who shouts and who hurls; it is read as the rakshasas shouting and Prahasta hurling.
+- ramayana-uttara.032 v.9-10: I read 'praviśya' as Ravana turning east after seeing the surge in the west (same subject as 'apaśyat' in v.10), not the water pushing east, and changed me/mk to match.
+- ramayana-uttara.035.1 v17: 'iti bālyatayāsyate' is unclear and may be a misprint (perhaps '... bālyatayāsya te'); the meaning 'he lived then in childlike innocence' was left as it was.
+- ramayana-uttara.040.1 v10: in 'mato mama purasya rākṣasānāṃ ca bhrāturvaiśravaṇasya ca' the genitives are read as others who also regard Vibhishana as knowing dharma; they could instead go with 'rule' (the city and the rakshasas of your brother Kubera).
+- ramayana-uttara.041.1 v17-18: the printed 'dṛśyante ... amānuṣāṇi sattvāni vyāhṛtāni' is awkward (one would expect 'amānuṣāṇāṃ sattvānāṃ vyāhṛtāni', the speech of non-human beings); the rendering 'non-human beings that speak' was kept.
+- ramayana-uttara.042.1 v26: 'atyakrāmat ... śaiśiraḥ kālaḥ' and then 'atītaḥ śiśirāgamaḥ' say the same thing twice, so the second half-verse may be a faulty reading.
+- ramayana-uttara.047.1 verse 13: 'amarṣāt pṛṣṭhataḥ kṛtaḥ' has a masculine participle with nothing clear to agree with (the words 'yāni ... nyastāni' are neuter plural), so the sense 'I have held them back' is uncertain.
+- ramayana-uttara.048.1 verse 4: the print has 'kṛtaṃ pūrva ko vā', where 'pūrvaṃ' is expected (anusvara apparently missing). It is left as printed.
+- ramayana-uttara.049.1 verse 8: 'śiṣyā hy enaṃ mahāmatim' has no verb, so a half-verse such as 'the disciples followed him' may be missing from the print. The meanings supply 'went after him'.
+- ramayana-uttara.051.1 v16: in the second half 'śāpābhihatacetāstu svātmanā bhāvito’bhavat' no subject is named; it was read as Bhrigu becoming deeply thoughtful, and the sense remains unsure.
+- ramayana-uttara.051.1 v9: printed 'rāmasya sa sutā ye syus' has a 'sa' that does not construe; 'ca' is probably meant. The print is kept and the meaning follows 'the sons Rama will have'.
+- ramayana-uttara.053.1 v26: 'phalaṃ nāvaiti pārthivaḥ' read literally says the king does not know or get the fruit; the meanings take it as a question (does he not?), which is uncertain.
+- ramayana-uttara.059.1 v23: 'candratulyānanena' is instrumental beside the locative 'iti kathayati rāme'. It may be a print oddity; the sense given (Rama of the moon-like face) was kept.
+- ramayana-uttara.060.1 v13: in 'bāṇā iva mayā muktā iha rakṣanti me prajāḥ' the thing compared to arrows is not stated. The text takes it to be the policies of rule, but this is not certain.
+- ramayana-uttara.061.1 v18: 'sarvasiddhārthakovidaḥ' may be an epithet or may contain the brahmin's name (Sarvarthasiddha in vv16 and 27). It is now rendered as an epithet, matching the s: split.
+- ramayana-uttara.061.2 v47: 'kaulapatyaṃ na kārayet' is taken as not putting anyone in charge as head of a monastery (kulapati), a sense that rests on the following verses.
+- ramayana-uttara.061.2 v51: the second half 'tac chrutvā vacanaṃ rāmo vismayotphullalocanaḥ' has no finite verb. Took it as 'Rama's eyes grew wide with wonder'.
+- ramayana-uttara.064.1 v17: 'niveśaya mahābāho bharataṃ yady avekṣase' is unclear, since bharatam could be read as the object of niveśaya. Kept the sense 'if you are considerate of Bharata, found the settlement yourself'.
+- ramayana-uttara.065.1 @21: 'adṛśyaḥ sarvabhūtānāṃ' may describe the Self-born Lord (as translated) or the arrow itself; left unchanged.
+- ramayana-uttara.067.1 @10 and @17: the print calls the same king Vīrasaha in @10 and Mitrasaha in @17; both were kept as printed.
+- ramayana-uttara.067.1 @1: 'māsamātroṣitaḥ pathi' can mean a month spent on the road or the month's stay before setting out (cf. 066.1 @18); the existing rendering (stayed a month, then set out) was left.
+- ramayana-uttara.068.1 v11: the verse has no finite verb and depends on 'śuśrāva' in v12; the meaning given for v11 supplies 'were recited / was spoken of' to make it stand alone.
+- ramayana-uttara.070.1 v15-16: the syntax of 'avajñāṃ purataḥ kṛtvā mayā yūyaṃ viśeṣataḥ / nihatāś ca...' is loose; the existing rendering (all your line, past and future, scorned like straw and as good as slain) was kept but is not certain.
+- ramayana-uttara.070.1 v18: 'īpsitaṃ yādṛśaṃ tubhyaṃ' was changed from 'the kind you deserve' to 'the kind you wish for'; it could also mean a weapon fit for you.
+- ramayana-uttara.071.1 v.40: in 'tyaktvā bhayaṃ sarpa iva praśāntaḥ' the subject of praśāntaḥ is not stated; the existing reading supplies 'the foe' (Lavana) and was left as it is.
+- ramayana-uttara.072.1 v.6: 'bhaviṣyati purī ramyā śūrasenā' may mean the city will be known as Shurasena rather than be filled with heroic armies; left as it is.
+- ramayana-uttara.075.1 v5: 'pañcavarṣasahasrakam' is rendered literally as five thousand years, which clashes with 'a boy not yet come to youth'. As I recall, commentators take 'varṣa' here as days (about fourteen years). I left the literal sense.
+- ramayana-uttara.076.1 v16-17: the sense of 'āmiṣam ... rājasam ca malam' (rendered as the ancients' means of livelihood becoming untruth) and the agreement in 'saṃyuktas tejo' are obscure as printed. I left them as written.
+- ramayana-uttara.077.1 v4: printed 'guptaḥ san kliṣṭakarmaṇaḥ' probably stands for 'sann akliṣṭakarmaṇaḥ'. The writer's s: and meanings read 'akliṣṭa' (blameless deeds), and I left them.
+- ramayana-uttara.078.1 v32: 'bharaṇe hi bhavāñ śaktaḥ phalānāṃ mahatām api' is obscure; 'able to bear even great rewards' is an unsure reading.
+- ramayana-uttara.078.1 v44: 'vittapābhāṃ dadau tadā' is obscure (splendour of the lord of wealth, or protection of wealth); the existing rendering was kept.
+- ramayana-uttara.078.2 v49: printed 'kena vā’’hatam' looks like a misprint for 'āhṛtam' (brought). The s: line now follows the print ('āhatam'), while me/mk still say 'who brought it'.
+- ramayana-uttara.086.1 v4: 'devāsurasamāgame' is kept as the time when gods and demons lived together. It could instead mean an encounter or battle between them.
+- ramayana-uttara.088.1 v12: the sense of 'durvasā', an epithet of Brahmahatya (also in v17 as 'durvase'), is unsure. It was kept as 'hard to live with'; it could also mean 'ill-dwelling'.
+- ramayana-uttara.089.1 v22: 'īśe varāṇāṃ varade lokānāmasi' reads oddly (vocative 'varade' where 'varadā asi' would be expected). The existing rendering 'you are the giver of boons to the worlds' was kept.
+- ramayana-uttara.095.1 v11 and 096.1 v3: 'pramāṇair bahubhiḥ' could mean tempo or metrical measures, or verse counts; the Kannada now says ಲಯಪ್ರಮಾಣ (tempo measures).
+- ramayana-uttara.096.1 v28: 'pratiṣṭhā jīvitaṃ yāvat tāvat sarvasya vartate' is obscure; the rendering (Rama's deeds are the foundation, covering all for as long as his life lasts) is approximate.
+- ramayana-uttara.100.1 v22: 'parama ṛṣiṇā vīra tvayaiva' looks corrupt or at least doubtful; a plural such as 'with the great sages' would be expected. The current meaning, 'you, a supreme sage', follows the print but is unsure.
+- ramayana-uttara.101.1 v19: 'pitryāṇi brahma ratnāni' is unclear. The reading 'ancestral rites and gifts of gems to brahmins' is an interpretation; it may instead name particular rites.
+- ramayana-uttara.103.1 verse 9: 'na smaranti divaukasaḥ nimeṣāntaramātreṇa tādṛśānāṃ mahātmanām' lacks a noun such as 'destruction' for the genitive. The sense given is supplied from context.
+- ramayana-uttara.105.1 verse 17: 'yena vāsi samāhitaḥ' is obscure. It could mean 'on which you are intent' (kept) or 'by whom you were charged' (vā asi).
+- ramayana-uttara.106.1 verse 8: 'so'haṃ sannyastabhāro hi tvām upāsya ... rakṣāṃ vidhatsva' is elliptical. 'Said/asked' has to be supplied, and it is unclear whether the burden is one Brahma received or one he laid down.
+- ramayana-uttara.109.1 v7: 'imau kuśīlavau ... abhiṣicya' has no finite verb; an imperative (such as 'abhiṣiñca') is expected. The meanings keep it as 'consecrate these two'.
+- ramayana-uttara.110.1 v27: 'laṅkāsthaḥ svaṃ dhariṣyasi' looks odd (perhaps 'tvaṃ dhariṣyasi'); it is read as 'you shall live on in Lanka'.
+- ramayana-uttara.111.1 v7: printed 'dhanurāyattamuttamam' looks like it should be 'āyatam' (long); the meaning keeps 'long bow' and the s: line keeps the printed 'āyattam'.
+- ramayana-uttara.112.1 v4: 'abhisaṃvṛtaḥ' by crores of celestial chariots could describe Brahma or Rama; the revised meanings take it with Brahma.
+- uttara 019.1 v16: the syntax of 'kṣipram evāvaśeṣitam ... prāviśat' is irregular; it is read as 'what remained of the army plunged in'.
+- uttara 020.1 v32: the sense of 'aparaṃ kiṃ tu kṛtvaivaṃ vidhānaṃ saṃvidhāsyati' is uncertain; the current rendering 'what other arrangement will he make' is literal and it is not clear whether Ravana or Yama is meant.
+- uttara 10.41: the print's 'cintitā nopatasthe' says Sarasvati did not come when thought of, but she is then standing beside him; 'copatasthe' is likely meant. The meanings keep the writer's rhetorical question.
+- uttara 11.30: in 'tena vijñāpyate so’yaṃ', the reference of 'tena' and 'so’yaṃ' is unsure; I took it as Dashagriva making the request to Kubera.
+- uttara 11.33: 'tatrāpy etan mahābāho' reads awkwardly; 'tavāpy etat' (this is yours too) is probably meant. The meanings follow that sense while keeping 'there'.
+- uttara 15.20 'daivatāni na nandanti dharmayuktena kenacit': the construction is obscure; the rendering 'the gods are not pleased with you for any righteous act' was kept but is uncertain.
+- uttara 15.37 'dhanadocchvāsitastaistu vanamānīya nandanam': the print's grammar is irregular (dhanada + ucchvāsitaḥ fused); taken as 'the treasures took Kubera to Nandana and revived him'.
+- uttara 15.5 'bāḍhaṃ prayaccha necchāmi dīyatām iti': the fighters' shouts are fragmentary, so what is to be given (blows or battle) is unsure.
+- uttara 16.23 (ramayana-uttara.016.1): 'gopate' is kept as 'lord of the bull'; it is unclear whether Ravana, speaking to Nandi, means Shiva, or addresses Nandi himself as the bull.
+- uttara 17.41 (ramayana-uttara.017.1): the sense of 'krodhahataḥ śatrur yayāsau nihatas tayā' is obscure (struck earlier by her wrath or curse, then killed relying on Rama's valour); the current rendering follows that reading.
+- Uttara 22.25 (022.1): 'naiṣā rakṣo bhaved adya' looks like a misprint or irregular for 'naiṣa'. The s: line keeps 'eṣā'; the sense is taken as 'this rakshasa shall be no more today'.
+- Uttara 25, verse 13: 'tvāṃ didṛkṣan sthito hy aham' is singular while the sentence also names the son; kept as Ushanas saying the son, and he too, have been waiting to see Ravana.
+- Uttara 25, verse 30: the print 'daurātmyenātmanodbhūtaḥ' looks like a misprint for '-ātmanoddhūtaḥ' (agitated); s: now follows the printed letters (udbhūtaḥ), and the meaning keeps 'agitated'.
+- Uttara 26, verse 35: 'yathā tasya hi nānyasya bhāvo māṃ prati tiṣṭhati' is elliptical; taken as 'no one else has such affection for me as he has', though it may instead mean her love is for him and no other.
+- uttara 29.25 'na cakāra ca kiñcana': the sense is unsure. It is kept literal (Ravana's son did nothing in response), but it may mean he was not at all affected.
+- uttara 29.7 'nānāśastramahāsāraiḥ': now read as mahā + āsāraiḥ (great showers of many weapons), not mahā-sāra (very powerful). The printed letters are unchanged.
+- uttara 35.64: printed 'jagāma tatrāsyati yatra mārutaḥ' looks wrong ('asyati' does not fit; 'tatrāste' or similar expected). It is rendered as 'where the Wind sat'.
+- uttara 36.42: 'na hy eṣa rāma sugrīvo ... deva jānāti na hy eṣa balam' has loose syntax. It is read as neither Sugriva nor Hanuman knowing Hanuman's strength.
+- uttara 36.5: 'sanniruddhaṃ yathā purā' is obscure. The existing rendering (the Wind moves again, as before, in the beings in whom he had been held back) was left as it is.
+- uttara 38.10: the print's 'āyattas tvaṃ hi' does not construe cleanly with 'this kingdom, I, Bharata and Lakshmana'. One would expect something like 'āyattās tvāṃ' or 'āyattās tava'. The existing rendering 'at your disposal; you are our refuge' was kept.
+- uttara 38.32-33: it is unclear who says 'bāḍham ity eva' (so be it). As printed it reads as the kings' word, but it may be Rama's assent to their request. Left unattributed.
+- uttara 39.3: 'na rāma rāvaṇaṃ yuddhe' was read as the pair 'rāma-rāvaṇam' (we did not see Rama and Ravana facing each other in battle). The previous reading was 'Rama's foe Ravana'. The printed text may be imperfect here.
+- uttara 43.8: the print 'amuṃ tu vijayaṃ ... kathyante' has a singular accusative object with a plural passive-looking verb; taken as 'the citizens mostly talk of this victory'.
+- uttara 46.19: 'abravīd dhṛṣṭo hṛdayena viśuṣyatā' says Lakshmana spoke joyfully while his heart was withering; rendered as putting on a cheerful air.
+- uttara 56.12: 'mitro'pi varuṇatvam akārayat kṣīrodena sahopetaḥ' (Mitra holding Varuna's office together with the Ocean of Milk) is obscure; the literal rendering is kept.
+- uttara 56.23: 'kasmāt tvam avasarjitā' does not construe cleanly (avasarjitā is feminine or passive beside 'tvam'); the sense 'why did you forsake me' is kept.
+- uttara 58.3: 'na kṣamaṃ kṛtavān' may mean 'did not do what was proper' rather than 'did not show forbearance' (other readings have kṣamāṃ); forbearance is kept because Rama's reply in 58.5 is about kṣamā.
+- Uttara 6.58: 'viḍālā vai dvipādayaḥ' reads oddly (cats, elephants and so on, listed among crying omens) and may be a faulty reading; the existing rendering 'cats, elephants and other animals' was kept.
+- Uttara 7.52: 'ravāś ca vegāś ca samaṃ babhūvuḥ' can mean that the cries and rushing came all at once, or that they were like those of elephants attacked by a lion; the existing 'all at once' sense was kept.
+- uttara.090.1 v.20: the print has 'āvyaktapadam', read by the writer as 'clearly worded'. It may stand for 'avyaktapadam' (indistinct words), which reverses the sense. Left as it was.
+- uttara.092.1 v.13: 'durāsadam' is read as the unassailable deity (Shiva) to be worshipped. It could instead mean the hard-to-perform sacrifice. Kept the deity reading and only simplified the Kannada word.
+- uttara.093.1 v.28: the printed nominative 'viprāṇāṃ pravarāḥ' looks like it should be the recipients of the serving. Changed both meanings so the monkeys serve the foremost brahmins.
+- 01.008 verse 28: the force of 'yat' in 'bhūtānāṃ yan mithaḥ kaliḥ' is uncertain. The meanings say the quarrels arise among beings themselves; I left this unchanged.
+- 01.008 verse 32: 'puṇyaślokasya ... yadoḥ priyasya' may mean the fame of Yudhishthira or of Yadu. The English 'that holy king' and the Kannada take it as Yadu; I left both unchanged.
+- 01.019 verse 20: ye ... jahuḥ is third person, so I changed both meanings from 'you gave up' to 'those of your line who gave up'.
+- 01.019 verse 2: kṛta-deva-helanāt is rendered as an insult to a godly person (the brahmin sage); it could also be read as an offence against the Lord himself. Left as written.
+- 012 v51: the print reads 'vākyaṃ paramaśobhanam'. I read it as 'param aśobhanam' (exceedingly ugly words) instead of 'most splendid' used ironically, and changed the chanting break, word split and both meanings. The letters are unchanged.
+- 012 v67: 'yadi satyaṃ bravīmyetat tadasatyaṃ bhaviṣyati' is rendered 'it will be taken as untrue'. It may instead mean that telling the truth would make his earlier announcement of Rama's coronation false. I left it as it was.
+- 012 v89: in 'kausalyā māṃ ca rāmaṃ ca putrau ca yadi hāsyati', it is unclear who 'the two sons' are besides Rama. The printed reading may be faulty (Sumitra and her sons would be expected). I left it literal.
+- 03.014.20 'apyāyuṣā vā kārtsnyena': kept as 'even with a whole lifetime'; it could also imply a further life.
+- 03.014.25 'ajāṃ bhuktabhogām': kept as Maya enjoyed and pushed aside by Shiva; it can also be read as Maya's splendour, the remnant of what he has enjoyed.
+- 03.014.46 'yasya toṣyate ananyayā dṛśā': read as the Lord being pleased by the grandson's undivided vision; the construction is compressed.
+- 04.028 v54 'abhūtām antarā vaukaḥ': the sense is compressed. The existing rendering ('lived a thousand years without any house') was left as it is, and it depends on reading 'vā' as a particle, not as a real 'or'.
+- 040 verse 39: the print has 'prekṣyatha', an irregular form where 'prekṣiṣyatha' or 'drakṣyatha' would be expected; kept as printed and translated as 'you will see'.
+- 040 verse 49: the second and third half-verses ('cāsamarthānāṃ dṛṣṭvābhūd vaḍavāmukham') are syntactically loose; the reading 'the cry of helpless sea creatures on seeing the mare-faced fire' is the most likely sense but not certain.
+- 040 verse 54: 'nirmāṇaṃ kṛtaṃ tat' may mean a boundary mark set up for the east (as the English has it) or simply something built in the east (as the Kannada has it).
+- 05.020 @23: the sense of 'spṛśatāmātmanā bhuva' is unsure; the existing rendering 'purify the bodies of us who touch you' was kept.
+- 05.024.1 verse 1: the print has only 'tāta janma karmāṇi copariṣṭādvakṣyāmaḥ'. The start of the sentence (about Rahu) appears to be missing, so whose birth and deeds are meant is not stated.
+- 05.024.1 verse 24: who 'tam atihāya' refers to (Brihaspati, as the draft implies, or Upendra/the Lord's service) is open to more than one reading.
+- 05.025.1 verse 1: 'lakṣaṇaṃ yaṃ saṅkarṣaṇamityācakṣate' looks truncated (from memory of the usual text, the preceding words end in 'abhimāna-lakṣaṇaṃ'), so 'marked by this character' is uncertain.
+- 058.1 v23: the print has 'kumbhahanuḥ' (nominative) with 'tāreṇa āsādya ... prāṇān santyājayat'. The sense taken (Tara killed Kumbhahanu) would expect Kumbhahanu as object, so the printed form looks wrong or the syntax is very loose. Left as translated.
+- 058.2 v58: 'setubandhaṃ samāsādya viśīrṇaṃ salilaṃ yathā' is unclear. It could be water reaching a broken dam (the rendering kept) or water that scatters on striking a dam.
+- 059 verse 23: the figure who 'crushes the pride even of the gods' is not named, unlike those around him. It may lead into the description of Ravana in verse 24, but I am not sure, so the meaning was left without a name.
+- 059 verse 75: the print has 'taṃ śṛṅgaṃ', a masculine pronoun with the neuter śṛṅga. It was left as printed; the sense (that peak) is clear.
+- 059 verses 131-132: the referent of 'yaścaiṣa śaktyā nihatas ... sa eṣa ... mṛtyuḥ' is unsure. 131 keeps the literal reading (the one struck by the spear is now Ravana's death), but 'etena' in 132 must be Rama, who slew the Janasthana army, so 132 is now rendered as Rama speaking of himself. A traditional commentary may read 131 as Rama's own vow too.
+- 06.003.1 v24 'etāvatālam agha-nirharaṇāya': kept as 'this much is fully enough'. It can also be read (as I recall Sridhara's gloss, not checked here) as 'so full a chanting is not even needed to remove sins', since Ajamila's mere cry freed him.
+- 06.003.1 v34 'naivācyutāśrayajanaṃ prati śaṅkamānā': the sentence is elliptical. The old meaning dropped 'na eva', so I rendered it as 'they do not go near the devotees, and out of apprehension fear even to look at them'.
+- 06.006 v2: 'dviṣaṭ' reads as twelve daughters to Kashyapa, but vv25-26 name thirteen wives. The meanings keep the literal twelve ('twice six').
+- 06.007 v33: 'chandobhyo ’nyatra na ... vayo jyaiṣṭhyasya kāraṇam' is now rendered 'age gives seniority only outside matters of the Veda' (the usual commentators' reading, recalled from memory and not checked against a text). The earlier 'seniority rests only on the Veda' is a looser alternative.
+- 06.017 v30 'bhideva srajivatkṛtaḥ' is terse; the reading 'differences seen in a dream / wrongly imagined in a garland' adds 'dream', which the verse does not say and which I left as it was.
+- 06.018 v13 'saṃhlādaṃ prāganuhlādaṃ': unsure whether 'prāk' means Samhlada was born first or before Anuhlada; left as 'first Samhlada, then Anuhlada'.
+- 06.018 v26 'āśāsānasya tasyedaṃ dhruvam ... yena': the syntax is elliptical; taken as Indra thinking his body permanent, and Diti seeking a means to get a son who will destroy his pride.
+- 067.1 verse 18: the print has hariṣyāmyuruvegena with short u (uru-vegena, 'with great speed'), probably a slip for ūru-vegena ('by the speed of my thighs'). I changed the word split and both meanings to follow the print.
+- 067.1 verse 3: printed te vīkṣante (present tense) may be a slip for a past form such as vaikṣanta. It is translated as past ('they gazed').
+- 067.3 verse 102: 'pīḍyamānas tad astraṃ tu viśeṣaṃ tat sa rākṣasaḥ' looks corrupt. The accusatives 'tad astraṃ ... viśeṣam' do not construe with 'pīḍyamānaḥ', and the line may originally have said that the demon foiled the weapon. The existing rendering, 'tormented by that special weapon', was left as it is.
+- 067.4 verse 154: 'kṣatajānuliptaṃ vitrāsanaṃ' can describe either the demon (neuter 'rakṣaḥ') or the mace ('mudgaram'). The existing meanings apply it to the mace and were not changed.
+- 07.005 v28 'niyaccha manyuṃ kadadāḥ sma mā naḥ': the form 'kad adāḥ' is unusual; kept the sense 'do not lay the blame on us'.
+- 07.005 v38 'sambhojaśayanāsanaiḥ': may mean by means of the food, bed and seat given to him rather than 'while eating, sleeping or sitting' as both meanings now have it; left unchanged.
+- 073 verse 13: 'bhuśuṇḍimudgarāyaṣṭi' implies an unusual member 'ayaṣṭi' (rendered as iron rod); the print may intend another reading such as mudgara-yaṣṭi.
+- 073 verse 49: 'niṣprāṇān akarot' is rendered 'left as if lifeless'; literally 'made lifeless', but the sense seems to be rendering them senseless or powerless.
+- 073 verse 9: 'harirathopamam' is kept as Hari's chariot; hari could also mean Indra's bay-horse chariot or the sun's.
+- 08.010 v41: 'caturo vāhān' is read as the four guards at Airavata's feet. I recalled this from the traditional gloss and Gita Press rather than checking a source; literally it is 'the four mounts/bearers'.
+- 08.010 v43: 'durmarṣaḥ' is taken as an epithet of Bali ('unable to bear it'), though Durmarsha is also a demon's name in v33.
+- 08.010 v57: 'tam āhatya tigmagadayāhanad aṇḍajendraṃ' is compressed. It is kept as Malyavan attacking the Lord and then striking Garuda.
+- 08.019.41: the first half 'parāg riktam apūrṇaṃ vā akṣaraṃ yat tad om iti' is terse; 'parāk' is rendered as 'sends things away' following the traditional reading, which I am not fully certain of.
+- 081.1 v16: 'apaśyamānas taṃ deśaṃ ghoraṃ putrasya' is awkward; 'deśaṃ' may be a misprint for 'doṣaṃ' (seeing that terrible fault in his son). The print was followed.
+- 081.1 v20: 'śakro divīvośanasā sametaḥ' pairs Indra with Ushanas, although Indra's priest is Brihaspati, so the print looks doubtful.
+- 083.1 v9: the curse uses the past form 'vilayaṃ sarvato ’gaman' where a future sense is needed; the meanings render it as future.
+- 09.010 verse 32: bhrātṛbhyām is kept literally as 'the two brothers'; it does not say which two (possibly Lakshmana and Sugriva).
+- 09.021 v15: 'māyā viṣṇuvinirmitāḥ' is taken, as the writer had it, to mean that the earlier guests were illusions made by Vishnu. The verse itself does not say 'earlier guests'; this is an interpretive gloss.
+- 09.021 v29: 'nīpo hyugrāyudhas tataḥ' is compressed; whose son Nipa is, and how Ugrayudha descends from him, rests on the traditional reading. The existing rendering was left as it was.
+- 09.022 v25: 'kṣetre' (the brother's wife/household, which must also cover Vidura's maidservant mother) is rendered 'ಅಂತಃಪುರದಲ್ಲಿ', replacing the literal 'ಕ್ಷೇತ್ರದಲ್ಲಿ', which a modern reader would take as a region.
+- 090.2 verse 55: 'raudraṃ mahendrajid yuddhe'pyasṛjad' has an odd 'yuddhe'pi' beside 'yudhi'; the 'api' is not rendered in either meaning.
+- 090.2 verse 56: printed 'tena tad vihitaṃ śastraṃ vāruṇaṃ' looks as if it should be 'vihataṃ' (the Raudra weapon struck down the Varuna weapon); the meaning was left as 'was met by it'.
+- 090.3 verse 93: 'uccāvacaguṇā' can describe the monkeys or the tales; it is now taken with the tales (many virtues of Lakshmana).
+- 1.5.33 'na punāti cikitsitam': read literally, the line says only that the causative substance does not cure. The meanings keep the added sense that it does cure when medicinally prepared, taken from 'cikitsitam'.
+- 1.6.2-4: in Kannada, Vyasa addresses Narada as ನೀನು, but in 1.5.5-7 he uses ನೀವು. Neither is wrong, so I left both as they are.
+- 1.7.48 (tat kulaṃ pradahatyāśu sānubandhaṃ śucārpitam): I kept the reading that the angered brahmin family burns the kings' family, which is plunged in grief with its kin. The English renders the subject as 'that anger', an interpretive gloss that I left unchanged.
+- 10.039.50 navāṅgulyaṅguṣṭhadalaiḥ: 'nava' is read as fresh/new petals (the toes); a reading as 'nine' fingers-and-toe count is less likely but not ruled out.
+- 10.040.2 khamādirmahānajādiḥ: the two 'ādi' are read as the source of ether (ahaṅkāra) and the Purusha; commentators' grouping may differ.
+- 10.064.13: the print's 'dadāvaham' (dadau aham) puts a third-person form with 'I', where 'adadām aham' would be expected. The s: line follows the print and the meaning reads 'I gave'.
+- 10.065.6: 'pṛṣṭāś cānāmayaṃ sveṣu' can be read more than one way as to who asks whom about whose welfare. The existing reading was kept: Balarama asks them, and they ask about their own people.
+- 10.084.2 @52: 'svalaṅkṛtebhyo 'laṅkṛtya' was read as adorning the gifts (cows, land, maidens) and giving them to priests who were already adorned. It could also mean that he adorned the priests himself.
+- 10.085.1 @6: the print has 'vai sādṛśyād' with a space, but the sense needs the single word 'vaisādṛśyāt' (as the s: line has it). The chanting line keeps the printed space, and the meaning of 'dvayoś ceṣṭaiva ceṣṭatām' is not certain.
+- 10.090.1 v29: 'ṣoḍaśasāhasraṃ ... śatādhikam' is now rendered as sixteen thousand one hundred queens. The earlier 'and more' had no basis in the words, though the eight chief queens are counted separately in tradition.
+- 10.090.2 v47: 'ajitaparā śrīḥ' can be read as 'Shri, devoted to Ajita' or as 'the unconquered (ajitā), supreme Shri'. I made the English and Kannada follow the word split 'ajita-parā'.
+- 10.1.10: 'mātur addhā'tadarhaṇam' is left as 'killing his mother's brother was surely not a fitting act'. It could also be read as asking why he directly killed one who did not deserve death at his hands.
+- 10.1.49: the sense of 'mṛtyur vā na mriyeta cet' is compressed. The meanings keep the usual reading (Kamsa himself may die before sons are born), which passes over the literal 'if he does not die'.
+- 10.13.2: the print has 'striyāṃ viṭānām', while the reading I remember is 'striyā' (striyāḥ). Kept the print, made s: 'striyām' and took the sense as talk about a woman.
+- 10.13.30: 'āsrupayā' is taken as 'with milk flowing'; I removed the added 'tears' from both meanings.
+- 10.13.57: 'cacchāda ajājavanikām' is read as Krishna drawing the curtain of maya over the vision; some translations say he removed the curtain of maya.
+- 10.14.13: printed 'tvannata vinirgato'smi' looks like a misprint for 'tvanna vinirgato'smi' (the extra 'ta' breaks the 11-syllable metre). The letters are kept, and s: and the meanings follow 'tvat na'.
+- 10.14.14: 'tac cāpi satyaṃ na tavaiva māyā' is read by commentators in two ways. The written sense (the limited Narayana form is not ultimately real, it is your maya) is kept; the other reading is that the form is real and not maya.
+- 10.16.24 (piece 1 @24): 'śvasanarandhraviṣāmbarīṣastabdhekṣaṇa' is rendered as nostrils like pans of boiling poison, with unblinking eyes; it can also be read as poison in the nostrils and fixed eyes glowing like frying pans (I believe Sridhara takes it so, from memory, not checked). Left unchanged.
+- 10.28.16: purā ("where Akrura saw it formerly") refers to an event narrated later (10.39). The English "later beheld it" and the Kannada ಮುಂದೆ follow story time, not the literal word.
+- 10.31.11 śila-tṛṇāṅkuraiḥ: I took śila as spiky ears of grain (changed from 'stones' in me and mk); if it is meant as śilā, 'stones' would be right.
+- 10.31.16 gatividas tava: kept the reading 'you, who know why we came' (genitive with tava); it could also be read with the women, or as knowing the movements of the song.
+- 10.33.39 brahmarātra upāvṛtte: left as 'the long night, as long as a night of Brahma'. As I recall (not checked here), Sridhara glosses it as the brāhma-muhūrta, the hour before dawn, which may be preferable.
+- 10.33.8 kabararaśanāgranthayaḥ: left as braids and girdles with knots. It can also be divided as raśanā-agranthayaḥ, meaning the knots had come loose.
+- 10.35.15: 'savanaśaḥ' is rendered 'at each of its turns' / 'again and again'. It may instead mean in the different musical registers or at the three times of day.
+- 10.35.16: 'īḍitaveṇuḥ' is now rendered literally as 'praised flute'. A reading such as 'īrita' (flute being sounded) would fit the context more smoothly.
+- 10.35.26: the printed 'kṛṣṇalīlā nu gāyatīḥ' looks like it should be 'kṛṣṇalīlānugāyatīḥ' (anu-gāyatīḥ). The s: line still takes 'nu' as a separate particle.
+- 10.38.11: the sense of 'sadaneṣv abhīyate' is compressed (perceived within bodies, or in the houses of Vraja); the existing 'bodies' reading was left as is.
+- 10.38.27: 'dehambhṛtām iyān arthaḥ ... sandeśād yo' is elliptical; the meaning has to supply 'what Akrura felt'. This was left as written.
+- 10.46.18: printed 'gāvo' is nominative in form where an accusative is needed; it is read as 'the cows' (object of 'remember') and the print is left unchanged.
+- 10.46.31: the sense of 'anvīya bhūteṣu vilakṣaṇasya jñānasya ceśāte' is unsure (whose differing knowledge, or the knowing soul, they rule).
+- 10.46.33: 'bhāvaṃ vidhattāṃ' looks imperative in form; it is kept as 'you two have placed', which fits the following line.
+- 10.47.14 'purāṇam': English reads it as 'the old lord of the Yadus', Kannada as 'the old story of the Yadu lord'; both are defensible and were left as written.
+- 10.47.32 'tan nirundhyād indriyāṇi vinidraḥ pratyapadyata': the sentence is elliptical; that 'tat' is the mind and that what is attained is the self are interpretive.
+- 10.47.58 'kiṃ brahma-janmabhiḥ': rendered as 'birth as a Brahmin', but it could also mean births as Brahma.
+- 10.50.27 acchūrikā-āvarta: taken as 'shields making the whirlpools', following my recollection of the traditional gloss; the word is rare and I did not verify it against a commentary.
+- 10.50.53 rājatārakuṭaiḥ koṣṭhaiḥ: rendered as storehouses of silver and brass; koṣṭha may instead be read as granaries or horse stables.
+- 10.51.13 'kintejo yavanārdanaḥ': may mean 'whose offspring (seed) was he' rather than 'what was his splendour'; kept the splendour sense.
+- 10.51.53 'tapassuniṣṭhito': read as 'tapaḥsu niṣṭhitaḥ' (steadfast in austerities) and changed the split from 'tapaḥ-su-niṣṭhitaḥ'.
+- 10.56 verse 8: 'yāty ajaḥ' is translated as the unborn Sun coming to see Krishna. I left it, but I am not certain that 'ajaḥ' means the Sun rather than Brahma.
+- 10.57 @37: 'vimucyarṇaṃ ca śeṣitam' can mean clearing the remaining debts (as written) or clearing the debts and taking what is left of the estate. I did not change it.
+- 10.58.56: the print puts the chapter heading/colophon line (śrīmadbhāgavatamahāpurāṇam daśamaskandhe aṣṭapañcāśattamo'dhyāyaḥ) inside verse 56, although the chapter continues to verse 58. It was kept as printed and left out of the meanings.
+- 10.60.36: 'yasmād alaukikam ivehitam īśvarasya ... tavehitam atho anu ye bhavantam' can be construed in either direction (the Lord's conduct is otherworldly, so his followers' is too, or the reverse); the existing sense was kept.
+- 10.60.57: 'jihāsa idam' was resolved in s: as jihāsaḥ (augmentless past, 'you wished to give up') instead of the earlier jihāse; this is my grammatical judgement, not checked against a commentary.
+- 10.61.14 'bhadra ekalaḥ': ekalaḥ is kept in the split but has no separate name in either meaning. Counting it as a name would make eleven sons for Kalindi instead of ten.
+- 10.61.33 'dharmato vacanenaiva': it is unclear whether vacanena goes with the winning of the stake or with Rukmi's false claim. I took it with Rukmi's words.
+- 10.62.32 'tasyāgra āsīnam': regular sandhi gives tasya + agre, but the sense 'seated before her' needs tasyāḥ (an irregular double sandhi). I left the split as tasyāḥ agre and the meanings as 'before her'.
+- 10.63.26 'ātmā' is rendered as ego and 'tanniṣedhaṃ' as you in whom Maya is negated; this follows the traditional gloss as I recall it (not checked against a commentary here).
+- 10.63.35 'bhujendraḥ' is taken as 'Indra is your arm(s)' (me and mk); the compound could also be read as 'lord of serpents', which fits the body-part list less well.
+- 10.66.26: 'rājan' can be read as the narrator addressing Parikshit (as rendered) or as part of the mourners' cry to their dead king.
+- 10.66.39: the print has no verb for 'khaṃ kakubho’tha rodasī'; the existing meaning supplies 'lit up' and was left as it is.
+- 10.72.13: it is unclear whether Matsyas, Kekayas and Madrakas all go with Bhima or one group each with Nakula, Arjuna and Bhima. I changed both meanings to the one-each reading, which I recall as the traditional one but did not check against a commentary.
+- 10.72.32: the print has 'vayasā tulyo', which read plainly says 'equal in age', but the sense calls for 'vayasā’tulyo' (not equal in age). I left the existing split 'vayasā atulyaḥ' and its meanings; the printed text is unchanged.
+- 10.75.37: 'jalaṃ matvā sthale'patat' looks odd in the print (he fell on dry ground thinking it water?), since the next half-line has the fall by mistaking water for ground. The meaning given follows the usual reading (fell into water); the Sanskrit was left as printed.
+- 10.76.31: 'tavānyaiḥ kathyatāṃ mṛdhe' is ambiguous. It is now taken as 'how did your enemies make a coward of you in battle? Tell us'; it could also mean 'let others tell of your cowardice'.
+- 10.80.16 'sadvijaḥ' (printed beside 'vipro'): kept as sa-dvijaḥ, 'accompanied by brahmins'; reading it as 'saḥ dvijaḥ' would only repeat vipraḥ.
+- 10.80.45 'deha āvapanaṃ': kept as dehaḥ āvapanam ('the Veda-Brahman, source of blessings, is your body'); it could also be read dehe āvapanam ('in your body').
+- 10.83.10: 'triṇavahāny' was kept and read as 27 days. Regular sandhi would give 'triṇavāhāny', but the metre needs the short vowel.
+- 10.83.12: printed 'apakurutaḥ' is irregular (one expects 'apakurvataḥ'). It was taken as 'my brothers who were insulting him'.
+- 10.84.45: 'tanmahiṣyaḥ' could mean Vasudeva's wives or the kings' queens. I changed it from the kings' queens to Vasudeva's wives, going by the context of his consecration.
+- 10.86.20: 'kosalārṇāḥ' is read as Kosala plus a people or land called Arna; I am not sure of 'Arna'.
+- 10.86.48: the sense of 'anātmane svātmavibhaktamṛtyave' and 'sakāraṇākāraṇaliṅgam' depends on the commentary; the given rendering is plausible but I did not check it against a commentary text.
+- 10.87.23: 'vayam api te samāḥ samadṛśaḥ' is read as 'we who see alike are equal in your eyes'. 'te' could also refer to the women ('we are equal to them'), and the verb 'attained' may be meant to carry over to both groups.
+- 10.87.29: 'vihara udīkṣayā' is split in s: as 'vihare udīkṣayā' ('when you sport by a glance'). The construction is compressed and could be read differently.
+- 11.021 v.25: 'natānaviduṣaḥ' now split as natān aviduṣaḥ ('they who bow to the Veda'), not na tān, since 'na' would negate the rhetorical question. This follows my recollection of the Sridhara gloss, which I did not check against a copy.
+- 11.022 v.40: 'svapnaṃ manorathaṃ cetthaṃ prāktanaṃ na smaratyasau' is now read as 'he does not remember an earlier dream or daydream'. The Sanskrit is terse and allows other construals.
+- 11.12.12: 'svam ātmānam' is given as 'own selves' in English and 'own body' in Kannada; both readings are possible.
+- 11.13.7: 'tatkriyaḥ' can mean the body acts like that fire (producing knowledge that burns its own source); the existing rendering 'stilled by its own activity' was kept.
+- 11.14.10: printed 'svārthaṃ vā aiśvaryaṃ' is split in s: as 'vai' (a possible sandhi). Plain 'vā' (or) is also possible; left as the writer had it.
+- 11.15.4: 'prākāmyaṃ śrutadṛṣṭeṣu' is very terse. It is rendered as having one's wish in things heard of and seen; the traditional commentary takes it as the power to perceive and enjoy them.
+- 11.23.45: the print has 'hiraṇamayo', which looks like a slip for 'hiraṇmayo' (the metre also calls for the shorter form). The letters were left as printed.
+- 11.24.25 'yonir vaikārike saumya līyate manasīśvare': the referent of 'yoniḥ' is unclear (the sources of the senses, i.e. their deities, or something else). The existing rendering 'source of the senses' was left as it was.
+- 11.24.27 'vikalpāpāyalakṣaṇaḥ': rendered as 'marked by the ending of all distinctions'. It can also be read as 'known through the arising and dissolving of distinctions'.
+- 11.27.15: amāyinaḥ can be read with the first half or with bhaktasya. I now attach it to bhaktasya, the devotee who may use whatever comes to hand; this rests on my memory of the Sridhara gloss, which I did not check against a text.
+- 11.27.50: pūjāyātrotsavāśritān is masculine and does not agree with the neuter puṣpodyānāni; it may belong with the kṣetrāpaṇapuragrāmān of 11.27.51. The existing rendering (gardens for worship, processions and festivals) was left as it was.
+- 11.28.19: the print has 'hiraṇamayasya'; the expected form and metre call for 'hiraṇmayasya'. The chanting line keeps the printed letters and the s: line gives 'hiraṇmayasya'.
+- 11.28.37: the sense of 'vyarthenāpy arthavādo’yam' with 'abādhitam' is uncertain. The existing interpretation (the claim that the duality cannot be disproved is empty talk of the would-be learned) is kept.
+- 11.29.21: the syntax and sense are difficult (whether even a purposeless exertion, such as one from fear, becomes dharma when offered without desire). The existing reading is kept, with only the Kannada grammar fixed.
+- 11.3.29 'paricaryāṃ cobhayatra': the sense of 'ubhayatra' is unclear from the verse alone. I took it as service to both moving and unmoving beings (the Sridhara gloss as I recall it, not checked against a text), in place of the unintelligible 'in both directions'.
+- 11.3.47 'parātmanaḥ': I read it as the self distinct from the body (again the commentary sense from memory). The earlier meanings had 'one with the Supreme' in English and 'part of the Supreme' in Kannada.
+- 11.4.19 'abdhi-patitān' literally means fallen into the ocean, but the meanings say 'water'. I left it, since I recall the commentary explaining it as the Valakhilyas fallen into a cow's hoofprint of water.
+- 11.5.32 kṛṣṇavarṇaṃ tviṣākṛṣṇam: kept the writer's reading 'dark in hue, brilliant in radiance' (tviṣā akṛṣṇam). It can also be read as 'not dark in complexion', and traditions differ.
+- 11.6.9 sattvātmanām ṛṣabha: it may mean 'best of the pure' (as the meaning now has it) or 'the faith of pure-minded people', with ṛṣabha a vocative on its own. I left it unchanged.
+- 11.7.38 parātmatām: read with the traditional gloss 'being at others' disposal' (parādhīnatā); the plain compound could also mean 'being the Supreme Self', which does not fit the context as well.
+- 11.7.44 'mādhuryas tīrthabhūr ... mitram apām': the construction is loose. I kept 'friend of water' (that is, like water) who purifies people by sight, touch and praise.
+- 11.7.71 'śikṣu' is an unusual form. It is taken as locative plural of śic (net), matching śigbhiḥ in the same verse; the print is left as it is.
+- 111.2 verse 63: 'ayaṃ krīḍāsahāyas te 'nātho lālapyate janaḥ' is singular. It is rendered as the wives collectively, but it could be Mandodari referring to herself ('I, your partner in sport, am wailing'); left as written.
+- 111.2 verse 73: the print has 'nivṛttas tvatkṛtenārthaḥ so'yaṃ mūlaharo mahān', but the sense rendered ('this great ruin has come about through you') needs something like 'nirvṛttas tvatkṛte 'narthaḥ'. The s: line follows the print (arthaḥ) while the meanings read it as a calamity; left as written.
+- 118.1 @10: 'na kiñcid abhidhātavyā' says nothing should be said to her. The English adds 'harsh' as interpretation (left as is); the Kannada has no such word.
+- 119.1 @33: 'avāptadharmācaraṇaṃ yaśaś ca vipulaṃ tvayā ... śuśrūṣatā' is loose in construction. It is taken as 'by you, serving, the practice of dharma and great fame have been gained'.
+- 128.40: the third line 'ācacakṣe ’tha mantriṇām' repeats the end of 128.39, so the printed verse looks duplicated or misdivided.
+- 128.56-57: 'dharmātmānilaḥ' is taken as dharmātmā + Anila, a monkey's name not otherwise in this list. The reading may be for Nala or Nila.
+- 128.62: printed 'abhyaṣiñcaste' looks like a dropped anusvara for 'abhyaṣiñcaṃste'. The letters were left as printed, and the s: line reads 'abhyaṣiñcan te'.
+- 2.10.19 'jale vai tasya suciraṃ nirodhaḥ samajāyata': it is unclear whose suppression is meant. The singular 'tasya' was left as the writer's 'they (fire and speech) remained suppressed'; it may instead mean the Purusha's breath or faculty was held back in the water.
+- 2.10.2 'śrutenārthena cāñjasā': corrected to 'directly by scripture and indirectly by purport', following the traditional gloss as I recall it (not checked against the commentary text).
+- 2.10.23 'laghugurvoṣṇaśītatām': read as guru + oṣṇa (warm), and the s: line was changed from uṣṇa to oṣṇa. The print letters are unchanged.
+- 2.3.12: the print's 'yadā' is read here as yat + ā (ā-pratinivṛtta), following what I recall of Sridhara's gloss, not checked against a source. The s: line and meanings now take the Hari stories as the source of the knowledge.
+- 2.3.24: the construction 'na vikriyetātha yadā vikāro netre jalaṃ...' is loose. It is read as the heart that does not melt or show tears and horripilation when Hari's names are uttered.
+- 2.5.39: 'brahmalokaḥ sanātanaḥ' is kept literal ('the world of Brahman is eternal'). Commentators, as I recall, take it as Vaikuntha, distinct from Satyaloka at the head.
+- 2.7.25: the construction of 'viḍambita-kakubjuṣa ūḍha-hāsam' is hard (whether it describes Ravana's laughter or the quarters he rules). The existing reading was left as it was.
+- 2.7.28-29: verse 28's 'yad ... ajīvayat ... uccāṭayiṣyat' clauses have no clear main clause of their own (the link to 27 or 29 is uncertain). Both meanings now give 28 as complete statements.
+- 2.7.31 'bhayād varuṇasya pāśād': kept as 'from the fear of Varuna's noose'. It may instead mean two rescues, from danger (the serpent) and from Varuna's noose.
+- 3.1.15 'parakṛtya āste': read as para-kṛtye āste (working for the enemy), as the writer did; the printed form was left as is.
+- 3.10.13: 'prākṛto vaikṛtas tu yaḥ' may point to a further creation that is both primary and secondary (the Kumaras, verse 26), not only to the two classes among the nine.
+- 3.15.36 surahelanam: literally an offence against the gods (or the Lord); the English and Kannada render it as slighting the great, which I left as an interpretation.
+- 3.15.5 avyakta-yonaye: rendered 'whose source is the unmanifest'; it could also mean 'source of the unmanifest'. Left as written.
+- 3.16.21: the sense of 'punītaḥ śrīvatsalakṣma kim agāḥ' is difficult (whether the dust and the Shrivatsa purify him, and what 'kim agāḥ' asks); the existing reading was kept.
+- 3.16.23: 'yadihātmagopaṃ' is now split as 'yadi ha ātma-gopam' (it was 'yat iha'), to go with the following 'tarhi'; reading it as 'yat iha' is the other possibility.
+- 3.2.31 'apāyayad gāvas tat toyaṃ': 'gāvaḥ' is a nominative form where the sense needs 'them, the cows, to drink'; it looks like archaic usage rather than a misprint.
+- 3.2.7 'ajagareṇa': both meanings say 'serpent of time'; 'of time' is a traditional gloss that the verse itself does not state (left unchanged).
+- 3.26.54 'vāṇyā vahniḥ': it can be read as 'with speech, the god of fire' (kept) or 'from speech, the god of fire'.
+- 3.26.71-72: 'yathā ... vinā yena ... tam' runs across both verses. I closed 71 as a comparison with the Virat (me says 'It was just as with a sleeping man', mk ends 'ಇದೂ ಹಾಗೆಯೇ') and removed the 'so' from 72, because it wrongly made the meditation the second half of the simile.
+- 3.28.36: hetutvam api asati kartari ... svātman vidhatta is compressed. The sense kept (the causing of joy and sorrow, once seen in oneself, belongs to the unreal ego) follows the traditional reading as I understand it; I did not check a commentary.
+- 3.29.1-2: verse 1 has no main verb of telling, so the meanings supply 'you have described' and complete it with verse 2's 'as taught in Sankhya'.
+- 3.3.3: the print has 'samāhutā' with a short u; the sense 'summoned' calls for 'samāhūtā'. The letters are kept as printed.
+- 3.32.26: 'dṛśyādibhiḥ' can be split as dṛśya-ādi (seen and so on) or dṛśi-ādi (seer and so on). I changed s: to dṛśya-ādibhiḥ; both meanings already name seer and seen.
+- 3.32.29: the 'yathā' illustration (mahat becoming ego, jiva and cosmic egg) has no matching 'tathā' clause, so how it attaches to the verse before is my reading (mk now opens with 'ಹೇಗೆಂದರೆ').
+- 3.33.9: 'vācāviklavayā' is read as vācā aviklavayā (steady voice). The other split, vācā viklavayā (voice faltering with emotion), is also possible from the letters.
+- 3.4.8: 'tyaktapippalam' is rendered as 'had given up all food'. It may instead mean 'had given up sense enjoyments' (the commentarial reading as I recall it, not checked here). Left unchanged.
+- 3.7.16 'ātmamāyāyanaṃ ... viśvamūlaṃ na yadbahiḥ': the syntax is compressed. The existing reading ('apart from that Maya the universe has no root') was kept.
+- 3.8.10 'yannidrayāmīlitadṛṅ nyamīlayat': read as 'nidrayā amīlita-dṛk' (awareness not closed by sleep, yet he shut his eyes). Both meanings were changed to say this; the sense of 'yat' remains loose.
+- 3.9.13: the print has 'karhicid dhriyate na yatra'; 'mriyate' would be the expected word for 'never perishes'. The meaning given (never perishes) was kept.
+- 3.9.3: 'nātaḥ paraṃ ... yad bhavataḥ svarūpam' may mean that the Lord's true nature is not different from this form, rather than 'nothing higher than this form' as rendered.
+- 4.1.36 so'nyajanmani dahrāgniḥ: it is read as Agastya being the digestive fire in another birth; the verse gives no verb to say whether that birth is earlier or later.
+- 4.1.57 dṛśyāt ... vilokanena: read as a wish ('may he look upon us'); the construction is compressed and the form is unusual.
+- 4.19.35 'deveṣu duravagrahaḥ': kept as stubbornness among the gods that is hard to check (Indra's obstinacy); the phrase can be construed in other ways.
+- 4.2.21 etan martyam uddiśya: read as 'taking the side of this mortal (Daksha)'; it could also mean 'with regard to the mortal body'.
+- 4.2.22 vitanute is indicative although it sits inside Nandishvara's curse; kept as a statement, and the Kannada now matches the English.
+- 4.22.31 'bhraśyaty anu smṛtiś cittaṃ': the syntax of smṛtiḥ with cittam is unclear; read as 'the mind's memory falls away after it'.
+- 4.23.11 'tadanu saṃsmaraṇānupūrtyā': can be taken as 'then, by constant remembrance' (tadanu) or 'by constant remembrance of Him' (tat + anusaṃsmaraṇa); the existing 'then' reading and split were kept.
+- 4.23.20 'cāraṣadehayātrayā': read as ārṣa (the sages' way of living), expanded to 'āraṣa' as the metre requires; the printed letters were left as they are.
+- 4.24.36 'paramahaṃsāya': the existing meaning takes haṃsa as the sun ('who shines as the sun'), a commentarial sense that the words alone do not require; it was kept.
+- 4.29.85 'evaṃ striyā''śramaḥ puṃsaś chinno': the construction is unclear; kept as the person's household life with the woman being cut away.
+- 4.3.21 pūruṣa-buddhi-sākṣiṇām: the sense (those who witness the mind's workings, as against those absorbed in the Supreme) rests on interpretation; the existing rendering was left.
+- 4.30.28 'etāvattvaṃ hi vibhubhir bhāvyaṃ': unsure of the sense of 'etāvat tvam'; the meaning leaves 'tvam' unexpressed.
+- 4.30.48 'ajanyajanayonijaḥ': now split as 'ajani ajana-yoni-jaḥ' ('Daksha, son of the unborn-born Brahma, was born'), in place of 'ajanya-jana-yoni-jaḥ'.
+- 5.1.36: the sense of 'devarṣicaraṇānuśayanānupatita' is compressed. 'Contact with the gunas that came upon him even after taking refuge at Narada's feet' is plausible but not certain. Left as written.
+- 5.1.41: 'bhaumaṃ' is rendered as the nether worlds; it could also mean earthly glory, which would overlap with 'mānuṣaṃ'. Left as written.
+- 5.17.16 'strīgaṇārbudasahasraiḥ': the English 'thousands of millions' is loose if arbuda is taken as a hundred million; the Kannada keeps 'arbuda', and both were left unchanged.
+- 5.17.9 'haimakūṭāni': unsure whether it means snowy peaks (as rendered) or the peaks of a mountain named Himakuta.
+- 5.18.21: 'sākhilakāmalampaṭā' literally suggests a woman eager for all desires. The existing rendering 'gains all that can be desired' follows the traditional gloss as I recall it (not checked against a commentary), so the sense is not certain.
+- 5.18.8: 'abhayam abhayam ātmani bhūyiṣṭhā' is compressed. It is kept as a prayer for fearlessness in the mind, reading bhūyiṣṭhāḥ as a second-person benedictive.
+- 5.26.29: the syntax of who is punished (a soma-drinking kshatriya or vaishya, a brahmana, a wife, one under a vow) is ambiguous; the writer's reading was left as it was.
+- 5.6.15: 'yogamāyāḥ ... kṛtaprayatnāḥ' can mean powers that yogis strive after (as translated) or powers that themselves strove to serve him and were still rejected. I left it as written.
+- 5.6.1: the printed text is only the tail of a sentence ('kleśadāni bhavitum arhanti yadṛcchayopagatāni'). The start of the question (its subject and probably a negative) is missing, so the meaning stays partial, with '...'.
+- 5.6.3: the script requires a '/' in the printed half-line 'hyanavasthite', so it is chanted as 'hya / navasthite'. The letters are right, but the pada break is artificial.
+- 6.12.33 'yo jyotiṣāmayane vārtrahatye' is terse. I kept the existing sense that the head fell after as many days as the luminaries' two courses take, at the time fit for Vritra's death.
+- 6.12.7 'jayaḥ sadaikatra na' is compressed. I read it as: aggressors may win at times, but victory does not always stay on one side; only the Lord always wins. The meanings were changed to say this.
+- 6.13.20 'tvāṣṭravadhaḥ': in context this should be the slaying of Vritra, though Vishvarupa was also Tvashta's son. The meanings keep the literal 'Tvashta's son' and do not name either.
+- 6.14.18 'naradevāhitādhayaḥ': can be read as vocative 'naradeva' plus 'āhitādhayaḥ', or as one compound (cares placed on the king); left as written.
+- 6.15.15 'hiraṇyanābhaḥ kausalyaḥ': read as one person, Hiranyanabha of Kosala (as in Prashna Upanishad 6.1); the first writer had listed two names.
+- 6.16.24 'sthāneṣu tad draṣṭrapadeśam eti': taken as 'in waking and other states it is That which gets the name of seer'; what 'tat' refers to depends on the commentary.
+- 6.16.53 'svapna utthitaḥ': kept the writer's reading (svapne utthitaḥ, 'rising within the dream'); 'having woken from the dream' is another possible sense.
+- 6.16.57 'yad etad vismṛtaṃ puṃso madbhāvaṃ bhinnam ātmanaḥ': the syntax is compressed. I took it as 'forgetting my nature, one holds oneself separate from it' and revised me/mk to match.
+- 6.19.27 'virūpā virujā vimucyate ya āmayāvī': the role of 'virujā' is unclear; the meanings give only the ill person being freed from disease.
+- 6.4.27: the syntax of 'svaśaktibhir navabhiś ca trivṛdbhiḥ' is commentary-dependent. The writer's reading (the Lord hidden in the heart, covered by his nine powers and the threefold gunas) was kept.
+- 6.4.32: the sense of the Yoga/Sankhya verse (who says 'it is' and who 'it is not', and what is common to both) is compressed. The writer's rendering was kept.
+- 6.5.20: 'tad-anurūpāya' and 'guṇa-viśrambhī upakramet' are terse. The reading 'act in keeping with the scripture while trusting the gunas' is plausible but not certain.
+- 7.10.40 'yathā yathā bhagavato bhaktyā paramayābhidā': the correlative is incomplete. It is read as 'just as devotees attain likeness through undivided devotion, so the kings did by thinking of him', which supplies the first half.
+- 7.10.68 'vimānaśatasaṅkulāḥ' agrees grammatically with the drums or with the gods and sages of verse 69. The meaning keeps the existing reading, a sky crowded with celestial cars where drums sounded.
+- 7.11.1 'mahattamāgraṇya urukramātmanaḥ': 'agraṇyaḥ' may qualify Yudhishthira (as rendered) or, as genitive of agraṇī, Prahlada; left unchanged.
+- 7.11.17 'ṛte rājanyam āpatsu sarveṣām api sarvaśaḥ': now rendered as 'all except the kshatriya may follow any of these occupations'; the exact scope of the exception is unclear from the verse alone (a commentary may limit it to accepting gifts).
+- 7.12.26-27: 'vayasi' stands where Vishnu is expected (rendered Vishnu) and 'sparśam adhyātmani tvacam' where Vayu is expected (rendered wind); both renderings rest on context, not the literal words.
+- 7.15.52: the print has singular 'saṃskṛto dvijaḥ' with the plural-looking verb 'juhvati'. It is left as printed and translated as singular.
+- 7.15.57 'tvayaṃ svayam': I changed the meaning from 'this Reality itself' to 'the knower himself', taking it to continue verse 56. This is from my memory of Śrīdhara's reading, not checked against a commentary.
+- 7.6.26: the meaning follows the draft (the truth of all these Vedic subjects lies in offering oneself to the Supreme). As I recall the traditional gloss, without checking it, the sense is conditional: they are true only if they lead to that self-offering.
+- 7.9.13: 'na codvijantaḥ' is uncertain. It is now read as 'Brahma and the others, now frightened, are your obedient servants, not like us demons' (before: 'not hostile to you').
+- 7.9.17: the print has 'viyoga-sayoga'; 'saṃyoga' (with anusvara) is expected. The letters were left as printed, and it was read as 'meeting what is not dear'.
+- 7.9.31: the sense of 'vasu-kāla-vad aṣṭi-tarvoḥ' is unsure. The existing reading, 'as seed and tree are both earth', was kept and leaves 'kāla' unrendered.
+- 8.24.44 niyuta-yojanaḥ: rendered as a million yojanas (ten lakh), but some commentarial usage takes niyuta as one lakh; I left it unchanged.
+- 8.7.30 'chandomayo deva ṛṣiḥ purāṇaḥ': changed ṛṣiḥ from 'ancient seer' to 'ancient Veda'. This relies on my recollection of the traditional gloss, which I did not check against a source.
+- 8.7.32 kāla-gara: left as 'the deadly poison' (ಕಾಲವಿಷ), but it may mean Kala (Death) and poison separately, since Shiva has not yet drunk the Halahala at this point.
+- 8.8.21, 'na hi dvitīyo guṇasaṅgavarjitaḥ': the sense is unsure. I kept 'one free from attachment to the qualities takes no companion'; it could also mean 'there is no second being free from that attachment'.
+- 8.8.4, 'haran bhagavato mahim': 'mahim' is an odd form for 'glory'. It is kept as printed and read as the glory of the Lord Shiva's white mountain.
+- 8.9.17, 'karabhorur' is printed with a short u where 'karabhorūr' is expected. The letters are unchanged, and the s: line now follows the print (karabha-ūruḥ).
+- 9.1.39: 'tava gotrajaḥ' (literally 'born in your gotra') is rendered as 'born in your line of followers' / 'of your disciple line'. This is an interpretation I left as written.
+- 9.11.33 'vāsomaṇigaṇāṃśukaiḥ': I read it as garments, clusters of gems and silks (the draft had 'rays' of gems). The compound could be divided differently.
+- 9.12.4 'śiṣyaḥ kausalya ādhyātmaṃ': I moved 'of Kosala' from Yajnavalkya to Jaimini's disciple Hiranyanabha (cf. 12.6 'hiraṇyanābhaḥ kauśalyaḥ'). Some translations give it to Yajnavalkya, so this is open.
+- 9.14.20: the sense of 'cyavate ha riraṃsayā' is unsure. It is rendered as mind and eyes losing composure with longing; it could also be read with a negative sense, that they never leave his chest.
+- 9.15.15: the print has 'kṛteṃ’hasi'; the avagraha and anusvara look transposed (expected 'kṛte ’ṃhasi'). Letters left as printed; the split 'kṛte aṃhasi' is correct.
+- 9.15.22: 'strīṇāṃ samakṣaṃ' may go with the offence (current rendering) or with the seizure, 'seized before the women'.
+- 9.2.17: the job text prints 'sumatirb - ¦ hūtajyotis', breaking 'bhūtajyotiḥ' across the half-verse mark. The reading is sumatiḥ + bhūtajyotiḥ, and the output places the break before 'bhūta'.
+- 9.2.32: 'prādāya vidyāṃ' is rendered 'having received the knowledge from his father'. The sense requires receiving, but pra-ā-dā more naturally reads as giving, so I remain unsure.
+- 9.20.22 retodhāḥ putro nayati: kept 'a son born of one's seed saves his father'. retodhāḥ may instead refer to the father(s) whom the son rescues from Yama's abode.
+- 9.20.27 trayastriṃśacchataṃ: changed from 3,300 to 133 horses, since 133 = 55 + 78 from 9.20.25-26. I recall Śrīdhara and the Gita Press reading it this way but did not check either; some translations give 3,300.
+- 9.20.31 prāṇibhiḥ: kept 'brought the women back along with their offspring'. The sense of prāṇibhiḥ here (offspring, companions or other beings) is uncertain.
+- 9.4.56 'pare 'nye 'pyaja-jīva-kośāḥ': read as these and other universes, each the sheath of a Brahma-jiva. The construal of 'anye api' is not certain.
+- 9.5.2 'tasya sodyamanaṃ': read as saḥ + udyamanam with irregular (arsha) double sandhi. The print is left as it stands.
+- 9.5.22 'brahmalokam ahaitukam': read as Brahma's world, free of selfish motives. It may instead mean the world free of dry reasoning (haituka).
+- SB 3.24.29 'helanaṃ na gaṇayya naḥ': the writer reads it as the Lord disregarding the slight to himself; it could also mean overlooking our disrespect or neglect. Left as written.
+- SB 3.24.34 'tvayāvatīrṇārṇa utāptakāmaḥ': taken as avatīrṇa-ṛṇaḥ ('through you my debts are paid'). The sense fits, but the form is unusual and worth a second look.
+- SB 7.2.20: 'vadhūḥ' stands where a vocative is expected ('he vadhūḥ'). It is left as printed and read as 'sister-in-law' (Kannada now 'ತಮ್ಮನ ಹೆಂಡತಿಯೇ').
+- SB 7.2.42 (second half): 'yathaudakaiḥ pārthiva-taijasaiḥ janaḥ' may mean 'just as things made of water, earth and fire perish, so does the body'. The current rendering, that the body itself is made of these, was left unchanged.
+- SB 8.12.11: 'tadātmakatayāvagamo 'varuntse' can be read as knowing or pervading; the existing meanings (as knowledge you comprehend and, as the self of all, pervade everything) were kept.
+- SB 8.12.5: the syntax of 'yan madhyam idam anyad aham bahiḥ, yato 'vyayasya naitāni' is compressed; the existing reading (these arise from you, but do not belong to you, the imperishable) was kept.

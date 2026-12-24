@@ -53,7 +53,7 @@ s: tataḥ nirgatya sahasā kaviḥ āṅgirasaḥ prabhuḥ // āyayau sva-gṛ
 me: Then the wise and mighty son of Angiras, who knew how pride of wealth corrupts, left at once and went silently to his home.
 mk: ಆಗ ಐಶ್ವರ್ಯಮದದಿಂದ ಉಂಟಾಗುವ ವಿಕಾರವನ್ನು ತಿಳಿದಿದ್ದ, ಜ್ಞಾನಿಯೂ ಸಮರ್ಥನೂ ಆದ ಆಂಗಿರಸನು ತಕ್ಷಣ ಹೊರಟು ಮೌನವಾಗಿ ತನ್ನ ಮನೆಗೆ ಹೋದನು.
 @ 10
-tar_hyeva pratibudhye_ndro / guru_helana_mātmanaḥ |
+tarhyeva pratibudhye_ndro / guru_helana_mātmanaḥ |
 garhayā_māsa sadasi / svaya_mātmāna_mātmanā ||
 s: tarhi eva pratibudhya indraḥ guru-helanam ātmanaḥ // garhayāmāsa sadasi svayam ātmānam ātmanā
 me: At that very moment Indra realised that he had slighted his guru, and there in the assembly he himself reproached himself.
@@ -119,10 +119,9 @@ s: tān tathā abhyarditān vīkṣya bhagavān ātma-bhūḥ ajaḥ // kṛpay�
 me: Seeing them so sorely afflicted, the revered Brahma, the self-born and unborn god, spoke with great compassion, consoling them.
 mk: ಅವರು ಹೀಗೆ ಪೀಡಿತರಾಗಿರುವುದನ್ನು ನೋಡಿ, ಸ್ವಯಂಭೂ ಮತ್ತು ಅಜನಾದ ಭಗವಾನ್ ಬ್ರಹ್ಮದೇವನು ಅತ್ಯಂತ ಕರುಣೆಯಿಂದ ಅವರನ್ನು ಸಂತೈಸುತ್ತಾ ಹೇಳಿದನು:
 @ 21
-brahmo/vāca
 aho bata sura_śreṣṭhā / hyabhadraṃ vaḥ kṛtaṃ mahat |
 brahmiṣṭhaṃ brāhmaṇaṃ dānta/maiśvaryān_nā_bhyanandata ||
-s: brahmā uvāca // aho bata sura-śreṣṭhāḥ hi abhadram vaḥ kṛtam mahat // brahmiṣṭham brāhmaṇam dāntam aiśvaryāt na abhyanandata
+s: aho bata sura-śreṣṭhāḥ hi abhadram vaḥ kṛtam mahat // brahmiṣṭham brāhmaṇam dāntam aiśvaryāt na abhyanandata
 me: Brahma said: Alas, best of the gods, you have done a great wrong; out of pride in your power you did not honour a self-controlled brahmin devoted to Brahman.
 mk: ಬ್ರಹ್ಮನು ಹೇಳಿದನು: ಅಯ್ಯೋ ದೇವಶ್ರೇಷ್ಠರೇ, ನೀವು ದೊಡ್ಡ ತಪ್ಪು ಮಾಡಿದ್ದೀರಿ; ಐಶ್ವರ್ಯಮದದಿಂದ ಬ್ರಹ್ಮನಿಷ್ಠನೂ ಜಿತೇಂದ್ರಿಯನೂ ಆದ ಬ್ರಾಹ್ಮಣನನ್ನು ಗೌರವಿಸಲಿಲ್ಲ.
 @ 22
@@ -185,7 +184,7 @@ tasmāt pitṝṇā_mārtānā/mārtiṃ para_parābhavam |
 tapasā_panayaṃs_tāta / sandeśaṃ kartu_marhasi ||
 s: tasmāt pitṝṇām ārtānām ārtim para-parābhavam // tapasā apanayan tāta sandeśam kartum arhasi
 me: So, dear one, you should do as we ask, and by your austerity remove the distress of your suffering elders, our defeat at the hands of our enemies.
-mk: ಆದ್ದರಿಂದ ವತ್ಸನೇ, ಶತ್ರುಗಳಿಂದಾದ ಸೋಲಿನಿಂದ ದುಃಖಿತರಾದ ಪಿತೃಸಮಾನರಾದ ನಮ್ಮ ಸಂಕಟವನ್ನು ನಿನ್ನ ತಪಸ್ಸಿನಿಂದ ಹೋಗಲಾಡಿಸಿ, ನಮ್ಮ ಕೋರಿಕೆಯನ್ನು ನೆರವೇರಿಸಬೇಕು.
+mk: ಆದ್ದರಿಂದ ವತ್ಸನೇ, ಶತ್ರುಗಳಿಂದಾದ ಸೋಲಿನಿಂದ ದುಃಖಿತರೂ ಪಿತೃಸಮಾನರೂ ಆದ ನಮ್ಮ ಸಂಕಟವನ್ನು ನಿನ್ನ ತಪಸ್ಸಿನಿಂದ ಹೋಗಲಾಡಿಸಿ, ನೀನು ನಮ್ಮ ಕೋರಿಕೆಯನ್ನು ನೆರವೇರಿಸಬೇಕು.
 @ 32
 vṛṇīmahe tvo_pādhyāyaṃ / brahmiṣṭhaṃ brāhmaṇaṃ gurum |
 yathā_ñjasā vijeṣyāmaḥ / sapatnāṃs_tava tejasā ||
@@ -196,14 +195,14 @@ mk: ಬ್ರಹ್ಮನಿಷ್ಠ ಬ್ರಾಹ್ಮಣನೂ ಗುರ�
 na garhayanti hyartheṣu / yaviṣṭhā_ṅghryabhivādanam |
 chandobhyo_’nyatra na brahman / vayo jyaiṣṭhyasya kāraṇam ||
 s: na garhayanti hi artheṣu yaviṣṭha-aṅghri-abhivādanam // chandobhyaḥ anyatra na brahman vayaḥ jyaiṣṭhyasya kāraṇam
-me: People do not find fault with bowing at the feet of a younger person when there is good purpose. Seniority rests on nothing but the Veda, O brahmin; age is not its cause.
-mk: ಕಾರ್ಯವಿರುವಾಗ ಕಿರಿಯವನ ಪಾದಗಳಿಗೆ ನಮಸ್ಕರಿಸುವುದನ್ನು ಯಾರೂ ನಿಂದಿಸುವುದಿಲ್ಲ. ಬ್ರಾಹ್ಮಣನೇ, ವೇದಜ್ಞಾನವಲ್ಲದೆ ಬೇರೆ ಯಾವುದರಿಂದಲೂ ಹಿರಿತನವಿಲ್ಲ; ವಯಸ್ಸು ಅದಕ್ಕೆ ಕಾರಣವಲ್ಲ.
+me: People do not find fault with bowing at the feet of a younger person when there is good purpose. O brahmin, age makes a person senior only in matters outside the Veda, not where the Veda is concerned.
+mk: ಕಾರ್ಯವಿರುವಾಗ ಕಿರಿಯವನ ಪಾದಗಳಿಗೆ ನಮಸ್ಕರಿಸುವುದನ್ನು ಯಾರೂ ನಿಂದಿಸುವುದಿಲ್ಲ. ಬ್ರಾಹ್ಮಣನೇ, ವೇದದ ವಿಷಯವನ್ನು ಬಿಟ್ಟು ಬೇರೆ ವಿಷಯಗಳಲ್ಲಿ ಮಾತ್ರ ವಯಸ್ಸು ಹಿರಿತನಕ್ಕೆ ಕಾರಣ; ವೇದದ ವಿಷಯದಲ್ಲಿ ಅಲ್ಲ.
 @ 34
 abhyarthitaḥ sura_gaṇaiḥ / paurohitye mahā_tapāḥ |
 sa viśva_rūpas_tā_nāha / prasannaḥ ślakṣṇayā girā ||
 s: abhyarthitaḥ sura-gaṇaiḥ paurohitye mahā-tapāḥ // saḥ viśva-rūpaḥ tān āha prasannaḥ ślakṣṇayā girā
 me: Asked by the hosts of gods to be their priest, the great ascetic Vishvarupa was pleased and spoke to them in gentle words.
-mk: ದೇವತೆಗಳು ಪುರೋಹಿತನಾಗಬೇಕೆಂದು ಬೇಡಿಕೊಂಡಾಗ, ಮಹಾತಪಸ್ವಿಯಾದ ವಿಶ್ವರೂಪನು ಪ್ರಸನ್ನನಾಗಿ ಮೃದುವಾದ ಮಾತಿನಿಂದ ಅವರಿಗೆ ಹೇಳಿದನು.
+mk: ದೇವತೆಗಳು ತಮಗೆ ಪುರೋಹಿತನಾಗಬೇಕೆಂದು ಬೇಡಿಕೊಂಡಾಗ, ಮಹಾತಪಸ್ವಿಯಾದ ವಿಶ್ವರೂಪನು ಪ್ರಸನ್ನನಾಗಿ ಮೃದುವಾದ ಮಾತಿನಿಂದ ಅವರಿಗೆ ಹೇಳಿದನು.
 @ 35
 vigarhitaṃ dharma_śīlair/brahma_varca upavyayam |
 kathaṃ nu madvidho nāthā loke_śair_abhiyācitam| / |pratyākhyāsyati tac_chiṣyaḥ sa eva svārtha ucyate ||

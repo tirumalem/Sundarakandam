@@ -49,9 +49,9 @@ mk: ಸತ್ಯ, ದಯೆ, ತಪಸ್ಸು, ಶುಚಿತ್ವ, ಸಹ�
 @ 9
 santoṣaḥ samadṛk sevā / grāmye_ho_paramaḥ śanaiḥ |
 nṛṇāṃ viparyaye_he_kṣā / maunam_ātma_vimarśanam ||
-s: santoṣaḥ samadṛk sevā grāmya-īhā uparamaḥ śanaiḥ // nṛṇām viparyaya-īhā īkṣā maunam ātma-vimarśanam
+s: santoṣaḥ samadṛk-sevā grāmya-īhā-uparamaḥ śanaiḥ // nṛṇām viparyaya-īhā-īkṣā maunam ātma-vimarśanam
 me: contentment, service to those who see all alike, gradual withdrawal from worldly pursuits, observing how the efforts of people bring the opposite result, silence, reflection on the self,
-mk: ಸಂತೋಷ, ಸಮದರ್ಶಿಗಳ ಸೇವೆ, ಲೌಕಿಕ ಚಟುವಟಿಕೆಗಳಿಂದ ಕ್ರಮೇಣ ನಿವೃತ್ತಿ, ಮನುಷ್ಯರ ಪ್ರಯತ್ನಗಳು ವಿಪರೀತ ಫಲ ನೀಡುವುದನ್ನು ಗಮನಿಸುವುದು, ಮೌನ, ಆತ್ಮವಿಚಾರ,
+mk: ಸಂತೋಷ, ಸಮದರ್ಶಿಗಳ ಸೇವೆ, ಲೌಕಿಕ ಚಟುವಟಿಕೆಗಳಿಂದ ಕ್ರಮೇಣ ನಿವೃತ್ತಿ, ಮನುಷ್ಯರ ಪ್ರಯತ್ನಗಳು ವಿರುದ್ಧ ಫಲ ನೀಡುವುದನ್ನು ಗಮನಿಸುವುದು, ಮೌನ, ಆತ್ಮವಿಚಾರ,
 @ 10
 annādyā_deḥ saṃvibhāgo / bhūtebhyaś_ca yathā_rhataḥ |
 teṣv_ātma_devatā_buddhiḥ / sutarāṃ nṛṣu pāṇḍava ||
@@ -82,7 +82,7 @@ viprasyā_dhyayanā_dīni / ṣaḍ_anyasyā_pratigrahaḥ |
 rājño vṛttiḥ prajā_goptur/aviprād vā karā_dibhiḥ ||
 s: viprasya adhyayana-ādīni ṣaṭ anyasya apratigrahaḥ // rājñaḥ vṛttiḥ prajā-goptuḥ aviprāt vā kara-ādibhiḥ
 me: A brahmana has six duties, beginning with study; the next, the kshatriya, has these except the accepting of gifts. The livelihood of a king who protects his people comes from taxes and the like taken from those who are not brahmanas.
-mk: ಬ್ರಾಹ್ಮಣನಿಗೆ ಅಧ್ಯಯನ ಮೊದಲಾದ ಆರು ಕರ್ಮಗಳು; ಮುಂದಿನವನಾದ ಕ್ಷತ್ರಿಯನಿಗೆ ದಾನ ಸ್ವೀಕಾರವಿಲ್ಲ. ಪ್ರಜೆಗಳನ್ನು ರಕ್ಷಿಸುವ ರಾಜನ ಜೀವನವು ಬ್ರಾಹ್ಮಣರಲ್ಲದವರಿಂದ ಪಡೆಯುವ ತೆರಿಗೆ ಮೊದಲಾದವುಗಳಿಂದ ನಡೆಯಬೇಕು.
+mk: ಬ್ರಾಹ್ಮಣನಿಗೆ ಅಧ್ಯಯನ ಮೊದಲಾದ ಆರು ಕರ್ಮಗಳು; ಮುಂದಿನವನಾದ ಕ್ಷತ್ರಿಯನಿಗೆ ದಾನ ಸ್ವೀಕಾರವನ್ನು ಬಿಟ್ಟು ಉಳಿದ ಕರ್ಮಗಳು. ಪ್ರಜೆಗಳನ್ನು ರಕ್ಷಿಸುವ ರಾಜನ ಜೀವನವು ಬ್ರಾಹ್ಮಣರಲ್ಲದವರಿಂದ ಪಡೆಯುವ ತೆರಿಗೆ ಮೊದಲಾದವುಗಳಿಂದ ನಡೆಯಬೇಕು.
 @ 15
 vaiśyas_tu vārtā_vṛttiś_ca / nityaṃ brahma_kulā_nugaḥ |
 śūdrasya dvija_śuśrūṣā / vṛttiś_ca svāmino bhavet ||
@@ -99,8 +99,8 @@ mk: ವಿವಿಧ ಬಗೆಯ ಕೃಷಿಯೇ ಮೊದಲಾದ ವಾರ
 jaghanyo no_ttamāṃ vṛttim/anāpadi bhajen_naraḥ |
 ṛte rājanyam_āpatsu / sarveṣām_api sarvaśaḥ ||
 s: jaghanyaḥ na uttamām vṛttim anāpadi bhajet naraḥ // ṛte rājanyam āpatsu sarveṣām api sarvaśaḥ
-me: Except in times of distress, a man of a lower class should not take up the occupation of a higher one; in times of distress all may follow all occupations, except that of the kshatriya.
-mk: ಆಪತ್ಕಾಲವಲ್ಲದಿದ್ದಾಗ ಕೆಳವರ್ಗದ ಮನುಷ್ಯನು ಮೇಲ್ವರ್ಗದ ವೃತ್ತಿಯನ್ನು ಅವಲಂಬಿಸಬಾರದು; ಆಪತ್ಕಾಲದಲ್ಲಿ ಕ್ಷತ್ರಿಯನದನ್ನು ಬಿಟ್ಟು ಎಲ್ಲ ವೃತ್ತಿಗಳನ್ನೂ ಎಲ್ಲರೂ ಅನುಸರಿಸಬಹುದು.
+me: Except in times of distress, a man of a lower class should not take up the occupation of a higher one; in times of distress all, except the kshatriya, may follow any of these occupations.
+mk: ಆಪತ್ಕಾಲವಲ್ಲದಿದ್ದಾಗ ಕೆಳವರ್ಗದ ಮನುಷ್ಯನು ಮೇಲ್ವರ್ಗದ ವೃತ್ತಿಯನ್ನು ಅವಲಂಬಿಸಬಾರದು; ಆಪತ್ಕಾಲದಲ್ಲಿ ಕ್ಷತ್ರಿಯನನ್ನು ಬಿಟ್ಟು ಉಳಿದೆಲ್ಲರೂ ಎಲ್ಲ ವೃತ್ತಿಗಳನ್ನೂ ಅನುಸರಿಸಬಹುದು.
 @ 18
 ṛtā_mṛtābhyāṃ jīveta / mṛtena pramṛtena vā |
 satyā_nṛtābhyāṃ jīveta / na śva_vṛttyā kathañcana ||
@@ -137,7 +137,7 @@ deva_gurv_acyute bhaktis/tri_varga_paripoṣaṇam |
 āstikyam_udyamo nityaṃ / naipuṇaṃ vaiśya_lakṣaṇam ||
 s: deva-guru-acyute bhaktiḥ tri-varga-paripoṣaṇam // āstikyam udyamaḥ nityam naipuṇam vaiśya-lakṣaṇam
 me: Devotion to the gods, the teacher and Vishnu, the nurturing of dharma, wealth and desire, faith, constant effort and skill are the marks of a vaishya.
-mk: ದೇವತೆಗಳು, ಗುರು ಮತ್ತು ಅಚ್ಯುತನಲ್ಲಿ ಭಕ್ತಿ, ಧರ್ಮ, ಅರ್ಥ, ಕಾಮಗಳ ಪೋಷಣೆ, ಆಸ್ತಿಕತೆ, ನಿತ್ಯ ಉದ್ಯಮ ಮತ್ತು ನೈಪುಣ್ಯ: ಇವು ವೈಶ್ಯನ ಲಕ್ಷಣಗಳು.
+mk: ದೇವತೆಗಳು, ಗುರು ಮತ್ತು ಅಚ್ಯುತನಲ್ಲಿ ಭಕ್ತಿ, ಧರ್ಮ, ಅರ್ಥ, ಕಾಮಗಳ ಪೋಷಣೆ, ಆಸ್ತಿಕತೆ, ನಿತ್ಯ ಪ್ರಯತ್ನಶೀಲತೆ ಮತ್ತು ನೈಪುಣ್ಯ: ಇವು ವೈಶ್ಯನ ಲಕ್ಷಣಗಳು.
 @ 24
 śūdrasya sannatiḥ śaucaṃ / sevā svāminy_amāyayā |
 amantra_yajño hy_asteyaṃ / satyaṃ go_vipra_rakṣaṇam ||
@@ -203,10 +203,10 @@ evaṃ kāmā_śayaṃ cittaṃ / kāmānām_ati_sevayā |
 virajyeta yathā rājan/nā_gnivat kāma_bindubhiḥ ||
 s: evam kāma-āśayam cittam kāmānām ati-sevayā // virajyeta yathā rājan na agnivat kāma-bindubhiḥ
 me: In the same way, O king, the mind, a home of desires, may grow weary of them through abundant enjoyment, but not through mere drops of pleasure, just as with fire.
-mk: ರಾಜನೇ, ಹಾಗೆಯೇ ಕಾಮಗಳ ನೆಲೆಯಾದ ಮನಸ್ಸು ಭೋಗಗಳ ಅತಿಯಾದ ಸೇವನೆಯಿಂದ ವಿರಕ್ತವಾಗಬಹುದು; ಆದರೆ ಅಗ್ನಿಯಂತೆ, ಭೋಗದ ಹನಿಗಳಿಂದ ಅಲ್ಲ.
+mk: ರಾಜನೇ, ಹಾಗೆಯೇ ಕಾಮಗಳ ನೆಲೆಯಾದ ಮನಸ್ಸು ಭೋಗಗಳ ಅತಿಯಾದ ಸೇವನೆಯಿಂದ ವಿರಕ್ತವಾಗಬಹುದು; ಆದರೆ ಅಗ್ನಿಯ ವಿಷಯದಲ್ಲಿ ಹೇಗೋ ಹಾಗೆ, ಭೋಗದ ಹನಿಗಳಿಂದ ಮಾತ್ರ ಅದು ವಿರಕ್ತವಾಗುವುದಿಲ್ಲ.
 @ 35
 yasya yal_lakṣaṇaṃ proktaṃ / puṃso varṇā_bhivyañjakam |
 yad_anyatrā_pi dṛśyeta / tat tenai_va vinirdiśet ||
 s: yasya yat lakṣaṇam proktam puṃsaḥ varṇa-abhivyañjakam // yat anyatra api dṛśyeta tat tena eva vinirdiśet
 me: If the mark stated as showing a person's class is seen in someone of another class, he should be designated by that very class.
-mk: ಯಾವ ಮನುಷ್ಯನ ವರ್ಣವನ್ನು ಸೂಚಿಸುವ ಯಾವ ಲಕ್ಷಣವನ್ನು ಹೇಳಲಾಗಿದೆಯೋ, ಅದು ಬೇರೆಯವನಲ್ಲಿಯೂ ಕಂಡುಬಂದರೆ, ಅವನನ್ನು ಅದೇ ವರ್ಣದವನೆಂದು ಗುರುತಿಸಬೇಕು.
+mk: ಮನುಷ್ಯನ ವರ್ಣವನ್ನು ಸೂಚಿಸುವುದೆಂದು ಹೇಳಲಾದ ಲಕ್ಷಣವು ಬೇರೆ ವರ್ಣದವನಲ್ಲಿಯೂ ಕಂಡುಬಂದರೆ, ಅವನನ್ನು ಆ ಲಕ್ಷಣವು ಸೂಚಿಸುವ ವರ್ಣದವನೆಂದೇ ಗುರುತಿಸಬೇಕು.
