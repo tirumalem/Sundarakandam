@@ -6,7 +6,7 @@ me: Then, struck by Rama's arrow, Vali, fierce in battle, suddenly fell like a t
 mk: ಆಗ ರಾಮನ ಬಾಣದಿಂದ ಹೊಡೆಯಲ್ಪಟ್ಟ, ಯುದ್ಧದಲ್ಲಿ ಕಠೋರನಾದ ವಾಲಿಯು ಕಡಿದ ಮರದಂತೆ ತಟ್ಟನೆ ಬಿದ್ದನು.
 @ 2
 sa bhūmau nyasta_sarvāṅgas/tapta_kāñcana_bhūṣaṇaḥ |
-apatad deva_rājasya / mukta_raśmiriva dhvajaḥ ||
+apatad deva_rājasya / mukta_raśmi_riva dhvajaḥ ||
 s: saḥ bhūmau nyasta-sarva-aṅgaḥ tapta-kāñcana-bhūṣaṇaḥ // apatat deva-rājasya mukta-raśmiḥ iva dhvajaḥ
 me: Adorned with ornaments of refined gold, he fell with all his limbs stretched on the ground, like the banner of the king of the gods when its cords are let go.
 mk: ಪುಟವಿಟ್ಟ ಚಿನ್ನದ ಆಭರಣಗಳನ್ನು ಧರಿಸಿದ ಅವನು, ಹಗ್ಗಗಳು ಸಡಿಲಗೊಂಡ ದೇವರಾಜನ ಧ್ವಜದಂತೆ, ಸರ್ವಾಂಗಗಳನ್ನೂ ನೆಲದ ಮೇಲೆ ಚಾಚಿ ಬಿದ್ದನು.
@@ -69,13 +69,13 @@ lakṣmaṇā_nucaro rāmo / dadarśo_pasasarpa ca |
 taṃ tathā patitaṃ vīraṃ / gatā_rciṣa_mivā_nalam ||
 s: lakṣmaṇa-anucaraḥ rāmaḥ dadarśa upasasarpa ca // tam tathā patitam vīram gata-arciṣam iva analam
 me: was seen by Rama, who, followed by Lakshmana, went up to the hero lying thus fallen like a fire whose flames have gone.
-mk: ಲಕ್ಷ್ಮಣನಿಂದ ಹಿಂಬಾಲಿಸಲ್ಪಟ್ಟ ರಾಮನು ನೋಡಿದನು ಮತ್ತು ಜ್ವಾಲೆಗಳು ನಂದಿದ ಅಗ್ನಿಯಂತೆ ಹಾಗೆ ಬಿದ್ದಿದ್ದ ಆ ವೀರನ ಬಳಿಗೆ ಹೋದನು.
+mk: ಲಕ್ಷ್ಮಣನು ಹಿಂಬಾಲಿಸುತ್ತಿರಲು ರಾಮನು ಕಂಡನು; ಜ್ವಾಲೆಗಳು ನಂದಿದ ಅಗ್ನಿಯಂತೆ ಹಾಗೆ ಬಿದ್ದಿದ್ದ ಆ ವೀರನ ಬಳಿಗೆ ಹೋದನು.
 @ 13
 bahu_mānya ca taṃ vīraṃ / vīkṣamāṇaṃ śanai_riva |
 upayātau mahā_vīryau / bhrātarau rāma_lakṣmaṇau ||
-s: bahu mānya ca tam vīram vīkṣamāṇam śanaiḥ iva // upayātau mahā-vīryau bhrātarau rāma-lakṣmaṇau
+s: bahu-mānya ca tam vīram vīkṣamāṇam śanaiḥ iva // upayātau mahā-vīryau bhrātarau rāma-lakṣmaṇau
 me: The two greatly valiant brothers, Rama and Lakshmana, approached that hero, who was looking on faintly, and showed him respect.
-mk: ಮಹಾಪರಾಕ್ರಮಿಗಳಾದ ಸಹೋದರರು ರಾಮಲಕ್ಷ್ಮಣರು, ಮೆಲ್ಲಗೆ ನೋಡುತ್ತಿದ್ದ ಆ ವೀರನನ್ನು ಗೌರವಿಸುತ್ತಾ ಅವನ ಬಳಿಗೆ ಬಂದರು.
+mk: ಮಹಾಪರಾಕ್ರಮಿಗಳಾದ ಸಹೋದರರಾದ ರಾಮಲಕ್ಷ್ಮಣರು, ಮೆಲ್ಲಗೆ ನೋಡುತ್ತಿದ್ದ ಆ ವೀರನನ್ನು ಗೌರವಿಸುತ್ತಾ ಅವನ ಬಳಿಗೆ ಬಂದರು.
 @ 14
 taṃ dṛṣṭvā rāghavaṃ vālī / lakṣmaṇaṃ ca mahā_balam |
 abravīt paruṣaṃ vākyaṃ / praśritaṃ dharma_saṃhitam ||
@@ -94,7 +94,7 @@ parāṅ_mukha vadhaṃ kṛtvā / ko_’tra prāptas_tvayā guṇaḥ |
 yada_haṃ yuddha_saṃrabdhas/tvat_kṛte nidhanaṃ gataḥ ||
 s: tvam nara-adhipateḥ putraḥ prathitaḥ priya-darśanaḥ // parāṅmukha-vadham kṛtvā kaḥ atra prāptaḥ tvayā guṇaḥ // yat aham yuddha-saṃrabdhaḥ tvat-kṛte nidhanam gataḥ
 me: You are the son of a king, renowned and pleasing to look at. What merit have you gained by killing one whose face was turned away, so that I, absorbed in the fury of a fight, have met my death through you?
-mk: ನೀನು ರಾಜಪುತ್ರನು, ಪ್ರಸಿದ್ಧನು, ನೋಡಲು ಪ್ರಿಯನಾದವನು. ಬೇರೆಡೆಗೆ ಮುಖ ಮಾಡಿದ್ದವನನ್ನು ಕೊಂದು ನೀನು ಯಾವ ಪುಣ್ಯವನ್ನು ಪಡೆದೆ? ಯುದ್ಧದ ಆವೇಶದಲ್ಲಿದ್ದ ನಾನು ನಿನ್ನಿಂದ ಮರಣವನ್ನು ಹೊಂದಿದೆನು.
+mk: ನೀನು ರಾಜಪುತ್ರನು, ಪ್ರಸಿದ್ಧನು, ನೋಡಲು ಪ್ರಿಯನಾದವನು. ಬೇರೆಡೆಗೆ ಮುಖ ಮಾಡಿದ್ದವನನ್ನು ಕೊಂದು ನೀನು ಯಾವ ಶ್ರೇಯಸ್ಸನ್ನು ಪಡೆದೆ? ಯುದ್ಧದ ಆವೇಶದಲ್ಲಿದ್ದ ನಾನು ನಿನ್ನಿಂದ ಮರಣವನ್ನು ಹೊಂದಿದೆನು.
 @ 17
 kulīnaḥ sattva_sampannas/tejasvī carita_vrataḥ |
 rāmaḥ karuṇa_vedī ca / prajānāṃ ca hite rataḥ ||
@@ -184,13 +184,13 @@ bhūmir_hiraṇyaṃ rūpaṃ ca / vigrahe kāraṇāni ca |
 tatra kas_te vane lobho / madīyeṣu phaleṣu vā ||
 s: bhūmiḥ hiraṇyam rūpam ca vigrahe kāraṇāni ca // tatra kaḥ te vane lobhaḥ madīyeṣu phaleṣu vā
 me: Land, gold and beauty are the causes of strife. What greed could you have here for this forest or for my fruits?
-mk: ಭೂಮಿ, ಚಿನ್ನ ಮತ್ತು ರೂಪ ಇವು ಕಲಹಕ್ಕೆ ಕಾರಣಗಳು. ಇಲ್ಲಿನ ಈ ವನದಲ್ಲಾಗಲಿ ನನ್ನ ಹಣ್ಣುಗಳಲ್ಲಾಗಲಿ ನಿನಗೆ ಯಾವ ಆಸೆ?
+mk: ಭೂಮಿ, ಚಿನ್ನ ಮತ್ತು ರೂಪ ಇವು ಕಲಹಕ್ಕೆ ಕಾರಣಗಳು. ಈ ವನದಲ್ಲಾಗಲಿ ನನ್ನ ಹಣ್ಣುಗಳಲ್ಲಾಗಲಿ ನಿನಗೆ ಯಾವ ಆಸೆ?
 @ 32
 nayaś_ca vinayaś_co_bhau / nigrahā_nugrahā_vapi |
 rāja_vṛtti_rasaṅkīrṇā / na nṛpāḥ kāma_vṛttayaḥ ||
 s: nayaḥ ca vinayaḥ ca ubhau nigraha-anugrahau api // rāja-vṛttiḥ a-saṅkīrṇā na nṛpāḥ kāma-vṛttayaḥ
 me: Policy and humility, punishment and favour: royal conduct keeps these distinct. Kings do not act as their desires lead them.
-mk: ನೀತಿ ಮತ್ತು ವಿನಯ, ನಿಗ್ರಹ ಮತ್ತು ಅನುಗ್ರಹ – ಈ ರಾಜಧರ್ಮವು ಗೊಂದಲವಿಲ್ಲದುದು; ರಾಜರು ಮನಬಂದಂತೆ ನಡೆಯುವವರಲ್ಲ.
+mk: ನೀತಿ ಮತ್ತು ವಿನಯ, ನಿಗ್ರಹ ಮತ್ತು ಅನುಗ್ರಹ – ಇವುಗಳನ್ನು ಒಂದರೊಡನೊಂದು ಬೆರೆಸದಿರುವುದೇ ರಾಜನ ನಡವಳಿಕೆ; ರಾಜರು ಮನಬಂದಂತೆ ನಡೆಯುವವರಲ್ಲ.
 @ 33
 tvaṃ tu kāma_pradhānaś_ca / kopanaś_cā_navasthitaḥ |
 rāja_vṛtteṣu saṅkīrṇaḥ / śarāsana_parāyaṇaḥ ||
@@ -202,7 +202,7 @@ na te_’stya_pacitir_dharme / nā_rthe buddhi_ravasthitā |
 indriyaiḥ kāma_vṛttaḥ san / kṛṣyase manuje_śvara ||
 s: na te asti apacitiḥ dharme na arthe buddhiḥ avasthitā // indriyaiḥ kāma-vṛttaḥ san kṛṣyase manuja-īśvara
 me: You have no reverence for righteousness, nor is your mind fixed on worldly good. Acting as desire leads, O lord of men, you are dragged about by your senses.
-mk: ನಿನಗೆ ಧರ್ಮದಲ್ಲಿ ಗೌರವವಿಲ್ಲ, ಅರ್ಥದಲ್ಲಿ ನಿನ್ನ ಬುದ್ಧಿ ನೆಲೆನಿಂತಿಲ್ಲ. ಮನುಜೇಶ್ವರನೇ, ಕಾಮಾನುಸಾರಿಯಾದ ನೀನು ಇಂದ್ರಿಯಗಳಿಂದ ಎಳೆಯಲ್ಪಡುತ್ತಿರುವೆ.
+mk: ನಿನಗೆ ಧರ್ಮದಲ್ಲಿ ಗೌರವವಿಲ್ಲ, ಅರ್ಥಸಾಧನೆಯಲ್ಲಿ ನಿನ್ನ ಬುದ್ಧಿ ನೆಲೆನಿಂತಿಲ್ಲ. ಮನುಜೇಶ್ವರನೇ, ಕಾಮಾನುಸಾರಿಯಾದ ನೀನು ಇಂದ್ರಿಯಗಳಿಂದ ಎಳೆಯಲ್ಪಡುತ್ತಿರುವೆ.
 @ 35
 hatvā bāṇena kākutstha / māmi_hā_naparādhinam |
 kiṃ vakṣyasi satāṃ madhye / karma kṛtvā jugupsitam ||
@@ -214,7 +214,7 @@ rāja_hā brahma_hā goghnaś/coraḥ prāṇi_vadhe rataḥ |
 nāstikaḥ parivettā ca / sarve niraya_gāminaḥ ||
 s: rāja-hā brahma-hā go-ghnaḥ coraḥ prāṇi-vadhe rataḥ // nāstikaḥ parivettā ca sarve niraya-gāminaḥ
 me: The slayer of a king, of a brahmin or of a cow, the thief, one who delights in killing living beings, the unbeliever, and one who marries before his elder brother: all these go to hell.
-mk: ರಾಜಹಂತಕ, ಬ್ರಹ್ಮಹಂತಕ, ಗೋಹಂತಕ, ಕಳ್ಳ, ಪ್ರಾಣಿಹಿಂಸೆಯಲ್ಲಿ ಆಸಕ್ತ, ನಾಸ್ತಿಕ ಮತ್ತು ಅಣ್ಣನಿಗಿಂತ ಮೊದಲು ಮದುವೆಯಾದವನು – ಇವರೆಲ್ಲರೂ ನರಕಕ್ಕೆ ಹೋಗುವವರು.
+mk: ರಾಜಹಂತಕ, ಬ್ರಹ್ಮಹಂತಕ, ಗೋಹಂತಕ, ಕಳ್ಳ, ಪ್ರಾಣಿವಧೆಯಲ್ಲಿ ಆಸಕ್ತ, ನಾಸ್ತಿಕ ಮತ್ತು ಅಣ್ಣನಿಗಿಂತ ಮೊದಲು ಮದುವೆಯಾದವನು – ಇವರೆಲ್ಲರೂ ನರಕಕ್ಕೆ ಹೋಗುವವರು.
 @ 37
 sūcakaś_ca kadaryaś_ca / mitra_ghno guru_talpagaḥ |
 lokaṃ pāpā_tmanā_mete / gacchante nā_tra saṃśayaḥ ||
@@ -250,7 +250,7 @@ tvayā nāthena kākutstha / na sanāthā vasundharā |
 pramadā śīla_sampūrṇā / patye_va ca vidharmaṇā ||
 s: tvayā nāthena kākutstha na sa-nāthā vasundharā // pramadā śīla-sampūrṇā patyā iva ca vidharmaṇā
 me: O Kakutstha, with you as her lord the earth has no true protector, like a woman of fine character with an unrighteous husband.
-mk: ಕಾಕುತ್ಸ್ಥನೇ, ಶೀಲಸಂಪನ್ನಳಾದ ಸ್ತ್ರೀಯು ಅಧರ್ಮಿಯಾದ ಪತಿಯಿಂದ ಹೇಗೋ ಹಾಗೆ, ನಿನ್ನಂಥ ಒಡೆಯನಿಂದ ಭೂಮಿಯು ನಾಥವಂತಳಾಗಿಲ್ಲ.
+mk: ಕಾಕುತ್ಸ್ಥನೇ, ನಿನ್ನಂಥ ಒಡೆಯನಿದ್ದರೂ, ಅಧರ್ಮಿಯಾದ ಪತಿಯುಳ್ಳ ಶೀಲಸಂಪನ್ನ ಸ್ತ್ರೀಯಂತೆ, ಭೂಮಿಗೆ ನಿಜವಾದ ರಕ್ಷಕನಿಲ್ಲ.
 @ 43
 śaṭho naikṛtikaḥ kṣudro / mithyā_praśrita_mānasaḥ |
 kathaṃ daśarathena tvaṃ / jātaḥ pāpo mahātmanā ||
@@ -316,8 +316,8 @@ mk: ನಾನು ಸ್ವರ್ಗಕ್ಕೆ ಹೋದ ಮೇಲೆ ಸುಗ
 kāma_mevaṃ_vidho lokaḥ / kālena viniyujyate |
 kṣamaṃ ced_bhavatā prāpta/muttaraṃ sādhu cintyatām ||
 s: kāmam evam-vidhaḥ lokaḥ kālena viniyujyate // kṣamam cet bhavatā prāptam uttaram sādhu cintyatām
-me: Indeed, the world being such, everyone is claimed by Time. But if you have a fitting answer, think it over well.
-mk: ಲೋಕವು ಹೀಗೆಯೇ; ಎಲ್ಲರೂ ಕಾಲನಿಗೆ ವಶವಾಗುವುದು ನಿಜ. ಆದರೆ ನಿನ್ನಲ್ಲಿ ತಕ್ಕ ಉತ್ತರವಿದ್ದರೆ ಅದನ್ನು ಚೆನ್ನಾಗಿ ಆಲೋಚಿಸು.
+me: Indeed, the world being such, everyone is claimed by Time. But if what you have done is right, think well of an answer to give.
+mk: ಲೋಕವು ಹೀಗೆಯೇ; ಎಲ್ಲರೂ ಕಾಲನಿಗೆ ವಶವಾಗುವುದು ನಿಜ. ಆದರೆ ನೀನು ಮಾಡಿದ್ದು ಸರಿಯೆಂದಾದರೆ, ಅದಕ್ಕೆ ತಕ್ಕ ಉತ್ತರವನ್ನು ಚೆನ್ನಾಗಿ ಆಲೋಚಿಸು.
 @ 54
 ityeva_muktvā pariśuṣka_vaktraḥ / śarā_bhighātād vyathito mahātmā |
 samīkṣya rāmaṃ ravi_sannikāśaṃ / tūṣṇīṃ babhau vānara_rāja_sūnuḥ ||

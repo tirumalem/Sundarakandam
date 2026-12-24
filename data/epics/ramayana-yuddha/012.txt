@@ -14,8 +14,8 @@ mk: "ಸೇನಾಪತಿಯೇ, ಯುದ್ಧವಿದ್ಯೆಯಲ್ಲ�
 sa prahastaḥ praṇītātmā / cikīrṣan rāja_śāsanam |
 vinikṣipad balaṃ sarvaṃ / bahir_antaś_ca mandire ||
 s: saḥ prahastaḥ praṇīta-ātmā cikīrṣan rāja-śāsanam // vinikṣipat balam sarvam bahiḥ antaḥ ca mandire
-me: The disciplined Prahasta, wishing to carry out the king's command, posted the whole army both outside and inside the city's buildings.
-mk: ಶಿಸ್ತುಳ್ಳ ಪ್ರಹಸ್ತನು ರಾಜಾಜ್ಞೆಯನ್ನು ನೆರವೇರಿಸಲು ಬಯಸಿ, ಇಡೀ ಸೈನ್ಯವನ್ನು ಭವನದ ಹೊರಗೂ ಒಳಗೂ ನಿಯೋಜಿಸಿದನು.
+me: The disciplined Prahasta, wishing to carry out the king's command, posted the whole army both outside and inside the city.
+mk: ಶಿಸ್ತುಳ್ಳ ಪ್ರಹಸ್ತನು ರಾಜಾಜ್ಞೆಯನ್ನು ನೆರವೇರಿಸಲು ಬಯಸಿ, ಇಡೀ ಸೈನ್ಯವನ್ನು ನಗರದ ಹೊರಗೂ ಒಳಗೂ ನಿಯೋಜಿಸಿದನು.
 @ 4
 tato vinikṣipya balaṃ / sarvaṃ nagara_guptaye |
 prahastaḥ pramukhe rājño / niṣasāda jagāda ca ||
@@ -63,7 +63,7 @@ ayaṃ hi suptaḥ ṣaṇ_māsān / kumbha_karṇo mahā_balaḥ |
 sarva_śastra_bhṛtāṃ mukhyaḥ / sa idānīṃ samutthitaḥ ||
 s: ayam hi suptaḥ ṣaṭ māsān kumbhakarṇaḥ mahā-balaḥ // sarva-śastra-bhṛtām mukhyaḥ saḥ idānīm samutthitaḥ
 me: This mighty Kumbhakarna, foremost of all who bear weapons, had been asleep for six months and has now woken.
-mk: ಎಲ್ಲಾ ಶಸ್ತ್ರಧಾರಿಗಳಲ್ಲಿ ಮುಖ್ಯನಾದ ಈ ಮಹಾಬಲಿ ಕುಂಭಕರ್ಣನು ಆರು ತಿಂಗಳು ನಿದ್ರಿಸಿದ್ದನು; ಅವನು ಈಗ ಎದ್ದಿದ್ದಾನೆ.
+mk: ಎಲ್ಲಾ ಶಸ್ತ್ರಧಾರಿಗಳಲ್ಲಿ ಮುಖ್ಯನಾದ ಈ ಮಹಾಬಲಶಾಲಿ ಕುಂಭಕರ್ಣನು ಆರು ತಿಂಗಳು ನಿದ್ರಿಸಿದ್ದನು; ಅವನು ಈಗ ಎದ್ದಿದ್ದಾನೆ.
 @ 12
 iyaṃ ca daṇḍakā_raṇyād / rāmasya mahiṣī priyā |
 rakṣobhiś_caritoddeśād/ānītā janakātmajā ||
@@ -111,7 +111,7 @@ pratīkṣamāṇā bhartāraṃ / rāmam_āyata_locanā |
 tan_mayā cāru_netrāyāḥ / pratijñātaṃ vacaḥ śubham ||
 s: pratīkṣamāṇā bhartāram rāmam āyata-locanā // tat mayā cāru-netrāyāḥ pratijñātam vacaḥ śubham
 me: the long-eyed one waiting for her husband Rama. So I agreed to the fair request of that lovely-eyed woman.
-mk: ಆ ವಿಶಾಲನೇತ್ರೆಯು ತನ್ನ ಪತಿ ರಾಮನನ್ನು ನಿರೀಕ್ಷಿಸುತ್ತಾ ಇದ್ದಾಳೆ. ಆದ್ದರಿಂದ ಆ ಸುಂದರಾಕ್ಷಿಯ ಶುಭವಾದ ಕೋರಿಕೆಯನ್ನು ನಾನು ಒಪ್ಪಿದೆ.
+mk: ಆ ವಿಶಾಲನೇತ್ರೆಯು ತನ್ನ ಪತಿ ರಾಮನನ್ನು ನಿರೀಕ್ಷಿಸುತ್ತಾ ಹಾಗೆ ಕೇಳಿದಳು. ಆದ್ದರಿಂದ ಆ ಸುಂದರಾಕ್ಷಿಯ ಶುಭವಾದ ಕೋರಿಕೆಯನ್ನು ನಾನು ಒಪ್ಪಿದೆ.
 @ 20
 śrānto_’haṃ satataṃ kāmād / yāto haya ivā_dhvani |
 kathaṃ sāgaram_akṣobhyaṃ / tariṣyanti vanaukasaḥ ||
@@ -129,7 +129,7 @@ durjñeyāḥ kārya_gatayo / brūta yasya yathā_mati |
 mānuṣān_no bhayaṃ nāsti / tathāpi tu vimṛśyatām ||
 s: durjñeyāḥ kārya-gatayaḥ brūta yasya yathā-mati // mānuṣāt naḥ bhayam na asti tathā api tu vimṛśyatām
 me: The course of events is hard to know; let each speak according to his understanding. We have no fear from a human, yet let the matter be considered.
-mk: ಕಾರ್ಯಗಳ ಗತಿಯನ್ನು ತಿಳಿಯುವುದು ಕಷ್ಟ; ಪ್ರತಿಯೊಬ್ಬರೂ ತಮ್ಮ ಬುದ್ಧಿಗೆ ತೋರಿದಂತೆ ಹೇಳಲಿ. ನಮಗೆ ಮನುಷ್ಯನಿಂದ ಭಯವಿಲ್ಲ, ಆದರೂ ವಿಚಾರ ಮಾಡಲಿ.
+mk: ಕಾರ್ಯಗಳ ಗತಿಯನ್ನು ತಿಳಿಯುವುದು ಕಷ್ಟ; ಪ್ರತಿಯೊಬ್ಬರೂ ತಮ್ಮ ಬುದ್ಧಿಗೆ ತೋರಿದಂತೆ ಹೇಳಲಿ. ನಮಗೆ ಮನುಷ್ಯನಿಂದ ಭಯವಿಲ್ಲ, ಆದರೂ ಈ ವಿಷಯವನ್ನು ವಿಚಾರ ಮಾಡಬೇಕು.
 @ 23
 tadā devāsure yuddhe / yuṣmābhiḥ sahito_’jayam |
 te me bhavantaś_ca tathā / sugrīva_pramukhān harīn ||
@@ -165,7 +165,7 @@ yadā tu rāmasya salakṣmaṇasya / prasahya sītā khalu sā ihā_hṛtā |
 sakṛt samīkṣyai_va suniścitaṃ tadā / bhajeta cittaṃ yamuneva yāmunam ||
 s: yadā tu rāmasya sa-lakṣmaṇasya prasahya sītā khalu sā iha āhṛtā // sakṛt samīkṣya eva su-niścitam tadā bhajeta cittam yamunā iva yāmunam
 me: "When you carried Sita off here by force from Rama and Lakshmana, your mind should then have thought it over at least once and reached a firm decision, as the Yamuna first fills her own lake.
-mk: "ರಾಮಲಕ್ಷ್ಮಣರಿಂದ ಸೀತೆಯನ್ನು ಬಲಾತ್ಕಾರವಾಗಿ ಇಲ್ಲಿಗೆ ತಂದಾಗಲೇ, ಯಮುನೆಯು ಮೊದಲು ತನ್ನ ಮಡುವನ್ನು ತುಂಬುವಂತೆ, ನಿನ್ನ ಮನಸ್ಸು ಒಮ್ಮೆಯಾದರೂ ಆಲೋಚಿಸಿ ದೃಢ ನಿರ್ಧಾರಕ್ಕೆ ಬರಬೇಕಿತ್ತು.
+mk: "ನೀನು ರಾಮಲಕ್ಷ್ಮಣರ ಬಳಿಯಿಂದ ಸೀತೆಯನ್ನು ಬಲಾತ್ಕಾರವಾಗಿ ಇಲ್ಲಿಗೆ ತಂದಾಗಲೇ, ಯಮುನೆಯು ಮೊದಲು ತನ್ನ ಮಡುವನ್ನು ತುಂಬುವಂತೆ, ನಿನ್ನ ಮನಸ್ಸು ಒಮ್ಮೆಯಾದರೂ ಆಲೋಚಿಸಿ ದೃಢ ನಿರ್ಧಾರಕ್ಕೆ ಬರಬೇಕಿತ್ತು.
 @ 29
 sarvam_etan_mahā_rāja / kṛtam_apratimaṃ tava |
 vidhīyeta sahā_smābhir/ādāv_evā_sya karmaṇaḥ ||
@@ -201,7 +201,7 @@ tvayedaṃ mahad_ārabdhaṃ / kāryam_apraticintitam |
 diṣṭyā tvāṃ nā_vadhīd rāmo / viṣa_miśram_ivā_miṣam ||
 s: tvayā idam mahat ārabdham kāryam apraticintitam // diṣṭyā tvām na avadhīt rāmaḥ viṣa-miśram iva āmiṣam
 me: You began this great undertaking without reflecting. It is good fortune that Rama did not slay you, as poisoned meat kills the eater.
-mk: ನೀನು ಯೋಚಿಸದೆ ಈ ದೊಡ್ಡ ಕಾರ್ಯವನ್ನು ಆರಂಭಿಸಿದೆ. ವಿಷಮಿಶ್ರಿತ ಮಾಂಸದಂತೆ ರಾಮನು ನಿನ್ನನ್ನು ಕೊಲ್ಲದಿದ್ದುದು ನಿನ್ನ ಅದೃಷ್ಟ.
+mk: ನೀನು ಯೋಚಿಸದೆ ಈ ದೊಡ್ಡ ಕಾರ್ಯವನ್ನು ಆರಂಭಿಸಿದೆ. ವಿಷಮಿಶ್ರಿತ ಮಾಂಸವು ತಿಂದವನನ್ನು ಕೊಲ್ಲುವಂತೆ ರಾಮನು ನಿನ್ನನ್ನು ಕೊಲ್ಲದಿದ್ದುದು ನಿನ್ನ ಅದೃಷ್ಟ.
 @ 35
 tasmāt tvayā samārabdhaṃ / karma hy_apratimaṃ paraiḥ |
 ahaṃ samīkariṣyāmi / hatvā śatrūṃs_tavā_nagha ||
@@ -234,7 +234,7 @@ s: vadhena vai dāśaratheḥ sukha-āvaham jayam tava āhartum aham yatiṣye /
 me: By slaying Dasharatha's son I shall strive to bring you a victory that gives joy. Having killed Rama along with Lakshmana, I shall devour all the chiefs of the monkey troops.
 mk: ದಶರಥನ ಮಗನನ್ನು ವಧಿಸಿ ನಿನಗೆ ಸುಖಕರವಾದ ಜಯವನ್ನು ತಂದುಕೊಡಲು ನಾನು ಪ್ರಯತ್ನಿಸುತ್ತೇನೆ. ಲಕ್ಷ್ಮಣನೊಂದಿಗೆ ರಾಮನನ್ನು ಕೊಂದು, ಎಲ್ಲಾ ವಾನರ ಸೇನಾನಾಯಕರನ್ನು ತಿನ್ನುತ್ತೇನೆ.
 @ 40
-ramasva kāmaṃ piba cā_gryavāruṇīṃ / kuruṣva kāryāṇi hitāni vijvaraḥ |
+ramasva kāmaṃ piba cā_grya_vāruṇīṃ / kuruṣva kāryāṇi hitāni vijvaraḥ |
 mayā tu rāme gamite yama_kṣayaṃ / cirāya sītā vaśagā bhaviṣyati ||
 s: ramasva kāmam piba ca agrya-vāruṇīm kuruṣva kāryāṇi hitāni vijvaraḥ // mayā tu rāme gamite yama-kṣayam cirāya sītā vaśagā bhaviṣyati
 me: Enjoy yourself as you like, drink the finest wine and do what is good for you without worry. Once I have sent Rama to the abode of Yama, Sita will be yours for a long time."

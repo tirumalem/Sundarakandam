@@ -18,12 +18,12 @@ me: Then the forest-dwelling monkeys heard the clamour in Lanka, a tumultuous, h
 mk: ಆಗ ವನವಾಸಿ ವಾನರರು ಲಂಕೆಯಲ್ಲಿ ಭೇರಿ ಮತ್ತು ಮೃದಂಗಗಳ ಧ್ವನಿಯಿಂದ ಮೊಳಗುತ್ತಿದ್ದ, ರೋಮಾಂಚನಗೊಳಿಸುವ ತುಮುಲ ಕೋಲಾಹಲವನ್ನು ಕೇಳಿದರು.
 @ 4
 babhūvustena ghoṣeṇa / saṃhṛṣṭā hari_yūthapāḥ |
-amṛṣya_māṇāstad ghoṣaṃ / vinedur_ghoṣa_vattaram ||
+amṛṣya_māṇās_tad ghoṣaṃ / vinedur_ghoṣa_vattaram ||
 s: babhūvuḥ tena ghoṣeṇa saṃhṛṣṭāḥ hari-yūthapāḥ // amṛṣyamāṇāḥ tat ghoṣam vineduḥ ghoṣavattaram
 me: The monkey chiefs were thrilled by that noise and, unable to bear it, roared even more loudly.
 mk: ಆ ಘೋಷದಿಂದ ವಾನರ ದಳಪತಿಗಳು ಉತ್ಸಾಹಗೊಂಡರು; ಆ ಶಬ್ದವನ್ನು ಸಹಿಸದೆ ಇನ್ನೂ ಗಟ್ಟಿಯಾಗಿ ಗರ್ಜಿಸಿದರು.
 @ 5
-rākṣasā_stat plavaṅgānāṃ / śuśruvuste’_pi garjitam |
+rākṣasās_tat plavaṅgānāṃ / śuśruvus_te’_pi garjitam |
 nardatā_miva dṛptānāṃ / meghānā_mambare svanam ||
 s: rākṣasāḥ tat plavaṅgānām śuśruvuḥ te api garjitam // nardatām iva dṛptānām meghānām ambare svanam
 me: The demons too heard that roaring of the monkeys, like the sound of proud, thundering clouds in the sky.
@@ -62,7 +62,7 @@ mk: "ಹಿಂದೆ ನಿರ್ಮಿತವಾದ, ಅನೇಕ ಎತ್ತ�
 puṣpitaiḥ śobhitā laṅkā / vanaiś_citra_rathopamaiḥ |
 nānā_pataga_saṅghuṣṭa/phala_puṣpopagaiḥ śubhaiḥ ||
 s: puṣpitaiḥ śobhitā laṅkā vanaiḥ citraratha-upamaiḥ // nānā-pataga-saṅghuṣṭa-phala-puṣpa-upagaiḥ śubhaiḥ
-me: "Lanka is adorned with flowering woods like the garden Chitraratha, lovely, full of fruit and blossom and loud with many kinds of birds."
+me: "Lanka is adorned with flowering woods like Chitraratha's garden, lovely, full of fruit and blossom and loud with many kinds of birds."
 mk: "ಚೈತ್ರರಥ ಉದ್ಯಾನದಂತಿರುವ, ನಾನಾ ಪಕ್ಷಿಗಳ ಕಲರವದಿಂದ ಕೂಡಿದ, ಹೂಹಣ್ಣುಗಳುಳ್ಳ ಸುಂದರವಾದ, ಅರಳಿದ ವನಗಳಿಂದ ಲಂಕೆಯು ಶೋಭಿಸುತ್ತಿದೆ."
 @ 12
 paśya matta_vihaṅgāni / pralīna_bhramarāṇi ca |
@@ -130,7 +130,7 @@ tato rāmo mahātejāḥ / sugrīva_mida_mabravīt |
 suvibhaktāni sainyāni / śuka eṣa vimucyatām ||
 s: tataḥ rāmaḥ mahā-tejāḥ sugrīvam idam abravīt // su-vibhaktāni sainyāni śukaḥ eṣaḥ vimucyatām
 me: Then the radiant Rama said to Sugriva, "The forces are now well arrayed; let this Shuka be released."
-mk: ಆಗ ಮಹಾತೇಜಸ್ವಿಯಾದ ರಾಮನು ಸುಗ್ರೀವನಿಗೆ ಹೀಗೆ ಹೇಳಿದನು: "ಸೇನೆಗಳು ಚೆನ್ನಾಗಿ ವಿಭಾಗಗೊಂಡಿವೆ; ಈ ಶುಕನನ್ನು ಬಿಡುಗಡೆ ಮಾಡಲಿ."
+mk: ಆಗ ಮಹಾತೇಜಸ್ವಿಯಾದ ರಾಮನು ಸುಗ್ರೀವನಿಗೆ ಹೀಗೆ ಹೇಳಿದನು: "ಸೇನೆಗಳು ಚೆನ್ನಾಗಿ ವಿಭಾಗಗೊಂಡಿವೆ; ಈ ಶುಕನಿಗೆ ಬಿಡುಗಡೆಯಾಗಲಿ."
 @ 23
 rāmasya tu vacaḥ śrutvā / vānarendro mahā_balaḥ |
 mocayāmāsa taṃ dūtaṃ / śukaṃ rāmasya śāsanāt ||
@@ -147,8 +147,8 @@ mk: ವಾನರರಿಂದ ಪೀಡಿತನಾಗಿ, ರಾಮನ ಮಾತ
 rāvaṇaḥ prahasanneva / śukaṃ vākya_muvāca ha |
 kimimau te sitau pakṣau / lūna_pakṣaśca dṛśyase ||
 s: rāvaṇaḥ prahasan eva śukam vākyam uvāca ha // kim imau te sitau pakṣau lūna-pakṣaḥ ca dṛśyase
-me: Ravana, as if laughing, said to Shuka, "What has happened to your two white wings? You look as though your wings have been clipped."
-mk: ರಾವಣನು ನಗುತ್ತಿರುವಂತೆಯೇ ಶುಕನಿಗೆ ಹೇಳಿದನು: "ನಿನ್ನ ಈ ಎರಡು ಬಿಳಿಯ ರೆಕ್ಕೆಗಳಿಗೆ ಏನಾಯಿತು? ನೀನು ರೆಕ್ಕೆ ಕತ್ತರಿಸಿದವನಂತೆ ಕಾಣುತ್ತಿದ್ದೀಯೆ."
+me: Ravana, as if laughing, said to Shuka, "Why are your two wings tied? And you look as though your wings have been clipped."
+mk: ರಾವಣನು ನಗುತ್ತಿರುವಂತೆಯೇ ಶುಕನಿಗೆ ಹೇಳಿದನು: "ನಿನ್ನ ಈ ಎರಡು ರೆಕ್ಕೆಗಳನ್ನು ಏಕೆ ಕಟ್ಟಲಾಗಿದೆ? ಅಲ್ಲದೆ ನೀನು ರೆಕ್ಕೆ ಕತ್ತರಿಸಲ್ಪಟ್ಟವನಂತೆ ಕಾಣುತ್ತಿದ್ದೀಯೆ."
 @ 26
 kaccinnā_neka_cittānāṃ / teṣāṃ tvaṃ vaśa_māgataḥ |
 tataḥ sa bhaya_saṃvignas/tena rājñābhi_coditaḥ |
@@ -161,7 +161,7 @@ sāgarasyo_ttare tīre’/bruvaṃ te vacanaṃ tathā |
 yathā sandeśa_makliṣṭaṃ / sāntvayañ_ślakṣṇayā girā ||
 s: sāgarasya uttare tīre abruvam te vacanam tathā // yathā sandeśam akliṣṭam sāntvayan ślakṣṇayā girā
 me: "On the northern shore of the ocean I delivered your words just as you gave the message, clearly, conciliating them with gentle speech."
-mk: "ಸಮುದ್ರದ ಉತ್ತರ ತೀರದಲ್ಲಿ ನಿನ್ನ ಸಂದೇಶವನ್ನು ಇದ್ದಂತೆಯೇ, ಸ್ಪಷ್ಟವಾಗಿ, ಮೃದುವಾದ ಮಾತುಗಳಿಂದ ಸಮಾಧಾನಪಡಿಸುತ್ತಾ ಹೇಳಿದೆನು."
+mk: "ಸಮುದ್ರದ ಉತ್ತರ ತೀರದಲ್ಲಿ ನಿನ್ನ ಸಂದೇಶವನ್ನು ಇದ್ದಂತೆಯೇ, ಸ್ಪಷ್ಟವಾಗಿ, ಮೃದುವಾದ ಮಾತುಗಳಿಂದ ಅವರನ್ನು ಸಮಾಧಾನಪಡಿಸುತ್ತಾ ಹೇಳಿದೆನು."
 @ 28
 kruddhaistai_raha_mutplutya / dṛṣṭa_mātraḥ plavaṅgamaiḥ |
 gṛhīto’_smyapi cārabdho / hantuṃ loptuṃ ca muṣṭibhiḥ ||
@@ -251,7 +251,7 @@ na jānāti purā vīryaṃ / mama yuddhe sa rāghavaḥ |
 mama cāpa_mayīṃ vīṇāṃ / śara_koṇaiḥ pravāditām ||
 s: na jānāti purā vīryam mama yuddhe saḥ rāghavaḥ // mama cāpa-mayīm vīṇām śara-koṇaiḥ pravāditām
 me: "Rama has never before known my valour in battle, nor the lute that is my bow, played with arrows for its plectrum."
-mk: "ಯುದ್ಧದಲ್ಲಿ ನನ್ನ ಪರಾಕ್ರಮವನ್ನು ಆ ರಾಘವನು ಹಿಂದೆಂದೂ ಅರಿತಿಲ್ಲ; ಬಾಣಗಳೆಂಬ ಕೋಣದಿಂದ ನುಡಿಸಲ್ಪಡುವ ನನ್ನ ಬಿಲ್ಲೆಂಬ ವೀಣೆಯನ್ನೂ ಅರಿತಿಲ್ಲ."
+mk: "ಯುದ್ಧದಲ್ಲಿ ನನ್ನ ಪರಾಕ್ರಮವನ್ನು ಆ ರಾಘವನು ಹಿಂದೆಂದೂ ಅರಿತಿಲ್ಲ; ಬಾಣಗಳೆಂಬ ಮೀಟುಗಡ್ಡಿಗಳಿಂದ ನುಡಿಸಲ್ಪಡುವ ನನ್ನ ಬಿಲ್ಲೆಂಬ ವೀಣೆಯನ್ನೂ ಅರಿತಿಲ್ಲ."
 @ 43
 jyā_śabda_tumulāṃ ghorā/mārta_gīta_mahāsvanām |
 nārāca_tala_sannādāṃ / nadī_mahita_vāhinīm |

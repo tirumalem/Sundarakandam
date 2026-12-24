@@ -71,7 +71,7 @@ s: sambhramaḥ ca na kartavyaḥ vartantyā rāvaṇa-ālaye // vibhīṣaṇa-
 me: You need not be anxious at living in Ravana's house, for the sovereignty of Lanka has been placed under Vibhishana.
 mk: ರಾವಣನ ಮನೆಯಲ್ಲಿರುವೆನೆಂದು ನೀನು ಆತಂಕಪಡಬೇಕಿಲ್ಲ, ಏಕೆಂದರೆ ಲಂಕೆಯ ಈ ಐಶ್ವರ್ಯವನ್ನು ವಿಭೀಷಣನ ಅಧೀನ ಮಾಡಲಾಗಿದೆ.
 @ 13
-tadā_śvasihi visrabdhaṃ / sva_gṛhe parivartase |
+ta_dāśvasihi visrabdhaṃ / sva_gṛhe parivartase |
 ayaṃ cā_bhyeti saṃhṛṣṭas/tvad_darśana_samutsukaḥ ||
 s: tat āśvasihi visrabdham sva-gṛhe parivartase // ayam ca abhyeti saṃhṛṣṭaḥ tvat-darśana-samutsukaḥ
 me: So take heart and be assured; you are now living in your own home. And Vibhishana is coming, delighted and eager to see you."
@@ -182,14 +182,14 @@ mk: "ನೀನು ಅನುಮತಿಸಿದರೆ, ಮೊದಲು ನಿನ�
 kliśyantīṃ pati_devāṃ tvām/aśoka_vanikāṃ gatām |
 ghora_rūpa_samācārāḥ / krūrāḥ krūratare_kṣaṇāḥ ||
 s: kliśyantīm pati-devām tvām aśoka-vanikām gatām // ghora-rūpa-samācārāḥ krūrāḥ krūratara-īkṣaṇāḥ
-me: You, to whom your husband is god, were suffering in the Ashoka grove, while these cruel ones, dreadful in form and conduct and still crueller of eye, tormented you.
-mk: ಪತಿಯನ್ನೇ ದೇವರೆಂದು ಭಾವಿಸುವ ನೀನು ಅಶೋಕವನದಲ್ಲಿ ಕಷ್ಟಪಡುತ್ತಿದ್ದಾಗ, ಘೋರ ರೂಪ ಮತ್ತು ನಡತೆಯುಳ್ಳ, ಕ್ರೂರರೂ ಇನ್ನೂ ಕ್ರೂರ ದೃಷ್ಟಿಯುಳ್ಳವರೂ ಆದ ಇವರು ನಿನ್ನನ್ನು ಪೀಡಿಸಿದರು.
+me: To you, to whom your husband is god, as you suffered in the Ashoka grove, these cruel ones, dreadful in form and conduct and still crueller of eye,
+mk: ಪತಿಯನ್ನೇ ದೇವರೆಂದು ಭಾವಿಸುವ, ಅಶೋಕವನದಲ್ಲಿ ಕಷ್ಟಪಡುತ್ತಿದ್ದ ನಿನಗೆ, ಘೋರ ರೂಪ ಮತ್ತು ನಡತೆಯುಳ್ಳ, ಕ್ರೂರರೂ ಇನ್ನೂ ಕ್ರೂರ ದೃಷ್ಟಿಯುಳ್ಳವರೂ ಆದ ಇವರು,
 @ 32
 iha śrutā mayā devi / rākṣasyo vikṛtā_nanāḥ |
 asakṛt_paruṣair_vākyair/vadantyo rāvaṇā_jñayā ||
 s: iha śrutāḥ mayā devi rākṣasyaḥ vikṛta-ānanāḥ // asakṛt paruṣaiḥ vākyaiḥ vadantyaḥ rāvaṇa-ājñayā
-me: Lady, I heard these Rakshasis with hideous faces here, speaking harsh words to you again and again at Ravana's command.
-mk: ದೇವಿ, ವಿಕಾರ ಮುಖದ ರಾಕ್ಷಸಿಯರು ರಾವಣನ ಆಜ್ಞೆಯಂತೆ ಇಲ್ಲಿ ಪದೇ ಪದೇ ಕಠೋರ ಮಾತುಗಳನ್ನಾಡುವುದನ್ನು ನಾನು ಕೇಳಿದ್ದೇನೆ.
+me: these Rakshasis with hideous faces I heard here, lady, speaking harsh words again and again at Ravana's command.
+mk: ದೇವಿ, ಈ ವಿಕಾರ ಮುಖದ ರಾಕ್ಷಸಿಯರು ರಾವಣನ ಆಜ್ಞೆಯಂತೆ ಇಲ್ಲಿ ಪದೇ ಪದೇ ಕಠೋರ ಮಾತುಗಳನ್ನಾಡುವುದನ್ನು ನಾನು ಕೇಳಿದ್ದೇನೆ.
 @ 33
 vikṛtā vikṛtā_kārāḥ / krūrāḥ krūra_kace_kṣaṇāḥ |
 icchāmi vividhair_ghātair/hantum_etāḥ su_dāruṇāḥ ||
@@ -206,8 +206,8 @@ mk: ಕಠೋರವಾಗಿ ಮಾತನಾಡುವ ಈ ರಾಕ್ಷಸಿ�
 jaṅghā_jānu_prahāraiś_ca / dantānāṃ caiva pīḍanaiḥ |
 kartanaiḥ karṇa_nāsānāṃ / keśānāṃ luñcanais_tathā ||
 s: jaṅghā-jānu-prahāraiḥ ca dantānām ca eva pīḍanaiḥ // kartanaiḥ karṇa-nāsānām keśānām luñcanaiḥ tathā
-me: with blows of the shins and knees, by biting with my teeth, by cutting off their ears and noses and tearing out their hair,
-mk: ಕಣಕಾಲು ಮತ್ತು ಮೊಣಕಾಲಿನ ಹೊಡೆತಗಳಿಂದ, ಹಲ್ಲುಗಳಿಂದ ಕಚ್ಚುವುದರಿಂದ, ಕಿವಿ ಮೂಗುಗಳನ್ನು ಕತ್ತರಿಸುವುದರಿಂದ, ಕೂದಲು ಕೀಳುವುದರಿಂದ,
+me: with blows of the shins and knees, by crushing their teeth, by cutting off their ears and noses and tearing out their hair,
+mk: ಕಣಕಾಲು ಮತ್ತು ಮೊಣಕಾಲಿನ ಹೊಡೆತಗಳಿಂದ, ಅವರ ಹಲ್ಲುಗಳನ್ನು ಪುಡಿಮಾಡುವುದರಿಂದ, ಕಿವಿ ಮೂಗುಗಳನ್ನು ಕತ್ತರಿಸುವುದರಿಂದ, ಕೂದಲು ಕೀಳುವುದರಿಂದ,
 @ 36
 nipātya hantum_icchāmi / tava vipriya_kāriṇīḥ |
 evaṃ prahārair_bahubhiḥ / samprahārya yaśasvini ||
@@ -225,7 +225,7 @@ hanūmantam_uvāce_daṃ / cintayitvā vimṛśya ca |
 rāja_saṃśraya_vaśyānāṃ / kurvatīnāṃ parā_jñayā ||
 s: hanūmantam uvāca idam cintayitvā vimṛśya ca // rāja-saṃśraya-vaśyānām kurvatīnām para-ājñayā
 me: thought it over carefully and said to Hanuman: "These women depended on the king for shelter, were under his control and acted at another's order.
-mk: ಯೋಚಿಸಿ ವಿಮರ್ಶಿಸಿ ಹನುಮಂತನಿಗೆ ಹೀಗೆ ಹೇಳಿದಳು: "ರಾಜಾಶ್ರಯಕ್ಕೆ ಅಧೀನರಾಗಿ, ಇನ್ನೊಬ್ಬರ ಆಜ್ಞೆಯಂತೆ ನಡೆಯುತ್ತಿದ್ದ,
+mk: ಯೋಚಿಸಿ ವಿಮರ್ಶಿಸಿ ಹನುಮಂತನಿಗೆ ಹೀಗೆ ಹೇಳಿದಳು: "ರಾಜನ ಆಶ್ರಯದಲ್ಲಿದ್ದು ಅವನಿಗೆ ಅಧೀನರಾಗಿ, ಇನ್ನೊಬ್ಬರ ಆಜ್ಞೆಯಂತೆ ನಡೆಯುತ್ತಿದ್ದ,
 @ 39
 vidheyānāṃ ca dāsīnāṃ / kaḥ kupyed vānarottama |
 bhāgya_vaiṣamya_doṣeṇa / purastād_duṣkṛtena ca ||
@@ -260,7 +260,7 @@ mk: ಹುಲಿಯ ಸಮೀಪದಲ್ಲಿ ಒಂದು ಕರಡಿಯು 
 na paraḥ pāpam_ādatte / pareṣāṃ pāpa_karmaṇām |
 samayo rakṣitavyas_tu / santaś_cāritra_bhūṣaṇāḥ ||
 s: na paraḥ pāpam ādatte pareṣām pāpa-karmaṇām // samayaḥ rakṣitavyaḥ tu santaḥ cāritra-bhūṣaṇāḥ
-me: "A noble person does not take on the sin of others who do wrong by repaying them. This rule must be kept, for good conduct is the ornament of the good.
+me: "A noble person does not take sin upon himself by repaying those who do wrong. This rule must be kept, for good conduct is the ornament of the good.
 mk: "ಶ್ರೇಷ್ಠನು ಪಾಪಕರ್ಮಿಗಳಿಗೆ ಪ್ರತೀಕಾರ ಮಾಡಿ ಪಾಪವನ್ನು ಕಟ್ಟಿಕೊಳ್ಳುವುದಿಲ್ಲ. ಈ ನಿಯಮವನ್ನು ಕಾಪಾಡಬೇಕು; ಸತ್ಪುರುಷರಿಗೆ ಸದಾಚಾರವೇ ಭೂಷಣ.
 @ 45
 pāpānāṃ vā śubhānāṃ vā / vadhārhāṇām_athā_pi vā |
@@ -273,7 +273,7 @@ loka_hiṃsā_vihārāṇāṃ / krūrāṇāṃ pāpa_karmaṇām |
 kurvatām_api pāpāni / nai_va kāryam_aśobhanam ||
 s: loka-hiṃsā-vihārāṇām krūrāṇām pāpa-karmaṇām // kurvatām api pāpāni na eva kāryam a-śobhanam
 me: "Even to cruel evildoers who make sport of harming people, and even while they commit sins, one should do nothing unbecoming."
-mk: "ಲೋಕಹಿಂಸೆಯನ್ನೇ ವಿನೋದವಾಗಿ ಮಾಡಿಕೊಂಡ ಕ್ರೂರ ಪಾಪಕರ್ಮಿಗಳು ಪಾಪ ಮಾಡುತ್ತಿದ್ದರೂ, ಅವರಿಗೆ ಅಶುಭವನ್ನು ಮಾಡಬಾರದು."
+mk: "ಲೋಕಹಿಂಸೆಯನ್ನೇ ವಿನೋದವಾಗಿ ಮಾಡಿಕೊಂಡ ಕ್ರೂರ ಪಾಪಕರ್ಮಿಗಳು ಪಾಪ ಮಾಡುತ್ತಿದ್ದರೂ, ಅವರಿಗೆ ಕೆಡುಕನ್ನು ಮಾಡಬಾರದು."
 @ 47
 evam_uktas_tu hanumān / sītayā vākya_kovidaḥ |
 pratyuvāca tataḥ sītāṃ / rāma_patnīm_aninditām ||

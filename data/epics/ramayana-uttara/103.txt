@@ -17,7 +17,7 @@ s: bharataḥ ca yudhājit ca sametau laghu-vikramaiḥ // gandharva-nagaram pr�
 me: Bharata and Yudhajit, joining together, reached the city of the Gandharvas with swift-moving troops, their armies and followers.
 mk: ಭರತ ಮತ್ತು ಯುಧಾಜಿತರು ಜೊತೆಗೂಡಿ, ವೇಗದ ಪರಾಕ್ರಮವುಳ್ಳ ಯೋಧರು, ಸೇನೆ ಮತ್ತು ಅನುಚರರೊಂದಿಗೆ ಗಂಧರ್ವ ನಗರವನ್ನು ತಲುಪಿದರು.
 @ 4
-śrutvā tu bharataṃ prāptaṃ / gandharvāste samāgatāḥ |
+śrutvā tu bharataṃ prāptaṃ / gandharvās_te samāgatāḥ |
 yoddhu_kāmā mahā_vīryā / vyanadaṃs_te samantataḥ ||
 s: śrutvā tu bharatam prāptam gandharvāḥ te samāgatāḥ // yoddhu-kāmāḥ mahā-vīryāḥ vyanadan te samantataḥ
 me: Hearing that Bharata had arrived, those mighty Gandharvas assembled, eager to fight, and roared on every side.
@@ -27,7 +27,7 @@ tataḥ samabhavad_yuddhaṃ / tumulaṃ loma_harṣaṇam |
 sapta_rātraṃ mahā_bhīmaṃ / na cā_nyatarayor_jayaḥ ||
 s: tataḥ samabhavat yuddham tumulam loma-harṣaṇam // sapta-rātram mahā-bhīmam na ca anyatarayoḥ jayaḥ
 me: Then a tumultuous, hair-raising and most terrible battle raged for seven nights, and neither side won.
-mk: ಅನಂತರ ರೋಮಾಂಚನಗೊಳಿಸುವ ಅತಿಭಯಂಕರವಾದ ಘೋರ ಯುದ್ಧವು ಏಳು ರಾತ್ರಿಗಳ ಕಾಲ ನಡೆಯಿತು; ಎರಡು ಪಕ್ಷಗಳಲ್ಲಿ ಯಾರಿಗೂ ಜಯವಾಗಲಿಲ್ಲ.
+mk: ಅನಂತರ ರೋಮ ನಿಮಿರಿಸುವ ಅತಿಭಯಂಕರವಾದ ಘೋರ ಯುದ್ಧವು ಏಳು ರಾತ್ರಿಗಳ ಕಾಲ ನಡೆಯಿತು; ಎರಡು ಪಕ್ಷಗಳಲ್ಲಿ ಯಾರಿಗೂ ಜಯವಾಗಲಿಲ್ಲ.
 @ 6
 khaḍga_śakti_dhanur_grāhā / nadyaḥ śoṇita_saṃsravāḥ |
 nṛ_kalevara_vāhinyaḥ / pravṛttāḥ sarvato_diśam ||
@@ -50,8 +50,8 @@ mk: ಕಾಲಪಾಶದಿಂದ ಬಂಧಿತರಾಗಿ ಸಂವರ್�
 tad yuddhaṃ tādṛśaṃ ghoraṃ / na smaranti divaukasaḥ |
 nimeṣā_ntara_mātreṇa / tādṛśānāṃ mahātmanām ||
 s: tat yuddham tādṛśam ghoram na smaranti diva-okasaḥ // nimeṣa-antara-mātreṇa tādṛśānām mahātmanām
-me: Even the dwellers of heaven could not remember such a terrible battle, in which warriors so great were destroyed within the twinkling of an eye.
-mk: ಅಂತಹ ಮಹಾಬಲಶಾಲಿಗಳು ಕಣ್ಣುಮಿಟುಕಿಸುವಷ್ಟರಲ್ಲಿ ನಾಶವಾದ ಅಂತಹ ಘೋರ ಯುದ್ಧವನ್ನು ದೇವತೆಗಳೂ ಕಂಡ ನೆನಪಿರಲಿಲ್ಲ.
+me: Even the dwellers of heaven recall no battle so terrible, in which warriors so great were destroyed within the twinkling of an eye.
+mk: ಅಂತಹ ಮಹಾಬಲಶಾಲಿಗಳು ಕಣ್ಣುಮಿಟುಕಿಸುವಷ್ಟರಲ್ಲಿ ನಾಶವಾದ ಅಂತಹ ಘೋರ ಯುದ್ಧವನ್ನು ಕಂಡ ನೆನಪು ದೇವತೆಗಳಿಗೂ ಇಲ್ಲ.
 @ 10
 hateṣu teṣu sarveṣu / bharataḥ kekayī_sutaḥ |
 niveśayā_māsa tadā / samṛddhe dve purottame ||
@@ -99,7 +99,7 @@ so’bhivādya mahātmānaṃ / sākṣād_dharma_mivā_param |
 rāghavaṃ bharataḥ śrīmān / brahmāṇa_miva vāsavaḥ ||
 s: saḥ abhivādya mahātmānam sākṣāt dharmam iva aparam // rāghavam bharataḥ śrīmān brahmāṇam iva vāsavaḥ
 me: The glorious Bharata bowed to the great-souled Rama, who was like a second Dharma in person, as Indra bows to Brahma,
-mk: ಶ್ರೀಮಂತನಾದ ಭರತನು ಸಾಕ್ಷಾತ್ ಎರಡನೆಯ ಧರ್ಮದೇವನಂತಿದ್ದ ಮಹಾತ್ಮ ರಾಮನನ್ನು, ಇಂದ್ರನು ಬ್ರಹ್ಮನನ್ನು ವಂದಿಸುವಂತೆ ವಂದಿಸಿ,
+mk: ತೇಜಸ್ವಿಯಾದ ಭರತನು ಸಾಕ್ಷಾತ್ ಎರಡನೆಯ ಧರ್ಮದೇವನಂತಿದ್ದ ಮಹಾತ್ಮ ರಾಮನನ್ನು, ಇಂದ್ರನು ಬ್ರಹ್ಮನನ್ನು ವಂದಿಸುವಂತೆ ವಂದಿಸಿ,
 @ 18
 śaśaṃsa ca yathā_vṛttaṃ / gandharva_vadha_muttamam |
 niveśanaṃ ca deśasya / śrutvā prīto’sya rāghavaḥ ||

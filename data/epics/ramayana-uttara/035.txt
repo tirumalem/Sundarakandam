@@ -1,5 +1,5 @@
 @ 1
-apṛcchata tadā rāmo / dakṣiṇāśāśrayaṃ munim |
+apṛcchata tadā rāmo / dakṣiṇāśā_śrayaṃ munim |
 prāñjalir_vinayopeta / ida_māha vaco’rthavat ||
 s: apṛcchata tadā rāmaḥ dakṣiṇa-āśā-āśrayam munim // prāñjaliḥ vinaya-upetaḥ idam āha vacaḥ arthavat
 me: Then Rama questioned the sage who dwells in the southern quarter; with folded hands and full of humility, he spoke these meaningful words:
@@ -15,7 +15,7 @@ mk: "ವಾಲಿ ಮತ್ತು ರಾವಣರ ಬಲವು ನಿಜವಾ�
 vikramaś_ca prabhāvaś_ca / hanūmati kṛtālayāḥ ||
 s: śauryam dākṣyam balam dhairyam prājñatā naya-sādhanam // vikramaḥ ca prabhāvaḥ ca hanūmati kṛta-ālayāḥ
 me: Valour, skill, strength, fortitude, wisdom, success in policy, prowess and majesty have all made their home in Hanuman.
-mk: ಶೌರ್ಯ, ದಕ್ಷತೆ, ಬಲ, ಧೈರ್ಯ, ಪ್ರಜ್ಞೆ, ನೀತಿಯ ಸಾಧನೆ, ಪರಾಕ್ರಮ ಮತ್ತು ಪ್ರಭಾವ ಇವೆಲ್ಲವೂ ಹನುಮಂತನಲ್ಲಿ ಮನೆಮಾಡಿವೆ.
+mk: ಶೌರ್ಯ, ದಕ್ಷತೆ, ಬಲ, ಧೈರ್ಯ, ಬುದ್ಧಿವಂತಿಕೆ, ನೀತಿಯ ಸಾಧನೆ, ಪರಾಕ್ರಮ ಮತ್ತು ಪ್ರಭಾವ ಇವೆಲ್ಲವೂ ಹನುಮಂತನಲ್ಲಿ ಮನೆಮಾಡಿವೆ.
 @ 4
 dṛṣṭvaiva sāgaraṃ vīkṣya / sīdantīṃ kapi_vāhinīm |
 samāśvāsya mahā_bāhur/yojanānāṃ śataṃ plutaḥ ||
@@ -45,7 +45,7 @@ na kālasya na śakrasya / na viṣṇor_vitta_pasya ca |
 karmāṇi tāni śrūyante / yāni yuddhe hanūmataḥ ||
 s: na kālasya na śakrasya na viṣṇoḥ vittapasya ca // karmāṇi tāni śrūyante yāni yuddhe hanūmataḥ
 me: Deeds such as Hanuman performed in battle have not been heard of from Time, from Indra, from Vishnu or from Kubera.
-mk: ಹನುಮಂತನು ಯುದ್ಧದಲ್ಲಿ ಮಾಡಿದಂತಹ ಕಾರ್ಯಗಳು ಕಾಲನದಾಗಲಿ, ಇಂದ್ರನದಾಗಲಿ, ವಿಷ್ಣುವಿನದಾಗಲಿ, ಕುಬೇರನದಾಗಲಿ ಕೇಳಿಬಂದಿಲ್ಲ.
+mk: ಹನುಮಂತನು ಯುದ್ಧದಲ್ಲಿ ಮಾಡಿದಂತಹ ಕಾರ್ಯಗಳು ಕಾಲನಿಂದಾಗಲಿ, ಇಂದ್ರನಿಂದಾಗಲಿ, ವಿಷ್ಣುವಿನಿಂದಾಗಲಿ, ಕುಬೇರನಿಂದಾಗಲಿ ನಡೆದುದಾಗಿ ಕೇಳಿಬಂದಿಲ್ಲ.
 @ 9
 etasya bāhu_vīryeṇa / laṅkā sītā ca lakṣmaṇaḥ |
 prāptā mayā jayaś_caiva / rājyaṃ mitrāṇi bāndhavāḥ ||
@@ -81,7 +81,7 @@ rāghavasya vacaḥ śrutvā / hetu_yukta_mṛṣis_tataḥ |
 hanūmataḥ samakṣaṃ ta/midaṃ vacana_mabravīt ||
 s: rāghavasya vacaḥ śrutvā hetu-yuktam ṛṣiḥ tataḥ // hanūmataḥ samakṣam tam idam vacanam abravīt
 me: Hearing these well-reasoned words of Rama, the sage then said this to him in Hanuman's presence:
-mk: ರಾಮನ ಯುಕ್ತಿಯುಕ್ತವಾದ ಮಾತನ್ನು ಕೇಳಿ, ಋಷಿಯು ಹನುಮಂತನ ಸಮ್ಮುಖದಲ್ಲಿ ಅವನಿಗೆ ಹೀಗೆ ಹೇಳಿದರು:
+mk: ರಾಮನ ಯುಕ್ತಿಯುಕ್ತವಾದ ಮಾತನ್ನು ಕೇಳಿ, ಋಷಿಗಳು ಹನುಮಂತನ ಸಮ್ಮುಖದಲ್ಲಿ ಅವನಿಗೆ ಹೀಗೆ ಹೇಳಿದರು:
 @ 15
 satya_metad raghu_śreṣṭha / yad bravīṣi hanūmati |
 na bale vidyate tulyo / na gatau na matau paraḥ ||
@@ -129,13 +129,13 @@ eṣa mātur_viyogāc_ca / kṣudhayā ca bhṛśārditaḥ |
 ruroda śiśu_ratyarthaṃ / śiśuḥ śara_vaṇe yathā ||
 s: eṣaḥ mātuḥ viyogāt ca kṣudhayā ca bhṛśa-arditaḥ // ruroda śiśuḥ atyartham śiśuḥ śaravaṇe yathā
 me: Sorely distressed at being parted from his mother and by hunger, the child cried loudly, like the infant Skanda in the reed thicket.
-mk: ತಾಯಿಯ ಅಗಲಿಕೆಯಿಂದಲೂ ಹಸಿವಿನಿಂದಲೂ ಬಹಳ ಬಳಲಿದ ಈ ಶಿಶುವು, ಶರವಣದಲ್ಲಿನ ಶಿಶು ಸ್ಕಂದನಂತೆ ಜೋರಾಗಿ ಅತ್ತನು.
+mk: ತಾಯಿಯ ಅಗಲಿಕೆಯಿಂದಲೂ ಹಸಿವಿನಿಂದಲೂ ಬಹಳ ಬಳಲಿದ ಈ ಬಾಲಕನು, ಶರವಣದಲ್ಲಿನ ಶಿಶು ಸ್ಕಂದನಂತೆ ಜೋರಾಗಿ ಅತ್ತನು.
 @ 23
 tado_dyantaṃ vivasvantaṃ / japā_puṣpotkaropamam |
 dadarśa phala_lobhāc_ca / hyutpapāta raviṃ prati ||
 s: tadā udyantam vivasvantam japā-puṣpa-utkara-upamam // dadarśa phala-lobhāt ca hi utpapāta ravim prati
 me: Just then he saw the rising sun, like a heap of hibiscus flowers, and, craving it as a fruit, he leapt up toward the sun.
-mk: ಆಗ ದಾಸವಾಳ ಹೂವಿನ ರಾಶಿಯಂತೆ ಉದಯಿಸುತ್ತಿದ್ದ ಸೂರ್ಯನನ್ನು ಕಂಡು, ಹಣ್ಣೆಂಬ ಆಸೆಯಿಂದ ಸೂರ್ಯನ ಕಡೆಗೆ ಹಾರಿದನು.
+mk: ಆಗ ಅವನು ದಾಸವಾಳ ಹೂವಿನ ರಾಶಿಯಂತೆ ಉದಯಿಸುತ್ತಿದ್ದ ಸೂರ್ಯನನ್ನು ಕಂಡು, ಹಣ್ಣೆಂಬ ಆಸೆಯಿಂದ ಸೂರ್ಯನ ಕಡೆಗೆ ಹಾರಿದನು.
 @ 24
 bālārkābhimukho bālo / bālārka iva mūrtimān |
 grahītu_kāmo bālārkaṃ / plavate’mbara_madhyagaḥ ||
@@ -159,7 +159,7 @@ yadi tāvac_chiśorasya / īdṛśo gati_vikramaḥ |
 yauvanaṃ bala_māsādya / kathaṃ vego bhaviṣyati ||
 s: yadi tāvat śiśoḥ asya īdṛśaḥ gati-vikramaḥ // yauvanam balam āsādya katham vegaḥ bhaviṣyati
 me: If such is the power of his movement while he is still a child, what will his speed be when he gains the strength of youth?"
-mk: ಶಿಶುವಾಗಿರುವಾಗಲೇ ಇವನ ಗತಿಯ ಪರಾಕ್ರಮ ಹೀಗಿದ್ದರೆ, ಯೌವನದ ಬಲವನ್ನು ಪಡೆದಾಗ ಇವನ ವೇಗ ಹೇಗಿರಬಹುದು?"
+mk: ಶಿಶುವಾಗಿರುವಾಗಲೇ ಇವನ ಚಲನೆಯ ಪರಾಕ್ರಮ ಹೀಗಿದ್ದರೆ, ಯೌವನದ ಬಲವನ್ನು ಪಡೆದಾಗ ಇವನ ವೇಗ ಹೇಗಿರಬಹುದು?"
 @ 28
 tama_nuplavate vāyuḥ / plavantaṃ putra_mātmanaḥ |
 sūrya_dāha_bhayād rakṣaṃs/tuṣāra_caya_śītalaḥ ||
@@ -218,14 +218,14 @@ mk: ರಾಹುವಿನ ಮಾತನ್ನು ಕೇಳಿ, ಇಂದ್ರನ
 tataḥ kailāsa_kūṭābhaṃ / catur_dantaṃ mada_sravam |
 śṛṅgāra_dhāriṇaṃ prāṃśuṃ / svarṇa_ghaṇṭāṭṭa_hāsinam ||
 s: tataḥ kailāsa-kūṭa-ābham catuḥ-dantam mada-sravam // śṛṅgāra-dhāriṇam prāṃśum svarṇa-ghaṇṭā-aṭṭahāsinam
-me: Then, on the elephant that was like a peak of Kailasa, four-tusked, streaming with rut, richly adorned, tall, its golden bells ringing like loud laughter,
-mk: ಆಗ ಕೈಲಾಸ ಶಿಖರದಂತಿರುವ, ನಾಲ್ಕು ದಂತಗಳುಳ್ಳ, ಮದ ಸುರಿಸುತ್ತಿರುವ, ಅಲಂಕೃತವಾದ, ಎತ್ತರವಾದ, ಚಿನ್ನದ ಗಂಟೆಗಳ ಅಟ್ಟಹಾಸವುಳ್ಳ,
+me: Then the elephant that was like a peak of Kailasa, four-tusked, streaming with rut, richly adorned, tall, its golden bells ringing like loud laughter,
+mk: ಆಗ ಕೈಲಾಸ ಶಿಖರದಂತಿರುವ, ನಾಲ್ಕು ದಂತಗಳುಳ್ಳ, ಮದ ಸುರಿಸುತ್ತಿರುವ, ಅಲಂಕೃತವಾದ, ಎತ್ತರವಾದ, ಜೋರಾದ ನಗುವಿನಂತೆ ಮೊಳಗುವ ಚಿನ್ನದ ಗಂಟೆಗಳುಳ್ಳ,
 @ 38
 indraḥ karīndra_māruhya / rāhuṃ kṛtvā puraḥ_saram |
 prāyād yatrā_bhavat sūryaḥ / sahā_nena hanūmatā ||
 s: indraḥ kari-indram āruhya rāhum kṛtvā puraḥsaram // prāyāt yatra abhavat sūryaḥ saha anena hanūmatā
-me: that lord of elephants, Indra mounted and, with Rahu going ahead, went to where the sun was along with this Hanuman.
-mk: ಆ ಗಜರಾಜನನ್ನೇರಿ, ಇಂದ್ರನು ರಾಹುವನ್ನು ಮುಂದಿಟ್ಟುಕೊಂಡು, ಈ ಹನುಮಂತನೊಂದಿಗೆ ಸೂರ್ಯನಿದ್ದ ಕಡೆಗೆ ಹೊರಟನು.
+me: that lord of elephants Indra mounted, and, with Rahu going ahead, went to where the sun was along with this Hanuman.
+mk: ಆ ಗಜರಾಜನನ್ನೇರಿ, ಇಂದ್ರನು ರಾಹುವನ್ನು ಮುಂದಿಟ್ಟುಕೊಂಡು, ಸೂರ್ಯನು ಈ ಹನುಮಂತನೊಂದಿಗೆ ಇದ್ದ ಸ್ಥಳಕ್ಕೆ ಹೊರಟನು.
 @ 39
 athā_tirabhasenā_gād / rāhu_rutsṛjya vāsavam |
 anena ca sa vai dṛṣṭaḥ / pradhāvañ_śaila_kūṭavat ||
@@ -237,13 +237,13 @@ tataḥ sūryaṃ samutsṛjya / rāhuṃ phala_mavekṣya ca |
 utpapāta punar_vyoma / grahītuṃ siṃhikā_sutam ||
 s: tataḥ sūryam samutsṛjya rāhum phalam avekṣya ca // utpapāta punaḥ vyoma grahītum siṃhikā-sutam
 me: Then, taking Rahu to be a fruit, he left the sun and sprang up again into the sky to seize the son of Simhika.
-mk: ಆಗ ರಾಹುವನ್ನೇ ಹಣ್ಣೆಂದು ಭಾವಿಸಿ, ಸೂರ್ಯನನ್ನು ಬಿಟ್ಟು, ಸಿಂಹಿಕೆಯ ಮಗನನ್ನು ಹಿಡಿಯಲು ಮತ್ತೆ ಆಕಾಶಕ್ಕೆ ಹಾರಿದನು.
+mk: ಆಗ ಇವನು ರಾಹುವನ್ನೇ ಹಣ್ಣೆಂದು ಭಾವಿಸಿ, ಸೂರ್ಯನನ್ನು ಬಿಟ್ಟು, ಸಿಂಹಿಕೆಯ ಮಗನನ್ನು ಹಿಡಿಯಲು ಮತ್ತೆ ಆಕಾಶಕ್ಕೆ ಹಾರಿದನು.
 @ 41
 utsṛjyā_rka_mimaṃ rāma / pradhāvantaṃ plavaṅgamam |
 avekṣyaivaṃ parāvṛtto / mukha_śeṣaḥ parāṅ_mukhaḥ ||
 s: utsṛjya arkam imam rāma pradhāvantam plavaṅgamam // avekṣya evam parāvṛttaḥ mukha-śeṣaḥ parāk-mukhaḥ
 me: O Rama, seeing this monkey leave the sun and rush at him in this way, Rahu, of whom only the head remains, turned around and fled.
-mk: ರಾಮನೇ, ಸೂರ್ಯನನ್ನು ಬಿಟ್ಟು ಹೀಗೆ ಧಾವಿಸುತ್ತಿರುವ ಈ ವಾನರನನ್ನು ಕಂಡು, ಮುಖಮಾತ್ರ ಉಳಿದಿರುವ ರಾಹುವು ಹಿಂತಿರುಗಿ ಬೆನ್ನುತೋರಿಸಿದನು.
+mk: ರಾಮನೇ, ಸೂರ್ಯನನ್ನು ಬಿಟ್ಟು ಹೀಗೆ ಧಾವಿಸುತ್ತಿರುವ ಈ ವಾನರನನ್ನು ಕಂಡು, ಮುಖಮಾತ್ರ ಉಳಿದಿರುವ ರಾಹುವು ಹಿಂತಿರುಗಿ ಓಡಿದನು.
 @ 42
 indra_māśaṃsamānas_tu / trātāraṃ siṃhikā_sutaḥ |
 indra indre_ti santrāsān/muhur_muhu_rabhāṣata ||
@@ -283,13 +283,13 @@ mk: ಆಗ ಇಂದ್ರನ ವಜ್ರಾಯುಧದ ಹೊಡೆತಕ್�
 @ 48
 tasmiṃs_tu patite cāpi / vajra_tāḍana_vihvale |
 cukrodhendrāya pavanaḥ / prajānā_mahitāya saḥ ||
-s: tasmin tu patite ca api vajra-tāḍana-vihvale // cukrodha indrāya pavanaḥ prajānā mahitāya saḥ
+s: tasmin tu patite ca api vajra-tāḍana-vihvale // cukrodha indrāya pavanaḥ prajānām ahitāya saḥ
 me: When the child had fallen, overcome by the blow of the thunderbolt, the Wind god grew angry with Indra, to the harm of all creatures.
 mk: ವಜ್ರದ ಹೊಡೆತದಿಂದ ತತ್ತರಿಸಿ ಅವನು ಬಿದ್ದಾಗ, ವಾಯುದೇವನು ಇಂದ್ರನ ಮೇಲೆ ಕೋಪಗೊಂಡನು; ಅದು ಪ್ರಜೆಗಳಿಗೆ ಕೇಡನ್ನು ತಂದಿತು.
 @ 49
 pracāraṃ sa tu saṅgṛhya / prajāsvantar_gataḥ prabhuḥ |
 guhāṃ praviṣṭaḥ svasutaṃ / śiśu_mādāya mārutaḥ ||
-s: pracāram saḥ tu saṅgṛhya prajāsu antar-gataḥ prabhuḥ // guhām praviṣṭaḥ sva-sutam śiśu mādāya mārutaḥ
+s: pracāram saḥ tu saṅgṛhya prajāsu antar-gataḥ prabhuḥ // guhām praviṣṭaḥ sva-sutam śiśum ādāya mārutaḥ
 me: The mighty Wind, who dwells within all creatures, withdrew his movement, took his infant son and entered a cave.
 mk: ಎಲ್ಲ ಪ್ರಾಣಿಗಳ ಒಳಗೆ ಇರುವ ಪ್ರಭುವಾದ ವಾಯುವು ತನ್ನ ಸಂಚಾರವನ್ನು ನಿಲ್ಲಿಸಿ, ತನ್ನ ಶಿಶುವಾದ ಮಗನನ್ನು ಎತ್ತಿಕೊಂಡು ಗುಹೆಯನ್ನು ಪ್ರವೇಶಿಸಿದನು.
 @ 50
@@ -321,7 +321,7 @@ mk: ಆಗ ಗಂಧರ್ವರು, ದೇವತೆಗಳು, ಅಸುರರ�
 tvayā tu bhagavan sṛṣṭāḥ / prajā nātha catur_vidhāḥ ||
 s: ūcuḥ prāñjalayaḥ devāḥ mahodara-nibha-udarāḥ // tvayā tu bhagavan sṛṣṭāḥ prajāḥ nātha catuḥ-vidhāḥ
 me: The gods, their bellies swollen as in dropsy, said with joined palms: "O Lord, O protector, you created the four kinds of beings.
-mk: ಮಹೋದರ ರೋಗ ಬಂದವರಂತೆ ಉಬ್ಬಿದ ಹೊಟ್ಟೆಗಳ ದೇವತೆಗಳು ಕೈಮುಗಿದು ಹೇಳಿದರು: "ಭಗವಂತನೇ, ನಾಥನೇ, ನಾಲ್ಕು ಬಗೆಯ ಪ್ರಜೆಗಳನ್ನು ನೀನು ಸೃಷ್ಟಿಸಿದೆ.
+mk: ಮಹೋದರ ರೋಗ ಬಂದವರಂತೆ ಉಬ್ಬಿದ ಹೊಟ್ಟೆಯುಳ್ಳ ದೇವತೆಗಳು ಕೈಮುಗಿದು ಹೇಳಿದರು: "ಭಗವಂತನೇ, ನಾಥನೇ, ನಾಲ್ಕು ಬಗೆಯ ಪ್ರಜೆಗಳನ್ನು ನೀನು ಸೃಷ್ಟಿಸಿದೆ.
 @ 55
 tvayā datto_’ya_masmāka/māyuṣaḥ pavanaḥ patiḥ |
 so_’smān prāṇeśvaro bhūtvā / kasmā_deṣo_’dya sattama ||
@@ -381,8 +381,8 @@ mk: ಇಂದೇ ಅವರು ಉಸಿರಿಲ್ಲದೆ ಕಟ್ಟಿಗ�
 tataḥ prajābhiḥ sahitaḥ prajāpatiḥ / sadeva_gandharva_bhujaṅga_guhyakaiḥ |
 jagāma tatrā_syati yatra mārutaḥ / sutaṃ surendrā_bhihataṃ pragṛhya saḥ ||
 s: tataḥ prajābhiḥ sahitaḥ prajāpatiḥ sa-deva-gandharva-bhujaṅga-guhyakaiḥ // jagāma tatra āsyati yatra mārutaḥ sutam sura-indra-abhihatam pragṛhya saḥ
-me: Then Prajapati, together with the creatures and with the gods, Gandharvas, serpents and Guhyakas, went to where the Wind was staying, holding his son who had been struck by Indra.
-mk: ಆಗ ಪ್ರಜಾಪತಿಯು ಪ್ರಜೆಗಳೊಂದಿಗೆ, ದೇವತೆಗಳು, ಗಂಧರ್ವರು, ನಾಗರು ಮತ್ತು ಗುಹ್ಯಕರ ಸಹಿತ, ಇಂದ್ರನಿಂದ ಹೊಡೆತ ತಿಂದ ಮಗನನ್ನು ಎತ್ತಿಕೊಂಡು ವಾಯುವು ಇದ್ದಲ್ಲಿಗೆ ಹೋದನು.
+me: Then Prajapati, together with the creatures and with the gods, Gandharvas, serpents and Guhyakas, went to where the Wind sat holding his son, who had been struck by Indra.
+mk: ಆಗ ಪ್ರಜಾಪತಿಯು ಪ್ರಜೆಗಳೊಂದಿಗೆ, ದೇವತೆಗಳು, ಗಂಧರ್ವರು, ನಾಗರು ಮತ್ತು ಗುಹ್ಯಕರ ಸಹಿತ, ವಾಯುವು ಇಂದ್ರನಿಂದ ಹೊಡೆತ ತಿಂದ ತನ್ನ ಮಗನನ್ನು ಎತ್ತಿಕೊಂಡು ಇದ್ದಲ್ಲಿಗೆ ಹೋದನು.
 @ 65
 tato_’rka_vaiśvānara_kāñcana_prabhaṃ / sutaṃ tadotsaṅga_gataṃ sadā_gateḥ |
 catur_mukho vīkṣya kṛpā_mathā_karot / sadeva_gandharva_ṛṣi_yakṣa_rākṣasaiḥ ||

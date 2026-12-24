@@ -13,9 +13,9 @@ mk: ಸುಮುಖಿಯೇ, ತಮ್ಮನಾಗಿದ್ದರೂ ವಿಶ�
 @ 3
 adharṣitānāṃ śūrāṇāṃ / samareṣvanivartinām |
 dharṣaṇā_marṣaṇaṃ bhīru / maraṇā_datiricyate ||
-s: a-dharṣitānām śūrāṇām samareṣu a-nivartinām // dharṣaṇa-a-marṣaṇam bhīru maraṇāt atiricyate
+s: a-dharṣitānām śūrāṇām samareṣu a-nivartinām // dharṣaṇā-marṣaṇam bhīru maraṇāt atiricyate
 me: O timid one, for heroes who have never been humbled and never turn back in battle, enduring an insult is worse than death.
-mk: ಭಯಶೀಲೆಯೇ, ಎಂದೂ ಅವಮಾನಿತರಾಗದ, ಯುದ್ಧದಲ್ಲಿ ಹಿಮ್ಮೆಟ್ಟದ ಶೂರರಿಗೆ ಅವಮಾನವನ್ನು ಸಹಿಸುವುದು ಮರಣಕ್ಕಿಂತಲೂ ಹೆಚ್ಚಿನದು.
+mk: ಭಯಶೀಲೆಯೇ, ಎಂದೂ ಅವಮಾನಿತರಾಗದ, ಯುದ್ಧದಲ್ಲಿ ಹಿಮ್ಮೆಟ್ಟದ ಶೂರರಿಗೆ ಅವಮಾನವನ್ನು ಸಹಿಸುವುದು ಮರಣಕ್ಕಿಂತಲೂ ಕೆಟ್ಟದ್ದು.
 @ 4
 soḍhuṃ na ca samartho_’haṃ / yuddha_kāmasya saṃyuge |
 sugrīvasya ca saṃrambhaṃ / hīna_grīvasya garjitam ||
@@ -87,7 +87,7 @@ sa dadarśa tataḥ śrīmān / sugrīvaṃ hema_piṅgalam |
 susaṃvīta_mavaṣṭabdhaṃ / dīpyamāna_mivā_nalam ||
 s: saḥ dadarśa tataḥ śrīmān sugrīvam hema-piṅgalam // su-saṃvītam avaṣṭabdham dīpyamānam iva analam
 me: Then the glorious Vali saw Sugriva, tawny as gold, well girded, standing firm and blazing like fire.
-mk: ಆಗ ಶ್ರೀಮಂತನಾದ ವಾಲಿಯು ಚಿನ್ನದಂತೆ ಪಿಂಗಳ ವರ್ಣದ, ಬಟ್ಟೆಯನ್ನು ಬಿಗಿಯಾಗಿ ಕಟ್ಟಿಕೊಂಡು ದೃಢವಾಗಿ ನಿಂತಿದ್ದ, ಅಗ್ನಿಯಂತೆ ಪ್ರಜ್ವಲಿಸುತ್ತಿದ್ದ ಸುಗ್ರೀವನನ್ನು ಕಂಡನು.
+mk: ಆಗ ಕಾಂತಿಯುತನಾದ ವಾಲಿಯು ಚಿನ್ನದಂತೆ ಪಿಂಗಳ ವರ್ಣದ, ಬಟ್ಟೆಯನ್ನು ಬಿಗಿಯಾಗಿ ಕಟ್ಟಿಕೊಂಡು ದೃಢವಾಗಿ ನಿಂತಿದ್ದ, ಅಗ್ನಿಯಂತೆ ಪ್ರಜ್ವಲಿಸುತ್ತಿದ್ದ ಸುಗ್ರೀವನನ್ನು ಕಂಡನು.
 @ 16
 taṃ sa dṛṣṭvā mahā_bāhuḥ / sugrīvaṃ paryavasthitam |
 gāḍhaṃ paridadhe vāso / vālī parama_kopanaḥ ||
@@ -128,8 +128,8 @@ mk: ಹೀಗೆ ಹೇಳಲ್ಪಟ್ಟ ಸುಗ್ರೀವನು ಕೋ�
 tāḍitas_tena taṃ kruddhaḥ / samabhikramya vegataḥ |
 abhavac_choṇito_dgārī / sā_pīḍa iva parvataḥ ||
 s: tāḍitaḥ tena tam kruddhaḥ samabhikramya vegataḥ // abhavat śoṇita-udgārī sa-āpīḍaḥ iva parvataḥ
-me: Struck by the other, who had angrily rushed at him with force, he began to spout blood, like a mountain wearing a garland of streams.
-mk: ಕೋಪದಿಂದ ವೇಗವಾಗಿ ಮೇಲೆರಗಿ ಬಂದವನಿಂದ ಹೊಡೆತ ತಿಂದ ಅವನು, ಧಾರೆಗಳ ಮಾಲೆಯನ್ನು ಧರಿಸಿದ ಪರ್ವತದಂತೆ ರಕ್ತವನ್ನು ಕಾರತೊಡಗಿದನು.
+me: Having rushed angrily and swiftly at the other and been struck by him, he began to spout blood, like a mountain wearing a garland of streams.
+mk: ಕೋಪದಿಂದ ವೇಗವಾಗಿ ಅವನ ಮೇಲೆರಗಿದ ಇವನು, ಅವನಿಂದ ಹೊಡೆತ ತಿಂದು, ಧಾರೆಗಳ ಮಾಲೆಯನ್ನು ಧರಿಸಿದ ಪರ್ವತದಂತೆ ರಕ್ತವನ್ನು ಕಾರತೊಡಗಿದನು.
 @ 23
 sugrīveṇa tu niḥśaṅkaṃ / sāla_mutpāṭya tejasā |
 gātreṣvabhihato vālī / vajreṇe_va mahā_giriḥ ||
@@ -171,7 +171,7 @@ muṣṭibhir_jānubhiḥ padbhir/bāhubhiś_ca punaḥ punaḥ |
 tayor_yuddha_mabhūd_ghoraṃ / vṛtra_vāsavayo_riva ||
 s: muṣṭibhiḥ jānubhiḥ padbhiḥ bāhubhiḥ ca punaḥ punaḥ // tayoḥ yuddham abhūt ghoram vṛtra-vāsavayoḥ iva
 me: with fists, knees, feet and arms, again and again, the two fought a terrible battle, like that of Vritra and Indra.
-mk: ಮುಷ್ಟಿಗಳಿಂದ, ಮೊಣಕಾಲುಗಳಿಂದ, ಪಾದಗಳಿಂದ, ತೋಳುಗಳಿಂದ ಮತ್ತೆ ಮತ್ತೆ ಹೊಡೆಯುತ್ತಾ, ಅವರಿಬ್ಬರ ನಡುವೆ ವೃತ್ರ ಮತ್ತು ಇಂದ್ರರ ಯುದ್ಧದಂತೆ ಘೋರ ಯುದ್ಧ ನಡೆಯಿತು.
+mk: ಮುಷ್ಟಿಗಳಿಂದ, ಮೊಣಕಾಲುಗಳಿಂದ, ಪಾದಗಳಿಂದ, ತೋಳುಗಳಿಂದ ಮತ್ತೆ ಮತ್ತೆ ಅವರಿಬ್ಬರ ನಡುವೆ ವೃತ್ರ ಮತ್ತು ಇಂದ್ರರ ಯುದ್ಧದಂತೆ ಘೋರ ಯುದ್ಧ ನಡೆಯಿತು.
 @ 30
 tau śoṇitā_ktau yudhyetāṃ / vānarau vana_cāriṇau |
 meghā_viva mahā_śabdais/tarjamānau parasparam ||
@@ -201,7 +201,7 @@ tasya jyā_tala_ghoṣeṇa / trastāḥ patra_rathe_śvarāḥ |
 pradudruvur_mṛgāś_caiva / yugānta iva mohitāḥ ||
 s: tasya jyā-tala-ghoṣeṇa trastāḥ patra-ratha-īśvarāḥ // pradudruvuḥ mṛgāḥ ca eva yuga-ante iva mohitāḥ
 me: Terrified by the twang of his bowstring, the great birds and the animals too fled in bewilderment, as if at the end of an age.
-mk: ಅವನ ಧನುಷ್ಟಂಕಾರದಿಂದ ಹೆದರಿದ ಪಕ್ಷಿರಾಜರೂ ಮೃಗಗಳೂ, ಯುಗಾಂತದಲ್ಲಿಯೋ ಎಂಬಂತೆ ದಿಗ್ಭ್ರಮೆಗೊಂಡು ಓಡಿಹೋದವು.
+mk: ಅವನ ಧನುಷ್ಟಂಕಾರದಿಂದ ಹೆದರಿದ ದೊಡ್ಡ ಪಕ್ಷಿಗಳೂ ಮೃಗಗಳೂ, ಯುಗಾಂತದಲ್ಲಿಯೋ ಎಂಬಂತೆ ದಿಗ್ಭ್ರಮೆಗೊಂಡು ಓಡಿಹೋದವು.
 @ 35
 muktas_tu vajra_nirghoṣaḥ / pradīptā_śani_sannibhaḥ |
 rāghaveṇa mahā_bāṇo / vāli_vakṣasi pātitaḥ ||
@@ -220,7 +220,7 @@ indra_dhvaja ivo_ddhūtaḥ / paurṇamāsyāṃ mahī_tale |
 bāṣpa_saṃruddha_kaṇṭhas_tu / vālī cā_rta_svaraḥ śanaiḥ ||
 s: indra-dhvajaḥ iva uddhūtaḥ paurṇamāsyām mahī-tale // āśvayuk-samaye māsi gata-śrīkaḥ vicetanaḥ // bāṣpa-saṃruddha-kaṇṭhaḥ tu vālī ca ārta-svaraḥ śanaiḥ
 me: Like Indra's banner cast down to the ground on the full-moon day in the month of Ashvayuja, Vali lay with his splendour gone and his senses lost, his throat choked with tears and his voice slowly turning to a cry of pain.
-mk: ಆಶ್ವಯುಜ ಮಾಸದ ಹುಣ್ಣಿಮೆಯಂದು ನೆಲಕ್ಕೆ ಕೆಡವಿದ ಇಂದ್ರಧ್ವಜದಂತೆ, ವಾಲಿಯು ಕಾಂತಿಹೀನನೂ ಪ್ರಜ್ಞಾಹೀನನೂ ಆಗಿ, ಕಣ್ಣೀರಿನಿಂದ ಗಂಟಲು ಕಟ್ಟಿ, ಮೆಲ್ಲನೆ ಆರ್ತಸ್ವರವುಳ್ಳವನಾದನು.
+mk: ಆಶ್ವಯುಜ ಮಾಸದ ಹುಣ್ಣಿಮೆಯಂದು ನೆಲಕ್ಕೆ ಕೆಡವಿದ ಇಂದ್ರಧ್ವಜದಂತೆ, ವಾಲಿಯು ಕಾಂತಿಹೀನನೂ ಪ್ರಜ್ಞಾಹೀನನೂ ಆದನು; ಕಣ್ಣೀರಿನಿಂದ ಗಂಟಲು ಕಟ್ಟಿದ ಅವನ ಧ್ವನಿಯು ಮೆಲ್ಲನೆ ಆರ್ತವಾಯಿತು.
 @ 38
 naro_ttamaḥ kāla_yugā_ntako_pamaṃ / śaro_ttamaṃ kāñcana_rūpya_bhūṣitam |
 sasarja dīptaṃ ta_mamitra_mardanaṃ / sadhūma_magniṃ mukhato yathā haraḥ ||
@@ -231,5 +231,5 @@ mk: ನರಶ್ರೇಷ್ಠನಾದ ರಾಮನು, ಯುಗಾಂತದ 
 atho_kṣitaḥ śoṇita_toya_visravaiḥ / supuṣpitā_śoka ivā_nilo_ddhataḥ |
 vicetano vāsava_sūnur_āhave / prabhraṃśite_ndra_dhvajavat kṣitiṃ gataḥ ||
 s: atha ukṣitaḥ śoṇita-toya-visravaiḥ su-puṣpita-aśokaḥ iva anila-uddhataḥ // vicetanaḥ vāsava-sūnuḥ āhave prabhraṃśita-indra-dhvajavat kṣitim gataḥ
-me: Then, drenched with streams of blood and water, like an Ashoka tree in full bloom uprooted by the wind, the son of Indra lost consciousness in the battle and fell to the earth like a toppled banner of Indra.
-mk: ಆಗ ರಕ್ತ ಮತ್ತು ನೀರಿನ ಧಾರೆಗಳಿಂದ ತೊಯ್ದು, ಗಾಳಿಯಿಂದ ಕಿತ್ತೆಸೆಯಲ್ಪಟ್ಟ, ಹೂಬಿಟ್ಟ ಅಶೋಕವೃಕ್ಷದಂತಾದ ಇಂದ್ರಪುತ್ರ ವಾಲಿಯು, ಯುದ್ಧದಲ್ಲಿ ಪ್ರಜ್ಞೆ ತಪ್ಪಿ, ಕೆಳಗುರುಳಿದ ಇಂದ್ರಧ್ವಜದಂತೆ ನೆಲಕ್ಕೆ ಬಿದ್ದನು.
+me: Then, drenched with streams of blood flowing like water, like an Ashoka tree in full bloom uprooted by the wind, the son of Indra lost consciousness in the battle and fell to the earth like a toppled banner of Indra.
+mk: ಆಗ ನೀರಿನಂತೆ ಹರಿಯುವ ರಕ್ತದ ಧಾರೆಗಳಿಂದ ತೊಯ್ದು, ಗಾಳಿಯಿಂದ ಕಿತ್ತೆಸೆಯಲ್ಪಟ್ಟ, ಹೂಬಿಟ್ಟ ಅಶೋಕವೃಕ್ಷದಂತಾದ ಇಂದ್ರಪುತ್ರ ವಾಲಿಯು, ಯುದ್ಧದಲ್ಲಿ ಪ್ರಜ್ಞೆ ತಪ್ಪಿ, ಕೆಳಗುರುಳಿದ ಇಂದ್ರಧ್ವಜದಂತೆ ನೆಲಕ್ಕೆ ಬಿದ್ದನು.
