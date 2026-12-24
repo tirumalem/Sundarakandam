@@ -521,7 +521,7 @@ def epic_verse(n, src, got):
         body, end = re.match(r'(.*?)\s*(,|\|\||\|)?$', line).groups()
         parts = [body] if 'prose' in src else body.split('/')
         for j, p in enumerate(parts):
-            chunk = epic_deva(p.strip().replace('_', ' '))
+            chunk = epic_deva(epic.clean(p.strip().replace('_', ' ')))
             last = j == len(parts) - 1
             mark = end or ''
             d.append(chunk + (danda.get(mark, mark) if last else ''))
