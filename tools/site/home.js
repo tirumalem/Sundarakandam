@@ -9,6 +9,9 @@ const has=(w,n)=>/\d/.test(w.what)||!n;
 const link=(x,i)=>`<li><a href="${esc(x.url||x.to||'#stotras/'+x.list)}"${x.url?' target="_blank" rel="noopener"':''}><strong class="${x.list?'fo':''}">${esc(x.en)}</strong><em>${esc(x.what)}</em></a></li>`;
 const row=(id,i)=>{if(typeof id!=='string')return link(id);const w=WORKS[id],n=size(id);return `<li><a href="read.html#${w.docs[0][0]}">${w.h?`<b>${esc(w.h)}${w.kn&&w.kn!==w.h?' · '+esc(w.kn):''}</b>`:''}<strong>${i?i+'. ':''}${esc(w.en)}</strong><em>${esc(w.what)}${has(w,n)?'':' '+n+'.'}</em></a>${w.docs.length>1?`<div class="vers">${w.docs.map(([d,l])=>`<a class="pill" href="read.html#${d}">${esc(l)}</a>`).join('')}</div>`:''}</li>`};
 const block=(name,ids,num)=>ids.length?`<h2 class="grp">${esc(name)}<small>${ids.length} ${ids.length===1?'text':'texts'}</small></h2><ul class="list">${ids.map((id,i)=>row(id,num?i+1:0)).join('')}</ul>`:'';
+/* the sankalpam for each date of the 41-day parayana, in the Sundara Kandam section and in the search */
+const sankalpam=()=>{const d=parayana(),pill=(h,l,c='')=>`<a class="pill${c}" href="parayana.html${h}">${l}</a>`;
+  return `<h2 class="grp">Sankalpam by date<small>41 days, December 13, 2026 to January 22, 2027</small></h2><ul class="list one"><li><a href="parayana.html${d?'':'#schedule'}"><b>ಸುಂದರಕಾಂಡ ಪಾರಾಯಣ ಸಂಕಲ್ಪ</b><strong>Sundara Kandam 41-day parayana sankalpam</strong><em>The full sankalpam for each day, with its tithi, nakshatra and sargas.</em></a><div class="vers">${d?pill('#day-'+d.n,`Today, day ${d.n}`,' solid'):''}${pill('#schedule','All 41 dates')}${pill('#shlokas','Opening and closing shlokas')}</div></li></ul>`};
 /* the views after "All texts": the stotras by category come right after the Sundara Kandam */
 const VIEWS=[COLLECTIONS[0],['stotras','Stotras'],['vedic','Vedic texts'],...COLLECTIONS.slice(1)];
 const cards=ks=>`<div class="cats">${ks.map(k=>`<a href="${k==='vedic'?'#vedic':'#stotras/'+k}"><b>${esc(LISTS[k].name)}</b><span>${LISTS[k].items.length} ${LISTS[k].items.length===1?'text':'texts'}</span></a>`).join('')}</div>`;
@@ -62,12 +65,12 @@ const draw=()=>{
   const q=$('q').value.trim();
   document.querySelectorAll('#colls button').forEach(b=>{const on=!q&&b.dataset.c===coll;b.setAttribute('aria-pressed',String(on));if(on){const c=$('colls');c.scrollLeft=b.offsetLeft-c.offsetLeft-(c.clientWidth-b.offsetWidth)/2}});
   if(q){const f=fold(q).split(/\s+/),rank=id=>{const n=fold(WORKS[id].en);return n.startsWith(f[0])?2:n.includes(f[0])?1:0},hit=Object.keys(WORKS).filter(id=>f.every(x=>words[id].includes(x))||words[id].includes(q)).sort((a,b)=>rank(b)-rank(a));
-    const d=direct(q),lists=Object.keys(LISTS).filter(k=>f.every(x=>fold(LISTS[k].name).includes(x)));$('out').innerHTML=d+(lists.length?`<h2 class="grp">Categories</h2>${cards(lists)}`:'')+block('Results',hit)||`<p class="foot">No text matches “${esc(q)}”. Try part of a name, or a sarga number such as 19.5.</p>`;return}
+    const d=direct(q),lists=Object.keys(LISTS).filter(k=>f.every(x=>fold(LISTS[k].name).includes(x)));$('out').innerHTML=d+(/(^| )(sankal|paraia|ಸಂಕಲ್|ಪಾರಾಯ)/.test(f.join(' '))?sankalpam():'')+(lists.length?`<h2 class="grp">Categories</h2>${cards(lists)}`:'')+block('Results',hit)||`<p class="foot">No text matches “${esc(q)}”. Try part of a name, or a sarga number such as 19.5.</p>`;return}
   if(coll==='all'){const l=marks();$('out').innerHTML=(l.length?`<h2 class="grp">Bookmarks<small>${l.length} kept on this device</small></h2>${markList(l,'read.html#')}`:'')+overview()}
   else if(coll==='stotras')$('out').innerHTML=cat?upTo+block(LISTS[cat].name,LISTS[cat].items):grid();
   else if(coll==='vedic'){const l=LISTS.vedic.items;$('out').innerHTML=block('Split for chanting, with meanings',l.filter(x=>typeof x==='string'))+block('To be added (PDFs on prapatti.com)',l.filter(x=>typeof x!=='string'))}
   else if(coll==='prabandham')$('out').innerHTML=pView(cat);
-  else{const c=COLLECTIONS.find(x=>x[0]===coll);$('out').innerHTML=block(c[1],c[2],true)}
+  else{const c=COLLECTIONS.find(x=>x[0]===coll);$('out').innerHTML=(coll==='sundara'?sankalpam():'')+block(c[1],c[2],true)}
 };
 const pick=k=>{const [a,b='']=k.split('/');coll=VIEWS.some(c=>c[0]===a)?a:'all';cat=coll==='prabandham'||(coll==='stotras'&&LISTS[b])?b:'';draw()};
 const to=k=>{$('q').value='';if(location.hash.slice(1)===k)pick(k);else location.hash=k};
