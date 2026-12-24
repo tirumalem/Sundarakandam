@@ -25,9 +25,9 @@ const bare=v=>{const f=a=>a.map(x=>x.replace(/[॒॑᳚]/g,''));return {...v,o:
 const sk=(v,i,data,d)=>{
   if(d.svara&&prefs.sv==='off')v=bare(v);
   const kn=d.tamil?t=>knBase(t.replace(/ऴ/g,'य').replace(/ऱ/g,'र').replace(/ऩ/g,'न')):d.nasal?t=>knBase(t.replace(/([िीेैोौई])ं(?=[\s,]|$)/g,'$1ँ')):knBase;
-  const lines=(p,f,k)=>d.prose?p.map((l,i)=>`<p class="ln">${pada(f(l),k&&k[i],v.h2&&v.h2[i])}</p>`).join(''):Array.from({length:p.length>>1},(_,x)=>2*x).map(i=>`<p class="ln"><span class="pd">${pada(f(p[i]),k&&k[i],v.h2&&v.h2[i])},</span> <span class="pd">${pada(f(p[i+1]),k&&k[i+1],v.h2&&v.h2[i+1])}</span></p>`).join('');
+  const lines=(p,f,k)=>d.prose||v.pr?p.map((l,i)=>`<p class="ln">${pada(f(l),k&&k[i],v.h2&&v.h2[i])}</p>`).join(''):Array.from({length:p.length>>1},(_,x)=>2*x).map(i=>`<p class="ln"><span class="pd">${pada(f(p[i]),k&&k[i],v.h2&&v.h2[i])},</span> <span class="pd">${pada(f(p[i+1]),k&&k[i+1],v.h2&&v.h2[i+1])}</span></p>`).join('');
   const plain=a=>a.map(l=>`<p>${nb(esc(l))}</p>`).join(''),same=x=>x;
-  const k=v.vn===undefined?i+1:v.vn,label=k===''?(d.numbered?`Part ${data.n}`:''):`${d.verse} ${d.numbered&&!d.bare?data.n+'.':''}${k}`;
+  const k=v.vn===undefined?i+1:v.vn,label=k===''?(d.numbered?`Part ${data.n}`:''):`${d.verse} ${d.numbered&&!d.bare&&data.n?data.n+'.':''}${k}`;
   return {k:k===''?'':String(k),html:`<div class="num">${k===''?'':num(k,0x966)}<span>${label}${v.m?' · '+esc(v.m):''}</span>${more}</div><div>
 ${v.h?`<p class="spk" lang="sa">${esc(v.h)} · <span lang="sa-Knda">${kn(v.h)}</span></p>`:''}
 <div class="blk orig" lang="sa"><p class="lbl">Devanagari (as printed)</p>${plain(v.o)}</div>
@@ -164,7 +164,7 @@ let cur={id:'',n:0,list:[]},trail=[];
 const parse=()=>{let [id,n,v]=decodeURIComponent(location.hash.slice(1)).split('/');if(!DOCS[id])id='sundarakandam';const d=DOCS[id];n=Math.min(d.parts.length,Math.max(1,parseInt(n)||1));return {id,n,v:v||''}};
 const go=(id,n,v,push=true)=>{const h=`#${id}/${n}${v?'/'+v:''}`;if(location.hash===h)return route();if(push)history.pushState(null,'',h);else history.replaceState(null,'',h);route()};
 const short=id=>{const w=Object.values(WORKS).find(w=>w.docs.some(x=>x[0]===id));return w?w.en:DOCS[id].title};
-const partName=(d,n)=>{const p=d.parts[n-1];return d.f==='sk'&&d.unit==='Sarga'?`Sarga ${d.first+n-1}`:p[0]};
+const partName=(d,n)=>{const p=d.parts[n-1];return d.f==='sk'&&d.unit==='Sarga'&&d.first?`Sarga ${d.first+n-1}`:p[0]};
 /* d2.1 is the heading of decad 2.1: the heading just before pasuram 2.1.1 */
 const place=v=>{if(v[0]==='d'){let i=cur.list.findIndex(x=>x.k===v.slice(1)+'.1');if(i>0&&cur.list[i-1].html===undefined)i--;return i>=0&&$('i'+i)}const i=v[0]==='~'?+v.slice(1):cur.list.findIndex(x=>x.k===v);return i>=0&&$('i'+i)};
 let turn=0;
@@ -191,7 +191,7 @@ async function route(){
     if(fresh)shell(d);
     $('part').value=n;
     $('verses').innerHTML=draw(cur.list);
-    const nm=d.f==='sk'&&data.name&&d.unit==='Sarga'?`${data.name} · ${num(d.first+n-1,0x966).length?partName(d,n):''}`:d.parts.length>1?d.parts[n-1][0]:d.title;
+    const nm=d.epic?`${data.name} · ${d.parts[n-1][0]}`:d.f==='sk'&&data.name&&d.unit==='Sarga'?`${data.name} · ${num(d.first+n-1,0x966).length?partName(d,n):''}`:d.parts.length>1?d.parts[n-1][0]:d.title;
     const c=d.parts[n-1][1];
     $('ttl').innerHTML=`<h2>${esc(nm)}</h2><p>${[d.parts.length>1?esc(d.title):'',c?`${c} ${d.count}`:'',esc(d.sub)].filter(Boolean).join(' · ')}</p>${verPills()}${more_(d.links)}`;
     const opts=cur.list.map((x,i)=>x.html===undefined?`<option value="~${i}">${esc(x.name)}</option>`:x.k?`<option value="${esc(x.k)}">${esc(d.f==='sk'?d.verse+' '+x.k:/^T/.test(x.k)?'Taniyan '+x.k.slice(1):'Pāsuram '+x.k)}</option>`:'').join('');

@@ -23,7 +23,8 @@ ROOT = os.path.dirname(os.path.dirname(HERE))
 OUT = os.path.join(ROOT, 'preview')
 sys.path[:0] = [os.path.join(ROOT, 'tools')]
 sys.path.append(os.path.join(ROOT, 'tools/naalayiram'))   # last: it has a build.py of its own
-import build, prapatti_site, stotra, vedic
+import build, epic, prapatti_site, stotra, vedic
+from middle import middle
 import convert
 from printed import roman_kannada
 DEC = json.JSONDecoder()
@@ -503,6 +504,91 @@ def vedic_texts(works):
     return dict(name='Vedic texts', items=items)
 
 
+def epic_deva(t):
+    """stotra.deva for an epic's words, which may have a danda inside a printed line."""
+    return '।'.join(stotra.deva(x) for x in t.split('|'))
+
+
+def epic_verse(n, src, got):
+    """One verse of an epic: the print's words (data/epics/*/book.json) with the breaks, split and meanings written for it."""
+    danda = {'|': ' ।', '||': ' ॥', '': ''}
+    num = f' {str(n).translate(stotra.DIG)} ॥'
+    d, e, gaps = [], [], []
+    for line in got['lines']:
+        body, end = re.match(r'(.*?)\s*(,|\|\||\|)?$', line).groups()
+        parts = [body] if 'prose' in src else body.split('/')
+        for j, p in enumerate(parts):
+            chunk = epic_deva(p.strip().replace('_', ' '))
+            last = j == len(parts) - 1
+            mark = end or ''
+            d.append(chunk + (danda.get(mark, mark) if last else ''))
+            e.append(stotra.iast(chunk) + (('' if mark == ',' else ' ') + mark if last and mark else ''))
+            gaps.append('1' * chunk.count(' '))
+    if 'prose' in src:
+        text = epic.clean(re.sub(r'\s*\|+$', '', src['prose']))
+        o, s = [epic_deva(text) + ' ॥' + num], [epic_deva(x.strip()) + ' ॥' for x in got['s'].split('//')]
+    else:
+        o = []
+        for half in src['halves']:
+            text, end = epic.printed(half)
+            o.append(epic_deva(epic.clean(text)) + (' ॥' + num if end == '||' else danda[end]))
+        words = got['s'].split('//')
+        s = [epic_deva(x.strip()) + (' ॥' if k == len(words) - 1 else ' ।') for k, x in enumerate(words)]
+    v = dict(o=o, d=d, e=e, s=s, me=got['me'], mk=got['mk'], vn=n)
+    if src['h']:
+        v['h'] = epic_deva(epic.clean(re.sub(r'\s*\|+$', '', src['h'])))
+    if 'prose' in src:
+        v.update(pr=1, k=gaps)
+    else:
+        v['k'] = [''.join('1' if c == ' ' else '0' for c in build.mask(full, mid)) for full, mid in zip(d, middle(v))]
+    try:
+        v['h2'] = together(v)
+    except AssertionError:
+        PLAIN.append(f'epic verse {n}: {d[0]}')
+    return v
+
+
+def kannada_of(t):
+    return ''.join(chr(ord(c) + 0x380) if 'ँ' <= c <= '्' or '०' <= c <= '९' else c for c in t)
+
+
+def epic_texts(works):
+    """The Bhagavad Gita, the Bhagavatam and the Ramayana: every chapter whose splits and meanings are finished."""
+    colls = {'ramayana': ['Ramayana', []], 'bhagavatam': ['Bhagavatam', []], 'gita': ['Bhagavad Gita', []]}
+    order = ['bhagavad-gita'] + [f'bhagavatam-{i:02}' for i in range(13)] + [f'ramayana-{k}' for k in ('bala', 'ayodhya', 'aranya', 'kishkindha', 'sundara', 'yuddha', 'uttara')]
+    for id in order:
+        if id == 'ramayana-sundara':
+            colls['ramayana'][1].append('sundarakandam')
+            continue
+        folder = os.path.join(ROOT, 'data/epics', id)
+        book = json.load(open(os.path.join(folder, 'book.json'), encoding='utf-8'))
+        name = epic_deva(epic.clean(book['title']))
+        info = dict(note='The words are those of the prapatti.com edition, letter for letter; the Devanagari and Kannada are written out from '
+                         'the transliteration in its English PDF. The chanting breaks, word splits and meanings were written by Claude and '
+                         'are not reviewed by a scholar.',
+                    foot='Text: prapatti.com, prepared by Sunder Kidambi.')
+        parts, total = [], len(book['chapters'])
+        for c, chapter in enumerate(book['chapters'], 1):
+            path = os.path.join(folder, f'{c:03}.txt')
+            if not os.path.exists(path):
+                continue
+            got = epic.read_out(path)
+            vs = [epic_verse(n, src, got[n]) for n, src in enumerate(chapter['verses'], 1)]
+            title = epic_deva(epic.clean(chapter['title'].lower())) if book['collection'] != 'gita' or chapter['title'].endswith('dhyāyaḥ') else name
+            # the number its verses are cited by: the Gita's dhyanam and mahatmyam are not chapters of it
+            number = c if book['collection'] != 'gita' else c - 1 if 1 < c < total else 0
+            parts.append((chapter['label'], dict(n=number, name=title, verses=vs), len(vs)))
+        if not parts:
+            continue
+        have = len(parts)
+        what = f'{total} {book["unit"].lower()}s' if have == total else f'{have} of {total} {book["unit"].lower()}s so far'
+        put(id, 'sk', f'{name} · {kannada_of(name)}', parts, info, what, unit=book['unit'], count='verses', prose=False,
+            verse=book['verse'], hy=True, numbered=True, bare=False, nasal=False, tamil=False, words=False, col=False, dot=False, epic=True)
+        works[id] = dict(h=name, kn=kannada_of(name), en=book['en'], what=what, group=colls[book['collection']][0], docs=[[id, '']])
+        colls[book['collection']][1].append(id)
+    return [[k, label, items] for k, (label, items) in colls.items() if any(i != 'sundarakandam' for i in items)]
+
+
 def main():
     shutil.rmtree(OUT, ignore_errors=True)
     # shared fonts, once
@@ -586,6 +672,7 @@ def main():
     listed = {i for l in lists.values() for i in l['items'] if isinstance(i, str)}
     assert set(stotras) <= listed, set(stotras) - listed
     lists['vedic'] = vedic_texts(works)
+    coll += epic_texts(works)
     text_links(works)
     texts = hashlib.sha256()
     for f in sorted(glob.glob(OUT + '/texts/**/*.js', recursive=True)):
