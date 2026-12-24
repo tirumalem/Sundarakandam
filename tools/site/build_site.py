@@ -16,7 +16,9 @@ Families of text, after the template the current page was made with:
   sk  tools/template.html (Sanskrit)      tv  tools/tiruppaavai/template.html (word meanings, upanyasam)
   nl  tools/naalayiram/template.html      tx  shown exactly as typed
 """
-import ast, atexit, base64, contextlib, glob, hashlib, html, io, json, os, re, shutil, sys, tempfile, urllib.parse
+import ast, atexit, base64, contextlib, glob, hashlib, html, io, json, os, re, shutil, sys, tempfile, unicodedata, urllib.parse
+from collections import Counter
+from difflib import SequenceMatcher
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
@@ -242,7 +244,8 @@ def tv_page(file, id):
     w = {k: v for k, v in d.get('work', {}).items() if k in ('en', 'ta', 'kn', 'by', 'links') and v}
     heads = [p['head'] for p in d.get('work', {}).get('parts') or []]
     info = dict(zip(('note', 'foot'), note_foot(h)), work=w)
-    ps = d['pasurams']
+    # the hyphens of these lines become the ones that can be switched to spaces
+    ps = json.loads(json.dumps(d['pasurams'], ensure_ascii=False).replace(json.dumps('<span class="sp">-</span>')[1:-1], json.dumps(f'<span class="g">{HY}</span>')[1:-1]))
     title = untag(re.search(r'<h1>(.*?)<small', h, re.S).group(1))
     if len(ps) > 150:
         parts = []
@@ -251,7 +254,7 @@ def tv_page(file, id):
             parts.append((head, dict(verses=mine, heads=heads), len(mine)))
     else:
         parts = [(untag(title), dict(verses=ps, heads=heads), len(ps))]
-    put(id, 'tv', title, parts, info, w.get('by', 'Āṇḍāḷ'), unit='Decad', count='pāsurams')
+    put(id, 'tv', title, parts, info, w.get('by', 'Āṇḍāḷ'), unit='Decad', count='pāsurams', hy=True)
 
 
 SEC = re.compile(r'<h2 class="sh".*?</h2>|<h3 class="dh".*?</h3>|<section class="verse".*?</section>', re.S)
@@ -292,6 +295,91 @@ def original_kannada(items, id):
     return out
 
 
+HY = '<span class="hy">-</span><span class="ns"> </span>'
+SAME = Counter()     # how the split lines of the Naalaayiram compare with the print
+
+
+def syllables(t, script):
+    """The vowels of a line, one for each syllable, and the syllable counts that have a space after them.
+    Tamil, Kannada and Devanagari keep their vowels at the same places of their code blocks."""
+    base, out, gaps = {'ta': 0xB80, 'kn': 0xC80}[script], [], set()
+    for ch in t:
+        o = ord(ch) - base
+        if 0x05 <= o <= 0x14: out.append(o - 5)
+        elif 0x15 <= o <= 0x39: out.append(0)
+        elif 0x3E <= o <= 0x4C and out: out[-1] = o - 0x3E + 1
+        elif o == 0x4D and out: out.pop()
+        elif ch.isspace(): gaps.add(len(out))
+    return out, gaps
+
+
+def say_together(x):
+    """Put a hyphen between two parts of a pasuram's split line that the print has as one word. The place is found
+    by counting syllables, which a split does not change; where the two do not agree the space stays."""
+    if not x.startswith('<section'): return x
+    blocks = list(re.finditer(r'<div class="blk (\w+)"[^>]*>(?:(?!<div class="blk ).)*', x, re.S))
+    get = {m.group(1): m.group() for m in blocks}
+    src = next(k for k in ('ata', 'pta', 'pkn') if k in get)
+    line = re.compile(r'(<p class="ln[^"]*">)(.*?)(?=</p>)', re.S)
+    text = lambda h: html.unescape(re.sub('<[^>]+>', '', h))
+    printed, pgaps = syllables(' '.join(text(l[1]) for l in line.findall(get[src])), 'kn' if src == 'pkn' else 'ta')
+    kan = [l[1] for l in line.findall(get['kan'])]
+
+    def pieces(l):
+        """[the split a piece belongs to ('' = both), its html]"""
+        kind, out = '', []
+        for c in re.split(r'(<span class="s[fm]">)', l):
+            if c in ('<span class="sf">', '<span class="sm">'): kind = c[13:15]; out.append([None, c])
+            else: out.append([kind, c])
+        return out
+    flags = {}
+    for v in ('sf', 'sm'):       # the full split, then the middle way
+        ls = [text(''.join(c for k, c in pieces(l) if k in ('', v))) for l in kan]
+        split = syllables(' '.join(ls), 'kn')[0]
+        at = {}
+        for b in SequenceMatcher(None, printed, split, False).get_matching_blocks():
+            at.update((b.b + i, b.a + i) for i in range(b.size))
+        SAME['same' if len(split) == len(printed) else 'other'] += 1
+        n = 0
+        for i, t in enumerate(ls):
+            f = []
+            for j, w in enumerate(t.split(' ')):
+                if j:
+                    here = f'{prev[-1:]}{w[:1]}'
+                    lo, hi = max((k for k in at if k < n), default=None), min((k for k in at if k >= n), default=None)
+                    ok = len(here) == 2 and all(unicodedata.category(c)[0] in 'LM' for c in here) and None not in (lo, hi) and n
+                    if ok and hi - lo > 1 and ('class="alt"' in kan[i] or hi - lo > 3): ok = False; SAME['unsure'] += v == 'sf'
+                    f.append(bool(ok and not any(at[lo] < g <= at[hi] for g in pgaps)))
+                    if v == 'sf': SAME['hyphen' if f[-1] else 'space'] += 1
+                n += len(syllables(w, 'kn')[0]); prev = w
+            flags[i, v] = f
+
+    def mark(h, f):
+        k = iter(f)
+        return ''.join(c if c.startswith('<') else re.sub(' ', lambda _: HY if next(k) else ' ', c) for c in re.split('(<[^>]+>)', h))
+
+    def block(m):
+        if m.group(1) not in ('kan', 'tam', 'dev', 'iast', 'simp'): return m.group()
+        i = iter(range(10 ** 6))
+
+        def one(l):
+            n, out, both = next(i), [], {'sf': 0, 'sm': 0}
+            assert n < len(kan), x[:60]
+            for kind, c in pieces(l.group(2)):
+                if kind is None: out.append(c); continue
+                which = [kind] if kind else ['sf', 'sm']
+                cnt, fs = text(c).count(' '), [flags[n, v][both[v]:] for v in which]
+                if any(len(f) < cnt for f in fs) or len({tuple(f[:cnt]) for f in fs}) > 1: SAME['line left'] += 1; return l.group()
+                out.append(mark(c, fs[0][:cnt]))
+                for v in which: both[v] += cnt
+            if any(both[v] != len(flags[n, v]) for v in both): SAME['line left'] += 1; return l.group()
+            return l.group(1) + ''.join(out)
+        return line.sub(one, m.group())
+    y = re.sub(r'<div class="blk (\w+)"[^>]*>(?:(?!<div class="blk ).)*', block, x, flags=re.S)
+    assert y.replace(HY, ' ') == x
+    return y
+
+
 def nl_page(files, id):
     parts, info, title, sub = [], None, '', ''
     for i, f in enumerate(files, 1):
@@ -303,7 +391,7 @@ def nl_page(files, id):
             info = dict(note=note, foot=foot)
             a = re.search(r'<h1>(.*?)<small>(.*?)</small>', h, re.S)
             title, sub = untag(a.group(1)), untag(a.group(2))
-        items = original_kannada(SEC.findall(m), id)
+        items = [say_together(x) for x in original_kannada(SEC.findall(m), id)]
         # nothing of the text may be left behind
         assert sum(x.startswith('<section') for x in items) == m.count('<section'), f
         n = sum('id="p' in x[:60] for x in items if x.startswith('<section'))
@@ -311,7 +399,7 @@ def nl_page(files, id):
     if len(files) > 1:
         title = re.sub(r' · 1$', '', title)
         sub = re.sub(r' · Paththu 1 of .*', f' · {sum(p[2] for p in parts):,} pāsurams', sub)
-    put(id, 'nl', title, parts, info, sub, unit='Paththu', count='pāsurams', script='dev' if 'acharya' in id else 'tam')
+    put(id, 'nl', title, parts, info, sub, unit='Paththu', count='pāsurams', hy=True, script='dev' if 'acharya' in id else 'tam')
 
 
 def prabandham_map(works, order):
@@ -701,6 +789,7 @@ def main():
     print(len(works), 'texts,', len(DOCS), 'versions,', sum(len(d['parts']) for d in DOCS.values()), 'parts;',
           round(size(OUT) / 1e6, 1), 'MB; fonts', round(size(os.path.join(OUT, 'assets/fonts')) / 1e6, 2), 'MB')
     print('built again from data/prapatti:', len(AGAIN), 'texts; sound rules in', len(RULED[True]), 'verses, Sanskrit verses in the same texts', len(RULED[False]))
+    print('Naalaayiram split lines against the print:', dict(SAME))
     print(len(lists), 'lists; no hyphens in', len(PLAIN), 'verses:', ', '.join(PLAIN))
 
 

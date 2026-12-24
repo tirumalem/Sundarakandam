@@ -136,6 +136,7 @@ const apply=()=>{theme();const r=rule();
   document.querySelectorAll('[data-pos]').forEach(s=>s.value=p[+s.dataset.pos]);
   const h=hidden();
   document.querySelectorAll('[data-k]').forEach(b=>b.type==='checkbox'?b.checked=!h.includes(b.dataset.k):b.setAttribute('aria-pressed',String(!h.includes(b.dataset.k))));
+  document.querySelectorAll('.nosp').forEach(e=>e.hidden=pair().some(Boolean));
   document.querySelectorAll('[data-hy]').forEach(b=>b.setAttribute('aria-pressed',String(prefs.hy!=='off')));
   document.querySelectorAll('[data-set]').forEach(b=>{const [k,v]=b.dataset.set.split(':');b.setAttribute('aria-pressed',String(prefs[k]===v))});
   if($('fs'))$('fs').textContent=Math.round(prefs.fs*100)+'%';
@@ -219,7 +220,8 @@ function shell(d){
   const chosen=splits().length,checks=F.groups.map(([g,l])=>[g,l.filter(([k])=>!(k in SPLITS))]).filter(g=>g[1].length).map(([g,l])=>`<h3>${g}</h3>${l.map(([k,t])=>`<label class="ck"><input type="checkbox" data-k="${k}">${t}</label>`).join('')}`).join('');
   $('quick').innerHTML=chosen?picks()+'<button class="pill" id="showBtn" aria-haspopup="dialog">Show ▾</button>':F.quick.map(([k,l])=>`<button class="pill" data-k="${k}">${l}</button>`).join('');
   $('quick').classList.toggle('picks',!!chosen);
-  $('pickd').innerHTML=`<div class="dh1"><b>Show</b><button class="pill" data-close>Done</button></div><div class="dp">${checks}</div>`;
+  /* the hyphens come first: one button, on or off, for every text that has split lines */
+  $('pickd').innerHTML=`<div class="dh1"><b>Show</b><button class="pill" data-close>Done</button></div><div class="dp">${d.hy?`<h3>In the split lines</h3><div class="seg"><button class="pill" data-hy>- Hyphens</button></div><p>Hyphen: parts of one word, said together with no pause. Turn it off to see a space there instead.</p>${chosen?'<p class="nosp"><b>No split lines are showing now.</b> Choose a language under Top to see them.</p>':''}`:''}${checks}</div>`;
   
   const w=Object.values(WORKS).find(w=>w.docs.some(x=>x[0]===cur.id)),tamil=d.f==='tv'||d.f==='nl'||d.col;
   const b=F.base?F.base.map(k=>F.groups.flatMap(g=>g[1]).find(x=>x[0]===k)):[];
@@ -235,7 +237,7 @@ ${d.svara?`<h3>Svara marks</h3>${set('sv',[['on','Show'],['off','Hide']])}`:''}
 ${d.f==='tv'?`<h3>Break marks</h3>${set('brk',[['ac','acharya.org'],['pp','prapatti.com']])}`:''}
 ${tamil?`<h3>Sound colours</h3>${set('col',[['on','Colours'],['off','Plain']])}`:''}
 <h3>Page colour</h3>${set('mode',[['auto','Auto'],['light','Light'],['dark','Dark']])}</div>`;
-  $('key').innerHTML=tamil?`<span class="c"><span class="zh">ಯ · zh</span> = ழ</span><span class="c"><span class="r">ರ · r</span> = ற</span><span class="c"><span class="j">green</span> = joined sound</span>${d.f==='sk'?'<span class="hk"><b>-</b> say together, no pause</span>':`<span><b>${d.f==='tv'?'<span class="ac">**</span><span class="pp">‡</span>':'**'}</b> chanted twice</span>`}${d.f==='nl'?'<span><span class="alt">orange</span> = two readings</span>':''}`:d.hy?`${d.svara?'<span class="sv"><b lang="sa">स॒</b> low · <b lang="sa">स॑</b> high · <b lang="sa">स᳚</b> high and long</span>':''}<span class="hk"><b>-</b> say together, no pause (in the split lines)</span>`:'';$('key').hidden=!tamil&&!d.hy;
+  $('key').innerHTML=tamil?`<span class="c"><span class="zh">ಯ · zh</span> = ழ</span><span class="c"><span class="r">ರ · r</span> = ற</span><span class="c"><span class="j">green</span> = joined sound</span>${d.f==='sk'?'<span class="hk"><b>-</b> say together, no pause</span>':`<span><b>${d.f==='tv'?'<span class="ac">**</span><span class="pp">‡</span>':'**'}</b> chanted twice</span><span class="hk"><b>-</b> say together, no pause</span>`}${d.f==='nl'?'<span><span class="alt">orange</span> = two readings</span>':''}`:d.hy?`${d.svara?'<span class="sv"><b lang="sa">स॒</b> low · <b lang="sa">स॑</b> high · <b lang="sa">स᳚</b> high and long</span>':''}<span class="hk"><b>-</b> say together, no pause (in the split lines)</span>`:'';$('key').hidden=!tamil&&!d.hy;
   const unit=d.unit.toLowerCase(),file=location.protocol==='file:';
   $('save').innerHTML=`<div class="dh1"><b>Print or save</b><button class="pill" data-close>Done</button></div><div class="dp">
 <h3>How much</h3><div class="stack"><select id="scope" aria-label="How much to print">${many?`<option value="part">This ${unit}</option>`:''}<option value="all">Whole text</option>${d.f==='tx'?'':'<option value="one">Only the verse I am reading</option>'}</select>
