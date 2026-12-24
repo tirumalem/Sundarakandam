@@ -180,6 +180,9 @@ def sound_rules(v, all_tamil):
     return True
 
 
+NARAYANIYAM = 'naaraayaniiyam-naaraayaniiyam'
+
+
 def sk_page(file, id, strict=True, tamil=None):
     h = read(file)
     data, _ = DEC.raw_decode(h[h.index('const SARGAS=') + 13:])
@@ -223,9 +226,14 @@ def sk_page(file, id, strict=True, tamil=None):
         c = sum(v.get('vn', 1) != '' for v in s['verses'])
         label = f"Sarga {s['n']}" if sarga else s['t']
         parts.append((label, dict(n=s['n'], name=s['name'], verses=s['verses']), c))
-    put(id, 'sk', h1, parts, info, sub, unit='Sarga' if sarga else 'Part', count=many, prose=prose, verse=verse, hy=True,
-        numbered=sarga or len(data) > 1, bare=f'<span>${{k===\'\'?`Part ${{n}}`:`{verse} ${{k}}`}}' in h, nasal="$1ँ'" in h, tamil='ऴ/g' in h, words='>Word split<' in h, col=marked > 0,
-        dot="ḥ(,?" in h, first=data[0]['n'])
+    more = dict(bare=f'<span>${{k===\'\'?`Part ${{n}}`:`{verse} ${{k}}`}}' in h)
+    unit = 'Sarga' if sarga else 'Part'
+    if id == NARAYANIYAM:   # the whole work: its parts are its hundred dashakas, each under its own name
+        unit, more = 'Dashaka', dict(epic=True, bare=True)   # its verse numbers already say the dashaka
+        parts = [(f'Dashaka {x[1]["n"]}', *x[1:]) for x in parts]
+    put(id, 'sk', h1, parts, info, sub, unit=unit, count=many, prose=prose, verse=verse, hy=True,
+        numbered=sarga or len(data) > 1, nasal="$1ँ'" in h, tamil='ऴ/g' in h, words='>Word split<' in h, col=marked > 0,
+        dot="ḥ(,?" in h, first=data[0]['n'], **more)
 
 
 def tv_page(file, id):
@@ -442,6 +450,9 @@ def stotra_lists(works, own):
     listed = {i for l in lists.values() for i in l['items'] if isinstance(i, str)}
     built = {f[:-5] for f in os.listdir(os.path.join(ROOT, 'stotras')) if f.endswith('.html')} - {'index'} - set(lists)
     assert built <= listed, built - listed
+    # One entry for the Narayaniyam: the whole work. The separate dashaka pages are still built, so old links open.
+    lists['naaraayaniiyam']['items'] = [NARAYANIYAM]
+    works[NARAYANIYAM].update(en='Nārāyaṇīyam, all 100 dashakas')
     return lists, heads
 
 
@@ -678,6 +689,7 @@ def main():
     assert set(stotras) <= listed, set(stotras) - listed
     lists['vedic'] = vedic_texts(works)
     coll += epic_texts(works)
+    coll.append(['narayaneeyam', 'Narayaneeyam', [NARAYANIYAM]])
     text_links(works)
     texts = hashlib.sha256()
     for f in sorted(glob.glob(OUT + '/texts/**/*.js', recursive=True)):
