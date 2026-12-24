@@ -15,13 +15,16 @@ and chanted-twice marks. Every script is made by the rules in convert.py; nothin
 except the two-readings list, naalayiram/variants.json.
 
 Usage: python3 tools/naalayiram/build.py [work ...]   (default: every work that has a data file)"""
+import copy
 import html
 import json
 import os
 import re
 import sys
+from difflib import SequenceMatcher
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from compare import ac_skel, pp_skel
 from convert import (devanagari, english, from_acharya, from_prapatti, full_split, iast, kannada, middle_acharya,
                      sanskrit_devanagari, sanskrit_english, sanskrit_kannada, tamil_from_sound, tamil_join, tamil_split)
 
@@ -155,6 +158,104 @@ def line_mode(ver, key, p, k, mode):
             out.append(h)
         return ' '.join(out)
     return piece(ver, key, text, ta, mode, ac_line)
+
+
+# ---------- the split lines break where the original breaks ----------
+
+def words(line):
+    """The words of a line without its * marks and without the '-' that opens a half."""
+    return [t for t in line.replace('*', ' ').split() if t != '-']
+
+
+def in_common(a, b):
+    """How many letters a and b share in the same order (longest common subsequence)."""
+    row = [0] * (len(b) + 1)
+    for x in a:
+        corner = 0
+        for j, y in enumerate(b, 1):
+            corner, row[j] = row[j], corner + 1 if x == y else max(row[j], row[j - 1])
+    return row[-1]
+
+
+def cut_like(lines, model, skel, model_skel):
+    """Break the words of `lines` into len(model) lines so that each sounds as near as can be to the same line of
+    `model` (the same text in another spelling). Also returns how well the worst line fits (0..1)."""
+    ws, n = [t for l in lines for t in words(l)], len(model)
+    want = [model_skel(m) for m in model]
+    size = [len(skel(t)) for t in ws]
+    best = {0: (0, [])}                       # words used so far: (score, breaks)
+    for k, m in enumerate(want):
+        new = {}
+        for i, (score, cuts) in best.items():
+            for j in range(i + 1, len(ws) + 1):
+                # acharya.org prints the closing lines of three works again: those words stay with the last line
+                if k < n - 1 and sum(size[i:j]) > 1.6 * len(m) + 12:
+                    break
+                h = skel(' '.join(ws[i:j]))
+                same = in_common(h, m)
+                ends = 6 * (h[:3] == m[:3]) + 6 * (h[-3:] == m[-3:])
+                v = score + 2 * same - len(h) - len(m) + ends
+                if j not in new or v > new[j][0]:
+                    new[j] = (v, cuts + [j])
+        best = new
+    cuts = [0] + best[len(ws)][1]
+    out = [' '.join(ws[x:y]) for x, y in zip(cuts, cuts[1:])]
+    assert len(out) == n and all(out), (lines, model)
+    return out, min(SequenceMatcher(None, skel(x), m, False).ratio() for x, m in zip(out, want))
+
+
+def cut_letters(lines, model, norm):
+    """Break `lines` where `model`, the same letters, breaks."""
+    ws, out, cur, k = [t for l in lines for t in l.split()], [], [], 0
+    for t in ws:
+        cur.append(t)
+        if k < len(model) - 1 and norm(''.join(cur)) == norm(model[k]):
+            out.append(' '.join(cur)); cur = []; k += 1
+    out.append(' '.join(cur))
+    assert len(out) == len(model), (lines, model)
+    return out
+
+
+def tamil_letters(s):
+    return re.sub(r'[^\u0b80-\u0bff]', '', re.sub(r'\(.*?\)', '', s))
+
+
+FITS = []
+
+
+def as_printed(p, name):
+    """Break ac, pp and ta of a pāsuram where the original (data/printed) breaks its lines. The half-verse gap
+    stays only if the half ends with a line."""
+    pr = p.get('printed') or {}
+    if not pr.get('pp_ta'):
+        return
+    ends = lambda ls: [len(tamil_letters(''.join(ls[:i + 1]))) for i in range(len(ls))]
+    old = ends(p['ta'])
+    if old == ends(pr['pp_ta']):
+        return
+    ta = cut_letters(p['ta'], pr['pp_ta'], tamil_letters)
+    # the Roman text has the same words as the Tamil, so it breaks after the same number of words
+    ws, pp = ' '.join(p['pp']).split(), []
+    assert len(ws) == len(' '.join(ta).split()), (name, p['n'], ws, ta)
+    for l in ta:
+        k = len(l.split())
+        pp.append(' '.join(ws[:k])); ws = ws[k:]
+    ac, r = cut_like(p['ac'], pp, ac_skel, pp_skel)
+    FITS.append((r, name, 'ac', p['n'], ac, pp))
+    # the two-readings list names a line by its number
+    for v in p.get('variants', []):
+        v['line'] = next(i for i, l in enumerate(ta) if v['ta'] in l and (len(ta) == 1 or v['ac'] in ac[i])) + 1
+    if p['half_after']:
+        e = old[p['half_after'] - 1]
+        p['half_after'] = ends(ta).index(e) + 1 if e in ends(ta) else None
+    p['ta'], p['pp'], p['ac'] = ta, pp, ac
+
+
+def taniyan_as_printed(t, pp_t, name, i):
+    """acharya.org's lines of a Tamil taniyan are the lines of its page, not of the verse: use the original's."""
+    if t['kind'] == 'ta' and t.get('pp') is not None:
+        t['ac'], r = cut_like(t['ac'], pp_t[t['pp']]['pp'], ac_skel, pp_skel)
+        FITS.append((r, name, 'taniyan', i, t['ac'], pp_t[t['pp']]['pp']))
 
 
 def line_html(ver, key, p, k):
@@ -466,7 +567,10 @@ def main(names):
         for p in d['pasurams']:
             p['printed'] = PR.get(p['n'])
             p['mean'] = M.get(label(p))
-            p['variants'] = [v for v in VARIANTS if v['work'] == w['work'] and v['n'] == p['n']]
+            p['variants'] = [copy.copy(v) for v in VARIANTS if v['work'] == w['work'] and v['n'] == p['n']]
+            as_printed(p, w['work'])
+        for i, t in enumerate(d['taniyans_ac'], 1):
+            taniyan_as_printed(t, d['taniyans_pp'], w['work'], i)
         P = parts_of(w, d)
         for ver in VERSIONS:
             for part, pas in P:
