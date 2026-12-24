@@ -33,10 +33,10 @@ section{padding:26px 0;border-bottom:1px solid var(--line)}
 h2{font:600 27px/1.2 "Noto Serif Kannada","Noto Serif Devanagari","Noto Serif",serif;margin:0 0 12px}
 h2 small{font:400 15px "Noto Sans Kannada",sans-serif;color:var(--soft);margin-left:8px}
 h3{font-size:17px;margin:22px 0 6px}
-.say,h1,#rows em,.top b{overflow-wrap:anywhere}.say{font-size:calc(19px*var(--k));line-height:1.85}
+.say,h1,#rows em,.top b{overflow-wrap:anywhere}:root{--b:18px}:root[data-scr=sa]{--b:21.5px}:root[data-scr=en]{--b:20px}.say{font-size:calc(var(--b)*var(--k));line-height:1.85}
 .say p{margin:0 0 12px}.say h2{font-size:18px;margin:20px 0 6px;font-family:inherit}
 .hl{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
-table{width:100%;border-collapse:collapse;margin-bottom:14px}th,td{text-align:left;padding:8px 8px 8px 0;border-top:1px solid var(--line);vertical-align:top}
+table{width:100%;border-collapse:collapse;margin-bottom:14px}th,td{font-size:calc(var(--b) - 2px);text-align:left;padding:8px 8px 8px 0;border-top:1px solid var(--line);vertical-align:top}
 table th{width:72px;font-weight:600;color:var(--soft)}.r{display:flex;flex-wrap:wrap;gap:0 14px}.r span{min-width:150px}
 .small{font-size:.8em;color:var(--soft)}
 .alt{display:inline-block;vertical-align:middle;margin:4px 2px;border-radius:8px;background:var(--tint);padding:2px 12px;line-height:1.6}
@@ -54,7 +54,7 @@ table th{width:72px;font-weight:600;color:var(--soft)}.r{display:flex;flex-wrap:
 .nav{display:flex;justify-content:space-between;gap:12px;padding:20px 0 40px}
 .row{display:grid;grid-template-columns:minmax(0,1fr) 56px;border-bottom:1px solid var(--line);align-items:center}
 .row>button{display:grid;grid-template-columns:38px 142px minmax(0,1fr);gap:0 10px;text-align:left;padding:10px 0;align-items:baseline}
-.row em{font-style:normal;grid-column:2/4;color:var(--soft);font-size:14px}
+.row em{font-style:normal;grid-column:2/4;color:var(--soft);font-size:calc(var(--b) - 4px)}
 .row.now{background:var(--tint)}.row b{padding-left:6px}
 .row label{display:grid;place-items:center;height:48px}.row input{width:24px;height:24px;accent-color:var(--red)}
 .size{display:flex;align-items:center}.size button{width:44px;border:0}
@@ -224,7 +224,7 @@ const roman=(t,end)=>t.replace(/ಂ(?=[ಟ-ಢ])/g,'N').replace(/ಂ(?=[ಕ-ನ]
  .replace(/[a-zA-Z']{16,}/g,w=>w.replace(/(aa|ee|oo|ai|au|[aeiou])(?=[^aeiou]+[aeiou])/g,'$1\u00ad'));
 let scr=get('sk41.script','kn');
 const KN=new WeakMap();
-function script(){const f={sa:t=>deva(words(t)),en:(t,e)=>roman(words(t),e)}[scr]||(t=>t),w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+function script(){document.documentElement.dataset.scr=scr;const f={sa:t=>deva(words(t)),en:(t,e)=>roman(words(t),e)}[scr]||(t=>t),w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
  while(w.nextNode()){const x=w.currentNode,p=x.parentElement;if(p.closest('.scr,script,style'))continue;let k=KN.get(x);if(k===undefined){if(!/[ಂ-್]/.test(x.data)&&!/[।॥]/.test(x.data))continue;KN.set(x,k=x.data)}const y=f(k,!x.nextSibling&&!(/^[BI]$/.test(p.tagName)&&p.nextSibling));if(x.data!==y)x.data=y}
  for(const b of document.querySelectorAll('.scr button'))b.setAttribute('aria-pressed',String(b.dataset.s===scr))}
 const parts=[['acha','Achamana'],['prana','Pranayama'],['guru','Guru parampara'],['open','Opening shlokas'],['sank','Sankalpam'],['read','Read'],['chalisa','Hanuman Chalisa'],['food','Offer food'],['close','Samapana shlokas'],['offer-s','Samarpane']];
