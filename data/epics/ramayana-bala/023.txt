@@ -7,7 +7,7 @@ mk: ರಾತ್ರಿ ಕಳೆದು ಬೆಳಗಾದಾಗ, ಮಹಾಮು
 @ 2
 kausalyā suprajā rāma / pūrvā sandhyā pravartate |
 uttiṣṭha nara_śārdūla / kartavyaṃ daiva_māhnikam ||
-s: kausalyā suprajāḥ rāma pūrvā sandhyā pravartate // uttiṣṭha nara-śārdūla kartavyam daivam āhnikam
+s: kausalyā-suprajāḥ rāma pūrvā sandhyā pravartate // uttiṣṭha nara-śārdūla kartavyam daivam āhnikam
 me: O Rama, noble son of Kausalya, the morning twilight is setting in. Arise, tiger among men; the daily rites to the gods must be performed.
 mk: ಕೌಸಲ್ಯೆಯ ಸುಪುತ್ರನಾದ ರಾಮ, ಪ್ರಾತಃಸಂಧ್ಯೆಯು ಆರಂಭವಾಗುತ್ತಿದೆ. ನರಶ್ರೇಷ್ಠನೇ, ಎದ್ದೇಳು; ನಿತ್ಯದ ದೇವಕಾರ್ಯಗಳನ್ನು ಮಾಡಬೇಕಾಗಿದೆ.
 @ 3
@@ -17,8 +17,8 @@ s: tasya ṛṣeḥ parama-udāram vacaḥ śrutvā nara-uttamau // snātvā k�
 me: Hearing the sage's most noble words, the two heroes, best of men, bathed, offered water, and recited the supreme prayer.
 mk: ಆ ಋಷಿಯ ಅತ್ಯಂತ ಉದಾತ್ತವಾದ ಮಾತನ್ನು ಕೇಳಿ, ನರೋತ್ತಮರಾದ ಆ ವೀರರಿಬ್ಬರು ಸ್ನಾನಮಾಡಿ, ಅರ್ಘ್ಯಜಲವನ್ನು ಅರ್ಪಿಸಿ, ಶ್ರೇಷ್ಠವಾದ ಜಪವನ್ನು ಮಾಡಿದರು.
 @ 4
-kṛtāh_nikau mahā_vīryau / viśvāmitraṃ tapo_dhanam |
-abhivādyā_tisaṃhṛṣṭau / gamanāyā_bhita_sthatuḥ ||
+kṛtāhnikau mahā_vīryau / viśvāmitraṃ tapo_dhanam |
+abhivādyā_tisaṃhṛṣṭau / gamanāyā_bhitasthatuḥ ||
 s: kṛta-āhnikau mahā-vīryau viśvāmitram tapaḥ-dhanam // abhivādya atisaṃhṛṣṭau gamanāya abhitasthatuḥ
 me: Having finished their daily rites, the two mighty ones bowed to Vishvamitra, rich in austerity, and stood before him in great joy, ready to set out.
 mk: ನಿತ್ಯಕರ್ಮಗಳನ್ನು ಮುಗಿಸಿದ ಆ ಮಹಾಪರಾಕ್ರಮಿಗಳು ತಪೋಧನರಾದ ವಿಶ್ವಾಮಿತ್ರರಿಗೆ ನಮಸ್ಕರಿಸಿ, ಬಹಳ ಸಂತೋಷದಿಂದ ಹೊರಡಲು ಸಿದ್ಧರಾಗಿ ನಿಂತರು.
@@ -63,7 +63,7 @@ kṛto_dvāhaṃ tu deve_śaṃ / gacchantaṃ sa_marud_gaṇam |
 dharṣayā_māsa durmedhā / huṅkṛtaś_ca mahātmanā ||
 s: kṛta-udvāham tu deva-īśam gacchantam sa-marut-gaṇam // dharṣayāmāsa durmedhāḥ huṅkṛtaḥ ca mahā-ātmanā
 me: and was going, after his marriage, with the hosts of Maruts, that foolish one assailed the lord of the gods, and the great one roared "hum" at him.
-mk: ವಿವಾಹವಾದ ನಂತರ ಮರುದ್ಗಣಗಳೊಂದಿಗೆ ಹೋಗುತ್ತಿದ್ದ ದೇವೇಶ್ವರನನ್ನು ಆ ದುರ್ಬುದ್ಧಿಯು ಕೆಣಕಿದನು; ಆಗ ಆ ಮಹಾತ್ಮನು ಹೂಂಕಾರ ಮಾಡಿದನು.
+mk: ವಿವಾಹವಾದ ನಂತರ ಮರುದ್ಗಣಗಳೊಂದಿಗೆ ಹೋಗುತ್ತಿದ್ದ ದೇವೇಶ್ವರನನ್ನು ಆ ದುರ್ಬುದ್ಧಿಯು ಕೆಣಕಿದನು; ಆಗ ಆ ಮಹಾತ್ಮನು ಅವನನ್ನು ಹೂಂಕಾರದಿಂದ ಗದರಿಸಿದನು.
 @ 12
 avadhyātaś_ca rudreṇa / cakṣuṣā raghu_nandana |
 vyaśīryanta śarīrāt svāt / sarva_gātrāṇi durmate ||
@@ -87,16 +87,16 @@ tasyā_ya_māśramaḥ puṇyas/tasye_me munayaḥ purā |
 śiṣyā dharma_parā vīra / teṣāṃ pāpaṃ na vidyate ||
 s: tasya ayam āśramaḥ puṇyaḥ tasya ime munayaḥ purā // śiṣyāḥ dharma-parāḥ vīra teṣām pāpam na vidyate
 me: This holy hermitage was his (Shiva's), and these sages, devoted to dharma, were of old his disciples. O hero, there is no sin in them.
-mk: ಈ ಪುಣ್ಯಾಶ್ರಮವು ಅವನದು (ಶಿವನದು). ಧರ್ಮನಿಷ್ಠರಾದ ಈ ಮುನಿಗಳು ಹಿಂದಿನಿಂದ ಅವನ ಶಿಷ್ಯರು. ವೀರನೇ, ಇವರಲ್ಲಿ ಪಾಪವೆಂಬುದಿಲ್ಲ.
+mk: ಈ ಪುಣ್ಯಾಶ್ರಮವು ಅವನದು (ಶಿವನದು). ಧರ್ಮನಿಷ್ಠರಾದ ಈ ಮುನಿಗಳು ಹಿಂದಿನಿಂದಲೂ ಅವನ ಶಿಷ್ಯರು. ವೀರನೇ, ಇವರಲ್ಲಿ ಪಾಪವೆಂಬುದಿಲ್ಲ.
 @ 16
 ihā_dya rajanīṃ rāma / vasema śubha_darśana |
-puṇyayoḥ saritor_madhye / śvas_tariṣyā_mahe vayam ||
+puṇyayoḥ saritor_madhye / śvas_tariṣyāmahe vayam ||
 s: iha adya rajanīm rāma vasema śubha-darśana // puṇyayoḥ saritoḥ madhye śvaḥ tariṣyāmahe vayam
 me: Rama of auspicious looks, let us spend tonight here between the two holy rivers; tomorrow we will cross.
 mk: ಶುಭದರ್ಶನನಾದ ರಾಮ, ಈ ರಾತ್ರಿ ಇಲ್ಲಿ ಎರಡು ಪುಣ್ಯನದಿಗಳ ನಡುವೆ ತಂಗೋಣ; ನಾವು ನಾಳೆ ನದಿಯನ್ನು ದಾಟೋಣ.
 @ 17
-abhigacchā_mahe sarve / śucayaḥ puṇya_māśramam |
-iha vāsaḥ paro_’smākaṃ / sukhaṃ vatsyā_mahe niśām ||
+abhigacchāmahe sarve / śucayaḥ puṇya_māśramam |
+iha vāsaḥ paro_’smākaṃ / sukhaṃ vatsyāmahe niśām ||
 s: abhigacchāmahe sarve śucayaḥ puṇyam āśramam // iha vāsaḥ paraḥ asmākam sukham vatsyāmahe niśām
 me: Let us all, purified, go to the holy hermitage. Staying here is best for us; we shall pass the night happily.
 mk: ನಾವೆಲ್ಲರೂ ಶುಚಿಯಾಗಿ ಪುಣ್ಯಾಶ್ರಮಕ್ಕೆ ಹೋಗೋಣ. ಇಲ್ಲಿ ತಂಗುವುದು ನಮಗೆ ಉತ್ತಮ; ರಾತ್ರಿಯನ್ನು ಸುಖವಾಗಿ ಕಳೆಯೋಣ.
@@ -116,18 +116,18 @@ mk: ಮುನಿಗಳು ಅವರ ಆಗಮನವನ್ನು ತಿಳಿದ�
 rāma_lakṣmaṇayoḥ paścā/dakurvan_natithi_kriyām |
 satkāraṃ samanuprāpya / kathābhir_abhirañjayan ||
 s: rāma-lakṣmaṇayoḥ paścāt akurvan atithi-kriyām // satkāram samanuprāpya kathābhiḥ abhirañjayan
-me: they then performed the rites of hospitality for Rama and Lakshmana. The guests, having received this welcome, were delighted with stories.
-mk: ನಂತರ ರಾಮಲಕ್ಷ್ಮಣರಿಗೂ ಅತಿಥಿಸತ್ಕಾರವನ್ನು ಮಾಡಿದರು. ಸತ್ಕಾರವನ್ನು ಪಡೆದ ಅತಿಥಿಗಳನ್ನು ಕಥೆಗಳಿಂದ ರಂಜಿಸಿದರು.
+me: they then performed the rites of hospitality for Rama and Lakshmana. The guests, having received this welcome, delighted their hosts with stories.
+mk: ನಂತರ ರಾಮಲಕ್ಷ್ಮಣರಿಗೂ ಅತಿಥಿಸತ್ಕಾರವನ್ನು ಮಾಡಿದರು. ಸತ್ಕಾರವನ್ನು ಪಡೆದ ಅತಿಥಿಗಳು ಕಥೆಗಳಿಂದ ಅವರನ್ನು ರಂಜಿಸಿದರು.
 @ 21
 yathārha_majapan sandhyā/mṛṣayas_te samāhitāḥ |
 tatra vāsibhir_ānītā / munibhiḥ suvrataiḥ saha ||
 s: yathā-arham ajapan sandhyām ṛṣayaḥ te samāhitāḥ // tatra vāsibhiḥ ānītāḥ munibhiḥ su-vrataiḥ saha
 me: Those sages, composed in mind, duly recited the twilight prayers. Brought in by the resident sages of good vows, together with them,
-mk: ಆ ಋಷಿಗಳು ಏಕಾಗ್ರಚಿತ್ತರಾಗಿ ಯಥಾವಿಧಿ ಸಂಧ್ಯಾಜಪವನ್ನು ಮಾಡಿದರು. ಅಲ್ಲಿ ವಾಸಿಸುವ ಸುವ್ರತರಾದ ಮುನಿಗಳು ಕರೆತರಲು, ಅವರ ಜೊತೆಯಲ್ಲಿ
+mk: ಆ ಋಷಿಗಳು ಏಕಾಗ್ರಚಿತ್ತರಾಗಿ ಯಥಾವಿಧಿ ಸಂಧ್ಯಾಜಪವನ್ನು ಮಾಡಿದರು. ಅಲ್ಲಿ ವಾಸಿಸುವ ಸುವ್ರತರಾದ ಮುನಿಗಳಿಂದ ಆಶ್ರಮಕ್ಕೆ ಕರೆತರಲ್ಪಟ್ಟು, ಅವರ ಜೊತೆಯಲ್ಲಿ
 @ 22
 nyavasan susukhaṃ tatra / kāmā_śrama_pade tathā |
 kathābhir_abhirāmābhir/abhirāmau nṛpātmajau |
 ramayā_māsa dharmātmā / kauśiko muni_puṅgavaḥ ||
 s: nyavasan su-sukham tatra kāma-āśrama-pade tathā // kathābhiḥ abhirāmābhiḥ abhirāmau nṛpa-ātmajau // ramayāmāsa dharma-ātmā kauśikaḥ muni-puṅgavaḥ
 me: they stayed there very happily in the hermitage of Kama. The righteous Kaushika, best of sages, entertained the two charming princes with charming stories.
-mk: ಅವರು ಅಲ್ಲಿ ಕಾಮನ ಆಶ್ರಮದಲ್ಲಿ ಬಹಳ ಸುಖವಾಗಿ ತಂಗಿದರು. ಧರ್ಮಾತ್ಮರಾದ ಮುನಿಶ್ರೇಷ್ಠ ಕೌಶಿಕರು ಮನೋಹರರಾದ ಆ ರಾಜಕುಮಾರರಿಬ್ಬರನ್ನು ಮನೋಹರವಾದ ಕಥೆಗಳಿಂದ ರಂಜಿಸಿದರು.
+mk: ಅತಿಥಿಗಳು ಅಲ್ಲಿ ಕಾಮನ ಆಶ್ರಮದಲ್ಲಿ ಬಹಳ ಸುಖವಾಗಿ ತಂಗಿದರು. ಧರ್ಮಾತ್ಮರಾದ ಮುನಿಶ್ರೇಷ್ಠ ಕೌಶಿಕರು ಮನೋಹರರಾದ ಆ ರಾಜಕುಮಾರರಿಬ್ಬರನ್ನು ಮನೋಹರವಾದ ಕಥೆಗಳಿಂದ ರಂಜಿಸಿದರು.

@@ -5,7 +5,7 @@ s: pratigṛhya tataḥ astrāṇi prahṛṣṭa-vadanaḥ śuciḥ // gacchan 
 me: Then, having received the weapons, Rama, pure and with a joyful face, spoke to Vishvamitra even as he walked:
 mk: ಆಮೇಲೆ ಅಸ್ತ್ರಗಳನ್ನು ಸ್ವೀಕರಿಸಿ, ಶುಚಿಯೂ ಹರ್ಷಮುಖನೂ ಆದ ರಾಮನು ನಡೆಯುತ್ತಲೇ ವಿಶ್ವಾಮಿತ್ರರಿಗೆ ಹೇಳಿದನು:
 @ 2
-gṛhītāstro’smi bhagavan / durādharṣaḥ surairapi |
+gṛhītāstro’smi bhagavan / durādharṣaḥ surair_api |
 astrāṇāṃ tvaha_micchāmi / saṃhārān muni_puṅgava ||
 s: gṛhīta-astraḥ asmi bhagavan durādharṣaḥ suraiḥ api // astrāṇām tu aham icchāmi saṃhārān muni-puṅgava
 me: "Venerable sir, having received the weapons, I am now hard to assail even for the gods. But, O best of sages, I wish to learn how to withdraw these weapons."
@@ -62,9 +62,9 @@ mk: "ರಾಮ, ಬೇಕಾದ ರೂಪ ತಾಳಬಲ್ಲ, ಪ್ರಕಾ
 @ 11
 bāḍha_mityeva kākutsthaḥ / prahṛṣṭenān_tarātmanā |
 divya_bhāsvara_dehāś_ca / mūrti_mantaḥ sukha_pradāḥ ||
-s: bāḍham iti eva kākutsthaḥ prahṛṣṭena antaḥ-ātmanā // divya-bhāsvara-dehāḥ ca mūrti-mantaḥ sukha-pradāḥ
+s: bāḍham iti eva kākutsthaḥ prahṛṣṭena antar-ātmanā // divya-bhāsvara-dehāḥ ca mūrti-mantaḥ sukha-pradāḥ
 me: "So be it," said Rama with a joyful heart. They had divine, shining bodies, stood in visible form and were givers of happiness.
-mk: ರಾಮನು ಹರ್ಷಗೊಂಡ ಅಂತರಂಗದಿಂದ "ಹಾಗೇ ಆಗಲಿ" ಎಂದನು. ಅವು ದಿವ್ಯವಾಗಿ ಹೊಳೆಯುವ ದೇಹವುಳ್ಳವು, ಮೂರ್ತಿವೆತ್ತವು ಮತ್ತು ಸುಖ ಕೊಡುವವು ಆಗಿದ್ದವು.
+mk: ರಾಮನು ಹರ್ಷಗೊಂಡ ಅಂತರಂಗದಿಂದ "ಹಾಗೇ ಆಗಲಿ" ಎಂದನು. ಅವು ದಿವ್ಯವಾಗಿ ಹೊಳೆಯುವ ದೇಹವುಳ್ಳವೂ ಮೂರ್ತಿವೆತ್ತವೂ ಸುಖ ಕೊಡುವವೂ ಆಗಿದ್ದವು.
 @ 12
 kecida_ṅgāra_sadṛśāḥ / kecid dhūmo_pamās_tathā |
 candrārka_sadṛśāḥ kecit / prahvāñjali_puṭās_tathā ||
@@ -96,14 +96,14 @@ s: saḥ ca tān rāghavaḥ jñātvā viśvāmitram mahā-munim // gacchan eva 
 me: Having come to know them, Rama then, even as he walked, spoke sweet and gentle words to the great sage Vishvamitra:
 mk: ಅವುಗಳನ್ನು ತಿಳಿದುಕೊಂಡ ರಾಮನು, ಆಮೇಲೆ ನಡೆಯುತ್ತಲೇ ಮಹಾಮುನಿ ವಿಶ್ವಾಮಿತ್ರರಿಗೆ ಮಧುರವೂ ಮೃದುವೂ ಆದ ಮಾತನ್ನು ಹೇಳಿದನು:
 @ 17
-kime_tanmegha_saṅkāśaṃ / parvatasyā_vidūrataḥ |
+kime_tan_megha_saṅkāśaṃ / parvatasyā_vidūrataḥ |
 vṛkṣa_khaṇḍa_mito bhāti / paraṃ kautūhalaṃ hi me ||
 s: kim etat megha-saṅkāśam parvatasya avidūrataḥ // vṛkṣa-khaṇḍam itaḥ bhāti param kautūhalam hi me
 me: "What is that cluster of trees, looking like a cloud, that shows from here not far from the mountain? I am very curious.
 mk: "ಪರ್ವತದಿಂದ ಹೆಚ್ಚು ದೂರವಿಲ್ಲದೆ, ಮೋಡದಂತೆ ಇಲ್ಲಿಂದ ಕಾಣುತ್ತಿರುವ ಆ ಮರಗಳ ಗುಂಪು ಯಾವುದು? ನನಗೆ ಬಹಳ ಕುತೂಹಲವಾಗಿದೆ.
 @ 18
 darśanīyaṃ mṛgā_kīrṇaṃ / manohara_matīva ca |
-nānā_prakāraiḥ śakunair/valgu_bhāṣai_ralaṅkṛtam ||
+nānā_prakāraiḥ śakunair/valgu_bhāṣair_alaṅkṛtam ||
 s: darśanīyam mṛga-ākīrṇam manoharam atīva ca // nānā-prakāraiḥ śakunaiḥ valgu-bhāṣaiḥ alaṅkṛtam
 me: It is beautiful to see, full of deer, very charming, and adorned with birds of many kinds that have sweet calls.
 mk: ಅದು ನೋಡಲು ಸುಂದರವಾಗಿದೆ, ಮೃಗಗಳಿಂದ ತುಂಬಿದೆ, ಅತ್ಯಂತ ಮನೋಹರವಾಗಿದೆ, ಇಂಪಾಗಿ ಉಲಿಯುವ ನಾನಾ ಬಗೆಯ ಪಕ್ಷಿಗಳಿಂದ ಅಲಂಕೃತವಾಗಿದೆ.
@@ -112,22 +112,22 @@ niḥsṛtāḥ_smo muni_śreṣṭha / kāntārād roma_harṣaṇāt |
 anayā tvava_gacchāmi / deśasya sukhavattayā ||
 s: niḥsṛtāḥ smaḥ muni-śreṣṭha kāntārāt roma-harṣaṇāt // anayā tu avagacchāmi deśasya sukhavattayā
 me: O best of sages, we have come out of that hair-raising wilderness; I gather this from the pleasantness of this region.
-mk: ಮುನಿಶ್ರೇಷ್ಠರೇ, ರೋಮಾಂಚನಗೊಳಿಸುವ ಆ ಘೋರ ಕಾಡಿನಿಂದ ನಾವು ಹೊರಬಂದಿದ್ದೇವೆ; ಈ ಪ್ರದೇಶದ ಹಿತಕರತೆಯಿಂದಲೇ ಇದನ್ನು ತಿಳಿಯುತ್ತೇನೆ.
+mk: ಮುನಿಶ್ರೇಷ್ಠರೇ, ಮೈ ಜುಮ್ಮೆನ್ನಿಸುವ ಆ ಘೋರ ಕಾಡಿನಿಂದ ನಾವು ಹೊರಬಂದಿದ್ದೇವೆ; ಈ ಪ್ರದೇಶದ ಹಿತಕರತೆಯಿಂದಲೇ ಇದನ್ನು ತಿಳಿಯುತ್ತೇನೆ.
 @ 20
 sarvaṃ me śaṃsa bhagavan / kasyā_śrama_padaṃ tvidam |
 samprāptā yatra te pāpā / brahma_ghnā duṣṭa_cāriṇaḥ ||
 s: sarvam me śaṃsa bhagavan kasya āśrama-padam tu idam // samprāptāḥ yatra te pāpāḥ brahma-ghnāḥ duṣṭa-cāriṇaḥ
 me: Tell me everything, venerable sir: whose hermitage is this? Where is it that those sinful, wicked slayers of Brahmins come
-mk: ಪೂಜ್ಯರೇ, ನನಗೆ ಎಲ್ಲವನ್ನೂ ಹೇಳಿರಿ: ಇದು ಯಾರ ಆಶ್ರಮ? ಪಾಪಿಗಳೂ ದುಷ್ಟಚಾರಿಗಳೂ ಆದ ಆ ಬ್ರಹ್ಮಘಾತಕರು ಬರುವುದು ಎಲ್ಲಿಗೆ,
+mk: ಪೂಜ್ಯರೇ, ನನಗೆ ಎಲ್ಲವನ್ನೂ ಹೇಳಿರಿ: ಇದು ಯಾರ ಆಶ್ರಮ? ಪಾಪಿಗಳೂ ದುರಾಚಾರಿಗಳೂ ಆದ ಆ ಬ್ರಹ್ಮಘಾತಕರು ಎಲ್ಲಿಗೆ
 @ 21
 tava yajñasya vighnāya / durātmāno mahā_mune |
 bhagavaṃs_tasya ko deśaḥ / sā yatra tava yājñikī ||
 s: tava yajñasya vighnāya durātmānaḥ mahā-mune // bhagavan tasya kaḥ deśaḥ sā yatra tava yājñikī
 me: to obstruct your sacrifice, those evil-souled ones, O great sage? Venerable sir, what is the place where that sacrificial rite of yours is held,
-mk: ಮಹಾಮುನಿಯೇ, ನಿಮ್ಮ ಯಜ್ಞಕ್ಕೆ ವಿಘ್ನ ಮಾಡಲು ಆ ದುರಾತ್ಮರು ಬರುವ ಸ್ಥಳ ಯಾವುದು? ಪೂಜ್ಯರೇ, ನಿಮ್ಮ ಆ ಯಜ್ಞಕಾರ್ಯ ನಡೆಯುವ ಸ್ಥಳ ಯಾವುದು,
+mk: ನಿಮ್ಮ ಯಜ್ಞಕ್ಕೆ ವಿಘ್ನ ಮಾಡಲು ಬರುತ್ತಾರೆ, ಮಹಾಮುನಿಯೇ, ಆ ದುರಾತ್ಮರು? ಪೂಜ್ಯರೇ, ನಿಮ್ಮ ಆ ಯಜ್ಞಕಾರ್ಯ ನಡೆಯುವ ಸ್ಥಳ ಯಾವುದು,
 @ 22
 rakṣitavyā kriyā brahman / mayā vadhyāś_ca rākṣasāḥ |
 etat sarvaṃ muni_śreṣṭha / śrotu_micchāmyahaṃ prabho ||
 s: rakṣitavyā kriyā brahman mayā vadhyāḥ ca rākṣasāḥ // etat sarvam muni-śreṣṭha śrotum icchāmi aham prabho
 me: where, O Brahmin, I must protect the rite and slay the rakshasas? All this, O best of sages, I wish to hear, my lord."
-mk: ಬ್ರಾಹ್ಮಣೋತ್ತಮರೇ, ನಾನು ಆ ಕ್ರಿಯೆಯನ್ನು ರಕ್ಷಿಸಿ ರಾಕ್ಷಸರನ್ನು ವಧಿಸಬೇಕಾದ ಸ್ಥಳ ಯಾವುದು? ಮುನಿಶ್ರೇಷ್ಠರೇ, ಪ್ರಭು, ಇದೆಲ್ಲವನ್ನೂ ಕೇಳಲು ಬಯಸುತ್ತೇನೆ."
+mk: ಬ್ರಾಹ್ಮಣೋತ್ತಮರೇ, ನಾನು ಆ ಕ್ರಿಯೆಯನ್ನು ರಕ್ಷಿಸಿ ರಾಕ್ಷಸರನ್ನು ವಧಿಸಬೇಕಾದದ್ದು ಎಲ್ಲಿ? ಮುನಿಶ್ರೇಷ್ಠರೇ, ಪ್ರಭು, ಇದೆಲ್ಲವನ್ನೂ ಕೇಳಲು ಬಯಸುತ್ತೇನೆ."
