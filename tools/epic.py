@@ -24,7 +24,7 @@ SKIP = set(' \t_/-–|,.;:!?()[]"“”0123456789')
 
 
 def clean(t):
-    return t.replace("'", '’').replace('ē', 'e').replace('ō', 'o').replace('ṁ', 'ṃ')
+    return t.replace('“', '').replace('”', '').replace("'", '’').replace('ē', 'e').replace('ō', 'o').replace('ṁ', 'ṃ')
 
 
 def letters(t):
