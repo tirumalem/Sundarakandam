@@ -1,6 +1,6 @@
 # How the stotras/ pages were made
 
-`stotras/index.html` follows the list at https://www.prapatti.com/stotrasbycategory: the same 36 categories,
+`stotras/index.html` follows the list at https://www.prapatti.com/stotrasbycategory: the same 36 categories, and a 37th of our own, Ashtottarams (every 108-name text of the site),
 the folders inside them (Paduka Sahasram, Narayaniyam, the Ramayanas, ...) and the texts in the same order.
 Each text is a chanting page in the same format as the rest of the site: Devanagari as printed, Kannada and English
 lines, chanting splits, sandhi vibhajanam, and English and Kannada meanings.

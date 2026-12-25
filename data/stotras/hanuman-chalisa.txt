@@ -2,7 +2,11 @@ n: 1
 name: śrī hanumāna cālīsā
 t: Hanuman Chalisa
 lang: awadhi
-source: https://www.prapatti.com/slokas/english/hanumaanachaaliisaa.pdf (Sunder Kidambi)
+source: the words Rasraj Ji Maharaj gives with his recordings, youtube.com/watch?v=N86zFLRGHVE and BLlTFapgvOo
+
+# Where his two texts agree on a word, it is his. Where they differ (kalesa/kaleśa, bidyā/vidyā, sarba/sarva ...) the older Awadhi spelling stays,
+# and so does a word he has only as a typing slip (sahastra for sahasra, chuḍāvai for chuḍ̣āvai, gosāī̐ without its nasal).
+# Until 2026-12-25 the text was prapatti.com's hanumaanachaaliisaa.pdf (au dhvajā, buddhi, racchaka, saṅkara, pisāca, te̐, closing line "iti śrī ..").
 
 # Each caupai line is one pada pair: the "/" in it is our breath point, the source prints it as one line.
 # With "lang: awadhi", a missing "s:" line is made from the padas.
@@ -13,7 +17,7 @@ me: With the dust of my Guru's lotus feet I clean the mirror of my mind, and I d
 mk: ಶ್ರೀ ಗುರುವಿನ ಚರಣಕಮಲಗಳ ಧೂಳಿಯಿಂದ ನನ್ನ ಮನಸ್ಸೆಂಬ ಕನ್ನಡಿಯನ್ನು ಶುಚಿಗೊಳಿಸಿ, ಧರ್ಮ, ಅರ್ಥ, ಕಾಮ, ಮೋಕ್ಷಗಳೆಂಬ ನಾಲ್ಕು ಫಲಗಳನ್ನು ಕೊಡುವ ರಘುವರ ರಾಮನ ನಿರ್ಮಲ ಕೀರ್ತಿಯನ್ನು ವರ್ಣಿಸುತ್ತೇನೆ.
 
 @ -
-buddhi_hīna tanu jānike / sumirau̐ pavana_kumāra / bala buddhi bidyā dehu mohi̐ / harahu kalesa bikāra
+buddhi_hīna tanu jānike / sumirau̐ pavana kumāra / bala budhi bidyā dehu mohi̐ / harahu kalesa bikāra
 me: Knowing that I am without wisdom, I call to mind Hanuman, son of the Wind. Give me strength, wisdom and knowledge, and take away my sufferings and faults.
 mk: ನಾನು ಬುದ್ಧಿಹೀನನೆಂದು ತಿಳಿದು, ವಾಯುಪುತ್ರ ಹನುಮಂತನನ್ನು ಸ್ಮರಿಸುತ್ತೇನೆ. ನನಗೆ ಬಲ, ಬುದ್ಧಿ, ವಿದ್ಯೆಗಳನ್ನು ಕೊಡು; ನನ್ನ ಕ್ಲೇಶ ವಿಕಾರಗಳನ್ನು ಹೋಗಲಾಡಿಸು.
 
@@ -24,7 +28,7 @@ me: Victory to Hanuman, ocean of wisdom and virtue. Victory to the lord of the m
 mk: ಜ್ಞಾನ ಮತ್ತು ಗುಣಗಳ ಸಾಗರನಾದ ಹನುಮಂತನಿಗೆ ಜಯ. ಮೂರು ಲೋಕಗಳನ್ನು ಬೆಳಗಿಸುವ ಕಪೀಶ್ವರನಿಗೆ ಜಯ.
 
 @ 2
-rāma dūta / atulita bala dhāmā / añjani_putra / pavana_suta nāmā
+rāma dūta / atulita bala dhāmā / añjani putra / pavana_suta nāmā
 me: You are Rama's messenger, the home of matchless strength, known as Anjani's son and the son of the Wind.
 mk: ನೀನು ರಾಮನ ದೂತ, ಅಸಮಾನ ಬಲದ ನೆಲೆ; ಅಂಜನಿಪುತ್ರ, ಪವನಸುತ ಎಂಬ ಹೆಸರುಳ್ಳವನು.
 
@@ -39,12 +43,12 @@ me: Golden in colour, you shine in fine dress, with rings in your ears and curly
 mk: ಚಿನ್ನದ ಬಣ್ಣದ ನೀನು ಸುಂದರ ವೇಷದಲ್ಲಿ ಶೋಭಿಸುವೆ; ಕಿವಿಗಳಲ್ಲಿ ಕುಂಡಲಗಳು, ಗುಂಗುರು ಕೂದಲು.
 
 @ 5
-hātha bajra / au dhvajā birājai / kā̐dhe mū̐ja / janeū sājai
+hātha bajra / aru dhvajā birājai / kā̐dhe mū̐ja / janeū sājai
 me: The thunderbolt and the flag shine in your hands, and a sacred thread of munja grass adorns your shoulder.
 mk: ನಿನ್ನ ಕೈಗಳಲ್ಲಿ ವಜ್ರಾಯುಧ ಮತ್ತು ಧ್ವಜ ಶೋಭಿಸುತ್ತವೆ; ಹೆಗಲ ಮೇಲೆ ಮುಂಜ ಹುಲ್ಲಿನ ಯಜ್ಞೋಪವೀತ ಅಲಂಕರಿಸಿದೆ.
 
 @ 6
-saṅkara suvana / kesarī_nandana / teja pratāpa / mahā jaga bandana
+śaṅkara suvana / kesarī nandana / teja pratāpa / mahā jaga_vandana
 me: Son of Shankara, joy of Kesari, for your splendour and might the whole world bows to you.
 mk: ಶಂಕರನ ಅಂಶಜನೇ, ಕೇಸರಿಯ ನಂದನನೇ, ನಿನ್ನ ತೇಜಸ್ಸು ಪ್ರತಾಪಗಳಿಗೆ ಇಡೀ ಜಗತ್ತು ವಂದಿಸುತ್ತದೆ.
 
@@ -69,7 +73,7 @@ me: Taking a mighty form you destroyed the demons, and you carried out Ramachand
 mk: ಭೀಮ ರೂಪ ಧರಿಸಿ ಅಸುರರನ್ನು ಸಂಹರಿಸಿದೆ; ರಾಮಚಂದ್ರನ ಕಾರ್ಯಗಳನ್ನು ನೆರವೇರಿಸಿದೆ.
 
 @ 11
-lāya sajīvana / lakhana jiyāye / śrī_raghu_bīra / haraṣi ura lāye
+lāya sajīvana / lakhana jiyāe / śrī raghu_bīra / haraṣi ura lāye
 me: You brought the Sanjivani herb and revived Lakshmana, and Rama, hero of the Raghus, embraced you with joy.
 mk: ಸಂಜೀವಿನಿಯನ್ನು ತಂದು ಲಕ್ಷ್ಮಣನನ್ನು ಬದುಕಿಸಿದೆ; ಶ್ರೀ ರಘುವೀರನು ಹರ್ಷದಿಂದ ನಿನ್ನನ್ನು ಎದೆಗಪ್ಪಿಕೊಂಡನು.
 
@@ -100,8 +104,8 @@ me: You did a great service to Sugriva: you brought him to Rama and gave him bac
 mk: ನೀನು ಸುಗ್ರೀವನಿಗೆ ಉಪಕಾರ ಮಾಡಿದೆ; ರಾಮನೊಂದಿಗೆ ಸೇರಿಸಿ ರಾಜಪದವಿಯನ್ನು ಕೊಡಿಸಿದೆ.
 
 @ 17
-tumharo mantra / bibhīṣana mānā / laṅkeśvara bhae / saba jaga jānā
-s: tumharo mantra bibhīṣana mānā // laṅkā-īśvara bhae saba jaga jānā
+tumharo mantra / bibhīṣaṇa mānā / laṅkeśvara bhae / saba jaga jānā
+s: tumharo mantra bibhīṣaṇa mānā // laṅkā-īśvara bhae saba jaga jānā
 me: Vibhishana followed your advice and became the king of Lanka, as the whole world knows.
 mk: ವಿಭೀಷಣನು ನಿನ್ನ ಸಲಹೆಯನ್ನು ಒಪ್ಪಿ ಲಂಕೇಶ್ವರನಾದನು; ಇದು ಇಡೀ ಜಗತ್ತಿಗೆ ತಿಳಿದಿದೆ.
 
@@ -126,17 +130,17 @@ me: You are the guard at Rama's door; no one enters without your permission.
 mk: ರಾಮನ ಬಾಗಿಲಿಗೆ ನೀನೇ ಕಾವಲುಗಾರ; ನಿನ್ನ ಅಪ್ಪಣೆಯಿಲ್ಲದೆ ಯಾರಿಗೂ ಪ್ರವೇಶವಿಲ್ಲ.
 
 @ 22
-saba sukha lahai / tumhārī saranā / tuma racchaka / kāhū ko ḍaranā
+saba sukha lahai / tumhārī saranā / tuma rakṣaka / kāhū ko ḍaranā
 me: All happiness is found by taking refuge in you. When you are the protector, what is there to fear?
 mk: ನಿನ್ನ ಶರಣು ಬಂದವರು ಎಲ್ಲ ಸುಖಗಳನ್ನೂ ಪಡೆಯುತ್ತಾರೆ; ನೀನು ರಕ್ಷಕನಾಗಿರುವಾಗ ಭಯವೇಕೆ?
 
 @ 23
-āpana teja / samhāro āpai / tīno̐ loka / hā̐ka te̐ kā̐pai
+āpana teja / samhāro āpai / tīno̐ loka / hā̐ka tai kā̐pai
 me: You alone can contain your own splendour; the three worlds tremble at your roar.
 mk: ನಿನ್ನ ತೇಜಸ್ಸನ್ನು ನೀನೇ ತಡೆದುಕೊಳ್ಳಬಲ್ಲೆ; ನಿನ್ನ ಗರ್ಜನೆಗೆ ಮೂರು ಲೋಕಗಳೂ ನಡುಗುತ್ತವೆ.
 
 @ 24
-bhūta pisāca / nikaṭa nahi̐ āvai / mahā_bīra jaba / nāma sunāvai
+bhūta piśāca / nikaṭa nahi̐ āvai / mahā_vīra jaba / nāma sunāvai
 me: Ghosts and evil spirits do not come near when the name of Mahavira is chanted.
 mk: ಮಹಾವೀರನ ನಾಮವನ್ನು ಉಚ್ಚರಿಸಿದಾಗ ಭೂತ ಪಿಶಾಚಿಗಳು ಹತ್ತಿರ ಬರುವುದಿಲ್ಲ.
 
@@ -146,12 +150,12 @@ me: Disease is destroyed and all pain removed by constantly chanting the name of
 mk: ವೀರ ಹನುಮಂತನ ನಾಮವನ್ನು ನಿರಂತರವಾಗಿ ಜಪಿಸಿದರೆ ರೋಗಗಳು ನಾಶವಾಗುತ್ತವೆ, ಎಲ್ಲ ನೋವುಗಳು ದೂರವಾಗುತ್ತವೆ.
 
 @ 26
-saṅkaṭa te̐ / hanumāna chuḍ̣āvai / mana krama bacana / dhyāna jo lāvai
+saṅkaṭa tai / hanumāna chuḍ̣āvai / mana krama bacana / dhyāna jo lāvai
 me: Hanuman frees from trouble all who fix their attention on him in thought, deed and word.
 mk: ಮನಸ್ಸು, ಕರ್ಮ, ವಚನಗಳಿಂದ ಧ್ಯಾನಿಸುವವರನ್ನು ಹನುಮಂತನು ಸಂಕಟದಿಂದ ಬಿಡಿಸುತ್ತಾನೆ.
 
 @ 27
-saba para rāma / tapasvī rājā / tina ke kāja / sakala tuma sājā
+saba para rāma / tapasvī rājā / tina_ke kāja / sakala tuma sājā
 me: Rama, the ascetic king, is above all, and you accomplished all his tasks.
 mk: ತಪಸ್ವಿ ರಾಜನಾದ ರಾಮನು ಎಲ್ಲರಿಗಿಂತ ಶ್ರೇಷ್ಠ; ಅವನ ಎಲ್ಲ ಕಾರ್ಯಗಳನ್ನು ನೀನು ನೆರವೇರಿಸಿದೆ.
 
@@ -186,12 +190,12 @@ me: By singing your praise one reaches Rama and forgets the sorrows of birth aft
 mk: ನಿನ್ನ ಭಜನೆಯಿಂದ ರಾಮನನ್ನು ಪಡೆಯಬಹುದು; ಜನ್ಮಜನ್ಮಾಂತರದ ದುಃಖಗಳು ಮರೆತುಹೋಗುತ್ತವೆ.
 
 @ 34
-anta kāla / raghu_bara pura jāī / jahā̐ janma / hari_bhakta kahāī
+anta_kāla / raghu_vara_pura jāī / jahā̐ janma / hari_bhakta kahāī
 me: At the end of life such a person goes to Rama's abode, and wherever born is known as a devotee of Hari.
 mk: ಅಂತ್ಯಕಾಲದಲ್ಲಿ ಅವರು ರಘುವರನ ಧಾಮಕ್ಕೆ ಹೋಗುತ್ತಾರೆ; ಎಲ್ಲಿ ಜನಿಸಿದರೂ ಹರಿಭಕ್ತರೆಂದು ಕರೆಯಲ್ಪಡುತ್ತಾರೆ.
 
 @ 35
-aura devatā / citta na dharaī / hanumata sei / sarba sukha karaī
+aura devatā / citta nā dharaī / hanumata sei / sarba sukha karaī
 me: Even one who keeps no other deity in mind gains every happiness by serving Hanuman.
 mk: ಬೇರೆ ದೇವತೆಗಳನ್ನು ಮನಸ್ಸಿನಲ್ಲಿಡದಿದ್ದರೂ, ಹನುಮಂತನ ಸೇವೆಯೇ ಎಲ್ಲ ಸುಖಗಳನ್ನು ಕೊಡುತ್ತದೆ.
 
@@ -217,16 +221,11 @@ me: Whoever reads this Hanuman Chalisa attains fulfilment; Shiva, the lord of Ga
 mk: ಈ ಹನುಮಾನ್ ಚಾಲೀಸಾವನ್ನು ಓದುವವರಿಗೆ ಸಿದ್ಧಿ ದೊರೆಯುತ್ತದೆ; ಇದಕ್ಕೆ ಗೌರೀಶನಾದ ಶಿವನೇ ಸಾಕ್ಷಿ.
 
 @ 40
-tulasī_dāsa / sadā hari cerā / kījai nātha / hṛdaya maha̐ ḍerā
+tulasī_dāsa / sadā hari cerā / kījai nātha / hṛdaya maha ḍerā
 me: Tulasidasa is always the servant of Hari. Lord, make your home in my heart.
 mk: ತುಲಸೀದಾಸನು ಸದಾ ಹರಿಯ ಸೇವಕ. ನಾಥ, ನನ್ನ ಹೃದಯದಲ್ಲಿ ವಾಸಮಾಡು.
 
 @ -  h=dohā
-pavana_tanaya saṅkaṭa harana / maṅgala mūrati rūpa / rāma lakhana sītā sahita / hṛdaya basahu sura bhūpa
+pavana tanaya saṅkaṭa harana / maṅgala mūrati rūpa / rāma lakhana sītā sahita / hṛdaya basahu sura bhūpa
 me: Son of the Wind, remover of troubles, form of all that is auspicious, king of the gods: dwell in my heart together with Rama, Lakshmana and Sita.
 mk: ಪವನತನಯನೇ, ಸಂಕಟಹರನೇ, ಮಂಗಳಮೂರ್ತಿಯೇ, ದೇವತೆಗಳ ಒಡೆಯನೇ, ರಾಮ, ಲಕ್ಷ್ಮಣ, ಸೀತೆಯರೊಡನೆ ನನ್ನ ಹೃದಯದಲ್ಲಿ ನೆಲೆಸು.
-
-@ -
-iti śrī hanumāna / cālīsā samāptā
-me: Here ends the Sri Hanuman Chalisa.
-mk: ಇಲ್ಲಿಗೆ ಶ್ರೀ ಹನುಮಾನ್ ಚಾಲೀಸಾ ಸಮಾಪ್ತವಾಯಿತು.

@@ -64,11 +64,59 @@ def index_lists():
     return out
 
 
-# The stotras by category are the prapatti.com lists in stotras/. The headings the 36 categories stand under here,
+# The stotras by category are the prapatti.com lists in stotras/. The headings its 37 categories stand under here,
 # each with the first category of its run, and this site's own texts that prapatti.com does not list:
 HEADS = [('Deities', 'hayagriva'), ('Alvars', 'poigai-azhvar'), ('Acharyas, ashrams and poets', 'ramanuja'), ('Kinds of stotra', 'suprabhatam')]
 EXTRA = {'rama': 'sankshepa-ramayanam sundarakandam rama-pattabhishekam', 'hanuman': 'hanuman-prarthana sankat-mochan awadhi-sundarakandam-path maaruti-raaya dehi-mangalam'}
+# Texts of data/prapatti that no list of prapatti.com has, and the page they are first listed on
+START = 'divya-prabandham-arambham'
 MORE = ('more', 'Other stotras', 'vishnu-sahasranamam aditya-hridayam')
+
+# The index of the ashtottarams, by whom they are on: group, then name | Devanagari | the PDFs of data/prapatti/catalog.json
+# (without what all their names share), each with =its own label where one of a pair needs it.
+ASHTO = """
+Vishnu and his avatars
+Vishnu | विष्णुः | vishnvashtottarashatanaamastotram
+Venkatesha, Srinivasa | वेङ्कटेशः | venkateshvaraashtottaram sriinivaasaashtottarashatanaamastuti=by_Mysore_Andavan venkateshaashtottarashatanaamaavali
+Rama | रामः | raamaashtottaram raamaashtottarashatanaamaavali
+Krishna | कृष्णः | krishnaashtottaram krishnaashtottarashatanaamaavali
+Nrisimha | नृसिंहः | nrisimhaashtottaram nrisimhaashtottarashatanaamaavali
+Lakshmi Nrisimha | लक्ष्मीनृसिंहः | lakshmiinrisimhaashtottaram
+Hayagriva | हयग्रीवः | hayagriivaashtottaram hayagriivaashtottarashatanaamaavali
+Bhuvaraha | भूवराहः | bhuuvaraahaashtottarashatanaamaavali
+Dhanvantari | धन्वन्तरिः | dhanvantaryashtottaram dhanvantaryashtottarashatanaamaavali
+Ranganatha, Srirangam | रङ्गनाथः | ranganaathaashtottarashatanaamaavali
+Varadaraja, Kanchi | वरदराजः | varadaraajaashtottarashatanaamaavali
+Parthasarathi, Thiruvallikeni | पार्थसारथिः | paarthasaarathyashtottaram paarthasaarathyashtottarashatanaamaavali
+Viraraghava, Thiruvallur | वीरराघवः | viiraraaghavaashtottarashatanaamastotram viiraraaghavaashtottarashatanaamaavali
+Sundararaja | सुन्दरराजः | sundararaajaashtottarashatanaamastotram sundararaajaashtottarashatanaamaavali
+Anantapadmanabha | अनन्तपद्मनाभः | anantapadmanaabhaashtottarashatanaamaavali
+Guruvayurappan | गुरुवायुपुरेश्वरः | guruvaayupureshvaraashtottaram guruvaayupureshvaraashtottarashatanaamaavali
+Champakaranya Natha, Mannargudi | चम्पकारण्यनाथः | campakaaranyanaathaashtottarashatanaamaavali
+Nambi Narayana | नम्बिनारायणः | nambinaaraayanaashtottarashatanaamaavali
+Vasanta Vallabha | वसन्तवल्लभः | vasantavallabhaashtottarashatanaamaavali
+Lakshmi and the goddesses
+Lakshmi | लक्ष्मीः | lakshmyashtottaram mahaalakshmyaashtottarashatanaamagunastuti=by_Mysore_Andavan lakshmyashtottarashatanaamaavali sriisuuktanaamaavali=from_the_Sri_Sukta
+Andal, Goda | गोदा | godaashtottarashatanaamastotram godaashtottarashatanaamaavali
+Sita | सीता | siitaashtottaram siitaashtottarashatanaamaavali
+Padmavati | पद्मावती | padmaavatyashtottarashatanaamaavali
+Ranganayaki, Srirangam | रङ्गनायकी | ranganaayikaashtottarashatanaamaavali
+Ambujavalli | अम्बुजवल्ली | ambujavalliiashtottarashatanaamaavali
+Hanuman, Garuda and Sudarshana
+Hanuman, Anjaneya | आञ्जनेयः | hanumadashtottaram aanjaneyaashtottarashatanaamaavali
+Garuda, Vainateya | गरुडः | garudaashtottarashatanaamastotram vainateyaashtottarashatanaamastotram=Vainateya garudaashtottarashatanaamaavali vainateyaashtottarashatanaamaavali=Vainateya
+Sudarshana | सुदर्शनः | sudarshanaashtottaram sudarshanaashtottarashatanaamaavali
+Azhvars and acharyas
+Nammazhvar | शठकोपः | paraankushadashottarashatanaamastotram shatakopaashtottarashatanaamaavali
+Ramanuja | रामानुजः | raamaanujaashtottaram raamaanujaashtottarashatanaamaavali
+Vedanta Desika | वेदान्तदेशिकः | desikaashtottaram vedaantadesikaashtottarashatanaamaavali
+Adivan Satakopa | आदिवण्शठकोपः | aadivanshathakopaashtottarashatanaamastotram1 aadivanshatakopaashtottarashatanaamaavali aadivanshatakopaashtottarashatanaamaavali1=another_version
+Srinivasa Mahadesika, Periyandavan | श्रीनिवासमहादेशिकः | sriinivaasamahaadeshikaashtottarashatanaamaavali
+Divya Desams and mantras
+The 108 Divya Desams | दिव्यदेशाः | divyadeshaashtottarashatanaamaavali nuuttrettuttiruppati=in_Tamil
+The mula mantra | मूलमन्त्रः | rts
+Dramidopanishad | द्रमिडोपनिषत् | dramidopanisadashtottarashatanaamaavali
+"""
 
 # Sanskrit texts with some Tamil verses or words in them
 MIXED = {'deshikamangalaashaasanakrama', 'aachaaryavaibhavashatakam'}
@@ -538,13 +586,97 @@ def stotra_lists(works, own):
         lists[k]['items'] += t.split()
     lists[MORE[0]] = dict(name=MORE[1], items=MORE[2].split())
     heads[-1][1].append(MORE[0])
-    listed = {i for l in lists.values() for i in l['items'] if isinstance(i, str)}
+    sk_page(page_again(START), START, strict=False, tamil=True)
+    meta = json.loads(read(f'data/prapatti/{START}/text.json'))
+    works[START] = dict(h='திவ்யப்ரபந்த தொடக்கம்', kn=tamil_name(stotra.deva(meta['name'], 'tamil')), en=meta['en'], what=meta['what'], group='Divya Prabandham', docs=[[START, '']])
+    listed = {i for l in lists.values() for i in l['items'] if isinstance(i, str)} | {START}
     built = {f[:-5] for f in os.listdir(os.path.join(ROOT, 'stotras')) if f.endswith('.html')} - {'index'} - set(lists)
     assert built <= listed, built - listed
     # One entry for the Narayaniyam: the whole work. The separate dashaka pages are still built, so old links open.
     lists['naaraayaniiyam']['items'] = [NARAYANIYAM]
     works[NARAYANIYAM].update(en='Nārāyaṇīyam, all 100 dashakas')
     return lists, heads
+
+
+def ashtottarams(items):
+    """ASHTO as [[group, [[Devanagari, Kannada, name, [[text id or PDF address, kind, label], ...]], ...]], ...].
+    Every text of the category is in it once."""
+    cat = next(c for c in json.loads(read('data/prapatti/catalog.json'))['categories'] if c['key'] == 'ashtottaram')
+    assert len(cat['rows']) == len(items)
+    at = {r['pdf'][len('/slokas/english/'):-4]: (i if isinstance(i, str) else i['url'], r['kind']) for r, i in zip(cat['rows'], items)}
+    out = []
+    for line in ASHTO.strip().splitlines():
+        if '|' not in line:
+            out.append([line, []])
+            continue
+        name, sa, pdfs = [t.strip() for t in line.split('|')]
+        row = []
+        for p in pdfs.split():
+            p, _, label = p.partition('=')
+            row.append([*at.pop(p), label.replace('_', ' ')])
+        out[-1][1].append([sa, prapatti_site.kn(sa), name, row])
+    assert not at, at
+    return out
+
+
+KOYIL = 'https://divyaprabandham.koyil.org/index.php/'
+KTVM = '1.1 1.2 2.10 3.3 4.1 4.10 5.5 5.7 5.8 6.10 7.2 7.4 8.10 9.10 10.1 10.7 10.8 10.9 10.10'
+# The daily recitation. A row: a text id | its own name | its thirumozhis (d) or a page elsewhere (u) for a text not here.
+# ten: the order of koyil.org (2020/06/nithyanusandhanam, read 2026-12-25); plus: what the Thenkalai book of T.C.A. Venkatesan
+# (svlife.gumroad.com/l/ipkdc) adds. vad: the order of his Vadakalai book. The thirumozhis of Koyil Thiruvaaymozhi are those of koyil.org.
+NITYA = {'ten': f"""
+@ {START}/1 | How to begin: salutations and common taniyans
+thiruppallaandu
+periyaazhvaar-thirumozhi | Periyaazhvaar Thirumozhi: bath, flowers, protection, Senniyongu | d 2.4 2.7 2.8 5.4
+kanninun-siruththambu
+thiruppalliyezhuchi
+tiruppaavai
+amalanaadhipiraan
+thiruvaaymozhi | Koyil Thiruvaaymozhi | d {KTVM}
+raamaanusa-nootrandhaadhi
+- | Upadesa Raththina Maalai, by Manavaala Maamunigal | u {KOYIL}2020/06/upadhesa-raththina-malai-simple/
+- | Stotra Ratnam, by Yaamunaachaarya | u {KOYIL}2020/10/sthothra-rathnam-simple/
+yatiraajavimshati
+saattumurai
+- | Vaazhi Thirunaamams | u {KOYIL}2020/06/nithyanusandhanam/
+""", 'plus': """
+naachchiyaar-thirumozhi | Vaaranamaayiram, Naachchiyaar Thirumozhi 6 | d 6
+""", 'vad': f"""
+@ {START}/2 | How to begin: salutations and common taniyans
+thiruppallaandu
+thiruppalliyezhuchi
+tiruppaavai
+periyaazhvaar-thirumozhi | Neeraattam, for the Lord's bath | d 2.4
+periyaazhvaar-thirumozhi | Poochchoottal, Kaappidal and Senniyongu | d 2.7 2.8 5.4
+amalanaadhipiraan
+kanninun-siruththambu
+thiruvaaymozhi | Koyil Thiruvaaymozhi | d {KTVM}
+raamaanusa-nootrandhaadhi
+desika-prabandham-adaikkalappattu
+desika-prabandham-adhikaarasangraham
+desika-prabandham-prabandhasaaram
+desika-prabandham-pillaiyandaadi
+nyasa-dashakam
+desika-mangalam
+saattrumurai-vad
+"""}
+
+
+def nitya(works, prab):
+    """NITYA as {list: [[text id or '', name, part, thirumozhis, address], ...]}, every id and thirumozhi checked."""
+    out = {}
+    for k, t in NITYA.items():
+        out[k] = []
+        for line in t.strip().splitlines():
+            id, name, more = (line.split(' | ') + ['', ''])[:3]
+            part = ''
+            if id.startswith('@ '): id, part = id[2:].split('/')
+            if id == '-': id = ''
+            assert not id or id in works, id
+            decs = more[2:].split() if more.startswith('d ') else []
+            assert {*decs} <= {d[0] for d in prab.get(id, {}).get('dec', [])}, line
+            out[k].append([id, name, part, decs, more[2:] if more.startswith('u ') else ''])
+    return out
 
 
 def recitation():
@@ -788,6 +920,7 @@ def main():
     lists, heads = stotra_lists(works, own)
     listed = {i for l in lists.values() for i in l['items'] if isinstance(i, str)}
     assert set(stotras) <= listed, set(stotras) - listed
+    next(c for c in coll if c[0] == 'prabandham')[2].append(START)
     lists['vedic'] = vedic_texts(works)
     coll += epic_texts(works)
     coll.append(['narayaneeyam', 'Narayaneeyam', [NARAYANIYAM]])
@@ -801,7 +934,7 @@ def main():
     for f in sorted(glob.glob(OUT + '/texts/**/*.js', recursive=True)):
         texts.update(open(f, 'rb').read())
     prab = prabandham_map(works, order)
-    write('catalog.js', f'const PRAB={js(prab)};\nconst V="{texts.hexdigest()[:8]}";\nconst DOCS={js(DOCS)};\nconst WORKS={js(works)};\nconst COLLECTIONS={js(coll)};\nconst LISTS={js(lists)};\nconst HEADS={js(heads)};\n')
+    write('catalog.js', f'const PRAB={js(prab)};\nconst V="{texts.hexdigest()[:8]}";\nconst DOCS={js(DOCS)};\nconst WORKS={js(works)};\nconst COLLECTIONS={js(coll)};\nconst LISTS={js(lists)};\nconst HEADS={js(heads)};\nconst ASHTO={js(ashtottarams(lists["ashtottaram"]["items"]))};\nconst NITYA={js(nitya(works, prab))};\n')
     stamp()
     size = lambda d: sum(os.path.getsize(os.path.join(a, f)) for a, _, fs in os.walk(d) for f in fs)
     print(len(works), 'texts,', len(DOCS), 'versions,', sum(len(d['parts']) for d in DOCS.values()), 'parts;',

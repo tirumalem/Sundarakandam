@@ -1,64 +1,59 @@
 n: 1
 name: śrī hanumāna bajaraṅga bāṇa
 t: Hanuman Bajaranga Baana
-source: https://www.prapatti.com/slokas/english/hanumaanabajarangabaana.pdf (Sunder Kidambi)
+source: the words Rasraj Ji Maharaj gives with his recording, youtube.com/watch?v=wuYgr4gcNLw
 lang: awadhi
 
+# prapatti.com's text (hanumaanabajarangabaana.pdf) corrected to his words. Typing slips of his page are not taken over:
+# hitakāra for hitakārī, hnīṃ for hrīṃ, kāpai̐ for kā̐pai̐. The last doha is divided by the metre: 13 + 11.
+
 @ -  h=dōhā
-niścaya prēma pratīti tē / binaya karai̐ sanamāna / tēhi kē kāraja sakala subha / siddha karai̐ hanumāna
-s: niścaya prēma pratīti tē binaya karai̐ sanamāna // tēhi kē kāraja sakala subha siddha karai̐ hanumāna
+niścaya prēma pratīti tē / binaya karai̐ sanamāna / tēhi kē kāraja sakala śubha / siddha karai̐ hanumāna
 me: Those who, with firm love and trust, offer their prayer and honour to Hanuman find that he makes all their undertakings auspicious and brings every one of them to success.
 mk: ದೃಢವಾದ ಪ್ರೇಮ ಮತ್ತು ವಿಶ್ವಾಸದಿಂದ ಹನುಮಂತನಿಗೆ ವಿನಯದಿಂದ ಪ್ರಾರ್ಥಿಸಿ ಗೌರವಿಸುವವರ ಎಲ್ಲ ಕಾರ್ಯಗಳನ್ನೂ ಹನುಮಂತನು ಶುಭವಾಗಿಸಿ ಸಿದ್ಧಿಗೊಳಿಸುತ್ತಾನೆ.
 
 @ 1  h=caupāī
-jaya hanumanta / santa_hita_kārī / suni lījai prabhu / binaya hamārī
-s: jaya hanumanta santa-hita-kārī // suni lījai prabhu binaya hamārī
+jaya hanumanta / santa hitakārī / suna lījai prabhu / araja hamārī
 me: Victory to Hanuman, who does good to the saints and the devout. O Lord, please listen to this humble prayer of ours.
 mk: ಸಂತರಿಗೆ ಹಿತವನ್ನು ಮಾಡುವ ಹನುಮಂತನಿಗೆ ಜಯವಾಗಲಿ. ಪ್ರಭುವೇ, ನಮ್ಮ ಈ ವಿನಯದ ಪ್ರಾರ್ಥನೆಯನ್ನು ಕೇಳು.
 
 @ 2
-jana kē kāja / bilamba na kījai / ātura dauri / mahā_sukha dījai
-s: jana kē kāja bilamba na kījai // ātura dauri mahā-sukha dījai
+jana kē kāja / bilamba na kījai / ātura dauri / mahā sukha dījai
 me: Do not delay when it is the work of your devotee. Run to us quickly and give us great happiness.
 mk: ನಿನ್ನ ಭಕ್ತನ ಕೆಲಸದಲ್ಲಿ ತಡಮಾಡಬೇಡ. ಆತುರದಿಂದ ಓಡಿ ಬಂದು ನಮಗೆ ಮಹಾಸುಖವನ್ನು ಕೊಡು.
 
 @ 3
-jaisē kūdi / sindhu kē pārā / surasā badana / paiṭhi bistārā
-me: Just as you leapt across to the far shore of the ocean, and, entering the mouth of Surasa, grew to a vast size (so come to help us now).
+jaisē kūdi / sindhu mahi_pārā / surasā badana / paiṭhi bistārā
+me: Just as you leapt across the ocean to the land on its far shore, and, entering the mouth of Surasa, grew to a vast size (so come to help us now).
 mk: ನೀನು ಸಮುದ್ರದ ಆಚೆಯ ದಡಕ್ಕೆ ಹಾರಿದಂತೆ, ಸುರಸೆಯ ಬಾಯನ್ನು ಹೊಕ್ಕು ದೇಹವನ್ನು ಬೃಹತ್ತಾಗಿ ಬೆಳೆಸಿದಂತೆ (ಈಗಲೂ ನಮ್ಮ ಸಹಾಯಕ್ಕೆ ಬಾ).
 
 @ 4
 āgē jāya / laṅkinī rōkā / mārēhu lāta / gaī sura_lōkā
-s: āgē jāya laṅkinī rōkā // mārēhu lāta gaī sura-lōkā
 me: When you went on further, the demoness Lankini stopped you at the gate of Lanka. You struck her with a kick, and she was freed and went to the world of the gods.
 mk: ಮುಂದೆ ಹೋದಾಗ ಲಂಕಿಣಿ ನಿನ್ನನ್ನು ತಡೆದಳು. ನೀನು ಅವಳಿಗೆ ಒದೆದೆ; ಅವಳು ಮುಕ್ತಳಾಗಿ ದೇವಲೋಕಕ್ಕೆ ಹೋದಳು.
 
 @ 5
-jāya vibhīṣana kō / sukha dīnhā / sītā nirakhi / parama_pada līnhā
-s: jāya vibhīṣana kō sukha dīnhā // sītā nirakhi parama-pada līnhā
+jāya bibhīṣana kō / sukha dīnhā / sītā nirakhi / parama_pada līnhā
 me: You went and gave joy to Vibhishana. On seeing Sita, you attained the highest bliss.
 mk: ನೀನು ಹೋಗಿ ವಿಭೀಷಣನಿಗೆ ಸುಖವನ್ನು ಕೊಟ್ಟೆ. ಸೀತೆಯನ್ನು ಕಂಡು ಪರಮ ಆನಂದದ ಸ್ಥಿತಿಯನ್ನು ಪಡೆದೆ.
 
 @ 6
 bāga ujāri / sindhu maha̐ bōrā / ati ātura / jama_kātara tōrā
-s: bāga ujāri sindhu maha̐ bōrā // ati ātura jama-kātara tōrā
 me: You laid waste the Ashoka grove and drowned the demons in the sea. In great haste you broke the demon warriors, who were fierce as the dagger of Yama.
 mk: ನೀನು ಅಶೋಕವನವನ್ನು ಹಾಳುಮಾಡಿ ರಾಕ್ಷಸರನ್ನು ಸಮುದ್ರದಲ್ಲಿ ಮುಳುಗಿಸಿದೆ. ಯಮನ ಕಠಾರಿಯಂತೆ ಭಯಂಕರರಾದ ರಾಕ್ಷಸ ವೀರರನ್ನು ಅತಿ ಆತುರದಿಂದ ಮುರಿದುಹಾಕಿದೆ.
 
 @ 7
-achaya kumāra / māri saṃhārā / lūma lapēṭi / laṅka kō jārā
+akṣaya kumāra / māri saṃhārā / lūma lapēṭi / laṅka kō jārā
 me: You struck down and slew Prince Aksha, Ravana's son. Then, with your tail wrapped (and set on fire), you burnt Lanka.
 mk: ರಾವಣನ ಮಗನಾದ ಅಕ್ಷಕುಮಾರನನ್ನು ಹೊಡೆದು ಸಂಹರಿಸಿದೆ. ಬಾಲಕ್ಕೆ ಸುತ್ತಿದ (ಬೆಂಕಿ ಹತ್ತಿದ) ಬಟ್ಟೆಯಿಂದ ಲಂಕೆಯನ್ನು ಸುಟ್ಟೆ.
 
 @ 8
 lāha samāna / laṅka jari gaī / jaya jaya dhuni / sura_pura nabha bhaī
-s: lāha samāna laṅka jari gaī // jaya jaya dhuni sura-pura nabha bhaī
 me: Lanka burnt down like lac. Cries of "Victory, victory" rose in the sky and in the city of the gods.
 mk: ಅರಗಿನಂತೆ ಲಂಕೆಯು ಸುಟ್ಟುಹೋಯಿತು. ಆಕಾಶದಲ್ಲೂ ದೇವಲೋಕದಲ್ಲೂ "ಜಯ ಜಯ" ಎಂಬ ಘೋಷವು ಮೊಳಗಿತು.
 
 @ 9
-aba bilamba / kēhi kārana svāmī / kṛpā karahu / ura antara_jāmī
-s: aba bilamba kēhi kārana svāmī // kṛpā karahu ura antara-jāmī
+aba bilamba / kēhi kārana svāmī / kṛpā karahu / ura antara_yāmī
 me: Master, why do you delay now? Show your grace, O you who dwell within the heart and know all that is there.
 mk: ಸ್ವಾಮಿ, ಈಗ ಯಾವ ಕಾರಣಕ್ಕಾಗಿ ತಡಮಾಡುತ್ತಿರುವೆ? ಹೃದಯದೊಳಗೆ ನೆಲೆಸಿ ಎಲ್ಲವನ್ನೂ ಬಲ್ಲವನೇ, ಕೃಪೆ ಮಾಡು.
 
@@ -68,36 +63,33 @@ me: Victory, victory to you, who gave back the life of Lakshmana. Come in haste 
 mk: ಲಕ್ಷ್ಮಣನಿಗೆ ಪ್ರಾಣವನ್ನು ಮರಳಿ ಕೊಟ್ಟವನೇ, ನಿನಗೆ ಜಯ ಜಯ. ಆತುರದಿಂದ ಬಂದು ನನ್ನ ದುಃಖವನ್ನು ನಾಶಮಾಡು.
 
 @ 11
-jaya hanumāna / jayati bala_sāgara / sura_samūha_samaratha / bhaṭa_nāgara
-s: jaya hanumāna jayati bala-sāgara // sura-samūha-samaratha bhaṭa-nāgara
+jaya hanumāna / jayati bala sāgara / sura samūha samaratha / bhaṭa nāgara
 me: Victory to Hanuman; victory to the ocean of strength, the mighty one among the hosts of the gods, the most skilful of warriors.
 mk: ಹನುಮಂತನಿಗೆ ಜಯ; ಬಲದ ಸಾಗರನಿಗೆ ಜಯ. ದೇವತೆಗಳ ಸಮೂಹದಲ್ಲಿ ಸಮರ್ಥನಾದವನೇ, ವೀರರಲ್ಲಿ ಚತುರನೇ, ನಿನಗೆ ಜಯ.
 
 @ 12
-ōṃ hanu hanu hanu / hanumanta haṭhīlai / bairihi māru / vajra kī kīlai
+ōṃ hanu hanu hanu / hanumanta haṭhīlē / bairihi māru / bajra kī kīlē
 me: Om! Strike, strike, strike, O resolute Hanuman! Strike down my enemies with your blows, hard as the spikes of the thunderbolt.
 mk: ಓಂ! ಹೊಡೆ, ಹೊಡೆ, ಹೊಡೆ, ಹಠಮಾರಿ ವೀರನಾದ ಹನುಮಂತನೇ! ವಜ್ರದ ಮೊಳೆಗಳಂತಹ ನಿನ್ನ ಪೆಟ್ಟುಗಳಿಂದ ಶತ್ರುಗಳನ್ನು ಹೊಡೆದುರುಳಿಸು.
 
 @ 13
-ōṃ hīṃ hīṃ hīṃ / hanumanta kapīsā / ōṃ huṃ huṃ huṃ / hanu ari urasīsā
-s: ōṃ hīṃ hīṃ hīṃ hanumanta kapi-īsā // ōṃ huṃ huṃ huṃ hanu ari ura-sīsā
-me: Om hīm hīm hīm, O Hanuman, lord of the monkeys! Om hum hum hum, strike the enemy on the chest and on the head!
-mk: ಓಂ ಹೀಂ ಹೀಂ ಹೀಂ, ಕಪಿಗಳ ಒಡೆಯನಾದ ಹನುಮಂತನೇ! ಓಂ ಹುಂ ಹುಂ ಹುಂ, ಶತ್ರುವಿನ ಎದೆಗೂ ತಲೆಗೂ ಹೊಡೆ!
+ōṃ hrīṃ hrīṃ hrīṃ / hanumanta kapīsā / ōṃ huṃ huṃ huṃ / hanu ari ura sīsā
+s: ōṃ hrīṃ hrīṃ hrīṃ hanumanta kapi-īsā // ōṃ huṃ huṃ huṃ hanu ari ura sīsā
+me: Om hrīm hrīm hrīm, O Hanuman, lord of the monkeys! Om hum hum hum, strike the enemy on the chest and on the head!
+mk: ಓಂ ಹ್ರೀಂ ಹ್ರೀಂ ಹ್ರೀಂ, ಕಪಿಗಳ ಒಡೆಯನಾದ ಹನುಮಂತನೇ! ಓಂ ಹುಂ ಹುಂ ಹುಂ, ಶತ್ರುವಿನ ಎದೆಗೂ ತಲೆಗೂ ಹೊಡೆ!
 
 @ 14
-jaya añjani_kumāra / balavantā / saṅkara_suvana / bīra hanumantā
-s: jaya añjani-kumāra balavantā // saṅkara-suvana bīra hanumantā
+jaya añjani kumāra / balavantā / śaṅkara_suvana / bīra hanumantā
 me: Victory to the mighty son of Anjani, to the heroic Hanuman, who was born of the power of Shankara.
 mk: ಬಲಶಾಲಿಯಾದ ಅಂಜನಿಯ ಮಗನಿಗೆ ಜಯ. ಶಂಕರನ ಅಂಶದಿಂದ ಹುಟ್ಟಿದ ವೀರ ಹನುಮಂತನಿಗೆ ಜಯ.
 
 @ 15
-badana karāla / kāla_kula_ghālaka / rāma_sahāya / sadā pratipālaka
-s: badana karāla kāla-kula-ghālaka // rāma-sahāya sadā pratipālaka
+badana karāla / kāla kula ghālaka / rāma sahāya / sadā pratipālaka
 me: Your face is fearsome, and you destroy the whole host of the agents of death. You are the helper of Rama and always the protector of your devotees.
 mk: ನಿನ್ನ ಮುಖವು ಭಯಂಕರವಾದುದು; ಮೃತ್ಯುವಿನ ಗಣಗಳನ್ನೆಲ್ಲ ನಾಶಮಾಡುವವನು ನೀನು. ರಾಮನ ಸಹಾಯಕನೂ ಭಕ್ತರನ್ನು ಸದಾ ಕಾಪಾಡುವವನೂ ನೀನು.
 
 @ 16
-bhūta prēta / pisāca nisācara / agani bētāla / kāla mārī mara
+bhūta prēta / pisāca nisācara / agina bētāla / kāla mārī mara
 me: Ghosts, spirits of the dead, pishachas, demons that roam by night, fire, vetalas, untimely death, plague and pestilence,
 mk: ಭೂತ, ಪ್ರೇತ, ಪಿಶಾಚ, ರಾತ್ರಿಯಲ್ಲಿ ಸಂಚರಿಸುವ ರಾಕ್ಷಸರು, ಬೆಂಕಿ, ಬೇತಾಳ, ಅಕಾಲ ಮೃತ್ಯು, ಮಾರಿ ಮತ್ತು ಸಾಂಕ್ರಾಮಿಕ ರೋಗಗಳು -
 
@@ -107,8 +99,7 @@ me: strike all these down; I adjure you by your oath to Rama. O Lord, uphold the
 mk: ಇವೆಲ್ಲವನ್ನೂ ಹೊಡೆದುರುಳಿಸು; ನಿನಗೆ ರಾಮನ ಮೇಲೆ ಆಣೆ. ಒಡೆಯನೇ, ನಿನ್ನ ಹೆಸರಿನ ಮರ್ಯಾದೆಯನ್ನು ಕಾಪಾಡು.
 
 @ 18
-satya hōhu / hari sapatha pāi kai / rāma_dūta / dharu māru dhāi kai
-s: satya hōhu hari sapatha pāi kai // rāma-dūta dharu māru dhāi kai
+satya hōhu / hari sapatha pāi kai / rāma dūta / dharu māru dhāi kai
 me: Be true to the oath you have sworn by Hari. O messenger of Rama, rush forward, seize the enemy and strike him down.
 mk: ಹರಿಯ ಮೇಲೆ ಮಾಡಿದ ಆಣೆಗೆ ಸತ್ಯವಾಗಿ ನಡೆದುಕೊ. ರಾಮದೂತನೇ, ಓಡಿ ಬಂದು ಶತ್ರುವನ್ನು ಹಿಡಿದು ಹೊಡೆ.
 
@@ -118,7 +109,7 @@ me: Victory, victory, victory to Hanuman, whose depth no one can measure. For wh
 mk: ಅಳೆಯಲಾಗದ ಆಳವುಳ್ಳ ಹನುಮಂತನಿಗೆ ಜಯ ಜಯ ಜಯ. ನಿನ್ನ ಭಕ್ತನು ಯಾವ ಅಪರಾಧಕ್ಕಾಗಿ ದುಃಖಪಡುತ್ತಿದ್ದಾನೆ?
 
 @ 20
-pūjā japa tapa / nēma acārā / nahi jānata kachu / dāsa tumhārā
+pūjā japa tapa / nēma acārā / nahi̐ jānata kachu / dāsa tumhārā
 me: Your servant knows nothing of worship, of japa, of austerity, of vows or of the rules of conduct (he has only you to rely on).
 mk: ಪೂಜೆ, ಜಪ, ತಪಸ್ಸು, ನಿಯಮ, ಆಚಾರ ಇವು ಯಾವುದೂ ನಿನ್ನ ದಾಸನಿಗೆ ಸ್ವಲ್ಪವೂ ತಿಳಿಯದು (ಅವನಿಗೆ ನೀನೇ ಆಸರೆ).
 
@@ -128,13 +119,12 @@ me: In the forest or in the grove, on the road, on the mountain or at home, by y
 mk: ಕಾಡಿನಲ್ಲಾಗಲಿ ಉಪವನದಲ್ಲಾಗಲಿ, ದಾರಿಯಲ್ಲಾಗಲಿ ಬೆಟ್ಟದಲ್ಲಾಗಲಿ ಮನೆಯಲ್ಲಾಗಲಿ, ನಿನ್ನ ಬಲದಿಂದ ನಾನು ಹೆದರುವುದಿಲ್ಲ.
 
 @ 22
-janaka_sutā_hari_dāsa / kahāvau / tā kī sapatha / bilamba na lāvau
-s: janaka-sutā-hari-dāsa kahāvau // tā kī sapatha bilamba na lāvau
+janaka_sutā hari dāsa / kahāvau / tā_kī sapatha / bilamba na lāvau
 me: You are called the servant of Hari, the Lord of Janaka's daughter Sita. By your oath to him, do not delay.
 mk: ಜನಕನ ಮಗಳಾದ ಸೀತೆಯ ಒಡೆಯನಾದ ಹರಿಯ ದಾಸನೆಂದು ನೀನು ಕರೆಯಲ್ಪಡುವೆ. ಅವನ ಮೇಲಿನ ಆಣೆ, ತಡಮಾಡಬೇಡ.
 
 @ 23
-jaya jaya jaya / dhuni hōta akāsā / sumirata hōya / dusaha dukha nāsā
+jai jai jai / dhuni hōta akāsā / sumirata hōya / dusaha dukha nāsā
 me: Cries of "Victory, victory, victory" ring through the sky. When one remembers you, even unbearable sorrow is destroyed.
 mk: "ಜಯ ಜಯ ಜಯ" ಎಂಬ ಘೋಷವು ಆಕಾಶದಲ್ಲಿ ಮೊಳಗುತ್ತದೆ. ನಿನ್ನನ್ನು ಸ್ಮರಿಸಿದರೆ ಸಹಿಸಲಾಗದ ದುಃಖವೂ ನಾಶವಾಗುತ್ತದೆ.
 
@@ -144,56 +134,46 @@ me: Holding your feet and joining my palms, I entreat you. At a time like this, 
 mk: ನಿನ್ನ ಪಾದಗಳನ್ನು ಹಿಡಿದು, ಕೈಮುಗಿದು ನಿನ್ನನ್ನು ಬೇಡಿಕೊಳ್ಳುತ್ತೇನೆ. ಇಂತಹ ಸಮಯದಲ್ಲಿ ನಾನು ಬೇರೆ ಯಾರನ್ನು ಕೂಗಿ ಕರೆಯಲಿ?
 
 @ 25
-uṭha uṭha calu / tōhi rāma_dōhāī / pāya̐ parau̐ / kara jōri manāī
-s: uṭha uṭha calu tōhi rāma-dōhāī // pāya̐ parau̐ kara jōri manāī
+uṭhu uṭhu calu / tōhi rāma duhāī / pāya̐ parau̐ / kara jōri manāī
 me: Rise, rise and come; I call on you in the name of Rama. I fall at your feet and plead with you with joined palms.
 mk: ಏಳು, ಏಳು, ಬಾ; ನಿನಗೆ ರಾಮನ ಆಣೆ. ನಿನ್ನ ಪಾದಗಳಿಗೆ ಬಿದ್ದು ಕೈಮುಗಿದು ಬೇಡಿಕೊಳ್ಳುತ್ತೇನೆ.
 
 @ 26
-ōṃ cama cama cama cama / capala calantā / ōṃ hanu hanu hanu / hanu hanu hanumantā
-me: Om! Flashing and gleaming, you move swiftly and restlessly. Om! Strike, strike, strike, strike, strike, O Hanuman!
-mk: ಓಂ! ಮಿಂಚಿನಂತೆ ಹೊಳೆಯುತ್ತ ಚಂಚಲವಾಗಿ ವೇಗದಿಂದ ಸಂಚರಿಸುವವನೇ! ಓಂ! ಹೊಡೆ, ಹೊಡೆ, ಹೊಡೆ, ಹೊಡೆ, ಹೊಡೆ, ಹನುಮಂತನೇ!
+ōṃ caṃ caṃ caṃ caṃ / capala calantā / ōṃ hanu hanu / hanu hanu hanumantā
+me: Om cham cham cham cham! You move swiftly and restlessly. Om! Strike, strike, strike, strike, O Hanuman!
+mk: ಓಂ ಚಂ ಚಂ ಚಂ ಚಂ! ಚಂಚಲವಾಗಿ ವೇಗದಿಂದ ಸಂಚರಿಸುವವನೇ! ಓಂ! ಹೊಡೆ, ಹೊಡೆ, ಹೊಡೆ, ಹೊಡೆ, ಹನುಮಂತನೇ!
 
 @ 27
-ōṃ haṃ haṃ / hā̐ka dēta kapi cañcala / ōṃ saṃ saṃ / sahami parānē khala_dala
-s: ōṃ haṃ haṃ hā̐ka dēta kapi cañcala // ōṃ saṃ saṃ sahami parānē khala-dala
+ōṃ haṃ haṃ / hā̐ka dēta kapi cañcala / ōṃ saṃ saṃ / sahami parānē khala dala
 me: Om ham ham! The restless monkey hero lets out a mighty roar. Om sam sam! The hosts of the wicked shrink in terror and flee.
 mk: ಓಂ ಹಂ ಹಂ! ಚಂಚಲನಾದ ಕಪಿವೀರನು ಗರ್ಜಿಸುತ್ತಾನೆ. ಓಂ ಸಂ ಸಂ! ದುಷ್ಟರ ಗುಂಪುಗಳು ಭಯದಿಂದ ನಡುಗಿ ಓಡಿಹೋಗುತ್ತವೆ.
 
 @ 28
-apanē jana kō / turata ubārau / sumirata hōya / ananda hamārau
+apanē jana kō / turata ubārau / sumirata hōya / ānanda hamārau
 me: Rescue your own devotee at once. May we find joy as we remember you.
 mk: ನಿನ್ನವನಾದ ಭಕ್ತನನ್ನು ತಕ್ಷಣ ಕಾಪಾಡು. ನಿನ್ನನ್ನು ಸ್ಮರಿಸುತ್ತ ನಮಗೆ ಆನಂದವುಂಟಾಗಲಿ.
 
 @ 29
-yaha bajaraṅga_bāṇa / jēhi mārai / tāhi kahau phira / kavana ubārai
-s: yaha bajaraṅga-bāṇa jēhi mārai // tāhi kahau phira kavana ubārai
+yaha bajaraṅga bāṇa / jēhi mārai / tāhi kahau phiri / kavana ubārai
 me: Tell me, who can then save the one whom this Bajaranga arrow strikes?
 mk: ಈ ಬಜರಂಗ ಬಾಣವು ಯಾರನ್ನು ಹೊಡೆಯುತ್ತದೆಯೋ, ಅವನನ್ನು ಮತ್ತೆ ಯಾರು ಕಾಪಾಡಬಲ್ಲರು, ಹೇಳು?
 
 @ 30
-pāṭha karai / bajaraṅga_bāṇa kī / hanumata racchā / karai̐ prāna kī
-s: pāṭha karai bajaraṅga-bāṇa kī // hanumata racchā karai̐ prāna kī
+pāṭha karai / bajaraṅga bāṇa kī / hanumata rakṣā / karai prāna kī
 me: Whoever recites the Bajaranga Baana, Hanuman protects that person's life.
 mk: ಬಜರಂಗ ಬಾಣವನ್ನು ಯಾರು ಪಠಿಸುತ್ತಾರೋ, ಅವರ ಪ್ರಾಣವನ್ನು ಹನುಮಂತನು ರಕ್ಷಿಸುತ್ತಾನೆ.
 
 @ 31
-yaha bajaraṅga_bāṇa / jō jāpai̐ / tāsō̐ bhūta_prēta / saba kā̐pai̐
-s: yaha bajaraṅga-bāṇa jō jāpai̐ // tāsō̐ bhūta-prēta saba kā̐pai̐
+yaha bajaraṅga bāṇa / jō jāpai̐ / tāsō̐ bhūta prēta / saba kā̐pai̐
 me: All ghosts and evil spirits tremble before those who chant this Bajaranga Baana.
 mk: ಈ ಬಜರಂಗ ಬಾಣವನ್ನು ಜಪಿಸುವವರ ಎದುರು ಎಲ್ಲ ಭೂತಪ್ರೇತಗಳೂ ನಡುಗುತ್ತವೆ.
 
 @ 32
-dhūpa dēya jō / japai hamēsā / tā kē tana / nahi̐ rahai kalēsā
+dhūpa dēya jō / japai hamēsā / tā_kē tana / nahi̐ rahai kalēsā
 me: No affliction remains in the body of one who offers incense and always chants it.
 mk: ಧೂಪವನ್ನು ಅರ್ಪಿಸಿ ಇದನ್ನು ಯಾವಾಗಲೂ ಜಪಿಸುವವನ ದೇಹದಲ್ಲಿ ಯಾವ ಕ್ಲೇಶವೂ ಉಳಿಯುವುದಿಲ್ಲ.
 
 @ 33  h=dōhā
-ura pratīti dṛḍha sarana hvai / pāṭha karai dhari dhyāna / bādhā saba hara karai saba / kāma saphala hanumāna
+ura pratīti dṛḍ̣ha sarana hvai / pāṭha karai dhari dhyāna / bādhā saba hara karai̐ saba / kāma saphala hanumāna
 me: When one, with firm faith in the heart, takes refuge in him and recites this while meditating on him, Hanuman removes all obstacles and makes every undertaking fruitful.
 mk: ಹೃದಯದಲ್ಲಿ ದೃಢ ವಿಶ್ವಾಸವಿಟ್ಟು, ಶರಣಾಗಿ, ಧ್ಯಾನಿಸುತ್ತ ಇದನ್ನು ಪಠಿಸುವವನ ಎಲ್ಲ ಅಡ್ಡಿಗಳನ್ನು ಹನುಮಂತನು ನಿವಾರಿಸಿ ಎಲ್ಲ ಕಾರ್ಯಗಳನ್ನೂ ಸಫಲಗೊಳಿಸುತ್ತಾನೆ.
-
-@ -
-iti śrī hanumāna / bajaraṅga bāṇa samāpta
-me: Thus ends the Shri Hanuman Bajaranga Baana.
-mk: ಹೀಗೆ ಶ್ರೀ ಹನುಮಾನ್ ಬಜರಂಗ ಬಾಣವು ಮುಗಿಯಿತು.

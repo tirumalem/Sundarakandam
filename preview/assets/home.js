@@ -13,42 +13,76 @@ const block=(name,ids,num)=>ids.length?`<h2 class="grp">${esc(name)}<small>${ids
 const sankalpam=()=>{const d=parayana(),pill=(h,l,c='')=>`<a class="pill${c}" href="parayana.html${h}">${l}</a>`;
   return `<h2 class="grp">Sankalpam by date<small>41 days, December 13, 2026 to January 22, 2027</small></h2><ul class="list one"><li><a href="parayana.html${d?'':'#schedule'}"><b>ಸುಂದರಕಾಂಡ ಪಾರಾಯಣ ಸಂಕಲ್ಪ</b><strong>Sundara Kandam 41-day parayana sankalpam</strong><em>The full sankalpam for each day, with its tithi, nakshatra and sargas.</em></a><div class="vers">${d?pill('#day-'+d.n,`Today, day ${d.n}`,' solid'):''}${pill('#schedule','All 41 dates')}${pill('#shlokas','Opening and closing shlokas')}</div></li></ul>`};
 /* the views after "All texts": the stotras by category come right after the Sundara Kandam */
-const VIEWS=[COLLECTIONS[0],['stotras','Stotras'],['vedic','Vedic texts'],...COLLECTIONS.slice(1)];
-const cards=ks=>`<div class="cats">${ks.map(k=>`<a href="${k==='vedic'?'#vedic':'#stotras/'+k}"><b>${esc(LISTS[k].name)}</b><span>${LISTS[k].items.length} ${LISTS[k].items.length===1?'text':'texts'}</span></a>`).join('')}</div>`;
+const VIEWS=[COLLECTIONS[0],['nitya','Nityanusandhanam'],['stotras','Stotras'],['vedic','Vedic texts'],['ashtottaram','Ashtottarams'],...COLLECTIONS.slice(1)];
+/* the categories with a view of their own */
+const OWN={vedic:1,ashtottaram:1};
+const cards=ks=>`<div class="cats">${ks.map(k=>`<a href="${OWN[k]?'#'+k:'#stotras/'+k}"><b>${esc(LISTS[k].name)}</b><span>${LISTS[k].items.length} ${LISTS[k].items.length===1?'text':'texts'}</span></a>`).join('')}</div>`;
 const grid=()=>HEADS.map(([h,ks])=>`<h2 class="grp">${esc(h)}</h2>${cards(ks)}`).join('');
+/* the ashtottarams by whom they are on, each with its stotrams and its lists of 108 names */
+const ashto=()=>{const pdf=u=>u.startsWith('http');
+  const pill=([id,kind,label])=>`<a class="pill${pdf(id)?' pdf':''}" href="${pdf(id)?esc(id)+'" target="_blank" rel="noopener':'read.html#'+WORKS[id].docs[0][0]}">${kind==='names'?(pdf(id)?'108 names':size(id)):'Stotram'+(pdf(id)?'':' · '+size(id))}${label?', '+esc(label):''}${pdf(id)?' (PDF ↗)':''}</a>`;
+  return `<p class="gnote">A stotram is in verses. The 108 names are said one by one, each with namaha, for archana. Where no page is made yet, the PDF on prapatti.com opens.</p>`
+   +ASHTO.map(([g,rows])=>`<h2 class="grp">${esc(g)}<small>${texts(rows.reduce((n,r)=>n+r[3].length,0))}</small></h2><ul class="list ash">${rows.map(([h,kn,en,t])=>`<li><div class="who"><b>${esc(h)} · ${esc(kn)}</b><strong>${esc(en)}</strong></div><div class="vers">${t.map(pill).join('')}</div></li>`).join('')}</ul>`).join('')};
 const upTo='<a class="pill up" href="#stotras">← All categories</a>';
 /* "All texts" is one card for each collection: the lists themselves are a tap further */
-const overview=()=>`<h2 class="grp">Collections</h2><div class="cats">${VIEWS.map(([k,l])=>`<a href="#${k}"><b>${esc(l)}</b><span>${k==='stotras'?`${HEADS.flatMap(h=>h[1]).length} categories`:`${k==='vedic'?LISTS.vedic.items.length:COLLECTIONS.find(c=>c[0]===k)[2].length} texts`}</span></a>`).join('')}</div>`;
+const overview=()=>`<h2 class="grp">Collections</h2><div class="cats">${VIEWS.map(([k,l])=>`<a href="#${k}"><b>${esc(l)}</b><span>${k==='stotras'?`${HEADS.flatMap(h=>h[1]).length} categories`:`${k==='nitya'?NITYA.ten.length:OWN[k]?LISTS[k].items.length:COLLECTIONS.find(c=>c[0]===k)[2].length} texts`}</span></a>`).join('')}</div>`;
 /* Divya Prabandham: its start page, one thousand, one Aazhvaar, or the decads of one long work */
 const PW=Object.keys(PRAB),THOUSANDS=[...new Set(PW.map(i=>WORKS[i].sec))];
 /* each Aazhvaar in the traditional order, with the category of stotras on them */
 const AZH=[['Poygai Aazhvaar','poigai-azhvar'],['Bhoothaththaazhvaar','bhutattazhvar'],['Peyaazhvaar','peyazhvar'],['Thirumazhisai Aazhvaar','tirumazhisai-azhvar'],['Nammaazhvaar','nammazhvar'],['Madhurakavi Aazhvaar','madhurakavi-azhvar'],['Kulasekhara Aazhvaar','kulasekhara-azhvar'],['Periyaazhvaar','periyazhvar'],['Aandaal','andal'],['Thondaradippodi Aazhvaar','tondaradippodi-azhvar'],['Thiruppaan Aazhvaar','tiruppan-azhvar'],['Thirumangai Aazhvaar','tirumangai-azhvar'],['Thiruvarangaththu Amudhanaar','ramanuja']];
-const DAILY=['podu-taniyangal','thiruppallaandu','thiruppalliyezhuchi','tiruppaavai','amalanaadhipiraan','kanninun-siruththambu','saattumurai'];
 const DMORE=['108divyadesapasurangal','desikaprabandhamindex'];
 const by_=a=>PW.filter(i=>PRAB[i].by===a),nos=ids=>`${PRAB[ids[0]].nos[0]}–${PRAB[ids.at(-1)].nos[1]}`;
 const texts=n=>`${n} ${n===1?'text':'texts'}`;
 const dcard=(h,b,s)=>`<a href="${h}"><b>${esc(b)}</b><span>${esc(s)}</span></a>`;
-/* pasuram 1 to 4000 to its place: the numbers inside a work follow from the number of its first pasuram */
-const pasuram=n=>{const id=PW.find(i=>n>=PRAB[i].nos[0]&&n<=PRAB[i].nos[1]);if(!id)return null;const p=PRAB[id],d=p.dec.filter(x=>x[5]<=n).at(-1),k=d?`${d[0]}.${n-d[5]+1}`:String(n-p.nos[0]+1);
-  return {id,k,url:`read.html#${verOf(id)}/${d?partOf(id,d):1}/${k}`}};
+/* every pasuram with the numbers its sources give it (pnos), made at the first search for a number */
+let ALLNOS;
+const allNos=()=>ALLNOS=ALLNOS||PW.flatMap(id=>{const o=[];for(let g=PRAB[id].nos[0];g<=PRAB[id].nos[1];g++)o.push({id,...pnos(id,g)});return o});
+const purl=x=>{const d=PRAB[x.id].dec.filter(y=>y[5]<=x.g).at(-1);return `read.html#${verOf(x.id)}/${d?partOf(x.id,d):1}/${x.k}`};
+/* "474", "1.2.1", "Thiruppaavai 24" or "prapatti 1.2.1" to the pasurams that carry the number, each with the source that gives it */
+const byNumber=q=>{const m=/^(.*?)[\s,:#]*(\d+(?:[.\s-]\d+){0,2})$/.exec(q.trim());if(!m)return null;
+  const n=m[2].split(/[.\s-]/).map(Number).join('.'),whole=/^\d+$/.test(n);
+  const only=/prapatti/i.test(m[1])?'p':/acharya/i.test(m[1])?'a':/madurai/i.test(m[1])?'m':'';
+  const name=fold(m[1].replace(/\b(prapatti|acharya)(\.com|\.org)?|\b(project )?madurai/ig,' ')).replace(/(^|\s)(pasuram|nalairam|divia|prabandam|verse|number|no\.?)(?=\s|$)/g,' ').split(/\s+/).filter(Boolean);
+  const ids=PW.filter(id=>name.every(x=>words[id].includes(x)));if(!ids.length)return null;
+  const rows=[],inside=[];
+  for(const x of allNos()){if(!ids.includes(x.id))continue;const w=[];
+    if(whole){const v=+n;if(!only&&x.g===v)w.push('4,000 count');if(only!=='p'&&only!=='a'){if(x.pm===v&&(x.pm!==x.g||only))w.push('Project Madurai');if(!only&&x.last===v&&x.last!==x.g&&x.last!==x.pm)w.push('count with Thiruvaaymozhi before the Nootrandhaadhi')}
+      if(!only&&x.one===v&&x.one!==x.g&&(x.g===2713||x.g>2790))w.push('count with each madal as one')
+      if(only!=='m'){const own=x.run||+x.k;if(own===v&&!(only==='a'&&(x.run||!x.ac))){const l=x.run?'running number in prapatti.com':'number in this work';if(name.length||only)w.push(l);else if(!w.length)inside.push(x)}}}
+    else{if(only!=='p'&&only!=='m'&&x.k===n)w.push(x.pp===n&&!only?'acharya.org and prapatti.com':'acharya.org');else if(only!=='a'&&only!=='m'&&x.pp===n)w.push('prapatti.com')}
+    if(w.length)rows.push({...x,why:w})}
+  return {n,rows:rows.sort((a,b)=>b.why.includes('4,000 count')-a.why.includes('4,000 count')),inside}};
+const nrows=(r,all=true)=>{const li=x=>{const w=WORKS[x.id];return `<li><a href="${purl(x)}"><b>${esc(w.h)} · ${esc(w.kn)}</b><strong>${esc(w.en)} ${x.k}</strong><em>${r.n} in: ${x.why.join(', ')}. ${x.why.includes('4,000 count')?'':`Pāsuram ${x.g} of the 4,000. `}${esc(PRAB[x.id].by)}</em></a></li>`};
+  return (r.rows.length?`<h2 class="grp">Pāsurams numbered ${r.n}</h2><ul class="list">${r.rows.map(li).join('')}</ul>`:'')
+   +(all&&r.inside.length?`<h2 class="grp">Number ${r.n} inside one work<small>${texts(r.inside.length)}</small></h2><div class="vers">${r.inside.map(x=>`<a class="pill" href="${purl(x)}">${esc(WORKS[x.id].en)} ${x.k}</a>`).join('')}</div>`:'')};
 /* the version last chosen inside a text; else the first one, which has the word meanings where there are any */
 const verOf=id=>{const ds=WORKS[id].docs.map(d=>d[0]),want=store.get('ct-prab','');return ds.find(d=>want&&d.endsWith(want))||ds[0]};
 const partOf=(id,d)=>DOCS[verOf(id)].f==='tv'?PRAB[id].dec.indexOf(d)+1:d[4];
 const prow=id=>{const w=WORKS[id],p=PRAB[id];return `<li><a href="read.html#${verOf(id)}"><b>${esc(w.h)} · ${esc(w.kn)}</b><strong>${esc(w.en)}</strong><em>${esc(w.what).replace(/\d+–\d+/,'<span class="nb">$&</span>')}</em></a>${p.dec.length?`<div class="vers"><a class="pill" href="#prabandham/${id}">${p.dec.length} thirumozhis ›</a></div>`:''}</li>`};
 const NTH=['First','Second','Third','Fourth'];
 const thousand=(s,i)=>{const ids=PW.filter(x=>WORKS[x].sec===s),[ta,k,e]=s.split(' · ');return `<section class="thou" id="th${i+1}"><h2><span>${NTH[i]} thousand · pāsurams ${nos(ids)}</span>${esc(k)} · ${esc(ta)}<small>${esc(e)} · ${texts(ids.length)}</small></h2><ul class="list">${ids.map(prow).join('')}</ul></section>`};
-const TABS=[['','The 4,000'],['daily','Daily recitation'],['azhvaars','By Aazhvaar'],['related','Related texts']];
+const TABS=[['','The 4,000'],['azhvaars','By Aazhvaar'],['related','Related texts']];
 const tabs=k=>`<div class="vers tabs" role="group" aria-label="Divya Prabandham">${TABS.map(([t,l])=>`<a class="pill${t===k?' solid':''}"${t===k?' aria-current="true"':''} href="#prabandham${t?'/'+t:''}">${l}</a>`).join('')}</div>`;
-const pStart=()=>tabs('')+`<form class="goto" id="goto"><label for="pn">Go to pāsuram</label><input id="pn" type="number" inputmode="numeric" min="1" max="4000" required placeholder="1–4000"><button class="pill solid">Go</button></form>
+const pStart=()=>tabs('')+`<form class="goto" id="goto"><label for="pn">Go to pāsuram</label><input id="pn" type="text" autocomplete="off" required placeholder="474 or 1.2.1"><button class="pill solid">Go</button></form><p class="gnote">The number in acharya.org, prapatti.com, Project Madurai or the 4,000. A name helps: Thiruppaavai 24.</p><div id="pnres" role="status"></div>
 <div class="cats four">${THOUSANDS.map((s,i)=>{const ids=PW.filter(x=>WORKS[x].sec===s);return dcard(`#prabandham/${i+1}`,s.split(' · ')[1],`${NTH[i]} · ${nos(ids)}`)}).join('')}</div>${THOUSANDS.map(thousand).join('')}`;
-const pDaily=()=>tabs('daily')+`<h2 class="grp">Daily recitation<small>in the order recited</small></h2><ul class="list one">${DAILY.map(i=>PRAB[i]?prow(i):row(i)).join('')}</ul>`;
+/* the daily recitation, in order, for the Thenkalai or the Vadakalai; the one last chosen opens first */
+const KAL=[['ten','Thenkalai'],['vad','Vadakalai']];
+// the version that has the taniyans: the pages with word meanings begin at the first pāsuram
+const sung=id=>{const v=verOf(id);return v.includes('.')?v:(WORKS[id].docs.find(d=>d[0].includes('.'))||[v])[0]};
+const nrow=([id,name,part,decs,url],i)=>{const n=i?i+'. ':'',w=WORKS[id];
+  if(!w)return `<li><a href="${esc(url)}" target="_blank" rel="noopener"><strong>${n}${esc(name)}</strong><em>Not on this site yet: opens koyil.org ↗</em></a></li>`;
+  const p=PRAB[id],v=p?sung(id):w.docs[0][0],dec=x=>p.dec.find(d=>d[0]===x);
+  return `<li><${decs.length?'div class="who"':`a href="read.html#${v}${part?'/'+part:''}"`}><b>${esc(w.h)}${w.kn&&w.kn!==w.h?' · '+esc(w.kn):''}</b><strong>${n}${esc(name||w.en)}</strong><em>${esc(decs.length?`${decs.length} ${decs.length===1?'thirumozhi':'thirumozhis'}, in order`:w.what)}</em></${decs.length?'div':'a'}>${decs.length?`<div class="vers">${decs.map(x=>`<a class="pill" href="read.html#${v}/${partOf(id,dec(x))}/d${x}">${x} ${esc(dec(x)[3])}</a>`).join('')}</div>`:''}</li>`};
+const nitya=k=>{k=NITYA[k]&&k!=='plus'?k:store.get('ct-kalai','ten');store.set('ct-kalai',k);
+  return `<div class="vers tabs" role="group" aria-label="Nityanusandhanam">${KAL.map(([t,l])=>`<a class="pill${t===k?' solid':''}"${t===k?' aria-current="true"':''} href="#nitya/${t}">${l}</a>`).join('')}</div><h2 class="grp">Nityanusandhanam, ${KAL.find(x=>x[0]===k)[1]}<small>daily recitation, in order</small></h2><p class="gnote">Say the taniyans of each work before it; they stand at the top of its page (for Periyaazhvaar Thirumozhi and Thiruvaaymozhi, at the top of Paththu 1). Pages with word meanings are under Version, where a work has them. The set and its order differ from place to place: follow your acharya and elders. In the anadhyayana days the Divya Prabandham is not recited.</p><ul class="list one">${NITYA[k].map((r,i)=>nrow(r,i+1)).join('')}</ul>`
+   +(k==='ten'?`<h2 class="grp">Added in some books</h2><ul class="list one">${NITYA.plus.map(r=>nrow(r,0)).join('')}</ul><p class="gnote">Also Jnaana Saaram, Prameya Saaram, Saptha Kaadhai and Iyal Saaththu, which are not on this site yet.</p><p class="gnote">Order: <a href="https://divyaprabandham.koyil.org/index.php/2020/06/nithyanusandhanam/" target="_blank" rel="noopener">koyil.org</a>. Additions: the Thenkalai book of T.C.A. Venkatesan.</p>`:`<p class="gnote">Order: the Vadakalai book of T.C.A. Venkatesan, which also has pāsurams for the Lord's bath (Thirumanjana Paasurangal) after Neeraattam. The thirumozhis of Koyil Thiruvaaymozhi are those listed by <a href="https://divyaprabandham.koyil.org/index.php/2020/05/koyil-thiruvaimozhi-simple/" target="_blank" rel="noopener">koyil.org</a>.</p>`)};
 const pAzh=()=>tabs('azhvaars')+`<h2 class="grp">By Aazhvaar</h2><div class="cats">${AZH.map(([a,l])=>{const ids=by_(a);return dcard(`#prabandham/${l}`,a,`${texts(ids.length)} · ${ids.reduce((n,i)=>n+PRAB[i].nos[1]-PRAB[i].nos[0]+1,0).toLocaleString('en')} ${ids.length===1&&PRAB[ids[0]].nos[0]===PRAB[ids[0]].nos[1]?'pāsuram':'pāsurams'}`)}).join('')}</div>`;
-const pMore=()=>tabs('related')+block('Taniyans',['podu-taniyangal','naalaayirattaniyangal-vad'])+block('Closing verses',['saattumurai'])+`<h2 class="grp">Collections</h2><div class="cats">${DMORE.map(k=>dcard('#stotras/'+k,k[0]==='1'?'Pāsurams on the 108 Divya Desams':'Desika Prabandham',texts(LISTS[k].items.filter(x=>typeof x==='string').length))).join('')}</div>`;
+const pMore=()=>tabs('related')+block('Taniyans',['divya-prabandham-arambham','podu-taniyangal','naalaayirattaniyangal-vad'])+block('Closing verses',['saattumurai'])+`<h2 class="grp">Collections</h2><div class="cats">${DMORE.map(k=>dcard('#stotras/'+k,k[0]==='1'?'Pāsurams on the 108 Divya Desams':'Desika Prabandham',texts(LISTS[k].items.filter(x=>typeof x==='string').length))).join('')}</div>`;
 const pWork=id=>{const w=WORKS[id],p=PRAB[id],v=verOf(id),groups=new Map();p.dec.forEach(d=>groups.set(d[4],[...(groups.get(d[4])||[]),d]));
   return `<h2 class="grp">${esc(w.h)} · ${esc(w.kn)}<small>${esc(w.en)} · ${esc(w.what)}</small></h2>`
   +[...groups].map(([n,ds])=>`${groups.size>1?`<h3 class="pth">Paththu ${n}</h3>`:''}<div class="cats decs">${ds.map(d=>`<a href="read.html#${v}/${partOf(id,d)}/d${d[0]}"><b>${d[0]} · ${esc(d[1])}</b><span>${esc(d[3])}</span></a>`).join('')}</div>`).join('')};
 const pBack='<a class="pill up" href="#prabandham">← Divya Prabandham</a>';
-const VIEW={daily:pDaily,azhvaars:pAzh,related:pMore};
+const VIEW={azhvaars:pAzh,related:pMore};
 const pView=k=>{const a=AZH.find(x=>x[1]===k);
   if(VIEW[k])return VIEW[k]();
   if(a){const on=LISTS[k].items.filter(i=>typeof i==='string'&&!PRAB[i]);return '<a class="pill up" href="#prabandham/azhvaars">← All Aazhvaars</a>'+`<h2 class="grp">${esc(a[0])}<small>${texts(by_(a[0]).length)}</small></h2><ul class="list">${by_(a[0]).map(prow).join('')}</ul>`+(on.length?block(k==='ramanuja'?'Stotras on or by Raamaanuja':`Stotras on or by ${a[0]}`,on):'')}
@@ -58,28 +92,31 @@ let cat='';
 let coll='all';
 $('colls').innerHTML=[['all','All texts'],...VIEWS].map(([k,l])=>`<button class="pill" data-c="${k}">${esc(l)}</button>`).join('');
 /* "19.5", "sarga 19" or "19 5" goes straight to the Sundara Kandam */
-const direct=q=>{const pm=/^(?:p[aā]+suram|naalaayiram|nālāyiram)\s*(\d+)$/i.exec(q),pp=pm&&pasuram(+pm[1]);if(pp){const w=WORKS[pp.id];return `<ul class="list"><li><a href="${pp.url}"><b>${esc(w.h)} · ${esc(w.kn)}</b><strong>${esc(w.en)} ${pp.k}</strong><em>Pāsuram ${+pm[1]} of the 4,000 · ${esc(PRAB[pp.id].by)}</em></a></li></ul>`}
-  const m=/^(?:sundara\S*\s*)?(?:sarga\s*)?(\d+)(?:[\s.:,/]+(\d+))?$/i.exec(q);if(!m)return'';const p=DOCS.sundarakandam.parts[m[1]-1];if(!p||(m[2]&&(+m[2]<1||+m[2]>p[1])))return'';
+const direct=q=>{const m=/^(?:sundara\S*\s*)?(?:sarga\s*)?(\d+)(?:[\s.:,/]+(\d+))?$/i.exec(q);if(!m)return'';const p=DOCS.sundarakandam.parts[m[1]-1];if(!p||(m[2]&&(+m[2]<1||+m[2]>p[1])))return'';
   return `<ul class="list"><li><a href="read.html#sundarakandam/${+m[1]}${m[2]?'/'+ +m[2]:''}"><b>सुन्दरकाण्डम् · ಸುಂದರಕಾಂಡಮ್</b><strong>Sundara Kandam, Sarga ${+m[1]}${m[2]?', verse '+ +m[2]:''}</strong><em>${p[1]} verses in this sarga</em></a></li></ul>`};
 const draw=()=>{
   const q=$('q').value.trim();
   document.querySelectorAll('#colls button').forEach(b=>{const on=!q&&b.dataset.c===coll;b.setAttribute('aria-pressed',String(on));if(on){const c=$('colls');c.scrollLeft=b.offsetLeft-c.offsetLeft-(c.clientWidth-b.offsetWidth)/2}});
   if(q){const f=fold(q).split(/\s+/),rank=id=>{const n=fold(WORKS[id].en);return n.startsWith(f[0])?2:n.includes(f[0])?1:0},hit=Object.keys(WORKS).filter(id=>f.every(x=>words[id].includes(x))||words[id].includes(q)).sort((a,b)=>rank(b)-rank(a));
-    const d=direct(q),lists=Object.keys(LISTS).filter(k=>f.every(x=>fold(LISTS[k].name).includes(x)));$('out').innerHTML=d+(/(^| )(sankal|paraia|ಸಂಕಲ್|ಪಾರಾಯ)/.test(f.join(' '))?sankalpam():'')+(lists.length?`<h2 class="grp">Categories</h2>${cards(lists)}`:'')+block('Results',hit)||`<p class="foot">No text matches “${esc(q)}”. Try part of a name, or a sarga number such as 19.5.</p>`;return}
+    const nr=byNumber(q),d=direct(q)+(nr?nrows(nr):''),lists=Object.keys(LISTS).filter(k=>f.every(x=>fold(LISTS[k].name).includes(x)));$('out').innerHTML=d+(/(^| )(sankal|paraia|ಸಂಕಲ್|ಪಾರಾಯ)/.test(f.join(' '))?sankalpam():'')+(lists.length?`<h2 class="grp">Categories</h2>${cards(lists)}`:'')+block('Results',hit)||`<p class="foot">No text matches “${esc(q)}”. Try part of a name, a sarga number such as 19.5, or a pāsuram number such as 1.2.1.</p>`;return}
   if(coll==='all'){const l=marks();$('out').innerHTML=(l.length?`<h2 class="grp">Bookmarks<small>${l.length} kept on this device</small></h2>${markList(l,'read.html#')}`:'')+overview()}
   else if(coll==='stotras')$('out').innerHTML=cat?upTo+block(LISTS[cat].name,LISTS[cat].items):grid();
   else if(coll==='vedic'){const l=LISTS.vedic.items;$('out').innerHTML=block('Split for chanting, with meanings',l.filter(x=>typeof x==='string'))+block('To be added (PDFs on prapatti.com)',l.filter(x=>typeof x!=='string'))}
+  else if(coll==='nitya')$('out').innerHTML=nitya(cat);
+  else if(coll==='ashtottaram')$('out').innerHTML=ashto();
   else if(coll==='prabandham')$('out').innerHTML=pView(cat);
   else{const c=COLLECTIONS.find(x=>x[0]===coll);$('out').innerHTML=(coll==='sundara'?sankalpam():'')+block(c[1],c[2],true)}
 };
-const pick=k=>{const [a,b='']=k.split('/');coll=VIEWS.some(c=>c[0]===a)?a:'all';cat=coll==='prabandham'||(coll==='stotras'&&LISTS[b])?b:'';draw()};
+const pick=k=>{let [a,b='']=k.split('/');if(a==='stotras'&&OWN[b])[a,b]=[b,''];if(a==='prabandham'&&b==='daily')[a,b]=['nitya',''];coll=VIEWS.some(c=>c[0]===a)?a:'all';cat=coll==='prabandham'||coll==='nitya'||(coll==='stotras'&&LISTS[b])?b:'';draw()};
 const to=k=>{$('q').value='';if(location.hash.slice(1)===k)pick(k);else location.hash=k};
 $('colls').addEventListener('click',e=>{const b=e.target.closest('button');if(b)to(b.dataset.c)});
 $('q').addEventListener('input',draw);
 $('out').addEventListener('click',e=>{const b=e.target.closest('[data-unmark]');if(b){unmark(b.dataset.unmark);draw()}});
 /* coming back from the reader, show the bookmarks as they are now */
 addEventListener('pageshow',e=>{if(e.persisted)draw()});
-$('out').addEventListener('submit',e=>{e.preventDefault();const p=pasuram(+$('pn').value);if(p)location.href=p.url});
+$('out').addEventListener('submit',e=>{e.preventDefault();const r=byNumber($('pn').value);
+  if(r&&r.rows.length===1)location.href=purl(r.rows[0]);
+  else $('pnres').innerHTML=r&&nrows(r)||`<p>No pāsuram has the number “${esc($('pn').value)}”.</p>`});
 /* a card of one thousand goes down to its section, also when tapped a second time */
 const toThousand=()=>{const t=coll==='prabandham'&&$('th'+cat);if(t)t.scrollIntoView();return !!t};
 $('out').addEventListener('click',e=>{const a=e.target.closest('.four a');if(a&&a.getAttribute('href')===location.hash){e.preventDefault();toThousand()}});

@@ -84,7 +84,7 @@ main.in{padding-top:8px;min-height:70vh}
 .sh,.dh,.verse{scroll-margin-top:calc(var(--nav,120px) + 6px)}
 .num{font:600 calc(32px*var(--fs))/1.2 var(--deva);color:var(--red);overflow-wrap:anywhere}
 .num span{display:block;font:500 13px var(--ui);color:var(--soft);margin-top:4px}
-.num .tw{color:var(--rep)}
+.num .nos{font-size:12.5px;margin-top:3px}.num .nos b{color:var(--ink);font-weight:600;white-space:nowrap}.gnote{font-size:15px;color:var(--soft);margin:6px 0 0}.num .tw{color:var(--rep)}
 .more{display:block;min-height:44px;font:600 14px var(--ui);color:var(--red);text-align:left}
 .more:hover{text-decoration:underline}
 .mark{display:block;min-width:44px;min-height:44px;font:400 26px/1 var(--ui);color:var(--red);text-align:left}
@@ -167,6 +167,7 @@ dialog::backdrop{background:#0003}
  .cats,.four{grid-template-columns:1fr 1fr}.cats a{padding:10px 12px}
  .r1 h1{font-size:17px}.r1 .ib{padding:0 8px;font-size:15px}.r1{column-gap:6px}.r1 .home{font-size:22px;min-width:32px}.r1 .home span{display:none}
  .verse{grid-template-columns:minmax(0,1fr);padding:20px 0}.num{display:flex;align-items:baseline;gap:12px;margin-bottom:8px}.num .mark{margin-left:auto;align-self:center;text-align:center}.num span{margin:0}
+ .num:has(.nos){flex-wrap:wrap;gap:4px 12px}.num:has(.nos)::after{content:"";flex-basis:100%;order:1}.num .nos,.num .nos~.tw{order:2}
  dialog{height:auto;max-height:78dvh;margin:auto 0 0;width:100vw;border-radius:18px 18px 0 0}
 }
 .r1 .nav{display:flex;gap:6px;align-items:center}

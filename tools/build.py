@@ -142,7 +142,11 @@ PAGES = [
                 'श्री हनुमान चालीसा · ಶ್ರೀ ಹನುಮಾನ ಚಾಲೀಸಾ',
                 "the Hanuman Chalisa of Goswami Tulasidasa",
                 'By Goswami Tulasidasa · 2 dohas, 40 chaupais and a closing doha',
-                'https://www.prapatti.com/slokas/english/hanumaanachaaliisaa.pdf', single=True,
+                '', single=True,
+                credit='The words are those Rasraj Ji Maharaj gives with his recordings (https://www.youtube.com/watch?v=N86zFLRGHVE and '
+                       'https://www.youtube.com/watch?v=BLlTFapgvOo). Where his two texts differ, the older Awadhi spelling is kept. '
+                       'Guruji Ashwinkumar Pathak has buddhi, sankara, rachchhaka, pisacha, mahabira for budhi, shankara, rakshaka, pishacha, mahavira; '
+                       'his words are in the Awadhi Sundarakandam path.',
                 note='The Hanuman Chalisa is in Awadhi, an old form of Hindi. Each line is half a verse. '
                      'In the English lines a small sign over a vowel (or an n after it, in the simple lines) means the vowel is said through the nose.',
                 swap=[  # nasal vowels: the Devanagari prints मोहिं, तीनों; the Kannada PDF prints ಁ there
@@ -156,8 +160,8 @@ PAGES = [
                 note='The Sankat Mochan Hanumanashtak is in Awadhi and Braj, old forms of Hindi, in the mattagayanda metre. '
                      'In the English lines a small sign over a vowel (or an n after it, in the simple lines) means the vowel is said through the nose.',
                 credit='Not on prapatti.com. Text from sanskritdocuments.org (https://sanskritdocuments.org/doc_z_otherlang_hindi/sankatamochana.html), '
-                       'encoded by Girish Beeharry, proofread by Anil Gur and Sunder Hattangadi; compared with bhaktibharat.com and shlokam.org, '
-                       'which differ only in spelling (ravi for rabi, yuddha for juddha).',
+                       'encoded by Girish Beeharry, proofread by Anil Gur and Sunder Hattangadi, corrected to the words given with '
+                       'the recording of Rasraj Ji Maharaj (https://www.youtube.com/watch?v=mUbi7EK6fu4).',
                 swap=[  # nasal vowels: the Devanagari prints मोहिं, तीनों; the Kannada PDF prints ಁ there
                     ('const kn=t=>[...t]', "const kn=t=>[...t.replace(/([िीेैोौई])ं(?=[\\s,]|$)/g,'$1ँ')]"),
                     (".replace(/ḍ/g,'D')", ".replace(/ḍ\u0323?/g,'D').replace(/\u0310/g,'n')")]),
@@ -171,8 +175,8 @@ PAGES = [
                      'the Hanuman Chalisa, the aarti and the closing prayers. Each line is half a verse. '
                      'In the English lines a small sign over a vowel (or an n after it, in the simple lines) means the vowel is said through the nose.',
                 credit='Order of the recitation, prayers and aarti from Jay Shree Ram Sundarkand Parivar, Ahmedabad '
-                       '(https://jayshreeramsundarkandparivar.org/sundarkand-doha/). The Kishkindha Kand, Sundarakandam and Hanuman Chalisa are the '
-                       'prapatti.com texts (Sunder Kidambi); his spelling differs from them in places. Put together by tools/awadhi_path.py.',
+                       '(https://jayshreeramsundarkandparivar.org/sundarkand-doha/). The Kishkindha Kand and Sundarakandam are the '
+                       'prapatti.com texts (Sunder Kidambi), which agree with his printed path word for word but for its typing slips; the Hanuman Chalisa has his own words. Put together by tools/awadhi_path.py.',
                 swap=[  # nasal vowels: the Devanagari prints मोहिं, तीनों; the Kannada PDF prints ಁ there
                     ('const kn=t=>[...t]', "const kn=t=>[...t.replace(/([िीेैोौई])ं(?=[\\s,]|$)/g,'$1ँ')]"),
                     (".replace(/ḍ/g,'D')", ".replace(/ḍ\u0323?/g,'D').replace(/\u0310/g,'n')")]),

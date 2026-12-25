@@ -122,7 +122,7 @@ def main():
     listing('hanuman.html', HANUMAN, style, script, 'Hanuman chanting texts',
             'Names, prayers and stotras of Hanuman as large-print pages split for chanting, with meanings in English and Kannada.',
             'श्रीहनुमान् · ಶ್ರೀಹನುಮಾನ್', 'Hanuman: names, prayers and stotras',
-            'Texts from prapatti.com (Sunder Kidāmbi). Asadhya Sadhaka and Buddhir Balam are widely chanted slokas from other sources. Sankat Mochan is from sanskritdocuments.org; the order of the Awadhi Sundarakandam path is from jayshreeramsundarkandparivar.org. Maaruti Raaya and Dehi Mangalam are songs, shown as they were given.')
+            'Texts from prapatti.com (Sunder Kidāmbi). Asadhya Sadhaka and Buddhir Balam are widely chanted slokas from other sources. The Hanuman Chalisa, Bajrang Baan and Sankat Mochan have the words Rasraj Ji Maharaj gives with his recordings (Sankat Mochan first from sanskritdocuments.org); the order of the Awadhi Sundarakandam path is from jayshreeramsundarkandparivar.org. Maaruti Raaya and Dehi Mangalam are songs, shown as they were given.')
     listing('desika.html', DESIKA, style, script, 'Swami Vedanta Desika chanting texts',
             'The stotras of Swami Vedanta Desika as large-print pages split for chanting, with meanings in English and Kannada.',
             'श्रीवेदान्तदेशिकस्तोत्राणि · ಶ್ರೀವೇದಾಂತದೇಶಿಕಸ್ತೋತ್ರಾಣಿ', 'Swami Vedanta Desika: the stotramaala',

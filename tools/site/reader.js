@@ -70,15 +70,20 @@ ${p.sa?'':engs({aen:p.aen,pen:p.lines.map(l=>l.iast)})}
 <div class="blk lm"><p class="lbl">Line by line meaning</p>${m}</div>
 <div class="blk mean vm"><p class="lbl">Verse meaning</p><p class="me"><b>English</b>${esc(p.me)}</p><p class="mk" lang="kn"><b>ಕನ್ನಡ</b>${esc(p.mk)}</p></div>
 <div class="blk upa"><p class="lbl">Upanyāsam</p><ul>${UPA(p,W).map(([t,l,s,u])=>`<li><span class="typ">${t}</span><a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a><span class="src">${esc(s)}</span></li>`).join('')}</ul></div></div>`}};
+/* the numbers each source gives a pasuram, under its place; g is its number in the 4,000 */
+const srcNos=(id,g)=>{const n=pnos(id,g),o=[...new Set([n.last,n.one])].filter(x=>x&&x!==g&&x!==n.pm);
+  return `<span class="nos">acharya.org <b>${n.ac?n.k:'none'}</b></span><span class="nos">prapatti.com <b>${n.pp}${n.run?` · ${n.run}`:''}</b></span>${n.pm===g?'':`<span class="nos">Project Madurai <b>${n.pm}</b></span>`}${o.length?`<span class="nos">Other counts <b>${o.join(', ')}</b></span>`:''}`};
+const workOf=id=>Object.keys(WORKS).find(i=>WORKS[i].docs.some(d=>d[0]===id)),inPrab=id=>typeof PRAB!=='undefined'&&PRAB[id];
+const gOf=(id,k)=>{const p=PRAB[id],a=String(k).split('.'),n=+a.pop(),d=p.dec.find(x=>x[0]===a.join('.'));return d?d[5]+n-1:p.nos[0]+n-1};
 /* a part as a list: {head} or {k, html} */
 const items=(id,n,data)=>{const d=DOCS[id];
   if(d.f==='sk')return data.verses.map((v,i)=>sk(v,i,data,d));
-  if(d.f==='tv'){const W=data.info.work,few=d.parts.length===1&&data.heads.length>1;
-    return data.verses.flatMap((p,i)=>[...(few&&(i===0||data.verses[i-1].part!==p.part)?[{head:`<h3 class="sh">${esc(data.heads[p.part])}</h3>`,name:data.heads[p.part]}]:[]),tv(p,W)])}
+  if(d.f==='tv'){const w=inPrab(workOf(id))&&workOf(id),W=data.info.work,few=d.parts.length===1&&data.heads.length>1;
+    return data.verses.flatMap((p,i)=>[...(few&&(i===0||data.verses[i-1].part!==p.part)?[{head:`<h3 class="sh">${esc(data.heads[p.part])}</h3>`,name:data.heads[p.part]}]:[]),tv(p,W)]).map(x=>w&&x.k?{...x,html:x.html.replace(/(<div class="num">.*?<span>Pāsuram )[^<]*?((?: · chanted twice)?)<\/span>/,(_,a,b)=>`<div class="num">${/>([^<]*)</.exec(a)[1]}<span>Naalaayiram ${gOf(w,x.k)}</span>${srcNos(w,gOf(w,x.k))}${b?'<span class="tw">chanted twice</span>':''}`)}:x)}
   if(d.f==='nl')return data.items.filter(x=>!x.includes('id="pasurams"')).map(x=>{
     if(!x.startsWith('<section')){const t=x.replace(/<[^>]+>/g,'');return {head:x.replace(/ id="[^"]*"/,''),name:t}}
     const k=/<div class="num">([^<]*)/.exec(x)[1].trim();
-    return {tm:!/<div class="num">[^<]*<span>taniyan · Sanskrit/.test(x),k,html:x.replace(/^<section[^>]*>/,'').replace(/<\/section>$/,'').replace('</div>',more+'</div>').replace(/<span class="mk">/g,'<span class="bm">').replace(/class="blk mng men"/g,'class="blk mng me"').replace(/class="blk mng mkn"/g,'class="blk mng mk"')}});
+    return {tm:!/<div class="num">[^<]*<span>taniyan · Sanskrit/.test(x),k,html:x.replace(/<span>Naalaayiram (\d+)<\/span>/,(s,g)=>s+srcNos(workOf(id),+g)).replace(/^<section[^>]*>/,'').replace(/<\/section>$/,'').replace('</div>',more+'</div>').replace(/<span class="mk">/g,'<span class="bm">').replace(/class="blk mng men"/g,'class="blk mng me"').replace(/class="blk mng mkn"/g,'class="blk mng mk"')}});
   return [{k:'',html:`<div></div><div>${data.html}</div>`}]};
 /* Tamil sounds said in more than one way: the other way in parentheses after the syllable, in the split lines only.
    ச alone: ś or s · ற்ற: tr or a doubled soft t · ன்ற: nr or ndr. ழ has one right sound (zh). A rule is [letters, what it becomes,
@@ -216,6 +221,7 @@ const short=id=>{const w=Object.values(WORKS).find(w=>w.docs.some(x=>x[0]===id))
 const partName=(d,n)=>{const p=d.parts[n-1];return d.f==='sk'&&d.unit==='Sarga'&&d.first?`Sarga ${d.first+n-1}`:p[0]};
 /* d2.1 is the heading of decad 2.1: the heading just before pasuram 2.1.1 */
 const place=v=>{if(v[0]==='d'){let i=cur.list.findIndex(x=>x.k===v.slice(1)+'.1');if(i>0&&cur.list[i-1].html===undefined)i--;return i>=0&&$('i'+i)}const i=v[0]==='~'?+v.slice(1):cur.list.findIndex(x=>x.k===v);return i>=0&&$('i'+i)};
+const NOTE='<p><b>The numbers beside each pāsuram.</b> Naalaayiram: its number in the 4,000. acharya.org names the tens in words and prints only the last figure; it prints no number in the two madals and Thiruvezhukootrirukkai. prapatti.com counts Thiruppallaandu as 1.1, so its Periyaazhvaar Thirumozhi begins at 1.2; the second number is the running count it prints in the margin. Project Madurai puts Thiruvaaymozhi (2791–3892) before Raamaanusa Nootrandhaadhi (3893–4000), and from the 7th pāsuram of Thiruvaaymozhi its printed numbers are 9 too low. Other counts: the same order without that slip (the 4th book of acharya.org also has Thiruvaaymozhi first), and the count that takes each madal as one pāsuram (3,776 in all, without the Nootrandhaadhi). All of them can be searched on the first page.</p>';
 let turn=0;
 const redraw=()=>{const at=top_(),y=at&&at.getBoundingClientRect().top;cur.list=items(cur.id,cur.n,DATA[`${cur.id}/${cur.n}`]);$('verses').innerHTML=draw(cur.list);apply();if(at&&scrollY>5)hold($(at.id),y)};
 /* upanyasams and written meanings elsewhere, closed until tapped */
@@ -247,7 +253,7 @@ async function route(){
     $('verse').innerHTML=opts;$('verse').hidden=!opts;
     const step=(m,l)=>m<1||m>d.parts.length?'<span></span>':`<button class="pill" data-go="${m}">${l==='<'?'‹ ':''}${esc(partName(d,m))}${l==='>'?' ›':''}</button>`;
     $('ends').innerHTML=d.parts.length>1?step(n-1,'<')+step(n+1,'>'):'';$('ends').hidden=d.parts.length<2;
-    const I=data.info;$('about').innerHTML=(I.note?`<p>${I.note}</p>`:'')+I.foot;
+    const I=data.info;$('about').innerHTML=(inPrab(workOf(id))?NOTE:'')+(I.note?`<p>${I.note}</p>`:'')+I.foot;
     $('prev').disabled=n<2;$('next').disabled=n>=d.parts.length;
     document.title=(d.parts.length>1?partName(d,n)+' · ':'')+short(id);
     document.body.dataset.at=`${id}/${n}`;

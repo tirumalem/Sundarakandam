@@ -1,0 +1,229 @@
+n: 1
+name: śrī hanumāna cālīsā
+t: Hanuman Chalisa
+lang: awadhi
+source: https://jayshreeramsundarkandparivar.org/sundarkand-doha/ (Guruji Ashwinkumar Pathak)
+
+# His Chalisa, word for word; data/stotras/hanuman-chalisa.txt has Rasraj Ji Maharaj's words. Plain typing slips of his page (sahas for sahasra, Laandhi, chaleeda) are not taken over.
+
+# Each caupai line is one pada pair: the "/" in it is our breath point, the source prints it as one line.
+# With "lang: awadhi", a missing "s:" line is made from the padas.
+
+@ -  h=dohā
+śrī_guru carana saroja raja / nija manu mukuru sudhāri / barana·u̐ raghu_bara bimala jasu / jo dāyaku phala cāri
+me: With the dust of my Guru's lotus feet I clean the mirror of my mind, and I describe the pure fame of Rama, best of the Raghus, which gives the four fruits of life: dharma, artha, kama and moksha.
+mk: ಶ್ರೀ ಗುರುವಿನ ಚರಣಕಮಲಗಳ ಧೂಳಿಯಿಂದ ನನ್ನ ಮನಸ್ಸೆಂಬ ಕನ್ನಡಿಯನ್ನು ಶುಚಿಗೊಳಿಸಿ, ಧರ್ಮ, ಅರ್ಥ, ಕಾಮ, ಮೋಕ್ಷಗಳೆಂಬ ನಾಲ್ಕು ಫಲಗಳನ್ನು ಕೊಡುವ ರಘುವರ ರಾಮನ ನಿರ್ಮಲ ಕೀರ್ತಿಯನ್ನು ವರ್ಣಿಸುತ್ತೇನೆ.
+
+@ -
+buddhi_hīna tanu jānike / sumirau̐ pavana_kumāra / bala buddhi bidyā dehu mohi̐ / harahu kalesa bikāra
+me: Knowing that I am without wisdom, I call to mind Hanuman, son of the Wind. Give me strength, wisdom and knowledge, and take away my sufferings and faults.
+mk: ನಾನು ಬುದ್ಧಿಹೀನನೆಂದು ತಿಳಿದು, ವಾಯುಪುತ್ರ ಹನುಮಂತನನ್ನು ಸ್ಮರಿಸುತ್ತೇನೆ. ನನಗೆ ಬಲ, ಬುದ್ಧಿ, ವಿದ್ಯೆಗಳನ್ನು ಕೊಡು; ನನ್ನ ಕ್ಲೇಶ ವಿಕಾರಗಳನ್ನು ಹೋಗಲಾಡಿಸು.
+
+@ 1  h=caupāī
+jaya hanumāna / jñāna guna sāgara / jaya kapīsa / tihu̐ loka ujāgara
+s: jaya hanumāna jñāna guna sāgara // jaya kapi-īsa tihu̐ loka ujāgara
+me: Victory to Hanuman, ocean of wisdom and virtue. Victory to the lord of the monkeys, who lights up the three worlds.
+mk: ಜ್ಞಾನ ಮತ್ತು ಗುಣಗಳ ಸಾಗರನಾದ ಹನುಮಂತನಿಗೆ ಜಯ. ಮೂರು ಲೋಕಗಳನ್ನು ಬೆಳಗಿಸುವ ಕಪೀಶ್ವರನಿಗೆ ಜಯ.
+
+@ 2
+rāma dūta / atulita bala dhāmā / añjani_putra / pavana_suta nāmā
+me: You are Rama's messenger, the home of matchless strength, known as Anjani's son and the son of the Wind.
+mk: ನೀನು ರಾಮನ ದೂತ, ಅಸಮಾನ ಬಲದ ನೆಲೆ; ಅಂಜನಿಪುತ್ರ, ಪವನಸುತ ಎಂಬ ಹೆಸರುಳ್ಳವನು.
+
+@ 3
+mahā_bīra / bikrama bajaraṅgī / kumati nivāra / sumati ke saṅgī
+me: Great hero, valiant, with limbs strong as the thunderbolt, you drive away evil thoughts and are the companion of good ones.
+mk: ಮಹಾವೀರ, ಪರಾಕ್ರಮಿ, ವಜ್ರದಂತಹ ದೇಹದವನೇ, ನೀನು ಕೆಟ್ಟ ಬುದ್ಧಿಯನ್ನು ದೂರಮಾಡುವವನು, ಒಳ್ಳೆಯ ಬುದ್ಧಿಯ ಸಂಗಾತಿ.
+
+@ 4
+kañcana barana / birāja subesā / kānana kuṇḍala / kuñcita kesā
+me: Golden in colour, you shine in fine dress, with rings in your ears and curly hair.
+mk: ಚಿನ್ನದ ಬಣ್ಣದ ನೀನು ಸುಂದರ ವೇಷದಲ್ಲಿ ಶೋಭಿಸುವೆ; ಕಿವಿಗಳಲ್ಲಿ ಕುಂಡಲಗಳು, ಗುಂಗುರು ಕೂದಲು.
+
+@ 5
+hātha bajra / aru dhvajā birājai / kā̐dhe mū̐ja / janeū sājai
+me: The thunderbolt and the flag shine in your hands, and a sacred thread of munja grass adorns your shoulder.
+mk: ನಿನ್ನ ಕೈಗಳಲ್ಲಿ ವಜ್ರಾಯುಧ ಮತ್ತು ಧ್ವಜ ಶೋಭಿಸುತ್ತವೆ; ಹೆಗಲ ಮೇಲೆ ಮುಂಜ ಹುಲ್ಲಿನ ಯಜ್ಞೋಪವೀತ ಅಲಂಕರಿಸಿದೆ.
+
+@ 6
+saṅkara suvana / kesarī_nandana / teja pratāpa / mahā jaga bandana
+me: Son of Shankara, joy of Kesari, for your splendour and might the whole world bows to you.
+mk: ಶಂಕರನ ಅಂಶಜನೇ, ಕೇಸರಿಯ ನಂದನನೇ, ನಿನ್ನ ತೇಜಸ್ಸು ಪ್ರತಾಪಗಳಿಗೆ ಇಡೀ ಜಗತ್ತು ವಂದಿಸುತ್ತದೆ.
+
+@ 7
+bidyāvāna / gunī ati cātura / rāma kāja / karibe ko ātura
+me: Learned, virtuous and very clever, you are always eager to do Rama's work.
+mk: ವಿದ್ಯಾವಂತ, ಗುಣವಂತ, ಬಹಳ ಚತುರನಾದ ನೀನು ರಾಮನ ಕಾರ್ಯ ಮಾಡಲು ಸದಾ ಆತುರನು.
+
+@ 8
+prabhu caritra / sunibe ko rasiyā / rāma lakhana / sītā mana basiyā
+me: You delight in hearing the story of the Lord; Rama, Lakshmana and Sita dwell in your heart.
+mk: ಪ್ರಭುವಿನ ಚರಿತ್ರೆಯನ್ನು ಕೇಳುವುದರಲ್ಲಿ ನೀನು ರಸಿಕ; ರಾಮ, ಲಕ್ಷ್ಮಣ, ಸೀತೆಯರು ನಿನ್ನ ಮನಸ್ಸಿನಲ್ಲಿ ನೆಲೆಸಿದ್ದಾರೆ.
+
+@ 9
+sūkṣma rūpa dhari / siyahi̐ dikhāvā / bikaṭa rūpa dhari / laṅka jarāvā
+me: Taking a tiny form you showed yourself to Sita; taking a fearsome form you burned Lanka.
+mk: ಸೂಕ್ಷ್ಮ ರೂಪ ಧರಿಸಿ ಸೀತೆಗೆ ದರ್ಶನ ಕೊಟ್ಟೆ; ಭಯಂಕರ ರೂಪ ಧರಿಸಿ ಲಂಕೆಯನ್ನು ಸುಟ್ಟೆ.
+
+@ 10
+bhīma rūpa dhari / asura sa̐hāre / rāma_candra ke / kāja sa̐vāre
+me: Taking a mighty form you destroyed the demons, and you carried out Ramachandra's work.
+mk: ಭೀಮ ರೂಪ ಧರಿಸಿ ಅಸುರರನ್ನು ಸಂಹರಿಸಿದೆ; ರಾಮಚಂದ್ರನ ಕಾರ್ಯಗಳನ್ನು ನೆರವೇರಿಸಿದೆ.
+
+@ 11
+lāya sajīvana / lakhana jiyāye / śrī_raghu_bīra / haraṣi ura lāye
+me: You brought the Sanjivani herb and revived Lakshmana, and Rama, hero of the Raghus, embraced you with joy.
+mk: ಸಂಜೀವಿನಿಯನ್ನು ತಂದು ಲಕ್ಷ್ಮಣನನ್ನು ಬದುಕಿಸಿದೆ; ಶ್ರೀ ರಘುವೀರನು ಹರ್ಷದಿಂದ ನಿನ್ನನ್ನು ಎದೆಗಪ್ಪಿಕೊಂಡನು.
+
+@ 12
+raghu_pati kīnhī / bahuta baḍ̣āī / tuma mama priya / bharatahi sama bhāī
+me: Rama praised you greatly: "You are a brother as dear to me as Bharata."
+mk: ರಘುಪತಿಯು ನಿನ್ನನ್ನು ಬಹಳವಾಗಿ ಹೊಗಳಿದನು: "ನೀನು ನನಗೆ ಭರತನಷ್ಟೇ ಪ್ರಿಯನಾದ ಸಹೋದರ."
+
+@ 13
+sahasa badana / tumharo jasa gāvai̐ / asa kahi śrī_pati / kaṇṭha lagāvai̐
+me: "The thousand-mouthed Shesha sings your fame." Saying this, Rama, the lord of Shri, drew you into his embrace.
+mk: "ಸಾವಿರ ಮುಖಗಳ ಆದಿಶೇಷನು ನಿನ್ನ ಯಶಸ್ಸನ್ನು ಹಾಡುತ್ತಾನೆ" ಎಂದು ಹೇಳಿ ಶ್ರೀಪತಿಯು ನಿನ್ನನ್ನು ಆಲಿಂಗಿಸಿದನು.
+
+@ 14
+sanakādika / brahmādi munīsā / nārada sārada / sahita ahīsā
+s: sanaka-ādika brahmā-ādi muni-īsā // nārada sārada sahita ahi-īsā
+me: Sanaka and his brothers, Brahma and the other gods, the great sages, Narada, Sarasvati and Shesha, the king of serpents,
+mk: ಸನಕಾದಿಗಳು, ಬ್ರಹ್ಮಾದಿ ದೇವತೆಗಳು, ಮುನೀಶ್ವರರು, ನಾರದ, ಶಾರದೆ, ಸರ್ಪರಾಜ ಆದಿಶೇಷ,
+
+@ 15
+jama kubera / diga_pāla jahā̐ te / kabi kobida / kahi sake kahā̐ te
+me: Yama, Kubera and the guardians of the directions: even they cannot tell your glory in full, so how could poets and scholars?
+mk: ಯಮ, ಕುಬೇರ, ದಿಕ್ಪಾಲಕರು: ಇವರಿಂದಲೇ ನಿನ್ನ ಮಹಿಮೆಯನ್ನು ಪೂರ್ಣವಾಗಿ ಹೇಳಲಾಗದು; ಹಾಗಿರುವಾಗ ಕವಿಗಳೂ ವಿದ್ವಾಂಸರೂ ಹೇಗೆ ಹೇಳಬಲ್ಲರು?
+
+@ 16
+tuma upakāra / sugrīvahi̐ kīnhā / rāma milāya / rāja pada dīnhā
+me: You did a great service to Sugriva: you brought him to Rama and gave him back his kingdom.
+mk: ನೀನು ಸುಗ್ರೀವನಿಗೆ ಉಪಕಾರ ಮಾಡಿದೆ; ರಾಮನೊಂದಿಗೆ ಸೇರಿಸಿ ರಾಜಪದವಿಯನ್ನು ಕೊಡಿಸಿದೆ.
+
+@ 17
+tumharo mantra / bibhīṣana mānā / laṅkeśvara bhae / saba jaga jānā
+s: tumharo mantra bibhīṣana mānā // laṅkā-īśvara bhae saba jaga jānā
+me: Vibhishana followed your advice and became the king of Lanka, as the whole world knows.
+mk: ವಿಭೀಷಣನು ನಿನ್ನ ಸಲಹೆಯನ್ನು ಒಪ್ಪಿ ಲಂಕೇಶ್ವರನಾದನು; ಇದು ಇಡೀ ಜಗತ್ತಿಗೆ ತಿಳಿದಿದೆ.
+
+@ 18
+juga sahasra / jojana para bhānū / līlyo tāhi / madhura phala jānū
+me: The sun is thousands of yojanas away, yet you swallowed it, taking it for a sweet fruit.
+mk: ಸಾವಿರಾರು ಯೋಜನ ದೂರದಲ್ಲಿರುವ ಸೂರ್ಯನನ್ನು ಸಿಹಿ ಹಣ್ಣೆಂದು ತಿಳಿದು ನೀನು ನುಂಗಿದೆ.
+
+@ 19
+prabhu mudrikā / meli mukha māhī̐ / jaladhi lā̐ghi gaye / acaraja nāhī̐
+me: With the Lord's ring held in your mouth you leapt across the ocean, and that is no wonder for you.
+mk: ಪ್ರಭುವಿನ ಉಂಗುರವನ್ನು ಬಾಯಲ್ಲಿಟ್ಟುಕೊಂಡು ಸಮುದ್ರವನ್ನು ದಾಟಿದೆ; ನಿನಗೆ ಇದರಲ್ಲಿ ಆಶ್ಚರ್ಯವೇನಿಲ್ಲ.
+
+@ 20
+durgama kāja / jagata ke jete / sugama anugraha / tumhare tete
+me: However many difficult tasks there are in the world, by your grace they become easy.
+mk: ಜಗತ್ತಿನಲ್ಲಿ ಎಷ್ಟೇ ಕಠಿಣ ಕಾರ್ಯಗಳಿದ್ದರೂ ನಿನ್ನ ಅನುಗ್ರಹದಿಂದ ಅವು ಸುಲಭವಾಗುತ್ತವೆ.
+
+@ 21
+rāma duāre / tuma rakhavāre / hota na ājñā / binu paisāre
+me: You are the guard at Rama's door; no one enters without your permission.
+mk: ರಾಮನ ಬಾಗಿಲಿಗೆ ನೀನೇ ಕಾವಲುಗಾರ; ನಿನ್ನ ಅಪ್ಪಣೆಯಿಲ್ಲದೆ ಯಾರಿಗೂ ಪ್ರವೇಶವಿಲ್ಲ.
+
+@ 22
+saba sukha lahai / tumhārī saranā / tuma racchaka / kāhū ko ḍaranā
+me: All happiness is found by taking refuge in you. When you are the protector, what is there to fear?
+mk: ನಿನ್ನ ಶರಣು ಬಂದವರು ಎಲ್ಲ ಸುಖಗಳನ್ನೂ ಪಡೆಯುತ್ತಾರೆ; ನೀನು ರಕ್ಷಕನಾಗಿರುವಾಗ ಭಯವೇಕೆ?
+
+@ 23
+āpana teja / samhāro āpai / tīno̐ loka / hā̐ka tai kā̐pai
+me: You alone can contain your own splendour; the three worlds tremble at your roar.
+mk: ನಿನ್ನ ತೇಜಸ್ಸನ್ನು ನೀನೇ ತಡೆದುಕೊಳ್ಳಬಲ್ಲೆ; ನಿನ್ನ ಗರ್ಜನೆಗೆ ಮೂರು ಲೋಕಗಳೂ ನಡುಗುತ್ತವೆ.
+
+@ 24
+bhūta pisāca / nikaṭa nahi̐ āvai / mahā_bīra jaba / nāma sunāvai
+me: Ghosts and evil spirits do not come near when the name of Mahavira is chanted.
+mk: ಮಹಾವೀರನ ನಾಮವನ್ನು ಉಚ್ಚರಿಸಿದಾಗ ಭೂತ ಪಿಶಾಚಿಗಳು ಹತ್ತಿರ ಬರುವುದಿಲ್ಲ.
+
+@ 25
+nāsai roga / harai saba pīrā / japata nirantara / hanumata bīrā
+me: Disease is destroyed and all pain removed by constantly chanting the name of the hero Hanuman.
+mk: ವೀರ ಹನುಮಂತನ ನಾಮವನ್ನು ನಿರಂತರವಾಗಿ ಜಪಿಸಿದರೆ ರೋಗಗಳು ನಾಶವಾಗುತ್ತವೆ, ಎಲ್ಲ ನೋವುಗಳು ದೂರವಾಗುತ್ತವೆ.
+
+@ 26
+saṅkaṭa te̐ / hanumāna chuḍ̣āvai / mana krama bacana / dhyāna jo lāvai
+me: Hanuman frees from trouble all who fix their attention on him in thought, deed and word.
+mk: ಮನಸ್ಸು, ಕರ್ಮ, ವಚನಗಳಿಂದ ಧ್ಯಾನಿಸುವವರನ್ನು ಹನುಮಂತನು ಸಂಕಟದಿಂದ ಬಿಡಿಸುತ್ತಾನೆ.
+
+@ 27
+saba para rāma / tapasvī rājā / tina ke kāja / sakala tuma sājā
+me: Rama, the ascetic king, is above all, and you accomplished all his tasks.
+mk: ತಪಸ್ವಿ ರಾಜನಾದ ರಾಮನು ಎಲ್ಲರಿಗಿಂತ ಶ್ರೇಷ್ಠ; ಅವನ ಎಲ್ಲ ಕಾರ್ಯಗಳನ್ನು ನೀನು ನೆರವೇರಿಸಿದೆ.
+
+@ 28
+aura manoratha / jo koī lāvai / soī amita / jīvana phala pāvai
+me: Whoever brings you any other wish gains the limitless fruit of life.
+mk: ಯಾರೇ ಯಾವ ಮನೋರಥವನ್ನು ನಿನ್ನಲ್ಲಿ ತಂದರೂ ಅವರು ಜೀವನದ ಅಮಿತ ಫಲವನ್ನು ಪಡೆಯುತ್ತಾರೆ.
+
+@ 29
+cāro̐ juga / paratāpa tumhārā / hai parasiddha / jagata ujiyārā
+me: Your glory fills the four ages; your fame lights up the world.
+mk: ನಾಲ್ಕು ಯುಗಗಳಲ್ಲೂ ನಿನ್ನ ಪ್ರತಾಪವಿದೆ; ನಿನ್ನ ಪ್ರಸಿದ್ಧಿಯು ಜಗತ್ತನ್ನೇ ಬೆಳಗಿಸುತ್ತದೆ.
+
+@ 30
+sādhu santa ke / tuma rakhavāre / asura nikandana / rāma dulāre
+me: You are the guardian of saints and sages, the destroyer of demons and the beloved of Rama.
+mk: ನೀನು ಸಾಧು ಸಂತರ ರಕ್ಷಕ, ಅಸುರರನ್ನು ನಾಶಮಾಡುವವನು, ರಾಮನಿಗೆ ಪ್ರಿಯನು.
+
+@ 31
+aṣṭa siddhi / nau nidhi ke dātā / asa bara dīna / jānakī mātā
+me: Mother Janaki gave you this boon: that you can grant the eight siddhis and the nine treasures.
+mk: ಎಂಟು ಸಿದ್ಧಿಗಳನ್ನೂ ಒಂಬತ್ತು ನಿಧಿಗಳನ್ನೂ ಕೊಡಬಲ್ಲವನಾಗುವ ವರವನ್ನು ತಾಯಿ ಜಾನಕಿಯು ನಿನಗೆ ನೀಡಿದಳು.
+
+@ 32
+rāma rasāyana / tumhare pāsā / sadā raho / raghu_pati ke dāsā
+me: You hold the elixir of devotion to Rama; may you always remain the servant of Raghupati.
+mk: ರಾಮಭಕ್ತಿಯೆಂಬ ರಸಾಯನ ನಿನ್ನ ಬಳಿಯಿದೆ; ನೀನು ಸದಾ ರಘುಪತಿಯ ದಾಸನಾಗಿರುವೆ.
+
+@ 33
+tumhare bhajana / rāma ko pāvai / janama janama ke / dukha bisarāvai
+me: By singing your praise one reaches Rama and forgets the sorrows of birth after birth.
+mk: ನಿನ್ನ ಭಜನೆಯಿಂದ ರಾಮನನ್ನು ಪಡೆಯಬಹುದು; ಜನ್ಮಜನ್ಮಾಂತರದ ದುಃಖಗಳು ಮರೆತುಹೋಗುತ್ತವೆ.
+
+@ 34
+anta kāla / raghu_bara pura jāī / jahā̐ janma / hari_bhakta kahāī
+me: At the end of life such a person goes to Rama's abode, and wherever born is known as a devotee of Hari.
+mk: ಅಂತ್ಯಕಾಲದಲ್ಲಿ ಅವರು ರಘುವರನ ಧಾಮಕ್ಕೆ ಹೋಗುತ್ತಾರೆ; ಎಲ್ಲಿ ಜನಿಸಿದರೂ ಹರಿಭಕ್ತರೆಂದು ಕರೆಯಲ್ಪಡುತ್ತಾರೆ.
+
+@ 35
+aura devatā / citta na dharaī / hanumata sei / sarba sukha karaī
+me: Even one who keeps no other deity in mind gains every happiness by serving Hanuman.
+mk: ಬೇರೆ ದೇವತೆಗಳನ್ನು ಮನಸ್ಸಿನಲ್ಲಿಡದಿದ್ದರೂ, ಹನುಮಂತನ ಸೇವೆಯೇ ಎಲ್ಲ ಸುಖಗಳನ್ನು ಕೊಡುತ್ತದೆ.
+
+@ 36
+saṅkaṭa kaṭai / miṭai saba pīrā / jo sumirai / hanumata bala_bīrā
+me: Troubles are cut away and all pain ends for those who remember the mighty hero Hanuman.
+mk: ಬಲವೀರ ಹನುಮಂತನನ್ನು ಸ್ಮರಿಸುವವರ ಸಂಕಟಗಳು ಕಳೆಯುತ್ತವೆ, ಎಲ್ಲ ನೋವುಗಳು ಅಳಿಯುತ್ತವೆ.
+
+@ 37
+jai jai jai / hanumāna gosāī̐ / kṛpā karahu / guru deva kī nāī̐
+me: Victory, victory, victory to you, Lord Hanuman! Be gracious to me as my divine Guru.
+mk: ಸ್ವಾಮಿ ಹನುಮಂತನೇ, ಜಯ, ಜಯ, ಜಯ! ಗುರುದೇವನಂತೆ ನನ್ನ ಮೇಲೆ ಕೃಪೆ ಮಾಡು.
+
+@ 38
+jo sata bāra / pāṭha kara koī / chūṭahi bandi / mahā sukha hoī
+me: Whoever recites this a hundred times is released from bondage and gains great happiness.
+mk: ಇದನ್ನು ನೂರು ಬಾರಿ ಪಠಿಸುವವರು ಬಂಧನದಿಂದ ಬಿಡುಗಡೆ ಹೊಂದಿ ಮಹಾಸುಖವನ್ನು ಪಡೆಯುತ್ತಾರೆ.
+
+@ 39
+jo yaha paḍ̣hai / hanumāna cālīsā / hoya siddhi / sākhī gaurīsā
+s: jo yaha paḍ̣hai hanumāna cālīsā // hoya siddhi sākhī gaurī-īsā
+me: Whoever reads this Hanuman Chalisa attains fulfilment; Shiva, the lord of Gauri, is witness to it.
+mk: ಈ ಹನುಮಾನ್ ಚಾಲೀಸಾವನ್ನು ಓದುವವರಿಗೆ ಸಿದ್ಧಿ ದೊರೆಯುತ್ತದೆ; ಇದಕ್ಕೆ ಗೌರೀಶನಾದ ಶಿವನೇ ಸಾಕ್ಷಿ.
+
+@ 40
+tulasī_dāsa / sadā hari cerā / kījai nātha / hṛdaya maha ḍerā
+me: Tulasidasa is always the servant of Hari. Lord, make your home in my heart.
+mk: ತುಲಸೀದಾಸನು ಸದಾ ಹರಿಯ ಸೇವಕ. ನಾಥ, ನನ್ನ ಹೃದಯದಲ್ಲಿ ವಾಸಮಾಡು.
+
+@ -  h=dohā
+pavana_tanaya saṅkaṭa harana / maṅgala mūrati rūpa / rāma lakhana sītā sahita / hṛdaya basahu sura bhūpa
+me: Son of the Wind, remover of troubles, form of all that is auspicious, king of the gods: dwell in my heart together with Rama, Lakshmana and Sita.
+mk: ಪವನತನಯನೇ, ಸಂಕಟಹರನೇ, ಮಂಗಳಮೂರ್ತಿಯೇ, ದೇವತೆಗಳ ಒಡೆಯನೇ, ರಾಮ, ಲಕ್ಷ್ಮಣ, ಸೀತೆಯರೊಡನೆ ನನ್ನ ಹೃದಯದಲ್ಲಿ ನೆಲೆಸು.

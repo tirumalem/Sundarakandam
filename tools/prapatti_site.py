@@ -8,7 +8,7 @@
   data/prapatti/<slug>/text.json        one text: its title (IAST and English) and source PDF
   data/prapatti/<slug>/part-NN.txt      its text in the data/stotras format; tools/stotra.py makes part-NN.json
 
-Writes stotras/<slug>.html (a chanting page for each text in data/prapatti), stotras/index.html (the 36
+Writes stotras/<slug>.html (a chanting page for each text in data/prapatti), stotras/index.html (the 37
 categories, in prapatti.com's order), stotras/<category>.html (the texts of a category, in prapatti.com's order,
 with its folders) and stotras/<folder>.html (the texts of a folder, such as the Vālmīki Rāmāyaṇam kāṇḍas).
 
@@ -81,8 +81,9 @@ def site_pages():
     return out
 
 
-# Pages at the top of the site whose text is the same as a prapatti.com PDF, though made from another copy of it.
+# Pages at the top of the site whose text is that of a prapatti.com PDF, though made from another copy of it.
 SAME_TEXT = {'/slokas/english/aanjaneyamangalaashtakam.pdf': 'anjaneya-mangalashtakam.html',
+             '/slokas/english/hanumaanachaaliisaa.pdf': 'hanuman-chalisa.html',
              '/slokas/english/Raamaayanam/sundarakaandam.pdf': 'sundarakandam-index.html'}
 
 
@@ -110,7 +111,7 @@ def page_for(meta):
     return build.stotra_page(f'data/prapatti/{slug}/part-*.json', f'stotras/{slug}.html', meta['t'],
                              re.sub(r'[^A-Za-z0-9]+', '-', meta['t']).strip('-') or slug,
                              f'{name} · {kn(name)}', f'the {meta["t"]}', f'{by} · {count}', SITE + meta['pdf'],
-                             single=meta['parts'] == 1, note=note, also=meta.get('also', ''), swap=list(swap) + SHARED_FONTS)
+                             single=meta['parts'] == 1, note=note, also=meta.get('also', ''), credit=meta.get('credit', ''), swap=list(swap) + SHARED_FONTS)
 
 
 # The template embeds its fonts (about 890 KB) so a page works offline. Hundreds of pages would repeat them, so these

@@ -14,3 +14,14 @@ theme();
 /* the 41-day parayana: day 1 is 13 December 2026; 2 sargas a day for 27 days, then 1 a day for 14 */
 const parayana=()=>{const d=new Date(),n=Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(2026,11,13))/864e5)+1;
   return n<1||n>41?null:{n,sargas:n<=27?[2*n-1,2*n]:[27+n]}};
+/* the numbers of one pasuram of the Divya Prabandham, from its number g in the 4,000:
+   k     its place, 1.1.1 or 1. acharya.org names the tens in words and prints only the last figure;
+         it prints no number in the two madals and Thiruvezhukootrirukkai (ac is false there)
+   pp    prapatti.com's number: it counts Thiruppallaandu as 1.1, so its first ten of Periyaazhvaar Thirumozhi is 1.2
+   run   the running count of the work that prapatti.com prints beside it, in works made of tens
+   last  the count of the 4,000 with Thiruvaaymozhi before Raamaanusa Nootrandhaadhi (contents list of Project Madurai)
+   pm    the number Project Madurai prints: its 7th pasuram of Thiruvaaymozhi says 2788, and all after it go on from there
+   one   the count with each madal as one pasuram and without the Nootrandhaadhi, 3,776 in all */
+const pnos=(id,g)=>{const p=PRAB[id],i=g-p.nos[0]+1,d=p.dec.filter(x=>x[5]<=g).at(-1),k=d?`${d[0]}.${g-d[5]+1}`:String(i),pt=id==='periyaazhvaar-thirumozhi',tm=id==='thiruvaaymozhi',rn=id==='raamaanusa-nootrandhaadhi',md=g>2672&&g<2791;
+  return {g,k,ac:g<2672||g>2790,pp:id==='thiruppallaandu'?'1.1.'+i:pt?k.replace(/^1\.(\d+)/,(_,x)=>'1.'+(+x+1)):k,run:d?i+(pt?12:0):0,
+    last:tm?g-108:rn?g+1102:g,pm:tm?g-(i>6?117:108):rn?g+1102:g,one:rn?0:tm?g-224:md?(g<2713?2673:2674):g}};

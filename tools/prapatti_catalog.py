@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write data/prapatti/catalog.json: the prapatti.com "Stotras by Category" index, its 36 categories and the
+"""Write data/prapatti/catalog.json: the prapatti.com "Stotras by Category" index, its 36 categories, the category of ashtottarams, and the
 folders inside them (rows that open another list, such as the Vālmīki Rāmāyaṇam kāṇḍas or the Pādukāsahasram
 paddhatis), each row with its name, author/source and Roman-letter (IAST) PDF.
 
@@ -44,6 +44,23 @@ def rows(page):
     return out
 
 
+def ashtottarams():
+    """The category "Ashtottarams": prapatti.com keeps it as two lists outside its Stotras by Category page, the
+    stotrams and the namavalis. A PDF that a list names twice (Andal and Goda, Rama and Srirama) is kept once.
+    MORE are two texts of the same kind that its lists of deities have and these two lists leave out."""
+    out, seen = [], set()
+    for url, kind in (('/categories/ashtottaram.html', 'stotram'), ('/categories/ashtottarashatanamaavali.html', 'names')):
+        for r in rows(get(url)):
+            if r['pdf'] not in seen:
+                seen.add(r['pdf'])
+                out.append(dict(r, kind=kind))
+    return {'key': 'ashtottaram', 'url': '/categories/ashtottaram.html', 'title': 'Ashtottarams',
+            'heading': 'Ashtottarams: stotrams and lists of 108 names', 'rows': out}
+
+
+MORE = ['/slokas/english/sriinivaasaashtottarashatanaamastuti.pdf', '/slokas/english/mahaalakshmyaashtottarashatanaamagunastuti.pdf']
+
+
 def heading(page):
     m = re.search(r'<section class="titles[^>]*>.*?<h3>(.*?)</h3>', page, re.S)
     return text(m.group(1)) if m else ''
@@ -64,6 +81,10 @@ def main():
             if f and f not in folders and not any(x['url'] == f for x in cats):
                 page = get(f)
                 folders[f] = {'key': re.sub(r'^/categories/|\.html$', '', f), 'url': f, 'heading': heading(page), 'rows': rows(page)}
+    a = ashtottarams()
+    for pdf in MORE:
+        a['rows'].append(dict(next(r for c in cats for r in c['rows'] if r['pdf'] == pdf), kind='stotram'))
+    cats.append(dict(a, count=len(a['rows'])))
     out = os.path.join(ROOT, 'data', 'prapatti', 'catalog.json')
     json.dump({'source': SITE + '/stotrasbycategory.html', 'categories': cats, 'folders': list(folders.values())},
               open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

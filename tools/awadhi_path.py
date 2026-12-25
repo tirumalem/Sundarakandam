@@ -2,7 +2,7 @@
 """Write data/awadhi-path/part-*.json: the Awadhi Sundarakandam in the order Guruji Ashwinkumar Pathak (Jay Shree Ram
 Sundarkand Parivar, Ahmedabad) recites it. The order is that of https://jayshreeramsundarkandparivar.org/sundarkand-doha/ :
 prayers, Kishkindhakand from doha 29, the Sundarakandam with the refrain after every doha, the Hanuman Chalisa, the aarti
-and closing prayers. Kishkindhakand, Sundarakandam and Chalisa are this site's prapatti.com texts, unchanged.
+and closing prayers. Kishkindhakand and Sundarakandam are this site's prapatti.com texts: compared word by word with his page on 2026-12-25, only its typing slips differ. The Chalisa is his own.
 
     python3 tools/awadhi_path.py"""
 import contextlib, copy, glob, io, json, os, re
@@ -50,8 +50,8 @@ def main():
         elif i + 1 == len(S) or S[i + 1]['t'] != t:      # a doha printed in two parts has the refrain once, at its end
             v = v + refrain()
         add(s, t, v)
-    c = text('data/stotras/hanuman-chalisa.txt')
-    add(c, 'Hanuman Chalisa', refrain() + c['verses'][:-1] + refrain())
+    c = text('data/awadhi-path/chalisa.txt')
+    add(c, 'Hanuman Chalisa', refrain() + c['verses'] + refrain())
     r = text('data/awadhi-path/aarti.txt')
     again = lambda: [dict(copy.deepcopy(r['verses'][0]))]
     v = r['verses']
