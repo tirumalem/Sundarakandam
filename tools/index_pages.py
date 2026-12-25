@@ -149,6 +149,7 @@ def plain(src, out, title, h1, style, script):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%238e1016'/%3E%3Cpath d='M8.5 4.5V15.5Q8.5 22.5 16 22.5T23.5 15.5V4.5M16 22.5V28' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M16 5V18' stroke='%23ffc22e' stroke-width='3.6' stroke-linecap='round'/%3E%3C/svg%3E">
 <title>{title}</title>
 <meta name="description" content="{title}, in large print.">
 {style}
@@ -180,6 +181,7 @@ def listing(out, rows, style, script, title, desc, h1, sub, foot):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%238e1016'/%3E%3Cpath d='M8.5 4.5V15.5Q8.5 22.5 16 22.5T23.5 15.5V4.5M16 22.5V28' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M16 5V18' stroke='%23ffc22e' stroke-width='3.6' stroke-linecap='round'/%3E%3C/svg%3E">
 <title>{title}</title>
 <meta name="description" content="{desc}">
 {style}
