@@ -547,6 +547,14 @@ def stotra_lists(works, own):
     return lists, heads
 
 
+def recitation():
+    """data/links/sundara-recitation.txt: the address of the series, and one YouTube video for each sarga."""
+    lines = read('data/links/sundara-recitation.txt').splitlines()
+    ids = ' '.join(l for l in lines if not l.startswith('#')).split()
+    assert len(ids) == len(set(ids)) == 68 and all(re.fullmatch(r'[\w-]{11}', i) for i in ids)
+    return next(l[2:] for l in lines if l.startswith('# https:')), ids
+
+
 def text_links(works):
     """data/links: upanyasams and written meanings by Sri Vaishnava speakers and authors, as [kind, title, by, language, address]."""
     src = os.path.join(ROOT, 'data/links')
@@ -715,6 +723,10 @@ def main():
     for f in ('index.html', 'read.html', 'parayana.html'):
         if os.path.exists(os.path.join(HERE, f)):
             shutil.copy(os.path.join(HERE, f), os.path.join(OUT, f))
+    if os.path.exists(os.path.join(HERE, 'parayana.html')):
+        page, (series, rec) = read('tools/site/parayana.html'), recitation()
+        assert page.count("const REC=[],REC_ALL='';") == 1
+        write('parayana.html', page.replace("const REC=[],REC_ALL='';", f'const REC={js(rec)},REC_ALL={js(series)};'))
 
     # the texts on the start page: file, titles, one line about each, group
     start = read('index.html')
@@ -782,6 +794,9 @@ def main():
     for c in coll:
         assert all(i in works for i in c[2]), c
     text_links(works)
+    rec = recitation()[1]
+    assert len(DOCS['sundarakandam']['parts']) == len(rec)
+    DOCS['sundarakandam']['rec'] = rec
     texts = hashlib.sha256()
     for f in sorted(glob.glob(OUT + '/texts/**/*.js', recursive=True)):
         texts.update(open(f, 'rb').read())
