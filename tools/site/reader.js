@@ -82,13 +82,15 @@ const items=(id,n,data)=>{const d=DOCS[id];
   return [{k:'',html:`<div></div><div>${data.html}</div>`}]};
 /* Tamil sounds said in more than one way: the other way in parentheses after the syllable, in the split lines only.
    ச alone: ś or s · ற்ற: tr or a doubled soft t · ன்ற: nr or ndr. ழ has one right sound (zh). A rule is [letters, what it becomes,
-   the colour the last letter must have, if the letters alone do not tell]. */
+   the colour the last letter must have, if the letters alone do not tell; the choice (prefs.v1 …) it belongs to].
+   A choice is both, a (ಶ sh · ಟ್ರ tr · ನ್ರ nr) or b (ಸ s · ತ್ತ tth · ನ್ಡ್ರ ndr): then the line has that sound alone. */
 const signs=(a,b)=>`((?:[${a}]|)${b}?)(?![${a}\u0ccd\u094d])`,KS=signs('\u0cbe-\u0cc8\u0cca-\u0ccc\u0cd5\u0cd6','\u0c82'),DS=signs('\u093e-\u094c','\u0902'),EV='(aa|ee|oo|ai|au|[aeiou])';
 const VARY={
-  kan:[['ಶ'+KS,'ಸ$1'],['ಟ್ರ'+KS,'ತ್ತ$1'],['ನ್ರ'+KS,'ನ್ಡ್ರ$1','r']],
-  dev:[['श'+DS,'स$1'],['ट्र'+DS,'त्त$1'],['न्[रऱ]'+DS,'न्ड्र$1','r']],
-  simp:[['s'+EV,'sh$1'],['tr'+EV,'tth$1'],['nr'+EV,'ndr$1','r']]};
-for(const k in VARY)VARY[k]=VARY[k].map(([a,b,c])=>[new RegExp(a,'g'),b,c]);
+  kan:[['ಶ'+KS,'ಸ$1','','v1'],['ಟ್ರ'+KS,'ತ್ತ$1','','v2'],['ನ್ರ'+KS,'ನ್ಡ್ರ$1','r','v3']],
+  dev:[['श'+DS,'स$1','','v1'],['ट्र'+DS,'त्त$1','','v2'],['न्[रऱ]'+DS,'न्ड्र$1','r','v3']],
+  simp:[['s'+EV,'sh$1','','v1'],['tr'+EV,'tth$1','','v2'],['nr'+EV,'ndr$1','r','v3']]};
+for(const k in VARY)VARY[k]=VARY[k].map(([a,...b])=>[new RegExp(a,'g'),...b]);
+const VS=['v1','v2','v3'];if(prefs.va!==undefined){if(prefs.va==='off')VS.forEach(k=>prefs[k]='a');delete prefs.va}
 const vary=html=>{const t=document.createElement('template'),sib={};t.innerHTML=html;
   for(const k in VARY)t.content.querySelectorAll(`.blk.${k}>p:not(.lbl)`).forEach((p,pi)=>{
     const both=p.querySelectorAll('.sf,.sm');
@@ -100,12 +102,18 @@ const vary=html=>{const t=document.createElement('template'),sib={};t.innerHTML=
       const at_=pi+'/'+ri,es=[...s.matchAll(/s(?=[aeiou])/g)].map(m=>m.index);
       if(k==='kan')sib[at_]=s.match(/[ಶಸ](?!್)/g)||[];
       const real=k==='simp'&&sib[at_]&&sib[at_].length===es.length?es.filter((x,i)=>sib[at_][i]==='ಸ'):[];
-      VARY[k].forEach(([re,to,col])=>{for(const m of s.matchAll(re)){
+      VARY[k].forEach(([re,to,col,id])=>{const pick=prefs[id];
+        /* the line has this sound already (simple English writes s, the others ಶ) */
+        if(pick===(k==='simp'&&id==='v1'?'b':'a'))return;
+        for(const m of s.matchAll(re)){
         if(real.includes(m.index))continue;
         /* the coloured letter: the last one that is not a vowel */
         if(col){const j=m.index+(col==='r'?Math.max(m[0].search(/[ರरऱ]/),m[0].indexOf('r')):0);if(!node(j)[1].parentElement.closest('.'+col))continue}
-        puts.push([m.index+m[0].length,to.replace('$1',m[1]||'')])}});
-      puts.sort((a,b)=>b[0]-a[0]).forEach(([e,x])=>{
+        puts.push([m.index+m[0].length,to.replace('$1',m[1]||''),pick==='both'?'':m[0]])}});
+      puts.sort((a,b)=>b[0]-a[0]).forEach(([e,x,was])=>{
+        if(was){   /* change only the letters that differ, so that the colours stay */
+          let p=0,q=0;while(p<was.length&&was[p]===x[p])p++;while(q<Math.min(was.length,x.length)-p&&was[was.length-1-q]===x[x.length-1-q])q++;
+          const from=e-was.length+p,to=e-q,[b,n]=node(to>from?from:from-1);n.replaceData(from-b,to-from,x.slice(p,x.length-q));return}
         const [b,n]=node(e-1),v=document.createElement('span');v.className='va';v.textContent=`(${x})`;
         if(e-b<n.data.length)n.splitText(e-b);
         let y=n;while(y.parentElement!==root&&y.parentElement&&!y.nextSibling&&y.parentElement.matches('.zh,.r,.j,.pd'))y=y.parentElement;
@@ -172,13 +180,12 @@ const rule=()=>{const a=all(),p=pair(),h=[...hidden().filter(k=>!(k in SPLITS)),
   return off};
 const apply=()=>{theme();const r=rule();
   css.textContent=r.length?r.map(s=>`#verses .verse:not(.open) ${s}`).join(',')+'{display:none}':'';
-  const c=document.body.classList;c.toggle('mid',prefs.split==='mid');c.toggle('plain',prefs.col==='off');c.toggle('brk-pp',prefs.brk==='pp');c.toggle('no-hy',prefs.hy==='off');c.toggle('no-va',prefs.va==='off');c.toggle('svara',!!DOCS[cur.id].svara&&prefs.sv!=='off');const p=pair();c.toggle('lay',!!p[1]);if(p[1])weave($('verses'),p);
+  const c=document.body.classList;c.toggle('mid',prefs.split==='mid');c.toggle('plain',prefs.col==='off');c.toggle('brk-pp',prefs.brk==='pp');c.toggle('no-hy',prefs.hy==='off');c.toggle('no-va',VS.every(k=>prefs[k]!=='both'));c.toggle('svara',!!DOCS[cur.id].svara&&prefs.sv!=='off');const p=pair();c.toggle('lay',!!p[1]);if(p[1])weave($('verses'),p);
   document.querySelectorAll('[data-pos]').forEach(s=>s.value=p[+s.dataset.pos]);
   const h=hidden();
   document.querySelectorAll('[data-k]').forEach(b=>b.type==='checkbox'?b.checked=!h.includes(b.dataset.k):b.setAttribute('aria-pressed',String(!h.includes(b.dataset.k))));
   document.querySelectorAll('.nosp').forEach(e=>e.hidden=pair().some(Boolean));
   document.querySelectorAll('[data-hy]').forEach(b=>b.setAttribute('aria-pressed',String(prefs.hy!=='off')));
-  document.querySelectorAll('[data-va]').forEach(b=>b.setAttribute('aria-pressed',String(prefs.va!=='off')));
   document.querySelectorAll('[data-set]').forEach(b=>{const [k,v]=b.dataset.set.split(':');b.setAttribute('aria-pressed',String(prefs[k]===v))});
   if($('fs'))$('fs').textContent=Math.round(prefs.fs*100)+'%';
   paint()};
@@ -258,11 +265,12 @@ function shell(d){
   const F=fam(),split=d.f!=='tx',tamil=d.f==='tv'||d.f==='nl'||d.col;
   const set=(k,o)=>`<div class="seg">${o.map(([v,l])=>`<button class="pill" data-set="${k}:${v}">${l}</button>`).join('')}</div>`;
   const SPLIT=set('split',[['full','Full split'],['mid','Middle way']]);
+  const WAYS=`<h3>Sounds said in two ways</h3>${set('v1',[['both','ಶಿ(ಸಿ)'],['a','ಶಿ · shi'],['b','ಸಿ · si']])}${set('v2',[['both','ಟ್ರಿ(ತ್ತಿ)'],['a','ಟ್ರಿ · tri'],['b','ತ್ತಿ · tthi']])}${set('v3',[['both','ನ್ರಿ(ನ್ಡ್ರಿ)'],['a','ನ್ರಿ · nri'],['b','ನ್ಡ್ರಿ · ndri']])}<p>For the split lines. The first button shows both, the second sound in small letters: say one of the two, never both. The other buttons write only that sound. Follow your teacher.</p>`;
   const chosen=splits().length,checks=F.groups.map(([g,l])=>[g,l.filter(([k])=>!(k in SPLITS))]).filter(g=>g[1].length).map(([g,l])=>`<h3>${g}</h3>${l.map(([k,t])=>`<label class="ck"><input type="checkbox" data-k="${k}">${t}</label>`).join('')}`).join('');
   $('quick').innerHTML=chosen?picks()+'<button class="pill" id="showBtn" aria-haspopup="dialog">Show ▾</button>':F.quick.map(([k,l])=>`<button class="pill" data-k="${k}">${l}</button>`).join('');
   $('quick').classList.toggle('picks',!!chosen);
   /* the hyphens come first: one button, on or off, for every text that has split lines */
-  $('pickd').innerHTML=`<div class="dh1"><b>Show</b><button class="pill" data-close>Done</button></div><div class="dp">${d.hy?`<h3>In the split lines</h3><div class="seg"><button class="pill" data-hy>- Hyphens</button></div><p>Hyphen: parts of one word, said together with no pause. Turn it off to see a space there instead.</p>${chosen?'<p class="nosp"><b>No split lines are showing now.</b> Choose a language under Top to see them.</p>':''}`:''}${chosen&&tamil?`<h3>Other ways to say it</h3><div class="seg"><button class="pill" data-va>( ) Other sound</button></div><p>Some Tamil letters are said in more than one way. The other way is in small letters after the syllable: ಶಿ (ಸಿ), ಟ್ರಿ (ತ್ತಿ), ನ್ರಿ (ನ್ಡ್ರಿ). Say one of the two, never both; follow your teacher.</p>`:''}${checks}</div>`;
+  $('pickd').innerHTML=`<div class="dh1"><b>Show</b><button class="pill" data-close>Done</button></div><div class="dp">${d.hy?`<h3>In the split lines</h3><div class="seg"><button class="pill" data-hy>- Hyphens</button></div><p>Hyphen: parts of one word, said together with no pause. Turn it off to see a space there instead.</p>${chosen?'<p class="nosp"><b>No split lines are showing now.</b> Choose a language under Top to see them.</p>':''}`:''}${chosen&&tamil?WAYS:''}${checks}</div>`;
   
   const w=Object.values(WORKS).find(w=>w.docs.some(x=>x[0]===cur.id));
   const b=F.base?F.base.map(k=>F.groups.flatMap(g=>g[1]).find(x=>x[0]===k)):[];
@@ -273,7 +281,7 @@ ${chosen?`<h3>Split lines</h3><div class="seg">${picks()}</div><p>The bottom lan
 ${checks}
 ${b.length?`<h3>Show only one text</h3><div class="seg">${b.map(x=>`<button class="pill" data-only="${x[0]}">${x[1]}</button>`).join('')}</div>`:''}
 ${split?`<h3>Chanting split</h3>${SPLIT}<p>Full split: every word and compound part apart. Middle way: words joined by sandhi stay together.</p>`:''}
-${chosen&&tamil?`<h3>Other ways to say it</h3>${set('va',[['on','In parentheses'],['off','Hide']])}`:''}
+${chosen&&tamil?WAYS:''}
 ${d.hy?`<h3>Say-together hyphens</h3>${set('hy',[['on','Hyphens'],['off','Spaces']])}<p>A hyphen joins parts of one printed word: say them together, with no pause. A space starts a new word.</p>`:''}
 ${d.svara?`<h3>Svara marks</h3>${set('sv',[['on','Show'],['off','Hide']])}`:''}
 ${d.f==='tv'?`<h3>Break marks</h3>${set('brk',[['ac','acharya.org'],['pp','prapatti.com']])}`:''}
@@ -347,8 +355,8 @@ document.addEventListener('click',e=>{
   const b=e.target.closest('button,a.pill');if(!b)return;const s=b.dataset;
   if('close' in s)b.closest('dialog').close();
   else if('hy' in s)still(()=>{prefs.hy=prefs.hy==='off'?'on':'off';apply();keep()});
-  else if('va' in s)still(()=>{prefs.va=prefs.va==='off'?'on':'off';apply();keep()});
   else if(s.k)toggle(s.k,b.getAttribute('aria-pressed')!=='true');
+  else if(/^v[123]:/.test(s.set||'')){prefs[s.set.slice(0,2)]=s.set.slice(3);redraw();keep()}
   else if(s.set==='sv:on'||s.set==='sv:off'){prefs.sv=s.set.slice(3);redraw();keep()}
   else if(s.set)still(()=>{const [k,v]=s.set.split(':');prefs[k]=v;apply();keep()});
   else if(s.fs)still(()=>{prefs.fs=+s.fs?Math.min(1.8,Math.max(.7,Math.round((prefs.fs+ +s.fs)*10)/10)):1;apply();keep()});
