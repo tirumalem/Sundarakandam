@@ -49,7 +49,7 @@ def stamp():
         return f'{m.group(1)}"{m.group(2)}?v={hashlib.sha256(data).hexdigest()[:8]}"'
     for f in glob.glob(OUT + '/*.html'):
         s = open(f, encoding='utf-8').read()
-        write(os.path.basename(f), re.sub(r'(src=|href=)"((?:assets/)?[\w-]+\.(?:js|css))"', v, s))
+        write(os.path.basename(f), re.sub(r'(src=|href=)"((?:assets/)?[\w-]+\.(?:js|css))(?:\?v=\w+)?"', v, s))
 
 
 def js(o):
