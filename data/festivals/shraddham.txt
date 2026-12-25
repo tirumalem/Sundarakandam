@@ -2,19 +2,23 @@
 # Order and mantras after Sri Gopala Desika's Shraddha Prayoga; the English is our own. Built into assets/festivals.js as SHR.
 # == heading | p what to do | say label | Kannada, " / " breaks a line | meaning (may be left out) | texts id, id
 # {G} gotra and name of the one it is done for, "of"; {ACC} the same, object; {3GEN} {3ACC} {3DAT} the three generations
+# fig, pic: a drawing or a picture of utsava.html
 == The days before
 p For the month before, or at least 15 days, and never less than 3, the one who does it takes no food in other houses and does not shave or cut the hair.
 p Invite those who will take the meal: for the Vishvedevas, for the ancestors and for Lord Vishnu. The least is one for each.
 p The day before, clean the place where it will be done and wash and dry the cloths for it. Eat once, at midday. Keep brahmacharya, and keep from anger, travel and quarrels. Those invited keep the same rules.
 say To those invited | ಅಕ್ರೋಧನೈಃ ಶೌಚಪರೈಃ ಸತತಂ ಬ್ರಹ್ಮಚಾರಿಭಿಃ । / ಭವಿತವ್ಯಂ ಭವದ್ಭಿಶ್ಚ ಮಯಾ ಚ ಶ್ರಾದ್ಧಕಾರಿಣಾ ॥ | Let us all, you and I who do the shraddham, be free of anger, clean and in brahmacharya.
 p Keep ready: black sesame, whole barley (yava) or akshata, darbha, pavitrams, ghee, fuel sticks for the homa, the ladles and vessels, sandal, flowers and tulasi, plantain leaves, betel, cloth and dakshina.
+fig sthings
 == The morning
 p Do not brush the teeth with a stick. Bathe, do sandhya and the morning aupasana. Cook only what is fit for shraddham, in a clean kitchen.
 p Give the guests oil and water for their bath. Bathe again, and do madhyahnika.
 p Do Bhagavad aradhanam and offer the Lord everything that was cooked. What is given to the ancestors is what He has already been offered.
 p The shraddham begins after midday.
 == 1. Welcome and permission
+pic desikan
 p Meet each guest standing, give water for the feet and for achamana. Yajnopavita over the right shoulder for the verse, then honour the guests with sesame and akshata.
+fig sthread
 say Salutation | ಸಮಸ್ತಸಂಪತ್ಸಮವಾಪ್ತಿಹೇತವಃ ಸಮುತ್ಥಿತಾಪತ್ಕುಲಧೂಮಕೇತವಃ । / ಅಪಾರಸಂಸಾರಸಮುದ್ರಸೇತವಃ ಪುನಂತು ಮಾಂ ಬ್ರಾಹ್ಮಣಪಾದಪಾಂಸವಃ ॥ / ದೇವೇಭ್ಯೋ ನಮಃ । ಪಿತೃಪಿತಾಮಹಪ್ರಪಿತಾಮಹೇಭ್ಯೋ ನಮಃ । ವಿಷ್ಣವೇ ನಮಃ ॥ | May the dust of their feet purify me: it brings all good, ends misfortune, and is a bridge over the ocean of samsara.
 say Asking leave | ಸ್ವಾಮಿನಃ, ಅಸ್ಮಿನ್ ದಿವಸೇ {ACC} ಉದ್ದಿಶ್ಯ ಪ್ರತ್ಯಾಬ್ದಿಕಶ್ರಾದ್ಧಂ ಕರ್ತುಕಾಮೋಽಸ್ಮಿ । / ಏತದ್ದೇಶಕಾಲಯೋಃ, ಅಸ್ಮಿನ್ ಗೇಹೇ ವರ್ತಮಾನಾನಾಂ ಪಕ್ವಾಪಕ್ವಾನಾಂ ಪದಾರ್ಥಾನಾಂ ಶ್ರಾದ್ಧಾರ್ಹತಾ, ಅಸ್ಯ ಕ್ಷೇತ್ರಸ್ಯ ಗಯಾತುಲ್ಯತಾ, ಮಮ ಚ ಶ್ರಾದ್ಧಕರಣೇ ಅಧಿಕಾರಸಂಪದಸ್ತು ಇತಿ ಭವಂತೋ ಮಹಾಂತೋಽನುಗೃಹ್ಣಂತು ॥ | I wish to do the yearly shraddham today. Bless that this place be equal to Gaya, that the food be fit, and that I be fit to do it. They answer: tathastu.
 say Thinking of Gaya | ಶ್ರಾದ್ಧಭೂಮಿಂ ಗಯಾಂ ಧ್ಯಾತ್ವಾ ಧ್ಯಾತ್ವಾ ದೇವಂ ಗದಾಧರಮ್ । / ವಸ್ವಾದೀಂಶ್ಚ ಪಿತೄನ್ ಧ್ಯಾತ್ವಾ ತತಃ ಶ್ರಾದ್ಧಂ ಪ್ರವರ್ತಯೇ ॥ | Thinking of this ground as Gaya, of Lord Gadadhara, and of the fathers as Vasus, Rudras and Adityas, I begin.
@@ -28,11 +32,13 @@ say Touching the ground to the south | ಯೇ ಪಾರ್ಥಿವಾಸಃ ಪ
 say Placing the fuel | ಅಸ್ಮಿನ್ ಮಮ {WHO} ಪ್ರತ್ಯಾಬ್ದಿಕಶ್ರಾದ್ಧಹೋಮಕರ್ಮಣಿ ಬ್ರಹ್ಮನ್ ಇಧ್ಮಮಾಧಾಸ್ಯೇ ॥ | I place the fuel for this shraddha homa.
 say First offerings, with ghee, yajnopavita on the left shoulder | ಓಂ ಅಗ್ನಯೇ ಸ್ವಾಹಾ । ಅಗ್ನಯ ಇದಂ ನ ಮಮ ॥ / ಓಂ ಸೋಮಾಯ ಸ್ವಾಹಾ । ಸೋಮಾಯ ಇದಂ ನ ಮಮ ॥ / ಓಂ ಅಗ್ನಯೇ ಸ್ವಾಹಾ । ಅಗ್ನಯ ಇದಂ ನ ಮಮ ॥ / ಓಂ ಭೂರ್ಭುವಸ್ಸುವಸ್ಸ್ವಾಹಾ । ಪ್ರಜಾಪತಯ ಇದಂ ನ ಮಮ ॥ | Before these, two streams of ghee are poured in silence, for Prajapati and for Indra.
 == 4. Homa: calling the gods, the ancestors and Lord Vishnu
+fig sfire
 p Vishvedevas: north of the fire, with barley, yajnopavita on the left shoulder.
 say Vishvedevas | ವಿಶ್ವೇ ದೇವಾಃ ಶೃಣುತೇಮಗ್ಂ ಹವಂ ಮೇ ಯೇ ಅಂತರಿಕ್ಷೇ ಯ ಉಪ ದ್ಯವಿ ಷ್ಠ । / ಯೇ ಅಗ್ನಿಜಿಹ್ವಾ ಉತ ವಾ ಯಜತ್ರಾ ಆಸದ್ಯಾಸ್ಮಿನ್ ಬರ್ಹಿಷಿ ಮಾದಯಧ್ವಮ್ ॥ / ಆಗಚ್ಛಂತು ಮಹಾಭಾಗಾ ವಿಶ್ವೇದೇವಾ ಮಹಾಬಲಾಃ । / ಯೇ ಅತ್ರ ವಿಹಿತಾಃ ಶ್ರಾದ್ಧೇ ಸಾವಧಾನಾ ಭವಂತು ತೇ ॥ / {G} ಪ್ರತ್ಯಾಬ್ದಿಕಶ್ರಾದ್ಧೇ ಪುರೂರವಾರ್ದ್ರವಸಂಜ್ಞಕಾನ್ ವಿಶ್ವಾನ್ ದೇವಾನ್ ಆವಾಹಯಾಮಿ । / ವಿಶ್ವೇಷಾಂ ದೇವಾನಾಂ ಸಯವಮಿದಮಾಸನಮ್ ॥ | All you gods in the sky and in heaven, hear my call. Sit on this darbha and be glad.
 p Ancestors: south of the fire, with sesame and a bent darbha, yajnopavita over the right shoulder.
 say Ancestors | ಆಯಾತ ಪಿತರಃ ಸೋಮ್ಯಾ ಗಂಭೀರೈಃ ಪಥಿಭಿಃ ಪೂರ್ವ್ಯೈಃ । / ಪ್ರಜಾಮಸ್ಮಭ್ಯಂ ದದತೋ ರಯಿಂ ಚ ದೀರ್ಘಾಯುತ್ವಂ ಚ ಶತಶಾರದಂ ಚ ॥ / {G} ಪ್ರತ್ಯಾಬ್ದಿಕಶ್ರಾದ್ಧೇ {3ACC} ಆವಾಹಯಾಮಿ ॥ / ಸಕೃದಾಚ್ಛಿನ್ನಂ ಬರ್ಹಿರೂರ್ಣಾಮೃದು ಸ್ಯೋನಂ ಪಿತೃಭ್ಯಸ್ತ್ವಾ ಭರಾಮ್ಯಹಮ್ । / ಅಸ್ಮಿನ್ತ್ಸೀದಂತು ಮೇ ಪಿತರಃ ಸೋಮ್ಯಾಃ ಪಿತಾಮಹಾಃ ಪ್ರಪಿತಾಮಹಾಶ್ಚಾನುಗೈಃ ಸಹ ॥ / {3GEN} ಸತಿಲಮಿದಮಾಸನಮ್ ॥ / ಊರ್ಜಂ ವಹಂತೀರಮೃತಂ ಘೃತಂ ಪಯಃ ಕೀಲಾಲಂ ಪರಿಸ್ರುತಮ್ । / ಸ್ವಧಾ ಸ್ಥ ತರ್ಪಯತ ಮೇ ಪಿತೄನ್ ॥ | Fathers, come by your ancient paths and take this soft seat. Waters, satisfy my fathers.
 p Lord Vishnu, the protector of the shraddham: north of the fire, with akshata, yajnopavita on the left shoulder.
+pic vishnu
 say Lord Vishnu | ಸಹಸ್ರಶೀರ್ಷಾ ಪುರುಷಃ । ಸಹಸ್ರಾಕ್ಷಃ ಸಹಸ್ರಪಾತ್ । / ಸ ಭೂಮಿಂ ವಿಶ್ವತೋ ವೃತ್ವಾ । ಅತ್ಯತಿಷ್ಠದ್ದಶಾಂಗುಲಮ್ ॥ / {G} ಪ್ರತ್ಯಾಬ್ದಿಕಶ್ರಾದ್ಧೇ ಶ್ರಾದ್ಧಸಂರಕ್ಷಕಂ ಶ್ರೀವಿಷ್ಣುಮಾವಾಹಯಾಮಿ ॥ / ಪುರುಷ ಏವೇದಗ್ಂ ಸರ್ವಮ್ । ಯದ್ಭೂತಂ ಯಚ್ಚ ಭವ್ಯಮ್ । / ಉತಾಮೃತತ್ವಸ್ಯೇಶಾನಃ । ಯದನ್ನೇನಾತಿರೋಹತಿ ॥ / ವಿಷ್ಣೋರಿದಮಾಸನಮ್ ॥ | The Purusha of a thousand heads, eyes and feet, who fills the earth and goes beyond it.
 == 5. Homa: the food offerings
 p Ask the guests, and wait for their yes. Take a little of everything that was offered to the Lord into the two vessels. Yajnopavita over the right shoulder. For each offering: ghee in the ladle, two pieces of food the size of a thumb joint, ghee again.
@@ -57,11 +63,13 @@ say For their contentment | ಪಿತಾ ಪಿತಾಮಹಶ್ಚೈವ ತ�
 p For the gods and Lord Vishnu: yajnopavita on the left shoulder, barley, straight darbha, words ending in svaha. For the ancestors: over the right shoulder, sesame, bent darbha, words ending in svadha. The gods' guests face east, the ancestors' guests face north.
 say Asking each to accept | {G} ಪ್ರತ್ಯಾಬ್ದಿಕಶ್ರಾದ್ಧೇ ವಿಶ್ವೇದೇವಾರ್ಥೇ ಭವತಾ ಕ್ಷಣಃ ಕರ್ತವ್ಯಃ ॥ / {G} ಪ್ರತ್ಯಾಬ್ದಿಕಶ್ರಾದ್ಧೇ ಪಿತೃಪಿತಾಮಹಪ್ರಪಿತಾಮಹಾರ್ಥೇ ಭವತಾ ಕ್ಷಣಃ ಕರ್ತವ್ಯಃ ॥ / {G} ಪ್ರತ್ಯಾಬ್ದಿಕಶ್ರಾದ್ಧೇ ವಿಷ್ಣ್ವರ್ಥೇ ಭವತಾ ಕ್ಷಣಃ ಕರ್ತವ್ಯಃ ॥ | Please give your time in this shraddham for the Vishvedevas, for the ancestors, for Lord Vishnu. Each answers: om tatha.
 p Wash their feet: in a square place to the north for the gods, in a round one to the south for the ancestors.
+fig sseats
 say Water for the feet | ಶಂ ನೋ ದೇವೀರಭಿಷ್ಟಯ ಆಪೋ ಭವಂತು ಪೀತಯೇ । / ಶಂಯೋರಭಿಸ್ರವಂತು ನಃ ॥ / ವಿಶ್ವೇ ದೇವಾ ಇದಂ ವಃ ಪಾದ್ಯಂ ಸ್ವಾಹಾ ॥ / ಪಿತೃಪಿತಾಮಹಪ್ರಪಿತಾಮಹಾ ಇದಂ ವಃ ಪಾದ್ಯಂ ಸ್ವಧಾ ॥ / ಶ್ರಾದ್ಧಸಂರಕ್ಷಕಶ್ರೀವಿಷ್ಣೋ ಇದಂ ತೇ ಪಾದ್ಯಂ ಸ್ವಾಹಾ ॥ | May the divine waters be good for us to drink and flow for our well-being.
 say Scattering sesame where they will eat | ಅಪಹತಾ ಅಸುರಾ ರಕ್ಷಾಗ್ಂಸಿ ಪಿಶಾಚಾ ಯೇ ಕ್ಷಯಂತಿ ಪೃಥಿವೀಮನು । / ಅನ್ಯತ್ರೇತೋ ಗಚ್ಛಂತು ಯತ್ರೈಷಾಂ ಗತಂ ಮನಃ ॥ | May all that would harm this place go elsewhere.
 p Seat them, and honour each with sandal, flowers and tulasi, incense, a lamp, cloth and akshata (sesame for the ancestors).
 == 8. The meal
 p Clean each place with cow dung and ghee, lay darbha and the leaf, and put ghee on the leaf. Serve what is left of the homa food first, to the ancestors' guest. Then serve everything, with both hands and a pavitram.
+fig sleaf
 say Offering the food, holding the guest's hand over it | ಪೃಥಿವೀ ತೇ ಪಾತ್ರಂ ದ್ಯೌರಪಿಧಾನಂ ಬ್ರಹ್ಮಣಸ್ತ್ವಾ ಮುಖೇ ಜುಹೋಮಿ । / ಬ್ರಾಹ್ಮಣಾನಾಂ ತ್ವಾ ಪ್ರಾಣಾಪಾನಯೋರ್ಜುಹೋಮಿ । / ಅಕ್ಷಿತಮಸಿ ಮೈಷಾಂ ಕ್ಷೇಷ್ಠಾ ಅಮುತ್ರಾಮುಷ್ಮಿನ್ ಲೋಕೇ ॥ / ಇದಂ ವಿಷ್ಣುರ್ವಿಚಕ್ರಮೇ ತ್ರೇಧಾ ನಿದಧೇ ಪದಮ್ । / ಸಮೂಢಮಸ್ಯ ಪಾಗ್ಂಸುರೇ ॥ / ವಿಷ್ಣೋ ಹವ್ಯಗ್ಂ ರಕ್ಷ ॥ | The earth is your vessel, heaven your cover. You never fail: do not fail them in the other world. Vishnu, guard this offering. For the ancestors the last words are: vishno kavyam raksha.
 say Giving it to the Vishvedevas | ಪುರೂರವಾರ್ದ್ರವಸಂಜ್ಞಕೇಭ್ಯೋ ವಿಶ್ವೇಭ್ಯೋ ದೇವೇಭ್ಯಃ ಇದಮಿದಮಿದಂ ಹವ್ಯಂ ಸವ್ಯಂಜನಂ ಸಪರಿಕರಂ ಚ ಪರಿವಿಷ್ಟಮಾತೃಪ್ತೇಃ ಪರಿವೇಷ್ಯಮಾಣಂ ಚ ಸ್ವಾಹಾ ನಮಃ ನ ಮಮ ॥ | This food, served and still to be served until they are satisfied, is theirs, not mine.
 say Giving it to the ancestors | {3DAT} ಇದಮಿದಮಿದಂ ಕವ್ಯಂ ಸವ್ಯಂಜನಂ ಸಪರಿಕರಂ ಚ ಪರಿವಿಷ್ಟಮಾತೃಪ್ತೇಃ ಪರಿವೇಷ್ಯಮಾಣಂ ಚ ಸ್ವಧಾ ನಮಃ ನ ಮಮ ॥ | The same, to the three generations. For Lord Vishnu it is given as to the Vishvedevas.
@@ -80,6 +88,7 @@ say Thanks | ಧನ್ಯಾ ವಯಂ ಭವತ್ಪಾದರಜಃಪೂತ�
 say Sending them off, touching them with darbha | ವಾಜೇ ವಾಜೇಽವತ ವಾಜಿನೋ ನೋ ಧನೇಷು ವಿಪ್ರಾ ಅಮೃತಾ ಋತಜ್ಞಾಃ । / ಅಸ್ಯ ಮಧ್ವಃ ಪಿಬತ ಮಾದಯಧ್ವಂ ತೃಪ್ತಾ ಯಾತ ಪಥಿಭಿರ್ದೇವಯಾನೈಃ ॥ / ಉತ್ತಿಷ್ಠತ ಪಿತೃಪಿತಾಮಹಪ್ರಪಿತಾಮಹಾಃ । / ಉತ್ತಿಷ್ಠತ ವಿಶ್ವೇ ದೇವಾಃ । / ಉತ್ತಿಷ್ಠ ವಿಷ್ಣೋ ॥ | Satisfied, go by the paths of the gods. Rise, fathers. Rise, Vishvedevas. Rise, Vishnu. Walk with the guests to the edge of the house and come back.
 == 10. Pinda pradanam
 p West of the fire, pranayama, yajnopavita over the right shoulder. Mix cooked rice with honey, ghee and sesame and make six pindas. Lay darbha in two places, with the tips to the south.
+fig spindas
 say Sankalpam | ಅಸ್ಯಾಂ ಪುಣ್ಯತಿಥೌ {G} ಶ್ರಾದ್ಧಾಂತೇ ಶ್ರಾದ್ಧೀಯಪಿಂಡಪ್ರದಾನಂ ಕರಿಷ್ಯೇ ॥ | At the end of the shraddham I give the pindas.
 say Sesame water on the darbha | ಮಾರ್ಜಯಂತಾಂ ಮಮ ಪಿತರಃ । ಮಾರ್ಜಯಂತಾಂ ಮಮ ಪಿತಾಮಹಾಃ । ಮಾರ್ಜಯಂತಾಂ ಮಮ ಪ್ರಪಿತಾಮಹಾಃ ॥ / ಮಾರ್ಜಯಂತಾಂ ಮಮ ಮಾತರಃ । ಮಾರ್ಜಯಂತಾಂ ಮಮ ಪಿತಾಮಹ್ಯಃ । ಮಾರ್ಜಯಂತಾಂ ಮಮ ಪ್ರಪಿತಾಮಹ್ಯಃ ॥ | May my fathers and mothers wash. The first line is for the eastern darbha, the second for the western.
 say Three pindas on the eastern darbha | ಏತತ್ತೇ ತತ {g}ಗೋತ್ರ {f1}ಶರ್ಮನ್ ಯೇ ಚ ತ್ವಾಮನು ॥ / ಏತತ್ತೇ ಪಿತಾಮಹ {g}ಗೋತ್ರ {f2}ಶರ್ಮನ್ ಯೇ ಚ ತ್ವಾಮನು ॥ / ಏತತ್ತೇ ಪ್ರಪಿತಾಮಹ {g}ಗೋತ್ರ {f3}ಶರ್ಮನ್ ಯೇ ಚ ತ್ವಾಮನು ॥ | This is for you, father, and for those who follow you.

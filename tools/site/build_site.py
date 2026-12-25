@@ -738,6 +738,9 @@ def shraddham(works):
             t = [x.strip() for x in v.split(',')]
             assert all(x in works for x in t), (n, line)
             out[-1][1].append([k, t])
+        elif k in ('fig', 'pic'):   # a drawing of FIG or a picture of PIC in utsava.html
+            assert re.search(rf'^ ?{v}:|{{{v}:', read('tools/site/utsava.html'), re.M), (n, line)
+            out[-1][1].append([k, v])
         elif k in ('sankalpam', 'offering', 'next'): out[-1][1].append([k])
         else:
             raise SystemExit(f'shraddham.txt line {n}: {line}')
