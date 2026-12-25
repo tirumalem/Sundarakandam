@@ -744,10 +744,10 @@ def shraddham(works):
     return out
 
 
-def upakarma(works):
+def rite(works, name):
     """data/festivals/upakarma.txt as a list of [heading, for whom, [[kind, for whom, ...], ...]]."""
     out, who = [], 'all'
-    for n, line in enumerate(read('data/festivals/upakarma.txt').splitlines(), 1):
+    for n, line in enumerate(read(f'data/festivals/{name}.txt').splitlines(), 1):
         if not line or line.startswith('#'):
             continue
         k, _, v = line.partition(' ')
@@ -764,7 +764,7 @@ def upakarma(works):
             assert all(x.strip() in works for x in v.split(',')), (n, line)
             out[-1][2].append([k, who, [x.strip() for x in v.split(',')]])
         else:
-            raise SystemExit(f'upakarma.txt line {n}: {line}')
+            raise SystemExit(f'{name}.txt line {n}: {line}')
     assert who == 'all'
     return out
 
@@ -960,7 +960,7 @@ def main():
         css.append(re.sub(r'url\([^)]*\)', f'url(fonts/{name})', b))
     write('assets/fonts.css', '\n'.join(css) + '\n')
     shutil.copytree(os.path.join(HERE, 'img'), os.path.join(OUT, 'assets/img'), dirs_exist_ok=True)   # free images; sources are named on the page
-    for f in ('app.css', 'common.js', 'reader.js', 'home.js', 'almanac.js', 'utsava.js'):
+    for f in ('app.css', 'common.js', 'reader.js', 'home.js', 'almanac.js', 'utsava.js', 'cities.js'):
         shutil.copy(os.path.join(HERE, f), os.path.join(OUT, 'assets', f))
     for f in ('index.html', 'read.html', 'parayana.html'):
         if os.path.exists(os.path.join(HERE, f)):
@@ -1046,7 +1046,7 @@ def main():
     for f in sorted(glob.glob(OUT + '/texts/**/*.js', recursive=True)):
         texts.update(open(f, 'rb').read())
     prab = prabandham_map(works, order)
-    write('assets/festivals.js', f'const FEST={js(festivals(works, prab))};\nconst SHR={js(shraddham(works))};\nconst UPA={js(upakarma(works))};\n')
+    write('assets/festivals.js', f'const FEST={js(festivals(works, prab))};\nconst SHR={js(shraddham(works))};\nconst UPA={js(rite(works, "upakarma"))};\n')
     write('catalog.js', f'const PRAB={js(prab)};\nconst V="{texts.hexdigest()[:8]}";\nconst DOCS={js(DOCS)};\nconst WORKS={js(works)};\nconst COLLECTIONS={js(coll)};\nconst LISTS={js(lists)};\nconst HEADS={js(heads)};\nconst ASHTO={js(ashtottarams(lists["ashtottaram"]["items"]))};\nconst NITYA={js(nitya(works, prab))};\n')
     stamp()
     size = lambda d: sum(os.path.getsize(os.path.join(a, f)) for a, _, fs in os.walk(d) for f in fs)

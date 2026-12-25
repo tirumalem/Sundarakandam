@@ -152,11 +152,13 @@ const birthdays=(star,kind,m,from,p,years=1)=>{const o=[],r=kind==='l'?'lstar':'
     for(const x of L)if(!o.some(y=>Math.abs(y.t0-x.t0)<200*864e5)&&o.length<years){x.first=F.find(y=>{const g=(x.t0-y.t0)/864e5;return g>20&&g<33});o.push(x)}
     D=A.plus(D,365)}return o};
 const BDAY=()=>read('ct-bday',[]);
+/* where a person was born: a town of cities.js as {name,lat,lon,tz}, or the key of a wide area */
+const birthplace=x=>x.p?.tz?x.p:A.PLACES[x.p]||place();
 /* star, sign and month of a person on the birthday list */
-const born=x=>{const b=birth(x.d,x.t,A.PLACES[x.p]||place()),n=x.s===''||x.s==null?b.star:+x.s,g=signs(n);return{...b,own:n!==b.star,star:n,sign:n===b.star?b.sign:n===b.star2?b.sign2:g.length===1?g[0]:null,month:x.m==='l'?b.lunar:b.saura}};
+const born=x=>{const b=birth(x.d,x.t,birthplace(x)),n=x.s===''||x.s==null?b.star:+x.s,g=signs(n);return{...b,own:n!==b.star,star:n,sign:n===b.star?b.sign:n===b.star2?b.sign2:g.length===1?g[0]:null,month:x.m==='l'?b.lunar:b.saura}};
 const nextBday=(x,years=1,from)=>{const p=place(),b=born(x),f=from||today(p);return birthdays(b.star,x.m,b.month,f,p,years).map(D=>({D,b,age:Math.round((D.t0-b.t)/864e5/365.2425),days:Math.round((Date.UTC(D.y,D.m-1,D.d)-Date.UTC(f.y,f.m-1,f.d))/864e5)}))};
 const NAMES=[['g','Your gotra'],['f1','Father'],['f2','Father\'s father'],['f3','Father\'s grandfather'],['m1','Mother'],['m2','Father\'s mother'],['m3','Father\'s grandmother'],['m4','Father\'s great-grandmother'],['mg','Mother\'s father\'s gotra'],['a1','Mother\'s father'],['a2','His father'],['a3','His grandfather'],['b1','Mother\'s mother'],['b2','Mother\'s father\'s mother'],['b3','His grandmother'],['b4','His great-grandmother']];
 /* a living mother (or her mother) is not named, so she is not asked for; the generation before takes her place */
 const asked=N=>NAMES.filter(([k])=>N.ma?k!=='m1':k!=='m4').filter(([k])=>N.mm?k!=='b1':k!=='b4').filter(([k])=>!N.mf||!/^(mg|a|b)/.test(k));
-return{A,mahaName,tname,tithiAt:ti,MONTHS:SN.map(x=>x.split(',')[0]),sign,now,dates,today,words,TARP,tarpDays,STARS,SN,show,clock,covers,place,options,land,kala,kamya,filled,self,signs,RE,NE,REL,NAMES,asked,esc,typed,read,born,nextBday,BDAY,NK,RA,LM,drik,birth}})();
+return{A,mahaName,tname,tithiAt:ti,MONTHS:SN.map(x=>x.split(',')[0]),sign,now,dates,today,words,TARP,tarpDays,STARS,SN,show,clock,covers,place,options,land,kala,kamya,filled,self,signs,RE,NE,REL,NAMES,asked,esc,typed,read,born,birthplace,nextBday,BDAY,NK,RA,LM,drik,birth}})();
 if(typeof module!=='undefined')module.exports=UT;
