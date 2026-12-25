@@ -919,6 +919,7 @@ def main():
         open(os.path.join(OUT, 'assets/fonts', name), 'wb').write(base64.b64decode(data))
         css.append(re.sub(r'url\([^)]*\)', f'url(fonts/{name})', b))
     write('assets/fonts.css', '\n'.join(css) + '\n')
+    shutil.copytree(os.path.join(HERE, 'img'), os.path.join(OUT, 'assets/img'), dirs_exist_ok=True)   # free images; sources are named on the page
     for f in ('app.css', 'common.js', 'reader.js', 'home.js', 'almanac.js', 'utsava.js'):
         shutil.copy(os.path.join(HERE, f), os.path.join(OUT, 'assets', f))
     for f in ('index.html', 'read.html', 'parayana.html'):
