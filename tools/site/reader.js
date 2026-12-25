@@ -77,13 +77,13 @@ const items=(id,n,data)=>{const d=DOCS[id];
     return {tm:!/<div class="num">[^<]*<span>taniyan · Sanskrit/.test(x),k,html:x.replace(/^<section[^>]*>/,'').replace(/<\/section>$/,'').replace('</div>',more+'</div>').replace(/<span class="mk">/g,'<span class="bm">').replace(/class="blk mng men"/g,'class="blk mng me"').replace(/class="blk mng mkn"/g,'class="blk mng mk"')}});
   return [{k:'',html:`<div></div><div>${data.html}</div>`}]};
 /* Tamil sounds said in more than one way: the other way in parentheses after the syllable, in the split lines only.
-   ச alone: ś or s · ற்ற: tr or a doubled soft t · ன்ற: nr or ndr · ழ: zh (ಯ) or l. A rule is [letters, what it becomes,
+   ச alone: ś or s · ற்ற: tr or a doubled soft t · ன்ற: nr or ndr. ழ has one right sound (zh). A rule is [letters, what it becomes,
    the colour the last letter must have, if the letters alone do not tell]. */
 const signs=(a,b)=>`((?:[${a}]|)${b}?)(?![${a}\u0ccd\u094d])`,KS=signs('\u0cbe-\u0cc8\u0cca-\u0ccc\u0cd5\u0cd6','\u0c82'),DS=signs('\u093e-\u094c','\u0902'),EV='(aa|ee|oo|ai|au|[aeiou])';
 const VARY={
-  kan:[['ಶ'+KS,'ಸ$1'],['ಟ್ರ'+KS,'ತ್ತ$1'],['ನ್ರ'+KS,'ನ್ಡ್ರ$1','r'],['ಯ(್|[\u0cbe-\u0cc8\u0cca-\u0ccc\u0cd5\u0cd6]*ಂ?)','ಳ$1','zh']],
-  dev:[['श'+DS,'स$1'],['ट्र'+DS,'त्त$1'],['न्[रऱ]'+DS,'न्ड्र$1','r'],['ऴ(्|[\u093e-\u094c]*ं?)','ळ$1','zh']],
-  simp:[['s'+EV,'sh$1'],['tr'+EV,'tth$1'],['nr'+EV,'ndr$1','r'],['zh'+EV+'?','l$1','zh']]};
+  kan:[['ಶ'+KS,'ಸ$1'],['ಟ್ರ'+KS,'ತ್ತ$1'],['ನ್ರ'+KS,'ನ್ಡ್ರ$1','r']],
+  dev:[['श'+DS,'स$1'],['ट्र'+DS,'त्त$1'],['न्[रऱ]'+DS,'न्ड्र$1','r']],
+  simp:[['s'+EV,'sh$1'],['tr'+EV,'tth$1'],['nr'+EV,'ndr$1','r']]};
 for(const k in VARY)VARY[k]=VARY[k].map(([a,b,c])=>[new RegExp(a,'g'),b,c]);
 const vary=html=>{const t=document.createElement('template'),sib={};t.innerHTML=html;
   for(const k in VARY)t.content.querySelectorAll(`.blk.${k}>p:not(.lbl)`).forEach((p,pi)=>{
@@ -253,7 +253,7 @@ function shell(d){
   $('quick').innerHTML=chosen?picks()+'<button class="pill" id="showBtn" aria-haspopup="dialog">Show ▾</button>':F.quick.map(([k,l])=>`<button class="pill" data-k="${k}">${l}</button>`).join('');
   $('quick').classList.toggle('picks',!!chosen);
   /* the hyphens come first: one button, on or off, for every text that has split lines */
-  $('pickd').innerHTML=`<div class="dh1"><b>Show</b><button class="pill" data-close>Done</button></div><div class="dp">${d.hy?`<h3>In the split lines</h3><div class="seg"><button class="pill" data-hy>- Hyphens</button></div><p>Hyphen: parts of one word, said together with no pause. Turn it off to see a space there instead.</p>${chosen?'<p class="nosp"><b>No split lines are showing now.</b> Choose a language under Top to see them.</p>':''}`:''}${chosen&&tamil?`<h3>Other ways to say it</h3><div class="seg"><button class="pill" data-va>( ) Other sound</button></div><p>Some Tamil letters are said in more than one way. The other way is in small letters after the syllable: ಶಿ (ಸಿ), ಟ್ರಿ (ತ್ತಿ), ನ್ರಿ (ನ್ಡ್ರಿ), ಯಿ (ಳಿ). Say one of the two, never both; follow your teacher.</p>`:''}${checks}</div>`;
+  $('pickd').innerHTML=`<div class="dh1"><b>Show</b><button class="pill" data-close>Done</button></div><div class="dp">${d.hy?`<h3>In the split lines</h3><div class="seg"><button class="pill" data-hy>- Hyphens</button></div><p>Hyphen: parts of one word, said together with no pause. Turn it off to see a space there instead.</p>${chosen?'<p class="nosp"><b>No split lines are showing now.</b> Choose a language under Top to see them.</p>':''}`:''}${chosen&&tamil?`<h3>Other ways to say it</h3><div class="seg"><button class="pill" data-va>( ) Other sound</button></div><p>Some Tamil letters are said in more than one way. The other way is in small letters after the syllable: ಶಿ (ಸಿ), ಟ್ರಿ (ತ್ತಿ), ನ್ರಿ (ನ್ಡ್ರಿ). Say one of the two, never both; follow your teacher.</p>`:''}${checks}</div>`;
   
   const w=Object.values(WORKS).find(w=>w.docs.some(x=>x[0]===cur.id));
   const b=F.base?F.base.map(k=>F.groups.flatMap(g=>g[1]).find(x=>x[0]===k)):[];
