@@ -78,20 +78,20 @@ const words=(D,a,b,end,sm)=>{const T=A.spans(A.tithi,30,a,b),N=A.spans(A.nak,27,
 const RV='ಶ್ರಾದ್ಧಪ್ರತಿನಿಧಿ ತಿಲತರ್ಪಣಂ ಅದ್ಯ ಕರಿಷ್ಯೇ';
 const SN=['Mesha (Chithirai)','Vrishabha (Vaikasi)','Mithuna (Aani)','Kataka (Aadi), start of Dakshinayana','Simha (Avani)','Kanya (Purattasi)','Tula (Aippasi)','Vrischika (Karthikai)','Dhanus (Margazhi)','Makara (Thai), start of Uttarayana','Kumbha (Maasi)','Meena (Panguni)'];
 const SK='ಮೇಷ ವೃಷಭ ಮಿಥುನ ಕಟಕ ಸಿಂಹ ಕನ್ಯಾ ತುಲಾ ವೃಶ್ಚಿಕ ಚಾಪ ಮಕರ ಕುಂಭ ಮೀನ'.split(' ');
-const TARP=[['darsha','Amavasya (darsha shraddham)','ದರ್ಶ ಶ್ರಾದ್ಧ',['amavasya'],()=>'ಅಮಾವಾಸ್ಯಾಪುಣ್ಯಕಾಲೇ ದರ್ಶಶ್ರಾದ್ಧಂ ತಿಲತರ್ಪಣರೂಪೇಣ ಅದ್ಯ ಕರಿಷ್ಯೇ'],
- ['sankramana','Sankramana, the sun enters a new sign','ಸಂಕ್ರಮಣ',SN.map((_,i)=>'sankr '+(i+1)),D=>(sign(D)===10?'ಉತ್ತರಾಯಣಪುಣ್ಯಕಾಲೇ ':sign(D)===4?'ದಕ್ಷಿಣಾಯನಪುಣ್ಯಕಾಲೇ ':'')+SK[sign(D)-1]+'ಸಂಕ್ರಮಣಪುಣ್ಯಕಾಲ'+RV],
- ['mahalaya','Mahalaya, in the dark half of Bhadrapada','ಮಹಾಲಯ',['mahapaksha'],D=>{const n=nk(D.apar),t=mahaTithi(D);return(n===2?'ಮಹಾಭರಣೀಪುಣ್ಯಕಾಲೇ ':t===22?'ಮಧ್ಯಾಷ್ಟಮೀಪುಣ್ಯಕಾಲೇ ':t===27&&n===10?'ಗಜಚ್ಛಾಯಾಪುಣ್ಯಕಾಲೇ ':t===29?'ಮಹಾಲಯಾಮಾವಾಸ್ಯಾಪುಣ್ಯಕಾಲೇ ':'')+'ಸಕೃನ್ಮಹಾಲಯಶ್ರಾದ್ಧಂ ತಿಲತರ್ಪಣರೂಪೇಣ ಅದ್ಯ ಕರಿಷ್ಯೇ'}],
+const TARP=[['darsha','Amavasya (darsha shraddham)','ದರ್ಶ ಶ್ರಾದ್ಧ',['amavasya'],()=>'ದರ್ಶಶ್ರಾದ್ಧಂ ತಿಲತರ್ಪಣರೂಪೇಣ ಕರಿಷ್ಯೇ'],
+ ['sankramana','Sankramana, the sun enters a new sign','ಸಂಕ್ರಮಣ',SN.map((_,i)=>'sankr '+(i+1)),D=>sign(D)===10?'ಉತ್ತರಾಯಣಪುಣ್ಯಕಾಲೇ ಮಕರಸಂಕ್ರಮಣಶ್ರಾದ್ಧಂ ತಿಲತರ್ಪಣರೂಪೇಣ ಕರಿಷ್ಯೇ':sign(D)===4?'ದಕ್ಷಿಣಾಯನಪುಣ್ಯಕಾಲೇ ಕಟಕಸಂಕ್ರಮಣಪುಣ್ಯಕಾಲಶ್ರಾದ್ಧಂ ತಿಲತರ್ಪಣರೂಪೇಣ ಕರಿಷ್ಯೇ':SK[sign(D)-1]+'ಸಂಕ್ರಮಣಪುಣ್ಯಕಾಲೇ '+SK[sign(D)-1]+'ಸಂಕ್ರಮಣಶ್ರಾದ್ಧಂ ತಿಲತರ್ಪಣರೂಪೇಣ ಕರಿಷ್ಯೇ'],
+ ['mahalaya','Mahalaya, in the dark half of Bhadrapada','ಮಹಾಲಯ',['mahapaksha'],D=>{const n=nk(D.apar),t=mahaTithi(D);return(D.saura===6?'ಕನ್ಯಾಗತೇ ಸವಿತರಿ ':'')+'ಆಷಾಢ್ಯಾದಿಪಂಚಮಹಾಪರಪಕ್ಷೇ '+(n===2?'ಮಹಾಭರಣೀಪುಣ್ಯಕಾಲೇ ':t===22?'ಮಧ್ಯಾಷ್ಟಮೀಪುಣ್ಯಕಾಲೇ ':t===27&&n===10?'ಗಜಚ್ಛಾಯಾಪುಣ್ಯಕಾಲೇ ':t===29?'ಮಹಾಲಯಾಮಾವಾಸ್ಯಾಪುಣ್ಯಕಾಲೇ ':'')+'ಸಕೃನ್ಮಹಾಲಯಾಖ್ಯಶ್ರಾದ್ಧಂ ತಿಲತರ್ಪಣರೂಪೇಣ ಕರಿಷ್ಯೇ'}],
  ['shraddham','Yearly shraddham at home, with homa','ಪ್ರತ್ಯಾಬ್ದಿಕ ಶ್ರಾದ್ಧ',[],()=>'ಪ್ರತ್ಯಾಬ್ದಿಕಶ್ರಾದ್ಧಂ ಕರಿಷ್ಯೇ'],
- ['ashtaka','Ashtaka, the dark eighth days of winter','ಅಷ್ಟಕಾ',['tithi 9 23 apar','tithi 10 23 apar','tithi 11 23 apar'],()=>'ಅಷ್ಟಕಾಪುಣ್ಯಕಾಲ'+RV],
- ['anvashtaka','Anvashtaka, the day after Ashtaka','ಅನ್ವಷ್ಟಕಾ',['next tithi 9 23 apar','next tithi 10 23 apar','next tithi 11 23 apar'],()=>'ಅನ್ವಷ್ಟಕಾಪುಣ್ಯಕಾಲ'+RV],
- ['surya-grahana','Solar eclipse','ಸೂರ್ಯಗ್ರಹಣ',[],()=>'ಸೂರ್ಯೋಪರಾಗಪುಣ್ಯಕಾಲ'+RV],
- ['chandra-grahana','Lunar eclipse','ಚಂದ್ರಗ್ರಹಣ',[],()=>'ಸೋಮೋಪರಾಗಪುಣ್ಯಕಾಲ'+RV],
+ ['ashtaka','Ashtaka, the dark eighth days of winter','ಅಷ್ಟಕಾ',['tithi 9 23 apar','tithi 10 23 apar','tithi 11 23 apar'],()=>'ಅಷ್ಟಕಾಶ್ರಾದ್ಧಂ ತಿಲತರ್ಪಣರೂಪೇಣ ಕರಿಷ್ಯೇ'],
+ ['anvashtaka','Anvashtaka, the day after Ashtaka','ಅನ್ವಷ್ಟಕಾ',['next tithi 9 23 apar','next tithi 10 23 apar','next tithi 11 23 apar'],()=>'ಅನ್ವಷ್ಟಕಾಶ್ರಾದ್ಧಂ ತಿಲತರ್ಪಣರೂಪೇಣ ಕರಿಷ್ಯೇ'],
+ ['surya-grahana','Solar eclipse','ಸೂರ್ಯಗ್ರಹಣ',[],()=>'ಸೂರ್ಯೋಪರಾಗಪುಣ್ಯಕಾಲೇ ಸೂರ್ಯೋಪರಾಗಶ್ರಾದ್ಧಂ ತಿಲತರ್ಪಣರೂಪೇಣ ಕರಿಷ್ಯೇ'],
+ ['chandra-grahana','Lunar eclipse','ಚಂದ್ರಗ್ರಹಣ',[],()=>'ಸೋಮೋಪರಾಗಪುಣ್ಯಕಾಲೇ ಸೋಮೋಪರಾಗಶ್ರಾದ್ಧಂ ತಿಲತರ್ಪಣರೂಪೇಣ ಕರಿಷ್ಯೇ'],
  ['yugadi','Yugadi days','ಯುಗಾದಿ',['tithi 2 3 apar','tithi 6 28 apar','tithi 8 9 apar','tithi 11 30 apar'],()=>'ಯುಗಾದಿಪುಣ್ಯಕಾಲ'+RV],
  ['manvadi','Manvadi days','ಮನ್ವಾದಿ',['tithi 1 3 apar','tithi 1 15 apar','tithi 3 15 apar','tithi 4 10 apar','tithi 4 15 apar','tithi 5 23 apar','tithi 6 3 apar','tithi 7 9 apar','tithi 8 12 apar','tithi 8 15 apar','tithi 10 11 apar','tithi 11 7 apar','tithi 12 15 apar','tithi 12 30 apar'],()=>'ಮನ್ವಾದಿಪುಣ್ಯಕಾಲ'+RV],
  ['vyatipata','Vyatipata yoga','ವ್ಯತೀಪಾತ',[],()=>'ವ್ಯತೀಪಾತಪುಣ್ಯಕಾಲ'+RV],
  ['vaidhriti','Vaidhriti yoga','ವೈಧೃತಿ',[],()=>'ವೈಧೃತಿಪುಣ್ಯಕಾಲ'+RV],
- ['pareheni-pitru','Day after the father\'s yearly shraddham','ಪರೇಹನಿ, ಪಿತೃ',[],()=>'ಪೂರ್ವೇದ್ಯುಃ ಮಯಾ ಕೃತಪಿತೃಪ್ರತ್ಯಾಬ್ದಿಕಶ್ರಾದ್ಧಾಂಗಂ ತಿಲತರ್ಪಣಂ ಅದ್ಯ ಕರಿಷ್ಯೇ'],
- ['pareheni-matru','Day after the mother\'s yearly shraddham','ಪರೇಹನಿ, ಮಾತೃ',[],()=>'ಪೂರ್ವೇದ್ಯುಃ ಮಯಾ ಕೃತಮಾತೃಪ್ರತ್ಯಾಬ್ದಿಕಶ್ರಾದ್ಧಾಂಗಂ ತಿಲತರ್ಪಣಂ ಅದ್ಯ ಕರಿಷ್ಯೇ']];
+ ['pareheni-pitru','Day after the father\'s yearly shraddham','ಪರೇಹನಿ, ಪಿತೃ',[],()=>'ಪೂರ್ವೇದ್ಯುಃ ಕೃತಪ್ರತ್ಯಾಬ್ದಿಕಶ್ರಾದ್ಧಾಂಗಂ ಅದ್ಯ ಪರೇಽಹನಿತರ್ಪಣಂ ಕರಿಷ್ಯೇ'],
+ ['pareheni-matru','Day after the mother\'s yearly shraddham','ಪರೇಹನಿ, ಮಾತೃ',[],()=>'ಪೂರ್ವೇದ್ಯುಃ ಕೃತಪ್ರತ್ಯಾಬ್ದಿಕಶ್ರಾದ್ಧಾಂಗಂ ಅದ್ಯ ಪರೇಽಹನಿತರ್ಪಣಂ ಕರಿಷ್ಯೇ']];
 const TE='Prathama Dvitiya Tritiya Chaturthi Panchami Shashthi Saptami Ashtami Navami Dashami Ekadashi Dvadashi Trayodashi Chaturdashi'.split(' '),tname=t=>t===14?'Purnima':t===29?'Amavasya':TE[t%15];
 const mahaName=D=>{const t=mahaTithi(D),n=nk(D.apar);return n===2?'Mahabharani':t===22?'Madhyashtami':t===27&&n===10?'Gajacchaya':t===29?'amavasya':tname(t)};
 /* the tarpana days of the coming year in order: [day, id, name]; where an amavasya and a sankramana meet, the sankramana is done */
