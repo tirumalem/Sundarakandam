@@ -25,7 +25,7 @@ from difflib import SequenceMatcher
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from compare import ac_skel, pp_skel
-from convert import (devanagari, double_on_second, english, from_acharya, from_prapatti, full_split, iast, kannada, middle_acharya,
+from convert import (devanagari, double_on_second, english, from_acharya, from_prapatti, full_split, iast, kannada, like_original, middle_acharya,
                      sanskrit_devanagari, sanskrit_english, sanskrit_kannada, tamil_from_sound, tamil_join, tamil_split)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -63,9 +63,9 @@ OR = {'dev': 'अथवा', 'kan': 'ಅಥವಾ', 'tam': 'அல்லது',
 # For each version: the script blocks, and how one piece of its own text (and of the other site's
 # text, for two readings) is drawn in each block, in the Full split ('full') and Middle way ('mid').
 
-def _ac_sound(s, mode):
-    snd = from_acharya(s)
-    return (double_on_second(snd), False) if mode == 'full' else (middle_acharya(snd), True)
+def _ac_sound(s, mode, pp_line):
+    snd = like_original(double_on_second(from_acharya(s)), from_prapatti(pp_line))
+    return (snd, False) if mode == 'full' else (middle_acharya(snd), True)
 
 
 def _pp_sound(s, mode, ac_line):
@@ -85,10 +85,10 @@ VERSIONS = {
         'printed': [('ata', 'தமிழ் (as printed, acharya.org)', 'ac_ta', 'ta')],
         'title': 'acharya.org text',
         'note': ('Each line is one chanting part, as marked with * in the acharya.org text. Full split: the words '
-                 'as acharya.org writes them apart, a doubled sound whole on the second word. Middle way: a doubled sound split across two words is joined '
+                 'as the original and acharya.org write them apart, a doubled sound whole on the second word. Middle way: a doubled sound split across two words is joined '
                  '(green). Take a breath at the end of each line; the small gap is the half-verse. Devanagari, '
                  'Kannada and English are made from the acharya.org letters by fixed rules, so every script says '
-                 'the same sounds. Sample for checking: not yet compared with a printed book. '
+                 'the same sounds; the letter ಶ (ś) and the spaces between words follow the Kannada original. Sample for checking: not yet compared with a printed book. '
                  'தமிழ் (as printed): the acharya.org Tamil book, its own lines, words and * marks, not split.'),
     },
     'prapatti': {
@@ -111,18 +111,19 @@ VERSIONS = {
 }
 
 
-def piece(ver, key, text, ta, mode, ac_line):
-    """Draw a piece of this version's own text in one block and split mode."""
+def piece(ver, key, text, ta, mode, other):
+    """Draw a piece of this version's own text in one block and split mode. other: the same piece in the other
+    site's text (where the words are cut, and for acharya.org the original's ś and word spaces)."""
     if ver == 'acharya':
-        snd, join = _ac_sound(text, mode)
+        snd, join = _ac_sound(text, mode, other)
         return SCRIPT[key](snd, join)
     if key == 'tam':
         if mode == 'mid':
             return tamil_join(ta)
-        snd, _ = _pp_sound(text, mode, ac_line)
+        snd, _ = _pp_sound(text, mode, other)
         t = tamil_split(snd, ta)
         return html.escape(t) if t else tamil_join(ta, join=False)
-    snd, join = _pp_sound(text, mode, ac_line)
+    snd, join = _pp_sound(text, mode, other)
     if mode == 'full':            # the Tamil line above keeps the halves apart, as Tamil is printed
         snd = double_on_second(snd)
     return SCRIPT[key](snd, join)
@@ -134,32 +135,32 @@ def alt_piece(ver, key, text):
         return SCRIPT[key](from_prapatti(text))
     if key == 'tam':
         return html.escape(tamil_from_sound(from_acharya(text)))
-    return SCRIPT[key](double_on_second(from_acharya(text)))
+    return SCRIPT[key](like_original(double_on_second(from_acharya(text)), ''))
 
 
 def line_mode(ver, key, p, k, mode):
     V = VERSIONS[ver]
-    text, ta, ac_line = p[V['src']][k], p['ta'][k], p['ac'][k]
+    text, ta, other = p[V['src']][k], p['ta'][k], p[V['other']][k]
     for v in p.get('variants', []):
         if v['line'] != k + 1:
             continue
-        i, it, ia = text.find(v[V['src']]), ta.find(v['ta']), ac_line.find(v['ac'])
+        i, it, ia = text.find(v[V['src']]), ta.find(v['ta']), other.find(v[V['other']])
         assert i >= 0 and it >= 0 and ia >= 0, (p['n'], key, v)
 
         def cut(s, j, w):
             return [s[:j], w, s[j + len(w):]]
-        # Each of the three parts is split against the same part of the acharya.org line.
-        parts = zip(cut(text, i, v[V['src']]), cut(ta, it, v['ta']), cut(ac_line, ia, v['ac']))
+        # Each of the three parts is split against the same part of the other site's line.
+        parts = zip(cut(text, i, v[V['src']]), cut(ta, it, v['ta']), cut(other, ia, v[V['other']]))
         out = []
-        for n, (tx, tt, ta_ac) in enumerate(parts):
+        for n, (tx, tt, to) in enumerate(parts):
             if not tx.strip():
                 continue
-            h = piece(ver, key, tx.strip(), tt.strip(), mode, ta_ac.strip())
+            h = piece(ver, key, tx.strip(), tt.strip(), mode, to.strip())
             if n == 1:
                 h = f'<span class="alt">{h} <span class="or">{OR[key]}</span> {alt_piece(ver, key, v[V["other"]])}</span>'
             out.append(h)
         return ' '.join(out)
-    return piece(ver, key, text, ta, mode, ac_line)
+    return piece(ver, key, text, ta, mode, other)
 
 
 # ---------- the split lines break where the original breaks ----------
@@ -362,8 +363,9 @@ def taniyan_html(ver, d, t, i):
             rows = [SCRIPT.get(key, kannada)(from_acharya(x)) for x in t['ac']]
         elif ver == 'acharya':
             rows = []
-            for x in t['ac']:
-                f, m = (piece(ver, key, x, '', mode, '') for mode in ('full', 'mid'))
+            pp_l = twin['pp'] if twin and len(twin['pp']) == len(t['ac']) else [''] * len(t['ac'])
+            for x, y in zip(t['ac'], pp_l):
+                f, m = (piece(ver, key, x, '', mode, y) for mode in ('full', 'mid'))
                 rows.append(f if f == m else f'<span class="sf">{f}</span><span class="sm">{m}</span>')
         else:
             ac_all = ' '.join(ac_lines) if ac_lines else None

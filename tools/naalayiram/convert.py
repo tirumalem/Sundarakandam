@@ -23,6 +23,7 @@ Each renderer returns HTML. Colour spans: <span class="zh"> ழ, <span class="r"
 syllable (consonants + vowel sign + ಂ), as in tiruppaavai.html."""
 import html
 import re
+from functools import lru_cache
 
 VOW = ['ai', 'au', 'a', 'ā', 'i', 'ī', 'u', 'ū', 'e', 'ē', 'o', 'ō', 'ṛ', 'ṝ', 'ḹ']
 CON = ['kh', 'gh', 'ch', 'jh', 'ṭh', 'ḍh', 'th', 'dh', 'ph', 'bh',
@@ -516,6 +517,42 @@ def double_on_second(sound):
         if x in 'kctpṭ' and first != ws[i - 1] and any(t in VOW for t in tokens(first)) and ws[i][1:2] != x:
             ws[i - 1], ws[i] = first, x + ws[i]
     return ' '.join(ws)
+
+
+@lru_cache(maxsize=None)                       # each line is drawn in four scripts, twice
+def like_original(ac, pp):
+    """acharya.org's line `ac` with the original's letter for a single ச (ś, s; ch, j) and the original's word spaces (both in
+    sound form, `ac` after double_on_second). acharya.org writes s where the original has ś (sinattu, śinattu) and
+    joins words the original keeps apart (mākaḍal, mā kaḍal). No other letter changes and no space is taken away."""
+    import difflib
+    A, P = _letters(ac), _letters(pp)
+    key = lambda L: [_KEY.get(t, t) for t, _ in L]
+    amap = {}
+    for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, key(A), key(P), autojunk=False).get_opcodes():
+        if op == 'equal':
+            amap.update(zip(range(i1, i2), range(j1, j2)))
+    has_vowel = lambda ts: any(t in VOW for t in ts)
+    out, n = [], 0
+    for w in ac.split():
+        toks, parts, cur = tokens(w), [], []
+        for k, t in enumerate(toks):
+            if t not in VOW and t not in CON:
+                cur.append(t)
+                continue
+            j = amap.get(n)
+            if cur and j and P[j][1] and amap.get(n - 1) == j - 1 and has_vowel(cur) and has_vowel(toks[k:]) \
+                    and not (t in VOW and cur[-1:] == cur[-2:-1]):     # not inside a doubled letter: ponn āl
+                parts.append(''.join(cur))
+                cur = []
+            lone = t in ('s', 'ś') or t == 'c' and 'c' not in (toks[k - 1] if k else '', *toks[k + 1:k + 2])
+            if lone:
+                o = P[j][0] if j is not None else ''
+                before = j and n and A[n - 1][0] == P[j - 1][0]         # iḷañ jiṅgam, but āśagam śeyyan
+                t = o if o in ('s', 'ś') or t != 'c' and o in ('c', 'j') and before else 'c' if t == 'c' else 'ś'
+            cur.append(t)
+            n += 1
+        out += parts + [''.join(cur)]
+    return ' '.join(out)
 
 
 def tamil_split(sound, ta):

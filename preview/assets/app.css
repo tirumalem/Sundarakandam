@@ -119,6 +119,8 @@ main.in{padding-top:8px;min-height:70vh}
 .rep{color:var(--red);font-weight:700;margin-right:.25em}.star{color:var(--soft);margin-left:.2em}.end,.vend{white-space:nowrap}
 .sp{color:var(--soft);font-weight:400;padding:0 .04em}.alt{color:var(--alt)}.alt .or{font-size:.8em;font-weight:600}
 .zh{color:var(--zh);font-weight:700}.r{color:var(--r);font-weight:700}.j{color:var(--j);font-weight:700}
+/* the other way a Tamil sound is said, in parentheses */
+.va{color:var(--soft);font-weight:400;font-size:.72em}.no-va .va,.no-va .vk{display:none}
 .plain .zh,.plain .r,.plain .j{color:inherit;font-weight:inherit}.plain .key .c{display:none}
 body:not(.lay) .inter,.lay .wv{display:none!important}
 .lg{display:flex;flex-wrap:wrap;gap:12px 34px;margin-bottom:14px}.lg.hv{margin-bottom:28px}.lg .pd{display:inline}
