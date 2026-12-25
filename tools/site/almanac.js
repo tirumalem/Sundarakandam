@@ -1,6 +1,6 @@
 /* The almanac behind the festival and tarpana dates and their sankalpa: sunrise, tithi, nakshatra, months, year.
    Tithi, nakshatra and sankranti follow the Vakya reckoning, as in the calendar used for the 41-day sankalpam (moon's equation 5 deg 1',
-   sun's 2 deg 9', apparent solar time). Its three standing corrections were fitted to the 82 times printed there, and
+   sun's 2 deg 9', apparent solar time). Its few standing corrections were fitted to the 800 times printed in that calendar from April 2026 to May 2027, and
    tools/site/almanac_test.js checks it against them and against a printed Srivaishnava festival chart. Sunrise is astronomical. */
 const ALM=(()=>{
 const R=Math.PI/180,sin=d=>Math.sin(d*R),cos=d=>Math.cos(d*R),mod=(a,n=360)=>((a%n)+n)%n;
@@ -13,8 +13,9 @@ const eot=t=>mod(280.46646+36000.76983*T(t)-0.0057-ra(t)+180)-180;
 /* the Vakya sun and moon: mean place less the equation, sidereal; days of Ujjain from the start of the Kali age */
 const EP=-1132959,YR=365+279457/1080000,MO=27+4644439/14438334,CR=EP-1955880000*YR,AY=1577917828000/(4320000000-387),AM=1577917828/(57753336-488199);
 const uj=t=>t/864e5+719163+75.7683/360+eot(t)/360,pos=(u,p)=>360*mod((u-CR)/p,1);
-const rasi=t=>{const u=uj(t);return mod(pos(u,YR)+0.1022-Math.asin(sin(pos(u,AY))*13.5/360)/R)/30};
-const chandra=t=>{const u=uj(t);return mod(pos(u,MO)-0.3981-Math.asin(sin(pos(u,AM)+2.6685)*31.5/360)/R)};
+const eqs=u=>Math.asin(sin(pos(u,AY)-0.9088)*13.547/360)/R;   // the sun's equation; a twentieth of it moves the moon too
+const rasi=t=>{const u=uj(t);return mod(pos(u,YR)+0.1408-eqs(u))/30};
+const chandra=t=>{const u=uj(t);return mod(pos(u,MO)-0.4052-Math.asin(sin(pos(u,AM)+2.803)*31.3374/360)/R-eqs(u)*0.0495)};
 const tithi=t=>mod(chandra(t)-rasi(t)*30)/12,nak=t=>chandra(t)*27/360;
 /* local time: midnight of a date (y, m 1-12, d) at a place, in milliseconds UTC */
 const off={};const local=(t,p)=>{const f=off[p.tz]??=new Intl.DateTimeFormat('en-US',{timeZone:p.tz,hourCycle:'h23',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric',second:'numeric'});
