@@ -49,12 +49,13 @@ ${F.map((x,i)=>{const r=UT.REL[x.rel],o=r&&r[3];return `<div class="one"><h3>${r
 <h3>How it is said</h3><div class="say vow"><p>${UT.kamya()}</p></div>`}
 function veda(){$('veda').innerHTML=`<h2>Veda and stage of life</h2><p>For the Avani Avittam page.</p><div class="form">${pick('self','veda','Veda',[['','Yajur Veda'],['rig','Rig Veda'],['sama','Sama Veda']])}${pick('self','stage','I am',[['','A householder'],['b','A brahmachari'],['n','Doing my first upakarma']])}</div><a class="go" href="utsava.html#upakarma">Avani Avittam</a>`}
 /* ---- the ancestors ---- */
-const MON=[['','Choose'],...UT.MONTHS.map((x,i)=>[i+1,x])],TITHI=[['','Choose'],...[...Array(30)].map((_,i)=>[i+1,i===14||i===29?UT.tname(i):(i<15?'Shukla ':'Krishna ')+UT.tname(i)])];
+const year=(w,l)=>{const Y=UT.yearly(at('names'),w);return pick('names',Y.key,`${l}: ${Y.solar?'solar':'lunar'} month`,[['','Choose'],...Y.months.map((x,i)=>[i+1,x])])+pick('names',w+'t',`${l}: tithi`,TITHI)};
+const TITHI=[['','Choose'],...[...Array(30)].map((_,i)=>[i+1,i===14||i===29?UT.tname(i):(i<15?'Shukla ':'Krishna ')+UT.tname(i)])];
 function names(){const N=at('names'),L=UT.asked(N),of=k=>L.filter(([x])=>k.includes(x)).map(([k,l])=>text('names',k,l)).join('');
  $('names').innerHTML=`<h2>Names for tarpanam and shraddham</h2><p>Type them as you say them. Lines without a name are left blank on the pages.</p>
 <h3>Father's side</h3>${tick('ma','My mother is living')}<div class="form">${of(['g','f1','f2','f3','m1','m2','m3','m4'])}</div>${N.ma?'<p class="small">A living mother is not named, so her name is not asked for. The three women before her are.</p>':''}
 <h3>Mother's father's side</h3>${tick('mf','My mother\'s father is living')}${N.mf?'<p class="small">Tarpanam is not done for this side while he is living, so no names are asked for.</p>':`${tick('mm','My mother\'s mother is living')}<div class="form">${of(['mg','a1','a2','a3','b1','b2','b3','b4'])}</div>`}
-<h3>Yearly shraddham</h3><div class="form">${pick('names','yfm','Father: solar month',MON)}${pick('names','yft','Father: tithi',TITHI)}${N.ma?'':pick('names','ymm','Mother: solar month',MON)+pick('names','ymt','Mother: tithi',TITHI)}</div><p><a href="utsava.html#tarpanam/shraddham">If you know only the date, the shraddham page finds the month and tithi</a></p>`}
+<h3 id="yearly">Yearly shraddham</h3><div class="form">${pick('names','ycount','Count the month by',[['','Lunar month (chandramana)'],['s','Solar month (sauramana)']])}</div><div class="form">${year('yf','Father')}${N.ma?'':year('ym','Mother')}</div><p><a href="utsava.html#tarpanam/shraddham">If you know only the date, the shraddham page finds the month and tithi</a></p>`}
 const all=()=>{place();family();veda();names();script()};
 /* draw a part again and put the reader back where they were */
 const again=(...f)=>{const a=document.activeElement,q=a&&(a.id?'#'+a.id:['k','m','f'].filter(x=>a.dataset&&a.dataset[x]!=null).map(x=>`[data-${x}="${a.dataset[x]}"]`).join(''));f.forEach(x=>x());script();if(q)document.querySelector(q)?.focus({preventScroll:true})};

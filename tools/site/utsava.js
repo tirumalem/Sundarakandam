@@ -43,8 +43,8 @@ const RULES={
   'dhanus-ekadashi':(L,i)=>L[i].saura===9&&eka(L,i,10),
   varalakshmi:(L,i)=>{if(L[i].wd!==5)return false;for(let j=i;j<i+7;j++)if(RULES.tithi(L,j,[5,15,'up']))return true;return false},
   jayanti:(L,i)=>RULES.tithi(L,i,[5,23,'prad']),
-  /* a yearly shraddham: the tithi in the afternoon, in the solar month; when it misses the afternoon of both days, the day it begins */
-  yearly:(L,i,[m,t])=>{const D=L[i];if(D.saura!==+m)return false;t=t-1;return afternoon(L,i,t)||ti(D.up+(D.down-D.up)*.8)===(t+29)%30&&ti(L[i+1].up+(L[i+1].down-L[i+1].up)*.6)===(t+1)%30},
+  /* a yearly shraddham: the tithi in the afternoon, in the solar month, or with l in the lunar month (an extra month is left out); when it misses the afternoon of both days, the day it begins */
+  yearly:(L,i,[m,t,by])=>{const D=L[i];t=t-1;if(by==='l'){const M=monthOf(D,t);if(M.m!==+m||M.extra)return false}else if(D.saura!==+m)return false;return afternoon(L,i,t)||ti(D.up+(D.down-D.up)*.8)===(t+29)%30&&ti(L[i+1].up+(L[i+1].down-L[i+1].up)*.6)===(t+1)%30},
   /* the fortnight of Mahalaya: the dark half of Bhadrapada by the tithi of the afternoon */
   mahapaksha:(L,i)=>{const t=L[i].at.apar;if(t<15)return false;const M=monthOf(L[i],t);return M.m===6&&!M.extra},
   amavasya:(L,i)=>afternoon(L,i,29),
@@ -151,6 +151,9 @@ const birthdays=(star,kind,m,from,p,years=1)=>{const o=[],r=kind==='l'?'lstar':'
   for(let i=0;i<years+1&&o.length<years;i++){const L=dates(`${r} ${m} ${star+1} last`,D,p),F=dates(`${r} ${m} ${star+1}`,D,p);
     for(const x of L)if(!o.some(y=>Math.abs(y.t0-x.t0)<200*864e5)&&o.length<years){x.first=F.find(y=>{const g=(x.t0-y.t0)/864e5;return g>20&&g<33});o.push(x)}
     D=A.plus(D,365)}return o};
+const LE='Chaitra Vaishakha Jyeshtha Ashadha Shravana Bhadrapada Ashvayuja Kartika Margashirsha Pushya Magha Phalguna'.split(' ');
+/* the yearly shraddham of the father (yf) or mother (ym): by the lunar month unless Settings say solar. key: where its month is kept */
+const yearly=(N,w)=>{const solar=N.ycount==='s',key=w+(solar?'m':'l'),m=N[key],t=N[w+'t'];return{solar,key,m,t,months:solar?SN.map(x=>x.split(',')[0]):LE.map((x,i)=>`${x} (${LM[i]})`),rule:m&&t?`yearly ${m} ${t}${solar?'':' l'}`:''}};
 const BDAY=()=>read('ct-bday',[]);
 /* where a person was born: a town of cities.js as {name,lat,lon,tz}, or the key of a wide area */
 const birthplace=x=>x.p?.tz?x.p:A.PLACES[x.p]||place();
@@ -160,5 +163,5 @@ const nextBday=(x,years=1,from)=>{const p=place(),b=born(x),f=from||today(p);ret
 const NAMES=[['g','Your gotra'],['f1','Father'],['f2','Father\'s father'],['f3','Father\'s grandfather'],['m1','Mother'],['m2','Father\'s mother'],['m3','Father\'s grandmother'],['m4','Father\'s great-grandmother'],['mg','Mother\'s father\'s gotra'],['a1','Mother\'s father'],['a2','His father'],['a3','His grandfather'],['b1','Mother\'s mother'],['b2','Mother\'s father\'s mother'],['b3','His grandmother'],['b4','His great-grandmother']];
 /* a living mother (or her mother) is not named, so she is not asked for; the generation before takes her place */
 const asked=N=>NAMES.filter(([k])=>N.ma?k!=='m1':k!=='m4').filter(([k])=>N.mm?k!=='b1':k!=='b4').filter(([k])=>!N.mf||!/^(mg|a|b)/.test(k));
-return{A,mahaName,tname,tithiAt:ti,MONTHS:SN.map(x=>x.split(',')[0]),sign,now,dates,today,words,TARP,tarpDays,STARS,SN,show,clock,covers,place,options,land,kala,kamya,filled,self,signs,RE,NE,REL,NAMES,asked,esc,typed,read,born,birthplace,nextBday,BDAY,NK,RA,LM,drik,birth}})();
+return{A,mahaName,tname,tithiAt:ti,MONTHS:SN.map(x=>x.split(',')[0]),sign,now,dates,today,words,TARP,tarpDays,STARS,SN,show,clock,covers,place,options,land,kala,kamya,filled,self,signs,RE,NE,REL,NAMES,asked,esc,typed,read,born,birthplace,yearly,nextBday,BDAY,NK,RA,LM,drik,birth}})();
 if(typeof module!=='undefined')module.exports=UT;
