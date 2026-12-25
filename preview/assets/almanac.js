@@ -1,0 +1,50 @@
+/* The almanac behind the festival and tarpana dates and their sankalpa: sunrise, tithi, nakshatra, months, year.
+   Tithi, nakshatra and sankranti follow the Vakya reckoning, as in the calendar used for the 41-day sankalpam (moon's equation 5 deg 1',
+   sun's 2 deg 9', apparent solar time). Its three standing corrections were fitted to the 82 times printed there, and
+   tools/site/almanac_test.js checks it against them and against a printed Srivaishnava festival chart. Sunrise is astronomical. */
+const ALM=(()=>{
+const R=Math.PI/180,sin=d=>Math.sin(d*R),cos=d=>Math.cos(d*R),mod=(a,n=360)=>((a%n)+n)%n;
+const PLACES={in:{name:'India',lat:12.97,lon:77.59,tz:'Asia/Kolkata'},us:{name:'US East',lat:40.5,lon:-74.45,tz:'America/New_York'},uc:{name:'US Central',lat:32.8,lon:-96.8,tz:'America/Chicago'},um:{name:'US Mountain',lat:39.7,lon:-105,tz:'America/Denver'},up:{name:'US Pacific',lat:37.4,lon:-122,tz:'America/Los_Angeles'}};
+const T=t=>((t/864e5+2440587.5)+70/86400-2451545)/36525;   // milliseconds UTC -> centuries
+/* the true sun, for sunrise and the equation of time */
+const sun=t=>{const c=T(t),M=357.52911+35999.05029*c;return mod(280.46646+36000.76983*c+(1.914602-0.004817*c)*sin(M)+0.019993*sin(2*M)+0.000289*sin(3*M)-0.00569)};
+const ra=t=>{const l=sun(t);return mod(Math.atan2(cos(23.436)*sin(l),cos(l))/R)};
+const eot=t=>mod(280.46646+36000.76983*T(t)-0.0057-ra(t)+180)-180;
+/* the Vakya sun and moon: mean place less the equation, sidereal; days of Ujjain from the start of the Kali age */
+const EP=-1132959,YR=365+279457/1080000,MO=27+4644439/14438334,CR=EP-1955880000*YR,AY=1577917828000/(4320000000-387),AM=1577917828/(57753336-488199);
+const uj=t=>t/864e5+719163+75.7683/360+eot(t)/360,pos=(u,p)=>360*mod((u-CR)/p,1);
+const rasi=t=>{const u=uj(t);return mod(pos(u,YR)+0.1022-Math.asin(sin(pos(u,AY))*13.5/360)/R)/30};
+const chandra=t=>{const u=uj(t);return mod(pos(u,MO)-0.3981-Math.asin(sin(pos(u,AM)+2.6685)*31.5/360)/R)};
+const tithi=t=>mod(chandra(t)-rasi(t)*30)/12,nak=t=>chandra(t)*27/360;
+/* local time: midnight of a date (y, m 1-12, d) at a place, in milliseconds UTC */
+const off={};const local=(t,p)=>{const f=off[p.tz]??=new Intl.DateTimeFormat('en-US',{timeZone:p.tz,hourCycle:'h23',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric',second:'numeric'});
+  const o={};for(const x of f.formatToParts(t))o[x.type]=+x.value;return o};
+const midnight=(y,m,d,p)=>{const u=Date.UTC(y,m-1,d);let t=u;for(let i=0;i<2;i++){const o=local(t,p);t+=u-Date.UTC(o.year,o.month-1,o.day,o.hour,o.minute,o.second)}return t};
+/* sunrise and sunset (upper edge, with refraction) of the day that begins at t0 */
+const rise=(t0,p,dir)=>{let t=t0+12*36e5+dir*6*36e5;
+  for(let i=0;i<4;i++){const dec=Math.asin(sin(23.436)*sin(sun(t)))/R,
+    g=mod(280.46061837+360.98564736629*(t/864e5+2440587.5-2451545)),H=Math.acos((sin(-0.833)-sin(p.lat)*sin(dec))/(cos(p.lat)*cos(dec)))/R*dir;
+    let dh=mod(H-(g+p.lon-ra(t))+180)-180;t+=dh/360.98564736629*864e5}
+  return t};
+/* when f (which only grows, and wraps at n) next reaches a whole number after t */
+const next=(f,n,t)=>{const k=Math.floor(f(t)),at=x=>mod(f(x)-k,n);let a=t,b=t;do{a=b;b+=36e5}while(at(b)<1);
+  while(b-a>1e4){const m=(a+b)/2;at(m)<1?a=m:b=m}return b};
+/* the pieces of a day, sunrise to the next sunrise: [[number, from, to], ...] */
+const spans=(f,n,a,b)=>{const o=[];let t=a;while(t<b){const e=next(f,n,t);o.push([Math.floor(f(t)),t,Math.min(e,b),e]);t=e+2e4}return o};
+/* the lunar month at t (amanta): 1 = Chaitra; and whether it is an extra month */
+const lunar=t=>{
+  let a=t-tithi(t)*0.984353*864e5;for(let i=0;i<6;i++){let e=tithi(a);if(e>15)e-=30;a-=e*0.984353*864e5}
+  if(a>t)a-=29.53*864e5;for(let i=0;i<6;i++){let e=tithi(a);if(e>15)e-=30;a-=e*0.984353*864e5}
+  let b=a+29.53*864e5;for(let i=0;i<6;i++){let e=tithi(b);if(e>15)e-=30;b-=e*0.984353*864e5}
+  const r=Math.floor(rasi(a)),q=Math.floor(rasi(b));return{m:(r+1)%12+1,extra:r===q,from:a,to:b}};
+/* a day at a place, with the moments that decide which day a festival falls on */
+const cache={};
+const day=(y,m,d,p)=>{const k=[y,m,d,p.lat,p.lon].join();if(cache[k])return cache[k];const t0=midnight(y,m,d,p),n=new Date(Date.UTC(y,m-1,d+1)),t1=midnight(n.getUTCFullYear(),n.getUTCMonth()+1,n.getUTCDate(),p);
+  const up=rise(t0,p,-1),down=rise(t0,p,1),up2=rise(t1,p,-1),L=down-up;
+  return cache[k]={y,m,d,p,t0,up,down,up2,aruna:up-96*6e4,noon:up+L/2,apar:up+L*.7,prad:down+36*6e4,mid:(down+up2)/2,wd:new Date(Date.UTC(y,m-1,d)).getUTCDay(),
+    saura:Math.floor(rasi(down))+1,saura0:Math.floor(rasi(up))+1}};
+const plus=(D,n)=>{const x=new Date(Date.UTC(D.y,D.m-1,D.d+n));return day(x.getUTCFullYear(),x.getUTCMonth()+1,x.getUTCDate(),D.p)};
+/* the year's name: number in the cycle of sixty. solar: from Mesha; lunar: from Chaitra */
+const year=(D,kind)=>{const c=lunar(D.up),after=kind==='solar'?!(D.m<4||D.m===4&&D.saura===12):!(D.m<=2||D.m<=5&&c.m>=10);return mod((after?D.y:D.y-1)-1987,60)};
+return{PLACES,sun,tithi,nak,rasi,local,midnight,rise,next,spans,lunar,day,plus,year,mod}})();
+if(typeof module!=='undefined')module.exports=ALM;

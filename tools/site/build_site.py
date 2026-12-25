@@ -679,6 +679,51 @@ def nitya(works, prab):
     return out
 
 
+def festivals(works, prab):
+    """data/festivals/festivals.txt as a list for assets/festivals.js, every text and thirumozhi checked."""
+    out = []
+    for n, line in enumerate(read('data/festivals/festivals.txt').splitlines(), 1):
+        if not line or line.startswith('#'):
+            continue
+        k, _, v = line.partition(' ')
+        c = [x.strip() for x in v.split(' | ')]
+        if k == '==':
+            f = dict(id=c[0], name=c[1], kn=c[2], also=[], prep=[], step=[], sank=[], say=[], text=[], out=[], food='', note=[], src=[])
+            out.append(f)
+        elif k in ('rule', 'when', 'why', 'food'): f[k] = v
+        elif k in ('prep', 'step', 'note'): f[k].append(v)
+        elif k in ('also', 'sank', 'say', 'out'):
+            assert len(c) == 2, (n, line)
+            f[k].append(c)
+        elif k == 'mean': f['say'][-1].append(v)
+        elif k == 'text':
+            id, _, dec = c[0].partition(' ~')
+            assert id in works, (n, id)
+            assert not dec or dec in {d[0] for d in prab[id]['dec']}, (n, line)
+            f['text'].append([id, c[1] if len(c) > 1 else '', dec])
+        elif k == 'src':
+            src = {}
+            for a, b in re.findall(r'([BKST])(?: (\d+))?', v):
+                src.setdefault(a, []).extend([b] if b else [])
+            assert set(src.get('B', ['1'])) - {''}, (n, line)
+            f['src'] = list(src.items())
+        else:
+            raise SystemExit(f'festivals.txt line {n}: {line}')
+    assert all(f['step'] and f['why'] and f['when'] and f['src'] and f['sank'] and f['text'] for f in out)
+    assert len({f['id'] for f in out}) == len(out)
+    return out
+
+
+def utsava_page():
+    """utsava.html with the words and the script changer of the parayana page, so that they are written once."""
+    p, page = read('tools/site/parayana.html'), read('tools/site/utsava.html')
+    said = {k: re.search(rf'<template id="{k}">(.*?)</template>', p, re.S).group(1) for k in ('acha', 'prana', 'guru', 'kala')}
+    said['kala'] = re.sub(r'<p class="small">.*?</p>\s*', '', said['kala'], flags=re.S)
+    code = p[p.index('const deva='):p.index('/* the recitation of each sarga')]
+    assert page.count('const SAID={};\n/*SCRIPT*/') == 1
+    write('utsava.html', page.replace('const SAID={};\n/*SCRIPT*/', f'const SAID={js(said)};\n{code}'))
+
+
 def recitation():
     """data/links/sundara-recitation.txt: the address of the series, and one YouTube video for each sarga."""
     lines = read('data/links/sundara-recitation.txt').splitlines()
@@ -850,7 +895,7 @@ def main():
         open(os.path.join(OUT, 'assets/fonts', name), 'wb').write(base64.b64decode(data))
         css.append(re.sub(r'url\([^)]*\)', f'url(fonts/{name})', b))
     write('assets/fonts.css', '\n'.join(css) + '\n')
-    for f in ('app.css', 'common.js', 'reader.js', 'home.js'):
+    for f in ('app.css', 'common.js', 'reader.js', 'home.js', 'almanac.js', 'utsava.js'):
         shutil.copy(os.path.join(HERE, f), os.path.join(OUT, 'assets', f))
     for f in ('index.html', 'read.html', 'parayana.html'):
         if os.path.exists(os.path.join(HERE, f)):
@@ -859,6 +904,8 @@ def main():
         page, (series, rec) = read('tools/site/parayana.html'), recitation()
         assert page.count("const REC=[],REC_ALL='';") == 1
         write('parayana.html', page.replace("const REC=[],REC_ALL='';", f'const REC={js(rec)},REC_ALL={js(series)};'))
+
+    utsava_page()
 
     # the texts on the start page: file, titles, one line about each, group
     start = read('index.html')
@@ -934,6 +981,7 @@ def main():
     for f in sorted(glob.glob(OUT + '/texts/**/*.js', recursive=True)):
         texts.update(open(f, 'rb').read())
     prab = prabandham_map(works, order)
+    write('assets/festivals.js', f'const FEST={js(festivals(works, prab))};\n')
     write('catalog.js', f'const PRAB={js(prab)};\nconst V="{texts.hexdigest()[:8]}";\nconst DOCS={js(DOCS)};\nconst WORKS={js(works)};\nconst COLLECTIONS={js(coll)};\nconst LISTS={js(lists)};\nconst HEADS={js(heads)};\nconst ASHTO={js(ashtottarams(lists["ashtottaram"]["items"]))};\nconst NITYA={js(nitya(works, prab))};\n')
     stamp()
     size = lambda d: sum(os.path.getsize(os.path.join(a, f)) for a, _, fs in os.walk(d) for f in fs)

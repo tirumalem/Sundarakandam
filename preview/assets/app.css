@@ -193,3 +193,4 @@ dialog::backdrop{background:#0003}
 .cp.cp.cp .sh,.cp.cp.cp .dh{margin:8px 0 2px;padding:0;font-size:calc(17px*var(--fs))}
 .svara .cp.cp.cp .orig p,.svara .cp.cp.cp .dev .ln{line-height:1.5}.svara .cp.cp.cp .korig p,.svara .cp.cp.cp .kan .ln{line-height:1.65}.svara .cp.cp.cp .inter .kan .ln{line-height:1.65;padding-bottom:.1em}.svara .cp.cp.cp .kan,.svara .cp.cp.cp .korig{padding-bottom:6px}
 @media print{.cp.cp.cp+.cp{break-before:auto;margin-top:10px}.cp.cp.cp .verse{break-inside:auto}.cp.cp.cp .blk:not(.wm):not(.lm),.cp.cp.cp .row,.cp.cp.cp .lg{break-inside:avoid}.cp.cp.cp .ttl,.cp.cp.cp .sh,.cp.cp.cp .dh{break-after:avoid}}
+#place{font:inherit;min-height:44px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);padding:0 10px}.tarp{margin:14px 0 0}

@@ -13,7 +13,7 @@ const block=(name,ids,num)=>ids.length?`<h2 class="grp">${esc(name)}<small>${ids
 const sankalpam=()=>{const d=parayana(),pill=(h,l,c='')=>`<a class="pill${c}" href="parayana.html${h}">${l}</a>`;
   return `<h2 class="grp">Sankalpam by date<small>41 days, December 13, 2026 to January 22, 2027</small></h2><ul class="list one"><li><a href="parayana.html${d?'':'#schedule'}"><b>ಸುಂದರಕಾಂಡ ಪಾರಾಯಣ ಸಂಕಲ್ಪ</b><strong>Sundara Kandam 41-day parayana sankalpam</strong><em>The full sankalpam for each day, with its tithi, nakshatra and sargas.</em></a><div class="vers">${d?pill('#day-'+d.n,`Today, day ${d.n}`,' solid'):''}${pill('#schedule','All 41 dates')}${pill('#shlokas','Opening and closing shlokas')}</div></li></ul>`};
 /* the views after "All texts": the stotras by category come right after the Sundara Kandam */
-const VIEWS=[COLLECTIONS[0],['nitya','Nityanusandhanam'],['stotras','Stotras'],['vedic','Vedic texts'],['ashtottaram','Ashtottarams'],...COLLECTIONS.slice(1)];
+const VIEWS=[COLLECTIONS[0],['nitya','Nityanusandhanam'],['festivals','Festivals'],['tarpanam','Tarpanam'],['stotras','Stotras'],['vedic','Vedic texts'],['ashtottaram','Ashtottarams'],...COLLECTIONS.slice(1)];
 /* the categories with a view of their own */
 const OWN={vedic:1,ashtottaram:1};
 const cards=ks=>`<div class="cats">${ks.map(k=>`<a href="${OWN[k]?'#'+k:'#stotras/'+k}"><b>${esc(LISTS[k].name)}</b><span>${LISTS[k].items.length} ${LISTS[k].items.length===1?'text':'texts'}</span></a>`).join('')}</div>`;
@@ -25,7 +25,7 @@ const ashto=()=>{const pdf=u=>u.startsWith('http');
    +ASHTO.map(([g,rows])=>`<h2 class="grp">${esc(g)}<small>${texts(rows.reduce((n,r)=>n+r[3].length,0))}</small></h2><ul class="list ash">${rows.map(([h,kn,en,t])=>`<li><div class="who"><b>${esc(h)} · ${esc(kn)}</b><strong>${esc(en)}</strong></div><div class="vers">${t.map(pill).join('')}</div></li>`).join('')}</ul>`).join('')};
 const upTo='<a class="pill up" href="#stotras">← All categories</a>';
 /* "All texts" is one card for each collection: the lists themselves are a tap further */
-const overview=()=>`<h2 class="grp">Collections</h2><div class="cats">${VIEWS.map(([k,l])=>`<a href="#${k}"><b>${esc(l)}</b><span>${k==='stotras'?`${HEADS.flatMap(h=>h[1]).length} categories`:`${k==='nitya'?NITYA.ten.length:OWN[k]?LISTS[k].items.length:COLLECTIONS.find(c=>c[0]===k)[2].length} texts`}</span></a>`).join('')}</div>`;
+const overview=()=>`<h2 class="grp">Collections</h2><div class="cats">${VIEWS.map(([k,l])=>`<a href="#${k}"><b>${esc(l)}</b><span>${k==='stotras'?`${HEADS.flatMap(h=>h[1]).length} categories`:k==='festivals'?`${FEST.length} with steps and sankalpam`:k==='tarpanam'?'Steps and sankalpam by day':`${k==='nitya'?NITYA.ten.length:OWN[k]?LISTS[k].items.length:COLLECTIONS.find(c=>c[0]===k)[2].length} texts`}</span></a>`).join('')}</div>`;
 /* Divya Prabandham: its start page, one thousand, one Aazhvaar, or the decads of one long work */
 const PW=Object.keys(PRAB),THOUSANDS=[...new Set(PW.map(i=>WORKS[i].sec))];
 /* each Aazhvaar in the traditional order, with the category of stotras on them */
@@ -65,15 +65,15 @@ const TABS=[['','The 4,000'],['azhvaars','By Aazhvaar'],['related','Related text
 const tabs=k=>`<div class="vers tabs" role="group" aria-label="Divya Prabandham">${TABS.map(([t,l])=>`<a class="pill${t===k?' solid':''}"${t===k?' aria-current="true"':''} href="#prabandham${t?'/'+t:''}">${l}</a>`).join('')}</div>`;
 const pStart=()=>tabs('')+`<form class="goto" id="goto"><label for="pn">Go to pāsuram</label><input id="pn" type="text" autocomplete="off" required placeholder="474 or 1.2.1"><button class="pill solid">Go</button></form><p class="gnote">The number in acharya.org, prapatti.com, Project Madurai or the 4,000. A name helps: Thiruppaavai 24.</p><div id="pnres" role="status"></div>
 <div class="cats four">${THOUSANDS.map((s,i)=>{const ids=PW.filter(x=>WORKS[x].sec===s);return dcard(`#prabandham/${i+1}`,s.split(' · ')[1],`${NTH[i]} · ${nos(ids)}`)}).join('')}</div>${THOUSANDS.map(thousand).join('')}`;
-/* the daily recitation, in order, for the Thenkalai or the Vadakalai; the one last chosen opens first */
-const KAL=[['ten','Thenkalai'],['vad','Vadakalai']];
+/* the daily recitation, in order, for the Vadakalai or the Thenkalai; the one last chosen opens first */
+const KAL=[['vad','Vadakalai'],['ten','Thenkalai']];
 // the version that has the taniyans: the pages with word meanings begin at the first pāsuram
 const sung=id=>{const v=verOf(id);return v.includes('.')?v:(WORKS[id].docs.find(d=>d[0].includes('.'))||[v])[0]};
 const nrow=([id,name,part,decs,url],i)=>{const n=i?i+'. ':'',w=WORKS[id];
   if(!w)return `<li><a href="${esc(url)}" target="_blank" rel="noopener"><strong>${n}${esc(name)}</strong><em>Not on this site yet: opens koyil.org ↗</em></a></li>`;
   const p=PRAB[id],v=p?sung(id):w.docs[0][0],dec=x=>p.dec.find(d=>d[0]===x);
   return `<li><${decs.length?'div class="who"':`a href="read.html#${v}${part?'/'+part:''}"`}><b>${esc(w.h)}${w.kn&&w.kn!==w.h?' · '+esc(w.kn):''}</b><strong>${n}${esc(name||w.en)}</strong><em>${esc(decs.length?`${decs.length} ${decs.length===1?'thirumozhi':'thirumozhis'}, in order`:w.what)}</em></${decs.length?'div':'a'}>${decs.length?`<div class="vers">${decs.map(x=>`<a class="pill" href="read.html#${v}/${partOf(id,dec(x))}/d${x}">${x} ${esc(dec(x)[3])}</a>`).join('')}</div>`:''}</li>`};
-const nitya=k=>{k=NITYA[k]&&k!=='plus'?k:store.get('ct-kalai','ten');store.set('ct-kalai',k);
+const nitya=k=>{k=NITYA[k]&&k!=='plus'?k:store.get('ct-kalai','vad');store.set('ct-kalai',k);
   return `<div class="vers tabs" role="group" aria-label="Nityanusandhanam">${KAL.map(([t,l])=>`<a class="pill${t===k?' solid':''}"${t===k?' aria-current="true"':''} href="#nitya/${t}">${l}</a>`).join('')}</div><h2 class="grp">Nityanusandhanam, ${KAL.find(x=>x[0]===k)[1]}<small>daily recitation, in order</small></h2><p class="gnote">Say the taniyans of each work before it; they stand at the top of its page (for Periyaazhvaar Thirumozhi and Thiruvaaymozhi, at the top of Paththu 1). Pages with word meanings are under Version, where a work has them. The set and its order differ from place to place: follow your acharya and elders. In the anadhyayana days the Divya Prabandham is not recited.</p><ul class="list one">${NITYA[k].map((r,i)=>nrow(r,i+1)).join('')}</ul>`
    +(k==='ten'?`<h2 class="grp">Added in some books</h2><ul class="list one">${NITYA.plus.map(r=>nrow(r,0)).join('')}</ul><p class="gnote">Also Jnaana Saaram, Prameya Saaram, Saptha Kaadhai and Iyal Saaththu, which are not on this site yet.</p><p class="gnote">Order: <a href="https://divyaprabandham.koyil.org/index.php/2020/06/nithyanusandhanam/" target="_blank" rel="noopener">koyil.org</a>. Additions: the Thenkalai book of T.C.A. Venkatesan.</p>`:`<p class="gnote">Order: the Vadakalai book of T.C.A. Venkatesan, which also has pāsurams for the Lord's bath (Thirumanjana Paasurangal) after Neeraattam. The thirumozhis of Koyil Thiruvaaymozhi are those listed by <a href="https://divyaprabandham.koyil.org/index.php/2020/05/koyil-thiruvaimozhi-simple/" target="_blank" rel="noopener">koyil.org</a>.</p>`)};
 const pAzh=()=>tabs('azhvaars')+`<h2 class="grp">By Aazhvaar</h2><div class="cats">${AZH.map(([a,l])=>{const ids=by_(a);return dcard(`#prabandham/${l}`,a,`${texts(ids.length)} · ${ids.reduce((n,i)=>n+PRAB[i].nos[1]-PRAB[i].nos[0]+1,0).toLocaleString('en')} ${ids.length===1&&PRAB[ids[0]].nos[0]===PRAB[ids[0]].nos[1]?'pāsuram':'pāsurams'}`)}).join('')}</div>`;
@@ -94,15 +94,27 @@ $('colls').innerHTML=[['all','All texts'],...VIEWS].map(([k,l])=>`<button class=
 /* "19.5", "sarga 19" or "19 5" goes straight to the Sundara Kandam */
 const direct=q=>{const m=/^(?:sundara\S*\s*)?(?:sarga\s*)?(\d+)(?:[\s.:,/]+(\d+))?$/i.exec(q);if(!m)return'';const p=DOCS.sundarakandam.parts[m[1]-1];if(!p||(m[2]&&(+m[2]<1||+m[2]>p[1])))return'';
   return `<ul class="list"><li><a href="read.html#sundarakandam/${+m[1]}${m[2]?'/'+ +m[2]:''}"><b>सुन्दरकाण्डम् · ಸುಂದರಕಾಂಡಮ್</b><strong>Sundara Kandam, Sarga ${+m[1]}${m[2]?', verse '+ +m[2]:''}</strong><em>${p[1]} verses in this sarga</em></a></li></ul>`};
+/* festivals and tarpana days, the next one first, for the place chosen (utsava.js) */
+const placeOf=()=>{const k=store.get('ct-place','');return UT.A.PLACES[k]?k:UT.guess()},P=()=>UT.A.PLACES[placeOf()];
+const placeBox=()=>`<p class="gnote"><label>Dates for <select id="place">${Object.entries(UT.A.PLACES).map(([k,p])=>`<option value="${k}"${k===placeOf()?' selected':''}>${esc(p.name)}</option>`).join('')}</select></label></p>`;
+const until=(D,now)=>{const n=Math.round((Date.UTC(D.y,D.m-1,D.d)-Date.UTC(now.y,now.m-1,now.d))/864e5);return n?n===1?'tomorrow':n<60?`in ${n} days`:'':'today'};
+const when=(D,now)=>{const u=until(D,now);return `<strong>${UT.show(D,{weekday:'short',month:'short',day:'numeric',...(D.y===now.y?{}:{year:'numeric'})})}${u?` · ${u}`:''}</strong>`};
+const utsava=()=>{const now=UT.today(P()),L=FEST.map(f=>[UT.dates(f.rule,now,P())[0],f]),on=FEST.map(f=>[UT.now(f,now,P()),f]).filter(x=>x[0]);
+  const row=([D,f])=>`<li><a href="utsava.html#${f.id}"><b>${esc(f.name)}</b>${D?when(D,now):'<strong>Through the year</strong>'}<em>${esc(f.kn)}</em></a></li>`;
+  return `<h2 class="grp">Festivals<small>the next one first</small></h2><p class="gnote">For each: how to prepare, the steps, the sankalpam for its day, verses to say, texts to chant and what to offer. Vadakalai form.</p>${placeBox()}<ul class="list one">${on.map(([[,n],f])=>`<li><a href="utsava.html#${f.id}"><b>${esc(f.name)}</b><strong>Now, day ${n}</strong><em>${esc(f.kn)}</em></a></li>`).join('')}${L.filter(x=>x[0]&&!on.some(y=>y[1]===x[1])).sort((a,b)=>a[0].t0-b[0].t0).concat(L.filter(x=>!x[0])).map(row).join('')}</ul><p class="gnote">Days are found by the Vakya reckoning. Confirm them with your almanac.</p>`};
+const tarpana=()=>{const now=UT.today(P()),L=UT.tarpDays(['darsha','sankramana','mahalaya','ashtaka','anvashtaka'],now,P()).filter(x=>x[0].t0<now.t0+366*864e5);
+  return `<h2 class="grp">Darsha shraddham and tarpanam<small>Vadakalai form, Yajur Veda</small></h2><p class="gnote">The whole rite in order, with the sankalpam for the day, names filled in if you wish, and the mantras. For those whose father has passed away.</p><div class="vers tarp">${UT.TARP.map(t=>`<a class="pill" href="utsava.html#tarpanam/${t[0]}">${esc(t[1].split(/,| \(/)[0])}</a>`).join('')}</div><h2 class="grp">The days of the coming year</h2>${placeBox()}<ul class="list one">${L.map(([D,id,n])=>`<li><a href="utsava.html#tarpanam/${id}/${D.y}-${String(D.m).padStart(2,'0')}-${String(D.d).padStart(2,'0')}"><b>${esc(n)}</b>${when(D,now)}</a></li>`).join('')}</ul><p class="gnote">Eclipses, Yugadi, Manvadi, Vyatipata, Vaidhriti and the day after a yearly shraddham are in the buttons above. Days are found by the Vakya reckoning. Confirm them with your purohita.</p>`};
 const draw=()=>{
   const q=$('q').value.trim();
   document.querySelectorAll('#colls button').forEach(b=>{const on=!q&&b.dataset.c===coll;b.setAttribute('aria-pressed',String(on));if(on){const c=$('colls');c.scrollLeft=b.offsetLeft-c.offsetLeft-(c.clientWidth-b.offsetWidth)/2}});
   if(q){const f=fold(q).split(/\s+/),rank=id=>{const n=fold(WORKS[id].en);return n.startsWith(f[0])?2:n.includes(f[0])?1:0},hit=Object.keys(WORKS).filter(id=>f.every(x=>words[id].includes(x))||words[id].includes(q)).sort((a,b)=>rank(b)-rank(a));
-    const nr=byNumber(q),d=direct(q)+(nr?nrows(nr):''),lists=Object.keys(LISTS).filter(k=>f.every(x=>fold(LISTS[k].name).includes(x)));$('out').innerHTML=d+(/(^| )(sankal|paraia|ಸಂಕಲ್|ಪಾರಾಯ)/.test(f.join(' '))?sankalpam():'')+(lists.length?`<h2 class="grp">Categories</h2>${cards(lists)}`:'')+block('Results',hit)||`<p class="foot">No text matches “${esc(q)}”. Try part of a name, a sarga number such as 19.5, or a pāsuram number such as 1.2.1.</p>`;return}
+    const nr=byNumber(q),d=direct(q)+(nr?nrows(nr):''),lists=Object.keys(LISTS).filter(k=>f.every(x=>fold(LISTS[k].name).includes(x)));const fe=FEST.filter(x=>f.every(y=>fold(x.name+' '+x.kn+' festival').includes(y))),tp=/(^| )(tarpa|darsha|shrad|amavas)/.test(f.join(' '));$('out').innerHTML=d+(fe.length||tp?`<h2 class="grp">Festivals and tarpanam</h2><ul class="list">${fe.map(x=>`<li><a href="utsava.html#${x.id}"><b>${esc(x.kn)}</b><strong>${esc(x.name)}</strong><em>Steps, sankalpam and texts</em></a></li>`).join('')}${tp?'<li><a href="#tarpanam"><b>ತರ್ಪಣ</b><strong>Darsha shraddham and tarpanam</strong><em>Steps, and the sankalpam by day</em></a></li>':''}</ul>`:'')+(/(^| )(sankal|paraia|ಸಂಕಲ್|ಪಾರಾಯ)/.test(f.join(' '))?sankalpam():'')+(lists.length?`<h2 class="grp">Categories</h2>${cards(lists)}`:'')+block('Results',hit)||`<p class="foot">No text matches “${esc(q)}”. Try part of a name, a sarga number such as 19.5, or a pāsuram number such as 1.2.1.</p>`;return}
   if(coll==='all'){const l=marks();$('out').innerHTML=(l.length?`<h2 class="grp">Bookmarks<small>${l.length} kept on this device</small></h2>${markList(l,'read.html#')}`:'')+overview()}
   else if(coll==='stotras')$('out').innerHTML=cat?upTo+block(LISTS[cat].name,LISTS[cat].items):grid();
   else if(coll==='vedic'){const l=LISTS.vedic.items;$('out').innerHTML=block('Split for chanting, with meanings',l.filter(x=>typeof x==='string'))+block('To be added (PDFs on prapatti.com)',l.filter(x=>typeof x!=='string'))}
   else if(coll==='nitya')$('out').innerHTML=nitya(cat);
+  else if(coll==='festivals')$('out').innerHTML=utsava();
+  else if(coll==='tarpanam')$('out').innerHTML=tarpana();
   else if(coll==='ashtottaram')$('out').innerHTML=ashto();
   else if(coll==='prabandham')$('out').innerHTML=pView(cat);
   else{const c=COLLECTIONS.find(x=>x[0]===coll);$('out').innerHTML=(coll==='sundara'?sankalpam():'')+block(c[1],c[2],true)}
@@ -111,6 +123,7 @@ const pick=k=>{let [a,b='']=k.split('/');if(a==='stotras'&&OWN[b])[a,b]=[b,''];i
 const to=k=>{$('q').value='';if(location.hash.slice(1)===k)pick(k);else location.hash=k};
 $('colls').addEventListener('click',e=>{const b=e.target.closest('button');if(b)to(b.dataset.c)});
 $('q').addEventListener('input',draw);
+$('out').addEventListener('change',e=>{if(e.target.id==='place'){store.set('ct-place',e.target.value);draw();$('place').focus()}});
 $('out').addEventListener('click',e=>{const b=e.target.closest('[data-unmark]');if(b){unmark(b.dataset.unmark);draw()}});
 /* coming back from the reader, show the bookmarks as they are now */
 addEventListener('pageshow',e=>{if(e.persisted)draw()});

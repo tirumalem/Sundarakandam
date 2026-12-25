@@ -1,0 +1,684 @@
+# The festivals on preview/utsava.html, in the order of the solar year. Read by festivals() in tools/site/build_site.py.
+#   == id | name | Kannada name
+#   rule   how the day is found (see DAY in tools/site/utsava.js)      also  another day of the same festival: label | rule
+#   when   the rule in words      why   what it marks      prep / step / food / note   one line each, in order
+#   sank   what is vowed: label | Kannada words said after "... shriman-narayana-prityartham"
+#   say    a verse to say: label | Kannada
+#   mean   what that verse says
+#   text   a text of this site: id [~thirumozhi] [| own name or note]        out   a page elsewhere: name | address
+#   src    B n = chapter n of "Festivals of Bharata" (H.H. Rangapriya Swami); K = koyil.org, SrIvaishNava uthsavams; S = Dr. V. Sadagopan on Sri Jayanthi; T = TRS Iyengar's chart
+# Written in our own words from those sources. The sankalpa wording follows the user's own sankalpa.
+
+== chaitra-vishu | Tamil New Year (Mesha Sankranti) | ಸೌರ ಯುಗಾದಿ (ಮೇಷಸಂಕ್ರಮಣ)
+rule sank 1
+when The day the sun enters Mesha (Chithirai 1).
+why The solar new year. The year's name changes in the sankalpa from this day.
+prep Clean the house and the perumal sannidhi the day before. Set out fruits, flowers, betel leaves, a mirror and the new almanac to be seen first thing in the morning.
+step Rise early, bathe, wear a fresh cloth and do the morning sandhya.
+step Do a fuller thiruvaradhanam than on other days, with the sankalpa below.
+step Chant the texts below, then have the almanac of the new year read out (panchanga shravanam).
+step Offer the food, share the prasadam, and take the blessings of elders.
+sank Aradhana | ನೂತನಸಂವತ್ಸರಾರಂಭೇ ವಿಶೇಷತಿರುವಾರಾಧನಂ ಕರಿಷ್ಯೇ
+text vishnu-sahasranamam
+text purushasuuktam
+text sriisuuktam
+text venkateshasuprabhaatam
+food Payasam, neem flower pachadi, mango pachadi, vadai.
+note This day is also Mesha sankramana. Those who do tarpanam do it on this day: see Tarpanam.
+src K T
+
+== ramanuja-jayanti | Sri Ramanuja Jayanti | ಶ್ರೀರಾಮಾನುಜ ಜಯಂತೀ
+rule star 1 6
+when Chithirai (Mesha) month, Thiruvadirai (Ardra) star.
+why The birth star of Bhagavad Ramanuja, who gave the Srivaishnava way of worship its settled form.
+prep Place a picture or image of Ramanuja near the perumal, with flowers.
+step After the bath and sandhya, do thiruvaradhanam to the perumal first.
+step Offer tirtham, sandal, flowers and lamp to the acharya with the perumal's prasadam.
+step Chant Ramanuja's own works and the works that praise him, listed below.
+step Offer the food, say the mangalam, and give what you can to a vaidika or a temple.
+sank Aradhana | ಶ್ರೀಭಗವದ್ರಾಮಾನುಜಜಯಂತೀವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ
+text yatiraja-saptati | by Swami Desika
+text raamaanusa-nootrandhaadhi
+text saranagati-gadyam
+text sriranga-gadyam
+text vaikuntha-gadyam
+food Pongal, payasam, dadhyannam.
+src K B 9
+
+== akshaya-tritiya | Akshaya Tritiya | ಅಕ್ಷಯ ತೃತೀಯಾ
+rule tithi 2 3 up
+when Vaishakha, the bright third day.
+why What is given or chanted on this day is said not to diminish. It is counted among the yugadi days.
+step Bathe in the morning with a sankalpa, calling the Ganga to mind in the water.
+step Worship the Lord with Lakshmi, with tulasi and sandal paste.
+step Chant the texts below.
+step Give water in a pot, food, fans, footwear or cloth to someone who needs it. Giving is the heart of this day.
+step Those who have the duty offer tarpanam as well.
+sank Aradhana and giving | ಅಕ್ಷಯತೃತೀಯಾಪುಣ್ಯಕಾಲೇ ಶ್ರೀಲಕ್ಷ್ಮೀನಾರಾಯಣವಿಶೇಷಾರಾಧನಂ ಯಥಾಶಕ್ತಿ ದಾನಂ ಚ ಕರಿಷ್ಯೇ
+text sri-stuti
+text chatusloki
+text vishnu-sahasranamam
+text sriisuuktam
+food Panakam, buttermilk, moong dal, sandal-cooled water.
+src B 1 T
+
+== narasimha-jayanti | Sri Narasimha Jayanti | ಶ್ರೀನೃಸಿಂಹ ಜಯಂತೀ
+rule tithi 2 14 prad
+when Vaishakha, the bright fourteenth day, when it is there at dusk.
+why Lord Narasimha came out of the pillar at dusk to protect Prahlada.
+prep Eat once the day before. Keep tulasi, lotus or red flowers, panakam and jaggery ready.
+step In the morning bathe, do sandhya, and take the vow of fasting below.
+step Fast until the evening worship. Those who cannot may take milk and fruit.
+step Near sunset bathe again and do the special thiruvaradhanam, with thirumanjanam if it is your custom, while chanting the Purusha Sukta.
+step At dusk, the time of the avatara, read of the Lord's coming in the Bhagavata and chant the texts below.
+step Offer panakam, moong dal and the sweet, then mangala arati.
+step Spend the evening in stories of Prahlada and in kirtana.
+step Break the fast after the evening aradhana or the next morning after worship, as your acharya's tradition has it.
+sank Fast | ಶ್ರೀನೃಸಿಂಹಜಯಂತೀಮುಪೋಷ್ಯ ಪಾರಣಾಂ ಕರಿಷ್ಯೇ
+sank Evening aradhana | ಶ್ರೀನೃಸಿಂಹಜಯಂತೀವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ
+text mantraraajapadastotram | the Lord's mantra, word by word
+text karaavalambam
+text kamasika-ashtakam | by Swami Desika
+text lakshmiinrisimhasahasranaamam
+text lakshmiinrisimhaashtottaram
+text nrisimhaavataaram | the avatara
+text nrisimhastuti | Prahlada's praise
+text narasimhapaasurangal | pāsurams on Lord Narasimha
+text purushasuuktam
+food Panakam, moong dal kosumari, jaggery appam, dadhyannam.
+note Temples may keep another date, the Swati star of the month.
+src B 15 T
+
+== nammazhvar | Vaikasi Visakam, Nammazhvar's birth star | ವೈಶಾಖ ವಿಶಾಖ, ನಮ್ಮಾಳ್ವಾರ್ ತಿರುನಕ್ಷತ್ರ
+rule star 2 16
+when Vaikasi (Vrishabha) month, Visakam star.
+why The birth star of Nammazhvar, who gave the Thiruvaaymozhi. The guru parampara passes through him.
+step Do thiruvaradhanam in the morning and honour Nammazhvar with the perumal's prasadam.
+step Chant Kanninun Siruththaambu first: in it Madhurakavi takes Nammazhvar as his god.
+step Chant Thiruvaaymozhi, all of it or the thirumozhis of the daily recitation.
+step Offer the food and close with saatrumurai.
+sank Aradhana | ಶ್ರೀಶಠಕೋಪಮುನೇಃ ತಿರುನಕ್ಷತ್ರಮಹೋತ್ಸವೇ ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ
+text kanninun-siruththambu
+text thiruvaaymozhi
+text shatakopaashtottarashatanaamaavali
+text paraankushapanchavimshati
+text saattrumurai-vad
+food Pongal, payasam.
+src K
+
+== sudarshana-jayanti | Sri Sudarshana Jayanti | ಶ್ರೀಸುದರ್ಶನ ಜಯಂತೀ
+rule star 3 14
+when Aani (Mithuna) month, Chithirai (Chitra) star.
+why The day of Sri Chakrathazhvar, the Lord's discus, prayed to for protection.
+step After the morning duties, do thiruvaradhanam and worship Sudarshana with red flowers and tulasi.
+step Chant the names and the hymns below. Many say the Ashtakam several times.
+step Offer the food and take tirtham. A Sudarshana homam is done only with a qualified vaidika.
+sank Aradhana | ಶ್ರೀಸುದರ್ಶನಜಯಂತೀವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ
+text sudarshanashtakam | by Swami Desika
+text shodashayudha-stotram | by Swami Desika
+text sudarshanashatakam
+text sudarshanaashtottaram
+text sudarshanasahasranaamam
+food Jaggery rice, sundal, panakam.
+src T K
+
+== prathama-ekadashi | Prathama (Shayana) Ekadashi, start of Chaturmasya | ಪ್ರಥಮ ಏಕಾದಶೀ, ಚಾತುರ್ಮಾಸ್ಯಾರಂಭ
+rule ekadashi 4 1
+when Ashadha, the bright eleventh day.
+why The Lord begins his yoga-nidra on Adishesha. The four months of vows start here.
+prep Eat once on the tenth day.
+step Bathe, do sandhya, and take the vow of the fast.
+step Worship the Lord as Sesha-shayi, with tulasi.
+step Chant the texts below, and stay awake as long as you can in the evening.
+step Choose a vow for the four months: a daily parayana, a food given up, or a gift. The book lists leafy vegetables in Shravana, curd in Bhadrapada, milk in Ashvayuja and split pulses in Kartika.
+step Next morning worship again and break the fast within the twelfth tithi.
+sank Fast | ಪ್ರಥಮೈಕಾದಶೀಮುಪೋಷ್ಯ ದ್ವಾದಶ್ಯಾಂ ಪಾರಣಾಂ ಕರಿಷ್ಯೇ
+sank Four-month vow | ಚಾತುರ್ಮಾಸ್ಯವ್ರತಂ ಯಥಾಶಕ್ತಿ ಕರಿಷ್ಯೇ
+say Prayer to the sleeping Lord | ಸುಪ್ತೇ ತ್ವಯಿ ಜಗನ್ನಾಥ ಜಗತ್ಸುಪ್ತಂ ಭವೇದಿದಮ್ । / ಪ್ರಬುದ್ಧೇ ತ್ವಯಿ ಬುದ್ಧ್ಯೇತ ಜಗತ್ಸರ್ವಂ ಚರಾಚರಮ್ ॥
+mean Lord of the world, when you sleep the world sleeps. When you wake, all that moves and stands still wakes.
+text ranganatha-stotram
+text vishnu-sahasranamam
+text amalanaadhipiraan
+text sriranga-gadyam
+food Fruit and milk for those who cannot fast fully. No rice on this day.
+src B 17 B 3
+
+== aadi-perukku | Aadi 18 | ಆಡಿ ಪೆರುಕ್ಕು
+rule sank 4 17
+when The 18th day of Aadi (Kataka) month.
+why Thanks for the rising rivers, and worship of the Kaveri.
+step Bathe in a river if you can, otherwise call the Kaveri and the other rivers to mind in the bath water.
+step Do thiruvaradhanam and chant the texts below.
+step Offer several kinds of mixed rice and eat together, near water where possible.
+sank Aradhana | ಕಾವೇರೀಪೂಜಾಪೂರ್ವಕಂ ಶ್ರೀರಂಗನಾಥವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ
+text ranganatha-stotram
+text sriranga-gadyam
+food Tamarind rice, lemon rice, coconut rice, curd rice, sweet pongal.
+src T
+
+== andal | Thiruvadippooram, Sri Andal's birth star | ತಿರುವಾಡಿಪ್ಪೂರಂ, ಶ್ರೀಗೋದಾ ಜಯಂತೀ
+rule star 4 11 last
+when Aadi (Kataka) month, Pooram (Purva Phalguni) star.
+why Andal was found under a tulasi plant in Srivilliputhur on this star.
+prep Get flower garlands and bangles for Andal, and decorate the tulasi.
+step Do thiruvaradhanam and give the garland offered to the perumal to Andal, or the other way round where that is the custom.
+step Chant Thiruppaavai whole, then Vaaranamaayiram, then the Goda Stuti.
+step Offer sweet pongal and give turmeric, kumkum and bangles to the women who come.
+sank Aradhana | ಶ್ರೀಗೋದಾದೇವೀಜಯಂತೀವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ
+text goda-stuti | by Swami Desika
+text tiruppaavai
+text naachchiyaar-thirumozhi ~6 | Vaaranamaayiram
+text goda-chatusloki
+text goda-ashtottara
+food Sweet pongal, akkaravadisal, vadai.
+src K T
+
+== garuda-panchami | Garuda Panchami | ಗರುಡ ಪಂಚಮೀ
+rule tithi 5 5 up
+when Shravana, the bright fifth day.
+why Garuda is thanked and prayed to for the health of brothers and children. The same day is Naga Panchami.
+step After the morning duties, worship Garuda and Adishesha beside the Lord.
+step Offer milk and flowers, and chant the texts below.
+sank Aradhana | ಶ್ರೀಗರುಡಪಂಚಮೀಪುಣ್ಯಕಾಲೇ ಶ್ರೀವೈನತೇಯವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ
+text garuda-dandakam | by Swami Desika
+text garuda-panchashat | by Swami Desika
+text garudaashtottarashatanaamastotram
+food Steamed kozhukkattai, rice and jaggery balls, milk.
+note Family practice differs widely here. Some keep it only where there is a custom.
+src B 14
+
+== varalakshmi | Varamahalakshmi Vrata | ವರಮಹಾಲಕ್ಷ್ಮೀ ವ್ರತ
+rule varalakshmi
+when The Friday on or just before the full moon of Shravana.
+why Lakshmi is asked for the well-being of the family. The Lord is worshipped with her.
+prep Clean and decorate the place. Prepare a kalasha with water, rice or coins, mango leaves and a coconut, and a yellow thread of 12 strands with 12 knots for each person.
+step Fast until the puja. Do the household thiruvaradhanam first.
+step Make the sankalpa, place the kalasha on rice, and invite Lakshmi into it with the Sri Sukta.
+step Offer seat, water, bath, cloth, sandal, turmeric, kumkum, flowers, incense and lamp.
+step Say her 108 names with flowers or kumkum.
+step Worship the threads, saying the verses below, and tie one on the right wrist.
+step Offer the food, do mangala arati, and honour the women guests with turmeric, kumkum and fruit.
+step Next morning do a short worship and move the kalasha a little to close the vrata.
+sank Vrata | ಶ್ರೀವರಮಹಾಲಕ್ಷ್ಮೀವ್ರತಾಂಗಂ ಶ್ರೀಲಕ್ಷ್ಮೀನಾರಾಯಣಪೂಜಾಂ ಕರಿಷ್ಯೇ
+say Tying the thread | ದ್ವಾದಶಗ್ರಂಥಿಸಂಯುಕ್ತಂ ಕೃತಂ ದ್ವಾದಶತಂತುಭಿಃ । / ಧಾರಯಾಮಿ ಮಹಾದೇವಿ ಸೂತ್ರಂ ತೇ ಸರ್ವಮಂಗಳೇ ॥
+mean Great Goddess, all auspicious, I wear your thread, made of twelve strands and tied with twelve knots.
+text sriisuuktam
+text sri-stuti | by Swami Desika
+text lakshmyashtottarashatanaamaavali
+text chatusloki
+text ashtalakshmiistotram
+text lakshmiisahasranaamam
+food Sweet kozhukkattai or obbattu, payasam, sundal, fruit.
+note Many Srivaishnava families keep this only if it came down in the family. Ask your elders.
+src B 24
+
+== upakarma | Upakarma (Avani Avittam) and Gayatri Japam | ಉಪಾಕರ್ಮ ಮತ್ತು ಗಾಯತ್ರೀ ಜಪ
+rule tithi 5 15 noon
+also Rig Veda | star 5 22
+also Sama Veda | star 5 13
+also Gayatri Japam | next tithi 5 15 noon
+when Yajur Veda: the full moon of Shravana. Rig Veda: the Shravana star. Sama Veda: the Hasta star in the bright half of Bhadrapada. Gayatri Japam is the day after the Yajur Upakarma.
+why The yearly renewal of Veda study, with thanks to the rishis who gave it.
+prep For those with upanayana. Keep new yajnopavitams, darbha, sesame, rice and ghee ready. It is done with the vaidika, in a group.
+step Morning bath, sandhya and samidadhanam (for brahmacharis).
+step Kamokarshit japa: 108 or 1,008 times, for the study not closed at its time.
+step Bath with the mahasankalpa at noon.
+step Yajnopavita dharana: the new thread with its mantra.
+step Kandarishi tarpana to the nine rishis of the Yajus, with water, rice and sesame.
+step Homa and vedarambham: the first lines of each Veda after the acharya.
+step Next day: Gayatri japa 1,008 times after the morning sandhya.
+sank Kamokarshit japa | ಅಧ್ಯಾಯೋತ್ಸರ್ಜನಾಕರಣಪ್ರಾಯಶ್ಚಿತ್ತಾರ್ಥಂ ಅಷ್ಟೋತ್ತರಸಹಸ್ರಸಂಖ್ಯಯಾ ಕಾಮೋಽಕಾರ್ಷೀನ್ಮನ್ಯುರಕಾರ್ಷೀದಿತಿ ಮಹಾಮಂತ್ರಜಪಂ ಕರಿಷ್ಯೇ
+sank Yajnopavita | ಶ್ರೌತಸ್ಮಾರ್ತವಿಹಿತನಿತ್ಯಕರ್ಮಾನುಷ್ಠಾನಯೋಗ್ಯತಾಸಿದ್ಧ್ಯರ್ಥಂ ಯಜ್ಞೋಪವೀತಧಾರಣಂ ಕರಿಷ್ಯೇ
+sank Kandarishi tarpana | ಶ್ರಾವಣ್ಯಾಂ ಪೌರ್ಣಮಾಸ್ಯಾಂ ಅಧ್ಯಾಯೋಪಾಕರ್ಮಾಂಗಂ ಕಾಂಡಋಷಿತರ್ಪಣಂ ಕರಿಷ್ಯೇ
+sank Gayatri Japam | ಮಿಥ್ಯಾಧೀತಪ್ರಾಯಶ್ಚಿತ್ತಾರ್ಥಂ ಅಷ್ಟೋತ್ತರಸಹಸ್ರಸಂಖ್ಯಯಾ ಗಾಯತ್ರೀಮಹಾಮಂತ್ರಜಪಂ ಕರಿಷ್ಯೇ
+text purushasuuktam
+text naaraayanasuuktam
+text shaantipanchakam
+out Upakarma mantras and sankalpas, year by year | https://trsiyengar.com/viswavasu-year-festivals-sankalpam-links-2025-2026/
+food Payasam, vadai, appam.
+src B 22 T
+
+== hayagriva-jayanti | Sri Hayagriva Jayanti | ಶ್ರೀಹಯಗ್ರೀವ ಜಯಂತೀ
+rule star 5 22
+when Avani (Simha) month, Thiruvonam (Shravana) star, close to the full moon.
+why The Lord with the horse's face brought the Vedas back. He is prayed to for learning.
+prep Place the books of study and the japa mala near the Lord. Keep white flowers and cardamom ready.
+step Do thiruvaradhanam and worship Lord Hayagriva with white flowers and tulasi.
+step Chant the Hayagriva Stotram of Swami Desika. Children can say the first verses.
+step Chant the names, then offer the sweet of Bengal gram and jaggery.
+sank Aradhana | ಶ್ರೀಲಕ್ಷ್ಮೀಹಯಗ್ರೀವಜಯಂತೀವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ
+text hayagriva-stotram | by Swami Desika
+text hayagriivaashtottarashatanaamaavali
+text hayagriivakavacham
+text hayagriivasahasranaamam
+text lakshmiihayagriivamangalam
+food Hayagriva maddi (Bengal gram, jaggery, coconut, ghee).
+note Some calendars give the full moon day itself.
+src T
+
+== sri-jayanti | Sri Jayanti (Krishna Janmashtami) | ಶ್ರೀಕೃಷ್ಣ ಜಯಂತೀ
+rule jayanti
+when Avani (Simha) month, the dark eighth day with the Rohini star.
+why Lord Krishna was born at midnight in the prison at Mathura.
+prep Draw small feet from the door to the sannidhi. Prepare the seedai, murukku and other sweets, butter, milk and fruit. Decorate a cradle.
+step In the morning bathe, do sandhya, and take the vow of fasting.
+step Fast until the evening worship. Those who cannot may take fruit and milk.
+step In the evening bathe again. Do thiruvaradhanam with thirumanjanam, chanting the Purusha Sukta and the thirumanjanam pāsurams.
+step Read the birth of Krishna from the Bhagavata, tenth skandha, third chapter, and Periyaazhvaar's birth pāsurams.
+step Offer arghya to Lord Krishna, then to the moon, with the verses below. The Munitraya tradition gives it; at Ahobila Matam it is not given.
+step Offer the sweets, butter and fruit. Rock the cradle and do mangala arati.
+step Break the fast after the night aradhana (Ahobila Matam) or next morning after worship (Munitraya).
+sank Fast | ಶ್ರೀಜಯಂತೀಮುಪೋಷ್ಯ ಪಾರಣಾಂ ಕರಿಷ್ಯೇ
+sank Evening aradhana | ಶ್ರೀಜಯಂತೀವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ
+sank Arghya | ಶ್ರೀಜಯಂತೀಪುಣ್ಯಕಾಲೇ ಶ್ರೀಕೃಷ್ಣಾರ್ಘ್ಯಪ್ರದಾನಂ ಚಂದ್ರಾರ್ಘ್ಯಪ್ರದಾನಂ ಚ ಕರಿಷ್ಯೇ
+say Arghya to Lord Krishna | ಜಾತಃ ಕಂಸವಧಾರ್ಥಾಯ ಭೂಭಾರೋತ್ತರಣಾಯ ಚ । / ಪಾಂಡವಾನಾಂ ಹಿತಾರ್ಥಾಯ ಧರ್ಮಸಂಸ್ಥಾಪನಾಯ ಚ ॥ / ಕೌರವಾಣಾಂ ವಿನಾಶಾಯ ದೈತ್ಯಾನಾಂ ನಿಧನಾಯ ಚ । / ಗೃಹಾಣಾರ್ಘ್ಯಂ ಮಯಾ ದತ್ತಂ ದೇವಕ್ಯಾ ಸಹಿತೋ ಹರೇ ॥ / ಶ್ರೀಕೃಷ್ಣಾಯ ನಮಃ ಇದಮರ್ಘ್ಯಮ್ ॥
+mean Hari, born to end Kamsa and lift the burden of the earth, for the good of the Pandavas and to set dharma firm, to end the Kauravas and the daityas: accept this arghya from me, you with Devaki.
+say Arghya to the moon | ಕ್ಷೀರೋದಾರ್ಣವಸಂಭೂತ ಅತ್ರಿನೇತ್ರಸಮುದ್ಭವ । / ಗೃಹಾಣಾರ್ಘ್ಯಂ ಮಯಾ ದತ್ತಂ ರೋಹಿಣ್ಯಾ ಸಹಿತಃ ಶಶಿನ್ ॥ / ಚಂದ್ರಾಯ ನಮಃ ಇದಮರ್ಘ್ಯಮ್ ॥
+mean Moon, born of the milk ocean and of the eye of Atri: accept this arghya from me, you with Rohini.
+text krishnajananaslokaa | the birth, from the Bhagavata
+text krishnajananapaasurangal | pāsurams on the birth
+text periyaazhvaar-thirumozhi ~1.1 | Vannamaadangal, the birth at Thirukkottiyur
+text periyaazhvaar-thirumozhi ~2.4 | Neeraattam, for the thirumanjanam
+text gopala-vimshati | by Swami Desika
+text krishnaashtottaram
+text krishna-ashtottara
+text purushasuuktam
+text krishnamangalam
+food Seedai, murukku, appam, adhirasam, butter, curd, milk, fruit, dry ginger with jaggery.
+note The traditions fix the day differently (Pancharatra, Vaikhanasa, Munitraya, Ahobila Matam). In 2026 all of them fell on 4 September.
+src S K B 10 T
+
+== vamana-jayanti | Sri Vamana Jayanti | ಶ್ರೀವಾಮನ ಜಯಂತೀ
+rule tithi 6 12 noon
+when Bhadrapada, the bright twelfth day.
+why The Lord came as the small brahmachari and measured the three worlds. He is born at noon.
+step Do the morning duties, and thiruvaradhanam at midday.
+step Chant the texts below and give curd rice or an umbrella to a brahmachari.
+sank Aradhana | ಶ್ರೀವಾಮನಜಯಂತೀವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ
+text dashavatara-stotram | by Swami Desika
+text dehalisha-stuti | by Swami Desika, to Trivikrama
+text tiruppaavai | verses 3, 17 and 24 praise the three steps
+text vishnusuuktam
+food Curd rice, payasam.
+src T
+
+== ananta-vrata | Ananta Padmanabha Vrata | ಅನಂತ ಪದ್ಮನಾಭ ವ್ರತ
+rule tithi 6 14 up
+when Bhadrapada, the bright fourteenth day.
+why Worship of the Lord who lies on Ananta. It is kept for fourteen years, and fourteen is its number throughout.
+prep Prepare a red silk or cotton thread with 14 knots, a kalasha, darbha for Ananta's form, and 14 kinds of flowers and leaves if possible.
+step After thiruvaradhanam, make the sankalpa and worship the Yamuna in the kalasha.
+step Invite the Lord as Anantapadmanabha, worship him with the sixteen upacharas and his 108 names.
+step Worship the new thread, then tie it on the right arm with the verse below. Women tie it on the left.
+step Take off last year's thread.
+step Offer 28 pieces of the sweet: 14 for the vaidika, 14 for the home.
+step Listen to the story of the vrata.
+sank Vrata | ಶ್ರೀಮದನಂತಪದ್ಮನಾಭವ್ರತಾಂಗಂ ಶ್ರೀಮದನಂತಪದ್ಮನಾಭಪೂಜಾಂ ಕರಿಷ್ಯೇ
+say Bowing with the thread | ಅನಂತಸಂಸಾರಮಹಾಸಮುದ್ರೇ ಮಗ್ನಂ ಸಮಭ್ಯುದ್ಧರ ವಾಸುದೇವ । / ಅನಂತರೂಪಿನ್ ವಿನಿಯೋಜಯಸ್ವ ಹ್ಯನಂತಸೂತ್ರಾಯ ನಮೋ ನಮಸ್ತೇ ॥
+mean Vasudeva, lift me up, sunk in the endless ocean of birth and death. Join me to your endless form. I bow again and again to the thread of Ananta.
+say Leaving the old thread | ನಮಸ್ತೇ ಸರ್ವದೇವಾಯ ವಿಶ್ವರೂಪಧರಾಯ ಚ । / ಸೂತ್ರಗ್ರಂಥಿಷು ಸಂಸ್ಥಾಯ ಅನಂತಾಯ ನಮೋ ನಮಃ ॥
+mean I bow to Ananta, the god of all, who bears the form of all and stands in the knots of the thread.
+text anantapadmanaabhaashtottarashatanaamaavali
+text purushasuuktam
+text vishnu-sahasranamam
+food 28 athirasam or kajjaya, payasam.
+note Kept where it has come down in the family.
+src B 2
+
+== desika | Swami Desika's birth star | ಶ್ರೀವೇದಾಂತದೇಶಿಕ ತಿರುನಕ್ಷತ್ರ
+rule star 6 22
+when Purattasi (Kanya) month, Thiruvonam (Shravana) star. It is also Lord Srinivasa's star.
+why The birth star of Swami Vedanta Desika, born in Thuppul as the bell of Tirumala.
+prep Place Swami Desika's picture near the perumal and Lord Hayagriva.
+step Do thiruvaradhanam to the perumal, then honour Swami Desika with the perumal's prasadam.
+step Begin with his taniyan. Chant his stotras in Sanskrit and his Tamil prabandham.
+step Chant the Daya Shatakam or Hayagriva Stotram whole if there is time.
+step Offer the food and close with Desika Mangalam.
+sank Aradhana | ಶ್ರೀಮದ್ವೇದಾಂತದೇಶಿಕತಿರುನಕ್ಷತ್ರಮಹೋತ್ಸವೇ ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ
+text hayagriva-stotram
+text daya-shatakam
+text nyasa-dashakam
+text desika-prabandham-adaikkalappattu
+text desika-prabandham-pillaiyandaadi | praise of Swami Desika
+text desika-mangalam
+food Sweet pongal, puliyodarai, vadai, payasam.
+src T K
+
+== navaratri | Navaratri and Vijayadashami | ನವರಾತ್ರಿ ಮತ್ತು ವಿಜಯದಶಮೀ
+rule tithi 7 1 up
+also Sarasvati puja | tithi 7 9 up
+also Vijayadashami | tithi 7 10 up
+when From the first bright day of Ashvayuja for nine nights. The tenth day is Vijayadashami.
+why Nine nights for Lakshmi, with whom the Lord protects. On the tenth, victory and new learning.
+prep Set up the golu or a decorated place for the perumal and thayar on the evening before.
+step Each day, morning or evening: lamp, flowers, one stotra of thayar, and a sundal offering.
+step Recite the Ramayana in the nine days if you can. Many finish it with the pattabhishekam on Vijayadashami.
+step On the ninth day place the books and tools of work before Lord Hayagriva and thayar, and worship them. Do not use them until the next morning.
+step On Vijayadashami worship again, take up the books and read a little. Begin new studies on this day.
+step In the afternoon of the tenth day visit a temple, and a shami tree where there is one, with the verse below.
+sank Nine days | ಶರನ್ನವರಾತ್ರಮಹೋತ್ಸವೇ ಶ್ರೀಮಹಾಲಕ್ಷ್ಮೀಸಮೇತಶ್ರೀಮನ್ನಾರಾಯಣವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ
+sank Vijayadashami | ವಿಜಯದಶಮೀಪುಣ್ಯಕಾಲೇ ಶ್ರೀಲಕ್ಷ್ಮೀಹಯಗ್ರೀವವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ
+say To the shami tree | ಶಮೀ ಶಮಯತೇ ಪಾಪಂ ಶಮೀ ಲೋಹಿತಕಂಟಕಾ । / ಧಾರಿಣ್ಯರ್ಜುನಬಾಣಾನಾಂ ರಾಮಸ್ಯ ಪ್ರಿಯವಾದಿನೀ ॥
+mean The shami quiets sin. With its red thorns it held the arrows of Arjuna and spoke kind words to Rama.
+text sri-stuti
+text bhu-stuti
+text goda-stuti
+text lakshmiisahasranaamam
+text sriisuuktam
+text hayagriva-stotram | ninth and tenth days
+text ramayana-parayana-slokas | to begin the Ramayana
+text raghuvira-gadyam | tenth day
+food A sundal each day. Payasam and vadai on the ninth and tenth.
+note Almanacs can differ by a day at the start: for 2026 this page gives 11 October, a printed Srivaishnava chart 12 October.
+src B 16 T
+
+== deepavali | Deepavali (Naraka Chaturdashi) | ದೀಪಾವಳೀ (ನರಕ ಚತುರ್ದಶೀ)
+rule tithi 7 29 aruna
+when Ashvayuja, the dark fourteenth day, when it is there before sunrise.
+why Lord Krishna, with Satyabhama, ended Narakasura before dawn on this day.
+prep The evening before, clean and fill the water vessels. Place oil, shikakai, new clothes and sweets before the perumal.
+step Rise before dawn. Apply oil and take the bath, thinking of Lakshmi in the oil and Ganga in the water.
+step Put on the new clothes given with the perumal's blessing, light the lamps, and do the morning sandhya at its time.
+step Do thiruvaradhanam and chant the texts below.
+step Offer the sweets, take the legiyam, and visit elders.
+step In the evening light rows of lamps, in the house and outside it.
+step The amavasya tarpanam often falls on the same day. Do it at its own time: see Tarpanam.
+sank Oil bath | ನರಕಚತುರ್ದಶೀಪುಣ್ಯಕಾಲೇ ಅಭ್ಯಂಗಸ್ನಾನಂ ಕರಿಷ್ಯೇ
+sank Aradhana | ದೀಪಾವಳೀಮಹೋತ್ಸವೇ ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ
+say Lakshmi in the oil, Ganga in the water | ತೈಲೇ ಲಕ್ಷ್ಮೀರ್ಜಲೇ ಗಂಗಾ ದೀಪಾವಲ್ಯಾಶ್ಚತುರ್ದಶೀಮ್ । / ಪ್ರಾತಃಕಾಲೇ ತು ಯಃ ಕುರ್ಯಾತ್ ಯಮಲೋಕಂ ನ ಪಶ್ಯತಿ ॥
+mean On the fourteenth day of Deepavali Lakshmi is in the oil and Ganga in the water. One who bathes at dawn does not see the world of Yama.
+text gopala-vimshati
+text krishnaashtakam
+text sri-stuti
+text bhu-stuti | Satyabhama is Bhu Devi
+text lakshmyashtottarashatanaamaavali
+food Legiyam, sweets and savouries of the season.
+src B 4 K T
+
+== utthana | Kaishika Ekadashi and Utthana Dvadashi | ಕೈಶಿಕ ಏಕಾದಶೀ, ಉತ್ಥಾನ ದ್ವಾದಶೀ
+rule ekadashi 8 1
+also Utthana Dvadashi | next ekadashi 8 1
+when Kartika, the bright eleventh and twelfth days.
+why The Lord wakes from his four months of yoga-nidra. Nampaduvan sang to him in the Kaishika tune on this night.
+step On the eleventh day fast, with the vow below. In the evening worship and read the Kaishika Mahatmya from the Varaha Purana, as Parasara Bhattar did at Srirangam.
+step On the twelfth, wake the Lord before sunrise with the verses below, a bell and a lamp.
+step Worship tulasi with a branch of amla beside her, and light lamps around her.
+step Offer to the Lord the vow you kept through the four months, and ask his pardon for what was missed.
+step Give food, then break the fast within the twelfth tithi.
+sank Fast | ಉತ್ಥಾನೈಕಾದಶೀಮುಪೋಷ್ಯ ದ್ವಾದಶ್ಯಾಂ ಪಾರಣಾಂ ಕರಿಷ್ಯೇ
+sank Utthana Dvadashi | ಉತ್ಥಾನದ್ವಾದಶೀಪುಣ್ಯಕಾಲೇ ತುಲಸೀಸಹಿತಶ್ರೀಮನ್ನಾರಾಯಣವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ
+say Waking the Lord | ಉತ್ತಿಷ್ಠೋತ್ತಿಷ್ಠ ಗೋವಿಂದ ತ್ಯಜ ನಿದ್ರಾಂ ಜಗತ್ಪತೇ । / ತ್ವಯಿ ಸುಪ್ತೇ ಜಗನ್ನಾಥ ಜಗತ್ಸುಪ್ತಂ ಭವೇದಿದಮ್ ॥ / ಉತ್ಥಿತೇ ಚೇಷ್ಟತೇ ಸರ್ವಮುತ್ತಿಷ್ಠೋತ್ತಿಷ್ಠ ಮಾಧವ ॥ / ಉತ್ತಿಷ್ಠೋತ್ತಿಷ್ಠ ಗೋವಿಂದ ಉತ್ತಿಷ್ಠ ಗರುಡಧ್ವಜ । / ಉತ್ತಿಷ್ಠ ಕಮಲಾಕಾಂತ ತ್ರೈಲೋಕ್ಯಂ ಮಂಗಲಂ ಕುರು ॥
+mean Rise, Govinda, leave your sleep, Lord of the world. When you sleep the world sleeps; when you rise all moves. Rise, you with Garuda on your banner, beloved of Lakshmi, and bless the three worlds.
+text thiruppalliyezhuchi | the waking of Lord Ranganatha
+text ranganaathasuprabhaatam
+text vishnu-sahasranamam
+food Amla, coconut, sugarcane, payasam.
+src B 23 B 3
+
+== karthikai | Thirukkarthikai Deepam | ತಿರುಕ್ಕಾರ್ತಿಕೈ, ಕೃತ್ತಿಕಾ ದೀಪೋತ್ಸವ
+rule star 8 3 prad
+when Karthikai (Vrischika) month, Krittika star at dusk.
+why Lamps are lit for the Lord, who is the light within. It is also Thirumangai Azhvar's birth star.
+prep Clean the lamps. Prepare oil, wicks, and the puffed-rice balls.
+step Do the special thiruvaradhanam in the day.
+step At dusk light the first lamp before the perumal and offer it to him.
+step From that lamp light the others, and place them in each room, at the door and around the tulasi.
+step Chant the texts below and offer the food.
+sank Aradhana | ಕೃತ್ತಿಕಾದೀಪಮಹೋತ್ಸವೇ ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ
+sank Offering lamps | ಶ್ರೀಮನ್ನಾರಾಯಣಪ್ರೀತ್ಯರ್ಥಂ ಕೃತ್ತಿಕಾದೀಪಪ್ರದಾನಂ ಕರಿಷ್ಯೇ
+text mudhal-thiruvandhaadhi | begins with the lamp of the whole world
+text irandaam-thiruvandhaadhi | begins with the lamp of love
+text thirunedundhaandagam | by Thirumangai Azhvar
+text devanayaka-panchashat
+food Pori urundai (puffed rice and jaggery), appam, adai.
+note In many homes and temples the Divya Prabandham is not recited from this day until the adhyayana utsavam is over. Follow your sannidhi.
+src B 11 K T
+
+== dhanurmasa | Dhanurmasa (Margazhi) | ಧನುರ್ಮಾಸ
+rule sank 9
+also Last day | sank 10 -1
+when The whole month the sun is in Dhanus, from mid-December to mid-January.
+why The month Andal kept her nombu. Worship before sunrise is praised above all in this month.
+step Every day rise before dawn, bathe, draw the kolam and light a lamp.
+step Do thiruvaradhanam before sunrise. The sankalpa below is for the whole month, on the first day.
+step Say Thiruppalliyezhuchi, then Thiruppaavai whole, and repeat the verse of the day: verse 1 on the first day, and so on to verse 30.
+step Offer hot pongal before sunrise and share it.
+sank First day | ಧನುರ್ಮಾಸವ್ರತಾಂಗಂ ಪ್ರತಿದಿನಂ ಅರುಣೋದಯಕಾಲೇ ವಿಶೇಷಾರಾಧನಂ ಶ್ರೀವ್ರತಪ್ರಬಂಧಪಾರಾಯಣಂ ಚ ಕರಿಷ್ಯೇ
+sank Each day | ಧನುರ್ಮಾಸೇ ಅರುಣೋದಯಕಾಲೇ ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ
+text tiruppaavai | the verse of the day
+text thiruppalliyezhuchi
+text goda-stuti
+text venkateshasuprabhaatam
+food Ven pongal, sweet pongal.
+src T K
+
+== vaikuntha-ekadashi | Vaikuntha (Mokshada) Ekadashi | ವೈಕುಂಠ ಏಕಾದಶೀ
+rule dhanus-ekadashi
+when The bright eleventh day in the month of Dhanus.
+why The day the northern gate of Srirangam opens and Nammazhvar is shown the way to Vaikuntha.
+prep Eat once on the tenth day, before sunset.
+step Bathe before dawn, do sandhya, and take the vow of the fast.
+step Visit a temple and pass through the northern gate if there is one.
+step Do thiruvaradhanam and spend the day in the texts below. Stay awake at night with chanting.
+step Next morning do thiruvaradhanam early, give food, and break the fast within the twelfth tithi, after its first quarter (Harivasara) has passed.
+sank Fast | ಶ್ರೀವೈಕುಂಠೈಕಾದಶೀಮುಪೋಷ್ಯ ದ್ವಾದಶ್ಯಾಂ ಪಾರಣಾಂ ಕರಿಷ್ಯೇ
+sank Aradhana | ಶ್ರೀವೈಕುಂಠೈಕಾದಶೀವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ
+text vishnu-sahasranamam
+text vaikuntha-gadyam
+text saranagati-gadyam
+text thiruvaaymozhi ~10.9 | the journey to Vaikuntha
+text bhagavad-gita | this is also Gita Jayanti
+text tiruppaavai
+food Fast. Next day: amla, agathi greens and sundakkai with the first meal.
+src B 17 T
+
+== hanuman-jayanti | Sri Hanuman Jayanti | ಶ್ರೀಹನುಮ ಜಯಂತೀ
+rule dhanus-amavasya
+when Margazhi (Dhanus) month, the new moon, at or near the Moola star.
+why Hanuman is worshipped as the first of Sri Rama's servants. Karnataka and the north keep other days.
+step Do thiruvaradhanam to Sri Rama first, then honour Hanuman with tulasi, betel leaves and the vada garland.
+step Read the Sundara Kanda, or at least its first or last sarga.
+step Chant the texts below, offer the food and share it.
+sank Aradhana | ಶ್ರೀಹನುಮಜ್ಜಯಂತೀವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ
+text sundarakandam
+text hanuman-chalisa
+text hanumat-pancharatnam
+text hanuman-ashtottara
+text apaduddharana-hanumat-stotram
+text raghuvira-gadyam
+food Vada garland, butter, dadhyannam, panakam.
+src B 7 T
+
+== koodarai | Koodaraivalli | ಕೂಡಾರೈವಲ್ಲಿ
+rule sank 9 26
+when The 27th day of Margazhi.
+why Verse 27 of Thiruppaavai, Koodaarai vellum: the vow is fulfilled and Andal eats with the Lord.
+step Rise before dawn and do the Dhanurmasa worship with Thiruppaavai.
+step Repeat verse 27, and offer akkaravadisal with ghee flowing to the elbow, as the verse says.
+step Wear new clothes and ornaments, as the verse says, and eat together.
+sank Aradhana | ಧನುರ್ಮಾಸೇ ಶ್ರೀಗೋದಾರಂಗನಾಥವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ
+text tiruppaavai | verse 27
+text naachchiyaar-thirumozhi ~9 | the hundred pots of butter and akkaravadisal
+text goda-stuti
+food Akkaravadisal (rice, milk, jaggery, ghee).
+src T
+
+== bhogi | Bhogi, Andal's wedding | ಭೋಗಿ, ಗೋದಾ ಕಲ್ಯಾಣ
+rule sank 10 -1
+when The last day of Margazhi, the day before Makara Sankranti.
+why Andal reached Lord Ranganatha and was married to him.
+step Do the last Dhanurmasa worship with all thirty verses of Thiruppaavai.
+step In the day or evening do Andal thirukkalyanam: garlands exchanged, Vaaranamaayiram chanted verse by verse, coconut and sweets offered.
+step Clear the house of what is old and not needed.
+sank Kalyana | ಶ್ರೀಗೋದಾರಂಗನಾಥಕಲ್ಯಾಣಮಹೋತ್ಸವೇ ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ
+text naachchiyaar-thirumozhi ~6 | Vaaranamaayiram
+text tiruppaavai
+text goda-stuti
+text vivaahavaradastava
+food Poli, payasam, vadai.
+src K T
+
+== makara-sankranti | Makara Sankranti (Thai Pongal) | ಮಕರ ಸಂಕ್ರಾಂತಿ
+rule sank 10
+also Kanu | sank 10 1
+when The day the sun enters Makara.
+why The start of Uttarayana, and thanks for the harvest.
+step Bathe, with sesame in the water where it is the custom, and do sandhya.
+step Those who have the duty do the Uttarayana tarpanam: see Tarpanam.
+step Cook the new rice with milk and jaggery at the good hour, tie turmeric to the pot, and offer it to the Lord who dwells in the sun.
+step Do thiruvaradhanam and chant the texts below.
+step Give sesame, jaggery, cloth or food.
+step Next morning is Kanu: sisters pray for their brothers, and cattle are honoured.
+sank Aradhana | ಮಕರಸಂಕ್ರಮಣಪುಣ್ಯಕಾಲೇ ಶ್ರೀಸೂರ್ಯನಾರಾಯಣವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ
+text aditya-hridayam
+text vishnu-sahasranamam
+text naaraayanasuuktam
+food Sweet pongal, ven pongal, sesame with jaggery, sugarcane.
+src B 13 K T
+
+== ratha-saptami | Ratha Saptami | ರಥ ಸಪ್ತಮೀ
+rule tithi 11 7 aruna
+when Magha, the bright seventh day, when it is there before sunrise.
+why The sun turns his chariot north. The Lord within the sun is worshipped.
+prep Eat once the day before. Gather seven arka (calotropis) leaves for each person, with akshata.
+step Before sunrise place the seven leaves on the head and shoulders, and bathe with the verses below.
+step Do sandhya, then give arghya to the sun with the verse below.
+step Do thiruvaradhanam, chant the texts below, and offer pongal, cooked in the sunlight if you can.
+sank Bath | ರಥಸಪ್ತಮೀಪುಣ್ಯಕಾಲೇ ಸಪ್ತಾರ್ಕಪತ್ರಸ್ನಾನಂ ಕರಿಷ್ಯೇ
+sank Arghya | ರಥಸಪ್ತಮೀಪುಣ್ಯಕಾಲೇ ಶ್ರೀಸೂರ್ಯನಾರಾಯಣಾಯ ಅರ್ಘ್ಯಪ್ರದಾನಂ ಕರಿಷ್ಯೇ
+say At the bath | ಯದ್ಯಜ್ಜನ್ಮಕೃತಂ ಪಾಪಂ ಮಯಾ ಸಪ್ತಸು ಜನ್ಮಸು । / ತನ್ಮೇ ರೋಗಂ ಚ ಶೋಕಂ ಚ ಮಾಕರೀ ಹಂತು ಸಪ್ತಮೀ ॥ / ಏತಜ್ಜನ್ಮಕೃತಂ ಪಾಪಂ ಯಚ್ಚ ಜನ್ಮಾಂತರಾರ್ಜಿತಮ್ । / ಮನೋವಾಕ್ಕಾಯಜಂ ಯಚ್ಚ ಜ್ಞಾತಾಜ್ಞಾತೇ ಚ ಯೇ ಪುನಃ ॥ / ಇತಿ ಸಪ್ತವಿಧಂ ಪಾಪಂ ಸ್ನಾನಾನ್ಮೇ ಸಪ್ತಸಪ್ತಿಕೇ । / ಸಪ್ತವ್ಯಾಧಿಸಮಾಯುಕ್ತಂ ಹರ ಮಾಕರಿ ಸಪ್ತಮಿ ॥
+mean The sin I did in seven births, with its illness and grief: may the Saptami of Makara destroy it. Of this birth and others, of mind, word and body, known and unknown: by this bath, Saptami, take away this sevenfold sin with its seven ills.
+say Arghya to the sun | ಸಪ್ತಸಪ್ತಿವಹಪ್ರೀತ ಸಪ್ತಲೋಕಪ್ರದೀಪನ । / ಸಪ್ತಮೀಸಹಿತೋ ದೇವ ಗೃಹಾಣಾರ್ಘ್ಯಂ ದಿವಾಕರ ॥
+mean You who are glad to be drawn by seven horses and light the seven worlds, god who comes with the Saptami: accept this arghya, maker of the day.
+say To the day | ಜನನೀ ಸರ್ವಲೋಕಾನಾಂ ಸಪ್ತಮೀ ಸಪ್ತಸಪ್ತಿಕೇ । / ಸಪ್ತವ್ಯಾಹೃತಿಕೇ ದೇವಿ ನಮಸ್ತೇ ಸೂರ್ಯಮಂಡಲೇ ॥
+mean Saptami of the seven-horsed one, mother of all the worlds, goddess of the seven vyahritis: I bow to you in the disc of the sun.
+text aditya-hridayam
+text naaraayanasuuktam
+text garuda-dandakam | the Lord is seen on Garuda in many temples this day
+food Pongal cooked with milk, sweet pongal.
+src B 19 T
+
+== maasi-magam | Maasi Magam | ಮಾಘ ಸ್ನಾನ, ಮಾಸಿ ಮಘಾ
+rule star 11 10
+when Maasi (Kumbha) month, Magam (Magha) star.
+why The Lord goes to the sea or river for his holy bath, and people bathe with him.
+step Bathe in the sea or a river, or call the holy rivers to mind at home.
+step See the theerthavari at a temple if there is one, and do thiruvaradhanam.
+sank Bath | ಮಾಘಮಘಾಪುಣ್ಯಕಾಲೇ ತೀರ್ಥಸ್ನಾನಂ ಕರಿಷ್ಯೇ
+text vishnu-sahasranamam
+text aghamarshanasuuktam_dp | the bath mantra
+text bhu-stuti
+food Curd rice, sundal.
+src T
+
+== karadai | Karadaiyan Nonbu | ಕಾರಡೈಯಾನ್ ನೋಂಬು
+rule sank 12
+when At the moment Maasi ends and Panguni begins.
+why Savitri won back Satyavan's life. Married women pray for their husbands.
+step Fast until the hour when the months meet.
+step Place the adai with butter on a leaf before the perumal and thayar, with the yellow thread.
+step Offer it, tie the thread round the neck, and take the blessings of elders. Then eat the adai.
+sank Vrata | ಸಾವಿತ್ರೀವ್ರತಾಂಗಂ ಶ್ರೀಲಕ್ಷ್ಮೀನಾರಾಯಣಪೂಜಾಂ ಕರಿಷ್ಯೇ
+text sri-stuti
+text sriisuuktam
+food Sweet and salt karadai with butter.
+note Kept in Tamil families; the hour is printed in the year's almanac.
+src T
+
+== panguni-uthiram | Panguni Uthiram | ಫಾಲ್ಗುಣ ಉತ್ತರಾ
+rule star 12 12
+when Panguni (Meena) month, Uthiram (Uttara Phalguni) star.
+why Sri Ranganayaki's birth star, the one day she is seen with Lord Ranganatha. Ramanuja said the Gadya Traya before them on this day.
+prep Have the three gadyams at hand. This is a day for sharanagati.
+step Do thiruvaradhanam to the perumal and thayar together, with garlands.
+step Chant the Gadya Traya, in the order below.
+step Chant Sri Stuti and Nyasa Dashakam, and offer the food.
+sank Aradhana | ಶ್ರೀರಂಗನಾಯಿಕಾಜಯಂತೀಮಹೋತ್ಸವೇ ದಿವ್ಯದಂಪತ್ಯೋಃ ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ
+text saranagati-gadyam
+text sriranga-gadyam
+text vaikuntha-gadyam
+text sri-stuti
+text nyasa-dashakam
+text ranganaayikaashtottarashatanaamaavali
+food Sweet pongal, payasam, vadai.
+src T
+
+== ugadi | Chandramana Yugadi | ಚಾಂದ್ರಮಾನ ಯುಗಾದಿ
+rule tithi 1 1 up
+when Chaitra, the bright first day.
+why The lunar new year.
+prep Clean the house and tie mango leaves at the door. Get neem flowers and jaggery.
+step Take an oil bath in the morning and wear new clothes.
+step Do thiruvaradhanam with the sankalpa below.
+step Offer neem and jaggery to the Lord. Eat it with the verse below, taking bitter and sweet alike.
+step Hear the new almanac read out.
+step Offer the food, take the blessings of elders, and begin the nine days of Sri Rama if you keep them.
+sank Aradhana | ಚಾಂದ್ರಮಾನಯುಗಾದಿಮಹೋತ್ಸವೇ ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ
+say Eating the neem | ಶತಾಯುರ್ವಜ್ರದೇಹಾಯ ಸರ್ವಸಂಪತ್ಕರಾಯ ಚ । / ಸರ್ವಾರಿಷ್ಟವಿನಾಶಾಯ ನಿಂಬಕಂದಳಭಕ್ಷಣಮ್ ॥
+mean For a hundred years of life, a body firm as diamond, all good fortune and the end of all harm: the eating of the neem.
+text purushasuuktam
+text vishnu-sahasranamam
+text venkateshasuprabhaatam
+text ramayana-parayana-slokas | for a nine-day Ramayana
+food Obbattu, neem and jaggery, mango rice, payasam.
+src B 21 K T
+
+== rama-navami | Sri Rama Navami | ಶ್ರೀರಾಮ ನವಮೀ
+rule tithi 1 9 noon
+when Chaitra, the bright ninth day, when it is there at midday.
+why Sri Rama was born at noon in Ayodhya.
+prep Many read the Ramayana for nine days, from Yugadi. Prepare panakam, buttermilk and moong dal.
+step In the morning bathe, do sandhya, and take the vow. Fast until the midday worship, or the whole day.
+step Do the special thiruvaradhanam so that the birth is read at noon, with thirumanjanam and the Purusha Sukta.
+step Read the birth of Sri Rama from the Bala Kanda, then Perumaal Thirumozhi and Paasurappadi Ramayanam.
+step Offer arghya to Sri Rama with the verse below.
+step Offer panakam, buttermilk and moong dal, and give them to all who come.
+step Listen to the story of Sri Rama in the evening. If you fasted the whole day, eat after worship next morning.
+sank Fast | ಶ್ರೀರಾಮನವಮೀಮುಪೋಷ್ಯ ಪಾರಣಾಂ ಕರಿಷ್ಯೇ
+sank Aradhana | ಶ್ರೀರಾಮನವಮೀವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ
+say Arghya to Sri Rama | ದಶಾನನವಧಾರ್ಥಾಯ ಧರ್ಮಸಂಸ್ಥಾಪನಾಯ ಚ । / ರಾಕ್ಷಸಾನಾಂ ವಿನಾಶಾಯ ದೈತ್ಯಾನಾಂ ನಿಧನಾಯ ಚ ॥ / ಪರಿತ್ರಾಣಾಯ ಸಾಧೂನಾಂ ಜಾತೋ ರಾಮಃ ಸ್ವಯಂ ಹರಿಃ । / ಗೃಹಾಣಾರ್ಘ್ಯಂ ಮಯಾ ದತ್ತಂ ಭ್ರಾತೃಭಿಃ ಸಹಿತೋಽನಘ ॥
+mean Hari himself was born as Rama, to end the ten-headed one, set dharma firm, destroy the rakshasas and daityas, and protect the good. Sinless one, with your brothers, accept the arghya I give.
+text raamajananam | the birth, from the Bala Kanda
+text raghuvira-gadyam | by Swami Desika
+text paasuraraamaayanam | Paasurappadi Ramayanam
+text perumaal-thirumozhi ~8 | the lullaby to Sri Rama
+text perumaal-thirumozhi ~10 | the whole Ramayana in eleven pāsurams
+text sanksheparaamaayanam
+text raamaashtottarashatanaamaavali
+text raamasahasranaamam
+text sriiraamamangalam
+food Panakam, buttermilk, moong dal kosumari, vadai, payasam.
+src B 18 K
+
+== ekadashi | Every Ekadashi | ಪ್ರತಿ ಏಕಾದಶೀ
+rule ekadashi
+when The eleventh day of each half of the moon. If the tenth touches the 96 minutes before sunrise, Vaishnavas fast on the next day.
+why A fast to stay near the Lord. It comes twice a month.
+prep On the tenth day eat once.
+step Bathe, do sandhya, and take the vow with the words below.
+step Do thiruvaradhanam. Take no grain. Those who are old, ill or with child may take milk, fruit or a light meal, and should say so in the vow.
+step Spend the time in japa and in the texts below, and sleep less that night.
+step Next morning do thiruvaradhanam early, and break the fast before the twelfth tithi ends. When the Shravana star falls on the twelfth, ask your acharya about the fast.
+sank Fast | ಏಕಾದಶೀಮುಪೋಷ್ಯ ದ್ವಾದಶ್ಯಾಂ ಪಾರಣಾಂ ಕರಿಷ್ಯೇ
+say Taking the vow | ಏಕಾದಶ್ಯಾಂ ನಿರಾಹಾರಃ ಸ್ಥಿತ್ವಾಹಮಪರೇಽಹನಿ । / ಭೋಕ್ಷ್ಯಾಮಿ ಪುಂಡರೀಕಾಕ್ಷ ಶರಣಂ ಮೇ ಭವಾಚ್ಯುತ ॥
+mean On this Ekadashi I stay without food and will eat on the next day. Lotus-eyed Achyuta, be my refuge.
+text vishnu-sahasranamam
+text achyuta-shatakam | by Swami Desika
+text purushasuuktam
+text bhagavad-gita
+food None. Next day: a simple meal with greens and amla, no onion or garlic.
+src B 17 T
+
+== thirunakshatram | Azhvars' and acharyas' birth stars | ಆಳ್ವಾರ್ ಆಚಾರ್ಯರ ತಿರುನಕ್ಷತ್ರಗಳು
+rule stars
+when Each has a month and a star. The next date of each is listed below.
+why On his star an azhvar or acharya is honoured through his own words.
+step In the morning do thiruvaradhanam to the perumal.
+step Honour the azhvar or acharya with the perumal's flowers and tirtham.
+step Chant his taniyan, then his own work. For the azhvars, all of it if it is short.
+step Offer the food, and end with the saatrumurai.
+sank Aradhana | ತಿರುನಕ್ಷತ್ರಮಹೋತ್ಸವೇ ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ
+text podu-taniyangal
+text naalaayirattaniyangal-vad | the taniyans of all the works
+text saattrumurai-vad
+src K B 9
