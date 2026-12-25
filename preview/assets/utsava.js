@@ -5,7 +5,7 @@ const A=typeof ALM!=='undefined'?ALM:require('./almanac.js');
 const ti=t=>Math.floor(A.tithi(t)),nk=t=>Math.floor(A.nak(t))+1;
 /* the days from a year ahead of `from` back to ten days before it, with what the rules ask for */
 const books={};
-const book=(from,p)=>{const k=[from.y,from.m,from.d,p.lat,p.lon].join();return books[k]??=(()=>{const L=[];let D=A.plus(from,-10);
+const book=(from,p)=>{const k=[from.y,from.m,from.d,p.lat,p.lon,p.tz].join();return books[k]??=(()=>{const L=[];let D=A.plus(from,-10);
   for(let i=0;i<455;i++){L.push(D);D.at??={aruna:ti(D.aruna),up:ti(D.up),noon:ti(D.noon),apar:ti(D.apar),prad:ti(D.prad),mid:ti(D.mid),n:nk(D.up),np:nk(D.prad)};D=A.plus(D,1)}return L})()};
 const month=D=>D.lun??=A.lunar(D.up);
 /* the lunar month a tithi of this day belongs to: the day can begin in the month before */
@@ -33,6 +33,9 @@ const RULES={
     if(h(L[i])===n?h(L[i-1])===n&&L[i-1].saura===m:!(h(L[i])%27+1===n&&L[i+1]&&h(L[i+1])===n%27+1))return false;
     const S=at==='last'?1:-1;for(let j=25;j<30;j++){const x=L[i+S*j];if(x&&x.saura===m&&h(x)===n)return false}
     return true},
+  /* the same by the lunar month, an extra month left out */
+  lstar:(L,i,[m,n,at])=>{n=+n;const h=x=>x.at.h??=nk(x.up+4*36e5),ok=x=>x&&h(x)===n&&month(x).m===+m&&!month(x).extra;if(!ok(L[i])||ok(L[i-1]))return false;
+    const S=at==='last'?1:-1;for(let j=25;j<30;j++)if(ok(L[i+S*j]))return false;return true},
   tithi:(L,i,[m,t,at='up'])=>{m=+m;t=t-1;const D=L[i];const ok=j=>L[j]&&L[j].at[at]===t;
     if(at==='apar'?!afternoon(L,i,t):ok(i)?(at==='up'?ok(i-1):ok(i+1)):!(L[i].at[at]===t-1&&L[i+1]&&L[i+1].at[at]===t+1))return false;
     const M=monthOf(D,t);return M.m===m&&!M.extra},
@@ -68,7 +71,7 @@ const clock=(t,p,D)=>new Intl.DateTimeFormat('en-US',{timeZone:p.tz,hour:'numeri
 /* the same words all through the time, or each with its time */
 const alt=(sp,f,D)=>{const w=sp.map(s=>f(s[0],s[1])),g=[];w.forEach((x,i)=>g.length&&g.at(-1)[0]===x?g.at(-1)[1]=sp[i]:g.push([x,sp[i],sp[i][1]]));
   const hl=x=>`<b class="hl">${x}</b>`;
-  return g.length===1?hl(g[0][0]):`<span class="alt">${g.map(([x,s,a],i)=>`<span><i>${i?'after '+clock(a,D.p,D):'until '+clock(s[2],D.p,D)}</i> ${hl(x)}</span>`).join('')}</span>`};
+  return g.length===1?hl(g[0][0]):`<span class="alt">${g.map(([x,s],i)=>`<span><i>${i?'after '+clock(g[i-1][1][2],D.p,D):'until '+clock(s[2],D.p,D)}</i> ${hl(x)}</span>`).join('')}</span>`};
 /* the day's part, for the time from a to b; `end` is what is vowed */
 const words=(D,a,b,end,sm)=>{const T=A.spans(A.tithi,30,a,b),N=A.spans(A.nak,27,a,b),s=sm||D.saura,ys=Y[A.year(D,'solar')],yl=Y[A.year(D,'lunar')];
   const lm=(i,t)=>{const x=A.lunar(t+6e4);return(x.extra?'ಅಧಿಕ':'')+LM[x.m-1]};
@@ -100,7 +103,60 @@ const tarpDays=(ids,from,p)=>{const o=[];for(const[id,en,,rules]of TARP)if(ids.i
 /* the azhvars and acharyas: name, Kannada, solar month, star, their work */
 const STARS=[['Poigai Azhvar','ಪೊಯ್ಗೈ ಆಳ್ವಾರ್',7,22,'mudhal-thiruvandhaadhi'],['Bhoothathazhvar','ಭೂತತ್ತಾಳ್ವಾರ್',7,23,'irandaam-thiruvandhaadhi'],['Peyazhvar','ಪೇಯಾಳ್ವಾರ್',7,24,'moonraam-thiruvandhaadhi'],['Pillai Lokacharya','ಪಿಳ್ಳೈ ಲೋಕಾಚಾರ್ಯ',7,22,''],['Manavala Mamunigal','ಮಣವಾಳ ಮಾಮುನಿಗಳ್',7,19,'yatiraajavimshati'],['Thirumangai Azhvar','ತಿರುಮಂಗೈ ಆಳ್ವಾರ್',8,3,'periya-thirumozhi'],['Thiruppaan Azhvar','ತಿರುಪ್ಪಾಣಾಳ್ವಾರ್',8,4,'amalanaadhipiraan'],['Thondaradippodi Azhvar','ತೊಂಡರಡಿಪ್ಪೊಡಿ ಆಳ್ವಾರ್',9,18,'thiruppalliyezhuchi'],['Thirumazhisai Azhvar','ತಿರುಮಳಿಶೈ ಆಳ್ವಾರ್',10,10,'thiruchchandha-viruththam'],['Koorathazhvan','ಕೂರತ್ತಾಳ್ವಾನ್',10,13,'sriistavam'],['Kulasekara Azhvar','ಕುಲಶೇಖರ ಆಳ್ವಾರ್',11,7,'perumaal-thirumozhi'],['Madhurakavi Azhvar','ಮಧುರಕವಿ ಆಳ್ವಾರ್',1,14,'kanninun-siruththambu'],['Ramanuja','ರಾಮಾನುಜ',1,6,'saranagati-gadyam'],['Nammazhvar','ನಮ್ಮಾಳ್ವಾರ್',2,16,'thiruvaaymozhi'],['Periyazhvar','ಪೆರಿಯಾಳ್ವಾರ್',3,15,'periyaazhvaar-thirumozhi'],['Nathamuni','ನಾಥಮುನಿ',3,17,''],['Andal','ಆಂಡಾಳ್',4,11,'tiruppaavai'],['Alavandar (Yamunacharya)','ಆಳವಂದಾರ್',4,21,'chatusloki'],['Swami Desika','ಸ್ವಾಮಿ ದೇಶಿಕ',6,22,'hayagriva-stotram']];
 const show=(D,o={weekday:'short',month:'short',day:'numeric'})=>new Intl.DateTimeFormat('en-US',{timeZone:'UTC',...o}).format(Date.UTC(D.y,D.m-1,D.d));
-/* the place last chosen, else the one the clock of this device is set to */
-const guess=()=>{const z=Intl.DateTimeFormat().resolvedOptions().timeZone||'';return/Kolkata|Calcutta/.test(z)?'in':(Object.entries({up:/Los_Angeles|Vancouver|Tijuana/,um:/Denver|Phoenix|Boise|Edmonton/,uc:/Chicago|Winnipeg|Menominee|Dakota|Matamoros/}).find(([,r])=>r.test(z))||['us'])[0]};
-return{A,mahaName,tname,tithiAt:ti,MONTHS:SN.map(x=>x.split(',')[0]),sign,now,dates,today,words,TARP,tarpDays,STARS,SN,show,clock,guess,covers}})();
+/* ---- what the reader entered on the settings page; it stays on the device ---- */
+const read=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+/* the place: the one chosen, or by the clock of the device: the listed place of its time zone, with the device's own zone (Phoenix has no summer time) */
+const ZONE={in:/Kolkata|Calcutta/,up:/Los_Angeles|Vancouver|Tijuana/,um:/Denver|Phoenix|Boise|Edmonton/,uc:/Chicago|Winnipeg|Menominee|Dakota|Matamoros/,ca:/Toronto|Montreal/,us:/New_York|Detroit|Indiana|Kentucky|Louisville/,uk:/London|Dublin/,eu:/Berlin|Paris|Amsterdam|Brussels|Zurich|Vienna|Stockholm|Copenhagen|Oslo|Madrid|Rome|Prague|Warsaw|Budapest|Luxembourg/,ae:/Dubai|Muscat/,sg:/Singapore|Kuala_Lumpur/,au:/Sydney|Melbourne|Hobart|Canberra/,nz:/Auckland/};
+const auto=()=>{const tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'America/New_York',k=Object.keys(ZONE).find(x=>ZONE[x].test(tz));if(k)return{...A.PLACES[k],tz,key:k};
+  /* a zone not listed: the middle of the zone, so only the sunrise is approximate */
+  const o=A.local(Date.UTC(2026,0,15),{tz}),h=(Date.UTC(o.year,o.month-1,o.day,o.hour,o.minute)-Date.UTC(2026,0,15))/36e5;return{name:tz.split('/').pop().replace(/_/g,' ')+' (sunrise approximate)',lat:/^Australia|^Antarctica/.test(tz)?-28:22,lon:h*15,tz,key:'zone'}};
+const place=()=>{const k=read('ct-place','auto'),h=k==='here'&&read('ct-here',null);return h?{...h,name:'My location',key:'here'}:A.PLACES[k]?{...A.PLACES[k],key:k}:auto()};
+const options=()=>{const k=read('ct-place','auto'),on=k==='here'?read('ct-here',null)?'here':'auto':A.PLACES[k]?k:'auto';
+  return[['auto','Automatic: '+auto().name],...(read('ct-here',null)?[['here','My location']]:[]),...Object.entries(A.PLACES).map(([i,p])=>[i,p.name])].map(([i,n])=>`<option value="${i}"${i===on?' selected':''}>${esc(n)}</option>`).join('')};
+const typed=t=>t&&String(t).trim()?`<b class="typed">${esc(String(t).trim())}</b>`:'<span class="blank"></span>';
+/* the names of the land in the sankalpa: those of India or America, or one's own */
+const land=()=>{const l=read('ct-land',{}).use;if(l)return l;const p=place();return p.tz==='Asia/Kolkata'||p.tz==='Asia/Calcutta'?'in':/^America\/|^Pacific\/Honolulu/.test(p.tz)&&p.lat>7?'us':'own'};
+const kala=t=>{const l=land(),w=read('ct-land',{});t=t.replace(/<p class="small">.*?<\/p>\s*/s,'');
+  if(l==='in')return t.replace(/ \((?:<b>ಕ್ರೌಂಚ|<b>ಪಶ್ಚಿಮೇ).*?\)/g,'');
+  if(l==='us')return t.replace(/<b>ಜಂಬೂ.*?ಖಂಡೇ \((.*?)\)/,'$1').replace(/<b>ದಕ್ಷಿಣೇ<\/b> \((.*?)\)/,'$1');
+  return t.replace(/<b>ಜಂಬೂ.*?ಖಂಡೇ \(.*?\)/,()=>`${typed(w.d)} ದ್ವೀಪೇ ${typed(w.v)} ವರ್ಷೇ ${typed(w.k)} ಖಂಡೇ`).replace(/<b>ದಕ್ಷಿಣೇ<\/b> \(.*?\)/,()=>typed(w.m))};
+/* the family: gotra with the names of the ancestors (ct-pitru), the rest in ct-self */
+const RA='ಮೇಷ ವೃಷಭ ಮಿಥುನ ಕಟಕ ಸಿಂಹ ಕನ್ಯಾ ತುಲಾ ವೃಶ್ಚಿಕ ಧನೂ ಮಕರ ಕುಂಭ ಮೀನ'.split(' '),RE='Mesha Vrishabha Mithuna Kataka Simha Kanya Tula Vrischika Dhanus Makara Kumbha Meena'.split(' ');
+const NE='Ashwini Bharani Krittika Rohini Mrigashira Ardra Punarvasu Pushya Ashlesha Magha Purva_Phalguni Uttara_Phalguni Hasta Chitra Swati Vishakha Anuradha Jyeshtha Mula Purva_Ashadha Uttara_Ashadha Shravana Dhanishtha Shatabhisha Purva_Bhadrapada Uttara_Bhadrapada Revati'.split(' ').map(x=>x.replace('_',' '));
+/* the one or two signs a star is in */
+const signs=n=>[...new Set([0,1,2,3].map(p=>Math.floor((n*4+p)/9)))];
+/* the family: English, m or f, the words "of my ...", and 1 when the gotra can be another one: a married sister or daughter has her husband's */
+const REL={wife:['Wife','f','ಮಮ ಧರ್ಮಪತ್ನ್ಯಾಃ'],husband:['Husband','m','ಮಮ ಭರ್ತುಃ'],son:['Son','m','ಮಮ ಪುತ್ರಸ್ಯ'],daughter:['Daughter','f','ಮಮ ಪುತ್ರ್ಯಾಃ',1],father:['Father','m','ಮಮ ಪಿತುಃ'],mother:['Mother','f','ಮಮ ಮಾತುಃ'],brother:['Brother','m','ಮಮ ಭ್ರಾತುಃ'],sister:['Sister','f','ಮಮ ಭಗಿನ್ಯಾಃ',1],
+ dinlaw:['Daughter-in-law','f','ಮಮ ಸ್ನುಷಾಯಾಃ'],soninlaw:['Son-in-law','m','ಮಮ ಜಾಮಾತುಃ',1],grandson:['Son\'s son','m','ಮಮ ಪೌತ್ರಸ್ಯ'],granddaughter:['Son\'s daughter','f','ಮಮ ಪೌತ್ರ್ಯಾಃ',1],dson:['Daughter\'s son','m','ಮಮ ದೌಹಿತ್ರಸ್ಯ',1],ddaughter:['Daughter\'s daughter','f','ಮಮ ದೌಹಿತ್ರ್ಯಾಃ',1],
+ grandfather:['Father\'s father','m','ಮಮ ಪಿತಾಮಹಸ್ಯ'],grandmother:['Father\'s mother','f','ಮಮ ಪಿತಾಮಹ್ಯಾಃ'],mfather:['Mother\'s father','m','ಮಮ ಮಾತಾಮಹಸ್ಯ',1],mmother:['Mother\'s mother','f','ಮಮ ಮಾತಾಮಹ್ಯಾಃ',1],finlaw:['Father-in-law','m','ಮಮ ಶ್ವಶುರಸ್ಯ',1],minlaw:['Mother-in-law','f','ಮಮ ಶ್ವಶ್ರ್ವಾಃ',1]};
+const gotra=x=>x.g&&x.g.trim()?x.g:(REL[x.rel]||[])[3]?'':read('ct-pitru',{}).g;
+/* one person: gotra, star, sign, name and what they are to the one who vows */
+const person=(x,f,rel)=>{const n=x.nk===''||x.nk==null?null:+x.nk,r=n===null?null:signs(n).length===1?signs(n)[0]:x.ra===''||x.ra==null?null:+x.ra;
+  return `${typed(gotra(x))} ${f?'ಗೋತ್ರೋದ್ಭವಾಯಾಃ':'ಗೋತ್ರೋದ್ಭವಸ್ಯ'} ${n===null?'<span class="blank"></span>':`<b>${NK[n]}</b>`} ನಕ್ಷತ್ರೇ ${r===null?'<span class="blank"></span>':`<b>${RA[r]}</b>`} ರಾಶೌ ${f?'ಜಾತಾಯಾಃ':'ಜಾತಸ್ಯ'} ${typed(x.name)} ${f?'ನಾಮ್ನ್ಯಾಃ':'ನಾಮಧೇಯಸ್ಯ'} ${rel}`};
+const self=()=>read('ct-self',{}),filled=()=>{const s=self();return !!(s.name||s.nk||(s.fam||[]).length)};
+/* the optional line for a wish: oneself, the family one by one, and the wish */
+const kamya=()=>{const s=self(),f=s.sex==='f';return `${person({...s,rel:''},f,'ಮಮ')}${(s.fam||[]).filter(x=>REL[x.rel]).map(x=>', '+person(x,REL[x.rel][1]==='f',REL[x.rel][2])).join('')}, ${f?'ಸಕುಟುಂಬಾಯಾಃ':'ಸಕುಟುಂಬಸ್ಯ'} ಕ್ಷೇಮಸ್ಥೈರ್ಯ ವೀರ್ಯ ವಿಜಯ ಆಯುರಾರೋಗ್ಯ ಐಶ್ವರ್ಯಾಭಿವೃದ್ಧ್ಯರ್ಥಂ${filled()&&!s.wish?'':` ${typed(s.wish)} ಸಿದ್ಧ್ಯರ್ಥಂ ಚ`}`};
+/* ---- star birthdays ---- */
+/* the moon as most almanac programs have it: true longitude (largest terms) less the Lahiri ayanamsa, in stars from Ashwini */
+const drik=t=>{const T=(t/864e5+2440587.5+70/86400-2451545)/36525,q=Math.PI/180,D=297.8501921+445267.1114034*T,M=357.5291092+35999.0502909*T,m=134.9633964+477198.8675055*T,F=93.272095+483202.0175233*T;let l=218.3164477+481267.88123421*T;
+  for(const[k,a,b,c,d]of[[6.288774,0,0,1,0],[1.274027,2,0,-1,0],[.658314,2,0,0,0],[.213618,0,0,2,0],[-.185116,0,1,0,0],[-.114332,0,0,0,2],[.058793,2,0,-2,0],[.057066,2,-1,-1,0],[.053322,2,0,1,0],[.045758,2,-1,0,0],[-.040923,0,1,-1,0],[-.03472,1,0,0,0],[-.030383,0,1,1,0],[.015327,2,0,0,-2],[-.012528,0,0,1,2],[.01098,0,0,1,-2],[.010675,4,0,-1,0],[.010034,0,0,3,0]])l+=k*Math.sin((a*D+b*M+c*m+d*F)*q);
+  return A.mod(l-23.853-1.39697*T)*27/360};
+/* what a birth date and time say: star and sign by both reckonings, solar and lunar month. Before sunrise it is still the day before */
+const birth=(d,time,p)=>{const[y,m,g]=d.split('-').map(Number),c=(time||'12:00').split(':').map(Number);let D=A.day(y,m,g,p);
+  const u=Date.UTC(y,m-1,g,c[0],c[1]);let t=u;for(let i=0;i<2;i++){const o=A.local(t,p);t+=u-Date.UTC(o.year,o.month-1,o.day,o.hour,o.minute)}
+  if(time&&t<D.up)D=A.plus(D,-1);const v=A.nak(t),k=drik(t),l=A.lunar(D.up),s=x=>Math.floor(x*4/9)%12;
+  return{t,D,star:Math.floor(v),sign:s(v),star2:Math.floor(k),sign2:s(k),saura:D.saura,lunar:l.m,from:time?null:[...new Set(A.spans(A.nak,27,D.t0,A.plus(D,1).t0).map(x=>x[0]))]}};
+/* the star birthdays from a day on, one a year. When the star comes twice in the month it is the second; `both` has the first too */
+const birthdays=(star,kind,m,from,p,years=1)=>{const o=[],r=kind==='l'?'lstar':'star';let D=from;
+  for(let i=0;i<years+1&&o.length<years;i++){const L=dates(`${r} ${m} ${star+1} last`,D,p),F=dates(`${r} ${m} ${star+1}`,D,p);
+    for(const x of L)if(!o.some(y=>Math.abs(y.t0-x.t0)<200*864e5)&&o.length<years){x.first=F.find(y=>{const g=(x.t0-y.t0)/864e5;return g>20&&g<33});o.push(x)}
+    D=A.plus(D,365)}return o};
+const BDAY=()=>read('ct-bday',[]);
+/* star, sign and month of a person on the birthday list */
+const born=x=>{const b=birth(x.d,x.t,A.PLACES[x.p]||place()),n=x.s===''||x.s==null?b.star:+x.s,g=signs(n);return{...b,own:n!==b.star,star:n,sign:n===b.star?b.sign:n===b.star2?b.sign2:g.length===1?g[0]:null,month:x.m==='l'?b.lunar:b.saura}};
+const nextBday=(x,years=1,from)=>{const p=place(),b=born(x),f=from||today(p);return birthdays(b.star,x.m,b.month,f,p,years).map(D=>({D,b,age:Math.round((D.t0-b.t)/864e5/365.2425),days:Math.round((Date.UTC(D.y,D.m-1,D.d)-Date.UTC(f.y,f.m-1,f.d))/864e5)}))};
+const NAMES=[['g','Your gotra'],['f1','Father'],['f2','Father\'s father'],['f3','Father\'s grandfather'],['m1','Mother'],['m2','Father\'s mother'],['m3','Father\'s grandmother'],['m4','Father\'s great-grandmother'],['mg','Mother\'s father\'s gotra'],['a1','Mother\'s father'],['a2','His father'],['a3','His grandfather'],['b1','Mother\'s mother'],['b2','Mother\'s father\'s mother'],['b3','His grandmother'],['b4','His great-grandmother']];
+/* a living mother (or her mother) is not named, so she is not asked for; the generation before takes her place */
+const asked=N=>NAMES.filter(([k])=>N.ma?k!=='m1':k!=='m4').filter(([k])=>N.mm?k!=='b1':k!=='b4').filter(([k])=>!N.mf||!/^(mg|a|b)/.test(k));
+return{A,mahaName,tname,tithiAt:ti,MONTHS:SN.map(x=>x.split(',')[0]),sign,now,dates,today,words,TARP,tarpDays,STARS,SN,show,clock,covers,place,options,land,kala,kamya,filled,self,signs,RE,NE,REL,NAMES,asked,esc,typed,read,born,nextBday,BDAY,NK,RA,LM,drik,birth}})();
 if(typeof module!=='undefined')module.exports=UT;

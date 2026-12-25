@@ -35,7 +35,7 @@ details{border-bottom:1px solid var(--line)}details>summary{cursor:pointer;font-
 .form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px 16px;margin-bottom:14px}.form label{display:grid;font-size:15px;color:var(--soft);gap:3px}.form input[type=text]{min-height:48px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:0 10px;font-size:17px;width:100%}
 .chk{display:flex;gap:12px;align-items:center;min-height:48px}.chk input{width:24px;height:24px;accent-color:var(--red);flex:none}
 .pill{display:inline-flex;align-items:center;min-height:44px;border:1.5px solid var(--line);border-radius:9px;padding:0 14px;margin:0 8px 8px 0;text-decoration:none;color:var(--ink)}.pill[aria-current]{background:var(--gold);border-color:var(--gold);color:#2a0f08;font-weight:600}
-.small{font-size:15.5px;color:var(--soft)}
+.small{font-size:15.5px;color:var(--soft)}.go{display:inline-flex;align-items:center;min-height:48px;padding:8px 18px;border:2px solid var(--gold);border-radius:10px;font-weight:700;text-decoration:none;margin:4px 8px 8px 0}main a.go{color:var(--ink)}.has{display:block}.has .typed{font-weight:600}
 footer{padding-block:20px 50px;font-size:15.5px;color:var(--soft)}
 [hidden]{display:none!important}
 @media print{.rail{display:none}.wr{break-inside:avoid;break-after:avoid}header{background:none;color:#000}.top,.scr,#days label,.form,.nop{display:none!important}.vow{background:none;border:1px solid #bbb}section,.vow{break-inside:auto}h2,h3,h4{break-after:avoid}body{font-size:13px}}
@@ -46,7 +46,7 @@ footer{padding-block:20px 50px;font-size:15.5px;color:var(--soft)}
 <div class="in" id="days"></div>
 <main class="in" id="out"></main>
 <footer class="in" id="foot"></footer>
-<script src="catalog.js?v=c9396b2a"></script><script src="assets/almanac.js?v=8f64cfe4"></script><script src="assets/festivals.js?v=fc4d9c0e"></script><script src="assets/utsava.js?v=9b8de929"></script>
+<script src="catalog.js?v=c9396b2a"></script><script src="assets/almanac.js?v=12ec1e74"></script><script src="assets/festivals.js?v=165231b2"></script><script src="assets/utsava.js?v=41d0acb3"></script>
 <script>{
 const SAID={"acha":"<p>ಅಚ್ಯುತಾಯ ನಮಃ । ಅನಂತಾಯ ನಮಃ । ಗೋವಿಂದಾಯ ನಮಃ ॥<\/p>\n<p>ಕೇಶವ । ನಾರಾಯಣ । ಮಾಧವ । ಗೋವಿಂದ । ವಿಷ್ಣೋ । ಮಧುಸೂದನ । ತ್ರಿವಿಕ್ರಮ । ವಾಮನ । ಶ್ರೀಧರ । ಹೃಷೀಕೇಶ । ಪದ್ಮನಾಭ । ದಾಮೋದರ ॥<\/p>","prana":"<p>ಓಂ ಭೂಃ । ಓಂ ಭುವಃ । ಓಗ್ಂ ಸುವಃ । ಓಂ ಮಹಃ । ಓಂ ಜನಃ । ಓಂ ತಪಃ । ಓಗ್ಂ ಸತ್ಯಮ್ ।\nಓಂ ತತ್ಸವಿತುರ್ವರೇಣ್ಯಂ ಭರ್ಗೋ ದೇವಸ್ಯ ಧೀಮಹಿ । ಧಿಯೋ ಯೋ ನಃ ಪ್ರಚೋದಯಾತ್ ॥\nಓಮಾಪೋ ಜ್ಯೋತೀರಸೋಽಮೃತಂ ಬ್ರಹ್ಮ ಭೂರ್ಭುವಸ್ಸುವರೋಮ್ ॥<\/p>","guru":"<p>ಅಸ್ಮದ್ಗುರುಭ್ಯೋ ನಮಃ । ಅಸ್ಮತ್ಪರಮಗುರುಭ್ಯೋ ನಮಃ । ಅಸ್ಮತ್ಸರ್ವಗುರುಭ್ಯೋ ನಮಃ । ಶ್ರೀಮತೇ ರಾಮಾನುಜಾಯ ನಮಃ । ಶ್ರೀಪರಾಂಕುಶದಾಸಾಯ ನಮಃ । ಶ್ರೀಮದ್ಯಾಮುನಮುನಯೇ ನಮಃ । ಶ್ರೀರಾಮಮಿಶ್ರಾಯ ನಮಃ । ಶ್ರೀಪುಂಡರೀಕಾಕ್ಷಾಯ ನಮಃ । ಶ್ರೀಮನ್ನಾಥಮುನಯೇ ನಮಃ । ಶ್ರೀಮತೇ ಶಠಕೋಪಾಯ ನಮಃ । ಶ್ರೀಮತೇ ವಿಷ್ವಕ್ಸೇನಾಯ ನಮಃ । ಶ್ರಿಯೈ ನಮಃ । ಶ್ರೀಧರಾಯ ನಮಃ ॥<\/p>","kala":"<p>ಹರಿರೋಂ ತತ್ಸತ್ ಶ್ರೀಗೋವಿಂದ ಗೋವಿಂದ ಗೋವಿಂದ, ಅಸ್ಯ ಶ್ರೀಭಗವತಃ ಮಹಾಪುರುಷಸ್ಯ ಶ್ರೀವಿಷ್ಣೋರಾಜ್ಞಯಾ ಪ್ರವರ್ತಮಾನಸ್ಯ ಅದ್ಯಬ್ರಹ್ಮಣಃ ದ್ವಿತೀಯಪರಾರ್ಧೇ ಶ್ರೀಶ್ವೇತವರಾಹಕಲ್ಪೇ ವೈವಸ್ವತಮನ್ವಂತರೇ ಕಲಿಯುಗೇ ಪ್ರಥಮಪಾದೇ <b>ಜಂಬೂ<\/b>ದ್ವೀಪೇ <b>ಭಾರತ<\/b>ವರ್ಷೇ <b>ಭರತ<\/b>ಖಂಡೇ (<b>ಕ್ರೌಂಚ<\/b>ದ್ವೀಪೇ <b>ರಮಣಕ<\/b>ವರ್ಷೇ <b>ಐಂದ್ರ<\/b>ಖಂಡೇ) ಶಕಾಬ್ದೇ ಮೇರೋಃ <b>ದಕ್ಷಿಣೇ<\/b> (<b>ಪಶ್ಚಿಮೇ<\/b>) ಪಾರ್ಶ್ವೇ, ಅಸ್ಮಿನ್ ವರ್ತಮಾನೇ ಸೌರಮಾನೇನ ಚಾಂದ್ರಮಾನೇನ ಚ ವ್ಯಾವಹಾರಿಕೇ ಪ್ರಭವಾದಿಷಷ್ಟಿಸಂವತ್ಸರಾಣಾಂ ಮಧ್ಯೇ,<\/p>"};
 const deva=t=>t.replace(/ಂ(?=([ಕ-ಘ])|([ಚ-ಝ])|([ಟ-ಢ])|([ತ-ಧ])|[ಪ-ಭ])/g,(m,k,c,T,n)=>(k?'ಙ':c?'ಞ':T?'ಣ':n?'ನ':'ಮ')+'್').replace(/(^|[^ಂ-್])ಓಂ(?![ಂ-್])/g,'$1ॐ').replace(/[ಂ-್]/g,c=>String.fromCodePoint(c.codePointAt(0)-0x380));
@@ -58,10 +58,11 @@ const roman=(t,end)=>t.replace(/ಂ(?=[ಟ-ಢ])/g,'N').replace(/ಂ(?=[ಕ-ನ]
  /* a long word may break between syllables, with a hyphen */
  .replace(/[a-zA-Z']{16,}/g,w=>w.replace(/(aa|ee|oo|ai|au|[aeiou])(?=[^aeiou]+[aeiou])/g,'$1\u00ad'));
 
+/*SHARED*/
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
-const A=UT.A;let place=get('ct-place',null),scr=get('sk41.script','kn'),size=get('sk41.size',1),svara=get('ct-svara',true),pause=get('ct-pause',true),chosen='',id='';if(!A.PLACES[place])place=UT.guess();
-const P=()=>A.PLACES[place],home=()=>place==='in';
+const A=UT.A;let scr=get('sk41.script','kn'),size=get('sk41.size',1),svara=get('ct-svara',true),pause=get('ct-pause',true),chosen='',id='';
+const P=()=>UT.place();
 /* change the script: Kannada letters only; names typed by the reader stay as typed */
 const KN=new WeakMap();
 function script(){document.documentElement.dataset.scr=scr;const f={sa:deva,en:roman}[scr]||(t=>t),w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
@@ -73,8 +74,9 @@ function script(){document.documentElement.dataset.scr=scr;const f={sa:deva,en:r
  for(const b of document.querySelectorAll('.scr button'))b.setAttribute('aria-pressed',String(b.dataset.s===scr))}
 const SVARA=/[\u0951\u0952\u1cda]/;
 const lines=t=>t.replace(/\{(.*?)\|.*?\}/g,'$1').split(' / ').map(x=>SVARA.test(x)?`<span class="sv" style="display:block" data-t="${x}"></span>`:`<span style="display:block">${x}</span>`).join('');
+/*END*/
 /* the sankalpa up to the day: the words of the place where one is */
-const kala=()=>{const k=SAID.kala;return home()?k.replace(/ \((?:<b>ಕ್ರೌಂಚ|<b>ಪಶ್ಚಿಮೇ).*?\)/g,''):k.replace(/<b>ಜಂಬೂ.*?ಖಂಡೇ \((.*?)\)/,'$1').replace(/<b>ದಕ್ಷಿಣೇ<\/b> \((.*?)\)/,'$1')};
+const kala=()=>UT.kala(SAID.kala);
 const tyaga='ಭಗವಾನೇವ ಸ್ವನಿಯಾಮ್ಯಸ್ವರೂಪಸ್ಥಿತಿಪ್ರವೃತ್ತಿಸ್ವಶೇಷತೈಕರಸೇನ ಅನೇನ ಆತ್ಮನಾ ಕರ್ತ್ರಾ ಸ್ವಕೀಯೈಶ್ಚ ಉಪಕರಣೈಃ ಸ್ವಾರಾಧನೈಕಪ್ರಯೋಜನಾಯ ಪರಮಪುರುಷಃ ಸರ್ವಶೇಷೀ ಶ್ರಿಯಃಪತಿಃ ಸ್ವಶೇಷಭೂತಮಿದಂ ಕರ್ಮ ಸ್ವಸ್ಮೈ ಸ್ವಪ್ರೀತಯೇ ಸ್ವಯಮೇವ ';
 const vow=(h,body)=>`<div class="vow"><h3>${h}</h3><div class="say"><p>${tyaga}ಕಾರಯತಿ ॥</p>${kala()}<p>${body} ॥</p></div></div>`;
 const before=`<details><summary>Before the sankalpam: achamana, pranayama, guru parampara</summary><div class="say"><h4>Achamana</h4>${SAID.acha}<h4>Pranayama, for those with upanayana</h4>${SAID.prana}<h4>Guru parampara</h4>${SAID.guru}</div></details>`;
@@ -82,7 +84,7 @@ const after=`<details><summary>At the end: offering it to the Lord</summary><div
 const day=()=>{const m=chosen.match(/^(\d{4})-(\d+)-(\d+)$/);return m?A.day(+m[1],+m[2],+m[3],P()):null};
 const iso=D=>`${D.y}-${String(D.m).padStart(2,'0')}-${String(D.d).padStart(2,'0')}`;
 const LONG={weekday:'long',month:'long',day:'numeric',year:'numeric'};
-const placeBox=()=>`<label>Place<select id="place">${Object.entries(A.PLACES).map(([k,p])=>`<option value="${k}"${k===place?' selected':''}>${p.name}</option>`).join('')}</select></label>`;
+const placeBox=()=>`<label>Place<select id="place">${UT.options()}</select></label><a class="pill" href="settings.html">Settings</a>`;
 const work=(t,own,dec)=>{const w=WORKS[t],d=w.docs.map(x=>x[0]),want=get('ct-prab',''),v=d.find(x=>want&&x.endsWith(want))||d[0],p=typeof PRAB!=='undefined'&&PRAB[t];let h=v;
  if(dec&&p){const q=p.dec.find(x=>x[0]===dec);h+='/'+(DOCS[v].f==='tv'?p.dec.indexOf(q)+1:q[4])+'/d'+dec}
  return `<li><a href="read.html#${h}"><strong>${esc(w.en)}${dec?' '+dec:''}</strong><em>${own?esc(own):esc(w.kn||w.h)}</em></a></li>`};
@@ -110,11 +112,34 @@ ${f.say.length?`<section><h2>Verses to say</h2><div class="say">${f.say.map(([l,
 ${f.food||f.note.length?`<section>${f.food?`<h2>Offer</h2><p>${esc(f.food)}</p>`:''}${f.note.map(x=>`<p class="small">${esc(x)}</p>`).join('')}</section>`:''}`;
  $('foot').innerHTML=`<p>Steps written in our own words from ${f.src.map(([k,n])=>SRC[k](n)).join('; ')}. The sankalpam wording was put together for this site in the Vadakalai form. Where your acharya or family does it otherwise, follow them.</p><p>Dates and times are computed by the Vakya reckoning for ${P().name}. Confirm the day with your almanac or purohita.</p>`;
 }
+/* ---- Avani Avittam: the whole rite, for the stage of life chosen ---- */
+function upakarma(f){
+ const S=get('ct-self',{}),v=S.veda||'',g=S.stage||'h',now=UT.today(P()),rule={yajur:f.rule,rig:f.also[0][1],sama:f.also[1][1],g:f.also[2][1]},list=r=>UT.dates(rule[r],now,P());
+ const D=day()||list('yajur')[0]||now,near=r=>{const L=UT.dates(rule[r],A.plus(D,-40),P());return L.length?L.reduce((a,b)=>Math.abs(b.t0-D.t0)<Math.abs(a.t0-D.t0)?b:a):null},G=near('g')||A.plus(D,1);
+ const sel=(k,l,L)=>`<label>${l}<select data-self="${k}">${L.map(([i,t])=>`<option value="${i}"${(S[k]||'')===i?' selected':''}>${t}</option>`).join('')}</select></label>`;
+ const row=(D,l,on)=>D?`<li><b>${UT.show(D,LONG)}</b><span>${on?`<b>${l}</b>`:l}</span></li>`:'';
+ $('ttl').textContent='Avani Avittam (Upakarma) and Gayatri Japam';$('kn').textContent=f.kn;
+ $('days').innerHTML=placeBox()+`<label>Sankalpam for the date<input type="date" id="date" value="${iso(D)}"></label>`+sel('veda','Veda',[['','Yajur Veda'],['rig','Rig Veda'],['sama','Sama Veda']])+sel('stage','I am',[['','A householder'],['b','A brahmachari'],['n','Doing my first upakarma']])+`<ul class="dates">${row(near('rig'),'Rig Veda upakarma',v==='rig')}${row(D,'Yajur Veda upakarma',!v)}${row(G,'Gayatri Japam')}${row(near('sama'),'Sama Veda upakarma',v==='sama')}</ul>`;
+ const one=x=>{const[k,w,a,b,c]=x;if(w!=='all'&&!w.includes(g))return'';
+  if(k==='p')return`<p>${esc(a)}</p>`;if(k==='wear')return wear(a,!UPA.seen&&(UPA.seen=1));if(k==='before')return before;if(k==='offering')return after;
+  if(k==='tyaga'||k==='done')return`<div class="say"><h4>${k==='tyaga'?'Sattvika tyagam, before':'Sattvika tyagam, after'}</h4><p>${tyaga.replace('ಮಿದಂ ಕರ್ಮ','ಮಿದಂ '+a+' ಕರ್ಮ')}${k==='tyaga'?'ಕಾರಯತಿ':'ಕಾರಿತವಾನ್'} ॥</p></div>`;
+  if(k==='say')return`<div class="say"><h4>${esc(a)}</h4><p>${lines(b)}<span class="part">${esc(c)}</span></p></div>`;
+  if(k==='texts')return`<ul class="links">${a.map(i=>work(i)).join('')}</ul>`;
+  const E=b==='g'?G:D;return`<div class="vow"><h3>${esc(a)}, ${UT.show(E,LONG)}</h3><div class="say">${kala()}<p>${UT.words(E,E.up,A.plus(E,1).t0-6e4,c)} ॥</p></div></div>`};
+ UPA.seen=0;
+ $('out').innerHTML=`<section><p>${esc(f.why)} Brahmacharis and householders with upanayana do it every year on this day.</p><p class="small">${esc(f.when)}</p>${v?`<p><b>The mantras below are those of the Yajur Veda.</b> For the ${v==='rig'?'Rig':'Sama'} Veda the rishis, the mantras and the sankalpam are different. Use the date above and learn the rite from your purohita. The changing of the thread and the Gayatri Japam are much the same.</p>`:''}<h3>Keep ready</h3><p>New yajnopavitams (${g==='h'?'two sets, for a householder':'one set'}), a pavitram, darbhas, raw rice, black sesame, a vessel of water and a plate${g==='h'?'':', and the girdle, deerskin and palasha staff'}. For the homa: ghee and samits.</p><h3>The order</h3><ol>${['Kamokarshit japam','Sankalpam and bath','New yajnopavita','Tarpanam to the nine Kanda rishis','Homa and vedarambham','The next morning, Gayatri Japam'].map((x,i)=>i||g!=='n'?`<li value="${i+1}">${x}</li>`:'').join('')}</ol></section>
+${UPA.filter(([,w])=>w==='all'||w.includes(g)).map(([h,,L])=>`<section class="tarp"><h2>${esc(h)}</h2>${L.map(one).join('')}</section>`).join('')}
+<section><h2>Offer and eat</h2><p>${esc(f.food)}</p><p class="small">By rule one eats only after the homa. Children and those who cannot wait may eat something light before it. The night before the Gayatri Japam is kept as a fast.</p></section>`;
+ $('foot').innerHTML=`<p>The Vadakalai form for the Yajur Veda. Order and mantras from <a href="https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/paddhatiH/shrIvaiShNavaH/uttamUru-vIrarAghavArya-prayoga-mAlA/05_adhyayanam/27_yajurupAkarma/" target="_blank" rel="noopener">Uttamur Viraraghavacharya, Prayoga Mala</a>, compared with <a href="https://www.sadagopan.org/ebook/pdf/Yajur%20Upakarma.pdf" target="_blank" rel="noopener">Yajur Veda Upakarma Vidhi, sadagopan.org</a>. The English is our own. The long mahasankalpam said by the vaidika at the bath is not printed here. Mantras without svara marks have none in the source in this form. Learn the svara from your acharya.</p><p>Dates are computed by the Vakya reckoning for ${esc(P().name)}. Some years the full moon touches two days and families differ. Confirm the day with your purohita.</p>`;
+}
 const starList=now=>`<section><h2>The next birth stars</h2><ul class="links">${UT.STARS.map(s=>[UT.dates(`star ${s[2]} ${s[3]}`,now,P())[0],s]).filter(x=>x[0]).sort((a,b)=>a[0].t0-b[0].t0).map(([D,s])=>`<li><a href="${s[4]?'read.html#'+WORKS[s[4]].docs[0][0]:'#thirunakshatram/'+iso(D)}"><strong>${esc(s[0])}</strong><em>${UT.show(D)} · ${s[1]}${s[4]?' · '+esc(WORKS[s[4]].en):''}</em></a></li>`).join('')}</ul></section>`;
 
 /* ---- tarpanam ---- */
-const box=(k,l)=>`<label>${l}<input type="text" data-n="${k}" value="${esc(N[k]||'')}" autocomplete="off"></label>`,chk=(k,l)=>`<label class="chk"><input type="checkbox" data-c="${k}"${N[k]?' checked':''}>${l}</label>`;
-const NAMES=[['g','Your gotra'],['f1','Father'],['f2','Father\'s father'],['f3','Father\'s grandfather'],['m1','Mother'],['m2','Father\'s mother'],['m3','Father\'s grandmother'],['mg','Mother\'s father\'s gotra'],['a1','Mother\'s father'],['a2','His father'],['a3','His grandfather'],['b1','Mother\'s mother'],['b2','Mother\'s father\'s mother'],['b3','His grandmother']];
+const chk=(k,l)=>`<label class="chk"><input type="checkbox" data-c="${k}"${N[k]?' checked':''}>${l}</label>`;
+const NAMES=UT.NAMES,asked=()=>UT.asked(N),had=k=>asked().filter(([x])=>k.includes(x));
+/* the names are typed on the settings page; here is what is set, and the way there */
+const typedNames=k=>{const L=had(k),n=L.filter(([x])=>N[x]&&N[x].trim());return `<p>${n.length?`${n.map(([x,l])=>`<span class="has">${l}: <b class="typed">${esc(N[x])}</b></span>`).join('')}${L.length>n.length?`<span class="small">${L.length-n.length} not filled in</span>`:''}`:'No names are filled in yet, so the lines below have blanks.'}</p>`};
+const toSet=(l='Enter or change the names in Settings')=>`<a class="go" href="settings.html#names">${l}</a>`;
 let N=get('ct-pitru',{});
 const nm=k=>N[k]&&N[k].trim()?`<b class="typed">${esc(N[k].trim())}</b> `:'<span class="blank"></span> ';
 /* the four groups of three: men and women of the father's side, then of the mother's father's side.
@@ -204,9 +229,7 @@ function tarpanam(k){
  const kin=`<h3>Other relatives, teachers and friends (karunika pitrus)</h3><p class="me">Some families do this part and some do not. Place one more koorcham between the two sides and call them there. Leave out all who are living. Pour once for each. Where the gotra is not known say Kashyapa; where the name is not known say Narayana for a man and Lakshmi for a woman.</p><p>ಕಾರುಣಿಕಪಿತೄನ್ ಆವಾಹಯಾಮಿ ॥</p>${KIN.map(([w,e,l],i)=>`<h4>${i+1}. ${e}</h4><p><span class="blank"></span> ${l?'ಗೋತ್ರಾಂ':'ಗೋತ್ರಂ'} <span class="blank"></span> ${l?'ನಾಮ್ನೀಂ':'ನಾಮಕಂ'} ${w} ಸ್ವಧಾ ನಮಸ್ತರ್ಪಯಾಮಿ ॥</p>`).join('')}<h4>At the end</h4><p>ಆವಾಹಿತಾನ್ ಕಾರುಣಿಕಪಿತೄನ್ ಯಥಾಸ್ಥಾನಂ ಪ್ರತಿಷ್ಠಾಪಯಾಮಿ ॥</p>`;
  $('out').innerHTML=`<section class="nop"><p>${TWHY[t[0]]}</p>${inter?'<p>This one is done before the sun enters Kataka, so its sankalpam still says Uttarayana and the month of Mithuna.</p>':''}
 </section><section class="nop"><h2>Names for the sankalpam</h2><p>Type them once, as you say them. They then appear in every line below and on the other days.</p>
-<h3>Father's side</h3>${chk('ma','My mother is living')}<div class="form">${NAMES.slice(0,7).map(([k,l])=>box(k,l)).join('')}${N.ma?box('m4','Father\'s great-grandmother'):''}</div>
-<h3>Mother's father's side</h3>${chk('mf','My mother\'s father is living')}${chk('mm','My mother\'s mother is living')}<div class="form">${NAMES.slice(7).map(([k,l])=>box(k,l)).join('')}${N.mm?box('b4','Mother\'s father\'s great-grandmother'):''}</div>
-<p class="small">Optional. The names are kept only on this device and are shown in the letters you type. Without them, lines are left to fill in.</p><button class="pill" id="wipe">Clear all names</button></section>
+${chk('ma','My mother is living')}${chk('mf','My mother\'s father is living')}${chk('mm','My mother\'s mother is living')}${typedNames(UT.NAMES.map(x=>x[0]))}<p class="small">A mother who is living is not named, so her name is not asked for.</p>${toSet()}</section>
 <section><h2>Before you begin</h2><ul><li>Tarpanam is done by one whose father has passed away.</li><li>Eat nothing before it. Bathe, wear a washed and dried cloth, and finish the morning sandhya${/grahana/.test(t[0])?'':' and madhyahnika'}.</li>${day1?'<li>Do it early, at sunrise, after the bath, urdhvapundra and sandhya. The rest of the day\'s japa comes after it.</li>':''}${/grahana|pareheni/.test(t[0])?'':'<li>The right time is after midday. If that is not possible, it is done from about 8:30 in the morning.</li>'}<li>Keep black sesame, a plate, and a vessel of water in silver, copper or brass.</li><li>Keep these made of darbha: ${both?'four koorchams (bent darbha, bhugna) of three darbhas each, two for each side':'two koorchams (bent darbha, bhugna) of three darbhas each'}; three darbhas for the ancestors\' seat${both?' on each side':''}; two darbhas to sit on; and a pavitram of three darbhas.</li><li>Sit facing south for the tarpanam. Let the water run between the thumb and the first finger of the right hand.</li></ul>${fig('things')}</section>
 <section class="tarp"><h2>1. Opening</h2>${wear('L',1)}<p>Prostrate (namaskaram) to the Lord and to your elders. Wash the feet and do achamana twice. Put on the pavitram of three darbhas, sprinkle the seat with water, and sit facing east on two darbhas, with their tips to the north. Do pranayama three times.</p>${fig('thread')}${before}${pic('desikan')}<div class="say">${['ಶ್ರೀಮಾನ್ವೇಂಕಟನಾಥಾರ್ಯಃ ಕವಿತಾರ್ಕಿಕಕೇಸರೀ । / ವೇದಾಂತಾಚಾರ್ಯವರ್ಯೋ ಮೇ ಸನ್ನಿಧತ್ತಾಂ ಸದಾ ಹೃದಿ ॥','ಗುರುಭ್ಯಸ್ತದ್ಗುರುಭ್ಯಶ್ಚ ನಮೋವಾಕಮಧೀಮಹೇ । / ವೃಣೀಮಹೇ ಚ ತತ್ರಾದ್ಯೌ ದಂಪತೀ ಜಗತಾಂ ಪತೀ ॥','ಶುಕ್ಲಾಂಬರಧರಂ ವಿಷ್ಣುಂ ಶಶಿವರ್ಣಂ ಚತುರ್ಭುಜಮ್ । / ಪ್ರಸನ್ನವದನಂ ಧ್ಯಾಯೇತ್ ಸರ್ವವಿಘ್ನೋಪಶಾಂತಯೇ ॥','ಯಸ್ಯ ದ್ವಿರದವಕ್ತ್ರಾದ್ಯಾಃ ಪಾರಿಷದ್ಯಾಃ ಪರಃ ಶತಮ್ । / ವಿಘ್ನಂ ನಿಘ್ನಂತಿ ಸತತಂ ವಿಷ್ವಕ್ಸೇನಂ ತಮಾಶ್ರಯೇ ॥','ಶ್ರೀಮನ್ನಭೀಷ್ಟವರದ ತ್ವಾಮಸ್ಮಿ ಶರಣಂ ಗತಃ । / ಸ್ವಶೇಷಭೂತೇನ ಮಯಾ ಸ್ವೀಯೈಃ ಸರ್ವಪರಿಚ್ಛದೈಃ । / ವಿಧಾತುಂ ಪ್ರೀತಮಾತ್ಮಾನಂ ದೇವಃ ಪ್ರಕ್ರಮತೇ ಸ್ವಯಮ್ ॥'].map(k=>`<p>${lines(k)}</p>`).join('')}</div></section>
 <section><h2>2. Sankalpam</h2>${wear('R')}<div class="vow"><h3>${UT.show(D,LONG)}</h3><div class="say">${kala()}<p>${UT.words(D,D.up,D.down,end,sm)} ॥</p></div></div>${ma?'<p class="small">As the mother is living, ಸಪತ್ನೀಕಾನಾಂ or ಸಪತ್ನೀಕಾನ್ ("with their wives") is not said for the father\'s side, nor in the line for the known and unknown ancestors (ಜ್ಞಾತಾಜ್ಞಾತ). The father\'s mother, grandmother and great-grandmother are named instead.</p>':''}${N.mm&&both?'<p class="small">As the mother\'s mother is living, ask your purohita whether to say ಸಪತ್ನೀಕಾನಾಂ ("with their wives") for her side.</p>':''}</section>
@@ -239,20 +262,19 @@ function shraddham(){
   if(k==='offering')return after;
   if(k==='next')return`<p><a href="#tarpanam/pareheni-${gone()?'matru':'pitru'}/${iso(A.plus(D,1))}">Tarpanam on ${UT.show(A.plus(D,1),LONG)}</a></p>`;return''};
  $('out').innerHTML=`<section class="nop"><p>Done each year on the tithi on which the father or mother passed away, in the same solar month. It is the full shraddham: homa, a meal for the guests who stand for the Vishvedevas, the ancestors and Lord Vishnu, and pindas.</p><p>It is led by a purohita. Use this page to prepare, to follow, and to have the sankalpam for the day.</p>${gone()?'<p><b>For the mother:</b> the sankalpam and her name are given here in her form. The calling of the three generations, the homa offerings and the giving of the food are printed as for the father. Their wording changes for the mother, and the source says to learn it from a purohita.</p>':''}
-</section><section class="nop"><h2>Names for the sankalpam</h2><p>These are the same names as on the tarpanam pages.</p><div class="form">${NAMES.slice(0,7).map(([k,l])=>box(k,l)).join('')}</div>
-<p class="small">Optional. The names are kept only on this device. Without them, lines are left to fill in.</p><button class="pill" id="wipe">Clear all names and dates</button></section>
+</section><section class="nop"><h2>Names for the sankalpam</h2><p>These are the same names as on the tarpanam pages.</p>${typedNames(['g','f1','f2','f3',...(gone()?['m1','m2','m3']:[])])}${toSet()}</section>
 ${SHR.map(([h,L])=>`<section><h2>${esc(h)}</h2>${L.map(item).join('')}</section>`).join('')}`;
  $('foot').innerHTML=`<p>This is the Vadakalai form for those of the Yajur Veda, Apastamba Sutra. Order and mantras from <a href="https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/paddhatiH/shrIvaiShNavaH/gopAla-deshika-shrAddha-prayogaH/" target="_blank" rel="noopener">Sri Gopala Desika, Shraddha Prayoga</a>, compared with <a href="https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/paddhatiH/shrIvaiShNavaH/mADabhUShi-vIrarAghavaH/02_apara-prayoga-darpaNaH/13_pratyAbdika-shrAddha-prayogaH/" target="_blank" rel="noopener">Madabhushi Viraraghavacharya, Prayoga Darpana</a>. The steps are shortened and the English is our own. The source gives more mantras for the seating, the honouring of the guests and the farewell. Learn the svara from your acharya.</p><p>The day: the one on which the tithi fills the afternoon, and the later one if there are two (<a href="https://hindupad.com/rules-of-shraddha/" target="_blank" rel="noopener">rules of shraddha</a>). Dates are computed by the Vakya reckoning for ${P().name}. Confirm the day and the wording with your purohita.</p>`;
 }
 function route(keep){const y=scrollY,[a,b='',c='']=location.hash.slice(1).split('/');id=a;const T=a==='tarpanam';chosen=T?c:b;
- const f=FEST.find(x=>x.id===a);T?tarpanam(b):festival(f||FEST[0]);if(!T){$('back').href='index.html#festivals';$('back').textContent='← Festivals'}
+ const f=FEST.find(x=>x.id===a);T?tarpanam(b):a==='upakarma'?upakarma(f):festival(f||FEST[0]);if(!T){$('back').href='index.html#festivals';$('back').textContent='← Festivals'}
  document.title=$('ttl').textContent;script();rail();scrollTo(0,keep?y:0)}
-const zoom=z=>{size=Math.min(1.6,Math.max(.8,z));put('sk41.size',size);document.documentElement.style.setProperty('--k',size)};
-document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.s){scr=b.dataset.s;put('sk41.script',scr);script()}else if(b.id==='svb'){svara=!svara;put('ct-svara',svara);script()}else if(b.id==='psb'){pause=!pause;put('ct-pause',pause);script()}else if(b.id==='less')zoom(size-.1);else if(b.id==='more')zoom(size+.1);else if(b.id==='wipe'){N={};put('ct-pitru',N);route(1)}});
+/*ZOOM*/const zoom=z=>{size=Math.min(1.6,Math.max(.8,z));put('sk41.size',size);document.documentElement.style.setProperty('--k',size)};
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.s){scr=b.dataset.s;put('sk41.script',scr);script()}else if(b.id==='svb'){svara=!svara;put('ct-svara',svara);script()}else if(b.id==='psb'){pause=!pause;put('ct-pause',pause);script()}else if(b.id==='less')zoom(size-.1);else if(b.id==='more')zoom(size+.1);});
 document.addEventListener('change',e=>{const t=e.target;
- if(t.id==='place'){place=t.value;put('ct-place',place);route(1)}
+ if(t.id==='place'){put('ct-place',t.value);route(1)}
  else if(t.id==='date'&&t.value){const h=location.hash.slice(1).split('/');location.hash=h[0]==='tarpanam'?`tarpanam/${h[1]||'darsha'}/${t.value}`:`${h[0]||FEST[0].id}/${t.value}`}
- else if(t.dataset.n){N[t.dataset.n]=t.value;put('ct-pitru',N);const o=document.activeElement?.dataset?.n;route(1);if(o)document.querySelector(`[data-n="${o}"]`)?.focus()}
+ else if(t.dataset.self){const s=get('ct-self',{});t.value?s[t.dataset.self]=t.value:delete s[t.dataset.self];put('ct-self',s);route(1)}
  else if(t.dataset.o){t.value?N[t.dataset.o]=t.value:delete N[t.dataset.o];put('ct-pitru',N);if(chosen)location.hash='tarpanam/shraddham';else route(1)}
  else if(t.id==='passed'){const q=t.value.match(/^(\d{4})-(\d+)-(\d+)T(\d+):(\d+)/);if(!q)return;const E=A.day(+q[1],+q[2],+q[3],P()),w=gone()?'ym':'yf';N[w+'m']=String(E.saura);N[w+'t']=String(UT.tithiAt(E.t0+(+q[4]*60+ +q[5])*6e4)+1);put('ct-pitru',N);chosen='';route(1)}
  else if(t.dataset.c){t.checked?N[t.dataset.c]=1:delete N[t.dataset.c];put('ct-pitru',N);route(1)}});

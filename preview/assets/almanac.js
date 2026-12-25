@@ -4,7 +4,7 @@
    tools/site/almanac_test.js checks it against them and against a printed Srivaishnava festival chart. Sunrise is astronomical. */
 const ALM=(()=>{
 const R=Math.PI/180,sin=d=>Math.sin(d*R),cos=d=>Math.cos(d*R),mod=(a,n=360)=>((a%n)+n)%n;
-const PLACES={in:{name:'India',lat:12.97,lon:77.59,tz:'Asia/Kolkata'},us:{name:'US East',lat:40.5,lon:-74.45,tz:'America/New_York'},uc:{name:'US Central',lat:32.8,lon:-96.8,tz:'America/Chicago'},um:{name:'US Mountain',lat:39.7,lon:-105,tz:'America/Denver'},up:{name:'US Pacific',lat:37.4,lon:-122,tz:'America/Los_Angeles'}};
+const PLACES={in:{name:'India',lat:12.97,lon:77.59,tz:'Asia/Kolkata'},us:{name:'US East',lat:40.5,lon:-74.45,tz:'America/New_York'},uc:{name:'US Central',lat:32.8,lon:-96.8,tz:'America/Chicago'},um:{name:'US Mountain',lat:39.7,lon:-105,tz:'America/Denver'},up:{name:'US Pacific',lat:37.4,lon:-122,tz:'America/Los_Angeles'},ca:{name:'Canada East',lat:43.65,lon:-79.4,tz:'America/Toronto'},uk:{name:'United Kingdom',lat:51.5,lon:-0.1,tz:'Europe/London'},eu:{name:'Central Europe',lat:50.1,lon:8.7,tz:'Europe/Berlin'},ae:{name:'Gulf (Dubai)',lat:25.2,lon:55.3,tz:'Asia/Dubai'},sg:{name:'Singapore, Malaysia',lat:1.35,lon:103.8,tz:'Asia/Singapore'},au:{name:'Australia East',lat:-33.9,lon:151.2,tz:'Australia/Sydney'},nz:{name:'New Zealand',lat:-36.8,lon:174.8,tz:'Pacific/Auckland'}};
 const T=t=>((t/864e5+2440587.5)+70/86400-2451545)/36525;   // milliseconds UTC -> centuries
 /* the true sun, for sunrise and the equation of time */
 const sun=t=>{const c=T(t),M=357.52911+35999.05029*c;return mod(280.46646+36000.76983*c+(1.914602-0.004817*c)*sin(M)+0.019993*sin(2*M)+0.000289*sin(3*M)-0.00569)};
@@ -39,7 +39,7 @@ const lunar=t=>{
   const r=Math.floor(rasi(a)),q=Math.floor(rasi(b));return{m:(r+1)%12+1,extra:r===q,from:a,to:b}};
 /* a day at a place, with the moments that decide which day a festival falls on */
 const cache={};
-const day=(y,m,d,p)=>{const k=[y,m,d,p.lat,p.lon].join();if(cache[k])return cache[k];const t0=midnight(y,m,d,p),n=new Date(Date.UTC(y,m-1,d+1)),t1=midnight(n.getUTCFullYear(),n.getUTCMonth()+1,n.getUTCDate(),p);
+const day=(y,m,d,p)=>{const k=[y,m,d,p.lat,p.lon,p.tz].join();if(cache[k])return cache[k];const t0=midnight(y,m,d,p),n=new Date(Date.UTC(y,m-1,d+1)),t1=midnight(n.getUTCFullYear(),n.getUTCMonth()+1,n.getUTCDate(),p);
   const up=rise(t0,p,-1),down=rise(t0,p,1),up2=rise(t1,p,-1),L=down-up;
   return cache[k]={y,m,d,p,t0,up,down,up2,aruna:up-96*6e4,noon:up+L/2,apar:up+L*.7,prad:down+36*6e4,mid:(down+up2)/2,wd:new Date(Date.UTC(y,m-1,d)).getUTCDay(),
     saura:Math.floor(rasi(down))+1,saura0:Math.floor(rasi(up))+1}};

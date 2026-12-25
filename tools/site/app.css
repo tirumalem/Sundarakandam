@@ -143,6 +143,8 @@ body:not(.lay) .inter,.lay .wv{display:none!important}
 .w .k{font:600 calc(20px*var(--fs))/1.4 var(--kan)}.w .e{font:italic 400 calc(18px*var(--fs))/1.3 "Noto Serif",Georgia,serif;color:var(--soft)}.w .ge,.w .gk{font-size:calc(16px*var(--fs))}
 .lm .le,.lm .lk{display:block;font-size:calc(18px*var(--fs));line-height:1.55}
 .vid{display:flex;align-items:center;width:fit-content;max-width:100%;min-height:48px;margin:14px 0 0;padding:8px 18px;border:2px solid var(--gold);border-radius:10px;font-weight:700;text-decoration:none;color:var(--ink)}
+.tan{margin:14px 0 0}.tan>summary{display:flex;align-items:center;width:fit-content;min-height:48px;padding:8px 18px;border:2px solid var(--gold);border-radius:10px;font-weight:700;cursor:pointer;list-style:none}.tan>summary::-webkit-details-marker{display:none}.tan>summary::before{content:"▸";margin-right:10px}.tan[open]>summary::before{content:"▾"}
+.tan .tb{border-left:3px solid var(--gold);padding:4px 0 8px 16px;margin-top:14px}.tan h3{font-size:18px;margin:20px 0 4px;color:var(--red)}.tan .verse{display:block;content-visibility:visible;padding:14px 0}.tan .verse p{color:var(--ink)}.tan .verse .lbl,.tan .verse .by{color:var(--soft)}.tan .num{display:none}.tan .tn{font-size:15px;color:var(--soft)}
 .upl{margin:12px 0 0;border:1px solid var(--line);border-radius:10px;padding:0 14px}.upl summary{cursor:pointer;font-weight:600;padding:10px 0;color:var(--red)}.upl summary span{font-weight:400;color:var(--soft);margin-left:8px}
 .upl h3{font-size:15px;margin:4px 0 6px}.upl ul{list-style:none;margin:0 0 12px;padding:0}.upl li{margin:0;padding:7px 0;border-top:1px solid var(--line)}.upl a{font-weight:600}.upl .src{display:block;font-size:14px;color:var(--soft)}
 .upa ul{margin:0;padding-left:1.2em}.upa li{margin:0 0 6px;font-size:16px}.upa a{font-weight:600}.upa .src{display:block;font-size:14px;color:var(--soft)}
@@ -196,3 +198,5 @@ dialog::backdrop{background:#0003}
 .svara .cp.cp.cp .orig p,.svara .cp.cp.cp .dev .ln{line-height:1.5}.svara .cp.cp.cp .korig p,.svara .cp.cp.cp .kan .ln{line-height:1.65}.svara .cp.cp.cp .inter .kan .ln{line-height:1.65;padding-bottom:.1em}.svara .cp.cp.cp .kan,.svara .cp.cp.cp .korig{padding-bottom:6px}
 @media print{.cp.cp.cp+.cp{break-before:auto;margin-top:10px}.cp.cp.cp .verse{break-inside:auto}.cp.cp.cp .blk:not(.wm):not(.lm),.cp.cp.cp .row,.cp.cp.cp .lg{break-inside:avoid}.cp.cp.cp .ttl,.cp.cp.cp .sh,.cp.cp.cp .dh{break-after:avoid}}
 #place{font:inherit;min-height:44px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);padding:0 10px}.tarp{margin:14px 0 0}
+
+.mine .vers{margin:14px 0 4px}

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settings: place, family and names</title>
+<link rel="stylesheet" href="assets/fonts.css?v=0234d444">
+<style>
+
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141012);--ink:light-dark(#2a0f08,#fbeee6);--soft:light-dark(#76463a,#d9ab9b);--line:light-dark(#eadccb,#3a2f2b);--red:light-dark(#8e1016,#3a0d10);--link:light-dark(#8e1016,#f0b9a8);--tint:light-dark(#fbf4ea,#1f191b);--gold:#e2a32a;--wL:light-dark(#157a50,#58c994);--wR:light-dark(#c8440f,#ff8a55);--wN:light-dark(#6d42b8,#b99af2);--k:1;--b:18px;--serif:"Noto Serif Kannada","Noto Serif Devanagari","Noto Serif",serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}:root[data-scr=sa]{--b:21.5px}:root[data-scr=en]{--b:20px}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Noto Sans","Noto Sans Kannada","Kannada Sangam MN","Noto Serif Devanagari",sans-serif;overflow-x:clip;overflow-wrap:anywhere}
+button,select,input{font:inherit;color:inherit}button{background:none;border:0;cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.in{max-width:820px;margin:auto;padding-inline:18px}
+header{background:var(--red);color:#fff;padding-bottom:18px}
+.top{display:flex;align-items:center;gap:14px;padding-top:8px}.top a{color:inherit;text-decoration:none;font-weight:600;min-height:44px;display:flex;align-items:center;margin-right:auto}.top button{width:44px}
+#svb,#psb{border:1.5px solid #ffffff80;border-radius:10px;padding:0 16px;margin-top:10px}.sv{line-height:2.1}.nopause .pn{display:none}.wr{display:flex;align-items:center;gap:12px;margin:18px 0 14px;padding:6px 14px 6px 8px;border:2px solid;border-radius:10px;background:var(--bg);font:16px/1.4 "Noto Sans",sans-serif}.wL{border-color:var(--wL)}.wR{border-color:var(--wR)}.wN{border-color:var(--wN)}.wr svg{flex:none;width:44px;height:72px}.wr b,.wr small{display:block}.wr small{font-size:15px;color:var(--soft)}#out{position:relative}.iL,.iR{border-bottom:3px solid var(--wL)}.iR{border-color:var(--wR)}.rail i{position:absolute;left:5px;width:5px;border-radius:3px}.ps{display:inline-block;height:1.05em;border-left:2px solid var(--gold);margin:0 .12em;vertical-align:-.2em}.pic{margin:6px 0 18px}.pic img{display:block;max-width:min(100%,300px);height:auto;border-radius:10px}.pic figcaption{font-size:14px;line-height:1.5;color:var(--soft);margin-top:6px}.plan{display:block;width:100%;max-width:420px;height:auto;margin:6px 0 16px}.plan text{font:600 15px "Noto Sans",sans-serif;fill:currentColor}.plan .lt{font-weight:400}.sa{text-decoration:underline;text-decoration-thickness:.075em;text-underline-offset:.16em;text-decoration-skip-ink:none}.ss,.sd{position:relative}.ss::before,.sd::before{content:"";position:absolute;left:50%;top:.02em;height:.24em;width:0;border-left:.075em solid currentColor}.sd::before{width:.12em;border-right:.075em solid currentColor;margin-left:-.1em}
+.scr{display:flex;width:max-content;max-width:100%;margin-top:6px;border:1.5px solid #ffffff80;border-radius:10px;overflow:hidden}.scr button{padding:0 16px}.scr button+button{border-left:1.5px solid #ffffff80}.scr [aria-pressed=true]{background:var(--gold);color:#2a0f08;font-weight:700}
+h1{font:600 clamp(29px,6.6vw,46px)/1.15 var(--serif);margin:18px 0 4px}
+.kn{font:500 clamp(19px,4.6vw,26px)/1.35 var(--serif);margin:0}
+#days{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:end;padding-block:18px;border-bottom:1px solid var(--line)}
+#days label{display:grid;font-size:15px;color:var(--soft);gap:4px}#days select,#days input{min-height:48px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:0 10px;font-size:17px;max-width:100%}
+.dates{flex:1 1 100%;margin:0;padding:0;list-style:none}.dates li{display:flex;flex-wrap:wrap;gap:0 10px;padding:3px 0}.dates b{min-width:9.5em}.dates span{color:var(--soft)}
+section{padding:24px 0;border-bottom:1px solid var(--line)}
+h2{font:600 25px/1.25 var(--serif);margin:0 0 10px}h3{font-size:18px;margin:22px 0 6px}
+p{margin:0 0 12px}ol,ul{margin:0;padding-left:1.4em}li{padding-left:.2em}ol li{margin-bottom:10px}
+.say{font-size:calc(var(--b)*var(--k));line-height:1.85}.say p{margin-bottom:12px}.say .me{font-size:16px;line-height:1.55;color:var(--soft)}.say h4{font:600 16px/1.5 inherit;font-size:16px;margin:18px 0 2px;font-family:"Noto Sans",sans-serif}
+.vow{background:var(--tint);border-radius:10px;padding:14px 16px;margin:0 0 16px}.vow h3{margin-top:0;font-family:"Noto Sans",sans-serif}
+.hl{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.alt{display:inline-block;vertical-align:middle;margin:4px 2px;border-radius:8px;background:var(--bg);padding:2px 12px;line-height:1.6}.alt>span{display:block}.alt i{font-style:normal;font-size:14px;color:var(--soft);display:inline-block;min-width:112px}
+.blank{display:inline-block;width:5em;max-width:100%;border-bottom:1.5px solid var(--soft)}
+.say .part{display:block;font-size:15px;line-height:1.5;color:var(--soft)}
+.links{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:0 24px}.links li{border-bottom:1px solid var(--line);padding:0}
+.links a{display:block;padding:10px 0;color:inherit;text-decoration:none;min-height:48px}.links strong{display:block;color:var(--link)}.links em{font-style:normal;color:var(--soft);font-size:15.5px}
+.links a:hover strong{text-decoration:underline}main a,#days a:not(.pill),footer a{color:var(--link)}
+details{border-bottom:1px solid var(--line)}details>summary{cursor:pointer;font-weight:600;padding:13px 0}details[open]{padding-bottom:14px}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px 16px;margin-bottom:14px}.form label{display:grid;font-size:15px;color:var(--soft);gap:3px}.form input[type=text]{min-height:48px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:0 10px;font-size:17px;width:100%}
+.chk{display:flex;gap:12px;align-items:center;min-height:48px}.chk input{width:24px;height:24px;accent-color:var(--red);flex:none}
+.pill{display:inline-flex;align-items:center;min-height:44px;border:1.5px solid var(--line);border-radius:9px;padding:0 14px;margin:0 8px 8px 0;text-decoration:none;color:var(--ink)}.pill[aria-current]{background:var(--gold);border-color:var(--gold);color:#2a0f08;font-weight:600}
+.small{font-size:15.5px;color:var(--soft)}.go{display:inline-flex;align-items:center;min-height:48px;padding:8px 18px;border:2px solid var(--gold);border-radius:10px;font-weight:700;text-decoration:none;margin:4px 8px 8px 0}main a.go{color:var(--ink)}.has{display:block}.has .typed{font-weight:600}
+footer{padding-block:20px 50px;font-size:15.5px;color:var(--soft)}
+[hidden]{display:none!important}
+@media print{.rail{display:none}.wr{break-inside:avoid;break-after:avoid}header{background:none;color:#000}.top,.scr,#days label,.form,.nop{display:none!important}.vow{background:none;border:1px solid #bbb}section,.vow{break-inside:auto}h2,h3,h4{break-after:avoid}body{font-size:13px}}
+
+.form select{min-height:48px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:0 10px;font-size:17px;width:100%}
+.form label small{font-size:14px}.one{border:1.5px solid var(--line);border-radius:10px;padding:14px 14px 4px;margin:0 0 14px}.one h3{margin-top:0}
+button.go{background:none}#jump{display:flex;flex-wrap:wrap;gap:0;padding-block:14px 4px;border-bottom:1px solid var(--line)}section{scroll-margin-top:8px}
+</style></head><body>
+<header><div class="in"><div class="top"><a id="back" href="index.html">← Home</a><button id="less" aria-label="Smaller text">A−</button><button id="more" aria-label="Larger text">A+</button></div>
+<div class="scr" role="group" aria-label="Script"><button data-s="kn" lang="kn">ಕನ್ನಡ</button><button data-s="sa" lang="sa">देवनागरी</button><button data-s="en" lang="en">English</button></div><button id="svb" hidden></button> <button id="psb" hidden></button>
+<h1 id="ttl">Settings</h1><p class="kn">Place, family and names for every sankalpam</p></div></header>
+<nav class="in" id="jump" aria-label="Parts of this page"><a class="pill" href="#place">Place</a><a class="pill" href="#family">You and your family</a><a class="pill" href="#veda">Veda</a><a class="pill" href="#names">Names for tarpanam</a><a class="pill" href="birthdays.html">Star birthdays</a><a class="pill" href="#keep">Erase</a></nav>
+<main class="in">
+<section id="place"></section><section id="family"></section><section id="veda"></section><section id="names"></section>
+<section id="keep"><h2>Where this is kept</h2><p>Everything you enter stays on this device, in this browser. It is not sent anywhere, so your phone and your computer each need it once.</p><button class="go" id="wipe">Erase everything entered here</button><p id="wiped" role="status"></p></section>
+</main>
+<script src="assets/almanac.js?v=12ec1e74"></script><script src="assets/utsava.js?v=41d0acb3"></script>
+<script>{
+const SAID={"kala":"<p>ಹರಿರೋಂ ತತ್ಸತ್ ಶ್ರೀಗೋವಿಂದ ಗೋವಿಂದ ಗೋವಿಂದ, ಅಸ್ಯ ಶ್ರೀಭಗವತಃ ಮಹಾಪುರುಷಸ್ಯ ಶ್ರೀವಿಷ್ಣೋರಾಜ್ಞಯಾ ಪ್ರವರ್ತಮಾನಸ್ಯ ಅದ್ಯಬ್ರಹ್ಮಣಃ ದ್ವಿತೀಯಪರಾರ್ಧೇ ಶ್ರೀಶ್ವೇತವರಾಹಕಲ್ಪೇ ವೈವಸ್ವತಮನ್ವಂತರೇ ಕಲಿಯುಗೇ ಪ್ರಥಮಪಾದೇ <b>ಜಂಬೂ<\/b>ದ್ವೀಪೇ <b>ಭಾರತ<\/b>ವರ್ಷೇ <b>ಭರತ<\/b>ಖಂಡೇ (<b>ಕ್ರೌಂಚ<\/b>ದ್ವೀಪೇ <b>ರಮಣಕ<\/b>ವರ್ಷೇ <b>ಐಂದ್ರ<\/b>ಖಂಡೇ) ಶಕಾಬ್ದೇ ಮೇರೋಃ <b>ದಕ್ಷಿಣೇ<\/b> (<b>ಪಶ್ಚಿಮೇ<\/b>) ಪಾರ್ಶ್ವೇ, ಅಸ್ಮಿನ್ ವರ್ತಮಾನೇ ಸೌರಮಾನೇನ ಚಾಂದ್ರಮಾನೇನ ಚ ವ್ಯಾವಹಾರಿಕೇ ಪ್ರಭವಾದಿಷಷ್ಟಿಸಂವತ್ಸರಾಣಾಂ ಮಧ್ಯೇ,<\/p>"};
+const deva=t=>t.replace(/ಂ(?=([ಕ-ಘ])|([ಚ-ಝ])|([ಟ-ಢ])|([ತ-ಧ])|[ಪ-ಭ])/g,(m,k,c,T,n)=>(k?'ಙ':c?'ಞ':T?'ಣ':n?'ನ':'ಮ')+'್').replace(/(^|[^ಂ-್])ಓಂ(?![ಂ-್])/g,'$1ॐ').replace(/[ಂ-್]/g,c=>String.fromCodePoint(c.codePointAt(0)-0x380));
+/* the simple English of the reader: aa ee oo, ru, sh Sh, ch chh, T D N */
+const C={'ಕ':'k','ಖ':'kh','ಗ':'g','ಘ':'gh','ಙ':'n','ಚ':'ch','ಛ':'chh','ಜ':'j','ಝ':'jh','ಞ':'n','ಟ':'T','ಠ':'Th','ಡ':'D','ಢ':'Dh','ಣ':'N','ತ':'t','ಥ':'th','ದ':'d','ಧ':'dh','ನ':'n','ಪ':'p','ಫ':'ph','ಬ':'b','ಭ':'bh','ಮ':'m','ಯ':'y','ರ':'r','ಲ':'l','ವ':'v','ಶ':'sh','ಷ':'Sh','ಸ':'s','ಹ':'h','ಳ':'L'};
+const V={'ಾ':'aa','ಿ':'i','ೀ':'ee','ು':'u','ೂ':'oo','ೃ':'ru','ೄ':'roo','ೆ':'e','ೇ':'e','ೈ':'ai','ೊ':'o','ೋ':'o','ೌ':'au','್':''},I={'ಅ':'a','ಆ':'aa','ಇ':'i','ಈ':'ee','ಉ':'u','ಊ':'oo','ಋ':'ru','ಎ':'e','ಏ':'e','ಐ':'ai','ಒ':'o','ಓ':'o','ಔ':'au'};
+const roman=(t,end)=>t.replace(/ಂ(?=[ಟ-ಢ])/g,'N').replace(/ಂ(?=[ಕ-ನ])/g,'n').replace(/ಂ/g,'m').replace(/([ಕ-ಹ])([ಾ-್]?)/g,(m,c,v)=>C[c]+(v?V[v]:'a')).replace(/[ಅ-ಔ]/g,c=>I[c])
+ .replace(/(ai|au|aa|ee|oo|a|i|u|e|o)([\u0951\u0952\u1cda]?)ಃ(?=\s*([।॥,]|$))/g,(m,v,s,z)=>v+s+'h'+(!z&&!end?'':({ai:'i',au:'u',aa:'a',ee:'i',oo:'u'}[v]||v))).replace(/ಃ/g,'h').replace(/ಽ/g,"'").replace(/॥/g,'||').replace(/।/g,'|')
+ /* a long word may break between syllables, with a hyphen */
+ .replace(/[a-zA-Z']{16,}/g,w=>w.replace(/(aa|ee|oo|ai|au|[aeiou])(?=[^aeiou]+[aeiou])/g,'$1\u00ad'));
+
+
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+const A=UT.A;let scr=get('sk41.script','kn'),size=get('sk41.size',1),svara=get('ct-svara',true),pause=get('ct-pause',true),chosen='',id='';
+const P=()=>UT.place();
+/* change the script: Kannada letters only; names typed by the reader stay as typed */
+const KN=new WeakMap();
+function script(){document.documentElement.dataset.scr=scr;const f={sa:deva,en:roman}[scr]||(t=>t),w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+ while(w.nextNode()){const x=w.currentNode,p=x.parentElement;if(p.closest('.scr,script,style,.typed,.sv'))continue;let k=KN.get(x);if(k===undefined){if(!/[ಂ-್।॥]/.test(x.data))continue;KN.set(x,k=x.data)}const y=f(k,!x.nextSibling);if(x.data!==y)x.data=y}
+ /* svaras: Kannada and Devanagari have marks of their own; over and under Latin letters they are drawn by the page */
+ const sv=document.querySelectorAll('.sv'),fix=t=>t.replace(/([\u0951\u0952\u1cda])([ಂಃंः])/g,'$2$1');
+ for(const e of sv){const t=svara?e.dataset.t:e.dataset.t.replace(/[\u0951\u0952\u1cda]/g,'');if(scr==='en')e.innerHTML=esc(roman(t,true)).replace(/(ai|au|aa|ee|oo|[a-zA-Z])([\u0951\u0952\u1cda])/g,(m,c,a)=>`<span class="${{'\u0952':'sa','\u0951':'ss','\u1cda':'sd'}[a]}">${c}</span>`);else e.innerHTML=esc(fix(f(t)));e.innerHTML=e.innerHTML.replace(/ ?¦ ?/g,pause?' <span class="ps" aria-hidden="true"></span> ':' ')}
+ $('svb').hidden=$('psb').hidden=!sv.length;document.body.classList.toggle('nopause',!pause);$('psb').setAttribute('aria-pressed',String(pause));$('psb').textContent=pause?'Pause marks: shown':'Pause marks: hidden';$('svb').setAttribute('aria-pressed',String(svara));$('svb').textContent=svara?'Svara marks: shown':'Svara marks: hidden';
+ for(const b of document.querySelectorAll('.scr button'))b.setAttribute('aria-pressed',String(b.dataset.s===scr))}
+const SVARA=/[\u0951\u0952\u1cda]/;
+const lines=t=>t.replace(/\{(.*?)\|.*?\}/g,'$1').split(' / ').map(x=>SVARA.test(x)?`<span class="sv" style="display:block" data-t="${x}"></span>`:`<span style="display:block">${x}</span>`).join('');
+
+const LONG={weekday:'long',month:'long',day:'numeric',year:'numeric'};
+const K={self:'ct-self',names:'ct-pitru',land:'ct-land'},at=k=>get(K[k],{}),set=(k,f,v)=>{const o=at(k);v===''||v===false||v==null?delete o[f]:o[f]=v;put(K[k],o)};
+const opt=(L,v)=>L.map(([k,t])=>`<option value="${k}"${String(v??'')===String(k)?' selected':''}>${esc(t)}</option>`).join('');
+const text=(k,f,l,hint='')=>`<label>${l}<input type="text" data-k="${k}" data-f="${f}" value="${esc(at(k)[f]||'')}" autocomplete="off">${hint?`<small>${hint}</small>`:''}</label>`;
+const pick=(k,f,l,L)=>`<label>${l}<select data-k="${k}" data-f="${f}">${opt(L,at(k)[f])}</select></label>`;
+const tick=(f,l)=>`<label class="chk"><input type="checkbox" data-k="names" data-f="${f}"${at('names')[f]?' checked':''}>${l}</label>`;
+const STARS=[['','Choose'],...UT.NE.map((x,i)=>[i,x])];
+/* only the one or two signs that the star is in */
+const rashis=n=>n===''||n==null?[['','Choose the nakshatra first']]:(L=>L.length>1?[['','Choose'],...L]:L)(UT.signs(+n).map(i=>[i,UT.RE[i]]));
+/* ---- place ---- */
+function place(){const p=UT.place(),D=UT.today(p),land=UT.land(),own=land==='own',l=at('land');
+ $('place').innerHTML=`<h2>Place and time zone</h2><p>The sankalpams and the dates follow this place. Automatic reads the time zone of your device and changes when you travel.</p>
+<div class="form"><label>Place<select id="where">${UT.options()}</select></label></div><button class="go" id="here">Use my exact location</button><p id="hmsg" role="status" class="small">${p.key==='zone'?'Your time zone is not in the list. The date and the tithi are right. For the exact sunrise use your location.':''}</p>
+<p><b>${UT.show(D,LONG)}</b>, ${esc(p.name)}. ${UT.tname(UT.tithiAt(D.up))}, ${UT.NE[Math.floor(A.nak(D.up))]} at sunrise, ${UT.clock(D.up,p,D)}.</p>
+<h3>Names of the land in the sankalpam</h3><div class="form">${pick('land','use','Words',[['','Automatic, by the place'],['in','India'],['us','America'],['own','My own']])}</div>
+${own?`<p>There is no one form for lands outside India and America. Ask your acharya, and type it here in the form for "in". Until then the lines stay blank.</p><div class="form">${text('land','d','Dvipa','as in Jambu <b>dvipe</b>: the part before "dvipe"')}${text('land','v','Varsha','the part before "varshe"')}${text('land','k','Khanda','the part before "khande"')}${text('land','m','Side of Meru','the whole word, as in dakshine')}</div>`:''}<div class="say vow">${UT.kala(SAID.kala)}</div>`}
+/* ---- oneself and the family ---- */
+const SPLIT={sister:1,daughter:1,granddaughter:1};
+const stars=(x,i)=>`<label>Nakshatra<select data-m="${i}" data-f="nk">${opt(STARS,x.nk)}</select></label><label>Rashi<select data-m="${i}" data-f="ra"${x.nk===''||x.nk==null?' disabled':''}>${opt(rashis(x.nk),x.ra)}</select></label>`;
+const from=i=>{const B=UT.BDAY();return B.length?`<label>Fill from the birthday page<select data-m="${i}" data-f="from">${opt([['','Choose a person'],...B.map((b,j)=>[j,b.n])],'')}</select></label>`:''};
+function family(){const s=at('self'),F=s.fam||[];
+ $('family').innerHTML=`<h2>You and your family</h2><p>For the wish (kamya) part of a sankalpam, which is optional. Each person is named with gotra, nakshatra, rashi, name and what they are to you.</p>
+<div class="one"><h3>You</h3><div class="form"><label>I am<select data-m="self" data-f="sex">${opt([['','A man'],['f','A woman']],s.sex)}</select></label><label>Name<input type="text" data-m="self" data-f="name" value="${esc(s.name||'')}" autocomplete="off"></label>${text('names','g','Gotra','used for the tarpanam too')}${stars(s,'self')}${from('self')}</div></div>
+${F.map((x,i)=>{const r=UT.REL[x.rel],o=r&&r[3];return `<div class="one"><h3>${r?r[0]:'Family member'}</h3><div class="form"><label>Relationship<select data-m="${i}" data-f="rel">${opt([['','Choose'],...Object.entries(UT.REL).map(([k,v])=>[k,v[0]])],x.rel)}</select></label><label>Name<input type="text" data-m="${i}" data-f="name" value="${esc(x.name||'')}" autocomplete="off"></label><label>Gotra<input type="text" data-m="${i}" data-f="g" value="${esc(x.g||'')}" placeholder="${o?'':'same as yours'}" autocomplete="off"><small>${o?(SPLIT[x.rel]?'If married, her husband\'s gotra. If not, yours.':'Their own gotra, not yours.'):'Leave empty if it is the same as yours.'}</small></label>${stars(x,i)}${from(i)}</div><button class="pill" data-del="${i}">Remove</button></div>`}).join('')}
+<button class="go" id="add">Add a family member</button>
+<h3>The wish</h3><div class="form"><label>What the prayer is for, in Sanskrit<input type="text" data-m="self" data-f="wish" value="${esc(s.wish||'')}" autocomplete="off"><small>Optional. It is said before "siddhyartham cha".</small></label></div>
+<h3>How it is said</h3><div class="say vow"><p>${UT.kamya()}</p></div>`}
+function veda(){$('veda').innerHTML=`<h2>Veda and stage of life</h2><p>For the Avani Avittam page.</p><div class="form">${pick('self','veda','Veda',[['','Yajur Veda'],['rig','Rig Veda'],['sama','Sama Veda']])}${pick('self','stage','I am',[['','A householder'],['b','A brahmachari'],['n','Doing my first upakarma']])}</div><a class="go" href="utsava.html#upakarma">Avani Avittam</a>`}
+/* ---- the ancestors ---- */
+const MON=[['','Choose'],...UT.MONTHS.map((x,i)=>[i+1,x])],TITHI=[['','Choose'],...[...Array(30)].map((_,i)=>[i+1,i===14||i===29?UT.tname(i):(i<15?'Shukla ':'Krishna ')+UT.tname(i)])];
+function names(){const N=at('names'),L=UT.asked(N),of=k=>L.filter(([x])=>k.includes(x)).map(([k,l])=>text('names',k,l)).join('');
+ $('names').innerHTML=`<h2>Names for tarpanam and shraddham</h2><p>Type them as you say them. Lines without a name are left blank on the pages.</p>
+<h3>Father's side</h3>${tick('ma','My mother is living')}<div class="form">${of(['g','f1','f2','f3','m1','m2','m3','m4'])}</div>${N.ma?'<p class="small">A living mother is not named, so her name is not asked for. The three women before her are.</p>':''}
+<h3>Mother's father's side</h3>${tick('mf','My mother\'s father is living')}${N.mf?'<p class="small">Tarpanam is not done for this side while he is living, so no names are asked for.</p>':`${tick('mm','My mother\'s mother is living')}<div class="form">${of(['mg','a1','a2','a3','b1','b2','b3','b4'])}</div>`}
+<h3>Yearly shraddham</h3><div class="form">${pick('names','yfm','Father: solar month',MON)}${pick('names','yft','Father: tithi',TITHI)}${N.ma?'':pick('names','ymm','Mother: solar month',MON)+pick('names','ymt','Mother: tithi',TITHI)}</div><p><a href="utsava.html#tarpanam/shraddham">If you know only the date, the shraddham page finds the month and tithi</a></p>`}
+const all=()=>{place();family();veda();names();script()};
+/* draw a part again and put the reader back where they were */
+const again=(...f)=>{const a=document.activeElement,q=a&&(a.id?'#'+a.id:['k','m','f'].filter(x=>a.dataset&&a.dataset[x]!=null).map(x=>`[data-${x}="${a.dataset[x]}"]`).join(''));f.forEach(x=>x());script();if(q)document.querySelector(q)?.focus({preventScroll:true})};
+const person=(i,f)=>{const s=at('self'),x=i==='self'?s:(s.fam||[])[i];if(!x)return;f(x);put(K.self,s)};
+document.addEventListener('change',e=>{const t=e.target,d=t.dataset,v=t.type==='checkbox'?(t.checked?1:''):t.value;
+ if(t.id==='where'){put('ct-place',v);again(place)}
+ else if(d.m!=null){person(d.m,x=>{if(d.f==='from'){const b=UT.BDAY()[v];if(!b)return;const c=UT.born(b);x.name=b.n;x.nk=String(c.star);c.sign==null?delete x.ra:x.ra=String(c.sign)}else{v===''?delete x[d.f]:x[d.f]=v;if(d.f==='nk')delete x.ra}});again(family)}
+ else if(d.k){set(d.k,d.f,v);again(...(d.k==='land'?[place]:d.f==='g'?[family,names]:d.k==='names'?[names]:[]))}});
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.s){scr=b.dataset.s;put('sk41.script',scr);script()}else if(b.id==='less')zoom(size-.1);else if(b.id==='more')zoom(size+.1);
+ else if(b.id==='add'){const s=at('self');(s.fam??=[]).push({rel:''});put(K.self,s);family();script();document.querySelector(`[data-m="${s.fam.length-1}"][data-f="rel"]`).focus()}
+ else if(b.dataset.del){if(!b.dataset.sure){b.dataset.sure=1;b.textContent='Tap again to remove';return}const s=at('self');s.fam.splice(+b.dataset.del,1);put(K.self,s);family();script()}
+ else if(b.id==='wipe'){if(!b.dataset.sure){b.dataset.sure=1;b.textContent='Tap again to erase it all';return}for(const k of['ct-self','ct-pitru','ct-land','ct-place','ct-here','ct-bday'])try{localStorage.removeItem(k)}catch{}delete b.dataset.sure;b.textContent='Erase everything entered here';$('wiped').textContent='Erased. The star birthdays are erased too.';all()}
+ else if(b.id==='here'){const say=t=>$('hmsg').textContent=t;if(!navigator.geolocation)return say('This browser cannot give the location. Choose the nearest place.');say('Finding your location…');
+  navigator.geolocation.getCurrentPosition(g=>{put('ct-here',{lat:+g.coords.latitude.toFixed(2),lon:+g.coords.longitude.toFixed(2),tz:Intl.DateTimeFormat().resolvedOptions().timeZone});put('ct-place','here');again(place);$('hmsg').textContent='Saved on this device, to about a kilometre. Choose Automatic again before you travel.'},()=>say('The location was not given. Choose the nearest place, or leave it on Automatic.'),{timeout:15000})}});
+const zoom=z=>{size=Math.min(1.6,Math.max(.8,z));put('sk41.size',size);document.documentElement.style.setProperty('--k',size)};
+zoom(size);all();if(location.hash.length>1)document.getElementById(location.hash.slice(1))?.scrollIntoView()}
+</script></body></html>

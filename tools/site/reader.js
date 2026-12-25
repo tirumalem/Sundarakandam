@@ -192,8 +192,8 @@ const rule=()=>{const a=all(),p=pair(),h=[...hidden().filter(k=>!(k in SPLITS)),
   else if(h.includes('me')&&h.includes('mk'))off.push('.mean');
   return off};
 const apply=()=>{theme();const r=rule();
-  css.textContent=r.length?r.map(s=>`#verses .verse:not(.open) ${s}`).join(',')+'{display:none}':'';
-  const c=document.body.classList;c.toggle('mid',prefs.split==='mid');c.toggle('plain',prefs.col==='off');c.toggle('brk-pp',prefs.brk==='pp');c.toggle('no-hy',prefs.hy==='off');c.toggle('no-va',VS.every(k=>prefs[k]!=='both'));c.toggle('svara',!!DOCS[cur.id].svara&&prefs.sv!=='off');const p=pair();c.toggle('lay',!!p[1]);if(p[1])weave($('verses'),p);
+  css.textContent=r.length?r.map(s=>`#verses .verse:not(.open) ${s}`).join(',')+'{display:none}':'';css.textContent+=tanRule();
+  const c=document.body.classList;c.toggle('mid',prefs.split==='mid');c.toggle('plain',prefs.col==='off');c.toggle('brk-pp',prefs.brk==='pp');c.toggle('no-hy',prefs.hy==='off');c.toggle('no-va',VS.every(k=>prefs[k]!=='both'));c.toggle('svara',!!DOCS[cur.id].svara&&prefs.sv!=='off');const p=pair();c.toggle('lay',!!p[1]);if(p[1]){weave($('verses'),p);const t=$('tan');if(t){t.querySelectorAll('.inter').forEach(e=>e.remove());t.querySelectorAll('.wv').forEach(e=>e.classList.remove('wv'));t.querySelectorAll('.verse').forEach(v=>{const s=v.parentNode;const q=p.map(k=>v.querySelector('.blk.'+k)?k:({dev:'tam',tam:'dev'})[k]||k);weave({querySelectorAll:()=>[v]},q)})}}
   document.querySelectorAll('[data-pos]').forEach(s=>s.value=p[+s.dataset.pos]);
   const h=hidden();
   document.querySelectorAll('[data-k]').forEach(b=>b.type==='checkbox'?b.checked=!h.includes(b.dataset.k):b.setAttribute('aria-pressed',String(!h.includes(b.dataset.k))));
@@ -245,6 +245,25 @@ const toVersion=id=>{if(id===cur.id)return;const v=top_(),x=v&&scrollY>5&&cur.li
   if(a.parts.length!==b.parts.length){const at=k&&dec.findIndex(d=>k.startsWith(d[0]+'.'));
     if(k&&at>=0)n=b.f==='tv'?at+1:dec[at][4];else n=a.f==='tv'&&dec[n-1]?(k=dec[n-1][0]+'.1',dec[n-1][4]):b.f==='tv'&&dec.length?dec.findIndex(d=>d[4]===n)+1:1}
   go(id,Math.min(n,b.parts.length),k)};
+/* the taniyans to say first, at the top of every prabandham: the common ones of the kalai chosen, one's own acharya's, then those of the work.
+   They follow the choice of lines of the open text; the printed Tamil, Devanagari and split lines have other names in the other kinds of text */
+const TAN='divya-prabandham-arambham',KALS=[['vad','Vadakalai',2],['ten','Thenkalai',1]],SAME=[['orig','ata','pta'],['korig','pkn'],['dev','tam']];
+const tanBox=()=>inPrab(workOf(cur.id))&&DOCS[TAN]?'<details class="tan" id="tan"><summary>Taniyans first</summary><div class="tb"></div></details>':'';
+const tanRule=()=>{const t=$('tan');if(!t)return'';const off=rule().map(s=>s.slice(1)).flatMap(k=>SAME.find(g=>g.includes(k))||[k]),a=all();
+  for(const k of['aen','pen','vib','iast'])if(!a.includes(k))off.push(k);if(!a.includes('dev')&&!a.includes('tam'))off.push('dev','tam');
+  return [...new Set(off)].map(k=>`#tan .verse .${k}`).join(',')+'{display:none}'};
+const tanDraw=async()=>{const t=$('tan');if(!t)return;const box=t.querySelector('.tb'),kal=KALS.find(k=>k[0]===store.get('ct-kalai','vad'))||KALS[0],w=workOf(cur.id),docs=WORKS[w].docs.map(d=>d[0]).filter(i=>DOCS[i].f==='nl');
+  /* neither source prints any for the two Thaandagams; koyil.org gives the first two of Periya Thirumozhi for Thirunedundhaandagam */
+  const own=docs.find(i=>i===cur.id)||docs[0],none=/dhaandagam$/.test(w),from=none?'periya-thirumozhi'+/\.\w+$/.exec(own)[0]:own;
+  let a,b;try{[a,b]=await Promise.all([load(TAN,kal[2]),load(from,1)])}catch{box.innerHTML='<p>The taniyans did not load. Check your connection, then open this again.</p>';return}
+  if($('tan')!==t)return;
+  const cut=a.verses.findIndex(v=>String(v.vn)==='6'),com=texts_(TAN,kal[2],{...a,verses:a.verses.slice(0,cut).map(v=>({...v,h:''}))}),mine=texts_(from,1,b).filter(x=>x.html!==undefined&&(none?/^T[12]$/:/^T/).test(x.k));
+  const put=l=>draw(l).replace(/ id="i\d+"/g,'').replace(/<button class="mark"[\s\S]*?<\/button>/g,'').split(more).join('').replace(/<div class="num">[\s\S]*?<\/div>/g,(m,i)=>'<div class="num"></div>');
+  box.innerHTML=`<div class="verp" role="group" aria-label="Common taniyans"><span>Common taniyans</span>${KALS.map(([k,l])=>`<button class="pill" data-kal="${k}" aria-pressed="${k===kal[0]}">${l}</button>`).join('')}</div><h3>1. Common taniyans</h3>${put(com)}<h3>2. The taniyan of your own acharya</h3><h3>3. Taniyans of ${esc(WORKS[w].en)}</h3>${none?`<p class="tn">These two are also said before Periya Thirumozhi. ${w==='thirunedundhaandagam'?'koyil.org gives them for this work.':'No book used here prints taniyans for this work; koyil.org gives these for Thirunedundhaandagam.'} Follow your acharya and elders.</p>`:''}${put(mine)}<button class="pill" data-tanx>Close the taniyans</button>`;
+  apply()};
+document.addEventListener('toggle',e=>{if(e.target.id==='tan'&&e.target.open&&!e.target.querySelector('.verse'))tanDraw()},true);
+document.addEventListener('click',e=>{const k=e.target.closest('[data-kal]');if(k){store.set('ct-kalai',k.dataset.kal);tanDraw()}
+  else if(e.target.closest('[data-tanx]')){const t=$('tan');t.open=false;scrollTo(0,0)}});
 async function route(){
   const {id,n,v}=parse(),d=DOCS[id],my=++turn;
   if(id!==cur.id||n!==cur.n){
@@ -256,7 +275,7 @@ async function route(){
     $('verses').innerHTML=draw(cur.list);
     const nm=d.epic?`${data.name} · ${d.parts[n-1][0]}`:d.f==='sk'&&data.name&&d.unit==='Sarga'?`${data.name} · ${num(d.first+n-1,0x966).length?partName(d,n):''}`:d.parts.length>1?d.parts[n-1][0]:d.title;
     const c=d.parts[n-1][1];
-    $('ttl').innerHTML=`<h2>${esc(nm)}</h2><p>${[d.parts.length>1?esc(d.title):'',c?`${c} ${d.count}`:'',esc(d.sub)].filter(Boolean).join(' · ')}</p>${verPills()}${d.rec?`<a class="vid" title="Recitation with the words, Brahmasri Srirama Ghanapatigal, on YouTube" href="https://www.youtube.com/watch?v=${esc(d.rec[n-1])}" target="_blank" rel="noopener">▶ Listen to ${esc(partName(d,n).toLowerCase())}</a>`:''}${more_(d.links)}`;
+    $('ttl').innerHTML=`<h2>${esc(nm)}</h2><p>${[d.parts.length>1?esc(d.title):'',c?`${c} ${d.count}`:'',esc(d.sub)].filter(Boolean).join(' · ')}</p>${verPills()}${tanBox()}${d.rec?`<a class="vid" title="Recitation with the words, Brahmasri Srirama Ghanapatigal, on YouTube" href="https://www.youtube.com/watch?v=${esc(d.rec[n-1])}" target="_blank" rel="noopener">▶ Listen to ${esc(partName(d,n).toLowerCase())}</a>`:''}${more_(d.links)}`;
     const opts=cur.list.map((x,i)=>x.html===undefined?`<option value="~${i}">${esc(x.name)}</option>`:x.k?`<option value="${esc(x.k)}">${esc(d.f!=='sk'&&/^T/.test(x.k)?'Taniyan '+x.k.slice(1):!x.of?x.k:x.of.startsWith(x.k+' ')?x.of:`${x.k} · ${x.of}`)}</option>`:'').join('');
     $('verse').innerHTML=opts;$('verse').hidden=!opts;
     const step=(m,l)=>m<1||m>d.parts.length?'<span></span>':`<button class="pill" data-go="${m}">${l==='<'?'‹ ':''}${esc(partName(d,m))}${l==='>'?' ›':''}</button>`;

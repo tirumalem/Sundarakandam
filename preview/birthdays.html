@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Star birthdays</title>
+<link rel="stylesheet" href="assets/fonts.css?v=0234d444">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141012);--ink:light-dark(#2a0f08,#fbeee6);--soft:light-dark(#76463a,#d9ab9b);--line:light-dark(#eadccb,#3a2f2b);--red:light-dark(#8e1016,#3a0d10);--link:light-dark(#8e1016,#f0b9a8);--tint:light-dark(#fbf4ea,#1f191b);--gold:#e2a32a;--wL:light-dark(#157a50,#58c994);--wR:light-dark(#c8440f,#ff8a55);--wN:light-dark(#6d42b8,#b99af2);--k:1;--b:18px;--serif:"Noto Serif Kannada","Noto Serif Devanagari","Noto Serif",serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}:root[data-scr=sa]{--b:21.5px}:root[data-scr=en]{--b:20px}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Noto Sans","Noto Sans Kannada","Kannada Sangam MN","Noto Serif Devanagari",sans-serif;overflow-x:clip;overflow-wrap:anywhere}
+button,select,input{font:inherit;color:inherit}button{background:none;border:0;cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.in{max-width:820px;margin:auto;padding-inline:18px}
+header{background:var(--red);color:#fff;padding-bottom:18px}
+.top{display:flex;align-items:center;gap:14px;padding-top:8px}.top a{color:inherit;text-decoration:none;font-weight:600;min-height:44px;display:flex;align-items:center;margin-right:auto}.top button{width:44px}
+#svb,#psb{border:1.5px solid #ffffff80;border-radius:10px;padding:0 16px;margin-top:10px}.sv{line-height:2.1}.nopause .pn{display:none}.wr{display:flex;align-items:center;gap:12px;margin:18px 0 14px;padding:6px 14px 6px 8px;border:2px solid;border-radius:10px;background:var(--bg);font:16px/1.4 "Noto Sans",sans-serif}.wL{border-color:var(--wL)}.wR{border-color:var(--wR)}.wN{border-color:var(--wN)}.wr svg{flex:none;width:44px;height:72px}.wr b,.wr small{display:block}.wr small{font-size:15px;color:var(--soft)}#out{position:relative}.iL,.iR{border-bottom:3px solid var(--wL)}.iR{border-color:var(--wR)}.rail i{position:absolute;left:5px;width:5px;border-radius:3px}.ps{display:inline-block;height:1.05em;border-left:2px solid var(--gold);margin:0 .12em;vertical-align:-.2em}.pic{margin:6px 0 18px}.pic img{display:block;max-width:min(100%,300px);height:auto;border-radius:10px}.pic figcaption{font-size:14px;line-height:1.5;color:var(--soft);margin-top:6px}.plan{display:block;width:100%;max-width:420px;height:auto;margin:6px 0 16px}.plan text{font:600 15px "Noto Sans",sans-serif;fill:currentColor}.plan .lt{font-weight:400}.sa{text-decoration:underline;text-decoration-thickness:.075em;text-underline-offset:.16em;text-decoration-skip-ink:none}.ss,.sd{position:relative}.ss::before,.sd::before{content:"";position:absolute;left:50%;top:.02em;height:.24em;width:0;border-left:.075em solid currentColor}.sd::before{width:.12em;border-right:.075em solid currentColor;margin-left:-.1em}
+.scr{display:flex;width:max-content;max-width:100%;margin-top:6px;border:1.5px solid #ffffff80;border-radius:10px;overflow:hidden}.scr button{padding:0 16px}.scr button+button{border-left:1.5px solid #ffffff80}.scr [aria-pressed=true]{background:var(--gold);color:#2a0f08;font-weight:700}
+h1{font:600 clamp(29px,6.6vw,46px)/1.15 var(--serif);margin:18px 0 4px}
+.kn{font:500 clamp(19px,4.6vw,26px)/1.35 var(--serif);margin:0}
+#days{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:end;padding-block:18px;border-bottom:1px solid var(--line)}
+#days label{display:grid;font-size:15px;color:var(--soft);gap:4px}#days select,#days input{min-height:48px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:0 10px;font-size:17px;max-width:100%}
+.dates{flex:1 1 100%;margin:0;padding:0;list-style:none}.dates li{display:flex;flex-wrap:wrap;gap:0 10px;padding:3px 0}.dates b{min-width:9.5em}.dates span{color:var(--soft)}
+section{padding:24px 0;border-bottom:1px solid var(--line)}
+h2{font:600 25px/1.25 var(--serif);margin:0 0 10px}h3{font-size:18px;margin:22px 0 6px}
+p{margin:0 0 12px}ol,ul{margin:0;padding-left:1.4em}li{padding-left:.2em}ol li{margin-bottom:10px}
+.say{font-size:calc(var(--b)*var(--k));line-height:1.85}.say p{margin-bottom:12px}.say .me{font-size:16px;line-height:1.55;color:var(--soft)}.say h4{font:600 16px/1.5 inherit;font-size:16px;margin:18px 0 2px;font-family:"Noto Sans",sans-serif}
+.vow{background:var(--tint);border-radius:10px;padding:14px 16px;margin:0 0 16px}.vow h3{margin-top:0;font-family:"Noto Sans",sans-serif}
+.hl{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.alt{display:inline-block;vertical-align:middle;margin:4px 2px;border-radius:8px;background:var(--bg);padding:2px 12px;line-height:1.6}.alt>span{display:block}.alt i{font-style:normal;font-size:14px;color:var(--soft);display:inline-block;min-width:112px}
+.blank{display:inline-block;width:5em;max-width:100%;border-bottom:1.5px solid var(--soft)}
+.say .part{display:block;font-size:15px;line-height:1.5;color:var(--soft)}
+.links{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:0 24px}.links li{border-bottom:1px solid var(--line);padding:0}
+.links a{display:block;padding:10px 0;color:inherit;text-decoration:none;min-height:48px}.links strong{display:block;color:var(--link)}.links em{font-style:normal;color:var(--soft);font-size:15.5px}
+.links a:hover strong{text-decoration:underline}main a,#days a:not(.pill),footer a{color:var(--link)}
+details{border-bottom:1px solid var(--line)}details>summary{cursor:pointer;font-weight:600;padding:13px 0}details[open]{padding-bottom:14px}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px 16px;margin-bottom:14px}.form label{display:grid;font-size:15px;color:var(--soft);gap:3px}.form input[type=text]{min-height:48px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:0 10px;font-size:17px;width:100%}
+.chk{display:flex;gap:12px;align-items:center;min-height:48px}.chk input{width:24px;height:24px;accent-color:var(--red);flex:none}
+.pill{display:inline-flex;align-items:center;min-height:44px;border:1.5px solid var(--line);border-radius:9px;padding:0 14px;margin:0 8px 8px 0;text-decoration:none;color:var(--ink)}.pill[aria-current]{background:var(--gold);border-color:var(--gold);color:#2a0f08;font-weight:600}
+.small{font-size:15.5px;color:var(--soft)}.go{display:inline-flex;align-items:center;min-height:48px;padding:8px 18px;border:2px solid var(--gold);border-radius:10px;font-weight:700;text-decoration:none;margin:4px 8px 8px 0}main a.go{color:var(--ink)}.has{display:block}.has .typed{font-weight:600}
+footer{padding-block:20px 50px;font-size:15.5px;color:var(--soft)}
+[hidden]{display:none!important}
+@media print{.rail{display:none}.wr{break-inside:avoid;break-after:avoid}header{background:none;color:#000}.top,.scr,#days label,.form,.nop{display:none!important}.vow{background:none;border:1px solid #bbb}section,.vow{break-inside:auto}h2,h3,h4{break-after:avoid}body{font-size:13px}}
+
+.form input[type=date],.form input[type=time],.form select,.rem select{min-height:48px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:0 10px;font-size:17px;width:100%;-webkit-appearance:none;appearance:none}
+.form select,.rem select{-webkit-appearance:auto;appearance:auto}
+button.go,button.pill{color:var(--ink);background:var(--bg)}button.go.main{background:var(--gold);color:#2a0f08}
+.pp{padding:20px 0;border-bottom:1px solid var(--line)}.pp h2{margin:0}.pp .nx{font-size:20px;font-weight:600;margin:4px 0 2px}.pp .tm{color:var(--soft)}
+.warn{background:var(--tint);border-left:5px solid var(--gold);border-radius:6px;padding:12px 16px;margin:12px 0}.warn p{margin:0 0 8px}
+.yrs{list-style:none;padding:0}.yrs li{display:flex;flex-wrap:wrap;gap:0 12px;padding:5px 0}.yrs b{min-width:12.5em;font-weight:600}.yrs span{color:var(--soft)}
+.rem label{display:grid;max-width:320px;font-size:15px;color:var(--soft);gap:3px;margin-bottom:12px}
+</style></head><body>
+<header><div class="in"><div class="top"><a id="back" href="index.html">← Home</a><button id="less" aria-label="Smaller text">A−</button><button id="more" aria-label="Larger text">A+</button></div>
+<div class="scr" role="group" aria-label="Script"><button data-s="kn" lang="kn">ಕನ್ನಡ</button><button data-s="sa" lang="sa">देवनागरी</button><button data-s="en" lang="en">English</button></div><button id="svb" hidden></button><button id="psb" hidden></button>
+<h1>Star birthdays</h1><p class="kn">ಜನ್ಮನಕ್ಷತ್ರ</p></div></header>
+<main class="in">
+<section><p>Enter a birth date and time. This page works out the birth star (nakshatra) and the day it comes back each year.</p><p class="small" id="where"></p></section>
+<div id="list"></div>
+<section id="add"></section>
+<section class="rem" id="rem"></section>
+</main>
+<footer class="in"><p>The star birthday is the day in the birth month on which the birth star is there after sunrise. When the star comes twice in that month the second day is kept, as many families do. Dates follow the Vakya reckoning, like the rest of this site. Your almanac or purohita has the last word.</p></footer>
+<script src="assets/almanac.js?v=12ec1e74"></script><script src="assets/utsava.js?v=41d0acb3"></script>
+<script>{
+const SAID={"kala":"<p>ಹರಿರೋಂ ತತ್ಸತ್ ಶ್ರೀಗೋವಿಂದ ಗೋವಿಂದ ಗೋವಿಂದ, ಅಸ್ಯ ಶ್ರೀಭಗವತಃ ಮಹಾಪುರುಷಸ್ಯ ಶ್ರೀವಿಷ್ಣೋರಾಜ್ಞಯಾ ಪ್ರವರ್ತಮಾನಸ್ಯ ಅದ್ಯಬ್ರಹ್ಮಣಃ ದ್ವಿತೀಯಪರಾರ್ಧೇ ಶ್ರೀಶ್ವೇತವರಾಹಕಲ್ಪೇ ವೈವಸ್ವತಮನ್ವಂತರೇ ಕಲಿಯುಗೇ ಪ್ರಥಮಪಾದೇ <b>ಜಂಬೂ<\/b>ದ್ವೀಪೇ <b>ಭಾರತ<\/b>ವರ್ಷೇ <b>ಭರತ<\/b>ಖಂಡೇ (<b>ಕ್ರೌಂಚ<\/b>ದ್ವೀಪೇ <b>ರಮಣಕ<\/b>ವರ್ಷೇ <b>ಐಂದ್ರ<\/b>ಖಂಡೇ) ಶಕಾಬ್ದೇ ಮೇರೋಃ <b>ದಕ್ಷಿಣೇ<\/b> (<b>ಪಶ್ಚಿಮೇ<\/b>) ಪಾರ್ಶ್ವೇ, ಅಸ್ಮಿನ್ ವರ್ತಮಾನೇ ಸೌರಮಾನೇನ ಚಾಂದ್ರಮಾನೇನ ಚ ವ್ಯಾವಹಾರಿಕೇ ಪ್ರಭವಾದಿಷಷ್ಟಿಸಂವತ್ಸರಾಣಾಂ ಮಧ್ಯೇ,<\/p>"};
+const deva=t=>t.replace(/ಂ(?=([ಕ-ಘ])|([ಚ-ಝ])|([ಟ-ಢ])|([ತ-ಧ])|[ಪ-ಭ])/g,(m,k,c,T,n)=>(k?'ಙ':c?'ಞ':T?'ಣ':n?'ನ':'ಮ')+'್').replace(/(^|[^ಂ-್])ಓಂ(?![ಂ-್])/g,'$1ॐ').replace(/[ಂ-್]/g,c=>String.fromCodePoint(c.codePointAt(0)-0x380));
+/* the simple English of the reader: aa ee oo, ru, sh Sh, ch chh, T D N */
+const C={'ಕ':'k','ಖ':'kh','ಗ':'g','ಘ':'gh','ಙ':'n','ಚ':'ch','ಛ':'chh','ಜ':'j','ಝ':'jh','ಞ':'n','ಟ':'T','ಠ':'Th','ಡ':'D','ಢ':'Dh','ಣ':'N','ತ':'t','ಥ':'th','ದ':'d','ಧ':'dh','ನ':'n','ಪ':'p','ಫ':'ph','ಬ':'b','ಭ':'bh','ಮ':'m','ಯ':'y','ರ':'r','ಲ':'l','ವ':'v','ಶ':'sh','ಷ':'Sh','ಸ':'s','ಹ':'h','ಳ':'L'};
+const V={'ಾ':'aa','ಿ':'i','ೀ':'ee','ು':'u','ೂ':'oo','ೃ':'ru','ೄ':'roo','ೆ':'e','ೇ':'e','ೈ':'ai','ೊ':'o','ೋ':'o','ೌ':'au','್':''},I={'ಅ':'a','ಆ':'aa','ಇ':'i','ಈ':'ee','ಉ':'u','ಊ':'oo','ಋ':'ru','ಎ':'e','ಏ':'e','ಐ':'ai','ಒ':'o','ಓ':'o','ಔ':'au'};
+const roman=(t,end)=>t.replace(/ಂ(?=[ಟ-ಢ])/g,'N').replace(/ಂ(?=[ಕ-ನ])/g,'n').replace(/ಂ/g,'m').replace(/([ಕ-ಹ])([ಾ-್]?)/g,(m,c,v)=>C[c]+(v?V[v]:'a')).replace(/[ಅ-ಔ]/g,c=>I[c])
+ .replace(/(ai|au|aa|ee|oo|a|i|u|e|o)([\u0951\u0952\u1cda]?)ಃ(?=\s*([।॥,]|$))/g,(m,v,s,z)=>v+s+'h'+(!z&&!end?'':({ai:'i',au:'u',aa:'a',ee:'i',oo:'u'}[v]||v))).replace(/ಃ/g,'h').replace(/ಽ/g,"'").replace(/॥/g,'||').replace(/।/g,'|')
+ /* a long word may break between syllables, with a hyphen */
+ .replace(/[a-zA-Z']{16,}/g,w=>w.replace(/(aa|ee|oo|ai|au|[aeiou])(?=[^aeiou]+[aeiou])/g,'$1\u00ad'));
+
+
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+const A=UT.A;let scr=get('sk41.script','kn'),size=get('sk41.size',1),svara=get('ct-svara',true),pause=get('ct-pause',true),chosen='',id='';
+const P=()=>UT.place();
+/* change the script: Kannada letters only; names typed by the reader stay as typed */
+const KN=new WeakMap();
+function script(){document.documentElement.dataset.scr=scr;const f={sa:deva,en:roman}[scr]||(t=>t),w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+ while(w.nextNode()){const x=w.currentNode,p=x.parentElement;if(p.closest('.scr,script,style,.typed,.sv'))continue;let k=KN.get(x);if(k===undefined){if(!/[ಂ-್।॥]/.test(x.data))continue;KN.set(x,k=x.data)}const y=f(k,!x.nextSibling);if(x.data!==y)x.data=y}
+ /* svaras: Kannada and Devanagari have marks of their own; over and under Latin letters they are drawn by the page */
+ const sv=document.querySelectorAll('.sv'),fix=t=>t.replace(/([\u0951\u0952\u1cda])([ಂಃंः])/g,'$2$1');
+ for(const e of sv){const t=svara?e.dataset.t:e.dataset.t.replace(/[\u0951\u0952\u1cda]/g,'');if(scr==='en')e.innerHTML=esc(roman(t,true)).replace(/(ai|au|aa|ee|oo|[a-zA-Z])([\u0951\u0952\u1cda])/g,(m,c,a)=>`<span class="${{'\u0952':'sa','\u0951':'ss','\u1cda':'sd'}[a]}">${c}</span>`);else e.innerHTML=esc(fix(f(t)));e.innerHTML=e.innerHTML.replace(/ ?¦ ?/g,pause?' <span class="ps" aria-hidden="true"></span> ':' ')}
+ $('svb').hidden=$('psb').hidden=!sv.length;document.body.classList.toggle('nopause',!pause);$('psb').setAttribute('aria-pressed',String(pause));$('psb').textContent=pause?'Pause marks: shown':'Pause marks: hidden';$('svb').setAttribute('aria-pressed',String(svara));$('svb').textContent=svara?'Svara marks: shown':'Svara marks: hidden';
+ for(const b of document.querySelectorAll('.scr button'))b.setAttribute('aria-pressed',String(b.dataset.s===scr))}
+const SVARA=/[\u0951\u0952\u1cda]/;
+const lines=t=>t.replace(/\{(.*?)\|.*?\}/g,'$1').split(' / ').map(x=>SVARA.test(x)?`<span class="sv" style="display:block" data-t="${x}"></span>`:`<span style="display:block">${x}</span>`).join('');
+
+let L=UT.BDAY(),edit=-1,sure='',rem=get('ct-bday-remind','1');
+const save=()=>put('ct-bday',L),FULL={weekday:'long',month:'long',day:'numeric',year:'numeric'};
+const plural=(n,w)=>`${n} ${w}${n===1?'':'s'}`,inDays=n=>n===0?'today':n===1?'tomorrow':`in ${plural(n,'day')}`;
+const star=n=>`${UT.NE[n]} (${UT.NK[n]})`,rashi=n=>n==null?'':`${UT.RE[n]} (${UT.RA[n]})`;
+const nm=x=>`<b class="typed">${esc(x.n)}</b>`,date=d=>{const[y,m,g]=d.split('-');return UT.show({y:+y,m:+m,d:+g},{month:'long',day:'numeric',year:'numeric'})};
+const month=(x,b)=>x.m==='l'?`lunar month ${UT.LM[b.month-1]}`:`solar month ${UT.MONTHS[b.month-1]}`;
+/* until when the star is there on that day */
+const until=r=>{const p=P(),t=A.next(A.nak,27,r.D.up+4*36e5);return`${UT.clock(t,p,r.D)}`.replace('next day','the next day')};
+const hash=t=>{let a=0xcbf29ce484222325n;for(const b of new TextEncoder().encode(t))a=BigInt.asUintN(64,(a^BigInt(b))*0x100000001b3n);return a.toString(16)};
+
+function card(x,i){const R=UT.nextBday(x,11),r=R[0],b=UT.born(x),doubt=!b.own&&(x.s===''||x.s==null)&&x.t&&b.star!==b.star2;
+ const open=!x.t&&(x.s===''||x.s==null)&&b.from.length>1;
+ const pick=S=>S.map(n=>`<button class="pill" data-pick="${i},${n}">Use ${star(n)}</button>`).join('');
+ return`<section class="pp"><h2>${nm(x)}</h2>
+${r?`<p class="nx">${UT.show(r.D,FULL)}</p><p>${inDays(r.days)[0].toUpperCase()+inDays(r.days).slice(1)}. ${r.age>0?`Completes ${plural(r.age,'year')}.`:''} <span class="tm">The star is there until ${until(r)}.</span></p>`:'<p>No day was found in the coming year. Ask your purohita.</p>'}
+<p>Star: <b>${star(b.star)}</b>${b.own?' (your choice)':''}${b.sign==null?'':`<br>Rashi: <b>${rashi(b.sign)}</b>`}<br>Birth month: ${month(x,b)}</p>
+${r&&r.D.first?`<p class="small">The star comes twice in this month, also on ${UT.show(r.D.first,{weekday:'long',month:'long',day:'numeric'})}. The second day is kept here. Some families keep the first.</p>`:''}
+${doubt?`<div class="warn"><p><b>Please check this star.</b> The Vakya almanac gives ${star(b.star)}. Most computer almanacs give ${star(b.star2)}, because the star was changing near the time of birth. Look at the horoscope and choose:</p>${pick([b.star,b.star2])}</div>`:''}
+${open?`<div class="warn"><p><b>No birth time is given.</b> On that day the star could be one of these. The one at noon is used until you choose or add the time.</p>${pick(b.from)}</div>`:''}
+<p class="small">Born ${date(x.d)}${x.t?' at '+new Intl.DateTimeFormat('en-US',{timeZone:'UTC',hour:'numeric',minute:'2-digit'}).format(Date.UTC(2000,0,1,...x.t.split(':').map(Number))):', time not given'}, ${esc((A.PLACES[x.p]||P()).name)}. ${b.D.d!==+x.d.split('-')[2]?'Born before sunrise, so the Hindu day is the day before. ':''}Calendar birthday: ${UT.show({y:2000,m:+x.d.split('-')[1],d:+x.d.split('-')[2]},{month:'long',day:'numeric'})}.</p>
+${R.length>1?`<details><summary>The following years</summary><ul class="yrs">${R.slice(1).map(q=>`<li><b>${UT.show(q.D,{weekday:'short',month:'long',day:'numeric',year:'numeric'})}</b><span>completes ${q.age}${q.D.first?`, also ${UT.show(q.D.first,{month:'short',day:'numeric'})}`:''}</span></li>`).join('')}</ul></details>`:''}
+<p style="margin:14px 0 0"><button class="pill" data-ics="${i}">Add reminders to my calendar</button><button class="pill" data-edit="${i}">Edit</button><button class="pill" data-del="${i}">${sure===String(i)?'Tap again to remove':'Remove'}</button></p></section>`}
+
+function form(){const x=L[edit]||{n:'',d:'',t:'',p:A.PLACES[P().key]?P().key:'in',m:'s',s:''};
+ $('add').innerHTML=`<h2>${L[edit]?'Change the entry':'Add a person'}</h2><form id="f"><div class="form">
+<label>Name<input type="text" name="n" required autocomplete="off" value="${esc(x.n)}"></label>
+<label>Date of birth<input type="date" name="d" required min="1900-01-01" max="2100-12-31" value="${esc(x.d)}"></label>
+<label>Time of birth, by the clock there<input type="time" name="t" value="${esc(x.t||'')}"></label>
+<label>Place of birth<select name="p">${Object.entries(A.PLACES).map(([k,p])=>`<option value="${k}"${k===x.p?' selected':''}>${esc(p.name)}</option>`).join('')}</select></label>
+<label>Count the month by<select name="m"><option value="s">Solar month (Srivaishnava, Tamil)</option><option value="l"${x.m==='l'?' selected':''}>Lunar month (Kannada, Telugu)</option></select></label>
+<label>Birth star<select name="s"><option value="">Work it out for me</option>${UT.NE.map((n,i)=>`<option value="${i}"${x.s!==''&&x.s!=null&&+x.s===i?' selected':''}>${n}</option>`).join('')}</select></label></div>
+<p class="small">The time can be left out if you do not know it. If you know the star from the horoscope, choose it.</p>
+<button class="go main">${L[edit]?'Save the changes':'Add'}</button>${L[edit]?'<button type="button" class="go" id="cancel">Cancel</button>':''}</form>`}
+
+function draw(){$('where').innerHTML=`Dates are for: ${esc(P().name)}. <a href="settings.html">Change the place in Settings</a>`;
+ const order=L.map((x,i)=>[i,UT.nextBday(x,1)[0]?.days??999]).sort((a,b)=>a[1]-b[1]);
+ $('list').innerHTML=order.map(([i])=>card(L[i],i)).join('');
+ $('rem').hidden=!L.length;
+ $('rem').innerHTML=`<h2>Reminders</h2><label>Remind me<select id="when">${[['0','On the morning'],['1','1 day before, and on the morning'],['3','3 days before, and on the morning'],['7','7 days before, and on the morning']].map(([k,l])=>`<option value="${k}"${k===rem?' selected':''}>${l}</option>`).join('')}</select></label>
+<button class="go main" data-ics="all">Add everyone's reminders to my calendar</button><p id="got" role="status"></p>
+<p class="small">This puts the star birthdays of the next 10 years into a calendar file. Open it, and your phone or computer calendar adds the days and gives the reminders. The site cannot send you mail or messages by itself.</p>
+<p class="small">Google Calendar may leave out the reminder times and use its own setting. Add the file again after you change a name, date or star here. Take out the old entries first if they moved.</p><p class="small">The list is kept only on this device, in this browser.</p>`;
+ script()}
+
+/* the calendar file: lines of at most 75 bytes, ended by CRLF */
+const fold=l=>{const e=new TextEncoder(),o=[];let c='',n=0;for(const ch of l){const k=e.encode(ch).length;if(n+k>75){o.push(c);c=' ';n=1}c+=ch;n+=k}return[...o,c].join('\r\n')};
+const txt=t=>String(t).replace(/\\/g,'\\\\').replace(/\r?\n/g,'\\n').replace(/([;,])/g,'\\$1');
+const ymd=D=>`${D.y}${String(D.m).padStart(2,'0')}${String(D.d).padStart(2,'0')}`;
+function ics(W){const stamp=new Date().toISOString().replace(/[-:]|\.\d+/g,''),o=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Star birthdays//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH'];
+ for(const x of W)for(const r of UT.nextBday(x,10)){const s=`${x.n.trim()}: star birthday`,al=(t)=>o.push('BEGIN:VALARM','ACTION:DISPLAY',`DESCRIPTION:${txt(s)}`,`TRIGGER:${t}`,'END:VALARM');
+  o.push('BEGIN:VEVENT',`UID:${hash([x.n.trim(),x.d,x.t].join('|'))}-${r.age}@star-birthdays`,`DTSTAMP:${stamp}`,`DTSTART;VALUE=DATE:${ymd(r.D)}`,`DTEND;VALUE=DATE:${ymd(A.plus(r.D,1))}`,`SUMMARY:${txt(s)}`,
+   `DESCRIPTION:${txt(`Nakshatra ${UT.NE[r.b.star]}${r.b.sign==null?'':`, rashi ${UT.RE[r.b.sign]}`}. Completes ${plural(r.age,'year')}. The star is there until ${until(r)} (${P().name}).${r.D.first?` It also came on ${UT.show(r.D.first)}.`:''}`)}`,'TRANSP:TRANSPARENT');
+  al('PT7H');if(rem!=='0')al(`-PT${+rem*24-9}H`);o.push('END:VEVENT')}
+ return[...o,'END:VCALENDAR'].map(fold).join('\r\n')+'\r\n'}
+async function give(W){const t=ics(W),name='star-birthdays.ics',f=new File([t],name,{type:'text/calendar'}),phone=matchMedia('(pointer:coarse)').matches;
+ if(phone&&navigator.canShare?.({files:[f]}))try{await navigator.share({files:[f]});return}catch(e){if(e.name==='AbortError')return}
+ const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),6e4);
+ $('got').textContent='The file star-birthdays.ics is saved. Open it to add the days to your calendar.'}
+
+document.addEventListener('submit',e=>{e.preventDefault();const v=Object.fromEntries(new FormData(e.target));v.n=v.n.trim();if(!v.n)return;const was=edit;if(L[edit])L[edit]=v;else L.push(v);edit=-1;sure='';save();form();draw();if(was<0)$('list').scrollIntoView();else scrollTo(0,0)});
+document.addEventListener('change',e=>{if(e.target.id==='when'){rem=e.target.value;put('ct-bday-remind',rem)}});
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const s=b.dataset;if(s.del!==sure&&sure!==''){sure='';if(s.del==null)draw()}
+ if(s.s){scr=s.s;put('sk41.script',scr);script()}else if(b.id==='less')zoom(size-.1);else if(b.id==='more')zoom(size+.1);
+ else if(s.edit){edit=+s.edit;form();draw();$('add').scrollIntoView();document.querySelector('[name=n]').focus()}
+ else if(b.id==='cancel'){edit=-1;form()}
+ else if(s.pick){const[i,n]=s.pick.split(',');L[i].s=n;save();draw();if(edit===+i)form()}
+ else if(s.del){if(sure!==s.del){sure=s.del;draw();document.querySelector(`[data-del="${s.del}"]`).focus()}else{L.splice(+s.del,1);sure='';edit=-1;save();form();draw()}}
+ else if(s.ics)give(s.ics==='all'?L:[L[+s.ics]])});
+const zoom=z=>{size=Math.min(1.6,Math.max(.8,z));put('sk41.size',size);document.documentElement.style.setProperty('--k',size);document.querySelector('main').style.zoom=size};
+zoom(size);form();draw()}
+</script></body></html>

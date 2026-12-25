@@ -95,8 +95,8 @@ $('colls').innerHTML=[['all','All texts'],...VIEWS].map(([k,l])=>`<button class=
 const direct=q=>{const m=/^(?:sundara\S*\s*)?(?:sarga\s*)?(\d+)(?:[\s.:,/]+(\d+))?$/i.exec(q);if(!m)return'';const p=DOCS.sundarakandam.parts[m[1]-1];if(!p||(m[2]&&(+m[2]<1||+m[2]>p[1])))return'';
   return `<ul class="list"><li><a href="read.html#sundarakandam/${+m[1]}${m[2]?'/'+ +m[2]:''}"><b>सुन्दरकाण्डम् · ಸುಂದರಕಾಂಡಮ್</b><strong>Sundara Kandam, Sarga ${+m[1]}${m[2]?', verse '+ +m[2]:''}</strong><em>${p[1]} verses in this sarga</em></a></li></ul>`};
 /* festivals and tarpana days, the next one first, for the place chosen (utsava.js) */
-const placeOf=()=>{const k=store.get('ct-place','');return UT.A.PLACES[k]?k:UT.guess()},P=()=>UT.A.PLACES[placeOf()];
-const placeBox=()=>`<p class="gnote"><label>Dates for <select id="place">${Object.entries(UT.A.PLACES).map(([k,p])=>`<option value="${k}"${k===placeOf()?' selected':''}>${esc(p.name)}</option>`).join('')}</select></label></p>`;
+const P=()=>UT.place();
+const placeBox=()=>`<p class="gnote"><label>Dates for <select id="place">${UT.options()}</select></label> <a href="settings.html">Settings</a></p>`;
 const until=(D,now)=>{const n=Math.round((Date.UTC(D.y,D.m-1,D.d)-Date.UTC(now.y,now.m-1,now.d))/864e5);return n?n===1?'tomorrow':n<60?`in ${n} days`:'':'today'};
 const when=(D,now)=>{const u=until(D,now);return `<strong>${UT.show(D,{weekday:'short',month:'short',day:'numeric',...(D.y===now.y?{}:{year:'numeric'})})}${u?` · ${u}`:''}</strong>`};
 const utsava=()=>{const now=UT.today(P()),L=FEST.map(f=>[UT.dates(f.rule,now,P())[0],f]),on=FEST.map(f=>[UT.now(f,now,P()),f]).filter(x=>x[0]);
@@ -146,6 +146,9 @@ const last=store.get('ct-last',null),day=parayana();
 $('now').innerHTML=(last?`<a href="read.html#${esc(last.hash)}"><span>Continue reading</span><b>${esc(last.name)}</b><span>${esc(last.at)}</span></a>`:'')
  +(day?`<a href="parayana.html"><span>41-day parayana, today</span><b>Day ${day.n}: ${day.sargas.length>1?'sargas':'sarga'} ${day.sargas.join(' and ')}</b><span>Sankalpam, opening shlokas, sargas, closing shlokas</span></a>`:'')
  +(last?'':`<a href="read.html#sundarakandam"><span>Start reading</span><b>Sundara Kandam</b><span>68 sargas, 2,865 verses</span></a>`);
+/* family pages: settings, star birthdays (a note when one comes in a week), Avani Avittam */
+const soon=UT.BDAY().flatMap(b=>{try{const x=UT.nextBday(b)[0];return x&&x.days<=7?[[x,b]]:[]}catch{return[]}}).sort((a,b)=>a[0].days-b[0].days);
+$('mine').innerHTML=(soon.length?`<p class="gnote"><b>Star birthday:</b> ${soon.map(([x,b])=>`${esc(b.n)}, ${x.days===0?'today':x.days===1?'tomorrow':UT.show(x.D)}`).join('; ')}</p>`:'')+`<div class="vers"><a class="pill" href="settings.html">Settings: place and family</a><a class="pill" href="birthdays.html">Star birthdays</a><a class="pill" href="utsava.html#upakarma">Avani Avittam</a></div>`;
 $('count').textContent=Object.keys(WORKS).length.toLocaleString('en');
 pick(location.hash.slice(1));
 document.fonts.ready.then(toThousand);

@@ -744,6 +744,31 @@ def shraddham(works):
     return out
 
 
+def upakarma(works):
+    """data/festivals/upakarma.txt as a list of [heading, for whom, [[kind, for whom, ...], ...]]."""
+    out, who = [], 'all'
+    for n, line in enumerate(read('data/festivals/upakarma.txt').splitlines(), 1):
+        if not line or line.startswith('#'):
+            continue
+        k, _, v = line.partition(' ')
+        c = [x.strip() for x in v.split(' | ')]
+        if k == 'only':
+            assert v == 'all' or set(v) <= set('hbn'), (n, line)
+            who = v
+        elif k == '==': out.append([v, who, []])
+        elif k in ('p', 'wear', 'tyaga', 'done', 'before', 'offering'): out[-1][2].append([k, who, v])
+        elif k in ('say', 'sank'):
+            assert len(c) == 3 and (k == 'say' or c[1] in 'yg'), (n, line)
+            out[-1][2].append([k, who, *c])
+        elif k == 'texts':
+            assert all(x.strip() in works for x in v.split(',')), (n, line)
+            out[-1][2].append([k, who, [x.strip() for x in v.split(',')]])
+        else:
+            raise SystemExit(f'upakarma.txt line {n}: {line}')
+    assert who == 'all'
+    return out
+
+
 def utsava_page():
     """utsava.html with the words and the script changer of the parayana page, so that they are written once."""
     p, page = read('tools/site/parayana.html'), read('tools/site/utsava.html')
@@ -752,6 +777,15 @@ def utsava_page():
     code = p[p.index('const deva='):p.index('/* the recitation of each sarga')]
     assert page.count('const SAID={};\n/*SCRIPT*/') == 1
     write('utsava.html', page.replace('const SAID={};\n/*SCRIPT*/', f'const SAID={js(said)};\n{code}'))
+    # the settings and the birthdays use the same looks, script changer and small helpers
+    between = lambda a, b: page[page.index(a) + len(a):page.index(b)]
+    for name in ('settings.html', 'birthdays.html'):
+        s = read('tools/site/' + name)
+        for mark, text in (('/*STYLE*/', between('<style>', '</style>')), ('/*SCRIPT*/', f'const SAID={js({"kala": said["kala"]})};\n{code}'),
+                           ('/*SHARED*/', between('/*SHARED*/', '/*END*/')), ('/*ZOOM*/', re.search(r'/\*ZOOM\*/(.*)', page).group(1))):
+            assert s.count(mark) <= 1, (name, mark)
+            s = s.replace(mark, text)
+        write(name, s)
 
 
 def recitation():
@@ -1012,7 +1046,7 @@ def main():
     for f in sorted(glob.glob(OUT + '/texts/**/*.js', recursive=True)):
         texts.update(open(f, 'rb').read())
     prab = prabandham_map(works, order)
-    write('assets/festivals.js', f'const FEST={js(festivals(works, prab))};\nconst SHR={js(shraddham(works))};\n')
+    write('assets/festivals.js', f'const FEST={js(festivals(works, prab))};\nconst SHR={js(shraddham(works))};\nconst UPA={js(upakarma(works))};\n')
     write('catalog.js', f'const PRAB={js(prab)};\nconst V="{texts.hexdigest()[:8]}";\nconst DOCS={js(DOCS)};\nconst WORKS={js(works)};\nconst COLLECTIONS={js(coll)};\nconst LISTS={js(lists)};\nconst HEADS={js(heads)};\nconst ASHTO={js(ashtottarams(lists["ashtottaram"]["items"]))};\nconst NITYA={js(nitya(works, prab))};\n')
     stamp()
     size = lambda d: sum(os.path.getsize(os.path.join(a, f)) for a, _, fs in os.walk(d) for f in fs)
