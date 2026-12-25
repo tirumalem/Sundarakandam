@@ -50,7 +50,7 @@ table th{width:72px;font-weight:600;color:var(--soft)}.r{display:flex;flex-wrap:
 .sv{margin-bottom:12px}.prose,.orn,.c{text-align:center;margin:12px 0}
 #read{background:var(--red);color:#fff;border-radius:14px;padding:22px;margin:26px 0;border:0}
 #read p{font:600 clamp(30px,7vw,44px)/1.15 "Noto Serif Kannada","Noto Serif Devanagari","Noto Serif",serif;margin:0 0 14px}
-#read .go{display:inline-flex;align-items:center;min-height:48px;margin:0 10px 10px 0;text-decoration:none}#p-chalisa .go{display:inline-flex;align-items:center;min-height:48px;text-decoration:none}#read .ghost{background:none;border:2px solid #fff;color:#fff}.go{background:var(--gold);color:#2a0f08;border-radius:10px;padding:8px 18px;font-weight:700}
+#read .go{display:inline-flex;align-items:center;min-height:48px;margin:0 10px 10px 0;text-decoration:none}#p-chalisa .go{display:inline-flex;align-items:center;min-height:48px;margin:0 10px 10px 0;text-decoration:none}#p-chalisa .alt2{background:none;border:2px solid var(--gold);color:inherit}#read .ghost{background:none;border:2px solid #fff;color:#fff}.go{background:var(--gold);color:#2a0f08;border-radius:10px;padding:8px 18px;font-weight:700}
 .nav{display:flex;justify-content:space-between;gap:12px;padding:20px 0 40px}
 .row{display:grid;grid-template-columns:minmax(0,1fr) 56px;border-bottom:1px solid var(--line);align-items:center}
 .row>button{display:grid;grid-template-columns:38px 142px minmax(0,1fr);gap:0 10px;text-align:left;padding:10px 0;align-items:baseline}
@@ -251,7 +251,7 @@ function day(n){cur=n;const d=D[n-1],t=ny().n;
 <section id="p-open"><h2>Opening shlokas <small>ಉಪಕ್ರಮ ಶ್ಲೋಕಗಳು</small></h2><p><a class="go more" href="read.html#ramayana-parayana-slokas">Open Upakrama with split and meanings</a></p><div class="say">${verses('sv-open')}</div></section>
 <section id="p-sank"><h2>Sankalpam</h2><table>${d.tb}</table>${n===1?`<div class="n1">${T('first')}</div>`:''}<div class="say">${d.k.map(s=>(d.k.length>1?`<h3>${s.t}</h3>`:'')+sank(s)).join('')}</div></section>
 <section id="read"><p>${n===1?"ಬಾಲಕಾಂಡ ಸರ್ಗ 1, ":""}ಸುಂದರಕಾಂಡ ಸರ್ಗ ${d.s}</p>${n===1?`<a class="go" href="read.html#sankshepa-ramayanam">Open Sankshepa Ramayanam</a>`:""}${d.s.split(", ").map(x=>`<div class="sg"><a class="go" href="read.html#sundarakandam/${x}">Open sarga ${x}</a>${REC.length?listen(x,`▶ Listen to sarga ${x}`,'go ghost'):''}</div>`).join("")}<button class="go ghost" id="mark"></button>${recs(d.s.split(", "))}</section>
-${n===41?T('last'):''}<section id="p-chalisa"><h2>Hanuman Chalisa <small>ಹನುಮಾನ್ ಚಾಲೀಸಾ</small></h2><a class="go" href="read.html#hanuman-chalisa">Open Hanuman Chalisa</a></section>
+${n===41?T('last'):''}<section id="p-chalisa"><h2>Hanuman Chalisa <small>ಹನುಮಾನ್ ಚಾಲೀಸಾ</small></h2><a class="go" href="read.html#hanuman-chalisa">Open Hanuman Chalisa</a> <a class="go alt2" href="https://www.youtube.com/watch?v=BLlTFapgvOo" target="_blank" rel="noopener">▶ Listen: slow lofi, Rasraj Ji Maharaj</a></section>
 <section id="p-food"><h2>Offer food <small>ನೈವೇದ್ಯ</small></h2><div class="say">${T('food')}</div></section>
 <section id="p-close"><h2>Samapana shlokas <small>ಸಮಾಪನ ಶ್ಲೋಕಗಳು</small></h2><p><a class="go more" href="read.html#ramayana-parayana-samapana">Open Samapana with split and meanings</a></p><div class="say">${verses('sv-close')}</div></section>
 <section id="p-offer-s"><h2>Samarpane</h2><div class="say">${T('offer')}</div></section>
