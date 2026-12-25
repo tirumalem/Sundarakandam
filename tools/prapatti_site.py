@@ -110,7 +110,7 @@ def page_for(meta):
     return build.stotra_page(f'data/prapatti/{slug}/part-*.json', f'stotras/{slug}.html', meta['t'],
                              re.sub(r'[^A-Za-z0-9]+', '-', meta['t']).strip('-') or slug,
                              f'{name} · {kn(name)}', f'the {meta["t"]}', f'{by} · {count}', SITE + meta['pdf'],
-                             single=meta['parts'] == 1, note=note, swap=list(swap) + SHARED_FONTS)
+                             single=meta['parts'] == 1, note=note, also=meta.get('also', ''), swap=list(swap) + SHARED_FONTS)
 
 
 # The template embeds its fonts (about 890 KB) so a page works offline. Hundreds of pages would repeat them, so these

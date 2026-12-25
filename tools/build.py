@@ -56,10 +56,10 @@ PROSE_NOTE = ('This text is prose, not verse. Each line is one phrase or part of
 NAMES_NOTE = 'Each line is one name, split into chanting chunks without changing any sound.'
 
 
-def stotra_page(data, out, title, file, h1, what, rng, src, single=False, also='', note='', swap=()):
+def stotra_page(data, out, title, file, h1, what, rng, src, single=False, also='', note='', swap=(), credit=''):
     """A page for a text from prapatti.com, made with tools/stotra.py. Parts instead of sargas.
     single: the text has one part, so part numbers are left out. also: added after the source.
-    note: replaces how the lines are explained at the top. swap: more template changes for this page."""
+    note: replaces how the lines are explained at the top. credit: the source line, for a text that is not from prapatti.com. swap: more template changes for this page."""
     pg = {'data': data, 'out': out, 'swap': [
         ('<title>Sundarakandam chanting text</title>', f'<title>{title} chanting text</title>'),
         ("A large-print chanting page for the Sundara Kandam of Valmiki's Ramayana.",
@@ -78,9 +78,9 @@ def stotra_page(data, out, title, file, h1, what, rng, src, single=False, also='
         ('re:<p class="note">.*?</p>',
          '<p class="note">' + (note or 'Each line is half a verse (two padas), split into chanting chunks without changing any sound.') + ' '
          'Take a short pause at the comma and a full breath at the end of the line. Sandhi vibhajanam is for understanding only; '
-         'chant from the lines above it. The text follows the prapatti.com edition; the meanings are not yet reviewed by a scholar.</p>'),
+         'chant from the lines above it. ' + ('' if credit else 'The text follows the prapatti.com edition; ') + ('The' if credit else 'the') + ' meanings are not yet reviewed by a scholar.</p>'),
         ('Text follows the southern recension (dakshinatya patha) used in Srivaishnava parayana.',
-         f'Text from prapatti.com ({src}), prepared by Sunder Kidambi.{also}'),
+         credit or f'Text from prapatti.com ({src}), prepared by Sunder Kidambi.{also}'),
     ]}
     if single:
         pg['swap'] += [('value="${sg.n}">${sg.n}. ${esc(sg.t)}', 'value="${sg.n}">${esc(sg.t)}'),
@@ -145,6 +145,34 @@ PAGES = [
                 'https://www.prapatti.com/slokas/english/hanumaanachaaliisaa.pdf', single=True,
                 note='The Hanuman Chalisa is in Awadhi, an old form of Hindi. Each line is half a verse. '
                      'In the English lines a small sign over a vowel (or an n after it, in the simple lines) means the vowel is said through the nose.',
+                swap=[  # nasal vowels: the Devanagari prints मोहिं, तीनों; the Kannada PDF prints ಁ there
+                    ('const kn=t=>[...t]', "const kn=t=>[...t.replace(/([िीेैोौई])ं(?=[\\s,]|$)/g,'$1ँ')]"),
+                    (".replace(/ḍ/g,'D')", ".replace(/ḍ\u0323?/g,'D').replace(/\u0310/g,'n')")]),
+    stotra_page('data/stotras/sankat-mochan.json', 'sankat-mochan.html',
+                'Sankat Mochan Hanumanashtak', 'Sankat-Mochan-Hanumanashtak',
+                'संकटमोचन हनुमानाष्टक · ಸಂಕಟಮೋಚನ ಹನುಮಾನಾಷ್ಟಕ',
+                'the Sankat Mochan Hanumanashtak of Goswami Tulasidasa',
+                'By Goswami Tulasidasa · 8 verses and a doha', '', single=True,
+                note='The Sankat Mochan Hanumanashtak is in Awadhi and Braj, old forms of Hindi, in the mattagayanda metre. '
+                     'In the English lines a small sign over a vowel (or an n after it, in the simple lines) means the vowel is said through the nose.',
+                credit='Not on prapatti.com. Text from sanskritdocuments.org (https://sanskritdocuments.org/doc_z_otherlang_hindi/sankatamochana.html), '
+                       'encoded by Girish Beeharry, proofread by Anil Gur and Sunder Hattangadi; compared with bhaktibharat.com and shlokam.org, '
+                       'which differ only in spelling (ravi for rabi, yuddha for juddha).',
+                swap=[  # nasal vowels: the Devanagari prints मोहिं, तीनों; the Kannada PDF prints ಁ there
+                    ('const kn=t=>[...t]', "const kn=t=>[...t.replace(/([िीेैोौई])ं(?=[\\s,]|$)/g,'$1ँ')]"),
+                    (".replace(/ḍ/g,'D')", ".replace(/ḍ\u0323?/g,'D').replace(/\u0310/g,'n')")]),
+    stotra_page('data/awadhi-path/part-*.json', 'awadhi-sundarakandam-path.html',
+                'Awadhi Sundarakandam path', 'Awadhi-Sundarakandam-Path',
+                'श्री सुंदरकांड पाठ · ಶ್ರೀ ಸುಂದರಕಾಂಡ ಪಾಠ',
+                'the Awadhi Sundarakandam path in the order of Guruji Ashwinkumar Pathak',
+                'Ramcharitmanas of Goswami Tulasidasa, in the order recited by Guruji Ashwinkumar Pathak', '',
+                note='The Sundarakandam of the Ramcharitmanas in Awadhi, an old form of Hindi, in the order recited by Guruji Ashwinkumar Pathak: '
+                     'opening prayers, Kishkindha Kand from doha 29, the 60 dohas with the refrain Mangala bhavana amangala hari after each, '
+                     'the Hanuman Chalisa, the aarti and the closing prayers. Each line is half a verse. '
+                     'In the English lines a small sign over a vowel (or an n after it, in the simple lines) means the vowel is said through the nose.',
+                credit='Order of the recitation, prayers and aarti from Jay Shree Ram Sundarkand Parivar, Ahmedabad '
+                       '(https://jayshreeramsundarkandparivar.org/sundarkand-doha/). The Kishkindha Kand, Sundarakandam and Hanuman Chalisa are the '
+                       'prapatti.com texts (Sunder Kidambi); his spelling differs from them in places. Put together by tools/awadhi_path.py.',
                 swap=[  # nasal vowels: the Devanagari prints मोहिं, तीनों; the Kannada PDF prints ಁ there
                     ('const kn=t=>[...t]', "const kn=t=>[...t.replace(/([िीेैोौई])ं(?=[\\s,]|$)/g,'$1ँ')]"),
                     (".replace(/ḍ/g,'D')", ".replace(/ḍ\u0323?/g,'D').replace(/\u0310/g,'n')")]),

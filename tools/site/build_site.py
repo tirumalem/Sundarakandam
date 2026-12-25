@@ -67,7 +67,7 @@ def index_lists():
 # The stotras by category are the prapatti.com lists in stotras/. The headings the 36 categories stand under here,
 # each with the first category of its run, and this site's own texts that prapatti.com does not list:
 HEADS = [('Deities', 'hayagriva'), ('Alvars', 'poigai-azhvar'), ('Acharyas, ashrams and poets', 'ramanuja'), ('Kinds of stotra', 'suprabhatam')]
-EXTRA = {'rama': 'sankshepa-ramayanam sundarakandam rama-pattabhishekam', 'hanuman': 'hanuman-prarthana maaruti-raaya dehi-mangalam'}
+EXTRA = {'rama': 'sankshepa-ramayanam sundarakandam rama-pattabhishekam', 'hanuman': 'hanuman-prarthana sankat-mochan awadhi-sundarakandam-path maaruti-raaya dehi-mangalam'}
 MORE = ('more', 'Other stotras', 'vishnu-sahasranamam aditya-hridayam')
 
 # Sanskrit texts with some Tamil verses or words in them
@@ -566,8 +566,8 @@ def text_links(works):
                  'https://www.sadagopan.org/ebook/pdf/' + urllib.parse.quote(rest) + '.pdf']
         else:
             url, what, by, lang = [t.strip() for t in rest.split('|')]
-            url = {'v': 'https://www.youtube.com/watch?v=', 'p': 'https://www.youtube.com/playlist?list=', 'w': ''}[k] + url
-            x = [{'v': 'Video', 'p': 'Videos', 'w': 'Page'}[k], what, by, lang, url]
+            url = {'v': 'https://www.youtube.com/watch?v=', 'r': 'https://www.youtube.com/watch?v=', 'p': 'https://www.youtube.com/playlist?list=', 'w': '', 't': ''}[k] + url
+            x = [{'v': 'Video', 'r': 'Recitation', 'p': 'Videos', 'w': 'Page', 't': 'Text'}[k], what, by, lang, url]
         for d in at:
             d.setdefault('links', []).append(x)
 
@@ -767,12 +767,10 @@ def main():
     assert used == built, built ^ used
 
     L = index_lists()
-    ids = lambda name: [r[1][:-5] for r in L[name]]
+    ids = lambda name: [os.path.basename(r[1])[:-5] for r in L[name]]
     coll = [['sundara', 'Sundara Kandam', ids('SUNDARA')], ['dhanur', 'Dhanur Masam', ids('DHANUR')],
             ['hanuman', 'Hanuman', ids('HANUMAN')], ['desika', 'Swami Desika', ids('DESIKA')],
             ['prabandham', 'Divya Prabandham', order + [i for i, w in works.items() if w['group'] == 'Divya Prabandham' and i not in order]]]
-    for c in coll:
-        assert all(i in works for i in c[2]), c
     own = set(works)
     stotras = [i for i, w in works.items() if w['group'] != 'Divya Prabandham' and i not in ids('SUNDARA')]
     lists, heads = stotra_lists(works, own)
@@ -781,6 +779,8 @@ def main():
     lists['vedic'] = vedic_texts(works)
     coll += epic_texts(works)
     coll.append(['narayaneeyam', 'Narayaneeyam', [NARAYANIYAM]])
+    for c in coll:
+        assert all(i in works for i in c[2]), c
     text_links(works)
     texts = hashlib.sha256()
     for f in sorted(glob.glob(OUT + '/texts/**/*.js', recursive=True)):

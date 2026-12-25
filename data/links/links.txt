@@ -3,7 +3,8 @@
 # v ID | what | speaker | language       a YouTube video;  p ID | ... a YouTube playlist
 # s Name          a PDF of the sadagopan.org e-book library, by its name there; author and language are in sadagopan.json
 # w URL | what | by | language           any other page
-# Sri Vaishnava speakers and authors only. The language is given only where the source states it.
+# r ID | what | by | language            a recitation on YouTube;  t URL | ... a page with the text alone
+# Sri Vaishnava speakers and authors only, except recitations of the Hanuman texts by Rasraj Ji Maharaj and Guruji Ashwinkumar Pathak. The language is given only where the source states it.
 @ purushasuuktam
 p PLbpMBktp5wzWhFM7OE8cepCDecMgQj26i | Purusha Suktam, 9 parts | Dushyanth Sridhar | Tamil
 p PLUCe17-wlYr-zIRfRt1m6fyPy2r-wjcXJ | Purusha Suktam lectures, 14 parts | Dushyanth Sridhar | English
@@ -79,6 +80,30 @@ s Raghuveera Gadyam
 v qFowIyuUT8A | Hanuman Chalisa discourse | Dushyanth Sridhar | English
 v MbORnfaHKRY | Hanuman Chalisa, full explanation | Dr. Venkatesh | English
 v mf6WkWoVXwU | Hanuman Chalisa | Dr. Venkatesh | Tamil
+r N86zFLRGHVE | Hanuman Chalisa, recitation | Rasraj Ji Maharaj |
+r BLlTFapgvOo | Hanuman Chalisa, recitation (Vianet LoFi) | Rasraj Ji Maharaj |
+r cQVzGER8KIs | Hanuman Chalisa and Aarti, recitation | Ashwinkumar Pathak |
+@ hanumaanabajarangabaana
+r wuYgr4gcNLw | Bajrang Baan, recitation with the words | Rasraj Ji Maharaj |
+r 8wT6TRhPOT4 | Bajrang Baan, recitation (Jai Jai TV) | Rasraj Ji Maharaj |
+r wXqLesUmwdw | Bajrang Baan, recitation | Ashwinkumar Pathak |
+t https://www.bhaktibharat.com/bhajan/bajrang-baan-paath | Bajrang Baan, the longer version | bhaktibharat.com | Hindi
+@ sankat-mochan
+r qI1fKjzo53c | Sankat Mochan Hanuman Ashtak, recitation | Rasraj Ji Maharaj |
+r mUbi7EK6fu4 | Sankat Mochan Hanuman Ashtak, recitation with the words (Vianet LoFi) | Rasraj Ji Maharaj |
+@ hanumaanabaahuka
+r gujH1r4nS6M | Hanuman Bahuk, recitation | Rasraj Ji Maharaj |
+@ awadhi-sundarakandam-path
+r bzi735yAse4 | Sundarkand path (his channel) | Ashwinkumar Pathak |
+r QjSpUgnEPLU | Sundarkand path, complete, with the words | Ashwinkumar Pathak |
+r 3bBXbmvHteU | Sundarkand path with Hanuman Chalisa and Aarti | Ashwinkumar Pathak |
+r _t42yc30uyo | Sundarkand, recitation | Rasraj Ji Maharaj |
+r m_oSXjJkLBI | Sundarkand, recitation with the words | Rasraj Ji Maharaj |
+t https://jayshreeramsundarkandparivar.org/sundarkand/ | Sundarkand path, the printed text | Jay Shree Ram Sundarkand Parivar | Hindi, Gujarati
+@ raamacharitamaanasa-sundarakaanda
+r bzi735yAse4 | Sundarkand path (his channel) | Ashwinkumar Pathak |
+r _t42yc30uyo | Sundarkand, recitation | Rasraj Ji Maharaj |
+r m_oSXjJkLBI | Sundarkand, recitation with the words | Rasraj Ji Maharaj |
 @ hayagriva-stotram
 v bEFTc7IMkE4 | Hayagriva Stotram and Hayagriva Vaibhavam | Dushyanth Sridhar |
 v K6gkdM4eSS4 | Hayagriva Vaibhavam | Dr. Venkatesh | Tamil

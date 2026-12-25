@@ -219,8 +219,8 @@ const place=v=>{if(v[0]==='d'){let i=cur.list.findIndex(x=>x.k===v.slice(1)+'.1'
 let turn=0;
 const redraw=()=>{const at=top_(),y=at&&at.getBoundingClientRect().top;cur.list=items(cur.id,cur.n,DATA[`${cur.id}/${cur.n}`]);$('verses').innerHTML=draw(cur.list);apply();if(at&&scrollY>5)hold($(at.id),y)};
 /* upanyasams and written meanings elsewhere, closed until tapped */
-const more_=l=>{if(!l)return'';const pdf=x=>x[0]==='PDF'||x[0]==='Page',ul=(h,a)=>a.length?`<h3>${h}</h3><ul>${a.map(([t,w,by,lang,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(w)}</a><span class="src">${esc([by,lang,t==='Page'?'':t==='PDF'?t:t+' on YouTube'].filter(Boolean).join(' · '))}</span></li>`).join('')}</ul>`:'';
-  return `<details class="upl"><summary>Upanyasam and meanings<span>${l.length}</span></summary>${ul('Upanyasam',l.filter(x=>!pdf(x)))}${ul('Written meanings',l.filter(pdf))}</details>`};
+const more_=l=>{if(!l)return'';const is=(...k)=>l.filter(x=>k.includes(x[0])),S=[['Recitation',is('Recitation')],['Upanyasam',is('Video','Videos')],['Written meanings',is('PDF','Page')],['Text',is('Text')]].filter(x=>x[1].length),plain=S.every(x=>/^[UW]/.test(x[0])),ul=(h,a)=>a.length?`<h3>${h}</h3><ul>${a.map(([t,w,by,lang,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(w)}</a><span class="src">${esc([by,lang,t==='Page'||t==='Text'?'':t==='PDF'?t:t==='Recitation'?'Video on YouTube':t+' on YouTube'].filter(Boolean).join(' · '))}</span></li>`).join('')}</ul>`:'';
+  return `<details class="upl"><summary>${plain?'Upanyasam and meanings':S.map((x,i)=>i?x[0].toLowerCase():x[0]).join(', ')}<span>${l.length}</span></summary>${S.map(x=>ul(...x)).join('')}</details>`};
 /* the versions of this text (acharya.org, prapatti.com, word meanings), beside its title; a switch keeps the pasuram.
    The word-meaning page of Periya Thirumozhi has a part for each decad, the other two a part for each paththu */
 const versions=()=>{const w=Object.values(WORKS).find(w=>w.docs.some(x=>x[0]===cur.id));return w&&w.docs.length>1?w.docs:[]};
