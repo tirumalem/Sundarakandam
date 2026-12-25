@@ -76,7 +76,7 @@ const srcNos=(id,g)=>{const n=pnos(id,g),o=[...new Set([n.last,n.one])].filter(x
 const workOf=id=>Object.keys(WORKS).find(i=>WORKS[i].docs.some(d=>d[0]===id)),inPrab=id=>typeof PRAB!=='undefined'&&PRAB[id];
 const gOf=(id,k)=>{const p=PRAB[id],a=String(k).split('.'),n=+a.pop(),d=p.dec.find(x=>x[0]===a.join('.'));return d?d[5]+n-1:p.nos[0]+n-1};
 /* a part as a list: {head} or {k, html} */
-const items=(id,n,data)=>{const d=DOCS[id];
+const texts_=(id,n,data)=>{const d=DOCS[id];
   if(d.f==='sk')return data.verses.map((v,i)=>sk(v,i,data,d));
   if(d.f==='tv'){const w=inPrab(workOf(id))&&workOf(id),W=data.info.work,few=d.parts.length===1&&data.heads.length>1;
     return data.verses.flatMap((p,i)=>[...(few&&(i===0||data.verses[i-1].part!==p.part)?[{head:`<h3 class="sh">${esc(data.heads[p.part])}</h3>`,name:data.heads[p.part]}]:[]),tv(p,W)]).map(x=>w&&x.k?{...x,html:x.html.replace(/(<div class="num">.*?<span>Pāsuram )[^<]*?((?: · chanted twice)?)<\/span>/,(_,a,b)=>`<div class="num">${/>([^<]*)</.exec(a)[1]}<span>Naalaayiram ${gOf(w,x.k)}</span>${srcNos(w,gOf(w,x.k))}${b?'<span class="tw">chanted twice</span>':''}`)}:x)}
@@ -85,6 +85,14 @@ const items=(id,n,data)=>{const d=DOCS[id];
     const k=/<div class="num">([^<]*)/.exec(x)[1].trim();
     return {tm:!/<div class="num">[^<]*<span>taniyan · Sanskrit/.test(x),k,html:x.replace(/<span>Naalaayiram (\d+)<\/span>/,(s,g)=>s+srcNos(workOf(id),+g)).replace(/^<section[^>]*>/,'').replace(/<\/section>$/,'').replace('</div>',more+'</div>').replace(/<span class="mk">/g,'<span class="bm">').replace(/class="blk mng men"/g,'class="blk mng me"').replace(/class="blk mng mkn"/g,'class="blk mng mk"')}});
   return [{k:'',html:`<div></div><div>${data.html}</div>`}]};
+/* each verse as "1 of 54": its place in the part that is open; in a text numbered straight through its parts (d.max), in the whole text.
+   Taniyans and lines without a number are not counted. The number as printed (15.1) stays beside it */
+const items=(id,n,data)=>{const l=texts_(id,n,data),d=DOCS[id],own=x=>x.html!==undefined&&x.k&&(d.f==='sk'||!/^T/.test(x.k)),all=l.filter(own).length;let i=0;
+  return l.map(x=>{if(!own(x))return x;
+    const at=d.max?+x.k:++i,of=`${at} of ${d.max||all}`,word=d.f==='sk'?d.verse:'Pāsuram',same=x.k===String(at)||x.k.endsWith('.'+at);
+    return {...x,of,same,html:x.html.replace(/^\s*<div class="num">([^<]*)(?:<span>([^<]*)<\/span>)?/,(_,a,b='')=>{
+      if(same&&b.startsWith(word+' '))b=b.slice(word.length+1).replace(new RegExp(`^${at}(?: · |$)`),'');
+      return `<div class="num">${a}<span class="of">${same?word+' ':''}${of}</span>${b?`<span>${b}</span>`:''}`})}})};
 /* Tamil sounds said in more than one way: the other way in parentheses after the syllable, in the split lines only.
    ச alone: ś or s · ற்ற: tr or a doubled soft t · ன்ற: nr or ndr. ழ has one right sound (zh). A rule is [letters, what it becomes,
    the colour the last letter must have, if the letters alone do not tell; the choice (prefs.v1 …) it belongs to].
@@ -249,7 +257,7 @@ async function route(){
     const nm=d.epic?`${data.name} · ${d.parts[n-1][0]}`:d.f==='sk'&&data.name&&d.unit==='Sarga'?`${data.name} · ${num(d.first+n-1,0x966).length?partName(d,n):''}`:d.parts.length>1?d.parts[n-1][0]:d.title;
     const c=d.parts[n-1][1];
     $('ttl').innerHTML=`<h2>${esc(nm)}</h2><p>${[d.parts.length>1?esc(d.title):'',c?`${c} ${d.count}`:'',esc(d.sub)].filter(Boolean).join(' · ')}</p>${verPills()}${d.rec?`<a class="vid" title="Recitation with the words, Brahmasri Srirama Ghanapatigal, on YouTube" href="https://www.youtube.com/watch?v=${esc(d.rec[n-1])}" target="_blank" rel="noopener">▶ Listen to ${esc(partName(d,n).toLowerCase())}</a>`:''}${more_(d.links)}`;
-    const opts=cur.list.map((x,i)=>x.html===undefined?`<option value="~${i}">${esc(x.name)}</option>`:x.k?`<option value="${esc(x.k)}">${esc(d.f==='sk'?d.verse+' '+x.k:/^T/.test(x.k)?'Taniyan '+x.k.slice(1):'Pāsuram '+x.k)}</option>`:'').join('');
+    const opts=cur.list.map((x,i)=>x.html===undefined?`<option value="~${i}">${esc(x.name)}</option>`:x.k?`<option value="${esc(x.k)}">${esc(d.f!=='sk'&&/^T/.test(x.k)?'Taniyan '+x.k.slice(1):!x.of?x.k:x.of.startsWith(x.k+' ')?x.of:`${x.k} · ${x.of}`)}</option>`:'').join('');
     $('verse').innerHTML=opts;$('verse').hidden=!opts;
     const step=(m,l)=>m<1||m>d.parts.length?'<span></span>':`<button class="pill" data-go="${m}">${l==='<'?'‹ ':''}${esc(partName(d,m))}${l==='>'?' ›':''}</button>`;
     $('ends').innerHTML=d.parts.length>1?step(n-1,'<')+step(n+1,'>'):'';$('ends').hidden=d.parts.length<2;
@@ -334,8 +342,8 @@ const sheet=async scope=>{
   const p=pair();if(p[1]){weave(box,p);box.querySelectorAll('.wv').forEach(e=>e.remove())}
   const off=rule();if(off.length)box.querySelectorAll(off.join(',')).forEach(e=>e.remove());
   box.querySelectorAll('.more,.mark,.upa').forEach(e=>e.remove());
-  if(prefs.pr==='compact')box.querySelectorAll('.lbl,.by,.num span,.mean b,.half').forEach(e=>e.remove());
-  if(prefs.pr==='compact')box.querySelectorAll('.num').forEach(e=>{if(e.textContent.trim().length>3)e.parentNode.classList.add('wn')});
+  if(prefs.pr==='compact')box.querySelectorAll('.lbl,.by,.num span:not(.of),.mean b,.half').forEach(e=>e.remove());
+  if(prefs.pr==='compact')box.querySelectorAll('.num').forEach(e=>{const o=e.querySelector('.of'),k=((e.firstChild||{}).data||'').trim();if(k.length>3)e.parentNode.classList.add('wn');if(o)o.textContent=/ (\d+ )?(of \d+)$/.exec(' '+o.textContent)[2]});
   return box};
 const PAGE=()=>`@page{size:${$('paper').value};margin:${prefs.pr==='compact'?'10mm':'14mm'}}`;
 const file=(name,data,type)=>{const a=document.createElement('a');a.href=URL.createObjectURL(data instanceof Blob?data:new Blob([data],{type}));a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),6e4)};

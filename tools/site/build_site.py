@@ -132,6 +132,12 @@ def put(id, fam, title, parts, info, sub='', unit='Part', count='verses', **more
         write(f'texts/{id}/{i}.js', f'T({js(f"{id}/{i}")},{js(dict(payload, info=info))});\n')
     DOCS[id] = dict(f=fam, title=title, sub=sub, unit=unit, count=count,
                     parts=[[l, n] for l, _, n in parts], **more)
+    # numbered straight through its parts (1-66, 67-127 …): the last number, for "67 of 405"
+    ks = [[str(v.get('vn', i + 1)) for i, v in enumerate(b['verses'])] for _, b, _ in parts] if fam == 'sk' and len(parts) > 1 else []
+    ks = [p for p in ([int(k) if k.isdigit() else -1 for k in p if k] for p in ks) if p]
+    flat = [k for p in ks for k in p]
+    if len(ks) > 1 and ks[1][0] > ks[0][-1] and -1 not in flat and flat == sorted(flat):
+        DOCS[id]['max'] = flat[-1]
 
 
 def note_foot(h):
