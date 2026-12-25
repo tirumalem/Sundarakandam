@@ -15,6 +15,8 @@ const covers=(D,t)=>{let n=0;for(let k=0;k<=10;k++)n+=ti(D.up+(D.down-D.up)*(.6+
 const sign=D=>Math.floor(A.rasi(A.plus(D,1).t0))+1;
 /* one of two days: the one with more of the afternoon */
 const afternoon=(L,i,t)=>{const a=covers(L[i],t);return a>0&&a>=covers(L[i+1],t)&&a>covers(L[i-1],t)};
+/* the tithi by which a day of Mahalaya goes: that of the afternoon; the eighth also when it only touches the afternoon */
+const mahaTithi=D=>{const L=[A.plus(D,-1),D,A.plus(D,1)];return afternoon(L,1,22)?22:ti(D.apar)};
 /* the Vaishnava fast: ekadashi both at sunrise and 96 minutes before it, the second of two such days; else the dvadashi. When dvadashi
    itself is there at two sunrises, the fast is on the first of them */
 const eka=(L,i,e)=>{const X=k=>L[i+k].at,pure=x=>x.up===e&&x.aruna===e,two=k=>X(k).up===e+1&&X(k+1).up===e+1;
@@ -38,6 +40,10 @@ const RULES={
   'dhanus-ekadashi':(L,i)=>L[i].saura===9&&eka(L,i,10),
   varalakshmi:(L,i)=>{if(L[i].wd!==5)return false;for(let j=i;j<i+7;j++)if(RULES.tithi(L,j,[5,15,'up']))return true;return false},
   jayanti:(L,i)=>RULES.tithi(L,i,[5,23,'prad']),
+  /* a yearly shraddham: the tithi in the afternoon, in the solar month; when it misses the afternoon of both days, the day it begins */
+  yearly:(L,i,[m,t])=>{const D=L[i];if(D.saura!==+m)return false;t=t-1;return afternoon(L,i,t)||ti(D.up+(D.down-D.up)*.8)===(t+29)%30&&ti(L[i+1].up+(L[i+1].down-L[i+1].up)*.6)===(t+1)%30},
+  /* the fortnight of Mahalaya: the dark half of Bhadrapada by the tithi of the afternoon */
+  mahapaksha:(L,i)=>{const t=L[i].at.apar;if(t<15)return false;const M=monthOf(L[i],t);return M.m===6&&!M.extra},
   amavasya:(L,i)=>afternoon(L,i,29),
   'dhanus-amavasya':(L,i)=>L[i].saura===9&&afternoon(L,i,29),
   /* Bharani in the dark half of Bhadrapada */
@@ -74,7 +80,8 @@ const SN=['Mesha (Chithirai)','Vrishabha (Vaikasi)','Mithuna (Aani)','Kataka (Aa
 const SK='ಮೇಷ ವೃಷಭ ಮಿಥುನ ಕಟಕ ಸಿಂಹ ಕನ್ಯಾ ತುಲಾ ವೃಶ್ಚಿಕ ಚಾಪ ಮಕರ ಕುಂಭ ಮೀನ'.split(' ');
 const TARP=[['darsha','Amavasya (darsha shraddham)','ದರ್ಶ ಶ್ರಾದ್ಧ',['amavasya'],()=>'ಅಮಾವಾಸ್ಯಾಪುಣ್ಯಕಾಲೇ ದರ್ಶಶ್ರಾದ್ಧಂ ತಿಲತರ್ಪಣರೂಪೇಣ ಅದ್ಯ ಕರಿಷ್ಯೇ'],
  ['sankramana','Sankramana, the sun enters a new sign','ಸಂಕ್ರಮಣ',SN.map((_,i)=>'sankr '+(i+1)),D=>(sign(D)===10?'ಉತ್ತರಾಯಣಪುಣ್ಯಕಾಲೇ ':sign(D)===4?'ದಕ್ಷಿಣಾಯನಪುಣ್ಯಕಾಲೇ ':'')+SK[sign(D)-1]+'ಸಂಕ್ರಮಣಪುಣ್ಯಕಾಲ'+RV],
- ['mahalaya','Mahalaya, in the dark half of Bhadrapada','ಮಹಾಲಯ',['mahabharani','tithi 6 23 apar','tithi 6 30 apar'],D=>{const n=nk(D.apar),t=ti(D.apar);return(n===2?'ಮಹಾಭರಣೀಪುಣ್ಯಕಾಲೇ ':t===22?'ಮಧ್ಯಾಷ್ಟಮೀಪುಣ್ಯಕಾಲೇ ':t===27&&n===10?'ಗಜಚ್ಛಾಯಾಪುಣ್ಯಕಾಲೇ ':t===29?'ಮಹಾಲಯಾಮಾವಾಸ್ಯಾಪುಣ್ಯಕಾಲೇ ':'')+'ಸಕೃನ್ಮಹಾಲಯಶ್ರಾದ್ಧಂ ತಿಲತರ್ಪಣರೂಪೇಣ ಅದ್ಯ ಕರಿಷ್ಯೇ'}],
+ ['mahalaya','Mahalaya, in the dark half of Bhadrapada','ಮಹಾಲಯ',['mahapaksha'],D=>{const n=nk(D.apar),t=mahaTithi(D);return(n===2?'ಮಹಾಭರಣೀಪುಣ್ಯಕಾಲೇ ':t===22?'ಮಧ್ಯಾಷ್ಟಮೀಪುಣ್ಯಕಾಲೇ ':t===27&&n===10?'ಗಜಚ್ಛಾಯಾಪುಣ್ಯಕಾಲೇ ':t===29?'ಮಹಾಲಯಾಮಾವಾಸ್ಯಾಪುಣ್ಯಕಾಲೇ ':'')+'ಸಕೃನ್ಮಹಾಲಯಶ್ರಾದ್ಧಂ ತಿಲತರ್ಪಣರೂಪೇಣ ಅದ್ಯ ಕರಿಷ್ಯೇ'}],
+ ['shraddham','Yearly shraddham at home, with homa','ಪ್ರತ್ಯಾಬ್ದಿಕ ಶ್ರಾದ್ಧ',[],()=>'ಪ್ರತ್ಯಾಬ್ದಿಕಶ್ರಾದ್ಧಂ ಕರಿಷ್ಯೇ'],
  ['ashtaka','Ashtaka, the dark eighth days of winter','ಅಷ್ಟಕಾ',['tithi 9 23 apar','tithi 10 23 apar','tithi 11 23 apar'],()=>'ಅಷ್ಟಕಾಪುಣ್ಯಕಾಲ'+RV],
  ['anvashtaka','Anvashtaka, the day after Ashtaka','ಅನ್ವಷ್ಟಕಾ',['next tithi 9 23 apar','next tithi 10 23 apar','next tithi 11 23 apar'],()=>'ಅನ್ವಷ್ಟಕಾಪುಣ್ಯಕಾಲ'+RV],
  ['surya-grahana','Solar eclipse','ಸೂರ್ಯಗ್ರಹಣ',[],()=>'ಸೂರ್ಯೋಪರಾಗಪುಣ್ಯಕಾಲ'+RV],
@@ -85,13 +92,15 @@ const TARP=[['darsha','Amavasya (darsha shraddham)','ದರ್ಶ ಶ್ರಾ�
  ['vaidhriti','Vaidhriti yoga','ವೈಧೃತಿ',[],()=>'ವೈಧೃತಿಪುಣ್ಯಕಾಲ'+RV],
  ['pareheni-pitru','Day after the father\'s yearly shraddham','ಪರೇಹನಿ, ಪಿತೃ',[],()=>'ಪೂರ್ವೇದ್ಯುಃ ಮಯಾ ಕೃತಪಿತೃಪ್ರತ್ಯಾಬ್ದಿಕಶ್ರಾದ್ಧಾಂಗಂ ತಿಲತರ್ಪಣಂ ಅದ್ಯ ಕರಿಷ್ಯೇ'],
  ['pareheni-matru','Day after the mother\'s yearly shraddham','ಪರೇಹನಿ, ಮಾತೃ',[],()=>'ಪೂರ್ವೇದ್ಯುಃ ಮಯಾ ಕೃತಮಾತೃಪ್ರತ್ಯಾಬ್ದಿಕಶ್ರಾದ್ಧಾಂಗಂ ತಿಲತರ್ಪಣಂ ಅದ್ಯ ಕರಿಷ್ಯೇ']];
+const TE='Prathama Dvitiya Tritiya Chaturthi Panchami Shashthi Saptami Ashtami Navami Dashami Ekadashi Dvadashi Trayodashi Chaturdashi'.split(' '),tname=t=>t===14?'Purnima':t===29?'Amavasya':TE[t%15];
+const mahaName=D=>{const t=mahaTithi(D),n=nk(D.apar);return n===2?'Mahabharani':t===22?'Madhyashtami':t===27&&n===10?'Gajacchaya':t===29?'amavasya':tname(t)};
 /* the tarpana days of the coming year in order: [day, id, name]; where an amavasya and a sankramana meet, the sankramana is done */
-const tarpDays=(ids,from,p)=>{const o=[];for(const[id,en,,rules]of TARP)if(ids.includes(id))for(const r of rules)for(const D of dates(r,from,p))o.push([D,id,id==='sankramana'?'Sankramana: '+SN[sign(D)-1]:id==='darsha'?'Amavasya':id==='mahalaya'?'Mahalaya: '+({22:'Madhyashtami',29:'amavasya'}[ti(D.apar)]||'Mahabharani'):en.split(',')[0]]);
+const tarpDays=(ids,from,p)=>{const o=[];for(const[id,en,,rules]of TARP)if(ids.includes(id))for(const r of rules)for(const D of dates(r,from,p))o.push([D,id,id==='sankramana'?'Sankramana: '+SN[sign(D)-1]:id==='darsha'?'Amavasya':id==='mahalaya'?'Mahalaya: '+mahaName(D):en.split(',')[0]]);
   return o.sort((a,b)=>a[0].t0-b[0].t0).filter((x,i,L)=>!(x[1]==='darsha'&&L.some(y=>/sankramana|mahalaya/.test(y[1])&&y[0].t0===x[0].t0)))};
 /* the azhvars and acharyas: name, Kannada, solar month, star, their work */
 const STARS=[['Poigai Azhvar','ಪೊಯ್ಗೈ ಆಳ್ವಾರ್',7,22,'mudhal-thiruvandhaadhi'],['Bhoothathazhvar','ಭೂತತ್ತಾಳ್ವಾರ್',7,23,'irandaam-thiruvandhaadhi'],['Peyazhvar','ಪೇಯಾಳ್ವಾರ್',7,24,'moonraam-thiruvandhaadhi'],['Pillai Lokacharya','ಪಿಳ್ಳೈ ಲೋಕಾಚಾರ್ಯ',7,22,''],['Manavala Mamunigal','ಮಣವಾಳ ಮಾಮುನಿಗಳ್',7,19,'yatiraajavimshati'],['Thirumangai Azhvar','ತಿರುಮಂಗೈ ಆಳ್ವಾರ್',8,3,'periya-thirumozhi'],['Thiruppaan Azhvar','ತಿರುಪ್ಪಾಣಾಳ್ವಾರ್',8,4,'amalanaadhipiraan'],['Thondaradippodi Azhvar','ತೊಂಡರಡಿಪ್ಪೊಡಿ ಆಳ್ವಾರ್',9,18,'thiruppalliyezhuchi'],['Thirumazhisai Azhvar','ತಿರುಮಳಿಶೈ ಆಳ್ವಾರ್',10,10,'thiruchchandha-viruththam'],['Koorathazhvan','ಕೂರತ್ತಾಳ್ವಾನ್',10,13,'sriistavam'],['Kulasekara Azhvar','ಕುಲಶೇಖರ ಆಳ್ವಾರ್',11,7,'perumaal-thirumozhi'],['Madhurakavi Azhvar','ಮಧುರಕವಿ ಆಳ್ವಾರ್',1,14,'kanninun-siruththambu'],['Ramanuja','ರಾಮಾನುಜ',1,6,'saranagati-gadyam'],['Nammazhvar','ನಮ್ಮಾಳ್ವಾರ್',2,16,'thiruvaaymozhi'],['Periyazhvar','ಪೆರಿಯಾಳ್ವಾರ್',3,15,'periyaazhvaar-thirumozhi'],['Nathamuni','ನಾಥಮುನಿ',3,17,''],['Andal','ಆಂಡಾಳ್',4,11,'tiruppaavai'],['Alavandar (Yamunacharya)','ಆಳವಂದಾರ್',4,21,'chatusloki'],['Swami Desika','ಸ್ವಾಮಿ ದೇಶಿಕ',6,22,'hayagriva-stotram']];
 const show=(D,o={weekday:'short',month:'short',day:'numeric'})=>new Intl.DateTimeFormat('en-US',{timeZone:'UTC',...o}).format(Date.UTC(D.y,D.m-1,D.d));
 /* the place last chosen, else the one the clock of this device is set to */
 const guess=()=>{const z=Intl.DateTimeFormat().resolvedOptions().timeZone||'';return/Kolkata|Calcutta/.test(z)?'in':(Object.entries({up:/Los_Angeles|Vancouver|Tijuana/,um:/Denver|Phoenix|Boise|Edmonton/,uc:/Chicago|Winnipeg|Menominee|Dakota|Matamoros/}).find(([,r])=>r.test(z))||['us'])[0]};
-return{A,sign,now,dates,today,words,TARP,tarpDays,STARS,SN,show,clock,guess,covers}})();
+return{A,mahaName,tname,tithiAt:ti,MONTHS:SN.map(x=>x.split(',')[0]),sign,now,dates,today,words,TARP,tarpDays,STARS,SN,show,clock,guess,covers}})();
 if(typeof module!=='undefined')module.exports=UT;

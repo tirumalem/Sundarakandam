@@ -714,6 +714,30 @@ def festivals(works, prab):
     return out
 
 
+def shraddham(works):
+    """data/festivals/shraddham.txt as a list of [heading, [[kind, ...], ...]]."""
+    out = []
+    for n, line in enumerate(read('data/festivals/shraddham.txt').splitlines(), 1):
+        if not line or line.startswith('#'):
+            continue
+        k, _, v = line.partition(' ')
+        if k == '==': out.append([v, []])
+        elif k == 'p': out[-1][1].append([k, v])
+        elif k == 'say':
+            c = [x.strip() for x in v.split(' |')]
+            assert len(c) == 3 and c[1], (n, line)
+            assert set(re.findall(r'{(.*?)}', c[1])) <= set('G ACC WHO 3GEN 3ACC 3DAT g f1 f2 f3 m1 m2 m3'.split()), (n, line)
+            out[-1][1].append([k, *c])
+        elif k == 'texts':
+            t = [x.strip() for x in v.split(',')]
+            assert all(x in works for x in t), (n, line)
+            out[-1][1].append([k, t])
+        elif k in ('sankalpam', 'offering', 'next'): out[-1][1].append([k])
+        else:
+            raise SystemExit(f'shraddham.txt line {n}: {line}')
+    return out
+
+
 def utsava_page():
     """utsava.html with the words and the script changer of the parayana page, so that they are written once."""
     p, page = read('tools/site/parayana.html'), read('tools/site/utsava.html')
@@ -981,7 +1005,7 @@ def main():
     for f in sorted(glob.glob(OUT + '/texts/**/*.js', recursive=True)):
         texts.update(open(f, 'rb').read())
     prab = prabandham_map(works, order)
-    write('assets/festivals.js', f'const FEST={js(festivals(works, prab))};\n')
+    write('assets/festivals.js', f'const FEST={js(festivals(works, prab))};\nconst SHR={js(shraddham(works))};\n')
     write('catalog.js', f'const PRAB={js(prab)};\nconst V="{texts.hexdigest()[:8]}";\nconst DOCS={js(DOCS)};\nconst WORKS={js(works)};\nconst COLLECTIONS={js(coll)};\nconst LISTS={js(lists)};\nconst HEADS={js(heads)};\nconst ASHTO={js(ashtottarams(lists["ashtottaram"]["items"]))};\nconst NITYA={js(nitya(works, prab))};\n')
     stamp()
     size = lambda d: sum(os.path.getsize(os.path.join(a, f)) for a, _, fs in os.walk(d) for f in fs)
