@@ -248,7 +248,7 @@ async function route(){
     $('verses').innerHTML=draw(cur.list);
     const nm=d.epic?`${data.name} · ${d.parts[n-1][0]}`:d.f==='sk'&&data.name&&d.unit==='Sarga'?`${data.name} · ${num(d.first+n-1,0x966).length?partName(d,n):''}`:d.parts.length>1?d.parts[n-1][0]:d.title;
     const c=d.parts[n-1][1];
-    $('ttl').innerHTML=`<h2>${esc(nm)}</h2><p>${[d.parts.length>1?esc(d.title):'',c?`${c} ${d.count}`:'',esc(d.sub)].filter(Boolean).join(' · ')}</p>${verPills()}${more_(d.rec?[['Recitation',`${partName(d,n)}, recitation with the words`,'Brahmasri Srirama Ghanapatigal','','https://www.youtube.com/watch?v='+d.rec[n-1]],...d.links||[]]:d.links)}`;
+    $('ttl').innerHTML=`<h2>${esc(nm)}</h2><p>${[d.parts.length>1?esc(d.title):'',c?`${c} ${d.count}`:'',esc(d.sub)].filter(Boolean).join(' · ')}</p>${verPills()}${d.rec?`<a class="vid" href="https://www.youtube.com/watch?v=${esc(d.rec[n-1])}" target="_blank" rel="noopener"><b>▶ ${esc(partName(d,n))} parayanam video</b><span>Brahmasri Srirama Ghanapatigal, with the words · YouTube</span></a>`:''}${more_(d.links)}`;
     const opts=cur.list.map((x,i)=>x.html===undefined?`<option value="~${i}">${esc(x.name)}</option>`:x.k?`<option value="${esc(x.k)}">${esc(d.f==='sk'?d.verse+' '+x.k:/^T/.test(x.k)?'Taniyan '+x.k.slice(1):'Pāsuram '+x.k)}</option>`:'').join('');
     $('verse').innerHTML=opts;$('verse').hidden=!opts;
     const step=(m,l)=>m<1||m>d.parts.length?'<span></span>':`<button class="pill" data-go="${m}">${l==='<'?'‹ ':''}${esc(partName(d,m))}${l==='>'?' ›':''}</button>`;
