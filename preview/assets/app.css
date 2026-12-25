@@ -102,6 +102,7 @@ main.in{padding-top:8px;min-height:70vh}
 .pta .ln,.ata .ln,.tam .ln,.orig.ta p:not(.lbl){font:500 calc(26px*var(--fs))/1.65 "Noto Serif Tamil","Tamil Sangam MN","Latha","Nirmala UI","Noto Serif",serif}
 .pkn .ln,.kan .ln,.korig p:not(.lbl){font:500 calc(27px*var(--fs))/1.6 var(--kan)}
 .korig p:not(.lbl){margin:0;padding-left:1.2em;text-indent:-1.2em}
+.aen .ln,.pen .ln{font:400 calc(25px*var(--fs))/1.5 "Noto Serif",Georgia,serif;margin:0;padding-left:1.2em;text-indent:-1.2em}
 .iast .ln,.iast p:not(.lbl){font:italic 400 calc(27px*var(--fs))/1.5 "Noto Serif",Georgia,serif;margin:0}
 .simp .ln{font:500 calc(26px*var(--fs))/1.5 var(--ui)}
 .vib{background:var(--panel);border-radius:10px;padding:12px 16px}
@@ -181,7 +182,7 @@ dialog::backdrop{background:#0003}
 .cp.cp.cp .blk{margin:0 0 1px;padding-top:2px}.cp.cp.cp .spk{font-size:calc(15px*var(--fs));margin:0}
 .cp.cp.cp .orig p,.cp.cp.cp .korig p,.cp.cp.cp .ln,.cp.cp.cp .pl,.cp.cp.cp .vib p{display:inline-block;max-width:100%;vertical-align:top;margin:0 1.1em 0 0!important;padding:0;text-indent:0;line-height:1.45}
 .cp.cp.cp .orig p,.cp.cp.cp .dev .ln,.cp.cp.cp .tam .ln,.cp.cp.cp .pta .ln,.cp.cp.cp .ata .ln{font-size:calc(18px*var(--fs))}.cp.cp.cp .korig p,.cp.cp.cp .kan .ln,.cp.cp.cp .pkn .ln{font-size:calc(18.5px*var(--fs))}
-.cp.cp.cp .iast .ln,.cp.cp.cp .iast p,.cp.cp.cp .simp .ln{font-size:calc(15.5px*var(--fs));line-height:1.4}
+.cp.cp.cp .aen .ln,.cp.cp.cp .pen .ln,.cp.cp.cp .iast .ln,.cp.cp.cp .iast p,.cp.cp.cp .simp .ln{font-size:calc(15.5px*var(--fs));line-height:1.4}
 .cp.cp.cp .pd{word-spacing:normal}
 .cp.cp.cp .vib{background:none;border-radius:0;border-left:2px solid var(--line);padding:2px 0 0 8px}.cp.cp.cp .vib p{font-size:calc(16px*var(--fs));line-height:1.6}
 .cp.cp.cp .mean p,.cp.cp.cp .mng p{font-size:calc(14px*var(--fs));line-height:1.4;max-width:none;margin:0}

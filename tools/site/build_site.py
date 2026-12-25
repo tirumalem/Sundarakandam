@@ -25,7 +25,7 @@ ROOT = os.path.dirname(os.path.dirname(HERE))
 OUT = os.path.join(ROOT, 'preview')
 sys.path[:0] = [os.path.join(ROOT, 'tools')]
 sys.path.append(os.path.join(ROOT, 'tools/naalayiram'))   # last: it has a build.py of its own
-import build, epic, joinmerger, prapatti_site, stotra, vedic
+import build, english_original, epic, joinmerger, prapatti_site, stotra, vedic
 from middle import middle
 import convert
 from printed import roman_kannada
@@ -215,6 +215,7 @@ def sk_page(file, id, strict=True, tamil=None):
                 hit = sound_rules(v, tamil)
                 marked += hit
                 RULED[hit].append((id, v))
+    if tamil: english_original.stotra_text(id, data)
     verse = re.search(r"\$\{k===''\?[^:]*:`(\w+) \$\{", h).group(1)
     sarga = 't' not in data[0]
     many = {'Name': 'names', 'Passage': 'passages'}.get(verse, 'verses')
@@ -228,7 +229,8 @@ def sk_page(file, id, strict=True, tamil=None):
         c = sum(v.get('vn', 1) != '' for v in s['verses'])
         label = f"Sarga {s['n']}" if sarga else s['t']
         parts.append((label, dict(n=s['n'], name=s['name'], verses=s['verses']), c))
-    more = dict(bare=f'<span>${{k===\'\'?`Part ${{n}}`:`{verse} ${{k}}`}}' in h)
+    more = dict(aen=any('aen' in v for s in data for v in s['verses']), pen=any('pen' in v for s in data for v in s['verses']),
+                bare=f'<span>${{k===\'\'?`Part ${{n}}`:`{verse} ${{k}}`}}' in h)
     unit = 'Sarga' if sarga else 'Part'
     if id == NARAYANIYAM:   # the whole work: its parts are its hundred dashakas, each under its own name
         unit, more = 'Dashaka', dict(epic=True, bare=True)   # its verse numbers already say the dashaka
@@ -246,6 +248,7 @@ def tv_page(file, id):
     info = dict(zip(('note', 'foot'), note_foot(h)), work=w)
     # the hyphens of these lines become the ones that can be switched to spaces
     ps = json.loads(json.dumps(d['pasurams'], ensure_ascii=False).replace(json.dumps('<span class="sp">-</span>')[1:-1], json.dumps(f'<span class="g">{HY}</span>')[1:-1]))
+    english_original.word_pages(ps)
     title = untag(re.search(r'<h1>(.*?)<small', h, re.S).group(1))
     if len(ps) > 150:
         parts = []
@@ -254,7 +257,7 @@ def tv_page(file, id):
             parts.append((head, dict(verses=mine, heads=heads), len(mine)))
     else:
         parts = [(untag(title), dict(verses=ps, heads=heads), len(ps))]
-    put(id, 'tv', title, parts, info, w.get('by', 'Āṇḍāḷ'), unit='Decad', count='pāsurams', hy=True)
+    put(id, 'tv', title, parts, info, w.get('by', 'Āṇḍāḷ'), unit='Decad', count='pāsurams', hy=True, aen=any('aen' in p for p in ps))
 
 
 SEC = re.compile(r'<h2 class="sh".*?</h2>|<h3 class="dh".*?</h3>|<section class="verse".*?</section>', re.S)
@@ -391,7 +394,7 @@ def nl_page(files, id):
             info = dict(note=note, foot=foot)
             a = re.search(r'<h1>(.*?)<small>(.*?)</small>', h, re.S)
             title, sub = untag(a.group(1)), untag(a.group(2))
-        items = [say_together(x) for x in original_kannada(SEC.findall(m), id)]
+        items = [say_together(x) for x in english_original.naalayiram(original_kannada(SEC.findall(m), id), id)]
         # nothing of the text may be left behind
         assert sum(x.startswith('<section') for x in items) == m.count('<section'), f
         n = sum('id="p' in x[:60] for x in items if x.startswith('<section'))
@@ -789,6 +792,7 @@ def main():
     print(len(works), 'texts,', len(DOCS), 'versions,', sum(len(d['parts']) for d in DOCS.values()), 'parts;',
           round(size(OUT) / 1e6, 1), 'MB; fonts', round(size(os.path.join(OUT, 'assets/fonts')) / 1e6, 2), 'MB')
     print('built again from data/prapatti:', len(AGAIN), 'texts; sound rules in', len(RULED[True]), 'verses, Sanskrit verses in the same texts', len(RULED[False]))
+    print('English originals:', dict(english_original.COUNT))
     print('Naalaayiram split lines against the print:', dict(SAME))
     print(len(lists), 'lists; no hyphens in', len(PLAIN), 'verses:', ', '.join(PLAIN))
 

@@ -22,6 +22,8 @@ const SOUND={z:'zh',r:'r',j:'j'},sound=h=>h.replace(/&lt;([zrj])&gt;/g,(m,c)=>`<
 /* Vedic svaras: Devanagari and Kannada use the font's own marks; under and over Latin letters they are drawn by the page */
 const latin=h=>h.replace(/(ai|au|aa|ee|oo|[^\s<>&;])([॒॑᳚])/g,(m,c,a)=>`<span class="${{'॒':'sa','॑':'ss','᳚':'sd'}[a]}">${c}</span>`);
 const bare=v=>{const f=a=>a.map(x=>x.replace(/[॒॑᳚]/g,''));return {...v,o:f(v.o),ko:f(v.ko),d:f(v.d),e:f(v.e)}};
+/* the English originals of a Tamil verse, as each site prints it: * and ⋆ in grey */
+const engs=v=>[['aen','acharya.org'],['pen','prapatti.com']].map(([k,s])=>v[k]?`<div class="blk ${k}" lang="ta-Latn"><p class="lbl">English (original, ${s})</p>${v[k].map(l=>`<p class="ln">${nb(esc(l)).replace(/\*+|⋆/g,m=>`<span class="bm">${m}</span>`)}</p>`).join('')}</div>`:'').join('');
 const sk=(v,i,data,d)=>{
   if(d.svara&&prefs.sv==='off')v=bare(v);
   const kn=d.tamil?t=>knBase(t.replace(/ऴ/g,'य').replace(/ऱ/g,'र').replace(/ऩ/g,'न')):d.nasal?t=>knBase(t.replace(/([िीेैोौई])ं(?=[\s,]|$)/g,'$1ँ')):knBase;
@@ -32,6 +34,7 @@ const sk=(v,i,data,d)=>{
 ${v.h?`<p class="spk" lang="sa">${esc(v.h)} · <span lang="sa-Knda">${kn(v.h)}</span></p>`:''}
 <div class="blk orig" lang="sa"><p class="lbl">Devanagari (as printed)</p>${plain(v.o)}</div>
 <div class="blk korig" lang="sa-Knda"><p class="lbl">${v.ko?'Kannada (original, as printed)':'Kannada (original)'}</p>${plain(v.ko||v.o.map(x=>korig(x,d)))}</div>
+${engs(v)}
 <div class="blk dev" lang="sa"><p class="lbl">Devanagari (chanting split)</p>${lines(v.d,same,v.k)}</div>
 <div class="blk kan" lang="sa-Knda"><p class="lbl">Kannada (chanting split)</p>${v.kt?sound(lines(v.d.map((x,i)=>v.kt[i]||kn(x)),same,v.k)):lines(v.d,kn,v.k)}</div>
 <div class="blk iast" lang="sa-Latn"><p class="lbl">English (IAST, exact)</p>${latin(lines(v.e,same,v.k))}</div>
@@ -59,6 +62,7 @@ const tv=(p,W)=>{
   return {tm:!p.sa,k:String(p.n),html:`<div class="num">${num(p.n,0xCE6)}<span>Pāsuram ${p.n}${p.twice?' · chanted twice':''}</span>${more}</div><div>
 <div class="blk orig ta" lang="ta"><p class="lbl">${p.sa?'Sanskrit':'Tamil'} (original)</p>${plain('ta')}</div>
 <div class="blk korig" lang="kn"><p class="lbl">Kannada (original, as printed)</p>${plain('ko')}</div>
+${p.sa?'':engs({aen:p.aen,pen:p.lines.map(l=>l.iast)})}
 <div class="blk kan" lang="kn"><p class="lbl">Kannada (chanting split)</p>${chant('kn')}</div>
 <div class="blk simp" lang="ta-Latn"><p class="lbl">English (chanting split)</p>${chant('en')}</div>
 <div class="blk iast" lang="ta-Latn"><p class="lbl">English (IAST, as printed)</p>${plain('iast')}</div>
@@ -134,13 +138,16 @@ const load=(id,n)=>{const k=`${id}/${n}`;if(DATA[k])return Promise.resolve(DATA[
 
 /* ---- what can be shown ---- */
 const FAM={
- sk:{base:['orig','korig','kan'],hide:['dev','kan','iast','simp','vib','mk'],groups:[['Text',[['orig','Devanagari, as printed'],['korig','Kannada, original'],['dev','Devanagari, split'],['kan','Kannada, split'],['simp','English, split'],['iast','English IAST, split']]],['Understand',[['vib','Sandhi vibhajanam'],['me','Meaning in English'],['mk','Meaning in Kannada']]]],quick:[['orig','Original'],['korig','Original ಕನ್ನಡ'],['dev','देवनागरी'],['kan','ಕನ್ನಡ'],['simp','English'],['vib','Sandhi'],['me','Meaning'],['mk','ಅರ್ಥ']]},
- tv:{base:['orig','korig'],hide:['iast','wm','lm','mk'],groups:[['Text',[['orig','Tamil, original'],['korig','Kannada, original'],['kan','Kannada, split'],['simp','English, split'],['iast','English IAST']]],['Understand',[['wm','Word by word'],['lm','Line by line'],['vm','Verse meaning'],['me','Meanings in English'],['mk','Meanings in Kannada'],['upa','Upanyāsam links']]]],quick:[['orig','தமிழ்'],['korig','Original ಕನ್ನಡ'],['kan','ಕನ್ನಡ'],['simp','English'],['wm','Word meaning'],['lm','Line meaning'],['vm','Verse meaning']]},
+ sk:{base:['orig','korig','kan'],hide:['aen','pen','dev','kan','iast','simp','vib','mk'],groups:[['Text',[['orig','Devanagari, as printed'],['korig','Kannada, original'],['dev','Devanagari, split'],['kan','Kannada, split'],['simp','English, split'],['iast','English IAST, split']]],['Understand',[['vib','Sandhi vibhajanam'],['me','Meaning in English'],['mk','Meaning in Kannada']]]],quick:[['orig','Original'],['korig','Original ಕನ್ನಡ'],['dev','देवनागरी'],['kan','ಕನ್ನಡ'],['simp','English'],['vib','Sandhi'],['me','Meaning'],['mk','ಅರ್ಥ']]},
+ tv:{base:['orig','korig'],hide:['aen','pen','iast','wm','lm','mk'],groups:[['Text',[['orig','Tamil, original'],['korig','Kannada, original'],['kan','Kannada, split'],['simp','English, split'],['iast','English IAST']]],['Understand',[['wm','Word by word'],['lm','Line by line'],['vm','Verse meaning'],['me','Meanings in English'],['mk','Meanings in Kannada'],['upa','Upanyāsam links']]]],quick:[['orig','தமிழ்'],['korig','Original ಕನ್ನಡ'],['kan','ಕನ್ನಡ'],['simp','English'],['wm','Word meaning'],['lm','Line meaning'],['vm','Verse meaning']]},
  nl:{hide:[],groups:[],quick:[]},tx:{hide:[],groups:[['Text',[['eng','English, as typed'],['korig','Kannada']]]],quick:[['eng','English'],['korig','ಕನ್ನಡ']]}};
-const fam=()=>{const d=DOCS[cur.id];if(d.f!=='nl')return FAM[d.f];const ac=d.script==='dev';
+/* the English originals stand after the original Kannada, in the texts that have them */
+const ENGS={aen:'English, original (acharya.org)',pen:'English, original (prapatti.com)'};
+const fam=()=>{const d=DOCS[cur.id];if(d.f!=='nl'){const F=FAM[d.f],have=Object.keys(ENGS).filter(k=>d[k]||(k==='pen'&&d.f==='tv'));if(!have.length)return F;
+    const [[t,l],...rest]=F.groups,at=l.findIndex(x=>x[0]==='korig')+1;return {...F,groups:[[t,[...l.slice(0,at),...have.map(k=>[k,ENGS[k]]),...l.slice(at)]],...rest]}}const ac=d.script==='dev';
   /* the printed text, then the split lines; the split Tamil or Devanagari is one tap away, like the split Devanagari of the stotras */
-  const T=ac?[['ata','Tamil, as printed'],['pkn','Kannada, original'],['dev','Devanagari, split']]:[['pta','Tamil, as printed'],['pkn','Kannada, original'],['tam','Tamil, split']];
-  return {base:[T[0][0],'pkn','kan'],hide:['iast','pkn','tam','dev'],groups:[['Text',[...T,['kan','Kannada, split'],['simp','English, split'],...(ac?[['iast','English IAST']]:[])]],['Understand',[['me','Meaning in English'],['mk','Meaning in Kannada']]]],
+  const T=ac?[['ata','Tamil, as printed'],['pkn','Kannada, original'],...Object.entries(ENGS),['dev','Devanagari, split']]:[['pta','Tamil, as printed'],['pkn','Kannada, original'],...Object.entries(ENGS),['tam','Tamil, split']];
+  return {base:[T[0][0],'pkn','kan'],hide:['iast','pkn','aen','pen','tam','dev'],groups:[['Text',[...T,['kan','Kannada, split'],['simp','English, split'],...(ac?[['iast','English IAST']]:[])]],['Understand',[['me','Meaning in English'],['mk','Meaning in Kannada']]]],
     quick:[[T[0][0],'தமிழ்'],['pkn','Original ಕನ್ನಡ'],ac?['dev','देवनागरी']:['tam','தமிழ் split'],['kan','ಕನ್ನಡ'],['simp','English'],['me','Meaning'],['mk','ಅರ್ಥ']]}};
 const all=()=>fam().groups.flatMap(g=>g[1].map(x=>x[0]));
 /* The split lines are chosen as a top and a bottom language; everything else is shown or hidden one by one */
@@ -155,6 +162,8 @@ const pair=()=>{const have=splits(),h=prefs.hide[DOCS[cur.id].f]||fam().hide;
   return [p[0]||'',p[1]||'']};
 /* the Sanskrit choices made on the older pages carry over */
 if(!prefs.hide.sk){const o=store.get('sk-settings',null);if(o&&o.v===2&&Array.isArray(o.hide))prefs.hide.sk=o.hide.filter(k=>k!=='mean')}
+/* choices saved before the English originals were added: they start hidden there too */
+if(!prefs.eo){['sk','tv','nl'].forEach(f=>{const h=prefs.hide[f];if(h)prefs.hide[f]=[...new Set([...h,'aen','pen'])]});prefs.eo=1}
 const hidden=()=>prefs.hide[DOCS[cur.id].f]||fam().hide;
 const css=document.createElement('style');document.head.append(css);
 const rule=()=>{const a=all(),p=pair(),h=[...hidden().filter(k=>!(k in SPLITS)),...splits().filter(k=>!p.includes(k))];const off=a.filter(k=>h.includes(k)).map(k=>'.'+k);
