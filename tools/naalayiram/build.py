@@ -86,7 +86,7 @@ VERSIONS = {
         'title': 'acharya.org text',
         'note': ('Each line is one chanting part, as marked with * in the acharya.org text. Full split: the words '
                  'as the original and acharya.org write them apart, a doubled sound whole on the second word. Middle way: a doubled sound split across two words is joined '
-                 '(green). Take a breath at the end of each line; the small gap is the half-verse. Devanagari, '
+                 '(green). Take a breath at the end of each line, so a doubled sound is not carried over from one line to the next; the small gap is the half-verse. Devanagari, '
                  'Kannada and English are made from the acharya.org letters by fixed rules, so every script says '
                  'the same sounds; the letter ಶ (ś) and the spaces between words follow the Kannada original. Sample for checking: not yet compared with a printed book. '
                  'தமிழ் (as printed): the acharya.org Tamil book, its own lines, words and * marks, not split.'),
@@ -252,6 +252,22 @@ def as_printed(p, name):
         e = old[p['half_after'] - 1]
         p['half_after'] = ends(ta).index(e) + 1 if e in ends(ta) else None
     p['ta'], p['pp'], p['ac'] = ta, pp, ac
+
+
+HANG = re.compile(r'(?:th|ch|[kctp])([ ,!?*-]*)$')
+KIND = {'k': 'kg', 'c': 'csśj', 't': 'td', 'p': 'pb'}
+
+
+def no_hanging(lines, sound):
+    """A line is followed by a breath, so a doubled consonant is not said across the break: the half that acharya.org
+    leaves at the end of the line is dropped (varattanāyt / tōlā -> varattanāy / tōlā), and so is the extra half at
+    the start of a line (ppaiṅgamala). prapatti.com's Kannada print writes the line ends the same way."""
+    out = list(lines)
+    for k, l in enumerate(out[:-1]):
+        m = re.search(r'(?:^|[^kctpṭṟ])([kctp])[ ,!?*-]*$', sound(l))
+        if m and sound(out[k + 1]).lstrip('- *')[:1] in tuple(KIND[m[1]]):
+            out[k] = HANG.sub(r'\1', l)
+    return [re.sub(r'^([- *]*)([kctp])(?=\2)', r'\1', l) for l in out]
 
 
 def taniyan_as_printed(t, pp_t, name, i):
@@ -574,8 +590,11 @@ def main(names):
             p['mean'] = M.get(label(p))
             p['variants'] = [copy.copy(v) for v in VARIANTS if v['work'] == w['work'] and v['n'] == p['n']]
             as_printed(p, w['work'])
+            p['ac'], p['pp'] = no_hanging(p['ac'], from_acharya), no_hanging(p['pp'], from_prapatti)
         for i, t in enumerate(d['taniyans_ac'], 1):
             taniyan_as_printed(t, d['taniyans_pp'], w['work'], i)
+            if t['kind'] == 'ta':
+                t['ac'] = no_hanging(t['ac'], from_acharya)
         P = parts_of(w, d)
         for ver in VERSIONS:
             for part, pas in P:

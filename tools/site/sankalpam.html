@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%238e1016'/%3E%3Cpath d='M8.5 4.5V15.5Q8.5 22.5 16 22.5T23.5 15.5V4.5M16 22.5V28' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M16 5V18' stroke='%23ffc22e' stroke-width='3.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<title>Names for the Sundarakanda sankalpam</title>
+<link rel="stylesheet" href="assets/fonts.css">
+<style>
+/*STYLE*/
+.form select{min-height:48px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:0 10px;font-size:17px;width:100%}
+.form label small{font-size:14px}.one{border:1.5px solid var(--line);border-radius:10px;padding:14px 14px 4px;margin:0 0 14px}.one h3{margin-top:0}
+button.go{background:none}#jump{display:flex;flex-wrap:wrap;gap:0;padding-block:14px 4px;border-bottom:1px solid var(--line)}section{scroll-margin-top:8px}
+button.go.main,main a.go.main{background:var(--gold);color:#2a0f08}.pk{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;border-bottom:1px solid var(--line);padding:8px 0}.pk .chk{flex:1 1 220px}.pk small{display:block;color:var(--soft)}.pk select{flex:0 1 240px;min-height:48px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:0 10px}#pick .go{margin-top:14px}.dates a{color:var(--link)}#days{display:block}#days[hidden]{display:none}
+</style></head><body>
+<header><div class="in"><div class="top"><a id="back" href="index.html">← Home</a><button id="less" aria-label="Smaller text">A−</button><button id="more" aria-label="Larger text">A+</button></div>
+<div class="scr" role="group" aria-label="Script"><button data-s="kn" lang="kn">ಕನ್ನಡ</button><button data-s="sa" lang="sa">देवनागरी</button><button data-s="en" lang="en">English</button></div><button id="svb" hidden></button> <button id="psb" hidden></button>
+<h1 id="ttl">Names for the sankalpam</h1><p class="kn">ಸುಂದರಕಾಂಡ ಪಾರಾಯಣ ಸಂಕಲ್ಪ</p></div></header>
+<main class="in">
+<section><p>Those named in the sankalpam of the 41-day Sundara Kandam parayana. This list is separate from the star birthdays: a change here does not change them.</p><p id="fam"></p></section>
+<section id="list"></section><section id="birthdays"></section><section id="days"></section><section id="said"></section>
+</main>
+<footer class="in"><p>Everything you enter stays on this device, in this browser. It is not sent anywhere. To erase it, use Settings.</p></footer>
+<script src="assets/back.js"></script><script src="assets/almanac.js"></script><script src="assets/utsava.js"></script>
+<script>{
+/*SCRIPT*/
+/*SHARED*/
+let L=UT.SANK(),msg='';const save=()=>put('ct-sank',L),same=(a,b)=>String(a||'').trim().toLowerCase()===String(b||'').trim().toLowerCase();
+const opt=(X,v)=>X.map(([k,t])=>`<option value="${k}"${String(v??'')===String(k)?' selected':''}>${esc(t)}</option>`).join('');
+const WHO=[['','Choose'],...Object.entries(UT.REL).map(([k,v])=>[k,v[0]]),['m','Relative or friend, a man'],['f','Relative or friend, a woman']];
+const STARS=[['','Choose'],...UT.NE.map((x,i)=>[i,x])];
+/* only the one or two signs that the star is in */
+const rashis=n=>n===''||n==null?[['','Choose the nakshatra first']]:(X=>X.length>1?[['','Choose'],...X]:X)(UT.signs(+n).map(i=>[i,UT.RE[i]]));
+const typed=t=>`<b class="typed">${esc(t)}</b>`,list=X=>X.map(typed).join(', ');
+const START=A.day(2026,12,13,P()),born=n=>UT.BDAY().some(b=>same(b.n,n));
+
+function family(){const s=UT.self(),F=[s.name,...(s.fam||[]).filter(x=>UT.REL[x.rel]).map(x=>x.name)].filter(Boolean);
+ $('fam').innerHTML=(F.length?`From Settings, always named: ${list(F)}. `:'You and your family are named from Settings. Nothing is filled in there yet. ')+'<a href="settings.html#family">Change in Settings</a>'}
+function people(){$('list').innerHTML=`<h2>Others to name</h2>${L.length?'':'<p>No one is added yet.</p>'}
+${L.map((x,i)=>{const r=UT.REL[x.rel],own=r&&!r[3],two=UT.inFamily(x.name);return `<div class="one"><h3>${x.name?typed(x.name):'New name'}</h3>${two?'<p class="small">This name is in Settings too. It is said once, as written there.</p>':''}<div class="form"><label>Relationship to you<select data-m="${i}" data-f="rel">${opt(WHO,x.rel)}</select>${x.rel?'':'<small>Needed. Until it is chosen the name is not said.</small>'}</label><label>Name<input type="text" data-m="${i}" data-f="name" value="${esc(x.name||'')}" autocomplete="off"></label><label>Gotra<input type="text" data-m="${i}" data-f="g" value="${esc(x.g||'')}" placeholder="${own?'same as yours':''}" autocomplete="off"><small>${own?'Leave empty if it is the same as yours.':'Their own gotra. If empty, the line has a blank.'}</small></label><label>Nakshatra<select data-m="${i}" data-f="nk">${opt(STARS,x.nk)}</select></label><label>Rashi<select data-m="${i}" data-f="ra"${x.nk===''||x.nk==null?' disabled':''}>${opt(rashis(x.nk),x.ra)}</select></label>${born(x.name)||x.on?`<label>Say the name<select data-m="${i}" data-f="on">${opt([['','Every day'],['b','Only on the star birthday']],x.on)}</select></label>`:''}</div><button class="pill" data-del="${i}">Remove</button></div>`}).join('')}
+<button class="go" id="add">Add a name</button>`}
+/* the names of the birthday list that are not named yet, to be ticked */
+function birthdays(){const B=UT.BDAY(),R=B.map((b,i)=>[b,i]).filter(([b])=>!UT.inFamily(b.n)&&!L.some(x=>same(x.name,b.n)));
+ $('birthdays').innerHTML=`<h2>Add from the star birthdays</h2>${!B.length?'<p>The star birthday list is empty.</p>':!R.length?'<p>Everyone on the star birthday list is already named.</p>':`<p>Tick the names, and say what each is to you. The nakshatra and rashi come along.</p><form id="pick">${R.map(([b,i])=>{const c=UT.born(b);return `<div class="pk"><label class="chk"><input type="checkbox" name="b${i}"><span>${typed(b.n)}<small>${UT.NE[c.star]}${c.sign==null?'':', '+UT.RE[c.sign]}</small></span></label><select name="r${i}" aria-label="Relationship of ${esc(b.n)} to you">${opt([['','Relationship to you'],...WHO.slice(1)],'')}</select></div>`}).join('')}<button class="go main">Add the ticked names</button></form>`}<p id="msg" role="status">${msg}</p><p><a href="birthdays.html">${B.length?'Star birthdays':'Enter star birthdays'}</a></p>`}
+function days(){const S=UT.starDays(START,41);$('days').hidden=!UT.BDAY().length;
+ $('days').innerHTML=`<h2>Star birthdays in the 41 days</h2>${S.length?`<ul class="dates">${S.map(x=>`<li><b>${UT.show(x.x.D)}, day ${x.n}</b><span>${typed(x.b.n)}, ${UT.NE[x.x.b.star]}${UT.isNamed(x.b.n)?'':', not named yet'}</span> <a href="parayana.html#day-${x.n}">Open the sankalpam</a></li>`).join('')}</ul>`:`<p>None falls between ${UT.show(START)} and ${UT.show(A.plus(START,40))}.</p>`}`}
+function said(){const once=L.filter(x=>x.rel&&x.on==='b').map(x=>x.name).filter(Boolean);$('said').innerHTML=`<h2>How it is said</h2><div class="say vow"><p>${UT.kamya(UT.named())}</p></div>${once.length?`<p>Only on the star birthday: ${list(once)}.</p>`:''}<a class="go main" href="parayana.html">Open today's sankalpam</a>`}
+const all=()=>{family();people();birthdays();days();said();script()};
+/* draw again and put the reader back where they were */
+const again=()=>{const a=document.activeElement,q=a&&(a.id?'#'+a.id:a.dataset?.m!=null?`[data-m="${a.dataset.m}"][data-f="${a.dataset.f}"]`:'');all();if(q)document.querySelector(q)?.focus({preventScroll:true})};
+document.addEventListener('change',e=>{const t=e.target,d=t.dataset;if(d.m==null)return;const x=L[d.m];if(!x)return;const v=t.value.trim();v===''?delete x[d.f]:x[d.f]=v;if(d.f==='nk')delete x.ra;msg='';save();again()});
+document.addEventListener('submit',e=>{e.preventDefault();const v=new FormData(e.target),B=UT.BDAY(),T=B.map((b,i)=>[b,v.get('r'+i),v.get('b'+i)]).filter(x=>x[2]),no=T.filter(x=>!x[1]);
+ if(!T.length||no.length){$('msg').innerHTML=T.length?`Choose the relationship for ${list(no.map(x=>x[0].n))}.`:'Tick at least one name.';return}
+ for(const[b,rel]of T){const c=UT.born(b),x={rel,name:b.n,nk:String(c.star)};if(c.sign!=null)x.ra=String(c.sign);L.push(x)}
+ msg=`Added: ${list(T.map(x=>x[0].n))}. Check the gotra of each above.`;save();all()});
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.s){scr=b.dataset.s;put('sk41.script',scr);script()}else if(b.id==='less')zoom(size-.1);else if(b.id==='more')zoom(size+.1);
+ else if(b.id==='add'){L.push({});msg='';save();all();document.querySelector(`[data-m="${L.length-1}"][data-f="rel"]`).focus()}
+ else if(b.dataset.del){if(!b.dataset.sure){b.dataset.sure=1;b.textContent='Tap again to remove';return}L.splice(+b.dataset.del,1);msg='';save();all()}});
+/*ZOOM*/
+zoom(size);all();if(location.hash.length>1)document.getElementById(location.hash.slice(1))?.scrollIntoView()}
+</script></body></html>

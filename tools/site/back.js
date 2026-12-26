@@ -1,0 +1,27 @@
+/* The link at the top left goes to the page the reader came from. Its own address (the start page or a list on it) is for a page that was
+   opened directly. Days, dates and sargas of one page are not pages of their own, so one tap leaves them all. */
+const BACK=(()=>{
+const key=u=>{u=new URL(u,location.href);const f=u.pathname.split('/').pop()||'index.html',h=u.hash.slice(1).split('/');
+  return f+(f==='utsava.html'?'#'+h[0]+(h[0]==='tarpanam'?'/'+(h[1]||'darsha'):''):f==='read.html'?'#'+(h[0]||'sundarakandam'):'')};
+const first=key(location.href),nav=window.navigation&&navigation.entries&&navigation.currentEntry;let leaving=false;
+/* the last entry of this tab's history that is another page of this site; older browsers only say where the page was opened from */
+const before=()=>{const here=key(location.href);
+  if(nav){const E=navigation.entries();for(let i=navigation.currentEntry.index-1;i>=0;i--)if(E[i].url&&key(E[i].url)!==here)return E[i];return null}
+  if(here!==first)return{url:location.href};
+  try{const r=new URL(document.referrer);return r.origin===location.origin&&key(r)!==here&&history.length>1?{url:r.href}:null}catch{return null}};
+const link=()=>document.querySelector('a#back,a.home');
+const show=()=>{const a=link(),b=before();if(!a)return;
+  const s=a.querySelector('span');a.dataset.own??=(s||a).textContent;if(b){(s||a).textContent=s?'\u00a0Back':'← Back';a.setAttribute('aria-label','Back to the page before')}else{(s||a).textContent=a.dataset.own;a.setAttribute('aria-label',a.dataset.own.replace('←','').trim())}
+  /* the start page stays one tap away */
+  let h=document.getElementById('home');const far=b&&key(b.url)!=='index.html'&&!s;
+  if(far&&!h){h=document.createElement('a');h.id='home';h.href='index.html';h.textContent='Home';h.style.margin='0';a.after(h)}else if(!far&&h)h.remove()};
+document.addEventListener('click',e=>{const a=e.target.closest('a#back,a.home');if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;const b=before();if(!b)return;
+  e.preventDefault();if(b.key)navigation.traverseTo(b.key).finished.catch(()=>{});else{leaving=key(location.href);history.back()}});
+addEventListener('popstate',()=>{if(leaving&&key(location.href)===leaving)history.back();else leaving=false;setTimeout(show)});
+addEventListener('hashchange',()=>setTimeout(show));
+/* a page kept by the browser is drawn again when the names or settings were changed on the page after it */
+const kept=()=>{try{return JSON.stringify(Object.keys(localStorage).filter(k=>/^ct-/.test(k)&&k!=='ct-last').sort().map(k=>[k,localStorage[k]]))}catch{return''}};let was='';
+addEventListener('pagehide',()=>{was=kept()});
+addEventListener('pageshow',e=>{leaving=false;if(e.persisted&&was!==kept())location.reload();else show()});
+/* for a page that writes the link itself */
+return(href,label)=>{const a=link();a.href=href;a.dataset.own=label;show()}})();

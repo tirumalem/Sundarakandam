@@ -94,14 +94,14 @@ const items=(id,n,data)=>{const l=texts_(id,n,data),d=DOCS[id],own=x=>x.html!==u
       if(same&&b.startsWith(word+' '))b=b.slice(word.length+1).replace(new RegExp(`^${at}(?: · |$)`),'');
       return `<div class="num">${a}<span class="of">${same?word+' ':''}${of}</span>${b?`<span>${b}</span>`:''}`})}})};
 /* Tamil sounds said in more than one way: the other way in parentheses after the syllable, in the split lines only.
-   ச alone: ś or s · ற்ற: tr or a doubled soft t · ன்ற: nr or ndr. ழ has one right sound (zh). A rule is [letters, what it becomes,
+   ச alone: ś or s · ற்ற: tr or a doubled soft t (the first choice: it is chanted so) · ன்ற: nr or ndr. ழ has one right sound (zh). A rule is [letters, what it becomes,
    the colour the last letter must have, if the letters alone do not tell; the choice (prefs.v1 …) it belongs to].
    A choice is both, a (ಶ sh · ಟ್ರ tr · ನ್ರ nr) or b (ಸ s · ತ್ತ tth · ನ್ಡ್ರ ndr): then the line has that sound alone. */
 const signs=(a,b)=>`((?:[${a}]|)${b}?)(?![${a}\u0ccd\u094d])`,KS=signs('\u0cbe-\u0cc8\u0cca-\u0ccc\u0cd5\u0cd6','\u0c82'),DS=signs('\u093e-\u094c','\u0902'),EV='(aa|ee|oo|ai|au|[aeiou])';
 const VARY={
-  kan:[['ಶ'+KS,'ಸ$1','','v1'],['ಟ್ರ'+KS,'ತ್ತ$1','','v2'],['ನ್ರ'+KS,'ನ್ಡ್ರ$1','r','v3']],
-  dev:[['श'+DS,'स$1','','v1'],['ट्र'+DS,'त्त$1','','v2'],['न्[रऱ]'+DS,'न्ड्र$1','r','v3']],
-  simp:[['s'+EV,'sh$1','','v1'],['tr'+EV,'tth$1','','v2'],['nr'+EV,'ndr$1','r','v3']]};
+  kan:[['ಶ'+KS,'ಸ$1','','v1'],['(?<!್)ಟ್ರ'+KS,'ತ್ತ$1','','v2'],['ನ್ರ'+KS,'ನ್ಡ್ರ$1','r','v3']],
+  dev:[['श'+DS,'स$1','','v1'],['(?<!्)ट्र'+DS,'त्त$1','','v2'],['न्[रऱ]'+DS,'न्ड्र$1','r','v3']],
+  simp:[['s'+EV,'sh$1','','v1'],['(?<![b-df-hj-np-tv-z])tr'+EV,'tth$1','','v2'],['nr'+EV,'ndr$1','r','v3']]};
 for(const k in VARY)VARY[k]=VARY[k].map(([a,...b])=>[new RegExp(a,'g'),...b]);
 const VS=['v1','v2','v3'];if(prefs.va!==undefined){if(prefs.va==='off')VS.forEach(k=>prefs[k]='a');delete prefs.va}
 const vary=html=>{const t=document.createElement('template'),sib={};t.innerHTML=html;

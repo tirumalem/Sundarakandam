@@ -218,6 +218,17 @@ def tamil_line(line, join=True):
     return ' '.join(kn), ' '.join(en)
 
 
+def no_hanging(padas):
+    """A line is followed by a breath: the half of a doubled consonant left at its end, which starts the next line
+    again (नीक्किच् / चुऴियाद), is not said."""
+    kind = {'क': 'कग', 'च': 'चशसज', 'त': 'तद', 'प': 'पब'}
+    out = list(padas)
+    for i, (a, b) in enumerate(zip(padas, padas[1:])):
+        m = re.search('(?<!्)([कचतप])्[ ,]*$', a)
+        if m and b[:1] in tuple(kind[m[1]]): out[i] = a[:m.start()] + a[m.end(1) + 1:]
+    return out
+
+
 def tamil_name(t):
     return re.sub(r'</?[zrj]>', '', tamil_line(t, False)[0])
 
@@ -232,7 +243,7 @@ def sound_rules(v, all_tamil):
         # a Tamil word inside a Sanskrit verse: only its letters follow the rules
         v['kt'], v['et'] = zip(*(tamil_line(x, False) if TAMIL.search(x) else ('', '') for x in v['d']))
         return True
-    v['kt'], v['et'] = zip(*map(tamil_line, v['d']))
+    v['kt'], v['et'] = zip(*map(tamil_line, no_hanging(v['d'])))
     return True
 
 
@@ -787,7 +798,7 @@ def utsava_page():
     write('utsava.html', page.replace('const SAID={};\n/*SCRIPT*/', f'const SAID={js(said)};\n{code}'))
     # the settings and the birthdays use the same looks, script changer and small helpers
     between = lambda a, b: page[page.index(a) + len(a):page.index(b)]
-    for name in ('settings.html', 'birthdays.html'):
+    for name in ('settings.html', 'birthdays.html', 'sankalpam.html'):
         s = read('tools/site/' + name)
         for mark, text in (('/*STYLE*/', between('<style>', '</style>')), ('/*SCRIPT*/', f'const SAID={js({"kala": said["kala"]})};\n{code}'),
                            ('/*SHARED*/', between('/*SHARED*/', '/*END*/')), ('/*ZOOM*/', re.search(r'/\*ZOOM\*/(.*)', page).group(1))):
@@ -968,7 +979,7 @@ def main():
         css.append(re.sub(r'url\([^)]*\)', f'url(fonts/{name})', b))
     write('assets/fonts.css', '\n'.join(css) + '\n')
     shutil.copytree(os.path.join(HERE, 'img'), os.path.join(OUT, 'assets/img'), dirs_exist_ok=True)   # free images; sources are named on the page
-    for f in ('app.css', 'common.js', 'reader.js', 'home.js', 'almanac.js', 'utsava.js', 'cities.js'):
+    for f in ('app.css', 'common.js', 'reader.js', 'home.js', 'almanac.js', 'utsava.js', 'cities.js', 'back.js'):
         shutil.copy(os.path.join(HERE, f), os.path.join(OUT, 'assets', f))
     for f in ('index.html', 'read.html', 'parayana.html'):
         if os.path.exists(os.path.join(HERE, f)):

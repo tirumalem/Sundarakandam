@@ -132,10 +132,17 @@ const REL={wife:['Wife','f','ಮಮ ಧರ್ಮಪತ್ನ್ಯಾಃ'],husba
 const gotra=x=>x.g&&x.g.trim()?x.g:(REL[x.rel]||[])[3]?'':read('ct-pitru',{}).g;
 /* one person: gotra, star, sign, name and what they are to the one who vows */
 const person=(x,f,rel)=>{const n=x.nk===''||x.nk==null?null:+x.nk,r=n===null?null:signs(n).length===1?signs(n)[0]:x.ra===''||x.ra==null?null:+x.ra;
-  return `${typed(gotra(x))} ${f?'ಗೋತ್ರೋದ್ಭವಾಯಾಃ':'ಗೋತ್ರೋದ್ಭವಸ್ಯ'} ${n===null?'<span class="blank"></span>':`<b>${NK[n]}</b>`} ನಕ್ಷತ್ರೇ ${r===null?'<span class="blank"></span>':`<b>${RA[r]}</b>`} ರಾಶೌ ${f?'ಜಾತಾಯಾಃ':'ಜಾತಸ್ಯ'} ${typed(x.name)} ${f?'ನಾಮ್ನ್ಯಾಃ':'ನಾಮಧೇಯಸ್ಯ'} ${rel}`};
+  return `${typed(gotra(x))} ${f?'ಗೋತ್ರೋದ್ಭವಾಯಾಃ':'ಗೋತ್ರೋದ್ಭವಸ್ಯ'} ${n===null?'<span class="blank"></span>':`<b>${NK[n]}</b>`} ನಕ್ಷತ್ರೇ ${r===null?'<span class="blank"></span>':`<b>${RA[r]}</b>`} ರಾಶೌ ${f?'ಜಾತಾಯಾಃ':'ಜಾತಸ್ಯ'} ${x.now?typed(x.name).replace('"typed"','"typed hl"'):typed(x.name)} ${f?'ನಾಮ್ನ್ಯಾಃ':'ನಾಮಧೇಯಸ್ಯ'}${rel?' '+rel:''}`};
 const self=()=>read('ct-self',{}),filled=()=>{const s=self();return !!(s.name||s.nk||(s.fam||[]).length)};
-/* the optional line for a wish: oneself, the family one by one, and the wish */
-const kamya=()=>{const s=self(),f=s.sex==='f';return `${person({...s,rel:''},f,'ಮಮ')}${(s.fam||[]).filter(x=>REL[x.rel]).map(x=>', '+person(x,REL[x.rel][1]==='f',REL[x.rel][2])).join('')}, ${f?'ಸಕುಟುಂಬಾಯಾಃ':'ಸಕುಟುಂಬಸ್ಯ'} ಕ್ಷೇಮಸ್ಥೈರ್ಯ ವೀರ್ಯ ವಿಜಯ ಆಯುರಾರೋಗ್ಯ ಐಶ್ವರ್ಯಾಭಿವೃದ್ಧ್ಯರ್ಥಂ${filled()&&!s.wish?'':` ${typed(s.wish)} ಸಿದ್ಧ್ಯರ್ಥಂ ಚ`}`};
+/* the names for the 41-day sankalpam (ct-sank), a list of its own: {rel,name,g,nk,ra,on}. rel: a relationship, or m or f for a man or woman who is not
+   family. on 'b': named only on the star birthday. `now` are the names whose star birthday it is */
+const alike=(a,b)=>String(a||'').trim().toLowerCase()===String(b||'').trim().toLowerCase();
+const inFamily=n=>{const s=self();return !!n&&(alike(s.name,n)||(s.fam||[]).some(x=>REL[x.rel]&&alike(x.name,n)))};
+const SANK=()=>read('ct-sank',[]),isNamed=n=>inFamily(n)||SANK().some(x=>x.rel&&alike(x.name,n));
+const named=(now=[])=>{const on=n=>now.some(y=>alike(y,n));return Object.assign(SANK().filter(x=>x.rel&&!inFamily(x.name)&&(x.on!=='b'||on(x.name))).map(x=>({...x,now:on(x.name)})),{on})};
+/* the optional line for a wish: oneself, the family one by one, those of the list `more`, and the wish */
+const kamya=(more=[])=>{const s=self(),f=s.sex==='f',on=more.on||(()=>false),fam=[...(s.fam||[]).map(x=>({...x,now:on(x.name)})),...more].filter(x=>REL[x.rel]),rest=more.filter(x=>!REL[x.rel]);
+  return `${person({...s,rel:'',now:on(s.name)},f,'ಮಮ')}${fam.map(x=>', '+person(x,REL[x.rel][1]==='f',REL[x.rel][2])).join('')}, ${f?'ಸಕುಟುಂಬಾಯಾಃ':'ಸಕುಟುಂಬಸ್ಯ'}${rest.map(x=>', '+person(x,x.rel==='f','')).join('')}${rest.length?' ಚ':''} ಕ್ಷೇಮಸ್ಥೈರ್ಯ ವೀರ್ಯ ವಿಜಯ ಆಯುರಾರೋಗ್ಯ ಐಶ್ವರ್ಯಾಭಿವೃದ್ಧ್ಯರ್ಥಂ${(filled()||more.length)&&!s.wish?'':` ${typed(s.wish)} ಸಿದ್ಧ್ಯರ್ಥಂ ಚ`}`};
 /* ---- star birthdays ---- */
 /* the moon as most almanac programs have it: true longitude (largest terms) less the Lahiri ayanamsa, in stars from Ashwini */
 const drik=t=>{const T=(t/864e5+2440587.5+70/86400-2451545)/36525,q=Math.PI/180,D=297.8501921+445267.1114034*T,M=357.5291092+35999.0502909*T,m=134.9633964+477198.8675055*T,F=93.272095+483202.0175233*T;let l=218.3164477+481267.88123421*T;
@@ -160,8 +167,10 @@ const birthplace=x=>x.p?.tz?x.p:A.PLACES[x.p]||place();
 /* star, sign and month of a person on the birthday list */
 const born=x=>{const b=birth(x.d,x.t,birthplace(x)),n=x.s===''||x.s==null?b.star:+x.s,g=signs(n);return{...b,own:n!==b.star,star:n,sign:n===b.star?b.sign:n===b.star2?b.sign2:g.length===1?g[0]:null,month:x.m==='l'?b.lunar:b.saura}};
 const nextBday=(x,years=1,from)=>{const p=place(),b=born(x),f=from||today(p);return birthdays(b.star,x.m,b.month,f,p,years).map(D=>({D,b,age:Math.round((D.t0-b.t)/864e5/365.2425),days:Math.round((Date.UTC(D.y,D.m-1,D.d)-Date.UTC(f.y,f.m-1,f.d))/864e5)}))};
+/* the star birthdays of the list that fall in the days from a day on: [{n: which day, b: the entry, x: as nextBday}] */
+const starDays=(from,days)=>BDAY().flatMap(b=>{try{const x=nextBday(b,1,from)[0];return x&&x.days<days?[{n:x.days+1,b,x}]:[]}catch{return[]}}).sort((a,b)=>a.n-b.n);
 const NAMES=[['g','Your gotra'],['f1','Father'],['f2','Father\'s father'],['f3','Father\'s grandfather'],['m1','Mother'],['m2','Father\'s mother'],['m3','Father\'s grandmother'],['m4','Father\'s great-grandmother'],['mg','Mother\'s father\'s gotra'],['a1','Mother\'s father'],['a2','His father'],['a3','His grandfather'],['b1','Mother\'s mother'],['b2','Mother\'s father\'s mother'],['b3','His grandmother'],['b4','His great-grandmother']];
 /* a living mother (or her mother) is not named, so she is not asked for; the generation before takes her place */
 const asked=N=>NAMES.filter(([k])=>N.ma?k!=='m1':k!=='m4').filter(([k])=>N.mm?k!=='b1':k!=='b4').filter(([k])=>!N.mf||!/^(mg|a|b)/.test(k));
-return{A,mahaName,tname,tithiAt:ti,MONTHS:SN.map(x=>x.split(',')[0]),sign,now,dates,today,words,TARP,tarpDays,STARS,SN,show,clock,covers,place,options,land,kala,kamya,filled,self,signs,RE,NE,REL,NAMES,asked,esc,typed,read,born,birthplace,yearly,nextBday,BDAY,NK,RA,LM,drik,birth}})();
+return{A,mahaName,tname,tithiAt:ti,MONTHS:SN.map(x=>x.split(',')[0]),sign,now,dates,today,words,TARP,tarpDays,STARS,SN,show,clock,covers,place,options,land,kala,kamya,filled,self,signs,RE,NE,REL,NAMES,asked,esc,typed,read,born,birthplace,yearly,nextBday,BDAY,starDays,SANK,named,isNamed,inFamily,NK,RA,LM,drik,birth}})();
 if(typeof module!=='undefined')module.exports=UT;

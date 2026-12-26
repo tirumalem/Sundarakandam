@@ -41,6 +41,14 @@ letters in green:
 
 The English follows the same rule: maargazhi**tth**ingal.
 
+**At the end of a line** the chanter takes a breath, so the doubled consonant is not carried over. The half that
+acharya.org prints at the end of the line is dropped: ವರತ್ತನಾಯ್ತ್ / ತೋಲಾದಾನ್ → ವರತ್ತನಾಯ್ / ತೋಲಾದಾನ್,
+ಏತ್ತಪ್ / ಪಡಿ → ಏತ್ತ / ಪಡಿ. The Kannada print of prapatti.com writes line ends this way too. Inside a line there is
+no breath, and the doubled sound is held. The printed originals on the page are not changed.
+
+**ற்ற** is written ṭr in some texts but chanted tt: ಪೋತ್ತಿ, not ಪೋಟ್ರಿ; ಕುತ್ತಂ, not ಕುಟ್ರಂ. The reader shows ತ್ತ · tth
+first; the other way can still be chosen under Show.
+
 ## 3. Easy English spelling
 
 Start from the IAST and write it in plain letters:

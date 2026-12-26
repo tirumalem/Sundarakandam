@@ -12,12 +12,12 @@ button.go{background:none}#jump{display:flex;flex-wrap:wrap;gap:0;padding-block:
 <header><div class="in"><div class="top"><a id="back" href="index.html">← Home</a><button id="less" aria-label="Smaller text">A−</button><button id="more" aria-label="Larger text">A+</button></div>
 <div class="scr" role="group" aria-label="Script"><button data-s="kn" lang="kn">ಕನ್ನಡ</button><button data-s="sa" lang="sa">देवनागरी</button><button data-s="en" lang="en">English</button></div><button id="svb" hidden></button> <button id="psb" hidden></button>
 <h1 id="ttl">Settings</h1><p class="kn">Place, family and names for every sankalpam</p></div></header>
-<nav class="in" id="jump" aria-label="Parts of this page"><a class="pill" href="#place">Place</a><a class="pill" href="#family">You and your family</a><a class="pill" href="#veda">Veda</a><a class="pill" href="#names">Names for tarpanam</a><a class="pill" href="birthdays.html">Star birthdays</a><a class="pill" href="#keep">Erase</a></nav>
+<nav class="in" id="jump" aria-label="Parts of this page"><a class="pill" href="#place">Place</a><a class="pill" href="#family">You and your family</a><a class="pill" href="#veda">Veda</a><a class="pill" href="#names">Names for tarpanam</a><a class="pill" href="birthdays.html">Star birthdays</a><a class="pill" href="sankalpam.html">Names for the sankalpam</a><a class="pill" href="#keep">Erase</a></nav>
 <main class="in">
 <section id="place"></section><section id="family"></section><section id="veda"></section><section id="names"></section>
 <section id="keep"><h2>Where this is kept</h2><p>Everything you enter stays on this device, in this browser. It is not sent anywhere, so your phone and your computer each need it once.</p><button class="go" id="wipe">Erase everything entered here</button><p id="wiped" role="status"></p></section>
 </main>
-<script src="assets/almanac.js"></script><script src="assets/utsava.js"></script>
+<script src="assets/back.js"></script><script src="assets/almanac.js"></script><script src="assets/utsava.js"></script>
 <script>{
 /*SCRIPT*/
 /*SHARED*/
@@ -69,7 +69,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
  if(b.dataset.s){scr=b.dataset.s;put('sk41.script',scr);script()}else if(b.id==='less')zoom(size-.1);else if(b.id==='more')zoom(size+.1);
  else if(b.id==='add'){const s=at('self');(s.fam??=[]).push({rel:''});put(K.self,s);family();script();document.querySelector(`[data-m="${s.fam.length-1}"][data-f="rel"]`).focus()}
  else if(b.dataset.del){if(!b.dataset.sure){b.dataset.sure=1;b.textContent='Tap again to remove';return}const s=at('self');s.fam.splice(+b.dataset.del,1);put(K.self,s);family();script()}
- else if(b.id==='wipe'){if(!b.dataset.sure){b.dataset.sure=1;b.textContent='Tap again to erase it all';return}for(const k of['ct-self','ct-pitru','ct-land','ct-place','ct-here','ct-bday'])try{localStorage.removeItem(k)}catch{}delete b.dataset.sure;b.textContent='Erase everything entered here';$('wiped').textContent='Erased. The star birthdays are erased too.';all()}
+ else if(b.id==='wipe'){if(!b.dataset.sure){b.dataset.sure=1;b.textContent='Tap again to erase it all';return}for(const k of['ct-self','ct-pitru','ct-land','ct-place','ct-here','ct-bday','ct-sank'])try{localStorage.removeItem(k)}catch{}delete b.dataset.sure;b.textContent='Erase everything entered here';$('wiped').textContent='Erased. The star birthdays and the names for the sankalpam are erased too.';all()}
  else if(b.id==='here'){const say=t=>$('hmsg').textContent=t;if(!navigator.geolocation)return say('This browser cannot give the location. Choose the nearest place.');say('Finding your location…');
   navigator.geolocation.getCurrentPosition(g=>{put('ct-here',{lat:+g.coords.latitude.toFixed(2),lon:+g.coords.longitude.toFixed(2),tz:Intl.DateTimeFormat().resolvedOptions().timeZone});put('ct-place','here');again(place);$('hmsg').textContent='Saved on this device, to about a kilometre. Choose Automatic again before you travel.'},()=>say('The location was not given. Choose the nearest place, or leave it on Automatic.'),{timeout:15000})}});
 /*ZOOM*/
