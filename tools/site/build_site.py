@@ -937,6 +937,55 @@ def adhyayana_page(works, prab):
     write('adhyayana.html', page.replace('/*STYLE*/', style).replace('/*DATA*/', f'const A={js(adhyayana(works, prab))};'))
 
 
+def pers():
+    """data/festivals/aradanam-pers.txt as HTML, word for word: ### parts, === sections, -- headings --, [added step] blocks, (what to do), labels ending in ':' and the verses."""
+    esc = lambda t: html.escape(t, quote=True)
+    svara = re.compile('[\u0951\u0952\u1cda]')
+    out, toc, openers, n = [], [], [], 0
+    text = read('data/festivals/aradanam-pers.txt')
+    text = re.sub(r'#{20,}\n(.*)\n#{20,}', r'\n@part \1\n', text)
+    text = re.sub(r'={20,}\n(.*)\n={20,}', r'\n@sec \1\n', text)
+    text = re.sub(r'^(\[(?:end of )?added step\])$', r'\n\1\n', text, flags=re.M)
+    def verse(lines):
+        return '<div class="say"><p class="st">' + ''.join(f'<span class="sv" style="display:block" data-t="{esc(x)}"></span>' if svara.search(x) else f'<span style="display:block">{re.sub(" (?=[।॥])", chr(160), esc(x))}</span>' for x in lines) + '</p></div>'
+    for block in re.split(r'\n\s*\n', text.strip()):
+        lines, run = [x.strip() for x in block.split('\n') if x.strip()], []
+        def flush():
+            if run:
+                out.append(verse(run))
+                run.clear()
+        for x in lines:
+            if x.startswith(('@part ', '@sec ')):
+                k, x = x.split(' ', 1)
+                if n:
+                    out.append('</section>')
+                if k == '@part':
+                    out.append(f'<h2 class="pt">{esc(x)}</h2>')
+                    toc.append(f'<li><b>{esc(x)}</b></li>')
+                    out.append('<section>')
+                else:
+                    out.append(f'<section id="s{x.split(".")[0]}"><h2>{esc(x)}</h2>')
+                    toc.append(f'<li><a href="#s{x.split(".")[0]}"><strong>{esc(x)}</strong></a></li>')
+                n += 1
+            elif x == '[added step]':
+                out.append('<div class="added"><p class="tag">Added step</p>')
+            elif x == '[end of added step]':
+                out.append('</div>')
+            elif m := re.fullmatch(r'-- (.*) --', x):
+                flush(); out.append(f'<h3>{esc(m.group(1))}</h3>')
+            elif x[0] == '(' and x[-1] == ')' and re.search('[A-Za-z]', x):
+                flush(); out.append(f'<p>{esc(x[1:-1])}</p>')
+            elif x.endswith(':') and re.search('[A-Za-z]', x) or re.fullmatch(r'\d+\.', x):
+                flush(); out.append(f'<h4>{esc(x)}</h4>')
+            else:
+                run.append(x)
+        flush()
+    out.append('</section>')
+    body = re.sub(r'<section>\s*</section>', '', '\n'.join(out))
+    assert body.count('<div class="added">') == text.count('\n[added step]\n') + text.startswith('[added step]') and body.count('<section') == body.count('</section>')
+    return f'<section><details><summary>All steps</summary><ul class="links">{"".join(toc)}</ul></details></section>\n{body}'
+
+
 def utsava_page():
     """utsava.html with the words and the script changer of the parayana page, so that they are written once."""
     p, page = read('tools/site/parayana.html'), read('tools/site/utsava.html')
@@ -947,8 +996,8 @@ def utsava_page():
     write('utsava.html', page.replace('const SAID={};\n/*SCRIPT*/', f'const SAID={js(said)};\n{code}'))
     # the settings and the birthdays use the same looks, script changer and small helpers
     between = lambda a, b: page[page.index(a) + len(a):page.index(b)]
-    for name in ('settings.html', 'birthdays.html', 'sankalpam.html'):
-        s = read('tools/site/' + name)
+    for name in ('settings.html', 'birthdays.html', 'sankalpam.html', 'aradanam-pers.html'):
+        s = read('tools/site/' + name).replace('<!--BODY-->', pers() if name == 'aradanam-pers.html' else '<!--BODY-->')
         for mark, text in (('/*STYLE*/', between('<style>', '</style>')), ('/*SCRIPT*/', f'const SAID={js({"kala": said["kala"]})};\n{code}'),
                            ('/*SHARED*/', between('/*SHARED*/', '/*END*/')), ('/*ZOOM*/', re.search(r'/\*ZOOM\*/(.*)', page).group(1))):
             assert s.count(mark) <= 1, (name, mark)
