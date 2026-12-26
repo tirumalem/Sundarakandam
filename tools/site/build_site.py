@@ -28,7 +28,8 @@ sys.path[:0] = [os.path.join(ROOT, 'tools')]
 sys.path.append(os.path.join(ROOT, 'tools/naalayiram'))   # last: it has a build.py of its own
 import build, english_original, epic, joinmerger, prapatti_site, stotra, vedic
 from middle import middle
-import convert
+from iast import iast
+import carried, convert
 from printed import roman_kannada
 DEC = json.JSONDecoder()
 read = lambda p: open(os.path.join(ROOT, p), encoding='utf-8').read()
@@ -312,6 +313,7 @@ def sk_page(file, id, strict=True, tamil=None):
         for v in s['verses']: whole_words(v)
     for s in data:
         for v in s['verses']:
+            if not tamil: carried.fix(v, iast)   # यस्मि / न्नाश्रमे is chanted यस्मिन् / नाश्रमे
             try:
                 v['h2'] = together(v)
             except AssertionError:
@@ -841,7 +843,7 @@ def text_part(doc, n):
 
 
 # the headings of the opening verses in the three scripts of that page
-HEADS = {'वणक्कम्': ['ವಣಕ್ಕಂ', 'வணக்கம்', 'Vanakkam'], 'पॊदु त्तनियन्गळ्': ['ಪೊದು ತನಿಯನ್ಗಳ್', 'பொதுத் தனியன்கள்', 'Podu taniyans'],
+OPENING = {'वणक्कम्': ['ವಣಕ್ಕಂ', 'வணக்கம்', 'Vanakkam'], 'पॊदु त्तनियन्गळ्': ['ಪೊದು ತನಿಯನ್ಗಳ್', 'பொதுத் தனியன்கள்', 'Podu taniyans'],
          'तिरुप्पल्लाण्डु तनियन्गळ्': ['ತಿರುಪ್ಪಲ್ಲಾಂಡು ತನಿಯನ್ಗಳ್', 'திருப்பல்லாண்டு தனியன்கள்', 'Thiruppallaandu taniyans'],
          'तिरुप्पल्लाण्डु': ['ತಿರುಪ್ಪಲ್ಲಾಂಡು', 'திருப்பல்லாண்டு', 'Thiruppallaandu']}
 
@@ -918,7 +920,7 @@ def adhyayana(works, prab):
                 rows = [[re.sub(r'\|', '।', convert.sanskrit_kannada(x.replace('||', '॥'))) for x in v['pen']], v['o'],
                         [convert.sanskrit_english(x) for x in v['pen']]]
             out.append([v.get('h', ''), 0, [''.join(f'<p>{x}</p>' for x in r) for r in rows]])
-        for x in out: x[0] = x[0] and HEADS[x[0]]
+        for x in out: x[0] = x[0] and OPENING[x[0]]
         return out
 
     return dict(days=days, tan=tan, verse={n: verse[n][:2] + [blocks(verse[n][2])] for n in sorted(used)}, upa=upa,
@@ -1056,6 +1058,7 @@ def epic_verse(n, src, got):
         s = [epic_deva(x.strip()) + (' ॥' if k == len(words) - 1 else ' ।') for k, x in enumerate(words)]
     v = dict(o=o, d=d, e=e, s=s, me=got['me'], mk=got['mk'], vn=n)
     joinmerger.fix_verse(v, JOINED)   # half a consonant left by a merger stays with the chunk before it
+    carried.fix(v, iast)
     d = v['d']
     if src['h']:
         v['h'] = epic_deva(epic.clean(re.sub(r'\s*\|+$', '', src['h'])))
