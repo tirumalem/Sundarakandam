@@ -808,7 +808,7 @@ def shraddham(works):
 
 
 def rite(works, name):
-    """data/festivals/upakarma.txt, samidadhanam.txt, homam.txt, darbha.txt or aradhanam.txt as a list of [heading, for whom, [[kind, for whom, ...], ...]]."""
+    """data/festivals/upakarma.txt, samidadhanam.txt, homam.txt, darbha.txt, aradhanam.txt or pratishtha.txt as a list of [heading, for whom, [[kind, for whom, ...], ...]]."""
     out, who = [], 'all'
     for n, line in enumerate(read(f'data/festivals/{name}.txt').splitlines(), 1):
         if not line or line.startswith('#'):
@@ -1216,7 +1216,7 @@ def main():
         texts.update(open(f, 'rb').read())
     prab = prabandham_map(works, order)
     adhyayana_page(works, prab)
-    write('assets/festivals.js', f'const FEST={js(festivals(works, prab))};\nconst SHR={js(shraddham(works))};\nconst UPA={js(rite(works, "upakarma"))};\nconst SAM={js(rite(works, "samidadhanam"))};\nconst HOM={js(rite(works, "homam"))};\nconst DAR={js(rite(works, "darbha"))};\nconst ARA={js(rite(works, "aradhanam"))};\n')
+    write('assets/festivals.js', f'const FEST={js(festivals(works, prab))};\nconst SHR={js(shraddham(works))};\nconst UPA={js(rite(works, "upakarma"))};\nconst SAM={js(rite(works, "samidadhanam"))};\nconst HOM={js(rite(works, "homam"))};\nconst DAR={js(rite(works, "darbha"))};\nconst ARA={js(rite(works, "aradhanam"))};\nconst PRT={js(rite(works, "pratishtha"))};\n')
     write('catalog.js', f'const PRAB={js(prab)};\nconst V="{texts.hexdigest()[:8]}";\nconst DOCS={js(DOCS)};\nconst WORKS={js(works)};\nconst COLLECTIONS={js(coll)};\nconst LISTS={js(lists)};\nconst HEADS={js(heads)};\nconst ASHTO={js(ashtottarams(lists["ashtottaram"]["items"]))};\nconst NITYA={js(nitya(works, prab))};\n')
     stamp()
     size = lambda d: sum(os.path.getsize(os.path.join(a, f)) for a, _, fs in os.walk(d) for f in fs)
