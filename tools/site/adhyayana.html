@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%238e1016'/%3E%3Cpath d='M8.5 4.5V15.5Q8.5 22.5 16 22.5T23.5 15.5V4.5M16 22.5V28' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M16 5V18' stroke='%23ffc22e' stroke-width='3.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<title>Adhyayana Utsavam, day by day</title>
+<link rel="stylesheet" href="assets/fonts.css">
+<style>/*STYLE*/
+body{font-family:"Noto Sans","Noto Sans Kannada","Kannada Sangam MN","Noto Sans Tamil","Tamil Sangam MN","Nirmala UI","Noto Serif Devanagari",sans-serif}
+#beads button{width:52px}#beads span{line-height:1}
+.scr.two{border-color:var(--soft);margin:0 0 14px}.scr.two button+button{border-color:var(--soft)}
+.go{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:10px;background:var(--gold);color:#2a0f08;font-weight:600;text-decoration:none}
+.tx{border-top:1px solid #ffffff59;padding:16px 0 6px}.tx h3{margin:0;font:600 22px/1.3 "Noto Serif Kannada","Noto Serif Tamil","Tamil Sangam MN","Noto Serif",serif}.tx .small{color:#ffe9dc;font-size:15px;margin:2px 0 10px}#read .tx p{font:inherit;font-size:15px;line-height:1.5}
+#read summary,.tan summary{cursor:pointer;min-height:44px;line-height:44px;font-weight:600}
+.pills{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}.pills a{display:inline-flex;gap:8px;align-items:center;min-height:44px;padding:4px 14px;border:1.5px solid #ffffff80;border-radius:22px;color:inherit;text-decoration:none;font-size:15px}
+.pv{display:grid;grid-template-columns:64px minmax(0,1fr);gap:0 12px;margin:0 0 20px}.pv>b{font-size:14px;font-weight:600;line-height:1.35;color:var(--soft);padding-top:6px}.pv>b i{display:block;font-style:normal;font-weight:400;font-size:12.5px;color:var(--red)}
+@media(prefers-color-scheme:dark){.pv>b i{color:#ff9d8a}}:root[data-theme=dark] .pv>b i{color:#ff9d8a}:root[data-theme=light] .pv>b i{color:#8e1016}
+.pv p{margin:0;padding-left:1.1em;text-indent:-1.1em;line-height:1.7;overflow-wrap:break-word}.pv .r{display:inline}.pv i:empty{display:block;height:.45em}
+.rep{color:var(--soft);margin-right:.25em}.vend{white-space:nowrap;color:var(--soft);font-size:.8em}.sf .hy{color:var(--soft)}.hy{color:var(--soft)}.ns{display:none}.no-hy .hy{display:none}.no-hy .ns{display:inline}
+.cl>h3{font-size:19px;margin:26px 0 10px}.cl>h3:first-of-type{margin-top:8px}.cl h4{font-size:15px;color:var(--soft);margin:18px 0 6px}
+.row{grid-template-columns:minmax(0,1fr) 56px}.row>button strong{font-weight:600}
+.row>button{grid-template-columns:38px 142px minmax(0,1fr)}@media(max-width:560px){.row{grid-template-columns:minmax(0,1fr) 44px}.row>button{grid-template-columns:28px 88px minmax(0,1fr);font-size:15px}.row strong{font-size:15px;overflow-wrap:anywhere}.pv{grid-template-columns:1fr}.pv>b{padding:0 0 2px}.pv>b i{display:inline;margin-left:8px}}
+@media print{.scr.two,.pills,.go,.nav{display:none!important}#read{background:none;color:#000;border:1px solid #bbb}.pv{break-inside:avoid}}
+</style></head><body>
+<header><div class="in"><div class="top"><a id="back" href="index.html#prabandham">← Divya Prabandham</a><b>Adhyayana Utsavam</b>
+<button data-go="today">Today</button><button data-go="schedule">Schedule</button><button data-go="about">About</button>
+<span class="size"><button id="less" aria-label="Smaller text">A−</button><button id="more" aria-label="Larger text">A+</button></span></div>
+<div class="scr" role="group" aria-label="Script"><button data-s="0" lang="kn">ಕನ್ನಡ</button><button data-s="1" lang="ta">தமிழ்</button><button data-s="2">English</button></div>
+<h1 id="ttl"></h1><p class="when" id="when"></p><div id="beads" aria-label="Choose a day"></div></div></header>
+<nav id="steps" aria-label="Parts of the recitation"><div class="in"></div></nav>
+<main class="in"><div id="v-day"></div>
+<div id="v-schedule" hidden><section><p id="count"></p><div id="rows"></div></section></div>
+<div id="v-about" hidden><section><h2>How each day is set out</h2>
+<p>The 4,000 pasurams are recited once in the 21 days, each day opening with Thiruppallaandu. From December 20 the Thiruvaaymozhi is recited, one hundred each day, after Kanninun Siruththambu.</p>
+<h3>The closing verses</h3><p>After the last text of the day come the closing verses of every text recited: its first verse and its last two. These are the verses that the printed text marks ‡, to be said twice. Where the second verse is marked as well, it is given too. Where a day has only part of a long text, they are the first verse and the last two of that part. In the two Thirumadals and in Thiruvaasiriyam the print does not mark the verse before the last. It is still given here.</p>
+<h3>Sattrumurai</h3><p>Then comes the sattrumurai: the last two of Thiruppaavai, the first two of Thiruppallaandu, the wishes for the rule of Sri Ramanuja, and the vaazhi verses. The Vadakalai and Thenkalai forms differ. Choose yours on the page of any day.</p>
+<h3>Practice differs</h3><p>In some homes the 4,000 are not recited at home in these weeks, only at the temple. The order of a temple, and what is said twice, also differ. Follow your acharya and the leader of your goshti.</p>
+<p class="small">Schedule: one temple's programme for December 2026. Times are as it gives them; check them with your temple. Texts and the ‡ marks: prapatti.com. Practice: <a href="https://granthams.koyil.org/2013/11/23/anadhyayana-kalam-and-adhyayana-uthsavam/" target="_blank" rel="noopener">koyil.org on the Adhyayana Utsavam</a>.</p></section></div>
+</main>
+<script src="assets/back.js"></script>
+<script>{
+/*DATA*/
+const D=A.days,N=D.length,$=i=>document.getElementById(i);
+const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+let done=new Set(get('ad21.done',[])),size=get('sk41.size',1),scr=get('ad21.script',0),way=get('ad21.way','vad'),cur=1;
+const at=d=>new Date(d.date+'T12:00:00Z'),say=(d,o)=>new Intl.DateTimeFormat('en-US',{timeZone:'UTC',...o}).format(at(d));
+const long=d=>say(d,{weekday:'long',month:'long',day:'numeric',year:'numeric'});
+const now=()=>{const t=new Date(),k=[t.getFullYear(),t.getMonth()+1,t.getDate()].map(x=>String(x).padStart(2,'0')).join('-');return D.findIndex(d=>d.date===k)+1};
+const start=()=>now()||(new Date()>at(D[N-1])?N:1);
+const P=get('ct-prefs',{}),want=['acharya','prapatti'].find(v=>String(get('ct-prab','')).includes(v))||'prapatti';
+document.documentElement.classList.toggle('no-hy',P.hy==='off');
+const href=(t,part,k)=>`read.html#${A.doc[t.id]}.${want}/${part}/${k}`;
+/* 2 is second hundred, 2-5 the second to the fifth */
+const nth=n=>n+(n%10===1&&n!==11?'st':n%10===2&&n!==12?'nd':n%10===3&&n!==13?'rd':'th');
+const part=t=>{if(!t.h)return'';const[a,b]=t.h.split('-');return b?`${nth(+a)} to ${nth(+b)} hundred`:`${nth(+a)} hundred`};
+const names=t=>t.id?A.name[t.id]:['ಉಪದೇಶ ರತ್ತಿನಮಾಲೈ','உபதேச ரத்தினமாலை','Upadesa Raththina Maalai'];
+const nm=t=>names(t)[scr===1?1:scr===2?2:0],full=t=>nm(t)+(scr===2?'':` <span class="en">· ${names(t)[2]}</span>`);
+const title=t=>names(t)[2]+(part(t)?`, ${part(t)}`:'');
+const sizeOf=t=>{if(!t.id)return'73 pasurams';const n=t.nos[1]-t.nos[0]+1;return n===1?'one long pasuram':`${n} pasurams, ${t.nos[0]} to ${t.nos[1]} of the 4,000`};
+const pv=(l,tw,b)=>`<div class="pv"><b>${l}${tw?'<i>said twice</i>':''}</b><div>${b[scr]}</div></div>`;
+const run=v=>v.map(x=>(x[0]?`<h4>${x[0][scr]}</h4>`:'')+`<div class="pv one"><div>${x[2][scr]}</div></div>`).join('');
+const ways=`<div class="scr two" role="group" aria-label="Sampradaya"><button data-w="vad">Vadakalai</button><button data-w="ten">Thenkalai</button></div>`;
+const parts=[['begin','Begin'],['tan','Taniyans'],['read','Chant'],['close','Closing verses'],['end','Sattrumurai']];
+document.querySelector('#steps .in').innerHTML=parts.map(([i,l])=>`<button data-to="${i}">${l}</button>`).join('');
+$('beads').innerHTML=D.map((d,i)=>`<button data-day="${i+1}" aria-label="${long(d)}"><span>${+d.date.slice(8)}</span></button>`).join('');
+function closing(t){
+ if(!t.id)return A.upa.map(x=>pv(x[0],x[1],x[2])).join('');
+ return t.close.map(n=>{const v=A.verse[n];return pv(v[0],v[1],v[2])}).join('')}
+function text(t){
+ const go=t.id?href(t,t.dec.length?t.dec[0][4]:1,t.first):'https://divyaprabandham.koyil.org/index.php/2020/06/upadhesa-raththina-malai-simple/';
+ return `<div class="tx"><h3>${full(t)}</h3><p class="small">${part(t)?part(t)+' · ':''}${sizeOf(t)}</p><a class="go" href="${go}"${t.id?'':' target="_blank" rel="noopener"'}>${t.id?'Open':'Open on koyil.org'}</a>${t.dec.length?`<details><summary>${t.dec.length} thirumozhis</summary><div class="pills">${t.dec.map(d=>`<a href="${href(t,d[4],d[0]+'.1')}"><b>${d[0]}</b> ${d[scr===1?2:scr===2?3:1]}</a>`).join('')}</div></details>`:''}</div>`}
+function day(n){cur=n;const d=D[n-1],T=d.text;for(const t of T)t.dec=t.dec||[];
+ $('ttl').textContent=`Day ${n} · ${say(d,{month:'long',day:'numeric'})}`;$('when').textContent=(n===now()?'Today, ':'')+`${say(d,{weekday:'long'})}, ${d.time}`;
+ const tan=T.filter(t=>A.tan[t.id]);
+ $('v-day').innerHTML=`<section id="p-begin">${d.also||d.note?`<div class="n1">${[d.also,d.note].filter(Boolean).join('<br>')}</div>`:''}<h2>Begin</h2>${ways}<div class="say">${run(A.begin[way])}</div></section>
+<section id="p-tan" class="tan"><h2>Taniyans</h2><p>Say the taniyans of each text before it.</p>${tan.map(t=>`<details><summary>${title({...t,h:''})}</summary><div class="say">${run(A.tan[t.id])}</div></details>`).join('')}</section>
+<section id="read"><h2>Chant, in this order</h2>${T.map(text).join('')}<p></p><button class="go ghost" id="mark"></button></section>
+<section id="p-close"><h2>Closing verses</h2><p>The first verse and the last two of each text recited today.</p><div class="say cl">${T.map(t=>`<h3>${title(t)}</h3>${closing(t)}`).join('')}</div></section>
+<section id="p-end"><h2>Sattrumurai</h2><p>Said after the offering of food and the harati.</p>${ways}<div class="say">${run(A.end[way])}</div><p><a class="go" href="read.html#${way==='vad'?'saattrumurai-vad':'saattumurai'}">Open with meanings</a></p></section>
+<div class="nav">${n>1?`<button data-day="${n-1}">← ${say(D[n-2],{month:'short',day:'numeric'})}</button>`:'<span></span>'}${n<N?`<button data-day="${n+1}">${say(D[n],{month:'short',day:'numeric'})} →</button>`:''}</div>`}
+function marks(){const t=now();
+ for(const b of $('beads').children){const n=+b.dataset.day;b.className=(done.has(n)?'done ':'')+(n===t?'now':'');n===cur&&!$('v-day').hidden?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current')}
+ for(const r of $('rows').children){const n=+r.dataset.r;r.classList.toggle('now',n===t);$('c'+n).checked=done.has(n)}
+ for(const b of document.querySelectorAll('[data-s]'))b.setAttribute('aria-pressed',String(+b.dataset.s===scr));
+ for(const b of document.querySelectorAll('[data-w]'))b.setAttribute('aria-pressed',String(b.dataset.w===way));
+ $('count').textContent=`${done.size} of ${N} days done`;const m=$('mark');if(m)m.textContent=done.has(cur)?'✓ Done (tap to undo)':'Mark this day done'}
+function rows(){$('rows').innerHTML=D.map((d,i)=>`<div class="row" data-r="${i+1}"><button data-day="${i+1}"><b>${i+1}</b><span>${say(d,{weekday:'short',month:'short',day:'numeric'})}<br>${d.time}</span><strong>${d.text.map(title).join('<br>').replace('Thiruvezhukoot','Thiruvezhu&shy;koot')}</strong>${d.also?`<em>${d.also}</em>`:''}</button><label><input type="checkbox" id="c${i+1}" data-c="${i+1}" aria-label="Day ${i+1} done"></label></div>`).join('')}
+function route(keep){const h=location.hash.slice(1),v=h==='schedule'||h==='about'?h:'day',m=h.match(/^day-(\d+)$/),n=m&&m[1]>=1&&m[1]<=N?+m[1]:start(),y=scrollY;
+ document.documentElement.dataset.scr=['kn','ta','en'][scr];
+ for(const i of['day','schedule','about'])$('v-'+i).hidden=i!==v;$('steps').hidden=$('beads').hidden=v!=='day';
+ if(v==='day')day(n);else{$('ttl').textContent=v==='schedule'?'Schedule':'About';$('when').textContent='December 10 to 30, 2026'}
+ for(const b of document.querySelectorAll('[data-go]'))b.dataset.go===(v==='day'?(n===now()?'today':''):v)?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current');
+ marks();if(keep===true)return scrollTo(0,y);const b=$('beads').children[cur-1];$('beads').scrollLeft=b.offsetLeft-$('beads').clientWidth/2+26;scrollTo(0,0);if(v==='schedule')$('rows').querySelector('.now')?.scrollIntoView({block:'center'})}
+const go=h=>{if(location.hash==='#'+h)route();else location.hash=h};
+const save=n=>{done.has(n)?done.delete(n):done.add(n);put('ad21.done',[...done]);marks()};
+const zoom=z=>{size=Math.min(1.6,Math.max(.8,z));put('sk41.size',size);document.documentElement.style.setProperty('--k',size)};
+/* a change of script keeps the reader at the same place */
+const same=f=>{const S=[...document.querySelectorAll('.pv,h2,h3')].filter(e=>e.offsetParent),i=S.findIndex(e=>e.getBoundingClientRect().top>60),t=i<0?0:S[i].getBoundingClientRect().top;f();const e=[...document.querySelectorAll('.pv,h2,h3')].filter(x=>x.offsetParent)[i];if(e&&scrollY>200)scrollBy(0,e.getBoundingClientRect().top-t)};
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const s=b.dataset;
+ if(s.s){const open=[...document.querySelectorAll('#v-day details')].map(x=>x.open);same(()=>{scr=+s.s;put('ad21.script',scr);route(true);document.querySelectorAll('#v-day details').forEach((x,i)=>x.open=!!open[i])})}
+ else if(s.w){const top=b.getBoundingClientRect().top,sec=b.closest('section').id;way=s.w;put('ad21.way',way);route(true);scrollBy(0,document.querySelector(`#${sec} [data-w=${way}]`).getBoundingClientRect().top-top)}
+ else if(s.go)go(s.go);else if(s.day)go('day-'+s.day);else if(s.to)$(s.to==='read'?'read':'p-'+s.to).scrollIntoView();
+ else if(b.id==='mark')save(cur);else if(b.id==='less')zoom(size-.1);else if(b.id==='more')zoom(size+.1)});
+$('rows').addEventListener('change',e=>save(+e.target.dataset.c));
+addEventListener('hashchange',()=>route());
+let seen=now();setInterval(()=>{const t=now();if(t!==seen){seen=t;if(!location.hash)route();else marks()}},30000);
+rows();zoom(size);route()}
+</script></body></html>

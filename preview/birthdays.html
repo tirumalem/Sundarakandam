@@ -72,7 +72,14 @@ const V={'ಾ':'aa','ಿ':'i','ೀ':'ee','ು':'u','ೂ':'oo','ೃ':'ru','ೄ':'
 const roman=(t,end)=>t.replace(/ಂ(?=[ಟ-ಢ])/g,'N').replace(/ಂ(?=[ಕ-ನ])/g,'n').replace(/ಂ/g,'m').replace(/([ಕ-ಹ])([ಾ-್]?)/g,(m,c,v)=>C[c]+(v?V[v]:'a')).replace(/[ಅ-ಔ]/g,c=>I[c])
  .replace(/(ai|au|aa|ee|oo|a|i|u|e|o)([\u0951\u0952\u1cda]?)ಃ(?=\s*([।॥,]|$))/g,(m,v,s,z)=>v+s+'h'+(!z&&!end?'':({ai:'i',au:'u',aa:'a',ee:'i',oo:'u'}[v]||v))).replace(/ಃ/g,'h').replace(/ಽ/g,"'").replace(/॥/g,'||').replace(/।/g,'|')
  /* a long word may break between syllables, with a hyphen */
- .replace(/[a-zA-Z']{16,}/g,w=>w.replace(/(aa|ee|oo|ai|au|[aeiou])(?=[^aeiou]+[aeiou])/g,'$1\u00ad'));
+ .replace(/[a-zA-Z']{16,}/g,w=>w.replace(/(aa|ee|oo|ai|au|[aeiou])([^aeiou]*?)(?=(?:kSh|chh|[kgcjtdpbTDsS]h|[^aeiou])[yrlv]?[aeiou])/g,'$1$2\u00ad'));
+/* svaras: Kannada and Devanagari have marks of their own; over and under Latin letters they are drawn by the page.
+   Any words with marks are first put in a .sv of their own. pause: show the gold lines, off: leave the marks out */
+const SVARA=/[\u0951\u0952\u1cda]/,SV=(t,f,on,pause)=>{t=on?t:t.replace(/[\u0951\u0952\u1cda]/g,'');const e=x=>x.replace(/[&<>"]/g,c=>'&#'+c.charCodeAt()+';');
+ return(f===roman?e(roman(t,true)).replace(/(ai|au|aa|ee|oo|[a-zA-Z])([\u0951\u0952\u1cda])/g,(m,c,a)=>`<span class="${{'\u0952':'sa','\u0951':'ss','\u1cda':'sd'}[a]}">${c}</span>`):e(f(t).replace(/([\u0951\u0952\u1cda])([ಂಃंः])/g,'$2$1'))).replace(/ (?=[।॥|])/g,'\u00a0').replace(/ ?¦ ?/g,pause?' <span class="ps" aria-hidden="true"></span> ':' ')};
+const svaras=(f,on,pause)=>{const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),L=[];while(w.nextNode())if(SVARA.test(w.currentNode.data)&&!w.currentNode.parentElement.closest('.sv,script,style,.typed'))L.push(w.currentNode);
+ for(const x of L){const s=document.createElement('span');s.className='sv';s.dataset.t=x.data;x.replaceWith(s)}
+ const all=document.querySelectorAll('.sv');for(const e of all)e.innerHTML=SV(e.dataset.t,f,on,pause);return all.length};
 
 
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -83,13 +90,10 @@ const P=()=>UT.place();
 const KN=new WeakMap();
 function script(){document.documentElement.dataset.scr=scr;const f={sa:deva,en:roman}[scr]||(t=>t),w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
  while(w.nextNode()){const x=w.currentNode,p=x.parentElement;if(p.closest('.scr,script,style,.typed,.sv'))continue;let k=KN.get(x);if(k===undefined){if(!/[ಂ-್।॥]/.test(x.data))continue;KN.set(x,k=x.data)}const y=f(k,!x.nextSibling);if(x.data!==y)x.data=y}
- /* svaras: Kannada and Devanagari have marks of their own; over and under Latin letters they are drawn by the page */
- const sv=document.querySelectorAll('.sv'),fix=t=>t.replace(/([\u0951\u0952\u1cda])([ಂಃंः])/g,'$2$1');
- for(const e of sv){const t=svara?e.dataset.t:e.dataset.t.replace(/[\u0951\u0952\u1cda]/g,'');if(scr==='en')e.innerHTML=esc(roman(t,true)).replace(/(ai|au|aa|ee|oo|[a-zA-Z])([\u0951\u0952\u1cda])/g,(m,c,a)=>`<span class="${{'\u0952':'sa','\u0951':'ss','\u1cda':'sd'}[a]}">${c}</span>`);else e.innerHTML=esc(fix(f(t)));e.innerHTML=e.innerHTML.replace(/ ?¦ ?/g,pause?' <span class="ps" aria-hidden="true"></span> ':' ')}
- $('svb').hidden=$('psb').hidden=!sv.length;document.body.classList.toggle('nopause',!pause);$('psb').setAttribute('aria-pressed',String(pause));$('psb').textContent=pause?'Pause marks: shown':'Pause marks: hidden';$('svb').setAttribute('aria-pressed',String(svara));$('svb').textContent=svara?'Svara marks: shown':'Svara marks: hidden';
+ const sv=svaras({sa:deva,en:roman}[scr]||(t=>t),svara,pause);
+ $('svb').hidden=$('psb').hidden=!sv;document.body.classList.toggle('nopause',!pause);$('psb').setAttribute('aria-pressed',String(pause));$('psb').textContent=pause?'Pause marks: shown':'Pause marks: hidden';$('svb').setAttribute('aria-pressed',String(svara));$('svb').textContent=svara?'Svara marks: shown':'Svara marks: hidden';
  for(const b of document.querySelectorAll('.scr button'))b.setAttribute('aria-pressed',String(b.dataset.s===scr))}
-const SVARA=/[\u0951\u0952\u1cda]/;
-const lines=t=>t.replace(/\{(.*?)\|.*?\}/g,'$1').split(' / ').map(x=>SVARA.test(x)?`<span class="sv" style="display:block" data-t="${x}"></span>`:`<span style="display:block">${x}</span>`).join('');
+const lines=t=>t.replace(/\{(.*?)\|.*?\}/g,'$1').split(' / ').map(x=>SVARA.test(x)&&!x.includes('<')?`<span class="sv" style="display:block" data-t="${x}"></span>`:`<span style="display:block">${x}</span>`).join('');
 
 let L=UT.BDAY(),edit=-1,sure='',rem=get('ct-bday-remind','1');
 const save=()=>put('ct-bday',L),FULL={weekday:'long',month:'long',day:'numeric',year:'numeric'};

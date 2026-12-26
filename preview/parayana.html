@@ -64,6 +64,8 @@ table th{width:72px;font-weight:600;color:var(--soft)}.r{display:flex;flex-wrap:
 .rec{margin-top:6px}.rec summary{cursor:pointer;font-weight:600;min-height:44px;display:list-item;line-height:44px}#read .rec p{font:inherit;line-height:1.5;margin:0 0 10px}.rec p a{color:inherit}.rec div{display:grid;grid-template-columns:repeat(auto-fill,minmax(48px,1fr));gap:8px}.rec div a{display:flex;align-items:center;justify-content:center;min-height:44px;border:1px solid #fff8;border-radius:8px;color:#fff;text-decoration:none}.rec div a.on{background:var(--gold);color:#2a0f08;font-weight:700}
 @media print{.rec,header,#steps,.nav,#read .go{display:inline-flex;align-items:center;min-height:48px;margin:0 10px 10px 0;text-decoration:none}#read .ghost{background:none;border:2px solid #fff;color:#fff}.go{display:none}}
 #p-sank .go{display:inline-flex;align-items:center;min-height:48px;background:none;border:2px solid var(--gold);color:inherit;text-decoration:none}@media print{#p-sank .go{display:none}}
+.sv{line-height:2.1}.sv,.sv span{display:inline!important}.svb{border:1.5px solid var(--gold);border-radius:10px;padding:0 16px;min-height:44px;margin:4px 0 10px}
+.sa{text-decoration:underline;text-decoration-thickness:.075em;text-underline-offset:.16em;text-decoration-skip-ink:none}.ss,.sd{position:relative}.ss::before,.sd::before{content:"";position:absolute;left:50%;top:.02em;height:.24em;width:0;border-left:.075em solid currentColor}.sd::before{width:.12em;border-right:.075em solid currentColor;margin-left:-.1em}
 </style></head><body>
 <header><div class="in"><div class="top"><a id="back" href="index.html#sundara">← Sundara Kandam</a><b>ಸುಂದರಕಾಂಡ ಪಾರಾಯಣ</b>
 <button data-go="today">Today</button><button data-go="schedule">Schedule</button><button data-go="shlokas">Shlokas</button>
@@ -180,27 +182,29 @@ table th{width:72px;font-weight:600;color:var(--soft)}.r{display:flex;flex-wrap:
 
 <div class="orn">❀ ❀ ❀</div></div></section></div>
 </main>
-<template id="acha"><p>ಅಚ್ಯುತಾಯ ನಮಃ । ಅನಂತಾಯ ನಮಃ । ಗೋವಿಂದಾಯ ನಮಃ ॥</p>
-<p>ಕೇಶವಾಯ ನಮಃ । ನಾರಾಯಣಾಯ ನಮಃ । ಮಾಧವಾಯ ನಮಃ । ಗೋವಿಂದಾಯ ನಮಃ । ವಿಷ್ಣವೇ ನಮಃ । ಮಧುಸೂದನಾಯ ನಮಃ । ತ್ರಿವಿಕ್ರಮಾಯ ನಮಃ । ವಾಮನಾಯ ನಮಃ । ಶ್ರೀಧರಾಯ ನಮಃ । ಹೃಷೀಕೇಶಾಯ ನಮಃ । ಪದ್ಮನಾಭಾಯ ನಮಃ । ದಾಮೋದರಾಯ ನಮಃ ॥</p></template>
-<template id="prana"><p>ಓಂ ಭೂಃ । ಓಂ ಭುವಃ । ಓಗ್ಂ ಸುವಃ । ಓಂ ಮಹಃ । ಓಂ ಜನಃ । ಓಂ ತಪಃ । ಓಗ್ಂ ಸತ್ಯಮ್ ।
-ಓಂ ತತ್ಸವಿತುರ್ವರೇಣ್ಯಂ ಭರ್ಗೋ ದೇವಸ್ಯ ಧೀಮಹಿ । ಧಿಯೋ ಯೋ ನಃ ಪ್ರಚೋದಯಾತ್ ॥
-ಓಮಾಪೋ ಜ್ಯೋತೀರಸೋಽಮೃತಂ ಬ್ರಹ್ಮ ಭೂರ್ಭುವಸ್ಸುವರೋಮ್ ॥</p></template>
-<template id="guru"><p>ಅಸ್ಮದ್ಗುರುಭ್ಯೋ ನಮಃ । ಅಸ್ಮತ್ಪರಮಗುರುಭ್ಯೋ ನಮಃ । ಅಸ್ಮತ್ಸರ್ವಗುರುಭ್ಯೋ ನಮಃ । ಶ್ರೀಮತೇ ರಾಮಾನುಜಾಯ ನಮಃ । ಶ್ರೀಪರಾಂಕುಶದಾಸಾಯ ನಮಃ । ಶ್ರೀಮದ್ಯಾಮುನಮುನಯೇ ನಮಃ । ಶ್ರೀರಾಮಮಿಶ್ರಾಯ ನಮಃ । ಶ್ರೀಪುಂಡರೀಕಾಕ್ಷಾಯ ನಮಃ । ಶ್ರೀಮನ್ನಾಥಮುನಯೇ ನಮಃ । ಶ್ರೀಮತೇ ಶಠಕೋಪಾಯ ನಮಃ । ಶ್ರೀಮತೇ ವಿಷ್ವಕ್ಸೇನಾಯ ನಮಃ । ಶ್ರಿಯೈ ನಮಃ । ಶ್ರೀಧರಾಯ ನಮಃ ॥</p></template>
-<template id="food"><p>ಓಂ ಪ್ರಾಣಾಯ ಸ್ವಾಹಾ । ಓಂ ಅಪಾನಾಯ ಸ್ವಾಹಾ । ಓಂ ವ್ಯಾನಾಯ ಸ್ವಾಹಾ । ಓಂ ಉದಾನಾಯ ಸ್ವಾಹಾ । ಓಂ ಸಮಾನಾಯ ಸ್ವಾಹಾ । ಓಂ ಬ್ರಹ್ಮಣೇ ಸ್ವಾಹಾ ॥</p>
-<p>ಮಧು ವಾತಾ ಋತಾಯತೇ ಮಧು ಕ್ಷರಂತಿ ಸಿಂಧವಃ ।<br>ಮಾಧ್ವೀರ್ನಃ ಸಂತ್ವೋಷಧೀಃ ॥</p>
-<p>ಮಧು ನಕ್ತಮುತೋಷಸಿ ಮಧುಮತ್ಪಾರ್ಥಿವಗ್ಂ ರಜಃ ।<br>ಮಧು ದ್ಯೌರಸ್ತು ನಃ ಪಿತಾ ॥</p>
-<p>ಮಧುಮಾನ್ನೋ ವನಸ್ಪತಿರ್ಮಧುಮಾಗ್ಂ ಅಸ್ತು ಸೂರ್ಯಃ ।<br>ಮಾಧ್ವೀರ್ಗಾವೋ ಭವಂತು ನಃ ॥</p>
+<template id="acha"><p>ಅಚ್ಯುತಾಯ ನಮಃ । ಅನಂತಾಯ ನಮಃ । ಗೋವಿಂದಾಯ ನಮಃ ॥</p>
+<p>ಕೇಶವಾಯ ನಮಃ । ನಾರಾಯಣಾಯ ನಮಃ । ಮಾಧವಾಯ ನಮಃ । ಗೋವಿಂದಾಯ ನಮಃ । ವಿಷ್ಣವೇ ನಮಃ । ಮಧುಸೂದನಾಯ ನಮಃ । ತ್ರಿವಿಕ್ರಮಾಯ ನಮಃ । ವಾಮನಾಯ ನಮಃ । ಶ್ರೀಧರಾಯ ನಮಃ । ಹೃಷೀಕೇಶಾಯ ನಮಃ । ಪದ್ಮನಾಭಾಯ ನಮಃ । ದಾಮೋದರಾಯ ನಮಃ ॥</p></template>
+<template id="prana"><p>ಓಂ ಭೂಃ । ಓಂ ಭುವಃ । ಓಗ್ಂ ಸುವಃ । ಓಂ ಮಹಃ । ಓಂ ಜನಃ । ಓಂ ತಪಃ । ಓಗ್ಂ ಸ॒ತ್ಯಮ್ ।<br>ಓಂ ತತ್ಸ॑ವಿ॒ತುರ್ವರೇ᳚ಣ್ಯ॒ಂ ಭರ್ಗೋ॑ ದೇ॒ವಸ್ಯ॑ ಧೀಮಹಿ ।<br>ಧಿಯೋ॒ ಯೋ ನ॑ಃ ಪ್ರಚೋ॒ದಯಾ᳚ತ್ ॥<br>ಓಮಾಪೋ॒ ಜ್ಯೋತೀ॒ರಸೋ॒ಽಮೃತ॒ಂ ಬ್ರಹ್ಮ॒ ಭೂರ್ಭುವ॒ಸ್ಸುವ॒ರೋಮ್ ॥</p></template>
+<template id="guru"><p>ಅಸ್ಮದ್ಗುರುಭ್ಯೋ ನಮಃ । ಅಸ್ಮತ್ಪರಮಗುರುಭ್ಯೋ ನಮಃ । ಅಸ್ಮತ್ಸರ್ವಗುರುಭ್ಯೋ ನಮಃ । ಶ್ರೀಮತೇ ವೇದಾಂತಗುರವೇ ನಮಃ । ಶ್ರೀಮತೇ ರಾಮಾನುಜಾಯ ನಮಃ । ಶ್ರೀಮಹಾಪೂರ್ಣಾಯ ನಮಃ । ಶ್ರೀಮದ್ಯಾಮುನಮುನಯೇ ನಮಃ । ಶ್ರೀರಾಮಮಿಶ್ರಾಯ ನಮಃ । ಶ್ರೀಪುಂಡರೀಕಾಕ್ಷಾಯ ನಮಃ । ಶ್ರೀಮನ್ನಾಥಮುನಯೇ ನಮಃ । ಶ್ರೀಮತೇ ಶಠಕೋಪಾಯ ನಮಃ । ಶ್ರೀಮತೇ ವಿಷ್ವಕ್ಸೇನಾಯ ನಮಃ । ಶ್ರಿಯೈ ನಮಃ । ಶ್ರೀಧರಾಯ ನಮಃ ॥</p>
+<p>ಅಸ್ಮದ್ದೇಶಿಕಮಸ್ಮದೀಯಪರಮಾಚಾರ್ಯಾನ್ ಅಶೇಷಾನ್ ಗುರೂನ್<br>ಶ್ರೀಮಲ್ಲಕ್ಷ್ಮಣಯೋಗಿಪುಂಗವಮಹಾಪೂರ್ಣೌ ಮುನಿಂ ಯಾಮುನಮ್ ।<br>ರಾಮಂ ಪದ್ಮವಿಲೋಚನಂ ಮುನಿವರಂ ನಾಥಂ ಶಠದ್ವೇಷಿಣಂ<br>ಸೇನೇಶಂ ಶ್ರಿಯಮಿಂದಿರಾಸಹಚರಂ ನಾರಾಯಣಂ ಸಂಶ್ರಯೇ ॥</p>
+<p>ರಾಮಾನುಜದಯಾಪಾತ್ರಂ ಜ್ಞಾನವೈರಾಗ್ಯಭೂಷಣಮ್ ।<br>ಶ್ರೀಮದ್ವೇಂಕಟನಾಥಾರ್ಯಂ ವಂದೇ ವೇದಾಂತದೇಶಿಕಮ್ ॥</p>
+<p>ಲಕ್ಷ್ಮೀನಾಥಸಮಾರಂಭಾಂ ನಾಥಯಾಮುನಮಧ್ಯಮಾಮ್ ।<br>ಅಸ್ಮದಾಚಾರ್ಯಪರ್ಯಂತಾಂ ವಂದೇ ಗುರುಪರಂಪರಾಮ್ ॥</p>
+<p>ಯೋ ನಿತ್ಯಮಚ್ಯುತಪದಾಂಬುಜಯುಗ್ಮರುಕ್ಮ<br>ವ್ಯಾಮೋಹತಸ್ತದಿತರಾಣಿ ತೃಣಾಯ ಮೇನೇ ।<br>ಅಸ್ಮದ್ಗುರೋರ್ಭಗವತೋಽಸ್ಯ ದಯೈಕಸಿಂಧೋಃ<br>ರಾಮಾನುಜಸ್ಯ ಚರಣೌ ಶರಣಂ ಪ್ರಪದ್ಯೇ ॥</p></template>
+<template id="food"><p>ಓಂ ಪ್ರಾ॒ಣಾಯ॒ ಸ್ವಾಹಾ᳚ । ಓಂ ಅ॒ಪಾ॒ನಾಯ॒ ಸ್ವಾಹಾ᳚ । ಓಂ ವ್ಯಾ॒ನಾಯ॒ ಸ್ವಾಹಾ᳚ । ಓಂ ಉ॒ದಾ॒ನಾಯ॒ ಸ್ವಾಹಾ᳚ । ಓಂ ಸ॒ಮಾ॒ನಾಯ॒ ಸ್ವಾಹಾ᳚ । ಓಂ ಬ್ರಹ್ಮ॑ಣೇ॒ ಸ್ವಾಹಾ᳚ ॥</p>
+<p>ಮಧು॒ ವಾತಾ॑ ಋತಾಯ॒ತೇ<br>ಮಧು॑ ಕ್ಷರಂತಿ॒ ಸಿಂಧ॑ವಃ ।<br>ಮಾಧ್ವೀ᳚ರ್ನಃ ಸ॒ಂತ್ವೋಷ॑ಧೀಃ ॥</p>
+<p>ಮಧು॒ ನಕ್ತ॑ಮು॒ತೋಷಸಿ॒<br>ಮಧು॑ಮ॒ತ್ಪಾರ್ಥಿ॑ವ॒ಗ್॒ಂ ರಜ॑ಃ ।<br>ಮಧು॒ ದ್ಯೌರ॑ಸ್ತು ನಃ ಪಿ॒ತಾ ॥</p>
+<p>ಮಧು॑ಮಾನ್ನೋ॒ ವನ॒ಸ್ಪತಿ॒ರ್ಮಧು॑ಮಾಗ್ಂ<br>ಅಸ್ತು॒ ಸೂರ್ಯ॑ಃ ।<br>ಮಾಧ್ವೀ॒ರ್ಗಾವೋ॑ ಭವಂತು ನಃ ॥</p>
 <p class="small">May the winds, the rivers, the plants, night and dawn, the earth, heaven, the trees, the sun and the cows be sweet to us.</p>
-<p>ಶ್ರೀಸೀತಾಲಕ್ಷ್ಮಣಭರತಶತ್ರುಘ್ನಹನುಮತ್ಸಮೇತ ಶ್ರೀರಾಮಚಂದ್ರಾಯ ನಮಃ । ನೈವೇದ್ಯಂ ಸಮರ್ಪಯಾಮಿ ॥</p>
-<p class="small">ನಿಮ್ಮ ಆಚಾರ್ಯರ / ಮನೆತನದ ಪದ್ಧತಿಯಿದ್ದರೆ ಅದನ್ನೇ ಅನುಸರಿಸಿ.</p></template><template id="arati"><h3>Gandham (sandal paste)</h3><p>ಗಂಧದ್ವಾರಾಂ ದುರಾಧರ್ಷಾಂ ನಿತ್ಯಪುಷ್ಟಾಂ ಕರೀಷಿಣೀಮ್ ।<br>ಈಶ್ವರೀಗ್ಂ ಸರ್ವಭೂತಾನಾಂ ತಾಮಿಹೋಪಹ್ವಯೇ ಶ್ರಿಯಮ್ ॥</p>
+<p>ಶ್ರೀಸೀತಾಲಕ್ಷ್ಮಣಭರತಶತ್ರುಘ್ನಹನುಮತ್ಸಮೇತ ಶ್ರೀರಾಮಚಂದ್ರಾಯ ನಮಃ । ನೈವೇದ್ಯಂ ಸಮರ್ಪಯಾಮಿ ॥</p>
+<p class="small">ನಿಮ್ಮ ಆಚಾರ್ಯರ / ಮನೆತನದ ಪದ್ಧತಿಯಿದ್ದರೆ ಅದನ್ನೇ ಅನುಸರಿಸಿ.</p></template><template id="arati"><h3>Gandham (sandal paste)</h3><p>ಗ॒ಂಧ॒ದ್ವಾ॒ರಾಂ ದು॑ರಾಧ॒ರ್ಷಾ॒ಂ ನಿ॒ತ್ಯಪು॑ಷ್ಟಾಂ ಕರೀ॒ಷಿಣೀ᳚ಮ್ ।<br>ಈ॒ಶ್ವರೀಗ್॑ಂ ಸರ್ವ॑ಭೂತಾ॒ನಾ॒ಂ ತಾಮಿ॒ಹೋಪ॑ಹ್ವಯೇ॒ ಶ್ರಿಯಮ್ ॥</p>
 <p class="small">I invoke here Sri, who is known by her fragrance, whom none can overcome, who is ever abundant, rich in cattle, and who rules over all beings.</p>
-<h3>Dhupam (incense)</h3><p>ಧೂರಸಿ ಧೂರ್ವ ಧೂರ್ವಂತಂ ಧೂರ್ವ ತಂ ಯೋಽಸ್ಮಾನ್ ಧೂರ್ವತಿ ತಂ ಧೂರ್ವ ಯಂ ವಯಂ ಧೂರ್ವಾಮಃ ॥</p>
+<h3>Dhupam (incense)</h3><p>ಧೂರ॑ಸಿ॒ ಧೂರ್ವ॒ ಧೂರ್ವ॑ಂತ॒ಂ ಧೂರ್ವ॒ ತಂ ಯೋ॑ಽಸ್ಮಾನ್ ಧೂರ್ವ॑ತಿ॒ ತಂ ಧೂ॑ರ್ವ॒ ಯಂ ವ॒ಯಂ ಧೂರ್ವಾ॑ಮಃ ॥</p>
 <p class="small">You are the one who destroys. Destroy what does harm, and whoever would harm us.</p>
-<h3>Deepam (lamp)</h3><p>ಉದ್ದೀಪ್ಯಸ್ವ ಜಾತವೇದೋಽಪಘ್ನನ್ನಿರೃತಿಂ ಮಮ ।<br>ಪಶೂಗ್ಂಶ್ಚ ಮಹ್ಯಮಾವಹ ಜೀವನಂ ಚ ದಿಶೋ ದಿಶ ॥</p>
-<p>ಮಾ ನೋ ಹಿಗ್ಂಸೀಜ್ಜಾತವೇದೋ ಗಾಮಶ್ವಂ ಪುರುಷಂ ಜಗತ್ ।<br>ಅಬಿಭ್ರದಗ್ನ ಆಗಹಿ ಶ್ರಿಯಾ ಮಾ ಪರಿಪಾತಯ ॥</p>
+<h3>Deepam (lamp)</h3><p>ಉದ್ದೀ॑ಪ್ಯಸ್ವ ಜಾತವೇದೋಽಪ॒ಘ್ನನ್ನಿರೃ॑ತಿ॒ಂ ಮಮ॑ ।<br>ಪ॒ಶೂಗ್ಂಶ್ಚ॒ ಮಹ್ಯ॒ಮಾವ॑ಹ॒ ಜೀವ॑ನಂ ಚ॒ ದಿಶೋ॑ ದಿಶ ॥</p>
+<p>ಮಾ ನೋ॑ ಹಿಗ್ಂಸೀಜ್ಜಾತವೇದೋ॒ ಗಾಮಶ್ವ॒ಂ ಪುರು॑ಷ॒ಂ ಜಗ॑ತ್ ।<br>ಅಬಿ॑ಭ್ರ॒ದಗ್ನ॒ ಆಗ॑ಹಿ ಶ್ರಿ॒ಯಾ ಮಾ॒ ಪರಿ॑ಪಾತಯ ॥</p>
 <p class="small">Shine, O Agni, and drive away my misfortune. Bring me cattle and a livelihood from every side. Do no harm to our cows, horses, people or any living thing. Come to us gently and surround me with prosperity.</p>
-<h3>Harati</h3><p>ತದ್ವಿಷ್ಣೋಃ ಪರಮಂ ಪದಗ್ಂ ಸದಾ ಪಶ್ಯಂತಿ ಸೂರಯಃ ।<br>ದಿವೀವ ಚಕ್ಷುರಾತತಮ್ ॥</p>
-<p>ತದ್ವಿಪ್ರಾಸೋ ವಿಪನ್ಯವೋ ಜಾಗೃವಾಗ್ಂಸಃ ಸಮಿಂಧತೇ ।<br>ವಿಷ್ಣೋರ್ಯತ್ಪರಮಂ ಪದಮ್ ॥</p>
+<h3>Harati</h3><p>ತದ್ವಿಷ್ಣೋ᳚ಃ ಪರ॒ಮಂ ಪ॒ದಗ್ಂ ಸದಾ॑ ಪಶ್ಯಂತಿ ಸೂ॒ರಯ॑ಃ ।<br>ದಿ॒ವೀವ॒ ಚಕ್ಷು॒ರಾತ॑ತಮ್ ॥</p>
+<p>ತದ್ವಿಪ್ರಾ॑ಸೋ ವಿಪ॒ನ್ಯವೋ॑ ಜಾಗೃ॒ವಾಗ್ಂಸ॒ಃ ಸಮಿ॑ಂಧತೇ ।<br>ವಿಷ್ಣೋ॒ರ್ಯತ್ಪ॑ರ॒ಮಂ ಪ॒ದಮ್ ॥</p>
 <p class="small">The wise always see that highest abode of Vishnu, spread out like an eye in the sky. The sages who praise him, ever awake, light up that highest abode of Vishnu.</p></template><template id="tyaga">ಭಗವಾನೇವ ಸ್ವನಿಯಾಮ್ಯಸ್ವರೂಪಸ್ಥಿತಿಪ್ರವೃತ್ತಿಸ್ವಶೇಷತೈಕರಸೇನ ಅನೇನ ಆತ್ಮನಾ ಸ್ವಕೀಯೈಶ್ಚ ಉಪಕರಣೈಃ ಸ್ವಾರಾಧನೈಕಪ್ರಯೋಜನಾಯ ಪರಮಪುರುಷಃ ಸರ್ವಶೇಷೀ ಶ್ರಿಯಃಪತಿಃ ಸ್ವಶೇಷಭೂತಮಿದಂ ಶ್ರೀಮದ್ರಾಮಾಯಣೇ ಸುಂದರಕಾಂಡಪಾರಾಯಣಾಖ್ಯಂ ಕರ್ಮ ಸ್ವಸ್ಮೈ ಸ್ವಪ್ರೀತಯೇ ಸ್ವಯಮೇವ ಕಾರಯತಿ ॥</template><template id="priti">ಭಗವತ್ಕೈಂಕರ್ಯರೂಪಂ ಶ್ರೀಮನ್ನಾರಾಯಣಪ್ರೀತ್ಯರ್ಥಂ ಶ್ರೀಸೀತಾಲಕ್ಷ್ಮಣಭರತಶತ್ರುಘ್ನಹನುಮತ್ಸಮೇತ ಶ್ರೀರಾಮಚಂದ್ರಪ್ರೀತ್ಯರ್ಥಂ,</template>
 <template id="kamya"><span class="lbl">ಐಚ್ಛಿಕ — ಕಾಮ್ಯ ಉದ್ದೇಶವಿದ್ದರೆ ಮಾತ್ರ ಹೇಳಿ:</span></template>
 <template id="kala"><p class="small">ಭಾರತದಲ್ಲಿ ಆವರಣದ ಹೊರಗಿನ ಪದಗಳನ್ನು, ಅಮೆರಿಕಾದಲ್ಲಿ ಅವುಗಳ ಬದಲು ( ) ಆವರಣದಲ್ಲಿರುವ ಪದಗಳನ್ನು ಹೇಳಿ.</p>
@@ -252,15 +256,22 @@ const V={'ಾ':'aa','ಿ':'i','ೀ':'ee','ು':'u','ೂ':'oo','ೃ':'ru','ೄ':'
 const roman=(t,end)=>t.replace(/ಂ(?=[ಟ-ಢ])/g,'N').replace(/ಂ(?=[ಕ-ನ])/g,'n').replace(/ಂ/g,'m').replace(/([ಕ-ಹ])([ಾ-್]?)/g,(m,c,v)=>C[c]+(v?V[v]:'a')).replace(/[ಅ-ಔ]/g,c=>I[c])
  .replace(/(ai|au|aa|ee|oo|a|i|u|e|o)([\u0951\u0952\u1cda]?)ಃ(?=\s*([।॥,]|$))/g,(m,v,s,z)=>v+s+'h'+(!z&&!end?'':({ai:'i',au:'u',aa:'a',ee:'i',oo:'u'}[v]||v))).replace(/ಃ/g,'h').replace(/ಽ/g,"'").replace(/॥/g,'||').replace(/।/g,'|')
  /* a long word may break between syllables, with a hyphen */
- .replace(/[a-zA-Z']{16,}/g,w=>w.replace(/(aa|ee|oo|ai|au|[aeiou])(?=[^aeiou]+[aeiou])/g,'$1\u00ad'));
+ .replace(/[a-zA-Z']{16,}/g,w=>w.replace(/(aa|ee|oo|ai|au|[aeiou])([^aeiou]*?)(?=(?:kSh|chh|[kgcjtdpbTDsS]h|[^aeiou])[yrlv]?[aeiou])/g,'$1$2\u00ad'));
+/* svaras: Kannada and Devanagari have marks of their own; over and under Latin letters they are drawn by the page.
+   Any words with marks are first put in a .sv of their own. pause: show the gold lines, off: leave the marks out */
+const SVARA=/[\u0951\u0952\u1cda]/,SV=(t,f,on,pause)=>{t=on?t:t.replace(/[\u0951\u0952\u1cda]/g,'');const e=x=>x.replace(/[&<>"]/g,c=>'&#'+c.charCodeAt()+';');
+ return(f===roman?e(roman(t,true)).replace(/(ai|au|aa|ee|oo|[a-zA-Z])([\u0951\u0952\u1cda])/g,(m,c,a)=>`<span class="${{'\u0952':'sa','\u0951':'ss','\u1cda':'sd'}[a]}">${c}</span>`):e(f(t).replace(/([\u0951\u0952\u1cda])([ಂಃंः])/g,'$2$1'))).replace(/ (?=[।॥|])/g,'\u00a0').replace(/ ?¦ ?/g,pause?' <span class="ps" aria-hidden="true"></span> ':' ')};
+const svaras=(f,on,pause)=>{const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),L=[];while(w.nextNode())if(SVARA.test(w.currentNode.data)&&!w.currentNode.parentElement.closest('.sv,script,style,.typed'))L.push(w.currentNode);
+ for(const x of L){const s=document.createElement('span');s.className='sv';s.dataset.t=x.data;x.replaceWith(s)}
+ const all=document.querySelectorAll('.sv');for(const e of all)e.innerHTML=SV(e.dataset.t,f,on,pause);return all.length};
 /* the recitation of each sarga; the build puts the videos of data/links/sundara-recitation.txt here */
 const REC=["cC7xT5YzerM","crg69m906D4","65s-uNJWEQ4","18OdzVK00Sk","tHNx53aFUEM","K4Ixa37leaM","wdrwSOeEiyQ","cyikp9Xj38g","wR5HDDR7VG4","lAnKnkmtJ8k","z5a2jETohGo","rKNk9V7URFs","Nb1pN3SM7Go","VX3j5eNHUuo","4IQRpFlLrXI","Q5WgyfPoTJg","GDOxESyekyk","dkgXX_uC8Gk","ugdWgN_wGoQ","Y9paJIqSMFE","kFOe-QKNYAA","oMGUEoz-8AM","U0pUPPSkQUQ","_WrpcIsvDGQ","juqXyK51l6Q","wLUBN00eVZw","8xQC3Bncml8","3Iba_TNOZbU","RE_RQ9Vd_Tk","fjzYO9z-f2U","gnNgO5B5cVg","ESwrF6o_Z-M","_WsTii3iRKg","Zatdi8sTRv0","nUan9AZzzzg","iHzlns2Od_o","iW60kD_xBlM","o3GjO04fN2c","e0xIuXBlvKc","p4NGmwMK4XU","UgkHxm9XG10","-bRCW-x0w_M","jM4MdVTce74","_Kf36I9mwh4","7K2DZgfZ-AU","mX_lFjMP_UI","R-sAc_RLr6Q","aYoiTw3W8gE","z8Bliy6y994","UWmp4TDPd2k","pyptIYsEty0","_no2YLcR2G0","3_jBP628fHA","Zcww5fbD57s","OwesLirvm_I","cznVmZERfTA","Y3JlbesDAmI","XFdwyCh4seQ","aXa67eFyw3g","s48JGKeUAXw","CaFKeaClOcs","w7JlswKlOiw","8YHUh3XNiZ0","HpT9cHOTME0","fy6f9SZDlUg","A_Uiplx_YMg","6ryBLXGWPL0","I5eqBBpcJK4"],REC_ALL="https://www.youtube.com/playlist?list=PL17X6k7ISPRskTpMrirVe1S3Suqukz371";
 const listen=(x,t,c)=>`<a class="${c}" href="https://www.youtube.com/watch?v=${REC[x-1]}" target="_blank" rel="noopener" aria-label="Listen to sarga ${x} on YouTube">${t}</a>`;
 const recs=s=>REC.length?`<details class="rec"><summary>All 68 sarga recordings</summary><p>Brahmasri Srirama Ghanapatigal, with the words in Sanskrit. Today's sargas are marked. <a href="${REC_ALL}" target="_blank" rel="noopener">Whole series on YouTube</a></p><div>${REC.map((_,i)=>listen(i+1,i+1,s.includes(String(i+1))?'on':'')).join('')}</div></details>`:'';
 let scr=get('sk41.script','kn');
-const KN=new WeakMap();
-function script(){document.documentElement.dataset.scr=scr;const f={sa:t=>deva(words(t)),en:(t,e)=>roman(words(t),e)}[scr]||(t=>t),w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
- while(w.nextNode()){const x=w.currentNode,p=x.parentElement;if(p.closest('.scr,script,style,.typed'))continue;let k=KN.get(x);if(k===undefined){if(!/[ಂ-್]/.test(x.data)&&!/[।॥]/.test(x.data))continue;KN.set(x,k=x.data)}const y=f(k,!x.nextSibling&&!(/^[BI]$/.test(p.tagName)&&p.nextSibling));if(x.data!==y)x.data=y}
+const KN=new WeakMap(),bars=t=>t.replace(/ (?=[।॥|])/g,'\u00a0');
+function script(){document.documentElement.dataset.scr=scr;const f={sa:t=>deva(words(t)),en:(t,e)=>roman(words(t),e)}[scr]||(t=>t),on=get('ct-svara',true);svaras({sa:deva,en:roman}[scr]||(t=>t),on);for(const b of document.querySelectorAll('.svb')){b.setAttribute('aria-pressed',String(on));b.textContent=on?'Svara marks: shown':'Svara marks: hidden'}const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+ while(w.nextNode()){const x=w.currentNode,p=x.parentElement;if(p.closest('.scr,script,style,.typed,.sv'))continue;let k=KN.get(x);if(k===undefined){if(!/[ಂ-್]/.test(x.data)&&!/[।॥]/.test(x.data))continue;KN.set(x,k=x.data)}const y=bars(f(k,!x.nextSibling&&!(/^[BI]$/.test(p.tagName)&&p.nextSibling)));if(x.data!==y)x.data=y}
  for(const b of document.querySelectorAll('.scr button'))b.setAttribute('aria-pressed',String(b.dataset.s===scr))}
 const parts=[['acha','Achamana'],['prana','Pranayama'],['guru','Guru parampara'],['open','Opening shlokas'],['sank','Sankalpam'],['read','Read'],['chalisa','Hanuman Chalisa'],['food','Offer food'],['arati','Gandham to harati'],['close','Samapana shlokas'],['offer-s','Samarpane']];
 document.querySelector('#steps .in').innerHTML=parts.map(([i,l])=>`<button data-to="${i}">${l}</button>`).join('');
@@ -277,14 +288,14 @@ function live(){const t=ny();for(const a of document.querySelectorAll('#v-day .a
 function day(n){cur=n;const d=almanac(D[n-1]),t=ny().n;
  $('ttl').textContent=`Day ${n} · ಸರ್ಗ ${d.s}`;$('when').textContent=(n===t?'Today, ':'')+d.date;
  $('v-day').innerHTML=`<section id="p-acha"><h2>Achamana <small>ಆಚಮನ</small></h2><div class="say">${T('acha')}</div></section>
-<section id="p-prana"><h2>Pranayama <small>ಪ್ರಾಣಾಯಾಮ (ಉಪನೀತರು)</small></h2><div class="say">${T('prana')}</div></section>
+<section id="p-prana"><h2>Pranayama <small>ಪ್ರಾಣಾಯಾಮ (ಉಪನೀತರು)</small></h2><button class="svb"></button><div class="say">${T('prana')}</div></section>
 <section id="p-guru"><h2>Guru parampara <small>ಗುರುಪರಂಪರಾನುಸಂಧಾನ</small></h2><div class="say">${T('guru')}</div></section>
 <section id="p-open"><h2>Opening shlokas <small>ಉಪಕ್ರಮ ಶ್ಲೋಕಗಳು</small></h2><p><a class="go more" href="read.html#ramayana-parayana-slokas">Open Upakrama with split and meanings</a></p><div class="say">${verses('sv-open')}</div></section>
 <section id="p-sank"><h2>Sankalpam</h2><table>${d.tb}</table>${bnote(n)}${where()}${n===1?`<div class="n1">${T('first')}</div>`:''}<div class="say">${d.k.map(s=>(d.k.length>1?`<h3>${s.t}</h3>`:'')+sank(s)).join('')}</div></section>
 <section id="read"><p>${n===1?"ಬಾಲಕಾಂಡ ಸರ್ಗ 1, ":""}ಸುಂದರಕಾಂಡ ಸರ್ಗ ${d.s}</p>${n===1?`<a class="go" href="read.html#sankshepa-ramayanam">Open Sankshepa Ramayanam</a>`:""}${d.s.split(", ").map(x=>`<div class="sg"><a class="go" href="read.html#sundarakandam/${x}">Open sarga ${x}</a>${REC.length?listen(x,`▶ Listen to sarga ${x}`,'go ghost'):''}</div>`).join("")}<button class="go ghost" id="mark"></button>${recs(d.s.split(", "))}</section>
 ${n===41?T('last'):''}<section id="p-chalisa"><h2>Hanuman Chalisa <small>ಹನುಮಾನ್ ಚಾಲೀಸಾ</small></h2><a class="go" href="read.html#hanuman-chalisa">Open Hanuman Chalisa</a> <a class="go alt2" href="https://www.youtube.com/watch?v=BLlTFapgvOo" target="_blank" rel="noopener">▶ Listen: slow lofi, Rasraj Ji Maharaj</a></section>
-<section id="p-food"><h2>Offer food <small>ನೈವೇದ್ಯ</small></h2><div class="say">${T('food')}</div></section>
-<section id="p-arati"><h2>Gandham, dhupam, deepam, harati <small>ಗಂಧ, ಧೂಪ, ದೀಪ, ಹಾರತಿ</small></h2><div class="say">${T('arati')}</div></section>
+<section id="p-food"><h2>Offer food <small>ನೈವೇದ್ಯ</small></h2><button class="svb"></button><div class="say">${T('food')}</div></section>
+<section id="p-arati"><h2>Gandham, dhupam, deepam, harati <small>ಗಂಧ, ಧೂಪ, ದೀಪ, ಹಾರತಿ</small></h2><button class="svb"></button><div class="say">${T('arati')}</div></section>
 <section id="p-close"><h2>Samapana shlokas <small>ಸಮಾಪನ ಶ್ಲೋಕಗಳು</small></h2><p><a class="go more" href="read.html#ramayana-parayana-samapana">Open Samapana with split and meanings</a></p><div class="say">${verses('sv-close')}</div></section>
 <section id="p-offer-s"><h2>Samarpane</h2><div class="say">${T('offer')}</div></section>
 <div class="nav">${n>1?`<button data-day="${n-1}">← Day ${n-1}</button>`:'<span></span>'}${n<41?`<button data-day="${n+1}">Day ${n+1} →</button>`:''}</div>`;live()}
@@ -297,7 +308,7 @@ const go=h=>{if(location.hash==='#'+h)route();else location.hash=h};
 const save=n=>{done.has(n)?done.delete(n):done.add(n);put('sk41.done',[...done]);marks()};
 const zoom=z=>{size=Math.min(1.6,Math.max(.8,z));put('sk41.size',size);document.documentElement.style.setProperty('--k',size)};
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const s=b.dataset;
- if(s.s){scr=s.s;put('sk41.script',scr);script()}else if(s.go)go(s.go);else if(s.day)go('day-'+s.day);else if(s.to)$(s.to==='read'?'read':'p-'+s.to).scrollIntoView();
+ if(s.s){scr=s.s;put('sk41.script',scr);script()}else if(b.className==='svb'){put('ct-svara',!get('ct-svara',true));script()}else if(s.go)go(s.go);else if(s.day)go('day-'+s.day);else if(s.to)$(s.to==='read'?'read':'p-'+s.to).scrollIntoView();
  else if(b.id==='mark')save(cur);else if(b.id==='less')zoom(size-.1);else if(b.id==='more')zoom(size+.1)});
 $('rows').addEventListener('change',e=>save(+e.target.dataset.c));
 addEventListener('hashchange',route);

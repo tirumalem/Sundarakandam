@@ -8,6 +8,7 @@ preview/texts/, shown by one reader (read.html), so the fonts, styles and script
 
   index.html      the library: search, collections, continue reading
   read.html       the reader, for every text
+  adhyayana.html  the 4,000 in the 21 days of the Adhyayana Utsavam, from data/festivals/adhyayana.txt
   parayana.html   the 41-day parayana, day by day (only if tools/site/parayana.html is there)
   catalog.js      the list of texts
   texts/ID/N.js   part N (a sarga, a paththu, a decad) of a text
@@ -226,7 +227,43 @@ def no_hanging(padas):
     for i, (a, b) in enumerate(zip(padas, padas[1:])):
         m = re.search('(?<!्)([कचतप])्[ ,]*$', a)
         if m and b[:1] in tuple(kind[m[1]]): out[i] = a[:m.start()] + a[m.end(1) + 1:]
+    # nor is the doubling at the start of the next line: कॊण्डाड / प्पट्टर्बिरान् is said कॊण्डाड / पट्टर्बिरान्
+    return out[:1] + [re.sub(r'^([-– ]*)([कचतप])्(?=\2)', r'\1', x) for x in out[1:]]
+
+
+def broken_words(d, s):
+    """The lines i of the split (d) that end in the middle of a word of the word split (s): उन्ऱन्नो / डुट्रोमे."""
+    key = lambda t: re.sub('[^\u0905-\u094d]', '', t)
+    a, at, b, ends, to, out = '', [], '', set(), {}, []
+    for x in d:
+        a += key(x)
+        at.append(len(a))
+    for w in re.split(r'[\s।॥\-]+', ' '.join(s)):
+        b += key(w)
+        ends.add(len(b))
+    for x, y, n in SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks():
+        to.update((x + k, y + k) for k in range(n))
+    for i, p in enumerate(at[:-1]):
+        last = next((to[q] + p - q for q in range(p - 1, p - 4, -1) if q in to), None)
+        first = next((to[q] + p - q for q in range(p, p + 4) if q in to), None)
+        # a word may start with a doubled consonant that the word split writes once
+        double = {first + 2} if first is not None and re.match(r'(.)्\1', key(d[i + 1])) else set()
+        if None not in (last, first) and not ({last, first} | double) & ends and not d[i + 1].startswith(WHOLE): out.append(i)
     return out
+
+
+WHOLE = ('पल तीमै', 'मुगत्तिल् आड', 'परियोन्')   # a new word all the same, checked by hand
+
+
+def whole_words(v):
+    """A line does not end in the middle of a word: such a line and the next one become one line."""
+    for i in reversed(broken_words(v['d'], v['s'])):
+        for k, bar, gap in (('d', r' *[।॥]$', ''), ('e', r' *\|+$', ''), ('k', '$', '')):
+            if k in v: v[k][i:i + 2] = [re.sub(bar, '', v[k][i]) + gap + v[k][i + 1]]
+        JOINED.append(v['d'][i])
+
+
+JOINED = []
 
 
 def tamil_name(t):
@@ -243,7 +280,15 @@ def sound_rules(v, all_tamil):
         # a Tamil word inside a Sanskrit verse: only its letters follow the rules
         v['kt'], v['et'] = zip(*(tamil_line(x, False) if TAMIL.search(x) else ('', '') for x in v['d']))
         return True
-    v['kt'], v['et'] = zip(*map(tamil_line, no_hanging(v['d'])))
+    # the Devanagari and the English of the split follow the same rule; the printed text (o) keeps its letters
+    d = no_hanging(v['d'])
+    if len(v['e']) == len(d):
+        for i, (x, y) in enumerate(zip(v['d'], d)):
+            if x == y: continue
+            if re.match(r'[-– ]*([कचतप])्\1', x): v['e'][i] = re.sub(r'^([-– ]*)([kctp])(?=\2)', r'\1', v['e'][i])
+            if re.search(r'्[ ,]*$', x) and not re.search(r'्[ ,]*$', y): v['e'][i] = re.sub(r'[kctp](?=[ ,]*$)', '', v['e'][i])
+    v['d'] = d
+    v['kt'], v['et'] = zip(*map(tamil_line, d))
     return True
 
 
@@ -263,6 +308,8 @@ def sk_page(file, id, strict=True, tamil=None):
             for v in s['verses']:
                 for k in 'ods':
                     v[k] = [x.replace('क्ळ्प्त', 'कॢप्त') for x in v[k]]
+    for s in data if tamil is not None else ():
+        for v in s['verses']: whole_words(v)
     for s in data:
         for v in s['verses']:
             try:
@@ -788,6 +835,106 @@ def rite(works, name):
     return out
 
 
+def text_part(doc, n):
+    t = read(f'preview/texts/{doc}/{n}.js')
+    return json.loads(t[t.index(',') + 1:t.rindex(')')])
+
+
+# the headings of the opening verses in the three scripts of that page
+HEADS = {'वणक्कम्': ['ವಣಕ್ಕಂ', 'வணக்கம்', 'Vanakkam'], 'पॊदु त्तनियन्गळ्': ['ಪೊದು ತನಿಯನ್ಗಳ್', 'பொதுத் தனியன்கள்', 'Podu taniyans'],
+         'तिरुप्पल्लाण्डु तनियन्गळ्': ['ತಿರುಪ್ಪಲ್ಲಾಂಡು ತನಿಯನ್ಗಳ್', 'திருப்பல்லாண்டு தனியன்கள்', 'Thiruppallaandu taniyans'],
+         'तिरुप्पल्लाण्डु': ['ತಿರುಪ್ಪಲ್ಲಾಂಡು', 'திருப்பல்லாண்டு', 'Thiruppallaandu']}
+
+
+def adhyayana(works, prab):
+    """data/festivals/adhyayana.txt: {days, verses, begin, close, tan} for the pages of the 21 days. A verse is [label, chanted twice,
+    [Kannada lines, Tamil lines, English lines]]. After each text come its first verse and its last two, and the second
+    where the print marks it to be said twice as well."""
+    doc = {i: next(d[0] for d in works[i]['docs'] if d[0].endswith('.prapatti')) for i in prab}
+    verse, tan, days, upa = {}, {}, [], []
+    line = lambda x: re.sub(r'<span class="sm">.*?</span>(?=</p>|\s*<span class="vend">)', '', x)
+    blocks = lambda x: [''.join('<p>' + m + '</p>' if m else '<i></i>' for m in
+                        (a.replace('<span class="sf">', '<span>').strip() for a in re.findall(r'<p class="ln">(.*?)</p>|<div class="half"></div>', line(b))))
+                        for b in (re.search(rf'<div class="blk {c}">(.*?</p>)</div>(?=<div class="blk|</div>|<p|$)', x, re.S).group(1) for c in ('kan', 'tam', 'simp'))]
+    def joined(L):
+        # the doubled letter of the next word is written at the end of the line before: எங்களைக் / கொள்ளாமல்
+        for i, x in enumerate(L):
+            m = re.match(r'([கசதப])்(?=\1)', x)
+            if m:
+                L[i] = x[2:]
+                if i: L[i - 1] += m[1] + '்'
+        return L
+    tamil = lambda r: re.sub(r' ([கசதப])்(?=\1)', r'\1் ', convert.tamil_from_sound(convert.from_prapatti(r)))
+    colour = lambda t: re.sub(r'<(/?)([zrj])>', lambda m: '</span>' if m[1] else f'<span class="{dict(z="zh").get(m[2], m[2])}">', t).replace(' +', ' ')
+    for id in prab:
+        for n in range(1, len(DOCS[doc[id]]['parts']) + 1):
+            for x in text_part(doc[id], n)['items']:
+                m = re.match(r'<section class="verse" id="([pt])\d+"><div class="num">([^<]+)<span>(?:Naalaayiram (\d+))?', x)
+                if m and m[1] == 't': tan.setdefault(id, []).append(['', 0, blocks(x)])
+                elif m: verse[int(m[3])] = [m[2], int('class="tw"' in x), x]
+    for n, l in enumerate(read('data/festivals/adhyayana.txt').splitlines(), 1):
+        k, _, v = l.partition(' ')
+        if k == 'day':
+            d, t, also = [x.strip() for x in (v + ' ').split('|')]
+            days.append(dict(date=d, time=t, also=also, note='', text=[]))
+        elif k == 'note': days[-1]['note'] = v
+        elif k == 'upadesa':
+            no, t = v.split(' | ')
+            t = t.split(' / ')
+            K, E = zip(*(tamil_line(x) for x in no_hanging([stotra.deva(x, 'tamil') for x in t])))
+            P = lambda a: ''.join(f'<p>{colour(x)}</p>' for x in a)
+            upa.append([no, 1, [P(K), P(joined([*map(tamil, t)])), P(E)]])
+        elif k == 'text':
+            id, _, h = v.partition(' ')
+            if id == 'upadesa':
+                days[-1]['text'].append(dict(id=''))
+                continue
+            a, b = prab[id]['nos']
+            dec = prab[id]['dec']
+            if h:
+                lo, _, hi = h.partition('-')
+                mine = [i for i, x in enumerate(dec) if int(lo) <= int(x[0].split('.')[0]) <= int(hi or lo)]
+                assert mine, (n, l)
+                a = dec[mine[0]][5]
+                b = dec[mine[-1] + 1][5] - 1 if mine[-1] + 1 < len(dec) else b
+                dec = [dec[i] for i in mine]
+            close = sorted({a, *([a + 1] if verse[a + 1][1] else []), b - 1, b} if b > a else {a})
+            days[-1]['text'].append(dict(id=id, h=h, nos=[a, b], dec=[[x[0], x[1], x[2], x[3], x[4]] for x in dec], close=close, first=verse[a][0]))
+        else: assert not l or l[0] == '#', (n, l)
+    said = [n for d in days for t in d['text'] if t['id'] for n in range(t['nos'][0], t['nos'][1] + 1)]
+    assert {*said} == {*range(1, 4001)} and len(days) == 21, 'the 4,000 are not all there'
+    used = {n for d in days for t in d['text'] if t['id'] for n in t['close']}
+
+    def stotra_verses(id, n):
+        out = []
+        for v in text_part(id, n)['verses']:
+            if 'lines' in v:     # a text with word meanings
+                out.append([v.get('h', ''), 0, [''.join(f'<p>{x[k]}</p>' for x in v['lines']) for k in ('kn', 'ta', 'en')]])
+                continue
+            if all(v.get('kt') or [0]):
+                T = [re.sub(r'\s*\|+\s*$', '', x) for x in v['e']]
+                rows = [map(colour, v['kt']), joined([tamil(re.sub('[-_]', '', x)).replace('ச்ரீ', 'ஸ்ரீ').replace('ப்ஹாஷிய', 'பாஷ்ய') for x in T]), map(colour, v['et'])]
+            else:                # Sanskrit: in its own letters where the page is in Tamil
+                rows = [[re.sub(r'\|', '।', convert.sanskrit_kannada(x.replace('||', '॥'))) for x in v['pen']], v['o'],
+                        [convert.sanskrit_english(x) for x in v['pen']]]
+            out.append([v.get('h', ''), 0, [''.join(f'<p>{x}</p>' for x in r) for r in rows]])
+        for x in out: x[0] = x[0] and HEADS[x[0]]
+        return out
+
+    return dict(days=days, tan=tan, verse={n: verse[n][:2] + [blocks(verse[n][2])] for n in sorted(used)}, upa=upa,
+                doc={i: d[:-9] for i, d in doc.items()}, name={i: [works[i]['h'], works[i]['kn'], works[i]['en']] for i in prab},
+                begin=dict(vad=stotra_verses(START, 2), ten=stotra_verses(START, 1)),
+                end=dict(vad=stotra_verses('saattrumurai-vad', 1), ten=stotra_verses('saattumurai', 1)))
+
+
+def adhyayana_page(works, prab):
+    """adhyayana.html, with the looks of the parayana page."""
+    p, page = read('tools/site/parayana.html'), read('tools/site/adhyayana.html')
+    style = p[p.index('<style>') + 7:p.index('</style>')]
+    assert page.count('/*STYLE*/') == page.count('/*DATA*/') == 1
+    write('adhyayana.html', page.replace('/*STYLE*/', style).replace('/*DATA*/', f'const A={js(adhyayana(works, prab))};'))
+
+
 def utsava_page():
     """utsava.html with the words and the script changer of the parayana page, so that they are written once."""
     p, page = read('tools/site/parayana.html'), read('tools/site/utsava.html')
@@ -1065,6 +1212,7 @@ def main():
     for f in sorted(glob.glob(OUT + '/texts/**/*.js', recursive=True)):
         texts.update(open(f, 'rb').read())
     prab = prabandham_map(works, order)
+    adhyayana_page(works, prab)
     write('assets/festivals.js', f'const FEST={js(festivals(works, prab))};\nconst SHR={js(shraddham(works))};\nconst UPA={js(rite(works, "upakarma"))};\nconst SAM={js(rite(works, "samidadhanam"))};\nconst HOM={js(rite(works, "homam"))};\nconst DAR={js(rite(works, "darbha"))};\nconst ARA={js(rite(works, "aradhanam"))};\n')
     write('catalog.js', f'const PRAB={js(prab)};\nconst V="{texts.hexdigest()[:8]}";\nconst DOCS={js(DOCS)};\nconst WORKS={js(works)};\nconst COLLECTIONS={js(coll)};\nconst LISTS={js(lists)};\nconst HEADS={js(heads)};\nconst ASHTO={js(ashtottarams(lists["ashtottaram"]["items"]))};\nconst NITYA={js(nitya(works, prab))};\n')
     stamp()
