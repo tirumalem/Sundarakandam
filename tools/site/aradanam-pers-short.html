@@ -7,20 +7,30 @@
 <style>
 /*STYLE*/
 section{scroll-margin-top:8px}h2.pt{margin:36px 0 0;color:var(--gold)}.added{border-left:4px solid var(--gold);padding-left:14px;margin:14px 0}.added>.tag{margin:0 0 4px;font-size:15px;color:var(--soft)}.say p.st+p.st{margin-top:14px}
+section,.v,h3{scroll-margin-top:74px}.typed>span{display:block}.svl{line-height:2.1}.l2{display:block;font-size:.86em;color:var(--soft);margin-bottom:.35em}.v .me,.v .mk{display:none;font-size:16px;line-height:1.55;color:var(--soft);margin:0 0 12px}.say .mk{font-size:16.5px}.on-me .v .me,.on-mk .v .mk{display:block}.no-inst main p:not(.st):not(.me):not(.mk):not(.tag):not(.keep){display:none}.hy{color:var(--soft)}
+.mark{float:right;margin:-6px -10px 0 4px;width:44px;height:44px;font-size:20px;color:var(--soft)}.mark[aria-pressed=true]{color:var(--gold)}
+.tb{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}.tb .in{display:flex;gap:6px;align-items:center;padding-block:7px}.tb select{flex:1;min-height:44px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:0 8px}.tb button{padding:0 9px;font-weight:600;border-radius:9px}
+.qk{display:flex;flex-wrap:wrap;gap:8px;padding-block:14px 0}.qk .pill,dialog .pill{margin:0;background:none}.pill[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#2a0f08;font-weight:600}
+dialog{border:0;border-radius:16px;background:var(--bg);color:var(--ink);width:min(520px,calc(100vw - 24px));max-height:84dvh;padding:0 20px 22px;box-shadow:0 10px 50px #0007}dialog::backdrop{background:#0008}dialog h2{font-size:21px;margin:0;flex:1}.dh{position:sticky;top:0;background:var(--bg);display:flex;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}dialog h3{font-size:16px;margin:18px 0 8px}dialog p{font-size:15.5px;color:var(--soft);margin:8px 0}.seg{display:flex;flex-wrap:wrap;gap:8px}dialog select{min-height:44px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:0 10px}.bm{list-style:none;padding:0}.bm li{display:flex;gap:10px;align-items:center;border-bottom:1px solid var(--line);margin:0}.bm a{flex:1;padding:10px 0;color:inherit!important;text-decoration:none}.bm em{display:block;font-style:normal;font-size:15px;color:var(--soft)}
+@media print{.tb,.qk,.mark,dialog,.nopr,.scr,#svb,#psb,footer{display:none!important}.v{break-inside:avoid}.one main>*{display:none}.one main>.now{display:block}.cpt{font-size:11px!important}.cpt main .st{font-size:14px!important;line-height:1.45;margin:0 0 4px!important}.cpt main .svl{line-height:1.75}.cpt main section{padding:6px 0}.cpt h2{font-size:16px!important;margin:4px 0!important}.cpt h3,.cpt h4,.cpt main p{margin:3px 0!important}.cpt .v .me,.cpt .v .mk,.cpt .l2{font-size:11.5px!important;line-height:1.35}.cpt .added{margin:5px 0;padding-left:8px}}
 </style></head><body>
 <header><div class="in"><div class="top"><a id="back" href="aradanam-pers.html">← Full copy</a><button id="less" aria-label="Smaller text">A−</button><button id="more" aria-label="Larger text">A+</button></div>
 <div class="scr" role="group" aria-label="Script"><button data-s="kn" lang="kn">ಕನ್ನಡ</button><button data-s="sa" lang="sa">देवनागरी</button><button data-s="en" lang="en">English</button></div><button id="svb" hidden></button> <button id="psb" hidden></button>
 <h1 id="ttl">Aradhanam, short version</h1><p class="kn">ಭಗವದಾರಾಧನಂ</p></div></header>
+<nav class="tb" aria-label="Page tools"><div class="in"><select id="goto" aria-label="Go to section"></select><button data-open="marks" aria-label="Bookmarks">★</button><button data-open="disp">Display</button><button data-open="save">Print</button></div></nav>
+<div class="in qk" id="quick" role="group" aria-label="Show or hide"></div>
+<dialog id="show" aria-label="Show"></dialog><dialog id="disp" aria-label="Display"></dialog><dialog id="save" aria-label="Print or save"></dialog><dialog id="marks" aria-label="Bookmarks"></dialog>
 <main class="in">
-<section><p>Taken from the <a href="aradanam-pers.html">full personal copy</a>, with the same words. The last part says what was left out, and what to do on a day with only a few minutes.</p></section>
+<section class="nopr"><p class="keep">Taken from the <a href="aradanam-pers.html">full personal copy</a>, with the same words. The last part says what was left out, and what to do on a day with only a few minutes.</p></section>
 <!--BODY-->
 </main>
-<footer class="in"><p>A short version of a personal copy, for days when time is short. The step marked "Added step" is not in the full copy. For the general form see <a href="utsava.html#aradhanam">Aradhanam at home</a>.</p><p>The mulamantra, the nyasas and the mudras are learnt from one's own acharya.</p></footer>
+<footer class="in"><p>A short version of a personal copy, for days when time is short. The step marked "Added step" is not in the full copy. For the general form see <a href="utsava.html#aradhanam">Aradhanam at home</a>.</p><p>The mulamantra, the nyasas and the mudras are learnt from one's own acharya. The chanting split and the meanings were written for this site; they are not part of the copy. Check them with your acharya.</p></footer>
 <script src="assets/back.js"></script><script src="assets/almanac.js"></script><script src="assets/utsava.js"></script>
 <script>{
 /*SCRIPT*/
 /*SHARED*/
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.s){scr=b.dataset.s;put('sk41.script',scr);script()}else if(b.id==='svb'){svara=!svara;put('ct-svara',svara);script()}else if(b.id==='psb'){pause=!pause;put('ct-pause',pause);script()}else if(b.id==='less')zoom(size-.1);else if(b.id==='more')zoom(size+.1)});
 /*ZOOM*/
+/*PERS*/
 zoom(size);script();if(location.hash.length>1)document.getElementById(location.hash.slice(1))?.scrollIntoView()}
 </script></body></html>

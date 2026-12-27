@@ -18,6 +18,8 @@ Families of text, after the template the current page was made with:
   nl  tools/naalayiram/template.html      tx  shown exactly as typed
 """
 import ast, atexit, base64, contextlib, glob, hashlib, html, io, json, os, re, shutil, sys, tempfile, unicodedata, urllib.parse
+import zlib
+import verses as V
 from collections import Counter
 from difflib import SequenceMatcher
 
@@ -946,8 +948,24 @@ def pers(name):
     text = re.sub(r'#{20,}\n(.*)\n#{20,}', r'\n@part \1\n', text)
     text = re.sub(r'={20,}\n(.*)\n={20,}', r'\n@sec \1\n', text)
     text = re.sub(r'^(\[(?:end of )?added step\])$', r'\n\1\n', text, flags=re.M)
+    entries, seen, bare = V.words(read('data/festivals/aradanam-pers-words.txt')), {}, []
     def verse(lines):
-        return '<div class="say"><p class="st">' + ''.join(f'<span class="sv" style="display:block" data-t="{esc(x)}"></span>' if svara.search(x) else f'<span style="display:block">{re.sub(" (?=[।॥])", chr(160), esc(x))}</span>' for x in lines) + '</p></div>'
+        # a number or the name of a book above the verse is not part of it
+        k = 1 if len(lines) > 1 and re.search(r':$', lines[0]) else 0
+        e, split, mean = V.find(entries, lines[k:]), '', ''
+        if e:
+            if e[2]:
+                split = V.join('\n'.join(lines[k:]), e[2])
+                assert split, f'the split has other letters than the verse: {lines[k:]}'
+                split = f' data-s="{esc(chr(10).join(lines[:k] + [split]))}"'
+            mean = f'<p class="me" lang="en">{esc(e[3])}</p><p class="mk typed" lang="kn">{esc(e[4])}</p>'
+        else:
+            bare.append(' / '.join(lines))
+        # the address of a verse for bookmarks: from its letters, so that it stays when other verses are added
+        at = f'v{zlib.crc32(V.letters("".join(lines)).encode()):08x}'
+        seen[at] = seen.get(at, 0) + 1
+        at += f'-{seen[at]}' if seen[at] > 1 else ''
+        return f'<div class="say v" id="{at}"><p class="st typed"{split}>' + ''.join(f'<span class="sv" style="display:block" data-t="{esc(x)}"></span>' if svara.search(x) else f'<span style="display:block">{re.sub(" (?=[।॥])", chr(160), esc(x))}</span>' for x in lines) + '</p>' + mean + '</div>'
     for block in re.split(r'\n\s*\n', text.strip()):
         lines, run = [x.strip() for x in block.split('\n') if x.strip()], []
         def flush():
@@ -982,6 +1000,7 @@ def pers(name):
                 run.append(x)
         flush()
     out.append('</section>')
+    assert set(bare) <= {'ಓಂ ಓಂ', 'ನಮಃ', 'ನಾರಾಯಣಾಯ'}, ('no meaning for', bare)
     body = re.sub(r'<section>\s*</section>', '', '\n'.join(out))
     if name.endswith('short'):   # its sections are those of the full copy
         body = re.sub(r'section (\d+)', r'<a href="aradanam-pers.html#s\1">section \1</a>', body)
@@ -1004,7 +1023,7 @@ def utsava_page():
         if '<!--BODY-->' in s:
             s = s.replace('<!--BODY-->', pers(name[:-5]))
         for mark, text in (('/*STYLE*/', between('<style>', '</style>')), ('/*SCRIPT*/', f'const SAID={js({"kala": said["kala"]})};\n{code}'),
-                           ('/*SHARED*/', between('/*SHARED*/', '/*END*/')), ('/*ZOOM*/', re.search(r'/\*ZOOM\*/(.*)', page).group(1))):
+                           ('/*PERS*/', read('tools/site/pers.js')), ('/*SHARED*/', between('/*SHARED*/', '/*END*/')), ('/*ZOOM*/', re.search(r'/\*ZOOM\*/(.*)', page).group(1))):
             assert s.count(mark) <= 1, (name, mark)
             s = s.replace(mark, text)
         write(name, s)

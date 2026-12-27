@@ -45,138 +45,213 @@ footer{padding-block:20px 50px;font-size:15.5px;color:var(--soft)}
 @media print{.rail{display:none}.wr{break-inside:avoid;break-after:avoid}header{background:none;color:#000}.top,.scr,#days label,.form,.nop{display:none!important}.vow{background:none;border:1px solid #bbb}section,.vow{break-inside:auto}h2,h3,h4{break-after:avoid}body{font-size:13px}}
 
 section{scroll-margin-top:8px}h2.pt{margin:36px 0 0;color:var(--gold)}.added{border-left:4px solid var(--gold);padding-left:14px;margin:14px 0}.added>.tag{margin:0 0 4px;font-size:15px;color:var(--soft)}.say p.st+p.st{margin-top:14px}
+section,.v,h3{scroll-margin-top:74px}.typed>span{display:block}.svl{line-height:2.1}.l2{display:block;font-size:.86em;color:var(--soft);margin-bottom:.35em}.v .me,.v .mk{display:none;font-size:16px;line-height:1.55;color:var(--soft);margin:0 0 12px}.say .mk{font-size:16.5px}.on-me .v .me,.on-mk .v .mk{display:block}.no-inst main p:not(.st):not(.me):not(.mk):not(.tag):not(.keep){display:none}.hy{color:var(--soft)}
+.mark{float:right;margin:-6px -10px 0 4px;width:44px;height:44px;font-size:20px;color:var(--soft)}.mark[aria-pressed=true]{color:var(--gold)}
+.tb{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}.tb .in{display:flex;gap:6px;align-items:center;padding-block:7px}.tb select{flex:1;min-height:44px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:0 8px}.tb button{padding:0 9px;font-weight:600;border-radius:9px}
+.qk{display:flex;flex-wrap:wrap;gap:8px;padding-block:14px 0}.qk .pill,dialog .pill{margin:0;background:none}.pill[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#2a0f08;font-weight:600}
+dialog{border:0;border-radius:16px;background:var(--bg);color:var(--ink);width:min(520px,calc(100vw - 24px));max-height:84dvh;padding:0 20px 22px;box-shadow:0 10px 50px #0007}dialog::backdrop{background:#0008}dialog h2{font-size:21px;margin:0;flex:1}.dh{position:sticky;top:0;background:var(--bg);display:flex;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}dialog h3{font-size:16px;margin:18px 0 8px}dialog p{font-size:15.5px;color:var(--soft);margin:8px 0}.seg{display:flex;flex-wrap:wrap;gap:8px}dialog select{min-height:44px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:0 10px}.bm{list-style:none;padding:0}.bm li{display:flex;gap:10px;align-items:center;border-bottom:1px solid var(--line);margin:0}.bm a{flex:1;padding:10px 0;color:inherit!important;text-decoration:none}.bm em{display:block;font-style:normal;font-size:15px;color:var(--soft)}
+@media print{.tb,.qk,.mark,dialog,.nopr,.scr,#svb,#psb,footer{display:none!important}.v{break-inside:avoid}.one main>*{display:none}.one main>.now{display:block}.cpt{font-size:11px!important}.cpt main .st{font-size:14px!important;line-height:1.45;margin:0 0 4px!important}.cpt main .svl{line-height:1.75}.cpt main section{padding:6px 0}.cpt h2{font-size:16px!important;margin:4px 0!important}.cpt h3,.cpt h4,.cpt main p{margin:3px 0!important}.cpt .v .me,.cpt .v .mk,.cpt .l2{font-size:11.5px!important;line-height:1.35}.cpt .added{margin:5px 0;padding-left:8px}}
 </style></head><body>
 <header><div class="in"><div class="top"><a id="back" href="aradanam-pers.html">← Full copy</a><button id="less" aria-label="Smaller text">A−</button><button id="more" aria-label="Larger text">A+</button></div>
 <div class="scr" role="group" aria-label="Script"><button data-s="kn" lang="kn">ಕನ್ನಡ</button><button data-s="sa" lang="sa">देवनागरी</button><button data-s="en" lang="en">English</button></div><button id="svb" hidden></button> <button id="psb" hidden></button>
 <h1 id="ttl">Aradhanam, short version</h1><p class="kn">ಭಗವದಾರಾಧನಂ</p></div></header>
+<nav class="tb" aria-label="Page tools"><div class="in"><select id="goto" aria-label="Go to section"></select><button data-open="marks" aria-label="Bookmarks">★</button><button data-open="disp">Display</button><button data-open="save">Print</button></div></nav>
+<div class="in qk" id="quick" role="group" aria-label="Show or hide"></div>
+<dialog id="show" aria-label="Show"></dialog><dialog id="disp" aria-label="Display"></dialog><dialog id="save" aria-label="Print or save"></dialog><dialog id="marks" aria-label="Bookmarks"></dialog>
 <main class="in">
-<section><p>Taken from the <a href="aradanam-pers.html">full personal copy</a>, with the same words. The last part says what was left out, and what to do on a day with only a few minutes.</p></section>
+<section class="nopr"><p class="keep">Taken from the <a href="aradanam-pers.html">full personal copy</a>, with the same words. The last part says what was left out, and what to do on a day with only a few minutes.</p></section>
 <section><details><summary>All steps</summary><ul class="links"><li><a href="#s1"><strong>1. Enter and wake the Lord   ಪ್ರವೇಶಃ, ಸುಪ್ರಭಾತಂ</strong></a></li><li><a href="#s2"><strong>2. The acharyas and surrender   ಗುರುಪರಂಪರಾ, ಶರಣಾಗತಿಃ</strong></a></li><li><a href="#s3"><strong>3. Sankalpam   ಸಂಕಲ್ಪಃ</strong></a></li><li><a href="#s4"><strong>4. Worship in the heart   ಅಂತರ್ಯಾಗಃ</strong></a></li><li><a href="#s5"><strong>5. The water, and welcoming the Lord   ತೀರ್ಥಂ, ಸ್ವಾಗತಂ</strong></a></li><li><a href="#s6"><strong>6. The six seats   ಷಡಾಸನಾನಿ</strong></a></li><li><a href="#s7"><strong>7. Asking pardon   ಅಪರಾಧಕ್ಷಮಾಪಣಂ</strong></a></li><li><a href="#s8"><strong>8. Giving up the fruit, and closing   ತ್ಯಾಗಃ, ಸಮಾಪನಂ</strong></a></li><li><a href="#snotes"><strong>What was left out, and very short days   ಸಂಕ್ಷೇಪಃ</strong></a></li></ul></details></section>
 <section id="s1"><h2>1. Enter and wake the Lord   ಪ್ರವೇಶಃ, ಸುಪ್ರಭಾತಂ</h2>
 <p>Finish sandhyavandanam. Wash the feet and do achamana twice. Keep ready one cup of water with tulasi, a spoon, a plate to receive the water, the bath plate, a dry cloth, sandal, flowers, dhupam, a lamp and the food.</p>
 <h4>Door guards:</h4>
-<div class="say"><p class="st"><span style="display:block">ಚಂಡಾದಿ ದ್ವಾರಪಾಲೇಭ್ಯೋ ನಮಃ</span></p></div>
-<div class="say"><p class="st"><span style="display:block">ಕೂರ್ಮಾದೀನ್ ದಿವ್ಯಲೋಕಂ ತದನು ಮಣಿಮಯಂ ಮಂಟಪಂ ತತ್ರ ಶೇಷಂ</span><span style="display:block">ತಸ್ಮಿನ್ ಧರ್ಮಾದಿಪೀಠಂ ತದುಪರಿ ಕಮಲಂ ಚಾಮರಗ್ರಾಹಿಣೀಶ್ಚ ।</span><span style="display:block">ವಿಷ್ಣುಂ ದೇವೀರ್ವಿಭೂಷಾಯುಧಗಣಮುರಗಂ ಪಾದುಕೇ ವೈನತೇಯಂ</span><span style="display:block">ಸೇನೇಶಂ ದ್ವಾರಪಾಲಾನ್ ಕುಮುದಮುಖಗಣಾನ್ ವಿಷ್ಣುಭಕ್ತಾನ್ ಪ್ರಪದ್ಯೇ ॥</span></p></div>
+<div class="say v" id="v75afca98"><p class="st typed" data-s="ಚಂಡಾದಿ ದ್ವಾರ‑ಪಾಲೇಭ್ಯೋ ನಮಃ"><span style="display:block">ಚಂಡಾದಿ ದ್ವಾರಪಾಲೇಭ್ಯೋ ನಮಃ</span></p><p class="me" lang="en">Salutations to Chanda and the other guards of the door.</p><p class="mk typed" lang="kn">ಚಂಡ ಮೊದಲಾದ ದ್ವಾರಪಾಲಕರಿಗೆ ನಮಸ್ಕಾರ.</p></div>
+<div class="say v" id="v10873e24"><p class="st typed" data-s="ಕೂರ್ಮಾದೀನ್ ದಿವ್ಯ‑ಲೋಕಂ ತದನು ಮಣಿ‑ಮಯಂ ಮಂಟಪಂ ತತ್ರ ಶೇಷಂ
+ತಸ್ಮಿನ್ ಧರ್ಮಾದಿ‑ಪೀಠಂ ತದುಪರಿ ಕಮಲಂ ಚಾಮರ‑ಗ್ರಾಹಿಣೀಶ್ಚ ।
+ವಿಷ್ಣುಂ ದೇವೀರ್‑ವಿಭೂಷಾ‑ಯುಧ‑ಗಣ‑ಮುರಗಂ ಪಾದುಕೇ ವೈನತೇಯಂ
+ಸೇನೇಶಂ ದ್ವಾರ‑ಪಾಲಾನ್ ಕುಮುದ‑ಮುಖ‑ಗಣಾನ್ ವಿಷ್ಣು‑ಭಕ್ತಾನ್ ಪ್ರಪದ್ಯೇ ॥"><span style="display:block">ಕೂರ್ಮಾದೀನ್ ದಿವ್ಯಲೋಕಂ ತದನು ಮಣಿಮಯಂ ಮಂಟಪಂ ತತ್ರ ಶೇಷಂ</span><span style="display:block">ತಸ್ಮಿನ್ ಧರ್ಮಾದಿಪೀಠಂ ತದುಪರಿ ಕಮಲಂ ಚಾಮರಗ್ರಾಹಿಣೀಶ್ಚ ।</span><span style="display:block">ವಿಷ್ಣುಂ ದೇವೀರ್ವಿಭೂಷಾಯುಧಗಣಮುರಗಂ ಪಾದುಕೇ ವೈನತೇಯಂ</span><span style="display:block">ಸೇನೇಶಂ ದ್ವಾರಪಾಲಾನ್ ಕುಮುದಮುಖಗಣಾನ್ ವಿಷ್ಣುಭಕ್ತಾನ್ ಪ್ರಪದ್ಯೇ ॥</span></p><p class="me" lang="en">I take refuge in Kurma and the other supports, the divine world, the jewelled hall in it, Adisesha there, the seat of Dharma and the rest on him, the lotus above it and the ladies who hold the chamaras; in Vishnu, his consorts, ornaments and weapons, the serpent, the sandals and Garuda; in Vishvaksena, the door guards, the hosts led by Kumuda and the devotees of Vishnu.</p><p class="mk typed" lang="kn">ಕೂರ್ಮ ಮೊದಲಾದ ಆಧಾರಗಳು, ದಿವ್ಯಲೋಕ, ರತ್ನಮಯ ಮಂಟಪ, ಅಲ್ಲಿರುವ ಆದಿಶೇಷ, ಅವನ ಮೇಲೆ ಧರ್ಮಾದಿ ಪೀಠ, ಅದರ ಮೇಲಿನ ಕಮಲ, ಚಾಮರ ಹಿಡಿದವರು, ವಿಷ್ಣು, ದೇವಿಯರು, ಆಭರಣಗಳು, ಆಯುಧಗಳು, ಸರ್ಪ, ಪಾದುಕೆಗಳು, ಗರುಡ, ವಿಷ್ವಕ್ಸೇನ, ದ್ವಾರಪಾಲಕರು, ಕುಮುದಾದಿ ಗಣಗಳು ಮತ್ತು ವಿಷ್ಣುಭಕ್ತರನ್ನು ಶರಣು ಹೊಂದುತ್ತೇನೆ.</p></div>
 <p>Enter with the right foot. Clap three times and ring the bell. Say ಓಂ ವೀರ್ಯಾಯಾಸ್ತ್ರಾಯ ಫಟ್ and open the doors. Light the lamp.</p>
-<div class="say"><p class="st"><span style="display:block">ಕೌಸಲ್ಯಾ ಸುಪ್ರಜಾ ರಾಮ ಪೂರ್ವಾಸಂಧ್ಯಾ ಪ್ರವರ್ತತೇ ।</span><span style="display:block">ಉತ್ತಿಷ್ಠ ನರಶಾರ್ದೂಲ ಕರ್ತವ್ಯಂ ದೈವಮಾಹ್ನಿಕಂ ॥</span></p></div>
+<div class="say v" id="v002f7055"><p class="st typed" data-s="ಕೌಸಲ್ಯಾ ಸುಪ್ರಜಾ ರಾಮ ಪೂರ್ವಾ‑ಸಂಧ್ಯಾ ಪ್ರವರ್ತತೇ ।
+ಉತ್ತಿಷ್ಠ ನರ‑ಶಾರ್ದೂಲ ಕರ್ತವ್ಯಂ ದೈವ‑ಮಾಹ್ನಿಕಂ ॥"><span style="display:block">ಕೌಸಲ್ಯಾ ಸುಪ್ರಜಾ ರಾಮ ಪೂರ್ವಾಸಂಧ್ಯಾ ಪ್ರವರ್ತತೇ ।</span><span style="display:block">ಉತ್ತಿಷ್ಠ ನರಶಾರ್ದೂಲ ಕರ್ತವ್ಯಂ ದೈವಮಾಹ್ನಿಕಂ ॥</span></p><p class="me" lang="en">O Rama, worthy son of Kausalya, the eastern twilight of dawn is setting in. Rise, O tiger among men; the sacred daily rites to the gods must be performed.</p><p class="mk typed" lang="kn">ಕೌಸಲ್ಯೆಯ ಸುಪುತ್ರನಾದ ರಾಮನೇ, ಪೂರ್ವ ಸಂಧ್ಯೆಯು ಆರಂಭವಾಗುತ್ತಿದೆ. ನರಶ್ರೇಷ್ಠನೇ, ಏಳು; ದೇವತೆಗಳಿಗೆ ಸಲ್ಲಬೇಕಾದ ದಿನನಿತ್ಯದ ಕರ್ಮಗಳನ್ನು ಮಾಡಬೇಕಾಗಿದೆ.</p></div>
 </section>
 <section id="s2"><h2>2. The acharyas and surrender   ಗುರುಪರಂಪರಾ, ಶರಣಾಗತಿಃ</h2>
 <p>Say the taniyan of your own acharya (<a href="aradanam-pers.html#s4">section 4</a>). Then:</p>
-<div class="say"><p class="st"><span style="display:block">ಅಸ್ಮದ್ದೇಶಿಕಮಸ್ಮದೀಯಪರಮಾಚಾರ್ಯಾನ್ ಅಶೇಷಾನ್ ಗುರೂನ್</span><span style="display:block">ಶ್ರೀಮಲ್ಲಕ್ಷ್ಮಣಯೋಗಿಪುಂಗವಮಹಾಪೂರ್ಣೌ ಮುನಿಂ ಯಾಮುನಂ ।</span><span style="display:block">ರಾಮಂ ಪದ್ಮವಿಲೋಚನಂ ಮುನಿವರಂ ನಾಥಂ ಶಠದ್ವೇಷಿಣಂ</span><span style="display:block">ಸೇನೇಶಂ ಶ್ರಿಯಮಿಂದಿರಾಸಹಚರಂ ನಾರಾಯಣಂ ಸಂಶ್ರಯೇ ॥</span></p></div>
-<div class="say"><p class="st"><span style="display:block">ಲಕ್ಷ್ಮೀನಾಥಸಮಾರಂಭಾಂ ನಾಥಯಾಮುನಮಧ್ಯಮಾಂ ।</span><span style="display:block">ಅಸ್ಮದಾಚಾರ್ಯಪರ್ಯಂತಾಂ ವಂದೇ ಗುರುಪರಂಪರಾಂ ॥</span></p></div>
+<div class="say v" id="vfd313080"><p class="st typed" data-s="ಅಸ್ಮದ್‑ದೇಶಿಕ‑ಮಸ್ಮದೀಯ‑ಪರಮಾ‑ಚಾರ್ಯಾನ್ ಅಶೇಷಾನ್ ಗುರೂನ್
+ಶ್ರೀಮಲ್‑ಲಕ್ಷ್ಮಣ‑ಯೋಗಿ‑ಪುಂಗವ‑ಮಹಾ‑ಪೂರ್ಣೌ ಮುನಿಂ ಯಾಮುನಂ ।
+ರಾಮಂ ಪದ್ಮ‑ವಿಲೋಚನಂ ಮುನಿ‑ವರಂ ನಾಥಂ ಶಠ‑ದ್ವೇಷಿಣಂ
+ಸೇನೇಶಂ ಶ್ರಿಯ‑ಮಿಂದಿರಾ‑ಸಹ‑ಚರಂ ನಾರಾಯಣಂ ಸಂಶ್ರಯೇ ॥"><span style="display:block">ಅಸ್ಮದ್ದೇಶಿಕಮಸ್ಮದೀಯಪರಮಾಚಾರ್ಯಾನ್ ಅಶೇಷಾನ್ ಗುರೂನ್</span><span style="display:block">ಶ್ರೀಮಲ್ಲಕ್ಷ್ಮಣಯೋಗಿಪುಂಗವಮಹಾಪೂರ್ಣೌ ಮುನಿಂ ಯಾಮುನಂ ।</span><span style="display:block">ರಾಮಂ ಪದ್ಮವಿಲೋಚನಂ ಮುನಿವರಂ ನಾಥಂ ಶಠದ್ವೇಷಿಣಂ</span><span style="display:block">ಸೇನೇಶಂ ಶ್ರಿಯಮಿಂದಿರಾಸಹಚರಂ ನಾರಾಯಣಂ ಸಂಶ್ರಯೇ ॥</span></p><p class="me" lang="en">I take refuge in my acharya, his acharyas and all the gurus; in Ramanuja, the best of yogis, and Mahapurna; in Yamuna Muni, Rama Misra, Pundarikaksha, the great sage Nathamuni and Nammalvar; in Vishvaksena, Sri, and Narayana, her companion.</p><p class="mk typed" lang="kn">ನಮ್ಮ ಆಚಾರ್ಯರು, ಅವರ ಪರಮಾಚಾರ್ಯರು, ಎಲ್ಲ ಗುರುಗಳು, ಯೋಗಿಶ್ರೇಷ್ಠರಾದ ರಾಮಾನುಜರು, ಮಹಾಪೂರ್ಣರು, ಯಾಮುನಮುನಿಗಳು, ರಾಮಮಿಶ್ರರು, ಪುಂಡರೀಕಾಕ್ಷರು, ನಾಥಮುನಿಗಳು, ಶಠಕೋಪರು, ವಿಷ್ವಕ್ಸೇನರು, ಶ್ರೀದೇವಿ ಮತ್ತು ಅವಳ ಸಹಚರನಾದ ನಾರಾಯಣನನ್ನು ಆಶ್ರಯಿಸುತ್ತೇನೆ.</p></div>
+<div class="say v" id="v5b9080b3"><p class="st typed" data-s="ಲಕ್ಷ್ಮೀ‑ನಾಥ‑ಸಮಾ‑ರಂಭಾಂ ನಾಥ‑ಯಾಮುನ‑ಮಧ್ಯಮಾಂ ।
+ಅಸ್ಮದಾ‑ಚಾರ್ಯ‑ಪರ್ಯಂತಾಂ ವಂದೇ ಗುರು‑ಪರಂ‑ಪರಾಂ ॥"><span style="display:block">ಲಕ್ಷ್ಮೀನಾಥಸಮಾರಂಭಾಂ ನಾಥಯಾಮುನಮಧ್ಯಮಾಂ ।</span><span style="display:block">ಅಸ್ಮದಾಚಾರ್ಯಪರ್ಯಂತಾಂ ವಂದೇ ಗುರುಪರಂಪರಾಂ ॥</span></p><p class="me" lang="en">I bow to the line of gurus that begins with the Lord of Lakshmi, has Nathamuni and Yamuna in the middle, and comes down to my own acharya.</p><p class="mk typed" lang="kn">ಲಕ್ಷ್ಮೀನಾಥನಿಂದ ಆರಂಭವಾಗಿ, ನಾಥಮುನಿ ಯಾಮುನರನ್ನು ಮಧ್ಯದಲ್ಲಿ ಹೊಂದಿ, ನನ್ನ ಆಚಾರ್ಯರವರೆಗೆ ಬಂದಿರುವ ಗುರುಪರಂಪರೆಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.</p></div>
 <h4>Nyasa Dashakam, first verse (all ten if there is time, <a href="aradanam-pers.html#s5">section 5</a>):</h4>
-<div class="say"><p class="st"><span style="display:block">ಅಹಂ ಮದ್ರಕ್ಷಣಭರೋ ಮದ್ರಕ್ಷಣಫಲಂ ತಥಾ ।</span><span style="display:block">ನ ಮಮ ಶ್ರೀಪತೇರೇವೇತ್ಯಾತ್ಮಾನಂ ನಿಕ್ಷಿಪೇದ್ಬುಧಃ ॥</span></p></div>
+<div class="say v" id="v3deaf630"><p class="st typed" data-s="ಅಹಂ ಮದ್ರಕ್ಷಣ‑ಭರೋ ಮದ್ರಕ್ಷಣ‑ಫಲಂ ತಥಾ ।
+ನ ಮಮ ಶ್ರೀ‑ಪತೇ‑ರೇವೇ‑ತ್ಯಾತ್ಮಾನಂ ನಿಕ್ಷಿ‑ಪೇದ್‑ಬುಧಃ ॥"><span style="display:block">ಅಹಂ ಮದ್ರಕ್ಷಣಭರೋ ಮದ್ರಕ್ಷಣಫಲಂ ತಥಾ ।</span><span style="display:block">ನ ಮಮ ಶ್ರೀಪತೇರೇವೇತ್ಯಾತ್ಮಾನಂ ನಿಕ್ಷಿಪೇದ್ಬುಧಃ ॥</span></p><p class="me" lang="en">&quot;I, the burden of my protection and the fruit of my protection are not mine; they are only the Lord of Sri&#x27;s&quot;: so should a wise person place himself in his care.</p><p class="mk typed" lang="kn">&quot;ನಾನು, ನನ್ನ ರಕ್ಷಣೆಯ ಭಾರ, ನನ್ನ ರಕ್ಷಣೆಯ ಫಲ, ಇವು ನನ್ನವಲ್ಲ; ಶ್ರೀಪತಿಯವೇ&quot; ಎಂದು ತಿಳಿದವನು ತನ್ನನ್ನು ಅವನಲ್ಲಿ ಸಮರ್ಪಿಸಬೇಕು.</p></div>
 </section>
 <section id="s3"><h2>3. Sankalpam   ಸಂಕಲ್ಪಃ</h2>
 <p>Do pranayama once, with the mulamantra 28 times.</p>
 <h4>Sankalpam:</h4>
-<div class="say"><p class="st"><span style="display:block">ಓಂ ತತ್ಸತ್ ಕೃತಂಚ ಕರಿಷ್ಯಾಮಿ ಭಗವನ್ ನಿತ್ಯೇನ ಭಗವತ್ಪ್ರೀತ್ಯರ್ಥೇನ</span><span style="display:block">ಮಹಾವಿಭೂತಿಚಾತುರಾತ್ಮ್ಯಭಗವದ್ವಾಸುದೇವಪಾದಾರವಿಂದಾರ್ಚನೇನ</span><span style="display:block">ಇಜ್ಯಯಾ ಭಗವತಃ ಕರ್ಮಣಾ ಭಗವಂತಂ ಅರ್ಚಯಿಷ್ಯಾಮಿ ॥</span></p></div>
+<div class="say v" id="v3b552830"><p class="st typed" data-s="ಓಂ ತತ್‑ಸತ್ ಕೃತಂಚ ಕರಿಷ್ಯಾಮಿ ಭಗವನ್ ನಿತ್ಯೇನ ಭಗವತ್‑ಪ್ರೀತ್ಯರ್ಥೇನ
+ಮಹಾ‑ವಿಭೂತಿ‑ಚಾತು‑ರಾತ್ಮ್ಯ‑ಭಗವದ್‑ವಾಸುದೇವ‑ಪಾದಾ‑ರವಿಂದಾ‑ರ್ಚನೇನ
+ಇಜ್ಯಯಾ ಭಗವತಃ ಕರ್ಮಣಾ ಭಗವಂತಂ ಅರ್ಚಯಿಷ್ಯಾಮಿ ॥"><span style="display:block">ಓಂ ತತ್ಸತ್ ಕೃತಂಚ ಕರಿಷ್ಯಾಮಿ ಭಗವನ್ ನಿತ್ಯೇನ ಭಗವತ್ಪ್ರೀತ್ಯರ್ಥೇನ</span><span style="display:block">ಮಹಾವಿಭೂತಿಚಾತುರಾತ್ಮ್ಯಭಗವದ್ವಾಸುದೇವಪಾದಾರವಿಂದಾರ್ಚನೇನ</span><span style="display:block">ಇಜ್ಯಯಾ ಭಗವತಃ ಕರ್ಮಣಾ ಭಗವಂತಂ ಅರ್ಚಯಿಷ್ಯಾಮಿ ॥</span></p><p class="me" lang="en">Om tat sat. O Lord, by this daily act done to please you, the worship of the lotus feet of Bhagavan Vasudeva of great glory and fourfold form, by this ijya, the Lord&#x27;s own work, I shall worship the Lord.</p><p class="mk typed" lang="kn">ಓಂ ತತ್ಸತ್. ಭಗವಂತನೇ, ನಿನ್ನ ಪ್ರೀತಿಗಾಗಿ ಮಾಡುವ ಈ ನಿತ್ಯಕರ್ಮದಿಂದ, ಮಹಾವಿಭೂತಿಯೂ ಚತುರ್ವ್ಯೂಹರೂಪನೂ ಆದ ಭಗವಾನ್ ವಾಸುದೇವನ ಪಾದಾರವಿಂದಗಳ ಅರ್ಚನೆಯಾದ, ಭಗವಂತನ ಕರ್ಮವೇ ಆದ ಇಜ್ಯೆಯಿಂದ ಭಗವಂತನನ್ನು ಅರ್ಚಿಸುತ್ತೇನೆ.</p></div>
 <h4>Sattvika tyagam:</h4>
-<div class="say"><p class="st"><span style="display:block">ಭಗವಾನೇವ ಸ್ವನಿಯಾಮ್ಯಸ್ವರೂಪಸ್ಥಿತಿಪ್ರವೃತ್ತಿಸ್ವಶೇಷತೈಕರಸೇನ</span><span style="display:block">ಅನೇನ ಆತ್ಮನಾ ಸ್ವಕೀಯೈಶ್ಚ ದೇಹೇಂದ್ರಿಯಾಂತಃಕರಣೈಃ</span><span style="display:block">ಸ್ವಕೀಯಕಲ್ಯಾಣತಮದ್ರವ್ಯಮಯಾನ್</span><span style="display:block">ಔಪಚಾರಿಕ-ಸಾಂಸ್ಪರ್ಶಿಕ-ಅಭ್ಯವಹಾರಿಕಾದಿ-ಸಮಸ್ತಭೋಗಾನ್</span><span style="display:block">ಅತಿಪ್ರಭೂತಾನ್ ಅತಿಪ್ರಿಯತಮಾನ್ ಅತಿಸಮಗ್ರಾನ್ ಅತ್ಯಂತಭಕ್ತಿಕೃತಾನ್</span><span style="display:block">ಅಖಿಲಪರಿಜನಪರಿಚ್ಛದಾನ್ವಿತಾಯ ಸ್ವಸ್ಮೈ ಸ್ವಪ್ರೀತಯೇ</span><span style="display:block">ಸ್ವಯಮೇವ ಪ್ರತಿಪಾದಯಿತುಂ ಉಪಕ್ರಮತೇ ॥</span></p></div>
+<div class="say v" id="ve398b154"><p class="st typed" data-s="ಭಗವಾನೇವ ಸ್ವ‑ನಿಯಾಮ್ಯ‑ಸ್ವರೂಪ‑ಸ್ಥಿತಿ‑ಪ್ರವೃತ್ತಿ‑ಸ್ವ‑ಶೇಷತೈ‑ಕರಸೇನ
+ಅನೇನ ಆತ್ಮನಾ ಸ್ವಕೀಯೈಶ್ಚ ದೇಹೇಂದ್ರಿ‑ಯಾಂತಃ‑ಕರಣೈಃ
+ಸ್ವಕೀಯ‑ಕಲ್ಯಾಣ‑ತಮ‑ದ್ರವ್ಯ‑ಮಯಾನ್
+ಔಪಚಾರಿಕ-ಸಾಂಸ್ಪರ್ಶಿಕ-ಅಭ್ಯವ‑ಹಾರಿಕಾದಿ-ಸಮಸ್ತ‑ಭೋಗಾನ್
+ಅತಿ‑ಪ್ರಭೂತಾನ್ ಅತಿ‑ಪ್ರಿಯ‑ತಮಾನ್ ಅತಿ‑ಸಮಗ್ರಾನ್ ಅತ್ಯಂತ‑ಭಕ್ತಿ‑ಕೃತಾನ್
+ಅಖಿಲ‑ಪರಿಜನ‑ಪರಿಚ್ಛದಾ‑ನ್ವಿತಾಯ ಸ್ವಸ್ಮೈ ಸ್ವ‑ಪ್ರೀತಯೇ
+ಸ್ವಯ‑ಮೇವ ಪ್ರತಿ‑ಪಾದಯಿತುಂ ಉಪ‑ಕ್ರಮತೇ ॥"><span style="display:block">ಭಗವಾನೇವ ಸ್ವನಿಯಾಮ್ಯಸ್ವರೂಪಸ್ಥಿತಿಪ್ರವೃತ್ತಿಸ್ವಶೇಷತೈಕರಸೇನ</span><span style="display:block">ಅನೇನ ಆತ್ಮನಾ ಸ್ವಕೀಯೈಶ್ಚ ದೇಹೇಂದ್ರಿಯಾಂತಃಕರಣೈಃ</span><span style="display:block">ಸ್ವಕೀಯಕಲ್ಯಾಣತಮದ್ರವ್ಯಮಯಾನ್</span><span style="display:block">ಔಪಚಾರಿಕ-ಸಾಂಸ್ಪರ್ಶಿಕ-ಅಭ್ಯವಹಾರಿಕಾದಿ-ಸಮಸ್ತಭೋಗಾನ್</span><span style="display:block">ಅತಿಪ್ರಭೂತಾನ್ ಅತಿಪ್ರಿಯತಮಾನ್ ಅತಿಸಮಗ್ರಾನ್ ಅತ್ಯಂತಭಕ್ತಿಕೃತಾನ್</span><span style="display:block">ಅಖಿಲಪರಿಜನಪರಿಚ್ಛದಾನ್ವಿತಾಯ ಸ್ವಸ್ಮೈ ಸ್ವಪ್ರೀತಯೇ</span><span style="display:block">ಸ್ವಯಮೇವ ಪ್ರತಿಪಾದಯಿತುಂ ಉಪಕ್ರಮತೇ ॥</span></p><p class="me" lang="en">The Lord himself begins to offer, for his own pleasure, to himself with all his attendants and belongings, all enjoyments: those of service, of touch, of food and the rest, made of his own most auspicious things, abundant, very dear, complete and done with great devotion. He does it through this soul, whose nature, being and acts he directs and whose one joy is to be his, and through his own body, senses and mind.</p><p class="mk typed" lang="kn">ಭಗವಂತನೇ, ತನ್ನ ನಿಯಮನಕ್ಕೆ ಒಳಪಟ್ಟ ಸ್ವರೂಪ, ಸ್ಥಿತಿ, ಪ್ರವೃತ್ತಿಯುಳ್ಳ ಮತ್ತು ತನಗೆ ಶೇಷನಾಗಿರುವುದರಲ್ಲೇ ಆನಂದಿಸುವ ಈ ಆತ್ಮನ ಮೂಲಕ, ತನ್ನವೇ ಆದ ದೇಹ, ಇಂದ್ರಿಯ, ಮನಸ್ಸುಗಳಿಂದ, ತನ್ನ ಕಲ್ಯಾಣತಮ ದ್ರವ್ಯಗಳಿಂದಾದ ಉಪಚಾರ, ಸ್ಪರ್ಶ, ಆಹಾರ ಮೊದಲಾದ ಸಮಸ್ತ ಭೋಗಗಳನ್ನು, ಸಮೃದ್ಧವಾಗಿ, ಅತಿಪ್ರಿಯವಾಗಿ, ಪೂರ್ಣವಾಗಿ, ಅತ್ಯಂತ ಭಕ್ತಿಯಿಂದ, ಸಮಸ್ತ ಪರಿವಾರ ಪರಿಕರಗಳೊಡನಿರುವ ತನಗೆ, ತನ್ನ ಪ್ರೀತಿಗಾಗಿ, ತಾನೇ ಸಮರ್ಪಿಸಲು ಆರಂಭಿಸುತ್ತಾನೆ.</p></div>
 </section>
 <section id="s4"><h2>4. Worship in the heart   ಅಂತರ್ಯಾಗಃ</h2>
 <p>Do not leave this out. Think of the Lord seated on the lotus of the heart, and offer him everything in thought.</p>
-<div class="say"><p class="st"><span style="display:block">ಆರಾಧಯಾಮಿ ಹೃದಿ ಕೇಶವಮಾತ್ಮಗೇಹೇ</span><span style="display:block">ಮಾಯಾಪುರೇ ಹೃದಯಪಂಕಜಸನ್ನಿವಿಷ್ಟಂ ।</span><span style="display:block">ಶ್ರದ್ಧಾನದೀವಿಮಲಚಿತ್ತಜಲಾಭಿಷೇಕೈಃ</span><span style="display:block">ನಿತ್ಯಂ ಸಮಾಧಿಕುಸುಮೈರಪುನರ್ಭವಾಯ ॥</span></p></div>
-<div class="say"><p class="st"><span style="display:block">ಸೌವರ್ಣೇ ಸ್ಥಾಲಿವರ್ಯೇ ಮಣಿಗಣಖಚಿತೇ ಗೋಘೃತಾಕ್ತಾನ್ ಸುಪಕ್ವಾನ್</span><span style="display:block">ಭಕ್ಷ್ಯಾನ್ ಭೋಜ್ಯಾಂಶ್ಚ ಲೇಹ್ಯಾನ್ ಪರಮಮಪಿ ಹವಿಶ್ಚೂಷ್ಯಮನ್ನಂ ನಿಧಾಯ ।</span><span style="display:block">ನಾನಾಶಾಕೈರುಪೇತಂ ಸದಧಿಮಧುಘೃತಂ ಕ್ಷೀರಪಾನೀಯಯುಕ್ತಂ</span><span style="display:block">ತಾಂಬೂಲಂ ಚಾತ್ಮಯಾಗೇ ಪ್ರತಿದಿವಸಮಹಂ ಮಾನಸಂ ಕಲ್ಪಯಾಮಿ ॥</span></p></div>
+<div class="say v" id="v6b5443f5"><p class="st typed" data-s="ಆರಾಧಯಾಮಿ ಹೃದಿ ಕೇಶವ‑ಮಾತ್ಮ‑ಗೇಹೇ
+ಮಾಯಾ‑ಪುರೇ ಹೃದಯ‑ಪಂಕಜ‑ಸನ್ನಿ‑ವಿಷ್ಟಂ ।
+ಶ್ರದ್ಧಾ‑ನದೀ‑ವಿಮಲ‑ಚಿತ್ತ‑ಜಲಾ‑ಭಿಷೇಕೈಃ
+ನಿತ್ಯಂ ಸಮಾಧಿ‑ಕುಸುಮೈ‑ರಪುನರ್‑ಭವಾಯ ॥"><span style="display:block">ಆರಾಧಯಾಮಿ ಹೃದಿ ಕೇಶವಮಾತ್ಮಗೇಹೇ</span><span style="display:block">ಮಾಯಾಪುರೇ ಹೃದಯಪಂಕಜಸನ್ನಿವಿಷ್ಟಂ ।</span><span style="display:block">ಶ್ರದ್ಧಾನದೀವಿಮಲಚಿತ್ತಜಲಾಭಿಷೇಕೈಃ</span><span style="display:block">ನಿತ್ಯಂ ಸಮಾಧಿಕುಸುಮೈರಪುನರ್ಭವಾಯ ॥</span></p><p class="me" lang="en">I worship Kesava in my heart, the home of the self in this body, the city of maya, where he sits on the lotus of the heart. I bathe him always with the water of a pure mind from the river of faith, and offer the flowers of deep meditation, so that I am not born again.</p><p class="mk typed" lang="kn">ಮಾಯಾಪುರವಾದ ಈ ದೇಹದಲ್ಲಿ, ಆತ್ಮನ ಮನೆಯಾದ ಹೃದಯಕಮಲದಲ್ಲಿ ಕುಳಿತಿರುವ ಕೇಶವನನ್ನು ಆರಾಧಿಸುತ್ತೇನೆ. ಶ್ರದ್ಧೆಯೆಂಬ ನದಿಯ ನಿರ್ಮಲ ಚಿತ್ತವೆಂಬ ನೀರಿನ ಅಭಿಷೇಕದಿಂದ, ಸಮಾಧಿಯೆಂಬ ಹೂಗಳಿಂದ, ಪುನರ್ಜನ್ಮವಿಲ್ಲದಿರಲು ನಿತ್ಯವೂ ಪೂಜಿಸುತ್ತೇನೆ.</p></div>
+<div class="say v" id="v864966d5"><p class="st typed" data-s="ಸೌವರ್ಣೇ ಸ್ಥಾಲಿ‑ವರ್ಯೇ ಮಣಿ‑ಗಣ‑ಖಚಿತೇ ಗೋ‑ಘೃತಾ‑ಕ್ತಾನ್ ಸು‑ಪಕ್ವಾನ್
+ಭಕ್ಷ್ಯಾನ್ ಭೋಜ್ಯಾಂಶ್ಚ ಲೇಹ್ಯಾನ್ ಪರಮ‑ಮಪಿ ಹವಿಶ್‑ಚೂಷ್ಯ‑ಮನ್ನಂ ನಿಧಾಯ ।
+ನಾನಾ‑ಶಾಕೈ‑ರುಪೇತಂ ಸದಧಿ‑ಮಧು‑ಘೃತಂ ಕ್ಷೀರ‑ಪಾನೀಯ‑ಯುಕ್ತಂ
+ತಾಂಬೂಲಂ ಚಾತ್ಮ‑ಯಾಗೇ ಪ್ರತಿ‑ದಿವಸ‑ಮಹಂ ಮಾನಸಂ ಕಲ್ಪಯಾಮಿ ॥"><span style="display:block">ಸೌವರ್ಣೇ ಸ್ಥಾಲಿವರ್ಯೇ ಮಣಿಗಣಖಚಿತೇ ಗೋಘೃತಾಕ್ತಾನ್ ಸುಪಕ್ವಾನ್</span><span style="display:block">ಭಕ್ಷ್ಯಾನ್ ಭೋಜ್ಯಾಂಶ್ಚ ಲೇಹ್ಯಾನ್ ಪರಮಮಪಿ ಹವಿಶ್ಚೂಷ್ಯಮನ್ನಂ ನಿಧಾಯ ।</span><span style="display:block">ನಾನಾಶಾಕೈರುಪೇತಂ ಸದಧಿಮಧುಘೃತಂ ಕ್ಷೀರಪಾನೀಯಯುಕ್ತಂ</span><span style="display:block">ತಾಂಬೂಲಂ ಚಾತ್ಮಯಾಗೇ ಪ್ರತಿದಿವಸಮಹಂ ಮಾನಸಂ ಕಲ್ಪಯಾಮಿ ॥</span></p><p class="me" lang="en">On a fine golden plate set with gems I place well-cooked food with cow&#x27;s ghee: things to chew, to eat, to lick and to suck, and the best havis, with many vegetables, curds, honey, ghee, milk and water, and tambulam. In this worship within, I offer it each day in thought.</p><p class="mk typed" lang="kn">ರತ್ನಖಚಿತವಾದ ಶ್ರೇಷ್ಠ ಚಿನ್ನದ ತಟ್ಟೆಯಲ್ಲಿ, ಹಸುವಿನ ತುಪ್ಪದಿಂದ ಚೆನ್ನಾಗಿ ಬೇಯಿಸಿದ ಭಕ್ಷ್ಯ, ಭೋಜ್ಯ, ಲೇಹ್ಯ, ಚೂಷ್ಯ, ಶ್ರೇಷ್ಠ ಹವಿಸ್ಸು ಮತ್ತು ಅನ್ನವನ್ನಿಟ್ಟು, ನಾನಾ ಶಾಕಗಳು, ಮೊಸರು, ಜೇನು, ತುಪ್ಪ, ಹಾಲು, ಪಾನೀಯ ಮತ್ತು ತಾಂಬೂಲವನ್ನು ಅಂತರ್ಯಾಗದಲ್ಲಿ ಪ್ರತಿದಿನ ಮನಸ್ಸಿನಿಂದ ಸಮರ್ಪಿಸುತ್ತೇನೆ.</p></div>
 <h4>Then ask leave to begin the worship outside:</h4>
-<div class="say"><p class="st"><span style="display:block">ಭಗವನ್ ಪುಂಡರೀಕಾಕ್ಷ ಹೃದ್ಯಾಗಂ ತು ಮಯಾ ಕೃತಂ ।</span><span style="display:block">ಆತ್ಮಸಾತ್ಕುರು ದೇವೇಶ ಬಾಹ್ಯೈಸ್ತ್ವಾಂ ಸಮ್ಯಗರ್ಚಯೇ ॥</span><span style="display:block">ವಿಭೋ ಸಕಲಲೋಕೇಶ ಪ್ರಣತಾರ್ತಿಹರಾಚ್ಯುತ ।</span><span style="display:block">ತ್ವಾಂ ಭಕ್ತ್ಯಾ ಪೂಜಯಾಮ್ಯದ್ಯ ಭೋಗೈರರ್ಘ್ಯಾದಿಭಿಃ ಕ್ರಮಾತ್ ॥</span></p></div>
+<div class="say v" id="v72c488e0"><p class="st typed" data-s="ಭಗವನ್ ಪುಂಡರೀ‑ಕಾಕ್ಷ ಹೃದ್ಯಾಗಂ ತು ಮಯಾ ಕೃತಂ ।
+ಆತ್ಮ‑ಸಾತ್ಕುರು ದೇವೇಶ ಬಾಹ್ಯೈಸ್‑ತ್ವಾಂ ಸಮ್ಯ‑ಗರ್ಚಯೇ ॥
+ವಿಭೋ ಸಕಲ‑ಲೋಕೇಶ ಪ್ರಣ‑ತಾರ್ತಿ‑ಹರಾ‑ಚ್ಯುತ ।
+ತ್ವಾಂ ಭಕ್ತ್ಯಾ ಪೂಜಯಾ‑ಮ್ಯದ್ಯ ಭೋಗೈ‑ರರ್ಘ್ಯಾ‑ದಿಭಿಃ ಕ್ರಮಾತ್ ॥"><span style="display:block">ಭಗವನ್ ಪುಂಡರೀಕಾಕ್ಷ ಹೃದ್ಯಾಗಂ ತು ಮಯಾ ಕೃತಂ ।</span><span style="display:block">ಆತ್ಮಸಾತ್ಕುರು ದೇವೇಶ ಬಾಹ್ಯೈಸ್ತ್ವಾಂ ಸಮ್ಯಗರ್ಚಯೇ ॥</span><span style="display:block">ವಿಭೋ ಸಕಲಲೋಕೇಶ ಪ್ರಣತಾರ್ತಿಹರಾಚ್ಯುತ ।</span><span style="display:block">ತ್ವಾಂ ಭಕ್ತ್ಯಾ ಪೂಜಯಾಮ್ಯದ್ಯ ಭೋಗೈರರ್ಘ್ಯಾದಿಭಿಃ ಕ್ರಮಾತ್ ॥</span></p><p class="me" lang="en">O lotus-eyed Lord, I have done the worship in the heart; accept it as yours. O Lord of the gods, I would now worship you well with outward things. O all-pervading Lord of all the worlds, Achyuta, who removes the pain of those who bow, I worship you today with devotion, with arghyam and the other offerings in their order.</p><p class="mk typed" lang="kn">ಪುಂಡರೀಕಾಕ್ಷನೇ, ಹೃದಯದ ಯಾಗವನ್ನು ಮಾಡಿದ್ದೇನೆ; ಅದನ್ನು ನಿನ್ನದಾಗಿ ಸ್ವೀಕರಿಸು. ದೇವೇಶನೇ, ಈಗ ಹೊರಗಿನ ದ್ರವ್ಯಗಳಿಂದ ನಿನ್ನನ್ನು ಚೆನ್ನಾಗಿ ಅರ್ಚಿಸುತ್ತೇನೆ. ಸಕಲ ಲೋಕೇಶನೇ, ನಮಿಸಿದವರ ಸಂಕಟ ಕಳೆಯುವ ಅಚ್ಯುತನೇ, ಇಂದು ಅರ್ಘ್ಯ ಮೊದಲಾದ ಭೋಗಗಳಿಂದ ಕ್ರಮವಾಗಿ ಭಕ್ತಿಯಿಂದ ಪೂಜಿಸುತ್ತೇನೆ.</p></div>
 </section>
 <section id="s5"><h2>5. The water, and welcoming the Lord   ತೀರ್ಥಂ, ಸ್ವಾಗತಂ</h2>
 <p>Use one cup for all the offerings, and the plate to receive the water. Say the mulamantra 7 times over the cup. Then:</p>
 <div class="added"><p class="tag">Added step</p>
 <h4>For the one cup:</h4>
-<div class="say"><p class="st"><span style="display:block">ಓಂ ನಮೋ ಭಗವತೇ ದಿವ್ಯಂ ತೋಯಂ ಪರಿಕಲ್ಪಯಾಮಿ ॥</span></p></div>
+<div class="say v" id="v215a6d7e"><p class="st typed" data-s="ಓಂ ನಮೋ ಭಗವತೇ ದಿವ್ಯಂ ತೋಯಂ ಪರಿ‑ಕಲ್ಪಯಾಮಿ ॥"><span style="display:block">ಓಂ ನಮೋ ಭಗವತೇ ದಿವ್ಯಂ ತೋಯಂ ಪರಿಕಲ್ಪಯಾಮಿ ॥</span></p><p class="me" lang="en">Om, salutation to the Lord: I prepare the divine water.</p><p class="mk typed" lang="kn">ಓಂ ಭಗವಂತನಿಗೆ ನಮಸ್ಕಾರ: ದಿವ್ಯವಾದ ತೀರ್ಥವನ್ನು ಸಿದ್ಧಪಡಿಸುತ್ತೇನೆ.</p></div>
 </div>
 <p>Sprinkle a little on the place, the things for worship and yourself. Welcome the Lord:</p>
-<div class="say"><p class="st"><span style="display:block">ಓಂ ಶ್ರೀಮತೇ ನಾರಾಯಣಾಯ ನಮಃ</span><span style="display:block">ಭಗವನ್ ಸಮಾರಾಧನಾಭಿಮುಖೋ ಭವ ॥</span></p></div>
-<div class="say"><p class="st"><span style="display:block">ಸಾನ್ನಿಧ್ಯಂ ಕುರು ದೇವೇಶ ಸರ್ವದಾ ಸರ್ವಕಾಮದ ।</span><span style="display:block">ದ್ರವ್ಯಮಂತ್ರಕ್ರಿಯಾಭಕ್ತಿಶ್ರದ್ಧಾಹಾನಿಂ ಸಹ ಪ್ರಭೋ ॥</span></p></div>
+<div class="say v" id="v2c0b5c60"><p class="st typed" data-s="ಓಂ ಶ್ರೀಮತೇ ನಾರಾಯಣಾಯ ನಮಃ
+ಭಗವನ್ ಸಮಾ‑ರಾಧನಾ‑ಭಿಮುಖೋ ಭವ ॥"><span style="display:block">ಓಂ ಶ್ರೀಮತೇ ನಾರಾಯಣಾಯ ನಮಃ</span><span style="display:block">ಭಗವನ್ ಸಮಾರಾಧನಾಭಿಮುಖೋ ಭವ ॥</span></p><p class="me" lang="en">Salutation to Narayana, who is with Sri. O Lord, turn towards this worship.</p><p class="mk typed" lang="kn">ಶ್ರೀಸಹಿತನಾದ ನಾರಾಯಣನಿಗೆ ನಮಸ್ಕಾರ. ಭಗವಂತನೇ, ಈ ಆರಾಧನೆಗೆ ಅಭಿಮುಖನಾಗು.</p></div>
+<div class="say v" id="v8fc15815"><p class="st typed" data-s="ಸಾನ್ನಿಧ್ಯಂ ಕುರು ದೇವೇಶ ಸರ್ವದಾ ಸರ್ವ‑ಕಾಮದ ।
+ದ್ರವ್ಯ‑ಮಂತ್ರ‑ಕ್ರಿಯಾ‑ಭಕ್ತಿ‑ಶ್ರದ್ಧಾ‑ಹಾನಿಂ ಸಹ ಪ್ರಭೋ ॥"><span style="display:block">ಸಾನ್ನಿಧ್ಯಂ ಕುರು ದೇವೇಶ ಸರ್ವದಾ ಸರ್ವಕಾಮದ ।</span><span style="display:block">ದ್ರವ್ಯಮಂತ್ರಕ್ರಿಯಾಭಕ್ತಿಶ್ರದ್ಧಾಹಾನಿಂ ಸಹ ಪ್ರಭೋ ॥</span></p><p class="me" lang="en">Be present always, O Lord of the gods, who give all that is wished. O Master, bear with what is lacking in the things, the mantras, the acts, the devotion and the faith.</p><p class="mk typed" lang="kn">ದೇವೇಶನೇ, ಸರ್ವ ಇಷ್ಟಗಳನ್ನು ಕೊಡುವವನೇ, ಸದಾ ಸಾನ್ನಿಧ್ಯ ನೀಡು. ದ್ರವ್ಯ, ಮಂತ್ರ, ಕ್ರಿಯೆ, ಭಕ್ತಿ, ಶ್ರದ್ಧೆಗಳಲ್ಲಿನ ಕೊರತೆಯನ್ನು ಸಹಿಸಿಕೋ, ಪ್ರಭುವೇ.</p></div>
 </section>
 <section id="s6"><h2>6. The six seats   ಷಡಾಸನಾನಿ</h2>
 <p>At each seat offer these from the cup, with the bell, and pour them into the plate:</p>
 <h4>Arghyam, once:</h4>
-<div class="say"><p class="st"><span style="display:block">ಭಗವನ್ ಮತ್ಪೂಜಾಂ ಗೃಹ್ಣೀಷ್ವ ।</span><span style="display:block">ಓಂ ನಮೋ ನಾರಾಯಣಾಯ ಅರ್ಘ್ಯಂ ಸಮರ್ಪಯಾಮಿ ॥</span></p></div>
+<div class="say v" id="v4c6befbe"><p class="st typed" data-s="ಭಗವನ್ ಮತ್‑ಪೂಜಾಂ ಗೃಹ್ಣೀಷ್ವ ।
+ಓಂ ನಮೋ ನಾರಾಯಣಾಯ ಅರ್ಘ್ಯಂ ಸಮರ್ಪಯಾಮಿ ॥"><span style="display:block">ಭಗವನ್ ಮತ್ಪೂಜಾಂ ಗೃಹ್ಣೀಷ್ವ ।</span><span style="display:block">ಓಂ ನಮೋ ನಾರಾಯಣಾಯ ಅರ್ಘ್ಯಂ ಸಮರ್ಪಯಾಮಿ ॥</span></p><p class="me" lang="en">O Lord, accept my worship. Om, salutation to Narayana: I offer water for the hands.</p><p class="mk typed" lang="kn">ಭಗವಂತನೇ, ನನ್ನ ಪೂಜೆಯನ್ನು ಸ್ವೀಕರಿಸು. ಓಂ ನಾರಾಯಣನಿಗೆ ನಮಸ್ಕಾರ: ಅರ್ಘ್ಯವನ್ನು ಸಮರ್ಪಿಸುತ್ತೇನೆ.</p></div>
 <h4>Padyam, twice:</h4>
-<div class="say"><p class="st"><span style="display:block">ಭಗವನ್ನಿದಂ ಪಾದ್ಯಂ ಪ್ರತಿಗೃಹ್ಣೀಷ್ವ ॥</span></p></div>
+<div class="say v" id="v15ca990c"><p class="st typed" data-s="ಭಗವನ್‑ನಿದಂ ಪಾದ್ಯಂ ಪ್ರತಿ‑ಗೃಹ್ಣೀಷ್ವ ॥"><span style="display:block">ಭಗವನ್ನಿದಂ ಪಾದ್ಯಂ ಪ್ರತಿಗೃಹ್ಣೀಷ್ವ ॥</span></p><p class="me" lang="en">O Lord, accept this water for the feet.</p><p class="mk typed" lang="kn">ಭಗವಂತನೇ, ಈ ಪಾದ್ಯವನ್ನು ಸ್ವೀಕರಿಸು.</p></div>
 <h4>Achamaniyam, three times:</h4>
-<div class="say"><p class="st"><span style="display:block">ಆಚಮನೀಯಂ ಪ್ರತಿಗೃಹ್ಣೀಷ್ವ ॥</span></p></div>
+<div class="say v" id="v6c4b6d87"><p class="st typed" data-s="ಆಚಮನೀಯಂ ಪ್ರತಿ‑ಗೃಹ್ಣೀಷ್ವ ॥"><span style="display:block">ಆಚಮನೀಯಂ ಪ್ರತಿಗೃಹ್ಣೀಷ್ವ ॥</span></p><p class="me" lang="en">Accept this water for sipping.</p><p class="mk typed" lang="kn">ಈ ಆಚಮನೀಯವನ್ನು ಸ್ವೀಕರಿಸು.</p></div>
 <h3>First seat: Mantrasanam: ಮಂತ್ರಾಸನಂ</h3>
 <p>Say ಮಂತ್ರಾಸನಾಯ ನಮಃ. Offer tulasi and flowers at his feet, and then the arghyam, padyam and achamaniyam above.</p>
 <h3>Second seat: Snanasanam: ಸ್ನಾನಾಸನಂ</h3>
-<div class="say"><p class="st"><span style="display:block">ಸ್ನಾನಾಸನಂ ಸಮರ್ಪಯಾಮಿ । ಸ್ನಾನಪೀಠಂ ಸಮರ್ಪಯಾಮಿ ॥</span></p></div>
+<div class="say v" id="ve0481eec"><p class="st typed" data-s="ಸ್ನಾನಾ‑ಸನಂ ಸಮರ್ಪಯಾಮಿ । ಸ್ನಾನ‑ಪೀಠಂ ಸಮರ್ಪಯಾಮಿ ॥"><span style="display:block">ಸ್ನಾನಾಸನಂ ಸಮರ್ಪಯಾಮಿ । ಸ್ನಾನಪೀಠಂ ಸಮರ್ಪಯಾಮಿ ॥</span></p><p class="me" lang="en">I offer the seat for the bath. I offer the bath stool.</p><p class="mk typed" lang="kn">ಸ್ನಾನಾಸನವನ್ನು ಸಮರ್ಪಿಸುತ್ತೇನೆ. ಸ್ನಾನಪೀಠವನ್ನು ಸಮರ್ಪಿಸುತ್ತೇನೆ.</p></div>
 <p>Move Perumal to the bath plate. Offer the three. Bathe him with the Purusha Suktam (<a href="aradanam-pers.html#s13">section 13</a>), or with the mulamantra 28 times. Dry him and take him back to his place.</p>
 <h3>Third seat: Alankarasanam: ಅಲಂಕಾರಾಸನಂ</h3>
 <h4>Offer in thought, with a spoon of water:</h4>
-<div class="say"><p class="st"><span style="display:block">ಓಂ ನಮೋ ನಾರಾಯಣಾಯ ಅಲಂಕಾರಾಸನಂ ಸಮರ್ಪಯಾಮಿ</span><span style="display:block">ಪಾದುಕಾಂ ಸಮರ್ಪಯಾಮಿ, ವಸ್ತ್ರಾಣಿ ಸಮರ್ಪಯಾಮಿ,</span><span style="display:block">ನಾನಾವಿಧ ಆಭರಣಾನಿ ಸಮರ್ಪಯಾಮಿ, ರತ್ನಸಿಂಹಾಸನಂ ಸಮರ್ಪಯಾಮಿ,</span><span style="display:block">ಊರ್ಧ್ವಪುಂಡ್ರಂ ಸಮರ್ಪಯಾಮಿ,</span><span style="display:block">ಛತ್ರಂ ಚಾಮರಂ ವ್ಯಜನಂ ಲಾಂಛನಂ ದರ್ಪಣಂ ತಾಂಬೂಲಾನಿ ಸಮರ್ಪಯಾಮಿ</span></p></div>
+<div class="say v" id="v6718474c"><p class="st typed" data-s="ಓಂ ನಮೋ ನಾರಾಯಣಾಯ ಅಲಂ‑ಕಾರಾ‑ಸನಂ ಸಮರ್ಪಯಾಮಿ
+ಪಾದುಕಾಂ ಸಮರ್ಪಯಾಮಿ, ವಸ್ತ್ರಾಣಿ ಸಮರ್ಪಯಾಮಿ,
+ನಾನಾ‑ವಿಧ ಆಭರಣಾನಿ ಸಮರ್ಪಯಾಮಿ, ರತ್ನ‑ಸಿಂಹಾ‑ಸನಂ ಸಮರ್ಪಯಾಮಿ,
+ಊರ್ಧ್ವ‑ಪುಂಡ್ರಂ ಸಮರ್ಪಯಾಮಿ,
+ಛತ್ರಂ ಚಾಮರಂ ವ್ಯಜನಂ ಲಾಂಛನಂ ದರ್ಪಣಂ ತಾಂಬೂಲಾನಿ ಸಮರ್ಪಯಾಮಿ"><span style="display:block">ಓಂ ನಮೋ ನಾರಾಯಣಾಯ ಅಲಂಕಾರಾಸನಂ ಸಮರ್ಪಯಾಮಿ</span><span style="display:block">ಪಾದುಕಾಂ ಸಮರ್ಪಯಾಮಿ, ವಸ್ತ್ರಾಣಿ ಸಮರ್ಪಯಾಮಿ,</span><span style="display:block">ನಾನಾವಿಧ ಆಭರಣಾನಿ ಸಮರ್ಪಯಾಮಿ, ರತ್ನಸಿಂಹಾಸನಂ ಸಮರ್ಪಯಾಮಿ,</span><span style="display:block">ಊರ್ಧ್ವಪುಂಡ್ರಂ ಸಮರ್ಪಯಾಮಿ,</span><span style="display:block">ಛತ್ರಂ ಚಾಮರಂ ವ್ಯಜನಂ ಲಾಂಛನಂ ದರ್ಪಣಂ ತಾಂಬೂಲಾನಿ ಸಮರ್ಪಯಾಮಿ</span></p><p class="me" lang="en">Om, salutation to Narayana. I offer the seat of adornment, sandals, clothes, ornaments of many kinds, a throne of gems, the urdhvapundra, and an umbrella, chamara, fan, emblem, mirror and tambulam.</p><p class="mk typed" lang="kn">ಓಂ ನಾರಾಯಣನಿಗೆ ನಮಸ್ಕಾರ. ಅಲಂಕಾರಾಸನ, ಪಾದುಕೆ, ವಸ್ತ್ರಗಳು, ನಾನಾವಿಧ ಆಭರಣಗಳು, ರತ್ನಸಿಂಹಾಸನ, ಊರ್ಧ್ವಪುಂಡ್ರ, ಛತ್ರ, ಚಾಮರ, ಬೀಸಣಿಗೆ, ಲಾಂಛನ, ಕನ್ನಡಿ ಮತ್ತು ತಾಂಬೂಲವನ್ನು ಸಮರ್ಪಿಸುತ್ತೇನೆ.</p></div>
 <p>Offer the three. Then the sandal, dhupam and lamp:</p>
 <h4>Sandal:</h4>
-<div class="say"><p class="st"><span class="sv" style="display:block" data-t="ಗಂ॒ಧ॒ದ್ವಾ॒ರಾಂ ದು॑ರಾಧ॒ರ್ಷಾಂ॒ ನಿ॒ತ್ಯಪು॑ಷ್ಟಾಂ ಕರೀ॒ಷಿಣೀಂ᳚ ।"></span><span class="sv" style="display:block" data-t="ಈ॒ಶ್ವರೀಗ್ಂ॑ ಸರ್ವ॑ಭೂತಾ॒ನಾಂ॒ ತಾಮಿ॒ಹೋಪ॑ಹ್ವಯೇ॒ ಶ್ರಿಯಂ ॥"></span></p></div>
+<div class="say v" id="v0c717993"><p class="st typed"><span class="sv" style="display:block" data-t="ಗಂ॒ಧ॒ದ್ವಾ॒ರಾಂ ದು॑ರಾಧ॒ರ್ಷಾಂ॒ ನಿ॒ತ್ಯಪು॑ಷ್ಟಾಂ ಕರೀ॒ಷಿಣೀಂ᳚ ।"></span><span class="sv" style="display:block" data-t="ಈ॒ಶ್ವರೀಗ್ಂ॑ ಸರ್ವ॑ಭೂತಾ॒ನಾಂ॒ ತಾಮಿ॒ಹೋಪ॑ಹ್ವಯೇ॒ ಶ್ರಿಯಂ ॥"></span></p><p class="me" lang="en">I call here Sri, the Lady of all beings, who is known by fragrance, whom none can overcome, who is ever full and rich in cattle. (Said with the sandal.)</p><p class="mk typed" lang="kn">ಸುಗಂಧದಿಂದ ತಿಳಿಯಲ್ಪಡುವ, ಯಾರೂ ಜಯಿಸಲಾಗದ, ಸದಾ ಸಮೃದ್ಧಳಾದ, ಗೋಸಂಪತ್ತುಳ್ಳ, ಸರ್ವಭೂತಗಳ ಒಡತಿಯಾದ ಶ್ರೀದೇವಿಯನ್ನು ಇಲ್ಲಿಗೆ ಆಹ್ವಾನಿಸುತ್ತೇನೆ. (ಗಂಧದೊಡನೆ ಹೇಳುವುದು.)</p></div>
 <h4>Dhupam, with the bell:</h4>
-<div class="say"><p class="st"><span class="sv" style="display:block" data-t="ಧೂರ॑ಸಿ॒ ಧೂರ್ವ॒ ಧೂರ್ವಂ॑ತಂ॒ ಧೂರ್ವ॒ ತಂ ಯೋ॑ಽಸ್ಮಾನ್ಧೂರ್ವ॑ತಿ॒"></span><span class="sv" style="display:block" data-t="ತಂ ಧೂ॑ರ್ವ॒ ಯಂ ವ॒ಯಂ ಧೂರ್ವಾ॑ಮ॒ಸ್ತ್ವಂ ದೇ॒ವಾನಾ॑ಮಸಿ ॥"></span></p></div>
+<div class="say v" id="v0a8061f0"><p class="st typed"><span class="sv" style="display:block" data-t="ಧೂರ॑ಸಿ॒ ಧೂರ್ವ॒ ಧೂರ್ವಂ॑ತಂ॒ ಧೂರ್ವ॒ ತಂ ಯೋ॑ಽಸ್ಮಾನ್ಧೂರ್ವ॑ತಿ॒"></span><span class="sv" style="display:block" data-t="ತಂ ಧೂ॑ರ್ವ॒ ಯಂ ವ॒ಯಂ ಧೂರ್ವಾ॑ಮ॒ಸ್ತ್ವಂ ದೇ॒ವಾನಾ॑ಮಸಿ ॥"></span></p><p class="me" lang="en">You are the one that harms; harm him who harms us, and harm him whom we would harm. You belong to the gods. (Said with the dhupam.)</p><p class="mk typed" lang="kn">ನೀನು ಹಿಂಸಕರನ್ನು ಹಿಂಸಿಸುವ ಶಕ್ತಿ; ನಮ್ಮನ್ನು ಹಿಂಸಿಸುವವನನ್ನು ಹಿಂಸಿಸು, ನಾವು ಯಾರನ್ನು ಹಿಂಸಿಸಬಯಸುವೆವೋ ಅವನನ್ನು ಹಿಂಸಿಸು. ನೀನು ದೇವತೆಗಳಿಗೆ ಸೇರಿದವನು. (ಧೂಪದೊಡನೆ ಹೇಳುವುದು.)</p></div>
 <h4>Lamp, with the bell:</h4>
-<div class="say"><p class="st"><span class="sv" style="display:block" data-t="ಉದ್ದೀ॑ಪ್ಯಸ್ವ ಜಾತವೇದೋಽಪ॒ಘ್ನನ್ನಿರೃ॑ತಿಂ॒ ಮಮ॑ ।"></span><span class="sv" style="display:block" data-t="ಪ॒ಶೂಗ್ಂಶ್ಚ॒ ಮಹ್ಯ॒ಮಾವ॑ಹ॒ ಜೀವ॑ನಂ ಚ॒ ದಿಶೋ॑ ದಶ ॥"></span></p></div>
+<div class="say v" id="v536d8fdb"><p class="st typed"><span class="sv" style="display:block" data-t="ಉದ್ದೀ॑ಪ್ಯಸ್ವ ಜಾತವೇದೋಽಪ॒ಘ್ನನ್ನಿರೃ॑ತಿಂ॒ ಮಮ॑ ।"></span><span class="sv" style="display:block" data-t="ಪ॒ಶೂಗ್ಂಶ್ಚ॒ ಮಹ್ಯ॒ಮಾವ॑ಹ॒ ಜೀವ॑ನಂ ಚ॒ ದಿಶೋ॑ ದಶ ॥"></span></p><p class="me" lang="en">Blaze up, O Jatavedas, driving my misfortune away. Bring me cattle and livelihood, and give me the ten directions. (Said with the lamp.)</p><p class="mk typed" lang="kn">ಜಾತವೇದನೇ, ನನ್ನ ದುರದೃಷ್ಟವನ್ನು ಓಡಿಸುತ್ತಾ ಪ್ರಜ್ವಲಿಸು. ನನಗೆ ಪಶುಸಂಪತ್ತನ್ನೂ ಜೀವನವನ್ನೂ ಹತ್ತು ದಿಕ್ಕುಗಳನ್ನೂ ತಂದುಕೊಡು. (ದೀಪದೊಡನೆ ಹೇಳುವುದು.)</p></div>
 <h3>Archana, with tulasi or flowers: ಅರ್ಚನೆ</h3>
-<div class="say"><p class="st"><span style="display:block">ಓಂ ಕೇಶವಾಯ ನಮಃ</span><span style="display:block">ಓಂ ನಾರಾಯಣಾಯ ನಮಃ</span><span style="display:block">ಓಂ ಮಾಧವಾಯ ನಮಃ</span><span style="display:block">ಓಂ ಗೋವಿಂದಾಯ ನಮಃ</span><span style="display:block">ಓಂ ವಿಷ್ಣವೇ ನಮಃ</span><span style="display:block">ಓಂ ಮಧುಸೂದನಾಯ ನಮಃ</span><span style="display:block">ಓಂ ತ್ರಿವಿಕ್ರಮಾಯ ನಮಃ</span><span style="display:block">ಓಂ ವಾಮನಾಯ ನಮಃ</span><span style="display:block">ಓಂ ಶ್ರೀಧರಾಯ ನಮಃ</span><span style="display:block">ಓಂ ಹೃಷೀಕೇಶಾಯ ನಮಃ</span><span style="display:block">ಓಂ ಪದ್ಮನಾಭಾಯ ನಮಃ</span><span style="display:block">ಓಂ ದಾಮೋದರಾಯ ನಮಃ</span></p></div>
+<div class="say v" id="v2217b93d"><p class="st typed" data-s="ಓಂ ಕೇಶವಾಯ ನಮಃ
+ಓಂ ನಾರಾಯಣಾಯ ನಮಃ
+ಓಂ ಮಾಧವಾಯ ನಮಃ
+ಓಂ ಗೋವಿಂದಾಯ ನಮಃ
+ಓಂ ವಿಷ್ಣವೇ ನಮಃ
+ಓಂ ಮಧು‑ಸೂದನಾಯ ನಮಃ
+ಓಂ ತ್ರಿ‑ವಿಕ್ರಮಾಯ ನಮಃ
+ಓಂ ವಾಮನಾಯ ನಮಃ
+ಓಂ ಶ್ರೀ‑ಧರಾಯ ನಮಃ
+ಓಂ ಹೃಷೀ‑ಕೇಶಾಯ ನಮಃ
+ಓಂ ಪದ್ಮ‑ನಾಭಾಯ ನಮಃ
+ಓಂ ದಾಮೋದರಾಯ ನಮಃ"><span style="display:block">ಓಂ ಕೇಶವಾಯ ನಮಃ</span><span style="display:block">ಓಂ ನಾರಾಯಣಾಯ ನಮಃ</span><span style="display:block">ಓಂ ಮಾಧವಾಯ ನಮಃ</span><span style="display:block">ಓಂ ಗೋವಿಂದಾಯ ನಮಃ</span><span style="display:block">ಓಂ ವಿಷ್ಣವೇ ನಮಃ</span><span style="display:block">ಓಂ ಮಧುಸೂದನಾಯ ನಮಃ</span><span style="display:block">ಓಂ ತ್ರಿವಿಕ್ರಮಾಯ ನಮಃ</span><span style="display:block">ಓಂ ವಾಮನಾಯ ನಮಃ</span><span style="display:block">ಓಂ ಶ್ರೀಧರಾಯ ನಮಃ</span><span style="display:block">ಓಂ ಹೃಷೀಕೇಶಾಯ ನಮಃ</span><span style="display:block">ಓಂ ಪದ್ಮನಾಭಾಯ ನಮಃ</span><span style="display:block">ಓಂ ದಾಮೋದರಾಯ ನಮಃ</span></p><p class="me" lang="en">Salutations to the Lord by his twelve names, Kesava to Damodara.</p><p class="mk typed" lang="kn">ಕೇಶವನಿಂದ ದಾಮೋದರನವರೆಗೆ ಭಗವಂತನ ಹನ್ನೆರಡು ನಾಮಗಳಿಗೆ ನಮಸ್ಕಾರ.</p></div>
 <p>If there is time, add the names of the avataras, the vyuhas and Devi (<a href="aradanam-pers.html#s15">section 15</a>). End with:</p>
 <h4>To finish:</h4>
-<div class="say"><p class="st"><span style="display:block">ಸರ್ವಾಭೀಷ್ಟಫಲಪ್ರದಾಯೈ ನಮಃ</span><span style="display:block">ಸಮಸ್ತಪರಿವಾರಾಯ ಶ್ರೀಮತೇ ನಾರಾಯಣಾಯ ನಮಃ</span></p></div>
+<div class="say v" id="v541f8e24"><p class="st typed" data-s="ಸರ್ವಾ‑ಭೀಷ್ಟ‑ಫಲ‑ಪ್ರದಾಯೈ ನಮಃ
+ಸಮಸ್ತ‑ಪರಿ‑ವಾರಾಯ ಶ್ರೀಮತೇ ನಾರಾಯಣಾಯ ನಮಃ"><span style="display:block">ಸರ್ವಾಭೀಷ್ಟಫಲಪ್ರದಾಯೈ ನಮಃ</span><span style="display:block">ಸಮಸ್ತಪರಿವಾರಾಯ ಶ್ರೀಮತೇ ನಾರಾಯಣಾಯ ನಮಃ</span></p><p class="me" lang="en">Salutation to her who gives the fruit of every wish. Salutation to Narayana, who is with Sri and with all his attendants.</p><p class="mk typed" lang="kn">ಎಲ್ಲ ಇಷ್ಟಫಲಗಳನ್ನು ಕೊಡುವ ದೇವಿಗೆ ನಮಸ್ಕಾರ. ಸಮಸ್ತ ಪರಿವಾರದೊಡನೆ ಇರುವ ಶ್ರೀಮನ್ನಾರಾಯಣನಿಗೆ ನಮಸ್ಕಾರ.</p></div>
 <h3>Fourth seat: Bhojyasanam: ಭೋಜ್ಯಾಸನಂ</h3>
 <p>Offer the three. Set out the food, or fruit or milk, with tulasi on it. Then:</p>
 <h4>With the bell:</h4>
-<div class="say"><p class="st"><span style="display:block">ಅತಿಪ್ರಭೂತಂ ಅತಿಪ್ರಿಯತಮಂ ಅತಿಸಮಗ್ರಂ ಅತ್ಯಂತಭಕ್ತಿಕೃತಂ ಇದಂ ಸ್ವೀಕುರು ॥</span></p></div>
+<div class="say v" id="v6c3b265b"><p class="st typed" data-s="ಅತಿ‑ಪ್ರಭೂತಂ ಅತಿ‑ಪ್ರಿಯ‑ತಮಂ ಅತಿ‑ಸಮಗ್ರಂ ಅತ್ಯಂತ‑ಭಕ್ತಿ‑ಕೃತಂ ಇದಂ ಸ್ವೀ‑ಕುರು ॥"><span style="display:block">ಅತಿಪ್ರಭೂತಂ ಅತಿಪ್ರಿಯತಮಂ ಅತಿಸಮಗ್ರಂ ಅತ್ಯಂತಭಕ್ತಿಕೃತಂ ಇದಂ ಸ್ವೀಕುರು ॥</span></p><p class="me" lang="en">Accept this, as most plentiful, most dear, most complete and made with the greatest devotion.</p><p class="mk typed" lang="kn">ಅತಿ ಸಮೃದ್ಧವೂ, ಅತಿ ಪ್ರಿಯವೂ, ಅತಿ ಪೂರ್ಣವೂ, ಅತ್ಯಂತ ಭಕ್ತಿಯಿಂದ ಮಾಡಿದ್ದೂ ಆದ ಇದನ್ನು ಸ್ವೀಕರಿಸು.</p></div>
 <h4>Prokshanam: sprinkle the food:</h4>
-<div class="say"><p class="st"><span style="display:block">ಓಂ ಭೂರ್ಭುವಸ್ಸುವಃ । ತತ್ಸವಿತುರ್ವರೇಣ್ಯಂ ಭರ್ಗೋ ದೇವಸ್ಯ ಧೀಮಹಿ ।</span><span style="display:block">ಧಿಯೋ ಯೋ ನಃ ಪ್ರಚೋದಯಾತ್ ॥</span></p></div>
+<div class="say v" id="v384ea6ff"><p class="st typed" data-s="ಓಂ ಭೂರ್‑ಭುವಸ್‑ಸುವಃ । ತತ್‑ಸವಿತುರ್‑ವರೇಣ್ಯಂ ಭರ್ಗೋ ದೇವಸ್ಯ ಧೀಮಹಿ ।
+ಧಿಯೋ ಯೋ ನಃ ಪ್ರಚೋದಯಾತ್ ॥"><span style="display:block">ಓಂ ಭೂರ್ಭುವಸ್ಸುವಃ । ತತ್ಸವಿತುರ್ವರೇಣ್ಯಂ ಭರ್ಗೋ ದೇವಸ್ಯ ಧೀಮಹಿ ।</span><span style="display:block">ಧಿಯೋ ಯೋ ನಃ ಪ್ರಚೋದಯಾತ್ ॥</span></p><p class="me" lang="en">Om. Earth, sky, heaven. We meditate on the excellent light of the divine Savita. May he guide our understanding.</p><p class="mk typed" lang="kn">ಓಂ. ಭೂಮಿ, ಅಂತರಿಕ್ಷ, ಸ್ವರ್ಗ. ಸವಿತೃದೇವನ ಶ್ರೇಷ್ಠವಾದ ತೇಜಸ್ಸನ್ನು ಧ್ಯಾನಿಸುತ್ತೇವೆ. ಅವನು ನಮ್ಮ ಬುದ್ಧಿಯನ್ನು ಪ್ರೇರೇಪಿಸಲಿ.</p></div>
 <h4>Parishechanam: water around the food:</h4>
-<div class="say"><p class="st"><span style="display:block">ಸತ್ಯಂ ತ್ವರ್ತೇನ ಪರಿಷಿಂಚಾಮಿ ॥</span></p></div>
-<div class="say"><p class="st"><span style="display:block">ಓಂ ನಮೋ ನಾರಾಯಣಾಯ । ಅಮೃತೋಪಸ್ತರಣಮಸಿ ॥</span></p></div>
+<div class="say v" id="ve0091446"><p class="st typed" data-s="ಸತ್ಯಂ ತ್ವರ್ತೇನ ಪರಿ‑ಷಿಂಚಾಮಿ ॥"><span style="display:block">ಸತ್ಯಂ ತ್ವರ್ತೇನ ಪರಿಷಿಂಚಾಮಿ ॥</span></p><p class="me" lang="en">I sprinkle water around you, the truth, with the right.</p><p class="mk typed" lang="kn">ಸತ್ಯವಾದ ನಿನ್ನನ್ನು ಋತದಿಂದ ಸುತ್ತಲೂ ಪ್ರೋಕ್ಷಿಸುತ್ತೇನೆ.</p></div>
+<div class="say v" id="vc2d3b4aa"><p class="st typed" data-s="ಓಂ ನಮೋ ನಾರಾಯಣಾಯ । ಅಮೃತೋ‑ಪಸ್ತರಣ‑ಮಸಿ ॥"><span style="display:block">ಓಂ ನಮೋ ನಾರಾಯಣಾಯ । ಅಮೃತೋಪಸ್ತರಣಮಸಿ ॥</span></p><p class="me" lang="en">Om, salutation to Narayana. You are the layer of nectar spread below the food.</p><p class="mk typed" lang="kn">ಓಂ ನಾರಾಯಣನಿಗೆ ನಮಸ್ಕಾರ. ನೀನು ಅನ್ನದ ಕೆಳಗಿನ ಅಮೃತದ ಹಾಸು.</p></div>
 <h4>With grasa mudra and the bell:</h4>
-<div class="say"><p class="st"><span style="display:block">ಓಂ ಪ್ರಾಣಾಯ ಸ್ವಾಹಾ । ಅಪಾನಾಯ ಸ್ವಾಹಾ । ವ್ಯಾನಾಯ ಸ್ವಾಹಾ ।</span><span style="display:block">ಉದಾನಾಯ ಸ್ವಾಹಾ । ಸಮಾನಾಯ ಸ್ವಾಹಾ ।</span><span style="display:block">ಬ್ರಹ್ಮಣಿ ಮ ಆತ್ಮಾ ಅಮೃತತ್ವಾಯ ॥</span></p></div>
+<div class="say v" id="vcb76d40a"><p class="st typed" data-s="ಓಂ ಪ್ರಾಣಾಯ ಸ್ವಾಹಾ । ಅಪಾನಾಯ ಸ್ವಾಹಾ । ವ್ಯಾನಾಯ ಸ್ವಾಹಾ ।
+ಉದಾನಾಯ ಸ್ವಾಹಾ । ಸಮಾನಾಯ ಸ್ವಾಹಾ ।
+ಬ್ರಹ್ಮಣಿ ಮ ಆತ್ಮಾ ಅಮೃತ‑ತ್ವಾಯ ॥"><span style="display:block">ಓಂ ಪ್ರಾಣಾಯ ಸ್ವಾಹಾ । ಅಪಾನಾಯ ಸ್ವಾಹಾ । ವ್ಯಾನಾಯ ಸ್ವಾಹಾ ।</span><span style="display:block">ಉದಾನಾಯ ಸ್ವಾಹಾ । ಸಮಾನಾಯ ಸ್ವಾಹಾ ।</span><span style="display:block">ಬ್ರಹ್ಮಣಿ ಮ ಆತ್ಮಾ ಅಮೃತತ್ವಾಯ ॥</span></p><p class="me" lang="en">Offerings to the five breaths: prana, apana, vyana, udana and samana. May my self rest in Brahman, for immortality.</p><p class="mk typed" lang="kn">ಪ್ರಾಣ, ಅಪಾನ, ವ್ಯಾನ, ಉದಾನ, ಸಮಾನ ಎಂಬ ಐದು ಪ್ರಾಣಗಳಿಗೆ ಆಹುತಿ. ಅಮೃತತ್ವಕ್ಕಾಗಿ ನನ್ನ ಆತ್ಮವು ಬ್ರಹ್ಮನಲ್ಲಿ ನೆಲೆಸಲಿ.</p></div>
 <p>Say the mulamantra 10 times.</p>
-<div class="say"><p class="st"><span style="display:block">ಓಂ ನಮೋ ನಾರಾಯಣಾಯ ಸ್ವಾದೂದಕಂ ಸಮರ್ಪಯಾಮಿ ।</span><span style="display:block">ಓಂ ನಮೋ ನಾರಾಯಣಾಯ । ಅಮೃತಾಪಿಧಾನಮಸಿ ॥</span></p></div>
+<div class="say v" id="vc59d8e1d"><p class="st typed" data-s="ಓಂ ನಮೋ ನಾರಾಯಣಾಯ ಸ್ವಾದೂ‑ದಕಂ ಸಮರ್ಪಯಾಮಿ ।
+ಓಂ ನಮೋ ನಾರಾಯಣಾಯ । ಅಮೃತಾ‑ಪಿಧಾನ‑ಮಸಿ ॥"><span style="display:block">ಓಂ ನಮೋ ನಾರಾಯಣಾಯ ಸ್ವಾದೂದಕಂ ಸಮರ್ಪಯಾಮಿ ।</span><span style="display:block">ಓಂ ನಮೋ ನಾರಾಯಣಾಯ । ಅಮೃತಾಪಿಧಾನಮಸಿ ॥</span></p><p class="me" lang="en">Om, salutation to Narayana: I offer sweet water to drink. You are the cover of nectar over the food.</p><p class="mk typed" lang="kn">ಓಂ ನಾರಾಯಣನಿಗೆ ನಮಸ್ಕಾರ: ಕುಡಿಯಲು ಸಿಹಿನೀರನ್ನು ಸಮರ್ಪಿಸುತ್ತೇನೆ. ನೀನು ಅನ್ನದ ಮೇಲಿನ ಅಮೃತದ ಮುಚ್ಚಳ.</p></div>
 <p>Offer water for the hands, and the three. Then offer the prasadam to:</p>
 <h4>Sri:</h4>
-<div class="say"><p class="st"><span style="display:block">ಓಂ ಶ್ರಿಯೈ ನಮಃ । ಭಗವತ್ಪ್ರಸಾದಂ ನಿವೇದಯಾಮಿ ॥</span></p></div>
+<div class="say v" id="vfb0eb39d"><p class="st typed" data-s="ಓಂ ಶ್ರಿಯೈ ನಮಃ । ಭಗವತ್‑ಪ್ರಸಾದಂ ನಿವೇದಯಾಮಿ ॥"><span style="display:block">ಓಂ ಶ್ರಿಯೈ ನಮಃ । ಭಗವತ್ಪ್ರಸಾದಂ ನಿವೇದಯಾಮಿ ॥</span></p><p class="me" lang="en">Salutation to Sri: I offer the Lord&#x27;s prasadam.</p><p class="mk typed" lang="kn">ಶ್ರೀದೇವಿಗೆ ನಮಸ್ಕಾರ: ಭಗವತ್ಪ್ರಸಾದವನ್ನು ನಿವೇದಿಸುತ್ತೇನೆ.</p></div>
 <h4>Bhu and Nila:</h4>
-<div class="say"><p class="st"><span style="display:block">ಓಂ ಭೂನೀಳಾಭ್ಯಾಂ ನಮಃ । ಭಗವತ್ಪ್ರಸಾದಂ ನಿವೇದಯಾಮಿ ॥</span></p></div>
+<div class="say v" id="vca61dddf"><p class="st typed" data-s="ಓಂ ಭೂ‑ನೀಳಾಭ್ಯಾಂ ನಮಃ । ಭಗವತ್‑ಪ್ರಸಾದಂ ನಿವೇದಯಾಮಿ ॥"><span style="display:block">ಓಂ ಭೂನೀಳಾಭ್ಯಾಂ ನಮಃ । ಭಗವತ್ಪ್ರಸಾದಂ ನಿವೇದಯಾಮಿ ॥</span></p><p class="me" lang="en">Salutation to Bhu and Nila: I offer the Lord&#x27;s prasadam.</p><p class="mk typed" lang="kn">ಭೂದೇವಿ ಮತ್ತು ನೀಳಾದೇವಿಗೆ ನಮಸ್ಕಾರ: ಭಗವತ್ಪ್ರಸಾದವನ್ನು ನಿವೇದಿಸುತ್ತೇನೆ.</p></div>
 <h4>Ananta, Garuda, Vishvaksena:</h4>
-<div class="say"><p class="st"><span style="display:block">ಅನಂತಗರುಡವಿಷ್ವಕ್ಸೇನಾದಿಭ್ಯೋ ನಮಃ । ಭಗವತ್ಪ್ರಸಾದಂ ನಿವೇದಯಾಮಿ ॥</span></p></div>
+<div class="say v" id="v54528f14"><p class="st typed" data-s="ಅನಂತ‑ಗರುಡ‑ವಿಷ್ವಕ್‑ಸೇನಾ‑ದಿಭ್ಯೋ ನಮಃ । ಭಗವತ್‑ಪ್ರಸಾದಂ ನಿವೇದಯಾಮಿ ॥"><span style="display:block">ಅನಂತಗರುಡವಿಷ್ವಕ್ಸೇನಾದಿಭ್ಯೋ ನಮಃ । ಭಗವತ್ಪ್ರಸಾದಂ ನಿವೇದಯಾಮಿ ॥</span></p><p class="me" lang="en">Salutation to Ananta, Garuda, Vishvaksena and the others: I offer the Lord&#x27;s prasadam.</p><p class="mk typed" lang="kn">ಅನಂತ, ಗರುಡ, ವಿಷ್ವಕ್ಸೇನ ಮೊದಲಾದವರಿಗೆ ನಮಸ್ಕಾರ: ಭಗವತ್ಪ್ರಸಾದವನ್ನು ನಿವೇದಿಸುತ್ತೇನೆ.</p></div>
 <h4>The alvars:</h4>
-<div class="say"><p class="st"><span style="display:block">ಪರಾಂಕುಶಪರಕಾಲಾದಿಭ್ಯೋ ನಮಃ । ಭಗವತ್ಪ್ರಸಾದಂ ನಿವೇದಯಾಮಿ ॥</span></p></div>
+<div class="say v" id="v555d5e70"><p class="st typed" data-s="ಪರಾಂ‑ಕುಶ‑ಪರ‑ಕಾಲಾ‑ದಿಭ್ಯೋ ನಮಃ । ಭಗವತ್‑ಪ್ರಸಾದಂ ನಿವೇದಯಾಮಿ ॥"><span style="display:block">ಪರಾಂಕುಶಪರಕಾಲಾದಿಭ್ಯೋ ನಮಃ । ಭಗವತ್ಪ್ರಸಾದಂ ನಿವೇದಯಾಮಿ ॥</span></p><p class="me" lang="en">Salutation to Nammalvar, Thirumangai Alvar and the other alvars: I offer the Lord&#x27;s prasadam.</p><p class="mk typed" lang="kn">ನಮ್ಮಾಳ್ವಾರ್, ತಿರುಮಂಗೈ ಆಳ್ವಾರ್ ಮೊದಲಾದ ಆಳ್ವಾರರಿಗೆ ನಮಸ್ಕಾರ: ಭಗವತ್ಪ್ರಸಾದವನ್ನು ನಿವೇದಿಸುತ್ತೇನೆ.</p></div>
 <h4>The acharyas:</h4>
-<div class="say"><p class="st"><span style="display:block">ಶ್ರೀಮನ್ನಾಥಮುನಿ-ಯಾಮುನಮುನಿ-ರಾಮಾನುಜಮುನಿ-ಶ್ರೀಕೂರೇಶ-ಪರಾಂಕುಶ-</span><span style="display:block">ಶ್ರೀನಿಗಮಾಂತಮಹಾದೇಶಿಕಾದ್ಯಸ್ಮದ್ಗುರುಪರಂಪರಾಯೈ ನಮಃ ।</span><span style="display:block">ಭಗವತ್ಪ್ರಸಾದಂ ನಿವೇದಯಾಮಿ ॥</span></p></div>
+<div class="say v" id="va21d3e4a"><p class="st typed" data-s="ಶ್ರೀಮನ್‑ನಾಥ‑ಮುನಿ-ಯಾಮುನ‑ಮುನಿ-ರಾಮಾನುಜ‑ಮುನಿ-ಶ್ರೀ‑ಕೂರೇಶ-ಪರಾಂ‑ಕುಶ-
+ಶ್ರೀ‑ನಿಗಮಾಂತ‑ಮಹಾ‑ದೇಶಿಕಾ‑ದ್ಯಸ್ಮದ್‑ಗುರು‑ಪರಂ‑ಪರಾಯೈ ನಮಃ ।
+ಭಗವತ್‑ಪ್ರಸಾದಂ ನಿವೇದಯಾಮಿ ॥"><span style="display:block">ಶ್ರೀಮನ್ನಾಥಮುನಿ-ಯಾಮುನಮುನಿ-ರಾಮಾನುಜಮುನಿ-ಶ್ರೀಕೂರೇಶ-ಪರಾಂಕುಶ-</span><span style="display:block">ಶ್ರೀನಿಗಮಾಂತಮಹಾದೇಶಿಕಾದ್ಯಸ್ಮದ್ಗುರುಪರಂಪರಾಯೈ ನಮಃ ।</span><span style="display:block">ಭಗವತ್ಪ್ರಸಾದಂ ನಿವೇದಯಾಮಿ ॥</span></p><p class="me" lang="en">Salutation to our line of acharyas, Nathamuni, Yamunamuni, Ramanujamuni, Kuresa, Parankusa, Vedanta Desika and the others: I offer the Lord&#x27;s prasadam.</p><p class="mk typed" lang="kn">ನಾಥಮುನಿ, ಯಾಮುನಮುನಿ, ರಾಮಾನುಜಮುನಿ, ಶ್ರೀಕೂರೇಶ, ಪರಾಂಕುಶ, ಶ್ರೀನಿಗಮಾಂತ ಮಹಾದೇಶಿಕರು ಮೊದಲಾದ ನಮ್ಮ ಗುರುಪರಂಪರೆಗೆ ನಮಸ್ಕಾರ: ಭಗವತ್ಪ್ರಸಾದವನ್ನು ನಿವೇದಿಸುತ್ತೇನೆ.</p></div>
 <h3>Fifth seat: Punarmantrasanam: ಪುನರ್ಮಂತ್ರಾಸನಂ</h3>
-<div class="say"><p class="st"><span style="display:block">ಓಂ ನಮೋ ನಾರಾಯಣಾಯ ಪುನರ್ಮಂತ್ರಾಸನಂ ಸಮರ್ಪಯಾಮಿ ॥</span></p></div>
+<div class="say v" id="va86dfafc"><p class="st typed" data-s="ಓಂ ನಮೋ ನಾರಾಯಣಾಯ ಪುನರ್‑ಮಂತ್ರಾ‑ಸನಂ ಸಮರ್ಪಯಾಮಿ ॥"><span style="display:block">ಓಂ ನಮೋ ನಾರಾಯಣಾಯ ಪುನರ್ಮಂತ್ರಾಸನಂ ಸಮರ್ಪಯಾಮಿ ॥</span></p><p class="me" lang="en">Om, salutation to Narayana: I offer the Mantrasana again.</p><p class="mk typed" lang="kn">ಓಂ ನಾರಾಯಣನಿಗೆ ನಮಸ್ಕಾರ: ಮತ್ತೆ ಮಂತ್ರಾಸನವನ್ನು ಸಮರ್ಪಿಸುತ್ತೇನೆ.</p></div>
 <p>Offer the three, with tulasi. Then the harati:</p>
-<div class="say"><p class="st"><span class="sv" style="display:block" data-t="ತದ್ವಿಷ್ಣೋಃ᳚ ಪರ॒ಮಂ ಪ॒ದಗ್ಂ ಸದಾ॑ ಪಶ್ಯಂತಿ ಸೂ॒ರಯಃ॑ । ದಿ॒ವೀವ॒ ಚಕ್ಷು॒ರಾತ॑ತಂ ।"></span></p></div>
-<div class="say"><p class="st"><span class="sv" style="display:block" data-t="ತದ್ವಿಪ್ರಾ॑ಸೋ ವಿಪ॒ನ್ಯವೋ॑ ಜಾಗೃ॒ವಾಗ್ಂಸ॒ಸ್ಸಮಿಂ॑ಧತೇ ।"></span><span class="sv" style="display:block" data-t="ವಿಷ್ಣೋ॒ರ್ಯತ್ಪ॑ರ॒ಮಂ ಪ॒ದಂ ।"></span></p></div>
-<div class="say"><p class="st"><span class="sv" style="display:block" data-t="ಪರ್ಯಾ᳚ಪ್ತ್ಯಾ॒ ಅನಂ॑ತರಾಯಾಯ॒ ಸರ್ವ॑ಸ್ತೋಮೋಽತಿರಾ॒ತ್ರ"></span><span class="sv" style="display:block" data-t="ಉ॑ತ್ತ॒ಮಮಹ॑ರ್ಭವತಿ॒ ಸರ್ವ॒ಸ್ಯಾಪ್ತ್ಯೈ॒ ಸರ್ವ॑ಸ್ಯ॒ ಜಿತ್ಯೈ॒"></span><span class="sv" style="display:block" data-t="ಸರ್ವ॑ಮೇ॒ವ ತೇನಾ᳚ಪ್ನೋತಿ॒ ಸರ್ವಂ॑ ಜಯತಿ ॥"></span></p></div>
+<div class="say v" id="v65f86122"><p class="st typed" data-s="ತದ್‑ವಿಷ್ಣೋಃ᳚ ಪರ॒ಮಂ ಪ॒ದಗ್ಂ ಸದಾ॑ ಪಶ್ಯಂತಿ ಸೂ॒ರಯಃ॑ । ದಿ॒ವೀ‑ವ॒ ಚಕ್ಷು॒ರಾತ॑ತಂ ।"><span class="sv" style="display:block" data-t="ತದ್ವಿಷ್ಣೋಃ᳚ ಪರ॒ಮಂ ಪ॒ದಗ್ಂ ಸದಾ॑ ಪಶ್ಯಂತಿ ಸೂ॒ರಯಃ॑ । ದಿ॒ವೀವ॒ ಚಕ್ಷು॒ರಾತ॑ತಂ ।"></span></p><p class="me" lang="en">The wise, who know him, always see that highest abode of Vishnu, as clearly and fully as an eye that ranges freely across the open sky.</p><p class="mk typed" lang="kn">ಅವನನ್ನು ಅರಿತ ಜ್ಞಾನಿಗಳು ವಿಷ್ಣುವಿನ ಆ ಪರಮಪದವನ್ನು ಸದಾ ನೋಡುತ್ತಾರೆ; ತೆರೆದ ಆಕಾಶದಲ್ಲಿ ಅಡೆತಡೆಯಿಲ್ಲದೆ ಹರಡಿದ ದೃಷ್ಟಿಯಂತೆ ಅದು ಅವರಿಗೆ ಸ್ಪಷ್ಟವಾಗಿ ಕಾಣುತ್ತದೆ.</p></div>
+<div class="say v" id="v8369658e"><p class="st typed" data-s="ತದ್‑ವಿಪ್ರಾ॑ಸೋ ವಿಪ॒ನ್ಯವೋ॑ ಜಾಗೃ॒ವಾಗ್ಂ‑ಸ॒ಸ್‑ಸ‑ಮಿಂ॑ಧತೇ ।
+ವಿಷ್ಣೋ॒ರ್‑ಯತ್‑ಪ॑ರ॒ಮಂ ಪ॒ದಂ ।"><span class="sv" style="display:block" data-t="ತದ್ವಿಪ್ರಾ॑ಸೋ ವಿಪ॒ನ್ಯವೋ॑ ಜಾಗೃ॒ವಾಗ್ಂಸ॒ಸ್ಸಮಿಂ॑ಧತೇ ।"></span><span class="sv" style="display:block" data-t="ವಿಷ್ಣೋ॒ರ್ಯತ್ಪ॑ರ॒ಮಂ ಪ॒ದಂ ।"></span></p><p class="me" lang="en">The inspired seers, full of praise and ever watchful, kindle into shining brightness that which is the highest abode of Vishnu, making it manifest to all.</p><p class="mk typed" lang="kn">ಸ್ತುತಿಸುತ್ತಾ ಸದಾ ಎಚ್ಚರದಿಂದಿರುವ ಜ್ಞಾನಿಗಳು ವಿಷ್ಣುವಿನ ಯಾವ ಪರಮಪದವಿದೆಯೋ ಅದನ್ನು ಉಜ್ವಲವಾಗಿ ಪ್ರಕಾಶಗೊಳಿಸಿ ಪ್ರಕಟಪಡಿಸುತ್ತಾರೆ.</p></div>
+<div class="say v" id="vc7e3a1bd"><p class="st typed"><span class="sv" style="display:block" data-t="ಪರ್ಯಾ᳚ಪ್ತ್ಯಾ॒ ಅನಂ॑ತರಾಯಾಯ॒ ಸರ್ವ॑ಸ್ತೋಮೋಽತಿರಾ॒ತ್ರ"></span><span class="sv" style="display:block" data-t="ಉ॑ತ್ತ॒ಮಮಹ॑ರ್ಭವತಿ॒ ಸರ್ವ॒ಸ್ಯಾಪ್ತ್ಯೈ॒ ಸರ್ವ॑ಸ್ಯ॒ ಜಿತ್ಯೈ॒"></span><span class="sv" style="display:block" data-t="ಸರ್ವ॑ಮೇ॒ವ ತೇನಾ᳚ಪ್ನೋತಿ॒ ಸರ್ವಂ॑ ಜಯತಿ ॥"></span></p><p class="me" lang="en">For completeness and for freedom from hindrance, the Atiratra with all its hymns is the last day. It is for the gaining of all and the winning of all; by it one gains all and wins all.</p><p class="mk typed" lang="kn">ಪೂರ್ಣತೆಗಾಗಿ, ವಿಘ್ನವಿಲ್ಲದಿರಲು, ಎಲ್ಲ ಸ್ತೋಮಗಳುಳ್ಳ ಅತಿರಾತ್ರವು ಕೊನೆಯ ದಿನವಾಗುತ್ತದೆ. ಎಲ್ಲವನ್ನೂ ಪಡೆಯಲು, ಎಲ್ಲವನ್ನೂ ಗೆಲ್ಲಲು ಅದು; ಅದರಿಂದ ಎಲ್ಲವನ್ನೂ ಪಡೆಯುತ್ತಾನೆ, ಎಲ್ಲವನ್ನೂ ಗೆಲ್ಲುತ್ತಾನೆ.</p></div>
 <h4>Mangalam:</h4>
-<div class="say"><p class="st"><span style="display:block">ಶ್ರಿಯಃ ಕಾಂತಾಯ ಕಲ್ಯಾಣನಿಧಯೇ ನಿಧಯೇಽರ್ಥಿನಾಂ ।</span><span style="display:block">ಶ್ರೀಮದ್ವೇಂಕಟನಾಥಾಯ ಶ್ರೀನಿವಾಸಾಯ ಮಂಗಳಂ ॥</span><span style="display:block">ಮಂಗಳಂ ಕೋಸಲೇಂದ್ರಾಯ ಮಹನೀಯಗುಣಾತ್ಮನೇ ।</span><span style="display:block">ಚಕ್ರವರ್ತಿತನೂಜಾಯ ಸಾರ್ವಭೌಮಾಯ ಮಂಗಳಂ ॥</span><span style="display:block">ವೇದವೇದಾಂತವೇದ್ಯಾಯ ಮೇಘಶ್ಯಾಮಲಮೂರ್ತಯೇ ।</span><span style="display:block">ಪುಂಸಾಂ ಮೋಹನರೂಪಾಯ ಪುಣ್ಯಶ್ಲೋಕಾಯ ಮಂಗಳಂ ॥</span></p></div>
+<div class="say v" id="ve16770e6"><p class="st typed" data-s="ಶ್ರಿಯಃ ಕಾಂತಾಯ ಕಲ್ಯಾಣ‑ನಿಧಯೇ ನಿಧಯೇಽರ್ಥಿನಾಂ ।
+ಶ್ರೀಮದ್‑ವೇಂಕಟ‑ನಾಥಾಯ ಶ್ರೀನಿವಾಸಾಯ ಮಂಗಳಂ ॥
+ಮಂಗಳಂ ಕೋಸಲೇಂದ್ರಾಯ ಮಹನೀಯ‑ಗುಣಾತ್ಮನೇ ।
+ಚಕ್ರವರ್ತಿ‑ತನೂಜಾಯ ಸಾರ್ವ‑ಭೌಮಾಯ ಮಂಗಳಂ ॥
+ವೇದ‑ವೇದಾಂತ‑ವೇದ್ಯಾಯ ಮೇಘ‑ಶ್ಯಾಮಲ‑ಮೂರ್ತಯೇ ।
+ಪುಂಸಾಂ ಮೋಹನ‑ರೂಪಾಯ ಪುಣ್ಯ‑ಶ್ಲೋಕಾಯ ಮಂಗಳಂ ॥"><span style="display:block">ಶ್ರಿಯಃ ಕಾಂತಾಯ ಕಲ್ಯಾಣನಿಧಯೇ ನಿಧಯೇಽರ್ಥಿನಾಂ ।</span><span style="display:block">ಶ್ರೀಮದ್ವೇಂಕಟನಾಥಾಯ ಶ್ರೀನಿವಾಸಾಯ ಮಂಗಳಂ ॥</span><span style="display:block">ಮಂಗಳಂ ಕೋಸಲೇಂದ್ರಾಯ ಮಹನೀಯಗುಣಾತ್ಮನೇ ।</span><span style="display:block">ಚಕ್ರವರ್ತಿತನೂಜಾಯ ಸಾರ್ವಭೌಮಾಯ ಮಂಗಳಂ ॥</span><span style="display:block">ವೇದವೇದಾಂತವೇದ್ಯಾಯ ಮೇಘಶ್ಯಾಮಲಮೂರ್ತಯೇ ।</span><span style="display:block">ಪುಂಸಾಂ ಮೋಹನರೂಪಾಯ ಪುಣ್ಯಶ್ಲೋಕಾಯ ಮಂಗಳಂ ॥</span></p><p class="me" lang="en">Mangalam to Srinivasa, Lord of Venkata, beloved of Sri, treasure of all that is good and treasure of those who ask. Mangalam to the king of Kosala of noble qualities, the emperor&#x27;s son, the emperor. Mangalam to him who is known by the Vedas and Vedanta, dark as a cloud, whose form charms all, whose fame is holy.</p><p class="mk typed" lang="kn">ಶ್ರೀಕಾಂತನೂ ಕಲ್ಯಾಣನಿಧಿಯೂ ಬೇಡುವವರ ನಿಧಿಯೂ ಆದ ವೇಂಕಟನಾಥ ಶ್ರೀನಿವಾಸನಿಗೆ ಮಂಗಳ. ಮಹನೀಯ ಗುಣಗಳ ಕೋಸಲೇಂದ್ರನಿಗೆ, ಚಕ್ರವರ್ತಿಯ ಮಗನಾದ ಸಾರ್ವಭೌಮನಿಗೆ ಮಂಗಳ. ವೇದವೇದಾಂತಗಳಿಂದ ತಿಳಿಯಲ್ಪಡುವ, ಮೇಘಶ್ಯಾಮಲನಾದ, ಎಲ್ಲರನ್ನೂ ಮೋಹಗೊಳಿಸುವ ರೂಪದ ಪುಣ್ಯಶ್ಲೋಕನಿಗೆ ಮಂಗಳ.</p></div>
 <h3>Satrumurai: ಶಾತ್ತುಮುರೈ</h3>
 <h4>Thiruppavai 29:</h4>
-<div class="say"><p class="st"><span style="display:block">ಶಿತ್ತಂ ಶಿರುಗಾಲೇ ವಂದುನ್ನೈ ಚ್ಚೇವಿತ್ತು</span><span style="display:block">ಉನ್ ಪೊತ್ತಾಮರೈ ಅಡಿಯೇ ಪೋತ್ತುಂ ಪೊರುಳ್ ಕೇಳಾಯ್</span><span style="display:block">ಪೆತ್ತಂ ಮೇಯ್ತ್ತುಣ್ಣುಂ ಕುಲತ್ತಿಲ್ ಪಿರಂದು</span><span style="display:block">ನೀ ಕುತ್ತೇವಲ್ ಎಂಗಳೈ ಕ್ಕೊಳ್ಳಾಮಲ್ ಪೋಹಾದು</span><span style="display:block">ಇತ್ತೈ ಪ್ಪರೈ ಕೊಳ್ವಾನ್ ಅನ್ರು ಕಾಣ್ ಗೋವಿಂದಾ</span><span style="display:block">ಎತ್ತೈಕ್ಕುಂ ಏಳೇಳ್ ಪಿರವಿಕ್ಕುಂ</span><span style="display:block">ಉಂದನ್ನೋಡುತ್ತೋಮೇ ಆವೋಂ ಉನಕ್ಕೇ ನಾಮಾಟ್ಚೆಯ್ವೋಂ</span><span style="display:block">ಮತ್ತೈ ನಂ ಕಾಮಂಗಳ್ ಮಾತ್ತೇಲೋರೆಂಬಾವಾಯ್ ॥</span></p></div>
+<div class="say v" id="v1e8cd2c3"><p class="st typed"><span style="display:block">ಶಿತ್ತಂ ಶಿರುಗಾಲೇ ವಂದುನ್ನೈ ಚ್ಚೇವಿತ್ತು</span><span style="display:block">ಉನ್ ಪೊತ್ತಾಮರೈ ಅಡಿಯೇ ಪೋತ್ತುಂ ಪೊರುಳ್ ಕೇಳಾಯ್</span><span style="display:block">ಪೆತ್ತಂ ಮೇಯ್ತ್ತುಣ್ಣುಂ ಕುಲತ್ತಿಲ್ ಪಿರಂದು</span><span style="display:block">ನೀ ಕುತ್ತೇವಲ್ ಎಂಗಳೈ ಕ್ಕೊಳ್ಳಾಮಲ್ ಪೋಹಾದು</span><span style="display:block">ಇತ್ತೈ ಪ್ಪರೈ ಕೊಳ್ವಾನ್ ಅನ್ರು ಕಾಣ್ ಗೋವಿಂದಾ</span><span style="display:block">ಎತ್ತೈಕ್ಕುಂ ಏಳೇಳ್ ಪಿರವಿಕ್ಕುಂ</span><span style="display:block">ಉಂದನ್ನೋಡುತ್ತೋಮೇ ಆವೋಂ ಉನಕ್ಕೇ ನಾಮಾಟ್ಚೆಯ್ವೋಂ</span><span style="display:block">ಮತ್ತೈ ನಂ ಕಾಮಂಗಳ್ ಮಾತ್ತೇಲೋರೆಂಬಾವಾಯ್ ॥</span></p><p class="me" lang="en">We have come at early dawn to serve you and praise your golden lotus feet; hear the reason. Born in the cowherd clan that eats after the cattle have grazed, you cannot refuse our service. We did not come only for the drum today, Govinda. For all time, in every birth, may we be kin to you and serve you alone. Turn our other desires away.</p><p class="mk typed" lang="kn">ಮುಂಜಾನೆಯೇ ಬಂದು ನಿನ್ನನ್ನು ಸೇವಿಸಿ, ನಿನ್ನ ಹೊನ್ನ ಪಾದಕಮಲಗಳನ್ನು ಸ್ತುತಿಸುವ ಕಾರಣವನ್ನು ಕೇಳು. ಹಸುಗಳನ್ನು ಮೇಯಿಸಿ ಉಣ್ಣುವ ಕುಲದಲ್ಲಿ ಹುಟ್ಟಿದ ನೀನು ನಮ್ಮ ಸೇವೆಯನ್ನು ಸ್ವೀಕರಿಸದೆ ಇರಲಾಗದು. ಇಂದು ಪರೈ ಪಡೆಯಲು ಮಾತ್ರ ಬಂದವರಲ್ಲ, ಗೋವಿಂದಾ. ಎಂದೆಂದಿಗೂ, ಏಳೇಳು ಜನ್ಮಗಳಲ್ಲೂ ನಿನ್ನ ಬಂಧುಗಳಾಗಿ ನಿನಗೇ ಸೇವೆ ಮಾಡುವೆವು. ನಮ್ಮ ಇತರ ಆಸೆಗಳನ್ನು ಬದಲಿಸು.</p></div>
 <h4>Thiruppavai 30:</h4>
-<div class="say"><p class="st"><span style="display:block">ವಂಗ ಕ್ಕಡಲ್ ಕಡೈಂದ ಮಾದವನೈ ಕ್ಕೇಶವನೈ</span><span style="display:block">ತಿಂಗಳ್ ತಿರುಮುಹತ್ತು ಚ್ಚೇಯಿಳೈಯಾರ್ ಶೆನ್ರಿರೈಂಜಿ</span><span style="display:block">ಅಂಗ ಪ್ಪರೈ ಕೊಂಡವಾತ್ತೈ ಅಣಿ ಪುದುವೈ</span><span style="display:block">ಪೈಂಗಮಲ ತ್ತಣ್ ತೆರಿಯಲ್ ಪಟ್ಟರ್ ಪಿರಾನ್ ಕೋದೈ ಶೊನ್ನ</span><span style="display:block">ಶಂಗ ತ್ತಮಿಳ್ ಮಾಲೈ ಮುಪ್ಪದುಂ ತಪ್ಪಾಮೇ</span><span style="display:block">ಇಂಗಿಪ್ಪರಿಶುರೈಪ್ಪಾರ್ ಈರಿರಂಡು ಮಾಲ್ ವರೈ ತ್ತೋಳ್</span><span style="display:block">ಶೆಂಗಣ್ ತಿರುಮುಹತ್ತು ಚ್ಚೆಲ್ವ ತ್ತಿರುಮಾಲಾಲ್</span><span style="display:block">ಎಂಗುಂ ತಿರುವರುಳ್ ಪೆತ್ತಿನ್ಬುರುವರೆಂಬಾವಾಯ್ ॥</span></p></div>
+<div class="say v" id="v6a0b54ac"><p class="st typed"><span style="display:block">ವಂಗ ಕ್ಕಡಲ್ ಕಡೈಂದ ಮಾದವನೈ ಕ್ಕೇಶವನೈ</span><span style="display:block">ತಿಂಗಳ್ ತಿರುಮುಹತ್ತು ಚ್ಚೇಯಿಳೈಯಾರ್ ಶೆನ್ರಿರೈಂಜಿ</span><span style="display:block">ಅಂಗ ಪ್ಪರೈ ಕೊಂಡವಾತ್ತೈ ಅಣಿ ಪುದುವೈ</span><span style="display:block">ಪೈಂಗಮಲ ತ್ತಣ್ ತೆರಿಯಲ್ ಪಟ್ಟರ್ ಪಿರಾನ್ ಕೋದೈ ಶೊನ್ನ</span><span style="display:block">ಶಂಗ ತ್ತಮಿಳ್ ಮಾಲೈ ಮುಪ್ಪದುಂ ತಪ್ಪಾಮೇ</span><span style="display:block">ಇಂಗಿಪ್ಪರಿಶುರೈಪ್ಪಾರ್ ಈರಿರಂಡು ಮಾಲ್ ವರೈ ತ್ತೋಳ್</span><span style="display:block">ಶೆಂಗಣ್ ತಿರುಮುಹತ್ತು ಚ್ಚೆಲ್ವ ತ್ತಿರುಮಾಲಾಲ್</span><span style="display:block">ಎಂಗುಂ ತಿರುವರುಳ್ ಪೆತ್ತಿನ್ಬುರುವರೆಂಬಾವಾಯ್ ॥</span></p><p class="me" lang="en">Moon-faced women with fine jewels went to Madhava, Kesava, who churned the ocean with its ships, praised him and received the drum. Kodai, daughter of the Brahmin chief of Puduvai who wears cool lotus garlands, sang of it in this garland of thirty Tamil songs. Those who say it without fail will gain the grace of Tirumal, of four great shoulders, red eyes and holy face, and be happy everywhere.</p><p class="mk typed" lang="kn">ಹಡಗುಗಳಿರುವ ಕಡಲನ್ನು ಕಡೆದ ಮಾಧವ, ಕೇಶವನ ಬಳಿಗೆ ಚಂದ್ರಮುಖಿಯರಾದ ಆಭರಣಭೂಷಿತೆಯರು ಹೋಗಿ ಸ್ತುತಿಸಿ ಪರೈ ಪಡೆದುದನ್ನು, ಪುದುವೈಯ ಕಮಲಮಾಲೆಯ ಭಟ್ಟರ ಮಗಳು ಗೋದೆ ಮೂವತ್ತು ತಮಿಳು ಪಾಶುರಗಳ ಮಾಲೆಯಾಗಿ ಹಾಡಿದಳು. ಇದನ್ನು ತಪ್ಪದೆ ಹೇಳುವವರು, ನಾಲ್ಕು ಮಹಾಭುಜಗಳ, ಕೆಂಪು ಕಣ್ಣಿನ, ಶ್ರೀಮುಖದ ತಿರುಮಾಲಿನ ಕೃಪೆಯನ್ನು ಪಡೆದು ಎಲ್ಲೆಲ್ಲೂ ಸುಖವಾಗಿರುವರು.</p></div>
 <h4>Closing lines:</h4>
-<div class="say"><p class="st"><span style="display:block">ಸರ್ವದೇಶದಶಾಕಾಲೇಷ್ವವ್ಯಾಹತಪರಾಕ್ರಮಾ ।</span><span style="display:block">ರಾಮಾನುಜಾರ್ಯದಿವ್ಯಾಜ್ಞಾ ವರ್ಧತಾಮಭಿವರ್ಧತಾಂ ॥</span></p></div>
+<div class="say v" id="vc6534e78"><p class="st typed" data-s="ಸರ್ವ‑ದೇಶ‑ದಶಾ‑ಕಾಲೇ‑ಷ್ವವ್ಯಾಹತ‑ಪರಾ‑ಕ್ರಮಾ ।
+ರಾಮಾನುಜಾರ್ಯ‑ದಿವ್ಯಾಜ್ಞಾ ವರ್ಧತಾ‑ಮಭಿ‑ವರ್ಧತಾಂ ॥"><span style="display:block">ಸರ್ವದೇಶದಶಾಕಾಲೇಷ್ವವ್ಯಾಹತಪರಾಕ್ರಮಾ ।</span><span style="display:block">ರಾಮಾನುಜಾರ್ಯದಿವ್ಯಾಜ್ಞಾ ವರ್ಧತಾಮಭಿವರ್ಧತಾಂ ॥</span></p><p class="me" lang="en">May the divine command of Ramanuja, whose power is unhindered in every place, state and time, grow and grow.</p><p class="mk typed" lang="kn">ಎಲ್ಲ ದೇಶ, ದಶೆ, ಕಾಲಗಳಲ್ಲಿ ತಡೆಯಿಲ್ಲದ ಪರಾಕ್ರಮವುಳ್ಳ ರಾಮಾನುಜಾರ್ಯರ ದಿವ್ಯಾಜ್ಞೆಯು ವರ್ಧಿಸಲಿ, ಅಭಿವರ್ಧಿಸಲಿ.</p></div>
 <h4>Taniyan of Desika:</h4>
-<div class="say"><p class="st"><span style="display:block">ರಾಮಾನುಜದಯಾಪಾತ್ರಂ ಜ್ಞಾನವೈರಾಗ್ಯಭೂಷಣಂ ।</span><span style="display:block">ಶ್ರೀಮದ್ವೇಂಕಟನಾಥಾರ್ಯಂ ವಂದೇ ವೇದಾಂತದೇಶಿಕಂ ॥</span></p></div>
+<div class="say v" id="vfe3c8155"><p class="st typed" data-s="ರಾಮಾನುಜ‑ದಯಾ‑ಪಾತ್ರಂ ಜ್ಞಾನ‑ವೈರಾಗ್ಯ‑ಭೂಷಣಂ ।
+ಶ್ರೀಮದ್‑ವೇಂಕಟ‑ನಾಥಾರ್ಯಂ ವಂದೇ ವೇದಾಂತ‑ದೇಶಿಕಂ ॥"><span style="display:block">ರಾಮಾನುಜದಯಾಪಾತ್ರಂ ಜ್ಞಾನವೈರಾಗ್ಯಭೂಷಣಂ ।</span><span style="display:block">ಶ್ರೀಮದ್ವೇಂಕಟನಾಥಾರ್ಯಂ ವಂದೇ ವೇದಾಂತದೇಶಿಕಂ ॥</span></p><p class="me" lang="en">I bow to Vedanta Desika, Venkatanatharya, who received the mercy of Ramanuja and whose ornaments are knowledge and detachment.</p><p class="mk typed" lang="kn">ರಾಮಾನುಜರ ದಯೆಗೆ ಪಾತ್ರರಾದ, ಜ್ಞಾನ ವೈರಾಗ್ಯಗಳೇ ಭೂಷಣವಾದ ಶ್ರೀವೇಂಕಟನಾಥಾರ್ಯರಾದ ವೇದಾಂತ ದೇಶಿಕರಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.</p></div>
 <h3>Sixth seat: Paryankasanam: ಪರ್ಯಂಕಾಸನಂ</h3>
-<div class="say"><p class="st"><span style="display:block">ಭಗವನ್ ಪುಂಡರೀಕಾಕ್ಷ ಕರುಣಾಮೃತವಾರಿಧೇ ।</span><span style="display:block">ಆಸಾದಯ ಮಯಾ ದತ್ತಂ ಪರ್ಯಂಕಾಸನಮುತ್ತಮಂ ॥</span><span style="display:block">ಓಂ ನಮೋ ನಾರಾಯಣಾಯ ಪರ್ಯಂಕಾಸನಂ ಸಮರ್ಪಯಾಮಿ ॥</span></p></div>
+<div class="say v" id="v569e1039"><p class="st typed" data-s="ಭಗವನ್ ಪುಂಡರೀ‑ಕಾಕ್ಷ ಕರುಣಾ‑ಮೃತ‑ವಾರಿಧೇ ।
+ಆಸಾದಯ ಮಯಾ ದತ್ತಂ ಪರ್ಯಂಕಾ‑ಸನ‑ಮುತ್ತಮಂ ॥
+ಓಂ ನಮೋ ನಾರಾಯಣಾಯ ಪರ್ಯಂಕಾ‑ಸನಂ ಸಮರ್ಪಯಾಮಿ ॥"><span style="display:block">ಭಗವನ್ ಪುಂಡರೀಕಾಕ್ಷ ಕರುಣಾಮೃತವಾರಿಧೇ ।</span><span style="display:block">ಆಸಾದಯ ಮಯಾ ದತ್ತಂ ಪರ್ಯಂಕಾಸನಮುತ್ತಮಂ ॥</span><span style="display:block">ಓಂ ನಮೋ ನಾರಾಯಣಾಯ ಪರ್ಯಂಕಾಸನಂ ಸಮರ್ಪಯಾಮಿ ॥</span></p><p class="me" lang="en">O lotus-eyed Lord, ocean of the nectar of mercy, take this fine couch that I give. Om, salutation to Narayana: I offer the seat of the couch.</p><p class="mk typed" lang="kn">ಪುಂಡರೀಕಾಕ್ಷನೇ, ಕರುಣಾಮೃತಸಮುದ್ರನೇ, ನಾನು ಅರ್ಪಿಸಿದ ಉತ್ತಮ ಪರ್ಯಂಕಾಸನವನ್ನು ಅಲಂಕರಿಸು. ಓಂ ನಾರಾಯಣನಿಗೆ ನಮಸ್ಕಾರ: ಪರ್ಯಂಕಾಸನವನ್ನು ಸಮರ್ಪಿಸುತ್ತೇನೆ.</p></div>
 <p>Offer the three, with milk or tambulam.</p>
-<div class="say"><p class="st"><span style="display:block">ದೇವ ಸ್ವಾಮಿನ್ ಜಗನ್ನಾಥ ಶ್ರಿಯಾ ಭೂಮ್ಯಾ ಚ ನೀಳಯಾ ।</span><span style="display:block">ಜಗದ್ರಕ್ಷಣಜಾಗರ್ಯಾಂ ಯೋಗನಿದ್ರಾಮುಪಾಕುರು ॥</span></p></div>
+<div class="say v" id="v80f43d4b"><p class="st typed" data-s="ದೇವ ಸ್ವಾಮಿನ್ ಜಗನ್‑ನಾಥ ಶ್ರಿಯಾ ಭೂಮ್ಯಾ ಚ ನೀಳಯಾ ।
+ಜಗದ್‑ರಕ್ಷಣ‑ಜಾಗರ್ಯಾಂ ಯೋಗ‑ನಿದ್ರಾ‑ಮುಪಾ‑ಕುರು ॥"><span style="display:block">ದೇವ ಸ್ವಾಮಿನ್ ಜಗನ್ನಾಥ ಶ್ರಿಯಾ ಭೂಮ್ಯಾ ಚ ನೀಳಯಾ ।</span><span style="display:block">ಜಗದ್ರಕ್ಷಣಜಾಗರ್ಯಾಂ ಯೋಗನಿದ್ರಾಮುಪಾಕುರು ॥</span></p><p class="me" lang="en">O Lord, Master of the world, with Sri, Bhumi and Nila, take up your yoga sleep, which is a wakefulness for the care of the world.</p><p class="mk typed" lang="kn">ದೇವನೇ, ಸ್ವಾಮಿಯೇ, ಜಗನ್ನಾಥನೇ, ಶ್ರೀ, ಭೂಮಿ, ನೀಳಾದೇವಿಯರೊಡನೆ, ಜಗದ್ರಕ್ಷಣೆಯ ಜಾಗರಣೆಯೇ ಆದ ಯೋಗನಿದ್ರೆಯನ್ನು ಸ್ವೀಕರಿಸು.</p></div>
 </section>
 <section id="s7"><h2>7. Asking pardon   ಅಪರಾಧಕ್ಷಮಾಪಣಂ</h2>
 <h4>From Jitante Stotram:</h4>
-<div class="say"><p class="st"><span style="display:block">ಉಪಚಾರಾಪದೇಶೇನ ಕೃತಾನಹರಹರ್ಮಯಾ ।</span><span style="display:block">ಅಪಚಾರಾನಿಮಾನ್ ಸರ್ವಾನ್ ಕ್ಷಮಸ್ವ ಪುರುಷೋತ್ತಮ ॥</span></p></div>
-<div class="say"><p class="st"><span style="display:block">ಜ್ಞಾನತೋಽಜ್ಞಾನತೋ ವಾಪಿ ವಿಹಿತಂ ಯನ್ಮಯಾ ಶುಭಂ ।</span><span style="display:block">ತತ್ಸರ್ವಂ ಪೂರ್ಣಮೇವಾಸ್ತು ಪ್ರೀತೋ ಭವ ಜನಾರ್ದನ ॥</span></p></div>
+<div class="say v" id="v6fa89938"><p class="st typed" data-s="ಉಪಚಾ‑ರಾಪ‑ದೇಶೇನ ಕೃತಾ‑ನಹ‑ರಹರ್‑ಮಯಾ ।
+ಅಪಚಾರಾ‑ನಿಮಾನ್ ಸರ್ವಾನ್ ಕ್ಷಮಸ್ವ ಪುರು‑ಷೋತ್ತಮ ॥"><span style="display:block">ಉಪಚಾರಾಪದೇಶೇನ ಕೃತಾನಹರಹರ್ಮಯಾ ।</span><span style="display:block">ಅಪಚಾರಾನಿಮಾನ್ ಸರ್ವಾನ್ ಕ್ಷಮಸ್ವ ಪುರುಷೋತ್ತಮ ॥</span></p><p class="me" lang="en">Under the name of service I commit offences day after day. Forgive all of these, O best of persons.</p><p class="mk typed" lang="kn">ಉಪಚಾರದ ಹೆಸರಿನಲ್ಲಿ ದಿನದಿನವೂ ನಾನು ಮಾಡಿದ ಈ ಎಲ್ಲ ಅಪಚಾರಗಳನ್ನು ಕ್ಷಮಿಸು, ಪುರುಷೋತ್ತಮನೇ.</p></div>
+<div class="say v" id="v9107d97d"><p class="st typed" data-s="ಜ್ಞಾನತೋಽಜ್ಞಾನತೋ ವಾಪಿ ವಿಹಿತಂ ಯನ್‑ಮಯಾ ಶುಭಂ ।
+ತತ್‑ಸರ್ವಂ ಪೂರ್ಣ‑ಮೇವಾಸ್ತು ಪ್ರೀತೋ ಭವ ಜನಾರ್ದನ ॥"><span style="display:block">ಜ್ಞಾನತೋಽಜ್ಞಾನತೋ ವಾಪಿ ವಿಹಿತಂ ಯನ್ಮಯಾ ಶುಭಂ ।</span><span style="display:block">ತತ್ಸರ್ವಂ ಪೂರ್ಣಮೇವಾಸ್ತು ಪ್ರೀತೋ ಭವ ಜನಾರ್ದನ ॥</span></p><p class="me" lang="en">Whatever good I have done, knowing or unknowing, may it all be complete. Be pleased, O Janardana.</p><p class="mk typed" lang="kn">ತಿಳಿದೋ ತಿಳಿಯದೆಯೋ ನಾನು ಮಾಡಿದ ಶುಭಕರ್ಮವೆಲ್ಲವೂ ಪೂರ್ಣವಾಗಲಿ. ಜನಾರ್ದನನೇ, ಪ್ರೀತನಾಗು.</p></div>
 <p>Prostrate.</p>
 </section>
 <section id="s8"><h2>8. Giving up the fruit, and closing   ತ್ಯಾಗಃ, ಸಮಾಪನಂ</h2>
 <h4>Closing words:</h4>
-<div class="say"><p class="st"><span style="display:block">ಭಗವಾನೇವ ಸ್ವಶೇಷಭೂತೇನ ಮಯಾ ಇಜ್ಯಾಖ್ಯಂ ಕರ್ಮ ಸ್ವಪ್ರೀತಯೇ ಕಾರಿತವಾನ್ ।</span><span style="display:block">ಇಜ್ಯಯಾ ಭಗವತ್ಕರ್ಮಣಾ ಭಗವಾನ್ ಪ್ರೀಯತಾಂ ವಾಸುದೇವಃ ॥</span></p></div>
-<div class="say"><p class="st"><span style="display:block">ಸರ್ವಂ ಶ್ರೀಕೃಷ್ಣಾರ್ಪಣಮಸ್ತು ॥</span></p></div>
+<div class="say v" id="va6d315f8"><p class="st typed" data-s="ಭಗವಾನೇವ ಸ್ವ‑ಶೇಷ‑ಭೂತೇನ ಮಯಾ ಇಜ್ಯಾಖ್ಯಂ ಕರ್ಮ ಸ್ವ‑ಪ್ರೀತಯೇ ಕಾರಿತವಾನ್ ।
+ಇಜ್ಯಯಾ ಭಗವತ್‑ಕರ್ಮಣಾ ಭಗವಾನ್ ಪ್ರೀಯತಾಂ ವಾಸುದೇವಃ ॥"><span style="display:block">ಭಗವಾನೇವ ಸ್ವಶೇಷಭೂತೇನ ಮಯಾ ಇಜ್ಯಾಖ್ಯಂ ಕರ್ಮ ಸ್ವಪ್ರೀತಯೇ ಕಾರಿತವಾನ್ ।</span><span style="display:block">ಇಜ್ಯಯಾ ಭಗವತ್ಕರ್ಮಣಾ ಭಗವಾನ್ ಪ್ರೀಯತಾಂ ವಾಸುದೇವಃ ॥</span></p><p class="me" lang="en">The Lord himself, for his own pleasure, has had this act called ijya done through me, who belong to him. By this ijya, the Lord&#x27;s own work, may Bhagavan Vasudeva be pleased.</p><p class="mk typed" lang="kn">ಭಗವಂತನೇ ತನ್ನ ಪ್ರೀತಿಗಾಗಿ, ತನಗೆ ಶೇಷನಾದ ನನ್ನ ಮೂಲಕ ಇಜ್ಯೆಯೆಂಬ ಈ ಕರ್ಮವನ್ನು ಮಾಡಿಸಿದ್ದಾನೆ. ಭಗವತ್ಕರ್ಮವಾದ ಈ ಇಜ್ಯೆಯಿಂದ ಭಗವಾನ್ ವಾಸುದೇವನು ಪ್ರೀತನಾಗಲಿ.</p></div>
+<div class="say v" id="vbded2051"><p class="st typed" data-s="ಸರ್ವಂ ಶ್ರೀ‑ಕೃಷ್ಣಾ‑ರ್ಪಣ‑ಮಸ್ತು ॥"><span style="display:block">ಸರ್ವಂ ಶ್ರೀಕೃಷ್ಣಾರ್ಪಣಮಸ್ತು ॥</span></p><p class="me" lang="en">May it all be an offering to Sri Krishna.</p><p class="mk typed" lang="kn">ಎಲ್ಲವೂ ಶ್ರೀಕೃಷ್ಣನಿಗೆ ಅರ್ಪಣೆಯಾಗಲಿ.</p></div>
 <p>Close the doors. Take the tirtham, three sips:</p>
-<div class="say"><p class="st"><span style="display:block">ಅಕಾಲಮೃತ್ಯುಹರಣಂ ಸರ್ವವ್ಯಾಧಿವಿನಾಶನಂ ।</span><span style="display:block">ವಿಷ್ಣೋಃ ಪಾದೋದಕಂ ತೀರ್ಥಂ ಶಿರಸಾ ಧಾರಯಾಮ್ಯಹಂ ॥</span></p></div>
+<div class="say v" id="v23b73ddd"><p class="st typed" data-s="ಅಕಾಲ‑ಮೃತ್ಯು‑ಹರಣಂ ಸರ್ವ‑ವ್ಯಾಧಿ‑ವಿನಾಶನಂ ।
+ವಿಷ್ಣೋಃ ಪಾದೋ‑ದಕಂ ತೀರ್ಥಂ ಶಿರಸಾ ಧಾರಯಾ‑ಮ್ಯಹಂ ॥"><span style="display:block">ಅಕಾಲಮೃತ್ಯುಹರಣಂ ಸರ್ವವ್ಯಾಧಿವಿನಾಶನಂ ।</span><span style="display:block">ವಿಷ್ಣೋಃ ಪಾದೋದಕಂ ತೀರ್ಥಂ ಶಿರಸಾ ಧಾರಯಾಮ್ಯಹಂ ॥</span></p><p class="me" lang="en">The holy water of Vishnu&#x27;s feet removes untimely death and destroys all illness. I bear it on my head.</p><p class="mk typed" lang="kn">ಅಕಾಲಮೃತ್ಯುವನ್ನು ಕಳೆಯುವ, ಎಲ್ಲ ರೋಗಗಳನ್ನು ನಾಶಮಾಡುವ ವಿಷ್ಣುವಿನ ಪಾದೋದಕ ತೀರ್ಥವನ್ನು ಶಿರಸ್ಸಿನಲ್ಲಿ ಧರಿಸುತ್ತೇನೆ.</p></div>
 </section>
 <section id="snotes"><h2>What was left out, and very short days   ಸಂಕ್ಷೇಪಃ</h2>
 <p>Left out, with the section of the full copy: the seat and the mudras (3), Nyasa Dashakam after the first verse (5), the bala mantra (6), the ashtakshara nyasa (7), the five cups (9), the names of the seat (10), the long verses of padyam (12), the Vedic mantras of the bath (13), the four Vedas and the verses of the mantra pushpam (15), the food prayers (16), Thiruppallandu and Vazhi Tirunamam (18), Desika Mangalam (19), most of Jitante Stotram (21) and the long verses of pardon (22).</p>
@@ -185,7 +260,7 @@ section{scroll-margin-top:8px}h2.pt{margin:36px 0 0;color:var(--gold)}.added{bor
 <p>If even that cannot be done, offer flowers and bow, or do the worship in the heart alone. Do the worship once a day, before eating.</p>
 </section>
 </main>
-<footer class="in"><p>A short version of a personal copy, for days when time is short. The step marked "Added step" is not in the full copy. For the general form see <a href="utsava.html#aradhanam">Aradhanam at home</a>.</p><p>The mulamantra, the nyasas and the mudras are learnt from one's own acharya.</p></footer>
+<footer class="in"><p>A short version of a personal copy, for days when time is short. The step marked "Added step" is not in the full copy. For the general form see <a href="utsava.html#aradhanam">Aradhanam at home</a>.</p><p>The mulamantra, the nyasas and the mudras are learnt from one's own acharya. The chanting split and the meanings were written for this site; they are not part of the copy. Check them with your acharya.</p></footer>
 <script src="assets/back.js?v=f4ae4ea1"></script><script src="assets/almanac.js?v=b54fd21f"></script><script src="assets/utsava.js?v=3763b382"></script>
 <script>{
 const SAID={"kala":"<p>ಹರಿರೋಂ ತತ್ಸತ್ ಶ್ರೀಗೋವಿಂದ ಗೋವಿಂದ ಗೋವಿಂದ, ಅಸ್ಯ ಶ್ರೀಭಗವತಃ ಮಹಾಪುರುಷಸ್ಯ ಶ್ರೀವಿಷ್ಣೋರಾಜ್ಞಯಾ ಪ್ರವರ್ತಮಾನಸ್ಯ ಅದ್ಯಬ್ರಹ್ಮಣಃ ದ್ವಿತೀಯಪರಾರ್ಧೇ ಶ್ರೀಶ್ವೇತವರಾಹಕಲ್ಪೇ ವೈವಸ್ವತಮನ್ವಂತರೇ ಕಲಿಯುಗೇ ಪ್ರಥಮಪಾದೇ <b>ಜಂಬೂ<\/b>ದ್ವೀಪೇ <b>ಭಾರತ<\/b>ವರ್ಷೇ <b>ಭರತ<\/b>ಖಂಡೇ (<b>ಕ್ರೌಂಚ<\/b>ದ್ವೀಪೇ <b>ರಮಣಕ<\/b>ವರ್ಷೇ <b>ಐಂದ್ರ<\/b>ಖಂಡೇ) ಶಕಾಬ್ದೇ ಮೇರೋಃ <b>ದಕ್ಷಿಣೇ<\/b> (<b>ಪಶ್ಚಿಮೇ<\/b>) ಪಾರ್ಶ್ವೇ, ಅಸ್ಮಿನ್ ವರ್ತಮಾನೇ ಸೌರಮಾನೇನ ಚಾಂದ್ರಮಾನೇನ ಚ ವ್ಯಾವಹಾರಿಕೇ ಪ್ರಭವಾದಿಷಷ್ಟಿಸಂವತ್ಸರಾಣಾಂ ಮಧ್ಯೇ,<\/p>"};
@@ -221,5 +296,92 @@ const lines=t=>t.replace(/\{(.*?)\|.*?\}/g,'$1').split(' / ').map(x=>SVARA.test(
 
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.s){scr=b.dataset.s;put('sk41.script',scr);script()}else if(b.id==='svb'){svara=!svara;put('ct-svara',svara);script()}else if(b.id==='psb'){pause=!pause;put('ct-pause',pause);script()}else if(b.id==='less')zoom(size-.1);else if(b.id==='more')zoom(size+.1)});
 const zoom=z=>{size=Math.min(1.6,Math.max(.8,z));put('sk41.size',size);document.documentElement.style.setProperty('--k',size)};
+/* The two personal Aradhanam pages: chanting split, meanings, a second script, bookmarks, display, printing and an offline copy.
+   Put into the page by build_site.py; it uses the script changer (SV, deva, roman), get, put, zoom and script of the page. */
+const PAGE=location.pathname.split('/').pop().replace(/(\.html)?$/,'.html'),NAME=$('ttl').textContent;
+const own=Object.assign({split:false,hy:true,two:'',me:false,mk:false,inst:true,pr:'normal',paper:'A4'},get('ct-ara',{}));
+const LANG={kn:['ಕನ್ನಡ','sa-Knda'],sa:['देवनागरी','sa'],en:['English','sa-Latn']},TO={sa:deva,en:roman};
+const VERSES=[...document.querySelectorAll('.v')].map(el=>{const p=el.querySelector('.st'),raw=[...p.children].map(x=>x.dataset.t||x.textContent);
+  return{el,p,raw,split:p.dataset.s?p.dataset.s.split('\n'):raw}});
+const SECS=[...document.querySelectorAll('main section[id]')];
+/* one line in one script; ‑ is a gap that only the split has */
+/* ಅಲಂ‑ಕಾರ is still alan-kaara: before a gap of the split the nasal goes with the next letter, as in the unsplit word */
+const nasal=t=>t.replace(/ಂ(?=‑(?:([ಕ-ಘ])|([ಚ-ಝ])|([ಟ-ಢ])|([ತ-ಧ])|[ಪ-ಭ]))/g,(m,k,c,T,n)=>(k?'ಙ':c?'ಞ':T?'ಣ':n?'ನ':'ಮ')+'್');
+const line=(t,s)=>SV((x=>own.split&&!own.hy?x.replace(/‑/g,' '):x)(s==='kn'?t:nasal(t)),TO[s]||(x=>x),svara,pause).replace(/‑/g,'<span class="hy">-</span>');
+const render=()=>{const two=own.two!==scr&&own.two;
+  for(const v of VERSES)v.p.innerHTML=(own.split?v.split:v.raw).map(t=>{const c=SVARA.test(t)?' class="svl"':'';return`<span${c} lang="${LANG[scr][1]}">${line(t,scr)}</span>${two?`<span class="l2${c&&' svl'}" lang="${LANG[two][1]}">${line(t,two)}</span>`:''}`}).join('');
+  $('svb').hidden=!VERSES.some(v=>v.raw.some(t=>SVARA.test(t)));$('psb').hidden=!VERSES.some(v=>v.raw.some(t=>t.includes('¦')));
+  const c=document.body.classList;c.toggle('on-me',own.me);c.toggle('on-mk',own.mk);c.toggle('no-inst',!own.inst);
+  for(const b of document.querySelectorAll('[data-own]')){const[k,x]=b.dataset.own.split(':');b.setAttribute('aria-pressed',String(x===undefined?!!own[k]:String(own[k])===x))}
+  for(const b of document.querySelectorAll('[data-two]')){b.hidden=b.dataset.two===scr;b.setAttribute('aria-pressed',String((two||'')===b.dataset.two))}};
+const plain=script;script=()=>{plain();render()};
+
+/* the line of page being read stays where it is when the length of the page changes */
+const bar=()=>document.querySelector('.tb').getBoundingClientRect().bottom;
+const topV=()=>VERSES.find(v=>v.el.getBoundingClientRect().bottom>bar()+10);
+const still=fn=>{const v=scrollY>300&&topV(),y=v&&v.el.getBoundingClientRect().top;fn();if(v)scrollBy(0,v.el.getBoundingClientRect().top-Math.max(y,bar()+8))};
+const now=()=>SECS.filter(s=>s.getBoundingClientRect().top<bar()+30).pop()||SECS[0];
+const secName=s=>s.querySelector('h2').textContent;
+
+/* bookmarks: the same list as the other texts, so they are on the start page too */
+const marks=()=>get('ct-marks',[]),addr=id=>PAGE+'#'+id;
+const paint=()=>{const on=new Set(marks().map(m=>m[0]));for(const v of VERSES){const y=on.has(addr(v.el.id)),b=v.el.querySelector('.mark');b.textContent=y?'★':'☆';b.setAttribute('aria-pressed',String(y))}};
+for(const v of VERSES)v.el.insertAdjacentHTML('afterbegin','<button class="mark" aria-label="Bookmark this verse"></button>');
+const listMarks=()=>{const l=marks();$('marks').innerHTML=head('Bookmarks')+(l.length?`<ul class="bm">${l.map(([h,n,at])=>`<li><a href="${esc(/\.html#/.test(h)?h:'read.html#'+h)}"><strong>${esc(n)}</strong><em class="typed">${esc(at)}</em></a><button class="pill" data-un="${esc(h)}" aria-label="Remove bookmark: ${esc(n+', '+at)}">✕</button></li>`).join('')}</ul>`:'<p>No bookmarks yet. Tap ☆ beside a verse to keep your place here.</p>')};
+
+const head=t=>`<div class="dh"><h2>${t}</h2><button class="pill" data-close>Done</button></div>`;
+const seg=(k,o)=>`<div class="seg">${o.map(([v,l])=>`<button class="pill" data-own="${k}:${v}">${l}</button>`).join('')}</div>`;
+const yes=(k,a='Show',b='Hide')=>seg(k,[['true',a],['false',b]]);
+$('quick').innerHTML='<button class="pill" data-own="split">Chanting split</button><button class="pill" data-own="me">Meaning</button><button class="pill typed" data-own="mk" lang="kn">ಅರ್ಥ</button><button class="pill" data-open="show">Show ▾</button>';
+$('show').innerHTML=head('Show')+`<h3>Verses</h3>${seg('split',[['false','As printed'],['true','Chanting split']])}
+<h3>In the split lines</h3>${yes('hy','- Hyphens','Spaces')}<p>Hyphen: parts of one word, said together with no pause.</p>
+<h3>Second script under each line</h3><div class="seg typed"><button class="pill" data-two="">None</button>${Object.entries(LANG).map(([k,[l,g]])=>`<button class="pill" data-two="${k}" lang="${g}">${l}</button>`).join('')}</div>
+<h3>Meaning in English</h3>${yes('me')}<h3>Meaning in Kannada</h3>${yes('mk')}<h3>What to do (instructions)</h3>${yes('inst')}`;
+$('disp').innerHTML=head('Display')+`<h3>Text size</h3><div class="seg"><button class="pill" data-z="-.1" aria-label="Smaller text">A−</button><button class="pill" data-z="0" id="pc" aria-label="Default text size"></button><button class="pill" data-z=".1" aria-label="Larger text">A+</button></div>
+<h3>Page colour</h3><div class="seg">${[['auto','Auto'],['light','Light'],['dark','Dark']].map(([k,l])=>`<button class="pill" data-mode="${k}">${l}</button>`).join('')}</div>`;
+$('save').innerHTML=head('Print or save')+`<h3>How much</h3><select id="scope" aria-label="How much to print"><option value="all">Whole text</option><option value="one">Only the section I am reading</option></select>
+<h3>Paper size</h3>${seg('paper',[['A4','A4'],['letter','Letter']])}<h3>Layout</h3>${seg('pr',[['normal','Normal'],['compact','Compact']])}
+<p>The print has the script, split and meanings now on the page.</p><div class="seg"><button class="pill" id="doPrint">Print, or save as PDF</button><button class="pill" id="doOff"${window.OFFLINE||location.protocol==='file:'?' hidden':''}>Download offline copy</button></div>
+<p id="msg" role="status">For a PDF, choose “Save as PDF” in the print window. The offline copy is one file with this whole page; it opens without internet.</p>`;
+$('goto').innerHTML=SECS.map(s=>`<option value="${s.id}">${esc(secName(s))}</option>`).join('');
+
+/* light or dark is one choice for the whole site */
+const mode=()=>get('ct-prefs',{}).mode||'auto',theme=()=>{const m=mode(),r=document.documentElement;if(m==='auto')delete r.dataset.theme;else r.dataset.theme=m;for(const b of document.querySelectorAll('[data-mode]'))b.setAttribute('aria-pressed',String(b.dataset.mode===m))};
+const pct=()=>{$('pc').textContent=Math.round(size*100)+'%'};
+
+const b64=async u=>{const b=await(await fetch(u)).blob();return new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.result);f.readAsDataURL(b)})};
+const offline=async()=>{$('msg').textContent='Preparing the offline copy…';
+  try{let h=await(await fetch(PAGE)).text(),c=await(await fetch('assets/fonts.css')).text();
+    for(const u of new Set([...c.matchAll(/url\((fonts\/[^)]+)\)/g)].map(m=>m[1]))){const d=await b64('assets/'+u);c=c.split(`url(${u})`).join(`url(${d})`)}
+    h=h.replace(/<link rel="stylesheet"[^>]*>/,()=>`<style>${c}</style>`).replace(/<link rel="apple-touch-icon"[^>]*>/,'');
+    for(const m of[...h.matchAll(/<script src="([^"]+)"><\/script>/g)]){const s=(await(await fetch(m[1])).text()).replace(/<\/script/g,'<\\/script');h=h.replace(m[0],()=>`<script>${s}<\/script>`)}
+    h=h.replace('<body>','<body><script>window.OFFLINE=1<\/script>').replace(/href="([\w-]+\.html[^"]*)"/g,(m,u)=>`href="${new URL(u,location.href).href}"`);
+    const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([h],{type:'text/html;charset=utf-8'}));a.download=PAGE.replace('.html','-offline.html');document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),6e4);
+    $('msg').textContent='Saved. Share this one file; it needs no internet.'}
+  catch{$('msg').textContent='The copy was not made. Check your connection, then try again.'}};
+const print_=()=>{const c=document.body.classList;SECS.forEach(s=>s.classList.toggle('now',s===cur));c.toggle('one',$('scope').value==='one');c.toggle('cpt',own.pr==='compact');
+  let p=$('pageSize');if(!p){p=document.createElement('style');p.id='pageSize';document.head.append(p)}p.textContent=`@page{size:${own.paper};margin:${own.pr==='compact'?'10mm':'14mm'}}`;
+  $('save').close();document.fonts.ready.then(()=>window.print())};
+
+let cur=SECS[0],timer;
+const place=()=>{cur=now();if(document.activeElement!==$('goto'))$('goto').value=cur.id;
+  if(scrollY>300){const v=topV();put('ct-last',{hash:addr(v&&cur.contains(v.el)?v.el.id:cur.id),name:NAME,at:secName(cur)})}};
+addEventListener('scroll',()=>{clearTimeout(timer);timer=setTimeout(place,200)},{passive:true});
+$('goto').addEventListener('change',e=>{const id=e.target.value;e.target.blur();history.replaceState(history.state,'','#'+id);$(id).scrollIntoView()});
+document.addEventListener('click',e=>{const b=e.target.closest('button,a');if(!b){if(e.target.tagName==='DIALOG')e.target.close();return}const d=b.dataset;
+  if(d.open){if(d.open==='marks'){listMarks();script()}$(d.open).showModal()}
+  else if('close'in d)b.closest('dialog').close();
+  else if(d.own){const[k,x]=d.own.split(':');own[k]=x===undefined?!own[k]:x==='true'?true:x==='false'?false:x;put('ct-ara',own);still(render)}
+  else if('two'in d){own.two=d.two;put('ct-ara',own);still(render)}
+  else if(d.z){still(()=>zoom(+d.z?size+ +d.z:1));pct()}
+  else if(d.mode){put('ct-prefs',{...get('ct-prefs',{}),mode:d.mode});theme()}
+  else if(d.un){put('ct-marks',marks().filter(m=>m[0]!==d.un));listMarks();script();paint()}
+  else if(b.className==='mark'){const v=VERSES.find(v=>v.el===b.parentNode),h=addr(v.el.id),l=marks();
+    put('ct-marks',l.some(m=>m[0]===h)?l.filter(m=>m[0]!==h):[[h,NAME,secName(b.closest('section'))+': '+v.raw[0].replace(/[\u0951\u0952\u1cda¦]/g,'').slice(0,40)],...l]);paint()}
+  else if(b.id==='doPrint')print_();else if(b.id==='doOff')offline();
+  else if(b.closest('.bm')){$('marks').close()}
+  else if(b.id==='less'||b.id==='more')pct()});
+theme();pct();paint();
+
 zoom(size);script();if(location.hash.length>1)document.getElementById(location.hash.slice(1))?.scrollIntoView()}
 </script></body></html>
