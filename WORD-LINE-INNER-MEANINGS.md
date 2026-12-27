@@ -97,6 +97,14 @@ The series has more episodes than were found. Those missing show as "No talk fou
 
 ## Rules for the inner meanings
 
+For the videos of each verse:
+
+- Every good talk found goes into the list under Upanyasam (`data/meanings/talks.txt`), in the row of its language. Good means: by a chosen speaker or another known Sri Vaishnava speaker, on this very verse, and it opens and plays.
+- Pick one of them for the text from pravachanam, the clearest and fullest on the inner meaning that can be followed in full. Write the text from that one only, and name it as the source below.
+- The picked talk must also be in the list. The other talks are for listening, and nothing from them goes into the text.
+
+Then:
+
 1. Say only what the speaker says at that minute. Nothing is added, and nothing is put in a speaker's mouth.
 2. Short summaries in our own words. Never copy a transcript, a caption or a commentary.
 3. No audio or video is copied or extracted. The talks belong to the speakers and channels, and play in YouTube's player.
