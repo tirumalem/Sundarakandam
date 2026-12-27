@@ -1,7 +1,7 @@
 """The chanting split and the meanings of the verses in aradanam-pers.txt, from aradanam-pers-words.txt."""
 import re
 
-SKIP = re.compile(r'[\s\u0951\u0952\u1cda।॥|0-9೦-೯,:¦‑-]')
+SKIP = re.compile(r'[\s\u0951\u0952\u1cda।॥|0-9೦-೯,:¦‑\ue000-]')
 
 
 def units(t):
@@ -20,10 +20,25 @@ def letters(t):
     return ''.join(u for u, _ in units(t))
 
 
-def cuts(split):
+MATRA = dict(zip('ಅಆಇಈಉಊಋಏಐಓಔ', ['', 'ಾ', 'ಿ', 'ೀ', 'ು', 'ೂ', 'ೃ', 'ೇ', 'ೈ', 'ೋ', 'ೌ']))
+ALONE = {v: k for k, v in MATRA.items() if v}
+
+
+def inner(split, have):
+    """ಹರಿಮ್ ಅರ್ಚಯಾಮಿ, where the text writes ಹರಿಮರ್ಚಯಾಮಿ: the gap is inside the letter ಮ. Marked \ue000, with the text's letters"""
+    p = 0
+    while m := re.compile('([ಕ-ಹ])್\\s+([ಅ-ಔ])').search(split, p):
+        n = len(units(split[:m.start()]))
+        if have[n:n + 1] == [m[1]] and have[n + 1:n + 2] != ['್']:
+            split = split[:m.start()] + m[1] + '\ue000' + MATRA[m[2]] + split[m.end():]
+        p = m.start() + 1
+    return split
+
+
+def cuts(split, gap=r'\s+'):
     """the numbers of letters after which the split has a gap"""
     out, u, k = set(), units(split), 0
-    for m in re.finditer(r'\s+', split):
+    for m in re.finditer(gap, split):
         while k < len(u) and u[k][1] <= m.start():
             k += 1
         out.add(k)
@@ -32,7 +47,9 @@ def cuts(split):
 
 def join(text, split):
     """the lines of the text with ‑ wherever only the split has a gap; None if the letters are not the same"""
-    a, c = units(text), cuts(split)
+    a = units(text)
+    split = inner(split, [u for u, _ in a])
+    c, mid = cuts(split), cuts(split, '\ue000')
     if ''.join(u for u, _ in a) != letters(split):
         return None
     out, p = '', 0
@@ -41,7 +58,11 @@ def join(text, split):
             end += 1
         out += text[p:end]
         p = end
-        if k in c and end < len(text) and re.match('[ಅ-ಹ]', text[end]):
+        if k in mid:                    # the vowel sign after it, if any, becomes a letter
+            sign = ALONE.get(text[end:end + 1])
+            p = end + 1 if sign else end
+            out += '್‑' + (sign or 'ಅ')
+        elif k in c and end < len(text) and re.match('[ಅ-ಹ]', text[end]):
             out += '‑'
     return out + text[p:]
 

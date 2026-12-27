@@ -31,7 +31,7 @@ sys.path.append(os.path.join(ROOT, 'tools/naalayiram'))   # last: it has a build
 import build, english_original, epic, joinmerger, prapatti_site, stotra, vedic
 from middle import middle
 from iast import iast
-import carried, convert
+import carried, convert, joints
 from printed import roman_kannada
 DEC = json.JSONDecoder()
 read = lambda p: open(os.path.join(ROOT, p), encoding='utf-8').read()
@@ -189,9 +189,13 @@ def tidy(v):
     try: joined = together(v)
     except AssertionError: joined = None
     carried.inside(v, iast, joined, TIDY)
+    if carried.ACCENT.search(''.join(v['d'])): return
+    n = joints.fix(v, iast, JOINTS)      # every other break goes to a joint of the word split: पक्षिभिर् आवृताम्, स्वात्म मायाया
+    if v.get('k') and (n or re.search('् [अ-औॠ]', '\n'.join(v['d']))):
+        v['k'] = [''.join('1' if c == ' ' else '0' for c in build.mask(a, b)) for a, b in zip(v['d'], middle(v, apart=False))]
 
 
-TIDY = []
+TIDY, JOINTS = [], []
 # ---- the owner's sound rules (TIRUPPAAVAI-RULES.md) for the Tamil stotras, drawn by tools/naalayiram/convert.py ----
 TA_LETTER = {**{c: r for r, c in convert.DV['con'].items()}, 'ऴ': 'ḻ', 'ऩ': 'n'}
 TA_SIGN = {s: r for r, s in convert.DV['sign'].items() if s}
@@ -1190,7 +1194,7 @@ def epic_verse(n, src, got):
     if 'prose' in src:
         v.update(pr=1, k=['1' * x.count(' ') for x in d])
     else:
-        v['k'] = [''.join('1' if c == ' ' else '0' for c in build.mask(full, mid)) for full, mid in zip(d, middle(v))]
+        v['k'] = [''.join('1' if c == ' ' else '0' for c in build.mask(full, mid)) for full, mid in zip(d, middle(v, apart=False))]
     try:
         v['h2'] = together(v)
     except AssertionError:

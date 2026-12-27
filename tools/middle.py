@@ -15,7 +15,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from check import letters
 
 
-def middle(v):
+def middle(v, apart=True):
+    """apart: द्युतिभिर् अवदात stays apart, for pages that cannot write र् and अ together (the reader can: द्युतिभिरवदात)"""
     o = re.sub(r'॥\s*[०-९0-9]+\s*॥', '', ' '.join(v['o'])).replace('।', ' ')
     spaces, seen = set(), ''
     for w in o.split():
@@ -32,8 +33,8 @@ def middle(v):
             if parts:
                 left, right = parts[-1].split(' ')[-1], c
                 clean = any((left[-3:] + sep + right[:2]) in s for sep in '- ')
-                # द्युतिभिर् अवदात stays apart: र् and अ cannot be written together
-                if n in spaces or clean or (left.endswith('्') and right[:1] in 'अआइईउऊऋॠएऐओऔ'):
+                hiatus = left.endswith('्') and right[:1] in 'अआइईउऊऋॠएऐओऔ'
+                if n in spaces or (apart if hiatus else clean):
                     parts.append(c)
                 else:
                     parts[-1] += c

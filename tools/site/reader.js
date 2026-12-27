@@ -17,7 +17,13 @@ const simple=(t,d)=>{
 const num=(n,z)=>String(n).replace(/\d/g,d=>String.fromCodePoint(z+ +d));
 const nb=s=>s.replace(/ ([।॥|]+)/g,'\u00a0$1').replace(/([॥|]+) ([०-९0-9]+) ([॥|]+)/g,'$1\u00a0$2\u00a0$3');
 /* m: '0' where the Middle way closes the gap. h: '1' where the printed verse has no space, so the parts are said together */
-const pada=(t,m,h)=>nb(esc(t).split(' ').reduce((a,w,i)=>{if(!i)return w;const gap=h&&h[i-1]==='1'?'<span class="hy">-</span><span class="ns"> </span>':' ';return w[0]==='+'?a+w.slice(1):a+(m&&m[i-1]==='0'?`<span class="g">${gap}</span>`:gap)+w},''));
+const padaRow=(t,m,h)=>nb(esc(t).split(' ').reduce((a,w,i)=>{if(!i)return w;const gap=h&&h[i-1]==='1'?'<span class="hy">-</span><span class="ns"> </span>':' ';return w[0]==='+'?a+w.slice(1):a+(m&&m[i-1]==='0'?`<span class="g">${gap}</span>`:gap)+w},''));
+/* पक्षिभिर् आवृताम्: the Middle way writes the two together again, पक्षिभिरावृताम् */
+const INDEP='अआइईउऊऋॠऌएऐओऔ',MATRA=['','ा','ि','ी','ु','ू','ृ','ॄ','ॢ','े','ै','ो','ौ'],knd=c=>c&&String.fromCharCode(c.charCodeAt(0)+0x380);
+const FUSE={};[...INDEP].forEach((c,i)=>{FUSE[c]=MATRA[i];FUSE[knd(c)]=knd(MATRA[i])||''});
+const pada=(t,m,h)=>{const w=t.split(' '),W=[w[0]],M=[],H=[];let hit=false;
+  for(let i=1;i<w.length;i++){const a=W[W.length-1];if(m&&m[i-1]==='0'&&/[्್]$/.test(a)&&w[i][0] in FUSE){W[W.length-1]=a.slice(0,-1)+FUSE[w[i][0]]+w[i].slice(1);hit=true}else{W.push(w[i]);M.push(m?m[i-1]||'1':'1');H.push(h?h[i-1]||'0':'0')}}
+  return hit?`<span class="sf">${padaRow(t,m,h)}</span><span class="sm">${padaRow(W.join(' '),M,H)}</span>`:padaRow(t,m,h)};
 const more='<button class="more" aria-expanded="false">Show all</button>';
 /* the owner's sound rules, marked by build_site.py: <z> ழ, <r> ற, <j> joined to the word before */
 const SOUND={z:'zh',r:'r',j:'j'},sound=h=>h.replace(/&lt;([zrj])&gt;/g,(m,c)=>`<span class="${SOUND[c]}">`).replace(/&lt;\/[zrj]&gt;/g,'</span>');
