@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%238e1016'/%3E%3Cpath d='M5.6 4.6Q7.5 4 9.4 4.6V15.5C9.4 20.4 12 23 16 23S22.6 20.4 22.6 15.5V4.6Q24.5 4 26.4 4.6V16C26.4 23.4 22.4 28 16 28S5.6 23.4 5.6 16Z' fill='%23fff'/%3E%3Cpath d='M16 4.6C17.7 10 18.3 17 17.9 23.4H14.1C13.7 17 14.3 10 16 4.6Z' fill='%23ffc22e'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="assets/img/namam.png">
+<title>Aradhanam, short version</title>
+<link rel="stylesheet" href="assets/fonts.css?v=0234d444">
+<style>
+
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141012);--ink:light-dark(#2a0f08,#fbeee6);--soft:light-dark(#76463a,#d9ab9b);--line:light-dark(#eadccb,#3a2f2b);--red:light-dark(#8e1016,#3a0d10);--link:light-dark(#8e1016,#f0b9a8);--tint:light-dark(#fbf4ea,#1f191b);--gold:#e2a32a;--wL:light-dark(#157a50,#58c994);--wR:light-dark(#c8440f,#ff8a55);--wN:light-dark(#6d42b8,#b99af2);--k:1;--b:18px;--serif:"Noto Serif Kannada","Noto Serif Devanagari","Noto Serif",serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}:root[data-scr=sa]{--b:21.5px}:root[data-scr=en]{--b:20px}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Noto Sans","Noto Sans Kannada","Kannada Sangam MN","Noto Serif Devanagari",sans-serif;overflow-x:clip;overflow-wrap:anywhere}
+button,select,input{font:inherit;color:inherit}button{background:none;border:0;cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.in{max-width:820px;margin:auto;padding-inline:18px}
+header{background:var(--red);color:#fff;padding-bottom:18px}
+.top{display:flex;align-items:center;gap:14px;padding-top:8px}.top a{color:inherit;text-decoration:none;font-weight:600;min-height:44px;display:flex;align-items:center;margin-right:auto}.top button{width:44px}
+#svb,#psb{border:1.5px solid #ffffff80;border-radius:10px;padding:0 16px;margin-top:10px}.sv{line-height:2.1}.nopause .pn{display:none}.wr{display:flex;align-items:center;gap:12px;margin:18px 0 14px;padding:6px 14px 6px 8px;border:2px solid;border-radius:10px;background:var(--bg);font:16px/1.4 "Noto Sans",sans-serif}.wL{border-color:var(--wL)}.wR{border-color:var(--wR)}.wN{border-color:var(--wN)}.wr svg{flex:none;width:44px;height:72px}.wr b,.wr small{display:block}.wr small{font-size:15px;color:var(--soft)}#out{position:relative}.iL,.iR{border-bottom:3px solid var(--wL)}.iR{border-color:var(--wR)}.rail i{position:absolute;left:5px;width:5px;border-radius:3px}.ps{display:inline-block;height:1.05em;border-left:2px solid var(--gold);margin:0 .12em;vertical-align:-.2em}.pic{margin:6px 0 18px}.pic img{display:block;max-width:min(100%,300px);height:auto;border-radius:10px}.pic figcaption{font-size:14px;line-height:1.5;color:var(--soft);margin-top:6px}.plan{display:block;width:100%;max-width:420px;height:auto;margin:6px 0 16px}.plan text{font:600 15px "Noto Sans",sans-serif;fill:currentColor}.plan .lt{font-weight:400}.sa{text-decoration:underline;text-decoration-thickness:.075em;text-underline-offset:.16em;text-decoration-skip-ink:none}.ss,.sd{position:relative}.ss::before,.sd::before{content:"";position:absolute;left:50%;top:.02em;height:.24em;width:0;border-left:.075em solid currentColor}.sd::before{width:.12em;border-right:.075em solid currentColor;margin-left:-.1em}
+.scr{display:flex;width:max-content;max-width:100%;margin-top:6px;border:1.5px solid #ffffff80;border-radius:10px;overflow:hidden}.scr button{padding:0 16px}.scr button+button{border-left:1.5px solid #ffffff80}.scr [aria-pressed=true]{background:var(--gold);color:#2a0f08;font-weight:700}
+h1{font:600 clamp(29px,6.6vw,46px)/1.15 var(--serif);margin:18px 0 4px}
+.kn{font:500 clamp(19px,4.6vw,26px)/1.35 var(--serif);margin:0}
+#days{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:end;padding-block:18px;border-bottom:1px solid var(--line)}
+#days label{display:grid;font-size:15px;color:var(--soft);gap:4px}#days select,#days input{min-height:48px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:0 10px;font-size:17px;max-width:100%}
+.dates{flex:1 1 100%;margin:0;padding:0;list-style:none}.dates li{display:flex;flex-wrap:wrap;gap:0 10px;padding:3px 0}.dates b{min-width:9.5em}.dates span{color:var(--soft)}
+section{padding:24px 0;border-bottom:1px solid var(--line)}
+h2{font:600 25px/1.25 var(--serif);margin:0 0 10px}h3{font-size:18px;margin:22px 0 6px}
+p{margin:0 0 12px}ol,ul{margin:0;padding-left:1.4em}li{padding-left:.2em}ol li{margin-bottom:10px}
+.say{font-size:calc(var(--b)*var(--k));line-height:1.85}.say p{margin-bottom:12px}.say .me{font-size:16px;line-height:1.55;color:var(--soft)}.say h4{font:600 16px/1.5 inherit;font-size:16px;margin:18px 0 2px;font-family:"Noto Sans",sans-serif}
+.vow{background:var(--tint);border-radius:10px;padding:14px 16px;margin:0 0 16px}.vow h3{margin-top:0;font-family:"Noto Sans",sans-serif}
+.hl{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.alt{display:inline-block;vertical-align:middle;margin:4px 2px;border-radius:8px;background:var(--bg);padding:2px 12px;line-height:1.6}.alt>span{display:block}.alt i{font-style:normal;font-size:14px;color:var(--soft);display:inline-block;min-width:112px}
+.it{margin:6px 0;padding-left:14px;border-left:3px solid var(--line)}.tabs a[aria-current]{background:var(--tint);font-weight:700}
+.blank{display:inline-block;width:5em;max-width:100%;border-bottom:1.5px solid var(--soft)}
+.say .part{display:block;font-size:15px;line-height:1.5;color:var(--soft)}
+.links{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:0 24px}.links li{border-bottom:1px solid var(--line);padding:0}
+.links a{display:block;padding:10px 0;color:inherit;text-decoration:none;min-height:48px}.links strong{display:block;color:var(--link)}.links em{font-style:normal;color:var(--soft);font-size:15.5px}
+.links a:hover strong{text-decoration:underline}main a,#days a:not(.pill),footer a{color:var(--link)}
+details{border-bottom:1px solid var(--line)}details>summary{cursor:pointer;font-weight:600;padding:13px 0}details[open]{padding-bottom:14px}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px 16px;margin-bottom:14px}.form label{display:grid;font-size:15px;color:var(--soft);gap:3px}.form input[type=text]{min-height:48px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:0 10px;font-size:17px;width:100%}
+.chk{display:flex;gap:12px;align-items:center;min-height:48px}.chk input{width:24px;height:24px;accent-color:var(--red);flex:none}
+.pill{display:inline-flex;align-items:center;min-height:44px;border:1.5px solid var(--line);border-radius:9px;padding:0 14px;margin:0 8px 8px 0;text-decoration:none;color:var(--ink)}.pill[aria-current]{background:var(--gold);border-color:var(--gold);color:#2a0f08;font-weight:600}
+.small{font-size:15.5px;color:var(--soft)}.go{display:inline-flex;align-items:center;min-height:48px;padding:8px 18px;border:2px solid var(--gold);border-radius:10px;font-weight:700;text-decoration:none;margin:4px 8px 8px 0}main a.go{color:var(--ink)}.has{display:block}.has .typed{font-weight:600}
+footer{padding-block:20px 50px;font-size:15.5px;color:var(--soft)}
+[hidden]{display:none!important}
+@media print{.rail{display:none}.wr{break-inside:avoid;break-after:avoid}header{background:none;color:#000}.top,.scr,#days label,.form,.nop{display:none!important}.vow{background:none;border:1px solid #bbb}section,.vow{break-inside:auto}h2,h3,h4{break-after:avoid}body{font-size:13px}}
+
+section{scroll-margin-top:8px}h2.pt{margin:36px 0 0;color:var(--gold)}.added{border-left:4px solid var(--gold);padding-left:14px;margin:14px 0}.added>.tag{margin:0 0 4px;font-size:15px;color:var(--soft)}.say p.st+p.st{margin-top:14px}
+</style></head><body>
+<header><div class="in"><div class="top"><a id="back" href="aradanam-pers.html">← Full copy</a><button id="less" aria-label="Smaller text">A−</button><button id="more" aria-label="Larger text">A+</button></div>
+<div class="scr" role="group" aria-label="Script"><button data-s="kn" lang="kn">ಕನ್ನಡ</button><button data-s="sa" lang="sa">देवनागरी</button><button data-s="en" lang="en">English</button></div><button id="svb" hidden></button> <button id="psb" hidden></button>
+<h1 id="ttl">Aradhanam, short version</h1><p class="kn">ಭಗವದಾರಾಧನಂ</p></div></header>
+<main class="in">
+<section><p>Taken from the <a href="aradanam-pers.html">full personal copy</a>, with the same words. The last part says what was left out, and what to do on a day with only a few minutes.</p></section>
+<section><details><summary>All steps</summary><ul class="links"><li><a href="#s1"><strong>1. Enter and wake the Lord   ಪ್ರವೇಶಃ, ಸುಪ್ರಭಾತಂ</strong></a></li><li><a href="#s2"><strong>2. The acharyas and surrender   ಗುರುಪರಂಪರಾ, ಶರಣಾಗತಿಃ</strong></a></li><li><a href="#s3"><strong>3. Sankalpam   ಸಂಕಲ್ಪಃ</strong></a></li><li><a href="#s4"><strong>4. Worship in the heart   ಅಂತರ್ಯಾಗಃ</strong></a></li><li><a href="#s5"><strong>5. The water, and welcoming the Lord   ತೀರ್ಥಂ, ಸ್ವಾಗತಂ</strong></a></li><li><a href="#s6"><strong>6. The six seats   ಷಡಾಸನಾನಿ</strong></a></li><li><a href="#s7"><strong>7. Asking pardon   ಅಪರಾಧಕ್ಷಮಾಪಣಂ</strong></a></li><li><a href="#s8"><strong>8. Giving up the fruit, and closing   ತ್ಯಾಗಃ, ಸಮಾಪನಂ</strong></a></li><li><a href="#snotes"><strong>What was left out, and very short days   ಸಂಕ್ಷೇಪಃ</strong></a></li></ul></details></section>
+<section id="s1"><h2>1. Enter and wake the Lord   ಪ್ರವೇಶಃ, ಸುಪ್ರಭಾತಂ</h2>
+<p>Finish sandhyavandanam. Wash the feet and do achamana twice. Keep ready one cup of water with tulasi, a spoon, a plate to receive the water, the bath plate, a dry cloth, sandal, flowers, dhupam, a lamp and the food.</p>
+<h4>Door guards:</h4>
+<div class="say"><p class="st"><span style="display:block">ಚಂಡಾದಿ ದ್ವಾರಪಾಲೇಭ್ಯೋ ನಮಃ</span></p></div>
+<div class="say"><p class="st"><span style="display:block">ಕೂರ್ಮಾದೀನ್ ದಿವ್ಯಲೋಕಂ ತದನು ಮಣಿಮಯಂ ಮಂಟಪಂ ತತ್ರ ಶೇಷಂ</span><span style="display:block">ತಸ್ಮಿನ್ ಧರ್ಮಾದಿಪೀಠಂ ತದುಪರಿ ಕಮಲಂ ಚಾಮರಗ್ರಾಹಿಣೀಶ್ಚ ।</span><span style="display:block">ವಿಷ್ಣುಂ ದೇವೀರ್ವಿಭೂಷಾಯುಧಗಣಮುರಗಂ ಪಾದುಕೇ ವೈನತೇಯಂ</span><span style="display:block">ಸೇನೇಶಂ ದ್ವಾರಪಾಲಾನ್ ಕುಮುದಮುಖಗಣಾನ್ ವಿಷ್ಣುಭಕ್ತಾನ್ ಪ್ರಪದ್ಯೇ ॥</span></p></div>
+<p>Enter with the right foot. Clap three times and ring the bell. Say ಓಂ ವೀರ್ಯಾಯಾಸ್ತ್ರಾಯ ಫಟ್ and open the doors. Light the lamp.</p>
+<div class="say"><p class="st"><span style="display:block">ಕೌಸಲ್ಯಾ ಸುಪ್ರಜಾ ರಾಮ ಪೂರ್ವಾಸಂಧ್ಯಾ ಪ್ರವರ್ತತೇ ।</span><span style="display:block">ಉತ್ತಿಷ್ಠ ನರಶಾರ್ದೂಲ ಕರ್ತವ್ಯಂ ದೈವಮಾಹ್ನಿಕಂ ॥</span></p></div>
+</section>
+<section id="s2"><h2>2. The acharyas and surrender   ಗುರುಪರಂಪರಾ, ಶರಣಾಗತಿಃ</h2>
+<p>Say the taniyan of your own acharya (<a href="aradanam-pers.html#s4">section 4</a>). Then:</p>
+<div class="say"><p class="st"><span style="display:block">ಅಸ್ಮದ್ದೇಶಿಕಮಸ್ಮದೀಯಪರಮಾಚಾರ್ಯಾನ್ ಅಶೇಷಾನ್ ಗುರೂನ್</span><span style="display:block">ಶ್ರೀಮಲ್ಲಕ್ಷ್ಮಣಯೋಗಿಪುಂಗವಮಹಾಪೂರ್ಣೌ ಮುನಿಂ ಯಾಮುನಂ ।</span><span style="display:block">ರಾಮಂ ಪದ್ಮವಿಲೋಚನಂ ಮುನಿವರಂ ನಾಥಂ ಶಠದ್ವೇಷಿಣಂ</span><span style="display:block">ಸೇನೇಶಂ ಶ್ರಿಯಮಿಂದಿರಾಸಹಚರಂ ನಾರಾಯಣಂ ಸಂಶ್ರಯೇ ॥</span></p></div>
+<div class="say"><p class="st"><span style="display:block">ಲಕ್ಷ್ಮೀನಾಥಸಮಾರಂಭಾಂ ನಾಥಯಾಮುನಮಧ್ಯಮಾಂ ।</span><span style="display:block">ಅಸ್ಮದಾಚಾರ್ಯಪರ್ಯಂತಾಂ ವಂದೇ ಗುರುಪರಂಪರಾಂ ॥</span></p></div>
+<h4>Nyasa Dashakam, first verse (all ten if there is time, <a href="aradanam-pers.html#s5">section 5</a>):</h4>
+<div class="say"><p class="st"><span style="display:block">ಅಹಂ ಮದ್ರಕ್ಷಣಭರೋ ಮದ್ರಕ್ಷಣಫಲಂ ತಥಾ ।</span><span style="display:block">ನ ಮಮ ಶ್ರೀಪತೇರೇವೇತ್ಯಾತ್ಮಾನಂ ನಿಕ್ಷಿಪೇದ್ಬುಧಃ ॥</span></p></div>
+</section>
+<section id="s3"><h2>3. Sankalpam   ಸಂಕಲ್ಪಃ</h2>
+<p>Do pranayama once, with the mulamantra 28 times.</p>
+<h4>Sankalpam:</h4>
+<div class="say"><p class="st"><span style="display:block">ಓಂ ತತ್ಸತ್ ಕೃತಂಚ ಕರಿಷ್ಯಾಮಿ ಭಗವನ್ ನಿತ್ಯೇನ ಭಗವತ್ಪ್ರೀತ್ಯರ್ಥೇನ</span><span style="display:block">ಮಹಾವಿಭೂತಿಚಾತುರಾತ್ಮ್ಯಭಗವದ್ವಾಸುದೇವಪಾದಾರವಿಂದಾರ್ಚನೇನ</span><span style="display:block">ಇಜ್ಯಯಾ ಭಗವತಃ ಕರ್ಮಣಾ ಭಗವಂತಂ ಅರ್ಚಯಿಷ್ಯಾಮಿ ॥</span></p></div>
+<h4>Sattvika tyagam:</h4>
+<div class="say"><p class="st"><span style="display:block">ಭಗವಾನೇವ ಸ್ವನಿಯಾಮ್ಯಸ್ವರೂಪಸ್ಥಿತಿಪ್ರವೃತ್ತಿಸ್ವಶೇಷತೈಕರಸೇನ</span><span style="display:block">ಅನೇನ ಆತ್ಮನಾ ಸ್ವಕೀಯೈಶ್ಚ ದೇಹೇಂದ್ರಿಯಾಂತಃಕರಣೈಃ</span><span style="display:block">ಸ್ವಕೀಯಕಲ್ಯಾಣತಮದ್ರವ್ಯಮಯಾನ್</span><span style="display:block">ಔಪಚಾರಿಕ-ಸಾಂಸ್ಪರ್ಶಿಕ-ಅಭ್ಯವಹಾರಿಕಾದಿ-ಸಮಸ್ತಭೋಗಾನ್</span><span style="display:block">ಅತಿಪ್ರಭೂತಾನ್ ಅತಿಪ್ರಿಯತಮಾನ್ ಅತಿಸಮಗ್ರಾನ್ ಅತ್ಯಂತಭಕ್ತಿಕೃತಾನ್</span><span style="display:block">ಅಖಿಲಪರಿಜನಪರಿಚ್ಛದಾನ್ವಿತಾಯ ಸ್ವಸ್ಮೈ ಸ್ವಪ್ರೀತಯೇ</span><span style="display:block">ಸ್ವಯಮೇವ ಪ್ರತಿಪಾದಯಿತುಂ ಉಪಕ್ರಮತೇ ॥</span></p></div>
+</section>
+<section id="s4"><h2>4. Worship in the heart   ಅಂತರ್ಯಾಗಃ</h2>
+<p>Do not leave this out. Think of the Lord seated on the lotus of the heart, and offer him everything in thought.</p>
+<div class="say"><p class="st"><span style="display:block">ಆರಾಧಯಾಮಿ ಹೃದಿ ಕೇಶವಮಾತ್ಮಗೇಹೇ</span><span style="display:block">ಮಾಯಾಪುರೇ ಹೃದಯಪಂಕಜಸನ್ನಿವಿಷ್ಟಂ ।</span><span style="display:block">ಶ್ರದ್ಧಾನದೀವಿಮಲಚಿತ್ತಜಲಾಭಿಷೇಕೈಃ</span><span style="display:block">ನಿತ್ಯಂ ಸಮಾಧಿಕುಸುಮೈರಪುನರ್ಭವಾಯ ॥</span></p></div>
+<div class="say"><p class="st"><span style="display:block">ಸೌವರ್ಣೇ ಸ್ಥಾಲಿವರ್ಯೇ ಮಣಿಗಣಖಚಿತೇ ಗೋಘೃತಾಕ್ತಾನ್ ಸುಪಕ್ವಾನ್</span><span style="display:block">ಭಕ್ಷ್ಯಾನ್ ಭೋಜ್ಯಾಂಶ್ಚ ಲೇಹ್ಯಾನ್ ಪರಮಮಪಿ ಹವಿಶ್ಚೂಷ್ಯಮನ್ನಂ ನಿಧಾಯ ।</span><span style="display:block">ನಾನಾಶಾಕೈರುಪೇತಂ ಸದಧಿಮಧುಘೃತಂ ಕ್ಷೀರಪಾನೀಯಯುಕ್ತಂ</span><span style="display:block">ತಾಂಬೂಲಂ ಚಾತ್ಮಯಾಗೇ ಪ್ರತಿದಿವಸಮಹಂ ಮಾನಸಂ ಕಲ್ಪಯಾಮಿ ॥</span></p></div>
+<h4>Then ask leave to begin the worship outside:</h4>
+<div class="say"><p class="st"><span style="display:block">ಭಗವನ್ ಪುಂಡರೀಕಾಕ್ಷ ಹೃದ್ಯಾಗಂ ತು ಮಯಾ ಕೃತಂ ।</span><span style="display:block">ಆತ್ಮಸಾತ್ಕುರು ದೇವೇಶ ಬಾಹ್ಯೈಸ್ತ್ವಾಂ ಸಮ್ಯಗರ್ಚಯೇ ॥</span><span style="display:block">ವಿಭೋ ಸಕಲಲೋಕೇಶ ಪ್ರಣತಾರ್ತಿಹರಾಚ್ಯುತ ।</span><span style="display:block">ತ್ವಾಂ ಭಕ್ತ್ಯಾ ಪೂಜಯಾಮ್ಯದ್ಯ ಭೋಗೈರರ್ಘ್ಯಾದಿಭಿಃ ಕ್ರಮಾತ್ ॥</span></p></div>
+</section>
+<section id="s5"><h2>5. The water, and welcoming the Lord   ತೀರ್ಥಂ, ಸ್ವಾಗತಂ</h2>
+<p>Use one cup for all the offerings, and the plate to receive the water. Say the mulamantra 7 times over the cup. Then:</p>
+<div class="added"><p class="tag">Added step</p>
+<h4>For the one cup:</h4>
+<div class="say"><p class="st"><span style="display:block">ಓಂ ನಮೋ ಭಗವತೇ ದಿವ್ಯಂ ತೋಯಂ ಪರಿಕಲ್ಪಯಾಮಿ ॥</span></p></div>
+</div>
+<p>Sprinkle a little on the place, the things for worship and yourself. Welcome the Lord:</p>
+<div class="say"><p class="st"><span style="display:block">ಓಂ ಶ್ರೀಮತೇ ನಾರಾಯಣಾಯ ನಮಃ</span><span style="display:block">ಭಗವನ್ ಸಮಾರಾಧನಾಭಿಮುಖೋ ಭವ ॥</span></p></div>
+<div class="say"><p class="st"><span style="display:block">ಸಾನ್ನಿಧ್ಯಂ ಕುರು ದೇವೇಶ ಸರ್ವದಾ ಸರ್ವಕಾಮದ ।</span><span style="display:block">ದ್ರವ್ಯಮಂತ್ರಕ್ರಿಯಾಭಕ್ತಿಶ್ರದ್ಧಾಹಾನಿಂ ಸಹ ಪ್ರಭೋ ॥</span></p></div>
+</section>
+<section id="s6"><h2>6. The six seats   ಷಡಾಸನಾನಿ</h2>
+<p>At each seat offer these from the cup, with the bell, and pour them into the plate:</p>
+<h4>Arghyam, once:</h4>
+<div class="say"><p class="st"><span style="display:block">ಭಗವನ್ ಮತ್ಪೂಜಾಂ ಗೃಹ್ಣೀಷ್ವ ।</span><span style="display:block">ಓಂ ನಮೋ ನಾರಾಯಣಾಯ ಅರ್ಘ್ಯಂ ಸಮರ್ಪಯಾಮಿ ॥</span></p></div>
+<h4>Padyam, twice:</h4>
+<div class="say"><p class="st"><span style="display:block">ಭಗವನ್ನಿದಂ ಪಾದ್ಯಂ ಪ್ರತಿಗೃಹ್ಣೀಷ್ವ ॥</span></p></div>
+<h4>Achamaniyam, three times:</h4>
+<div class="say"><p class="st"><span style="display:block">ಆಚಮನೀಯಂ ಪ್ರತಿಗೃಹ್ಣೀಷ್ವ ॥</span></p></div>
+<h3>First seat: Mantrasanam: ಮಂತ್ರಾಸನಂ</h3>
+<p>Say ಮಂತ್ರಾಸನಾಯ ನಮಃ. Offer tulasi and flowers at his feet, and then the arghyam, padyam and achamaniyam above.</p>
+<h3>Second seat: Snanasanam: ಸ್ನಾನಾಸನಂ</h3>
+<div class="say"><p class="st"><span style="display:block">ಸ್ನಾನಾಸನಂ ಸಮರ್ಪಯಾಮಿ । ಸ್ನಾನಪೀಠಂ ಸಮರ್ಪಯಾಮಿ ॥</span></p></div>
+<p>Move Perumal to the bath plate. Offer the three. Bathe him with the Purusha Suktam (<a href="aradanam-pers.html#s13">section 13</a>), or with the mulamantra 28 times. Dry him and take him back to his place.</p>
+<h3>Third seat: Alankarasanam: ಅಲಂಕಾರಾಸನಂ</h3>
+<h4>Offer in thought, with a spoon of water:</h4>
+<div class="say"><p class="st"><span style="display:block">ಓಂ ನಮೋ ನಾರಾಯಣಾಯ ಅಲಂಕಾರಾಸನಂ ಸಮರ್ಪಯಾಮಿ</span><span style="display:block">ಪಾದುಕಾಂ ಸಮರ್ಪಯಾಮಿ, ವಸ್ತ್ರಾಣಿ ಸಮರ್ಪಯಾಮಿ,</span><span style="display:block">ನಾನಾವಿಧ ಆಭರಣಾನಿ ಸಮರ್ಪಯಾಮಿ, ರತ್ನಸಿಂಹಾಸನಂ ಸಮರ್ಪಯಾಮಿ,</span><span style="display:block">ಊರ್ಧ್ವಪುಂಡ್ರಂ ಸಮರ್ಪಯಾಮಿ,</span><span style="display:block">ಛತ್ರಂ ಚಾಮರಂ ವ್ಯಜನಂ ಲಾಂಛನಂ ದರ್ಪಣಂ ತಾಂಬೂಲಾನಿ ಸಮರ್ಪಯಾಮಿ</span></p></div>
+<p>Offer the three. Then the sandal, dhupam and lamp:</p>
+<h4>Sandal:</h4>
+<div class="say"><p class="st"><span class="sv" style="display:block" data-t="ಗಂ॒ಧ॒ದ್ವಾ॒ರಾಂ ದು॑ರಾಧ॒ರ್ಷಾಂ॒ ನಿ॒ತ್ಯಪು॑ಷ್ಟಾಂ ಕರೀ॒ಷಿಣೀಂ᳚ ।"></span><span class="sv" style="display:block" data-t="ಈ॒ಶ್ವರೀಗ್ಂ॑ ಸರ್ವ॑ಭೂತಾ॒ನಾಂ॒ ತಾಮಿ॒ಹೋಪ॑ಹ್ವಯೇ॒ ಶ್ರಿಯಂ ॥"></span></p></div>
+<h4>Dhupam, with the bell:</h4>
+<div class="say"><p class="st"><span class="sv" style="display:block" data-t="ಧೂರ॑ಸಿ॒ ಧೂರ್ವ॒ ಧೂರ್ವಂ॑ತಂ॒ ಧೂರ್ವ॒ ತಂ ಯೋ॑ಽಸ್ಮಾನ್ಧೂರ್ವ॑ತಿ॒"></span><span class="sv" style="display:block" data-t="ತಂ ಧೂ॑ರ್ವ॒ ಯಂ ವ॒ಯಂ ಧೂರ್ವಾ॑ಮ॒ಸ್ತ್ವಂ ದೇ॒ವಾನಾ॑ಮಸಿ ॥"></span></p></div>
+<h4>Lamp, with the bell:</h4>
+<div class="say"><p class="st"><span class="sv" style="display:block" data-t="ಉದ್ದೀ॑ಪ್ಯಸ್ವ ಜಾತವೇದೋಽಪ॒ಘ್ನನ್ನಿರೃ॑ತಿಂ॒ ಮಮ॑ ।"></span><span class="sv" style="display:block" data-t="ಪ॒ಶೂಗ್ಂಶ್ಚ॒ ಮಹ್ಯ॒ಮಾವ॑ಹ॒ ಜೀವ॑ನಂ ಚ॒ ದಿಶೋ॑ ದಶ ॥"></span></p></div>
+<h3>Archana, with tulasi or flowers: ಅರ್ಚನೆ</h3>
+<div class="say"><p class="st"><span style="display:block">ಓಂ ಕೇಶವಾಯ ನಮಃ</span><span style="display:block">ಓಂ ನಾರಾಯಣಾಯ ನಮಃ</span><span style="display:block">ಓಂ ಮಾಧವಾಯ ನಮಃ</span><span style="display:block">ಓಂ ಗೋವಿಂದಾಯ ನಮಃ</span><span style="display:block">ಓಂ ವಿಷ್ಣವೇ ನಮಃ</span><span style="display:block">ಓಂ ಮಧುಸೂದನಾಯ ನಮಃ</span><span style="display:block">ಓಂ ತ್ರಿವಿಕ್ರಮಾಯ ನಮಃ</span><span style="display:block">ಓಂ ವಾಮನಾಯ ನಮಃ</span><span style="display:block">ಓಂ ಶ್ರೀಧರಾಯ ನಮಃ</span><span style="display:block">ಓಂ ಹೃಷೀಕೇಶಾಯ ನಮಃ</span><span style="display:block">ಓಂ ಪದ್ಮನಾಭಾಯ ನಮಃ</span><span style="display:block">ಓಂ ದಾಮೋದರಾಯ ನಮಃ</span></p></div>
+<p>If there is time, add the names of the avataras, the vyuhas and Devi (<a href="aradanam-pers.html#s15">section 15</a>). End with:</p>
+<h4>To finish:</h4>
+<div class="say"><p class="st"><span style="display:block">ಸರ್ವಾಭೀಷ್ಟಫಲಪ್ರದಾಯೈ ನಮಃ</span><span style="display:block">ಸಮಸ್ತಪರಿವಾರಾಯ ಶ್ರೀಮತೇ ನಾರಾಯಣಾಯ ನಮಃ</span></p></div>
+<h3>Fourth seat: Bhojyasanam: ಭೋಜ್ಯಾಸನಂ</h3>
+<p>Offer the three. Set out the food, or fruit or milk, with tulasi on it. Then:</p>
+<h4>With the bell:</h4>
+<div class="say"><p class="st"><span style="display:block">ಅತಿಪ್ರಭೂತಂ ಅತಿಪ್ರಿಯತಮಂ ಅತಿಸಮಗ್ರಂ ಅತ್ಯಂತಭಕ್ತಿಕೃತಂ ಇದಂ ಸ್ವೀಕುರು ॥</span></p></div>
+<h4>Prokshanam: sprinkle the food:</h4>
+<div class="say"><p class="st"><span style="display:block">ಓಂ ಭೂರ್ಭುವಸ್ಸುವಃ । ತತ್ಸವಿತುರ್ವರೇಣ್ಯಂ ಭರ್ಗೋ ದೇವಸ್ಯ ಧೀಮಹಿ ।</span><span style="display:block">ಧಿಯೋ ಯೋ ನಃ ಪ್ರಚೋದಯಾತ್ ॥</span></p></div>
+<h4>Parishechanam: water around the food:</h4>
+<div class="say"><p class="st"><span style="display:block">ಸತ್ಯಂ ತ್ವರ್ತೇನ ಪರಿಷಿಂಚಾಮಿ ॥</span></p></div>
+<div class="say"><p class="st"><span style="display:block">ಓಂ ನಮೋ ನಾರಾಯಣಾಯ । ಅಮೃತೋಪಸ್ತರಣಮಸಿ ॥</span></p></div>
+<h4>With grasa mudra and the bell:</h4>
+<div class="say"><p class="st"><span style="display:block">ಓಂ ಪ್ರಾಣಾಯ ಸ್ವಾಹಾ । ಅಪಾನಾಯ ಸ್ವಾಹಾ । ವ್ಯಾನಾಯ ಸ್ವಾಹಾ ।</span><span style="display:block">ಉದಾನಾಯ ಸ್ವಾಹಾ । ಸಮಾನಾಯ ಸ್ವಾಹಾ ।</span><span style="display:block">ಬ್ರಹ್ಮಣಿ ಮ ಆತ್ಮಾ ಅಮೃತತ್ವಾಯ ॥</span></p></div>
+<p>Say the mulamantra 10 times.</p>
+<div class="say"><p class="st"><span style="display:block">ಓಂ ನಮೋ ನಾರಾಯಣಾಯ ಸ್ವಾದೂದಕಂ ಸಮರ್ಪಯಾಮಿ ।</span><span style="display:block">ಓಂ ನಮೋ ನಾರಾಯಣಾಯ । ಅಮೃತಾಪಿಧಾನಮಸಿ ॥</span></p></div>
+<p>Offer water for the hands, and the three. Then offer the prasadam to:</p>
+<h4>Sri:</h4>
+<div class="say"><p class="st"><span style="display:block">ಓಂ ಶ್ರಿಯೈ ನಮಃ । ಭಗವತ್ಪ್ರಸಾದಂ ನಿವೇದಯಾಮಿ ॥</span></p></div>
+<h4>Bhu and Nila:</h4>
+<div class="say"><p class="st"><span style="display:block">ಓಂ ಭೂನೀಳಾಭ್ಯಾಂ ನಮಃ । ಭಗವತ್ಪ್ರಸಾದಂ ನಿವೇದಯಾಮಿ ॥</span></p></div>
+<h4>Ananta, Garuda, Vishvaksena:</h4>
+<div class="say"><p class="st"><span style="display:block">ಅನಂತಗರುಡವಿಷ್ವಕ್ಸೇನಾದಿಭ್ಯೋ ನಮಃ । ಭಗವತ್ಪ್ರಸಾದಂ ನಿವೇದಯಾಮಿ ॥</span></p></div>
+<h4>The alvars:</h4>
+<div class="say"><p class="st"><span style="display:block">ಪರಾಂಕುಶಪರಕಾಲಾದಿಭ್ಯೋ ನಮಃ । ಭಗವತ್ಪ್ರಸಾದಂ ನಿವೇದಯಾಮಿ ॥</span></p></div>
+<h4>The acharyas:</h4>
+<div class="say"><p class="st"><span style="display:block">ಶ್ರೀಮನ್ನಾಥಮುನಿ-ಯಾಮುನಮುನಿ-ರಾಮಾನುಜಮುನಿ-ಶ್ರೀಕೂರೇಶ-ಪರಾಂಕುಶ-</span><span style="display:block">ಶ್ರೀನಿಗಮಾಂತಮಹಾದೇಶಿಕಾದ್ಯಸ್ಮದ್ಗುರುಪರಂಪರಾಯೈ ನಮಃ ।</span><span style="display:block">ಭಗವತ್ಪ್ರಸಾದಂ ನಿವೇದಯಾಮಿ ॥</span></p></div>
+<h3>Fifth seat: Punarmantrasanam: ಪುನರ್ಮಂತ್ರಾಸನಂ</h3>
+<div class="say"><p class="st"><span style="display:block">ಓಂ ನಮೋ ನಾರಾಯಣಾಯ ಪುನರ್ಮಂತ್ರಾಸನಂ ಸಮರ್ಪಯಾಮಿ ॥</span></p></div>
+<p>Offer the three, with tulasi. Then the harati:</p>
+<div class="say"><p class="st"><span class="sv" style="display:block" data-t="ತದ್ವಿಷ್ಣೋಃ᳚ ಪರ॒ಮಂ ಪ॒ದಗ್ಂ ಸದಾ॑ ಪಶ್ಯಂತಿ ಸೂ॒ರಯಃ॑ । ದಿ॒ವೀವ॒ ಚಕ್ಷು॒ರಾತ॑ತಂ ।"></span></p></div>
+<div class="say"><p class="st"><span class="sv" style="display:block" data-t="ತದ್ವಿಪ್ರಾ॑ಸೋ ವಿಪ॒ನ್ಯವೋ॑ ಜಾಗೃ॒ವಾಗ್ಂಸ॒ಸ್ಸಮಿಂ॑ಧತೇ ।"></span><span class="sv" style="display:block" data-t="ವಿಷ್ಣೋ॒ರ್ಯತ್ಪ॑ರ॒ಮಂ ಪ॒ದಂ ।"></span></p></div>
+<div class="say"><p class="st"><span class="sv" style="display:block" data-t="ಪರ್ಯಾ᳚ಪ್ತ್ಯಾ॒ ಅನಂ॑ತರಾಯಾಯ॒ ಸರ್ವ॑ಸ್ತೋಮೋಽತಿರಾ॒ತ್ರ"></span><span class="sv" style="display:block" data-t="ಉ॑ತ್ತ॒ಮಮಹ॑ರ್ಭವತಿ॒ ಸರ್ವ॒ಸ್ಯಾಪ್ತ್ಯೈ॒ ಸರ್ವ॑ಸ್ಯ॒ ಜಿತ್ಯೈ॒"></span><span class="sv" style="display:block" data-t="ಸರ್ವ॑ಮೇ॒ವ ತೇನಾ᳚ಪ್ನೋತಿ॒ ಸರ್ವಂ॑ ಜಯತಿ ॥"></span></p></div>
+<h4>Mangalam:</h4>
+<div class="say"><p class="st"><span style="display:block">ಶ್ರಿಯಃ ಕಾಂತಾಯ ಕಲ್ಯಾಣನಿಧಯೇ ನಿಧಯೇಽರ್ಥಿನಾಂ ।</span><span style="display:block">ಶ್ರೀಮದ್ವೇಂಕಟನಾಥಾಯ ಶ್ರೀನಿವಾಸಾಯ ಮಂಗಳಂ ॥</span><span style="display:block">ಮಂಗಳಂ ಕೋಸಲೇಂದ್ರಾಯ ಮಹನೀಯಗುಣಾತ್ಮನೇ ।</span><span style="display:block">ಚಕ್ರವರ್ತಿತನೂಜಾಯ ಸಾರ್ವಭೌಮಾಯ ಮಂಗಳಂ ॥</span><span style="display:block">ವೇದವೇದಾಂತವೇದ್ಯಾಯ ಮೇಘಶ್ಯಾಮಲಮೂರ್ತಯೇ ।</span><span style="display:block">ಪುಂಸಾಂ ಮೋಹನರೂಪಾಯ ಪುಣ್ಯಶ್ಲೋಕಾಯ ಮಂಗಳಂ ॥</span></p></div>
+<h3>Satrumurai: ಶಾತ್ತುಮುರೈ</h3>
+<h4>Thiruppavai 29:</h4>
+<div class="say"><p class="st"><span style="display:block">ಶಿತ್ತಂ ಶಿರುಗಾಲೇ ವಂದುನ್ನೈ ಚ್ಚೇವಿತ್ತು</span><span style="display:block">ಉನ್ ಪೊತ್ತಾಮರೈ ಅಡಿಯೇ ಪೋತ್ತುಂ ಪೊರುಳ್ ಕೇಳಾಯ್</span><span style="display:block">ಪೆತ್ತಂ ಮೇಯ್ತ್ತುಣ್ಣುಂ ಕುಲತ್ತಿಲ್ ಪಿರಂದು</span><span style="display:block">ನೀ ಕುತ್ತೇವಲ್ ಎಂಗಳೈ ಕ್ಕೊಳ್ಳಾಮಲ್ ಪೋಹಾದು</span><span style="display:block">ಇತ್ತೈ ಪ್ಪರೈ ಕೊಳ್ವಾನ್ ಅನ್ರು ಕಾಣ್ ಗೋವಿಂದಾ</span><span style="display:block">ಎತ್ತೈಕ್ಕುಂ ಏಳೇಳ್ ಪಿರವಿಕ್ಕುಂ</span><span style="display:block">ಉಂದನ್ನೋಡುತ್ತೋಮೇ ಆವೋಂ ಉನಕ್ಕೇ ನಾಮಾಟ್ಚೆಯ್ವೋಂ</span><span style="display:block">ಮತ್ತೈ ನಂ ಕಾಮಂಗಳ್ ಮಾತ್ತೇಲೋರೆಂಬಾವಾಯ್ ॥</span></p></div>
+<h4>Thiruppavai 30:</h4>
+<div class="say"><p class="st"><span style="display:block">ವಂಗ ಕ್ಕಡಲ್ ಕಡೈಂದ ಮಾದವನೈ ಕ್ಕೇಶವನೈ</span><span style="display:block">ತಿಂಗಳ್ ತಿರುಮುಹತ್ತು ಚ್ಚೇಯಿಳೈಯಾರ್ ಶೆನ್ರಿರೈಂಜಿ</span><span style="display:block">ಅಂಗ ಪ್ಪರೈ ಕೊಂಡವಾತ್ತೈ ಅಣಿ ಪುದುವೈ</span><span style="display:block">ಪೈಂಗಮಲ ತ್ತಣ್ ತೆರಿಯಲ್ ಪಟ್ಟರ್ ಪಿರಾನ್ ಕೋದೈ ಶೊನ್ನ</span><span style="display:block">ಶಂಗ ತ್ತಮಿಳ್ ಮಾಲೈ ಮುಪ್ಪದುಂ ತಪ್ಪಾಮೇ</span><span style="display:block">ಇಂಗಿಪ್ಪರಿಶುರೈಪ್ಪಾರ್ ಈರಿರಂಡು ಮಾಲ್ ವರೈ ತ್ತೋಳ್</span><span style="display:block">ಶೆಂಗಣ್ ತಿರುಮುಹತ್ತು ಚ್ಚೆಲ್ವ ತ್ತಿರುಮಾಲಾಲ್</span><span style="display:block">ಎಂಗುಂ ತಿರುವರುಳ್ ಪೆತ್ತಿನ್ಬುರುವರೆಂಬಾವಾಯ್ ॥</span></p></div>
+<h4>Closing lines:</h4>
+<div class="say"><p class="st"><span style="display:block">ಸರ್ವದೇಶದಶಾಕಾಲೇಷ್ವವ್ಯಾಹತಪರಾಕ್ರಮಾ ।</span><span style="display:block">ರಾಮಾನುಜಾರ್ಯದಿವ್ಯಾಜ್ಞಾ ವರ್ಧತಾಮಭಿವರ್ಧತಾಂ ॥</span></p></div>
+<h4>Taniyan of Desika:</h4>
+<div class="say"><p class="st"><span style="display:block">ರಾಮಾನುಜದಯಾಪಾತ್ರಂ ಜ್ಞಾನವೈರಾಗ್ಯಭೂಷಣಂ ।</span><span style="display:block">ಶ್ರೀಮದ್ವೇಂಕಟನಾಥಾರ್ಯಂ ವಂದೇ ವೇದಾಂತದೇಶಿಕಂ ॥</span></p></div>
+<h3>Sixth seat: Paryankasanam: ಪರ್ಯಂಕಾಸನಂ</h3>
+<div class="say"><p class="st"><span style="display:block">ಭಗವನ್ ಪುಂಡರೀಕಾಕ್ಷ ಕರುಣಾಮೃತವಾರಿಧೇ ।</span><span style="display:block">ಆಸಾದಯ ಮಯಾ ದತ್ತಂ ಪರ್ಯಂಕಾಸನಮುತ್ತಮಂ ॥</span><span style="display:block">ಓಂ ನಮೋ ನಾರಾಯಣಾಯ ಪರ್ಯಂಕಾಸನಂ ಸಮರ್ಪಯಾಮಿ ॥</span></p></div>
+<p>Offer the three, with milk or tambulam.</p>
+<div class="say"><p class="st"><span style="display:block">ದೇವ ಸ್ವಾಮಿನ್ ಜಗನ್ನಾಥ ಶ್ರಿಯಾ ಭೂಮ್ಯಾ ಚ ನೀಳಯಾ ।</span><span style="display:block">ಜಗದ್ರಕ್ಷಣಜಾಗರ್ಯಾಂ ಯೋಗನಿದ್ರಾಮುಪಾಕುರು ॥</span></p></div>
+</section>
+<section id="s7"><h2>7. Asking pardon   ಅಪರಾಧಕ್ಷಮಾಪಣಂ</h2>
+<h4>From Jitante Stotram:</h4>
+<div class="say"><p class="st"><span style="display:block">ಉಪಚಾರಾಪದೇಶೇನ ಕೃತಾನಹರಹರ್ಮಯಾ ।</span><span style="display:block">ಅಪಚಾರಾನಿಮಾನ್ ಸರ್ವಾನ್ ಕ್ಷಮಸ್ವ ಪುರುಷೋತ್ತಮ ॥</span></p></div>
+<div class="say"><p class="st"><span style="display:block">ಜ್ಞಾನತೋಽಜ್ಞಾನತೋ ವಾಪಿ ವಿಹಿತಂ ಯನ್ಮಯಾ ಶುಭಂ ।</span><span style="display:block">ತತ್ಸರ್ವಂ ಪೂರ್ಣಮೇವಾಸ್ತು ಪ್ರೀತೋ ಭವ ಜನಾರ್ದನ ॥</span></p></div>
+<p>Prostrate.</p>
+</section>
+<section id="s8"><h2>8. Giving up the fruit, and closing   ತ್ಯಾಗಃ, ಸಮಾಪನಂ</h2>
+<h4>Closing words:</h4>
+<div class="say"><p class="st"><span style="display:block">ಭಗವಾನೇವ ಸ್ವಶೇಷಭೂತೇನ ಮಯಾ ಇಜ್ಯಾಖ್ಯಂ ಕರ್ಮ ಸ್ವಪ್ರೀತಯೇ ಕಾರಿತವಾನ್ ।</span><span style="display:block">ಇಜ್ಯಯಾ ಭಗವತ್ಕರ್ಮಣಾ ಭಗವಾನ್ ಪ್ರೀಯತಾಂ ವಾಸುದೇವಃ ॥</span></p></div>
+<div class="say"><p class="st"><span style="display:block">ಸರ್ವಂ ಶ್ರೀಕೃಷ್ಣಾರ್ಪಣಮಸ್ತು ॥</span></p></div>
+<p>Close the doors. Take the tirtham, three sips:</p>
+<div class="say"><p class="st"><span style="display:block">ಅಕಾಲಮೃತ್ಯುಹರಣಂ ಸರ್ವವ್ಯಾಧಿವಿನಾಶನಂ ।</span><span style="display:block">ವಿಷ್ಣೋಃ ಪಾದೋದಕಂ ತೀರ್ಥಂ ಶಿರಸಾ ಧಾರಯಾಮ್ಯಹಂ ॥</span></p></div>
+</section>
+<section id="snotes"><h2>What was left out, and very short days   ಸಂಕ್ಷೇಪಃ</h2>
+<p>Left out, with the section of the full copy: the seat and the mudras (3), Nyasa Dashakam after the first verse (5), the bala mantra (6), the ashtakshara nyasa (7), the five cups (9), the names of the seat (10), the long verses of padyam (12), the Vedic mantras of the bath (13), the four Vedas and the verses of the mantra pushpam (15), the food prayers (16), Thiruppallandu and Vazhi Tirunamam (18), Desika Mangalam (19), most of Jitante Stotram (21) and the long verses of pardon (22).</p>
+<p>If there is more time, add back in this order: all of Nyasa Dashakam, the brief nyasa (<a href="aradanam-pers.html#s7">section 7</a>), the Purusha Suktam, the names of Devi, Thiruppallandu, and then the mantra pushpam.</p>
+<p>On a day with only a few minutes: do achamana, make the sankalpam and say the two verses of the heart worship (step 4). Then, with the mulamantra each time, offer water, sandal, a flower, dhupam, the lamp and food. Ask pardon and take the tirtham.</p>
+<p>If even that cannot be done, offer flowers and bow, or do the worship in the heart alone. Do the worship once a day, before eating.</p>
+</section>
+</main>
+<footer class="in"><p>A short version of a personal copy, for days when time is short. The step marked "Added step" is not in the full copy. For the general form see <a href="utsava.html#aradhanam">Aradhanam at home</a>.</p><p>The mulamantra, the nyasas and the mudras are learnt from one's own acharya.</p></footer>
+<script src="assets/back.js?v=f4ae4ea1"></script><script src="assets/almanac.js?v=b54fd21f"></script><script src="assets/utsava.js?v=3763b382"></script>
+<script>{
+const SAID={"kala":"<p>ಹರಿರೋಂ ತತ್ಸತ್ ಶ್ರೀಗೋವಿಂದ ಗೋವಿಂದ ಗೋವಿಂದ, ಅಸ್ಯ ಶ್ರೀಭಗವತಃ ಮಹಾಪುರುಷಸ್ಯ ಶ್ರೀವಿಷ್ಣೋರಾಜ್ಞಯಾ ಪ್ರವರ್ತಮಾನಸ್ಯ ಅದ್ಯಬ್ರಹ್ಮಣಃ ದ್ವಿತೀಯಪರಾರ್ಧೇ ಶ್ರೀಶ್ವೇತವರಾಹಕಲ್ಪೇ ವೈವಸ್ವತಮನ್ವಂತರೇ ಕಲಿಯುಗೇ ಪ್ರಥಮಪಾದೇ <b>ಜಂಬೂ<\/b>ದ್ವೀಪೇ <b>ಭಾರತ<\/b>ವರ್ಷೇ <b>ಭರತ<\/b>ಖಂಡೇ (<b>ಕ್ರೌಂಚ<\/b>ದ್ವೀಪೇ <b>ರಮಣಕ<\/b>ವರ್ಷೇ <b>ಐಂದ್ರ<\/b>ಖಂಡೇ) ಶಕಾಬ್ದೇ ಮೇರೋಃ <b>ದಕ್ಷಿಣೇ<\/b> (<b>ಪಶ್ಚಿಮೇ<\/b>) ಪಾರ್ಶ್ವೇ, ಅಸ್ಮಿನ್ ವರ್ತಮಾನೇ ಸೌರಮಾನೇನ ಚಾಂದ್ರಮಾನೇನ ಚ ವ್ಯಾವಹಾರಿಕೇ ಪ್ರಭವಾದಿಷಷ್ಟಿಸಂವತ್ಸರಾಣಾಂ ಮಧ್ಯೇ,<\/p>"};
+const deva=t=>t.replace(/ಂ(?=([ಕ-ಘ])|([ಚ-ಝ])|([ಟ-ಢ])|([ತ-ಧ])|[ಪ-ಭ])/g,(m,k,c,T,n)=>(k?'ಙ':c?'ಞ':T?'ಣ':n?'ನ':'ಮ')+'್').replace(/(^|[^ಂ-್])ಓಂ(?![ಂ-್])/g,'$1ॐ').replace(/[ಂ-್]/g,c=>String.fromCodePoint(c.codePointAt(0)-0x380));
+/* the simple English of the reader: aa ee oo, ru, sh Sh, ch chh, T D N */
+const C={'ಕ':'k','ಖ':'kh','ಗ':'g','ಘ':'gh','ಙ':'n','ಚ':'ch','ಛ':'chh','ಜ':'j','ಝ':'jh','ಞ':'n','ಟ':'T','ಠ':'Th','ಡ':'D','ಢ':'Dh','ಣ':'N','ತ':'t','ಥ':'th','ದ':'d','ಧ':'dh','ನ':'n','ಪ':'p','ಫ':'ph','ಬ':'b','ಭ':'bh','ಮ':'m','ಯ':'y','ರ':'r','ಲ':'l','ವ':'v','ಶ':'sh','ಷ':'Sh','ಸ':'s','ಹ':'h','ಳ':'L'};
+const V={'ಾ':'aa','ಿ':'i','ೀ':'ee','ು':'u','ೂ':'oo','ೃ':'ru','ೄ':'roo','ೆ':'e','ೇ':'e','ೈ':'ai','ೊ':'o','ೋ':'o','ೌ':'au','್':''},I={'ಅ':'a','ಆ':'aa','ಇ':'i','ಈ':'ee','ಉ':'u','ಊ':'oo','ಋ':'ru','ಎ':'e','ಏ':'e','ಐ':'ai','ಒ':'o','ಓ':'o','ಔ':'au'};
+const roman=(t,end)=>t.replace(/ಂ(?=[ಟ-ಢ])/g,'N').replace(/ಂ(?=[ಕ-ನ])/g,'n').replace(/ಂ/g,'m').replace(/([ಕ-ಹ])([ಾ-್]?)/g,(m,c,v)=>C[c]+(v?V[v]:'a')).replace(/[ಅ-ಔ]/g,c=>I[c])
+ .replace(/(ai|au|aa|ee|oo|a|i|u|e|o)([\u0951\u0952\u1cda]?)ಃ(?=\s*([।॥,]|$))/g,(m,v,s,z)=>v+s+'h'+(!z&&!end?'':({ai:'i',au:'u',aa:'a',ee:'i',oo:'u'}[v]||v))).replace(/ಃ/g,'h').replace(/ಽ/g,"'").replace(/॥/g,'||').replace(/।/g,'|')
+ /* a long word may break between syllables, with a hyphen */
+ .replace(/[a-zA-Z']{16,}/g,w=>w.replace(/(aa|ee|oo|ai|au|[aeiou])([^aeiou]*?)(?=(?:kSh|chh|[kgcjtdpbTDsS]h|[^aeiou])[yrlv]?[aeiou])/g,'$1$2\u00ad'));
+/* svaras: Kannada and Devanagari have marks of their own; over and under Latin letters they are drawn by the page.
+   Any words with marks are first put in a .sv of their own. pause: show the gold lines, off: leave the marks out */
+const SVARA=/[\u0951\u0952\u1cda]/,SV=(t,f,on,pause)=>{t=on?t:t.replace(/[\u0951\u0952\u1cda]/g,'');const e=x=>x.replace(/[&<>"]/g,c=>'&#'+c.charCodeAt()+';');
+ return(f===roman?e(roman(t,true)).replace(/(ai|au|aa|ee|oo|[a-zA-Z])([\u0951\u0952\u1cda])/g,(m,c,a)=>`<span class="${{'\u0952':'sa','\u0951':'ss','\u1cda':'sd'}[a]}">${c}</span>`):e(f(t).replace(/([\u0951\u0952\u1cda])([ಂಃंः])/g,'$2$1'))).replace(/ (?=[।॥|])/g,'\u00a0').replace(/ ?¦ ?/g,pause?' <span class="ps" aria-hidden="true"></span> ':' ')};
+const svaras=(f,on,pause)=>{const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),L=[];while(w.nextNode())if(SVARA.test(w.currentNode.data)&&!w.currentNode.parentElement.closest('.sv,script,style,.typed'))L.push(w.currentNode);
+ for(const x of L){const s=document.createElement('span');s.className='sv';s.dataset.t=x.data;x.replaceWith(s)}
+ const all=document.querySelectorAll('.sv');for(const e of all)e.innerHTML=SV(e.dataset.t,f,on,pause);return all.length};
+
+
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+const A=UT.A;let scr=get('sk41.script','kn'),size=get('sk41.size',1),svara=get('ct-svara',true),pause=get('ct-pause',true),chosen='',id='';
+const P=()=>UT.place();
+/* change the script: Kannada letters only; names typed by the reader stay as typed */
+const KN=new WeakMap();
+function script(){document.documentElement.dataset.scr=scr;const f={sa:deva,en:roman}[scr]||(t=>t),w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+ while(w.nextNode()){const x=w.currentNode,p=x.parentElement;if(p.closest('.scr,script,style,.typed,.sv'))continue;let k=KN.get(x);if(k===undefined){if(!/[ಂ-್।॥]/.test(x.data))continue;KN.set(x,k=x.data)}const y=f(k,!x.nextSibling);if(x.data!==y)x.data=y}
+ const sv=svaras({sa:deva,en:roman}[scr]||(t=>t),svara,pause);
+ $('svb').hidden=$('psb').hidden=!sv;document.body.classList.toggle('nopause',!pause);$('psb').setAttribute('aria-pressed',String(pause));$('psb').textContent=pause?'Pause marks: shown':'Pause marks: hidden';$('svb').setAttribute('aria-pressed',String(svara));$('svb').textContent=svara?'Svara marks: shown':'Svara marks: hidden';
+ for(const b of document.querySelectorAll('.scr button'))b.setAttribute('aria-pressed',String(b.dataset.s===scr))}
+const lines=t=>t.replace(/\{(.*?)\|.*?\}/g,'$1').split(' / ').map(x=>SVARA.test(x)&&!x.includes('<')?`<span class="sv" style="display:block" data-t="${x}"></span>`:`<span style="display:block">${x}</span>`).join('');
+
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.s){scr=b.dataset.s;put('sk41.script',scr);script()}else if(b.id==='svb'){svara=!svara;put('ct-svara',svara);script()}else if(b.id==='psb'){pause=!pause;put('ct-pause',pause);script()}else if(b.id==='less')zoom(size-.1);else if(b.id==='more')zoom(size+.1)});
+const zoom=z=>{size=Math.min(1.6,Math.max(.8,z));put('sk41.size',size);document.documentElement.style.setProperty('--k',size)};
+zoom(size);script();if(location.hash.length>1)document.getElementById(location.hash.slice(1))?.scrollIntoView()}
+</script></body></html>

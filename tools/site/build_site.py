@@ -937,12 +937,12 @@ def adhyayana_page(works, prab):
     write('adhyayana.html', page.replace('/*STYLE*/', style).replace('/*DATA*/', f'const A={js(adhyayana(works, prab))};'))
 
 
-def pers():
-    """data/festivals/aradanam-pers.txt as HTML, word for word: ### parts, === sections, -- headings --, [added step] blocks, (what to do), labels ending in ':' and the verses."""
+def pers(name):
+    """data/festivals/aradanam-pers.txt or aradanam-pers-short.txt as HTML, word for word: ### parts, === sections, -- headings --, [added step] blocks, (what to do), labels ending in ':' and the verses."""
     esc = lambda t: html.escape(t, quote=True)
     svara = re.compile('[\u0951\u0952\u1cda]')
     out, toc, openers, n = [], [], [], 0
-    text = read('data/festivals/aradanam-pers.txt')
+    text = read(f'data/festivals/{name}.txt')
     text = re.sub(r'#{20,}\n(.*)\n#{20,}', r'\n@part \1\n', text)
     text = re.sub(r'={20,}\n(.*)\n={20,}', r'\n@sec \1\n', text)
     text = re.sub(r'^(\[(?:end of )?added step\])$', r'\n\1\n', text, flags=re.M)
@@ -964,8 +964,9 @@ def pers():
                     toc.append(f'<li><b>{esc(x)}</b></li>')
                     out.append('<section>')
                 else:
-                    out.append(f'<section id="s{x.split(".")[0]}"><h2>{esc(x)}</h2>')
-                    toc.append(f'<li><a href="#s{x.split(".")[0]}"><strong>{esc(x)}</strong></a></li>')
+                    at = m.group(1) if (m := re.match(r'(\d+)\.', x)) else 'notes'
+                    out.append(f'<section id="s{at}"><h2>{esc(x)}</h2>')
+                    toc.append(f'<li><a href="#s{at}"><strong>{esc(x)}</strong></a></li>')
                 n += 1
             elif x == '[added step]':
                 out.append('<div class="added"><p class="tag">Added step</p>')
@@ -982,6 +983,8 @@ def pers():
         flush()
     out.append('</section>')
     body = re.sub(r'<section>\s*</section>', '', '\n'.join(out))
+    if name.endswith('short'):   # its sections are those of the full copy
+        body = re.sub(r'section (\d+)', r'<a href="aradanam-pers.html#s\1">section \1</a>', body)
     assert body.count('<div class="added">') == text.count('\n[added step]\n') + text.startswith('[added step]') and body.count('<section') == body.count('</section>')
     return f'<section><details><summary>All steps</summary><ul class="links">{"".join(toc)}</ul></details></section>\n{body}'
 
@@ -996,8 +999,10 @@ def utsava_page():
     write('utsava.html', page.replace('const SAID={};\n/*SCRIPT*/', f'const SAID={js(said)};\n{code}'))
     # the settings and the birthdays use the same looks, script changer and small helpers
     between = lambda a, b: page[page.index(a) + len(a):page.index(b)]
-    for name in ('settings.html', 'birthdays.html', 'sankalpam.html', 'aradanam-pers.html'):
-        s = read('tools/site/' + name).replace('<!--BODY-->', pers() if name == 'aradanam-pers.html' else '<!--BODY-->')
+    for name in ('settings.html', 'birthdays.html', 'sankalpam.html', 'aradanam-pers.html', 'aradanam-pers-short.html'):
+        s = read('tools/site/' + name)
+        if '<!--BODY-->' in s:
+            s = s.replace('<!--BODY-->', pers(name[:-5]))
         for mark, text in (('/*STYLE*/', between('<style>', '</style>')), ('/*SCRIPT*/', f'const SAID={js({"kala": said["kala"]})};\n{code}'),
                            ('/*SHARED*/', between('/*SHARED*/', '/*END*/')), ('/*ZOOM*/', re.search(r'/\*ZOOM\*/(.*)', page).group(1))):
             assert s.count(mark) <= 1, (name, mark)
