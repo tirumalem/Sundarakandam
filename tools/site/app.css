@@ -212,3 +212,10 @@ body.find .top,body.find #now,body.find #colls,body.find .foot,body.find.home1:n
 .in1{margin:0 0 12px;max-width:62ch}.in1 .mle,.in1 .mlk{display:block;font-size:calc(18px*var(--fs));line-height:1.6;margin-bottom:4px}
 .from{margin:0;font-size:14px;color:var(--soft)}.from a{color:inherit;display:inline-flex;align-items:center;min-height:32px;text-underline-offset:3px}
 .cp.cp.cp .in1 .mle,.cp.cp.cp .in1 .mlk{font-size:calc(14px*var(--fs));line-height:1.4}
+/* talks in the text */
+.tk{margin:0 0 18px;display:flex;flex-wrap:wrap;gap:8px}.tk .lbl{flex:0 0 100%;margin:0}.tk details{flex:0 0 100%}.tk details[open]{display:flex;flex-wrap:wrap;gap:8px}
+.tk a[data-tk]{display:inline-flex;flex-wrap:wrap;align-items:center;gap:0 6px;min-height:44px;padding:6px 14px;border:1px solid var(--line);border-radius:22px;font:600 15px/1.3 var(--ui);color:var(--ink);text-decoration:none}
+.tk a[data-tk] small{font-weight:400;font-size:13px;color:var(--soft)}.tk a[aria-current]{border-color:var(--gold)}.tk summary{min-height:44px;display:flex;align-items:center;font:600 14px var(--ui);color:var(--red);cursor:pointer;width:fit-content}
+.tkp{flex:0 0 100%;max-width:640px;margin:6px 0 12px}.tkp iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:10px;background:#000}
+.tkp p{display:flex;flex-wrap:wrap;gap:4px 18px;margin:4px 0 0;font:14px var(--ui)}.tkp p a,.tkp button{min-height:44px;display:inline-flex;align-items:center;color:var(--soft);font:600 14px var(--ui)}
+.no-tk .tk{display:none}@media print{.tk,.tkp{display:none!important}}

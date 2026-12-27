@@ -34,7 +34,7 @@ const UPAVITA=['<li><a href="utsava.html#pratishtha"><b>ಯಜ್ಞೋಪವೀ
 /* the start page: every collection and page once, under a heading. A collection not named here comes under "More" */
 const SECTIONS=[['Every day',['nitya','=utsava.html#aradhanam|Aradhanam|Puja at home, step by step','=utsava.html#samidadhanam|Samidadhanam|Morning and evening fire offering']],
  ['Ramayana and Hanuman',['sundara','=parayana.html#schedule|41-day parayana|All dates and sankalpam','ramayana','hanuman']],
- ['Divya Prabandham',['prabandham','=adhyayana.html#schedule|Adhyayana Utsavam|The 4,000 in 21 days','=talks.html|Talks on the 4,000|Upanyasams to listen to, by text','dhanur']],
+ ['Divya Prabandham',['prabandham','=adhyayana.html#schedule|Adhyayana Utsavam|The 4,000 in 21 days','dhanur']],
  ['Stotras and Vedas',['stotras','desika','ashtottaram','vedic']],
  ['Puranas and Gita',['bhagavatam','gita','narayaneeyam']],
  ['Festivals and rites',['festivals','tarpanam','homam','upavita','=utsava.html#upakarma|Avani Avittam|New thread and Gayatri Japam']],
@@ -74,7 +74,7 @@ const nrows=(r,all=true)=>{const li=x=>{const w=WORKS[x.id];return `<li><a href=
 /* the version last chosen inside a text; else the first one, which has the word meanings where there are any */
 const verOf=id=>{const ds=WORKS[id].docs.map(d=>d[0]),want=store.get('ct-prab','');return ds.find(d=>want&&d.endsWith(want))||ds[0]};
 const partOf=(id,d)=>DOCS[verOf(id)].f==='tv'?PRAB[id].dec.indexOf(d)+1:d[4];
-const prow=id=>{const w=WORKS[id],p=PRAB[id];return `<li><a href="read.html#${verOf(id)}"><b>${esc(w.h)} · ${esc(w.kn)}</b><strong>${esc(w.en)}</strong><em>${esc(w.what).replace(/\d+–\d+/,'<span class="nb">$&</span>')}</em></a><div class="vers">${p.dec.length?`<a class="pill" href="#prabandham/${id}">${p.dec.length} thirumozhis ›</a>`:''}<a class="pill" href="talks.html#${id}">▶ Talks</a></div></li>`};
+const prow=id=>{const w=WORKS[id],p=PRAB[id];return `<li><a href="read.html#${verOf(id)}"><b>${esc(w.h)} · ${esc(w.kn)}</b><strong>${esc(w.en)}</strong><em>${esc(w.what).replace(/\d+–\d+/,'<span class="nb">$&</span>')}</em></a>${p.dec.length?`<div class="vers"><a class="pill" href="#prabandham/${id}">${p.dec.length} thirumozhis ›</a></div>`:''}</li>`};
 const NTH=['First','Second','Third','Fourth'];
 const thousand=(s,i)=>{const ids=PW.filter(x=>WORKS[x].sec===s),[ta,k,e]=s.split(' · ');return `<section class="thou" id="th${i+1}"><h2><span>${NTH[i]} thousand · pāsurams ${nos(ids)}</span>${esc(k)} · ${esc(ta)}<small>${esc(e)} · ${texts(ids.length)}</small></h2><ul class="list">${ids.map(prow).join('')}</ul></section>`};
 const TABS=[['','The 4,000'],['azhvaars','By Aazhvaar'],['related','Related texts']];

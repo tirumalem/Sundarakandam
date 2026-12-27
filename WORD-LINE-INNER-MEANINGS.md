@@ -14,11 +14,15 @@ For every verse of every text on the site, in English and Kannada:
 
 Every section names its source or author, and every extract keeps its link.
 
+## Already live
+
+The two inner meanings under Display > Meaning, with the samples for Thiruppaavai 1, 2, 3 and 5.
+
 ## Already in this branch
 
 - Display > Meaning has the two inner meanings. Both are off until ticked.
 - `data/meanings/inner/tiruppaavai.txt` has the samples: for each of the four pasurams an AI-written meaning, and four to six extracts from the English talk of Dushyanth Sridhar on it. In Thiruppaavai 1 to 3 every kind of meaning can be seen together.
-- `talks.html`, "Talks on the 4,000", is laid out like the Divya Prabandham section: thousand, text, thirumozhi. Talks play in YouTube's own player. The list is `data/meanings/talks.txt` (425 talks).
+- Talks play inside the text, in YouTube's own player. A talk on several pasurams stands before the first of them; a talk on one pasuram stands after its lines. An extract of a pravachanam plays from its minute, also in the text. Display > Meaning > Talks in the text hides them. The list is `data/meanings/talks.txt` (425 talks), built into `preview/talks.js`.
 - The series of the chosen speakers are added in `data/links/links.txt`.
 
 ## Stages

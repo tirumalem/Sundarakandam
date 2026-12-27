@@ -8,7 +8,7 @@ preview/texts/, shown by one reader (read.html), so the fonts, styles and script
 
   index.html      the library: search, collections, continue reading
   read.html       the reader, for every text
-  talks.html      upanyasams on the 4,000 in the order of the texts, from data/meanings/talks.txt
+  talks.js        upanyasams on the 4,000, shown in their place in the texts, from data/meanings/talks.txt
   adhyayana.html  the 4,000 in the 21 days of the Adhyayana Utsavam, from data/festivals/adhyayana.txt
   parayana.html   the 41-day parayana, day by day (only if tools/site/parayana.html is there)
   catalog.js      the list of texts
@@ -1197,52 +1197,21 @@ def recitation():
     return next(l[2:] for l in lines if l.startswith('# https:')), ids
 
 
-def talks(works, prab):
-    """data/meanings/talks.txt by thousand, work and thirumozhi for talks.html. A talk stands at the thirumozhi or the pasurams it is on.
-    The series of a text as a whole come from its links."""
-    said = []
+def talks(prab):
+    """data/meanings/talks.txt as {text: [[from, to, video, speaker, language, what, 1 for a speaker's own channel]]}. The reader shows a
+    talk in its place in the text. The series of a text as a whole come from its links."""
+    out = {}
     for n, l in enumerate(read('data/meanings/talks.txt').splitlines(), 1):
         if l and l[0] != '#':
             nos, video, who, lang, what = ([x.strip() for x in l.split('|')] + [''])[:5]
             a, b = map(int, nos.split('-'))
-            assert 1 <= a <= b <= 4000 and re.fullmatch(r'[\w-]{11}', video), (n, l)
-            said.append((a, b, [video, 'Speaker not named' if who == '?' else who, lang, what]))
-    out, used = {}, 0
-    for id, p in prab.items():
-        w, (a, b) = works[id], p['nos']
-        doc = next(d[0] for d in w['docs'] if d[0].endswith('.prapatti'))[:-9]
-        mine = [x for x in said if a <= x[0] <= b]
-        used += len(mine)
-        assert all(x[1] <= b for x in mine), id
-        if p['dec']:
-            ends = [d[5] for d in p['dec'][1:]] + [b + 1]
-            rows = [[d[0], d[3], f'{d[4]}/{d[0]}.1', [t for x, _, t in mine if d[5] <= x < e]] for d, e in zip(p['dec'], ends)]
-            assert all(x[1] < e for d, e in zip(p['dec'], ends) for x in mine if d[5] <= x[0] < e), id
-        else:
-            spans = {}
-            for x, y, t in mine:
-                spans.setdefault((x, y), []).append(t)
-            left = sorted({*range(a, b + 1)} - {n for x, y in spans for n in range(x, y + 1)})
-            while left:      # the pasurams without a talk have a row too
-                n = next((i for i, x in enumerate(left) if x != left[0] + i), len(left))
-                spans[left[0], left[n - 1]] = []
-                left = left[n:]
-            rows = [['All pasurams' if (x, y) == (a, b) and b > a else f'{x - a + 1}' + (f' to {y - a + 1}' if y > x else ''), '',
-                     f'1/{x - a + 1}', t] for (x, y), t in sorted(spans.items(), key=lambda s: (s[0][0], -s[0][1]))]
-        links = DOCS[w['docs'][0][0]].get('links', [])
-        more = [[x[1], x[2], x[3], x[4]] for x in links if x[0] in ('Video', 'Videos')]
-        out.setdefault(w['sec'], []).append(dict(id=id, doc=doc, kn=w['kn'], ta=w['h'], en=w['en'], by=p['by'], nos=p['nos'],
-                                                 dec=bool(p['dec']), rows=rows, more=more))
-    assert used == len(said), 'a talk belongs to no text'
-    return list(out.values())
-
-
-def talks_page(works, prab):
-    """talks.html, with the looks of the parayana page."""
-    p, page = read('tools/site/parayana.html'), read('tools/site/talks.html')
-    style = p[p.index('<style>') + 7:p.index('</style>')]
-    assert page.count('/*STYLE*/') == page.count('/*DATA*/') == 1
-    write('talks.html', page.replace('/*STYLE*/', style).replace('/*DATA*/', f'const TALKS={js(talks(works, prab))};'))
+            assert a <= b and re.fullmatch(r'[\w-]{11}', video), (n, l)
+            id, p = next((id, p) for id, p in prab.items() if p['nos'][0] <= a and b <= p['nos'][1])
+            ends = [d[5] for d in p['dec']] + [p['nos'][1] + 1]
+            assert not p['dec'] or any(x <= a and b < y for x, y in zip(ends, ends[1:])), ('over the end of a thirumozhi', n, l)
+            own = id == 'tiruppaavai' and who in ('Dushyanth Sridhar', 'Velukkudi Krishnan Swami')
+            out.setdefault(id, []).append([a, b, video, 'Speaker not named' if who == '?' else who, lang, what, int(own)])
+    return out
 
 
 def text_links(works):
@@ -1499,7 +1468,7 @@ def main():
         texts.update(open(f, 'rb').read())
     prab = prabandham_map(works, order)
     adhyayana_page(works, prab)
-    talks_page(works, prab)
+    write('talks.js', f'const TALKS={js(talks(prab))};\n')
     write('assets/festivals.js', f'const FEST={js(festivals(works, prab))};\nconst SHR={js(shraddham(works))};\nconst UPA={js(rite(works, "upakarma"))};\nconst SAM={js(rite(works, "samidadhanam"))};\nconst HOM={js(rite(works, "homam"))};\nconst DAR={js(rite(works, "darbha"))};\nconst ARA={js(rite(works, "aradhanam"))};\nconst PRT={js(rite(works, "pratishtha"))};\n')
     write('catalog.js', f'const PRAB={js(prab)};\nconst V="{texts.hexdigest()[:8]}";\nconst DOCS={js(DOCS)};\nconst WORKS={js(works)};\nconst COLLECTIONS={js(coll)};\nconst LISTS={js(lists)};\nconst HEADS={js(heads)};\nconst ASHTO={js(ashtottarams(lists["ashtottaram"]["items"]))};\nconst NITYA={js(nitya(works, prab))};\n')
     stamp()
