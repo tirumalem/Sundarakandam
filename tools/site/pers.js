@@ -1,7 +1,7 @@
 /* The two personal Aradhanam pages: chanting split, meanings, a second script, bookmarks, display, printing and an offline copy.
    Put into the page by build_site.py; it uses the script changer (SV, deva, roman), get, put, zoom and script of the page. */
 const PAGE=location.pathname.split('/').pop().replace(/(\.html)?$/,'.html'),NAME=$('ttl').textContent;
-const own=Object.assign({split:false,hy:true,two:'',me:false,mk:false,inst:true,pr:'normal',paper:'A4'},get('ct-ara',{}));
+const own=Object.assign({split:false,hy:true,two:'',me:false,mk:false,easy:true,inst:true,pr:'normal',paper:'A4'},get('ct-ara',{}));
 const LANG={kn:['ಕನ್ನಡ','sa-Knda'],sa:['देवनागरी','sa'],en:['English','sa-Latn']},TO={sa:deva,en:roman};
 const VERSES=[...document.querySelectorAll('.v')].map(el=>{const p=el.querySelector('.st'),raw=[...p.children].map(x=>x.dataset.t||x.textContent);
   return{el,p,raw,split:p.dataset.s?p.dataset.s.split('\n'):raw}});
@@ -13,7 +13,7 @@ const line=(t,s)=>SV((x=>own.split&&!own.hy?x.replace(/‑/g,' '):x)(s==='kn'?t:
 const render=()=>{const two=own.two!==scr&&own.two;
   for(const v of VERSES)v.p.innerHTML=(own.split?v.split:v.raw).map(t=>{const c=SVARA.test(t)?' class="svl"':'';return`<span${c} lang="${LANG[scr][1]}">${line(t,scr)}</span>${two?`<span class="l2${c&&' svl'}" lang="${LANG[two][1]}">${line(t,two)}</span>`:''}`}).join('');
   $('svb').hidden=!VERSES.some(v=>v.raw.some(t=>SVARA.test(t)));$('psb').hidden=!VERSES.some(v=>v.raw.some(t=>t.includes('¦')));
-  const c=document.body.classList;c.toggle('on-me',own.me);c.toggle('on-mk',own.mk);c.toggle('no-inst',!own.inst);
+  const c=document.body.classList;c.toggle('on-me',own.me);c.toggle('on-mk',own.mk);c.toggle('no-inst',!own.inst);c.toggle('no-easy',!own.easy);
   for(const b of document.querySelectorAll('[data-own]')){const[k,x]=b.dataset.own.split(':');b.setAttribute('aria-pressed',String(x===undefined?!!own[k]:String(own[k])===x))}
   for(const b of document.querySelectorAll('[data-two]')){b.hidden=b.dataset.two===scr;b.setAttribute('aria-pressed',String((two||'')===b.dataset.two))}};
 const plain=script;script=()=>{plain();render()};
@@ -33,12 +33,13 @@ const listMarks=()=>{const l=marks();$('marks').innerHTML=head('Bookmarks')+(l.l
 
 const head=t=>`<div class="dh"><h2>${t}</h2><button class="pill" data-close>Done</button></div>`;
 const seg=(k,o)=>`<div class="seg">${o.map(([v,l])=>`<button class="pill" data-own="${k}:${v}">${l}</button>`).join('')}</div>`;
+const EASY=document.querySelector('.easy');
 const yes=(k,a='Show',b='Hide')=>seg(k,[['true',a],['false',b]]);
-$('quick').innerHTML='<button class="pill" data-own="split">Chanting split</button><button class="pill" data-own="me">Meaning</button><button class="pill typed" data-own="mk" lang="kn">ಅರ್ಥ</button><button class="pill" data-open="show">Show ▾</button>';
+$('quick').innerHTML=(EASY?'<button class="pill" data-own="easy">Easy guide</button>':'')+'<button class="pill" data-own="split">Chanting split</button><button class="pill" data-own="me">Meaning</button><button class="pill typed" data-own="mk" lang="kn">ಅರ್ಥ</button><button class="pill" data-open="show">Show ▾</button>';
 $('show').innerHTML=head('Show')+`<h3>Verses</h3>${seg('split',[['false','As printed'],['true','Chanting split']])}
 <h3>In the split lines</h3>${yes('hy','- Hyphens','Spaces')}<p>Hyphen: parts of one word, said together with no pause.</p>
 <h3>Second script under each line</h3><div class="seg typed"><button class="pill" data-two="">None</button>${Object.entries(LANG).map(([k,[l,g]])=>`<button class="pill" data-two="${k}" lang="${g}">${l}</button>`).join('')}</div>
-<h3>Meaning in English</h3>${yes('me')}<h3>Meaning in Kannada</h3>${yes('mk')}<h3>What to do (instructions)</h3>${yes('inst')}`;
+<h3>Meaning in English</h3>${yes('me')}<h3>Meaning in Kannada</h3>${yes('mk')}<h3>What to do (instructions)</h3>${yes('inst')}${EASY?`<h3>Easy guide</h3>${yes('easy')}`:''}`;
 $('disp').innerHTML=head('Display')+`<h3>Text size</h3><div class="seg"><button class="pill" data-z="-.1" aria-label="Smaller text">A−</button><button class="pill" data-z="0" id="pc" aria-label="Default text size"></button><button class="pill" data-z=".1" aria-label="Larger text">A+</button></div>
 <h3>Page colour</h3><div class="seg">${[['auto','Auto'],['light','Light'],['dark','Dark']].map(([k,l])=>`<button class="pill" data-mode="${k}">${l}</button>`).join('')}</div>`;
 $('save').innerHTML=head('Print or save')+`<h3>How much</h3><select id="scope" aria-label="How much to print"><option value="all">Whole text</option><option value="one">Only the section I am reading</option></select>

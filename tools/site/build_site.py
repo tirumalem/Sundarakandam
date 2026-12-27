@@ -939,6 +939,38 @@ def adhyayana_page(works, prab):
     write('adhyayana.html', page.replace('/*STYLE*/', style).replace('/*DATA*/', f'const A={js(adhyayana(works, prab))};'))
 
 
+def waters():
+    """the names of the waters and what each is for, from data/festivals/aradanam-waters.txt"""
+    out, kind = [], ''
+    for l in read('data/festivals/aradanam-waters.txt').splitlines():
+        if not l or l[0] == '#':
+            continue
+        now = 'h' if l.startswith('== ') else 'ul' if l.startswith('- ') else 'dl'
+        if now != kind:
+            out += [f'</{kind}>'] * (kind in ('ul', 'dl')) + [f'<{now}>'] * (now != 'h')
+            kind = now
+        if now == 'h':
+            out.append(f'<h3>{html.escape(l[3:])}</h3>')
+        elif now == 'ul':
+            out.append(f'<li>{html.escape(l[2:])}</li>')
+        else:
+            n, word, use, kn = (html.escape(x.strip()) for x in l.split('|'))
+            out.append(f'<dt>{n} <span>{word}</span></dt><dd>{use}<span class="typed" lang="kn">{kn}</span></dd>')
+    out += [f'</{kind}>'] * (kind in ('ul', 'dl'))
+    return f'<section class="waters"><details><summary>The waters: names, meanings and differences</summary>{"".join(out)}</details></section>'
+
+def easy_guide():
+    """the easy guide of the short Aradhanam, from data/festivals/aradanam-pers-short-easy.txt: first words of a heading -> box under it"""
+    boxes, e = {}, html.escape
+    for b in re.split(r'^@ ', read('data/festivals/aradanam-pers-short-easy.txt'), flags=re.M)[1:]:
+        key, *lines = b.strip().split('\n')
+        got = [l.split(': ', 1) for l in lines]
+        d, words = dict(got), [v.split(' | ') for k, v in got if k == 'w']
+        boxes[key] = (f'<div class="easy"><p class="tag">Easy guide</p><p class="keep">{e(d["me"])}</p><p class="keep typed" lang="kn">{e(d["mk"])}</p>'
+                      + ('<dl>' + ''.join(f'<dt>{e(w)}</dt><dd>{e(m)}</dd>' for w, m in words) + '</dl>' if words else '') + '</div>')
+    return boxes
+
+
 def pers(name):
     """data/festivals/aradanam-pers.txt or aradanam-pers-short.txt as HTML, word for word: ### parts, === sections, -- headings --, [added step] blocks, (what to do), labels ending in ':' and the verses."""
     esc = lambda t: html.escape(t, quote=True)
@@ -1003,9 +1035,12 @@ def pers(name):
     assert set(bare) <= {'ಓಂ ಓಂ', 'ನಮಃ', 'ನಾರಾಯಣಾಯ'}, ('no meaning for', bare)
     body = re.sub(r'<section>\s*</section>', '', '\n'.join(out))
     if name.endswith('short'):   # its sections are those of the full copy
+        for key, box in easy_guide().items():
+            body, k = re.subn(rf'(<h{2 if key[0].isdigit() else 3}>{re.escape(key)}[^<]*</h[23]>)', lambda m: m[1] + box, body)
+            assert k == 1, ('easy guide: heading not found once', key, k)
         body = re.sub(r'section (\d+)', r'<a href="aradanam-pers.html#s\1">section \1</a>', body)
     assert body.count('<div class="added">') == text.count('\n[added step]\n') + text.startswith('[added step]') and body.count('<section') == body.count('</section>')
-    return f'<section><details><summary>All steps</summary><ul class="links">{"".join(toc)}</ul></details></section>\n{body}'
+    return f'<section><details><summary>All steps</summary><ul class="links">{"".join(toc)}</ul></details></section>\n{waters()}\n{body}'
 
 
 def utsava_page():
