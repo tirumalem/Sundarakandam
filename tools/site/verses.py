@@ -63,3 +63,97 @@ def find(L, lines):
     n = letters('\n'.join(lines))
     hit = [e for e in L if n.startswith(e[0]) and e[1] in n]
     return max(hit, key=lambda e: (len(e[1]), len(e[0]))) if hit else None
+
+
+# ---- the word split: the words joined again by the rules of sandhi must give the line of the text
+SIGN = dict(zip('ಾಿೀುೂೃೄೆೇೈೊೋೌ', 'ಆಇಈಉಊಋೠಎಏಐಒಓಔ'))
+VOWEL = 'ಅಆಇಈಉಊಋೠಎಏಐಒಓಔ'
+SOFT = 'ಗಘಙಜಝಞಡಢಣದಧನಬಭಮಯರಲಳವಹ'
+
+
+def sounds(t):
+    """a line as single sounds: consonants without their a, vowels as letters; spaces, hyphens and signs left out"""
+    t, out = re.sub(r'[\s।॥,‑ಽ-]', '', t), ''
+    for i, c in enumerate(t):
+        n = t[i + 1:i + 2]
+        out += SIGN.get(c, '' if c == '್' else c)
+        if 'ಕ' <= c <= 'ಹ' and n != '್' and n not in SIGN:
+            out += 'ಅ'
+    return out
+
+
+def nasals(z):
+    """one way of writing the nasals"""
+    return re.sub('[ಙಞಣನಮ](?=[ಕ-ಘಚ-ಝಟ-ಢತ-ಧಪ-ಭ])|ಮ(?=[^ಅ-ಔಂ]|$)', 'ಂ', re.sub('ಂ(?=[ಅ-ಔ])', 'ಮ', z))
+
+
+def joined(a, b):
+    """the ways the sounds a and b can meet"""
+    x, y, r = a[-1:], b[:1], {a + b}
+    if not x or not y:
+        return r
+    A, B = a[:-1], b[1:]
+    if x in VOWEL and y in VOWEL:
+        if x in 'ಅಆ':
+            r.add(A + {'ಅ': 'ಆ', 'ಆ': 'ಆ', 'ಇ': 'ಏ', 'ಈ': 'ಏ', 'ಉ': 'ಓ', 'ಊ': 'ಓ', 'ಋ': 'ಅರ', 'ಏ': 'ಐ', 'ಐ': 'ಐ', 'ಓ': 'ಔ', 'ಔ': 'ಔ'}[y] + B)
+        elif x in 'ಇಈ':
+            r.add(A + ('ಈ' if y in 'ಇಈ' else 'ಯ' + y) + B)
+        elif x in 'ಉಊ':
+            r.add(A + ('ಊ' if y in 'ಉಊ' else 'ವ' + y) + B)
+        elif x in 'ಏಓ' and y == 'ಅ':
+            r.add(a + B)
+    elif x == 'ಃ':
+        v = A[-1:]
+        if v == 'ಅ' and (y in SOFT or y == 'ಅ'):
+            r.add(A[:-1] + 'ಓ' + (B if y == 'ಅ' else b))
+        elif v in 'ಅಆ' and (y in VOWEL or v == 'ಆ' and y in SOFT):
+            r.add(A + b)
+        elif y in SOFT or y in VOWEL:
+            r.add(A + 'ರ' + b)
+        if y in 'ಚಛತಥ':
+            r.add(A + ('ಶ' if y in 'ಚಛ' else 'ಸ') + b)
+    elif x == 'ತ':
+        if y in 'ನಮ':
+            r.add(A + 'ನ' + b)
+        elif y in 'ಲಚಜ':
+            r.add(A + y + b)
+        elif y in SOFT or y in VOWEL:
+            r.add(A + 'ದ' + b)
+    elif x == 'ಕ' and (y in SOFT or y in VOWEL):
+        r.add(A + 'ಗ' + b)
+    elif x == 'ನ' and y == 'ಚ':
+        r.add(A + 'ಂಶ' + b)
+    elif x == 'ನ' and y in VOWEL and A[-1:] in 'ಅಇಉ':
+        r.add(a + 'ನ' + b)
+    elif x == 'ಂ' and y in VOWEL:   # ಮ್ before a vowel
+        r.add(A + 'ಮ' + b)
+    return r
+
+
+def pada_ok(line, split):
+    want, have = nasals(sounds(line)), {''}
+    for w in re.split(r'[\s।॥,-]+', split):
+        have = {z for a in have for z in joined(a, sounds(w)) if want.startswith(nasals(z)[:-3])}
+    return want in {nasals(z) for z in have}
+
+
+def padas(text):
+    """[start of the verse in letters, its lines]"""
+    out = []
+    for b in re.split(r'^@ ', text, flags=re.M)[1:]:
+        key, *rest = b.strip().split('\n')
+        out.append((letters(key), rest))
+    return out
+
+
+def pada(L, lines):
+    """the word split of a verse, or None; every line is checked by joining its words again"""
+    n = letters('\n'.join(lines))
+    hit = [p for k, p in L if n.startswith(k)]
+    if not hit:
+        return None
+    p = max(hit, key=len)
+    assert len(p) == len(lines), ('word split: other number of lines', lines[0])
+    bad = [(a, b) for a, b in zip(lines, p) if not pada_ok(a, b)]
+    assert not bad, ('word split does not join to the text', bad)
+    return p

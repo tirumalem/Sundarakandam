@@ -4,17 +4,19 @@ const PAGE=location.pathname.split('/').pop().replace(/(\.html)?$/,'.html'),NAME
 const own=Object.assign({split:false,hy:true,two:'',me:false,mk:false,easy:true,inst:true,pr:'normal',paper:'A4'},get('ct-ara',{}));
 const LANG={kn:['ಕನ್ನಡ','sa-Knda'],sa:['देवनागरी','sa'],en:['English','sa-Latn']},TO={sa:deva,en:roman};
 const VERSES=[...document.querySelectorAll('.v')].map(el=>{const p=el.querySelector('.st'),raw=[...p.children].map(x=>x.dataset.t||x.textContent);
-  return{el,p,raw,split:p.dataset.s?p.dataset.s.split('\n'):raw}});
+  return{el,p,raw,split:p.dataset.s?p.dataset.s.split('\n'):raw,word:p.dataset.p?p.dataset.p.split('\n'):raw}});
+/* the word split, with the sandhi undone, is on the short version only; the other page shows the chanting split instead */
+const PADA=!!document.querySelector('[data-p]'),word=()=>own.split==='word'&&PADA;
 const SECS=[...document.querySelectorAll('main section[id]')];
 /* one line in one script; ‑ is a gap that only the split has */
 /* ಅಲಂ‑ಕಾರ is still alan-kaara: before a gap of the split the nasal goes with the next letter, as in the unsplit word */
 const nasal=t=>t.replace(/ಂ(?=‑(?:([ಕ-ಘ])|([ಚ-ಝ])|([ಟ-ಢ])|([ತ-ಧ])|[ಪ-ಭ]))/g,(m,k,c,T,n)=>(k?'ಙ':c?'ಞ':T?'ಣ':n?'ನ':'ಮ')+'್');
-const line=(t,s)=>SV((x=>own.split&&!own.hy?x.replace(/‑/g,' '):x)(s==='kn'?t:nasal(t)),TO[s]||(x=>x),svara,pause).replace(/‑/g,'<span class="hy">-</span>');
+const line=(t,s)=>SV((x=>own.split&&!own.hy&&!word()?x.replace(/‑/g,' '):x)(s==='kn'?t:nasal(t)),TO[s]||(x=>x),svara,pause).replace(/‑/g,'<span class="hy">-</span>');
 const render=()=>{const two=own.two!==scr&&own.two;
-  for(const v of VERSES)v.p.innerHTML=(own.split?v.split:v.raw).map(t=>{const c=SVARA.test(t)?' class="svl"':'';return`<span${c} lang="${LANG[scr][1]}">${line(t,scr)}</span>${two?`<span class="l2${c&&' svl'}" lang="${LANG[two][1]}">${line(t,two)}</span>`:''}`}).join('');
+  for(const v of VERSES)v.p.innerHTML=(word()?v.word:own.split?v.split:v.raw).map(t=>{const c=SVARA.test(t)?' class="svl"':'';return`<span${c} lang="${LANG[scr][1]}">${line(t,scr)}</span>${two?`<span class="l2${c&&' svl'}" lang="${LANG[two][1]}">${line(t,two)}</span>`:''}`}).join('');
   $('svb').hidden=!VERSES.some(v=>v.raw.some(t=>SVARA.test(t)));$('psb').hidden=!VERSES.some(v=>v.raw.some(t=>t.includes('¦')));
   const c=document.body.classList;c.toggle('on-me',own.me);c.toggle('on-mk',own.mk);c.toggle('no-inst',!own.inst);c.toggle('no-easy',!own.easy);
-  for(const b of document.querySelectorAll('[data-own]')){const[k,x]=b.dataset.own.split(':');b.setAttribute('aria-pressed',String(x===undefined?!!own[k]:String(own[k])===x))}
+  for(const b of document.querySelectorAll('[data-own]')){const[k,x]=b.dataset.own.split(':');b.setAttribute('aria-pressed',String(x===undefined?!!own[k]:(k==='split'&&own.split==='word'&&!PADA?'true':String(own[k]))===x))}
   for(const b of document.querySelectorAll('[data-two]')){b.hidden=b.dataset.two===scr;b.setAttribute('aria-pressed',String((two||'')===b.dataset.two))}};
 const plain=script;script=()=>{plain();render()};
 
@@ -35,9 +37,9 @@ const head=t=>`<div class="dh"><h2>${t}</h2><button class="pill" data-close>Done
 const seg=(k,o)=>`<div class="seg">${o.map(([v,l])=>`<button class="pill" data-own="${k}:${v}">${l}</button>`).join('')}</div>`;
 const EASY=document.querySelector('.easy');
 const yes=(k,a='Show',b='Hide')=>seg(k,[['true',a],['false',b]]);
-$('quick').innerHTML=(EASY?'<button class="pill" data-own="easy">Easy guide</button>':'')+'<button class="pill" data-own="split">Chanting split</button><button class="pill" data-own="me">Meaning</button><button class="pill typed" data-own="mk" lang="kn">ಅರ್ಥ</button><button class="pill" data-open="show">Show ▾</button>';
-$('show').innerHTML=head('Show')+`<h3>Verses</h3>${seg('split',[['false','As printed'],['true','Chanting split']])}
-<h3>In the split lines</h3>${yes('hy','- Hyphens','Spaces')}<p>Hyphen: parts of one word, said together with no pause.</p>
+$('quick').innerHTML=(EASY?'<button class="pill" data-own="easy">Easy guide</button>':'')+'<button class="pill" data-own="split:true">Chanting split</button>'+(PADA?'<button class="pill" data-own="split:word">Word split</button>':'')+'<button class="pill" data-own="me">Meaning</button><button class="pill typed" data-own="mk" lang="kn">ಅರ್ಥ</button><button class="pill" data-open="show">Show ▾</button>';
+$('show').innerHTML=head('Show')+`<h3>Verses</h3>${seg('split',[['false','As printed'],['true','Chanting split'],...(PADA?[['word','Word split']]:[])])}${PADA?'<p>Chanting split: the letters of the verse, with breaks to make it easy to say. Word split: the sandhi undone, so that each word is seen; for learning the meaning, not for chanting. The Vedic mantras and the Tamil verses stay as printed.</p>':''}
+<h3>In the chanting split</h3>${yes('hy','- Hyphens','Spaces')}<p>Hyphen: parts of one word, said together with no pause.</p>
 <h3>Second script under each line</h3><div class="seg typed"><button class="pill" data-two="">None</button>${Object.entries(LANG).map(([k,[l,g]])=>`<button class="pill" data-two="${k}" lang="${g}">${l}</button>`).join('')}</div>
 <h3>Meaning in English</h3>${yes('me')}<h3>Meaning in Kannada</h3>${yes('mk')}<h3>What to do (instructions)</h3>${yes('inst')}${EASY?`<h3>Easy guide</h3>${yes('easy')}`:''}`;
 $('disp').innerHTML=head('Display')+`<h3>Text size</h3><div class="seg"><button class="pill" data-z="-.1" aria-label="Smaller text">A−</button><button class="pill" data-z="0" id="pc" aria-label="Default text size"></button><button class="pill" data-z=".1" aria-label="Larger text">A+</button></div>
@@ -74,7 +76,7 @@ $('goto').addEventListener('change',e=>{const id=e.target.value;e.target.blur();
 document.addEventListener('click',e=>{const b=e.target.closest('button,a');if(!b){if(e.target.tagName==='DIALOG')e.target.close();return}const d=b.dataset;
   if(d.open){if(d.open==='marks'){listMarks();script()}$(d.open).showModal()}
   else if('close'in d)b.closest('dialog').close();
-  else if(d.own){const[k,x]=d.own.split(':');own[k]=x===undefined?!own[k]:x==='true'?true:x==='false'?false:x;put('ct-ara',own);still(render)}
+  else if(d.own){const[k,x]=d.own.split(':');own[k]=x===undefined?!own[k]:b.closest('#quick')&&String(own[k])===x?false:x==='true'?true:x==='false'?false:x;put('ct-ara',own);still(render)}
   else if('two'in d){own.two=d.two;put('ct-ara',own);still(render)}
   else if(d.z){still(()=>zoom(+d.z?size+ +d.z:1));pct()}
   else if(d.mode){put('ct-prefs',{...get('ct-prefs',{}),mode:d.mode});theme()}

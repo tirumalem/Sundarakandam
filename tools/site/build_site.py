@@ -981,6 +981,7 @@ def pers(name):
     text = re.sub(r'={20,}\n(.*)\n={20,}', r'\n@sec \1\n', text)
     text = re.sub(r'^(\[(?:end of )?added step\])$', r'\n\1\n', text, flags=re.M)
     entries, seen, bare = V.words(read('data/festivals/aradanam-pers-words.txt')), {}, []
+    padas = V.padas(read('data/festivals/aradanam-pers-pada.txt')) if name.endswith('short') else []
     def verse(lines):
         # a number or the name of a book above the verse is not part of it
         k = 1 if len(lines) > 1 and re.search(r':$', lines[0]) else 0
@@ -993,6 +994,8 @@ def pers(name):
             mean = f'<p class="me" lang="en">{esc(e[3])}</p><p class="mk typed" lang="kn">{esc(e[4])}</p>'
         else:
             bare.append(' / '.join(lines))
+        if p := V.pada(padas, lines[k:]):
+            split += f' data-p="{esc(chr(10).join(lines[:k] + p).replace("-", chr(0x2011)))}"'
         # the address of a verse for bookmarks: from its letters, so that it stays when other verses are added
         at = f'v{zlib.crc32(V.letters("".join(lines)).encode()):08x}'
         seen[at] = seen.get(at, 0) + 1
