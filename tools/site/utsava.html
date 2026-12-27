@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%238e1016'/%3E%3Cpath d='M8.5 4.5V15.5Q8.5 22.5 16 22.5T23.5 15.5V4.5M16 22.5V28' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M16 5V18' stroke='%23ffc22e' stroke-width='3.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%238e1016'/%3E%3Cpath d='M5.6 4.6Q7.5 4 9.4 4.6V15.5C9.4 20.4 12 23 16 23S22.6 20.4 22.6 15.5V4.6Q24.5 4 26.4 4.6V16C26.4 23.4 22.4 28 16 28S5.6 23.4 5.6 16Z' fill='%23fff'/%3E%3Cpath d='M16 4.6C17.7 10 18.3 17 17.9 23.4H14.1C13.7 17 14.3 10 16 4.6Z' fill='%23ffc22e'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="assets/img/namam.png">
 <title>Festivals and tarpanam</title>
 <link rel="stylesheet" href="assets/fonts.css">
 <style>
@@ -68,7 +69,7 @@ const lines=t=>t.replace(/\{(.*?)\|.*?\}/g,'$1').split(' / ').map(x=>SVARA.test(
 /*END*/
 /* the sankalpa up to the day: the words of the place where one is */
 const kala=()=>UT.kala(SAID.kala);
-const tyaga='ಭಗವಾನೇವ ಸ್ವನಿಯಾಮ್ಯಸ್ವರೂಪಸ್ಥಿತಿಪ್ರವೃತ್ತಿಸ್ವಶೇಷತೈಕರಸೇನ ಅನೇನ ಆತ್ಮನಾ ಕರ್ತ್ರಾ ಸ್ವಕೀಯೈಶ್ಚ ಉಪಕರಣೈಃ ಸ್ವಾರಾಧನೈಕಪ್ರಯೋಜನಾಯ ಪರಮಪುರುಷಃ ಸರ್ವಶೇಷೀ ಶ್ರಿಯಃಪತಿಃ ಸ್ವಶೇಷಭೂತಮಿದಂ ಕರ್ಮ ಸ್ವಸ್ಮೈ ಸ್ವಪ್ರೀತಯೇ ಸ್ವಯಮೇವ ';
+const tyaga='ಭಗವಾನೇವ ಸ್ವನಿಯಾಮ್ಯಸ್ವರೂಪಸ್ಥಿತಿಪ್ರವೃತ್ತಿಸ್ವಶೇಷತೈಕರಸೇನ ಅನೇನ ಆತ್ಮನಾ ಸ್ವಕೀಯೈಶ್ಚ ಉಪಕರಣೈಃ ಸ್ವಾರಾಧನೈಕಪ್ರಯೋಜನಾಯ ಪರಮಪುರುಷಃ ಸರ್ವಶೇಷೀ ಶ್ರಿಯಃಪತಿಃ ಸ್ವಶೇಷಭೂತಮಿದಂ ಕರ್ಮ ಸ್ವಸ್ಮೈ ಸ್ವಪ್ರೀತಯೇ ಸ್ವಯಮೇವ ';
 const vow=(h,body)=>`<div class="vow"><h3>${h}</h3><div class="say"><p>${tyaga}ಕಾರಯತಿ ॥</p>${kala()}<p>${body} ॥</p></div></div>`;
 const before=`<details><summary>Before the sankalpam: achamana, pranayama, guru parampara</summary><div class="say"><h4>Achamana</h4>${SAID.acha}<h4>Pranayama, for those with upanayana</h4>${SAID.prana}<h4>Guru parampara</h4>${SAID.guru}</div></details>`;
 const after=`<details><summary>At the end: offering it to the Lord</summary><div class="say"><p>${tyaga}ಕಾರಿತವಾನ್ ॥</p><p>ಕಾಯೇನ ವಾಚಾ ಮನಸೇಂದ್ರಿಯೈರ್ವಾ ಬುದ್ಧ್ಯಾತ್ಮನಾ ವಾ ಪ್ರಕೃತೇಃ ಸ್ವಭಾವಾತ್ । ಕರೋಮಿ ಯದ್ಯತ್ಸಕಲಂ ಪರಸ್ಮೈ ನಾರಾಯಣಾಯೇತಿ ಸಮರ್ಪಯಾಮಿ ॥</p><p>ಸರ್ವಂ ಶ್ರೀಕೃಷ್ಣಾರ್ಪಣಮಸ್ತು ॥</p></div></details>`;

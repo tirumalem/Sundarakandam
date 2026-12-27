@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%238e1016'/%3E%3Cpath d='M8.5 4.5V15.5Q8.5 22.5 16 22.5T23.5 15.5V4.5M16 22.5V28' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M16 5V18' stroke='%23ffc22e' stroke-width='3.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%238e1016'/%3E%3Cpath d='M5.6 4.6Q7.5 4 9.4 4.6V15.5C9.4 20.4 12 23 16 23S22.6 20.4 22.6 15.5V4.6Q24.5 4 26.4 4.6V16C26.4 23.4 22.4 28 16 28S5.6 23.4 5.6 16Z' fill='%23fff'/%3E%3Cpath d='M16 4.6C17.7 10 18.3 17 17.9 23.4H14.1C13.7 17 14.3 10 16 4.6Z' fill='%23ffc22e'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="assets/img/namam.png">
 <title>Festivals and tarpanam</title>
 <link rel="stylesheet" href="assets/fonts.css?v=0234d444">
 <style>
@@ -48,7 +49,7 @@ footer{padding-block:20px 50px;font-size:15.5px;color:var(--soft)}
 <div class="in" id="days"></div>
 <main class="in" id="out"></main>
 <footer class="in" id="foot"></footer>
-<script src="assets/back.js?v=f4ae4ea1"></script><script src="catalog.js?v=ea5706a3"></script><script src="assets/almanac.js?v=b54fd21f"></script><script src="assets/festivals.js?v=127da523"></script><script src="assets/utsava.js?v=3763b382"></script>
+<script src="assets/back.js?v=f4ae4ea1"></script><script src="catalog.js?v=ea5706a3"></script><script src="assets/almanac.js?v=b54fd21f"></script><script src="assets/festivals.js?v=ce080e0d"></script><script src="assets/utsava.js?v=3763b382"></script>
 <script>{
 const SAID={"acha":"<p>ಅಚ್ಯುತಾಯ ನಮಃ । ಅನಂತಾಯ ನಮಃ । ಗೋವಿಂದಾಯ ನಮಃ ॥<\/p>\n<p>ಕೇಶವಾಯ ನಮಃ । ನಾರಾಯಣಾಯ ನಮಃ । ಮಾಧವಾಯ ನಮಃ । ಗೋವಿಂದಾಯ ನಮಃ । ವಿಷ್ಣವೇ ನಮಃ । ಮಧುಸೂದನಾಯ ನಮಃ । ತ್ರಿವಿಕ್ರಮಾಯ ನಮಃ । ವಾಮನಾಯ ನಮಃ । ಶ್ರೀಧರಾಯ ನಮಃ । ಹೃಷೀಕೇಶಾಯ ನಮಃ । ಪದ್ಮನಾಭಾಯ ನಮಃ । ದಾಮೋದರಾಯ ನಮಃ ॥<\/p>","prana":"<p>ಓಂ ಭೂಃ । ಓಂ ಭುವಃ । ಓಗ್ಂ ಸುವಃ । ಓಂ ಮಹಃ । ಓಂ ಜನಃ । ಓಂ ತಪಃ । ಓಗ್ಂ ಸ॒ತ್ಯಮ್ ।<br>ಓಂ ತತ್ಸ॑ವಿ॒ತುರ್ವರೇ᳚ಣ್ಯ॒ಂ ಭರ್ಗೋ॑ ದೇ॒ವಸ್ಯ॑ ಧೀಮಹಿ ।<br>ಧಿಯೋ॒ ಯೋ ನ॑ಃ ಪ್ರಚೋ॒ದಯಾ᳚ತ್ ॥<br>ಓಮಾಪೋ॒ ಜ್ಯೋತೀ॒ರಸೋ॒ಽಮೃತ॒ಂ ಬ್ರಹ್ಮ॒ ಭೂರ್ಭುವ॒ಸ್ಸುವ॒ರೋಮ್ ॥<\/p>","guru":"<p>ಅಸ್ಮದ್ಗುರುಭ್ಯೋ ನಮಃ । ಅಸ್ಮತ್ಪರಮಗುರುಭ್ಯೋ ನಮಃ । ಅಸ್ಮತ್ಸರ್ವಗುರುಭ್ಯೋ ನಮಃ । ಶ್ರೀಮತೇ ವೇದಾಂತಗುರವೇ ನಮಃ । ಶ್ರೀಮತೇ ರಾಮಾನುಜಾಯ ನಮಃ । ಶ್ರೀಮಹಾಪೂರ್ಣಾಯ ನಮಃ । ಶ್ರೀಮದ್ಯಾಮುನಮುನಯೇ ನಮಃ । ಶ್ರೀರಾಮಮಿಶ್ರಾಯ ನಮಃ । ಶ್ರೀಪುಂಡರೀಕಾಕ್ಷಾಯ ನಮಃ । ಶ್ರೀಮನ್ನಾಥಮುನಯೇ ನಮಃ । ಶ್ರೀಮತೇ ಶಠಕೋಪಾಯ ನಮಃ । ಶ್ರೀಮತೇ ವಿಷ್ವಕ್ಸೇನಾಯ ನಮಃ । ಶ್ರಿಯೈ ನಮಃ । ಶ್ರೀಧರಾಯ ನಮಃ ॥<\/p>\n<p>ಅಸ್ಮದ್ದೇಶಿಕಮಸ್ಮದೀಯಪರಮಾಚಾರ್ಯಾನ್ ಅಶೇಷಾನ್ ಗುರೂನ್<br>ಶ್ರೀಮಲ್ಲಕ್ಷ್ಮಣಯೋಗಿಪುಂಗವಮಹಾಪೂರ್ಣೌ ಮುನಿಂ ಯಾಮುನಮ್ ।<br>ರಾಮಂ ಪದ್ಮವಿಲೋಚನಂ ಮುನಿವರಂ ನಾಥಂ ಶಠದ್ವೇಷಿಣಂ<br>ಸೇನೇಶಂ ಶ್ರಿಯಮಿಂದಿರಾಸಹಚರಂ ನಾರಾಯಣಂ ಸಂಶ್ರಯೇ ॥<\/p>\n<p>ರಾಮಾನುಜದಯಾಪಾತ್ರಂ ಜ್ಞಾನವೈರಾಗ್ಯಭೂಷಣಮ್ ।<br>ಶ್ರೀಮದ್ವೇಂಕಟನಾಥಾರ್ಯಂ ವಂದೇ ವೇದಾಂತದೇಶಿಕಮ್ ॥<\/p>\n<p>ಲಕ್ಷ್ಮೀನಾಥಸಮಾರಂಭಾಂ ನಾಥಯಾಮುನಮಧ್ಯಮಾಮ್ ।<br>ಅಸ್ಮದಾಚಾರ್ಯಪರ್ಯಂತಾಂ ವಂದೇ ಗುರುಪರಂಪರಾಮ್ ॥<\/p>\n<p>ಯೋ ನಿತ್ಯಮಚ್ಯುತಪದಾಂಬುಜಯುಗ್ಮರುಕ್ಮ<br>ವ್ಯಾಮೋಹತಸ್ತದಿತರಾಣಿ ತೃಣಾಯ ಮೇನೇ ।<br>ಅಸ್ಮದ್ಗುರೋರ್ಭಗವತೋಽಸ್ಯ ದಯೈಕಸಿಂಧೋಃ<br>ರಾಮಾನುಜಸ್ಯ ಚರಣೌ ಶರಣಂ ಪ್ರಪದ್ಯೇ ॥<\/p>","kala":"<p>ಹರಿರೋಂ ತತ್ಸತ್ ಶ್ರೀಗೋವಿಂದ ಗೋವಿಂದ ಗೋವಿಂದ, ಅಸ್ಯ ಶ್ರೀಭಗವತಃ ಮಹಾಪುರುಷಸ್ಯ ಶ್ರೀವಿಷ್ಣೋರಾಜ್ಞಯಾ ಪ್ರವರ್ತಮಾನಸ್ಯ ಅದ್ಯಬ್ರಹ್ಮಣಃ ದ್ವಿತೀಯಪರಾರ್ಧೇ ಶ್ರೀಶ್ವೇತವರಾಹಕಲ್ಪೇ ವೈವಸ್ವತಮನ್ವಂತರೇ ಕಲಿಯುಗೇ ಪ್ರಥಮಪಾದೇ <b>ಜಂಬೂ<\/b>ದ್ವೀಪೇ <b>ಭಾರತ<\/b>ವರ್ಷೇ <b>ಭರತ<\/b>ಖಂಡೇ (<b>ಕ್ರೌಂಚ<\/b>ದ್ವೀಪೇ <b>ರಮಣಕ<\/b>ವರ್ಷೇ <b>ಐಂದ್ರ<\/b>ಖಂಡೇ) ಶಕಾಬ್ದೇ ಮೇರೋಃ <b>ದಕ್ಷಿಣೇ<\/b> (<b>ಪಶ್ಚಿಮೇ<\/b>) ಪಾರ್ಶ್ವೇ, ಅಸ್ಮಿನ್ ವರ್ತಮಾನೇ ಸೌರಮಾನೇನ ಚಾಂದ್ರಮಾನೇನ ಚ ವ್ಯಾವಹಾರಿಕೇ ಪ್ರಭವಾದಿಷಷ್ಟಿಸಂವತ್ಸರಾಣಾಂ ಮಧ್ಯೇ,<\/p>"};
 const deva=t=>t.replace(/ಂ(?=([ಕ-ಘ])|([ಚ-ಝ])|([ಟ-ಢ])|([ತ-ಧ])|[ಪ-ಭ])/g,(m,k,c,T,n)=>(k?'ಙ':c?'ಞ':T?'ಣ':n?'ನ':'ಮ')+'್').replace(/(^|[^ಂ-್])ಓಂ(?![ಂ-್])/g,'$1ॐ').replace(/[ಂ-್]/g,c=>String.fromCodePoint(c.codePointAt(0)-0x380));
@@ -83,7 +84,7 @@ const lines=t=>t.replace(/\{(.*?)\|.*?\}/g,'$1').split(' / ').map(x=>SVARA.test(
 /*END*/
 /* the sankalpa up to the day: the words of the place where one is */
 const kala=()=>UT.kala(SAID.kala);
-const tyaga='ಭಗವಾನೇವ ಸ್ವನಿಯಾಮ್ಯಸ್ವರೂಪಸ್ಥಿತಿಪ್ರವೃತ್ತಿಸ್ವಶೇಷತೈಕರಸೇನ ಅನೇನ ಆತ್ಮನಾ ಕರ್ತ್ರಾ ಸ್ವಕೀಯೈಶ್ಚ ಉಪಕರಣೈಃ ಸ್ವಾರಾಧನೈಕಪ್ರಯೋಜನಾಯ ಪರಮಪುರುಷಃ ಸರ್ವಶೇಷೀ ಶ್ರಿಯಃಪತಿಃ ಸ್ವಶೇಷಭೂತಮಿದಂ ಕರ್ಮ ಸ್ವಸ್ಮೈ ಸ್ವಪ್ರೀತಯೇ ಸ್ವಯಮೇವ ';
+const tyaga='ಭಗವಾನೇವ ಸ್ವನಿಯಾಮ್ಯಸ್ವರೂಪಸ್ಥಿತಿಪ್ರವೃತ್ತಿಸ್ವಶೇಷತೈಕರಸೇನ ಅನೇನ ಆತ್ಮನಾ ಸ್ವಕೀಯೈಶ್ಚ ಉಪಕರಣೈಃ ಸ್ವಾರಾಧನೈಕಪ್ರಯೋಜನಾಯ ಪರಮಪುರುಷಃ ಸರ್ವಶೇಷೀ ಶ್ರಿಯಃಪತಿಃ ಸ್ವಶೇಷಭೂತಮಿದಂ ಕರ್ಮ ಸ್ವಸ್ಮೈ ಸ್ವಪ್ರೀತಯೇ ಸ್ವಯಮೇವ ';
 const vow=(h,body)=>`<div class="vow"><h3>${h}</h3><div class="say"><p>${tyaga}ಕಾರಯತಿ ॥</p>${kala()}<p>${body} ॥</p></div></div>`;
 const before=`<details><summary>Before the sankalpam: achamana, pranayama, guru parampara</summary><div class="say"><h4>Achamana</h4>${SAID.acha}<h4>Pranayama, for those with upanayana</h4>${SAID.prana}<h4>Guru parampara</h4>${SAID.guru}</div></details>`;
 const after=`<details><summary>At the end: offering it to the Lord</summary><div class="say"><p>${tyaga}ಕಾರಿತವಾನ್ ॥</p><p>ಕಾಯೇನ ವಾಚಾ ಮನಸೇಂದ್ರಿಯೈರ್ವಾ ಬುದ್ಧ್ಯಾತ್ಮನಾ ವಾ ಪ್ರಕೃತೇಃ ಸ್ವಭಾವಾತ್ । ಕರೋಮಿ ಯದ್ಯತ್ಸಕಲಂ ಪರಸ್ಮೈ ನಾರಾಯಣಾಯೇತಿ ಸಮರ್ಪಯಾಮಿ ॥</p><p>ಸರ್ವಂ ಶ್ರೀಕೃಷ್ಣಾರ್ಪಣಮಸ್ತು ॥</p></div></details>`;
