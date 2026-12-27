@@ -31,7 +31,17 @@ const upTo='<a class="pill up" href="#stotras">← All categories</a>';
 const SAMLI='<li><a href="utsava.html#samidadhanam"><b>ಸಮಿದಾಧಾನ</b><strong>Samidadhanam</strong><em>The fire offering of a brahmachari, morning and evening</em></a></li>';
 const HOMAM=[SAMLI,'<li><a href="utsava.html#homam"><b>ಹೋಮ</b><strong>Homam at home</strong><em>A short homam step by step, for the form of the Lord you choose</em></a></li>','<li><a href="utsava.html#darbha"><b>ದರ್ಭ ಪರಿಸ್ತರಣ</b><strong>Darbha placements for homams</strong><em>Where the tips point, what lies above and below, and when</em></a></li>','<li><a href="utsava.html#tarpanam/shraddham"><b>ಪ್ರತ್ಯಾಬ್ದಿಕ ಶ್ರಾದ್ಧ</b><strong>Yearly shraddham at home, with homa</strong><em>Sankalpam, homa, meal and pindas</em></a></li>'];
 const UPAVITA=['<li><a href="utsava.html#pratishtha"><b>ಯಜ್ಞೋಪವೀತಪ್ರತಿಷ್ಠಾ</b><strong>Yajnopavita pratishtha</strong><em>Consecrating a new thread before it is worn</em></a></li>','<li><a href="utsava.html#dharana"><b>ಯಜ್ಞೋಪವೀತಧಾರಣ</b><strong>Putting on the yajnopavita</strong><em>Changing the thread on any day</em></a></li>','<li><a href="utsava.html#upakarma"><b>ಉಪಾಕರ್ಮ</b><strong>Avani Avittam</strong><em>The yearly rite, with the new thread and Gayatri Japam</em></a></li>'];
-const overview=()=>`<h2 class="grp">Collections</h2><div class="cats">${VIEWS.map(([k,l])=>`<a href="#${k}"><b>${esc(l)}</b><span>${k==='stotras'?`${HEADS.flatMap(h=>h[1]).length} categories`:k==='festivals'?`${FEST.length} with steps and sankalpam`:k==='tarpanam'?'Steps and sankalpam by day':k==='homam'?'Steps and darbha placements':k==='upavita'?'Pratishtha and putting it on':`${k==='nitya'?NITYA.ten.length:OWN[k]?LISTS[k].items.length:COLLECTIONS.find(c=>c[0]===k)[2].length} texts`}</span></a>`).join('')}</div>`;
+/* the start page: every collection and page once, under a heading. A collection not named here comes under "More" */
+const SECTIONS=[['Every day',['nitya','=utsava.html#aradhanam|Aradhanam|Puja at home, step by step','=utsava.html#samidadhanam|Samidadhanam|Morning and evening fire offering']],
+ ['Ramayana and Hanuman',['sundara','=parayana.html#schedule|41-day parayana|All dates and sankalpam','ramayana','hanuman']],
+ ['Divya Prabandham',['prabandham','=adhyayana.html#schedule|Adhyayana Utsavam|The 4,000 in 21 days','dhanur']],
+ ['Stotras and Vedas',['stotras','desika','ashtottaram','vedic']],
+ ['Puranas and Gita',['bhagavatam','gita','narayaneeyam']],
+ ['Festivals and rites',['festivals','tarpanam','homam','upavita','=utsava.html#upakarma|Avani Avittam|New thread and Gayatri Japam']],
+ ['Your family',['=birthdays.html|Star birthdays|Dates and sankalpam','=sankalpam.html|Names for the sankalpam|Typed once, used on every page','=settings.html|Settings|Place, family and display']]];
+const about=k=>k==='stotras'?`${HEADS.flatMap(h=>h[1]).length} categories`:k==='festivals'?`${FEST.length} with steps and sankalpam`:k==='tarpanam'?'Steps and sankalpam by day':k==='homam'?'Steps and darbha placements':k==='upavita'?'Pratishtha and putting it on':texts(k==='nitya'?NITYA.ten.length:OWN[k]?LISTS[k].items.length:COLLECTIONS.find(c=>c[0]===k)[2].length);
+const overview=()=>{const left=VIEWS.map(v=>v[0]).filter(k=>!SECTIONS.some(x=>x[1].includes(k)));
+  return [...SECTIONS,...(left.length?[['More',left]]:[])].map(([h,ks])=>`<h2 class="grp">${h}</h2><div class="cats">${ks.map(k=>k[0]==='='?dcard(...k.slice(1).split('|')):dcard('#'+k,VIEWS.find(v=>v[0]===k)[1],about(k))).join('')}</div>`).join('')};
 /* Divya Prabandham: its start page, one thousand, one Aazhvaar, or the decads of one long work */
 const PW=Object.keys(PRAB),THOUSANDS=[...new Set(PW.map(i=>WORKS[i].sec))];
 /* each Aazhvaar in the traditional order, with the category of stotras on them */
@@ -39,7 +49,7 @@ const AZH=[['Poygai Aazhvaar','poigai-azhvar'],['Bhoothaththaazhvaar','bhutattaz
 const DMORE=['108divyadesapasurangal','desikaprabandhamindex'];
 const by_=a=>PW.filter(i=>PRAB[i].by===a),nos=ids=>`${PRAB[ids[0]].nos[0]}–${PRAB[ids.at(-1)].nos[1]}`;
 const texts=n=>`${n} ${n===1?'text':'texts'}`;
-const dcard=(h,b,s)=>`<a href="${h}"><b>${esc(b)}</b><span>${esc(s)}</span></a>`;
+const dcard=(h,b,s)=>`<a href="${h}"><b>${esc(b).replace('Nityanus','Nityanu\u00ads')}</b><span>${esc(s)}</span></a>`;
 /* every pasuram with the numbers its sources give it (pnos), made at the first search for a number */
 let ALLNOS;
 const allNos=()=>ALLNOS=ALLNOS||PW.flatMap(id=>{const o=[];for(let g=PRAB[id].nos[0];g<=PRAB[id].nos[1];g++)o.push({id,...pnos(id,g)});return o});
@@ -96,7 +106,7 @@ const pView=k=>{const a=AZH.find(x=>x[1]===k);
   return pStart()};
 let cat='';
 let coll='all';
-$('colls').innerHTML=[['all','All texts'],...VIEWS].map(([k,l])=>`<button class="pill" data-c="${k}">${esc(l)}</button>`).join('');
+$('colls').innerHTML=[['all','← Main page'],...VIEWS].map(([k,l])=>`<button class="pill" data-c="${k}">${esc(l)}</button>`).join('');
 /* "19.5", "sarga 19" or "19 5" goes straight to the Sundara Kandam */
 const direct=q=>{const m=/^(?:sundara\S*\s*)?(?:sarga\s*)?(\d+)(?:[\s.:,/]+(\d+))?$/i.exec(q);if(!m)return'';const p=DOCS.sundarakandam.parts[m[1]-1];if(!p||(m[2]&&(+m[2]<1||+m[2]>p[1])))return'';
   return `<ul class="list"><li><a href="read.html#sundarakandam/${+m[1]}${m[2]?'/'+ +m[2]:''}"><b>सुन्दरकाण्डम् · ಸುಂದರಕಾಂಡಮ್</b><strong>Sundara Kandam, Sarga ${+m[1]}${m[2]?', verse '+ +m[2]:''}</strong><em>${p[1]} verses in this sarga</em></a></li></ul>`};
@@ -118,7 +128,7 @@ const tarpana=()=>{const now=UT.today(P()),all=UT.tarpDays(['darsha','sankramana
   const span=M.length?`${UT.show(M[0][0],{month:'short',day:'numeric'})} to ${UT.show(M.at(-1)[0],{month:'short',day:'numeric',year:'numeric'})}`:'';
   return `<h2 class="grp">Darsha shraddham and tarpanam<small>Vadakalai form, Yajur Veda</small></h2><p class="gnote">The whole rite in order, with the sankalpam for the day, names filled in if you wish, and the mantras. For those whose father has passed away.</p><ul class="list one"><li><a href="utsava.html#tarpanam/mahalaya"><b>Mahalaya</b><strong>${span}</strong><em>Every day of the fortnight, with its sankalpam</em></a></li><li><a href="utsava.html#tarpanam/shraddham"><b>Yearly shraddham at home, with homa</b><strong>${mine.join(' · ')||'Finds your day from the month and tithi'}</strong><em>Sankalpam, homa, meal and pindas</em></a></li></ul><div class="vers tarp">${UT.TARP.map(t=>`<a class="pill" href="utsava.html#tarpanam/${t[0]}">${esc(t[1].split(/,| \(/)[0])}</a>`).join('')}</div><h2 class="grp">The days of the coming year</h2>${placeBox()}<ul class="list one">${L.map(([D,id,n])=>`<li><a href="utsava.html#tarpanam/${id}/${D.y}-${String(D.m).padStart(2,'0')}-${String(D.d).padStart(2,'0')}"><b>${esc(n)}</b>${when(D,now)}</a></li>`).join('')}</ul><p class="gnote">Eclipses, Yugadi, Manvadi, Vyatipata, Vaidhriti and the day after a yearly shraddham are in the buttons above. Days are found by the Vakya reckoning. Confirm them with your purohita.</p>`};
 const draw=()=>{
-  const q=$('q').value.trim();
+  const q=$('q').value.trim();document.body.classList.toggle('home1',coll==='all');document.body.classList.toggle('inside',coll!=='all'||!!q);
   document.querySelectorAll('#colls button').forEach(b=>{const on=!q&&b.dataset.c===coll;b.setAttribute('aria-pressed',String(on));if(on){const c=$('colls');c.scrollLeft=b.offsetLeft-c.offsetLeft-(c.clientWidth-b.offsetWidth)/2}});
   if(q){const f=fold(q).split(/\s+/),rank=id=>{const n=fold(WORKS[id].en);return n.startsWith(f[0])?2:n.includes(f[0])?1:0},hit=Object.keys(WORKS).filter(id=>f.every(x=>words[id].includes(x))||words[id].includes(q)).sort((a,b)=>rank(b)-rank(a));
     const nr=byNumber(q),d=direct(q)+(nr?nrows(nr):''),lists=Object.keys(LISTS).filter(k=>f.every(x=>fold(LISTS[k].name).includes(x)));const fe=FEST.filter(x=>f.every(y=>fold(x.name+' '+x.kn+' festival').includes(y))),tk=UT.TARP.filter(t=>f.every(y=>fold(t[1]+' '+t[2]+' tarpanam darsha shraddham pratyabdika'+(t[0]==='mahalaya'?' pitru paksha':'')).split(/[^\p{L}\p{M}]+/u).some(z=>z.startsWith(y)))),tp=tk.length>0,sm=['Samidadhanam samidhadhanam samitadhanam ಸಮಿದಾಧಾನ brahmachari agni karyam homam','Homam homa havan ಹೋಮ at home kunda','Darbha dharba darba kusha ದರ್ಭ paristaranam placement homam'].map((t,i)=>f.every(y=>fold(t).includes(y))?HOMAM[i]:'').join('')+['Yajnopavita yagnopavita yajnopaveetham yagnopaveetham poonal punal janivara sacred thread prathishta pratishtha prathistana pratishthapana ಯಜ್ಞೋಪವೀತ ಪ್ರತಿಷ್ಠಾ','Yajnopavita yagnopavita yajnopaveetham yagnopaveetham poonal punal janivara sacred thread dharana dharanam ಯಜ್ಞೋಪವೀತ ಧಾರಣ'].map((t,i)=>f.every(y=>fold(t).includes(y))?UPAVITA[i]:'').join('');$('out').innerHTML=d+(f.length&&f.every(y=>fold('Adhyayana Utsavam adhyayanotsavam 21 days schedule pagal pathu ra pathu ಅಧ್ಯಯನ').includes(y))?adhCard():'')+(fe.length||tp||sm?`<h2 class="grp">Festivals and tarpanam</h2><ul class="list">${sm}${fe.map(x=>`<li><a href="utsava.html#${x.id}"><b>${esc(x.kn)}</b><strong>${esc(x.name)}</strong><em>Steps, sankalpam and texts</em></a></li>`).join('')}${tk.length>4||tk.length===0?(tp?'<li><a href="#tarpanam"><b>ತರ್ಪಣ</b><strong>Darsha shraddham and tarpanam</strong><em>Steps, and the sankalpam by day</em></a></li>':''):tk.map(t=>`<li><a href="utsava.html#tarpanam/${t[0]}"><b>${esc(t[2])}</b><strong>${esc(t[1])}</strong><em>Steps, and the sankalpam by day</em></a></li>`).join('')}</ul>`:'')+(/(^| )(sankal|paraia|ಸಂಕಲ್|ಪಾರಾಯ)/.test(f.join(' '))?sankalpam():'')+(lists.length?`<h2 class="grp">Categories</h2>${cards(lists)}`:'')+block('Results',hit)||`<p class="foot">No text matches “${esc(q)}”. Try part of a name, a sarga number such as 19.5, or a pāsuram number such as 1.2.1.</p>`;return}
@@ -149,15 +159,18 @@ $('out').addEventListener('submit',e=>{e.preventDefault();const r=byNumber($('pn
 const toThousand=()=>{const t=coll==='prabandham'&&$('th'+cat);if(t)t.scrollIntoView();return !!t};
 $('out').addEventListener('click',e=>{const a=e.target.closest('.four a');if(a&&a.getAttribute('href')===location.hash){e.preventDefault();toThousand()}});
 addEventListener('hashchange',()=>{$('q').value='';pick(location.hash.slice(1));if(toThousand());else if(cat)$('colls').scrollIntoView();else if(scrollY>$('colls').offsetTop)$('colls').scrollIntoView()});
-/* where you are: the last place read, and today's part of the 41 days */
+/* Today: the last place read, today's part of the 41 days and of the Adhyayana Utsavam, the next festival, star birthdays of the week */
 const last=store.get('ct-last',null),day=parayana();
-$('now').innerHTML=(last?`<a href="${esc(/\.html#/.test(last.hash)?last.hash:'read.html#'+last.hash)}"><span>Continue reading</span><b>${esc(last.name)}</b><span>${esc(last.at)}</span></a>`:'')
- +(day?`<a href="read.html#parayana-day/${day.n}"><span>41-day parayana, today</span><b>Day ${day.n}: ${day.sargas.length>1?'sargas':'sarga'} ${day.sargas.join(' and ')}</b><span>Sankalpam, opening shlokas, sargas, closing shlokas</span></a>`:'')
- +(adhyayana()?`<a href="adhyayana.html"><span>Adhyayana Utsavam, today</span><b>Day ${adhyayana()} of 21</b><span>Divya Prabandham: taniyans, texts, closing verses, sattrumurai</span></a>`:'')
- +(last?'':`<a href="read.html#sundarakandam"><span>Start reading</span><b>Sundara Kandam</b><span>68 sargas, 2,865 verses</span></a>`);
-/* family pages: settings, star birthdays (a note when one comes in a week), Avani Avittam */
+const tcard=(href,top,b,at='',d='')=>`<a href="${href}"><span>${top}</span><b>${b}</b>${at?`<span>${at}</span>`:''}${d?`<span class="d">${d}</span>`:''}</a>`;
+const festCard=()=>{const now=UT.today(P()),on=FEST.map(f=>[UT.now(f,now,P()),f]).find(x=>x[0]);
+  const n=FEST.map(f=>[UT.dates(f.rule,now,P())[0],f]).filter(x=>x[0]&&!(on&&x[1]===on[1])).sort((a,b)=>a[0].t0-b[0].t0)[0];
+  return (on?tcard('utsava.html#'+on[1].id,'Festival, now',esc(on[1].name),`Day ${on[0][1]}`):'')+(n?tcard('utsava.html#'+n[1].id,'Next festival',esc(n[1].name.replace(/^Every /,'')),[UT.show(n[0],{weekday:'short',month:'short',day:'numeric'}),until(n[0],now)].filter(Boolean).join(' · ')):'')};
 const soon=UT.BDAY().flatMap(b=>{try{const x=UT.nextBday(b)[0];return x&&x.days<=7?[[x,b]]:[]}catch{return[]}}).sort((a,b)=>a[0].days-b[0].days);
-$('mine').innerHTML=(soon.length?`<p class="gnote"><b>Star birthday:</b> ${soon.map(([x,b])=>`${esc(b.n)}, ${x.days===0?'today':x.days===1?'tomorrow':UT.show(x.D)}`).join('; ')}</p>`:'')+`<div class="vers"><a class="pill" href="settings.html">Settings: place and family</a><a class="pill" href="birthdays.html">Star birthdays</a><a class="pill" href="sankalpam.html">Names for the sankalpam</a><a class="pill" href="utsava.html#aradhanam">Aradhanam</a><a class="pill" href="#homam">Homam and samidadhanam</a><a class="pill" href="utsava.html#upakarma">Avani Avittam</a></div>`;
+$('now').innerHTML='<h2>Today</h2>'+(last?tcard(esc(/\.html#/.test(last.hash)?last.hash:'read.html#'+last.hash),'Continue reading',esc(last.name),esc(last.at)):tcard('read.html#sundarakandam','Start reading','Sundara Kandam','68 sargas, 2,865 verses'))
+ +(day?tcard('read.html#parayana-day/'+day.n,'41-day parayana',`Day ${day.n}: ${day.sargas.length>1?'sargas':'sarga'} ${day.sargas.join(' and ')}`,'','Sankalpam, opening shlokas, sargas, closing shlokas'):'')
+ +(adhyayana()?tcard('adhyayana.html','Adhyayana Utsavam',`Day ${adhyayana()} of 21`,'','Divya Prabandham: taniyans, texts, closing verses, sattrumurai'):'')
+ +festCard()
+ +(soon.length?tcard('birthdays.html','Star birthday',esc(soon[0][1].n),soon[0][0].days===0?'today':soon[0][0].days===1?'tomorrow':UT.show(soon[0][0].D)+(soon.length>1?` · ${soon.length-1} more this week`:'')):'');
 $('count').textContent=Object.keys(WORKS).length.toLocaleString('en');
 pick(location.hash.slice(1));
 document.fonts.ready.then(toThousand);

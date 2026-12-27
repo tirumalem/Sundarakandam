@@ -28,7 +28,7 @@ ROOT = os.path.dirname(os.path.dirname(HERE))
 OUT = os.path.join(ROOT, 'preview')
 sys.path[:0] = [os.path.join(ROOT, 'tools')]
 sys.path.append(os.path.join(ROOT, 'tools/naalayiram'))   # last: it has a build.py of its own
-import build, english_original, epic, joinmerger, prapatti_site, stotra, vedic
+import build, english_original, epic, icons, joinmerger, prapatti_site, stotra, vedic
 from middle import middle
 from iast import iast
 import carried, convert, joints
@@ -1348,6 +1348,7 @@ def main():
     write('assets/festivals.js', f'const FEST={js(festivals(works, prab))};\nconst SHR={js(shraddham(works))};\nconst UPA={js(rite(works, "upakarma"))};\nconst SAM={js(rite(works, "samidadhanam"))};\nconst HOM={js(rite(works, "homam"))};\nconst DAR={js(rite(works, "darbha"))};\nconst ARA={js(rite(works, "aradhanam"))};\nconst PRT={js(rite(works, "pratishtha"))};\n')
     write('catalog.js', f'const PRAB={js(prab)};\nconst V="{texts.hexdigest()[:8]}";\nconst DOCS={js(DOCS)};\nconst WORKS={js(works)};\nconst COLLECTIONS={js(coll)};\nconst LISTS={js(lists)};\nconst HEADS={js(heads)};\nconst ASHTO={js(ashtottarams(lists["ashtottaram"]["items"]))};\nconst NITYA={js(nitya(works, prab))};\n')
     stamp()
+    icons.main()
     size = lambda d: sum(os.path.getsize(os.path.join(a, f)) for a, _, fs in os.walk(d) for f in fs)
     print(len(works), 'texts,', len(DOCS), 'versions,', sum(len(d['parts']) for d in DOCS.values()), 'parts;',
           round(size(OUT) / 1e6, 1), 'MB; fonts', round(size(os.path.join(OUT, 'assets/fonts')) / 1e6, 2), 'MB')

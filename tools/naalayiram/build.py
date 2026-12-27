@@ -185,6 +185,9 @@ def cut_like(lines, model, skel, model_skel):
     `model` (the same text in another spelling). Also returns how well the worst line fits (0..1)."""
     ws, n = [t for l in lines for t in words(l)], len(model)
     want = [model_skel(m) for m in model]
+    own, at = set(), 0                        # the breaks of `lines` itself: kept where they are as good
+    for l in lines:
+        at += len(words(l)); own.add(at)
     size = [len(skel(t)) for t in ws]
     best = {0: (0, [])}                       # words used so far: (score, breaks)
     for k, m in enumerate(want):
@@ -197,7 +200,7 @@ def cut_like(lines, model, skel, model_skel):
                 h = skel(' '.join(ws[i:j]))
                 same = in_common(h, m)
                 ends = 6 * (h[:3] == m[:3]) + 6 * (h[-3:] == m[-3:])
-                v = score + 2 * same - len(h) - len(m) + ends
+                v = score + 2 * same - len(h) - len(m) + ends + 5 * (j in own)
                 if j not in new or v > new[j][0]:
                     new[j] = (v, cuts + [j])
         best = new
@@ -226,17 +229,37 @@ def tamil_letters(s):
 FITS = []
 
 
+def kn_at(kn, i):
+    return kn[i] if i < len(kn) else ''
+
+
+def at_the_star(ta, kn):
+    """The Tamil print sometimes runs past a break (its star) to fill the line. Where its Kannada print ends the
+    line at that star, so does this: the words after it go to the next line."""
+    out = list(ta)
+    for i, l in enumerate(ta[:-1]):
+        a, star, b = l.partition('⋆')
+        if b.strip() and '⋆' not in b and len(kn) == len(ta) and '⋆' not in kn[i].rstrip(' ⋆') and kn[i].rstrip().endswith('⋆'):
+            out[i], out[i + 1] = a + star, b.strip() + ' ' + out[i + 1]
+        # the other way round: the last word before the star was pushed to the next line
+        a, star, b = ta[i + 1].partition('⋆')
+        if '⋆' not in l and b.strip() and '⋆' not in kn_at(kn, i + 1).rstrip(' ⋆') and kn_at(kn, i).rstrip().endswith('⋆') and len(kn) == len(ta):
+            out[i], out[i + 1] = out[i] + ' ' + a + star, b.strip()
+    return out
+
+
 def as_printed(p, name):
     """Break ac, pp and ta of a pāsuram where the original (data/printed) breaks its lines. The half-verse gap
     stays only if the half ends with a line."""
     pr = p.get('printed') or {}
     if not pr.get('pp_ta'):
         return
+    model = at_the_star(pr['pp_ta'], pr.get('pp_kn') or [])
     ends = lambda ls: [len(tamil_letters(''.join(ls[:i + 1]))) for i in range(len(ls))]
     old = ends(p['ta'])
-    if old == ends(pr['pp_ta']):
+    if old == ends(model):
         return
-    ta = cut_letters(p['ta'], pr['pp_ta'], tamil_letters)
+    ta = cut_letters(p['ta'], model, tamil_letters)
     # the Roman text has the same words as the Tamil, so it breaks after the same number of words
     ws, pp = ' '.join(p['pp']).split(), []
     assert len(ws) == len(' '.join(ta).split()), (name, p['n'], ws, ta)

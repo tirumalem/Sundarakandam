@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%238e1016'/%3E%3Cpath d='M5.6 4.6Q7.5 4 9.4 4.6V15.5C9.4 20.4 12 23 16 23S22.6 20.4 22.6 15.5V4.6Q24.5 4 26.4 4.6V16C26.4 23.4 22.4 28 16 28S5.6 23.4 5.6 16Z' fill='%23fff'/%3E%3Cpath d='M16 4.6C17.7 10 18.3 17 17.9 23.4H14.1C13.7 17 14.3 10 16 4.6Z' fill='%23ffc22e'/%3E%3C/svg%3E">
-<link rel="apple-touch-icon" href="assets/img/namam.png">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/img/namam-vadakalai-48.png">
+<link rel="apple-touch-icon" href="assets/img/namam-vadakalai.png">
 <title>Aradhanam, short version</title>
 <link rel="stylesheet" href="assets/fonts.css?v=0234d444">
 <style>
@@ -487,7 +488,7 @@ const b64=async u=>{const b=await(await fetch(u)).blob();return new Promise(r=>{
 const offline=async()=>{$('msg').textContent='Preparing the offline copy…';
   try{let h=await(await fetch(PAGE)).text(),c=await(await fetch('assets/fonts.css')).text();
     for(const u of new Set([...c.matchAll(/url\((fonts\/[^)]+)\)/g)].map(m=>m[1]))){const d=await b64('assets/'+u);c=c.split(`url(${u})`).join(`url(${d})`)}
-    h=h.replace(/<link rel="stylesheet"[^>]*>/,()=>`<style>${c}</style>`).replace(/<link rel="apple-touch-icon"[^>]*>/,'');
+    h=h.replace(/<link rel="stylesheet"[^>]*>/,()=>`<style>${c}</style>`).replace(/]*>/,'');
     for(const m of[...h.matchAll(/<script src="([^"]+)"><\/script>/g)]){const s=(await(await fetch(m[1])).text()).replace(/<\/script/g,'<\\/script');h=h.replace(m[0],()=>`<script>${s}<\/script>`)}
     h=h.replace('<body>','<body><script>window.OFFLINE=1<\/script>').replace(/href="([\w-]+\.html[^"]*)"/g,(m,u)=>`href="${new URL(u,location.href).href}"`);
     const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([h],{type:'text/html;charset=utf-8'}));a.download=PAGE.replace('.html','-offline.html');document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),6e4);
