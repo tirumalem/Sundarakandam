@@ -208,3 +208,7 @@ dialog::backdrop{background:#0003}
 #colls>.pill:first-child{position:sticky;left:0;z-index:1;background:var(--bg);box-shadow:8px 0 10px -4px var(--bg)}
 body.find .top,body.find #now,body.find #colls,body.find .foot,body.find.home1:not(.inside) #out{display:none}body.find #out{padding-bottom:30px}body.find .grp{margin-top:16px}
 .r1 #findBtn{flex:none;padding:0}
+/* the inner meanings, each extract with its source */
+.in1{margin:0 0 12px;max-width:62ch}.in1 .mle,.in1 .mlk{display:block;font-size:calc(18px*var(--fs));line-height:1.6;margin-bottom:4px}
+.from{margin:0;font-size:14px;color:var(--soft)}.from a{color:inherit;display:inline-flex;align-items:center;min-height:32px;text-underline-offset:3px}
+.cp.cp.cp .in1 .mle,.cp.cp.cp .in1 .mlk{font-size:calc(14px*var(--fs));line-height:1.4}

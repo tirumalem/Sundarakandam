@@ -394,6 +394,49 @@ def with_words(x, words):
     return x.replace('<div class="blk mng men">', b + '<div class="blk mng men">').replace('blk mng men"', 'blk mng men vx"').replace('blk mng mkn"', 'blk mng mkn vx"')
 
 
+def inner(id):
+    """data/meanings/inner/ID.txt: {number: the inner meanings as the reader shows them}: ia written by AI, ip from talks. Every extract
+    of a talk names the speaker and opens the talk at that minute."""
+    f = f'data/meanings/inner/{id}.txt'
+    if not os.path.exists(os.path.join(ROOT, f)):
+        return {}
+    e, V, v = lambda t: html.escape(t, quote=False), {}, None
+    for n, l in enumerate(read(f).splitlines(), 1):
+        k, _, t = l.partition(' ')
+        if not l or l[0] == '#': continue
+        if k == 'verse': v = V.setdefault(t, dict(ai={}, ats=[]))
+        elif k == 'ai': v['ai'][t[:2]] = t[3:]
+        elif k == 'talk':
+            video, who, lang = [x.strip() for x in t.split('|')]
+            assert re.fullmatch(r'[\w-]{11}', video), (f, n)
+        elif k == 'at': v['ats'].append(dict(at=t, video=video, who=who, lang=lang))
+        elif k in ('en', 'kn'): v['ats'][-1][k] = t
+        else: raise ValueError((f, n, l))
+    both = lambda x: f'<span class="mle">{e(x["en"])}</span><span class="mlk" lang="kn">{e(x["kn"])}</span>'
+    out = {}
+    for no, v in V.items():
+        x = ''
+        if v['ai']:
+            x += f'<div class="blk ia"><p class="lbl">Inner meaning, written by AI</p><div class="in1">{both(v["ai"])}<p class="from">Written by AI. Not checked by a scholar.</p></div></div>'
+        if v['ats']:
+            rows = ''
+            for a in v['ats']:
+                m, sec = map(int, a['at'].split(':'))
+                rows += (f'<div class="in1">{both(a)}<p class="from"><a href="https://www.youtube.com/watch?v={a["video"]}&amp;t={m * 60 + sec}s" '
+                         f'target="_blank" rel="noopener">▶ {e(a["who"])}, at {a["at"]} ({a["lang"]})</a></p></div>')
+            x += f'<div class="blk ip"><p class="lbl">Inner meaning, from pravachanam</p>{rows}<p class="from">Short summaries in our own words, not the words of the speaker. Listen to the talk for the full meaning.</p></div>'
+        out[no] = x
+    return out
+
+
+def with_inner(x, blocks):
+    n = re.match(r'<section class="verse" id="p\d+"><div class="num">([^<]*)', x)
+    b = n and blocks.get(n.group(1).strip())
+    if not b: return x
+    assert x.endswith('</div></div></section>'), n.group(1)
+    return x[:-len('</div></section>')] + b + '</div></section>'
+
+
 def tv_page(file, id):
     h = read(file)
     d, _ = DEC.raw_decode(h[h.index('const DATA=') + 11:])
@@ -404,6 +447,8 @@ def tv_page(file, id):
     ps = json.loads(json.dumps(d['pasurams'], ensure_ascii=False).replace(json.dumps('<span class="sp">-</span>')[1:-1], json.dumps(f'<span class="g">{HY}</span>')[1:-1]))
     english_original.word_pages(ps)
     title = untag(re.search(r'<h1>(.*?)<small', h, re.S).group(1))
+    for p in ps:
+        if inner(id).get(str(p['n'])): p['inner'] = inner(id)[str(p['n'])]
     WORDS[id] = {str(p['n']): word_blocks(p) for p in ps if p['lines'][0].get('w')}
     if len(ps) > 150:
         parts = []
@@ -575,7 +620,7 @@ def say_together(x):
     return y
 
 
-def nl_page(files, id, words={}):
+def nl_page(files, id, words={}, blocks={}):
     parts, info, title, sub = [], None, '', ''
     for i, f in enumerate(files, 1):
         h = read(f)
@@ -586,7 +631,7 @@ def nl_page(files, id, words={}):
             info = dict(note=note, foot=foot)
             a = re.search(r'<h1>(.*?)<small>(.*?)</small>', h, re.S)
             title, sub = untag(a.group(1)), untag(a.group(2))
-        items = [with_words(say_together(x), words) for x in english_original.naalayiram(original_kannada(SEC.findall(m), id), id)]
+        items = [with_inner(with_words(say_together(x), words), blocks) for x in english_original.naalayiram(original_kannada(SEC.findall(m), id), id)]
         # nothing of the text may be left behind
         assert sum(x.startswith('<section') for x in items) == m.count('<section'), f
         n = sum('id="p' in x[:60] for x in items if x.startswith('<section'))
@@ -1368,7 +1413,7 @@ def main():
         for ver, label in (('acharya', 'acharya.org (Devanagari)'), ('prapatti', 'prapatti.com (Tamil)')):
             fs = ['naalayiram/' + f for f in files if f'-{ver}' in f]
             if fs:
-                nl_page(fs, f'{base}.{ver}', WORDS.get(same.get(base, base), {}))
+                nl_page(fs, f'{base}.{ver}', WORDS.get(same.get(base, base), {}), inner(same.get(base, base)))
                 docs.append([f'{base}.{ver}', label])
         id = same.get(base, base)
         kn, _, ta = name.partition(' · ')
