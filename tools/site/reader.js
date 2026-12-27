@@ -89,6 +89,14 @@ const gOf=(id,k)=>{const p=PRAB[id],a=String(k).split('.'),n=+a.pop(),d=p.dec.fi
 /* the split lines of the Prabandham carry the ⋆ of the print at their end (all but the last), so that a line which runs over
    to the next row is not taken for two lines. The mark itself is drawn by .le in app.css */
 const lineEnds=h=>h.replace(/<div class="blk (?:tam|dev|kan|simp|iast)"[\s\S]*?<\/div>(?=<div class="blk|<\/div>|$)/g,b=>b.replace(/<p class="ln">(?=[\s\S]*<p class="ln">)/g,'<p class="ln le">'));
+/* talks on YouTube (talks.js) in their place: one on several pasurams before the first of them, one on a single pasuram after its lines */
+const talk=(t,w)=>`<a data-tk="${w}/${t[0]}/${t[2]}" href="https://www.youtube.com/watch?v=${esc(t[2])}" target="_blank" rel="noopener">▶ ${esc(t[3])}<small>${esc([t[4],t[5]].filter(Boolean).join(', '))}</small></a>`;
+const talked=(x,id)=>{const w=typeof TALKS!=='undefined'&&x.html&&workOf(id),g=w&&TALKS[w]&&+(/Naalaayiram (\d+)</.exec(x.html)||[])[1];if(!g)return x;
+  const T=byLang(TALKS[w].filter(t=>t[0]===g)),k=x.k.split('.'),n=+k.pop(),box=(l,a)=>`<div class="tk"><p class="lbl">${l}</p>${a.slice(0,3).map(t=>talk(t,w)).join('')}${a.length>3?`<details><summary>${a.length-3} more</summary>${a.slice(3).map(t=>talk(t,w)).join('')}</details>`:''}</div>`;
+  let h=x.html;const one=T.filter(t=>t[1]===g),many=T.filter(t=>t[1]>g);
+  if(one.length)h=h.replace(/(?=<div class="blk (?:wm|lm|mean|mng|upa|ia|ip)\b)|(?=<\/div>\s*$)/,()=>box('Talks on this pāsuram',one));
+  for(const e of [...new Set(many.map(t=>t[1]))].sort((a,b)=>a-b))h=h.replace(/^\s*<div class="num">[\s\S]*?<\/div>\s*<div>/,m=>m+box(`Talks on pāsurams ${x.k} to ${[...k,n+e-g].join('.')}`,many.filter(t=>t[1]===e)));
+  return {...x,html:h}};
 /* a part as a list: {head} or {k, html} */
 const texts_=(id,n,data)=>{const d=DOCS[id];
   if(d.f==='sk')return data.verses.map((v,i)=>sk(v,i,data,d));
@@ -101,7 +109,7 @@ const texts_=(id,n,data)=>{const d=DOCS[id];
   return [{k:'',html:`<div></div><div>${data.html}</div>`}]};
 /* each verse as "1 of 54": its place in the part that is open; in a text numbered straight through its parts (d.max), in the whole text.
    Taniyans and lines without a number are not counted. The number as printed (15.1) stays beside it */
-const items=(id,n,data)=>{if(id===DAY)return dayItems(n);const l=texts_(id,n,data),d=DOCS[id],own=x=>x.html!==undefined&&x.k&&(d.f==='sk'||!/^T/.test(x.k)),all=l.filter(own).length;let i=0;
+const items=(id,n,data)=>{if(id===DAY)return dayItems(n);const l=texts_(id,n,data).map(x=>talked(x,id)),d=DOCS[id],own=x=>x.html!==undefined&&x.k&&(d.f==='sk'||!/^T/.test(x.k)),all=l.filter(own).length;let i=0;
   return l.map(x=>{if(!own(x))return x;
     const at=d.max?+x.k:++i,of=`${at} of ${d.max||all}`,word=d.f==='sk'?d.verse:'Pāsuram',same=x.k===String(at)||x.k.endsWith('.'+at);
     return {...x,of,same,html:x.html.replace(/^\s*<div class="num">([^<]*)(?:<span>([^<]*)<\/span>)?/,(_,a,b='')=>{
@@ -245,7 +253,7 @@ const rule=()=>{const a=all(),p=pair(),h=[...hidden().filter(k=>!(k in SPLITS)),
   return off};
 const apply=()=>{theme();const r=rule();
   css.textContent=r.length?r.map(s=>`#verses .verse:not(.open) ${s}`).join(',')+'{display:none}':'';css.textContent+=tanRule();
-  const c=document.body.classList;c.toggle('mid',prefs.split==='mid');c.toggle('plain',prefs.col==='off');c.toggle('brk-pp',prefs.brk==='pp');c.toggle('no-hy',prefs.hy==='off');c.toggle('no-va',VS.every(k=>prefs[k]!=='both'));c.toggle('svara',!!DOCS[cur.id].svara&&prefs.sv!=='off');const p=pair();c.toggle('lay',!!p[1]&&prefs.low!=='verse');if(p[1]){weave($('verses'),p);const t=$('tan');if(t){t.querySelectorAll('.inter').forEach(e=>e.remove());t.querySelectorAll('.wv').forEach(e=>e.classList.remove('wv'));t.querySelectorAll('.verse').forEach(v=>{const s=v.parentNode;const q=p.map(k=>v.querySelector('.blk.'+k)?k:({dev:'tam',tam:'dev'})[k]||k);weave({querySelectorAll:()=>[v]},q)})}}
+  const c=document.body.classList;c.toggle('mid',prefs.split==='mid');c.toggle('plain',prefs.col==='off');c.toggle('brk-pp',prefs.brk==='pp');c.toggle('no-hy',prefs.hy==='off');c.toggle('no-tk',prefs.tk==='off');c.toggle('no-va',VS.every(k=>prefs[k]!=='both'));c.toggle('svara',!!DOCS[cur.id].svara&&prefs.sv!=='off');const p=pair();c.toggle('lay',!!p[1]&&prefs.low!=='verse');if(p[1]){weave($('verses'),p);const t=$('tan');if(t){t.querySelectorAll('.inter').forEach(e=>e.remove());t.querySelectorAll('.wv').forEach(e=>e.classList.remove('wv'));t.querySelectorAll('.verse').forEach(v=>{const s=v.parentNode;const q=p.map(k=>v.querySelector('.blk.'+k)?k:({dev:'tam',tam:'dev'})[k]||k);weave({querySelectorAll:()=>[v]},q)})}}
   document.querySelectorAll('[data-pos]').forEach(s=>s.value=p[+s.dataset.pos]);
   const h=hidden();
   document.querySelectorAll('[data-k]').forEach(b=>b.type==='checkbox'?b.checked=!h.includes(b.dataset.k):b.setAttribute('aria-pressed',String(!h.includes(b.dataset.k))));
@@ -286,7 +294,7 @@ const partName=(d,n)=>{const p=d.parts[n-1];return d.f==='sk'&&d.unit==='Sarga'&
 const place=v=>{if(v[0]==='d'){let i=cur.list.findIndex(x=>x.k===v.slice(1)+'.1');if(i>0&&cur.list[i-1].html===undefined)i--;return i>=0&&$('i'+i)}const i=v[0]==='~'?+v.slice(1):cur.list.findIndex(x=>x.k===v);return i>=0&&$('i'+i)};
 const NOTE='<p><b>The numbers beside each pāsuram.</b> Naalaayiram: its number in the 4,000. acharya.org names the tens in words and prints only the last figure; it prints no number in the two madals and Thiruvezhukootrirukkai. prapatti.com counts Thiruppallaandu as 1.1, so its Periyaazhvaar Thirumozhi begins at 1.2; the second number is the running count it prints in the margin. Project Madurai puts Thiruvaaymozhi (2791–3892) before Raamaanusa Nootrandhaadhi (3893–4000), and from the 7th pāsuram of Thiruvaaymozhi its printed numbers are 9 too low. Other counts: the same order without that slip (the 4th book of acharya.org also has Thiruvaaymozhi first), and the count that takes each madal as one pāsuram (3,776 in all, without the Nootrandhaadhi). All of them can be searched on the first page.</p>';
 let turn=0;
-const redraw=()=>{const [at,y]=placed()||[],tall=[...document.querySelectorAll('#verses .verse')].map(v=>[v.id,v.offsetHeight]);cur.list=items(cur.id,cur.n,DATA[`${cur.id}/${cur.n}`]);const open=[...document.querySelectorAll('.stp[open]')].map(e=>e.dataset.src);$('verses').innerHTML=draw(cur.list);tall.forEach(([i,h])=>{const v=$(i);if(v)v.style.containIntrinsicSize=`auto ${h}px`});document.querySelectorAll('.stp').forEach(e=>e.open=open.includes(e.dataset.src));apply();if(at&&scrollY>5)hold($(at.id),y)};
+const redraw=()=>{const was=playing();const [at,y]=placed()||[],tall=[...document.querySelectorAll('#verses .verse')].map(v=>[v.id,v.offsetHeight]);cur.list=items(cur.id,cur.n,DATA[`${cur.id}/${cur.n}`]);const open=[...document.querySelectorAll('.stp[open]')].map(e=>e.dataset.src);$('verses').innerHTML=draw(cur.list);tall.forEach(([i,h])=>{const v=$(i);if(v)v.style.containIntrinsicSize=`auto ${h}px`});document.querySelectorAll('.stp').forEach(e=>e.open=open.includes(e.dataset.src));apply();if(was)resume(was);if(at&&scrollY>5)hold($(at.id),y)};
 /* upanyasams and written meanings elsewhere, closed until tapped */
 const more_=l=>{if(!l)return'';const is=(...k)=>l.filter(x=>k.includes(x[0])),S=[['Recitation',is('Recitation')],['Upanyasam',is('Video','Videos')],['Written meanings',is('PDF','Page')],['Text',is('Text')]].filter(x=>x[1].length),plain=S.every(x=>/^[UW]/.test(x[0])),ul=(h,a)=>a.length?`<h3>${h}</h3><ul>${a.map(([t,w,by,lang,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(w)}</a><span class="src">${esc([by,lang,t==='Page'||t==='Text'?'':t==='PDF'?t:t==='Recitation'?'Video on YouTube':t+' on YouTube'].filter(Boolean).join(' · '))}</span></li>`).join('')}</ul>`:'';
   return `<details class="upl"><summary>${plain?'Upanyasam and meanings':S.map((x,i)=>i?x[0].toLowerCase():x[0]).join(', ')}<span>${l.length}</span></summary>${S.map(x=>ul(...x)).join('')}</details>`};
@@ -370,7 +378,7 @@ function shell(d){
   const part=(id,t,...x)=>{const b=x.filter(Boolean).join('');return b&&`<details data-sec="${id}"${opened.has(id)?' open':''}><summary><span>${t}</span><small></small></summary><div class="dsb">${b}</div></details>`};
   $('disp').innerHTML=`<div class="dh1"><b>Display</b><button class="pill" data-close>Done</button></div><div class="dp"><p>Tap a heading to open it. These choices stay the same in every text.</p>
 ${part('lines','Language and layout',chosen?`<div class="seg two">${picks()}</div>`+h4('Second language comes below',set('low',[['line','Each line'],['verse','The whole verse']])+'<p>Each line: a line, then the same line in the second language. The whole verse: all its lines first, then all of them in the second language.</p>'):'',chosen?some('Also show the text as printed',ticks('Text')):ticks('Text'))}
-${d.f==='tx'?'':part('mean','Meaning',h4('How much',ticks('Meaning',KINDS)),h4('Inner meaning',ticks('Meaning',INNER)+'<p>Samples so far, for Thiruppaavai 1, 2, 3 and 5. Extracts from a pravachanam name the speaker and open the talk at that minute.</p>'),h4('Language of the meaning',ticks('Meaning',LANGS)),'<p>Tick one or more of each. Word by word and line by line are written so far for Thiruppallaandu, Thiruppaavai 1 to 3 and Periya Thirumozhi 1.1 and 1.2; everywhere else you see the meaning of the whole verse.</p>',d.f==='tv'?some('To hear and read more',ticks('Understand')):'')}
+${d.f==='tx'?'':part('mean','Meaning',h4('How much',ticks('Meaning',KINDS)),h4('Inner meaning',ticks('Meaning',INNER)+'<p>Samples so far, for Thiruppaavai 1, 2, 3 and 5. From pravachanam: what the speaker says, in short, with the video above it and the source below.</p>'),typeof TALKS!=='undefined'&&TALKS[workOf(cur.id)]?h4('Talks in the text',set('tk',[['on','Show'],['off','Hide']])+'<p>Upanyasams on the pāsurams, played on this page by YouTube.</p>'):'',h4('Language of the meaning',ticks('Meaning',LANGS)),'<p>Tick one or more of each. Word by word and line by line are written so far for Thiruppallaandu, Thiruppaavai 1 to 3 and Periya Thirumozhi 1.1 and 1.2; everywhere else you see the meaning of the whole verse.</p>',d.f==='tv'?some('To hear and read more',ticks('Understand')):'')}
 ${chosen?part('split','Splitting the words',split?h4('Joined words',SPLIT+'<p>Full split: every word apart. Middle way: words joined by sandhi stay together.</p>'):'',d.hy?h4('Parts of one word',set('hy',[['on','Hyphen -'],['off','Space']])+'<p>Say the parts together, with no pause.</p>'):'',all().includes('kan')?h4('<span lang="kn">ಒತ್ತಕ್ಷರ / ಸಂಯುಕ್ತಾಕ್ಷರ</span> · <span lang="sa">संयुक्ताक्षरम्</span>',set('ra',[['std','Usual: ಕರ್ಮ, ಭಕ್ತ'],['easy','ರ್ apart: ಕರ್\u200cಮ, ಭಕ್ತ'],['all','All apart: ಕರ್\u200cಮ, ಭಕ್\u200cತ']])+'<p>Joined consonants. Apart is easier to read: each consonant is written where it is said.</p>'):'',d.f==='sk'?some('Also show the sandhi undone',ticks('Understand'),'For learning the meaning, not for chanting.'):''):''}
 ${part('sound','Sounds and marks',d.svara?h4('Svara marks',set('sv',[['on','Show'],['off','Hide']])):'',chosen&&tamil?WAYS:'',d.f==='tv'?h4('Break marks',set('brk',[['ac','acharya.org'],['pp','prapatti.com']])):'')}
 ${part('look','Text size and colours',h4('Text size',`<div class="seg"><button class="pill" data-fs="-0.1" aria-label="Smaller text">A−</button><button class="pill" data-fs="0" id="fs" aria-label="Default text size"></button><button class="pill" data-fs="0.1" aria-label="Larger text">A+</button></div>`),h4('Page',set('mode',[['auto','Auto'],['light','Light'],['dark','Dark']])),tamil?h4('Sound colours in the lines',set('col',[['on','Colours'],['off','Plain']])):'')}
@@ -416,7 +424,7 @@ const sheet=async scope=>{
     p.innerHTML=`<div class="ttl"><h2>${esc(d.title)}</h2><p>${esc([d.parts.length>1?partName(d,n):'',d.sub].filter(Boolean).join(' · '))}</p></div>`+draw(l).replace(/ id="i\d+"/g,'');box.append(p)}
   const p=pair();if(p[1]){weave(box,p);box.querySelectorAll('.wv').forEach(e=>e.remove())}
   const off=rule();if(off.length)box.querySelectorAll(off.join(',')).forEach(e=>e.remove());
-  box.querySelectorAll('.more,.mark,.upa,.stp').forEach(e=>e.remove());
+  box.querySelectorAll('.more,.mark,.upa,.stp,.tk,.tkp').forEach(e=>e.remove());
   if(prefs.pr==='compact')box.querySelectorAll('.lbl,.by,.num span:not(.of),.mean b,.half').forEach(e=>e.remove());
   if(prefs.pr==='compact')box.querySelectorAll('.num').forEach(e=>{const o=e.querySelector('.of'),k=((e.firstChild||{}).data||'').trim();if(k.length>3)e.parentNode.classList.add('wn');if(o)o.textContent=/ (\d+ )?(of \d+)$/.exec(' '+o.textContent)[2]});
   return box};
@@ -439,6 +447,22 @@ const jobs={
     const src=async u=>(await (await fetch(u)).text()).replace(/<\/script/g,'<\\/script');
     const body=await (await fetch('read.html')).text();const part=body.slice(body.indexOf('<body>'),body.indexOf('<script'));
     file(short(id).replace(/[^\w]+/g,'-')+'-offline.html',`${HEAD(short(id))}${await styles()}</head>${part.replace(/<a class="home"[^>]*>.*?<\/a>/,'')}<script>window.OFFLINE=${J(o)};const DOCS=${J(D)};const WORKS=${J(W)};if(!location.hash)location.replace('#${id}/1')<\/script><script>${await src('assets/common.js')}<\/script><script>${await src('assets/reader.js')}<\/script></body></html>`,'text/html;charset=utf-8');msg('Saved. Share this one file; it needs no internet.')}};
+
+/* ---- a talk plays where it stands, in YouTube's own player ---- */
+const TUBE='https://www.youtube-nocookie.com';let tk=null; /* what is playing: verse, address, seconds */
+const shut=()=>{const p=document.querySelector('.tkp');if(p){p.closest('.verse').style.contentVisibility='';p.remove()}document.querySelectorAll('[data-tk][aria-current]').forEach(a=>a.removeAttribute('aria-current'));tk=null};
+const start=(a,sec)=>{shut();const u=new URL(a.href),id=u.searchParams.get('v'),v=a.closest('.verse'),own=a.dataset.tk&&TALKS[a.dataset.tk.split('/')[0]].find(t=>t[2]===id)?.[6];tk={v:v.id,h:a.href,s:sec};
+  const p=document.createElement('div');p.className='tkp';
+  p.innerHTML=`<iframe title="${esc(a.textContent)}" src="${TUBE}/embed/${esc(id)}?autoplay=1&playsinline=1&enablejsapi=1&start=${Math.floor(sec)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><p>${a.dataset.tk&&!own?'<a href="https://www.youtube.com/@SriYadugiriYathirajaMutt" target="_blank" rel="noopener">Divyaprabandha Dhaaraa, Sri Yadugiri Yathiraja Mutt</a>':''}<a href="${esc(a.href)}" target="_blank" rel="noopener">Open in YouTube ↗</a><button data-shut>Close</button></p>`;
+  const f=p.firstChild;f.onload=()=>f.contentWindow?.postMessage('{"event":"listening","id":1,"channel":"widget"}',TUBE);
+  v.style.contentVisibility='visible';a.setAttribute('aria-current','true');const m=a.closest('details');if(m)m.open=true;const l=a.closest('.from');l?l.after(p):a.closest('.tk').append(p)};
+addEventListener('message',e=>{if(e.origin!==TUBE||!tk||typeof e.data!=='string')return;try{const t=JSON.parse(e.data).info?.currentTime;if(t)tk.s=t}catch{}});
+/* a change in Display draws the verses again: the talk goes on from the same second */
+const playing=()=>document.querySelector('.tkp')&&{...tk};
+const resume=p=>{const a=[...($(p.v)?.querySelectorAll('[data-tk],.hear')||[])].find(a=>a.href===p.h);if(a)start(a,p.s);else tk=null};
+document.addEventListener('click',e=>{const a=e.target.closest('#verses [data-tk],#verses .hear');
+  if(a&&!a.closest('.tkp')&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&location.protocol!=='file:'){e.preventDefault();start(a,0)}
+  else if(e.target.closest('[data-shut]'))shut()});
 
 /* ---- events ---- */
 document.addEventListener('click',e=>{

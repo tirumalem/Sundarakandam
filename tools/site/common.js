@@ -3,7 +3,7 @@ const $=id=>document.getElementById(id);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
 /* first visit: carry over the size and colour mode chosen on the older pages */
-const prefs=Object.assign({fs:1,mode:'auto',split:'full',col:'on',brk:'ac',hy:'on',v1:'both',v2:'b',v3:'both',sv:'on',ra:'std',pr:'normal',two:['kan','simp'],low:'line',on:['vm']},(o=>({fs:o.fs||1,mode:o.mode||'auto',split:o.split||'full'}))(store.get('sk-settings',{})||{}),store.get('ct-prefs',{}));
+const prefs=Object.assign({fs:1,mode:'auto',split:'full',col:'on',brk:'ac',hy:'on',v1:'both',v2:'b',v3:'both',sv:'on',ra:'std',tk:'on',pr:'normal',two:['kan','simp'],low:'line',on:['vm']},(o=>({fs:o.fs||1,mode:o.mode||'auto',split:o.split||'full'}))(store.get('sk-settings',{})||{}),store.get('ct-prefs',{}));
 /* ற்ற is chanted tt (pōtti, not pōtri): both ways used to be the first choice, and it was saved with the others */
 if(!prefs.tt){prefs.tt=1;if(prefs.v2==='both')prefs.v2='b'}
 /* One view for every text: two, the top and the bottom split line, and on, what else is shown. The script and the text size are shared with
@@ -34,3 +34,5 @@ const parayana=()=>{const d=new Date(),n=Math.round((Date.UTC(d.getFullYear(),d.
 const pnos=(id,g)=>{const p=PRAB[id],i=g-p.nos[0]+1,d=p.dec.filter(x=>x[5]<=g).at(-1),k=d?`${d[0]}.${g-d[5]+1}`:String(i),pt=id==='periyaazhvaar-thirumozhi',tm=id==='thiruvaaymozhi',rn=id==='raamaanusa-nootrandhaadhi',md=g>2672&&g<2791;
   return {g,k,ac:g<2672||g>2790,pp:id==='thiruppallaandu'?'1.1.'+i:pt?k.replace(/^1\.(\d+)/,(_,x)=>'1.'+(+x+1)):k,run:d?i+(pt?12:0):0,
     last:tm?g-108:rn?g+1102:g,pm:tm?g-(i>6?117:108):rn?g+1102:g,one:rn?0:tm?g-224:md?(g<2713?2673:2674):g}};
+/* talks: the first one in each language, then the others */
+const byLang=T=>{const seen=new Set,a=T.filter(t=>!seen.has(t[4])&&seen.add(t[4]));return [...a,...T.filter(t=>!a.includes(t))]};

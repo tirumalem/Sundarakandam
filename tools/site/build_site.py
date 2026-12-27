@@ -8,6 +8,8 @@ preview/texts/, shown by one reader (read.html), so the fonts, styles and script
 
   index.html      the library: search, collections, continue reading
   read.html       the reader, for every text
+  pravachanam.html  summaries, talks and written meanings of all texts, by the groups of the site
+  talks.js        upanyasams on the 4,000, shown in their place in the texts, from data/meanings/talks.txt
   adhyayana.html  the 4,000 in the 21 days of the Adhyayana Utsavam, from data/festivals/adhyayana.txt
   parayana.html   the 41-day parayana, day by day (only if tools/site/parayana.html is there)
   catalog.js      the list of texts
@@ -395,8 +397,8 @@ def with_words(x, words):
 
 
 def inner(id):
-    """data/meanings/inner/ID.txt: {number: the inner meanings as the reader shows them}: ia written by AI, ip from talks. Every extract
-    of a talk names the speaker and opens the talk at that minute."""
+    """data/meanings/inner/ID.txt: {number: the inner meanings as the reader shows them}: ia written by AI, ip from talks. The
+    extracts of a talk are shown as one text; their minutes ("at") are kept in the file only, to check them against the talk."""
     f = f'data/meanings/inner/{id}.txt'
     if not os.path.exists(os.path.join(ROOT, f)):
         return {}
@@ -404,11 +406,12 @@ def inner(id):
     for n, l in enumerate(read(f).splitlines(), 1):
         k, _, t = l.partition(' ')
         if not l or l[0] == '#': continue
-        if k == 'verse': v = V.setdefault(t, dict(ai={}, ats=[]))
+        if k == 'verse': v = V.setdefault(t, dict(ai={}, ats=[], also=[]))
         elif k == 'ai': v['ai'][t[:2]] = t[3:]
         elif k == 'talk':
             video, who, lang = [x.strip() for x in t.split('|')]
             assert re.fullmatch(r'[\w-]{11}', video), (f, n)
+        elif k == 'also': v['also'].append([x.strip() for x in t.split('|')])
         elif k == 'at': v['ats'].append(dict(at=t, video=video, who=who, lang=lang))
         elif k in ('en', 'kn'): v['ats'][-1][k] = t
         else: raise ValueError((f, n, l))
@@ -419,12 +422,14 @@ def inner(id):
         if v['ai']:
             x += f'<div class="blk ia"><p class="lbl">Inner meaning, written by AI</p><div class="in1">{both(v["ai"])}<p class="from">Written by AI. Not checked by a scholar.</p></div></div>'
         if v['ats']:
-            rows = ''
-            for a in v['ats']:
-                m, sec = map(int, a['at'].split(':'))
-                rows += (f'<div class="in1">{both(a)}<p class="from"><a href="https://www.youtube.com/watch?v={a["video"]}&amp;t={m * 60 + sec}s" '
-                         f'target="_blank" rel="noopener">▶ {e(a["who"])}, at {a["at"]} ({a["lang"]})</a></p></div>')
-            x += f'<div class="blk ip"><p class="lbl">Inner meaning, from pravachanam</p>{rows}<p class="from">Short summaries in our own words, not the words of the speaker. Listen to the talk for the full meaning.</p></div>'
+            x += '<div class="blk ip"><p class="lbl">Inner meaning, from pravachanam</p>'
+            other = ''.join(f' <a class="hear" href="https://www.youtube.com/watch?v={x}" target="_blank" rel="noopener">▶ {e(w)} ({e(l)})</a>' for x, w, l in v['also'])
+            for video in dict.fromkeys(a['video'] for a in v['ats']):      # one text for each talk: the video above, the source below
+                A = [a for a in v['ats'] if a['video'] == video]
+                who, lang, url = e(A[0]['who']), e(A[0]['lang']), f'href="https://www.youtube.com/watch?v={video}" target="_blank" rel="noopener"'
+                x += (f'<div class="in1"><p class="from"><a class="hear" {url}>▶ {who} ({lang})</a>{other}</p>{both({k: " ".join(a[k] for a in A) for k in ("en", "kn")})}'
+                      f'<p class="from">Short summary in our own words. Source: <a {url}>talk of {who} on YouTube, in {lang} ↗</a></p></div>')
+            x += '</div>'
         out[no] = x
     return out
 
@@ -1196,6 +1201,47 @@ def recitation():
     return next(l[2:] for l in lines if l.startswith('# https:')), ids
 
 
+def talks(prab):
+    """data/meanings/talks.txt as {text: [[from, to, video, speaker, language, what, 1 for a speaker's own channel]]}. The reader shows a
+    talk in its place in the text. The series of a text as a whole come from its links."""
+    out = {}
+    for n, l in enumerate(read('data/meanings/talks.txt').splitlines(), 1):
+        if l and l[0] != '#':
+            nos, video, who, lang, what = ([x.strip() for x in l.split('|')] + [''])[:5]
+            a, b = map(int, nos.split('-'))
+            assert a <= b and re.fullmatch(r'[\w-]{11}', video), (n, l)
+            id, p = next((id, p) for id, p in prab.items() if p['nos'][0] <= a and b <= p['nos'][1])
+            ends = [d[5] for d in p['dec']] + [p['nos'][1] + 1]
+            assert not p['dec'] or any(x <= a and b < y for x, y in zip(ends, ends[1:])), ('over the end of a thirumozhi', n, l)
+            own = id == 'tiruppaavai' and who in ('Dushyanth Sridhar', 'Velukkudi Krishnan Swami')
+            out.setdefault(id, []).append([a, b, video, 'Speaker not named' if who == '?' else who, lang, what, int(own)])
+    return out
+
+
+def groups():
+    """data/meanings/groups/TEXT.txt: {text: dict(source, rows=[[from, to, English heading, Kannada heading, English, Kannada]])}"""
+    out = {}
+    for f in sorted(glob.glob(os.path.join(ROOT, 'data/meanings/groups/*.txt'))):
+        d = out[os.path.basename(f)[:-4]] = dict(source=None, rows=[])
+        for l in open(f, encoding='utf-8').read().splitlines():
+            k, _, t = l.partition(' ')
+            if k == 'source': d['source'] = [x.strip() for x in t.split('|')]
+            elif k == 'group':
+                nos, en, kn = [x.strip() for x in t.split('|')]
+                d['rows'].append([*map(int, nos.split('-')), en, kn, '', ''])
+            elif k in ('en', 'kn'): d['rows'][-1][4 if k == 'en' else 5] = t
+            else: assert k in ('', '#'), l
+        assert all(all(x) for x in d['rows']) and all(b[0] == a[1] + 1 for a, b in zip(d['rows'], d['rows'][1:])), f
+    return out
+
+
+def pravachanam_page():
+    """pravachanam.html: summaries, talks and written meanings by the groups of the site, with the looks of the parayana page."""
+    p, page = read('tools/site/parayana.html'), read('tools/site/pravachanam.html')
+    assert page.count('/*STYLE*/') == page.count('/*DATA*/') == 1
+    write('pravachanam.html', page.replace('/*STYLE*/', p[p.index('<style>') + 7:p.index('</style>')]).replace('/*DATA*/', f'const GROUPS={js(groups())};'))
+
+
 def text_links(works):
     """data/links: upanyasams and written meanings by Sri Vaishnava speakers and authors, as [kind, title, by, language, address]."""
     src = os.path.join(ROOT, 'data/links')
@@ -1450,6 +1496,8 @@ def main():
         texts.update(open(f, 'rb').read())
     prab = prabandham_map(works, order)
     adhyayana_page(works, prab)
+    write('talks.js', f'const TALKS={js(talks(prab))};\n')
+    pravachanam_page()
     write('assets/festivals.js', f'const FEST={js(festivals(works, prab))};\nconst SHR={js(shraddham(works))};\nconst UPA={js(rite(works, "upakarma"))};\nconst SAM={js(rite(works, "samidadhanam"))};\nconst HOM={js(rite(works, "homam"))};\nconst DAR={js(rite(works, "darbha"))};\nconst ARA={js(rite(works, "aradhanam"))};\nconst PRT={js(rite(works, "pratishtha"))};\n')
     write('catalog.js', f'const PRAB={js(prab)};\nconst V="{texts.hexdigest()[:8]}";\nconst DOCS={js(DOCS)};\nconst WORKS={js(works)};\nconst COLLECTIONS={js(coll)};\nconst LISTS={js(lists)};\nconst HEADS={js(heads)};\nconst ASHTO={js(ashtottarams(lists["ashtottaram"]["items"]))};\nconst NITYA={js(nitya(works, prab))};\n')
     stamp()
