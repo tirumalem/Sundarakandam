@@ -118,7 +118,7 @@ main.in{padding-top:8px;min-height:70vh}
 .svara .kan .ln{line-height:1.9}.svara .korig p:not(.lbl){line-height:1.85}.svara .orig p:not(.lbl),.svara .dev .ln{line-height:1.75}.svara .inter .kan .ln{line-height:1.8;padding-bottom:.18em}.svara .iast .ln,.svara .simp .ln{line-height:1.65}
 .sd::before{width:.12em;border-right:.075em solid currentColor;margin-left:-.1em}
 .rep{color:var(--red);font-weight:700;margin-right:.25em}.star{color:var(--soft);margin-left:.2em}.end,.vend{white-space:nowrap}
-.sp{color:var(--soft);font-weight:400;padding:0 .04em}.alt{color:var(--alt)}.alt .or{font-size:.8em;font-weight:600}
+.sp{color:var(--soft);font-weight:400;padding:0 .04em}
 .zh{color:var(--zh);font-weight:700}.r{color:var(--r);font-weight:700}.j{color:var(--j);font-weight:700}
 /* the other way a Tamil sound is said, in parentheses */
 .va{color:var(--soft);font-weight:400;font-size:.72em}.no-va .vk{display:none}

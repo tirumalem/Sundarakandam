@@ -157,7 +157,7 @@ def line_mode(ver, key, p, k, mode):
                 continue
             h = piece(ver, key, tx.strip(), tt.strip(), mode, to.strip())
             if n == 1:
-                h = f'<span class="alt">{h} <span class="or">{OR[key]}</span> {alt_piece(ver, key, v[V["other"]])}</span>'
+                h = f'<span class="alt">{h} <span class="or">({OR[key]}</span> {alt_piece(ver, key, v[V["other"]])})</span>'
             out.append(h)
         return ' '.join(out)
     return piece(ver, key, text, ta, mode, other)

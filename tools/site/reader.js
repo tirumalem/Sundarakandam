@@ -248,11 +248,12 @@ const apply=()=>{theme();const r=rule();
 /* ---- keeping your place ---- */
 const nav=()=>document.querySelector('.bar').offsetHeight;
 const bar=()=>document.documentElement.style.setProperty('--nav',nav()+'px');
-let holdId=0;
-const hold=(el,y)=>{const id=++holdId;let ok=0,k=0;const step=()=>{if(id!==holdId)return;const d=el.getBoundingClientRect().top-y;if(Math.abs(d)>1){scrollBy(0,d);ok=0}else ok++;if(ok<10&&k++<120)requestAnimationFrame(step)};step()};
-['wheel','touchstart','mousedown','keydown'].forEach(e=>addEventListener(e,()=>{holdId++},{passive:true}));
+let holdId=0,held=null; /* held: the verse being kept in place until the page has settled */
+const hold=(el,y)=>{const id=++holdId;let ok=0,k=0;held=[el,y];const step=()=>{if(id!==holdId)return;const d=el.getBoundingClientRect().top-y;if(Math.abs(d)>1){scrollBy(0,d);ok=0}else ok++;if(ok<10&&k++<120)requestAnimationFrame(step);else held=null};step()};
+const placed=()=>held&&held[0].isConnected&&held[0].matches('#verses .verse')?held:(v=>v&&[v,v.getBoundingClientRect().top])(top_());
+['wheel','touchstart','mousedown','keydown'].forEach(e=>addEventListener(e,x=>{if(x.target.closest?.('dialog'))return;holdId++;held=null},{passive:true}));
 const top_=()=>[...document.querySelectorAll('#verses .verse')].find(v=>v.getBoundingClientRect().bottom>nav()+40);
-const still=fn=>{const v=scrollY>5&&top_(),y=v&&v.getBoundingClientRect().top;fn();bar();if(v)hold(v,Math.max(y,nav()+8-v.offsetHeight/2))};
+const still=fn=>{const [v,y]=scrollY>5&&placed()||[];fn();bar();if(v)hold(v,Math.max(y,nav()+8-v.offsetHeight/2))};
 const toggle=(k,on)=>still(()=>{const f=DOCS[cur.id].f;
   if(f==='tx')prefs.tx=[...hidden().filter(x=>x!==k),...(on?[]:[k])];
   else{const r=role(k),l=new Set(prefs.on);on?l.add(r):l.delete(r);
@@ -275,7 +276,7 @@ const partName=(d,n)=>{const p=d.parts[n-1];return d.f==='sk'&&d.unit==='Sarga'&
 const place=v=>{if(v[0]==='d'){let i=cur.list.findIndex(x=>x.k===v.slice(1)+'.1');if(i>0&&cur.list[i-1].html===undefined)i--;return i>=0&&$('i'+i)}const i=v[0]==='~'?+v.slice(1):cur.list.findIndex(x=>x.k===v);return i>=0&&$('i'+i)};
 const NOTE='<p><b>The numbers beside each pāsuram.</b> Naalaayiram: its number in the 4,000. acharya.org names the tens in words and prints only the last figure; it prints no number in the two madals and Thiruvezhukootrirukkai. prapatti.com counts Thiruppallaandu as 1.1, so its Periyaazhvaar Thirumozhi begins at 1.2; the second number is the running count it prints in the margin. Project Madurai puts Thiruvaaymozhi (2791–3892) before Raamaanusa Nootrandhaadhi (3893–4000), and from the 7th pāsuram of Thiruvaaymozhi its printed numbers are 9 too low. Other counts: the same order without that slip (the 4th book of acharya.org also has Thiruvaaymozhi first), and the count that takes each madal as one pāsuram (3,776 in all, without the Nootrandhaadhi). All of them can be searched on the first page.</p>';
 let turn=0;
-const redraw=()=>{const at=top_(),y=at&&at.getBoundingClientRect().top;cur.list=items(cur.id,cur.n,DATA[`${cur.id}/${cur.n}`]);const open=[...document.querySelectorAll('.stp[open]')].map(e=>e.dataset.src);$('verses').innerHTML=draw(cur.list);document.querySelectorAll('.stp').forEach(e=>e.open=open.includes(e.dataset.src));apply();if(at&&scrollY>5)hold($(at.id),y)};
+const redraw=()=>{const [at,y]=placed()||[],tall=[...document.querySelectorAll('#verses .verse')].map(v=>[v.id,v.offsetHeight]);cur.list=items(cur.id,cur.n,DATA[`${cur.id}/${cur.n}`]);const open=[...document.querySelectorAll('.stp[open]')].map(e=>e.dataset.src);$('verses').innerHTML=draw(cur.list);tall.forEach(([i,h])=>{const v=$(i);if(v)v.style.containIntrinsicSize=`auto ${h}px`});document.querySelectorAll('.stp').forEach(e=>e.open=open.includes(e.dataset.src));apply();if(at&&scrollY>5)hold($(at.id),y)};
 /* upanyasams and written meanings elsewhere, closed until tapped */
 const more_=l=>{if(!l)return'';const is=(...k)=>l.filter(x=>k.includes(x[0])),S=[['Recitation',is('Recitation')],['Upanyasam',is('Video','Videos')],['Written meanings',is('PDF','Page')],['Text',is('Text')]].filter(x=>x[1].length),plain=S.every(x=>/^[UW]/.test(x[0])),ul=(h,a)=>a.length?`<h3>${h}</h3><ul>${a.map(([t,w,by,lang,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(w)}</a><span class="src">${esc([by,lang,t==='Page'||t==='Text'?'':t==='PDF'?t:t==='Recitation'?'Video on YouTube':t+' on YouTube'].filter(Boolean).join(' · '))}</span></li>`).join('')}</ul>`:'';
   return `<details class="upl"><summary>${plain?'Upanyasam and meanings':S.map((x,i)=>i?x[0].toLowerCase():x[0]).join(', ')}<span>${l.length}</span></summary>${S.map(x=>ul(...x)).join('')}</details>`};
@@ -331,7 +332,7 @@ async function route(){
     if(n<d.parts.length)setTimeout(()=>load(id,n+1).catch(()=>{}),800);
   }
   apply();bar();
-  const el=v&&place(v);if(el){$('verse').value=v;hold(el,nav()+6)}else{holdId++;scrollTo(0,0);$('verse').selectedIndex=0}
+  const el=v&&place(v);if(el){$('verse').value=v;hold(el,nav()+6)}else{holdId++;held=null;scrollTo(0,0);$('verse').selectedIndex=0}
   mark();
 }
 function shell(d){
@@ -354,7 +355,7 @@ ${part(chosen?'Also show the printed text':'Lines to show',ticks('Text'))}
 ${part('Also show the meaning',ticks('Understand'))}
 ${part('Sounds and marks',d.svara?h4('Svara marks',set('sv',[['on','Show'],['off','Hide']])):'',chosen&&tamil?WAYS:'',d.f==='tv'?h4('Break marks',set('brk',[['ac','acharya.org'],['pp','prapatti.com']])):'',tamil?h4('Sound colours',set('col',[['on','Colours'],['off','Plain']])):'')}
 ${part('Text size and page colour',`<div class="seg"><button class="pill" data-fs="-0.1" aria-label="Smaller text">A−</button><button class="pill" data-fs="0" id="fs" aria-label="Default text size"></button><button class="pill" data-fs="0.1" aria-label="Larger text">A+</button></div>`,set('mode',[['auto','Auto'],['light','Light'],['dark','Dark']]))}</div>`;
-  $('key').innerHTML=tamil?`<span class="c"><span class="zh">ಯ · zh</span> = ழ</span><span class="c"><span class="r">ರ · r</span> = ற</span><span class="c"><span class="j">green</span> = joined sound</span><span class="vk">ಶಿ<span class="va">(ಸಿ)</span> = say one or the other</span>${d.f==='sk'?'<span class="hk"><b>-</b> say together, no pause</span>':`<span><b>${d.f==='tv'?'<span class="ac">**</span><span class="pp">‡</span>':'**'}</b> chanted twice</span><span><b>⋆</b> end of the line</span><span class="hk"><b>-</b> say together, no pause</span>`}${d.f==='nl'?'<span><span class="alt">orange</span> = two readings</span>':''}`:d.hy?`${d.svara?'<span class="sv"><b lang="sa">स॒</b> low · <b lang="sa">स॑</b> high · <b lang="sa">स᳚</b> high and long</span>':''}<span class="hk"><b>-</b> say together, no pause (in the split lines)</span>`:'';$('key').hidden=!tamil&&!d.hy;
+  $('key').innerHTML=tamil?`<span class="c"><span class="zh">ಯ · zh</span> = ழ</span><span class="c"><span class="r">ರ · r</span> = ற</span><span class="c"><span class="j">green</span> = joined sound</span><span class="vk">ಶಿ<span class="va">(ಸಿ)</span> = say one or the other</span>${d.f==='sk'?'<span class="hk"><b>-</b> say together, no pause</span>':`<span><b>${d.f==='tv'?'<span class="ac">**</span><span class="pp">‡</span>':'**'}</b> chanted twice</span><span><b>⋆</b> end of the line</span><span class="hk"><b>-</b> say together, no pause</span>`}${d.f==='nl'?'<span>(ಅಥವಾ …) = a second reading: say one of the two</span>':''}`:d.hy?`${d.svara?'<span class="sv"><b lang="sa">स॒</b> low · <b lang="sa">स॑</b> high · <b lang="sa">स᳚</b> high and long</span>':''}<span class="hk"><b>-</b> say together, no pause (in the split lines)</span>`:'';$('key').hidden=!tamil&&!d.hy;
   const unit=d.unit.toLowerCase(),file=location.protocol==='file:';
   $('save').innerHTML=`<div class="dh1"><b>Print or save</b><button class="pill" data-close>Done</button></div><div class="dp">
 <h3>How much</h3><div class="stack"><select id="scope" aria-label="How much to print">${many?`<option value="part">This ${unit}</option>`:''}<option value="all">Whole text</option>${d.f==='tx'?'':'<option value="one">Only the verse I am reading</option>'}</select>
