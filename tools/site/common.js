@@ -3,10 +3,17 @@ const $=id=>document.getElementById(id);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
 /* first visit: carry over the size and colour mode chosen on the older pages */
-const prefs=Object.assign({fs:1,mode:'auto',split:'full',col:'on',brk:'ac',hy:'on',v1:'both',v2:'b',v3:'both',sv:'on',ra:'std',pr:'normal',lay:'block',pair:{},hide:{}},(o=>({fs:o.fs||1,mode:o.mode||'auto',split:o.split||'full'}))(store.get('sk-settings',{})||{}),store.get('ct-prefs',{}));
+const prefs=Object.assign({fs:1,mode:'auto',split:'full',col:'on',brk:'ac',hy:'on',v1:'both',v2:'b',v3:'both',sv:'on',ra:'std',pr:'normal',two:['kan','simp'],on:['vm']},(o=>({fs:o.fs||1,mode:o.mode||'auto',split:o.split||'full'}))(store.get('sk-settings',{})||{}),store.get('ct-prefs',{}));
 /* ற்ற is chanted tt (pōtti, not pōtri): both ways used to be the first choice, and it was saved with the others */
 if(!prefs.tt){prefs.tt=1;if(prefs.v2==='both')prefs.v2='b'}
-const keep=()=>store.set('ct-prefs',prefs);
+/* One view for every text: two, the top and the bottom split line, and on, what else is shown. The script and the text size are shared with
+   the pages that are not texts (parayana, festivals, Aradhanam), which keep them as sk41.script and sk41.size */
+const SCRIPT={kan:'kn',dev:'sa',tam:'sa',simp:'en',iast:'en'},small=()=>Math.min(1.6,Math.max(.8,prefs.fs));
+const keep=()=>{store.set('ct-prefs',prefs);store.set('sk41.size',small());const s=SCRIPT[prefs.two[0]];if(s)store.set('sk41.script',s)};
+if(prefs.view!==2){for(const k of['pair','hide','lay','eo','kv'])delete prefs[k];prefs.view=2;prefs.two=['kan','simp'];prefs.on=['vm'];if(prefs.fs===1)prefs.fs=store.get('sk41.size',1);keep()}
+else{const s=store.get('sk41.script',''),z=store.get('sk41.size',0),top=prefs.two[0];
+  if(z&&z!==small())prefs.fs=z;
+  if(top&&SCRIPT[top]&&s&&s!==SCRIPT[top]){const k={kn:'kan',sa:'dev',en:'simp'}[s];if(k)prefs.two=[k,SCRIPT[prefs.two[1]]===s?top:prefs.two[1]]}}
 /* bookmarks, kept on this device: [address "id/part/verse", name of the text, where in it], newest first */
 const marks=()=>store.get('ct-marks',[]);
 const unmark=h=>store.set('ct-marks',marks().filter(m=>m[0]!==h));

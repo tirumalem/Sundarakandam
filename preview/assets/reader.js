@@ -98,7 +98,7 @@ const texts_=(id,n,data)=>{const d=DOCS[id];
   return [{k:'',html:`<div></div><div>${data.html}</div>`}]};
 /* each verse as "1 of 54": its place in the part that is open; in a text numbered straight through its parts (d.max), in the whole text.
    Taniyans and lines without a number are not counted. The number as printed (15.1) stays beside it */
-const items=(id,n,data)=>{const l=texts_(id,n,data),d=DOCS[id],own=x=>x.html!==undefined&&x.k&&(d.f==='sk'||!/^T/.test(x.k)),all=l.filter(own).length;let i=0;
+const items=(id,n,data)=>{if(id===DAY)return dayItems(n);const l=texts_(id,n,data),d=DOCS[id],own=x=>x.html!==undefined&&x.k&&(d.f==='sk'||!/^T/.test(x.k)),all=l.filter(own).length;let i=0;
   return l.map(x=>{if(!own(x))return x;
     const at=d.max?+x.k:++i,of=`${at} of ${d.max||all}`,word=d.f==='sk'?d.verse:'Pāsuram',same=x.k===String(at)||x.k.endsWith('.'+at);
     return {...x,of,same,html:x.html.replace(/^\s*<div class="num">([^<]*)(?:<span>([^<]*)<\/span>)?/,(_,a,b='')=>{
@@ -173,42 +173,56 @@ const weave=(root,[top,low])=>root.querySelectorAll('.verse').forEach(v=>{
 const DATA=window.OFFLINE||{},wait={};
 window.T=(k,v)=>{DATA[k]=v};
 const load=(id,n)=>{const k=`${id}/${n}`;if(DATA[k])return Promise.resolve(DATA[k]);
+  if(id===DAY)return Promise.all(dayPlan(n).filter(x=>x[1]).map(x=>load(x[1],x[2]))).then(()=>DATA[k]={n,info:{foot:`<p>The steps, the schedule and the mark for a finished day are also on the <a href="parayana.html#day-${n}">page of day ${n}</a>.</p>`}});
   return wait[k]||(wait[k]=new Promise((ok,no)=>{const s=document.createElement('script');s.src=`texts/${k}.js?v=${V}`;s.onload=()=>{s.remove();ok(DATA[k])};s.onerror=()=>{s.remove();delete wait[k];no(new Error('load'))};document.head.append(s)}))};
+
+/* ---- one page for each day of the 41-day parayana: opening shlokas, sankalpam, the sargas, Hanuman Chalisa and closing shlokas in one
+   text, with one set of choices. The verses are those of the texts themselves, so a bookmark set here is also there.
+   The parts that parayana.html writes itself (sankalpam and the steps of the puja) open in place */
+const DAY='parayana-day',dayPlan=n=>[['begin'],['open','ramayana-parayana-slokas',1,'Opening shlokas'],['sankalpam'],...(n===1?[['sankshepa','sankshepa-ramayanam',1,'Sankshepa Ramayanam']]:[]),
+  ...(n<=27?[2*n-1,2*n]:[27+n]).map(x=>[String(x),'sundarakandam',x,'Sarga '+x]),...(n===41?[['last']]:[]),['chalisa','hanuman-chalisa',1,'Hanuman Chalisa'],['food'],['close','ramayana-parayana-samapana',1,'Closing shlokas'],['offer']];
+const STEPS={begin:['Before you begin','Achamana, pranayama and guru parampara','acha,prana,guru'],sankalpam:['Sankalpam','Sankalpam of the day','sank'],last:['After the last sarga','What to do on day 41','last'],food:['Offering','Offer food, gandham, dhupam, deepam and harati','food,arati'],offer:['Samarpane','Samarpane','offer-s']};
+const DAYDOCS=['ramayana-parayana-slokas','sankshepa-ramayanam','sundarakandam','hanuman-chalisa','ramayana-parayana-samapana'];
+if(DAYDOCS.every(i=>DOCS[i])){const S=DOCS.sundarakandam;DOCS[DAY]={f:'sk',title:'41-day Sundara Kandam parayana',sub:'',unit:'Day',count:'verses',verse:'Verse',hy:true,first:1,
+  parts:Array.from({length:41},(_,i)=>{const P=dayPlan(i+1).filter(x=>x[1]),s=P.filter(x=>x[1]==='sundarakandam').map(x=>x[2]);return[`Day ${i+1}: ${s.length>1?'sargas':'sarga'} ${s.join(', ')}`,P.reduce((a,x)=>a+DOCS[x[1]].parts[x[2]-1][1],0)]})}}
+const dayItems=n=>dayPlan(n).flatMap(([tag,id,p,name])=>{
+  if(!id){const [h,t,only]=STEPS[tag];return window.OFFLINE?[]:[{k:tag,name:h,head:`<h3 class="sh">${h}</h3><details class="stp" data-src="parayana.html?only=${only}#day-${n}"><summary>${t}</summary></details>`}]}
+  const r=id==='sundarakandam'&&DOCS[id].rec;
+  return [{k:id==='sundarakandam'?'sarga-'+tag:tag,name,head:`<h3 class="sh">${name}</h3>${r?`<a class="vid" href="https://www.youtube.com/watch?v=${esc(r[p-1])}" target="_blank" rel="noopener">▶ Listen to ${name.toLowerCase()}</a>`:''}`},
+    ...items(id,p,DATA[`${id}/${p}`]).map((x,i)=>x.html===undefined?x:{...x,k:x.k?`${tag}.${x.k}`:'',src:[id,p,x.k||'~'+i],opt:(id==='sundarakandam'?tag+'.':name.replace(/ shlokas| Ramayanam|Hanuman /,'')+' ')+x.k,lab:`${name}, ${x.k?'verse '+x.k:'card '+(i+1)}`})]});
+/* a step is loaded when it is opened, and is as tall as what it holds */
+document.addEventListener('toggle',e=>{const t=e.target;if(!t.classList?.contains('stp')||!t.open||t.querySelector('iframe'))return;
+  const f=document.createElement('iframe');f.title=t.querySelector('summary').textContent;f.src=t.dataset.src;t.append(f)},true);
+addEventListener('message',e=>{if(!e.data||typeof e.data.stepHeight!=='number')return;for(const f of document.querySelectorAll('.stp iframe'))if(f.contentWindow===e.source)f.style.height=Math.min(3e4,Math.ceil(e.data.stepHeight))+'px'});
 
 /* ---- what can be shown ---- */
 const FAM={
- sk:{base:['orig','korig','kan'],hide:['aen','pen','dev','kan','iast','simp','vib','kvib','mk'],groups:[['Text',[['orig','Devanagari, as printed'],['korig','Kannada, original'],['dev','Devanagari, split'],['kan','Kannada, split'],['simp','English, split'],['iast','English IAST, split']]],['Understand',[['vib','Sandhi vibhajanam, Devanagari'],['kvib','Sandhi vibhajanam, Kannada'],['me','Meaning in English'],['mk','Meaning in Kannada']]]],quick:[['orig','Original'],['korig','Original ಕನ್ನಡ'],['dev','देवनागरी'],['kan','ಕನ್ನಡ'],['simp','English'],['vib','Sandhi'],['kvib','Sandhi ಕನ್ನಡ'],['me','Meaning'],['mk','ಅರ್ಥ']]},
- tv:{base:['orig','korig'],hide:['aen','pen','iast','wm','lm','mk'],groups:[['Text',[['orig','Tamil, original'],['korig','Kannada, original'],['kan','Kannada, split'],['simp','English, split'],['iast','English IAST']]],['Understand',[['wm','Word by word'],['lm','Line by line'],['vm','Verse meaning'],['me','Meanings in English'],['mk','Meanings in Kannada'],['upa','Upanyāsam links']]]],quick:[['orig','தமிழ்'],['korig','Original ಕನ್ನಡ'],['kan','ಕನ್ನಡ'],['simp','English'],['wm','Word meaning'],['lm','Line meaning'],['vm','Verse meaning']]},
- nl:{hide:[],groups:[],quick:[]},tx:{hide:[],groups:[['Text',[['eng','English, as typed'],['korig','Kannada']]]],quick:[['eng','English'],['korig','ಕನ್ನಡ']]}};
+ sk:{groups:[['Text',[['orig','Devanagari, as printed'],['korig','Kannada, original'],['dev','Devanagari, split'],['kan','Kannada, split'],['simp','English, split'],['iast','English IAST, split']]],['Understand',[['vib','Sandhi vibhajanam, Devanagari'],['kvib','Sandhi vibhajanam, Kannada'],['me','Meaning in English'],['mk','Meaning in Kannada']]]]},
+ tv:{groups:[['Text',[['orig','Tamil, original'],['korig','Kannada, original'],['kan','Kannada, split'],['simp','English, split'],['iast','English IAST']]],['Understand',[['wm','Word by word'],['lm','Line by line'],['vm','Verse meaning'],['me','Meanings in English'],['mk','Meanings in Kannada'],['upa','Upanyāsam links']]]]},
+ nl:{groups:[]},tx:{groups:[['Text',[['eng','English, as typed'],['korig','Kannada']]]]}};
 /* the English originals stand after the original Kannada, in the texts that have them */
 const ENGS={aen:'English, original (acharya.org)',pen:'English, original (prapatti.com)'};
 const fam=()=>{const d=DOCS[cur.id];if(d.f!=='nl'){const F=FAM[d.f],have=Object.keys(ENGS).filter(k=>d[k]||(k==='pen'&&d.f==='tv'));if(!have.length)return F;
     const [[t,l],...rest]=F.groups,at=l.findIndex(x=>x[0]==='korig')+1;return {...F,groups:[[t,[...l.slice(0,at),...have.map(k=>[k,ENGS[k]]),...l.slice(at)]],...rest]}}const ac=d.script==='dev';
   /* the printed text, then the split lines; the split Tamil or Devanagari is one tap away, like the split Devanagari of the stotras */
   const T=ac?[['ata','Tamil, as printed'],['pkn','Kannada, original'],...Object.entries(ENGS),['dev','Devanagari, split']]:[['pta','Tamil, as printed'],['pkn','Kannada, original'],...Object.entries(ENGS),['tam','Tamil, split']];
-  return {base:[T[0][0],'pkn','kan'],hide:['iast','pkn','aen','pen','tam','dev'],groups:[['Text',[...T,['kan','Kannada, split'],['simp','English, split'],...(ac?[['iast','English IAST']]:[])]],['Understand',[['me','Meaning in English'],['mk','Meaning in Kannada']]]],
-    quick:[[T[0][0],'தமிழ்'],['pkn','Original ಕನ್ನಡ'],ac?['dev','देवनागरी']:['tam','தமிழ் split'],['kan','ಕನ್ನಡ'],['simp','English'],['me','Meaning'],['mk','ಅರ್ಥ']]}};
+  return {groups:[['Text',[...T,['kan','Kannada, split'],['simp','English, split'],...(ac?[['iast','English IAST']]:[])]],['Understand',[['me','Meaning in English'],['mk','Meaning in Kannada']]]]}};
 const all=()=>fam().groups.flatMap(g=>g[1].map(x=>x[0]));
 /* The split lines are chosen as a top and a bottom language; everything else is shown or hidden one by one */
 const SPLITS={dev:'Devanagari',tam:'Tamil',kan:'Kannada',simp:'English',iast:'English IAST'};
 const OWN={dev:'देवनागरी',tam:'தமிழ்',kan:'ಕನ್ನಡ',simp:'English',iast:'IAST'};
 const splits=()=>Object.keys(SPLITS).filter(k=>all().includes(k));
-/* [top, bottom], '' for none. Until one is chosen: what the older choices showed */
-const pair=()=>{const have=splits(),h=prefs.hide[DOCS[cur.id].f]||fam().hide;
-  let p=prefs.pair[DOCS[cur.id].f]||(prefs.lay==='line'?['kan','simp']:have.filter(k=>!h.includes(k)));
-  /* the two Prabandham versions split different scripts: Devanagari in one stands for Tamil in the other */
-  p=p.map(k=>have.includes(k)?k:({dev:'tam',tam:'dev'})[k]).filter((k,i,a)=>have.includes(k)&&a.indexOf(k)===i);
-  return [p[0]||'',p[1]||'']};
-/* the Sanskrit choices made on the older pages carry over */
-if(!prefs.hide.sk){const o=store.get('sk-settings',null);if(o&&o.v===2&&Array.isArray(o.hide))prefs.hide.sk=o.hide.filter(k=>k!=='mean')}
-/* choices saved before the English originals were added: they start hidden there too */
-if(!prefs.eo){['sk','tv','nl'].forEach(f=>{const h=prefs.hide[f];if(h)prefs.hide[f]=[...new Set([...h,'aen','pen'])]});prefs.eo=1}
-/* and before the Kannada word split */
-if(!prefs.kv){if(prefs.hide.sk)prefs.hide.sk=[...new Set([...prefs.hide.sk,'kvib'])];prefs.kv=1}
-const hidden=()=>prefs.hide[DOCS[cur.id].f]||fam().hide;
+/* [top, bottom], '' for none: one choice for all texts. A script that this text does not have gives way to the nearest one */
+const NEAR={dev:'tam',tam:'dev',iast:'simp'};
+const pair=()=>{const have=splits();if(!have.length)return['',''];
+  const p=prefs.two.map((k,i)=>!k||have.includes(k)?k:have.includes(NEAR[k])?NEAR[k]:i?'':'kan');if(p[0]===p[1])p[1]='';
+  return p[0]||p[1]||all().some(k=>/^(ata|pta|orig|korig|pkn)$/.test(k)&&prefs.on.includes(role(k)))?p:['kan','']};
+/* the printed text has other names in the three kinds of text; the choice is one */
+const role=k=>({ata:'orig',pta:'orig',pkn:'korig'})[k]||k;
+const hidden=()=>DOCS[cur.id].f==='tx'?prefs.tx||[]:all().filter(k=>!(k in SPLITS)&&!prefs.on.includes(role(k)));
 const css=document.createElement('style');document.head.append(css);
 const rule=()=>{const a=all(),p=pair(),h=[...hidden().filter(k=>!(k in SPLITS)),...splits().filter(k=>!p.includes(k))];const off=a.filter(k=>h.includes(k)).map(k=>'.'+k);
-  if(a.includes('wm')){if(h.includes('me'))off.push('.ge','.le');if(h.includes('mk'))off.push('.gk','.lk');if(h.includes('me')&&h.includes('mk'))off.push('.lm','.vm')}
+  if(a.includes('wm')){if(h.includes('me'))off.push('.ge','.le');if(h.includes('mk'))off.push('.gk','.lk');if(h.includes('me')&&h.includes('mk'))off.push('.wm','.lm','.vm')}
   else if(h.includes('me')&&h.includes('mk'))off.push('.mean');
   return off};
 const apply=()=>{theme();const r=rule();
@@ -217,8 +231,6 @@ const apply=()=>{theme();const r=rule();
   document.querySelectorAll('[data-pos]').forEach(s=>s.value=p[+s.dataset.pos]);
   const h=hidden();
   document.querySelectorAll('[data-k]').forEach(b=>b.type==='checkbox'?b.checked=!h.includes(b.dataset.k):b.setAttribute('aria-pressed',String(!h.includes(b.dataset.k))));
-  document.querySelectorAll('.nosp').forEach(e=>e.hidden=pair().some(Boolean));
-  document.querySelectorAll('[data-hy]').forEach(b=>b.setAttribute('aria-pressed',String(prefs.hy!=='off')));
   document.querySelectorAll('[data-set]').forEach(b=>{const [k,v]=b.dataset.set.split(':');b.setAttribute('aria-pressed',String(prefs[k]===v))});
   if($('fs'))$('fs').textContent=Math.round(prefs.fs*100)+'%';
   paint()};
@@ -231,19 +243,21 @@ const hold=(el,y)=>{const id=++holdId;let ok=0,k=0;const step=()=>{if(id!==holdI
 ['wheel','touchstart','mousedown','keydown'].forEach(e=>addEventListener(e,()=>{holdId++},{passive:true}));
 const top_=()=>[...document.querySelectorAll('#verses .verse')].find(v=>v.getBoundingClientRect().bottom>nav()+40);
 const still=fn=>{const v=scrollY>5&&top_(),y=v&&v.getBoundingClientRect().top;fn();bar();if(v)hold(v,Math.max(y,nav()+8-v.offsetHeight/2))};
-const toggle=(k,on)=>still(()=>{const f=DOCS[cur.id].f;let h=hidden().filter(x=>x!==k);if(!on)h.push(k);
-  /* word and line meanings need a language, and a language needs a meaning to show */
-  if(f==='tv'&&on){if(['wm','lm','vm'].includes(k)&&h.includes('me')&&h.includes('mk'))h=h.filter(x=>x!=='me');
-    if(['me','mk'].includes(k)&&['wm','lm','vm'].every(x=>h.includes(x)))h=h.filter(x=>x!=='vm')}
-  prefs.hide[f]=h;apply();keep()});
+const toggle=(k,on)=>still(()=>{const f=DOCS[cur.id].f;
+  if(f==='tx')prefs.tx=[...hidden().filter(x=>x!==k),...(on?[]:[k])];
+  else{const r=role(k),l=new Set(prefs.on);on?l.add(r):l.delete(r);
+    /* word and line meanings need a language, and a language needs a meaning to show */
+    if(f==='tv'&&on){if(['wm','lm','vm'].includes(k)&&!l.has('me')&&!l.has('mk'))l.add('me');if(['me','mk'].includes(k)&&!['wm','lm','vm'].some(x=>l.has(x)))l.add('vm')}
+    prefs.on=[...l]}
+  apply();keep()});
 
 /* the same language in both places swaps the two */
-const setPair=(pos,val)=>{const p=pair();if(val&&p[1-pos]===val)p[1-pos]=p[pos];p[pos]=val;prefs.pair[DOCS[cur.id].f]=p;redraw();keep()};
-const picks=()=>['Top','Bottom'].map((l,i)=>`<label class="pick"><span>${l}</span><select data-pos="${i}" aria-label="${l} language"><option value="">None</option>${splits().map(k=>`<option value="${k}">${OWN[k]}</option>`).join('')}</select></label>`).join('');
+const setPair=(pos,val)=>{const p=pair();if(val&&p[1-pos]===val){p[1-pos]=p[pos];p[pos]=val;prefs.two=p}else{prefs.two=[...prefs.two];prefs.two[pos]=val}redraw();keep()};
+const picks=()=>[['Top line','Top'],['Line below it','Bottom']].map(([l,a],i)=>`<label class="pick"><span>${l}</span><select data-pos="${i}" aria-label="${a} language"><option value="">None</option>${splits().map(k=>`<option value="${k}">${OWN[k]}</option>`).join('')}</select></label>`).join('');
 
 /* ---- pages ---- */
 let cur={id:'',n:0,list:[]},trail=[];
-const parse=()=>{let [id,n,v]=decodeURIComponent(location.hash.slice(1)).split('/');if(!DOCS[id])id='sundarakandam';const d=DOCS[id];n=Math.min(d.parts.length,Math.max(1,parseInt(n)||1));return {id,n,v:v||''}};
+const parse=()=>{let [id,n,v]=decodeURIComponent(location.hash.slice(1)).split('/');if(!DOCS[id])id='sundarakandam';const d=DOCS[id];n=Math.min(d.parts.length,Math.max(1,parseInt(n)||(id===DAY&&parayana()||{}).n||1));return {id,n,v:v||''}};
 const go=(id,n,v,push=true)=>{const h=`#${id}/${n}${v?'/'+v:''}`;if(location.hash===h)return route();if(push)history.pushState(null,'',h);else history.replaceState(null,'',h);route()};
 const short=id=>{const w=Object.values(WORKS).find(w=>w.docs.some(x=>x[0]===id));return w?w.en:DOCS[id].title};
 const partName=(d,n)=>{const p=d.parts[n-1];return d.f==='sk'&&d.unit==='Sarga'&&d.first?`Sarga ${d.first+n-1}`:p[0]};
@@ -251,7 +265,7 @@ const partName=(d,n)=>{const p=d.parts[n-1];return d.f==='sk'&&d.unit==='Sarga'&
 const place=v=>{if(v[0]==='d'){let i=cur.list.findIndex(x=>x.k===v.slice(1)+'.1');if(i>0&&cur.list[i-1].html===undefined)i--;return i>=0&&$('i'+i)}const i=v[0]==='~'?+v.slice(1):cur.list.findIndex(x=>x.k===v);return i>=0&&$('i'+i)};
 const NOTE='<p><b>The numbers beside each pāsuram.</b> Naalaayiram: its number in the 4,000. acharya.org names the tens in words and prints only the last figure; it prints no number in the two madals and Thiruvezhukootrirukkai. prapatti.com counts Thiruppallaandu as 1.1, so its Periyaazhvaar Thirumozhi begins at 1.2; the second number is the running count it prints in the margin. Project Madurai puts Thiruvaaymozhi (2791–3892) before Raamaanusa Nootrandhaadhi (3893–4000), and from the 7th pāsuram of Thiruvaaymozhi its printed numbers are 9 too low. Other counts: the same order without that slip (the 4th book of acharya.org also has Thiruvaaymozhi first), and the count that takes each madal as one pāsuram (3,776 in all, without the Nootrandhaadhi). All of them can be searched on the first page.</p>';
 let turn=0;
-const redraw=()=>{const at=top_(),y=at&&at.getBoundingClientRect().top;cur.list=items(cur.id,cur.n,DATA[`${cur.id}/${cur.n}`]);$('verses').innerHTML=draw(cur.list);apply();if(at&&scrollY>5)hold($(at.id),y)};
+const redraw=()=>{const at=top_(),y=at&&at.getBoundingClientRect().top;cur.list=items(cur.id,cur.n,DATA[`${cur.id}/${cur.n}`]);const open=[...document.querySelectorAll('.stp[open]')].map(e=>e.dataset.src);$('verses').innerHTML=draw(cur.list);document.querySelectorAll('.stp').forEach(e=>e.open=open.includes(e.dataset.src));apply();if(at&&scrollY>5)hold($(at.id),y)};
 /* upanyasams and written meanings elsewhere, closed until tapped */
 const more_=l=>{if(!l)return'';const is=(...k)=>l.filter(x=>k.includes(x[0])),S=[['Recitation',is('Recitation')],['Upanyasam',is('Video','Videos')],['Written meanings',is('PDF','Page')],['Text',is('Text')]].filter(x=>x[1].length),plain=S.every(x=>/^[UW]/.test(x[0])),ul=(h,a)=>a.length?`<h3>${h}</h3><ul>${a.map(([t,w,by,lang,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(w)}</a><span class="src">${esc([by,lang,t==='Page'||t==='Text'?'':t==='PDF'?t:t==='Recitation'?'Video on YouTube':t+' on YouTube'].filter(Boolean).join(' · '))}</span></li>`).join('')}</ul>`:'';
   return `<details class="upl"><summary>${plain?'Upanyasam and meanings':S.map((x,i)=>i?x[0].toLowerCase():x[0]).join(', ')}<span>${l.length}</span></summary>${S.map(x=>ul(...x)).join('')}</details>`};
@@ -296,7 +310,7 @@ async function route(){
     const nm=d.epic?`${data.name} · ${d.parts[n-1][0]}`:d.f==='sk'&&data.name&&d.unit==='Sarga'?`${data.name} · ${num(d.first+n-1,0x966).length?partName(d,n):''}`:d.parts.length>1?d.parts[n-1][0]:d.title;
     const c=d.parts[n-1][1];
     $('ttl').innerHTML=`<h2>${esc(nm)}</h2><p>${[d.parts.length>1?esc(d.title):'',c?`${c} ${d.count}`:'',esc(d.sub)].filter(Boolean).join(' · ')}</p>${verPills()}${tanBox()}${d.rec?`<a class="vid" title="Recitation with the words, Brahmasri Srirama Ghanapatigal, on YouTube" href="https://www.youtube.com/watch?v=${esc(d.rec[n-1])}" target="_blank" rel="noopener">▶ Listen to ${esc(partName(d,n).toLowerCase())}</a>`:''}${more_(d.links)}`;
-    const opts=cur.list.map((x,i)=>x.html===undefined?`<option value="~${i}">${esc(x.name)}</option>`:x.k?`<option value="${esc(x.k)}">${esc(d.f!=='sk'&&/^T/.test(x.k)?'Taniyan '+x.k.slice(1):!x.of?x.k:x.of.startsWith(x.k+' ')?x.of:`${x.k} · ${x.of}`)}</option>`:'').join('');
+    const opts=cur.list.map((x,i)=>x.html===undefined?`<option value="~${i}">${esc(x.name)}</option>`:x.k?`<option value="${esc(x.k)}">${esc(x.opt?x.opt:d.f!=='sk'&&/^T/.test(x.k)?'Taniyan '+x.k.slice(1):!x.of?x.k:x.of.startsWith(x.k+' ')?x.of:`${x.k} · ${x.of}`)}</option>`:'').join('');
     $('verse').innerHTML=opts;$('verse').hidden=!opts;
     const step=(m,l)=>m<1||m>d.parts.length?'<span></span>':`<button class="pill" data-go="${m}">${l==='<'?'‹ ':''}${esc(partName(d,m))}${l==='>'?' ›':''}</button>`;
     $('ends').innerHTML=d.parts.length>1?step(n-1,'<')+step(n+1,'>'):'';$('ends').hidden=d.parts.length<2;
@@ -318,30 +332,18 @@ function shell(d){
   const F=fam(),split=d.f!=='tx',tamil=d.f==='tv'||d.f==='nl'||d.col;
   const set=(k,o)=>`<div class="seg">${o.map(([v,l])=>`<button class="pill" data-set="${k}:${v}">${l}</button>`).join('')}</div>`;
   const SPLIT=set('split',[['full','Full split'],['mid','Middle way']]);
-  const RA=!all().includes('kan')?'':`<h3>Ottu letters in the split</h3>${set('ra',[['std','Usual ಹರ್ಮ್ಯ ಸಿದ್ಧ'],['easy','ರ್ apart ಹರ್\u200cಮ್ಯ'],['all','All apart ಸಿದ್\u200cಧ']])}<p>Easy reading, in Kannada and Devanagari: the first consonant is written where it is said, with the vowel before it (हर्\u200cम्य, सिद्\u200cध). The original lines keep their spelling.</p>`;
-  const WAYS=`<h3>Sounds said in two ways</h3>${set('v1',[['both','ಶಿ(ಸಿ)'],['a','ಶಿ · shi'],['b','ಸಿ · si']])}${set('v2',[['both','ಟ್ರಿ(ತ್ತಿ)'],['a','ಟ್ರಿ · tri'],['b','ತ್ತಿ · tthi']])}${set('v3',[['both','ನ್ರಿ(ನ್ಡ್ರಿ)'],['a','ನ್ರಿ · nri'],['b','ನ್ಡ್ರಿ · ndri']])}<p>For the split lines. The first button shows both, the second sound in small letters: say one of the two, never both. The other buttons write only that sound. Follow your teacher.</p>`;
-  const chosen=splits().length,checks=F.groups.map(([g,l])=>[g,l.filter(([k])=>!(k in SPLITS))]).filter(g=>g[1].length).map(([g,l])=>`<h3>${g}</h3>${l.map(([k,t])=>`<label class="ck"><input type="checkbox" data-k="${k}">${t}</label>`).join('')}`).join('');
-  $('quick').innerHTML=chosen?picks()+'<button class="pill" id="showBtn" aria-haspopup="dialog">Show ▾</button>':F.quick.map(([k,l])=>`<button class="pill" data-k="${k}">${l}</button>`).join('');
-  $('quick').classList.toggle('picks',!!chosen);
-  /* the hyphens come first: one button, on or off, for every text that has split lines */
-  $('pickd').innerHTML=`<div class="dh1"><b>Show</b><button class="pill" data-close>Done</button></div><div class="dp">${d.hy?`<h3>In the split lines</h3><div class="seg"><button class="pill" data-hy>- Hyphens</button></div><p>Hyphen: parts of one word, said together with no pause. Turn it off to see a space there instead.</p>${chosen?'<p class="nosp"><b>No split lines are showing now.</b> Choose a language under Top to see them.</p>':''}`:''}${chosen?RA:''}${chosen&&tamil?WAYS:''}${checks}</div>`;
-  
-  const w=Object.values(WORKS).find(w=>w.docs.some(x=>x[0]===cur.id));
-  const b=F.base?F.base.map(k=>F.groups.flatMap(g=>g[1]).find(x=>x[0]===k)):[];
-  $('disp').innerHTML=`<div class="dh1"><b>Display</b><button class="pill" data-close>Done</button></div><div class="dp">
-${versions().length?`<h3>Version of the text</h3><div class="seg">${versions().map(([i,l])=>`<button class="pill" data-ver="${esc(i)}" aria-pressed="${i===cur.id}">${esc(l||'Text')}</button>`).join('')}</div>`:''}
-<h3>Text size</h3><div class="seg"><button class="pill" data-fs="-0.1" aria-label="Smaller text">A−</button><button class="pill" data-fs="0" id="fs" aria-label="Default text size"></button><button class="pill" data-fs="0.1" aria-label="Larger text">A+</button></div>
-${chosen?`<h3>Split lines</h3><div class="seg">${picks()}</div><p>The bottom language is written right below each line of the top one.</p>`:''}
-${checks}
-${b.length?`<h3>Show only one text</h3><div class="seg">${b.map(x=>`<button class="pill" data-only="${x[0]}">${x[1]}</button>`).join('')}</div>`:''}
-${split?`<h3>Chanting split</h3>${SPLIT}<p>Full split: every word and compound part apart. Middle way: words joined by sandhi stay together.</p>`:''}
-${chosen&&tamil?WAYS:''}
-${d.hy?`<h3>Say-together hyphens</h3>${set('hy',[['on','Hyphens'],['off','Spaces']])}<p>A hyphen joins parts of one printed word: say them together, with no pause. A space starts a new word.</p>`:''}
-${RA}
-${d.svara?`<h3>Svara marks</h3>${set('sv',[['on','Show'],['off','Hide']])}`:''}
-${d.f==='tv'?`<h3>Break marks</h3>${set('brk',[['ac','acharya.org'],['pp','prapatti.com']])}`:''}
-${tamil?`<h3>Sound colours</h3>${set('col',[['on','Colours'],['off','Plain']])}`:''}
-<h3>Page colour</h3>${set('mode',[['auto','Auto'],['light','Light'],['dark','Dark']])}</div>`;
+  const h4=(t,x)=>`<h4>${t}</h4>${x}`;
+  const WAYS=`<h4>Sounds said in two ways</h4>${set('v1',[['both','ಶಿ(ಸಿ)'],['a','ಶಿ · shi'],['b','ಸಿ · si']])}${set('v2',[['both','ಟ್ರಿ(ತ್ತಿ)'],['a','ಟ್ರಿ · tri'],['b','ತ್ತಿ · tthi']])}${set('v3',[['both','ನ್ರಿ(ನ್ಡ್ರಿ)'],['a','ನ್ರಿ · nri'],['b','ನ್ಡ್ರಿ · ndri']])}<p>For the split lines. The first button shows both, the second sound in small letters: say one of the two, never both. The other buttons write only that sound. Follow your teacher.</p>`;
+  const chosen=splits().length,ticks=g=>(F.groups.find(x=>x[0]===g)||[0,[]])[1].filter(([k])=>!(k in SPLITS)).map(([k,t])=>`<label class="ck"><input type="checkbox" data-k="${k}">${t}</label>`).join('');
+  /* every choice is here, under the same headings in every text; a heading is left out where the text has nothing for it */
+  const part=(t,...x)=>{const b=x.filter(Boolean).join('');return b&&`<section><h3>${t}</h3>${b}</section>`};
+  $('disp').innerHTML=`<div class="dh1"><b>Display</b><button class="pill" data-close>Done</button></div><div class="dp"><p>These choices stay the same in every text.</p>
+${chosen?part('Lines to chant',`<div class="seg two">${picks()}</div>`,`<button class="pill" id="usual">Usual view: ಕನ್ನಡ, English below</button>`):''}
+${chosen?part('How the words are split',split?h4('Joined words',SPLIT+'<p>Full split: every word apart. Middle way: words joined by sandhi stay together.</p>'):'',d.hy?h4('Parts of one word',set('hy',[['on','Hyphen -'],['off','Space']])+'<p>Say the parts together, with no pause.</p>'):'',all().includes('kan')?h4('Ottu letters',set('ra',[['std','Usual ಹರ್ಮ್ಯ ಸಿದ್ಧ'],['easy','ರ್ apart ಹರ್\u200cಮ್ಯ'],['all','All apart ಸಿದ್\u200cಧ']])+'<p>Apart is easier to read: each consonant is written where it is said.</p>'):''):''}
+${part(chosen?'Also show the printed text':'Lines to show',ticks('Text'))}
+${part('Also show the meaning',ticks('Understand'))}
+${part('Sounds and marks',d.svara?h4('Svara marks',set('sv',[['on','Show'],['off','Hide']])):'',chosen&&tamil?WAYS:'',d.f==='tv'?h4('Break marks',set('brk',[['ac','acharya.org'],['pp','prapatti.com']])):'',tamil?h4('Sound colours',set('col',[['on','Colours'],['off','Plain']])):'')}
+${part('Text size and page colour',`<div class="seg"><button class="pill" data-fs="-0.1" aria-label="Smaller text">A−</button><button class="pill" data-fs="0" id="fs" aria-label="Default text size"></button><button class="pill" data-fs="0.1" aria-label="Larger text">A+</button></div>`,set('mode',[['auto','Auto'],['light','Light'],['dark','Dark']]))}</div>`;
   $('key').innerHTML=tamil?`<span class="c"><span class="zh">ಯ · zh</span> = ழ</span><span class="c"><span class="r">ರ · r</span> = ற</span><span class="c"><span class="j">green</span> = joined sound</span><span class="vk">ಶಿ<span class="va">(ಸಿ)</span> = say one or the other</span>${d.f==='sk'?'<span class="hk"><b>-</b> say together, no pause</span>':`<span><b>${d.f==='tv'?'<span class="ac">**</span><span class="pp">‡</span>':'**'}</b> chanted twice</span><span class="hk"><b>-</b> say together, no pause</span>`}${d.f==='nl'?'<span><span class="alt">orange</span> = two readings</span>':''}`:d.hy?`${d.svara?'<span class="sv"><b lang="sa">स॒</b> low · <b lang="sa">स॑</b> high · <b lang="sa">स᳚</b> high and long</span>':''}<span class="hk"><b>-</b> say together, no pause (in the split lines)</span>`:'';$('key').hidden=!tamil&&!d.hy;
   const unit=d.unit.toLowerCase(),file=location.protocol==='file:';
   $('save').innerHTML=`<div class="dh1"><b>Print or save</b><button class="pill" data-close>Done</button></div><div class="dp">
@@ -358,18 +360,19 @@ ${tamil?`<h3>Sound colours</h3>${set('col',[['on','Colours'],['off','Plain']])}`
 let mt;
 const mark=()=>{const v=top_();if(!v)return;const x=cur.list[+v.id.slice(1)],d=DOCS[cur.id];if(!x)return;
   if(x.k&&document.activeElement!==$('verse'))$('verse').value=x.k;
-  store.set('ct-last',{hash:`${cur.id}/${cur.n}${x.k&&scrollY>5?'/'+x.k:''}`,name:short(cur.id),at:[d.parts.length>1?partName(d,cur.n):'',x.k?`${d.verse||(d.f==='sk'?'Verse':'Pāsuram')} ${x.k}`:''].filter(Boolean).join(', ')})};
+  store.set('ct-last',{hash:`${cur.id}/${cur.n}${x.k&&scrollY>5?'/'+x.k:''}`,name:short(cur.id),at:[d.parts.length>1?partName(d,cur.n):'',x.lab||(x.k?`${d.verse||(d.f==='sk'?'Verse':'Pāsuram')} ${x.k}`:'')].filter(Boolean).join(', ')})};
 addEventListener('scroll',()=>{clearTimeout(mt);mt=setTimeout(mark,250)},{passive:true});
 const leave=()=>{const v=top_();trail.push([cur.id,cur.n,v&&scrollY>5?cur.list[+v.id.slice(1)].k:'']);$('back').hidden=false};
 
 /* ---- bookmarks ---- */
-const address=k=>`${cur.id}/${cur.n}/${k}`;
+const itemOf=k=>k[0]==='~'?cur.list[+k.slice(1)]:cur.list.find(x=>x.k===k);
+const address=k=>{const x=cur.id===DAY&&itemOf(k);return x&&x.src?x.src.join('/'):`${cur.id}/${cur.n}/${k}`};
 const paint=()=>{const on=new Set(marks().map(m=>m[0]));document.querySelectorAll('#verses .mark').forEach(b=>{const y=on.has(address(b.dataset.mk));b.setAttribute('aria-pressed',String(y));b.textContent=y?'★':'☆'})};
 /* the offline copy holds one text, so it lists only the places in that one */
 const listMarks=()=>{const l=marks().filter(m=>DOCS[m[0].split('/')[0]]);$('marks').innerHTML=`<div class="dh1"><b>Bookmarks</b><button class="pill" data-close>Done</button></div><div class="dp">${l.length?markList(l,'#'):'<p>No bookmarks yet. Tap ☆ beside a verse to keep your place here.</p>'}</div>`};
-const flip=k=>{const h=address(k),d=DOCS[cur.id];if(marks().some(m=>m[0]===h))unmark(h);else{
-    const x=k[0]==='~'?null:k,at=[d.parts.length>1?partName(d,cur.n):'',!x?`Card ${+k.slice(1)+1}`:/^T/.test(x)&&d.f!=='sk'?'Taniyan '+x.slice(1):`${d.verse||(d.f==='sk'?'Verse':'Pāsuram')} ${x}`].filter(Boolean).join(', ');
-    store.set('ct-marks',[[h,short(cur.id),at],...marks()])}
+const flip=k=>{const h=address(k),src=cur.id===DAY&&itemOf(k).src,id=src?src[0]:cur.id,n=src?src[1]:cur.n,d=DOCS[id];if(src)k=src[2];if(marks().some(m=>m[0]===h))unmark(h);else{
+    const x=k[0]==='~'?null:k,at=[d.parts.length>1?partName(d,n):'',!x?`Card ${+k.slice(1)+1}`:/^T/.test(x)&&d.f!=='sk'?'Taniyan '+x.slice(1):`${d.verse||(d.f==='sk'?'Verse':'Pāsuram')} ${x}`].filter(Boolean).join(', ');
+    store.set('ct-marks',[[h,short(id),at],...marks()])}
   paint()};
 
 /* ---- print and save ---- */
@@ -382,7 +385,7 @@ const sheet=async scope=>{
     p.innerHTML=`<div class="ttl"><h2>${esc(d.title)}</h2><p>${esc([d.parts.length>1?partName(d,n):'',d.sub].filter(Boolean).join(' · '))}</p></div>`+draw(l).replace(/ id="i\d+"/g,'');box.append(p)}
   const p=pair();if(p[1]){weave(box,p);box.querySelectorAll('.wv').forEach(e=>e.remove())}
   const off=rule();if(off.length)box.querySelectorAll(off.join(',')).forEach(e=>e.remove());
-  box.querySelectorAll('.more,.mark,.upa').forEach(e=>e.remove());
+  box.querySelectorAll('.more,.mark,.upa,.stp').forEach(e=>e.remove());
   if(prefs.pr==='compact')box.querySelectorAll('.lbl,.by,.num span:not(.of),.mean b,.half').forEach(e=>e.remove());
   if(prefs.pr==='compact')box.querySelectorAll('.num').forEach(e=>{const o=e.querySelector('.of'),k=((e.firstChild||{}).data||'').trim();if(k.length>3)e.parentNode.classList.add('wn');if(o)o.textContent=/ (\d+ )?(of \d+)$/.exec(' '+o.textContent)[2]});
   return box};
@@ -398,25 +401,26 @@ const jobs={
     const s=$('sheet');s.replaceChildren(await sheet(scope));let p=$('page');if(!p){p=document.createElement('style');p.id='page';document.head.append(p)}p.textContent=PAGE();
     await document.fonts.ready;$('save').close();window.print()},
   async doHtml(scope){msg('Preparing the page…');const b=await sheet(scope);file(fname(scope,'html'),`${HEAD(short(cur.id))}${await styles()}<style>${PAGE()}:root{--fs:${prefs.fs}}body{max-width:780px;margin:24px auto;padding:0 16px}@media print{body>*:not(#sheet){display:block!important}body{margin:0;padding:0;max-width:none}}</style></head><body class="${document.body.className}">${b.outerHTML}</body></html>`,'text/html;charset=utf-8');msg('Saved. Open it and choose Print, then Save as PDF.')},
-  async doOff(){msg('Preparing the offline copy…');const id=cur.id,d=DOCS[id],o={};for(let i=1;i<=d.parts.length;i++)o[`${id}/${i}`]=await load(id,i);
-    const w=Object.entries(WORKS).find(([,w])=>w.docs.some(x=>x[0]===id));const J=x=>JSON.stringify(x).replace(/</g,'\\u003c');
+  async doOff(){msg('Preparing the offline copy…');const id=cur.id,ids=id===DAY?DAYDOCS:[id],o={},D={},W={};
+    for(const j of ids){D[j]=DOCS[j];for(let i=1;i<=DOCS[j].parts.length;i++)o[`${j}/${i}`]=await load(j,i);
+      const [k,w]=Object.entries(WORKS).find(([,w])=>w.docs.some(x=>x[0]===j));W[k]={...w,docs:w.docs.filter(x=>ids.includes(x[0]))}}
+    const J=x=>JSON.stringify(x).replace(/</g,'\\u003c');
     const src=async u=>(await (await fetch(u)).text()).replace(/<\/script/g,'<\\/script');
     const body=await (await fetch('read.html')).text();const part=body.slice(body.indexOf('<body>'),body.indexOf('<script'));
-    file(short(id).replace(/[^\w]+/g,'-')+'-offline.html',`${HEAD(short(id))}${await styles()}</head>${part.replace(/<a class="home"[^>]*>.*?<\/a>/,'')}<script>window.OFFLINE=${J(o)};const DOCS=${J({[id]:d})};const WORKS=${J({[w[0]]:{...w[1],docs:w[1].docs.filter(x=>x[0]===id)}})};if(!location.hash)location.replace('#${id}/1')<\/script><script>${await src('assets/common.js')}<\/script><script>${await src('assets/reader.js')}<\/script></body></html>`,'text/html;charset=utf-8');msg('Saved. Share this one file; it needs no internet.')}};
+    file(short(id).replace(/[^\w]+/g,'-')+'-offline.html',`${HEAD(short(id))}${await styles()}</head>${part.replace(/<a class="home"[^>]*>.*?<\/a>/,'')}<script>window.OFFLINE=${J(o)};const DOCS=${J(D)};const WORKS=${J(W)};if(!location.hash)location.replace('#${id}/1')<\/script><script>${await src('assets/common.js')}<\/script><script>${await src('assets/reader.js')}<\/script></body></html>`,'text/html;charset=utf-8');msg('Saved. Share this one file; it needs no internet.')}};
 
 /* ---- events ---- */
 document.addEventListener('click',e=>{
   if(e.target.nodeName==='DIALOG'){e.target.close();return}
   const b=e.target.closest('button,a.pill');if(!b)return;const s=b.dataset;
   if('close' in s)b.closest('dialog').close();
-  else if('hy' in s)still(()=>{prefs.hy=prefs.hy==='off'?'on':'off';apply();keep()});
   else if(s.k)toggle(s.k,b.getAttribute('aria-pressed')!=='true');
   else if(/^v[123]:/.test(s.set||'')){prefs[s.set.slice(0,2)]=s.set.slice(3);redraw();keep()}
   else if(/^ra:/.test(s.set||'')){prefs.ra=s.set.slice(3);redraw();keep()}
   else if(s.set==='sv:on'||s.set==='sv:off'){prefs.sv=s.set.slice(3);redraw();keep()}
   else if(s.set)still(()=>{const [k,v]=s.set.split(':');prefs[k]=v;apply();keep()});
   else if(s.fs)still(()=>{prefs.fs=+s.fs?Math.min(1.8,Math.max(.7,Math.round((prefs.fs+ +s.fs)*10)/10)):1;apply();keep()});
-  else if(s.only){const f=DOCS[cur.id].f;prefs.pair[f]=[s.only in SPLITS?s.only:'',''];prefs.hide[f]=all().filter(k=>!(k in SPLITS)&&k!==s.only);redraw();keep()}
+  else if(b.id==='usual'){prefs.two=['kan','simp'];prefs.on=['vm'];prefs.split='full';prefs.hy='on';prefs.ra='std';delete prefs.tx;redraw();keep()}
   else if(s.go)go(cur.id,+s.go);
   else if(b.classList.contains('more')){const v=b.closest('.verse'),o=v.classList.toggle('open');b.textContent=o?'Show less':'Show all';b.setAttribute('aria-expanded',o);hold(v,Math.max(v.getBoundingClientRect().top,nav()+6))}
   else if(b.id==='dispBtn')$('disp').showModal();
@@ -424,7 +428,6 @@ document.addEventListener('click',e=>{
   else if(b.classList.contains('mark'))flip(b.dataset.mk);
   else if(s.unmark){unmark(s.unmark);listMarks();paint()}
   else if(b.id==='saveBtn'){$('save').showModal()}
-  else if(b.id==='showBtn')$('pickd').showModal();
   else if(b.id==='prev')go(cur.id,cur.n-1);
   else if(b.id==='next')go(cur.id,cur.n+1);
   else if(b.id==='back'){const t=trail.pop();$('back').hidden=!trail.length;if(t)go(...t)}

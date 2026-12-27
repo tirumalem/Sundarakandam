@@ -152,7 +152,7 @@ addEventListener('hashchange',()=>{$('q').value='';pick(location.hash.slice(1));
 /* where you are: the last place read, and today's part of the 41 days */
 const last=store.get('ct-last',null),day=parayana();
 $('now').innerHTML=(last?`<a href="${esc(/\.html#/.test(last.hash)?last.hash:'read.html#'+last.hash)}"><span>Continue reading</span><b>${esc(last.name)}</b><span>${esc(last.at)}</span></a>`:'')
- +(day?`<a href="parayana.html"><span>41-day parayana, today</span><b>Day ${day.n}: ${day.sargas.length>1?'sargas':'sarga'} ${day.sargas.join(' and ')}</b><span>Sankalpam, opening shlokas, sargas, closing shlokas</span></a>`:'')
+ +(day?`<a href="read.html#parayana-day/${day.n}"><span>41-day parayana, today</span><b>Day ${day.n}: ${day.sargas.length>1?'sargas':'sarga'} ${day.sargas.join(' and ')}</b><span>Sankalpam, opening shlokas, sargas, closing shlokas</span></a>`:'')
  +(adhyayana()?`<a href="adhyayana.html"><span>Adhyayana Utsavam, today</span><b>Day ${adhyayana()} of 21</b><span>Divya Prabandham: taniyans, texts, closing verses, sattrumurai</span></a>`:'')
  +(last?'':`<a href="read.html#sundarakandam"><span>Start reading</span><b>Sundara Kandam</b><span>68 sargas, 2,865 verses</span></a>`);
 /* family pages: settings, star birthdays (a note when one comes in a week), Avani Avittam */

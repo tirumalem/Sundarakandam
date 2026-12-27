@@ -66,10 +66,6 @@ a{color:var(--red)}
 .r1 select{padding:0 8px;max-width:210px;text-overflow:ellipsis}.r1 option,.r1 optgroup{color:#1b1513;background:#fff}
 .r1 .ib{min-width:44px;padding:0 12px}.r1 .ib:hover,.r1 select:hover{background:#ffffff38}
 .r1 .ib:disabled{opacity:.35;cursor:default}
-.r2{background:var(--bg);color:var(--ink);border-bottom:1.5px solid var(--gold)}
-.r2 .scroll{padding-top:6px;padding-bottom:6px}
-.r2 .pill{min-height:44px;padding:0 14px}
-.r2 i{width:1px;height:26px;background:var(--line)}
 main.in{padding-top:8px;min-height:70vh}
 .ttl{margin:22px 0 4px}
 .ttl h2{font:600 clamp(28px,4.4vw,40px)/1.2 var(--deva);color:var(--red);margin:0;overflow-wrap:anywhere}
@@ -129,9 +125,7 @@ body:not(.lay) .inter,.lay .wv{display:none!important}
 .inter .ln{line-height:1.45}.inter .simp .ln,.inter .iast .ln{line-height:1.4}
 /* the bottom language is smaller and lighter, so the eye follows the top one */
 .inter .pr>div+div .ln{color:var(--soft);font-size:calc(22px*var(--fs))}.inter .pr>div+div.dev .ln{font-size:calc(26px*var(--fs))}
-.r2 .picks{display:flex;gap:8px;overflow:visible}.picks .pill{flex:none}
 .pick{display:flex;flex-direction:column;justify-content:center;min-height:48px;border:1.5px solid var(--line);border-radius:14px;padding:3px 4px 0 10px;font-size:11px;line-height:1.3;color:var(--soft)}
-.picks .pick{flex:1;min-width:0}
 .pick select{border:0;background:var(--bg);color:var(--ink);font:600 15px var(--ui);height:28px;width:100%;min-width:0;padding:0}
 .seg .pick{min-width:9em}
 .hy{color:var(--soft);font-weight:400;padding:0 .06em}body:not(.no-hy) .ns,.no-hy .hy,.no-hy .hk{display:none}
@@ -200,3 +194,8 @@ dialog::backdrop{background:#0003}
 #place{font:inherit;min-height:44px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);padding:0 10px}.tarp{margin:14px 0 0}
 
 .mine .vers{margin:14px 0 4px}
+
+/* the one panel of choices: a rule and a large heading for each group, a small one for each choice */
+.dp section{border-top:1px solid var(--line);padding:6px 0 16px;margin-top:12px}.dp section h3{font-size:19px;color:var(--red);margin:12px 0 8px}.dp h4{font-size:15px;margin:16px 0 6px}.dp .two{flex-wrap:nowrap}.dp .two .pick{flex:1;min-width:0}.dp .two .pick select{border:0;height:30px;padding:0}#usual{margin-top:10px}
+.stp{margin:10px 0 0;border:1px solid var(--line);border-radius:10px}.stp summary{cursor:pointer;font-weight:600;padding:13px 16px;min-height:48px}.stp iframe{display:block;border:0;width:100%;height:320px;padding:0 16px}
+.dh{scroll-margin-top:calc(var(--nav,60px) + 6px)}@media print{.stp{display:none!important}}

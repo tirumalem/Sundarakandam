@@ -1,7 +1,16 @@
 /* The two personal Aradhanam pages: chanting split, meanings, a second script, bookmarks, display, printing and an offline copy.
    Put into the page by build_site.py; it uses the script changer (SV, deva, roman), get, put, zoom and script of the page. */
 const PAGE=location.pathname.split('/').pop().replace(/(\.html)?$/,'.html'),NAME=$('ttl').textContent;
-const own=Object.assign({split:false,hy:true,ra:'std',two:'',me:false,mk:false,easy:true,inst:true,pr:'normal',paper:'A4'},get('ct-ara',{}));
+const own=Object.assign({split:true,easy:true,inst:true,pr:'normal',paper:'A4'},get('ct-ara',{}));
+/* the lines, the meanings and the way of the split are one choice for the whole site (common.js); the rest belongs to these pages */
+const site=()=>get('ct-prefs',{}),KEY={kn:'kan',sa:'dev',en:'simp'},SCR={kan:'kn',dev:'sa',tam:'sa',simp:'en',iast:'en'};
+if(site().view!==2){put('ct-prefs',{...site(),view:2,two:['kan','simp'],on:['vm']});scr='kn';put('sk41.script',scr)}
+if(!own.view){own.view=2;own.split=true}
+{const p=site(),on=p.on||[];Object.assign(own,{hy:p.hy!=='off',ra:p.ra||'std',me:on.includes('me'),mk:on.includes('mk'),two:SCR[(p.two||[])[1]]||''})}
+const same=(old,s)=>SCR[old]===s?old:KEY[s]||'';
+const saveOwn=()=>{put('ct-ara',{split:own.split,easy:own.easy,inst:own.inst,pr:own.pr,paper:own.paper,view:2});const p=site(),t=p.two||[],on=(p.on||[]).filter(k=>k!=='me'&&k!=='mk');
+  put('ct-prefs',{...p,hy:own.hy?'on':'off',ra:own.ra,on:[...on,...['me','mk'].filter(k=>own[k])],two:[same(t[0],scr),same(t[1],own.two)]})};
+let was=scr;
 const LANG={kn:['ಕನ್ನಡ','sa-Knda'],sa:['देवनागरी','sa'],en:['English','sa-Latn']},TO={sa:deva,en:roman};
 const VERSES=[...document.querySelectorAll('.v')].map(el=>{const p=el.querySelector('.st'),raw=[...p.children].map(x=>x.dataset.t||x.textContent);
   return{el,p,raw,split:p.dataset.s?p.dataset.s.split('\n'):raw,word:p.dataset.p?p.dataset.p.split('\n'):raw}});
@@ -22,7 +31,7 @@ const render=()=>{const two=own.two!==scr&&own.two;
   const c=document.body.classList;c.toggle('on-me',own.me);c.toggle('on-mk',own.mk);c.toggle('no-inst',!own.inst);c.toggle('no-easy',!own.easy);
   for(const b of document.querySelectorAll('[data-own]')){const[k,x]=b.dataset.own.split(':');b.setAttribute('aria-pressed',String(x===undefined?!!own[k]:(k==='split'&&own.split==='word'&&!PADA?'true':String(own[k]))===x))}
   for(const b of document.querySelectorAll('[data-two]')){b.hidden=b.dataset.two===scr;b.setAttribute('aria-pressed',String((two||'')===b.dataset.two))}};
-const plain=script;script=()=>{plain();render()};
+const plain=script;script=()=>{if(scr!==was){if(own.two===scr)own.two=was;was=scr;saveOwn()}plain();render()};
 
 /* the line of page being read stays where it is when the length of the page changes */
 const bar=()=>document.querySelector('.tb').getBoundingClientRect().bottom;
@@ -41,14 +50,17 @@ const head=t=>`<div class="dh"><h2>${t}</h2><button class="pill" data-close>Done
 const seg=(k,o)=>`<div class="seg">${o.map(([v,l])=>`<button class="pill" data-own="${k}:${v}">${l}</button>`).join('')}</div>`;
 const EASY=document.querySelector('.easy');
 const yes=(k,a='Show',b='Hide')=>seg(k,[['true',a],['false',b]]);
-$('quick').innerHTML=(EASY?'<button class="pill" data-own="easy">Easy guide</button>':'')+'<button class="pill" data-own="split:true">Chanting split</button>'+(PADA?'<button class="pill" data-own="split:word">Word split</button>':'')+'<button class="pill" data-own="me">Meaning</button><button class="pill typed" data-own="mk" lang="kn">ಅರ್ಥ</button><button class="pill" data-open="show">Show ▾</button>';
-$('show').innerHTML=head('Show')+`<h3>Verses</h3>${seg('split',[['false','As printed'],['true','Chanting split'],...(PADA?[['word','Word split']]:[])])}${PADA?'<p>Chanting split: the letters of the verse, with breaks to make it easy to say. Word split: the sandhi undone, so that each word is seen; for learning the meaning, not for chanting. The Vedic mantras and the Tamil verses stay as printed.</p>':''}
-<h3>In the chanting split</h3>${yes('hy','- Hyphens','Spaces')}<p>Hyphen: parts of one word, said together with no pause.</p>
-<h3>Ottu letters in the split</h3>${seg('ra',[['std','Usual ಹರ್ಮ್ಯ ಸಿದ್ಧ'],['easy','ರ್ apart ಹರ್\u200cಮ್ಯ'],['all','All apart ಸಿದ್\u200cಧ']])}<p>Easy reading, in Kannada and Devanagari: the first consonant is written where it is said, with the vowel before it.</p>
-<h3>Second script under each line</h3><div class="seg typed"><button class="pill" data-two="">None</button>${Object.entries(LANG).map(([k,[l,g]])=>`<button class="pill" data-two="${k}" lang="${g}">${l}</button>`).join('')}</div>
-<h3>Meaning in English</h3>${yes('me')}<h3>Meaning in Kannada</h3>${yes('mk')}<h3>What to do (instructions)</h3>${yes('inst')}${EASY?`<h3>Easy guide</h3>${yes('easy')}`:''}`;
-$('disp').innerHTML=head('Display')+`<h3>Text size</h3><div class="seg"><button class="pill" data-z="-.1" aria-label="Smaller text">A−</button><button class="pill" data-z="0" id="pc" aria-label="Default text size"></button><button class="pill" data-z=".1" aria-label="Larger text">A+</button></div>
-<h3>Page colour</h3><div class="seg">${[['auto','Auto'],['light','Light'],['dark','Dark']].map(([k,l])=>`<button class="pill" data-mode="${k}">${l}</button>`).join('')}</div>`;
+$('disp').innerHTML=head('Display')+`<p>These choices stay the same in every text.</p>
+<h3>Lines to chant</h3><h4>Top line</h4><div id="topline"></div><h4>Line below it</h4><div class="seg typed"><button class="pill" data-two="">None</button>${Object.entries(LANG).map(([k,[l,g]])=>`<button class="pill" data-two="${k}" lang="${g}">${l}</button>`).join('')}</div>
+<h3>How the words are split</h3>${seg('split',[['true','Chanting split'],...(PADA?[['word','Word split']]:[]),['false','As printed']])}${PADA?'<p>Word split: the sandhi undone, for learning the meaning, not for chanting. The Vedic mantras and the Tamil verses stay as printed.</p>':''}
+<h4>Parts of one word</h4>${yes('hy','Hyphen -','Space')}<p>Say the parts together, with no pause.</p>
+<h4>Ottu letters</h4>${seg('ra',[['std','Usual ಹರ್ಮ್ಯ ಸಿದ್ಧ'],['easy','ರ್ apart ಹರ್\u200cಮ್ಯ'],['all','All apart ಸಿದ್\u200cಧ']])}<p>Apart is easier to read: each consonant is written where it is said.</p>
+<h3>Also show the meaning</h3><h4>Meaning in English</h4>${yes('me')}<h4>Meaning in Kannada</h4>${yes('mk')}
+<h3>Steps of the puja</h3><h4>What to do</h4>${yes('inst')}${EASY?`<h4>Easy guide</h4>${yes('easy')}`:''}
+<h3>Sounds and marks</h3><div id="marksline" class="seg"></div>
+<h3>Text size and page colour</h3><div class="seg"><button class="pill" data-z="-.1" aria-label="Smaller text">A−</button><button class="pill" data-z="0" id="pc" aria-label="Default text size"></button><button class="pill" data-z=".1" aria-label="Larger text">A+</button></div>
+<div class="seg" style="margin-top:8px">${[['auto','Auto'],['light','Light'],['dark','Dark']].map(([k,l])=>`<button class="pill" data-mode="${k}">${l}</button>`).join('')}</div>`;
+{const box=document.querySelector('header .scr');box.classList.add('seg');for(const b of box.children)b.classList.add('pill');$('topline').append(box);for(const i of['svb','psb']){$(i).classList.add('pill');$('marksline').append($(i))}for(const i of['less','more'])$(i).remove()}
 $('save').innerHTML=head('Print or save')+`<h3>How much</h3><select id="scope" aria-label="How much to print"><option value="all">Whole text</option><option value="one">Only the section I am reading</option></select>
 <h3>Paper size</h3>${seg('paper',[['A4','A4'],['letter','Letter']])}<h3>Layout</h3>${seg('pr',[['normal','Normal'],['compact','Compact']])}
 <p>The print has the script, split and meanings now on the page.</p><div class="seg"><button class="pill" id="doPrint">Print, or save as PDF</button><button class="pill" id="doOff"${window.OFFLINE||location.protocol==='file:'?' hidden':''}>Download offline copy</button></div>
@@ -81,8 +93,8 @@ $('goto').addEventListener('change',e=>{const id=e.target.value;e.target.blur();
 document.addEventListener('click',e=>{const b=e.target.closest('button,a');if(!b){if(e.target.tagName==='DIALOG')e.target.close();return}const d=b.dataset;
   if(d.open){if(d.open==='marks'){listMarks();script()}$(d.open).showModal()}
   else if('close'in d)b.closest('dialog').close();
-  else if(d.own){const[k,x]=d.own.split(':');own[k]=x===undefined?!own[k]:b.closest('#quick')&&String(own[k])===x?false:x==='true'?true:x==='false'?false:x;put('ct-ara',own);still(render)}
-  else if('two'in d){own.two=d.two;put('ct-ara',own);still(render)}
+  else if(d.own){const[k,x]=d.own.split(':');own[k]=x===undefined?!own[k]:x==='true'?true:x==='false'?false:x;saveOwn();still(render)}
+  else if('two'in d){own.two=d.two;saveOwn();still(render)}
   else if(d.z){still(()=>zoom(+d.z?size+ +d.z:1));pct()}
   else if(d.mode){put('ct-prefs',{...get('ct-prefs',{}),mode:d.mode});theme()}
   else if(d.un){put('ct-marks',marks().filter(m=>m[0]!==d.un));listMarks();script();paint()}
