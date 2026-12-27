@@ -952,7 +952,7 @@ def waters():
         if now == 'h':
             out.append(f'<h3>{html.escape(l[3:])}</h3>')
         elif now == 'ul':
-            out.append(f'<li>{html.escape(l[2:])}</li>')
+            out.append(f'<li{" class=\"no\"" if l[2].isdigit() else ""}>{html.escape(l[2:])}</li>')
         else:
             n, word, use, kn = (html.escape(x.strip()) for x in l.split('|'))
             out.append(f'<dt>{n} <span>{word}</span></dt><dd>{use}<span class="typed" lang="kn">{kn}</span></dd>')
