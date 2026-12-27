@@ -34,3 +34,5 @@ const parayana=()=>{const d=new Date(),n=Math.round((Date.UTC(d.getFullYear(),d.
 const pnos=(id,g)=>{const p=PRAB[id],i=g-p.nos[0]+1,d=p.dec.filter(x=>x[5]<=g).at(-1),k=d?`${d[0]}.${g-d[5]+1}`:String(i),pt=id==='periyaazhvaar-thirumozhi',tm=id==='thiruvaaymozhi',rn=id==='raamaanusa-nootrandhaadhi',md=g>2672&&g<2791;
   return {g,k,ac:g<2672||g>2790,pp:id==='thiruppallaandu'?'1.1.'+i:pt?k.replace(/^1\.(\d+)/,(_,x)=>'1.'+(+x+1)):k,run:d?i+(pt?12:0):0,
     last:tm?g-108:rn?g+1102:g,pm:tm?g-(i>6?117:108):rn?g+1102:g,one:rn?0:tm?g-224:md?(g<2713?2673:2674):g}};
+/* talks: the first one in each language, then the others */
+const byLang=T=>{const seen=new Set,a=T.filter(t=>!seen.has(t[4])&&seen.add(t[4]));return [...a,...T.filter(t=>!a.includes(t))]};

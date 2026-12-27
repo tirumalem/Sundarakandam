@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%238e1016'/%3E%3Cpath d='M5.6 4.6Q7.5 4 9.4 4.6V15.5C9.4 20.4 12 23 16 23S22.6 20.4 22.6 15.5V4.6Q24.5 4 26.4 4.6V16C26.4 23.4 22.4 28 16 28S5.6 23.4 5.6 16Z' fill='%23fff'/%3E%3Cpath d='M16 4.6C17.7 10 18.3 17 17.9 23.4H14.1C13.7 17 14.3 10 16 4.6Z' fill='%23ffc22e'/%3E%3C/svg%3E">
+<title>Pravachanam</title>
+<link rel="stylesheet" href="assets/fonts.css?v=0234d444">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141012);--ink:light-dark(#2a0f08,#fbeee6);--soft:light-dark(#76463a,#d9ab9b);--line:light-dark(#eadccb,#3a2f2b);--red:light-dark(#8e1016,#3a0d10);--tint:light-dark(#fbf4ea,#1f191b);--gold:#e2a32a;--k:1}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans","Noto Sans Kannada","Kannada Sangam MN","Noto Serif Devanagari",sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+header{background:var(--red);color:#fff}
+.in{max-width:860px;margin:auto;padding-inline:18px}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;padding-top:10px}
+.top b{font:600 21px/1.2 "Noto Serif Kannada","Noto Serif Devanagari","Noto Serif",serif;margin-right:auto}
+.top a{color:inherit;text-decoration:none;font-weight:600;min-height:44px;display:flex;align-items:center}.top button{padding:0 4px;border-bottom:3px solid transparent}
+.scr{display:flex;width:max-content;max-width:100%;margin-top:8px;border:1.5px solid #ffffff80;border-radius:10px;overflow:hidden}.scr button{padding:0 16px}.scr button+button{border-left:1.5px solid #ffffff80}.scr [aria-pressed=true]{background:var(--gold);color:#2a0f08;font-weight:700}
+.top button[aria-current]{border-color:var(--gold);font-weight:700}
+h1{font:600 clamp(32px,7vw,50px)/1.1 "Noto Serif Kannada","Noto Serif Devanagari","Noto Serif",serif;margin:16px 0 2px}
+.when{margin:0 0 12px;font-size:17px}
+#beads{display:flex;overflow-x:auto;padding:8px 0 18px;scrollbar-width:none;position:relative}
+#beads button{flex:none;width:48px;height:48px;display:grid;place-items:center;padding:0;background:linear-gradient(#ffffff80,#ffffff80) center/100% 2px no-repeat}
+#beads span{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#5f0a0f;font-size:15px}
+#beads .done span{background:#fff;color:#5f0a0f}
+#beads .now span{box-shadow:0 0 0 3px var(--gold)}
+#beads [aria-current] span{background:var(--gold);color:#2a0f08;font-weight:700}
+#steps{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+#steps .in{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none}
+#steps button{flex:none;padding:6px 0;min-height:52px;color:var(--soft)}
+#steps button:hover{color:var(--ink)}
+section{padding:26px 0;border-bottom:1px solid var(--line)}
+h2{font:600 27px/1.2 "Noto Serif Kannada","Noto Serif Devanagari","Noto Serif",serif;margin:0 0 12px}
+h2 small{font:400 15px "Noto Sans Kannada",sans-serif;color:var(--soft);margin-left:8px}
+h3{font-size:17px;margin:22px 0 6px}
+.say,h1,#rows em,.top b{overflow-wrap:anywhere}:root{--b:18px}:root[data-scr=sa]{--b:21.5px}:root[data-scr=en]{--b:20px}.say{font-size:calc(var(--b)*var(--k));line-height:1.85}
+.say p{margin:0 0 12px}.say h2{font-size:18px;margin:20px 0 6px;font-family:inherit}
+.hl{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+table{width:100%;border-collapse:collapse;margin-bottom:14px}th,td{font-size:calc(var(--b) - 2px);text-align:left;padding:8px 8px 8px 0;border-top:1px solid var(--line);vertical-align:top}
+table th{width:72px;font-weight:600;color:var(--soft)}.r{display:flex;flex-wrap:wrap;gap:0 14px}.r span{min-width:150px}
+.small{font-size:.8em;color:var(--soft)}
+.alt{display:inline-block;vertical-align:middle;margin:4px 2px;border-radius:8px;background:var(--tint);padding:2px 12px;line-height:1.6}
+.alt>span{display:block}
+.opt{border:1px dashed var(--soft);border-radius:8px;padding:8px 14px;margin:12px 0}.opt .lbl{display:block;font-size:15px;color:var(--soft)}.blank{display:inline-block;width:6em;max-width:100%;border-bottom:1.5px solid var(--soft)}.alt i{font-style:normal;font-size:14px;color:var(--soft);display:inline-block;min-width:112px}
+.alt.live>span:not(.on){opacity:.6}.alt .on b{background:var(--gold);color:#2a0f08;padding:0 6px;border-radius:4px;text-decoration:none}
+.note,.n1{background:var(--tint);border-radius:8px;padding:10px 14px;margin:12px 0;font-size:16px;line-height:1.6}
+.go.more{display:inline-flex;align-items:center;min-height:48px;text-decoration:none}
+.vow{background:var(--tint);border-radius:10px;padding:14px 16px}
+.v{display:flex;gap:12px;align-items:flex-end;margin:0 0 18px}.t{flex:1}.t span,.sv span{display:block}.t .i,.sv .i{padding-left:1.4em}.n{white-space:nowrap;font-size:14px;color:var(--soft)}
+.sv{margin-bottom:12px}.prose,.orn,.c{text-align:center;margin:12px 0}
+#read{background:var(--red);color:#fff;border-radius:14px;padding:22px;margin:26px 0;border:0}
+#read p{font:600 clamp(30px,7vw,44px)/1.15 "Noto Serif Kannada","Noto Serif Devanagari","Noto Serif",serif;margin:0 0 14px}
+#read .go{display:inline-flex;align-items:center;min-height:48px;margin:0 10px 10px 0;text-decoration:none}#p-chalisa .go{display:inline-flex;align-items:center;min-height:48px;margin:0 10px 10px 0;text-decoration:none}#p-chalisa .alt2{background:none;border:2px solid var(--gold);color:inherit}#read .ghost{background:none;border:2px solid #fff;color:#fff}.go{background:var(--gold);color:#2a0f08;border-radius:10px;padding:8px 18px;font-weight:700}
+.nav{display:flex;justify-content:space-between;gap:12px;padding:20px 0 40px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 56px;border-bottom:1px solid var(--line);align-items:center}
+.row>button{display:grid;grid-template-columns:38px 142px minmax(0,1fr);gap:0 10px;text-align:left;padding:10px 0;align-items:baseline}
+.row .bd{color:var(--ink);font-size:15px}.bd a{color:inherit;font-weight:600}.row em{font-style:normal;grid-column:2/4;color:var(--soft);font-size:calc(var(--b) - 4px)}
+.row.now{background:var(--tint)}.row b{padding-left:6px}
+.row label{display:grid;place-items:center;height:48px}.row input{width:24px;height:24px;accent-color:var(--red)}
+.size{display:flex;align-items:center}.size button{width:44px;border:0}
+[hidden]{display:none!important}
+@media(max-width:560px){.row>button{grid-template-columns:32px 108px minmax(0,1fr)}.r span{min-width:100%}.top{gap:0 14px}.top b{flex:0 0 100%}.size{margin-left:auto}}
+.rec{margin-top:6px}.rec summary{cursor:pointer;font-weight:600;min-height:44px;display:list-item;line-height:44px}#read .rec p{font:inherit;line-height:1.5;margin:0 0 10px}.rec p a{color:inherit}.rec div{display:grid;grid-template-columns:repeat(auto-fill,minmax(48px,1fr));gap:8px}.rec div a{display:flex;align-items:center;justify-content:center;min-height:44px;border:1px solid #fff8;border-radius:8px;color:#fff;text-decoration:none}.rec div a.on{background:var(--gold);color:#2a0f08;font-weight:700}
+@media print{.rec,header,#steps,.nav,#read .go{display:inline-flex;align-items:center;min-height:48px;margin:0 10px 10px 0;text-decoration:none}#read .ghost{background:none;border:2px solid #fff;color:#fff}.go{display:none}}
+#p-sank .go{display:inline-flex;align-items:center;min-height:48px;background:none;border:2px solid var(--gold);color:inherit;text-decoration:none}@media print{#p-sank .go{display:none}}
+.sv{line-height:2.1}.sv,.sv span{display:inline!important}.svb{border:1.5px solid var(--gold);border-radius:10px;padding:0 16px;min-height:44px;margin:4px 0 10px}
+.sa{text-decoration:underline;text-decoration-thickness:.075em;text-underline-offset:.16em;text-decoration-skip-ink:none}.ss,.sd{position:relative}.ss::before,.sd::before{content:"";position:absolute;left:50%;top:.02em;height:.24em;width:0;border-left:.075em solid currentColor}.sd::before{width:.12em;border-right:.075em solid currentColor;margin-left:-.1em}
+/* ?only=sank,…: these parts alone, for the page of the day in the reader */
+.only header,.only #steps,.only footer,.only .nav{display:none}.only .in{padding-inline:0}.only #v-day>*{display:none}.only #v-day>.shown{display:block;padding:14px 0}.only #v-day>.shown:last-child{border:0}
+.whole{display:block;padding:16px 18px;border-radius:12px;background:var(--red);color:#fff;text-decoration:none}.whole b{display:block;font-size:20px}@media print{.whole{display:none}}
+
+body{font-family:"Noto Sans","Noto Sans Kannada","Kannada Sangam MN","Noto Sans Tamil","Tamil Sangam MN","Nirmala UI",sans-serif}
+#steps button[aria-current]{color:var(--ink);font-weight:700;border-bottom:3px solid var(--red)}
+#lang{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 4px}#lang button{min-height:44px;padding:6px 16px;border:1.5px solid var(--line);border-radius:22px;background:var(--tint);color:var(--ink);font-size:15px}#lang [aria-pressed=true]{background:var(--gold);color:#2a0f08;border-color:var(--gold);font-weight:700}
+.g>h2{margin:30px 0 6px}.wk{border-top:1px solid var(--line);padding:14px 0}.wk h3{margin:0;font-size:19px;line-height:1.4}.wk h3 a{color:inherit;text-decoration-color:var(--soft);text-underline-offset:5px}.wk h3 small{display:block;font-weight:400;font-size:14px;color:var(--soft)}
+.wk h4{margin:12px 0 6px;font-size:14px;color:var(--soft);font-weight:600}
+.bt{display:flex;flex-wrap:wrap;gap:8px}.bt a{display:inline-flex;flex-wrap:wrap;align-items:center;gap:0 6px;min-height:44px;padding:6px 14px;border:1.5px solid var(--line);border-radius:22px;background:var(--tint);color:var(--ink);font-size:15px;line-height:1.3;text-decoration:none}.bt small{color:var(--soft);font-size:13px}
+.wk summary{cursor:pointer;min-height:48px;line-height:1.4;padding:12px 0;font-weight:600}.wk summary small{font-weight:400;color:var(--soft);margin-left:8px;font-size:14px}
+.tr{display:grid;grid-template-columns:170px minmax(0,1fr);gap:2px 14px;padding:10px 0;border-top:1px solid var(--line)}.tr>a{color:inherit;font-weight:600;min-height:44px;padding-top:9px;text-decoration-color:var(--soft);text-underline-offset:4px}.tr>a small{display:block;font-weight:400;color:var(--soft);font-size:14px}
+.sum{border-left:3px solid var(--gold);padding:2px 0 2px 14px;margin:14px 0}.sum b{display:block;font-size:17px}.sum p{margin:6px 0;max-width:64ch;line-height:1.6}.src,.src a{font-size:14px;color:var(--soft)}
+@media(max-width:560px){.tr{grid-template-columns:1fr}.tr>a small{display:inline;margin-left:8px}}
+</style></head><body>
+<header><div class="in"><div class="top"><a id="back" href="index.html">← Main page</a><b></b></div>
+<h1>Pravachanam</h1><p class="when">Talks, summaries and written meanings of the texts, in the groups of this site.</p></div></header>
+<nav id="steps" aria-label="Groups"><div class="in"></div></nav>
+<main class="in"><div id="lang" role="group" aria-label="Language of the talks"></div><div id="out"></div>
+<section><h2>Sources</h2><p>The talks belong to the speakers and channels, and the written meanings to their authors. Each link opens the page of its source. Where the source does not state the language, it is not shown.</p>
+<p>Talks on single pasurams of the 4,000 are from <a href="https://www.youtube.com/@SriYadugiriYathirajaMutt" target="_blank" rel="noopener">Sri Yadugiri Yathiraja Mutt</a>, <a href="https://www.youtube.com/@VelukkudiDiscourses" target="_blank" rel="noopener">Velukkudi Krishnan Swami</a> and <a href="https://www.youtube.com/playlist?list=PLbpMBktp5wzWqYPPNPC6-Mu2ORoPXU3SC" target="_blank" rel="noopener">Dushyanth Sridhar</a>. The speaker and the pasurams are as the titles of the videos give them. Tap the name of a thirumozhi or the number of a pasuram to open the text; the talks play there too.</p></section></main>
+<script src="assets/back.js?v=f4ae4ea1"></script><script src="assets/find.js?v=223f2420"></script><script src="catalog.js?v=1f657c9f"></script><script src="talks.js?v=2680b63e"></script><script src="assets/common.js?v=9538159b"></script>
+<script>{
+const GROUPS={"tiruppaavai":{"source":["itZzOzwFiX4","Dushyanth Sridhar","English"],"rows":[[1,5,"Introduction: the vow","ಪೀಠಿಕೆ: ವ್ರತ","Aandaal calls the girls of the cowherd village to bathe in Margazhi and to seek Narayana, who alone gives what they ask. She tells what they will do and what they will give up, how the vow brings rain and plenty to the whole land, and that singing of Krishna burns away past faults and those yet to come.","ಮಾರ್ಗಳಿ ಮಾಸದಲ್ಲಿ ಸ್ನಾನ ಮಾಡಿ, ಕೇಳಿದ್ದನ್ನು ಕೊಡಬಲ್ಲ ನಾರಾಯಣನನ್ನು ಅರಸಲು ಆಂಡಾಳ್ ಗೋಕುಲದ ಹುಡುಗಿಯರನ್ನು ಕರೆಯುತ್ತಾಳೆ. ಏನು ಮಾಡಬೇಕು, ಏನು ಬಿಡಬೇಕು, ವ್ರತದಿಂದ ನಾಡಿಗೆಲ್ಲ ಮಳೆ ಮತ್ತು ಸಮೃದ್ಧಿ ಹೇಗೆ ಬರುತ್ತದೆ, ಕೃಷ್ಣನನ್ನು ಹಾಡಿದರೆ ಹಿಂದಿನ ಮತ್ತು ಮುಂದಿನ ದೋಷಗಳು ಹೇಗೆ ಸುಟ್ಟುಹೋಗುತ್ತವೆ ಎಂಬುದನ್ನು ಹೇಳುತ್ತಾಳೆ."],[6,15,"Waking the friends","ಗೆಳತಿಯರನ್ನು ಎಬ್ಬಿಸುವುದು","The girls go from house to house and wake their friends, one in each pasuram. Birds call, the conch sounds, curds are churned, and still each friend sleeps on. She is teased and coaxed, never left behind: the Lord is to be reached in good company, not alone.","ಹುಡುಗಿಯರು ಮನೆಮನೆಗೆ ಹೋಗಿ ಪ್ರತಿ ಪಾಶುರದಲ್ಲಿ ಒಬ್ಬ ಗೆಳತಿಯನ್ನು ಎಬ್ಬಿಸುತ್ತಾರೆ. ಹಕ್ಕಿಗಳು ಕೂಗುತ್ತವೆ, ಶಂಖ ಮೊಳಗುತ್ತದೆ, ಮೊಸರು ಕಡೆಯುವ ಸದ್ದು ಕೇಳುತ್ತದೆ, ಆದರೂ ಗೆಳತಿ ಮಲಗಿಯೇ ಇರುತ್ತಾಳೆ. ಅವಳನ್ನು ಕೆಣಕಿ, ಒಲಿಸಿ ಎಬ್ಬಿಸುತ್ತಾರೆ, ಬಿಟ್ಟುಹೋಗುವುದಿಲ್ಲ: ಭಗವಂತನ ಬಳಿಗೆ ಒಬ್ಬರೇ ಅಲ್ಲ, ಸತ್ಸಂಗದೊಂದಿಗೆ ಹೋಗಬೇಕು."],[16,17,"At Nandagopa's house","ನಂದಗೋಪನ ಮನೆಯಲ್ಲಿ","Now they stand at Krishna's house. They ask the gatekeeper kindly to open the door, and then wake Nandagopa, Yashoda, Krishna and Balarama in turn. One comes to the Lord through those who are close to him.","ಈಗ ಅವರು ಕೃಷ್ಣನ ಮನೆಯ ಬಾಗಿಲಲ್ಲಿದ್ದಾರೆ. ಬಾಗಿಲು ತೆರೆಯುವಂತೆ ಕಾವಲುಗಾರನನ್ನು ವಿನಯದಿಂದ ಕೇಳುತ್ತಾರೆ; ನಂತರ ನಂದಗೋಪ, ಯಶೋದೆ, ಕೃಷ್ಣ, ಬಲರಾಮರನ್ನು ಒಬ್ಬೊಬ್ಬರಾಗಿ ಎಬ್ಬಿಸುತ್ತಾರೆ. ಭಗವಂತನ ಬಳಿಗೆ ಅವನಿಗೆ ಹತ್ತಿರವಾದವರ ಮೂಲಕ ಹೋಗಬೇಕು."],[18,20,"Asking Nappinnai","ನಪ್ಪಿನ್ನೈಯನ್ನು ಬೇಡುವುದು","The girls turn to Nappinnai, Krishna's beloved, and ask her to open the door and to send him to them. She stands for the grace of the Mother, who speaks for us before the Lord.","ಹುಡುಗಿಯರು ಕೃಷ್ಣನ ಪ್ರಿಯೆ ನಪ್ಪಿನ್ನೈಯ ಕಡೆಗೆ ತಿರುಗಿ, ಬಾಗಿಲು ತೆರೆದು ಅವನನ್ನು ತಮ್ಮೊಡನೆ ಕಳುಹಿಸುವಂತೆ ಬೇಡುತ್ತಾರೆ. ಅವಳು ನಮಗಾಗಿ ಭಗವಂತನ ಮುಂದೆ ಮಾತನಾಡುವ ತಾಯಿಯ ಕೃಪೆಯನ್ನು ಸೂಚಿಸುತ್ತಾಳೆ."],[21,25,"Calling on Krishna","ಕೃಷ್ಣನನ್ನು ಕರೆಯುವುದು","They speak to Krishna himself. They come with nothing of their own, and ask him to open his eyes on them little by little, to come out like a lion from its cave and to take his seat. They bless the feet that measured the world, and say that they have come for him alone.","ಈಗ ಅವರು ಕೃಷ್ಣನೊಡನೆಯೇ ಮಾತನಾಡುತ್ತಾರೆ. ತಮ್ಮದೆಂದು ಏನೂ ಇಲ್ಲದೆ ಬಂದು, ಮೆಲ್ಲಮೆಲ್ಲನೆ ಕಣ್ಣು ತೆರೆದು ತಮ್ಮನ್ನು ನೋಡುವಂತೆ, ಗುಹೆಯಿಂದ ಬರುವ ಸಿಂಹದಂತೆ ಬಂದು ಸಿಂಹಾಸನದಲ್ಲಿ ಕೂರುವಂತೆ ಬೇಡುತ್ತಾರೆ. ಲೋಕವನ್ನು ಅಳೆದ ಪಾದಗಳಿಗೆ ಮಂಗಳ ಹಾಡಿ, ಅವನಿಗಾಗಿಯೇ ಬಂದೆವೆಂದು ಹೇಳುತ್ತಾರೆ."],[26,30,"Seeing him, and what they ask","ದರ್ಶನ ಮತ್ತು ಬೇಡಿಕೆ","With Krishna before them, they first ask for the things of the vow and then for the joy of being together with him. At last they say what they truly want: not the drum, but to belong to him and serve him alone, in every birth. The last pasuram gives Aandaal's name and the blessing for those who sing the thirty.","ಕೃಷ್ಣನನ್ನು ಎದುರಿಗೆ ಕಂಡು, ಮೊದಲು ವ್ರತಕ್ಕೆ ಬೇಕಾದವನ್ನು, ನಂತರ ಅವನೊಡನೆ ಕೂಡಿರುವ ಆನಂದವನ್ನು ಕೇಳುತ್ತಾರೆ. ಕೊನೆಗೆ ನಿಜವಾಗಿ ಬೇಕಾದದ್ದನ್ನು ಹೇಳುತ್ತಾರೆ: ಪರೈ ಅಲ್ಲ, ಪ್ರತಿ ಜನ್ಮದಲ್ಲೂ ಅವನವರಾಗಿ ಅವನೊಬ್ಬನ ಸೇವೆ ಮಾಡುವುದು. ಕೊನೆಯ ಪಾಶುರ ಆಂಡಾಳ್ ಹೆಸರನ್ನೂ, ಮೂವತ್ತನ್ನೂ ಹಾಡುವವರಿಗೆ ಅನುಗ್ರಹವನ್ನೂ ಹೇಳುತ್ತದೆ."]]}};
+const at=i=>document.getElementById(i),es=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const links=id=>WORKS[id].docs.map(d=>DOCS[d[0]].links).find(Boolean)||[],col=k=>COLLECTIONS.find(c=>c[0]===k)[2],used=new Set;
+/* each text once, in the first group that has it */
+const take=ids=>ids.filter(id=>WORKS[id]&&!used.has(id)&&(links(id).length||TALKS[id])&&used.add(id));
+const P=Object.keys(PRAB),NTH=['First','Second','Third','Fourth'];
+const TABS=[['4000','The 4,000',[...new Set(P.map(i=>WORKS[i].sec))].map((s,i)=>[`${NTH[i]} thousand`,take(P.filter(x=>WORKS[x].sec===s))])],
+ ['ramayana','Ramayana and Hanuman',[['Ramayana',take([...col('sundara'),...col('ramayana')])],['Hanuman',take([...col('hanuman'),...Object.keys(WORKS).filter(i=>/^hanuma/.test(i))])]]],
+ ['puranas','Puranas and Gita',[['Bhagavatam',take(col('bhagavatam'))],['Bhagavad Gita',take(col('gita'))],['Narayaneeyam',take(col('narayaneeyam'))]]],
+ ['desika','Swami Desika',[['Stotras',take(col('desika'))],['Desika Prabandham and Paduka Sahasram',take(Object.keys(WORKS).filter(i=>/^(desika-prabandham|paadukaasahasram)/.test(i)))]]],
+ ['stotras','Stotras and Vedas',[['Dhanur Masam and daily chanting',take([...col('dhanur'),...col('prabandham')])],['Vedic texts',take(Object.keys(WORKS).filter(i=>WORKS[i].group==='Vedic texts'))],['Other stotras',take(Object.keys(WORKS))]]]];
+const btn=(u,a,b)=>`<a href="${es(u)}" target="_blank" rel="noopener">${es(a)}${b?`<small>${es(b)}</small>`:''}</a>`,tube=v=>'https://www.youtube.com/watch?v='+v;
+let lang='';const ok=l=>!lang||String(l).includes(lang);
+const chips=T=>byLang(T).map(t=>btn(tube(t[2]),'▶ '+t[3],[t[4],t[5]].filter(Boolean).join(', '))).join('');
+const row=(href,a,b,T)=>T.length?`<div class="tr"><a href="${href}">${es(a)}${b?`<small>${es(b)}</small>`:''}</a><div class="bt">${chips(T)}</div></div>`:'';
+/* the talks of one of the 4,000, by its thirumozhis or pasurams */
+const talks=id=>{const T=(TALKS[id]||[]).filter(t=>ok(t[4]));const p=PRAB[id],a=p&&p.nos[0],d=p&&WORKS[id].docs.map(x=>x[0]).find(x=>x.endsWith('.prapatti')),n=x=>x[1]>x[0]?`${x[0]-a+1} to ${x[1]-a+1}`:x[0]-a+1;
+  const spans=(x,y)=>{const S=[...new Set(T.filter(t=>t[0]>=x&&t[0]<=y).map(t=>t[0]+'-'+t[1]))].map(s=>s.split('-').map(Number)).sort((p,q)=>p[0]-q[0]||q[1]-p[1]);return S.map(s=>row(`read.html#${d}/1/${s[0]-a+1}`,(s[1]>s[0]?'Pasurams ':'Pasuram ')+n(s),'',T.filter(t=>t[0]===s[0]&&t[1]===s[1]))).join('')};
+  const G=GROUPS[id];if(G)return G.rows.map(([x,y,en,kn,e,k])=>`<div class="sum"><b lang="kn">${es(kn)}</b><b>${es(en)}</b><small class="src">Pasurams ${x} to ${y}</small><p lang="kn">${es(k)}</p><p>${es(e)}</p></div>${(h=>h&&`<details><summary>Talks on pasurams ${x} to ${y}</summary>${h}</details>`)(spans(a+x-1,a+y-1))}`).join('')+`<p class="src">Summaries written by AI in our own words, not checked by a scholar. The groups are as in the <a href="${tube(G.source[0])}" target="_blank" rel="noopener">talk of ${es(G.source[1])} on pasuram 1 ↗</a></p>`;
+  if(!T.length)return'';
+  const h=p.dec.length?p.dec.map((x,i)=>row(`read.html#${d}/${x[4]}/${x[0]}.1`,x[0],x[1]+' · '+x[3],T.filter(t=>t[0]>=x[5]&&t[0]<(p.dec[i+1]?p.dec[i+1][5]:p.nos[1]+1)))).join(''):spans(...p.nos);
+  return `<details><summary>${p.dec.length?'Talks by thirumozhi':'Talks by pasuram'}<small>${T.length}</small></summary>${h}</details>`};
+const work=id=>{const w=WORKS[id],L=links(id),V=L.filter(x=>/^Video/.test(x[0])&&ok(x[3])),R=L.filter(x=>/^(PDF|Page)$/.test(x[0])&&ok(x[3])),t=talks(id);if(!V.length&&!R.length&&!t)return'';
+  return `<div class="wk" id="${id}"><h3><a href="read.html#${w.docs[0][0]}">${es(w.h)}${w.kn?' · '+es(w.kn):''}</a><small>${es(w.en)}${w.what?' · '+es(w.what):''}</small></h3>${V.length?`<h4>Talks on the whole text</h4><div class="bt">${V.map(x=>btn(x[4],'▶ '+(x[2]||x[1]),[x[2]&&x[1],x[3]].filter(Boolean).join(', '))).join('')}</div>`:''}${t}${R.length?`<details><summary>Written meanings<small>${R.length}</small></summary><div class="bt">${R.map(x=>btn(x[4],x[1],[x[2],x[3],x[0]==='PDF'?'PDF':''].filter(Boolean).join(', '))).join('')}</div></details>`:''}</div>`};
+at('steps').firstElementChild.innerHTML=TABS.map(t=>`<button data-t="${t[0]}">${t[1]}</button>`).join('');
+let cur=TABS[0];
+const draw=()=>{at('lang').innerHTML=[['','All languages'],['Kannada','ಕನ್ನಡ'],['Tamil','தமிழ்'],['English','English']].map(([k,l])=>`<button data-l="${k}" aria-pressed="${k===lang}">${l}</button>`).join('');
+  at('out').innerHTML=cur[2].map(([h,ids])=>{const x=ids.map(work).join('');return x&&`<section class="g"><h2>${h}</h2>${x}</section>`}).join('')||'<p>No talks or meanings are listed here in this language yet.</p>';
+  for(const b of document.querySelectorAll('[data-t]'))b.dataset.t===cur[0]?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current')};
+const route=()=>{const h=decodeURIComponent(location.hash.slice(1));cur=TABS.find(t=>t[0]===h||t[2].some(g=>g[1].includes(h)))||TABS[0];draw();const e=cur[0]!==h&&at(h);if(e)e.scrollIntoView();else scrollTo(0,0)};
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.t)location.hash=b.dataset.t;else if('l' in b.dataset){lang=b.dataset.l;draw()}});
+addEventListener('hashchange',route);route()}
+</script><script src="assets/panel.js?v=3f14d159"></script></body></html>

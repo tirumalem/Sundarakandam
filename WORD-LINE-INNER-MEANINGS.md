@@ -10,7 +10,7 @@ For every verse of every text on the site, in English and Kannada:
 2. **Line by line** meaning
 3. **Inner meaning**, with two separate choices under Display > Meaning:
    - **Written by AI**: in our own words, and marked as such
-   - **From pravachanam**: short extracts of what a chosen speaker says, each with the speaker's name and a link that opens the talk at that minute
+   - **From pravachanam**: one text for each pasuram, telling in short what a chosen speaker says, with the video above it and the source with its link below it. It is not cut up by minutes; the minutes stay in the data file, for checking
 
 Every section names its source or author, and every extract keeps its link.
 
@@ -22,7 +22,8 @@ The two inner meanings under Display > Meaning, with the samples for Thiruppaava
 
 - Display > Meaning has the two inner meanings. Both are off until ticked.
 - `data/meanings/inner/tiruppaavai.txt` has the samples: for each of the four pasurams an AI-written meaning, and four to six extracts from the English talk of Dushyanth Sridhar on it. In Thiruppaavai 1 to 3 every kind of meaning can be seen together.
-- Talks play inside the text, in YouTube's own player. A talk on several pasurams stands before the first of them; a talk on one pasuram stands after its lines. An extract of a pravachanam plays from its minute, also in the text. Display > Meaning > Talks in the text hides them. The list is `data/meanings/talks.txt` (425 talks), built into `preview/talks.js`.
+- Talks play inside the text, in YouTube's own player. A talk on several pasurams stands before the first of them; a talk on one pasuram stands after its lines. The video above an extract also plays there. Display > Meaning > Talks in the text hides them. The list is `data/meanings/talks.txt` (455 entries), built into `preview/talks.js`. For each pasuram one talk in each language comes first.
+- `pravachanam.html`, on the main page under Every day: talks, summaries and written meanings of all texts, by the groups of the site, with a choice of language. Thiruppaavai has summaries of its six groups of pasurams, in `data/meanings/groups/tiruppaavai.txt`; the other texts have only their links so far.
 - The series of the chosen speakers are added in `data/links/links.txt`.
 
 ## Stages
@@ -38,6 +39,11 @@ Do them in this order. Each stage can be its own commit, and can go live by itse
 - [ ] 7. Everything else
 
 The pages for Sanskrit texts (`sk` in `tools/site/reader.js`) have no place for word, line or inner meanings yet. That is needed before stage 3. The Vedic texts need an acharya's guidance before any meaning is written.
+
+For each text also:
+
+- [ ] A short summary of each group (thirumozhi, sarga or chapter) for `pravachanam.html`, in `data/meanings/groups/ID.txt`; Thiruppaavai is done as the sample
+- [ ] Talks in Kannada and Tamil beside the English ones, where there are any. Kannada was found so far for all 30 of Thiruppaavai (Elayavilli Sriram Swami), and hardly any for the other prabandhams
 
 ## Speakers chosen
 
