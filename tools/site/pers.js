@@ -50,16 +50,24 @@ const head=t=>`<div class="dh"><h2>${t}</h2><button class="pill" data-close>Done
 const seg=(k,o)=>`<div class="seg">${o.map(([v,l])=>`<button class="pill" data-own="${k}:${v}">${l}</button>`).join('')}</div>`;
 const EASY=document.querySelector('.easy');
 const yes=(k,a='Show',b='Hide')=>seg(k,[['true',a],['false',b]]);
-$('disp').innerHTML=head('Display')+`<p>These choices stay the same in every text.</p>
-<h3>Lines to chant</h3><h4>Top line</h4><div id="topline"></div><h4>Line below it</h4><div class="seg typed"><button class="pill" data-two="">None</button>${Object.entries(LANG).map(([k,[l,g]])=>`<button class="pill" data-two="${k}" lang="${g}">${l}</button>`).join('')}</div>
-<h3>How the words are split</h3>${seg('split',[['true','Chanting split'],...(PADA?[['word','Word split']]:[]),['false','As printed']])}${PADA?'<p>Word split: the sandhi undone, for learning the meaning, not for chanting. The Vedic mantras and the Tamil verses stay as printed.</p>':''}
+const part=(id,t,b)=>`<details data-sec="${id}"${id==='lines'?' open':''}><summary><span>${t}</span><small></small></summary><div class="dsb">${b}</div></details>`;
+$('disp').innerHTML=head('Display')+`<p>Tap a heading to open it. These choices stay the same in every text.</p>
+${part('lines','Language and layout',`<h4>First language</h4><div id="topline"></div><h4>Second, below it</h4><div class="seg typed"><button class="pill" data-two="">None</button>${Object.entries(LANG).map(([k,[l,g]])=>`<button class="pill" data-two="${k}" lang="${g}">${l}</button>`).join('')}</div>`)}
+${part('mean','Meaning',`<h4>English</h4>${yes('me')}<h4 lang="kn">ಕನ್ನಡ</h4>${yes('mk')}`)}
+${part('split','Splitting the words',`<h4>Joined words</h4>${seg('split',[['true','Chanting split'],...(PADA?[['word','Word split']]:[]),['false','As printed']])}${PADA?'<p>Word split: the sandhi undone, for learning the meaning, not for chanting. The Vedic mantras and the Tamil verses stay as printed.</p>':''}
 <h4>Parts of one word</h4>${yes('hy','Hyphen -','Space')}<p>Say the parts together, with no pause.</p>
-<h4>Ottu letters</h4>${seg('ra',[['std','Usual ಹರ್ಮ್ಯ ಸಿದ್ಧ'],['easy','ರ್ apart ಹರ್\u200cಮ್ಯ'],['all','All apart ಸಿದ್\u200cಧ']])}<p>Apart is easier to read: each consonant is written where it is said.</p>
-<h3>Also show the meaning</h3><h4>Meaning in English</h4>${yes('me')}<h4>Meaning in Kannada</h4>${yes('mk')}
-<h3>Steps of the puja</h3><h4>What to do</h4>${yes('inst')}${EASY?`<h4>Easy guide</h4>${yes('easy')}`:''}
-<h3>Sounds and marks</h3><div id="marksline" class="seg"></div>
-<h3>Text size and page colour</h3><div class="seg"><button class="pill" data-z="-.1" aria-label="Smaller text">A−</button><button class="pill" data-z="0" id="pc" aria-label="Default text size"></button><button class="pill" data-z=".1" aria-label="Larger text">A+</button></div>
-<div class="seg" style="margin-top:8px">${[['auto','Auto'],['light','Light'],['dark','Dark']].map(([k,l])=>`<button class="pill" data-mode="${k}">${l}</button>`).join('')}</div>`;
+<h4><span lang="kn">ಒತ್ತಕ್ಷರ / ಸಂಯುಕ್ತಾಕ್ಷರ</span> · <span lang="sa">संयुक्ताक्षरम्</span></h4>${seg('ra',[['std','Usual: ಕರ್ಮ, ಭಕ್ತ'],['easy','ರ್ apart: ಕರ್\u200cಮ, ಭಕ್ತ'],['all','All apart: ಕರ್\u200cಮ, ಭಕ್\u200cತ']])}<p>Joined consonants. Apart is easier to read: each consonant is written where it is said.</p>`)}
+${part('sound','Sounds and marks','<div id="marksline" class="seg"></div>')}
+${part('steps','Steps of the puja',`<h4>What to do</h4>${yes('inst')}${EASY?`<h4>Easy guide</h4>${yes('easy')}`:''}`)}
+${part('look','Text size and colours',`<h4>Text size</h4><div class="seg"><button class="pill" data-z="-.1" aria-label="Smaller text">A−</button><button class="pill" data-z="0" id="pc" aria-label="Default text size"></button><button class="pill" data-z=".1" aria-label="Larger text">A+</button></div>
+<h4>Page</h4><div class="seg">${[['auto','Auto'],['light','Light'],['dark','Dark']].map(([k,l])=>`<button class="pill" data-mode="${k}">${l}</button>`).join('')}</div>`)}`;
+/* what is chosen now, under the heading of each section: the pressed buttons, ticks and lists in it */
+const sums=()=>document.querySelectorAll('#disp details').forEach(d=>{const l=[];
+  d.querySelectorAll('select,input:checked,[aria-pressed=true],#fs,#pc').forEach(e=>{if(e.closest('[hidden]'))return;
+    let t=(e.matches('select')?e.value&&e.selectedOptions[0]?.textContent:(e.closest('label')||e).textContent)||'';
+    if(/^(Show|Hide)$/.test(t)){t=t==='Show'?e.parentElement.previousElementSibling?.textContent||'':''}t=t.trim().split(' · ')[0];if(t&&t!=='None')l.push(t)});
+  const m=d.dataset.sec==='mean'&&!d.querySelector('[data-own="me:true"][aria-pressed=true],[data-own="mk:true"][aria-pressed=true]');d.querySelector('summary small').textContent=m||!l.length?'Off':l.join(' · ')});
+document.addEventListener('click',()=>setTimeout(sums));
 {const box=document.querySelector('header .scr');box.classList.add('seg');for(const b of box.children)b.classList.add('pill');$('topline').append(box);for(const i of['svb','psb']){$(i).classList.add('pill');$('marksline').append($(i))}for(const i of['less','more'])$(i).remove()}
 $('save').innerHTML=head('Print or save')+`<h3>How much</h3><select id="scope" aria-label="How much to print"><option value="all">Whole text</option><option value="one">Only the section I am reading</option></select>
 <h3>Paper size</h3>${seg('paper',[['A4','A4'],['letter','Letter']])}<h3>Layout</h3>${seg('pr',[['normal','Normal'],['compact','Compact']])}

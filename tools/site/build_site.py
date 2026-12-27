@@ -372,6 +372,28 @@ def sk_page(file, id, strict=True, tamil=None):
         dot="ḥ(,?" in h, first=data[0]['n'], **more)
 
 
+WORDS = {}   # {text: {number: (word by word, line by line)}}, for the versions of the same work that have no such meanings
+
+
+def word_blocks(p):
+    """The word by word and line by line meanings of a pasuram, as reader.js draws them."""
+    e = lambda t: html.escape(t, quote=False)
+    row = lambda i, x: f'<div class="row"><span class="n">{i}</span><div>{x}</div></div>'
+    w = ''.join(row(i, ''.join(f'<span class="w"><span class="k">{e(k)}</span><span class="e">{e(en)}</span><span class="ge">{e(ge)}</span><span class="gk">{e(gk)}</span></span>'
+                               for en, k, ge, gk in l['w'])) for i, l in enumerate(p['lines'], 1))
+    m = ''.join(row(i, f'<span class="mle">{e(l["le"])}</span><span class="mlk" lang="kn">{e(l["lk"])}</span>') for i, l in enumerate(p['lines'], 1))
+    return f'<div class="blk wm"><p class="lbl">Word by word meaning</p>{w}</div><div class="blk lm"><p class="lbl">Line by line meaning</p>{m}</div>'
+
+
+def with_words(x, words):
+    """A pasuram of the other versions with the word and line meanings before its verse meaning (vx: a verse meaning that may be hidden)."""
+    n = re.match(r'<section class="verse" id="p\d+"><div class="num">([^<]*)', x)
+    b = n and words.get(n.group(1).strip())
+    if not b: return x
+    assert x.count('<div class="blk mng men">') == 1 == x.count('<div class="blk mng mkn">'), n.group(1)
+    return x.replace('<div class="blk mng men">', b + '<div class="blk mng men">').replace('blk mng men"', 'blk mng men vx"').replace('blk mng mkn"', 'blk mng mkn vx"')
+
+
 def tv_page(file, id):
     h = read(file)
     d, _ = DEC.raw_decode(h[h.index('const DATA=') + 11:])
@@ -382,6 +404,7 @@ def tv_page(file, id):
     ps = json.loads(json.dumps(d['pasurams'], ensure_ascii=False).replace(json.dumps('<span class="sp">-</span>')[1:-1], json.dumps(f'<span class="g">{HY}</span>')[1:-1]))
     english_original.word_pages(ps)
     title = untag(re.search(r'<h1>(.*?)<small', h, re.S).group(1))
+    WORDS[id] = {str(p['n']): word_blocks(p) for p in ps if p['lines'][0].get('w')}
     if len(ps) > 150:
         parts = []
         for i, head in enumerate(heads):
@@ -552,7 +575,7 @@ def say_together(x):
     return y
 
 
-def nl_page(files, id):
+def nl_page(files, id, words={}):
     parts, info, title, sub = [], None, '', ''
     for i, f in enumerate(files, 1):
         h = read(f)
@@ -563,7 +586,7 @@ def nl_page(files, id):
             info = dict(note=note, foot=foot)
             a = re.search(r'<h1>(.*?)<small>(.*?)</small>', h, re.S)
             title, sub = untag(a.group(1)), untag(a.group(2))
-        items = [say_together(x) for x in english_original.naalayiram(original_kannada(SEC.findall(m), id), id)]
+        items = [with_words(say_together(x), words) for x in english_original.naalayiram(original_kannada(SEC.findall(m), id), id)]
         # nothing of the text may be left behind
         assert sum(x.startswith('<section') for x in items) == m.count('<section'), f
         n = sum('id="p' in x[:60] for x in items if x.startswith('<section'))
@@ -1345,7 +1368,7 @@ def main():
         for ver, label in (('acharya', 'acharya.org (Devanagari)'), ('prapatti', 'prapatti.com (Tamil)')):
             fs = ['naalayiram/' + f for f in files if f'-{ver}' in f]
             if fs:
-                nl_page(fs, f'{base}.{ver}')
+                nl_page(fs, f'{base}.{ver}', WORDS.get(same.get(base, base), {}))
                 docs.append([f'{base}.{ver}', label])
         id = same.get(base, base)
         kn, _, ta = name.partition(' · ')

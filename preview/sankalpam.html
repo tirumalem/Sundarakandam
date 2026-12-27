@@ -125,4 +125,4 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
  else if(b.dataset.del){if(!b.dataset.sure){b.dataset.sure=1;b.textContent='Tap again to remove';return}L.splice(+b.dataset.del,1);msg='';save();all()}});
 const zoom=z=>{size=Math.min(1.6,Math.max(.8,z));put('sk41.size',size);document.documentElement.style.setProperty('--k',size)};
 zoom(size);all();if(location.hash.length>1)document.getElementById(location.hash.slice(1))?.scrollIntoView()}
-</script><script src="assets/panel.js?v=3ce65ce2"></script></body></html>
+</script><script src="assets/panel.js?v=3f14d159"></script></body></html>

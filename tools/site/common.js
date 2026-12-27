@@ -3,7 +3,7 @@ const $=id=>document.getElementById(id);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
 /* first visit: carry over the size and colour mode chosen on the older pages */
-const prefs=Object.assign({fs:1,mode:'auto',split:'full',col:'on',brk:'ac',hy:'on',v1:'both',v2:'b',v3:'both',sv:'on',ra:'std',pr:'normal',two:['kan','simp'],on:['vm']},(o=>({fs:o.fs||1,mode:o.mode||'auto',split:o.split||'full'}))(store.get('sk-settings',{})||{}),store.get('ct-prefs',{}));
+const prefs=Object.assign({fs:1,mode:'auto',split:'full',col:'on',brk:'ac',hy:'on',v1:'both',v2:'b',v3:'both',sv:'on',ra:'std',pr:'normal',two:['kan','simp'],low:'line',on:['vm']},(o=>({fs:o.fs||1,mode:o.mode||'auto',split:o.split||'full'}))(store.get('sk-settings',{})||{}),store.get('ct-prefs',{}));
 /* ற்ற is chanted tt (pōtti, not pōtri): both ways used to be the first choice, and it was saved with the others */
 if(!prefs.tt){prefs.tt=1;if(prefs.v2==='both')prefs.v2='b'}
 /* One view for every text: two, the top and the bottom split line, and on, what else is shown. The script and the text size are shared with
