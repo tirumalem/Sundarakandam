@@ -8,7 +8,7 @@ const korig=(t,d)=>{t=t.replace(/([रऴ]्)?(म्(?=[^\u0900-\u0963]|$)|ङ
   if(d.nasal)t=t.replace(/([िीेैोौई])ं(?=[\s,]|$)/g,'$1ँ');
   return knBase(t.replace(/ऴ/g,'ೞ')).replace(/[\u0960-\u0963]/g,c=>String.fromCodePoint(c.codePointAt(0)+0x380))};
 /* the word split in Kannada letters: ಂ as in the printed Kannada, but ಮ್ before a word that starts with a vowel */
-const sandhi=t=>t.replace(/म्(?=[^\u0900-\u0963]|$)(?![\s-]+[\u0905-\u0914])|([रऴ]्)?(ङ्(?=[क-घ])|ञ्(?=[च-झ])|ण्(?=[ट-ढ])|न्(?=[त-ध])|म्(?=[प-भ]))/g,(m,r)=>r?m:'ं').replace(/ॐ/g,'ओं');
+const sandhi=t=>t.replace(/म्(?=[^\u0900-\u0963]|$)(?![\s-]+[\u0905-\u0914])|([रऴ]्)?(ङ्(?=[क-घ])|ञ्(?=[च-झ])|ण्(?=[ट-ढ])|न्(?=[त-ध])|म्(?=[प-भ]))/g,(m,r)=>r?m:'ं').replace(/ॐ/g,'ओं').replace(/([॒॑᳚]+)ं/g,'ं$1');
 const ECHO={ai:'i',au:'u','ā':'a','ī':'i','ū':'u',a:'a',i:'i',u:'u',e:'e',o:'o','ṛ':'i'};
 const simple=(t,d)=>{
   t=t.replace(d.dot?/(ai|au|ā|ī|ū|a|i|u|e|o|ṛ)([॒॑᳚]?)ḥ(,?\s*\|*\s*)$/:/(ai|au|ā|ī|ū|a|i|u|e|o|ṛ)([॒॑᳚]?)ḥ(\s*\|*\s*)$/,(m,v,a,s)=>v+a+'ḥ'+ECHO[v]+s).replace(/ch|c/g,m=>m==='ch'?'chh':'ch').replace(/ā/g,'aa').replace(/ī/g,'ee').replace(/ū/g,'oo').replace(/ṛ/g,'ru').replace(/ṣ/g,'Sh').replace(/ś/g,'sh').replace(/ṃ/g,'m').replace(/ḥ/g,'h').replace(/ṭ/g,'T');
@@ -30,6 +30,8 @@ const sk=(v,i,data,d)=>{
   if(d.svara&&prefs.sv==='off')v=bare(v);
   const kn=d.tamil?t=>knBase(t.replace(/ऴ/g,'य').replace(/ऱ/g,'र').replace(/ऩ/g,'न')):d.nasal?t=>knBase(t.replace(/([िीेैोौई])ं(?=[\s,]|$)/g,'$1ँ')):knBase;
   const lines=(p,f,k)=>d.prose||v.pr?p.map((l,i)=>`<p class="ln">${pada(f(l),k&&k[i],v.h2&&v.h2[i])}</p>`).join(''):Array.from({length:p.length>>1},(_,x)=>2*x).map(i=>`<p class="ln"><span class="pd">${pada(f(p[i]),k&&k[i],v.h2&&v.h2[i])},</span> <span class="pd">${pada(f(p[i+1]),k&&k[i+1],v.h2&&v.h2[i+1])}</span></p>`).join('');
+  /* the Kannada split writes the nasals as the Kannada original does; म् stays before a vowel, also at the start of the next line */
+  const split=a=>d.tamil?a.map(kn):a.map((x,i)=>/^[\u0905-\u0914]/.test(a[i+1]||'')&&/म्$/.test(x)?kn(sandhi(x.slice(0,-2))+'म्'):kn(sandhi(x)));
   const plain=a=>a.map(l=>`<p>${nb(esc(l))}</p>`).join(''),same=x=>x;
   const k=v.vn===undefined?i+1:v.vn,label=k===''?(d.numbered?`Part ${data.n}`:''):`${d.verse} ${d.numbered&&!d.bare&&data.n?data.n+'.':''}${k}`;
   return {tm:!!v.kt&&v.kt.every(Boolean),k:k===''?'':String(k),html:`<div class="num">${k===''?'':num(k,0x966)}<span>${label}${v.m?' · '+esc(v.m):''}</span>${more}</div><div>
@@ -38,7 +40,7 @@ ${v.h?`<p class="spk" lang="sa">${esc(v.h)} · <span lang="sa-Knda">${kn(v.h)}</
 <div class="blk korig" lang="sa-Knda"><p class="lbl">${v.ko?'Kannada (original, as printed)':'Kannada (original)'}</p>${plain(v.ko||v.o.map(x=>korig(x,d)))}</div>
 ${engs(v)}
 <div class="blk dev" lang="sa"><p class="lbl">Devanagari (chanting split)</p>${lines(v.d,same,v.k)}</div>
-<div class="blk kan" lang="sa-Knda"><p class="lbl">Kannada (chanting split)</p>${v.kt?sound(lines(v.d.map((x,i)=>v.kt[i]||kn(x)),same,v.k)):lines(v.d,d.anu?x=>korig(x,d):kn,v.k)}</div>
+<div class="blk kan" lang="sa-Knda"><p class="lbl">Kannada (chanting split)</p>${v.kt?sound(lines(v.d.map((x,i)=>v.kt[i]||kn(x)),same,v.k)):lines(split(v.d),same,v.k)}</div>
 <div class="blk iast" lang="sa-Latn"><p class="lbl">English (IAST, exact)</p>${latin(lines(v.e,same,v.k))}</div>
 <div class="blk simp" lang="sa-Latn"><p class="lbl">English (simple)</p>${v.et?sound(lines(v.e.map((x,i)=>v.et[i]||simple(x,d)),same,v.k)):latin(lines(v.e,x=>simple(x,d),v.k))}</div>
 ${d.prose&&!d.svara?'':`<div class="blk vib" lang="sa"><p class="lbl">${d.words?'Word split':'Sandhi vibhajanam'}</p>${plain(v.s)}</div>

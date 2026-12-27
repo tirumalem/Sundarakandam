@@ -70,8 +70,6 @@ def index_lists():
 
 # The stotras by category are the prapatti.com lists in stotras/. The headings its 37 categories stand under here,
 # each with the first category of its run, and this site's own texts that prapatti.com does not list:
-# texts whose Kannada chanting split writes ಂ as the Kannada original does
-ANUSVARA = {'hayagriva-stotram'}
 HEADS = [('Deities', 'hayagriva'), ('Alvars', 'poigai-azhvar'), ('Acharyas, ashrams and poets', 'ramanuja'), ('Kinds of stotra', 'suprabhatam')]
 EXTRA = {'rama': 'sankshepa-ramayanam sundarakandam rama-pattabhishekam', 'hanuman': 'hanuman-prarthana sankat-mochan awadhi-sundarakandam-path maaruti-raaya dehi-mangalam'}
 # Texts of data/prapatti that no list of prapatti.com has, and the page they are first listed on
@@ -183,6 +181,17 @@ def together(v):
     return out
 
 
+def tidy(v):
+    """The split rules for a Sanskrit verse (carried.py): ऽ and a carried consonant stay with their word, and there is no
+    break inside one word."""
+    carried.avagraha(v)    # भूयो / ऽप्यध्या is chanted भूयोऽप्यध्या
+    carried.fix(v, iast)
+    try: joined = together(v)
+    except AssertionError: joined = None
+    carried.inside(v, iast, joined, TIDY)
+
+
+TIDY = []
 # ---- the owner's sound rules (TIRUPPAAVAI-RULES.md) for the Tamil stotras, drawn by tools/naalayiram/convert.py ----
 TA_LETTER = {**{c: r for r, c in convert.DV['con'].items()}, 'ऴ': 'ḻ', 'ऩ': 'n'}
 TA_SIGN = {s: r for r, s in convert.DV['sign'].items() if s}
@@ -318,6 +327,7 @@ def sk_page(file, id, strict=True, tamil=None):
     for s in data:
         for v in s['verses']:
             if not tamil: carried.fix(v, iast)   # यस्मि / न्नाश्रमे is chanted यस्मिन् / नाश्रमे
+            if not tamil: tidy(v)
             try:
                 v['h2'] = together(v)
             except AssertionError:
@@ -350,8 +360,6 @@ def sk_page(file, id, strict=True, tamil=None):
     more = dict(aen=any('aen' in v for s in data for v in s['verses']), pen=any('pen' in v for s in data for v in s['verses']),
                 bare=f'<span>${{k===\'\'?`Part ${{n}}`:`{verse} ${{k}}`}}' in h)
     unit = 'Sarga' if sarga else 'Part'
-    if id in ANUSVARA:
-        more['anu'] = True
     if id == NARAYANIYAM:   # the whole work: its parts are its hundred dashakas, each under its own name
         unit, more = 'Dashaka', dict(epic=True, bare=True)   # its verse numbers already say the dashaka
         parts = [(f'Dashaka {x[1]["n"]}', *x[1:]) for x in parts]
@@ -1116,6 +1124,7 @@ def vedic_texts(works):
             continue
         head, verses = vedic.read(src)
         for v in verses:
+            tidy(v)
             v['h2'] = together(v)
         name = vedic.dv(head['name'])
         kn = ''.join(chr(ord(c) + 0x380) if 'ँ' <= c <= '्' or '०' <= c <= '९' else c for c in name)
@@ -1174,11 +1183,12 @@ def epic_verse(n, src, got):
     v = dict(o=o, d=d, e=e, s=s, me=got['me'], mk=got['mk'], vn=n)
     joinmerger.fix_verse(v, JOINED)   # half a consonant left by a merger stays with the chunk before it
     carried.fix(v, iast)
+    tidy(v)
     d = v['d']
     if src['h']:
         v['h'] = epic_deva(epic.clean(re.sub(r'\s*\|+$', '', src['h'])))
     if 'prose' in src:
-        v.update(pr=1, k=gaps)
+        v.update(pr=1, k=['1' * x.count(' ') for x in d])
     else:
         v['k'] = [''.join('1' if c == ' ' else '0' for c in build.mask(full, mid)) for full, mid in zip(d, middle(v))]
     try:
