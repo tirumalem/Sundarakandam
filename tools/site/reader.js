@@ -137,7 +137,14 @@ const vary=html=>{const t=document.createElement('template'),sib={};t.innerHTML=
         let y=n;while(y.parentElement!==root&&y.parentElement&&!y.nextSibling&&y.parentElement.matches('.zh,.r,.j,.pd'))y=y.parentElement;
         y.after(v)})})});
   return t.innerHTML};
-const draw=list=>list.map(x=>x.tm?{...x,html:vary(x.html)}:x).map((x,i)=>x.html===undefined?x.head.replace(/^<h(\d)/,`<h$1 id="i${i}"`):`<section class="verse" id="i${i}">${x.html.replace(more,`<button class="mark" data-mk="${esc(x.k||'~'+i)}" aria-pressed="false" aria-label="Bookmark this verse">☆</button>`+more)}</section>`).join('');
+/* easy reading: ra 'easy' writes ರ್ where it is said (ಹರ್‌ಮ್ಯ for ಹರ್ಮ್ಯ, हर्‌म्य for हर्म्य); 'all' does so for the first consonant of
+   every ottu that follows a vowel (ಸಿದ್‌ಧ, सिद्‌ध), as it is said with that vowel. ಕ್ಷ and ಜ್ಞ stay letters of their own. */
+const OTTU=[['ಅ-ಔಕ-ಹೞಽಾ-ೌ','ಕ-ಹೞ','್','ರ','ಕ್ಷ|ಜ್ಞ'],['अ-औक-हऴळऽा-ौ','क-हऴळ','्','र','क्ष|ज्ञ']].map(([v,c,x,r,k])=>[new RegExp(`([${v}॒॑᳚])(?!${k})([${c}]${x})(?=[${c}])`,'g'),new RegExp(`${r}${x}(?=[${c}])`,'g'),r+x+'\u200c']);
+const ottu=(t,how)=>how!=='easy'&&how!=='all'?t:OTTU.reduce((s,[any,r,to])=>(how==='all'?s.replace(any,'$1$2\u200c'):s).replace(r,to),t);
+/* the same across a gap that the Middle way hides: ದಂತರ್ + ನಿಶಾಯಾಃ */
+const GAPZ=['[ರर]','[ಕ-ಹೞक-हऴळ]'].map(c=>new RegExp(`(${c}[್्])(<span class="g">(?: |<span class="hy">-</span><span class="ns"> </span>)</span>)(?=[ಕ-ಹೞक-हऴळ])`,'g'));
+const easyR=h=>prefs.ra==='std'?h:h.replace(/<div class="blk (?:kan|kvib|dev|vib)"[\s\S]*?<\/div>/g,b=>ottu(b,prefs.ra).replace(prefs.ra==='all'?GAPZ[1]:GAPZ[0],'$1$2\u200c'));
+const draw=list=>easyR(list.map(x=>x.tm?{...x,html:vary(x.html)}:x).map((x,i)=>x.html===undefined?x.head.replace(/^<h(\d)/,`<h$1 id="i${i}"`):`<section class="verse" id="i${i}">${x.html.replace(more,`<button class="mark" data-mk="${esc(x.k||'~'+i)}" aria-pressed="false" aria-label="Bookmark this verse">☆</button>`+more)}</section>`).join(''));
 
 /* Top and bottom: each split line in the top language with the same line in the bottom one right below it.
    Where a line has two padas, each pada gets its own pair. Built from the two blocks, so the text is the same. */
@@ -305,12 +312,13 @@ function shell(d){
   const F=fam(),split=d.f!=='tx',tamil=d.f==='tv'||d.f==='nl'||d.col;
   const set=(k,o)=>`<div class="seg">${o.map(([v,l])=>`<button class="pill" data-set="${k}:${v}">${l}</button>`).join('')}</div>`;
   const SPLIT=set('split',[['full','Full split'],['mid','Middle way']]);
+  const RA=!all().includes('kan')?'':`<h3>Ottu letters in the split</h3>${set('ra',[['std','Usual ಹರ್ಮ್ಯ ಸಿದ್ಧ'],['easy','ರ್ apart ಹರ್\u200cಮ್ಯ'],['all','All apart ಸಿದ್\u200cಧ']])}<p>Easy reading, in Kannada and Devanagari: the first consonant is written where it is said, with the vowel before it (हर्\u200cम्य, सिद्\u200cध). The original lines keep their spelling.</p>`;
   const WAYS=`<h3>Sounds said in two ways</h3>${set('v1',[['both','ಶಿ(ಸಿ)'],['a','ಶಿ · shi'],['b','ಸಿ · si']])}${set('v2',[['both','ಟ್ರಿ(ತ್ತಿ)'],['a','ಟ್ರಿ · tri'],['b','ತ್ತಿ · tthi']])}${set('v3',[['both','ನ್ರಿ(ನ್ಡ್ರಿ)'],['a','ನ್ರಿ · nri'],['b','ನ್ಡ್ರಿ · ndri']])}<p>For the split lines. The first button shows both, the second sound in small letters: say one of the two, never both. The other buttons write only that sound. Follow your teacher.</p>`;
   const chosen=splits().length,checks=F.groups.map(([g,l])=>[g,l.filter(([k])=>!(k in SPLITS))]).filter(g=>g[1].length).map(([g,l])=>`<h3>${g}</h3>${l.map(([k,t])=>`<label class="ck"><input type="checkbox" data-k="${k}">${t}</label>`).join('')}`).join('');
   $('quick').innerHTML=chosen?picks()+'<button class="pill" id="showBtn" aria-haspopup="dialog">Show ▾</button>':F.quick.map(([k,l])=>`<button class="pill" data-k="${k}">${l}</button>`).join('');
   $('quick').classList.toggle('picks',!!chosen);
   /* the hyphens come first: one button, on or off, for every text that has split lines */
-  $('pickd').innerHTML=`<div class="dh1"><b>Show</b><button class="pill" data-close>Done</button></div><div class="dp">${d.hy?`<h3>In the split lines</h3><div class="seg"><button class="pill" data-hy>- Hyphens</button></div><p>Hyphen: parts of one word, said together with no pause. Turn it off to see a space there instead.</p>${chosen?'<p class="nosp"><b>No split lines are showing now.</b> Choose a language under Top to see them.</p>':''}`:''}${chosen&&tamil?WAYS:''}${checks}</div>`;
+  $('pickd').innerHTML=`<div class="dh1"><b>Show</b><button class="pill" data-close>Done</button></div><div class="dp">${d.hy?`<h3>In the split lines</h3><div class="seg"><button class="pill" data-hy>- Hyphens</button></div><p>Hyphen: parts of one word, said together with no pause. Turn it off to see a space there instead.</p>${chosen?'<p class="nosp"><b>No split lines are showing now.</b> Choose a language under Top to see them.</p>':''}`:''}${chosen?RA:''}${chosen&&tamil?WAYS:''}${checks}</div>`;
   
   const w=Object.values(WORKS).find(w=>w.docs.some(x=>x[0]===cur.id));
   const b=F.base?F.base.map(k=>F.groups.flatMap(g=>g[1]).find(x=>x[0]===k)):[];
@@ -323,6 +331,7 @@ ${b.length?`<h3>Show only one text</h3><div class="seg">${b.map(x=>`<button clas
 ${split?`<h3>Chanting split</h3>${SPLIT}<p>Full split: every word and compound part apart. Middle way: words joined by sandhi stay together.</p>`:''}
 ${chosen&&tamil?WAYS:''}
 ${d.hy?`<h3>Say-together hyphens</h3>${set('hy',[['on','Hyphens'],['off','Spaces']])}<p>A hyphen joins parts of one printed word: say them together, with no pause. A space starts a new word.</p>`:''}
+${RA}
 ${d.svara?`<h3>Svara marks</h3>${set('sv',[['on','Show'],['off','Hide']])}`:''}
 ${d.f==='tv'?`<h3>Break marks</h3>${set('brk',[['ac','acharya.org'],['pp','prapatti.com']])}`:''}
 ${tamil?`<h3>Sound colours</h3>${set('col',[['on','Colours'],['off','Plain']])}`:''}
@@ -397,6 +406,7 @@ document.addEventListener('click',e=>{
   else if('hy' in s)still(()=>{prefs.hy=prefs.hy==='off'?'on':'off';apply();keep()});
   else if(s.k)toggle(s.k,b.getAttribute('aria-pressed')!=='true');
   else if(/^v[123]:/.test(s.set||'')){prefs[s.set.slice(0,2)]=s.set.slice(3);redraw();keep()}
+  else if(/^ra:/.test(s.set||'')){prefs.ra=s.set.slice(3);redraw();keep()}
   else if(s.set==='sv:on'||s.set==='sv:off'){prefs.sv=s.set.slice(3);redraw();keep()}
   else if(s.set)still(()=>{const [k,v]=s.set.split(':');prefs[k]=v;apply();keep()});
   else if(s.fs)still(()=>{prefs.fs=+s.fs?Math.min(1.8,Math.max(.7,Math.round((prefs.fs+ +s.fs)*10)/10)):1;apply();keep()});

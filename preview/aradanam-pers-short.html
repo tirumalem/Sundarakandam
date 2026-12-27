@@ -413,7 +413,7 @@ const zoom=z=>{size=Math.min(1.6,Math.max(.8,z));put('sk41.size',size);document.
 /* The two personal Aradhanam pages: chanting split, meanings, a second script, bookmarks, display, printing and an offline copy.
    Put into the page by build_site.py; it uses the script changer (SV, deva, roman), get, put, zoom and script of the page. */
 const PAGE=location.pathname.split('/').pop().replace(/(\.html)?$/,'.html'),NAME=$('ttl').textContent;
-const own=Object.assign({split:false,hy:true,two:'',me:false,mk:false,easy:true,inst:true,pr:'normal',paper:'A4'},get('ct-ara',{}));
+const own=Object.assign({split:false,hy:true,ra:'std',two:'',me:false,mk:false,easy:true,inst:true,pr:'normal',paper:'A4'},get('ct-ara',{}));
 const LANG={kn:['ಕನ್ನಡ','sa-Knda'],sa:['देवनागरी','sa'],en:['English','sa-Latn']},TO={sa:deva,en:roman};
 const VERSES=[...document.querySelectorAll('.v')].map(el=>{const p=el.querySelector('.st'),raw=[...p.children].map(x=>x.dataset.t||x.textContent);
   return{el,p,raw,split:p.dataset.s?p.dataset.s.split('\n'):raw,word:p.dataset.p?p.dataset.p.split('\n'):raw}});
@@ -421,9 +421,13 @@ const VERSES=[...document.querySelectorAll('.v')].map(el=>{const p=el.querySelec
 const PADA=!!document.querySelector('[data-p]'),word=()=>own.split==='word'&&PADA;
 const SECS=[...document.querySelectorAll('main section[id]')];
 /* one line in one script; ‑ is a gap that only the split has */
+/* easy reading: ra 'easy' writes ರ್ where it is said (ಹರ್‌ಮ್ಯ for ಹರ್ಮ್ಯ, हर्‌म्य for हर्म्य); 'all' does so for the first consonant of
+   every ottu that follows a vowel (ಸಿದ್‌ಧ, सिद्‌ध), as it is said with that vowel. ಕ್ಷ and ಜ್ಞ stay letters of their own. */
+const OTTU=[['ಅ-ಔಕ-ಹೞಽಾ-ೌ','ಕ-ಹೞ','್','ರ','ಕ್ಷ|ಜ್ಞ'],['अ-औक-हऴळऽा-ौ','क-हऴळ','्','र','क्ष|ज्ञ']].map(([v,c,x,r,k])=>[new RegExp(`([${v}॒॑᳚])(?!${k})([${c}]${x})(?=[${c}])`,'g'),new RegExp(`${r}${x}(?=[${c}])`,'g'),r+x+'\u200c']);
+const ottu=(t,how)=>how!=='easy'&&how!=='all'?t:OTTU.reduce((s,[any,r,to])=>(how==='all'?s.replace(any,'$1$2\u200c'):s).replace(r,to),t);
 /* ಅಲಂ‑ಕಾರ is still alan-kaara: before a gap of the split the nasal goes with the next letter, as in the unsplit word */
 const nasal=t=>t.replace(/ಂ(?=‑(?:([ಕ-ಘ])|([ಚ-ಝ])|([ಟ-ಢ])|([ತ-ಧ])|[ಪ-ಭ]))/g,(m,k,c,T,n)=>(k?'ಙ':c?'ಞ':T?'ಣ':n?'ನ':'ಮ')+'್');
-const line=(t,s)=>SV((x=>own.split&&!own.hy&&!word()?x.replace(/‑/g,' '):x)(s==='kn'?t:nasal(t)),TO[s]||(x=>x),svara,pause).replace(/‑/g,'<span class="hy">-</span>');
+const line=(t,s)=>SV((x=>own.split&&!own.hy&&!word()?x.replace(/‑/g,' '):x)((o=>own.split&&s!=='en'?ottu(o,own.ra):o)(s==='kn'?t:nasal(t))),TO[s]||(x=>x),svara,pause).replace(/‑/g,'<span class="hy">-</span>');
 const render=()=>{const two=own.two!==scr&&own.two;
   for(const v of VERSES)v.p.innerHTML=(word()?v.word:own.split?v.split:v.raw).map(t=>{const c=SVARA.test(t)?' class="svl"':'';return`<span${c} lang="${LANG[scr][1]}">${line(t,scr)}</span>${two?`<span class="l2${c&&' svl'}" lang="${LANG[two][1]}">${line(t,two)}</span>`:''}`}).join('');
   $('svb').hidden=!VERSES.some(v=>v.raw.some(t=>SVARA.test(t)));$('psb').hidden=!VERSES.some(v=>v.raw.some(t=>t.includes('¦')));
@@ -452,6 +456,7 @@ const yes=(k,a='Show',b='Hide')=>seg(k,[['true',a],['false',b]]);
 $('quick').innerHTML=(EASY?'<button class="pill" data-own="easy">Easy guide</button>':'')+'<button class="pill" data-own="split:true">Chanting split</button>'+(PADA?'<button class="pill" data-own="split:word">Word split</button>':'')+'<button class="pill" data-own="me">Meaning</button><button class="pill typed" data-own="mk" lang="kn">ಅರ್ಥ</button><button class="pill" data-open="show">Show ▾</button>';
 $('show').innerHTML=head('Show')+`<h3>Verses</h3>${seg('split',[['false','As printed'],['true','Chanting split'],...(PADA?[['word','Word split']]:[])])}${PADA?'<p>Chanting split: the letters of the verse, with breaks to make it easy to say. Word split: the sandhi undone, so that each word is seen; for learning the meaning, not for chanting. The Vedic mantras and the Tamil verses stay as printed.</p>':''}
 <h3>In the chanting split</h3>${yes('hy','- Hyphens','Spaces')}<p>Hyphen: parts of one word, said together with no pause.</p>
+<h3>Ottu letters in the split</h3>${seg('ra',[['std','Usual ಹರ್ಮ್ಯ ಸಿದ್ಧ'],['easy','ರ್ apart ಹರ್\u200cಮ್ಯ'],['all','All apart ಸಿದ್\u200cಧ']])}<p>Easy reading, in Kannada and Devanagari: the first consonant is written where it is said, with the vowel before it.</p>
 <h3>Second script under each line</h3><div class="seg typed"><button class="pill" data-two="">None</button>${Object.entries(LANG).map(([k,[l,g]])=>`<button class="pill" data-two="${k}" lang="${g}">${l}</button>`).join('')}</div>
 <h3>Meaning in English</h3>${yes('me')}<h3>Meaning in Kannada</h3>${yes('mk')}<h3>What to do (instructions)</h3>${yes('inst')}${EASY?`<h3>Easy guide</h3>${yes('easy')}`:''}`;
 $('disp').innerHTML=head('Display')+`<h3>Text size</h3><div class="seg"><button class="pill" data-z="-.1" aria-label="Smaller text">A−</button><button class="pill" data-z="0" id="pc" aria-label="Default text size"></button><button class="pill" data-z=".1" aria-label="Larger text">A+</button></div>

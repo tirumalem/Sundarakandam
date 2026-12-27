@@ -32,7 +32,8 @@ def middle(v):
             if parts:
                 left, right = parts[-1].split(' ')[-1], c
                 clean = any((left[-3:] + sep + right[:2]) in s for sep in '- ')
-                if n in spaces or clean:
+                # द्युतिभिर् अवदात stays apart: र् and अ cannot be written together
+                if n in spaces or clean or (left.endswith('्') and right[:1] in 'अआइईउऊऋॠएऐओऔ'):
                     parts.append(c)
                 else:
                     parts[-1] += c
