@@ -82,8 +82,8 @@ in both PDFs.
 
 ## 5. Two readings
 
-Where the PDFs differ, keep both: the second in parentheses with ಅಥವಾ ("or"), in the colour of the line. Say where each came from.
-Example, pāsuram 14, line 4: **ಪೋದಂದಾರ್ (ಅಥವಾ ಪೋಗಿನ್ರಾರ್)** (Kannada PDF, then English PDF).
+Where the PDFs differ, keep both: the second in parentheses, in the colour of the line. Say where each came from.
+Example, pāsuram 14, line 4: **ಪೋದಂದಾರ್ (ಪೋಗಿನ್ರಾರ್)** (Kannada PDF, then English PDF).
 
 ## 6. The page
 

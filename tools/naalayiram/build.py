@@ -58,7 +58,6 @@ def meanings(work):
 
 DEV_DIGITS = str.maketrans('0123456789', '०१२३४५६७८९')
 KN_DIGITS = str.maketrans('0123456789', '೦೧೨೩೪೫೬೭೮೯')
-OR = {'dev': 'अथवा', 'kan': 'ಅಥವಾ', 'tam': 'அல்லது', 'iast': 'or', 'simp': 'or'}
 
 # For each version: the script blocks, and how one piece of its own text (and of the other site's
 # text, for two readings) is drawn in each block, in the Full split ('full') and Middle way ('mid').
@@ -157,7 +156,7 @@ def line_mode(ver, key, p, k, mode):
                 continue
             h = piece(ver, key, tx.strip(), tt.strip(), mode, to.strip())
             if n == 1:
-                h = f'<span class="alt">{h} <span class="or">({OR[key]}</span> {alt_piece(ver, key, v[V["other"]])})</span>'
+                h = f'<span class="alt">{h} ({alt_piece(ver, key, v[V["other"]])})</span>'
             out.append(h)
         return ' '.join(out)
     return piece(ver, key, text, ta, mode, other)

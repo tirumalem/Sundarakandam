@@ -18,7 +18,6 @@ def plain(h):
     """Colour spans as Markdown: **bold** for ழ / ற, _italic_ for joined letters."""
     h = re.sub(r'<span class="(zh|r)">(.*?)</span>', r'**\2**', h)
     h = re.sub(r'<span class="j">(.*?)</span>', r'_\1_', h)
-    h = re.sub(r'<span class="or">(.*?)</span>', r'*\1*', h)
     return re.sub(r'<[^>]+>', '', h)
 
 
@@ -74,7 +73,7 @@ def main(work, nums):
             if p['half_after'] == k + 1:
                 print('| | *half-verse gap* | | | | |')
         print()
-        print('Full split and Middle way, as the page shows them (two readings in the orange "or" form):\n')
+        print('Full split and Middle way, as the page shows them (a second reading in parentheses):\n')
         print('| # | Tamil, Full split | Kannada, Full split | Kannada, Middle way | English, Full split |')
         print('|---|---|---|---|---|')
         for k in range(len(p['pp'])):
