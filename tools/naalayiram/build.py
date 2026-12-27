@@ -395,7 +395,7 @@ def taniyan_html(ver, d, t, i):
     blocks = []
     for key, lbl in V['blocks']:
         if t['kind'] == 'sa' and twin:
-            f = {'dev': sanskrit_devanagari, 'kan': sanskrit_kannada, 'iast': html.escape,
+            f = {'dev': sanskrit_devanagari, 'kan': sanskrit_kannada, 'iast': lambda x: html.escape(x.replace('ḻ', 'ḷ')),
                  'simp': sanskrit_english, 'tam': None}[key]
             rows = [html.escape(x) for x in twin['ta']] if key == 'tam' else [f(x) for x in twin['pp']]
         elif t['kind'] == 'sa':

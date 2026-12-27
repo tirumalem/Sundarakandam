@@ -356,7 +356,9 @@ def tamil_from_sound(text):
 # ---------------------------------------------------------------- Sanskrit taniyans
 
 def sanskrit_devanagari(text):
-    """IAST (prapatti.com) -> Devanagari. ē/ō are plain e/o in Sanskrit; ’ is the avagraha."""
+    """IAST (prapatti.com) -> Devanagari. ē/ō are plain e/o in Sanskrit; ’ is the avagraha. ḻ is ळ (nīḻā), never the
+    Tamil ழ, which has no letter at its place in Kannada; ḷ is the vowel of kḷpta, written क्लृप्त as in the stotras."""
+    text = text.replace('ḷ', 'lṛ').replace('ḻ', 'ḷ')
     text = text.replace('ē', 'e').replace('ō', 'o').replace('’', 'ऽ')
     out = []
     for w in text.split():
@@ -391,7 +393,7 @@ def sanskrit_english(text):
     t = text.replace('ē', 'e').replace('ō', 'o').replace('’', "'")
     t = re.sub(r'ch|c', lambda m: 'chh' if m.group() == 'ch' else 'ch', t)
     for a, b in [('ā', 'aa'), ('ī', 'ee'), ('ū', 'oo'), ('ṛ', 'ru'), ('ṣ', 'Sh'), ('ś', 'sh'), ('ṃ', 'm'),
-                 ('ḥ', 'h'), ('ṭ', 'T'), ('ḍ', 'D'), ('ṇ', 'N'), ('ñ', 'n'), ('ṅ', 'n'), ('ḷ', 'lu')]:
+                 ('ḥ', 'h'), ('ṭ', 'T'), ('ḍ', 'D'), ('ṇ', 'N'), ('ñ', 'n'), ('ṅ', 'n'), ('ḷ', 'lu'), ('ḻ', 'L')]:
         t = t.replace(a, b)
     return html.escape(t, quote=False)
 
