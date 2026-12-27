@@ -8,6 +8,7 @@ preview/texts/, shown by one reader (read.html), so the fonts, styles and script
 
   index.html      the library: search, collections, continue reading
   read.html       the reader, for every text
+  talks.html      upanyasams on the 4,000 in the order of the texts, from data/meanings/talks.txt
   adhyayana.html  the 4,000 in the 21 days of the Adhyayana Utsavam, from data/festivals/adhyayana.txt
   parayana.html   the 41-day parayana, day by day (only if tools/site/parayana.html is there)
   catalog.js      the list of texts
@@ -394,6 +395,49 @@ def with_words(x, words):
     return x.replace('<div class="blk mng men">', b + '<div class="blk mng men">').replace('blk mng men"', 'blk mng men vx"').replace('blk mng mkn"', 'blk mng mkn vx"')
 
 
+def inner(id):
+    """data/meanings/inner/ID.txt: {number: the inner meanings as the reader shows them}: ia written by AI, ip from talks. Every extract
+    of a talk names the speaker and opens the talk at that minute."""
+    f = f'data/meanings/inner/{id}.txt'
+    if not os.path.exists(os.path.join(ROOT, f)):
+        return {}
+    e, V, v = lambda t: html.escape(t, quote=False), {}, None
+    for n, l in enumerate(read(f).splitlines(), 1):
+        k, _, t = l.partition(' ')
+        if not l or l[0] == '#': continue
+        if k == 'verse': v = V.setdefault(t, dict(ai={}, ats=[]))
+        elif k == 'ai': v['ai'][t[:2]] = t[3:]
+        elif k == 'talk':
+            video, who, lang = [x.strip() for x in t.split('|')]
+            assert re.fullmatch(r'[\w-]{11}', video), (f, n)
+        elif k == 'at': v['ats'].append(dict(at=t, video=video, who=who, lang=lang))
+        elif k in ('en', 'kn'): v['ats'][-1][k] = t
+        else: raise ValueError((f, n, l))
+    both = lambda x: f'<span class="mle">{e(x["en"])}</span><span class="mlk" lang="kn">{e(x["kn"])}</span>'
+    out = {}
+    for no, v in V.items():
+        x = ''
+        if v['ai']:
+            x += f'<div class="blk ia"><p class="lbl">Inner meaning, written by AI</p><div class="in1">{both(v["ai"])}<p class="from">Written by AI. Not checked by a scholar.</p></div></div>'
+        if v['ats']:
+            rows = ''
+            for a in v['ats']:
+                m, sec = map(int, a['at'].split(':'))
+                rows += (f'<div class="in1">{both(a)}<p class="from"><a href="https://www.youtube.com/watch?v={a["video"]}&amp;t={m * 60 + sec}s" '
+                         f'target="_blank" rel="noopener">▶ {e(a["who"])}, at {a["at"]} ({a["lang"]})</a></p></div>')
+            x += f'<div class="blk ip"><p class="lbl">Inner meaning, from pravachanam</p>{rows}<p class="from">Short summaries in our own words, not the words of the speaker. Listen to the talk for the full meaning.</p></div>'
+        out[no] = x
+    return out
+
+
+def with_inner(x, blocks):
+    n = re.match(r'<section class="verse" id="p\d+"><div class="num">([^<]*)', x)
+    b = n and blocks.get(n.group(1).strip())
+    if not b: return x
+    assert x.endswith('</div></div></section>'), n.group(1)
+    return x[:-len('</div></section>')] + b + '</div></section>'
+
+
 def tv_page(file, id):
     h = read(file)
     d, _ = DEC.raw_decode(h[h.index('const DATA=') + 11:])
@@ -404,6 +448,8 @@ def tv_page(file, id):
     ps = json.loads(json.dumps(d['pasurams'], ensure_ascii=False).replace(json.dumps('<span class="sp">-</span>')[1:-1], json.dumps(f'<span class="g">{HY}</span>')[1:-1]))
     english_original.word_pages(ps)
     title = untag(re.search(r'<h1>(.*?)<small', h, re.S).group(1))
+    for p in ps:
+        if inner(id).get(str(p['n'])): p['inner'] = inner(id)[str(p['n'])]
     WORDS[id] = {str(p['n']): word_blocks(p) for p in ps if p['lines'][0].get('w')}
     if len(ps) > 150:
         parts = []
@@ -575,7 +621,7 @@ def say_together(x):
     return y
 
 
-def nl_page(files, id, words={}):
+def nl_page(files, id, words={}, blocks={}):
     parts, info, title, sub = [], None, '', ''
     for i, f in enumerate(files, 1):
         h = read(f)
@@ -586,7 +632,7 @@ def nl_page(files, id, words={}):
             info = dict(note=note, foot=foot)
             a = re.search(r'<h1>(.*?)<small>(.*?)</small>', h, re.S)
             title, sub = untag(a.group(1)), untag(a.group(2))
-        items = [with_words(say_together(x), words) for x in english_original.naalayiram(original_kannada(SEC.findall(m), id), id)]
+        items = [with_inner(with_words(say_together(x), words), blocks) for x in english_original.naalayiram(original_kannada(SEC.findall(m), id), id)]
         # nothing of the text may be left behind
         assert sum(x.startswith('<section') for x in items) == m.count('<section'), f
         n = sum('id="p' in x[:60] for x in items if x.startswith('<section'))
@@ -1151,6 +1197,54 @@ def recitation():
     return next(l[2:] for l in lines if l.startswith('# https:')), ids
 
 
+def talks(works, prab):
+    """data/meanings/talks.txt by thousand, work and thirumozhi for talks.html. A talk stands at the thirumozhi or the pasurams it is on.
+    The series of a text as a whole come from its links."""
+    said = []
+    for n, l in enumerate(read('data/meanings/talks.txt').splitlines(), 1):
+        if l and l[0] != '#':
+            nos, video, who, lang, what = ([x.strip() for x in l.split('|')] + [''])[:5]
+            a, b = map(int, nos.split('-'))
+            assert 1 <= a <= b <= 4000 and re.fullmatch(r'[\w-]{11}', video), (n, l)
+            said.append((a, b, [video, 'Speaker not named' if who == '?' else who, lang, what]))
+    out, used = {}, 0
+    for id, p in prab.items():
+        w, (a, b) = works[id], p['nos']
+        doc = next(d[0] for d in w['docs'] if d[0].endswith('.prapatti'))[:-9]
+        mine = [x for x in said if a <= x[0] <= b]
+        used += len(mine)
+        assert all(x[1] <= b for x in mine), id
+        if p['dec']:
+            ends = [d[5] for d in p['dec'][1:]] + [b + 1]
+            rows = [[d[0], d[3], f'{d[4]}/{d[0]}.1', [t for x, _, t in mine if d[5] <= x < e]] for d, e in zip(p['dec'], ends)]
+            assert all(x[1] < e for d, e in zip(p['dec'], ends) for x in mine if d[5] <= x[0] < e), id
+        else:
+            spans = {}
+            for x, y, t in mine:
+                spans.setdefault((x, y), []).append(t)
+            left = sorted({*range(a, b + 1)} - {n for x, y in spans for n in range(x, y + 1)})
+            while left:      # the pasurams without a talk have a row too
+                n = next((i for i, x in enumerate(left) if x != left[0] + i), len(left))
+                spans[left[0], left[n - 1]] = []
+                left = left[n:]
+            rows = [['All pasurams' if (x, y) == (a, b) and b > a else f'{x - a + 1}' + (f' to {y - a + 1}' if y > x else ''), '',
+                     f'1/{x - a + 1}', t] for (x, y), t in sorted(spans.items(), key=lambda s: (s[0][0], -s[0][1]))]
+        links = DOCS[w['docs'][0][0]].get('links', [])
+        more = [[x[1], x[2], x[3], x[4]] for x in links if x[0] in ('Video', 'Videos')]
+        out.setdefault(w['sec'], []).append(dict(id=id, doc=doc, kn=w['kn'], ta=w['h'], en=w['en'], by=p['by'], nos=p['nos'],
+                                                 dec=bool(p['dec']), rows=rows, more=more))
+    assert used == len(said), 'a talk belongs to no text'
+    return list(out.values())
+
+
+def talks_page(works, prab):
+    """talks.html, with the looks of the parayana page."""
+    p, page = read('tools/site/parayana.html'), read('tools/site/talks.html')
+    style = p[p.index('<style>') + 7:p.index('</style>')]
+    assert page.count('/*STYLE*/') == page.count('/*DATA*/') == 1
+    write('talks.html', page.replace('/*STYLE*/', style).replace('/*DATA*/', f'const TALKS={js(talks(works, prab))};'))
+
+
 def text_links(works):
     """data/links: upanyasams and written meanings by Sri Vaishnava speakers and authors, as [kind, title, by, language, address]."""
     src = os.path.join(ROOT, 'data/links')
@@ -1368,7 +1462,7 @@ def main():
         for ver, label in (('acharya', 'acharya.org (Devanagari)'), ('prapatti', 'prapatti.com (Tamil)')):
             fs = ['naalayiram/' + f for f in files if f'-{ver}' in f]
             if fs:
-                nl_page(fs, f'{base}.{ver}', WORDS.get(same.get(base, base), {}))
+                nl_page(fs, f'{base}.{ver}', WORDS.get(same.get(base, base), {}), inner(same.get(base, base)))
                 docs.append([f'{base}.{ver}', label])
         id = same.get(base, base)
         kn, _, ta = name.partition(' · ')
@@ -1405,6 +1499,7 @@ def main():
         texts.update(open(f, 'rb').read())
     prab = prabandham_map(works, order)
     adhyayana_page(works, prab)
+    talks_page(works, prab)
     write('assets/festivals.js', f'const FEST={js(festivals(works, prab))};\nconst SHR={js(shraddham(works))};\nconst UPA={js(rite(works, "upakarma"))};\nconst SAM={js(rite(works, "samidadhanam"))};\nconst HOM={js(rite(works, "homam"))};\nconst DAR={js(rite(works, "darbha"))};\nconst ARA={js(rite(works, "aradhanam"))};\nconst PRT={js(rite(works, "pratishtha"))};\n')
     write('catalog.js', f'const PRAB={js(prab)};\nconst V="{texts.hexdigest()[:8]}";\nconst DOCS={js(DOCS)};\nconst WORKS={js(works)};\nconst COLLECTIONS={js(coll)};\nconst LISTS={js(lists)};\nconst HEADS={js(heads)};\nconst ASHTO={js(ashtottarams(lists["ashtottaram"]["items"]))};\nconst NITYA={js(nitya(works, prab))};\n')
     stamp()

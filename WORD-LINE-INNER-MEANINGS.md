@@ -1,0 +1,137 @@
+# Task: word, line and inner meanings for all texts
+
+The meanings are **not written yet**, apart from the samples for Thiruppaavai 1, 2, 3 and 5. This file is the task.
+
+## What is wanted
+
+For every verse of every text on the site, in English and Kannada:
+
+1. **Word by word** meaning
+2. **Line by line** meaning
+3. **Inner meaning**, with two separate choices under Display > Meaning:
+   - **Written by AI**: in our own words, and marked as such
+   - **From pravachanam**: short extracts of what a chosen speaker says, each with the speaker's name and a link that opens the talk at that minute
+
+Every section names its source or author, and every extract keeps its link.
+
+## Already in this branch
+
+- Display > Meaning has the two inner meanings. Both are off until ticked.
+- `data/meanings/inner/tiruppaavai.txt` has the samples: for each of the four pasurams an AI-written meaning, and four to six extracts from the English talk of Dushyanth Sridhar on it. In Thiruppaavai 1 to 3 every kind of meaning can be seen together.
+- `talks.html`, "Talks on the 4,000", is laid out like the Divya Prabandham section: thousand, text, thirumozhi. Talks play in YouTube's own player. The list is `data/meanings/talks.txt` (425 talks).
+- The series of the chosen speakers are added in `data/links/links.txt`.
+
+## Stages
+
+Do them in this order. Each stage can be its own commit, and can go live by itself.
+
+- [ ] 1. Thiruppaavai 1 to 30: word and line meanings for 4 to 30, inner meanings for all (1, 2, 3 and 5 are there as samples)
+- [ ] 2. The other texts of Dhanur Masam, about 450 verses
+- [ ] 3. Sundara Kandam, sarga by sarga, 2,865 verses
+- [ ] 4. The rest of the Divya Prabandham, about 3,900 pasurams
+- [ ] 5. Desika stotras and the other stotras
+- [ ] 6. Bhagavad Gita, Narayaneeyam, the rest of the Ramayana, Bhagavatam
+- [ ] 7. Everything else
+
+The pages for Sanskrit texts (`sk` in `tools/site/reader.js`) have no place for word, line or inner meanings yet. That is needed before stage 3. The Vedic texts need an acharya's guidance before any meaning is written.
+
+## Speakers chosen
+
+| Texts | Speakers |
+|---|---|
+| All, where they have talks | Dushyanth Sridhar (first choice), Velukkudi Krishnan Swami, Chinna Jeeyar Swami |
+| Thiruppaavai and the 4,000 | Speakers of the series Divyaprabandha Dhaaraa (Sri Yadugiri Yathiraja Mutt), Dr. M.A. Venkatakrishnan, Dr. Venkatesh, Karunakarachariar |
+| Desika stotras and gadyams | Navalpakkam Dr. Vasudevachariar, Dr. Venkatesh, Madhavakkannan, Dr. Sreeram Jagannathan |
+| Ramayana, Bhagavatam, Gita | Akkarakkani Srinidhi, Kandadai Ramanujacharya (Telugu), Dr. M.V. Ananthapadmanabhachariar, Dr. M.A. Venkatakrishnan |
+| In Kannada | Dr. K.S. Narayanacharya, Elayavilli Sriram, Yamuna Ramapriya, Krishna Tapasvini |
+
+Written sources to check against: the commentaries on koyil.org and the books of V. Sadagopan on sadagopan.org. Both are linked at the texts.
+
+## What was found out about the videos (December 27, 2026)
+
+- **Best source: Dushyanth Sridhar's English talks on Thiruppaavai**, 9 to 16 minutes, one for each pasuram. A new one came each day; 1 to 15 were there, and 15 had no captions yet. Look for 16 to 30.
+- Velukkudi Krishnan Swami, in Tamil, about an hour and a half for each pasuram: 27 of the 30 found (not 10, 20 and 30). The two checked (2 and 12) have no captions.
+- Of the talks checked, most have captions made by YouTube, none written by hand. In a Tamil talk they are in Tamil. For some Kannada talks YouTube took the wrong language (English or Indonesian), so those captions cannot be used and someone has to listen.
+- Automatic captions **leave out the Tamil and Sanskrit that is quoted and spell names wrongly** ("Rahana" for Ravana). Never take a name or a quotation from them without checking it against the text.
+- The videos of Chinna Jeeyar Swami found for single pasurams are 2 minutes long and seem to be recitation, not explanation. `RE7X86G0XM4` (day 14, in English, 56 minutes, not on the Swami's own channel) is a talk. More have to be found.
+- Another Kannada series on single pasurams is on the channel TATVANVESHANE. Its speaker is not named in the titles, so it is not used yet.
+
+### Talks found for the 4,000
+
+| Text | Pasurams | With a talk |
+|---|---|---|
+| Thiruppallaandu | 12 | 12 |
+| Periyaazhvaar Thirumozhi | 461 | 167 |
+| Thiruppaavai | 30 | 30 |
+| Naachchiyaar Thirumozhi | 143 | 143 |
+| Perumaal Thirumozhi | 105 | 105 |
+| Thiruchchandha Viruththam | 120 | 120 |
+| Thirumaalai | 45 | 27 |
+| Thiruppalliyezhuchi | 10 | 10 |
+| Amalanaadhipiraan | 10 | 0 |
+| Kanninun Siruththambu | 11 | 11 |
+| Periya Thirumozhi | 1084 | 1054 |
+| Thirukkurundhaandagam | 20 | 20 |
+| Thirunedundhaandagam | 30 | 30 |
+| Mudhal Thiruvandhaadhi | 100 | 100 |
+| Irandaam Thiruvandhaadhi | 100 | 80 |
+| Moonraam Thiruvandhaadhi | 100 | 70 |
+| Naanmugan Thiruvandhaadhi | 96 | 46 |
+| Thiruviruththam | 100 | 75 |
+| Thiruvaasiriyam | 7 | 7 |
+| Periya Thiruvandhaadhi | 87 | 60 |
+| Thiruvezhukootrirukkai | 1 | 1 |
+| Siriya Thirumadal | 40 | 0 |
+| Periya Thirumadal | 78 | 78 |
+| Raamaanusa Nootrandhaadhi | 108 | 73 |
+| Thiruvaaymozhi | 1102 | 871 |
+| **All** | **4,000** | **3,190** |
+
+The series has more episodes than were found. Those missing show as "No talk found yet" on the page.
+
+## Rules for the inner meanings
+
+1. Say only what the speaker says at that minute. Nothing is added, and nothing is put in a speaker's mouth.
+2. Short summaries in our own words. Never copy a transcript, a caption or a commentary.
+3. No audio or video is copied or extracted. The talks belong to the speakers and channels, and play in YouTube's player.
+4. Listen again where the captions are broken, or leave that part out.
+5. The AI-written meaning is always labelled as AI-written and not checked by a scholar.
+6. Where schools or speakers differ, say whose view it is.
+7. Follow the Sri Vaishnava commentaries for word meanings. If a word is unsure, mark it and leave it for the owner.
+8. If a speaker or channel asks for a talk or summary to be removed, remove it.
+
+## Formats
+
+Word and line meanings, for each line of a verse in the text's data:
+
+```
+"w":  [["roman", "ಕನ್ನಡ", "English meaning", "ಕನ್ನಡ ಅರ್ಥ"], ...]
+"le": "the line in English"
+"lk": "ಸಾಲಿನ ಅರ್ಥ"
+```
+
+Inner meanings, in `data/meanings/inner/TEXT.txt`:
+
+```
+verse 5
+ai en ...
+ai kn ...
+talk VIDEO | speaker | language
+at 1:24
+en what is said there, in short
+kn ...
+```
+
+`verse` is the number shown beside the verse (1.1.1 in texts with thirumozhis). A verse may have several `talk` lines.
+
+Talks, in `data/meanings/talks.txt`: `from-to | video | speaker | language | what`, with the numbers of the 4,000.
+
+## Before each stage goes live
+
+- [ ] Every video opens, and is by the speaker named
+- [ ] Every extract was compared with the talk at its minute
+- [ ] Kannada read through by someone who speaks it
+- [ ] The notes under Display > Meaning say how far the work has come
+- [ ] `python3 tools/site/build_site.py` runs through
+- [ ] Looked at on a phone and a computer, light and dark
+- [ ] The owner says yes to publishing

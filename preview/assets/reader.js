@@ -80,7 +80,7 @@ ${p.sa?'':engs({aen:p.aen,pen:p.lines.map(l=>l.iast)})}
 ${w&&`<div class="blk wm"><p class="lbl">Word by word meaning</p>${w}</div>`}
 ${m&&`<div class="blk lm"><p class="lbl">Line by line meaning</p>${m}</div>`}
 <div class="blk mean${w?' vx':''}"><p class="lbl">Verse meaning</p><p class="me"><b>English</b>${esc(p.me)}</p><p class="mk" lang="kn"><b>ಕನ್ನಡ</b>${esc(p.mk)}</p></div>
-<div class="blk upa"><p class="lbl">Upanyāsam</p><ul>${UPA(p,W).map(([t,l,s,u])=>`<li><span class="typ">${t}</span><a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a><span class="src">${esc(s)}</span></li>`).join('')}</ul></div></div>`}};
+<div class="blk upa"><p class="lbl">Upanyāsam</p><ul>${UPA(p,W).map(([t,l,s,u])=>`<li><span class="typ">${t}</span><a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a><span class="src">${esc(s)}</span></li>`).join('')}</ul></div>${p.inner||''}</div>`}};
 /* the numbers each source gives a pasuram, under its place; g is its number in the 4,000 */
 const srcNos=(id,g)=>{const n=pnos(id,g),o=[...new Set([n.last,n.one])].filter(x=>x&&x!==g&&x!==n.pm);
   return `<span class="nos">acharya.org <b>${n.ac?n.k:'none'}</b></span><span class="nos">prapatti.com <b>${n.pp}${n.run?` · ${n.run}`:''}</b></span>${n.pm===g?'':`<span class="nos">Project Madurai <b>${n.pm}</b></span>`}${o.length?`<span class="nos">Other counts <b>${o.join(', ')}</b></span>`:''}`};
@@ -210,8 +210,10 @@ addEventListener('message',e=>{if(!e.data||typeof e.data.stepHeight!=='number')r
 /* ---- what can be shown ---- */
 /* the meaning, the same choices in every text: how much of it, and in which language. Only some pasurams have word and line meanings;
    elsewhere the verse meaning (class vx where there is a choice) stands in for them */
-const KINDS=['wm','lm','vm'],LANGS=['me','mk'],MEANT=['Meaning',[['wm','Word by word'],['lm','Line by line'],['vm','Whole verse'],['me','English'],['mk','ಕನ್ನಡ']]];
-if(LANGS.some(k=>prefs.on.includes(k))&&!KINDS.some(k=>prefs.on.includes(k)))prefs.on=[...prefs.on,'vm'];
+const KINDS=['wm','lm','vm'],LANGS=['me','mk'],MEANT=['Meaning',[['wm','Word by word'],['lm','Line by line'],['vm','Whole verse'],['ia','Inner meaning, written by AI'],['ip','Inner meaning, from pravachanam'],['me','English'],['mk','ಕನ್ನಡ']]],
+ /* the inner meaning is asked for by itself, and comes after the others */
+ INNER=['ia','ip'],WHAT=[...KINDS,...INNER];
+if(LANGS.some(k=>prefs.on.includes(k))&&!WHAT.some(k=>prefs.on.includes(k)))prefs.on=[...prefs.on,'vm'];
 const FAM={
  sk:{groups:[['Text',[['orig','Devanagari, as printed'],['korig','Kannada, original'],['dev','Devanagari, split'],['kan','Kannada, split'],['simp','English, split'],['iast','English IAST, split']]],['Understand',[['vib','Sandhi vibhajanam, Devanagari'],['kvib','Sandhi vibhajanam, Kannada']]],MEANT]},
  tv:{groups:[['Text',[['orig','Tamil, original'],['korig','Kannada, original'],['kan','Kannada, split'],['simp','English, split'],['iast','English IAST']]],['Understand',[['upa','Upanyāsam links']]],MEANT]},
@@ -239,7 +241,7 @@ const hidden=()=>DOCS[cur.id].f==='tx'?prefs.tx||[]:all().filter(k=>!(k in SPLIT
 const css=document.createElement('style');document.head.append(css);
 const rule=()=>{const a=all(),p=pair(),h=[...hidden().filter(k=>!(k in SPLITS)),...splits().filter(k=>!p.includes(k))];const off=a.filter(k=>h.includes(k)).map(k=>k==='vm'?'.vx':'.'+k);
   if(a.includes('me')){if(h.includes('me'))off.push('.ge','.mle');if(h.includes('mk'))off.push('.gk','.mlk');
-    if(LANGS.every(k=>h.includes(k))||KINDS.every(k=>h.includes(k)))off.push('.mean','.mng','.wm','.lm')}
+    if(LANGS.every(k=>h.includes(k)))off.push('.ia','.ip');if(LANGS.every(k=>h.includes(k))||KINDS.every(k=>h.includes(k)))off.push('.mean','.mng','.wm','.lm')}
   return off};
 const apply=()=>{theme();const r=rule();
   css.textContent=r.length?r.map(s=>`#verses .verse:not(.open) ${s}`).join(',')+'{display:none}':'';css.textContent+=tanRule();
@@ -266,7 +268,7 @@ const toggle=(k,on)=>still(()=>{const f=DOCS[cur.id].f;
   else{const r=role(k),l=new Set(prefs.on);on?l.add(r):l.delete(r);
     /* a meaning needs a language, and a language needs a meaning to show; without one of the two, both are off */
     const none=g=>!g.some(x=>l.has(x));
-    if(KINDS.includes(k)&&none(LANGS)&&on)l.add('me');if(LANGS.includes(k)&&on&&none(KINDS))l.add('vm');if(KINDS.includes(k)&&none(KINDS))LANGS.forEach(x=>l.delete(x));
+    if(WHAT.includes(k)&&none(LANGS)&&on)l.add('me');if(LANGS.includes(k)&&on&&none(WHAT))l.add('vm');if(WHAT.includes(k)&&none(WHAT))LANGS.forEach(x=>l.delete(x));
     prefs.on=[...l]}
   apply();keep()});
 
@@ -368,7 +370,7 @@ function shell(d){
   const part=(id,t,...x)=>{const b=x.filter(Boolean).join('');return b&&`<details data-sec="${id}"${opened.has(id)?' open':''}><summary><span>${t}</span><small></small></summary><div class="dsb">${b}</div></details>`};
   $('disp').innerHTML=`<div class="dh1"><b>Display</b><button class="pill" data-close>Done</button></div><div class="dp"><p>Tap a heading to open it. These choices stay the same in every text.</p>
 ${part('lines','Language and layout',chosen?`<div class="seg two">${picks()}</div>`+h4('Second language comes below',set('low',[['line','Each line'],['verse','The whole verse']])+'<p>Each line: a line, then the same line in the second language. The whole verse: all its lines first, then all of them in the second language.</p>'):'',chosen?some('Also show the text as printed',ticks('Text')):ticks('Text'))}
-${d.f==='tx'?'':part('mean','Meaning',h4('How much',ticks('Meaning',KINDS)),h4('Language of the meaning',ticks('Meaning',LANGS)),'<p>Tick one or more of each. Word by word and line by line are written so far for Thiruppallaandu, Thiruppaavai 1 to 3 and Periya Thirumozhi 1.1 and 1.2; everywhere else you see the meaning of the whole verse.</p>',d.f==='tv'?some('To hear and read more',ticks('Understand')):'')}
+${d.f==='tx'?'':part('mean','Meaning',h4('How much',ticks('Meaning',KINDS)),h4('Inner meaning',ticks('Meaning',INNER)+'<p>Samples so far, for Thiruppaavai 1, 2, 3 and 5. Extracts from a pravachanam name the speaker and open the talk at that minute.</p>'),h4('Language of the meaning',ticks('Meaning',LANGS)),'<p>Tick one or more of each. Word by word and line by line are written so far for Thiruppallaandu, Thiruppaavai 1 to 3 and Periya Thirumozhi 1.1 and 1.2; everywhere else you see the meaning of the whole verse.</p>',d.f==='tv'?some('To hear and read more',ticks('Understand')):'')}
 ${chosen?part('split','Splitting the words',split?h4('Joined words',SPLIT+'<p>Full split: every word apart. Middle way: words joined by sandhi stay together.</p>'):'',d.hy?h4('Parts of one word',set('hy',[['on','Hyphen -'],['off','Space']])+'<p>Say the parts together, with no pause.</p>'):'',all().includes('kan')?h4('<span lang="kn">ಒತ್ತಕ್ಷರ / ಸಂಯುಕ್ತಾಕ್ಷರ</span> · <span lang="sa">संयुक्ताक्षरम्</span>',set('ra',[['std','Usual: ಕರ್ಮ, ಭಕ್ತ'],['easy','ರ್ apart: ಕರ್\u200cಮ, ಭಕ್ತ'],['all','All apart: ಕರ್\u200cಮ, ಭಕ್\u200cತ']])+'<p>Joined consonants. Apart is easier to read: each consonant is written where it is said.</p>'):'',d.f==='sk'?some('Also show the sandhi undone',ticks('Understand'),'For learning the meaning, not for chanting.'):''):''}
 ${part('sound','Sounds and marks',d.svara?h4('Svara marks',set('sv',[['on','Show'],['off','Hide']])):'',chosen&&tamil?WAYS:'',d.f==='tv'?h4('Break marks',set('brk',[['ac','acharya.org'],['pp','prapatti.com']])):'')}
 ${part('look','Text size and colours',h4('Text size',`<div class="seg"><button class="pill" data-fs="-0.1" aria-label="Smaller text">A−</button><button class="pill" data-fs="0" id="fs" aria-label="Default text size"></button><button class="pill" data-fs="0.1" aria-label="Larger text">A+</button></div>`),h4('Page',set('mode',[['auto','Auto'],['light','Light'],['dark','Dark']])),tamil?h4('Sound colours in the lines',set('col',[['on','Colours'],['off','Plain']])):'')}
