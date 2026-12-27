@@ -38,7 +38,7 @@ const SECTIONS=[['Every day',['nitya','=utsava.html#aradhanam|Aradhanam|Puja at 
  ['Stotras and Vedas',['stotras','desika','ashtottaram','vedic']],
  ['Puranas and Gita',['bhagavatam','gita','narayaneeyam']],
  ['Festivals and rites',['festivals','tarpanam','homam','upavita','=utsava.html#upakarma|Avani Avittam|New thread and Gayatri Japam']],
- ['Your family',['=birthdays.html|Star birthdays|Dates and sankalpam','=sankalpam.html|Names for the sankalpam|Typed once, used on every page','=settings.html|Settings|Place, family and display']]];
+ ['Your family',['=birthdays.html|Star birthdays|Dates and sankalpam','=sankalpam.html|Names for the sankalpam|Typed once, used on every page','=settings.html|Settings|Place, family and display','=settings.html#share|Share with another device|Settings, names and birthdays']]];
 const about=k=>k==='stotras'?`${HEADS.flatMap(h=>h[1]).length} categories`:k==='festivals'?`${FEST.length} with steps and sankalpam`:k==='tarpanam'?'Steps and sankalpam by day':k==='homam'?'Steps and darbha placements':k==='upavita'?'Pratishtha and putting it on':texts(k==='nitya'?NITYA.ten.length:OWN[k]?LISTS[k].items.length:COLLECTIONS.find(c=>c[0]===k)[2].length);
 const overview=()=>{const left=VIEWS.map(v=>v[0]).filter(k=>!SECTIONS.some(x=>x[1].includes(k)));
   return [...SECTIONS,...(left.length?[['More',left]]:[])].map(([h,ks])=>`<h2 class="grp">${h}</h2><div class="cats">${ks.map(k=>k[0]==='='?dcard(...k.slice(1).split('|')):dcard('#'+k,VIEWS.find(v=>v[0]===k)[1],about(k))).join('')}</div>`).join('')};
@@ -173,5 +173,9 @@ $('now').innerHTML='<h2>Today</h2>'+(last?tcard(esc(/\.html#/.test(last.hash)?la
  +(soon.length?tcard('birthdays.html','Star birthday',esc(soon[0][1].n),soon[0][0].days===0?'today':soon[0][0].days===1?'tomorrow':UT.show(soon[0][0].D)+(soon.length>1?` · ${soon.length-1} more this week`:'')):'');
 $('count').textContent=Object.keys(WORKS).length.toLocaleString('en');
 pick(location.hash.slice(1));
+/* inside the search box of another page (find.js): only the results, and their links open in the whole window */
+if(new URLSearchParams(location.search).has('find')&&window!==top){document.body.classList.add('find');const b=document.createElement('base');b.href='index.html';b.target='_top';document.head.append(b);
+  addEventListener('message',e=>{if(e.source!==parent||typeof e.data?.find!=='string')return;$('q').value=e.data.find;draw();scrollTo(0,0)});
+  document.addEventListener('click',e=>{if(e.target.closest('a')&&!e.metaKey&&!e.ctrlKey)setTimeout(()=>parent.postMessage('found','*'))})}
 document.fonts.ready.then(toThousand);
 }

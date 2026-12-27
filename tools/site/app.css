@@ -203,3 +203,5 @@ dialog::backdrop{background:#0003}
 .stp{margin:10px 0 0;border:1px solid var(--line);border-radius:10px}.stp summary{cursor:pointer;font-weight:600;padding:13px 16px;min-height:48px}.stp iframe{display:block;border:0;width:100%;height:320px;padding:0 16px}
 .dh{scroll-margin-top:calc(var(--nav,60px) + 6px)}@media print{.stp{display:none!important}}
 #colls>.pill:first-child{position:sticky;left:0;z-index:1;background:var(--bg);box-shadow:8px 0 10px -4px var(--bg)}
+body.find .top,body.find #now,body.find #colls,body.find .foot,body.find.home1:not(.inside) #out{display:none}body.find #out{padding-bottom:30px}body.find .grp{margin-top:16px}
+.r1 #findBtn{flex:none;padding:0}

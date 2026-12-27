@@ -25,7 +25,7 @@ button.go,button.pill{color:var(--ink);background:var(--bg)}button.go.main{backg
 <section class="rem" id="rem"></section>
 </main>
 <footer class="in"><p>The star birthday is the day in the birth month on which the birth star is there after sunrise. When the star comes twice in that month the second day is kept, as many families do. Dates follow the Vakya reckoning, like the rest of this site. Your almanac or purohita has the last word.</p><p>Cities from <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>).</p></footer>
-<script src="assets/back.js"></script><script src="assets/almanac.js"></script><script src="assets/utsava.js"></script>
+<script src="assets/back.js"></script><script src="assets/find.js"></script><script src="assets/almanac.js"></script><script src="assets/utsava.js"></script>
 <script>{
 /*SCRIPT*/
 /*SHARED*/
@@ -133,7 +133,7 @@ function draw(){$('where').innerHTML=`Dates are for: ${esc(P().name)}. <a href="
  $('rem').innerHTML=`<h2>Reminders</h2><label>Remind me<select id="when">${[['0','On the morning'],['1','1 day before, and on the morning'],['3','3 days before, and on the morning'],['7','7 days before, and on the morning']].map(([k,l])=>`<option value="${k}"${k===rem?' selected':''}>${l}</option>`).join('')}</select></label>
 <button class="go main" data-ics="all">Add everyone's reminders to my calendar</button><p id="got" role="status"></p>
 <p class="small">This puts the star birthdays of the next 10 years into a calendar file. Open it, and your phone or computer calendar adds the days and gives the reminders. The site cannot send you mail or messages by itself.</p>
-<p class="small">Google Calendar may leave out the reminder times and use its own setting. Add the file again after you change a name, date or star here. Take out the old entries first if they moved.</p><p class="small">The list is kept only on this device, in this browser.</p>`;
+<p class="small">Google Calendar may leave out the reminder times and use its own setting. Add the file again after you change a name, date or star here. Take out the old entries first if they moved.</p><p class="small">The list is kept only on this device, in this browser. <a href="settings.html#share">Share it with another device</a>.</p>`;
  script()}
 
 /* the calendar file: lines of at most 75 bytes, ended by CRLF */
