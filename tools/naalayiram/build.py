@@ -25,7 +25,7 @@ from difflib import SequenceMatcher
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from compare import ac_skel, pp_skel
-from convert import (devanagari, double_on_second, english, from_acharya, from_prapatti, full_split, iast, kannada, like_original, middle_acharya,
+from convert import (devanagari, double_on_second, english, from_acharya, from_prapatti, full_split, iast, join_dropped_u, kannada, like_original, middle_acharya,
                      sanskrit_devanagari, sanskrit_english, sanskrit_kannada, tamil_from_sound, tamil_join, tamil_split)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -64,7 +64,7 @@ OR = {'dev': 'अथवा', 'kan': 'ಅಥವಾ', 'tam': 'அல்லது',
 # text, for two readings) is drawn in each block, in the Full split ('full') and Middle way ('mid').
 
 def _ac_sound(s, mode, pp_line):
-    snd = like_original(double_on_second(from_acharya(s)), from_prapatti(pp_line))
+    snd = join_dropped_u(like_original(double_on_second(from_acharya(s)), from_prapatti(pp_line)), from_prapatti(pp_line))
     return (snd, False) if mode == 'full' else (middle_acharya(snd), True)
 
 

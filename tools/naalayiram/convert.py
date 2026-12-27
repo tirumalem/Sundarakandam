@@ -462,7 +462,13 @@ def full_split(pp, ac):
         if i not in amap:
             continue
         j = amap[i]
-        if prev is not None and any(x in a_start for x in range(amap[prev] + 1, j + 1)):
+        starts = [x for x in range(amap[prev] + 1, j + 1) if x in a_start] if prev is not None else []
+        # a final u that the original drops before a vowel (kīśenṟu + eṅgum, kīśenṟeṅgum): one word, no break inside it
+        st = starts[0] if starts and i == prev + 1 else 0
+        if st and A[st - 1][0] == 'u' and A[st][0] in VOW and P[prev if amap[prev] == st - 1 else i][0] in VOW \
+                and (amap[prev], j) in ((st - 2, st), (st - 1, st + 1)):
+            starts = starts[1:]
+        if starts:
             cut = letter_ix[prev + 1]               # inserted letters (a glide) go with the next chunk
             if toks[cut] in VOW:                    # never cut inside a written letter (पुन रेव):
                 k = cut                             # go back over the consonants before the vowel,
@@ -475,7 +481,7 @@ def full_split(pp, ac):
                     cut += 1                        # a chunk starts with one consonant only (koṇ ḍannam)
             left = [t for t in toks[_last_break(brk, cut):cut]]
             right_has_vowel = any(t in VOW for t in toks[cut:_next_break(brk, cut, len(toks))])
-            if any(t in VOW for t in left) and right_has_vowel:
+            if any(t in VOW for t in left) and right_has_vowel and toks[cut] != 'ṟ':     # no Tamil word starts with ṟ: ninṟ-
                 brk.add(cut)
         prev = i
     out, cur = [], ''
@@ -554,6 +560,47 @@ def like_original(ac, pp):
             cur.append(t)
             n += 1
         out += parts + [''.join(cur)]
+    return ' '.join(out)
+
+
+@lru_cache(maxsize=None)
+def join_dropped_u(ac, pp):
+    """acharya.org writes words apart that are chanted as one: a final u is dropped before a vowel (kīśenṟu eṅgum is said
+    kīśenṟeṅgum). Where the original `pp` has the vowel right after that consonant, inside a word, `ac` is written so
+    too. Where the original says both vowels, or starts a new word, the two words stay apart. Both in sound form."""
+    import difflib
+    A, P = _letters(ac), _letters(pp)
+    key = lambda L: [_KEY.get(t, t) for t, _ in L]
+    ka, kp = key(A), key(P)
+    amap = {}
+    for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, ka, kp, autojunk=False).get_opcodes():
+        if op == 'equal':
+            amap.update(zip(range(i1, i2), range(j1, j2)))
+    def seen(n):
+        """The joined letters stand in the original, the ones with the u do not (for repeated words, uraittu uraittu,
+        where the lining up can go astray)."""
+        a, b = ka[max(0, n - 4):n - 1], ka[n:n + 3]
+        find = lambda s: [i for i in range(len(kp) - len(s) + 1) if kp[i:i + len(s)] == s]
+        if len(a) > 1 and len(b) > 1 and not find(a[-2:] + ['u'] + b[:2]) and any(not P[i + len(a)][1] for i in find(a + b)):
+            return True
+        if len(a) > 2 and len(b) > 1 and not find(a[-2:] + ['u'] + b[:2]) and \
+                any(not P[i + 3][1] and not P[i + 4][1] for i in find(a + b[:2])):      # vandu unnaḍi, vandun aḍi
+            return True
+        a, b = a[-1:], ka[n:n + 4]                  # pārttaṟku aruḷ, pārttarkkaruḷ: the letters before differ in spelling
+        return len(b) == 4 and not find(a + ['u'] + b[:3]) and any(not P[i + 1][1] for i in find(a + b))
+
+    out, n = [], 0                                  # n: the letters before this word
+    for w in ac.split():
+        if out and out[-1][-1:] == 'u' and n > 1 and A[n][0] in VOW and A[n - 2][0] in CON:
+            # by the consonant before the u and the letter after the vowel: of two u's either may have been matched
+            x, y = amap.get(n - 2), amap.get(n + 1)
+            if x is not None and x + 1 < len(P) and kp[x + 1] == ka[n] and not P[x + 1][1] \
+                    and (y == x + 2 or y is None and amap.get(n) == x + 1) or seen(n):
+                out[-1] = out[-1][:-1] + w
+                n += len(_letters(w))
+                continue
+        out.append(w)
+        n += len(_letters(w))
     return ' '.join(out)
 
 

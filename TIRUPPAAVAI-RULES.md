@@ -46,6 +46,11 @@ acharya.org prints at the end of the line is dropped: ವರತ್ತನಾಯ�
 ಏತ್ತಪ್ / ಪಡಿ → ಏತ್ತ / ಪಡಿ. The Kannada print of prapatti.com writes line ends this way too. Inside a line there is
 no breath, and the doubled sound is held. The printed originals on the page are not changed.
 
+**A final u before a vowel** is not said when the original drops it: the two words are written as one, with no break at
+that place. acharya.org writes the words apart (kIsenRu enggum), the original as chanted: ಕೀಶೆನ್ರೆಂಗುಂ, not ಕೀಶೆನ್ರು ಎಂಗುಂ
+and not ಕೀಶೆನ್-ರೆಂಗುಂ. Where the original keeps both vowels (often with a v: ತಿರುವರುಳ್), or a line ends between them, the words
+stay apart. The words with their full ending are in the "English (original, acharya.org)" line.
+
 **ற்ற** is written ṭr in some texts but chanted tt: ಪೋತ್ತಿ, not ಪೋಟ್ರಿ; ಕುತ್ತಂ, not ಕುಟ್ರಂ. The reader shows ತ್ತ · tth
 first; the other way can still be chosen under Show.
 

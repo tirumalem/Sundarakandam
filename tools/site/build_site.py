@@ -448,6 +448,39 @@ def syllables(t, script):
     return out, gaps
 
 
+def dropped_u(t, script):
+    """The syllables of a line that end a word in u before a word that starts with a vowel (ಉಂಡು ಉಮಿೞ್ಂದ)."""
+    base, out, n = {'ta': 0xB80, 'kn': 0xC80}[script], set(), 0
+    ws = t.split()
+    for w, x in zip(ws, ws[1:]):
+        n += len(syllables(w, script)[0])
+        if ord(w[-1]) - base == 0x41 and 0x05 <= ord(x[0]) - base <= 0x14: out.add(n - 1)
+    return out
+
+
+def line_up(printed, split, drop, kept):
+    """{syllable of the split: its syllable in the print} and the syllables of `drop` that the split has left out.
+    kept: the syllables of the split that still end a word in u before a vowel."""
+    wide = abs(len(printed) - len(split)) + 3
+    best, back = {(0, 0): 0}, {}
+    for i in range(len(printed) + 1):
+        for j in range(max(0, i - wide), min(len(split), i + wide) + 1):
+            if not i and not j: continue
+            c = []
+            if (i - 1, j - 1) in best: c.append((best[i - 1, j - 1] + (0 if printed[i - 1] == split[j - 1] else 4)
+                                                + ((i - 1 in drop) != (j - 1 in kept)) / 2, 0))
+            if (i - 1, j) in best: c.append((best[i - 1, j] + (1 if i - 1 in drop else 5), 1))
+            if (i, j - 1) in best: c.append((best[i, j - 1] + 5, 2))
+            if c: best[i, j], back[i, j] = min(c)
+    i, j, at, gone = len(printed), len(split), {}, set()
+    while i or j:
+        k = back[i, j]
+        i, j = i - (k != 2), j - (k != 1)
+        if k == 0 and printed[i] == split[j]: at[j] = i
+        if k == 1 and i in drop: gone.add(i)
+    return at, gone
+
+
 def say_together(x):
     """Put a hyphen between two parts of a pasuram's split line that the print has as one word. The place is found
     by counting syllables, which a split does not change; where the two do not agree the space stays."""
@@ -457,7 +490,9 @@ def say_together(x):
     src = next(k for k in ('ata', 'pta', 'pkn') if k in get)
     line = re.compile(r'(<p class="ln[^"]*">)(.*?)(?=</p>)', re.S)
     text = lambda h: html.unescape(re.sub('<[^>]+>', '', h))
-    printed, pgaps = syllables(' '.join(text(l[1]) for l in line.findall(get[src])), 'kn' if src == 'pkn' else 'ta')
+    pline, pscript = ' '.join(text(l[1]) for l in line.findall(get[src])), 'kn' if src == 'pkn' else 'ta'
+    printed, pgaps = syllables(pline, pscript)
+    drop = dropped_u(pline, pscript)
     kan = [l[1] for l in line.findall(get['kan'])]
 
     def pieces(l):
@@ -474,6 +509,8 @@ def say_together(x):
         at = {}
         for b in SequenceMatcher(None, printed, split, False).get_matching_blocks():
             at.update((b.b + i, b.a + i) for i in range(b.size))
+        gone = set()
+        if drop and len(split) < len(printed): at, gone = line_up(printed, split, drop, dropped_u(' '.join(ls), 'kn'))
         SAME['same' if len(split) == len(printed) else 'other'] += 1
         n = 0
         for i, t in enumerate(ls):
@@ -484,7 +521,7 @@ def say_together(x):
                     lo, hi = max((k for k in at if k < n), default=None), min((k for k in at if k >= n), default=None)
                     ok = len(here) == 2 and all(unicodedata.category(c)[0] in 'LM' for c in here) and None not in (lo, hi) and n
                     if ok and hi - lo > 1 and ('class="alt"' in kan[i] or hi - lo > 3): ok = False; SAME['unsure'] += v == 'sf'
-                    f.append(bool(ok and not any(at[lo] < g <= at[hi] for g in pgaps)))
+                    f.append(bool(ok and not any(at[lo] < g <= at[hi] and g - 1 not in gone for g in pgaps)))
                     if v == 'sf': SAME['hyphen' if f[-1] else 'space'] += 1
                 n += len(syllables(w, 'kn')[0]); prev = w
             flags[i, v] = f
