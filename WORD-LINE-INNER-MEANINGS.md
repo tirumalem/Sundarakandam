@@ -101,7 +101,11 @@ The series has more episodes than were found. Those missing show as "No talk fou
 2. Short summaries in our own words. Never copy a transcript, a caption or a commentary.
 3. No audio or video is copied or extracted. The talks belong to the speakers and channels, and play in YouTube's player.
 4. Listen again where the captions are broken, or leave that part out.
-5. The AI-written meaning is always labelled as AI-written and not checked by a scholar.
+5. The AI-written meaning is always labelled as AI-written and not checked by a scholar. For each verse:
+   - Read the commentaries first: for the Prabandham at least one Thenkalai (koyil.org) and one Vadakalai (Sadagopan); for other texts the commentary of the tradition, such as Desika's or Ramanuja's own.
+   - Write in our own words, then check every sentence against them. What has no source is left out.
+   - Add a part in the light of Vishishtadvaita (`va`): what the verse shows of the Lord, the soul and the world as his body, the way, the goal. Name an Upanishad, sutra or Gita verse only after looking it up.
+   - Name each source with its link (`ref`). The build stops if a meaning has none.
 6. Where schools or speakers differ, say whose view it is.
 7. Follow the Sri Vaishnava commentaries for word meanings. If a word is unsure, mark it and leave it for the owner.
 8. If a speaker or channel asks for a talk or summary to be removed, remove it.
@@ -122,6 +126,9 @@ Inner meanings, in `data/meanings/inner/TEXT.txt`:
 verse 5
 ai en ...
 ai kn ...
+va en the verse in the light of Vishishtadvaita
+va kn ...
+ref NAME | address of the commentary it was checked against
 talk VIDEO | speaker | language
 at 1:24
 en what is said there, in short
