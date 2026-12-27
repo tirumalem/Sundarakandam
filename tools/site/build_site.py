@@ -406,12 +406,12 @@ def inner(id):
     for n, l in enumerate(read(f).splitlines(), 1):
         k, _, t = l.partition(' ')
         if not l or l[0] == '#': continue
-        if k == 'verse': v = V.setdefault(t, dict(ai={}, ats=[], also=[]))
-        elif k == 'ai': v['ai'][t[:2]] = t[3:]
+        if k == 'verse': v = V.setdefault(t, dict(ai={}, va={}, ref=[], ats=[]))
+        elif k in ('ai', 'va'): v[k][t[:2]] = t[3:]
+        elif k == 'ref': v['ref'].append([x.strip() for x in t.split('|')])
         elif k == 'talk':
             video, who, lang = [x.strip() for x in t.split('|')]
             assert re.fullmatch(r'[\w-]{11}', video), (f, n)
-        elif k == 'also': v['also'].append([x.strip() for x in t.split('|')])
         elif k == 'at': v['ats'].append(dict(at=t, video=video, who=who, lang=lang))
         elif k in ('en', 'kn'): v['ats'][-1][k] = t
         else: raise ValueError((f, n, l))
@@ -420,14 +420,17 @@ def inner(id):
     for no, v in V.items():
         x = ''
         if v['ai']:
-            x += f'<div class="blk ia"><p class="lbl">Inner meaning, written by AI</p><div class="in1">{both(v["ai"])}<p class="from">Written by AI. Not checked by a scholar.</p></div></div>'
+            assert v['va'] and v['ref'], (f, no)      # nothing written by AI without what it was checked against
+            refs = ''.join(f'<br><a href="{e(u)}" target="_blank" rel="noopener">{e(a)} ↗</a>' for a, u in v['ref'])
+            x += (f'<div class="blk ia"><p class="lbl">Inner meaning, written by AI</p><div class="in1">{both(v["ai"])}</div>'
+                  f'<div class="in1"><p class="from"><b>In the light of Vishishtadvaita</b></p>{both(v["va"])}'
+                  f'<p class="from">Written by AI and checked against these texts. Not checked by a scholar.</p><p class="from"><b>Text sources</b>{refs}</p></div></div>')
         if v['ats']:
             x += '<div class="blk ip"><p class="lbl">Inner meaning, from pravachanam</p>'
-            other = ''.join(f' <a class="hear" href="https://www.youtube.com/watch?v={x}" target="_blank" rel="noopener">▶ {e(w)} ({e(l)})</a>' for x, w, l in v['also'])
-            for video in dict.fromkeys(a['video'] for a in v['ats']):      # one text for each talk: the video above, the source below
+            for video in dict.fromkeys(a['video'] for a in v['ats']):      # one text for each talk and its source; the videos are with the upanyasams of the verse
                 A = [a for a in v['ats'] if a['video'] == video]
                 who, lang, url = e(A[0]['who']), e(A[0]['lang']), f'href="https://www.youtube.com/watch?v={video}" target="_blank" rel="noopener"'
-                x += (f'<div class="in1"><p class="from"><a class="hear" {url}>▶ {who} ({lang})</a>{other}</p>{both({k: " ".join(a[k] for a in A) for k in ("en", "kn")})}'
+                x += (f'<div class="in1">{both({k: " ".join(a[k] for a in A) for k in ("en", "kn")})}'
                       f'<p class="from">Short summary in our own words. Source: <a {url}>talk of {who} on YouTube, in {lang} ↗</a></p></div>')
             x += '</div>'
         out[no] = x
@@ -1222,10 +1225,11 @@ def groups():
     """data/meanings/groups/TEXT.txt: {text: dict(source, rows=[[from, to, English heading, Kannada heading, English, Kannada]])}"""
     out = {}
     for f in sorted(glob.glob(os.path.join(ROOT, 'data/meanings/groups/*.txt'))):
-        d = out[os.path.basename(f)[:-4]] = dict(source=None, rows=[])
+        d = out[os.path.basename(f)[:-4]] = dict(source=None, refs=[], rows=[])
         for l in open(f, encoding='utf-8').read().splitlines():
             k, _, t = l.partition(' ')
-            if k == 'source': d['source'] = [x.strip() for x in t.split('|')]
+            if k == 'ref': d['refs'].append([x.strip() for x in t.split('|')])
+            elif k == 'source': d['source'] = [x.strip() for x in t.split('|')]
             elif k == 'group':
                 nos, en, kn = [x.strip() for x in t.split('|')]
                 d['rows'].append([*map(int, nos.split('-')), en, kn, '', ''])
