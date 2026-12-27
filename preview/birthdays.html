@@ -53,18 +53,19 @@ button.go,button.pill{color:var(--ink);background:var(--bg)}button.go.main{backg
 .rem label{display:grid;max-width:320px;font-size:15px;color:var(--soft);gap:3px;margin-bottom:12px}
 .town{position:relative}.town ul{position:absolute;z-index:5;left:0;right:0;top:100%;margin:4px 0 0;padding:0;list-style:none;background:var(--bg);border:1.5px solid var(--line);border-radius:9px;overflow:auto;max-height:310px}
 .town li{padding:12px 14px;min-height:48px;cursor:pointer;color:var(--ink);font-size:17px;border-bottom:1px solid var(--line)}.town li:last-child{border:0}.town li[aria-selected=true],.town li:hover{background:var(--tint)}.town li.no{cursor:default;color:var(--soft)}
+.dob{border:0;padding:0;margin:0;min-width:0}.dob legend{padding:0;font-size:15px;color:var(--soft);margin-bottom:3px}.dob div{display:grid;grid-template-columns:1.5fr .8fr 1fr;gap:8px}.form input[type=text][inputmode]{min-width:0;width:100%}.form [hidden]{display:none}
 </style></head><body>
 <header><div class="in"><div class="top"><a id="back" href="index.html">← Home</a><button id="less" aria-label="Smaller text">A−</button><button id="more" aria-label="Larger text">A+</button></div>
 <div class="scr" role="group" aria-label="Script"><button data-s="kn" lang="kn">ಕನ್ನಡ</button><button data-s="sa" lang="sa">देवनागरी</button><button data-s="en" lang="en">English</button></div><button id="svb" hidden></button><button id="psb" hidden></button>
 <h1>Star birthdays</h1><p class="kn">ಜನ್ಮನಕ್ಷತ್ರ</p></div></header>
 <main class="in">
-<section><p>Enter a birth date and time. This page works out the birth star (nakshatra) and the day it comes back each year.</p><p class="small" id="where"></p><p><a class="go" href="sankalpam.html#birthdays">Add names from here to the sankalpam</a></p></section>
+<section><p>Enter a name and whatever you know: the nakshatra, or the birth date and time. This page finds the day the birth star comes back each year.</p><p class="small" id="where"></p><p><a class="go" href="sankalpam.html#birthdays">Add names from here to the sankalpam</a></p></section>
 <div id="list"></div>
 <section id="add"></section>
 <section class="rem" id="rem"></section>
 </main>
 <footer class="in"><p>The star birthday is the day in the birth month on which the birth star is there after sunrise. When the star comes twice in that month the second day is kept, as many families do. Dates follow the Vakya reckoning, like the rest of this site. Your almanac or purohita has the last word.</p><p>Cities from <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>).</p></footer>
-<script src="assets/back.js?v=f4ae4ea1"></script><script src="assets/almanac.js?v=b54fd21f"></script><script src="assets/utsava.js?v=3763b382"></script>
+<script src="assets/back.js?v=f4ae4ea1"></script><script src="assets/almanac.js?v=b54fd21f"></script><script src="assets/utsava.js?v=78efc6d3"></script>
 <script>{
 const SAID={"kala":"<p>ಹರಿರೋಂ ತತ್ಸತ್ ಶ್ರೀಗೋವಿಂದ ಗೋವಿಂದ ಗೋವಿಂದ, ಅಸ್ಯ ಶ್ರೀಭಗವತಃ ಮಹಾಪುರುಷಸ್ಯ ಶ್ರೀವಿಷ್ಣೋರಾಜ್ಞಯಾ ಪ್ರವರ್ತಮಾನಸ್ಯ ಅದ್ಯಬ್ರಹ್ಮಣಃ ದ್ವಿತೀಯಪರಾರ್ಧೇ ಶ್ರೀಶ್ವೇತವರಾಹಕಲ್ಪೇ ವೈವಸ್ವತಮನ್ವಂತರೇ ಕಲಿಯುಗೇ ಪ್ರಥಮಪಾದೇ <b>ಜಂಬೂ<\/b>ದ್ವೀಪೇ <b>ಭಾರತ<\/b>ವರ್ಷೇ <b>ಭರತ<\/b>ಖಂಡೇ (<b>ಕ್ರೌಂಚ<\/b>ದ್ವೀಪೇ <b>ರಮಣಕ<\/b>ವರ್ಷೇ <b>ಐಂದ್ರ<\/b>ಖಂಡೇ) ಶಕಾಬ್ದೇ ಮೇರೋಃ <b>ದಕ್ಷಿಣೇ<\/b> (<b>ಪಶ್ಚಿಮೇ<\/b>) ಪಾರ್ಶ್ವೇ, ಅಸ್ಮಿನ್ ವರ್ತಮಾನೇ ಸೌರಮಾನೇನ ಚಾಂದ್ರಮಾನೇನ ಚ ವ್ಯಾವಹಾರಿಕೇ ಪ್ರಭವಾದಿಷಷ್ಟಿಸಂವತ್ಸರಾಣಾಂ ಮಧ್ಯೇ,<\/p>"};
 const deva=t=>t.replace(/ಂ(?=([ಕ-ಘ])|([ಚ-ಝ])|([ಟ-ಢ])|([ತ-ಧ])|[ಪ-ಭ])/g,(m,k,c,T,n)=>(k?'ಙ':c?'ಞ':T?'ಣ':n?'ನ':'ಮ')+'್').replace(/(^|[^ಂ-್])ಓಂ(?![ಂ-್])/g,'$1ॐ').replace(/[ಂ-್]/g,c=>String.fromCodePoint(c.codePointAt(0)-0x380));
@@ -102,12 +103,30 @@ const save=()=>put('ct-bday',L),FULL={weekday:'long',month:'long',day:'numeric',
 const plural=(n,w)=>`${n} ${w}${n===1?'':'s'}`,inDays=n=>n===0?'today':n===1?'tomorrow':`in ${plural(n,'day')}`;
 const star=n=>`${UT.NE[n]} (${UT.NK[n]})`,rashi=n=>n==null?'':`${UT.RE[n]} (${UT.RA[n]})`;
 const nm=x=>`<b class="typed">${esc(x.n)}</b>`,date=d=>{const[y,m,g]=d.split('-');return UT.show({y:+y,m:+m,d:+g},{month:'long',day:'numeric',year:'numeric'})};
-const month=(x,b)=>x.m==='l'?`lunar month ${UT.LM[b.month-1]}`:`solar month ${UT.MONTHS[b.month-1]}`;
+const month=(x,b)=>b.month==null?'not entered':x.m==='l'?`lunar month ${UT.LM[b.month-1]}`:`solar month ${UT.MONTHS[b.month-1]}`;
 /* until when the star is there on that day */
 const until=r=>{const p=P(),t=A.next(A.nak,27,r.D.up+4*36e5);return`${UT.clock(t,p,r.D)}`.replace('next day','the next day')};
 const hash=t=>{let a=0xcbf29ce484222325n;for(const b of new TextEncoder().encode(t))a=BigInt.asUintN(64,(a^BigInt(b))*0x100000001b3n);return a.toString(16)};
 
-function card(x,i){const R=UT.nextBday(x,11),r=R[0],b=UT.born(x),doubt=!b.own&&(x.s===''||x.s==null)&&x.t&&b.star!==b.star2;
+const GM=[...Array(12)].map((_,i)=>UT.show({y:2000,m:i+1,d:1},{month:'long'}));
+/* the birth date as far as it is known, in words */
+const when=x=>x.d?date(x.d):[[x.mo?GM[x.mo-1]:'',x.da].filter(Boolean).join(' '),x.y].filter(Boolean).join(', ');
+/* what is still needed for the yearly day */
+const need=b=>[b.star==null?'the nakshatra':'',b.month==null?'the birth month':''].filter(Boolean).join(' and ');
+/* an entry without the whole birth date */
+function part(x,i){const b=UT.born(x),R=UT.nextBday(x,11),r=R[0],n=b.star==null||r?null:UT.nextStar(b.star),w=when(x);
+ return`<section class="pp"><h2>${nm(x)}</h2>
+${r?`<p class="nx">${UT.show(r.D,FULL)}</p><p>${inDays(r.days)[0].toUpperCase()+inDays(r.days).slice(1)}. ${r.age>0?`Completes ${plural(r.age,'year')}.`:''} <span class="tm">The star is there until ${until(r)}.</span></p>`:n?`<p>${UT.NE[b.star]} comes next on <b>${UT.show(n,FULL)}</b>, and about every 27 days.</p>`:''}
+<p>${b.star==null?'':`Star: <b>${star(b.star)}</b><br>`}${b.sign==null?'':`Rashi: <b>${rashi(b.sign)}</b><br>`}${b.month==null?'':`Birth month: ${month(x,b)}`}</p>
+${r?'':`<div class="warn"><p>To find the yearly star birthday, add ${need(b)}${b.star==null?', or the whole birth date':', or the birth date'}.</p><button class="pill" data-edit="${i}">Add details</button></div>`}
+${r&&r.D.first?`<p class="small">The star comes twice in this month, also on ${UT.show(r.D.first,{weekday:'long',month:'long',day:'numeric'})}. The second day is kept here. Some families keep the first.</p>`:''}
+${w||x.t||x.p?`<p class="small">Born: ${[w,x.t?clock(x.t):'',x.p?esc(UT.birthplace(x).name):''].filter(Boolean).join(', ')}.</p>`:''}
+${R.length>1?later(R):''}
+<p style="margin:14px 0 0">${r?`<button class="pill" data-ics="${i}">Add reminders to my calendar</button>`:''}<button class="pill" data-edit="${i}">Edit</button><button class="pill" data-del="${i}">${sure===String(i)?'Tap again to remove':'Remove'}</button></p></section>`}
+const clock=t=>new Intl.DateTimeFormat('en-US',{timeZone:'UTC',hour:'numeric',minute:'2-digit'}).format(Date.UTC(2000,0,1,...t.split(':').map(Number)));
+const later=R=>`<details><summary>The following years</summary><ul class="yrs">${R.slice(1).map(q=>`<li><b>${UT.show(q.D,{weekday:'short',month:'long',day:'numeric',year:'numeric'})}</b><span>${[q.age>0?`completes ${q.age}`:'',q.D.first?`also ${UT.show(q.D.first,{month:'short',day:'numeric'})}`:''].filter(Boolean).join(', ')}</span></li>`).join('')}</ul></details>`;
+
+function card(x,i){if(!x.d)return part(x,i);const R=UT.nextBday(x,11),r=R[0],b=UT.born(x),doubt=!b.own&&(x.s===''||x.s==null)&&x.t&&b.star!==b.star2;
  const open=!x.t&&(x.s===''||x.s==null)&&b.from.length>1;
  const pick=S=>S.map(n=>`<button class="pill" data-pick="${i},${n}">Use ${star(n)}</button>`).join('');
  return`<section class="pp"><h2>${nm(x)}</h2>
@@ -116,8 +135,8 @@ ${r?`<p class="nx">${UT.show(r.D,FULL)}</p><p>${inDays(r.days)[0].toUpperCase()+
 ${r&&r.D.first?`<p class="small">The star comes twice in this month, also on ${UT.show(r.D.first,{weekday:'long',month:'long',day:'numeric'})}. The second day is kept here. Some families keep the first.</p>`:''}
 ${doubt?`<div class="warn"><p><b>Please check this star.</b> The Vakya almanac gives ${star(b.star)}. Most computer almanacs give ${star(b.star2)}, because the star was changing near the time of birth. Look at the horoscope and choose:</p>${pick([b.star,b.star2])}</div>`:''}
 ${open?`<div class="warn"><p><b>No birth time is given.</b> On that day the star could be one of these. The one at noon is used until you choose or add the time.</p>${pick(b.from)}</div>`:''}
-<p class="small">Born ${date(x.d)}${x.t?' at '+new Intl.DateTimeFormat('en-US',{timeZone:'UTC',hour:'numeric',minute:'2-digit'}).format(Date.UTC(2000,0,1,...x.t.split(':').map(Number))):', time not given'}, ${esc(UT.birthplace(x).name)}. ${b.D.d!==+x.d.split('-')[2]?'Born before sunrise, so the Hindu day is the day before. ':''}Calendar birthday: ${UT.show({y:2000,m:+x.d.split('-')[1],d:+x.d.split('-')[2]},{month:'long',day:'numeric'})}.</p>
-${R.length>1?`<details><summary>The following years</summary><ul class="yrs">${R.slice(1).map(q=>`<li><b>${UT.show(q.D,{weekday:'short',month:'long',day:'numeric',year:'numeric'})}</b><span>completes ${q.age}${q.D.first?`, also ${UT.show(q.D.first,{month:'short',day:'numeric'})}`:''}</span></li>`).join('')}</ul></details>`:''}
+<p class="small">Born ${date(x.d)}${x.t?' at '+clock(x.t):', time not given'}, ${x.p?esc(UT.birthplace(x).name):`city not given (worked out for ${esc(P().name)})`}. ${b.D.d!==+x.d.split('-')[2]?'Born before sunrise, so the Hindu day is the day before. ':''}Calendar birthday: ${UT.show({y:2000,m:+x.d.split('-')[1],d:+x.d.split('-')[2]},{month:'long',day:'numeric'})}.</p>
+${R.length>1?later(R):''}
 <p style="margin:14px 0 0"><button class="pill" data-ics="${i}">Add reminders to my calendar</button><button class="pill" data-edit="${i}">Edit</button><button class="pill" data-del="${i}">${sure===String(i)?'Tap again to remove':'Remove'}</button></p></section>`}
 
 /* ---- the city: the list is fetched when the box is first used, and nothing typed leaves the device ---- */
@@ -137,33 +156,49 @@ function towns(){const b=$('town'),u=$('towns'),q=fold(b.value).length>1&&!town;
 const choose=i=>{const p=hits[i];if(!p)return;town=p.key||p;$('town').value=p.key?A.PLACES[p.key].name:p.name;$('town').setCustomValidity('');on=-1;towns();calc()};
 document.addEventListener('focusin',e=>{if(e.target.id==='town')load().then(()=>$('town')&&!$('towns').hidden&&towns())});
 document.addEventListener('focusout',e=>{if(e.target.id==='town')$('towns').hidden=true});
-document.addEventListener('input',e=>{if(e.target.id!=='town')return;town=null;on=-1;e.target.setCustomValidity(e.target.value?'Choose the city from the list':'');calc();load().then(()=>$('town')&&towns());towns()});
+document.addEventListener('input',e=>{if(e.target.id!=='town'){if(e.target.name==='da'||e.target.name==='y')calc();return}town=null;on=-1;e.target.setCustomValidity(e.target.value?'Choose the city from the list':'');calc();load().then(()=>$('town')&&towns());towns()});
 document.addEventListener('keydown',e=>{if(e.target.id!=='town'||$('towns').hidden)return;const n=hits.length;
  if(n&&(e.key==='ArrowDown'||e.key==='ArrowUp')){e.preventDefault();on=e.key==='ArrowDown'?(on+1)%n:(on<1?n:on)-1;towns()}else if(n&&e.key==='Enter'){e.preventDefault();choose(Math.max(on,0))}else if(e.key==='Escape')$('towns').hidden=true});
 /* the box is kept in focus until the click has chosen */
 document.addEventListener('mousedown',e=>{if(e.target.closest('#towns'))e.preventDefault()});
 
-function form(){const x=L[edit]||{n:'',d:'',t:'',p:'',m:'s',s:''};
+const LUN=UT.yearly({},'yf').months,opts=(L,v)=>L.map(([k,l])=>`<option value="${k}"${String(k)===String(v??'')?' selected':''}>${l}</option>`).join('');
+/* the rashis a star can lie in; all twelve while the star is not chosen */
+const signs=s=>[['','Not known'],...(s===''||s==null?UT.RE.map((n,i)=>[i,n]):UT.signs(+s).map(i=>[i,UT.RE[i]]))];
+const months=m=>[['','Not known'],...(m==='l'?LUN:UT.MONTHS).map((n,i)=>[i+1,n])];
+function form(){const x=L[edit]||{n:'',m:'s'},[y,mo,da]=x.d?x.d.split('-').map(Number):[x.y,x.mo,x.da];
  town=x.p||null;
- $('add').innerHTML=`<h2>${L[edit]?'Change the entry':'Add a person'}</h2><form id="f"><div class="form">
+ $('add').innerHTML=`<h2>${L[edit]?'Change the entry':'Add a person'}</h2><p>Only the name is needed. Fill in what you know and leave the rest.</p><form id="f"><div class="form">
 <label>Name<input type="text" name="n" required autocomplete="off" value="${esc(x.n)}"></label>
-<label>Date of birth<input type="date" name="d" required min="1900-01-01" max="2100-12-31" value="${esc(x.d)}"></label>
+<label>Nakshatra (birth star)<select name="s">${opts([['','Not known'],...UT.NE.map((n,i)=>[i,n])],x.s)}</select></label>
+<label>Rashi<select name="r">${opts(signs(x.s),x.r)}</select></label>
+<fieldset class="dob"><legend>Date of birth, or the part you know</legend><div><select name="mo" aria-label="Month">${opts([['','Month'],...GM.map((n,i)=>[i+1,n])],mo)}</select><input type="text" inputmode="numeric" pattern="[0-9]{1,2}" maxlength="2" name="da" aria-label="Day" placeholder="Day" autocomplete="off" value="${esc(da||'')}"><input type="text" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" name="y" aria-label="Year" placeholder="Year" autocomplete="off" value="${esc(y||'')}"></div></fieldset>
 <label>Time of birth, by the clock there<input type="time" name="t" value="${esc(x.t||'')}"></label>
-<div class="town"><label>City of birth, with state<input type="text" id="town" required autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="Mysuru, Karnataka" role="combobox" aria-expanded="false" aria-controls="towns" aria-autocomplete="list" value="${x.p?esc(UT.birthplace(x).name):''}"></label><ul id="towns" role="listbox" aria-label="Cities" hidden></ul></div>
+<div class="town"><label>City of birth, with state<input type="text" id="town" autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="Mysuru, Karnataka" role="combobox" aria-expanded="false" aria-controls="towns" aria-autocomplete="list" value="${x.p?esc(UT.birthplace(x).name):''}"></label><ul id="towns" role="listbox" aria-label="Cities" hidden></ul></div>
 <label>Count the month by<select name="m"><option value="s">Solar month (Srivaishnava, Tamil)</option><option value="l"${x.m==='l'?' selected':''}>Lunar month (Kannada, Telugu)</option></select></label>
-<label>Birth star<select name="s"><option value="">Work it out for me</option>${UT.NE.map((n,i)=>`<option value="${i}"${x.s!==''&&x.s!=null&&+x.s===i?' selected':''}>${n}</option>`).join('')}</select></label></div>
-<p class="small">The city sets the clock and the sunrise at birth. For a village, choose the nearest town. The time can be left out if you do not know it. If you know the star from the horoscope, choose it.</p>
+<label id="bml">Birth month<select name="bm">${opts(months(x.m),x.bm)}</select></label></div>
+<p class="small">The nakshatra and the birth month are enough for the yearly day. With the whole birth date both are worked out; the time and the city make them exact. For a village, choose the nearest town.</p>
 <div id="calc" role="status"></div><button class="go main">${L[edit]?'Save the changes':'Add'}</button>${L[edit]?'<button type="button" class="go" id="cancel">Cancel</button>':''}</form>`;calc()}
-/* the star and sign as soon as the date and the city are there */
-function calc(){const f=$('f'),v=Object.fromEntries(new FormData(f)),c=$('calc');if(!v.d||!f.d.validity.valid||!town){c.innerHTML='';return}
- const b=UT.born({...v,p:town}),two=!b.own&&v.t&&b.star!==b.star2,q=Math.floor(A.mod(A.nak(b.t))*4)%4+1;
- c.innerHTML=`<div class="warn"><p>Nakshatra: <b>${star(b.star)}</b>${b.own?' (your choice)':v.t?`, pada ${q}`:''}${b.sign==null?'':`<br>Rashi: <b>${rashi(b.sign)}</b>`}<br>Birth month: ${month(v,b)}</p>${
- two?`<p class="small">Most computer almanacs give ${star(b.star2)}, rashi ${rashi(b.sign2)}. Check the horoscope, and choose the birth star above if it differs.</p>`:!v.t&&!b.own?`<p class="small">No time is given, so this is for noon.${b.from.length>1?` On that day the star could be ${b.from.map(star).join(' or ')}.`:''} Add the time to be sure.</p>`:''}</div>`}
+/* the entry as the form has it: empty things are left out, and a whole date is kept as d */
+function entry(){const v={};for(const[k,t]of new FormData($('f')))if(t.trim()!=='')v[k]=t.trim();v.m=v.m||'s';if(town)v.p=town;
+ if(v.y&&v.mo&&v.da){v.d=`${v.y}-${v.mo.padStart(2,'0')}-${v.da.padStart(2,'0')}`;delete v.y;delete v.mo;delete v.da}
+ if(v.d||(v.mo&&v.da&&v.m!=='l'))delete v.bm;return v}
+/* a day that is not in the calendar is refused; without the year February has 29 days */
+function days(){const f=$('f'),y=f.y.value.trim(),m=+f.mo.value,g=f.da.value.trim(),Y=/^\d{4}$/.test(y)?+y:0,last=m?new Date(Date.UTC(Y||2000,m,0)).getUTCDate():31;
+ f.da.setCustomValidity(g&&!(+g>=1&&+g<=last)?'There is no such day':'');f.y.setCustomValidity(y&&!(Y>=1900&&Y<=2100)?'Enter the year as four digits, from 1900':'');return f.da.validity.valid&&f.y.validity.valid}
+/* the star and sign as far as they can be told, while the form is filled in */
+function calc(){const c=$('calc'),ok=days(),v=entry();$('bml').hidden=!!v.d||!!(v.mo&&v.da&&v.m!=='l');if(!ok){c.innerHTML='';return}
+ const b=UT.born(v),odd=v.r!=null&&b.star!=null&&b.sign!==+v.r?'<p class="small">The rashi you chose does not go with this star.</p>':'';
+ if(!v.d){if(b.star==null&&b.month==null){c.innerHTML='';return}
+  c.innerHTML=`<div class="warn"><p>${[b.star==null?'':`Nakshatra: <b>${star(b.star)}</b>`,b.sign==null?'':`Rashi: <b>${rashi(b.sign)}</b>`,b.month==null?'':`Birth month: ${month(v,b)}`].filter(Boolean).join('<br>')}</p>${odd}<p class="small">${need(b)?`For the yearly star birthday, add ${need(b)} too. You can add it later.`:'This is enough for the yearly star birthday.'}</p></div>`;return}
+ const two=!b.own&&v.s==null&&v.t&&b.star!==b.star2,q=Math.floor(A.mod(A.nak(b.t))*4)%4+1;
+ c.innerHTML=`<div class="warn"><p>Nakshatra: <b>${star(b.star)}</b>${b.own?' (your choice)':v.t?`, pada ${q}`:''}${b.sign==null?'':`<br>Rashi: <b>${rashi(b.sign)}</b>`}<br>Birth month: ${month(v,b)}</p>${odd}${
+ two?`<p class="small">Most computer almanacs give ${star(b.star2)}, rashi ${rashi(b.sign2)}. Check the horoscope, and choose the birth star above if it differs.</p>`:!v.t&&v.s==null?`<p class="small">No time is given, so this is for noon.${b.from.length>1?` On that day the star could be ${b.from.map(star).join(' or ')}.`:''} Add the time to be sure.</p>`:''}${v.p?'':`<p class="small">No city is given, so this is for ${esc(P().name)}. Add the city to be sure.</p>`}</div>`}
 
 function draw(){$('where').innerHTML=`Dates are for: ${esc(P().name)}. <a href="settings.html">Change the place in Settings</a>`;
  const order=L.map((x,i)=>[i,UT.nextBday(x,1)[0]?.days??999]).sort((a,b)=>a[1]-b[1]);
  $('list').innerHTML=order.map(([i])=>card(L[i],i)).join('');
- $('rem').hidden=!L.length;
+ $('rem').hidden=!order.some(x=>x[1]<999);
  $('rem').innerHTML=`<h2>Reminders</h2><label>Remind me<select id="when">${[['0','On the morning'],['1','1 day before, and on the morning'],['3','3 days before, and on the morning'],['7','7 days before, and on the morning']].map(([k,l])=>`<option value="${k}"${k===rem?' selected':''}>${l}</option>`).join('')}</select></label>
 <button class="go main" data-ics="all">Add everyone's reminders to my calendar</button><p id="got" role="status"></p>
 <p class="small">This puts the star birthdays of the next 10 years into a calendar file. Open it, and your phone or computer calendar adds the days and gives the reminders. The site cannot send you mail or messages by itself.</p>
@@ -176,8 +211,8 @@ const txt=t=>String(t).replace(/\\/g,'\\\\').replace(/\r?\n/g,'\\n').replace(/([
 const ymd=D=>`${D.y}${String(D.m).padStart(2,'0')}${String(D.d).padStart(2,'0')}`;
 function ics(W){const stamp=new Date().toISOString().replace(/[-:]|\.\d+/g,''),o=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Star birthdays//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH'];
  for(const x of W)for(const r of UT.nextBday(x,10)){const s=`${x.n.trim()}: star birthday`,al=(t)=>o.push('BEGIN:VALARM','ACTION:DISPLAY',`DESCRIPTION:${txt(s)}`,`TRIGGER:${t}`,'END:VALARM');
-  o.push('BEGIN:VEVENT',`UID:${hash([x.n.trim(),x.d,x.t].join('|'))}-${r.age}@star-birthdays`,`DTSTAMP:${stamp}`,`DTSTART;VALUE=DATE:${ymd(r.D)}`,`DTEND;VALUE=DATE:${ymd(A.plus(r.D,1))}`,`SUMMARY:${txt(s)}`,
-   `DESCRIPTION:${txt(`Nakshatra ${UT.NE[r.b.star]}${r.b.sign==null?'':`, rashi ${UT.RE[r.b.sign]}`}. Completes ${plural(r.age,'year')}. The star is there until ${until(r)} (${P().name}).${r.D.first?` It also came on ${UT.show(r.D.first)}.`:''}`)}`,'TRANSP:TRANSPARENT');
+  o.push('BEGIN:VEVENT',`UID:${hash([x.n.trim(),...(x.d?[x.d,x.t]:[x.s,x.m,r.b.month])].join('|'))}-${r.b.known?r.age:r.D.y}@star-birthdays`,`DTSTAMP:${stamp}`,`DTSTART;VALUE=DATE:${ymd(r.D)}`,`DTEND;VALUE=DATE:${ymd(A.plus(r.D,1))}`,`SUMMARY:${txt(s)}`,
+   `DESCRIPTION:${txt(`Nakshatra ${UT.NE[r.b.star]}${r.b.sign==null?'':`, rashi ${UT.RE[r.b.sign]}`}. ${r.age>0?`Completes ${plural(r.age,'year')}. `:''}The star is there until ${until(r)} (${P().name}).${r.D.first?` It also came on ${UT.show(r.D.first)}.`:''}`)}`,'TRANSP:TRANSPARENT');
   al('PT7H');if(rem!=='0')al(`-PT${+rem*24-9}H`);o.push('END:VEVENT')}
  return[...o,'END:VCALENDAR'].map(wrap).join('\r\n')+'\r\n'}
 async function give(W){const t=ics(W),name='star-birthdays.ics',f=new File([t],name,{type:'text/calendar'}),phone=matchMedia('(pointer:coarse)').matches;
@@ -185,8 +220,8 @@ async function give(W){const t=ics(W),name='star-birthdays.ics',f=new File([t],n
  const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),6e4);
  $('got').textContent='The file star-birthdays.ics is saved. Open it to add the days to your calendar.'}
 
-document.addEventListener('submit',e=>{e.preventDefault();const v=Object.fromEntries(new FormData(e.target));v.n=v.n.trim();v.p=town;if(!v.n||!town)return;const was=edit;if(L[edit])L[edit]=v;else L.push(v);edit=-1;sure='';save();form();draw();if(was<0)$('list').scrollIntoView();else scrollTo(0,0)});
-document.addEventListener('change',e=>{if(e.target.form?.id==='f'&&e.target.id!=='town')calc();if(e.target.id==='when'){rem=e.target.value;put('ct-bday-remind',rem)}});
+document.addEventListener('submit',e=>{e.preventDefault();const v=entry();if(!v.n)return;const was=edit;if(L[edit])L[edit]=v;else L.push(v);edit=-1;sure='';save();form();draw();if(was<0)$('list').scrollIntoView();else scrollTo(0,0)});
+document.addEventListener('change',e=>{const f=e.target.form;if(f?.id==='f'&&e.target.id!=='town'){if(e.target.name==='s')f.r.innerHTML=opts(signs(f.s.value),f.r.value);if(e.target.name==='m')f.bm.innerHTML=opts(months(f.m.value),'');calc()}if(e.target.id==='when'){rem=e.target.value;put('ct-bday-remind',rem)}});
 document.addEventListener('click',e=>{const c=e.target.closest('#towns li[data-i]');if(c)return choose(+c.dataset.i);const b=e.target.closest('button');if(!b)return;const s=b.dataset;if(s.del!==sure&&sure!==''){sure='';if(s.del==null)draw()}
  if(s.s){scr=s.s;put('sk41.script',scr);script()}else if(b.id==='less')zoom(size-.1);else if(b.id==='more')zoom(size+.1);
  else if(s.edit){edit=+s.edit;form();draw();$('add').scrollIntoView();document.querySelector('[name=n]').focus()}

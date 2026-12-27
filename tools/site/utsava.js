@@ -165,13 +165,22 @@ const yearly=(N,w)=>{const solar=N.ycount==='s',key=w+(solar?'m':'l'),m=N[key],t
 const BDAY=()=>read('ct-bday',[]);
 /* where a person was born: a town of cities.js as {name,lat,lon,tz}, or the key of a wide area */
 const birthplace=x=>x.p?.tz?x.p:A.PLACES[x.p]||place();
-/* star, sign and month of a person on the birthday list */
-const born=x=>{const b=birth(x.d,x.t,birthplace(x)),n=x.s===''||x.s==null?b.star:+x.s,g=signs(n);return{...b,own:n!==b.star,star:n,sign:n===b.star?b.sign:n===b.star2?b.sign2:g.length===1?g[0]:null,month:x.m==='l'?b.lunar:b.saura}};
-const nextBday=(x,years=1,from)=>{const p=place(),b=born(x),f=from||today(p);return birthdays(b.star,x.m,b.month,f,p,years).map(D=>({D,b,age:Math.round((D.t0-b.t)/864e5/365.2425),days:Math.round((Date.UTC(D.y,D.m-1,D.d)-Date.UTC(f.y,f.m-1,f.d))/864e5)}))};
+/* star, sign and month of a person on the birthday list, as far as they are known. Only the name must be there. d: the whole birth date; or else
+   the parts of it that are known, mo, da and y; s: star, r: rashi, bm: birth month (solar or lunar, as x.m says). What is not known is null.
+   A day and month without the year still give the solar month, which moves by a day at most from year to year */
+const got=v=>v===''||v==null?null:+v;
+const born=x=>{const s=got(x.s),r=got(x.r),fit=(n,o)=>{const g=signs(n);return g.includes(r)?r:o!=null?o:g.length===1?g[0]:null};
+  if(x.d){const b=birth(x.d,x.t,birthplace(x)),n=s===null?b.star:s;return{...b,known:true,own:n!==b.star,star:n,sign:fit(n,n===b.star?b.sign:n===b.star2?b.sign2:null),month:x.m==='l'?b.lunar:b.saura}}
+  const p=place(),m=got(x.bm)??(x.mo&&x.da&&x.m!=='l'?A.day(today(p).y,+x.mo,+x.da,p).saura:null);return{known:false,own:false,star:s,sign:s===null?r:fit(s),month:m,year:got(x.y),from:[]}};
+/* completed years. With the year alone it is left out for the months that can run over the new year */
+const ageOn=(D,b,x)=>b.known?Math.round((D.t0-b.t)/864e5/365.2425):b.year&&!(x.m==='l'?[9,10]:[9]).includes(b.month)?D.y-b.year:null;
+const nextBday=(x,years=1,from)=>{const p=place(),b=born(x),f=from||today(p);return b.star===null||b.month===null?[]:birthdays(b.star,x.m,b.month,f,p,years).map(D=>({D,b,age:ageOn(D,b,x),days:Math.round((Date.UTC(D.y,D.m-1,D.d)-Date.UTC(f.y,f.m-1,f.d))/864e5)}))};
+/* the next day of a star in any month */
+const nextStar=n=>{const p=place(),f=today(p);return SN.flatMap((_,i)=>dates(`star ${i+1} ${n+1}`,f,p)).sort((a,b)=>a.t0-b.t0)[0]};
 /* the star birthdays of the list that fall in the days from a day on: [{n: which day, b: the entry, x: as nextBday}] */
 const starDays=(from,days)=>BDAY().flatMap(b=>{try{const x=nextBday(b,1,from)[0];return x&&x.days<days?[{n:x.days+1,b,x}]:[]}catch{return[]}}).sort((a,b)=>a.n-b.n);
 const NAMES=[['g','Your gotra'],['f1','Father'],['f2','Father\'s father'],['f3','Father\'s grandfather'],['m1','Mother'],['m2','Father\'s mother'],['m3','Father\'s grandmother'],['m4','Father\'s great-grandmother'],['mg','Mother\'s father\'s gotra'],['a1','Mother\'s father'],['a2','His father'],['a3','His grandfather'],['b1','Mother\'s mother'],['b2','Mother\'s father\'s mother'],['b3','His grandmother'],['b4','His great-grandmother']];
 /* a living mother (or her mother) is not named, so she is not asked for; the generation before takes her place */
 const asked=N=>NAMES.filter(([k])=>N.ma?k!=='m1':k!=='m4').filter(([k])=>N.mm?k!=='b1':k!=='b4').filter(([k])=>!N.mf||!/^(mg|a|b)/.test(k));
-return{A,mahaName,tname,tithiAt:ti,MONTHS:SN.map(x=>x.split(',')[0]),sign,now,dates,today,words,TARP,tarpDays,STARS,SN,show,clock,covers,place,options,land,kala,kamya,filled,self,signs,RE,NE,REL,NAMES,asked,esc,typed,read,born,birthplace,yearly,nextBday,BDAY,starDays,SANK,named,isNamed,inFamily,NK,RA,LM,drik,birth}})();
+return{A,mahaName,tname,tithiAt:ti,MONTHS:SN.map(x=>x.split(',')[0]),sign,now,dates,today,words,TARP,tarpDays,STARS,SN,show,clock,covers,place,options,land,kala,kamya,filled,self,signs,RE,NE,REL,NAMES,asked,esc,typed,read,born,birthplace,yearly,nextBday,nextStar,BDAY,starDays,SANK,named,isNamed,inFamily,NK,RA,LM,drik,birth}})();
 if(typeof module!=='undefined')module.exports=UT;
