@@ -110,15 +110,17 @@ const items=(id,n,data)=>{if(id===DAY)return dayItems(n);const l=texts_(id,n,dat
 /* Tamil sounds said in more than one way: the other way in parentheses after the syllable, in the split lines only.
    ச alone: ś or s · ற்ற: tr or a doubled soft t (the first choice: it is chanted so) · ன்ற: nr or ndr. ழ has one right sound (zh). A rule is [letters, what it becomes,
    the colour the last letter must have, if the letters alone do not tell; the choice (prefs.v1 …) it belongs to].
-   A choice is both, a (ಶ sh · ಟ್ರ tr · ನ್ರ nr) or b (ಸ s · ತ್ತ tth · ನ್ಡ್ರ ndr): then the line has that sound alone. */
+   A choice is both, a (ಶ sh · ಟ್ರ tr · ನ್ರ nr) or b (ಸ s · ತ್ತ tth · ನ್ಡ್ರ ndr): then the line has that sound alone.
+   ನ್ರ has a third, c, as in everyday Tamil: ನ್ನ nn after a short vowel (ಒನ್ನು), one ನ n after a long one (ಮೂನು). */
 const signs=(a,b)=>`((?:[${a}]|)${b}?)(?![${a}\u0ccd\u094d])`,KS=signs('\u0cbe-\u0cc8\u0cca-\u0ccc\u0cd5\u0cd6','\u0c82'),DS=signs('\u093e-\u094c','\u0902'),EV='(aa|ee|oo|ai|au|[aeiou])';
 const VARY={
   kan:[['ಶ'+KS,'ಸ$1','','v1'],['(?<!್)ಟ್ರ'+KS,'ತ್ತ$1','','v2'],['ನ್ರ'+KS,'ನ್ಡ್ರ$1','r','v3']],
   dev:[['श'+DS,'स$1','','v1'],['(?<!्)ट्र'+DS,'त्त$1','','v2'],['न्[रऱ]'+DS,'न्ड्र$1','r','v3']],
   simp:[['s'+EV,'sh$1','','v1'],['(?<![b-df-hj-np-tv-z])tr'+EV,'tth$1','','v2'],['nr'+EV,'ndr$1','r','v3']]};
 for(const k in VARY)VARY[k]=VARY[k].map(([a,...b])=>[new RegExp(a,'g'),...b]);
+const NN={kan:['ನ್ನ','ನ',/[ಆಈಊಏಐಓಔಾೀೂೇೈೋೌ]$/],dev:['न्न','न',/[आईऊएऐओऔाीूेैोौ]$/],simp:['nn','n',/(aa|ee|oo|ai|au)$/]};
 const VS=['v1','v2','v3'];if(prefs.va!==undefined){if(prefs.va==='off')VS.forEach(k=>prefs[k]='a');delete prefs.va}
-const vary=html=>{const t=document.createElement('template'),sib={};t.innerHTML=html;
+const vary=html=>{const t=document.createElement('template'),sib={},longs={};t.innerHTML=html;
   for(const k in VARY)t.content.querySelectorAll(`.blk.${k}>p:not(.lbl)`).forEach((p,pi)=>{
     const both=p.querySelectorAll('.sf,.sm');
     (both.length?both:[p]).forEach((root,ri)=>{
@@ -129,6 +131,7 @@ const vary=html=>{const t=document.createElement('template'),sib={};t.innerHTML=
       const at_=pi+'/'+ri,es=[...s.matchAll(/s(?=[aeiou])/g)].map(m=>m.index);
       if(k==='kan')sib[at_]=s.match(/[ಶಸ](?!್)/g)||[];
       const real=k==='simp'&&sib[at_]&&sib[at_].length===es.length?es.filter((x,i)=>sib[at_][i]==='ಸ'):[];
+      const third=[];
       VARY[k].forEach(([re,to,col,id])=>{const pick=prefs[id];
         /* the line has this sound already (simple English writes s, the others ಶ) */
         if(pick===(k==='simp'&&id==='v1'?'b':'a'))return;
@@ -136,7 +139,11 @@ const vary=html=>{const t=document.createElement('template'),sib={};t.innerHTML=
         if(real.includes(m.index))continue;
         /* the coloured letter: the last one that is not a vowel */
         if(col){const j=m.index+(col==='r'?Math.max(m[0].search(/[ರरऱ]/),m[0].indexOf('r')):0);if(!node(j)[1].parentElement.closest('.'+col))continue}
+        if(id==='v3')third.push([m,NN[k][2].test(s.slice(0,m.index))]);if(id==='v3'&&pick==='c')continue;
         puts.push([m.index+m[0].length,to.replace('$1',m[1]||''),pick==='both'?'':m[0]])}});
+      /* simple English does not tell a long e or o: the Kannada line does */
+      if(k==='kan')longs[at_]=third.map(x=>x[1]);
+      if(prefs.v3==='c'){const L=k==='simp'&&longs[at_]?.length===third.length?longs[at_]:third.map(x=>x[1]);third.forEach(([m,],i)=>puts.push([m.index+m[0].length,NN[k][L[i]?1:0]+(m[1]||''),m[0]]))}
       puts.sort((a,b)=>b[0]-a[0]).forEach(([e,x,was])=>{
         if(was){   /* change only the letters that differ, so that the colours stay */
           let p=0,q=0;while(p<was.length&&was[p]===x[p])p++;while(q<Math.min(was.length,x.length)-p&&was[was.length-1-q]===x[x.length-1-q])q++;
@@ -336,7 +343,7 @@ function shell(d){
   const set=(k,o)=>`<div class="seg">${o.map(([v,l])=>`<button class="pill" data-set="${k}:${v}">${l}</button>`).join('')}</div>`;
   const SPLIT=set('split',[['full','Full split'],['mid','Middle way']]);
   const h4=(t,x)=>`<h4>${t}</h4>${x}`;
-  const WAYS=`<h4>Sounds said in two ways</h4>${set('v1',[['both','ಶಿ(ಸಿ)'],['a','ಶಿ · shi'],['b','ಸಿ · si']])}${set('v2',[['both','ಟ್ರಿ(ತ್ತಿ)'],['a','ಟ್ರಿ · tri'],['b','ತ್ತಿ · tthi']])}${set('v3',[['both','ನ್ರಿ(ನ್ಡ್ರಿ)'],['a','ನ್ರಿ · nri'],['b','ನ್ಡ್ರಿ · ndri']])}<p>For the split lines. The first button shows both, the second sound in small letters: say one of the two, never both. The other buttons write only that sound. Follow your teacher.</p>`;
+  const WAYS=`<h4>Sounds said in more than one way</h4>${set('v1',[['both','ಶಿ(ಸಿ)'],['a','ಶಿ · shi'],['b','ಸಿ · si']])}${set('v2',[['both','ಟ್ರಿ(ತ್ತಿ)'],['a','ಟ್ರಿ · tri'],['b','ತ್ತಿ · tthi']])}${set('v3',[['both','ನ್ರಿ(ನ್ಡ್ರಿ)'],['a','ನ್ರಿ · nri'],['b','ನ್ಡ್ರಿ · ndri'],['c','ನ್ನಿ · nni']])}<p>For the split lines. The first button shows both, the second sound in small letters: say one of the two, never both. The other buttons write only that sound. ನ್ನಿ is as in everyday Tamil: ಒನ್ನು for ಒನ್ರು, and one ನ after a long vowel, ಮೂನು for ಮೂನ್ರು. Follow your teacher.</p>`;
   const chosen=splits().length,ticks=g=>(F.groups.find(x=>x[0]===g)||[0,[]])[1].filter(([k])=>!(k in SPLITS)).map(([k,t])=>`<label class="ck"><input type="checkbox" data-k="${k}">${t}</label>`).join('');
   /* every choice is here, under the same headings in every text; a heading is left out where the text has nothing for it */
   const part=(t,...x)=>{const b=x.filter(Boolean).join('');return b&&`<section><h3>${t}</h3>${b}</section>`};
