@@ -7,6 +7,8 @@ const knBase=t=>[...t].map(c=>{const o=c.codePointAt(0);return (o>=0x0901&&o<=0x
 const korig=(t,d)=>{t=t.replace(/([रऴ]्)?(म्(?=[^\u0900-\u0963]|$)|ङ्(?=[क-घ])|ञ्(?=[च-झ])|ण्(?=[ट-ढ])|न्(?=[त-ध])|म्(?=[प-भ]))/g,(m,r)=>r?m:'ं').replace(/ॐ/g,'ओं').replace(/\((k|kh|g|gh|ṅ|c|ch)a\)/g,(m,c)=>`(${{k:'क',kh:'ख',g:'ग',gh:'घ','ṅ':'ङ',c:'च',ch:'छ'}[c]})`).replace(/ऩ/g,'न');
   if(d.nasal)t=t.replace(/([िीेैोौई])ं(?=[\s,]|$)/g,'$1ँ');
   return knBase(t.replace(/ऴ/g,'ೞ')).replace(/[\u0960-\u0963]/g,c=>String.fromCodePoint(c.codePointAt(0)+0x380))};
+/* the word split in Kannada letters: ಂ as in the printed Kannada, but ಮ್ before a word that starts with a vowel */
+const sandhi=t=>t.replace(/म्(?=[^\u0900-\u0963]|$)(?![\s-]+[\u0905-\u0914])|([रऴ]्)?(ङ्(?=[क-घ])|ञ्(?=[च-झ])|ण्(?=[ट-ढ])|न्(?=[त-ध])|म्(?=[प-भ]))/g,(m,r)=>r?m:'ं').replace(/ॐ/g,'ओं');
 const ECHO={ai:'i',au:'u','ā':'a','ī':'i','ū':'u',a:'a',i:'i',u:'u',e:'e',o:'o','ṛ':'i'};
 const simple=(t,d)=>{
   t=t.replace(d.dot?/(ai|au|ā|ī|ū|a|i|u|e|o|ṛ)([॒॑᳚]?)ḥ(,?\s*\|*\s*)$/:/(ai|au|ā|ī|ū|a|i|u|e|o|ṛ)([॒॑᳚]?)ḥ(\s*\|*\s*)$/,(m,v,a,s)=>v+a+'ḥ'+ECHO[v]+s).replace(/ch|c/g,m=>m==='ch'?'chh':'ch').replace(/ā/g,'aa').replace(/ī/g,'ee').replace(/ū/g,'oo').replace(/ṛ/g,'ru').replace(/ṣ/g,'Sh').replace(/ś/g,'sh').replace(/ṃ/g,'m').replace(/ḥ/g,'h').replace(/ṭ/g,'T');
@@ -36,10 +38,11 @@ ${v.h?`<p class="spk" lang="sa">${esc(v.h)} · <span lang="sa-Knda">${kn(v.h)}</
 <div class="blk korig" lang="sa-Knda"><p class="lbl">${v.ko?'Kannada (original, as printed)':'Kannada (original)'}</p>${plain(v.ko||v.o.map(x=>korig(x,d)))}</div>
 ${engs(v)}
 <div class="blk dev" lang="sa"><p class="lbl">Devanagari (chanting split)</p>${lines(v.d,same,v.k)}</div>
-<div class="blk kan" lang="sa-Knda"><p class="lbl">Kannada (chanting split)</p>${v.kt?sound(lines(v.d.map((x,i)=>v.kt[i]||kn(x)),same,v.k)):lines(v.d,kn,v.k)}</div>
+<div class="blk kan" lang="sa-Knda"><p class="lbl">Kannada (chanting split)</p>${v.kt?sound(lines(v.d.map((x,i)=>v.kt[i]||kn(x)),same,v.k)):lines(v.d,d.anu?x=>korig(x,d):kn,v.k)}</div>
 <div class="blk iast" lang="sa-Latn"><p class="lbl">English (IAST, exact)</p>${latin(lines(v.e,same,v.k))}</div>
 <div class="blk simp" lang="sa-Latn"><p class="lbl">English (simple)</p>${v.et?sound(lines(v.e.map((x,i)=>v.et[i]||simple(x,d)),same,v.k)):latin(lines(v.e,x=>simple(x,d),v.k))}</div>
-${d.prose&&!d.svara?'':`<div class="blk vib" lang="sa"><p class="lbl">${d.words?'Word split':'Sandhi vibhajanam'}</p>${plain(v.s)}</div>`}
+${d.prose&&!d.svara?'':`<div class="blk vib" lang="sa"><p class="lbl">${d.words?'Word split':'Sandhi vibhajanam'}</p>${plain(v.s)}</div>
+<div class="blk kvib" lang="sa-Knda"><p class="lbl">Kannada (${d.words?'word split':'sandhi vibhajanam'})</p>${plain(v.s.map(x=>kn(sandhi(x))))}</div>`}
 <div class="blk mean"><p class="me"><b>English</b>${esc(v.me)}</p><p class="mk" lang="kn"><b>ಕನ್ನಡ</b>${esc(v.mk)}</p></div></div>`}};
 const yt=s=>'https://www.youtube.com/results?search_query='+encodeURIComponent(s).replace(/%20/g,'+');
 const UPA=(p,W)=>{const fill=t=>String(t).replace(/\{n\}/g,p.n).replace(/\{i\}/g,p.acharya_idx);
@@ -159,7 +162,7 @@ const load=(id,n)=>{const k=`${id}/${n}`;if(DATA[k])return Promise.resolve(DATA[
 
 /* ---- what can be shown ---- */
 const FAM={
- sk:{base:['orig','korig','kan'],hide:['aen','pen','dev','kan','iast','simp','vib','mk'],groups:[['Text',[['orig','Devanagari, as printed'],['korig','Kannada, original'],['dev','Devanagari, split'],['kan','Kannada, split'],['simp','English, split'],['iast','English IAST, split']]],['Understand',[['vib','Sandhi vibhajanam'],['me','Meaning in English'],['mk','Meaning in Kannada']]]],quick:[['orig','Original'],['korig','Original ಕನ್ನಡ'],['dev','देवनागरी'],['kan','ಕನ್ನಡ'],['simp','English'],['vib','Sandhi'],['me','Meaning'],['mk','ಅರ್ಥ']]},
+ sk:{base:['orig','korig','kan'],hide:['aen','pen','dev','kan','iast','simp','vib','kvib','mk'],groups:[['Text',[['orig','Devanagari, as printed'],['korig','Kannada, original'],['dev','Devanagari, split'],['kan','Kannada, split'],['simp','English, split'],['iast','English IAST, split']]],['Understand',[['vib','Sandhi vibhajanam, Devanagari'],['kvib','Sandhi vibhajanam, Kannada'],['me','Meaning in English'],['mk','Meaning in Kannada']]]],quick:[['orig','Original'],['korig','Original ಕನ್ನಡ'],['dev','देवनागरी'],['kan','ಕನ್ನಡ'],['simp','English'],['vib','Sandhi'],['kvib','Sandhi ಕನ್ನಡ'],['me','Meaning'],['mk','ಅರ್ಥ']]},
  tv:{base:['orig','korig'],hide:['aen','pen','iast','wm','lm','mk'],groups:[['Text',[['orig','Tamil, original'],['korig','Kannada, original'],['kan','Kannada, split'],['simp','English, split'],['iast','English IAST']]],['Understand',[['wm','Word by word'],['lm','Line by line'],['vm','Verse meaning'],['me','Meanings in English'],['mk','Meanings in Kannada'],['upa','Upanyāsam links']]]],quick:[['orig','தமிழ்'],['korig','Original ಕನ್ನಡ'],['kan','ಕನ್ನಡ'],['simp','English'],['wm','Word meaning'],['lm','Line meaning'],['vm','Verse meaning']]},
  nl:{hide:[],groups:[],quick:[]},tx:{hide:[],groups:[['Text',[['eng','English, as typed'],['korig','Kannada']]]],quick:[['eng','English'],['korig','ಕನ್ನಡ']]}};
 /* the English originals stand after the original Kannada, in the texts that have them */
@@ -185,6 +188,8 @@ const pair=()=>{const have=splits(),h=prefs.hide[DOCS[cur.id].f]||fam().hide;
 if(!prefs.hide.sk){const o=store.get('sk-settings',null);if(o&&o.v===2&&Array.isArray(o.hide))prefs.hide.sk=o.hide.filter(k=>k!=='mean')}
 /* choices saved before the English originals were added: they start hidden there too */
 if(!prefs.eo){['sk','tv','nl'].forEach(f=>{const h=prefs.hide[f];if(h)prefs.hide[f]=[...new Set([...h,'aen','pen'])]});prefs.eo=1}
+/* and before the Kannada word split */
+if(!prefs.kv){if(prefs.hide.sk)prefs.hide.sk=[...new Set([...prefs.hide.sk,'kvib'])];prefs.kv=1}
 const hidden=()=>prefs.hide[DOCS[cur.id].f]||fam().hide;
 const css=document.createElement('style');document.head.append(css);
 const rule=()=>{const a=all(),p=pair(),h=[...hidden().filter(k=>!(k in SPLITS)),...splits().filter(k=>!p.includes(k))];const off=a.filter(k=>h.includes(k)).map(k=>'.'+k);
@@ -250,7 +255,7 @@ const toVersion=id=>{if(id===cur.id)return;const v=top_(),x=v&&scrollY>5&&cur.li
 const TAN='divya-prabandham-arambham',KALS=[['vad','Vadakalai',2],['ten','Thenkalai',1]],SAME=[['orig','ata','pta'],['korig','pkn'],['dev','tam']];
 const tanBox=()=>inPrab(workOf(cur.id))&&DOCS[TAN]?'<details class="tan" id="tan"><summary>Taniyans first</summary><div class="tb"></div></details>':'';
 const tanRule=()=>{const t=$('tan');if(!t)return'';const off=rule().map(s=>s.slice(1)).flatMap(k=>SAME.find(g=>g.includes(k))||[k]),a=all();
-  for(const k of['aen','pen','vib','iast'])if(!a.includes(k))off.push(k);if(!a.includes('dev')&&!a.includes('tam'))off.push('dev','tam');
+  for(const k of['aen','pen','vib','kvib','iast'])if(!a.includes(k))off.push(k);if(!a.includes('dev')&&!a.includes('tam'))off.push('dev','tam');
   return [...new Set(off)].map(k=>`#tan .verse .${k}`).join(',')+'{display:none}'};
 const tanDraw=async()=>{const t=$('tan');if(!t)return;const box=t.querySelector('.tb'),kal=KALS.find(k=>k[0]===store.get('ct-kalai','vad'))||KALS[0],w=workOf(cur.id),docs=WORKS[w].docs.map(d=>d[0]).filter(i=>DOCS[i].f==='nl');
   /* neither source prints any for the two Thaandagams; koyil.org gives the first two of Periya Thirumozhi for Thirunedundhaandagam */

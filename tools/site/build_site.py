@@ -70,6 +70,8 @@ def index_lists():
 
 # The stotras by category are the prapatti.com lists in stotras/. The headings its 37 categories stand under here,
 # each with the first category of its run, and this site's own texts that prapatti.com does not list:
+# texts whose Kannada chanting split writes ಂ as the Kannada original does
+ANUSVARA = {'hayagriva-stotram'}
 HEADS = [('Deities', 'hayagriva'), ('Alvars', 'poigai-azhvar'), ('Acharyas, ashrams and poets', 'ramanuja'), ('Kinds of stotra', 'suprabhatam')]
 EXTRA = {'rama': 'sankshepa-ramayanam sundarakandam rama-pattabhishekam', 'hanuman': 'hanuman-prarthana sankat-mochan awadhi-sundarakandam-path maaruti-raaya dehi-mangalam'}
 # Texts of data/prapatti that no list of prapatti.com has, and the page they are first listed on
@@ -348,6 +350,8 @@ def sk_page(file, id, strict=True, tamil=None):
     more = dict(aen=any('aen' in v for s in data for v in s['verses']), pen=any('pen' in v for s in data for v in s['verses']),
                 bare=f'<span>${{k===\'\'?`Part ${{n}}`:`{verse} ${{k}}`}}' in h)
     unit = 'Sarga' if sarga else 'Part'
+    if id in ANUSVARA:
+        more['anu'] = True
     if id == NARAYANIYAM:   # the whole work: its parts are its hundred dashakas, each under its own name
         unit, more = 'Dashaka', dict(epic=True, bare=True)   # its verse numbers already say the dashaka
         parts = [(f'Dashaka {x[1]["n"]}', *x[1:]) for x in parts]
