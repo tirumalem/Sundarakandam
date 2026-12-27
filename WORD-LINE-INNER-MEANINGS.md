@@ -10,7 +10,7 @@ For every verse of every text on the site, in English and Kannada:
 2. **Line by line** meaning
 3. **Inner meaning**, with two separate choices under Display > Meaning:
    - **Written by AI**: in our own words, and marked as such
-   - **From pravachanam**: one text for each pasuram, telling in short what a chosen speaker says, with the video above it and the source with its link below it. It is not cut up by minutes; the minutes stay in the data file, for checking
+   - **From pravachanam**: one text for each pasuram, telling in short what a chosen speaker says, with the source and its link below it. The videos are not repeated there; they stand under Upanyasam at the pasuram. It is not cut up by minutes; the minutes stay in the data file, for checking
 
 Every section names its source or author, and every extract keeps its link.
 
@@ -18,7 +18,7 @@ Every section names its source or author, and every extract keeps its link.
 
 - Display > Meaning has the two inner meanings. Both are off until ticked.
 - `data/meanings/inner/tiruppaavai.txt` has the samples: for each of the four pasurams an AI-written meaning, and four to six extracts from the English talk of Dushyanth Sridhar on it. In Thiruppaavai 1 to 3 every kind of meaning can be seen together.
-- Talks play inside the text, in YouTube's own player. A talk on several pasurams stands before the first of them; a talk on one pasuram stands after its lines. The video above an extract also plays there. Display > Meaning > Talks in the text hides them. The list is `data/meanings/talks.txt` (455 entries), built into `preview/talks.js`. For each pasuram one talk in each language comes first.
+- Talks play inside the text, in YouTube's own player. A talk on several pasurams stands before the first of them; a talk on one pasuram stands after its lines. They are set out by language. Display > Meaning > Upanyasam videos in the text hides them. The list is `data/meanings/talks.txt` (455 entries), built into `preview/talks.js`. Each language has its own row, with two talks shown and the others under "more".
 - `pravachanam.html`, on the main page under Every day: talks, summaries and written meanings of all texts, by the groups of the site, with a choice of language. Thiruppaavai has summaries of its six groups of pasurams, in `data/meanings/groups/tiruppaavai.txt`; the other texts have only their links so far.
 - The series of the chosen speakers are added in `data/links/links.txt`.
 
