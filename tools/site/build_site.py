@@ -73,10 +73,34 @@ def index_lists():
 # The stotras by category are the prapatti.com lists in stotras/. The headings its 37 categories stand under here,
 # each with the first category of its run, and this site's own texts that prapatti.com does not list:
 HEADS = [('Deities', 'hayagriva'), ('Alvars', 'poigai-azhvar'), ('Acharyas, ashrams and poets', 'ramanuja'), ('Kinds of stotra', 'suprabhatam')]
-EXTRA = {'rama': 'sankshepa-ramayanam sundarakandam rama-pattabhishekam', 'hanuman': 'hanuman-prarthana sankat-mochan awadhi-sundarakandam-path maaruti-raaya dehi-mangalam'}
+EXTRA = {'rama': 'sankshepa-ramayanam sundarakandam rama-pattabhishekam', 'hanuman': 'hanuman-prarthana sankat-mochan awadhi-sundarakandam-path maaruti-raaya dehi-mangalam', 'mangalam': 'dehi-mangalam vrmahaadesikanmangalam'}
 # Texts of data/prapatti that no list of prapatti.com has, and the page they are first listed on
 START = 'divya-prabandham-arambham'
 MORE = ('more', 'Other stotras', 'vishnu-sahasranamam aditya-hridayam')
+
+# The mangalams, by whom they are on: "= part", then name | texts. Decided from the verses themselves, not only the titles.
+MANGALAM = """
+= Gods
+The Lord at several temples | divyadesha-mangalashasanam mangalashasanam muktakamangalam
+Venkatesha, Srinivasa | venkateshasuprabhaatam-all venkateshamangalaashaasanam venkateshamangalaashtakam sriinivaasamangalaashaasanam sriinivaasamangalam-ds mayuurapuravenkateshamangalam
+Ranganatha | ranganaathamangalam ranganaathamangalaashaasanam toyaadriranganaathamangalaashaasanam
+Varadaraja, Kanchi | devaraajamangalam
+Narasimha | nrisimhamangalam nrisimhamangalanavaratnamaalikaa nrusimhamangalam lakshmiinrusimhamangalaashaasanam navanaarasimhamangalaashaasanam simhaachalamangalam mattapallimangalaashtakam nangainallurmangalam
+Hayagriva | lakshmiihayagriivamangalam lakshmiihayavadanamangalam nangainalluurhayagriivamangalam
+Rama | mangalashlokaraamaayanam sriiraamamangalam raamamangalaashaasanam sriiraamabhadramangalaashaasanam raamabhadramangalaashaasanam
+Krishna | krishnamangalam krishnamangalam1 krishnamangalaashaasanam raajagopaalasvaamimangalam guruvaayupuriishamangalastava guruvaayupuriishamanimangalastava
+The Lord by the name of one temple | aakaashanagariishamangalam aaraavamudanmangalaashaasanam aparyaaptaamrutamangalaashaasanam viiraraaghavamangalam vanjulavalliivaasudevasuprabhaatam-all tiruttolaivillimangalampaasurangal muktinaathamangalam
+Lakshmi | mahaalakshmiimangalam saubhaagyalakshmiimangalam
+Sudarshana | cakraraajamangalam
+Hanuman | anjaneya-mangalashtakam aanjaneyamangalaashtakam1 yantroddhaarakamangalaashtakam dehi-mangalam
+= Acharyas
+The line of acharyas | aacaaryamangalam
+Sri Ramanuja | yatiraajamangalam
+Swami Vedanta Desika | desika-mangalam deshikamangalaashaasanakrama vedantadesikasstotramaala
+Ahobila Matham | aadivanshatakopamangalam
+Andavan Ashramam | gopaalaaryamahaadesikamangalam vrmahaadesikanmangalam periyaandavanmangalam chinnaandavanmangalam kaadandetimangalam aakuuraandavanmangalam mysoreaandavanmangalam sriimushnamaandavanmangalam sriimushnamaandavanmangalam1
+Thathacharyas | ayyaakumaarataatadesikamangalam mangalapanchadashii
+"""
 
 # The index of the ashtottarams, by whom they are on: group, then name | Devanagari | the PDFs of data/prapatti/catalog.json
 # (without what all their names share), each with =its own label where one of a pair needs it.
@@ -795,6 +819,21 @@ def stotra_lists(works, own):
     return lists, heads
 
 
+def mangalams(items):
+    """MANGALAM as [[part, [[name, [item of the category, ...]], ...]], ...]. Every item of the category is in it once."""
+    at = {i if isinstance(i, str) else i['list']: i for i in items}
+    out = []
+    for line in MANGALAM.strip().splitlines():
+        if line.startswith('= '):
+            out.append([line[2:], []])
+        else:
+            name, ids = line.split(' | ')
+            out[-1][1].append([name, [at.pop(i) for i in ids.split()]])
+    assert not at, at
+    items[:] = [i for _, g in out for _, l in g for i in l]
+    return out
+
+
 def ashtottarams(items):
     """ASHTO as [[group, [[Devanagari, Kannada, name, [[text id or PDF address, kind, label], ...]], ...]], ...].
     Every text of the category is in it once."""
@@ -1503,7 +1542,8 @@ def main():
     write('talks.js', f'const TALKS={js(talks(prab))};\n')
     pravachanam_page()
     write('assets/festivals.js', f'const FEST={js(festivals(works, prab))};\nconst SHR={js(shraddham(works))};\nconst UPA={js(rite(works, "upakarma"))};\nconst SAM={js(rite(works, "samidadhanam"))};\nconst HOM={js(rite(works, "homam"))};\nconst DAR={js(rite(works, "darbha"))};\nconst ARA={js(rite(works, "aradhanam"))};\nconst PRT={js(rite(works, "pratishtha"))};\n')
-    write('catalog.js', f'const PRAB={js(prab)};\nconst V="{texts.hexdigest()[:8]}";\nconst DOCS={js(DOCS)};\nconst WORKS={js(works)};\nconst COLLECTIONS={js(coll)};\nconst LISTS={js(lists)};\nconst HEADS={js(heads)};\nconst ASHTO={js(ashtottarams(lists["ashtottaram"]["items"]))};\nconst NITYA={js(nitya(works, prab))};\n')
+    mangalam = mangalams(lists['mangalam']['items'])   # also puts the list itself in this order, each text once
+    write('catalog.js', f'const PRAB={js(prab)};\nconst V="{texts.hexdigest()[:8]}";\nconst DOCS={js(DOCS)};\nconst WORKS={js(works)};\nconst COLLECTIONS={js(coll)};\nconst LISTS={js(lists)};\nconst HEADS={js(heads)};\nconst ASHTO={js(ashtottarams(lists["ashtottaram"]["items"]))};\nconst MANG={js(mangalam)};\nconst NITYA={js(nitya(works, prab))};\n')
     stamp()
     icons.main()
     size = lambda d: sum(os.path.getsize(os.path.join(a, f)) for a, _, fs in os.walk(d) for f in fs)

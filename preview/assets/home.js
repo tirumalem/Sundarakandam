@@ -26,6 +26,10 @@ const ashto=()=>{const pdf=u=>u.startsWith('http');
   const pill=([id,kind,label])=>`<a class="pill${pdf(id)?' pdf':''}" href="${pdf(id)?esc(id)+'" target="_blank" rel="noopener':'read.html#'+WORKS[id].docs[0][0]}">${kind==='names'?(pdf(id)?'108 names':size(id)):'Stotram'+(pdf(id)?'':' · '+size(id))}${label?', '+esc(label):''}${pdf(id)?' (PDF ↗)':''}</a>`;
   return `<p class="gnote">A stotram is in verses. The 108 names are said one by one, each with namaha, for archana. Where no page is made yet, the PDF on prapatti.com opens.</p>`
    +ASHTO.map(([g,rows])=>`<h2 class="grp">${esc(g)}<small>${texts(rows.reduce((n,r)=>n+r[3].length,0))}</small></h2><ul class="list ash">${rows.map(([h,kn,en,t])=>`<li><div class="who"><b>${esc(h)} · ${esc(kn)}</b><strong>${esc(en)}</strong></div><div class="vers">${t.map(pill).join('')}</div></li>`).join('')}</ul>`).join('')};
+/* the mangalams by whom they are on: the gods, then the acharyas */
+const mang=()=>{const n=g=>g.reduce((a,x)=>a+x[1].length,0);
+  return `<div class="vers jump">${MANG.map(([h,g],i)=>`<button class="pill" data-jump="mang${i}">${esc(h)} · ${n(g)}</button>`).join('')}</div>`
+   +MANG.map(([h,g],i)=>`<h2 class="prt" id="mang${i}">${esc(h)}<small>${texts(n(g))}</small></h2>${g.map(([t,ids])=>block(t,ids).replace(/^<h2 (.*?)<\/h2>/,'<h3 $1</h3>')).join('')}`).join('')};
 const upTo='<a class="pill up" href="#stotras">← All categories</a>';
 /* "All texts" is one card for each collection: the lists themselves are a tap further */
 const SAMLI='<li><a href="utsava.html#samidadhanam"><b>ಸಮಿದಾಧಾನ</b><strong>Samidadhanam</strong><em>The fire offering of a brahmachari, morning and evening</em></a></li>';
@@ -133,7 +137,7 @@ const draw=()=>{
   if(q){const f=fold(q).split(/\s+/),rank=id=>{const n=fold(WORKS[id].en);return n.startsWith(f[0])?2:n.includes(f[0])?1:0},hit=Object.keys(WORKS).filter(id=>f.every(x=>words[id].includes(x))||words[id].includes(q)).sort((a,b)=>rank(b)-rank(a));
     const nr=byNumber(q),d=direct(q)+(nr?nrows(nr):''),lists=Object.keys(LISTS).filter(k=>f.every(x=>fold(LISTS[k].name).includes(x)));const fe=FEST.filter(x=>f.every(y=>fold(x.name+' '+x.kn+' festival').includes(y))),tk=UT.TARP.filter(t=>f.every(y=>fold(t[1]+' '+t[2]+' tarpanam darsha shraddham pratyabdika'+(t[0]==='mahalaya'?' pitru paksha':'')).split(/[^\p{L}\p{M}]+/u).some(z=>z.startsWith(y)))),tp=tk.length>0,sm=['Samidadhanam samidhadhanam samitadhanam ಸಮಿದಾಧಾನ brahmachari agni karyam homam','Homam homa havan ಹೋಮ at home kunda','Darbha dharba darba kusha ದರ್ಭ paristaranam placement homam'].map((t,i)=>f.every(y=>fold(t).includes(y))?HOMAM[i]:'').join('')+['Yajnopavita yagnopavita yajnopaveetham yagnopaveetham poonal punal janivara sacred thread prathishta pratishtha prathistana pratishthapana ಯಜ್ಞೋಪವೀತ ಪ್ರತಿಷ್ಠಾ','Yajnopavita yagnopavita yajnopaveetham yagnopaveetham poonal punal janivara sacred thread dharana dharanam ಯಜ್ಞೋಪವೀತ ಧಾರಣ'].map((t,i)=>f.every(y=>fold(t).includes(y))?UPAVITA[i]:'').join('');$('out').innerHTML=d+(f.length&&f.every(y=>fold('Adhyayana Utsavam adhyayanotsavam 21 days schedule pagal pathu ra pathu ಅಧ್ಯಯನ').includes(y))?adhCard():'')+(fe.length||tp||sm?`<h2 class="grp">Festivals and tarpanam</h2><ul class="list">${sm}${fe.map(x=>`<li><a href="utsava.html#${x.id}"><b>${esc(x.kn)}</b><strong>${esc(x.name)}</strong><em>Steps, sankalpam and texts</em></a></li>`).join('')}${tk.length>4||tk.length===0?(tp?'<li><a href="#tarpanam"><b>ತರ್ಪಣ</b><strong>Darsha shraddham and tarpanam</strong><em>Steps, and the sankalpam by day</em></a></li>':''):tk.map(t=>`<li><a href="utsava.html#tarpanam/${t[0]}"><b>${esc(t[2])}</b><strong>${esc(t[1])}</strong><em>Steps, and the sankalpam by day</em></a></li>`).join('')}</ul>`:'')+(/(^| )(sankal|paraia|ಸಂಕಲ್|ಪಾರಾಯ)/.test(f.join(' '))?sankalpam():'')+(lists.length?`<h2 class="grp">Categories</h2>${cards(lists)}`:'')+block('Results',hit)||`<p class="foot">No text matches “${esc(q)}”. Try part of a name, a sarga number such as 19.5, or a pāsuram number such as 1.2.1.</p>`;return}
   if(coll==='all'){const l=marks();$('out').innerHTML=(l.length?`<h2 class="grp">Bookmarks<small>${l.length} kept on this device</small></h2>${markList(l,'read.html#')}`:'')+overview()}
-  else if(coll==='stotras')$('out').innerHTML=cat?upTo+block(LISTS[cat].name,LISTS[cat].items):grid();
+  else if(coll==='stotras')$('out').innerHTML=cat==='mangalam'?upTo+mang():cat?upTo+block(LISTS[cat].name,LISTS[cat].items):grid();
   else if(coll==='vedic'){const l=LISTS.vedic.items;$('out').innerHTML=block('Split for chanting, with meanings',l.filter(x=>typeof x==='string'))+block('To be added (PDFs on prapatti.com)',l.filter(x=>typeof x!=='string'))}
   else if(coll==='nitya')$('out').innerHTML=nitya(cat);
   else if(coll==='festivals')$('out').innerHTML=utsava();
@@ -149,6 +153,7 @@ const to=k=>{$('q').value='';if(location.hash.slice(1)===k)pick(k);else location
 $('colls').addEventListener('click',e=>{const b=e.target.closest('button');if(b)to(b.dataset.c)});
 $('q').addEventListener('input',draw);
 $('out').addEventListener('change',e=>{if(e.target.id==='place'){store.set('ct-place',e.target.value);draw();$('place').focus()}});
+$('out').addEventListener('click',e=>{const b=e.target.closest('[data-jump]');if(b)$(b.dataset.jump).scrollIntoView()});
 $('out').addEventListener('click',e=>{const b=e.target.closest('[data-unmark]');if(b){unmark(b.dataset.unmark);draw()}});
 /* coming back from the reader, show the bookmarks as they are now */
 addEventListener('pageshow',e=>{if(e.persisted)draw()});
