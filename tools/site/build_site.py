@@ -390,10 +390,15 @@ def word_index():
     return out
 
 
+def bare_word(k):
+    """A word group without the dandas and other marks a printed line may carry into it."""
+    return ''.join(c for c in k if c in "-'’" or unicodedata.category(c)[0] not in 'PS').strip()
+
+
 def sanskrit_kannada(k):
     """A Sanskrit word in Kannada letters, written as its verse is: ೇ and ೋ for e and o, which are always long, ಽ for
     the avagraha, and an anusvara for a nasal before a stop of its own class."""
-    d = stotra.deva(re.sub('[!?"“”‘]|—', '', k.replace('’', "'")).lower())
+    d = stotra.deva(bare_word(k).replace('’', "'").replace('‘', '').lower())
     kn = ''.join(chr(ord(c) + 0x380) if 0x901 <= ord(c) <= 0x963 and c not in '।॥' else c for c in d)
     return re.sub('ಙ್(?=[ಕ-ಘ])|ಞ್(?=[ಚ-ಝ])|ಣ್(?=[ಟ-ಢ])|ನ್(?=[ತ-ಧ])|ಮ್(?=[ಪ-ಭ])', 'ಂ', kn)
 
@@ -405,13 +410,13 @@ def sk_words(id, data):
     for n, v in enumerate(verses, 1):
         lines = str(n) not in own and word_index().get(tuple(letters(x) for x in v['e']))
         if lines:
-            v['wb'] = word_html(lines, lambda k: k.translate(PLAIN_LETTERS), sanskrit_kannada)
+            v['wb'] = word_html(lines, lambda k: bare_word(k).translate(PLAIN_LETTERS), sanskrit_kannada)
     for n, lines in own.items():
         v = verses[int(n) - 1] if 0 < int(n) <= len(verses) else None
         if not v or not spells(lines, v['e']):
             STALE.append(f'{id} {n}')
             continue
-        v['wb'] = word_html(lines, lambda k: k.translate(PLAIN_LETTERS), sanskrit_kannada)
+        v['wb'] = word_html(lines, lambda k: bare_word(k).translate(PLAIN_LETTERS), sanskrit_kannada)
 
 
 def nl_words(id, name, files):

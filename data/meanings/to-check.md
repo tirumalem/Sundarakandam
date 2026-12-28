@@ -1388,3 +1388,245 @@ One reading only; no second reading yet. Notes on likely misprints and older ver
 - **ramayana-yuddha**: 5526 me: calls Chaitraratha the garden of the lord of gods; it is Kubera's (Indra's is Nandana, and the verse likens to both). 5565 'triśirās' is nominative where an object is expected.
 - **ramayana-yuddha**: 5606: 'sthānāni' may be a misprint for 'sthalāni' (marked ?). Site meanings: 5576 reads garbled ('Sita disregarded, and she was taken'); 5626 adds 'monkeys are lingering', not in its lines.
 - **ramayana-yuddha**: No error found in the existing verse meanings. Output: /home/user/sundarakandam/data/meanings/words/ramayana-yuddha/1473.txt (28 verses, 5635-5663 range).
+
+## Stotras and epics, word and line meanings, jobs 881-1117
+
+One reading only; no second reading yet. Notes on likely misprints and older verse meanings, none of which are changed (the number is the verse counted through the whole text):
+
+- **bhagavatam-00**: 1474 written (65 verses), check prints OK. No clear errors seen in the existing verse meanings or printed lines.
+- **bhagavatam-00**: Wrote 1475.txt (verses 66-130); check prints OK. No clear meaning errors or misprints found; odd spaces like 'ne daṃ', 'no datiṣṭhat' are sandhi splits, explained in glosses.
+- **bhagavatam-00**: No clear errors in verse meanings. Some printed lines split sandhi oddly (131-195, e.g. 'no datiṣṭhat' = na udatiṣṭhat, 'mame daṃ' = mama idam); letters kept and explained.
+- **bhagavatam-00**: 1477 (verses 196-260) written; check prints OK. No clear errors or misprints found in the existing verse meanings.
+- **bhagavatam-00**: No clear misprint or wrong verse meaning found in 261-325. In 311, 'niyatam' is glossed as 'regularly' (also readable as 'certainly').
+- **bhagavatam-00**: Verse 382: printed lines 3-4 have a stray "|" at the end of line 3 and the start of line 4 (two half-verses set as whole lines). Kept as printed. No wrong verse meanings noticed.
+- **bhagavatam-00**: No clear errors or misprints found in verses 391-454. In 420, "śrotṝṇām āgame" may mean "at the listeners' arrival" rather than "in the scriptures".
+- **bhagavatam-00**: Likely misprint at @483 line 3: "evam amalaṃ" should probably read "ekam amalaṃ" (Bhag. 12.13.18). Words keep the printed "evam", with the gloss noting it.
+- **bhagavatam-01**: No wrong verse meaning or clear misprint found in the 64 verses of 1482. Input has no verses 2, 3 or 25.
+- **bhagavatam-01**: 1483: no errors found in the verse meanings. Minor: in @75 the line 3/4 break looks misplaced (vakṣasy belongs metrically to line 3); kept as printed.
+- **bhagavatam-01**: @162 me: "me who am the supreme Brahman" reads Advaitic; for Sri Vaishnavas better "me, the self of Brahman-like nature, beyond matter". Words file follows the latter. No clear misprints.
+- **bhagavatam-01**: No clear errors or misprints found. 1485 @199: "dīrghayā" is glossed as adīrghayā ("not long"), matching the site's word split and verse meaning.
+- **bhagavatam-01**: All 65 verses of bhagavatam-01/1486 written; check prints OK. No clear error or misprint found in the existing verse meanings or printed lines.
+- **bhagavatam-01**: No clear errors or misprints. 392: 'me' reads nirguna as beyond all qualities; Sri Vaishnavas take it as free of material gunas, full of auspicious ones (glosses follow this).
+- **bhagavatam-01**: No clear errors in the verse meanings. Odd spacing in printed lines (e.g. "sarvar tu", "kuto bhayam" for akutobhayam in 476) is explained in the glosses.
+- **bhagavatam-01**: All 63 verses (478-540) written for bhagavatam-01/1489. No clear errors found in existing verse meanings and no likely misprints noticed.
+- **bhagavatam-01**: @560 'sasaṅkulair' is likely a misprint for 'susaṅkulair'. @557 'pratyulūka' may mean the crow; the site meaning says rival owl.
+- **bhagavatam-01**: 1491: all 63 verses written. No clear errors or misprints found in the existing verse meanings or printed lines.
+- **bhagavatam-01**: No clear errors seen in the site meanings (65 verses, 668-732). One gloss is marked uncertain: 'ātmani' in verse 672. Where sandhi merges words, groups follow the printed letters.
+- **bhagavatam-01**: No wrong verse meaning or clear misprint found. All 64 verses (733-796) written for bhagavatam-01/1493.txt.
+- **bhagavatam-01**: 1494 (verses 797-809) written, check OK. No wrong verse meanings or clear misprints; only odd spacing in printed lines (sadā pīcya, vyarocatā laṃ), explained in glosses.
+- **bhagavatam-02**: No errors found in verse meanings or printed lines. In 2.1.8 (@ 8), dvāparādau literally says 'start of Dvapara'; the site's 'close' follows the usual commentary reading.
+- **bhagavatam-02**: 1496 written, check OK. No errors found in site meanings. @125: 'Vasudeva the composer' is traditionally Vyasa (Vasudeva's manifestation); the site meaning could say so.
+- **bhagavatam-02**: All 63 verses (129-191) of bhagavatam-02/1497 written; check prints OK. No clear errors in the existing verse meanings and no likely misprints noticed.
+- **bhagavatam-02**: 1498 written (verses 192-255). No clear errors in verse meanings. Minor: word split at 231 has adhipatyam; the sense is ādhipatyam (vibudha + ādhipatyam).
+- **bhagavatam-02**: Printed splits can mislead: 'tapasai vedaṃ' is idam (not Veda); 'tado bhayam' (298) and 'vijito bhayendriyaḥ' (303) are ubhaya, not fear; 'bhagavato ditam' (264) is bhagavatā+uditam.
+- **bhagavatam-02**: bhagavatam-02 @385: site meaning ("superimposed on him by maya") reads Advaita-leaning; worth checking against Sri Vaishnava commentary. Word glosses there are worded cautiously.
+- **bhagavatam-03**: All 65 verses of 1502 written; check prints OK. No clear misprint or wrong verse meaning found.
+- **bhagavatam-03**: v82 "śriyaḥ savarṇena" is masculine: some take it as Rukmi, but "me" reads it as Rukmini's likeness to Lakshmi (glossed both, marked ?). No other problems found.
+- **bhagavatam-03**: 1504 written (64 verses). No clear error or misprint found in the verse meanings. In 3.5 'bhavyā varā varam' was read as vocative bhavya plus avara-varam.
+- **bhagavatam-03**: No clear misprints or wrong verse meanings noticed. In @249 line 2, "nātma" is not a negation: the n is sandhi doubling from "vidvan + ātma"; glossed so.
+- **bhagavatam-03**: 1506: @321 line 4 'dhriyate' may be a misprint for 'mriyate' (never perishes); marked (?) in the gloss.
+- **bhagavatam-03**: 1507 (64 verses) passes. @376 line 1 'vaṭa' is likely a misprint or variant for 'baka' (crane); glossed with (?), as is 'bhallūka' as a bird. No clear errors seen in the verse meanings.
+- **bhagavatam-03**: @389 'me' is ambiguous: 6 or 7 nadikas (not muhurtas) make a prahara. @420 'fifty crores' lacks the unit (yojanas understood).
+- **bhagavatam-03**: No clear error found in the verse meanings. Wrote 1509.txt (verses 452-515). Verse 470 syntax and 508 "āpa" (reached or waters) admit other readings.
+- **bhagavatam-03**: No clear errors in site meanings or likely misprints. 3.14 verse @555 'ratasyā viduṣaḥ' is ambiguous (viduṣaḥ/aviduṣaḥ); marked (?).
+- **bhagavatam-03**: 1511 (65 verses) written, check OK. No errors seen in site verse meanings. In 606, printed "sita" is asita (dark) by sandhi, not white; glossed so.
+- **bhagavatam-03**: Verse meanings broadly sound. 705 "me" opens "The demon was following..."; the text is accusatives governed by the Lord's speech. 683 meaning is fine. No clear misprints.
+- **bhagavatam-03**: No clear errors found. Verse 763 'saute' means Sauti, the Suta's son; site meaning says 'O Suta' (minor). Gloss of 'akṣajaḥ' in 726 is marked (?).
+- **bhagavatam-03**: No clear errors or misprints found. 780 line 1 "vidyāṃ" is avidyām merged by sandhi, not vidyā; glossed so. Output: bhagavatam-03/1514.txt (verses 776-839).
+- **bhagavatam-03**: 1515 (verses 840-903) passes the check. No clear error or misprint found. 845 "uśattamaḥ" gloss is marked (?).
+- **bhagavatam-03**: All 64 verses (904-967) of 1516 written; check prints OK. No clear errors found in the existing verse meanings and no definite misprints.
+- **bhagavatam-03**: 1517: all 65 verses done. No clear errors in verse meanings. @1016 śrutadevasya is also read as 'of me, who have heard of many gods'; marked (?) in the gloss.
+- **bhagavatam-03**: No clear errors in verse meanings or misprints found. File: /home/user/sundarakandam/data/meanings/words/bhagavatam-03/1518.txt (verses 1033-1097).
+- **bhagavatam-03**: Wrote bhagavatam-03/1519.txt (verses 1098-1161); check prints OK. No clear errors seen in the existing verse meanings and no likely misprints.
+- **bhagavatam-03**: No errors found in the existing verse meanings and no clear misprints. 65 verses written for ID 1520 (bhagavatam-03).
+- **bhagavatam-03**: No wrong verse meaning or clear misprint found. 1230 "antaro daram" is taken as antaram udaram, "even a slight difference".
+- **bhagavatam-03**: No verse meaning found wrong. 1297 'cchanno yathendriya' may be 'cchanno 'yathā' (avagraha lost). 1319 'ṛkṣa' (usually bear) is glossed as stag, matching the doe.
+- **bhagavatam-03**: No clear misprint or wrong verse meaning in 1355-1411. Minor: 1385 'śraddhatsvai tan' is oddly spaced (śraddhatsvaitan); 1383 'vācā viklavayā' is read as aviklavayā.
+- **bhagavatam-04**: Job 1524 (bhagavatam-04, 65 verses) passes the check. No errors or likely misprints noticed in the existing verse meanings.
+- **bhagavatam-04**: No errors found in the verse meanings for 66-129. In 122 line 4, "yathā surā harim" means "as asuras hate Hari" (yathā + asurāḥ); the printed spacing can look like "surā" (gods).
+- **bhagavatam-04**: SB4 verses 130-194 written. Minor: @153 'hata kalmaṣā' may be 'hata kalmaṣaḥ' in some editions (not verified). No clear errors found in site meanings.
+- **bhagavatam-04**: No clear error in verse meanings or printed lines. Wrote all 65 verses (195-259) to bhagavatam-04/1527.txt.
+- **bhagavatam-04**: No errors found in the verse meanings. 267 line 4 is spaced 'pādau kas te', but reads pāda + okaḥ + te (shelter of your feet); glossed that way.
+- **bhagavatam-04**: All 64 verses (324-387) written and pass check. No existing verse meaning or printed line found clearly wrong.
+- **bhagavatam-04**: File 1530 (bhagavatam-04, verses 388-451) written; check prints OK. No misprint or wrong verse meaning noticed.
+- **bhagavatam-04**: 1531 (65 verses) passes. Input jumps from @497 to @499: no @498 (likely 4.11.19, 'so 'nanto...') seen in canto 4 inputs; worth checking the source. No wrong verse meanings noticed.
+- **bhagavatam-04**: 1532 (bhagavatam-04, 65 verses) written and passes. No clear errors seen in the existing verse meanings or printed text.
+- **bhagavatam-04**: bhagavatam-04/1533 (verses 583-646) written and passes check. No clear errors or misprints found in the verse meanings or printed lines.
+- **bhagavatam-04**: No clear errors found in the verse meanings or printed lines of ID 1534 (bhagavatam-04, verses 647-711).
+- **bhagavatam-04**: All 65 verses of 1535 written; no clear error found in the existing meanings. 712 'labhatā' is read as alabhata used in a future sense.
+- **bhagavatam-04**: No clear errors seen in the verse meanings or printed lines (777-841). Only 'nyatamo (839, "unattached to other things") is marked (?) in the gloss.
+- **bhagavatam-04**: All 65 verses written. No clear misprint or wrong verse meaning found. 4.21.41 'pāramahaṃsya-paryaguḥ' is a hard compound; its gloss is marked (?).
+- **bhagavatam-04**: Likely misprint at @968 line 2: "haryaśvaṃ" is, from memory of 4.22 and 4.24, usually "haryakṣaṃ" (4.24 names Haryaksha). Letters kept as printed. No errors noticed in verse meanings.
+- **bhagavatam-04**: 1539 @997 line 2: "cā raṣa" looks like a misprint for "cārṣa" (ca + ārṣa-deha-yātrayā); the word split "आरष" repeats it. Letters kept as printed.
+- **bhagavatam-04**: No clear error in the site meanings. Uncertain readings marked (?): 1049 rāddhaṃ, 1072 araṇaṃ, 1093 asatvaram.
+- **bhagavatam-04**: 1541 (verses 1099-1163) written to data/meanings/words/bhagavatam-04/1541.txt; check prints OK. No clear errors found in the existing verse meanings or misprints.
+- **bhagavatam-04**: 1542 (64 verses) done. No clear error in site meanings. 4.27.22 printed 'vipulam adāc chāpaṃ'; some editions read 'vipula-madāc'. Kept as printed.
+- **bhagavatam-04**: No errors found in the verse meanings. In 1271, "śaktyadhīśaḥ" is uncertain and marked (?), as is "neṣyati" in 1233.
+- **bhagavatam-04**: 1332 word split "अहः-रात्र-अन्तान्" looks wrong; glossed as ahorātrān + tān. 1354 "me:" lacks a final full stop. Input skips @1351 (possibly intentional).
+- **bhagavatam-04**: 1381 me: 'minds ripened of the taint' is garbled (means taint burnt away). 1375: 'putro' metrically belongs at end of line 1, likely a line-break slip.
+- **bhagavatam-04**: 1546 done. No errors seen in verse meanings. 1429 "vāraḥ" (waters) and 1437 "nanyāś" (doubled n after rājan) are sandhi/usage, not misprints.
+- **bhagavatam-05**: All 64 verses of 1547 written. No clear error noticed in the existing verse meanings, and no definite misprint in the printed lines.
+- **bhagavatam-05**: @85 (Bhag. 5.4.1) seems truncated in the site text: only 'devatāś ca... jagṛdhuḥ' is there; the opening (atha ha tam utpattyaiva ... prakṛtayaḥ prajā brāhmaṇā) appears missing. Please verify.
+- **bhagavatam-05**: @139 and @172 print only the tail of their sentences (openings of 5.6.1 and 5.8.1 seem missing in the source). No clear errors found in the verse meanings.
+- **bhagavatam-05**: @203 begins mid-sentence: the start of 5.9.1 (the brahmin of Angiras line, nine sons by the elder wife) is not between @202 and @203 in this input. Check the source text for a dropped passage.
+- **bhagavatam-05**: @307 starts mid-sentence ('vā ete'): 5.14.1 and 'yasyām u ha' seem missing from the printed text (already noted in data/epics/to-check.md). No errors found in verse meanings.
+- **bhagavatam-05**: @348 printed lines 3-4 split 'mahātmanaḥ' as 'mahāt / manaḥ' (likely line-break misprint); glossed as one word across both. No clear errors seen in the verse meanings.
+- **bhagavatam-05**: No errors found in the site meanings. Two glosses in 1553.txt are marked (?): dhaimakūṭāny (@406) and bhūyiṣṭhā (@429).
+- **bhagavatam-05**: @492 seems to lack its opening words (likely 'atha paraṃ plakṣādīnāṃ pramāṇa-lakṣaṇa-', before saṃsthānato). @514 'bhuvaḥ' read as 'bodies' is marked (?).
+- **bhagavatam-05**: 538 'lakṣato' likely misprint for 'lakṣaṇato'. 526 me: text has land of Meru-Manasottara width AND another golden land; me merges them. 557 printed lines are only the tail of the question.
+- **bhagavatam-05**: 5.24.1 (@583) and 5.25.1 (@614) print only the tail: openings ('adhastāt savitur…', 'tasya mūladeśe…') seem missing. Check the source. Verse meanings otherwise look sound.
+- **bhagavatam-05**: All 48 verses of bhagavatam-05/1557 written; check prints OK. No clear error in the existing verse meanings and no likely misprint in the printed lines.
+- **bhagavatam-06**: No wrong verse meanings or likely misprints found in the 65 verses. Output: data/meanings/words/bhagavatam-06/1558.txt
+- **bhagavatam-06**: No clear errors in the verse meanings. Possible misprint: @115 line 1 'ya evaṃ paramaṃ' may be 'ya etaṃ paramaṃ' in other editions (from memory, unverified); glossed as printed.
+- **bhagavatam-06**: 1560 written. @149: printed lines 1-2 break oddly (vīryāṇy belongs metrically in line 1); kept as printed. No errors noticed in the verse meanings.
+- **bhagavatam-06**: @252: 'me' and printed 'dvi ṣaṭ' give Kashyapa 12, but 6.6 names 13 wives (10+13+27+6+4=60). Check the reading or commentary.
+- **bhagavatam-06**: bhagavatam-06 verse 265: me says Vishvakarma is husband of 'Kriti', but it is Akriti (viśvakarmā + ākṛtī-patiḥ, sandhi). Word split कृती-पतिः has the same slip.
+- **bhagavatam-06**: Likely misprint: @422 line 3 "āptavante" for "āptāv ante" (glossed so). @328: literal syntax of "chandobhyo'nyatra na" is ambiguous; followed the site meaning. @423 "me" adds "Shri Shuka said".
+- **bhagavatam-06**: Batch 1564: all 64 verses (424-487) written and the check prints OK. No clear misprints or wrong verse meanings noticed.
+- **bhagavatam-06**: No errors found in verse meanings. At @537 line 4, "nāsasāda" is "āsasāda" (n doubled from tasmin), not a negation; glossed so.
+- **bhagavatam-06**: Bhag. 6.14 v.575 (@575): site meaning says "wasted by hunger and thirst"; printed "kāmam" means craving (food, water). "wasted" would need kṣāmam.
+- **bhagavatam-06**: All 64 verses (617-680) written; check prints OK. No clear misprint or wrong verse meaning noticed.
+- **bhagavatam-06**: 681 line 4 'tathā dharmaḥ' is adharmaḥ by sandhi (glossed so). 740: read 'umābhibhāṣitam' as 'spoken to Uma'. No errors found in verse meanings.
+- **bhagavatam-06**: Likely misprint at 761 line 4: "devyās tasyā bhavad" should probably be "devyāṃ tasyābhavad". Glossed as printed. No clear errors found in the verse meanings.
+- **bhagavatam-06**: @850 me: lacks a space in "woman.One". @842 me: vīravatīḥ means women with husbands and sons, not only "have sons". @844 upacaret is also taken as "fast" (marked ?).
+- **bhagavatam-07**: bhagavatam-07 v25 me: 'the Lord does not see these as different' is doubtful; nekṣate pṛthak is usually read as 'so that one sees nothing apart from him'.
+- **bhagavatam-07**: 1572 (vv. 64-126) written. No clear misprint or meaning error. Minor: in v.105 'bāla evaṃ' is bāle by sandhi; in v.109 'najeyam' is ajeyam after rājan.
+- **bhagavatam-07**: @163 "me" renders kṣaudra as honey; in the seven-oceans list it is likely sugarcane juice (I glossed it so). No misprints found in the verse lines.
+- **bhagavatam-07**: Bhagavatam-07 1574 (verses 190-253) written, check OK. No clear errors or misprints found in the verse meanings or printed lines.
+- **bhagavatam-07**: 1575 (bhagavatam-07, verses 254-318) written and passes check. No clear misprint or wrong verse meaning found.
+- **bhagavatam-07**: No clear errors in the verse meanings and no likely misprints spotted. Batch 1576 written to data/meanings/words/bhagavatam-07/1576.txt.
+- **bhagavatam-07**: Minor: @513 me: has drums 'in the sky crowded with celestial cars'; masc. plural saṅkulāḥ more likely goes with the gods in @514. No clear misprints.
+- **bhagavatam-07**: 7.12: '@ 574' prints 'yadā kalpaḥ' for yadā 'kalpaḥ (avagraha missing; meaning correct). '@ 577' 'vayasi' taken as Viṣṇu is marked (?). No errors found in verse meanings.
+- **bhagavatam-07**: Likely misprint: @610 line 4 has "yathānyatrārtha"; the usual reading is "tathānyatrārtha". Glossed as printed. No wrong verse meanings noticed.
+- **bhagavatam-07**: 1580 passes. No error found in verse meanings. 645-708 done; 708's sentence runs on into the next verse.
+- **bhagavatam-07**: No clear error or misprint found. Verse 724: prāhṇa usually means forenoon; glossed as 'close of day' to follow the site meaning, with that stated in the gloss.
+- **bhagavatam-08**: Batch 1582 (bhagavatam-08, 65 verses) written; check prints OK. No clear error in the site's verse meanings or likely misprint found. gopuccha (verse 55) gloss is marked (?).
+- **bhagavatam-08**: Wrote bhagavatam-08/1583.txt (@66-130). No clear errors seen in the site meanings or misprints in the printed lines.
+- **bhagavatam-08**: No clear errors seen in the verse meanings. Verse 154 'upasuparṇam' is glossed as beside the jīva-bird, matching the site; a Garuḍa reading may also exist (?).
+- **bhagavatam-08**: 1585 done (verses 195-258). No clear errors in verse meanings. Only oddity: stray '|' marks in the printed text of @257 (end of line 1, start of line 2).
+- **bhagavatam-08**: Verses 259-322 written to words/bhagavatam-08/1586.txt. No clear error in verse meanings or misprints found. In 281 line 4, "takes a companion" for dvitīyaḥ is marked (?).
+- **bhagavatam-08**: No clear errors or misprints found. In 345, "aruṇa" as an animal is uncertain and marked (?). In 363, "yudhyan" is ayudhyat in sandhi, not a misprint.
+- **bhagavatam-08**: No clear error or misprint found. Check prints OK for 1588 (verses 388-451), written to data/meanings/words/bhagavatam-08/1588.txt.
+- **bhagavatam-08**: 1589 (65 verses) written and passes the check. No clear errors in the site meanings or likely misprints noticed.
+- **bhagavatam-08**: No wrong verse meanings noticed. 571, 575, 576 print no avagraha (read aditiḥ, akuśalam, atithayaḥ; 571 could be misread as Diti). Glossed as Aditi etc.
+- **bhagavatam-08**: bhagavatam-08/1591: verses 581-644 written, check prints OK. No clear errors or misprints found in the existing verse meanings.
+- **bhagavatam-08**: 1592 (@645-708) written. No verse meaning found wrong. Input word split at @666 has atiṣṭhat where the print has tiṣṭhan. @671 'dṛṣṭvā ditis' is dṛṣṭvā + aditis (Aditi, not Diti).
+- **bhagavatam-08**: 1593 written (64 verses), check OK. No clear errors or misprints found. In @711 the word yo'buddhimān straddles the pada break (line 3/4), probably only line splitting.
+- **bhagavatam-08**: No verse meaning error or clear misprint found in verses 773-836. Output: data/meanings/words/bhagavatam-08/1594.txt
+- **bhagavatam-08**: 1595 written (verses 837-900), check prints OK. No clear misprint or wrong verse meaning noticed. In 900, 'pṛthag ātmanāṃ' is marked (?).
+- **bhagavatam-08**: bhagavatam-08 @914: site meaning says "a million yojanas", but niyuta is usually one lakh (100,000); worth checking. @928 "nāsīd" is correct sandhi (asmin + āsīt), not a negation or misprint.
+- **bhagavatam-09**: No errors found in verse meanings. 9.1.19: prapitāmaha (Vasishtha) is glossed as Shuka's forefather, since strictly he is one generation above great-grandfather.
+- **bhagavatam-09**: 1598 (Bhagavatam 9, verses 66-129) written; check prints OK. No clear errors seen in the existing verse meanings.
+- **bhagavatam-09**: No clear errors in verse meanings. 9 @187 line 1 'sodyamanaṃ vīkṣya' may be a variant or misprint; I recall 'sodyamam āvīkṣya' (unverified).
+- **bhagavatam-09**: Verse 222 prints "jāpakena" (reciter); I recall a reading "jñāpakena" (the instructing brahmin, Vasishtha). Possible variant or misprint, unverified; marked (?).
+- **bhagavatam-09**: No errors seen in verse meanings. Minor: 268 lines 3-4 have stray '|'; 290 line 2 'ayāsya sāmagaḥ' is probably 'ayāsyaḥ sāmagaḥ'.
+- **bhagavatam-09**: Bhagavatam 9, verses 332-448 (ID 1602) written. No error found in the existing verse meanings and no clear misprint in the printed lines.
+- **bhagavatam-09**: Bhagavatam 9, 1603 (verses 395-458): no clear error or misprint found. In 406, "bhratrbhyam" is read as Lakshmana and Sugriva and marked (?).
+- **bhagavatam-09**: @488: prapitāmahaḥ (Vasishtha) is strictly great-great-grandfather of the speaker Shuka; the meaning's "great-grandfather" just follows the text. No misprints found.
+- **bhagavatam-09**: No clear error in the site meanings. Printed text looks sound. 1605 written to data/meanings/words/bhagavatam-09/1605.txt.
+- **bhagavatam-09**: No errors found in the site's verse meanings. 596 'akāraṣīt' is an irregular past form (regular: akārṣīt), kept as printed.
+- **bhagavatam-09**: @651 "me:" is a fragment: it starts mid-sentence ("did not give" is in the previous verse) and ends dangling at "the sons of Raji", completed in @652. No other errors noticed.
+- **bhagavatam-09**: bhagavatam-09/1608 (verses 715-778) written; check prints OK. No clear error or misprint found in the existing verse meanings or printed lines.
+- **bhagavatam-09**: 1609 (verses 779-842) written; check prints OK. No clear errors seen in the existing verse meanings or likely misprints.
+- **bhagavatam-09**: Verses 843-906 written. No clear errors in the existing verse meanings; no definite misprints (896 'sapatnī' is read as 'asapatnī' after sandhi).
+- **bhagavatam-09**: @912 me: "twelve sons headed by Akrura", but @913-914 name twelve besides Akrura (13 in all). @940 "durvārkṣyāṃ" may be a misprint for "durvākṣyāṃ" (?).
+- **bhagavatam-10**: 1612 (65 verses) written and passes. No clear errors in verse meanings or misprints found. 42 "āpa pañcasu" is taken as "reaches, among the five".
+- **bhagavatam-10**: 10.2.39 (v108) meaning says "ignorance resting in you": an Advaitic reading. Better: the soul's birth etc. come from avidya (karma); the soul rests in you. The words gloss it that way.
+- **bhagavatam-10**: No clear error. @222: 'janam ujjaguḥ' may be ''janam' (the unborn Lord); noted in gloss. @243 meaning 'calamities had come' is better 'might come'. @238 'anubhāvitaḥ' marked (?).
+- **bhagavatam-10**: 1615 (65 verses). 280 line 4 "gāvo nu mātaraḥ": likely "gāvo 'numātaraḥ" (missing avagraha); glossed so. 250 line 2: common reading is "sa", text has "āsa".
+- **bhagavatam-10**: 1616 done (@309-372). @335 printed lines 3-4 have stray "|" marks and merge six padas into four lines. No wrong verse meanings noticed.
+- **bhagavatam-10**: 1617: 386 l.4 'bhiṣayantī' is likely a misprint for 'bhīṣayantī'. Site meanings were not found wrong.
+- **bhagavatam-10**: Wrote bhagavatam-10/1618.txt (verses 438-501); check prints OK. No wrong verse meaning or likely misprint found.
+- **bhagavatam-10**: @546 line 4 'striyāṃ' is a likely misprint for 'striyā' (glossed as printed, 'of women'). Verses 502-566 are written; no clear errors noticed in the existing verse meanings.
+- **bhagavatam-10**: bg-10 1620: @621 l4 'tvan nata' looks misprinted for 'tvan na'. Site meaning @622 ('only your maya') is Advaita; Sri Vaishnava: that form too is real. @630 'unreal' likewise.
+- **bhagavatam-10**: 1621: verse 680 prints stray "|" (end of line 1, start of line 2). Verse 633 "vijānatāṃ" means avijānatāṃ (sandhi split, glossed). No errors found in the verse meanings.
+- **bhagavatam-10**: 1622 (65 verses, 698-762) written; check prints OK. No errors seen in the site's verse meanings. In 707 'saṅkīrṇaṃ' is neuter though 'bhūḥ' is feminine; possibly a variant reading.
+- **bhagavatam-10**: 1623 (vv. 763-826) written. No clear error seen in the site meanings or printed lines. In v.817, "ṛjīṣa" (kept moist) is marked (?).
+- **bhagavatam-10**: 865: me 'Brahman veiled by gunas' is better read as the jiva for Sri Vaishnavas; glossed so. 841: 'vihaya sartham' may be 'vihayasa artham' (through the sky, like wealth); both noted.
+- **bhagavatam-10**: No error found in the existing meanings for 892-955. 895 "yathā śubham" is sandhi for yathā aśubham, not a misprint (glossed so).
+- **bhagavatam-10**: @1014: "sakṛt" is asakṛt (āśayā + asakṛt), so the site meaning "even once" is wrong; it should be "constantly". Its word split is wrong too. The input has no @1015.
+- **bhagavatam-10**: Minor: in 1025, lines 1-2 complete 1024's 'na hi gopyam' (no secret exists for such saints); the site meaning's 'This is so for those' blurs this. 1074 'dhariṣye' is sandhi for hariṣye, not a misprint.
+- **bhagavatam-10**: No verse meaning found wrong. 1125 line 2 'svayam bharāṇām': I recall a reading 'bhuvo bharāṇām' (unchecked). 1149 'navāpuḥ' is bhagavan + avāpuḥ, not a negative.
+- **bhagavatam-10**: 1629 (65 verses) written; check prints OK. No wrong verse meaning or misprint found. 1157 'loka etasmin navidyā' is just etasminn avidyā split that way.
+- **bhagavatam-10**: Verses 1221-1284 written. No clear error in the verse meanings or printed text found.
+- **bhagavatam-10**: 1631 written (bhagavatam-10 verses 1285-1348), check prints OK. No error or likely misprint noticed in the existing verse meanings.
+- **bhagavatam-10**: @1393 word split "नु गायतीः" is off: printed "līlā nu gāyatīḥ" is līlāḥ + anugāyatīḥ (glossed so). @1379 "uparambhati" glossed with (?).
+- **bhagavatam-10**: Wrote bhagavatam-10/1633.txt (64 verses). No wrong verse meaning or clear misprint noticed.
+- **bhagavatam-10**: bhagavatam-10/1634.txt written for verses 1477-1540. No errors found in the existing verse meanings and no likely misprints.
+- **bhagavatam-10**: No errors found. Minor: me of 1555 "blue and white as a lotus fibre" reads ambiguously; better "in blue, himself white as a lotus fibre".
+- **bhagavatam-10**: No errors noticed in verse meanings and no likely misprints. Wrote bhagavatam-10/1636.txt (verses 1607-1671).
+- **bhagavatam-10**: @1732: lines 3-4 seem wrongly broken; line 3 should likely read "parasparaṃ jigīṣantāv" and line 4 "apacakratur ātmanaḥ". Verse meanings showed no clear errors.
+- **bhagavatam-10**: No clear errors or misprints found in verses 1735-1799. Output: /home/user/sundarakandam/data/meanings/words/bhagavatam-10/1638.txt
+- **bhagavatam-10**: @1859 me: 'differing knowledge within them' looks off; vilakṣaṇasya jñānasya is likelier the jiva, distinct from the body (marked (?) there). No misprints seen.
+- **bhagavatam-10**: Verse 1906: printed lines 3-4 carry stray "|" marks (mahī| and |tathā). Verse meanings show no clear errors. File: data/meanings/words/bhagavatam-10/1640.txt
+- **bhagavatam-10**: @1987 l4 "na suhṛdbhiḥ" is likely a misprint for "na sahadbhiḥ" (glossed as printed, with ?). @1990 l1-2 are a chapter-49 heading printed inside the verse; its "me" omits it.
+- **bhagavatam-10**: @2000 and @2010 lines 1-2 are a stray colophon (ch. 49 title) inside the verse text; glossed as headings. @2040 'acchūrikā' marked (?). Verse meanings seemed sound.
+- **bhagavatam-10**: All 64 verses (2057-2120) written to words/bhagavatam-10/1643.txt. No clear errors or misprints noticed in the given verse meanings or lines.
+- **bhagavatam-10**: 1644 (verses 2122-2186) written; check prints OK. No clear errors or misprints found in the existing verse meanings or text.
+- **bhagavatam-10**: All 63 verses (10: 2187-2249) written to data/meanings/words/bhagavatam-10/1645.txt. No clear errors in the verse meanings; 2249's speaker (Jarasandha) is not named there.
+- **bhagavatam-10**: Page headers (śrīmad bhāgavata..., daśama skandhe...) sit inside verses 2255, 2266, 2274, 2285, 2294, 2303; likely extraction artefacts. Glossed as printed.
+- **bhagavatam-10**: Verses 2312, 2323, 2334 start with a stray heading (lines 1-2: Mahapurana, 10th skandha, ch. 55), likely a page header inside the verse; glossed as heading.
+- **bhagavatam-10**: Source misprint: the colophon "śrīmad bhāgavata ... sapta pañcāśattamo'dhyāyaḥ" (running header) is inside 2389, 2400, 2410, 2421; glossed as printed. Verse meanings look sound.
+- **bhagavatam-10**: No wrong meanings found. Verses 2440, 2460, 2468, 2479 have the running page heading (ch. 58) printed inside the verse; 2483 lines 3-4 have stray '|' marks.
+- **bhagavatam-10**: 1650.txt written (64 verses). No error found in existing verse meanings; no clear misprint. 2561 'samudre' read as ocean/deep of the heart.
+- **bhagavatam-10**: All 62 verses done. No verse meaning found wrong. In 2613 "napi" is api with a doubled n, not a negation. In 2599 "ekalaḥ" is read as not a separate name (marked ?).
+- **bhagavatam-10**: All 64 verses (2631-2694) written; check prints OK. No clear errors or misprints noticed in the existing meanings or printed lines.
+- **bhagavatam-10**: 1653 written. Likely misprint at @2759: lines 3-4 break badly; should read 'rāmo'bhivādya pitarāv / āśīrbhir abhinanditaḥ'. Printed lines kept as given. No wrong verse meaning noticed.
+- **bhagavatam-10**: 2770 line 1 is misspaced: "anavasthitāt mano" should read "anavasthitātmano". 2813 me "became one with him" suggests merging; tanmaya here is better taken as attaining His likeness (sarupya).
+- **bhagavatam-10**: No wrong verse meanings or clear misprints noticed. Minor: 2824 line 2 'dvārakau kasaḥ' is a misplaced space for dvārakaukasaḥ (letters are correct).
+- **bhagavatam-10**: Wrote 1656.txt (verses 2889-2953). No clear error or misprint found in the existing verse meanings.
+- **bhagavatam-10**: No errors or misprints found in the verse meanings or lines. The input has no @ 2985 (it jumps 2984 to 2986); worth checking that a verse was not dropped in the source.
+- **bhagavatam-10**: No clear errors in the site meanings. In 10@3067 printed "śrutvā jitaṃ" means śrutvā ajitam (unconquered); taken so.
+- **bhagavatam-10**: No wrong verse meaning found. 3084 line 1 'vayasā tulyo' reads like 'equal'; taken as vayasā atulyo (not equal), as the word split does. Printed 'vayasātulyo' would be clearer.
+- **bhagavatam-10**: 1660 done. Likely layout slip at 3156: 'eka' stands alone as line 1; 'eka evādvitīyo...jagat' should be one line. No errors seen in the verse meanings.
+- **bhagavatam-10**: No errors found in the site's verse meanings. 3226 line 2 'sthale 'patat' is awkward but standard; read with line 3. 3239 'tolikah' gloss (ramparts) is marked (?).
+- **bhagavatam-10**: 1662 (64 verses) passes. No clear errors seen in the verse meanings. 3306 'tāḍayan' is read as atāḍayat in sandhi; 3333 'batai tasya' as bata etasya.
+- **bhagavatam-10**: 1663 (@3340-3403) written. No clear errors in verse meanings. Minor: @3402 "akāma vihitaṃ" is possibly "akāma-vihataṃ" in some readings; glossed with (?), as is mārgaṇaiḥ @3375.
+- **bhagavatam-10**: bhagavatam-10 3421: print merges two half-verses into lines 3-4 with a stray "|" opening line 4, and no 3422 follows (likely numbering/layout misprint). Verse meanings show no clear errors.
+- **bhagavatam-10**: All 65 verses (bhagavatam-10/1665, @3470-3534) written; check prints OK. No clear errors seen in the existing verse meanings or printed lines.
+- **bhagavatam-10**: @3571 site meaning says "the source of scripture"; śāstra-yoni means "known through scripture". Input has no @3562 (likely 10.84.11, "na hy ammayāni tīrthāni"), so it was not written.
+- **bhagavatam-10**: No wrong verse meanings or clear misprints found. 3637 and 3645-style sandhi splits across lines are explained in the glosses.
+- **bhagavatam-10**: 1668 (bhagavatam-10, verses 3665-3729) written; check prints OK. No wrong verse meaning or likely misprint found.
+- **bhagavatam-10**: Site meanings of 3777 and 3766 say the world is unreal or appears falsely (an Advaita-style reading). Sri Vaishnava commentary would likely treat it as real but changing; worth review.
+- **bhagavatam-10**: No wrong verse meanings or likely misprints found. 1670.txt covers verses 3794-3857 and passes the check.
+- **bhagavatam-10**: 1671 done (3858-3920), check OK. No errors found in verse meanings. 3915 line 1 'kin tv ācaritam': the usual reading is, from memory, 'kiṃ nv ācaritam' (possible misprint, unverified).
+- **bhagavatam-10**: 3937 'me' likely wrong: 3 crore 88 lakh, not 3 crore 8800 (sahasrāṇām goes with śatāni). 3943 'me': Gaṅgā is the water that washed his feet, not a river that washes them.
+- **bhagavatam-11**: @62 line 1 "dvayor" looks like a misprint for "dvayo" (dvayaḥ). No @45 in input: the verse naming the nine sages (kavir havir antarikṣaḥ...) seems missing.
+- **bhagavatam-11**: Wrote bhagavatam-11/1674.txt (verses 67-130). No clear errors found in the existing verse meanings or obvious misprints.
+- **bhagavatam-11**: Wrote bhagavatam-11/1675.txt (verses 131-195); check prints OK. No error or likely misprint noticed in the printed lines or site meanings.
+- **bhagavatam-11**: All 64 verses (196-259) written. No wrong site meaning found. 251: stray '|' in printed lines 3-4 (end of line 3, start of line 4), likely a print artifact.
+- **bhagavatam-11**: Job 1677 (bhagavatam-11, verses 260-324) written. No clear errors in the site meanings or misprints found.
+- **bhagavatam-11**: No clear error in verse meanings. Note: 325 line 1 'sā sakṛt' is sā + asakṛt; the printed spacing can mislead readers into 'sakṛt' (once). Explained in the gloss.
+- **bhagavatam-11**: 1679.txt (64 verses) passes. No clear error in the verse meanings. In @445, anapāvṛtaḥ is marked (?): 'not covered' vs 'not freed'.
+- **bhagavatam-11**: No clear misprint or wrong verse meaning found in bhagavatam-11 1680 (verses 454-518).
+- **bhagavatam-11**: @557 (11.13.37) is absent from the input though the epic text has it. @551 me 'no real existence' reads Advaitic; 'no lasting reality' suits Sri Vaishnavas better.
+- **bhagavatam-11**: 11: @625 me "Brahman without attributes" is un-Srivaishnava; nirguna is better "free from the gunas of prakriti". Word file 1682 uses the latter.
+- **bhagavatam-11**: @710 line 4 "cā hutaḥ" is likely a misprint for "cāhūtaḥ" (ca āhūtaḥ, studying when called); glossed that way with (?). No errors noticed in the verse meanings.
+- **bhagavatam-11**: Site meanings 772-773 ("not ultimately real", "all maya") read Advaitic; a Sri Vaishnava reading takes it as perishable, the Lord's wondrous creation, as I glossed. Worth revising.
+- **bhagavatam-11**: 1685 (Bhagavatam 11, verses 777-840) passes. No wrong verse meaning found. 836 'man nigamaḥ' gloss marked (?). Odd spacing only: 'vanau kasaḥ' (788), 'tū bhaya' (839).
+- **bhagavatam-11**: 1686 (841-904) written. No clear errors or misprints. Minor: in 876, 'yad brahma paramam viduh' may describe the abode ('known as supreme Brahman'), not a further attainment.
+- **bhagavatam-11**: Site meanings of 911, 919 ('mere illusion') and 930 lean Advaita; 911 and 919 word glosses follow a Sri Vaishnava reading. 922: āyuṣman is 'long-lived one', not 'eternal one'.
+- **bhagavatam-11**: @1024 line 2 "hiraṇamayo" is likely a misprint for "hiraṇmayo" (metre; hiraṇmayaḥ); kept as printed. Input has no @974 (goes 973 to 975). No wrong verse meanings noticed.
+- **bhagavatam-11**: 1047: line break looks wrong ('jāto' belongs at end of line 3). 1068 me: 'vikalpāpāya' is usually creation and dissolution, not just the ending of distinctions.
+- **bhagavatam-11**: 1690 (verses 1099-1162) written and passes check.py. No clear errors or misprints noticed in the printed lines or site verse meanings.
+- **bhagavatam-11**: No clear errors or misprints. Vishishtadvaita glosses used for 1197, 1199-1202, 1214-1220 where the site's "unreal/untrue" wording is stronger (rendered as non-lasting, not independent).
+- **bhagavatam-11**: 1692 (verses 1229-1292) written; check OK. No clear errors in site meanings. 1233 line 3 'vyarthena' is marked (?) as the sense is uncertain.
+- **bhagavatam-11**: 1325 line 4 prints "mayā sādhu"; the sense needs "asādhu" (likely "mayā'sādhu", avagraha missing). Site meaning already reads it as a wrong done, so no fix needed there.
+- **bhagavatam-11**: No errors found in the verse meanings or printed lines of 1694 (verses 1358-1367).
+- **bhagavatam-12**: SB 12: v53 'prāvṛḍh imair' looks mis-spaced for prāvṛḍ-himaiḥ. v54 '30 or 20 years' matches the site; some add them as 50. No wrong verse meanings noticed.
+- **bhagavatam-12**: bhagavatam-12 1696 @77: site meaning "end of the fourth thousand of divine years" looks wrong; sense is after 1000 divine years, in the 4th age (Kali), Krita returns.
+- **bhagavatam-12**: No wrong meaning found. v138 line 2 'nasti' is sandhi for 'asti' (rajann asti), easy to misread as 'na asti'; better printed 'rājannasti'. Glossed so.
+- **bhagavatam-12**: @241 me "beginning of Dvapara": commentators read dvaparadau as Dvapara's close. @252 me "His son" seems to mean Devamitra's; Shakalya is Mandukeya's son.
+- **bhagavatam-12**: No clear errors in the verse meanings. In 321 line 3, "gopa" is uncertain and marked (?). In 311, "ayutāyutam" is literally 10,000 x 10,000 years; the site's "millions of years" is loose.
+- **bhagavatam-12**: SB 12 job 1700 (verses 322-386) passes. No errors found in verse meanings. In 344, "abhijña-mātram" is uncertain and marked (?). "varaṣadbhiḥ" in 363 is a metrical form, not a misprint.
+- **bhagavatam-12**: bhagavatam-12 me: 435 svātma-jyotiḥ is read by commentators as the jīva principle, not 'His own Self'; 445 'very power of Hari's Self' adds 'power', Sri Vaishnavas take Shri as inseparable consort.
+- **bhagavatam-12**: bhagavatam-12 @468 me: 'Tvashta, the son of Richika' is wrong. Richika's son (Jamadagni) is a separate member, the sage of the group of seven.
+- **bhagavatam-12**: 1703 @544: first two pādas are missing (yaṃ brahmā varuṇendra... stavair); line 1 begins with a stray 'r' (rvedaiḥ). Glossed as printed; source should be fixed.
+- **raamaayanam-aranyakaandam**: @1813 meaning: "she does not hold her life dear" can read as Sita; per the preceding verses it is the rakshasi who speaks harshly to Sita. No misprints noticed.
+- **raamaayanam-ayodhyaakaandam**: @2531 line 4: printed "udāhāro" is likely a misprint for "udahāro" (water-fetcher); marked (?) in the gloss.
+- **raamaayanam-ayodhyaakaandam, raamaayanam-baalakaandam**: Likely misprint: Balakanda @1195 'patniṣu' should be 'patnīṣu'. Ayodhya @4004 has no finite verb; '(accept)' is supplied from context.
+- **raamaayanam-kishkindhaakaandam**: 1708 written, 81 verses, check OK. No wrong verse meanings or likely misprints found.
+- **raamaayanam-uttarakaandam**: 1709 @1988: 'amarṣāt' is likely a misprint for 'amarṣaḥ'; 'me:' likely misattaches 'mama sannidhau' to the abandonment (rather 'proved blameless in my presence').
+- **raamaayanam-uttarakaandam**: No errors found in existing verse meanings. In 3228, 'naigamān' is taken as Vedic scholars; 'townsmen' is also possible (noted in the gloss).
+- **raamaayanam-yuddhakaandam**: No clear errors. 593: "there" in the site meaning is not in the Sanskrit; its sense is that kinsmen stay united at first, then fear splits them. 92 colophon ordinals match.
+- **raamaayanam-yuddhakaandam**: 1712 written and passes. No wrong verse meanings or likely misprints noticed; most verses are sarga colophons (93-128).
