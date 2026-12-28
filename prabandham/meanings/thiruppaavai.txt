@@ -1,112 +1,760 @@
 # Thiruppaavai (Andal), pasurams 4-30. Pasurams 1-3, with word and line meanings, are in tools/tiruppaavai/data.json.
-# Verse meanings only, for the chanting page. Format: see tools/prabandham/build.py. Written by Claude as
+# Meanings for the chanting page: verse, word by word and line by line. Format: see tools/prabandham/build.py. Written by Claude as
 # simple helps for chanting, not from a vyaakhyaanam; to be read by someone who knows the text, the Kannada
-# especially. To add word and line meanings, put 1: / le: / lk: lines under a pasuram (see thiruppallaandu.txt).
+# especially. A "(?)" after a gloss marks a word the writer was not sure of, for the owner to settle.
 
 @ 4
 me: O lord of the rain, deep as the sea, hold nothing back. Go into the ocean, draw up its water, rise with thunder and grow dark like the form of the first Lord of time. Flash like the discus in the hand of Padmanabha of the mighty shoulders, boom like his conch, and without delay pour down like the arrows from his bow Saarnga, so that the world may live and we too may joyfully bathe in Maargazhi.
 mk: ಸಮುದ್ರದಂತೆ ಗಂಭೀರನಾದ ಮಳೆಯ ದೇವನೇ, ನಿನ್ನ ಕೊಡುಗೆಯನ್ನು ಸ್ವಲ್ಪವೂ ಬಚ್ಚಿಡಬೇಡ. ಕಡಲೊಳಗೆ ಹೊಕ್ಕು ನೀರನ್ನು ಮೊಗೆದು, ಗುಡುಗಿ ಮೇಲೇರಿ, ಕಾಲಕ್ಕೆ ಕಾರಣನಾದ ಆದಿಪುರುಷನ ರೂಪದಂತೆ ಕಪ್ಪಾಗು. ಸುಂದರ ಭುಜಗಳ ಪದ್ಮನಾಭನ ಕೈಯ ಚಕ್ರದಂತೆ ಮಿಂಚಿ, ಶಂಖದಂತೆ ಮೊಳಗಿ, ತಡಮಾಡದೆ ಶಾರ್ಙ್ಗ ಬಿಲ್ಲು ಬಿಟ್ಟ ಬಾಣಗಳ ಮಳೆಯಂತೆ, ಲೋಕ ಬಾಳುವಂತೆ ಸುರಿ; ನಾವೂ ಮಾರ್ಗಶಿರದ ಸ್ನಾನವನ್ನು ಸಂತೋಷದಿಂದ ಮಾಡೋಣ.
+1: āzi mazaikkaṇṇā = O lord of the rain, deep as the ocean = ಸಮುದ್ರದಂತೆ ಗಂಭೀರನಾದ ಮಳೆಯ ಒಡೆಯನೇ ; onṟu = even a little = ಒಂದಿಷ್ಟೂ ; nī = you = ನೀನು ; kai karavēl = do not hold back your hand = ಕೈ ಬಿಗಿ ಹಿಡಿಯಬೇಡ
+le: O lord of the rain, deep as the ocean, do not hold back even a little.
+lk: ಸಮುದ್ರದಂತೆ ಗಂಭೀರನಾದ ಮಳೆಯ ದೇವನೇ, ನೀನು ಒಂದಿಷ್ಟೂ ಕೈ ಬಿಗಿ ಹಿಡಿಯಬೇಡ.
+2: āzi uḻ = into the ocean = ಸಮುದ್ರದೊಳಗೆ ; pukku = entering = ಹೊಕ್ಕು ; mugandu koḍārttēṟi = scooping up the water, roar and rise = ನೀರನ್ನು ಮೊಗೆದುಕೊಂಡು, ಗರ್ಜಿಸಿ ಮೇಲೇರಿ
+le: Go into the ocean, scoop up its water, and rise roaring,
+lk: ಸಮುದ್ರದೊಳಗೆ ಹೊಕ್ಕು, ನೀರನ್ನು ಮೊಗೆದುಕೊಂಡು, ಗರ್ಜಿಸುತ್ತ ಮೇಲೇರಿ,
+3: ūzi mudalvan = of the First Lord, cause of all at the time of dissolution = ಪ್ರಳಯಕಾಲದಲ್ಲೂ ಎಲ್ಲಕ್ಕೂ ಮೂಲನಾದ ಆದಿಪುರುಷನ ; uruvam pōl = like His form = ರೂಪದಂತೆ ; mey kaṟuttu = growing dark in body = ಮೈ ಕಪ್ಪಾಗಿಸಿಕೊಂಡು
+le: grow dark in body like the form of the First Lord, the cause of all,
+lk: ಎಲ್ಲಕ್ಕೂ ಮೂಲನಾದ ಆದಿಪುರುಷನ ರೂಪದಂತೆ ಮೈ ಕಪ್ಪಾಗಿಸಿಕೊಂಡು,
+4: pāziyan tōḻuḍai = who has mighty, beautiful shoulders = ಬಲಿಷ್ಠ ಸುಂದರ ಭುಜಗಳುಳ್ಳ ; ppaṟpanāban = Padmanabha, the Lord with the lotus in his navel = ನಾಭಿಯಲ್ಲಿ ಕಮಲವಿರುವ ಪದ್ಮನಾಭನ ; kaiyil = in the hand = ಕೈಯಲ್ಲಿರುವ
+le: taking after what Padmanabha of the mighty, beautiful shoulders holds in his hands,
+lk: ಬಲಿಷ್ಠ ಸುಂದರ ಭುಜಗಳ ಪದ್ಮನಾಭನ ಕೈಯಲ್ಲಿರುವ,
+5: āzi pōl = like the discus = ಚಕ್ರದಂತೆ ; minni = flashing with lightning = ಮಿಂಚಿ ; valamburi pōl = like the right-whorled conch = ಬಲಮುರಿ ಶಂಖದಂತೆ ; ninṟadirndu = thundering on without stopping = ನಿಲ್ಲದೆ ಮೊಳಗಿ
+le: flash like the discus and thunder on like the right-whorled conch,
+lk: ಚಕ್ರದಂತೆ ಮಿಂಚಿ, ಬಲಮುರಿ ಶಂಖದಂತೆ ನಿಲ್ಲದೆ ಮೊಳಗಿ,
+6: tāzādē = without delay = ತಡಮಾಡದೆ ; śārṅgam udaitta = shot by the bow Śārṅga = ಶಾರ್ಙ್ಗ ಬಿಲ್ಲು ಚಿಮ್ಮಿಸಿದ ; śaramazai pōl = like a rain of arrows = ಬಾಣಗಳ ಮಳೆಯಂತೆ
+le: and without delay, like the rain of arrows shot from the bow Śārṅga,
+lk: ತಡಮಾಡದೆ, ಶಾರ್ಙ್ಗ ಬಿಲ್ಲಿನಿಂದ ಚಿಮ್ಮಿದ ಬಾಣಗಳ ಮಳೆಯಂತೆ,
+7: vāza = so that all may live = ಎಲ್ಲರೂ ಬಾಳುವಂತೆ ; ulaginil = on the world = ಲೋಕದಲ್ಲಿ ; peydiḍāy = pour down = ಸುರಿ
+le: pour down on the world so that all may live,
+lk: ಎಲ್ಲರೂ ಬಾಳುವಂತೆ ಲೋಕದ ಮೇಲೆ ಸುರಿ,
+8: nāṅgaḻum = we too = ನಾವೂ ; mārgazi = in the month of Mārgazhi = ಮಾರ್ಗಶಿರ ಮಾಸದಲ್ಲಿ ; nīrāḍa = to bathe = ಸ್ನಾನ ಮಾಡಲು ; magizndēlōr = rejoicing (ēlōr: a refrain word) = ಸಂತೋಷಪಟ್ಟು (ಏಲೋರ್: ಪಲ್ಲವಿಯ ಪದ) ; em pāvāy = our pāvai vow (the refrain) = ನಮ್ಮ ಪಾವೈ ವ್ರತ (ಪಲ್ಲವಿ)
+le: so that we too may bathe with joy in Mārgazhi. O our girl!
+lk: ನಾವೂ ಮಾರ್ಗಶಿರದ ಸ್ನಾನವನ್ನು ಸಂತೋಷದಿಂದ ಮಾಡುವಂತಾಗಲಿ. ನಮ್ಮ ಹುಡುಗಿಯೇ!
 
 @ 5
 me: He is the wondrous one, the prince of northern Mathura, the Lord of the pure, wide Yamuna, the bright lamp born in the cowherd clan, Damodara who brought glory to his mother's womb. If we come to him pure, scatter fresh flowers, bow, sing of him with our lips and think of him in our hearts, our past sins and those still to come will vanish like cotton in fire. So speak his names.
 mk: ಮಾಯಾವಿಯೂ, ಉತ್ತರ ಮಥುರೆಯ ಕುಮಾರನೂ, ಪವಿತ್ರವಾದ ಮಹಾಜಲದ ಯಮುನೆಯ ತೀರದವನೂ, ಗೋಪಕುಲದಲ್ಲಿ ಹುಟ್ಟಿದ ಸುಂದರ ದೀಪವೂ, ತಾಯಿಯ ಹೊಟ್ಟೆಯನ್ನು ಬೆಳಗಿಸಿದ ದಾಮೋದರನೂ ಆದವನ ಬಳಿಗೆ ನಾವು ಶುದ್ಧರಾಗಿ ಬಂದು, ಹೊಸ ಹೂಗಳನ್ನು ಅರ್ಪಿಸಿ, ನಮಸ್ಕರಿಸಿ, ಬಾಯಿಂದ ಹಾಡಿ, ಮನಸ್ಸಿನಲ್ಲಿ ಧ್ಯಾನಿಸಿದರೆ, ಹಿಂದಿನ ಪಾಪಗಳೂ ಮುಂದೆ ಬರುವವೂ ಬೆಂಕಿಯಲ್ಲಿ ಬಿದ್ದ ಹತ್ತಿಯಂತಾಗುವವು. ಆದ್ದರಿಂದ ಅವನ ನಾಮಗಳನ್ನು ಹೇಳೋಣ.
+1: māyanai = him of wondrous deeds = ಅದ್ಭುತ ಲೀಲೆಗಳ ಮಾಯಾವಿಯನ್ನು ; mannu vaḍamadurai = of northern Mathura, where the Lord's presence never leaves = ಭಗವಂತನ ಸಾನ್ನಿಧ್ಯ ಶಾಶ್ವತವಾಗಿರುವ ಉತ್ತರ ಮಥುರೆಯ ; maindanai = the valiant prince = ವೀರ ಕುಮಾರನನ್ನು
+le: The wondrous one, the prince of northern Mathura where the Lord ever dwells,
+lk: ಭಗವಂತನು ಸದಾ ನೆಲೆಸಿರುವ ಉತ್ತರ ಮಥುರೆಯ ವೀರ ಕುಮಾರನಾದ ಮಾಯಾವಿಯನ್ನು,
+2: tūya = pure = ಪವಿತ್ರವಾದ ; perunīr = with abundant water = ತುಂಬು ನೀರಿನ ; yamunai ttuṟaivanai = him who sports on the banks of the Yamuna = ಯಮುನೆಯ ತೀರದಲ್ಲಿ ವಿಹರಿಸುವವನನ್ನು
+le: who sports on the banks of the pure, brimming Yamuna,
+lk: ಪವಿತ್ರವಾದ ತುಂಬು ನೀರಿನ ಯಮುನೆಯ ತೀರದಲ್ಲಿ ವಿಹರಿಸುವವನನ್ನು,
+3: āyar kulattinil = in the clan of cowherds = ಗೋಪಕುಲದಲ್ಲಿ ; tōnṟum = who appeared and shines = ಅವತರಿಸಿ ಬೆಳಗುವ ; aṇi viḻakkai = the beautiful lamp = ಸುಂದರ ದೀಪವನ್ನು
+le: the beautiful lamp that appeared in the cowherd clan,
+lk: ಗೋಪಕುಲದಲ್ಲಿ ಅವತರಿಸಿದ ಸುಂದರ ದೀಪವನ್ನು,
+4: tāyai = his mother = ತಾಯಿಯನ್ನು ; kkuḍal viḻakkam śeyda = who made her womb shine with glory = ಗರ್ಭವು ಬೆಳಗುವಂತೆ ಮಾಡಿದ ; tāmōdaranai = Damodara, who bore the rope round his belly = ಹೊಟ್ಟೆಗೆ ಹಗ್ಗ ಕಟ್ಟಿಸಿಕೊಂಡ ದಾಮೋದರನನ್ನು
+le: Damodara, who brought glory to his mother's womb:
+lk: ತಾಯಿಯ ಗರ್ಭಕ್ಕೆ ಕೀರ್ತಿ ತಂದ ದಾಮೋದರನನ್ನು,
+5: tūyōmāy = being pure, with no other motive = ಬೇರೆ ಉದ್ದೇಶವಿಲ್ಲದ ಶುದ್ಧರಾಗಿ ; vandu = coming = ಬಂದು ; nām = we = ನಾವು ; tūmalar = fresh, pure flowers = ಶುದ್ಧವಾದ ಹೊಸ ಹೂಗಳನ್ನು ; tūvi = offering in showers = ಅರ್ಪಿಸಿ ; ttozudu = bowing with folded hands = ಕೈಮುಗಿದು ನಮಸ್ಕರಿಸಿ
+le: if we come to him pure, shower fresh flowers and bow,
+lk: ನಾವು ಶುದ್ಧರಾಗಿ ಬಂದು, ಹೊಸ ಹೂಗಳನ್ನು ಅರ್ಪಿಸಿ, ಕೈಮುಗಿದು,
+6: vāyināl = with the mouth = ಬಾಯಿಂದ ; pāḍi = singing = ಹಾಡಿ ; manattināl = with the mind = ಮನಸ್ಸಿನಿಂದ ; śindikka = if we think of him = ಧ್ಯಾನಿಸಿದರೆ
+le: sing with our lips and think of him in our hearts,
+lk: ಬಾಯಿಂದ ಹಾಡಿ, ಮನಸ್ಸಿನಿಂದ ಧ್ಯಾನಿಸಿದರೆ,
+7: pōya pizaiyum = the faults already done = ಹಿಂದೆ ಮಾಡಿದ ತಪ್ಪುಗಳೂ ; pugudaruvān ninṟanavum = and those waiting to come = ಮುಂದೆ ಬರಲು ನಿಂತಿರುವವೂ
+le: then our past wrongs and those yet to come
+lk: ಹಿಂದೆ ಮಾಡಿದ ಪಾಪಗಳೂ ಮುಂದೆ ಬರಬೇಕಾದವೂ
+8: tīyinil = in fire = ಬೆಂಕಿಯಲ್ಲಿ ; tūśāgum = will become like cotton fluff (and vanish) = ಹತ್ತಿಯಂತೆ ಉರಿದುಹೋಗುವವು ; śeppēlōr = so say (his names; ēlōr: a refrain word) = ಅವನ ನಾಮಗಳನ್ನು ಹೇಳು (ಏಲೋರ್: ಪಲ್ಲವಿಯ ಪದ) ; em pāvāy = our pāvai vow (the refrain) = ನಮ್ಮ ಪಾವೈ ವ್ರತ (ಪಲ್ಲವಿ)
+le: will vanish like cotton in fire. So say his names, O our girl!
+lk: ಬೆಂಕಿಯಲ್ಲಿ ಬಿದ್ದ ಹತ್ತಿಯಂತೆ ಇಲ್ಲವಾಗುವವು. ಆದ್ದರಿಂದ ಅವನ ನಾಮಗಳನ್ನು ಹೇಳು, ನಮ್ಮ ಹುಡುಗಿಯೇ!
 
 @ 6
 me: Look, the birds are calling. Did you not hear the great sound of the white conch in the temple of the Lord of Garuda? Wake up, child! He drank the poison of the demoness's breast, kicked the false cart to pieces, and rests on the serpent in the milk ocean, the seed of all. Sages and yogis hold him in their hearts, rise gently and say "Hari". That great sound has entered our hearts and made them cool.
 mk: ನೋಡು, ಹಕ್ಕಿಗಳೂ ಕೂಗುತ್ತಿವೆ. ಪಕ್ಷಿರಾಜನ ಒಡೆಯನ ದೇವಾಲಯದ ಬಿಳಿ ಶಂಖದ ದೊಡ್ಡ ಧ್ವನಿ ಕೇಳಲಿಲ್ಲವೇ? ಮಗುವೇ, ಏಳು! ಪೂತನಿಯ ಸ್ತನದ ವಿಷವನ್ನು ಕುಡಿದು, ಮೋಸದ ಬಂಡಿಯನ್ನು ಕಾಲಿನಿಂದ ಒದ್ದು ಮುರಿದು, ಕ್ಷೀರಸಾಗರದ ಶೇಷನ ಮೇಲೆ ಪವಡಿಸಿದ ಜಗತ್ಕಾರಣನನ್ನು ಹೃದಯದಲ್ಲಿಟ್ಟುಕೊಂಡು ಮುನಿಗಳೂ ಯೋಗಿಗಳೂ ಮೆಲ್ಲನೆ ಎದ್ದು "ಹರಿ" ಎನ್ನುವ ಮಹಾಧ್ವನಿಯು ನಮ್ಮ ಹೃದಯವನ್ನು ಹೊಕ್ಕು ತಂಪುಮಾಡಿತು.
+1: puḻḻum = the birds too = ಹಕ್ಕಿಗಳೂ ; śilambina = are calling = ಕೂಗತೊಡಗಿವೆ ; kāṇ = see = ನೋಡು ; puḻḻaraiyan kōyil = in the temple of the Lord of Garuda, king of birds = ಪಕ್ಷಿರಾಜ ಗರುಡನ ಒಡೆಯನ ದೇವಾಲಯದಲ್ಲಿ
+le: See, even the birds are calling. In the temple of the Lord of Garuda,
+lk: ನೋಡು, ಹಕ್ಕಿಗಳೂ ಕೂಗುತ್ತಿವೆ. ಗರುಡನ ಒಡೆಯನ ದೇವಾಲಯದಲ್ಲಿ,
+2: veḻḻai = white = ಬಿಳಿಯ ; viḻi śaṅgin = of the conch that calls (to worship) = (ಸೇವೆಗೆ) ಕರೆಯುವ ಶಂಖದ ; pēr aravam = loud sound = ದೊಡ್ಡ ಧ್ವನಿ ; kēṭṭilaiyō = have you not heard? = ಕೇಳಲಿಲ್ಲವೇ?
+le: have you not heard the loud sound of the white conch that calls us?
+lk: ಕರೆಯುವ ಬಿಳಿ ಶಂಖದ ದೊಡ್ಡ ಧ್ವನಿ ಕೇಳಲಿಲ್ಲವೇ?
+3: piḻḻāy = child = ಮಗುವೇ ; ezundirāy = get up = ಏಳು ; pēymulai = from the breast of the demoness (Putana) = ರಾಕ್ಷಸಿ ಪೂತನಿಯ ಸ್ತನದ ; nañjuṇḍu = drinking the poison = ವಿಷವನ್ನು ಉಂಡು
+le: Child, get up! He who drank the poison from the demoness's breast,
+lk: ಮಗುವೇ, ಏಳು! ಪೂತನಿಯ ಸ್ತನದ ವಿಷವನ್ನು ಉಂಡವನು,
+4: kaḻḻa ccagaḍam = the deceitful cart (a demon in disguise) = ಮೋಸದ ಬಂಡಿ (ಬಂಡಿಯ ರೂಪದ ಅಸುರ) ; kalakkaziya = so that its joints broke apart = ಕೀಲುಗಳು ಕಳಚಿ ಮುರಿಯುವಂತೆ ; kkālōcci = swinging his foot and kicking = ಕಾಲನ್ನು ಬೀಸಿ ಒದ್ದು
+le: who kicked so that the deceitful cart broke apart,
+lk: ಮೋಸದ ಬಂಡಿ ಮುರಿದು ಚೂರಾಗುವಂತೆ ಕಾಲಿನಿಂದ ಒದ್ದವನು,
+5: veḻḻattaravil = on the serpent in the ocean of milk = ಕ್ಷೀರಸಾಗರದ ಶೇಷನ ಮೇಲೆ ; tuyil amarnda = who rests in sleep = ಯೋಗನಿದ್ರೆಯಲ್ಲಿ ಪವಡಿಸಿರುವ ; vittinai = the seed (first cause) of all = ಎಲ್ಲಕ್ಕೂ ಬೀಜವಾದ (ಮೂಲಕಾರಣನಾದ) ಅವನನ್ನು
+le: the seed of all, who sleeps on the serpent in the ocean of milk:
+lk: ಕ್ಷೀರಸಾಗರದಲ್ಲಿ ಶೇಷನ ಮೇಲೆ ಪವಡಿಸಿರುವ ಜಗತ್ತಿನ ಮೂಲಕಾರಣನನ್ನು,
+6: uḻḻattu kkoṇḍu = holding him in their hearts = ಹೃದಯದಲ್ಲಿ ಧರಿಸಿಕೊಂಡು ; munivargaḻum = the sages = ಮುನಿಗಳೂ ; yōgigaḻum = and the yogis = ಯೋಗಿಗಳೂ
+le: the sages and yogis, holding him in their hearts,
+lk: ಅವನನ್ನು ಹೃದಯದಲ್ಲಿಟ್ಟುಕೊಂಡ ಮುನಿಗಳೂ ಯೋಗಿಗಳೂ,
+7: meḻḻa = gently = ಮೆಲ್ಲನೆ ; ezundari enṟa = rising and saying "Hari" = ಎದ್ದು "ಹರಿ" ಎಂದ ; pēr aravam = the great sound = ದೊಡ್ಡ ಧ್ವನಿ
+le: rise gently and say "Hari". That great sound
+lk: ಮೆಲ್ಲನೆ ಎದ್ದು "ಹರಿ" ಎನ್ನುತ್ತಾರೆ. ಆ ದೊಡ್ಡ ಧ್ವನಿಯು
+8: uḻḻam pugundu = entering the heart = ಹೃದಯವನ್ನು ಹೊಕ್ಕು ; kuḻirndēlōr = has cooled us (ēlōr: a refrain word) = ತಂಪುಮಾಡಿತು (ಏಲೋರ್: ಪಲ್ಲವಿಯ ಪದ) ; em pāvāy = our pāvai vow (the refrain) = ನಮ್ಮ ಪಾವೈ ವ್ರತ (ಪಲ್ಲವಿ)
+le: has entered our hearts and made them cool. O our girl!
+lk: ನಮ್ಮ ಹೃದಯವನ್ನು ಹೊಕ್ಕು ತಂಪುಮಾಡಿತು. ನಮ್ಮ ಹುಡುಗಿಯೇ!
 
 @ 7
 me: Did you not hear the chatter of the aanaichaathan birds calling "keesu keesu" to each other everywhere, you silly girl? Did you not hear the sound of the curd as the cowherd women with fragrant hair move their hands and churn, their necklaces jingling? O leader of girls, can you go on lying there even as you hear us sing of Narayana, of Kesava? O bright one, open the door.
 mk: ಎಲ್ಲೆಡೆ "ಕೀಚು ಕೀಚು" ಎಂದು ಭಾರದ್ವಾಜ ಪಕ್ಷಿಗಳು ಒಂದರೊಡನೊಂದು ಮಾತಾಡುವ ಧ್ವನಿ ಕೇಳಲಿಲ್ಲವೇ, ಹುಚ್ಚು ಹುಡುಗಿಯೇ? ಸುವಾಸಿತ ಕೂದಲಿನ ಗೋಪಿಯರು ತಾಳಿ ಸರಗಳು ಕಲಕಲ ಎನ್ನುವಂತೆ ಕೈಯಾಡಿಸಿ ಕಡೆಗೋಲಿನಿಂದ ಮೊಸರು ಕಡೆಯುವ ಸದ್ದು ಕೇಳಲಿಲ್ಲವೇ? ನಾಯಕಿಯಾದ ಹುಡುಗಿಯೇ, ನಾರಾಯಣಮೂರ್ತಿಯಾದ ಕೇಶವನನ್ನು ನಾವು ಹಾಡುವುದನ್ನು ಕೇಳಿಯೂ ಮಲಗಿರುವೆಯಾ? ತೇಜಸ್ವಿನಿಯೇ, ಬಾಗಿಲು ತೆರೆ.
+1: kīśu kīśenṟeṅgum = crying "keesu keesu" everywhere = ಎಲ್ಲೆಡೆ "ಕೀಚು ಕೀಚು" ಎಂದು ; ānaiccāttan = the aanaichaathan (valiyan) birds = ಭಾರದ್ವಾಜ ಪಕ್ಷಿಗಳು
+le: Everywhere the aanaichaathan birds cry "keesu keesu".
+lk: ಎಲ್ಲೆಡೆ ಭಾರದ್ವಾಜ ಪಕ್ಷಿಗಳು "ಕೀಚು ಕೀಚು" ಎನ್ನುತ್ತಿವೆ.
+2: kalandu pēśina = spoken to one another = ಒಂದರೊಡನೊಂದು ಬೆರೆತು ಮಾತಾಡಿದ ; pēccaravam = the sound of their talk = ಮಾತಿನ ಸದ್ದು ; kēṭṭilaiyō = have you not heard? = ಕೇಳಲಿಲ್ಲವೇ? ; pēy ppeṇṇē = you silly girl = ಹುಚ್ಚು ಹುಡುಗಿಯೇ
+le: Have you not heard the sound of their chatter together, you silly girl?
+lk: ಅವು ಒಟ್ಟಿಗೆ ಮಾತಾಡುವ ಸದ್ದು ಕೇಳಲಿಲ್ಲವೇ, ಹುಚ್ಚು ಹುಡುಗಿಯೇ?
+3: kāśum piṟappum = the coin necklaces and the tortoise-shaped pendants = ಕಾಸಿನ ಸರಗಳೂ ಆಮೆಯಾಕಾರದ ತಾಳಿಗಳೂ ; kala kalappa = jingling = ಕಲಕಲ ಸದ್ದಾಗುವಂತೆ ; kkai pērttu = moving their hands back and forth = ಕೈಗಳನ್ನು ಹಿಂದೆ ಮುಂದೆ ಆಡಿಸಿ
+le: As they move their hands to and fro, their necklaces jingling,
+lk: ಕೊರಳ ಸರಗಳು ಕಲಕಲ ಎನ್ನುವಂತೆ ಕೈಗಳನ್ನು ಆಡಿಸುತ್ತ,
+4: vāśa naṟum kuzal = with sweet-smelling hair = ಸುವಾಸನೆಯ ಕೂದಲಿನ ; āycciyar = the cowherd women = ಗೋಪಿಯರು
+le: the cowherd women with sweet-smelling hair
+lk: ಪರಿಮಳದ ಕೂದಲಿನ ಗೋಪಿಯರು
+5: mattināl = with the churning rod = ಕಡೆಗೋಲಿನಿಂದ ; ōśai paḍutta = raising a noise = ಸದ್ದು ಮಾಡುವ ; tayir aravam = the sound of curd being churned = ಮೊಸರು ಕಡೆಯುವ ಧ್ವನಿ ; kēṭṭilaiyō = have you not heard? = ಕೇಳಲಿಲ್ಲವೇ?
+le: churn with their rods: have you not heard the sound of the curd?
+lk: ಕಡೆಗೋಲಿನಿಂದ ಮೊಸರು ಕಡೆಯುವ ಸದ್ದು ಕೇಳಲಿಲ್ಲವೇ?
+6: nāyaga ppeṇ piḻḻāy = O young girl who leads us = ನಮ್ಮ ನಾಯಕಿಯಾದ ಹುಡುಗಿಯೇ ; nārāyaṇan mūrtti = Narayana come in a form we can see = ಕಣ್ಣಿಗೆ ಕಾಣುವ ರೂಪ ತಾಳಿದ ನಾರಾಯಣ
+le: O girl who leads us! Of him who is Narayana come in visible form,
+lk: ನಮ್ಮ ನಾಯಕಿಯಾದ ಹುಡುಗಿಯೇ! ರೂಪ ತಾಳಿ ಬಂದ ನಾರಾಯಣನಾದ,
+7: kēśavanai = Kesava = ಕೇಶವನನ್ನು ; ppāḍavum = even as we sing = ನಾವು ಹಾಡುತ್ತಿದ್ದರೂ ; nī = you = ನೀನು ; kēṭṭē = hearing it = ಕೇಳಿಯೂ ; kiḍattiyō = do you still lie there? = ಮಲಗೇ ಇರುವೆಯಾ?
+le: Kesava, we are singing: can you hear it and still lie there?
+lk: ಕೇಶವನನ್ನು ನಾವು ಹಾಡುವುದನ್ನು ಕೇಳಿಯೂ ನೀನು ಮಲಗೇ ಇರುವೆಯಾ?
+8: tēśam uḍaiyāy = O radiant one = ತೇಜಸ್ವಿನಿಯೇ ; tiṟavēlōr = open the door (ēlōr: a refrain word) = ಬಾಗಿಲು ತೆರೆ (ಏಲೋರ್: ಪಲ್ಲವಿಯ ಪದ) ; em pāvāy = our pāvai vow (the refrain) = ನಮ್ಮ ಪಾವೈ ವ್ರತ (ಪಲ್ಲವಿ)
+le: O radiant one, open the door, O our girl!
+lk: ತೇಜಸ್ವಿನಿಯೇ, ಬಾಗಿಲು ತೆರೆ, ನಮ್ಮ ಹುಡುಗಿಯೇ!
 
 @ 8
 me: The eastern sky is white, and the buffaloes have been let out to graze for a while. The other girls were setting out, but we held them back and have come to stand here and call you. Wake up, joyful girl! If we sing, receive the drum, and go and serve the God of gods, who split the jaws of the horse demon and killed the wrestlers, he will say "Ah, ah!", ask after us and give his grace.
 mk: ಪೂರ್ವದ ಆಕಾಶ ಬೆಳ್ಳಗಾಯಿತು; ಎಮ್ಮೆಗಳು ಸ್ವಲ್ಪ ಹೊತ್ತು ಮೇಯಲು ಹರಡಿಕೊಂಡಿವೆ ನೋಡು. ಹೊರಟಿದ್ದ ಉಳಿದ ಹುಡುಗಿಯರನ್ನು ತಡೆದು, ನಿನ್ನನ್ನು ಕರೆಯಲು ಬಂದು ನಿಂತಿದ್ದೇವೆ. ಕುತೂಹಲವುಳ್ಳ ಹುಡುಗಿಯೇ, ಏಳು! ಹಾಡಿ ಪರೆಯನ್ನು ಪಡೆದು, ಕುದುರೆಯ ಅಸುರನ ಬಾಯಿಯನ್ನು ಸೀಳಿದ, ಮಲ್ಲರನ್ನು ಕೊಂದ ದೇವಾದಿದೇವನ ಬಳಿಗೆ ಹೋಗಿ ಸೇವಿಸಿದರೆ, ಅವನು "ಆಹಾ!" ಎಂದು ನಮ್ಮನ್ನು ವಿಚಾರಿಸಿ ಅನುಗ್ರಹಿಸುವನು.
+1: kīzvānam = the eastern sky = ಪೂರ್ವದ ಆಕಾಶ ; veḻḻenṟerumai = has grown white, and the buffaloes = ಬೆಳ್ಳಗಾಯಿತು, ಎಮ್ಮೆಗಳು ; śiṟu vīḍu = let loose for a short early grazing = ಮುಂಜಾನೆ ಸ್ವಲ್ಪ ಹೊತ್ತು ಮೇಯಲು ಬಿಟ್ಟವು
+le: The eastern sky has grown white; the buffaloes, let loose for a short while,
+lk: ಪೂರ್ವದ ಆಕಾಶ ಬೆಳ್ಳಗಾಯಿತು; ಸ್ವಲ್ಪ ಹೊತ್ತಿಗೆ ಬಿಟ್ಟ ಎಮ್ಮೆಗಳು
+2: mēyvān = to graze = ಮೇಯಲು ; parandana = have spread out = ಹರಡಿಕೊಂಡಿವೆ ; kāṇ = see = ನೋಡು ; mikkuḻḻa = the rest = ಉಳಿದ ; piḻḻaigaḻum = girls too = ಹುಡುಗಿಯರನ್ನೂ
+le: have spread out to graze, see! And the other girls,
+lk: ಮೇಯಲು ಹರಡಿಕೊಂಡಿವೆ ನೋಡು. ಉಳಿದ ಹುಡುಗಿಯರೂ,
+3: pōvān = just for the joy of going = ಹೋಗುವುದೇ ಗುರಿಯಾಗಿ ; pōginṟārai = those who were going = ಹೋಗುತ್ತಿದ್ದವರನ್ನು ; ppōgāmal = from going = ಹೋಗದಂತೆ ; kāttu = holding them back = ತಡೆದು ನಿಲ್ಲಿಸಿ
+le: who were eagerly on their way, we have held back from going,
+lk: ಉತ್ಸಾಹದಿಂದ ಹೊರಟಿದ್ದವರನ್ನು ಹೋಗದಂತೆ ತಡೆದು,
+4: unnai = you = ನಿನ್ನನ್ನು ; kkūvuvān = to call = ಕರೆಯಲು ; vandu ninṟōm = we have come and stand here = ಬಂದು ನಿಂತಿದ್ದೇವೆ
+le: and we have come to stand here and call you.
+lk: ನಿನ್ನನ್ನು ಕರೆಯಲು ಬಂದು ನಿಂತಿದ್ದೇವೆ.
+5: kōdu kalam uḍaiya = full of joyful eagerness (the girl Krishna delights in) = ಉತ್ಸಾಹಭರಿತಳಾದ (ಕೃಷ್ಣನಿಗೆ ಪ್ರಿಯಳಾದ) ; pāvāy = girl = ಹುಡುಗಿಯೇ ; ezundirāy = get up = ಏಳು ; pāḍi = singing = ಹಾಡಿ ; ppaṟai koṇḍu = receiving the parai (the gift of his service) = ಪರೆಯನ್ನು (ಅವನ ಸೇವೆಯ ವರವನ್ನು) ಪಡೆದು
+le: Get up, joyful girl! If we sing and receive the parai,
+lk: ಉತ್ಸಾಹಭರಿತ ಹುಡುಗಿಯೇ, ಏಳು! ಹಾಡಿ, ಪರೆಯನ್ನು ಪಡೆದು,
+6: māvāy piḻandānai = him who split the mouth of the horse demon (Keshi) = ಕುದುರೆಯ ರೂಪದ ಅಸುರನ (ಕೇಶಿಯ) ಬಾಯಿ ಸೀಳಿದವನನ್ನು ; mallarai = the wrestlers = ಮಲ್ಲರನ್ನು ; māṭṭiya = who destroyed = ಸಂಹರಿಸಿದ
+le: him who split the horse demon's mouth and destroyed the wrestlers,
+lk: ಕೇಶಿಯ ಬಾಯಿ ಸೀಳಿದ, ಮಲ್ಲರನ್ನು ಸಂಹರಿಸಿದ
+7: tēvādidēvanai = the God of gods = ದೇವಾದಿದೇವನನ್ನು ; ccenṟu = going = ಹೋಗಿ ; nām = we = ನಾವು ; śēvittāl = if we bow and serve = ನಮಸ್ಕರಿಸಿ ಸೇವಿಸಿದರೆ
+le: the God of gods, and if we go to him and bow in service,
+lk: ಆ ದೇವಾದಿದೇವನ ಬಳಿಗೆ ಹೋಗಿ ನಾವು ಸೇವಿಸಿದರೆ,
+8: āvā = "Ah, ah!" (a cry of tender concern) = "ಅಯ್ಯೋ!" (ಕರುಣೆಯ ಉದ್ಗಾರ) ; enṟārāyndaruḻēlōr = saying so, he will ask what we need and bless us (ēlōr: a refrain word) = ಎಂದು ನಮ್ಮನ್ನು ವಿಚಾರಿಸಿ ಅನುಗ್ರಹಿಸುವನು (ಏಲೋರ್: ಪಲ್ಲವಿಯ ಪದ) ; em pāvāy = our pāvai vow (the refrain) = ನಮ್ಮ ಪಾವೈ ವ್ರತ (ಪಲ್ಲವಿ)
+le: he will say "Ah, ah!", ask after us and give his grace. O our girl!
+lk: ಅವನು ಕರುಣೆಯಿಂದ ನಮ್ಮನ್ನು ವಿಚಾರಿಸಿ ಅನುಗ್ರಹಿಸುವನು. ನಮ್ಮ ಹುಡುಗಿಯೇ!
 
 @ 9
-me: O cousin, asleep on your soft bed in the jewelled house where lamps burn all round and incense fills the air, open the bolt of the gemmed door. O aunt, will you not wake her? Is your daughter dumb, or deaf, or just weary? Is she under a spell of long sleep? Say with us his many names: "Great wonder-worker, Madhava, Lord of Vaikuntha."
-mk: ಸುತ್ತಲೂ ದೀಪ ಉರಿಯುವ, ಧೂಪ ಪರಿಮಳಿಸುವ ಶುದ್ಧಮಣಿಗಳ ಮಹಡಿಯಲ್ಲಿ ಹಾಸಿಗೆಯ ಮೇಲೆ ನಿದ್ರಿಸುವ ಮಾವನ ಮಗಳೇ, ಮಣಿಗಳ ಬಾಗಿಲಿನ ಅಗುಳಿ ತೆರೆ. ಅತ್ತೆಯೇ, ಅವಳನ್ನು ಎಬ್ಬಿಸಬಾರದೇ? ನಿನ್ನ ಮಗಳು ಮೂಕಳೋ, ಕಿವುಡಳೋ, ಆಲಸಿಯೋ? ದೀರ್ಘ ನಿದ್ರೆಯ ಮಂತ್ರಕ್ಕೆ ಸಿಕ್ಕಿರುವಳೋ? "ಮಹಾಮಾಯಾವಿ, ಮಾಧವ, ವೈಕುಂಠನಾಥ" ಎಂದು ಅವನ ಅನೇಕ ನಾಮಗಳನ್ನು ಹೇಳೋಣ.
+me: O cousin, asleep on your soft bed in the jewelled house where lamps burn all round and incense fills the air, open the bolt of the gemmed door. O aunt, will you not wake her? Is your daughter dumb, or deaf, or just weary? Is she under a spell of long sleep? We have been calling his many names again and again: "Great wonder-worker, Madhava, Lord of Vaikuntha."
+mk: ಸುತ್ತಲೂ ದೀಪ ಉರಿಯುವ, ಧೂಪ ಪರಿಮಳಿಸುವ ಶುದ್ಧಮಣಿಗಳ ಮಹಡಿಯಲ್ಲಿ ಹಾಸಿಗೆಯ ಮೇಲೆ ನಿದ್ರಿಸುವ ಮಾವನ ಮಗಳೇ, ಮಣಿಗಳ ಬಾಗಿಲಿನ ಅಗುಳಿ ತೆರೆ. ಅತ್ತೆಯೇ, ಅವಳನ್ನು ಎಬ್ಬಿಸಬಾರದೇ? ನಿನ್ನ ಮಗಳು ಮೂಕಳೋ, ಕಿವುಡಳೋ, ಆಲಸಿಯೋ? ದೀರ್ಘ ನಿದ್ರೆಯ ಮಂತ್ರಕ್ಕೆ ಸಿಕ್ಕಿರುವಳೋ? "ಮಹಾಮಾಯಾವಿ, ಮಾಧವ, ವೈಕುಂಠನಾಥ" ಎಂದು ಅವನ ಅನೇಕ ನಾಮಗಳನ್ನು ಮತ್ತೆ ಮತ್ತೆ ಹೇಳುತ್ತಿದ್ದೇವೆ.
+1: tūmaṇi māḍattu = in a mansion of flawless gems = ದೋಷವಿಲ್ಲದ ರತ್ನಗಳ ಮಹಡಿಮನೆಯಲ್ಲಿ ; ccuṭrum = all around = ಸುತ್ತಲೂ ; viḻakkeriya = with lamps burning = ದೀಪಗಳು ಉರಿಯುತ್ತಿರಲು
+le: In a mansion of flawless gems, with lamps burning all around
+lk: ಶುದ್ಧ ರತ್ನಗಳ ಮಹಡಿಮನೆಯಲ್ಲಿ, ಸುತ್ತಲೂ ದೀಪಗಳು ಉರಿಯುತ್ತಿರಲು,
+2: tūpam kamaza = with the incense spreading its fragrance = ಧೂಪದ ಪರಿಮಳ ಹರಡುತ್ತಿರಲು ; ttuyil aṇaimēl = on a soft bed made for sleep = ನಿದ್ರೆಗೆ ತಕ್ಕ ಮೆತ್ತನೆಯ ಹಾಸಿಗೆಯ ಮೇಲೆ ; kaṇ vaḻarum = who lies asleep = ನಿದ್ರಿಸುತ್ತಿರುವ
+le: and incense spreading its fragrance, you who sleep on a soft bed,
+lk: ಧೂಪ ಪರಿಮಳಿಸುತ್ತಿರಲು, ಮೆತ್ತನೆಯ ಹಾಸಿಗೆಯ ಮೇಲೆ ನಿದ್ರಿಸುವ,
+3: māmān magaḻē = O uncle's daughter (our cousin) = ಸೋದರಮಾವನ ಮಗಳೇ ; maṇi kkadavam = of the jewelled door = ರತ್ನದ ಬಾಗಿಲಿನ ; tāḻ tiṟavāy = open the bolt = ಅಗುಳಿ ತೆರೆ
+le: O our uncle's daughter, unbolt the jewelled door.
+lk: ಮಾವನ ಮಗಳೇ, ರತ್ನದ ಬಾಗಿಲಿನ ಅಗುಳಿ ತೆರೆ.
+4: māmīr = O aunt = ಅತ್ತೆಯೇ ; avaḻai = her = ಅವಳನ್ನು ; ezuppīrō = will you not wake? = ಎಬ್ಬಿಸಬಾರದೇ?
+le: Aunt, will you not wake her?
+lk: ಅತ್ತೆಯೇ, ಅವಳನ್ನು ಎಬ್ಬಿಸಬಾರದೇ?
+5: un magaḻ tān = is your daughter = ನಿನ್ನ ಮಗಳೇನು ; ūmaiyō = dumb? = ಮೂಕಳೋ? ; anṟi = or else = ಇಲ್ಲವೇ ; cceviḍō = deaf? = ಕಿವುಡಳೋ? ; anandalō = overcome with drowsiness? = ಜೊಂಪಿನಲ್ಲಿ ಮುಳುಗಿರುವಳೋ?
+le: Is your daughter dumb, or deaf, or overcome with drowsiness?
+lk: ನಿನ್ನ ಮಗಳು ಮೂಕಳೋ, ಕಿವುಡಳೋ, ಅಥವಾ ಜೊಂಪಿನಲ್ಲಿ ಮುಳುಗಿರುವಳೋ?
+6: ēma = under guard (?) = ಕಾವಲಿನಲ್ಲಿ (?) ; pperun tuyil = into a long, deep sleep = ದೀರ್ಘವಾದ ಗಾಢನಿದ್ರೆಗೆ ; mandira ppaṭṭāḻō = has she been bound by a spell? = ಮಂತ್ರಕ್ಕೆ ಸಿಕ್ಕಿರುವಳೋ?
+le: Is she held under guard, or bound by a spell into deep sleep?
+lk: ಅವಳು ಕಾವಲಿನಲ್ಲಿರುವಳೋ, ಗಾಢನಿದ್ರೆಯ ಮಂತ್ರಕ್ಕೆ ಸಿಕ್ಕಿರುವಳೋ?
+7: māmāyan = the great worker of wonders = ಮಹಾಮಾಯಾವಿ ; mādavan = Madhava, the consort of Lakshmi = ಲಕ್ಷ್ಮೀಪತಿ ಮಾಧವ ; vaigundan = the Lord of Vaikuntha = ವೈಕುಂಠನಾಥ ; enṟenṟu = saying again and again = ಎಂದೆಂದು ಮತ್ತೆ ಮತ್ತೆ
+le: "Great wonder-worker! Madhava! Lord of Vaikuntha!" Again and again
+lk: "ಮಹಾಮಾಯಾವಿ, ಮಾಧವ, ವೈಕುಂಠನಾಥ" ಎಂದು ಮತ್ತೆ ಮತ್ತೆ
+8: nāmam palavum = his many names = ಅವನ ಅನೇಕ ನಾಮಗಳನ್ನು ; navinṟēlōr = we have been uttering (ēlōr: a refrain word) = ಹೇಳುತ್ತಲೇ ಇದ್ದೇವೆ (ಏಲೋರ್: ಪಲ್ಲವಿಯ ಪದ) ; em pāvāy = our pāvai vow (the refrain) = ನಮ್ಮ ಪಾವೈ ವ್ರತ (ಪಲ್ಲವಿ)
+le: we have been uttering his many names. O our girl!
+lk: ನಾವು ಅವನ ಅನೇಕ ನಾಮಗಳನ್ನು ಹೇಳುತ್ತಲೇ ಇದ್ದೇವೆ. ನಮ್ಮ ಹುಡುಗಿಯೇ!
 
 @ 10
 me: Lady who has kept the vow and is entering heaven, will those who do not open the door not give even an answer? Narayana, whose crown is fragrant with tulasi, whom we praise and who grants us the drum, the holy one, long ago sent Kumbhakarna into the jaws of death. Did Kumbhakarna lose to you and give you his great sleep? O girl of deep rest, precious jewel, come steady on your feet and open the door.
 mk: ವ್ರತ ಮಾಡಿ ಸ್ವರ್ಗವನ್ನು ಪ್ರವೇಶಿಸುವ ತಾಯಿಯೇ, ಬಾಗಿಲು ತೆರೆಯದವರು ಉತ್ತರವನ್ನಾದರೂ ಕೊಡಬಾರದೇ? ಪರಿಮಳಿಸುವ ತುಳಸಿಯ ಮುಡಿಯ ನಾರಾಯಣನು, ನಾವು ಸ್ತುತಿಸಿದರೆ ಪರೆಯನ್ನು ಕೊಡುವ ಪುಣ್ಯಸ್ವರೂಪನು, ಹಿಂದೆ ಯಮನ ಬಾಯಿಗೆ ಬೀಳಿಸಿದ ಕುಂಭಕರ್ಣನು ನಿನಗೆ ಸೋತು ತನ್ನ ದೊಡ್ಡ ನಿದ್ರೆಯನ್ನು ನಿನಗೇ ಕೊಟ್ಟನೋ? ಬಹಳ ನಿದ್ರೆಯವಳೇ, ಅಪೂರ್ವ ಆಭರಣದಂಥವಳೇ, ತಿಳಿದೆದ್ದು ಬಂದು ಬಾಗಿಲು ತೆರೆ.
+1: nōṭru = having kept the vow = ವ್ರತ ಮಾಡಿ ; ccuvarkkam = heaven (supreme bliss) = ಸ್ವರ್ಗವನ್ನು (ಪರಮಸುಖವನ್ನು) ; puguginṟa = who is entering = ಹೊಗುತ್ತಿರುವ ; ammanāy = O lady = ಅಮ್ಮಾ
+le: O lady, who keep the vow and are entering into bliss!
+lk: ವ್ರತ ಮಾಡಿ ಪರಮಸುಖವನ್ನು ಹೊಗುತ್ತಿರುವ ಅಮ್ಮಾ!
+2: māṭramum = even a word in reply = ಮಾರುತ್ತರವನ್ನೂ ; tārārō = will they not give? = ಕೊಡಬಾರದೇ? ; vāśal tiṟavādār = those who do not open the door = ಬಾಗಿಲು ತೆರೆಯದವರು
+le: Will those who do not open the door not give even a word in reply?
+lk: ಬಾಗಿಲು ತೆರೆಯದವರು ಒಂದು ಮಾರುತ್ತರವನ್ನಾದರೂ ಕೊಡಬಾರದೇ?
+3: nāṭra ttuzāy = of fragrant tulasi = ಪರಿಮಳದ ತುಳಸಿಯ ; muḍi = on whose crown = ಮುಡಿಯ ; nārāyaṇan = Narayana = ನಾರಾಯಣನು
+le: Narayana, on whose crown is fragrant tulasi,
+lk: ಮುಡಿಯಲ್ಲಿ ಪರಿಮಳದ ತುಳಸಿಯನ್ನು ಧರಿಸಿದ ನಾರಾಯಣನು,
+4: nammāl pōṭra = when praised by us = ನಾವು ಸ್ತುತಿಸಿದಾಗ ; ppaṟai tarum = who gives the parai = ಪರೆಯನ್ನು ಕೊಡುವ ; puṇṇiyanāl = by him who is virtue itself = ಧರ್ಮಸ್ವರೂಪನಾದ ಅವನಿಂದ
+le: who grants the parai when we praise him: by that embodiment of virtue,
+lk: ನಾವು ಸ್ತುತಿಸಿದರೆ ಪರೆಯನ್ನು ಕೊಡುವ ಆ ಧರ್ಮಸ್ವರೂಪನಿಂದ,
+5: paṇḍoru nāḻ = one day long ago = ಹಿಂದೊಂದು ದಿನ ; kūṭrattin vāy = into the mouth of Death = ಯಮನ ಬಾಯಿಗೆ ; vīznda = who fell = ಬಿದ್ದ ; kumbagaraṇanum = even Kumbhakarna = ಕುಂಭಕರ್ಣನೂ
+le: long ago Kumbhakarna fell into the mouth of Death. Did even he,
+lk: ಹಿಂದೊಮ್ಮೆ ಯಮನ ಬಾಯಿಗೆ ಬಿದ್ದ ಕುಂಭಕರ್ಣನೂ,
+6: tōṭrum = having been defeated = ಸೋತು ; unakkē = to you = ನಿನಗೇ ; perun tuyil = his great sleep = ತನ್ನ ದೊಡ್ಡ ನಿದ್ರೆಯನ್ನು ; tān = himself = ತಾನೇ ; tandānō = did he give? = ಕೊಟ್ಟನೋ?
+le: beaten by you, hand over to you his own great sleep?
+lk: ನಿನಗೆ ಸೋತು ತನ್ನ ದೊಡ್ಡ ನಿದ್ರೆಯನ್ನು ನಿನಗೇ ಕೊಟ್ಟನೋ?
+7: āṭra anandal uḍaiyāy = you who are so very drowsy = ಬಹಳ ನಿದ್ರೆಯವಳೇ ; aruṅgalamē = O rare jewel = ಅಪೂರ್ವ ಆಭರಣವೇ
+le: You of such deep drowsiness, our rare jewel,
+lk: ಬಹಳ ನಿದ್ರೆಯವಳೇ, ಅಪೂರ್ವ ರತ್ನಾಭರಣವೇ,
+8: tēṭramāy = fully awake and composed = ಪೂರ್ತಿ ಎಚ್ಚರಗೊಂಡು, ಸಾವರಿಸಿಕೊಂಡು ; vandu = come = ಬಂದು ; tiṟavēlōr = open the door (ēlōr: a refrain word) = ಬಾಗಿಲು ತೆರೆ (ಏಲೋರ್: ಪಲ್ಲವಿಯ ಪದ) ; em pāvāy = our pāvai vow (the refrain) = ನಮ್ಮ ಪಾವೈ ವ್ರತ (ಪಲ್ಲವಿ)
+le: wake fully, come composed and open the door. O our girl!
+lk: ಸಾವರಿಸಿಕೊಂಡು ಬಂದು ಬಾಗಿಲು ತೆರೆ. ನಮ್ಮ ಹುಡುಗಿಯೇ!
 
 @ 11
 me: O golden creeper of the blameless cowherds, who milk many herds of young cows and go out to battle and break the strength of their foes! O peacock of the woods, slender and lovely, come. All your friends around you have come into your courtyard and sing the name of the cloud-hued Lord. Dear, wealthy girl, why do you sleep, without moving or speaking?
 mk: ಕರುಗಳಿರುವ ಹಸುಗಳ ಅನೇಕ ಹಿಂಡುಗಳನ್ನು ಕರೆಯುವ, ಶತ್ರುಗಳ ಬಲ ಅಳಿಯುವಂತೆ ಹೋಗಿ ಯುದ್ಧಮಾಡುವ, ಯಾವ ದೋಷವೂ ಇಲ್ಲದ ಗೋವಳರ ಚಿನ್ನದ ಬಳ್ಳಿಯೇ! ಸಣ್ಣ ನಡುವಿನ ವನದ ನವಿಲೇ, ಬಾ. ಸುತ್ತಲಿನ ಎಲ್ಲ ಗೆಳತಿಯರೂ ಬಂದು ನಿನ್ನ ಅಂಗಳವನ್ನು ಹೊಕ್ಕು ಮೇಘವರ್ಣನ ನಾಮವನ್ನು ಹಾಡುತ್ತಿರುವಾಗ, ಅಲುಗಾಡದೆ ಮಾತಾಡದೆ, ಭಾಗ್ಯಶಾಲಿಯೇ, ಯಾವ ಕಾರಣಕ್ಕೆ ಮಲಗಿರುವೆ?
+1: kaṭru kkaṟavai = of young milch cows = ಕರುಗಳಂತೆ ಎಳೆಯವಾದ ಹಾಲು ಕೊಡುವ ಹಸುಗಳ ; kkaṇaṅgaḻ pala = many herds = ಅನೇಕ ಹಿಂಡುಗಳನ್ನು ; kaṟandu = who milk = ಹಾಲು ಕರೆಯುವ
+le: Those who milk many herds of young milch cows,
+lk: ಎಳೆಯ ಹಸುಗಳ ಅನೇಕ ಹಿಂಡುಗಳ ಹಾಲು ಕರೆಯುವ,
+2: śeṭrār = of enemies = ಶತ್ರುಗಳ ; tiṟal aziya = so that the strength is destroyed = ಬಲ ಅಳಿಯುವಂತೆ ; ccenṟu = going out to them = ಅವರ ಬಳಿಗೇ ಹೋಗಿ ; śeru cceyyum = who fight = ಯುದ್ಧ ಮಾಡುವ
+le: who march out and fight to break their enemies' strength,
+lk: ಶತ್ರುಗಳ ಬಲ ಅಳಿಯುವಂತೆ ಹೋಗಿ ಯುದ್ಧ ಮಾಡುವ,
+3: kuṭram onṟillāda = without a single fault = ಒಂದೂ ದೋಷವಿಲ್ಲದ ; kōvalar tam = of the cowherds = ಗೋವಳರ ; poṟ koḍiyē = O golden creeper = ಚಿನ್ನದ ಬಳ್ಳಿಯೇ
+le: O golden creeper of those faultless cowherds!
+lk: ಯಾವ ದೋಷವೂ ಇಲ್ಲದ ಆ ಗೋವಳರ ಚಿನ್ನದ ಬಳ್ಳಿಯೇ!
+4: puṭraravalgul = with hips shaped like the hood of a snake in its anthill = ಹುತ್ತದ ಹಾವಿನ ಹೆಡೆಯಂತಹ ಕಟಿಪ್ರದೇಶವುಳ್ಳವಳೇ ; punamayilē = O peacock in its own woods = ತನ್ನ ವನದಲ್ಲಿರುವ ನವಿಲೇ ; pōdarāy = come out = ಹೊರಗೆ ಬಾ
+le: Shapely girl, lovely as a peacock in its own woods, come out.
+lk: ಸುಂದರ ನಡುವಿನವಳೇ, ತನ್ನ ವನದ ನವಿಲಿನಂಥವಳೇ, ಹೊರಗೆ ಬಾ.
+5: śuṭrattu ttōzimār = friends who are like your own family = ಬಂಧುಗಳಂತಿರುವ ಗೆಳತಿಯರು ; ellārum = all = ಎಲ್ಲರೂ ; vandu = having come = ಬಂದು
+le: All your friends, as close as kin, have come;
+lk: ನಿನ್ನ ಬಂಧುಗಳಂತಿರುವ ಗೆಳತಿಯರೆಲ್ಲರೂ ಬಂದು,
+6: nin muṭram pugundu = entering your courtyard = ನಿನ್ನ ಅಂಗಳವನ್ನು ಹೊಕ್ಕು ; mugilvaṇṇan = of the Lord with the colour of a rain cloud = ಮೇಘವರ್ಣನ ; pēr pāḍa = as we sing the names = ನಾಮಗಳನ್ನು ಹಾಡುತ್ತಿರುವಾಗ
+le: they stand in your courtyard singing the names of the cloud-hued Lord,
+lk: ನಿನ್ನ ಅಂಗಳವನ್ನು ಹೊಕ್ಕು ಮೇಘವರ್ಣನ ನಾಮಗಳನ್ನು ಹಾಡುತ್ತಿರುವಾಗ,
+7: śiṭrādē = without stirring = ಅಲುಗಾಡದೆ ; pēśādē = without speaking = ಮಾತಾಡದೆ ; śelva ppeṇḍāṭṭi = O fortunate lady = ಭಾಗ್ಯಶಾಲಿ ಹೆಣ್ಣೇ
+le: yet you neither stir nor speak, fortunate lady.
+lk: ಅಲುಗಾಡದೆ, ಮಾತಾಡದೆ, ಭಾಗ್ಯಶಾಲಿಯೇ,
+8: nī = you = ನೀನು ; eṭrukkuṟaṅgum poruḻēlōr = what is the meaning of your sleeping so? (ēlōr: a refrain word) = ಯಾವ ಅರ್ಥಕ್ಕಾಗಿ ಮಲಗಿರುವೆ? (ಏಲೋರ್: ಪಲ್ಲವಿಯ ಪದ) ; em pāvāy = our pāvai vow (the refrain) = ನಮ್ಮ ಪಾವೈ ವ್ರತ (ಪಲ್ಲವಿ)
+le: What is the meaning of your sleeping like this? O our girl!
+lk: ನೀನು ಹೀಗೆ ಮಲಗಿರುವುದರ ಅರ್ಥವೇನು? ನಮ್ಮ ಹುಡುಗಿಯೇ!
 
 @ 12
 me: The young buffaloes call, think of their calves with love, and let the milk flow from their udders till your house is all wet mud. O sister of that fortunate man! The dew falls on our heads as we hold on to your doorway and sing of him who is dear to the heart, who in anger slew the king of southern Lanka. And you do not open your mouth. Wake up now at least! What deep sleep is this? Every house knows of it.
 mk: ಎಳೆಯ ಕರುಗಳ ಎಮ್ಮೆಗಳು ಕೂಗಿ, ಕರುಗಳಿಗಾಗಿ ಮರುಗಿ, ನೆನೆದು ಕೆಚ್ಚಲಿನಿಂದ ಹಾಲು ಸುರಿಸಿ ಮನೆಯನ್ನೆಲ್ಲ ನೆನೆಸಿ ಕೆಸರಾಗಿಸುವ ಭಾಗ್ಯವಂತನ ತಂಗಿಯೇ! ತಲೆಯ ಮೇಲೆ ಇಬ್ಬನಿ ಬೀಳುತ್ತಿರಲು ನಿನ್ನ ಬಾಗಿಲನ್ನು ಹಿಡಿದು ನಿಂತು, ಕೋಪದಿಂದ ದಕ್ಷಿಣದ ಲಂಕೆಯ ರಾಜನನ್ನು ಕೊಂದ ಮನೋಹರನನ್ನು ಹಾಡುತ್ತಿದ್ದರೂ ನೀನು ಬಾಯಿ ತೆರೆಯುತ್ತಿಲ್ಲ. ಈಗಲಾದರೂ ಏಳು; ಇದೆಂಥ ಗಾಢನಿದ್ರೆ! ಎಲ್ಲ ಮನೆಯವರಿಗೂ ತಿಳಿಯಿತು.
+1: kanaittiḻam = lowing, the young = ಕೂಗುತ್ತ, ಎಳೆಯ ; kaṭrerumai = buffaloes that have young calves = ಎಳೆಗರುಗಳ ಎಮ್ಮೆಗಳು ; kanṟukkiraṅgi = pining with pity for their calves = ಕರುಗಳಿಗಾಗಿ ಮರುಗಿ
+le: The young buffaloes with calves low, pitying their calves;
+lk: ಎಳೆಗರುಗಳ ಎಮ್ಮೆಗಳು ಕೂಗುತ್ತ, ಕರುಗಳಿಗಾಗಿ ಮರುಗಿ,
+2: ninaittu = thinking of them = ಅವನ್ನು ನೆನೆದು ; mulai vaziyē = through their udders = ಕೆಚ್ಚಲಿನಿಂದ ; ninṟu = without stopping = ನಿಲ್ಲದೆ ; pāl śōra = as the milk flows = ಹಾಲು ಸುರಿಯಲು
+le: at the very thought of them, milk streams without stopping from their udders,
+lk: ಅವನ್ನು ನೆನೆಯುತ್ತಲೇ ಕೆಚ್ಚಲಿನಿಂದ ನಿಲ್ಲದೆ ಹಾಲು ಸುರಿಸಿ,
+3: nanaittillam = drenching the house = ಮನೆಯನ್ನು ತೋಯಿಸಿ ; śēṟākkum = turning it to slush = ಕೆಸರಾಗಿಸುವ ; naṟcelvan = of the man rich in the finest wealth (Krishna's service) = ಶ್ರೇಷ್ಠ ಸಂಪತ್ತಿನ (ಕೃಷ್ಣಸೇವೆಯ) ಭಾಗ್ಯವಂತನ ; taṅgāy = O sister = ತಂಗಿಯೇ
+le: drenching the house into slush. Sister of that truly wealthy man!
+lk: ಮನೆಯನ್ನೆಲ್ಲ ನೆನೆಸಿ ಕೆಸರಾಗಿಸುವ ಆ ಭಾಗ್ಯವಂತನ ತಂಗಿಯೇ!
+4: pani ttalai vīza = with dew falling on our heads = ತಲೆಯ ಮೇಲೆ ಇಬ್ಬನಿ ಬೀಳುತ್ತಿರಲು ; nin vāśaṟ kaḍai = the frame of your doorway = ನಿನ್ನ ಬಾಗಿಲ ಚೌಕಟ್ಟನ್ನು ; paṭri = holding on to = ಹಿಡಿದು ನಿಂತು
+le: With dew falling on our heads, we stand holding your doorway
+lk: ತಲೆಯ ಮೇಲೆ ಇಬ್ಬನಿ ಬೀಳುತ್ತಿರಲು ನಿನ್ನ ಬಾಗಿಲನ್ನು ಹಿಡಿದು ನಿಂತು,
+5: śinattināl = in anger = ಕೋಪದಿಂದ ; ten ilaṅgai = of Lanka in the south = ದಕ್ಷಿಣದ ಲಂಕೆಯ ; kkōmānai = the king (Ravana) = ರಾಜನನ್ನು (ರಾವಣನನ್ನು) ; cceṭra = who slew = ಸಂಹರಿಸಿದ
+le: and of him who in anger slew the king of southern Lanka,
+lk: ಕೋಪದಿಂದ ದಕ್ಷಿಣದ ಲಂಕೆಯ ರಾಜನನ್ನು ಸಂಹರಿಸಿದ,
+6: manattukkiniyānai = him who is sweet to the heart (Rama) = ಮನಸ್ಸಿಗೆ ಇನಿಯನಾದ ರಾಮನನ್ನು ; ppāḍavum = even though we sing = ಹಾಡುತ್ತಿದ್ದರೂ ; nī = you = ನೀನು ; vāy tiṟavāy = do not open your mouth = ಬಾಯಿ ತೆರೆಯುತ್ತಿಲ್ಲ
+le: the one so sweet to the heart, we sing; yet you do not open your mouth.
+lk: ಮನಸ್ಸಿಗೆ ಇನಿಯನಾದವನನ್ನು ಹಾಡುತ್ತಿದ್ದರೂ ನೀನು ಬಾಯಿ ತೆರೆಯುತ್ತಿಲ್ಲ.
+7: ini ttān = now at least = ಈಗಲಾದರೂ ; ezundirāy = get up = ಏಳು ; īdenna = what is this = ಇದೇನು ; pēr uṟakkam = great sleep = ಇಷ್ಟು ಗಾಢನಿದ್ರೆ
+le: Get up now at least! What deep sleep is this?
+lk: ಈಗಲಾದರೂ ಏಳು! ಇದೆಂಥ ಗಾಢನಿದ್ರೆ!
+8: anaittillattārum = people in every house = ಎಲ್ಲ ಮನೆಯವರೂ ; aṟindēlōr = have come to know (ēlōr: a refrain word) = ತಿಳಿದುಕೊಂಡರು (ಏಲೋರ್: ಪಲ್ಲವಿಯ ಪದ) ; em pāvāy = our pāvai vow (the refrain) = ನಮ್ಮ ಪಾವೈ ವ್ರತ (ಪಲ್ಲವಿ)
+le: Every house has come to know of it. O our girl!
+lk: ಎಲ್ಲ ಮನೆಯವರಿಗೂ ತಿಳಿದುಹೋಯಿತು. ನಮ್ಮ ಹುಡುಗಿಯೇ!
 
 @ 13
 me: Singing the glory of him who split the bird demon's beak and plucked off the heads of the wicked demon, all the girls have gone to the place of the vow. Venus has risen and Jupiter has set. Look, the birds are calling too, O girl with eyes like flowers. Will you lie in bed on this good day, and not plunge into the cool water and bathe? Give up your trick and join us.
 mk: ಹಕ್ಕಿಯ ಅಸುರನ ಬಾಯಿ ಸೀಳಿದವನ, ಕೆಟ್ಟ ರಾಕ್ಷಸನ ತಲೆಗಳನ್ನು ಚಿವುಟಿ ಹಾಕಿದವನ ಕೀರ್ತಿಯನ್ನು ಹಾಡುತ್ತ ಹುಡುಗಿಯರೆಲ್ಲ ವ್ರತದ ಸ್ಥಳಕ್ಕೆ ಹೋದರು. ಶುಕ್ರನು ಉದಯಿಸಿ ಗುರುವು ಅಸ್ತನಾದನು. ಹಕ್ಕಿಗಳೂ ಕೂಗುತ್ತಿವೆ ನೋಡು, ಹೂವಿನಂಥ ಕಣ್ಣಿನವಳೇ! ಈ ಒಳ್ಳೆಯ ದಿನ ಮೈ ತಂಪಾಗುವಂತೆ ನೀರಿನಲ್ಲಿ ಮುಳುಗಿ ಸ್ನಾನ ಮಾಡದೆ ಹಾಸಿಗೆಯಲ್ಲಿ ಮಲಗಿರುವೆಯಾ? ಕಪಟವನ್ನು ಬಿಟ್ಟು ನಮ್ಮೊಡನೆ ಸೇರು.
+1: puḻḻin vāy = the beak of the bird (the demon Baka who came as a crane) = ಹಕ್ಕಿಯ ಕೊಕ್ಕನ್ನು (ಕೊಕ್ಕರೆಯಾಗಿ ಬಂದ ಬಕಾಸುರನ) ; kīṇḍānai = him who tore apart = ಸೀಳಿಹಾಕಿದವನನ್ನು ; ppollā arakkanai = the wicked demon (Ravana) = ದುಷ್ಟ ರಾಕ್ಷಸನನ್ನು (ರಾವಣನನ್ನು)
+le: Him who tore apart the bird's beak, and the wicked demon whom he
+lk: ಹಕ್ಕಿಯ ಕೊಕ್ಕನ್ನು ಸೀಳಿದವನನ್ನು, ದುಷ್ಟ ರಾಕ್ಷಸನನ್ನು
+2: kiḻḻi kkaḻaindānai = him who nipped off (the heads) and threw them away = (ತಲೆಗಳನ್ನು) ಚಿವುಟಿ ಎಸೆದವನನ್ನು ; kkīrttimai = glorious deeds = ಕೀರ್ತಿಯನ್ನು ; pāḍi = singing = ಹಾಡುತ್ತಾ ; ppōy = going = ಹೋಗಿ
+le: nipped off and threw away: singing his glory as they go,
+lk: ಚಿವುಟಿ ಎಸೆದವನನ್ನು: ಅವನ ಕೀರ್ತಿಯನ್ನು ಹಾಡುತ್ತಾ ಹೋಗಿ,
+3: piḻḻaigaḻ ellārum = all the girls = ಹುಡುಗಿಯರೆಲ್ಲರೂ ; pāvai kkaḻam = the place of the Paavai vow = ಪಾವೈ ವ್ರತದ ಸ್ಥಳವನ್ನು ; pukkār = have entered = ಸೇರಿದ್ದಾರೆ
+le: all the girls have reached the place of the vow.
+lk: ಹುಡುಗಿಯರೆಲ್ಲರೂ ವ್ರತದ ಸ್ಥಳವನ್ನು ಸೇರಿದ್ದಾರೆ.
+4: veḻḻi ezundu = Venus has risen = ಶುಕ್ರ ಉದಯಿಸಿದ್ದಾನೆ ; viyāzam uṟaṅgiṭru = Jupiter has gone to sleep (has set) = ಗುರು ಮಲಗಿದ್ದಾನೆ (ಅಸ್ತನಾಗಿದ್ದಾನೆ)
+le: Venus has risen and Jupiter has set.
+lk: ಶುಕ್ರ ಉದಯಿಸಿದ್ದಾನೆ, ಗುರು ಅಸ್ತನಾಗಿದ್ದಾನೆ.
+5: puḻḻum = the birds too = ಹಕ್ಕಿಗಳೂ ; śilambina = are chirping = ಕಲರವ ಮಾಡುತ್ತಿವೆ ; kāṇ = see = ನೋಡು ; pōdari kkaṇṇināy = O girl with eyes like flowers and like a doe's (?) = ಹೂವಿನಂಥ, ಜಿಂಕೆಯಂಥ ಕಣ್ಣಿನವಳೇ
+le: Look, the birds too are calling, O girl with lovely flower-like eyes.
+lk: ನೋಡು, ಹಕ್ಕಿಗಳೂ ಕೂಗುತ್ತಿವೆ. ಹೂವಿನಂಥ ಸುಂದರ ಕಣ್ಣಿನವಳೇ!
+6: kuḻḻa kkuḻira = in the fine chill, so as to be well cooled = ಚೆನ್ನಾಗಿ ತಂಪಾಗುವಂತೆ ; kkuḍaindu = plunging deep = ಮುಳುಗು ಹಾಕಿ ; nīr āḍādē = without bathing = ಸ್ನಾನ ಮಾಡದೆ
+le: Without plunging in and bathing in the fine cool water,
+lk: ತಂಪಾದ ನೀರಿನಲ್ಲಿ ಮುಳುಗಿ ಸ್ನಾನ ಮಾಡದೆ,
+7: paḻḻi kkiḍattiyō = are you still lying in bed? = ಹಾಸಿಗೆಯಲ್ಲೇ ಮಲಗಿರುವೆಯಾ? ; pāvāy = O doll-like girl = ಬೊಂಬೆಯಂಥ ಹುಡುಗಿಯೇ ; nī = you = ನೀನು ; nannāḻāl = on this auspicious day = ಈ ಶುಭ ದಿನದಂದು
+le: are you lying in bed, dear girl, on so auspicious a day?
+lk: ಮುದ್ದು ಹುಡುಗಿಯೇ, ಇಂಥ ಶುಭ ದಿನದಂದು ನೀನು ಹಾಸಿಗೆಯಲ್ಲೇ ಮಲಗಿರುವೆಯಾ?
+8: kaḻḻam tavirndu = giving up your secrecy (of enjoying him alone) = ಕಳ್ಳತನವನ್ನು ಬಿಟ್ಟು (ಒಬ್ಬಳೇ ಅವನನ್ನು ಅನುಭವಿಸುವುದನ್ನು) ; kalandēlōr = come and join us = ನಮ್ಮೊಡನೆ ಸೇರು ; em pāvāy = our pāvai vow (the refrain) = ನಮ್ಮ ಪಾವೈ ವ್ರತ (ಪಲ್ಲವಿ)
+le: Give up your secret keeping and join us, for our Paavai vow.
+lk: ಕಳ್ಳತನವನ್ನು ಬಿಟ್ಟು ನಮ್ಮ ಪಾವೈ ವ್ರತಕ್ಕೆ ಬಂದು ಸೇರು.
 
 @ 14
 me: In the pond of your back garden the red lilies have opened and the night lilies have closed. The ascetics with ochre robes and white teeth are going to blow the conch in their temples. You said you would wake us first, girl without shyness, girl of fine words; now wake up! Let us sing of the lotus-eyed Lord, who holds the conch and the discus in his broad hands.
-mk: ನಿಮ್ಮ ಹಿತ್ತಲಿನ ತೋಟದ ಕೊಳದಲ್ಲಿ ಕೆಂಪು ನೈದಿಲೆ ಅರಳಿ ಕಪ್ಪು ನೈದಿಲೆ ಮುಚ್ಚಿಕೊಂಡವು ನೋಡು. ಕಾವಿ ಬಟ್ಟೆಯ ಬಿಳಿ ಹಲ್ಲಿನ ತಪಸ್ವಿಗಳು ತಮ್ಮ ದೇವಾಲಯಗಳಲ್ಲಿ ಶಂಖ ಊದಲು ಹೋಗುತ್ತಿದ್ದಾರೆ. ನಮ್ಮನ್ನು ಮೊದಲು ಎಬ್ಬಿಸುವೆನೆಂದು ಬಾಯಿಮಾತು ಹೇಳಿದ ನಾಚಿಕೆಯಿಲ್ಲದವಳೇ, ಮಾತುಗಾರಳೇ, ಏಳು! ಶಂಖ ಚಕ್ರಗಳನ್ನು ವಿಶಾಲ ಕೈಗಳಲ್ಲಿ ಹಿಡಿದ ಕಮಲನಯನನನ್ನು ಹಾಡು.
+mk: ನಿಮ್ಮ ಹಿತ್ತಲಿನ ತೋಟದ ಕೊಳದಲ್ಲಿ ಕೆಂಪು ನೈದಿಲೆ ಅರಳಿ ಬಿಳಿ ನೈದಿಲೆ ಮುಚ್ಚಿಕೊಂಡವು ನೋಡು. ಕಾವಿ ಬಟ್ಟೆಯ ಬಿಳಿ ಹಲ್ಲಿನ ತಪಸ್ವಿಗಳು ತಮ್ಮ ದೇವಾಲಯಗಳಲ್ಲಿ ಶಂಖ ಊದಲು ಹೋಗುತ್ತಿದ್ದಾರೆ. ನಮ್ಮನ್ನು ಮೊದಲು ಎಬ್ಬಿಸುವೆನೆಂದು ಬಾಯಿಮಾತು ಹೇಳಿದ ನಾಚಿಕೆಯಿಲ್ಲದವಳೇ, ಮಾತುಗಾರಳೇ, ಏಳು! ಶಂಖ ಚಕ್ರಗಳನ್ನು ವಿಶಾಲ ಕೈಗಳಲ್ಲಿ ಹಿಡಿದ ಕಮಲನಯನನನ್ನು ಹಾಡು.
+1: uṅgaḻ = your = ನಿಮ್ಮ ; puzaikkaḍai ttōṭṭattu = of the garden at the back of the house = ಮನೆಯ ಹಿತ್ತಲಿನ ತೋಟದ ; vāviyuḻ = in the pond = ಕೊಳದಲ್ಲಿ
+le: In the pond in your back garden,
+lk: ನಿಮ್ಮ ಹಿತ್ತಲಿನ ತೋಟದ ಕೊಳದಲ್ಲಿ,
+2: śeṅgazunīr = the red water lilies = ಕೆಂಪು ನೈದಿಲೆಗಳು ; vāy negizndāmbal = have opened their mouths, and the white night lilies = ಬಾಯಿ ಅರಳಿಸಿವೆ, ಬಿಳಿ ನೈದಿಲೆಗಳು ; vāy kūmbina = have closed their mouths = ಬಾಯಿ ಮುಚ್ಚಿಕೊಂಡಿವೆ ; kāṇ = see = ನೋಡು
+le: see, the red lilies have opened and the white night lilies have closed.
+lk: ನೋಡು, ಕೆಂಪು ನೈದಿಲೆಗಳು ಅರಳಿವೆ, ಬಿಳಿ ನೈದಿಲೆಗಳು ಮುಚ್ಚಿಕೊಂಡಿವೆ.
+3: śeṅgal poḍi kkūrai = in cloth dyed with red brick powder (ochre) = ಕೆಂಪು ಇಟ್ಟಿಗೆ ಪುಡಿಯ ಬಣ್ಣದ (ಕಾವಿ) ಬಟ್ಟೆಯ ; veṇbaṟ = with white teeth = ಬಿಳಿ ಹಲ್ಲಿನ ; tavattavar = the ascetics = ತಪಸ್ವಿಗಳು
+le: The ascetics, in ochre cloth and with white teeth,
+lk: ಕಾವಿ ಬಟ್ಟೆ ಉಟ್ಟ, ಬಿಳಿ ಹಲ್ಲಿನ ತಪಸ್ವಿಗಳು,
+4: taṅgaḻ = their = ತಮ್ಮ ; tirukkōyiṟ = to the holy temples = ದೇವಾಲಯಗಳಿಗೆ ; caṅgiḍuvān = to sound the conch = ಶಂಖ ಊದಲು ; pōdandār = have set out = ಹೊರಟಿದ್ದಾರೆ
+le: have set out to sound the conch in their temples.
+lk: ತಮ್ಮ ದೇವಾಲಯಗಳಲ್ಲಿ ಶಂಖ ಊದಲು ಹೊರಟಿದ್ದಾರೆ.
+5: eṅgaḻai = us = ನಮ್ಮನ್ನು ; munnam = first, before the others = ಮೊದಲು ; ezuppuvān = that you would wake = ಎಬ್ಬಿಸುತ್ತೇನೆಂದು ; vāy pēśum = you who talked big = ಬಾಯಿಮಾತು ಹೇಳಿದವಳೇ
+le: You who talked of waking us first,
+lk: ನಮ್ಮನ್ನು ಮೊದಲು ಎಬ್ಬಿಸುತ್ತೇನೆಂದು ಮಾತಾಡಿದವಳೇ,
+6: naṅgāy = O fine lady = ಗುಣವಂತೆಯೇ ; ezundirāy = get up = ಏಳು ; nāṇādāy = O you who feel no shame = ನಾಚಿಕೆ ಇಲ್ಲದವಳೇ ; nāvuḍaiyāy = O you with a clever, sweet tongue = ಮಾತಿನ ಚತುರೆಯೇ
+le: dear lady, get up! You who feel no shame, you of the clever tongue!
+lk: ಗುಣವಂತೆಯೇ, ಏಳು! ನಾಚಿಕೆ ಇಲ್ಲದವಳೇ, ಮಾತಿನ ಚತುರೆಯೇ!
+7: śaṅgoḍu śakkaram = the conch and the discus = ಶಂಖ ಮತ್ತು ಚಕ್ರವನ್ನು ; ēndum = who holds = ಧರಿಸಿರುವ ; taḍakkaiyan = the one with large hands = ವಿಶಾಲ ಕೈಗಳವನು
+le: He who holds the conch and the discus in his large hands,
+lk: ವಿಶಾಲ ಕೈಗಳಲ್ಲಿ ಶಂಖ ಚಕ್ರಗಳನ್ನು ಧರಿಸಿದವನು,
+8: paṅgaya kkaṇṇānai = the lotus-eyed Lord = ಕಮಲದ ಕಣ್ಣಿನವನನ್ನು ; ppāḍēlōr = come and sing of him = ಹಾಡು ಬಾ ; em pāvāy = our pāvai vow (the refrain) = ನಮ್ಮ ಪಾವೈ ವ್ರತ (ಪಲ್ಲವಿ)
+le: the lotus-eyed one: come and sing of him, for our Paavai vow.
+lk: ಆ ಕಮಲನಯನನನ್ನು ನಮ್ಮ ಪಾವೈ ವ್ರತಕ್ಕಾಗಿ ಹಾಡು ಬಾ.
 
 @ 15
 me: "Hey, young parrot! Still asleep?" "Do not call out so sharply, girls, I am coming." "You are clever; we have long known your strong words." "You are the clever ones; or let it be me." "Come quickly. What else is holding you?" "Has everyone come?" "They have; come and count them. Let us sing of the wondrous one, who killed the strong elephant and can end the enmity of his foes."
 mk: "ಎಲೇ, ಎಳೆಯ ಗಿಳಿಯೇ! ಇನ್ನೂ ಮಲಗಿರುವೆಯಾ?" "ಹುಡುಗಿಯರೇ, ಕಿರುಚಿ ಕರೆಯಬೇಡಿ, ಬರುತ್ತಿದ್ದೇನೆ." "ನೀನು ಜಾಣೆ; ನಿನ್ನ ಬಿರುಸು ಮಾತುಗಳು ನಮಗೆ ಹಿಂದಿನಿಂದಲೂ ಗೊತ್ತು." "ನೀವೇ ಜಾಣೆಯರು; ಇಲ್ಲ, ನಾನೇ ಆಗಿರಲಿ." "ಬೇಗ ಬಾ, ನಿನಗೆ ಬೇರೇನಿದೆ?" "ಎಲ್ಲರೂ ಬಂದರೇ?" "ಬಂದರು; ಬಂದು ಎಣಿಸಿಕೋ. ಬಲವಾದ ಆನೆಯನ್ನು ಕೊಂದವನೂ ಶತ್ರುಗಳ ವೈರವನ್ನು ಅಳಿಸಬಲ್ಲವನೂ ಆದ ಮಾಯಾವಿಯನ್ನು ಹಾಡೋಣ."
+1: ellē = what is this! (a call of surprise) = ಏನಿದು! (ಆಶ್ಚರ್ಯದ ಕರೆ) ; iḻam kiḻiyē = O young parrot = ಎಳೆಯ ಗಿಳಿಯೇ ; innam = even now = ಇನ್ನೂ ; uṟaṅgudiyō = are you sleeping? = ನಿದ್ರಿಸುತ್ತಿರುವೆಯಾ?
+le: (The girls outside) "What, young parrot! Are you still asleep?"
+lk: (ಹೊರಗಿನ ಗೆಳತಿಯರು) "ಏನಿದು, ಎಳೆಗಿಳಿಯೇ! ಇನ್ನೂ ಮಲಗಿರುವೆಯಾ?"
+2: śil enṟazaiyēnmin = do not call so shrilly = ಕಿರುಚಿ ಕರೆಯಬೇಡಿ ; naṅgaimīr = good ladies = ಗೆಳತಿಯರೇ ; pōdaruginṟēn = I am just coming = ಬರುತ್ತಿದ್ದೇನೆ
+le: (The girl inside) "Do not call so shrilly, ladies, I am coming."
+lk: (ಒಳಗಿರುವವಳು) "ಗೆಳತಿಯರೇ, ಕಿರುಚಿ ಕರೆಯಬೇಡಿ, ಬರುತ್ತಿದ್ದೇನೆ."
+3: vallai = you are very skilled = ನೀನು ಬಲು ಜಾಣೆ ; un kaṭṭuraigaḻ = in your clever speeches = ನಿನ್ನ ಚತುರ ಮಾತುಗಳಲ್ಲಿ ; paṇḍē = from long ago = ಮೊದಲಿನಿಂದಲೂ ; un vāyaṟidum = we know your tongue = ನಿನ್ನ ಬಾಯನ್ನು ನಾವು ಬಲ್ಲೆವು
+le: (Outside) "You are good with words. We have known your tongue for long."
+lk: (ಹೊರಗಿನವರು) "ನೀನು ಮಾತಿನಲ್ಲಿ ಜಾಣೆ. ನಿನ್ನ ಬಾಯಿ ನಮಗೆ ಮೊದಲಿನಿಂದಲೂ ಗೊತ್ತು."
+4: vallīrgaḻ nīṅgaḻē = it is you who are the skilled ones = ಜಾಣೆಯರು ನೀವೇ ; nānē tān = it is I myself = ನಾನೇ ; āyiḍuga = let it be so = ಆಗಿರಲಿ
+le: (Inside) "You are the clever ones. Or else, let the fault be mine."
+lk: (ಒಳಗಿರುವವಳು) "ಜಾಣೆಯರು ನೀವೇ. ಇಲ್ಲವೇ, ತಪ್ಪು ನನ್ನದೇ ಆಗಿರಲಿ."
+5: ollai = quickly = ಬೇಗ ; nī pōdāy = you come = ನೀನು ಬಾ ; unakkenna = what is it that you = ನಿನಗೇನು ; vēṟuḍaiyai = have apart from us? = ನಮ್ಮಿಂದ ಬೇರೆಯಾದದ್ದು ಇದೆ?
+le: (Outside) "Come quickly. What have you got to do apart from us?"
+lk: (ಹೊರಗಿನವರು) "ಬೇಗ ಬಾ. ನಮ್ಮಿಂದ ಬೇರೆಯಾಗಿ ನಿನಗೇನು ಕೆಲಸ?"
+6: ellārum pōndārō = has everyone come? = ಎಲ್ಲರೂ ಬಂದರೇ? ; pōndār = they have come = ಬಂದಿದ್ದಾರೆ ; pōndeṇṇikkoḻ = come out and count them = ಹೊರಗೆ ಬಂದು ಎಣಿಸಿಕೋ
+le: "Has everyone come?" "They have. Come out and count for yourself."
+lk: "ಎಲ್ಲರೂ ಬಂದರೇ?" "ಬಂದಿದ್ದಾರೆ. ಹೊರಗೆ ಬಂದು ನೀನೇ ಎಣಿಸಿಕೋ."
+7: vallānai = the strong elephant (Kuvalayapida) = ಬಲಿಷ್ಠ ಆನೆಯನ್ನು (ಕುವಲಯಾಪೀಡ) ; konṟānai = him who killed = ಕೊಂದವನನ್ನು ; māṭrārai = the enemies = ಶತ್ರುಗಳನ್ನು ; māṭrazikka = to destroy their enmity and pride = ಅವರ ಹಗೆತನ ಮತ್ತು ಗರ್ವವನ್ನು ಅಳಿಸಲು ; vallānai = him who is able = ಸಮರ್ಥನಾದವನನ್ನು
+le: Him who killed the mighty elephant, who is able to crush the enmity of foes,
+lk: ಬಲಿಷ್ಠ ಆನೆಯನ್ನು ಕೊಂದವನನ್ನು, ಶತ್ರುಗಳ ಹಗೆತನವನ್ನು ಮುರಿಯಬಲ್ಲವನನ್ನು,
+8: māyanai = the Lord of wondrous deeds = ಅದ್ಭುತ ಲೀಲೆಗಳ ಪ್ರಭುವನ್ನು ; ppāḍēlōr = come and sing of him = ಹಾಡೋಣ ಬಾ ; em pāvāy = our pāvai vow (the refrain) = ನಮ್ಮ ಪಾವೈ ವ್ರತ (ಪಲ್ಲವಿ)
+le: the wondrous one: come and sing of him, for our Paavai vow.
+lk: ಆ ಮಾಯಾವಿಯನ್ನು ನಮ್ಮ ಪಾವೈ ವ್ರತಕ್ಕಾಗಿ ಹಾಡೋಣ ಬಾ.
 
 @ 16
-me: O guard of the mansion of Nandagopa, our lord! O guard of the gate with its flags and arches! Open the bolt of the jewelled door. Yesterday the wondrous, sapphire-hued one gave his word to us cowherd girls that he would give us the drum. We have come pure, to sing and wake him. Good sir, do not begin by refusing us with words. Open the door that is shut so fast.
-mk: ನಮ್ಮ ನಾಯಕನಾದ ನಂದಗೋಪನ ಭವನದ ಕಾವಲುಗಾರನೇ! ಧ್ವಜ ತೋರಣಗಳ ಬಾಗಿಲಿನ ಕಾವಲುಗಾರನೇ! ಮಣಿಗಳ ಬಾಗಿಲಿನ ಅಗುಳಿ ತೆರೆ. ಮಾಯಾವಿಯಾದ ಮಣಿವರ್ಣನು ಗೋಪಬಾಲಿಕೆಯರಾದ ನಮಗೆ ಸದ್ದುಮಾಡುವ ಪರೆಯನ್ನು ಕೊಡುವೆನೆಂದು ನಿನ್ನೆಯೇ ಮಾತು ಕೊಟ್ಟಿದ್ದಾನೆ. ಅವನನ್ನು ಹಾಡಿ ಎಬ್ಬಿಸಲು ಶುದ್ಧರಾಗಿ ಬಂದಿದ್ದೇವೆ. ಅಯ್ಯಾ, ಮೊದಲೇ ಬಾಯಿಂದ ಬೇಡವೆನ್ನಬೇಡ; ಬಿಗಿಯಾಗಿ ಮುಚ್ಚಿದ ಬಾಗಿಲನ್ನು ತೆರೆ.
+me: O guard of the mansion of Nandagopa, our lord! O guard of the gate with its flags and arches! Open the bolt of the jewelled door. Yesterday the wondrous, sapphire-hued one gave his word to us cowherd girls that he would give us the drum. We have come pure, to sing and wake him. Good sir, do not begin by refusing us with words. Open the door, shut fast in its love for him.
+mk: ನಮ್ಮ ನಾಯಕನಾದ ನಂದಗೋಪನ ಭವನದ ಕಾವಲುಗಾರನೇ! ಧ್ವಜ ತೋರಣಗಳ ಬಾಗಿಲಿನ ಕಾವಲುಗಾರನೇ! ಮಣಿಗಳ ಬಾಗಿಲಿನ ಅಗುಳಿ ತೆರೆ. ಮಾಯಾವಿಯಾದ ಮಣಿವರ್ಣನು ಗೋಪಬಾಲಿಕೆಯರಾದ ನಮಗೆ ಸದ್ದುಮಾಡುವ ಪರೆಯನ್ನು ಕೊಡುವೆನೆಂದು ನಿನ್ನೆಯೇ ಮಾತು ಕೊಟ್ಟಿದ್ದಾನೆ. ಅವನನ್ನು ಹಾಡಿ ಎಬ್ಬಿಸಲು ಶುದ್ಧರಾಗಿ ಬಂದಿದ್ದೇವೆ. ಅಯ್ಯಾ, ಮೊದಲೇ ಬಾಯಿಂದ ಬೇಡವೆನ್ನಬೇಡ; ಅವನ ಮೇಲಿನ ಪ್ರೀತಿಯಿಂದ ಬಿಗಿಯಾಗಿ ಮುಚ್ಚಿದ ಬಾಗಿಲನ್ನು ತೆರೆ.
+1: nāyaganāy ninṟa = who stands as our leader = ನಮ್ಮ ನಾಯಕನಾಗಿರುವ ; nandagōbanuḍaiya = of Nandagopa = ನಂದಗೋಪನ ; kōyil = mansion (holy as a temple) = ಅರಮನೆಯ (ದೇವಾಲಯದಂಥ ಮನೆಯ) ; kāppānē = O guard = ಕಾವಲುಗಾರನೇ
+le: O guard of the mansion of Nandagopa, our leader!
+lk: ನಮ್ಮ ನಾಯಕನಾದ ನಂದಗೋಪನ ಅರಮನೆಯ ಕಾವಲುಗಾರನೇ!
+2: koḍi ttōnṟum = where flags are seen = ಧ್ವಜಗಳು ಕಾಣುವ ; tōraṇa vāyil = the gateway with festoons and arch = ತೋರಣದ ಹೆಬ್ಬಾಗಿಲಿನ ; kāppānē = O keeper = ಕಾಯುವವನೇ
+le: O keeper of the arched gateway where the flags show!
+lk: ಧ್ವಜಗಳು ಕಾಣುವ ತೋರಣದ ಬಾಗಿಲನ್ನು ಕಾಯುವವನೇ!
+3: maṇikkadavam = of the gem-set door = ರತ್ನಖಚಿತ ಬಾಗಿಲಿನ ; tāḻ = the bolt = ಅಗುಳಿಯನ್ನು ; tiṟavāy = please open = ತೆರೆ
+le: Please open the bolt of the gem-set door.
+lk: ರತ್ನಖಚಿತ ಬಾಗಿಲಿನ ಅಗುಳಿಯನ್ನು ತೆರೆ.
+4: āyar = of the cowherds = ಗೋಪಾಲಕರ ; śiṟumiyarōmukku = to us young girls = ಚಿಕ್ಕ ಹುಡುಗಿಯರಾದ ನಮಗೆ
+le: To us little cowherd girls,
+lk: ಗೊಲ್ಲರ ಚಿಕ್ಕ ಹುಡುಗಿಯರಾದ ನಮಗೆ,
+5: aṟai paṟai = the sounding drum = ಮೊಳಗುವ ಪರೆವಾದ್ಯವನ್ನು ; māyan = the wondrous Lord = ಮಾಯಾವಿ ; maṇivaṇṇan = he of the colour of a sapphire = ನೀಲಮಣಿ ಬಣ್ಣದವನು ; nennalē = just yesterday = ನಿನ್ನೆಯೇ ; vāy nērndān = gave his word = ಮಾತು ಕೊಟ್ಟಿದ್ದಾನೆ
+le: the wondrous, sapphire-hued one gave his word yesterday to grant the sounding drum.
+lk: ಮೊಳಗುವ ಪರೆಯನ್ನು ಕೊಡುವೆನೆಂದು ಮಾಯಾವಿಯಾದ ನೀಲಮಣಿವರ್ಣನು ನಿನ್ನೆಯೇ ಮಾತು ಕೊಟ್ಟಿದ್ದಾನೆ.
+6: tūyōmāy = being pure (seeking nothing else) = ಶುದ್ಧರಾಗಿ (ಬೇರೆ ಏನನ್ನೂ ಬಯಸದೆ) ; vandōm = we have come = ಬಂದಿದ್ದೇವೆ ; tuyil eza = so that he wakes from sleep = ಅವನು ನಿದ್ರೆಯಿಂದ ಏಳುವಂತೆ ; ppāḍuvān = to sing = ಹಾಡಲು
+le: We have come pure of heart, to sing him awake.
+lk: ಅವನನ್ನು ಹಾಡಿ ಎಬ್ಬಿಸಲು ಶುದ್ಧ ಮನಸ್ಸಿನಿಂದ ಬಂದಿದ್ದೇವೆ.
+7: vāyāl = by word of mouth = ಬಾಯಿಂದ ; munnam munnam = at the very outset = ಮೊಟ್ಟಮೊದಲೇ ; māṭrādē = do not refuse us = ಬೇಡವೆನ್ನಬೇಡ ; ammā = dear sir, please = ಅಯ್ಯಾ, ದಯವಿಟ್ಟು
+le: Please, sir, do not turn us away with your words at the very start.
+lk: ಅಯ್ಯಾ, ಮೊಟ್ಟಮೊದಲೇ ಬಾಯಿಂದ ಬೇಡವೆನ್ನಬೇಡ.
+8: nī = you yourself = ನೀನೇ ; nēya = full of love (for Krishna, and so shut fast) = ಪ್ರೀತಿ ತುಂಬಿದ (ಕೃಷ್ಣನ ಮೇಲಿನ ಪ್ರೀತಿಯಿಂದ ಬಿಗಿಯಾಗಿರುವ) ; nilai kkadavam = the door set in its frame = ಚೌಕಟ್ಟಿನಲ್ಲಿರುವ ಬಾಗಿಲನ್ನು ; nīkkēlōr = please push open = ತೆರೆದುಕೊಡು ; em pāvāy = our pāvai vow (the refrain) = ನಮ್ಮ ಪಾವೈ ವ್ರತ (ಪಲ್ಲವಿ)
+le: Open for us yourself this loving, close-set door, for our Paavai vow.
+lk: ಪ್ರೀತಿಯಿಂದ ಬಿಗಿದುಕೊಂಡಿರುವ ಈ ಬಾಗಿಲನ್ನು ನೀನೇ ತೆರೆದುಕೊಡು, ನಮ್ಮ ಪಾವೈ ವ್ರತಕ್ಕಾಗಿ.
 
 @ 17
 me: Our lord Nandagopa, who gives cloth, water and food in charity, wake up! Yashoda, our lady, tender shoot among slender women, lamp of the family, awake! King of the gods, who broke through the sky, rose high and measured the worlds, sleep no more, wake up! Baladeva, with the anklet of red gold on your foot, may your younger brother and you sleep no longer.
 mk: ಬಟ್ಟೆ, ನೀರು, ಅನ್ನಗಳನ್ನು ದಾನಮಾಡುವ ನಮ್ಮ ಒಡೆಯ ನಂದಗೋಪನೇ, ಏಳು! ಬಳ್ಳಿಯಂಥ ಹೆಂಗಸರ ಚಿಗುರೇ, ಕುಲದೀಪವೇ, ನಮ್ಮ ಒಡತಿ ಯಶೋದೆಯೇ, ಎಚ್ಚರಗೊಳ್ಳು! ಆಕಾಶವನ್ನು ಭೇದಿಸಿ ಎತ್ತರ ಬೆಳೆದು ಲೋಕಗಳನ್ನು ಅಳೆದ ದೇವತೆಗಳ ಒಡೆಯನೇ, ನಿದ್ರಿಸದೆ ಏಳು! ಕೆಂಪು ಚಿನ್ನದ ಕಡಗ ಧರಿಸಿದ ಪಾದಗಳ ಬಲದೇವನೇ, ನಿನ್ನ ತಮ್ಮನೂ ನೀನೂ ಇನ್ನು ನಿದ್ರಿಸಬೇಡಿ.
+1: ambaramē = clothes = ಬಟ್ಟೆಯನ್ನೂ ; taṇṇīrē = water = ನೀರನ್ನೂ ; śōṟē = food = ಅನ್ನವನ್ನೂ ; aṟam śeyyum = who gives in charity = ದಾನ ಮಾಡುವ
+le: You who give clothes, water and food in charity,
+lk: ಬಟ್ಟೆ, ನೀರು, ಅನ್ನವನ್ನು ದಾನ ಮಾಡುವ,
+2: em perumān = our master = ನಮ್ಮ ಒಡೆಯ ; nandagōbālā = O Nandagopa = ನಂದಗೋಪನೇ ; ezundirāy = please rise = ಏಳು
+le: our lord Nandagopa, please rise.
+lk: ನಮ್ಮ ಒಡೆಯ ನಂದಗೋಪನೇ, ಏಳು.
+3: kombanārkkellām = among all women slender as tender creepers = ಬಳ್ಳಿಯಂಥ ಎಲ್ಲಾ ಹೆಣ್ಣುಮಕ್ಕಳಲ್ಲಿ ; kozundē = O tender shoot, the foremost = ಚಿಗುರಿನಂಥವಳೇ, ಅಗ್ರಗಣ್ಯಳೇ ; kula viḻakkē = O lamp of the clan = ಕುಲದೀಪವೇ
+le: O foremost among all slender women, lamp of the cowherd clan!
+lk: ಎಲ್ಲಾ ಹೆಣ್ಣುಮಕ್ಕಳಲ್ಲಿ ಅಗ್ರಗಣ್ಯಳೇ, ಗೊಲ್ಲಕುಲದ ದೀಪವೇ!
+4: em perumāṭṭi = our mistress = ನಮ್ಮ ಒಡತಿ ; yaśōdāy = O Yashoda = ಯಶೋದೆಯೇ ; aṟivuṟāy = wake and take notice = ಎಚ್ಚರಗೊಳ್ಳು
+le: Our lady Yashoda, wake up.
+lk: ನಮ್ಮ ಒಡತಿ ಯಶೋದೆಯೇ, ಎಚ್ಚರಗೊಳ್ಳು.
+5: ambaram = the sky = ಆಕಾಶವನ್ನು ; ūḍaṟuttōṅgi = piercing through and rising high = ಭೇದಿಸಿ ಎತ್ತರಕ್ಕೆ ಬೆಳೆದು ; ulagaḻanda = who measured the worlds = ಲೋಕಗಳನ್ನು ಅಳೆದ
+le: You who rose up piercing the sky and measured the worlds,
+lk: ಆಕಾಶವನ್ನು ಭೇದಿಸಿ ಬೆಳೆದು ಲೋಕಗಳನ್ನು ಅಳೆದ,
+6: umbar kōmānē = O king of the celestials = ದೇವತೆಗಳ ಒಡೆಯನೇ ; uṟaṅgādezundirāy = do not sleep on, rise = ನಿದ್ರಿಸದೆ ಏಳು
+le: O king of the gods, sleep no more, rise.
+lk: ದೇವತೆಗಳ ಒಡೆಯನೇ, ಇನ್ನು ನಿದ್ರಿಸದೆ ಏಳು.
+7: śem poṟ kazal = anklet of fine red gold = ಶ್ರೇಷ್ಠ ಕೆಂಪು ಚಿನ್ನದ ಕಡಗ ; aḍi = on the foot = ಪಾದದಲ್ಲಿರುವ ; ccelvā = O fortunate one = ಭಾಗ್ಯವಂತನೇ ; paladēvā = O Baladeva = ಬಲದೇವನೇ
+le: Fortunate Baladeva, with an anklet of fine gold on your foot,
+lk: ಪಾದದಲ್ಲಿ ಚಿನ್ನದ ಕಡಗವಿರುವ ಭಾಗ್ಯವಂತ ಬಲದೇವನೇ,
+8: umbiyum = your younger brother = ನಿನ್ನ ತಮ್ಮನೂ ; nīyum = and you = ನೀನೂ ; uṟaṅgēlōr = please do not sleep = ನಿದ್ರಿಸಬೇಡಿ ; em pāvāy = our pāvai vow (the refrain) = ನಮ್ಮ ಪಾವೈ ವ್ರತ (ಪಲ್ಲವಿ)
+le: let your younger brother and you sleep no longer, for our Paavai vow.
+lk: ನಿನ್ನ ತಮ್ಮನೂ ನೀನೂ ಇನ್ನು ಮಲಗಿರಬೇಡಿ, ನಮ್ಮ ಪಾವೈ ವ್ರತಕ್ಕಾಗಿ.
 
 @ 18
-me: O daughter-in-law of Nandagopa, who is strong as a rutting elephant and never retreats in battle! O Nappinnai, girl of the fragrant hair, open the door. See, the cocks are calling everywhere, and flocks of cuckoos have called many times from the jasmine bower. You whose fingers hold the ball, we have come to sing your husband's name. Come gladly, your fine bangles ringing, and open the door with your red lotus hand.
-mk: ಮದ ಸುರಿಸುವ ಆನೆಯಂತಿರುವ, ಯುದ್ಧದಲ್ಲಿ ಹಿಂಜರಿಯದ ಭುಜಬಲದ ನಂದಗೋಪನ ಸೊಸೆಯೇ! ನಪ್ಪಿನ್ನೈಯೇ, ಪರಿಮಳದ ಕೂದಲಿನವಳೇ, ಬಾಗಿಲು ತೆರೆ. ಎಲ್ಲೆಡೆ ಕೋಳಿಗಳು ಕೂಗಿದವು ನೋಡು; ಮಾಧವೀ ಚಪ್ಪರದ ಮೇಲೆ ಕೋಗಿಲೆಗಳ ಗುಂಪುಗಳು ಹಲವು ಸಲ ಕೂಗಿದವು ನೋಡು. ಚೆಂಡು ಹಿಡಿದ ಬೆರಳುಗಳವಳೇ, ನಿನ್ನ ಪತಿಯ ನಾಮವನ್ನು ಹಾಡಲು ಬಂದಿದ್ದೇವೆ; ಕೆಂದಾವರೆಯ ಕೈಯಿಂದ ಸುಂದರ ಬಳೆಗಳು ಸದ್ದಾಗುವಂತೆ ಬಂದು ಸಂತೋಷದಿಂದ ತೆರೆ.
+me: O daughter-in-law of Nandagopa, who has elephants streaming with rut, and shoulders that never retreat in battle! O Nappinnai, girl of the fragrant hair, open the door. See, the cocks are calling everywhere, and flocks of cuckoos have called many times from the madhavi bower. You whose fingers hold the ball, we have come to sing your husband's name. Come gladly, your fine bangles ringing, and open the door with your red lotus hand.
+mk: ಮದ ಸುರಿಸುವ ಆನೆಗಳುಳ್ಳ, ಯುದ್ಧದಲ್ಲಿ ಹಿಂಜರಿಯದ ಭುಜಬಲದ ನಂದಗೋಪನ ಸೊಸೆಯೇ! ನಪ್ಪಿನ್ನೈಯೇ, ಪರಿಮಳದ ಕೂದಲಿನವಳೇ, ಬಾಗಿಲು ತೆರೆ. ಎಲ್ಲೆಡೆ ಕೋಳಿಗಳು ಕೂಗಿದವು ನೋಡು; ಮಾಧವೀ ಚಪ್ಪರದ ಮೇಲೆ ಕೋಗಿಲೆಗಳ ಗುಂಪುಗಳು ಹಲವು ಸಲ ಕೂಗಿದವು ನೋಡು. ಚೆಂಡು ಹಿಡಿದ ಬೆರಳುಗಳವಳೇ, ನಿನ್ನ ಪತಿಯ ನಾಮವನ್ನು ಹಾಡಲು ಬಂದಿದ್ದೇವೆ; ಕೆಂದಾವರೆಯ ಕೈಯಿಂದ ಸುಂದರ ಬಳೆಗಳು ಸದ್ದಾಗುವಂತೆ ಬಂದು ಸಂತೋಷದಿಂದ ತೆರೆ.
+1: undu mada kaḻiṭran = he who has elephants streaming with rut (?) = ಮದ ಸುರಿಸುವ ಆನೆಗಳುಳ್ಳವನು ; ōḍāda = that never turns in flight = ಬೆನ್ನು ತೋರಿಸಿ ಓಡದ ; tōḻ valiyan = one with strong shoulders = ಭುಜಬಲಶಾಲಿ
+le: He who has rutting elephants, whose strong shoulders never turn in flight,
+lk: ಮದಗಜಗಳುಳ್ಳವನು, ಯುದ್ಧದಲ್ಲಿ ಹಿಂಜರಿಯದ ಭುಜಬಲಶಾಲಿ,
+2: nandagōbālan = of Nandagopa = ನಂದಗೋಪನ ; marumagaḻē = O daughter-in-law = ಸೊಸೆಯೇ ; nappinnāy = O Nappinnai = ನಪ್ಪಿನ್ನೈಯೇ
+le: daughter-in-law of that Nandagopa, O Nappinnai!
+lk: ಆ ನಂದಗೋಪನ ಸೊಸೆಯೇ, ನಪ್ಪಿನ್ನೈಯೇ!
+3: kandam kamazum = spreading fragrance = ಪರಿಮಳ ಸೂಸುವ ; kuzali = you of such hair = ಕೂದಲಿನವಳೇ ; kaḍai = the door = ಬಾಗಿಲನ್ನು ; tiṟavāy = please open = ತೆರೆ
+le: You of the fragrant hair, open the door.
+lk: ಪರಿಮಳ ಸೂಸುವ ಕೂದಲಿನವಳೇ, ಬಾಗಿಲು ತೆರೆ.
+4: vandeṅgum = having come, everywhere = ಎಲ್ಲೆಡೆ ಬಂದು ; kōzi = the roosters = ಕೋಳಿಗಳು ; azaittana = have crowed = ಕೂಗಿವೆ ; kāṇ = see = ನೋಡು
+le: See, the roosters are about and crowing everywhere.
+lk: ನೋಡು, ಎಲ್ಲೆಡೆ ಕೋಳಿಗಳು ಕೂಗುತ್ತಿವೆ.
+5: mādavi ppandal mēl = on the bower of the madhavi creeper = ಮಾಧವೀ ಬಳ್ಳಿಯ ಚಪ್ಪರದ ಮೇಲೆ ; pal kāl = many times = ಹಲವು ಬಾರಿ ; kuyil inaṅgaḻ = flocks of cuckoos = ಕೋಗಿಲೆಗಳ ಗುಂಪುಗಳು ; kūvina = have called = ಕೂಗಿವೆ ; kāṇ = see = ನೋಡು
+le: See, on the madhavi bower the flocks of cuckoos have called again and again.
+lk: ನೋಡು, ಮಾಧವೀ ಚಪ್ಪರದ ಮೇಲೆ ಕೋಗಿಲೆಗಳ ಗುಂಪುಗಳು ಹಲವು ಬಾರಿ ಕೂಗಿವೆ.
+6: pandār virali = O you whose fingers hold a ball = ಬೆರಳುಗಳಲ್ಲಿ ಚೆಂಡು ಹಿಡಿದವಳೇ ; un maittunan = of your beloved husband (your cousin) = ನಿನ್ನ ಪತಿಯ (ಸೋದರಮಾವನ ಮಗನ) ; pēr = the names = ಹೆಸರುಗಳನ್ನು ; pāḍa = so that we may sing = ನಾವು ಹಾಡುವಂತೆ
+le: You with the ball in your fingers, so that we may sing your husband's names,
+lk: ಕೈಯಲ್ಲಿ ಚೆಂಡು ಹಿಡಿದವಳೇ, ನಾವು ನಿನ್ನ ಪತಿಯ ನಾಮಗಳನ್ನು ಹಾಡುವಂತೆ,
+7: śendāmarai kkaiyāl = with your red lotus hand = ನಿನ್ನ ಕೆಂದಾವರೆಯಂಥ ಕೈಯಿಂದ ; śīrār = lovely = ಸುಂದರವಾದ ; vaḻai = bangles = ಬಳೆಗಳು ; olippa = jingling = ಸದ್ದು ಮಾಡುತ್ತಿರಲು
+le: with your red lotus hand, your lovely bangles jingling,
+lk: ಸುಂದರ ಬಳೆಗಳು ಝಣಝಣಿಸುವಂತೆ ನಿನ್ನ ಕೆಂದಾವರೆಯ ಕೈಯಿಂದ,
+8: vandu = come = ಬಂದು ; tiṟavāy = and open = ತೆರೆ ; magizndēlōr = with joy = ಸಂತೋಷದಿಂದ ; em pāvāy = our pāvai vow (the refrain) = ನಮ್ಮ ಪಾವೈ ವ್ರತ (ಪಲ್ಲವಿ)
+le: come and open the door gladly, for our Paavai vow.
+lk: ಬಂದು ಸಂತೋಷದಿಂದ ಬಾಗಿಲು ತೆರೆ, ನಮ್ಮ ಪಾವೈ ವ್ರತಕ್ಕಾಗಿ.
 
 @ 19
 me: The standing lamp burns, and on a cot with ivory legs, on a soft mattress, you rest on the breast of Nappinnai, whose hair is full of blossoms. O Lord with the flower-decked chest, open your mouth and speak! And you with the broad, dark-lined eyes, you never let your husband wake, however late it is. You cannot bear even a moment apart from him. This does not suit your nature, nor is it kind.
 mk: ಕಂಬದ ದೀಪ ಉರಿಯುತ್ತಿರಲು, ದಂತದ ಕಾಲುಗಳ ಮಂಚದ ಮೇಲೆ ಮೆತ್ತನೆಯ ಹಾಸಿಗೆಯನ್ನೇರಿ, ಹೂಗೊಂಚಲು ಮುಡಿದ ನಪ್ಪಿನ್ನೈಯ ಎದೆಯ ಮೇಲೆ ಒರಗಿರುವ ಪುಷ್ಪಮಾಲೆಯ ವಕ್ಷಸ್ಸುಳ್ಳವನೇ, ಬಾಯಿ ತೆರೆದು ಮಾತಾಡು! ಕಾಡಿಗೆಯ ವಿಶಾಲ ಕಣ್ಣಿನವಳೇ, ನೀನು ನಿನ್ನ ಪತಿಯನ್ನು ಎಷ್ಟು ಹೊತ್ತಾದರೂ ಏಳಲು ಬಿಡುವುದಿಲ್ಲ; ಕ್ಷಣಕಾಲದ ಅಗಲಿಕೆಯನ್ನೂ ಸಹಿಸಲಾರೆ. ಇದು ನಿನ್ನ ಸ್ವಭಾವಕ್ಕೂ ದಯೆಗೂ ತಕ್ಕದ್ದಲ್ಲ.
+1: kuttu viḻakkeriya = while the standing lamps burn = ಕಂಬದ ದೀಪಗಳು ಉರಿಯುತ್ತಿರಲು ; kōṭṭukkāl = with legs of ivory = ದಂತದ ಕಾಲುಗಳುಳ್ಳ ; kaṭṭil mēl = on the cot = ಮಂಚದ ಮೇಲೆ
+le: While the lamps burn, on a cot with legs of ivory,
+lk: ದೀಪಗಳು ಉರಿಯುತ್ತಿರಲು, ದಂತದ ಕಾಲುಗಳ ಮಂಚದ ಮೇಲೆ,
+2: mettenṟa = soft = ಮೆತ್ತನೆಯ ; pañja śayanattin mēl = onto the bed of five good qualities = ಐದು ಗುಣಗಳುಳ್ಳ ಹಾಸಿಗೆಯ ಮೇಲೆ ; ēṟi = having climbed = ಏರಿ
+le: having climbed onto the soft bed of five fine qualities,
+lk: ಐದು ಗುಣಗಳ ಮೆತ್ತನೆಯ ಹಾಸಿಗೆಯನ್ನು ಏರಿ,
+3: kottalar pūṅguzal = with hair decked in bunches of blossoming flowers = ಅರಳಿದ ಹೂಗೊಂಚಲುಗಳನ್ನು ಮುಡಿದ ಕೂದಲಿನ ; nappinnai = of Nappinnai = ನಪ್ಪಿನ್ನೈಯ ; koṅgai mēl = on the bosom = ಎದೆಯ ಮೇಲೆ
+le: on the bosom of Nappinnai, whose hair is full of blossoms,
+lk: ಹೂಗೊಂಚಲು ಮುಡಿದ ನಪ್ಪಿನ್ನೈಯ ಎದೆಯ ಮೇಲೆ,
+4: vaittu kkiḍanda = you who lie resting upon it = ಒರಗಿ ಮಲಗಿರುವ ; malar mārbā = O Lord of the broad, flower-decked chest = ಹೂಮಾಲೆಯ ವಿಶಾಲ ಎದೆಯವನೇ ; vāy tiṟavāy = open your mouth and speak = ಬಾಯಿ ತೆರೆದು ಮಾತನಾಡು
+le: you who lie resting there, O Lord of the flower-decked chest, speak!
+lk: ಒರಗಿ ಮಲಗಿರುವ, ಹೂಮಾಲೆಯ ಎದೆಯವನೇ, ಬಾಯಿ ತೆರೆದು ಮಾತನಾಡು!
+5: mai ttaḍam kaṇṇināy = O you with wide eyes lined with kohl = ಕಾಡಿಗೆ ಹಚ್ಚಿದ ವಿಶಾಲ ಕಣ್ಣಿನವಳೇ ; nī = you = ನೀನು ; un maṇāḻanai = your husband = ನಿನ್ನ ಪತಿಯನ್ನು
+le: You with wide, kohl-lined eyes, your own husband you
+lk: ಕಾಡಿಗೆಯ ವಿಶಾಲ ಕಣ್ಣಿನವಳೇ, ನೀನು ನಿನ್ನ ಪತಿಯನ್ನು
+6: ettanai pōdum = even for the shortest while = ಸ್ವಲ್ಪ ಹೊತ್ತೂ ; tuyil eza = to wake from sleep = ನಿದ್ರೆಯಿಂದ ಏಳಲು ; oṭṭāy = you do not let him = ಬಿಡುವುದಿಲ್ಲ ; kāṇ = see! = ನೋಡು!
+le: see, will not let wake even for a moment.
+lk: ಒಂದು ಕ್ಷಣವೂ ನಿದ್ರೆಯಿಂದ ಏಳಲು ಬಿಡುವುದಿಲ್ಲ, ನೋಡು!
+7: ettanai yēlum = even in the least = ಕೊಂಚವಾದರೂ ; pirivāṭragillāyāl = because you cannot bear to be parted from him = ಅವನ ಅಗಲಿಕೆಯನ್ನು ನೀನು ಸಹಿಸಲಾರೆಯಾದ್ದರಿಂದ
+le: For you cannot bear the slightest parting from him.
+lk: ಏಕೆಂದರೆ ನೀನು ಅವನ ಕೊಂಚ ಅಗಲಿಕೆಯನ್ನೂ ಸಹಿಸಲಾರೆ.
+8: tattuvam anṟu = this is not true to your nature = ಇದು ನಿನ್ನ ಸ್ವಭಾವಕ್ಕೆ ತಕ್ಕದ್ದಲ್ಲ ; tagavēlōr = nor to your compassion = ನಿನ್ನ ಕರುಣೆಗೂ ತಕ್ಕದ್ದಲ್ಲ ; em pāvāy = our pāvai vow (the refrain) = ನಮ್ಮ ಪಾವೈ ವ್ರತ (ಪಲ್ಲವಿ)
+le: This suits neither your nature nor your compassion; think of our Paavai vow.
+lk: ಇದು ನಿನ್ನ ಸ್ವಭಾವಕ್ಕೂ ಕರುಣೆಗೂ ತಕ್ಕದ್ದಲ್ಲ, ನಮ್ಮ ಪಾವೈ ವ್ರತವನ್ನು ನೆನೆ.
 
 @ 20
 me: O strong one, who goes ahead of the thirty-three gods and takes away their fear, wake up! O upright, O powerful, O pure one, who brings the heat of fear to your foes, wake up! O lady Nappinnai, with soft breasts, red lips and slender waist, O Lakshmi, wake up! Give us the fan and the mirror, and your husband too, and bathe us now.
 mk: ಮೂವತ್ಮೂರು ದೇವತೆಗಳಿಗೆ ಮುಂದಾಗಿ ಹೋಗಿ ಅವರ ನಡುಕವನ್ನು ನೀಗುವ ಬಲಶಾಲಿಯೇ, ಏಳು! ಪ್ರಾಮಾಣಿಕನೇ, ಪರಾಕ್ರಮಿಯೇ, ಶತ್ರುಗಳಿಗೆ ತಾಪವನ್ನುಂಟುಮಾಡುವ ನಿರ್ಮಲನೇ, ಏಳು! ಮೃದುವಾದ ಸ್ತನಗಳ, ಕೆಂದುಟಿಯ, ಸಣ್ಣ ನಡುವಿನ ನಪ್ಪಿನ್ನೈಯೇ, ಲಕ್ಷ್ಮಿಯೇ, ಏಳು! ಬೀಸಣಿಗೆಯನ್ನೂ ಕನ್ನಡಿಯನ್ನೂ ನಿನ್ನ ಪತಿಯನ್ನೂ ಕೊಟ್ಟು ಈಗಲೇ ನಮಗೆ ಸ್ನಾನ ಮಾಡಿಸು.
+1: muppattu mūvar = of the thirty-three (crore) = ಮೂವತ್ತಮೂರು (ಕೋಟಿ) ; amararkku = for the immortals = ದೇವತೆಗಳಿಗೆ ; mun śenṟu = going ahead of them = ಮುಂದಾಗಿ ಹೋಗಿ
+le: Going at the head of the thirty-three (crore) gods,
+lk: ಮೂವತ್ತಮೂರು (ಕೋಟಿ) ದೇವತೆಗಳಿಗೆ ಮುಂದಾಗಿ ಹೋಗಿ,
+2: kappam tavirkkum = who removes their trembling = ಅವರ ನಡುಕವನ್ನು ನೀಗುವ ; kaliyē = O mighty one = ಬಲಶಾಲಿಯೇ ; tuyil ezāy = wake from your sleep = ನಿದ್ರೆಯಿಂದ ಏಳು
+le: you remove their fear; mighty one, wake up!
+lk: ಅವರ ಭಯವನ್ನು ನೀಗುವ ಬಲಶಾಲಿಯೇ, ಏಳು!
+3: śeppam uḍaiyāy = O you who are upright and true = ಋಜುಸ್ವಭಾವದವನೇ ; tiṟal uḍaiyāy = O you who have the strength to protect = ರಕ್ಷಿಸುವ ಪರಾಕ್ರಮವುಳ್ಳವನೇ
+le: O upright one, O powerful one!
+lk: ಋಜುಸ್ವಭಾವದವನೇ, ಪರಾಕ್ರಮಶಾಲಿಯೇ!
+4: śeṭrārkku = to the foes = ಶತ್ರುಗಳಿಗೆ ; veppam koḍukkum = who gives burning distress = ತಾಪವನ್ನು ಕೊಡುವ ; vimalā = O pure one = ನಿರ್ಮಲನೇ ; tuyil ezāy = wake from your sleep = ನಿದ್ರೆಯಿಂದ ಏಳು
+le: Pure one, who makes your foes burn with distress, wake up!
+lk: ಶತ್ರುಗಳಿಗೆ ತಾಪ ಕೊಡುವ ನಿರ್ಮಲನೇ, ಏಳು!
+5: śeppanna = like small golden caskets = ಚಿನ್ನದ ಭರಣಿಗಳಂಥ ; men mulai = soft breasts = ಮೃದು ಸ್ತನಗಳ ; ccevvāy = red lips = ಕೆಂದುಟಿಯ ; cciṟu maruṅgul = slender waist = ಸಣ್ಣ ನಡುವಿನ
+le: With soft, rounded breasts, red lips and a slender waist,
+lk: ದುಂಡಾದ ಮೃದು ಸ್ತನಗಳ, ಕೆಂದುಟಿಯ, ಸಣ್ಣ ನಡುವಿನ,
+6: nappinnai naṅgāy = O lady Nappinnai = ನಪ್ಪಿನ್ನೈ ದೇವಿಯೇ ; tiruvē = O you who are like Lakshmi herself = ಸಾಕ್ಷಾತ್ ಲಕ್ಷ್ಮಿಯಂಥವಳೇ ; tuyil ezāy = wake from your sleep = ನಿದ್ರೆಯಿಂದ ಏಳು
+le: lady Nappinnai, you who are Lakshmi herself, wake up!
+lk: ನಪ್ಪಿನ್ನೈ ದೇವಿಯೇ, ಲಕ್ಷ್ಮೀಸ್ವರೂಪಳೇ, ಏಳು!
+7: ukkamum = the fan = ಬೀಸಣಿಗೆಯನ್ನೂ ; taṭṭoḻiyum = and the mirror = ಕನ್ನಡಿಯನ್ನೂ ; tandun maṇāḻanai = give us, along with your husband = ಕೊಟ್ಟು, ನಿನ್ನ ಪತಿಯನ್ನೂ
+le: Give us the fan, the mirror and your husband,
+lk: ಬೀಸಣಿಗೆ, ಕನ್ನಡಿ ಮತ್ತು ನಿನ್ನ ಪತಿಯನ್ನು ಕೊಟ್ಟು,
+8: ippōdē = right now = ಈಗಲೇ ; emmai = us = ನಮ್ಮನ್ನು ; nīrāṭṭēlōr = help us to bathe = ಸ್ನಾನ ಮಾಡಿಸು ; em pāvāy = our pāvai vow (the refrain) = ನಮ್ಮ ಪಾವೈ ವ್ರತ (ಪಲ್ಲವಿ)
+le: and let us bathe this very moment, for our Paavai vow.
+lk: ಈಗಲೇ ನಮಗೆ ಸ್ನಾನ ಮಾಡಿಸು, ನಮ್ಮ ಪಾವೈ ವ್ರತಕ್ಕಾಗಿ.
 
 @ 21
 me: O son of him who owned many great, generous cows, whose milk foams up and overflows every pail set under them without fail, awake! O mighty one, O great one, light that shone out in this world, wake up! As your foes lose their strength to you and come helpless to your gate to bow at your feet, so have we come, praising you and singing your glory.
 mk: ಹಿಡಿದ ಪಾತ್ರೆಗಳೆಲ್ಲ ಉಕ್ಕಿ ತುಂಬಿ ಹರಿಯುವಂತೆ ತಪ್ಪದೆ ಹಾಲು ಸುರಿಸುವ ಉದಾರವಾದ ದೊಡ್ಡ ಹಸುಗಳನ್ನು ಹೇರಳವಾಗಿ ಪಡೆದವನ ಮಗನೇ, ಎಚ್ಚರಗೊಳ್ಳು! ಶಕ್ತಿಶಾಲಿಯೇ, ಮಹಾಮಹಿಮನೇ, ಲೋಕದಲ್ಲಿ ಪ್ರಕಟನಾಗಿ ನಿಂತ ಜ್ಯೋತಿಯೇ, ಏಳು! ಶತ್ರುಗಳು ನಿನಗೆ ತಮ್ಮ ಬಲವನ್ನು ಸೋತು, ಗತಿಯಿಲ್ಲದೆ ನಿನ್ನ ಬಾಗಿಲಿಗೆ ಬಂದು ಪಾದಗಳಿಗೆ ನಮಸ್ಕರಿಸುವಂತೆ, ನಾವೂ ನಿನ್ನನ್ನು ಸ್ತುತಿಸಿ ಹೊಗಳುತ್ತ ಬಂದಿದ್ದೇವೆ.
+1: ēṭra kalaṅgaḻ = the vessels held under to receive the milk = ಹಾಲು ಕರೆಯಲು ಹಿಡಿದ ಪಾತ್ರೆಗಳು ; edir poṅgi = foaming up to meet it = ನೊರೆಯಾಗಿ ಉಕ್ಕಿ ; mīdaḻippa = overflowing = ತುಳುಕಿ ಹರಿಯುವಂತೆ
+le: So that the vessels held under them foam up and overflow,
+lk: ಹಿಡಿದ ಪಾತ್ರೆಗಳು ಉಕ್ಕಿ ತುಳುಕುವಂತೆ,
+2: māṭrādē = without fail or pause = ತಪ್ಪದೆ, ನಿಲ್ಲಿಸದೆ ; pāl śoriyum = that pour out milk = ಹಾಲು ಸುರಿಸುವ ; vaḻḻal = generous = ಉದಾರವಾದ ; perum paśukkaḻ = great cows = ದೊಡ್ಡ ಹಸುಗಳನ್ನು
+le: the great, generous cows pour out milk without fail;
+lk: ತಪ್ಪದೆ ಹಾಲು ಸುರಿಸುವ ಉದಾರವಾದ ದೊಡ್ಡ ಹಸುಗಳನ್ನು
+3: āṭra = in great abundance = ಹೇರಳವಾಗಿ ; ppaḍaittān = of him who owns = ಪಡೆದವನ ; maganē = O son = ಮಗನೇ ; aṟivuṟāy = wake and take notice = ಎಚ್ಚರಗೊಳ್ಳು
+le: O son of him who owns them in abundance, wake up.
+lk: ಹೇರಳವಾಗಿ ಪಡೆದವನ ಮಗನೇ, ಎಚ್ಚರಗೊಳ್ಳು.
+4: ūṭram uḍaiyāy = O you of firm strength (to protect your devotees) = (ಭಕ್ತರನ್ನು ಕಾಯುವ) ದೃಢ ಶಕ್ತಿಯುಳ್ಳವನೇ ; periyāy = O great one = ಮಹಾಮಹಿಮನೇ
+le: O steadfast and strong one, O great one!
+lk: ದೃಢ ಶಕ್ತಿಯುಳ್ಳವನೇ, ಮಹಾಮಹಿಮನೇ!
+5: ulaginil = in this world = ಈ ಲೋಕದಲ್ಲಿ ; tōṭramāy ninṟa = who appeared for all to see = ಎಲ್ಲರಿಗೂ ಕಾಣುವಂತೆ ಅವತರಿಸಿ ನಿಂತ ; śuḍarē = O radiant light = ಜ್ಯೋತಿಯೇ ; tuyil ezāy = wake from your sleep = ನಿದ್ರೆಯಿಂದ ಏಳು
+le: Radiant light who appeared in this world for all to see, wake up!
+lk: ಈ ಲೋಕದಲ್ಲಿ ಪ್ರಕಟನಾಗಿ ನಿಂತ ಜ್ಯೋತಿಯೇ, ಏಳು!
+6: māṭrār = enemies = ಶತ್ರುಗಳು ; unakku = before you = ನಿನ್ನೆದುರು ; vali tolaindun = having lost their strength, your = ಬಲವನ್ನು ಕಳೆದುಕೊಂಡು ನಿನ್ನ ; vāśaṟ kaṇ = at the doorway = ಬಾಗಿಲಲ್ಲಿ
+le: As enemies who have lost their strength before you, at your door,
+lk: ನಿನ್ನೆದುರು ಬಲ ಕಳೆದುಕೊಂಡ ಶತ್ರುಗಳು ನಿನ್ನ ಬಾಗಿಲಲ್ಲಿ,
+7: āṭrādu vandun = coming helpless, with nowhere else to go, to your = ಬೇರೆ ಗತಿಯಿಲ್ಲದೆ ಬಂದು ನಿನ್ನ ; aḍi = feet = ಪಾದಗಳಿಗೆ ; paṇiyumā pōlē = just as they bow = ನಮಸ್ಕರಿಸುವ ಹಾಗೆ
+le: come helpless and bow at your feet,
+lk: ಗತಿಯಿಲ್ಲದೆ ಬಂದು ನಿನ್ನ ಪಾದಗಳಿಗೆ ನಮಸ್ಕರಿಸುವ ಹಾಗೆ,
+8: pōṭriyām vandōm = we have come, hailing you = ನಿನಗೆ ಮಂಗಳ ಹಾಡುತ್ತಾ ನಾವು ಬಂದಿದ್ದೇವೆ ; pugazndēlōr = singing your praise = ನಿನ್ನನ್ನು ಹೊಗಳುತ್ತಾ ; em pāvāy = our pāvai vow (the refrain) = ನಮ್ಮ ಪಾವೈ ವ್ರತ (ಪಲ್ಲವಿ)
+le: so we have come, hailing and praising you, for our Paavai vow.
+lk: ನಾವೂ ನಿನ್ನನ್ನು ಸ್ತುತಿಸಿ ಹೊಗಳುತ್ತಾ ಬಂದಿದ್ದೇವೆ, ನಮ್ಮ ಪಾವೈ ವ್ರತಕ್ಕಾಗಿ.
 
 @ 22
 me: As the kings of this wide, lovely world give up their pride and gather beneath your couch, so have we come near. Will your red eyes not open on us little by little, like a lotus that opens like the mouth of a small bell? If you look at us with those two lovely eyes, like the moon and the sun rising together, the curse upon us will pass away.
 mk: ಸುಂದರ ವಿಶಾಲ ಭೂಮಿಯ ರಾಜರು ತಮ್ಮ ಅಭಿಮಾನವನ್ನು ಬಿಟ್ಟು ನಿನ್ನ ಮಂಚದ ಕೆಳಗೆ ಗುಂಪುಗೂಡಿ ಇರುವಂತೆ ನಾವೂ ಬಂದು ಸೇರಿದ್ದೇವೆ. ಕಿರುಗೆಜ್ಜೆಯ ಬಾಯಿಯಂತೆ ಅರಳಿದ ತಾವರೆಯ ಹಾಗೆ ನಿನ್ನ ಕೆಂಪು ಕಣ್ಣುಗಳು ಸ್ವಲ್ಪ ಸ್ವಲ್ಪವಾಗಿ ನಮ್ಮ ಮೇಲೆ ತೆರೆಯಬಾರದೇ? ಚಂದ್ರ ಸೂರ್ಯರು ಒಟ್ಟಿಗೆ ಉದಯಿಸಿದಂತೆ ಆ ಎರಡು ಸುಂದರ ಕಣ್ಣುಗಳಿಂದ ನಮ್ಮನ್ನು ನೋಡಿದರೆ ನಮ್ಮ ಮೇಲಿನ ಶಾಪವು ನೀಗುವುದು.
+1: aṅgaṇ = lovely and spacious = ಸುಂದರವೂ ವಿಶಾಲವೂ ಆದ ; mā ñālattaraśar = kings of the great earth = ಮಹಾ ಭೂಮಿಯ ರಾಜರು
+le: The kings of this great, lovely, spacious earth,
+lk: ಸುಂದರ, ವಿಶಾಲ, ಮಹಾ ಭೂಮಿಯ ರಾಜರು,
+2: abimāna paṅgamāy = with their pride broken = ಅಹಂಕಾರ ಮುರಿದವರಾಗಿ ; vandu = coming = ಬಂದು ; nin = your = ನಿನ್ನ ; paḻḻikkaṭṭiṟ kīzē = beneath your couch (the throne on which you rest) = ಮಂಚದ (ಸಿಂಹಾಸನದ) ಕೆಳಗೆ
+le: come with their pride broken, beneath your couch,
+lk: ತಮ್ಮ ಅಹಂಕಾರವನ್ನು ಬಿಟ್ಟು ಬಂದು, ನಿನ್ನ ಮಂಚದ ಕೆಳಗೆ,
+3: śaṅgam iruppār pōl = like those who stay there crowded in groups = ಗುಂಪುಗೂಡಿ ಇರುವವರಂತೆ ; vandu = coming = ಬಂದು ; talai ppeydōm = we have reached you and gathered = ನಿನ್ನ ಬಳಿ ಬಂದು ಸೇರಿದ್ದೇವೆ
+le: just as they stay there in crowds, we too have come and reached you.
+lk: ಅವರು ಗುಂಪುಗೂಡಿ ಇರುವಂತೆ, ನಾವೂ ಬಂದು ನಿನ್ನನ್ನು ಸೇರಿದ್ದೇವೆ.
+4: kiṅgiṇi = a small tinkling bell = ಕಿರುಗೆಜ್ಜೆ ; vāy cceyda = shaped like its mouth (half open) = ಅದರ ಬಾಯಿಯ ಆಕಾರದ (ಅರೆ ತೆರೆದ) ; tāmarai ppū = lotus flower = ತಾವರೆ ಹೂವು ; ppōlē = like = ಹಾಗೆ
+le: Like a lotus half open, shaped like the mouth of a small bell,
+lk: ಕಿರುಗೆಜ್ಜೆಯ ಬಾಯಿಯಂತೆ ಅರೆ ತೆರೆದ ತಾವರೆ ಹೂವಿನ ಹಾಗೆ,
+5: śeṅgaṇ = your red lotus eyes = ನಿನ್ನ ಕೆಂದಾವರೆ ಕಣ್ಣುಗಳು ; śiṟu cciṟidē = little by little = ಸ್ವಲ್ಪ ಸ್ವಲ್ಪವಾಗಿ ; emmēl = on us = ನಮ್ಮ ಮೇಲೆ ; viziyāvō = will they not open and look? = ತೆರೆದು ನೋಡಬಾರದೇ?
+le: will your red eyes not open on us, little by little?
+lk: ನಿನ್ನ ಕೆಂಪು ಕಣ್ಣುಗಳು ಸ್ವಲ್ಪ ಸ್ವಲ್ಪವಾಗಿ ನಮ್ಮ ಮೇಲೆ ತೆರೆಯಬಾರದೇ?
+6: tiṅgaḻum = the moon = ಚಂದ್ರನೂ ; ādittiyanum = and the sun = ಸೂರ್ಯನೂ ; ezundāṟ pōl = as though they had risen = ಉದಯಿಸಿದ ಹಾಗೆ
+le: As though the moon and the sun had risen,
+lk: ಚಂದ್ರನೂ ಸೂರ್ಯನೂ ಉದಯಿಸಿದ ಹಾಗೆ,
+7: aṅgaṇ iraṇḍum = both your beautiful eyes = ಎರಡೂ ಸುಂದರ ಕಣ್ಣುಗಳು ; koṇḍeṅgaḻ mēl = with them, upon us = ಅವುಗಳಿಂದ ನಮ್ಮ ಮೇಲೆ ; nōkkudiyēl = if you look = ನೀನು ನೋಡಿದರೆ
+le: if you look upon us with both your beautiful eyes,
+lk: ನಿನ್ನ ಎರಡೂ ಸುಂದರ ಕಣ್ಣುಗಳಿಂದ ನಮ್ಮನ್ನು ನೋಡಿದರೆ,
+8: eṅgaḻ mēl = that lies on us = ನಮ್ಮ ಮೇಲಿರುವ ; śābam = the curse (the karma that keeps us apart from you) = ಶಾಪ (ನಿನ್ನಿಂದ ದೂರವಿಡುವ ಕರ್ಮ) ; izindēlōr = will fall away (ēl, ōr are words that close the line) = ಇಳಿದು ಹೋಗುವುದು (ಏಲ್, ಓರ್ ಎಂಬುವು ಸಾಲನ್ನು ಮುಗಿಸುವ ಪದಗಳು) ; em pāvāy = our pāvai vow (the refrain) = ನಮ್ಮ ಪಾವೈ ವ್ರತ (ಪಲ್ಲವಿ)
+le: the curse upon us will fall away. This is our pāvai vow.
+lk: ನಮ್ಮ ಮೇಲಿನ ಶಾಪವು ನೀಗುವುದು. ಇದು ನಮ್ಮ ಪಾವೈ ವ್ರತ.
 
 @ 23
 me: A majestic lion, asleep in a mountain cave in the rains, wakes, opens eyes of fire, shakes itself on every side till its fragrant mane stands up, stretches, roars and steps out. Come like that, O Lord dark as the kaayaa flower, from your chamber to this place. Sit on your splendid, well-made lion throne, ask why we have come, and grant it.
 mk: ಮಳೆಗಾಲದಲ್ಲಿ ಬೆಟ್ಟದ ಗುಹೆಯಲ್ಲಿ ಮಲಗಿ ನಿದ್ರಿಸುವ ಶ್ರೇಷ್ಠ ಸಿಂಹವು ಎಚ್ಚೆತ್ತು, ಬೆಂಕಿಯಂತೆ ಕಣ್ಣು ತೆರೆದು, ಪರಿಮಳದ ಕೇಸರ ನಿಮಿರುವಂತೆ ಎಲ್ಲೆಡೆ ಕೊಡವಿಕೊಂಡು, ಮೈಮುರಿದು, ಗರ್ಜಿಸಿ ಹೊರಬರುವಂತೆ, ಕಾಯಾಹೂವಿನ ಬಣ್ಣದವನೇ, ನೀನು ನಿನ್ನ ಭವನದಿಂದ ಇಲ್ಲಿಗೆ ದಯಮಾಡಿಸಿ, ಸುಂದರವಾದ ಶ್ರೇಷ್ಠ ಸಿಂಹಾಸನದಲ್ಲಿ ಕುಳಿತು, ನಾವು ಬಂದ ಕಾರ್ಯವನ್ನು ವಿಚಾರಿಸಿ ಅನುಗ್ರಹಿಸು.
+1: māri = in the rainy season = ಮಳೆಗಾಲದಲ್ಲಿ ; malai muzaiñjil = in a mountain cave = ಬೆಟ್ಟದ ಗುಹೆಯಲ್ಲಿ ; manni kkiḍanduṟaṅgum = that lies still, fast asleep = ನಿಶ್ಚಲವಾಗಿ ಮಲಗಿ ನಿದ್ರಿಸುವ
+le: Lying still and asleep in a mountain cave in the rains,
+lk: ಮಳೆಗಾಲದಲ್ಲಿ ಬೆಟ್ಟದ ಗುಹೆಯಲ್ಲಿ ನಿಶ್ಚಲವಾಗಿ ಮಲಗಿ ನಿದ್ರಿಸುವ,
+2: śīriya śiṅgam = a majestic lion = ಗಂಭೀರವಾದ ಸಿಂಹ ; aṟivuṭru = waking into awareness = ಎಚ್ಚರಗೊಂಡು ; ttī vizittu = opening its eyes so that they flash fire = ಬೆಂಕಿ ಕಾರುವಂತೆ ಕಣ್ಣು ತೆರೆದು
+le: a majestic lion wakes and opens eyes of fire,
+lk: ಗಂಭೀರವಾದ ಸಿಂಹವು ಎಚ್ಚೆತ್ತು, ಬೆಂಕಿಯಂತೆ ಕಣ್ಣು ತೆರೆದು,
+3: vēri = fragrant = ಪರಿಮಳವುಳ್ಳ ; mayir = the mane = ಕೇಸರ (ಕೂದಲು) ; poṅga = so that it bristles = ನಿಮಿರಿ ನಿಲ್ಲುವಂತೆ ; eppāḍum = on every side = ಎಲ್ಲಾ ಕಡೆಗೂ ; pērndudaṟi = turning and shaking itself = ತಿರುಗಿ ಮೈ ಕೊಡವಿ
+le: turns and shakes itself on every side till its fragrant mane bristles,
+lk: ಪರಿಮಳದ ಕೇಸರ ನಿಮಿರುವಂತೆ ಎಲ್ಲಾ ಕಡೆಗೂ ತಿರುಗಿ ಮೈ ಕೊಡವಿ,
+4: mūri nimirndu = stretching its body = ಮೈ ಮುರಿದು ; muzaṅgi = roaring = ಗರ್ಜಿಸಿ ; ppuṟappaṭṭu = setting out = ಹೊರಟು
+le: stretches, roars and sets out,
+lk: ಮೈ ಮುರಿದು, ಗರ್ಜಿಸಿ, ಹೊರಟು,
+5: pōdarumā pōlē = just as it comes out = ಹೊರಬರುವ ಹಾಗೆಯೇ ; nī = you = ನೀನು ; pūvaippū vaṇṇā = O you with the colour of the kāyā flower = ಕಾಯಾ ಹೂವಿನ ಬಣ್ಣದವನೇ
+le: just so, O you coloured like the kāyā flower,
+lk: ಅದು ಬರುವ ಹಾಗೆಯೇ, ಕಾಯಾ ಹೂವಿನ ಬಣ್ಣದವನೇ, ನೀನು
+6: un kōyil ninṟiṅṅanē = from your palace to this place = ನಿನ್ನ ಅರಮನೆಯಿಂದ ಇತ್ತ ಕಡೆಗೆ ; pōndaruḻi = graciously come = ದಯಮಾಡಿಸಿ
+le: graciously come from your palace to this place,
+lk: ನಿನ್ನ ಅರಮನೆಯಿಂದ ಇಲ್ಲಿಗೆ ದಯಮಾಡಿಸಿ,
+7: kōppuḍaiya = finely fashioned = ಅಂದವಾಗಿ ರಚಿಸಿದ ; śīriya = splendid = ಶ್ರೇಷ್ಠವಾದ ; śiṅgāśanattirundu = seated on the lion throne = ಸಿಂಹಾಸನದಲ್ಲಿ ಕುಳಿತು
+le: sit on the splendid, finely made lion throne,
+lk: ಅಂದವಾಗಿ ರಚಿಸಿದ ಶ್ರೇಷ್ಠ ಸಿಂಹಾಸನದಲ್ಲಿ ಕುಳಿತು,
+8: yām vanda kāriyam = the purpose for which we have come = ನಾವು ಬಂದ ಕಾರ್ಯವನ್ನು ; ārāyndaruḻēlōr = graciously inquire into it = ವಿಚಾರಿಸಿ ಅನುಗ್ರಹಿಸು ; em pāvāy = our pāvai vow (the refrain) = ನಮ್ಮ ಪಾವೈ ವ್ರತ (ಪಲ್ಲವಿ)
+le: and graciously ask what we have come for. This is our pāvai vow.
+lk: ನಾವು ಬಂದ ಕಾರ್ಯವನ್ನು ವಿಚಾರಿಸಿ ಅನುಗ್ರಹಿಸು. ಇದು ನಮ್ಮ ಪಾವೈ ವ್ರತ.
 
 @ 24
 me: You measured this world that day: praise to your feet! You went and destroyed southern Lanka: praise to your might! You kicked the cart to pieces: praise to your fame! You threw the calf demon like a stick: praise to your ankleted foot! You lifted the hill as an umbrella: praise to your goodness! Praise to the spear in your hand, which conquers and ends enmity! We have come today to praise your deeds always and receive the drum. Have mercy on us.
 mk: ಅಂದು ಈ ಲೋಕವನ್ನು ಅಳೆದವನೇ, ನಿನ್ನ ಪಾದಗಳಿಗೆ ಮಂಗಳ! ಹೋಗಿ ದಕ್ಷಿಣದ ಲಂಕೆಯನ್ನು ನಾಶಮಾಡಿದವನೇ, ನಿನ್ನ ಪರಾಕ್ರಮಕ್ಕೆ ಮಂಗಳ! ಬಂಡಿಯ ಅಸುರನನ್ನು ಒದ್ದು ಮುರಿದವನೇ, ನಿನ್ನ ಕೀರ್ತಿಗೆ ಮಂಗಳ! ಕರುವಿನ ಅಸುರನನ್ನು ಕೋಲಿನಂತೆ ಎಸೆದವನೇ, ನಿನ್ನ ಕಡಗದ ಪಾದಕ್ಕೆ ಮಂಗಳ! ಬೆಟ್ಟವನ್ನು ಕೊಡೆಯಾಗಿ ಎತ್ತಿದವನೇ, ನಿನ್ನ ಗುಣಕ್ಕೆ ಮಂಗಳ! ಗೆದ್ದು ಹಗೆಯನ್ನು ಅಳಿಸುವ ನಿನ್ನ ಕೈಯ ಈಟಿಗೆ ಮಂಗಳ! ಹೀಗೆ ಸದಾ ನಿನ್ನ ಸಾಹಸಗಳನ್ನೇ ಸ್ತುತಿಸಿ ಪರೆಯನ್ನು ಪಡೆಯಲು ಇಂದು ಬಂದಿದ್ದೇವೆ; ದಯೆತೋರು.
+1: anṟivvulagam = this world, on that day = ಅಂದು ಈ ಲೋಕವನ್ನು ; aḻandāy = you who measured = ಅಳೆದವನೇ ; aḍi pōṭri = may your feet be hailed and protected = ನಿನ್ನ ಪಾದಗಳಿಗೆ ಮಂಗಳ
+le: You who measured this world that day, hail to your feet!
+lk: ಅಂದು ಈ ಲೋಕವನ್ನು ಅಳೆದವನೇ, ನಿನ್ನ ಪಾದಗಳಿಗೆ ಮಂಗಳ!
+2: śenṟaṅgu = going there = ಅಲ್ಲಿಗೆ ಹೋಗಿ ; tten ilaṅgai = southern Lanka = ದಕ್ಷಿಣದ ಲಂಕೆಯನ್ನು ; śeṭrāy = you who destroyed = ನಾಶಮಾಡಿದವನೇ ; tiṟal pōṭri = hail to your might = ನಿನ್ನ ಪರಾಕ್ರಮಕ್ಕೆ ಮಂಗಳ
+le: You who went there and destroyed southern Lanka, hail to your might!
+lk: ಅಲ್ಲಿಗೆ ಹೋಗಿ ದಕ್ಷಿಣದ ಲಂಕೆಯನ್ನು ನಾಶಮಾಡಿದವನೇ, ನಿನ್ನ ಪರಾಕ್ರಮಕ್ಕೆ ಮಂಗಳ!
+3: ponṟa = so that it broke and perished = ಮುರಿದು ನಾಶವಾಗುವಂತೆ ; ccagaḍam = the cart (the demon Śakaṭa) = ಬಂಡಿಯನ್ನು (ಶಕಟಾಸುರನನ್ನು) ; udaittāy = you who kicked = ಒದ್ದವನೇ ; pugaz pōṭri = hail to your fame = ನಿನ್ನ ಕೀರ್ತಿಗೆ ಮಂಗಳ
+le: You who kicked the cart so that it broke and perished, hail to your fame!
+lk: ಬಂಡಿ ಮುರಿದು ನಾಶವಾಗುವಂತೆ ಒದ್ದವನೇ, ನಿನ್ನ ಕೀರ್ತಿಗೆ ಮಂಗಳ!
+4: kanṟu = the calf (the demon Vatsa) = ಕರುವನ್ನು (ವತ್ಸಾಸುರನನ್ನು) ; kuṇilā = as a throwing stick = ಎಸೆಯುವ ಕೋಲಿನಂತೆ ; eṟindāy = you who flung = ಎಸೆದವನೇ ; kazal pōṭri = hail to your feet with the hero's anklet = ನಿನ್ನ ವೀರಗಡಗದ ಪಾದಗಳಿಗೆ ಮಂಗಳ
+le: You who flung the calf demon like a throwing stick, hail to your ankleted feet!
+lk: ಕರುವಿನ ಅಸುರನನ್ನು ಕೋಲಿನಂತೆ ಎಸೆದವನೇ, ನಿನ್ನ ಕಡಗದ ಪಾದಗಳಿಗೆ ಮಂಗಳ!
+5: kunṟu = the hill (Govardhana) = ಬೆಟ್ಟವನ್ನು (ಗೋವರ್ಧನವನ್ನು) ; kuḍaiyāy = as an umbrella = ಕೊಡೆಯಾಗಿ ; eḍuttāy = you who lifted = ಎತ್ತಿದವನೇ ; kuṇam pōṭri = hail to your gracious nature = ನಿನ್ನ ಕಲ್ಯಾಣ ಗುಣಕ್ಕೆ ಮಂಗಳ
+le: You who lifted the hill as an umbrella, hail to your gracious nature!
+lk: ಬೆಟ್ಟವನ್ನು ಕೊಡೆಯಾಗಿ ಎತ್ತಿದವನೇ, ನಿನ್ನ ಕಲ್ಯಾಣ ಗುಣಕ್ಕೆ ಮಂಗಳ!
+6: venṟu = that conquers = ಗೆದ್ದು ; pagai keḍukkum = and destroys enmity = ಹಗೆಯನ್ನು ಅಳಿಸುವ ; nin kaiyil = in your hand = ನಿನ್ನ ಕೈಯಲ್ಲಿರುವ ; vēl pōṭri = hail to the spear = ಈಟಿಗೆ ಮಂಗಳ
+le: Hail to the spear in your hand that conquers and destroys enmity!
+lk: ಗೆದ್ದು ಹಗೆಯನ್ನು ಅಳಿಸುವ ನಿನ್ನ ಕೈಯ ಈಟಿಗೆ ಮಂಗಳ!
+7: enṟenṟun = saying these things again and again, your = ಹೀಗೆ ಮತ್ತೆ ಮತ್ತೆ ಹೇಳುತ್ತಾ, ನಿನ್ನ ; śēvagamē = heroic deeds alone = ವೀರಕಾರ್ಯಗಳನ್ನೇ ; ētti = praising = ಸ್ತುತಿಸಿ ; ppaṟai koḻvān = to receive the drum (the gift of serving you) = ಪರೆಯನ್ನು (ಸೇವೆಯ ಭಾಗ್ಯವನ್ನು) ಪಡೆಯಲು
+le: Saying this again and again, praising your heroic deeds, to receive the drum,
+lk: ಹೀಗೆ ಮತ್ತೆ ಮತ್ತೆ ನಿನ್ನ ವೀರಕಾರ್ಯಗಳನ್ನೇ ಸ್ತುತಿಸಿ, ಪರೆಯನ್ನು ಪಡೆಯಲು,
+8: inṟu = today = ಇಂದು ; yām vandōm = we have come = ನಾವು ಬಂದಿದ್ದೇವೆ ; iraṅgēlōr = have mercy on us = ನಮ್ಮ ಮೇಲೆ ದಯೆತೋರು ; em pāvāy = our pāvai vow (the refrain) = ನಮ್ಮ ಪಾವೈ ವ್ರತ (ಪಲ್ಲವಿ)
+le: we have come today. Have mercy on us. This is our pāvai vow.
+lk: ಇಂದು ನಾವು ಬಂದಿದ್ದೇವೆ; ದಯೆತೋರು. ಇದು ನಮ್ಮ ಪಾವೈ ವ್ರತ.
 
 @ 25
 me: You were born the son of one mother, and in that same night were hidden away to grow up as the son of another. Kamsa could not bear it and planned you harm; you upset his plan and stood like fire in his belly, O great Lord of love. We have come to beg of you. If you grant us the drum, we will sing of your wealth, worthy of Lakshmi, and of your valour, and our sorrow will end in joy.
 mk: ಒಬ್ಬಳ ಮಗನಾಗಿ ಹುಟ್ಟಿ, ಅದೇ ರಾತ್ರಿ ಇನ್ನೊಬ್ಬಳ ಮಗನಾಗಿ ಮರೆಯಲ್ಲಿ ಬೆಳೆದಾಗ, ಅದನ್ನು ಸಹಿಸದೆ ಕೇಡನ್ನು ಬಗೆದ ಕಂಸನ ಯೋಚನೆಯನ್ನು ಹಾಳುಮಾಡಿ, ಅವನ ಹೊಟ್ಟೆಯಲ್ಲಿ ಬೆಂಕಿಯಂತೆ ನಿಂತ ಭಕ್ತವತ್ಸಲನೇ! ನಿನ್ನನ್ನು ಬೇಡಿ ಬಂದಿದ್ದೇವೆ. ಪರೆಯನ್ನು ಕೊಡುವೆಯಾದರೆ, ಲಕ್ಷ್ಮಿಗೆ ತಕ್ಕ ನಿನ್ನ ಸಂಪತ್ತನ್ನೂ ಪರಾಕ್ರಮವನ್ನೂ ನಾವು ಹಾಡಿ, ದುಃಖ ನೀಗಿ ಸಂತೋಷಪಡುವೆವು.
+1: orutti = of one woman (Devakī) = ಒಬ್ಬಳ (ದೇವಕಿಯ) ; maganāy = as her son = ಮಗನಾಗಿ ; ppiṟandu = being born = ಹುಟ್ಟಿ
+le: Born as the son of one woman,
+lk: ಒಬ್ಬ ತಾಯಿಯ ಮಗನಾಗಿ ಹುಟ್ಟಿ,
+2: ōr iravil = in that very night = ಅದೇ ಒಂದು ರಾತ್ರಿಯಲ್ಲಿ ; orutti maganāy = as the son of another woman (Yaśodā) = ಇನ್ನೊಬ್ಬಳ (ಯಶೋದೆಯ) ಮಗನಾಗಿ ; oḻittu vaḻara = while you grew up in hiding = ಅಡಗಿಕೊಂಡು ಬೆಳೆಯುತ್ತಿರಲು
+le: and growing up hidden, that same night, as the son of another,
+lk: ಅದೇ ರಾತ್ರಿ ಇನ್ನೊಬ್ಬಳ ಮಗನಾಗಿ ಅಡಗಿಕೊಂಡು ನೀನು ಬೆಳೆಯುತ್ತಿರಲು,
+3: tarikkilān āgi = being unable to bear it = ಸಹಿಸಲಾರದವನಾಗಿ ; ttān = he himself = ತಾನು ; tīṅgu ninainda = who plotted harm = ಕೇಡನ್ನು ಬಗೆದ
+le: Kamsa could not bear it and plotted harm;
+lk: ಅದನ್ನು ಸಹಿಸಲಾರದೆ ತಾನು ಕೇಡನ್ನು ಬಗೆದ,
+4: karuttai = that scheme = ಆ ಯೋಚನೆಯನ್ನು ; ppizaippittu = making it fail = ವ್ಯರ್ಥಗೊಳಿಸಿ ; kkañjan = of Kamsa = ಕಂಸನ ; vayiṭril = in the belly = ಹೊಟ್ಟೆಯಲ್ಲಿ
+le: you made that scheme fail, and in Kamsa's belly
+lk: ಅವನ ಯೋಚನೆಯನ್ನು ವ್ಯರ್ಥಗೊಳಿಸಿ, ಕಂಸನ ಹೊಟ್ಟೆಯಲ್ಲಿ
+5: neruppenna = like fire = ಬೆಂಕಿಯಂತೆ ; ninṟa = you who stood = ನಿಂತ ; neḍumālē = O great Lord, deep in love for your devotees = ಭಕ್ತರಲ್ಲಿ ಅಪಾರ ಪ್ರೀತಿಯುಳ್ಳ ಮಹಾಪ್ರಭುವೇ
+le: you stood like fire, O great and loving Lord!
+lk: ಬೆಂಕಿಯಂತೆ ನಿಂತ ಭಕ್ತವತ್ಸಲ ಮಹಾಪ್ರಭುವೇ!
+6: unnai aruttittu = begging of you = ನಿನ್ನನ್ನು ಬೇಡಿಕೊಂಡು ; vandōm = we have come = ಬಂದಿದ್ದೇವೆ ; paṟai = the drum (the gift of serving you) = ಪರೆಯನ್ನು (ಸೇವೆಯ ಭಾಗ್ಯವನ್ನು) ; tarudi yāgil = if you will give = ನೀನು ಕೊಡುವೆಯಾದರೆ
+le: We have come to beg of you. If you will grant us the drum,
+lk: ನಿನ್ನನ್ನು ಬೇಡಿ ಬಂದಿದ್ದೇವೆ. ನೀನು ಪರೆಯನ್ನು ಕೊಡುವೆಯಾದರೆ,
+7: tiruttakka = worthy of Lakshmi's desire = ಲಕ್ಷ್ಮಿಯೂ ಬಯಸುವಂಥ ; śelvamum = your wealth = ಸಂಪತ್ತನ್ನೂ ; śēvagamum = and your valour = ಪರಾಕ್ರಮವನ್ನೂ ; yām pāḍi = we will sing and = ನಾವು ಹಾಡಿ
+le: we will sing of your wealth, which Lakshmi herself would desire, and of your valour,
+lk: ಲಕ್ಷ್ಮಿಯೂ ಬಯಸುವಂಥ ನಿನ್ನ ಸಂಪತ್ತನ್ನೂ ಪರಾಕ್ರಮವನ್ನೂ ನಾವು ಹಾಡಿ,
+8: varuttamum tīrndu = with our sorrow ended = ದುಃಖವೂ ನೀಗಿ ; magizndēlōr = we will rejoice = ಸಂತೋಷಪಡುವೆವು ; em pāvāy = our pāvai vow (the refrain) = ನಮ್ಮ ಪಾವೈ ವ್ರತ (ಪಲ್ಲವಿ)
+le: and, our sorrow ended, we will rejoice. This is our pāvai vow.
+lk: ದುಃಖ ನೀಗಿ ಸಂತೋಷಪಡುವೆವು. ಇದು ನಮ್ಮ ಪಾವೈ ವ್ರತ.
 
 @ 26
-me: O loving Lord, sapphire-hued! If you ask what we need for the Maargazhi bath, as our elders have done it: conches like your Paanchajanya, white as milk, whose sound makes the whole world tremble; large, broad drums; singers of Pallaandu; beautiful lamps; flags; and canopies. O Lord who lay on the banyan leaf, grant us these.
+me: O loving Lord, sapphire-hued! If you will hear what we need for the Maargazhi bath, as our elders have done it: conches like your Paanchajanya, white as milk, whose sound makes the whole world tremble; large, broad drums; singers of Pallaandu; beautiful lamps; flags; and canopies. O Lord who lay on the banyan leaf, grant us these.
 mk: ಭಕ್ತಪ್ರೇಮಿಯೇ, ಮಣಿವರ್ಣನೇ! ಹಿರಿಯರು ಆಚರಿಸಿದಂತೆ ಮಾರ್ಗಶಿರ ಸ್ನಾನಕ್ಕೆ ಬೇಕಾದುದನ್ನು ಕೇಳುವೆಯಾದರೆ: ಲೋಕವೆಲ್ಲ ನಡುಗುವಂತೆ ಮೊಳಗುವ, ಹಾಲಿನ ಬಣ್ಣದ ನಿನ್ನ ಪಾಂಚಜನ್ಯದಂಥ ಶಂಖಗಳು, ಬಹಳ ದೊಡ್ಡ ಪರೆಗಳು, ಪಲ್ಲಾಂಡು ಹಾಡುವವರು, ಸುಂದರ ದೀಪಗಳು, ಧ್ವಜಗಳು, ಮೇಲ್ಕಟ್ಟುಗಳು. ಆಲದ ಎಲೆಯ ಮೇಲೆ ಮಲಗಿದವನೇ, ಇವನ್ನು ಅನುಗ್ರಹಿಸು.
+1: mālē = O loving Lord = ಭಕ್ತಪ್ರೇಮಿಯೇ ; maṇivaṇṇā = O sapphire-hued one = ನೀಲಮಣಿ ಬಣ್ಣದವನೇ ; mārgazi nīr āḍuvān = to take the Mārgazhi bath = ಮಾರ್ಗಶಿರ ಸ್ನಾನ ಮಾಡಲು
+le: O loving Lord, sapphire-hued! For the Mārgazhi bath,
+lk: ಭಕ್ತಪ್ರೇಮಿಯೇ, ಮಣಿವರ್ಣನೇ! ಮಾರ್ಗಶಿರ ಸ್ನಾನಕ್ಕಾಗಿ,
+2: mēlaiyār = our elders of old = ನಮ್ಮ ಪೂರ್ವಿಕ ಹಿರಿಯರು ; śeyvanagaḻ = the practices they follow = ಆಚರಿಸುವ ರೀತಿಗಳು ; vēṇḍuvana = the things needed = ಬೇಕಾಗುವ ವಸ್ತುಗಳನ್ನು ; kēṭṭiyēl = if you will hear = ನೀನು ಕೇಳುವೆಯಾದರೆ
+le: if you will hear what is needed, as our elders have practised it:
+lk: ಹಿರಿಯರು ಆಚರಿಸಿದಂತೆ ಬೇಕಾಗುವುದನ್ನು ನೀನು ಕೇಳುವೆಯಾದರೆ:
+3: ñālattai ellām = the whole world = ಲೋಕವೆಲ್ಲವನ್ನೂ ; naḍuṅga = so that it trembles = ನಡುಗುವಂತೆ ; muralvana = that resound = ಮೊಳಗುವ
+le: ones that resound so that the whole world trembles,
+lk: ಲೋಕವೆಲ್ಲ ನಡುಗುವಂತೆ ಮೊಳಗುವ,
+4: pālanna vaṇṇattun = your milk-white = ಹಾಲಿನಂತೆ ಬಿಳಿಯಾದ ನಿನ್ನ ; pāñjajanniyamē = Pāñcajanya itself = ಪಾಂಚಜನ್ಯವನ್ನೇ
+le: your milk-white Pāñcajanya itself,
+lk: ಹಾಲಿನ ಬಣ್ಣದ ನಿನ್ನ ಪಾಂಚಜನ್ಯವನ್ನೇ,
+5: pōlvana = that are like it = ಹೋಲುವಂಥ ; śaṅgaṅgaḻ = conches = ಶಂಖಗಳು ; pōy ppāḍuḍaiyanavē = very broad and roomy ones (?) = ಬಹಳ ವಿಶಾಲವಾದವು
+le: conches like it; and, very broad and roomy,
+lk: ಅದನ್ನು ಹೋಲುವ ಶಂಖಗಳು; ಮತ್ತು ಬಹಳ ವಿಶಾಲವಾದ,
+6: śāla pperum = very large = ಬಹಳ ದೊಡ್ಡ ; paṟaiyē = drums = ಪರೆಗಳು (ಡೋಲುಗಳು) ; pallāṇḍiśaippārē = singers of the Pallāṇḍu = ಪಲ್ಲಾಂಡು ಹಾಡುವವರು
+le: very large drums, and singers of the Pallāṇḍu,
+lk: ಬಹಳ ದೊಡ್ಡ ಪರೆಗಳು, ಪಲ್ಲಾಂಡು ಹಾಡುವವರು,
+7: kōla viḻakkē = beautiful lamps = ಸುಂದರ ದೀಪಗಳು ; koḍiyē = flags = ಧ್ವಜಗಳು ; vidānamē = canopies = ಮೇಲ್ಕಟ್ಟುಗಳು
+le: beautiful lamps, flags and canopies.
+lk: ಸುಂದರ ದೀಪಗಳು, ಧ್ವಜಗಳು, ಮೇಲ್ಕಟ್ಟುಗಳು.
+8: ālin ilaiyāy = O you who rest on a banyan leaf = ಆಲದ ಎಲೆಯ ಮೇಲೆ ಮಲಗಿದವನೇ ; aruḻēlōr = graciously grant them = ಅನುಗ್ರಹಿಸು ; em pāvāy = our pāvai vow (the refrain) = ನಮ್ಮ ಪಾವೈ ವ್ರತ (ಪಲ್ಲವಿ)
+le: O you who rest on the banyan leaf, grant us these. This is our pāvai vow.
+lk: ಆಲದ ಎಲೆಯ ಮೇಲೆ ಮಲಗಿದವನೇ, ಇವನ್ನು ಅನುಗ್ರಹಿಸು. ಇದು ನಮ್ಮ ಪಾವೈ ವ್ರತ.
 
 @ 27
 me: O Govinda, whose glory wins over even those who will not join you! When we have sung of you and received the drum, our reward shall be such that the whole land praises it: bracelets, armlets, earrings, ear flowers, anklets and many other jewels we shall wear; we shall put on new clothes; and then, with milk rice so covered in ghee that it runs down to the elbow, we shall sit together and be glad.
 mk: ಒಪ್ಪದವರನ್ನೂ ಗೆಲ್ಲುವ ಗುಣದ ಗೋವಿಂದನೇ! ನಿನ್ನನ್ನು ಹಾಡಿ ಪರೆಯನ್ನು ಪಡೆದು ನಾವು ಹೊಂದುವ ಬಹುಮಾನವನ್ನು ನಾಡೆಲ್ಲ ಹೊಗಳುವಂತೆ, ಬಳೆ, ತೋಳಬಂದಿ, ಓಲೆ, ಕಿವಿಯ ಹೂ, ಕಾಲಂದುಗೆ ಮೊದಲಾದ ಅನೇಕ ಆಭರಣಗಳನ್ನು ಧರಿಸುವೆವು; ಹೊಸ ಬಟ್ಟೆಯುಡುವೆವು; ಆಮೇಲೆ ಹಾಲನ್ನ ಮುಚ್ಚುವಂತೆ ತುಪ್ಪ ಹಾಕಿ, ಅದು ಮೊಣಕೈಯವರೆಗೆ ಸುರಿಯುತ್ತಿರಲು, ನಿನ್ನೊಡನೆ ಕೂಡಿ ಕುಳಿತು ತಂಪಾಗುವೆವು.
+1: kūḍārai = those who will not join you = ನಿನ್ನನ್ನು ಸೇರದವರನ್ನು ; vellum = that conquers = ಗೆಲ್ಲುವ ; śīr = glorious qualities = ಕಲ್ಯಾಣ ಗುಣಗಳ ; kōvindā = O Govinda = ಗೋವಿಂದನೇ
+le: O Govinda, whose glory conquers those who will not join you!
+lk: ನಿನ್ನನ್ನು ಸೇರದವರನ್ನೂ ಗೆಲ್ಲುವ ಗುಣಗಳ ಗೋವಿಂದನೇ!
+2: un tannaippāḍi = singing of you = ನಿನ್ನನ್ನೇ ಹಾಡಿ ; ppaṟai koṇḍu = and receiving the drum = ಪರೆಯನ್ನು ಪಡೆದು ; yām peṟu = that we shall get = ನಾವು ಪಡೆಯುವ ; śammānam = the reward and honour = ಬಹುಮಾನ
+le: The honour we shall get, after singing of you and receiving the drum:
+lk: ನಿನ್ನನ್ನು ಹಾಡಿ, ಪರೆಯನ್ನು ಪಡೆದು, ನಾವು ಹೊಂದುವ ಬಹುಮಾನ:
+3: nāḍu pugazum = that the whole land will praise = ನಾಡೆಲ್ಲ ಹೊಗಳುವ ; pariśināl = in such a manner (?) = ರೀತಿಯಲ್ಲಿ ; nanṟāga = well and fittingly = ಚೆನ್ನಾಗಿ
+le: finely, in a way that the whole land will praise,
+lk: ನಾಡೆಲ್ಲ ಹೊಗಳುವ ರೀತಿಯಲ್ಲಿ ಚೆನ್ನಾಗಿ,
+4: śūḍagamē = bracelets = ಕೈಕಡಗಗಳು ; tōḻ vaḻaiyē = armlets = ತೋಳಬಂದಿಗಳು ; tōḍē = earrings = ಓಲೆಗಳು ; śevi ppūvē = flower-shaped ear ornaments = ಕಿವಿಯ ಹೂವುಗಳು (ಕರ್ಣಪುಷ್ಪ)
+le: bracelets, armlets, earrings, ear flowers,
+lk: ಕಡಗ, ತೋಳಬಂದಿ, ಓಲೆ, ಕಿವಿಯ ಹೂವು,
+5: pāḍagamē = anklets = ಕಾಲಂದುಗೆಗಳು ; enṟanaiya = and others like these = ಇಂಥ ; pal kalanum = many ornaments = ಅನೇಕ ಆಭರಣಗಳನ್ನು ; yām aṇivōm = we will wear = ನಾವು ಧರಿಸುವೆವು
+le: anklets and many such jewels we will wear;
+lk: ಕಾಲಂದುಗೆ ಮೊದಲಾದ ಅನೇಕ ಆಭರಣಗಳನ್ನು ನಾವು ಧರಿಸುವೆವು;
+6: āḍai uḍuppōm = we will put on clothes = ಬಟ್ಟೆಗಳನ್ನು ಉಡುವೆವು ; adan pinnē = after that = ಅದರ ನಂತರ ; pāl śōṟu = rice cooked in milk = ಹಾಲನ್ನ
+le: we will put on clothes; and after that, milk rice,
+lk: ಬಟ್ಟೆಗಳನ್ನು ಉಡುವೆವು; ಅದರ ನಂತರ ಹಾಲನ್ನವನ್ನು,
+7: mūḍa = so that the rice is covered = ಅನ್ನ ಮುಚ್ಚಿಹೋಗುವಂತೆ ; ney peydu = pouring ghee = ತುಪ್ಪ ಹಾಕಿ ; muzaṅgai vazivāra = so that it streams down to the elbow = ಮೊಣಕೈಯವರೆಗೆ ಸುರಿಯುತ್ತಿರಲು
+le: covered with so much ghee that it streams down to the elbow,
+lk: ಅನ್ನ ಮುಚ್ಚುವಷ್ಟು ತುಪ್ಪ ಹಾಕಿ, ಅದು ಮೊಣಕೈಯವರೆಗೆ ಸುರಿಯುತ್ತಿರಲು,
+8: kūḍi irundu = sitting together = ಜೊತೆಗೂಡಿ ಕುಳಿತು ; kuḻirndēlōr = we will be refreshed and glad = ತಂಪಾಗಿ ಆನಂದಿಸುವೆವು ; em pāvāy = our pāvai vow (the refrain) = ನಮ್ಮ ಪಾವೈ ವ್ರತ (ಪಲ್ಲವಿ)
+le: we will sit together and our hearts will be cooled. This is our pāvai vow.
+lk: ಜೊತೆಗೂಡಿ ಕುಳಿತು ಮನಸ್ಸು ತಂಪಾಗುವಂತೆ ಆನಂದಿಸುವೆವು. ಇದು ನಮ್ಮ ಪಾವೈ ವ್ರತ.
 
 @ 28
 me: We follow the cows into the forest and eat there. We are cowherds without any learning, yet we have the merit that you were born among us. O Govinda, in whom nothing is wanting, the bond between you and us can never be broken here. We are ignorant children; if out of love we have called you by small names, do not be angry. O Lord, give us the drum.
 mk: ಹಸುಗಳ ಹಿಂದೆ ಕಾಡಿಗೆ ಹೋಗಿ ಅಲ್ಲಿಯೇ ಉಣ್ಣುವೆವು. ಏನೂ ಅರಿಯದ ಗೋಪಕುಲದಲ್ಲಿ ನೀನು ಹುಟ್ಟುವಂಥ ಪುಣ್ಯವನ್ನು ನಾವು ಪಡೆದಿದ್ದೇವೆ. ಯಾವ ಕೊರತೆಯೂ ಇಲ್ಲದ ಗೋವಿಂದನೇ, ನಿನಗೂ ನಮಗೂ ಇರುವ ಸಂಬಂಧವನ್ನು ಇಲ್ಲಿ ಅಳಿಸಲಾಗದು. ಅರಿಯದ ಮಕ್ಕಳಾದ ನಾವು ಪ್ರೀತಿಯಿಂದ ನಿನ್ನನ್ನು ಸಣ್ಣ ಹೆಸರುಗಳಿಂದ ಕರೆದರೆ ಕೋಪಿಸದೆ ಅನುಗ್ರಹಿಸು. ಸ್ವಾಮಿಯೇ, ಪರೆಯನ್ನು ಕೊಡು.
+1: kaṟavaigaḻ = the milch cows = ಹಾಲು ಕೊಡುವ ಹಸುಗಳ ; pin śenṟu = going behind = ಹಿಂದೆ ಹೋಗಿ ; kānañjērnduṇbōm = we reach the forest and eat there = ಕಾಡನ್ನು ಸೇರಿ ಉಣ್ಣುವೆವು
+le: We follow the cows, go into the forest and eat there.
+lk: ಹಸುಗಳ ಹಿಂದೆ ಹೋಗಿ, ಕಾಡನ್ನು ಸೇರಿ ಉಣ್ಣುವೆವು.
+2: aṟivonṟum illāda = having no learning at all = ಸ್ವಲ್ಪವೂ ಜ್ಞಾನವಿಲ್ಲದ ; āykkulattu = in our cowherd clan = ನಮ್ಮ ಗೋಪಕುಲದಲ್ಲಿ
+le: In our cowherd clan, which has no learning at all,
+lk: ಸ್ವಲ್ಪವೂ ಜ್ಞಾನವಿಲ್ಲದ ನಮ್ಮ ಗೋಪಕುಲದಲ್ಲಿ,
+3: un tannai = you yourself = ನಿನ್ನನ್ನೇ ; ppiṟavi peṟundanai = enough to have you born among us = ನಮ್ಮಲ್ಲಿ ಹುಟ್ಟಿದವನಾಗಿ ಪಡೆಯುವಷ್ಟು ; ppuṇṇiyam = merit = ಪುಣ್ಯ ; yām uḍaiyōm = we have = ನಮಗಿದೆ
+le: we have the great merit of having you born among us.
+lk: ನಿನ್ನನ್ನು ನಮ್ಮಲ್ಲಿ ಹುಟ್ಟಿದವನಾಗಿ ಪಡೆಯುವಷ್ಟು ಪುಣ್ಯ ನಮಗಿದೆ.
+4: kuṟai onṟum illāda = lacking nothing at all = ಯಾವ ಕೊರತೆಯೂ ಇಲ್ಲದ ; kōvindā = O Govinda = ಗೋವಿಂದನೇ
+le: O Govinda, who lacks nothing at all!
+lk: ಯಾವ ಕೊರತೆಯೂ ಇಲ್ಲದ ಗೋವಿಂದನೇ!
+5: un tannōḍuṟavēl = the bond with you = ನಿನ್ನೊಡನೆ ಇರುವ ಸಂಬಂಧ ; namakkiṅgozikka = though we, you or I, try here to end it = ಇಲ್ಲಿ ನಾವು (ನೀನಾಗಲಿ ನಾವಾಗಲಿ) ಅಳಿಸಲು ಹೋದರೂ ; oziyādu = it cannot be ended = ಅಳಿಯದು
+le: The bond with you cannot be ended here, by you or by us.
+lk: ನಿನ್ನೊಡನೆ ಇರುವ ಸಂಬಂಧವನ್ನು ಇಲ್ಲಿ ನಿನ್ನಿಂದಲೂ ನಮ್ಮಿಂದಲೂ ಅಳಿಸಲಾಗದು.
+6: aṟiyāda piḻḻaigaḻōm = we, children who know nothing = ಏನೂ ಅರಿಯದ ಮಕ್ಕಳಾದ ನಾವು ; anbināl = out of love = ಪ್ರೀತಿಯಿಂದ
+le: We are children who know nothing; if out of love
+lk: ನಾವು ಏನೂ ಅರಿಯದ ಮಕ್ಕಳು; ಪ್ರೀತಿಯಿಂದ
+7: un tannai = you = ನಿನ್ನನ್ನು ; cciṟupēr azaittanavum = even our having called you by small names = ಸಣ್ಣ ಹೆಸರುಗಳಿಂದ ಕರೆದುದಕ್ಕೂ ; śīṟi aruḻādē = please do not be angry = ದಯವಿಟ್ಟು ಕೋಪಿಸಬೇಡ
+le: we have called you by small names, please do not be angry.
+lk: ನಿನ್ನನ್ನು ಸಣ್ಣ ಹೆಸರುಗಳಿಂದ ಕರೆದಿದ್ದರೂ ದಯವಿಟ್ಟು ಕೋಪಿಸಬೇಡ.
+8: iṟaivā = O Lord = ಸ್ವಾಮಿಯೇ ; nī tārāy = do give us = ನೀನು ಕೊಡು ; paṟai = the drum (the gift of serving you) = ಪರೆಯನ್ನು (ಸೇವೆಯ ಭಾಗ್ಯವನ್ನು) ; ēlōr em pāvāy = our pāvai vow (ēl, ōr are words that close the line) = ನಮ್ಮ ಪಾವೈ ವ್ರತ (ಏಲ್, ಓರ್ ಎಂಬುವು ಸಾಲನ್ನು ಮುಗಿಸುವ ಪದಗಳು)
+le: O Lord, give us the drum. This is our pāvai vow.
+lk: ಸ್ವಾಮಿಯೇ, ನಮಗೆ ಪರೆಯನ್ನು ಕೊಡು. ಇದು ನಮ್ಮ ಪಾವೈ ವ್ರತ.
 
 @ 29
 me: In the small hours of dawn we have come to serve you and praise your golden lotus feet; hear the reason. You were born in our clan, which grazes cattle for its food; you must not refuse our humble service. It is not only to receive a drum today that we came, O Govinda. For ever, through seven times seven births, let us belong to you and serve you alone. Change every other desire in us.
 mk: ಮುಂಜಾನೆಯಲ್ಲೇ ಬಂದು ನಿನ್ನನ್ನು ಸೇವಿಸಿ, ನಿನ್ನ ಚಿನ್ನದ ತಾವರೆ ಪಾದಗಳನ್ನು ಸ್ತುತಿಸುವ ಕಾರಣವನ್ನು ಕೇಳು. ಹಸು ಮೇಯಿಸಿ ಉಣ್ಣುವ ಕುಲದಲ್ಲಿ ಹುಟ್ಟಿದ ನೀನು ನಮ್ಮ ಅಂತರಂಗ ಸೇವೆಯನ್ನು ಸ್ವೀಕರಿಸದೆ ಹೋಗಬಾರದು. ಗೋವಿಂದ, ಇಂದು ಪರೆಯನ್ನು ಪಡೆಯಲು ಮಾತ್ರ ಬಂದವರಲ್ಲ ನಾವು. ಎಂದೆಂದಿಗೂ, ಏಳೇಳು ಜನ್ಮಗಳಲ್ಲಿಯೂ, ನಿನ್ನ ಸಂಬಂಧಿಗಳೇ ಆಗಿ ನಿನಗೇ ಸೇವೆ ಮಾಡುವೆವು. ನಮ್ಮ ಬೇರೆ ಆಸೆಗಳನ್ನೆಲ್ಲ ಬದಲಿಸು.
+1: śiṭram śiṟugālē = in the very first light of dawn = ಬೆಳಗಿನ ಜಾವದಲ್ಲೇ ; vandunnai = coming, you = ಬಂದು ನಿನ್ನನ್ನು ; ccēvittu = bowing and worshipping = ಸೇವಿಸಿ
+le: In the very early dawn we have come and bowed to you,
+lk: ಬೆಳಗಿನ ಜಾವದಲ್ಲೇ ಬಂದು ನಿನ್ನನ್ನು ಸೇವಿಸಿ,
+2: un = your = ನಿನ್ನ ; poṭrāmarai aḍiyē = golden lotus feet = ಚಿನ್ನದ ತಾವರೆಯಂಥ ಪಾದಗಳನ್ನೇ ; pōṭrum poruḻ = the purpose of our praising = ಸ್ತುತಿಸುವ ಉದ್ದೇಶವನ್ನು ; kēḻāy = please hear = ಕೇಳು
+le: hear why we praise your golden lotus feet.
+lk: ನಿನ್ನ ಚಿನ್ನದ ತಾವರೆ ಪಾದಗಳನ್ನು ಸ್ತುತಿಸುವ ಉದ್ದೇಶವನ್ನು ಕೇಳು.
+3: peṭram = cattle = ದನಗಳನ್ನು ; mēyttuṇṇum = that eats by grazing them = ಮೇಯಿಸಿ ಉಣ್ಣುವ ; kulattil piṟandu = having been born in our clan = ಕುಲದಲ್ಲಿ ಹುಟ್ಟಿ
+le: Born in a clan that lives by grazing cattle,
+lk: ದನ ಮೇಯಿಸಿ ಉಣ್ಣುವ ಕುಲದಲ್ಲಿ ಹುಟ್ಟಿದ,
+4: nī = you = ನೀನು ; kuṭrēval = close, personal service = ಅಂತರಂಗ ಸೇವೆಯನ್ನು ; eṅgaḻai kkoḻḻāmal = without accepting from us = ನಮ್ಮಿಂದ ಸ್ವೀಕರಿಸದೆ ; pōgādu = it will not do = ಹೋಗುವಂತಿಲ್ಲ
+le: you cannot refuse to accept our personal service.
+lk: ನೀನು ನಮ್ಮ ಅಂತರಂಗ ಸೇವೆಯನ್ನು ಸ್ವೀಕರಿಸದೆ ಇರುವಂತಿಲ್ಲ.
+5: iṭrai ppaṟai koḻvān = to receive today's drum = ಇಂದಿನ ಪರೆಯನ್ನು ಪಡೆಯಲು ; anṟu kāṇ = it is not, you see = ಅಲ್ಲ, ತಿಳಿದುಕೋ ; kōvindā = O Govinda = ಗೋವಿಂದನೇ
+le: It is not to get today's drum that we came, O Govinda.
+lk: ಗೋವಿಂದನೇ, ನಾವು ಬಂದದ್ದು ಇಂದಿನ ಪರೆಯನ್ನು ಪಡೆಯಲಿಕ್ಕಲ್ಲ.
+6: eṭraikkum = for all time = ಎಂದೆಂದಿಗೂ ; ēzēz piṟavikkum = through seven times seven births = ಏಳೇಳು ಜನ್ಮಗಳಿಗೂ
+le: For all time, through seven times seven births,
+lk: ಎಂದೆಂದಿಗೂ, ಏಳೇಳು ಜನ್ಮಗಳಲ್ಲೂ,
+7: un tannōḍuṭrōmē āvōm = we will be bound to you alone = ನಿನ್ನ ಸಂಬಂಧಿಗಳೇ ಆಗಿರುವೆವು ; unakkē = for you alone = ನಿನಗೆ ಮಾತ್ರ ; nām āṭ ceyvōm = we will serve = ನಾವು ಸೇವೆ ಮಾಡುವೆವು
+le: we will be bound to you alone, and serve only you.
+lk: ನಿನ್ನ ಸಂಬಂಧಿಗಳೇ ಆಗಿ, ನಿನಗೆ ಮಾತ್ರ ಸೇವೆ ಮಾಡುವೆವು.
+8: maṭrai = other = ಬೇರೆ ; nam kāmaṅgaḻ = desires of ours = ನಮ್ಮ ಆಸೆಗಳನ್ನು ; māṭrēlōr = remove them = ತೊಲಗಿಸು ; em pāvāy = our pāvai vow (the refrain) = ನಮ್ಮ ಪಾವೈ ವ್ರತ (ಪಲ್ಲವಿ)
+le: Remove all our other desires. This is our pāvai vow.
+lk: ನಮ್ಮ ಬೇರೆ ಆಸೆಗಳನ್ನೆಲ್ಲ ತೊಲಗಿಸು. ಇದು ನಮ್ಮ ಪಾವೈ ವ್ರತ.
 
 @ 30
 me: The moon-faced, fair-jewelled girls went to Madhava, Kesava, who churned the ocean of ships, bowed, and received the drum. Kodai, daughter of Bhattarpiraan of lovely Puduvai (Srivilliputtur), who wears a garland of cool lotuses, sang of that in a garland of thirty Tamil verses. Those who recite them here without fail will receive, everywhere, the grace of the Lord of Lakshmi, of red eyes, lovely face and four great mountain-like shoulders, and will be glad.
 mk: ಹಡಗುಗಳ ಕಡಲನ್ನು ಕಡೆದ ಮಾಧವನಾದ ಕೇಶವನ ಬಳಿಗೆ ಚಂದ್ರಮುಖಿಯರಾದ ಸುಂದರ ಆಭರಣದ ಹುಡುಗಿಯರು ಹೋಗಿ ನಮಸ್ಕರಿಸಿ ಅಲ್ಲಿ ಪರೆಯನ್ನು ಪಡೆದ ಬಗೆಯನ್ನು, ಸುಂದರ ಪುದುವೈಯ (ಶ್ರೀವಿಲ್ಲಿಪುತ್ತೂರಿನ) ತಂಪಾದ ತಾವರೆಮಾಲೆಯ ಪಟ್ಟರ್ಪಿರಾನರ ಮಗಳು ಕೋದೈ ಹಾಡಿದಳು. ಆ ಸಂಘತಮಿಳು ಮಾಲೆಯ ಮೂವತ್ತನ್ನೂ ತಪ್ಪದೆ ಇಲ್ಲಿ ಹೀಗೆ ಹೇಳುವವರು, ಬೆಟ್ಟದಂಥ ನಾಲ್ಕು ದೊಡ್ಡ ಭುಜಗಳ, ಕೆಂಪು ಕಣ್ಣುಗಳ ಶ್ರೀಮುಖದ ಲಕ್ಷ್ಮೀಪತಿಯಿಂದ ಎಲ್ಲೆಡೆ ಕೃಪೆಯನ್ನು ಪಡೆದು ಆನಂದಿಸುವರು.
+1: vaṅga kkaḍal = the ocean where ships sail = ಹಡಗುಗಳಿರುವ ಕಡಲನ್ನು ; kaḍainda = who churned = ಕಡೆದ ; mādavanai = Mādhava, Lakshmi's consort = ಲಕ್ಷ್ಮೀಪತಿಯಾದ ಮಾಧವನನ್ನು ; kkēśavanai = Keśava = ಕೇಶವನನ್ನು
+le: Mādhava, Keśava, who churned the ocean where ships sail:
+lk: ಹಡಗುಗಳ ಕಡಲನ್ನು ಕಡೆದ ಮಾಧವನಾದ ಕೇಶವನನ್ನು,
+2: tiṅgaḻ tirumugattu = with lovely faces like the moon = ಚಂದ್ರನಂಥ ಸುಂದರ ಮುಖದ ; ccēyizaiyār = girls wearing fine jewels = ಅಂದವಾದ ಆಭರಣ ತೊಟ್ಟ ಹುಡುಗಿಯರು ; śenṟiṟaiñji = went and bowed = ಹೋಗಿ ನಮಸ್ಕರಿಸಿ
+le: the moon-faced, finely jewelled girls went to him and bowed,
+lk: ಚಂದ್ರಮುಖಿಯರಾದ, ಆಭರಣ ತೊಟ್ಟ ಹುಡುಗಿಯರು ಹೋಗಿ ನಮಸ್ಕರಿಸಿ,
+3: aṅga ppaṟai = the drum, there (in Gokula) = ಅಲ್ಲಿ (ಗೋಕುಲದಲ್ಲಿ) ಪರೆಯನ್ನು ; koṇḍavāṭrai = the way they received it = ಪಡೆದ ಬಗೆಯನ್ನು
+le: and how they received the drum there.
+lk: ಅಲ್ಲಿ ಪರೆಯನ್ನು ಪಡೆದ ಬಗೆಯನ್ನು.
+4: aṇi puduvai = of beautiful Puduvai (Srivilliputtur) = ಸುಂದರ ಪುದುವೈಯ (ಶ್ರೀವಿಲ್ಲಿಪುತ್ತೂರಿನ) ; ppaiṅgamala ttaṇ teriyal = wearing a cool garland of fresh lotuses = ತಾಜಾ ತಾವರೆಗಳ ತಂಪಾದ ಮಾಲೆ ಧರಿಸಿದ ; paṭṭar pirān = Bhaṭṭarpirān (Periyāzhvār) = ಪಟ್ಟರ್ ಪಿರಾನರ (ಪೆರಿಯಾಳ್ವಾರರ) ; kōdai śonna = as told by his daughter Kōdai = ಮಗಳಾದ ಕೋದೈ ಹಾಡಿದ
+le: Kōdai, daughter of Bhaṭṭarpirān of beautiful Puduvai, who wears a cool lotus garland, told of it
+lk: ಸುಂದರ ಪುದುವೈಯ, ತಂಪಾದ ತಾವರೆಮಾಲೆಯ ಪಟ್ಟರ್ ಪಿರಾನರ ಮಗಳು ಕೋದೈ ಅದನ್ನು ಹಾಡಿದಳು
+5: śaṅga ttamiz mālai = in a garland of Tamil verses to be enjoyed in company = ಕೂಡಿ ಅನುಭವಿಸುವ ತಮಿಳು ಮಾಲೆಯನ್ನು ; muppadum = all thirty = ಮೂವತ್ತನ್ನೂ ; tappāmē = without leaving any out = ಒಂದೂ ತಪ್ಪದೆ
+le: in a garland of Tamil verses to be enjoyed together. All thirty, leaving none out:
+lk: ಕೂಡಿ ಅನುಭವಿಸುವ ತಮಿಳು ಮಾಲೆಯಲ್ಲಿ. ಆ ಮೂವತ್ತನ್ನೂ ಒಂದೂ ತಪ್ಪದೆ,
+6: iṅgippariśuraippār = those who recite them here in this way = ಇಲ್ಲಿ ಈ ರೀತಿ ಹೇಳುವವರು ; īr iraṇḍu = twice two, four = ಎರಡೆರಡು, ನಾಲ್ಕು ; māl varai = like great mountains = ದೊಡ್ಡ ಬೆಟ್ಟಗಳಂಥ ; ttōḻ = shoulders = ಭುಜಗಳ
+le: those who recite them so, here, will, from him of the four mountain-like shoulders,
+lk: ಇಲ್ಲಿ ಹೀಗೆ ಹೇಳುವವರು, ದೊಡ್ಡ ಬೆಟ್ಟಗಳಂಥ ನಾಲ್ಕು ಭುಜಗಳ,
+7: śeṅgaṇ = red lotus eyes = ಕೆಂದಾವರೆ ಕಣ್ಣುಗಳ ; tirumugattu = a gracious face = ಶ್ರೀಮುಖದ ; ccelva = rich in all glory = ಸಕಲ ಐಶ್ವರ್ಯವುಳ್ಳ ; ttirumālāl = by Tirumāl, the Lord with Lakshmi = ಶ್ರೀಯಃಪತಿಯಾದ ತಿರುಮಾಲನಿಂದ
+le: red eyes and gracious face, the glorious Lord of Lakshmi,
+lk: ಕೆಂಪು ಕಣ್ಣುಗಳ, ಶ್ರೀಮುಖದ, ಐಶ್ವರ್ಯವಂತನಾದ ಲಕ್ಷ್ಮೀಪತಿಯಿಂದ,
+8: eṅgum = everywhere = ಎಲ್ಲೆಡೆಯೂ ; tiruvaruḻ peṭrinbuṟuvar = will receive holy grace and live in joy = ದಿವ್ಯ ಕೃಪೆಯನ್ನು ಪಡೆದು ಆನಂದಿಸುವರು ; em pāvāy = our pāvai vow (the refrain) = ನಮ್ಮ ಪಾವೈ ವ್ರತ (ಪಲ್ಲವಿ)
+le: receive holy grace everywhere and live in joy. This is our pāvai vow.
+lk: ಎಲ್ಲೆಡೆ ದಿವ್ಯ ಕೃಪೆಯನ್ನು ಪಡೆದು ಆನಂದಿಸುವರು. ಇದು ನಮ್ಮ ಪಾವೈ ವ್ರತ.
