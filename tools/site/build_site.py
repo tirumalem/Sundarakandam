@@ -978,7 +978,7 @@ def shraddham(works):
 
 
 def rite(works, name):
-    """data/festivals/upakarma.txt, samidadhanam.txt, homam.txt, darbha.txt, aradhanam.txt, pratishtha.txt or sandhya.txt as a list of [heading, for whom, [[kind, for whom, ...], ...]]."""
+    """data/festivals/upakarma.txt, samidadhanam.txt, homam.txt, darbha.txt, aradhanam.txt, pratishtha.txt, sandhya.txt or sankalpa.txt as a list of [heading, for whom, [[kind, for whom, ...], ...]]."""
     out, who = [], 'all'
     for n, line in enumerate(read(f'data/festivals/{name}.txt').splitlines(), 1):
         if not line or line.startswith('#'):
@@ -989,14 +989,14 @@ def rite(works, name):
             assert v == 'all' or set(v) <= set('hbnmde'), (n, line)
             who = v
         elif k == '==': out.append([v, who, []])
-        elif k in ('p', 'wear', 'tyaga', 'done', 'before', 'offering', 'fig', 'greet', 'main', 'purna'):
+        elif k in ('p', 'wear', 'tyaga', 'done', 'before', 'offering', 'fig', 'greet', 'main', 'purna', 'table'):
             assert k != 'fig' or re.search(rf'^ ?{v}:', read('tools/site/utsava.html'), re.M), (n, line)
             out[-1][2].append([k, who, v])
-        elif k in ('item', 'go'):
+        elif k in ('item', 'go', 'ph'):
             assert len(c) == 2, (n, line)
             out[-1][2].append([k, who, *c])
-        elif k in ('say', 'sank'):
-            assert len(c) == 3 and (k == 'say' or c[1] in 'yg'), (n, line)
+        elif k in ('say', 'sank', 'row'):
+            assert len(c) == 3 and (k != 'sank' or c[1] in 'yg'), (n, line)
             out[-1][2].append([k, who, *c])
         elif k == 'texts':
             assert all(x.strip() in works for x in v.split(',')), (n, line)
@@ -1004,6 +1004,18 @@ def rite(works, name):
         else:
             raise SystemExit(f'{name}.txt line {n}: {line}')
     assert who == 'all'
+    return out
+
+
+def parayana_days():
+    """[day, sargas, the word of the day, the words of its sargas] for days 2 to 41, from the sankalpams in parayana.html."""
+    s = read('tools/site/parayana.html')
+    days = json.loads(s[s.index('const D=[') + 8:s.index('];\n', s.index('const D=[')) + 1])
+    out = []
+    for d in days[1:]:
+        vow = re.sub(r'<[^>]+>', '', d['k'][0]['b'].split('<p class="vow">')[1])
+        out.append([d['n'], d['s'], *re.search(r'ಅದ್ಯ (\S+) ದಿನೇ .*?ಸುಂದರಕಾಂಡೇ (\S+) \(', vow).groups()])
+    assert [x[0] for x in out] == list(range(2, 42))
     return out
 
 
@@ -1542,7 +1554,7 @@ def main():
     adhyayana_page(works, prab)
     write('talks.js', f'const TALKS={js(talks(prab))};\n')
     pravachanam_page()
-    write('assets/festivals.js', f'const FEST={js(festivals(works, prab))};\nconst SHR={js(shraddham(works))};\nconst UPA={js(rite(works, "upakarma"))};\nconst SAM={js(rite(works, "samidadhanam"))};\nconst HOM={js(rite(works, "homam"))};\nconst DAR={js(rite(works, "darbha"))};\nconst ARA={js(rite(works, "aradhanam"))};\nconst PRT={js(rite(works, "pratishtha"))};\nconst SDH={js(rite(works, "sandhya"))};\n')
+    write('assets/festivals.js', f'const FEST={js(festivals(works, prab))};\nconst SHR={js(shraddham(works))};\nconst UPA={js(rite(works, "upakarma"))};\nconst SAM={js(rite(works, "samidadhanam"))};\nconst HOM={js(rite(works, "homam"))};\nconst DAR={js(rite(works, "darbha"))};\nconst ARA={js(rite(works, "aradhanam"))};\nconst PRT={js(rite(works, "pratishtha"))};\nconst SDH={js(rite(works, "sandhya"))};\nconst PRA={js(rite(works, "sankalpa"))};\nconst PDAYS={js(parayana_days())};\n')
     mangalam = mangalams(lists['mangalam']['items'])   # also puts the list itself in this order, each text once
     write('catalog.js', f'const PRAB={js(prab)};\nconst V="{texts.hexdigest()[:8]}";\nconst DOCS={js(DOCS)};\nconst WORKS={js(works)};\nconst COLLECTIONS={js(coll)};\nconst LISTS={js(lists)};\nconst HEADS={js(heads)};\nconst ASHTO={js(ashtottarams(lists["ashtottaram"]["items"]))};\nconst MANG={js(mangalam)};\nconst NITYA={js(nitya(works, prab))};\n')
     stamp()
