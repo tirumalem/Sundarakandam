@@ -29,7 +29,7 @@ const born=x=>obj(x,x=>{const o={n:str(x.n).trim(),m:x.m==='l'?'l':'s'};if(!o.n)
  for(const[k,a,b]of[['s',0,26],['r',0,11],['bm',1,12],['mo',1,12],['da',1,31],['y',1900,2100]])if(num(x[k],a,b))o[k]=String(x[k]);return o});
 const days=n=>L=>{const o=list(L,x=>Number.isInteger(x)&&x>0&&x<=n&&x);return o&&[...new Set(o)]},one=(...L)=>v=>L.includes(v)?v:undefined;
 const word=v=>/^[\w.-]{0,24}$/.test(v)?v:undefined,yes=v=>typeof v==='boolean'?v:undefined;
-const CLEAN={'ct-prefs':o=>obj(o,o=>Object.fromEntries(Object.entries(o).filter(([k])=>/^\w{1,8}$/.test(k)).map(([k,v])=>[k,Array.isArray(v)?v.slice(0,20).filter(x=>typeof x==='string'&&word(x)!=null):typeof v==='string'?word(v):typeof v==='number'?(k==='fs'?Math.min(2.4,Math.max(.6,v)):v):undefined]).filter(x=>x[1]!==undefined))),
+const CLEAN={'ct-prefs':o=>obj(o,o=>Object.fromEntries(Object.entries(o).filter(([k])=>/^\w{1,8}$/.test(k)).map(([k,v])=>[k,Array.isArray(v)?v.slice(0,40).filter(x=>typeof x==='string'&&word(x)!=null):typeof v==='string'?word(v):typeof v==='number'?(k==='fs'?Math.min(2.4,Math.max(.6,v)):v):undefined]).filter(x=>x[1]!==undefined))),
  'sk41.script':one('kn','sa','en'),'sk41.size':v=>v>=.8&&v<=1.6?+v:undefined,'ct-svara':yes,'ct-pause':yes,'ct-kalai':one('vad','ten'),'ct-prab':v=>typeof v==='string'?word(v):undefined,'ad21.script':one(0,1,2),'ad21.way':one('vad','ten'),
  'ct-place':v=>v==='auto'||v==='here'||Object.hasOwn(UT.A.PLACES,v)?v:undefined,'ct-here':spot,'ct-land':flat,'ct-pitru':flat,'ct-bday-remind':one('0','1','3','7'),
  'ct-self':o=>obj(o,o=>{const s=person(o),f=list(o.fam,x=>obj(x,person));delete s.rel;if(f?.length)s.fam=f;return s}),'ct-bday':L=>list(L,born),'ct-sank':L=>list(L,x=>obj(x,person)),
