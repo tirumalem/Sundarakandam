@@ -44,9 +44,11 @@ const secName=s=>s.querySelector('h2').textContent;
 
 /* bookmarks: the same list as the other texts, so they are on the start page too */
 const marks=()=>get('ct-marks',[]),addr=id=>PAGE+'#'+id;
-const paint=()=>{const on=new Set(marks().map(m=>m[0]));for(const v of VERSES){const y=on.has(addr(v.el.id)),b=v.el.querySelector('.mark');b.textContent=y?'★':'☆';b.setAttribute('aria-pressed',String(y))}};
+/* the page as a whole: its address with nothing after the # */
+const WHOLE=PAGE+'#',keepRow='<div class="seg keepall"><button class="pill" data-whole>☆ Bookmark this text</button></div>';
+const paint=()=>{const on=new Set(marks().map(m=>m[0]));for(const b of document.querySelectorAll('[data-whole]')){const y=on.has(WHOLE);b.textContent=y?'★ Text bookmarked':'☆ Bookmark this text';b.setAttribute('aria-pressed',String(y))}for(const v of VERSES){const y=on.has(addr(v.el.id)),b=v.el.querySelector('.mark');b.textContent=y?'★':'☆';b.setAttribute('aria-pressed',String(y))}};
 for(const v of VERSES)v.el.insertAdjacentHTML('afterbegin','<button class="mark" aria-label="Bookmark this verse"></button>');
-const listMarks=()=>{const l=marks();$('marks').innerHTML=head('Bookmarks')+(l.length?`<ul class="bm">${l.map(([h,n,at])=>`<li><a href="${esc(/\.html#/.test(h)?h:'read.html#'+h)}"><strong>${esc(n)}</strong><em class="typed">${esc(at)}</em></a><button class="pill" data-un="${esc(h)}" aria-label="Remove bookmark: ${esc(n+', '+at)}">✕</button></li>`).join('')}</ul>`:'<p>No bookmarks yet. Tap ☆ beside a verse to keep your place here.</p>')};
+const listMarks=()=>{const l=marks();$('marks').innerHTML=head('Bookmarks')+keepRow+(l.length?`<ul class="bm">${l.map(([h,n,at])=>`<li><a href="${esc(/\.html#/.test(h)?h:'read.html#'+h)}"><strong>${esc(n)}</strong><em class="typed">${esc(at)}</em></a><button class="pill" data-un="${esc(h)}" aria-label="Remove bookmark: ${esc(n+', '+at)}">✕</button></li>`).join('')}</ul>`:'<p>No bookmarks yet. Tap ☆ beside a verse, or keep the whole text with the button above.</p>');paint()};
 
 const head=t=>`<div class="dh"><h2>${t}</h2><button class="pill" data-close>Done</button></div>`;
 const seg=(k,o)=>`<div class="seg">${o.map(([v,l])=>`<button class="pill" data-own="${k}:${v}">${l}</button>`).join('')}</div>`;
@@ -109,10 +111,12 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,a');if(!b
   else if('two'in d){own.two=d.two;saveOwn();still(render)}
   else if(d.z){still(()=>zoom(+d.z?size+ +d.z:1));pct()}
   else if(d.mode){put('ct-prefs',{...get('ct-prefs',{}),mode:d.mode});theme()}
+  else if('whole'in d){const l=marks();put('ct-marks',l.some(m=>m[0]===WHOLE)?l.filter(m=>m[0]!==WHOLE):[[WHOLE,NAME,'Whole text'],...l]);if(b.closest('#marks')){listMarks();script()}paint()}
   else if(d.un){put('ct-marks',marks().filter(m=>m[0]!==d.un));listMarks();script();paint()}
   else if(b.className==='mark'){const v=VERSES.find(v=>v.el===b.parentNode),h=addr(v.el.id),l=marks();
     put('ct-marks',l.some(m=>m[0]===h)?l.filter(m=>m[0]!==h):[[h,NAME,secName(b.closest('section'))+': '+v.raw[0].replace(/[\u0951\u0952\u1cda¦]/g,'').slice(0,40)],...l]);paint()}
   else if(b.id==='doPrint')print_();else if(b.id==='doOff')offline();
   else if(b.closest('.bm')){$('marks').close()}
   else if(b.id==='less'||b.id==='more')pct()});
+document.querySelector('main').insertAdjacentHTML('afterbegin',keepRow.replace('keepall','keepall nopr'));
 theme();pct();paint();

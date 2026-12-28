@@ -213,6 +213,13 @@ const dayItems=n=>dayPlan(n).flatMap(([tag,id,p,name])=>{
   const r=id==='sundarakandam'&&DOCS[id].rec;
   return [{k:id==='sundarakandam'?'sarga-'+tag:tag,name,head:`<h3 class="sh">${name}</h3>${r?`<a class="vid" href="https://www.youtube.com/watch?v=${esc(r[p-1])}" target="_blank" rel="noopener">▶ Listen to ${name.toLowerCase()}</a>`:''}`},
     ...items(id,p,DATA[`${id}/${p}`]).map((x,i)=>x.html===undefined?x:{...x,k:x.k?`${tag}.${x.k}`:'',src:[id,p,x.k||'~'+i],opt:(id==='sundarakandam'?tag+'.':name.replace(/ shlokas| Ramayanam|Hanuman /,'')+' ')+x.k,lab:`${name}, ${x.k?'verse '+x.k:'card '+(i+1)}`})]});
+/* the sections of the day in the bar at the top: a tap goes there, and the one being read is marked */
+const BRIEF={begin:'Begin',open:'Opening',sankalpam:'Sankalpam',sankshepa:'Sankshepa',last:'Day 41',chalisa:'Chalisa',food:'Offering',close:'Closing',offer:'Samarpane'};
+const secHeads=()=>cur.id===DAY?cur.list.map((x,i)=>[x,i]).filter(([x])=>x.html===undefined&&(x.k in BRIEF||/^sarga-/.test(x.k))):[];
+const secs=()=>{const l=secHeads();$('secs').hidden=!l.length;$('secs').innerHTML=l.map(([x])=>`<button data-sec="${x.k}" aria-label="Go to ${esc(x.name)}">${BRIEF[x.k]||esc(x.name)}</button>`).join('')};
+const secNow=()=>{const l=secHeads();if(!l.length)return;/* the end of the page: its last section cannot come up to the bar */
+  const end=scrollY>5&&innerHeight+scrollY>=document.documentElement.scrollHeight-4,y=end?innerHeight:nav()+40,at=l.filter(([,i])=>$('i'+i)?.getBoundingClientRect().top<y).pop();
+  for(const b of $('secs').children){const on=!!at&&b.dataset.sec===at[0].k;if(on===b.hasAttribute('aria-current'))continue;on?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current');if(on)$('secs').scrollTo({left:b.offsetLeft-($('secs').clientWidth-b.offsetWidth)/2})}};
 /* a step is loaded when it is opened, and is as tall as what it holds */
 document.addEventListener('toggle',e=>{const t=e.target;if(!t.classList?.contains('stp')||!t.open||t.querySelector('iframe'))return;
   const f=document.createElement('iframe');f.title=t.querySelector('summary').textContent;f.src=t.dataset.src;t.append(f)},true);
@@ -342,13 +349,13 @@ async function route(){
     $('verses').innerHTML=draw(cur.list);
     const nm=d.epic?`${data.name} · ${d.parts[n-1][0]}`:d.f==='sk'&&data.name&&d.unit==='Sarga'?`${data.name} · ${num(d.first+n-1,0x966).length?partName(d,n):''}`:d.parts.length>1?d.parts[n-1][0]:d.title;
     const c=d.parts[n-1][1];
-    $('ttl').innerHTML=`<h2>${esc(nm)}</h2><p>${[d.parts.length>1?esc(d.title):'',c?`${c} ${d.count}`:'',esc(d.sub)].filter(Boolean).join(' · ')}</p>${verPills()}${tanBox()}${d.rec?`<a class="vid" title="Recitation with the words, Brahmasri Srirama Ghanapatigal, on YouTube" href="https://www.youtube.com/watch?v=${esc(d.rec[n-1])}" target="_blank" rel="noopener">▶ Listen to ${esc(partName(d,n).toLowerCase())}</a>`:''}${more_(d.links)}`;
+    $('ttl').innerHTML=`<h2>${esc(nm)}</h2><p>${[d.parts.length>1?esc(d.title):'',c?`${c} ${d.count}`:'',esc(d.sub)].filter(Boolean).join(' · ')}</p>${verPills()}${keepRow()}${tanBox()}${d.rec?`<a class="vid" title="Recitation with the words, Brahmasri Srirama Ghanapatigal, on YouTube" href="https://www.youtube.com/watch?v=${esc(d.rec[n-1])}" target="_blank" rel="noopener">▶ Listen to ${esc(partName(d,n).toLowerCase())}</a>`:''}${more_(d.links)}`;
     const opts=cur.list.map((x,i)=>x.html===undefined?`<option value="~${i}">${esc(x.name)}</option>`:x.k?`<option value="${esc(x.k)}">${esc(x.opt?x.opt:d.f!=='sk'&&/^T/.test(x.k)?'Taniyan '+x.k.slice(1):!x.of?x.k:x.of.startsWith(x.k+' ')?x.of:`${x.k} · ${x.of}`)}</option>`:'').join('');
     $('verse').innerHTML=opts;$('verse').hidden=!opts;
     const step=(m,l)=>m<1||m>d.parts.length?'<span></span>':`<button class="pill" data-go="${m}">${l==='<'?'‹ ':''}${esc(partName(d,m))}${l==='>'?' ›':''}</button>`;
     $('ends').innerHTML=d.parts.length>1?step(n-1,'<')+step(n+1,'>'):'';$('ends').hidden=d.parts.length<2;
     const I=data.info;$('about').innerHTML=(inPrab(workOf(id))?NOTE:'')+(I.note?`<p>${I.note}</p>`:'')+I.foot;
-    $('prev').disabled=n<2;$('next').disabled=n>=d.parts.length;
+    secs();$('prev').disabled=n<2;$('next').disabled=n>=d.parts.length;
     document.title=(d.parts.length>1?partName(d,n)+' · ':'')+short(id);
     document.body.dataset.at=`${id}/${n}`;
     if(n<d.parts.length)setTimeout(()=>load(id,n+1).catch(()=>{}),800);
@@ -402,7 +409,7 @@ ${chosen?'<button class="pill" id="usual">Back to the usual view: ಕನ್ನ�
 
 /* ---- the last place read, for the start page ---- */
 let mt;
-const mark=()=>{const v=top_();if(!v)return;const x=cur.list[+v.id.slice(1)],d=DOCS[cur.id];if(!x)return;
+const mark=()=>{secNow();const v=top_();if(!v)return;const x=cur.list[+v.id.slice(1)],d=DOCS[cur.id];if(!x)return;
   if(x.k&&document.activeElement!==$('verse'))$('verse').value=x.k;
   store.set('ct-last',{hash:`${cur.id}/${cur.n}${x.k&&scrollY>5?'/'+x.k:''}`,name:short(cur.id),at:[d.parts.length>1?partName(d,cur.n):'',x.lab||(x.k?`${d.verse||(d.f==='sk'?'Verse':'Pāsuram')} ${x.k}`:'')].filter(Boolean).join(', ')})};
 addEventListener('scroll',()=>{clearTimeout(mt);mt=setTimeout(mark,250)},{passive:true});
@@ -411,9 +418,12 @@ const leave=()=>{const v=top_();trail.push([cur.id,cur.n,v&&scrollY>5?cur.list[+
 /* ---- bookmarks ---- */
 const itemOf=k=>k[0]==='~'?cur.list[+k.slice(1)]:cur.list.find(x=>x.k===k);
 const address=k=>{const x=cur.id===DAY&&itemOf(k);return x&&x.src?x.src.join('/'):`${cur.id}/${cur.n}/${k}`};
-const paint=()=>{const on=new Set(marks().map(m=>m[0]));document.querySelectorAll('#verses .mark').forEach(b=>{const y=on.has(address(b.dataset.mk));b.setAttribute('aria-pressed',String(y));b.textContent=y?'★':'☆'})};
+/* the whole text (its id) or the part that is open (id/part) can be kept too, beside the title and in the list of bookmarks */
+const wholes=()=>{const d=DOCS[cur.id];return [[cur.id,cur.id===DAY?'Page of today':'Whole text'],...(d.parts.length>1?[[`${cur.id}/${cur.n}`,partName(d,cur.n)]]:[])]};
+const keepRow=()=>`<div class="verp" role="group" aria-label="Bookmark the text"><span>Bookmark</span>${wholes().map(([h,l])=>`<button class="pill" data-whole="${esc(h)}">☆ ${esc(l)}</button>`).join('')}</div>`;
+const paint=()=>{const on=new Set(marks().map(m=>m[0]));document.querySelectorAll('[data-whole]').forEach(b=>{const y=on.has(b.dataset.whole);b.setAttribute('aria-pressed',String(y));b.textContent=(y?'★':'☆')+b.textContent.slice(1)});document.querySelectorAll('#verses .mark').forEach(b=>{const y=on.has(address(b.dataset.mk));b.setAttribute('aria-pressed',String(y));b.textContent=y?'★':'☆'})};
 /* the offline copy holds one text, so it lists only the places in that one */
-const listMarks=()=>{const l=marks().filter(m=>DOCS[m[0].split('/')[0]]);$('marks').innerHTML=`<div class="dh1"><b>Bookmarks</b><button class="pill" data-close>Done</button></div><div class="dp">${l.length?markList(l,'#'):'<p>No bookmarks yet. Tap ☆ beside a verse to keep your place here.</p>'}</div>`};
+const listMarks=()=>{const l=marks().filter(m=>DOCS[m[0].split('/')[0]]);$('marks').innerHTML=`<div class="dh1"><b>Bookmarks</b><button class="pill" data-close>Done</button></div><div class="dp">${keepRow()}${l.length?markList(l,'#'):'<p>No bookmarks yet. Tap ☆ beside a verse, or keep the whole text with the button above.</p>'}</div>`;paint()};
 const flip=k=>{const h=address(k),src=cur.id===DAY&&itemOf(k).src,id=src?src[0]:cur.id,n=src?src[1]:cur.n,d=DOCS[id];if(src)k=src[2];if(marks().some(m=>m[0]===h))unmark(h);else{
     const x=k[0]==='~'?null:k,at=[d.parts.length>1?partName(d,n):'',!x?`Card ${+k.slice(1)+1}`:/^T/.test(x)&&d.f!=='sk'?'Taniyan '+x.slice(1):`${d.verse||(d.f==='sk'?'Verse':'Pāsuram')} ${x}`].filter(Boolean).join(', ');
     store.set('ct-marks',[[h,short(id),at],...marks()])}
@@ -485,8 +495,10 @@ document.addEventListener('click',e=>{
   else if(b.id==='usual'){prefs.two=['kan','simp'];prefs.low='line';prefs.on=['vm'];prefs.split='full';prefs.hy='on';prefs.ra='std';LETTERS.reset(prefs);delete prefs.tx;redraw();keep()}
   else if(s.go)go(cur.id,+s.go);
   else if(b.classList.contains('more')){const v=b.closest('.verse'),o=v.classList.toggle('open');b.textContent=o?'Show less':'Show all';b.setAttribute('aria-expanded',o);hold(v,Math.max(v.getBoundingClientRect().top,nav()+6))}
+  else if(s.sec){leave();go(cur.id,cur.n,s.sec)}
   else if(b.id==='dispBtn')$('disp').showModal();
   else if(b.id==='marksBtn'){listMarks();$('marks').showModal()}
+  else if(s.whole){const h=s.whole,[,l]=wholes().find(x=>x[0]===h);marks().some(m=>m[0]===h)?unmark(h):store.set('ct-marks',[[h,short(cur.id),l],...marks()]);if(b.closest('#marks'))listMarks();else paint()}
   else if(b.classList.contains('mark'))flip(b.dataset.mk);
   else if(s.unmark){unmark(s.unmark);listMarks();paint()}
   else if(b.id==='saveBtn'){$('save').showModal()}
@@ -505,7 +517,7 @@ addEventListener('keydown',e=>{if(e.target.closest('input,select,dialog')||e.met
   if(e.key==='ArrowRight'&&!$('next').disabled&&!$('next').hidden)go(cur.id,cur.n+1);if(e.key==='ArrowLeft'&&!$('prev').disabled&&!$('prev').hidden)go(cur.id,cur.n-1)});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-ver]');if(b){$('disp').close();toVersion(b.dataset.ver)}});
 /* a bookmark tapped in the reader: go there, and let Back return */
-document.addEventListener('click',e=>{const a=e.target.closest('#marks a');if(!a)return;e.preventDefault();$('marks').close();const [id,n,k]=a.dataset.mark.split('/');leave();go(id,+n,k)});
+document.addEventListener('click',e=>{const a=e.target.closest('#marks a');if(!a)return;e.preventDefault();$('marks').close();const [id,n,k]=a.dataset.mark.split('/');leave();go(id,+n||(id===DAY&&parayana()||{}).n||1,k)});
 addEventListener('popstate',route);addEventListener('hashchange',()=>{const p=parse();if(p.id!==cur.id||p.n!==cur.n)route()});
 addEventListener('resize',bar);
 if('scrollRestoration' in history)history.scrollRestoration='manual';

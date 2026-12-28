@@ -69,6 +69,7 @@ a{color:var(--red)}
 .r1 .ib{min-width:44px;padding:0 12px}.r1 .ib:hover,.r1 select:hover{background:#ffffff38}
 .r1 .ib:disabled{opacity:.35;cursor:default}
 main.in{padding-top:8px;min-height:70vh}
+#secs{position:relative;padding-top:0;padding-bottom:8px;gap:6px}#secs button{min-height:44px;padding:0 13px;border-radius:22px;border:1.5px solid #ffffff59;color:#fff6ef;font-size:15px;font-weight:600;white-space:nowrap}#secs [aria-current]{background:var(--gold);border-color:var(--gold);color:#2a0f08}
 .ttl{margin:22px 0 4px}
 .ttl h2{font:600 clamp(28px,4.4vw,40px)/1.2 var(--deva);color:var(--red);margin:0;overflow-wrap:anywhere}
 .ttl p{margin:6px 0 0;color:var(--soft)}

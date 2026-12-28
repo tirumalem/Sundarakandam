@@ -45,6 +45,7 @@ footer{padding-block:20px 50px;font-size:15.5px;color:var(--soft)}
 [hidden]{display:none!important}
 @media print{.rail{display:none}.wr{break-inside:avoid;break-after:avoid}header{background:none;color:#000}.top,.scr,#days label,.form,.nop{display:none!important}.vow{background:none;border:1px solid #bbb}section,.vow{break-inside:auto}h2,h3,h4{break-after:avoid}body{font-size:13px}}
 
+.keepall{padding-top:14px}.keepall .pill{margin:0}
 :root{--rr:#c2107f;--hint:#00696f}:root[data-theme=dark]{--rr:#ff86cf;--hint:#5fd0d6}@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--rr:#ff86cf;--hint:#5fd0d6}}@media print{:root,:root[data-theme]{--rr:#c2107f!important;--hint:#00696f!important}}
 .hint{color:var(--hint);font:400 .62em/1 "Noto Sans",system-ui,sans-serif;letter-spacing:0;font-style:normal;margin:0 .1em 0 .05em}
 .rr{color:var(--rr);font-weight:700}[aria-pressed=true] .rr{color:inherit}
@@ -1035,7 +1036,7 @@ dialog h3{font-size:19px;border-top:1px solid var(--line);padding-top:14px;margi
 </section>
 </main>
 <footer class="in"><p>A personal copy, in the order followed in one home. The steps marked "Added step" and the lettered headings were put in for this page. For the general form see <a href="utsava.html#aradhanam">Aradhanam at home</a>.</p><p>The mulamantra, the nyasas and the mudras are learnt from one's own acharya. The chanting split and the meanings were written for this site; they are not part of the copy. Check them with your acharya.</p></footer>
-<script src="assets/back.js?v=f4ae4ea1"></script><script src="assets/find.js?v=223f2420"></script><script src="assets/letters.js?v=019b10b0"></script><script src="assets/almanac.js?v=b54fd21f"></script><script src="assets/utsava.js?v=78efc6d3"></script>
+<script src="assets/back.js?v=f4ae4ea1"></script><script src="assets/find.js?v=223f2420"></script><script src="assets/letters.js?v=84ffc0ba"></script><script src="assets/almanac.js?v=b54fd21f"></script><script src="assets/utsava.js?v=78efc6d3"></script>
 <script>{
 const SAID={"kala":"<p>ಹರಿರೋಂ ತತ್ಸತ್ ಶ್ರೀಗೋವಿಂದ ಗೋವಿಂದ ಗೋವಿಂದ, ಅಸ್ಯ ಶ್ರೀಭಗವತಃ ಮಹಾಪುರುಷಸ್ಯ ಶ್ರೀವಿಷ್ಣೋರಾಜ್ಞಯಾ ಪ್ರವರ್ತಮಾನಸ್ಯ ಅದ್ಯಬ್ರಹ್ಮಣಃ ದ್ವಿತೀಯಪರಾರ್ಧೇ ಶ್ರೀಶ್ವೇತವರಾಹಕಲ್ಪೇ ವೈವಸ್ವತಮನ್ವಂತರೇ ಕಲಿಯುಗೇ ಪ್ರಥಮಪಾದೇ <b>ಜಂಬೂ<\/b>ದ್ವೀಪೇ <b>ಭಾರತ<\/b>ವರ್ಷೇ <b>ಭರತ<\/b>ಖಂಡೇ (<b>ಕ್ರೌಂಚ<\/b>ದ್ವೀಪೇ <b>ರಮಣಕ<\/b>ವರ್ಷೇ <b>ಐಂದ್ರ<\/b>ಖಂಡೇ) ಶಕಾಬ್ದೇ ಮೇರೋಃ <b>ದಕ್ಷಿಣೇ<\/b> (<b>ಪಶ್ಚಿಮೇ<\/b>) ಪಾರ್ಶ್ವೇ, ಅಸ್ಮಿನ್ ವರ್ತಮಾನೇ ಸೌರಮಾನೇನ ಚಾಂದ್ರಮಾನೇನ ಚ ವ್ಯಾವಹಾರಿಕೇ ಪ್ರಭವಾದಿಷಷ್ಟಿಸಂವತ್ಸರಾಣಾಂ ಮಧ್ಯೇ,<\/p>"};
 const deva=t=>t.replace(/ಂ(?=([ಕ-ಘ])|([ಚ-ಝ])|([ಟ-ಢ])|([ತ-ಧ])|[ಪ-ಭ])/g,(m,k,c,T,n)=>(k?'ಙ':c?'ಞ':T?'ಣ':n?'ನ':'ಮ')+'್').replace(/(^|[^ಂ-್])ಓಂ(?![ಂ-್])/g,'$1ॐ').replace(/[ಂ-್]/g,c=>String.fromCodePoint(c.codePointAt(0)-0x380));
@@ -1116,9 +1117,11 @@ const secName=s=>s.querySelector('h2').textContent;
 
 /* bookmarks: the same list as the other texts, so they are on the start page too */
 const marks=()=>get('ct-marks',[]),addr=id=>PAGE+'#'+id;
-const paint=()=>{const on=new Set(marks().map(m=>m[0]));for(const v of VERSES){const y=on.has(addr(v.el.id)),b=v.el.querySelector('.mark');b.textContent=y?'★':'☆';b.setAttribute('aria-pressed',String(y))}};
+/* the page as a whole: its address with nothing after the # */
+const WHOLE=PAGE+'#',keepRow='<div class="seg keepall"><button class="pill" data-whole>☆ Bookmark this text</button></div>';
+const paint=()=>{const on=new Set(marks().map(m=>m[0]));for(const b of document.querySelectorAll('[data-whole]')){const y=on.has(WHOLE);b.textContent=y?'★ Text bookmarked':'☆ Bookmark this text';b.setAttribute('aria-pressed',String(y))}for(const v of VERSES){const y=on.has(addr(v.el.id)),b=v.el.querySelector('.mark');b.textContent=y?'★':'☆';b.setAttribute('aria-pressed',String(y))}};
 for(const v of VERSES)v.el.insertAdjacentHTML('afterbegin','<button class="mark" aria-label="Bookmark this verse"></button>');
-const listMarks=()=>{const l=marks();$('marks').innerHTML=head('Bookmarks')+(l.length?`<ul class="bm">${l.map(([h,n,at])=>`<li><a href="${esc(/\.html#/.test(h)?h:'read.html#'+h)}"><strong>${esc(n)}</strong><em class="typed">${esc(at)}</em></a><button class="pill" data-un="${esc(h)}" aria-label="Remove bookmark: ${esc(n+', '+at)}">✕</button></li>`).join('')}</ul>`:'<p>No bookmarks yet. Tap ☆ beside a verse to keep your place here.</p>')};
+const listMarks=()=>{const l=marks();$('marks').innerHTML=head('Bookmarks')+keepRow+(l.length?`<ul class="bm">${l.map(([h,n,at])=>`<li><a href="${esc(/\.html#/.test(h)?h:'read.html#'+h)}"><strong>${esc(n)}</strong><em class="typed">${esc(at)}</em></a><button class="pill" data-un="${esc(h)}" aria-label="Remove bookmark: ${esc(n+', '+at)}">✕</button></li>`).join('')}</ul>`:'<p>No bookmarks yet. Tap ☆ beside a verse, or keep the whole text with the button above.</p>');paint()};
 
 const head=t=>`<div class="dh"><h2>${t}</h2><button class="pill" data-close>Done</button></div>`;
 const seg=(k,o)=>`<div class="seg">${o.map(([v,l])=>`<button class="pill" data-own="${k}:${v}">${l}</button>`).join('')}</div>`;
@@ -1181,12 +1184,14 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,a');if(!b
   else if('two'in d){own.two=d.two;saveOwn();still(render)}
   else if(d.z){still(()=>zoom(+d.z?size+ +d.z:1));pct()}
   else if(d.mode){put('ct-prefs',{...get('ct-prefs',{}),mode:d.mode});theme()}
+  else if('whole'in d){const l=marks();put('ct-marks',l.some(m=>m[0]===WHOLE)?l.filter(m=>m[0]!==WHOLE):[[WHOLE,NAME,'Whole text'],...l]);if(b.closest('#marks')){listMarks();script()}paint()}
   else if(d.un){put('ct-marks',marks().filter(m=>m[0]!==d.un));listMarks();script();paint()}
   else if(b.className==='mark'){const v=VERSES.find(v=>v.el===b.parentNode),h=addr(v.el.id),l=marks();
     put('ct-marks',l.some(m=>m[0]===h)?l.filter(m=>m[0]!==h):[[h,NAME,secName(b.closest('section'))+': '+v.raw[0].replace(/[\u0951\u0952\u1cda¦]/g,'').slice(0,40)],...l]);paint()}
   else if(b.id==='doPrint')print_();else if(b.id==='doOff')offline();
   else if(b.closest('.bm')){$('marks').close()}
   else if(b.id==='less'||b.id==='more')pct()});
+document.querySelector('main').insertAdjacentHTML('afterbegin',keepRow.replace('keepall','keepall nopr'));
 theme();pct();paint();
 
 zoom(size);script();if(location.hash.length>1)document.getElementById(location.hash.slice(1))?.scrollIntoView()}
