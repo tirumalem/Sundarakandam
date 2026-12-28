@@ -4,7 +4,7 @@
 const some=x=>x!=null&&(typeof x!=='object'||Object.keys(x).length>0),same=(a,b)=>String(a||'').trim().toLowerCase()===String(b||'').trim().toLowerCase();
 const many=(n,w)=>`${n} ${w}${n===1?'':'s'}`,people=L=>L.map(x=>x.n||x.name).filter(Boolean).map(esc).join(', ');
 /* the parts: [id, name, what is stored, what to say of it]. Where one was reading, and downloads, stay behind */
-const PARTS=[['view','Display choices',['ct-prefs','sk41.script','sk41.size','ct-svara','ct-pause','ct-kalai','ct-prab','ad21.script','ad21.way'],()=>'Languages, split, marks, text size, colours'],
+const PARTS=[['view','Text options',['ct-prefs','sk41.script','sk41.size','ct-svara','ct-pause','ct-kalai','ct-prab','ad21.script','ad21.way'],()=>'Languages, split, marks, text size, colours'],
  ['place','Place',['ct-place','ct-here','ct-land'],d=>d['ct-place']==='here'?'Your exact location, to about a kilometre':UT.A.PLACES[d['ct-place']]?.name||'Automatic'],
  ['self','You and your family',['ct-self'],d=>{const s=d['ct-self']||{};return[esc(s.name||''),people(s.fam||[])].filter(Boolean).join(', ')||'Veda, stage of life and the wish'}],
  ['names','Gotra, and names for tarpanam and shraddham',['ct-pitru'],()=>'Names of the ancestors, yearly shraddham'],
@@ -57,7 +57,7 @@ function draw(){const d=local();box.innerHTML=`<h2>Use these settings on another
 /* the address the other device can open: this page on the site, also when it was opened from a folder */
 const HOME=/^https?:$/.test(location.protocol)?location.origin+location.pathname:'https://tirumalem.github.io/Sundarakandam/preview/settings.html';
 async function make(){const t=++turn,ids=picked($('parts')),d=mine(ids),any=some(d);const u=any?HOME+'#get='+await pack(d):'';if(t!==turn)return;url=u;
- for(const b of['shLink','shCopy','shFile'])$(b).disabled=!any;const c=any&&url.length<=1200?qr(url):'';$('qr').innerHTML=!any?'<p>Tick at least one part.</p>':c||'<p>This is too much for one code. Untick a part, such as Bookmarks or Display choices, or send the link.</p>'}
+ for(const b of['shLink','shCopy','shFile'])$(b).disabled=!any;const c=any&&url.length<=1200?qr(url):'';$('qr').innerHTML=!any?'<p>Tick at least one part.</p>':c||'<p>This is too much for one code. Untick a part, such as Bookmarks or Text options, or send the link.</p>'}
 const say=t=>$('shMsg').textContent=t,copy=async()=>{try{await navigator.clipboard.writeText(url);say('The link is copied. Paste it in a message to your other device.')}catch{$('shIn').value=url;$('shIn').select();say('The link is in the box below. Copy it from there.')}};
 function save(){const d=mine(picked($('parts'))),a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({site:'srivaishnava-documents',data:d})],{type:'application/json'}));a.download='my-settings.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),6e4);say('Saved as my-settings.json. On the other device choose it on this page, under Receive.')}
 

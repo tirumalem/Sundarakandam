@@ -55,7 +55,7 @@ const seg=(k,o)=>`<div class="seg">${o.map(([v,l])=>`<button class="pill" data-o
 const EASY=document.querySelector('.easy');
 const yes=(k,a='Show',b='Hide')=>seg(k,[['true',a],['false',b]]);
 const part=(id,t,b)=>`<details data-sec="${id}"${id==='lines'?' open':''}><summary><span>${t}</span><small></small></summary><div class="dsb">${b}</div></details>`;
-$('disp').innerHTML=head('Display')+`<p>Tap a heading to open it. These choices stay the same in every text.</p>
+$('disp').innerHTML=head('Text options')+`<p>Tap a heading to open it. These choices stay the same in every text.</p>
 ${part('lines','Language and layout',`<h4>First language</h4><div id="topline"></div><h4>Second, below it</h4><div class="seg typed"><button class="pill" data-two="">None</button>${Object.entries(LANG).map(([k,[l,g]])=>`<button class="pill" data-two="${k}" lang="${g}">${l}</button>`).join('')}</div>`)}
 ${part('letters',LETTERS.NAME,LETTERS.panel())}
 ${part('mean','Meaning',`<h4>English</h4>${yes('me')}<h4 lang="kn">ಕನ್ನಡ</h4>${yes('mk')}`)}

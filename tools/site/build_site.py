@@ -1217,7 +1217,8 @@ def pers(name):
 def utsava_page():
     """utsava.html with the words and the script changer of the parayana page, so that they are written once."""
     p, page = read('tools/site/parayana.html'), read('tools/site/utsava.html')
-    said = {k: re.search(rf'<template id="{k}">(.*?)</template>', p, re.S).group(1) for k in ('acha', 'prana', 'guru', 'kala')}
+    said = {k: re.search(rf'<template id="{k}">(.*?)</template>', p, re.S).group(1) for k in ('acha', 'prana', 'guru', 'guru-more', 'kala')}
+    said['guru'] += '\n' + said.pop('guru-more')
     said['kala'] = re.sub(r'<p class="small">.*?</p>\s*', '', said['kala'], flags=re.S)
     code = p[p.index('const deva='):p.index('/* the recitation of each sarga')]
     assert page.count('const SAID={};\n/*SCRIPT*/') == 1
