@@ -432,3 +432,63 @@ One reading only; no second reading yet. Notes on likely misprints and older ver
 - part 043: No clear errors or misprints found in verses 2698-2761. Output: /home/user/sundarakandam/data/meanings/words/sundarakandam/043.txt
 - part 044: @2771 me: wrong: 'bruvatā...upaśṛṇvataḥ' is Sita's instruction (say this as Sugriva listens), not narration. @2796 line 4 'vyathā' likely misprint for 'vyathām'.
 - part 045: @2839 line 2 is mis-spaced: "vasaikā hamarindama" should read "vasaikāham arindama". No error found in the existing verse meanings.
+
+## Hanuman texts, Desika stotras, Gita and Narayaneeyam, word and line meanings
+
+One reading only; no second reading yet. Notes on likely misprints and older verse meanings, none of which are changed (the number is the verse counted through the whole text):
+
+- **sankshepa-ramayanam** (part 046): All 65 verses written; no clear errors in verse meanings or misprints. 'rāmāyā veditaṃ' (@62) and augmentless 'śaṃsad' (@59) are sandhi/epic forms, not typos.
+- **sankshepa-ramayanam,sankshepa-sundarakandam** (part 047,048): SR 84 "me": "rāghavasya mahātmanaḥ" belongs with 83's "karmaṇā" (by Raghava's great deed), not "rejoiced in Raghava". SS 41: "ojaskaraṃ ṛddhi" likely should read "ojaskaram ṛddhi".
+- **rama-pattabhishekam** (part 049): Likely misprints: v57 "nilaḥ" for 'nilaḥ (avagraha lost, or Nīla); v62 "abhyaṣiñcas te" for "abhyaṣiñcaṃs te". Letters kept as printed.
+- **rama-pattabhishekam** (part 050): @90 me "his family's treasure": Sri Vaishnavas take kula-dhanam as the Ikshvakus' Sri Ranga vimana (glossed so). @78-79: the garments may be Sita's gift to Hanuman, not Rama's to Sita (unsure).
+- **ramayana-parayana-slokas,ramayana-parayana-samapana,hanuman-ashtottara** (part 051,052,053): 051@32, 052@18 meanings add 'No one surpasses him...', not in the verse. 053@6 'mudra' likely 'mudrā'. 051@6 'elder of the elders': pitāmaha is Brahma, i.e. grandfather even to Brahma.
+- **hanuman-prarthana,anjaneya-mangalashtakam,hanuman-dvadasha-nama,hanumat-pancharatnam,apaduddharana-hanumat-stotram** (part 054,055,056,057,058): 054@8 me adds text not in verse. 055@9 me has a needless vocative. 057@1 is not among the five gems. 058 likely misprints: @2 bhītaṃ>bhidaṃ, @10 bhayāpayam>bhayāpaham, @14 vāte>vāde.
+- **hayagriva-stotram** (part 059): @9: by metre, "bhūyo" should end line 3, not open line 4 (likely line-break misprint; left as printed). @4 "pratipadam" sense marked (?). No errors noticed in the verse meanings.
+- **daya-shatakam** (part 060): @63: vivitsā may mean craving to acquire, not the site's 'desire to know'. @58 vitaraṅgayatām and @39 styāna are uncertain, marked (?) in the word glosses. No clear misprint seen.
+- **daya-shatakam,sri-stuti** (part 061,062): daya-shatakam @108 'me' likely wrong: 'yad vidheya' = the Lord's will obedient to Daya, not 'He is subject to the Lord'. @71 'kṣmābhṛt kṛta mukha' marked (?).
+- **bhu-stuti,nyasa-dashakam,nyasa-vimshati** (part 063,064,065): Dashakam 3: anya-varjitaḥ means giving up the unfavourable, not "all else". Bhu 32: maitrīṃ means likeness to a nectar shower, not friendship. Vimshati 23: literally "left by other means".
+- **nyasa-tilakam** (part 066): 13 line 1: ''saktidhī read as āsakti (marked ?), may be a misprint for 'śakti (incapacity). 25: nabhogāḥ likely means gods (sky-dwellers), me: says heavenly worlds.
+- **saranagati-dipika** (part 067): Check verse meanings: v57 nirvivikṣum is likely "longing to enjoy", not "enter into"; v38 "yathā yamādeḥ" reading doubtful. v46 "samayā" may be a misprint (samayaḥ/samayo?).
+- **varadaraja-panchashat** (part 068): Verse 2 me is wrong: kalpa-śākhī is "the wish-giving tree", not "branch of the wish-giving tree". Minor, v45: havir-bhuj means the sacrificial fire; me drops that image.
+- **devanayaka-panchashat** (part 069): v4 me: "ocean of compassion that is the ruler"; niyantuḥ is genitive (ocean of the ruler's compassion). v41 me omits kaḷācikā (forearm?). v53 me loses vaśā "she-elephants".
+- **achyuta-shatakam** (part 070): @6 'riṇaeṇa' is likely a misprint for 'viṇaeṇa' (with humility), so the site's 'frightened fawn' looks wrong; glossed with (?). @44 'kaḷāiā' as casket is unsure.
+- **achyuta-shatakam** (part 071): 96 l4 'sisirohi' likely misprint for 'sisirehi'. 97 me: reading 'amia muhāṇaṃ' as gods is doubtful. 82 'tiḷagga' (sesame-tip?) differs from chaya 'yadṛccha'. (?) marks in 79, 82, 97.
+- **garuda-panchashat** (part 072): v5 me wrong: 'varaḥ sparśito' = a boon was given, not 'better bearer/touched'. Likely s for ś: v2 āsekharaṃ, v29 ''saṅkayā, v32 ''sāli. v23 'rakṣato' is probably (subhaṭair) akṣato.
+- **garuda-panchashat,garuda-dandakam,sudarshanashtakam** (part 073,074,075): No clear misprint. Sudarshanashtakam @5 "me" omits vibhava: "para vyūha vaibhava" likely means Para, Vyūha and Vibhava forms. Marked (?): phakkat (GP 46), parigata (S 4), sad akṣara (S 8).
+- **shodashayudha-stotram** (part 076): Verse meanings look fine. Verse 8 line 3 "sa pātu ... hetir": heti is usually feminine, so "sā" is expected (possible misprint, unverified). Glossed as printed.
+- **yatiraja-saptati,yatiraja-saptati** (part 077,078): @21 me likely reversed: Murari's feet are the second choice beside Yatiraja's. @39: Brahman, not the sage, crossed the mires. @38 means disguised Buddhists. @7 nātha-bhāve: likely Nathamuni's mind.
+- **abhiti-stavam,dashavatara-stotram** (part 079,080): No verse meaning found clearly wrong. Marked (?): 'samaya' (Abhiti 10), 'vāhana' (Dashavatara 13). Odd word spacing only: 'ivā bhavat' (Abhiti 12), 'nānā kṛtir' (Dashavatara 2).
+- **gopala-vimshati,dehalisha-stuti,bhagavad-dhyana-sopanam,ashtabhuja-ashtakam** (part 081,082,083,084): Unsure: kalācīm (Dhyana Sopanam v4), marked (?). Ashtabhuja v8 'me' may misread: better 'with you ready to save, I shrink from the steep climb and fall of a path where meditation breaks'.
+- **kamasika-ashtakam,vegasetu-stotram,paramartha-stuti,vairagya-panchakam,divyadesha-mangalashasanam,desika-mangalam** (part 085,086,087,088,089,090): 090 @5: lines 3-4 break oddly (metre: ...tanayas totā | rambāyās...), text otherwise fine. 088 @6 'dandhanam' sense unsure, marked (?). No clear errors seen in the verse meanings.
+- **bhagavad-gita** (part 091): Check @19 site meaning: "unlimited/limited" contradicts Ramanuja's Gita Bhashya (aparyaptam = inadequate, paryaptam = adequate). Word file follows Ramanuja.
+- **bhagavad-gita** (part 092): Check me: vs Ramanuja: 72 asat = perishable body, not 'unreal'; 102 take from Vedas only what is needed; 109 vipratipanna = well grounded, not 'confused'; 115 param = the self, not 'the Supreme'.
+- **bhagavad-gita** (part 093): Verse meanings vs Ramanuja: @170 'He' should be desire; @143 brahma/akshara = body/jiva, not Brahman/Imperishable; @188 vikarma = varied actions, not 'wrong'. Glosses follow Ramanuja.
+- **bhagavad-gita** (part 094): Check 227-228 me: "The Lord"/"all-pervading one"; Ramanuja reads prabhu/vibhu as the individual self, which the word meanings follow. No misprints found.
+- **bhagavad-gita** (part 095): @269 me "become one with Brahman" suggests identity; Ramanuja: the self abiding in its true nature. @286 "ritual word of Vedas": Ramanuja reads prakriti (followed in words). No misprints seen.
+- **bhagavad-gita** (part 096): @387 (Gita 10.6) site meaning "the four ancient ones and the Manus" looks wrong: it is the seven sages of old and the four Manus (Ramanuja). Output follows that.
+- **bhagavad-gita** (part 097): @438 me: omits īśam (Shiva): 'brahmāṇam īśam' is Brahma AND Shiva. @414: dhātā 'sustainer'; Ramanuja, as I recall, reads four-faced creator. @391: he joins prīti-pūrvakam to 'I give'.
+- **bhagavad-gita** (part 098): @518 l.2 prints anādi; usual text is anādī. me differs from Ramanuja at @511 (anādi mat-param, the pure self), @505 (cetanā-ādhṛti) and @467 (priyāya, not lover/beloved).
+- **bhagavad-gita** (part 099): 521/530: Ramanuja takes the 'supreme' Self as the individual self. 553: me says gunas 'give rise to the body'; better 'arise in the body'. 580: 'etat buddhvā' is likely for 'etad'.
+- **bhagavad-gita** (part 100): No misprints found. 627 (17.23): glossed Brahman as Veda (Ramanuja's reading), while the site meaning says just "Brahman"; worth a look, not necessarily wrong.
+- **bhagavad-gita** (part 101): 714 line 3 'tīrthāṇi' looks misprinted for 'tīrthāni' (kept as printed). 'me' of 685-686 says 'one with Brahman'; Ramanuja reads it as realising the pure self, not identity.
+- **bhagavad-gita** (part 102): @733 line 2 'prokta sanātanam' is likely a misprint for 'proktaṃ sanātanam' (the word split has प्रोक्तम्); letters kept as printed.
+- **naaraayaniiyam-naaraayaniiyam** (part 103): @40 word split परिच्युताः should be परिच्युतौ (printed paricyutāv). @5 me takes Vaikuntha as vocative; it reads better as "the Vaikuntha form" (vaikuṇṭha rūpam).
+- **naaraayaniiyam-naaraayaniiyam** (part 104): All 68 verses of batch 104 written; check prints OK. I noticed no clear error in the existing verse meanings or likely misprint in the printed lines.
+- **naaraayaniiyam-naaraayaniiyam** (part 105): No clear errors or misprints found in verses 126-193 or their meanings. One gloss is marked (?): "manmānasaṃ" at @179, read as "my goodwill / mental welcome".
+- **naaraayaniiyam-naaraayaniiyam** (part 106): @258 'me' says 'co-wives' of the king ('his co-wives'); they are the co-wives of the boy's mother, i.e. the king's other wives.
+- **naaraayaniiyam-naaraayaniiyam** (part 107): @285 line 2: "kopa muṣitaṃ" is more likely kopam + uṣitam (seated in the hall, in blazing rage) than "seized by anger" as the site has it; the gloss notes both.
+- **naaraayaniiyam-naaraayaniiyam** (part 108): @378 l.1 "kosale'ṣv" has a stray apostrophe (read kosaleṣv). @351 me: "dancing along with the beings of the sky" should be that the sky beings themselves danced (khecarair nanṛte).
+- **naaraayaniiyam-naaraayaniiyam** (part 109): 424 'me:' likely wrong: āśāsitāpti-vivaśa = overjoyed at GAINING what was hoped, not longing to gain. 401 tacchaktimātrānataṃ and 428 kalā unsure, marked (?).
+- **naaraayaniiyam-naaraayaniiyam** (part 110): All 67 verses (466-532) written; check prints OK. No clear errors or misprints found in the existing verse meanings.
+- **naaraayaniiyam-naaraayaniiyam** (part 111): 595 me: should be 'slay Dhenuka', not 'one who belongs to Dhenuka'. 586 split likely viveka-masṛṇe. 596 lines 1/2 break wrong. 566 vṛndāvanāt→vṛndāvanād. 552 'navāka' unsure.
+- **naaraayaniiyam-naaraayaniiyam** (part 112): No clear errors or misprints found in verses 601-668 or their site meanings. Uncertain word senses are marked (?) in 112.txt (verses 651 and 659).
+- **naaraayaniiyam-naaraayaniiyam** (part 113): Likely misprints: @709 "giraṃ" (and split गिरम्) should be "giriṃ" (mountain); @705 "udamumūlo" may be "udamūmulo". No errors spotted in the site's verse meanings.
+- **naaraayaniiyam-naaraayaniiyam** (part 114): No clear errors in the verse meanings or likely misprints. 743 "aṅgāramaya" is a pun; its second reading (delighting the limbs/body) is explained in the glosses.
+- **naaraayaniiyam-naaraayaniiyam** (part 115): 805: text "vīkṣitaḥ syād" means "where will he be seen?"; me: says "shall I be seen" (word split has syām). Marked (?): āsatāṃ (842), āpātye (845), apaṣṭhu (785).
+- **naaraayaniiyam-naaraayaniiyam** (part 116): 116.txt written, all 67 verses. No clear errors found in the site meanings or likely misprints.
+- **naaraayaniiyam-naaraayaniiyam** (part 117): @957 me: "you too were a royal warrior" looks wrong; rāja-yudhvā = one who made the king fight (printed yuddhvā). @973 l7 "tatre" is likely a misprint for "tatra".
+- **naaraayaniiyam-naaraayaniiyam** (part 118): No clear errors seen in the given verse meanings or misprints. One gloss is marked (?): niṣkalārvāg in @1013 line 3.
+- **naaraayaniiyam-naaraayaniiyam** (part 119): @1036 me: "for such actions amount to freedom from action" looks wrong; "yāni naiṣkarmyam" is "may I attain freedom from action". Words file follows the latter.
+- **naaraayaniiyam-naaraayaniiyam** (part 120): 1074 l.5-6: word split "सततम् अरीमृज्यमानः" looks wrong; read सतत-मरीमृज्यमानः (intensive of mṛj). Glossed that way. No errors noticed in verse meanings.
+- **naaraayaniiyam-naaraayaniiyam** (part 121): All 34 verses of batch 121 done. I saw no wrong verse meanings or clear misprints.
+- **naaraayaniiyam-naaraayaniiyam** (part 122): 122 written (1128-1136), check OK. No wrong verse meanings or clear misprints found. In 1128 lines 5-6, "c | chāya" is one sandhi cluster split across lines, glossed as such.

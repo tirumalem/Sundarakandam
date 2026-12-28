@@ -375,6 +375,14 @@ def word_index():
     return out
 
 
+def sanskrit_kannada(k):
+    """A Sanskrit word in Kannada letters, written as its verse is: ೇ and ೋ for e and o, which are always long, ಽ for
+    the avagraha, and an anusvara for a nasal before a stop of its own class."""
+    d = stotra.deva(re.sub('[!?"“”‘]|—', '', k.replace('’', "'")).lower())
+    kn = ''.join(chr(ord(c) + 0x380) if 0x901 <= ord(c) <= 0x963 and c not in '।॥' else c for c in d)
+    return re.sub('ಙ್(?=[ಕ-ಘ])|ಞ್(?=[ಚ-ಝ])|ಣ್(?=[ಟ-ಢ])|ನ್(?=[ತ-ಧ])|ಮ್(?=[ಪ-ಭ])', 'ಂ', kn)
+
+
 def sk_words(id, data):
     """Word and line meanings of a Sanskrit text: "@ N" is the N-th verse, counted through all its parts."""
     verses = [v for s in data for v in s['verses']]
@@ -382,13 +390,13 @@ def sk_words(id, data):
     for n, v in enumerate(verses, 1):
         lines = str(n) not in own and word_index().get(tuple(letters(x) for x in v['e']))
         if lines:
-            v['wb'] = word_html(lines, lambda k: k.translate(PLAIN_LETTERS), roman_kannada)
+            v['wb'] = word_html(lines, lambda k: k.translate(PLAIN_LETTERS), sanskrit_kannada)
     for n, lines in own.items():
         v = verses[int(n) - 1] if 0 < int(n) <= len(verses) else None
         if not v or not spells(lines, v['e']):
             STALE.append(f'{id} {n}')
             continue
-        v['wb'] = word_html(lines, lambda k: k.translate(PLAIN_LETTERS), roman_kannada)
+        v['wb'] = word_html(lines, lambda k: k.translate(PLAIN_LETTERS), sanskrit_kannada)
 
 
 def nl_words(id, name, files):
@@ -1496,6 +1504,7 @@ def epic_texts(works):
             parts.append((chapter['label'], dict(n=number, name=title, verses=vs), len(vs)))
         if not parts:
             continue
+        sk_words(id, [s for _, s, _ in parts])
         have = len(parts)
         what = f'{total} {book["unit"].lower()}s' if have == total else f'{have} of {total} {book["unit"].lower()}s so far'
         put(id, 'sk', f'{name} · {kannada_of(name)}', parts, info, what, unit=book['unit'], count='verses', prose=False,
