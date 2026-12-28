@@ -382,3 +382,53 @@ One reading only, by the writer of each part; no second reading yet. Notes on ol
 - **thiruvezhukootrirukkai** (part 097): No clear error seen in the existing verse meaning. One phrase, "kaṟpōr puriśai" (line 39), is marked (?) as stone battle ramparts; it could also be read as walls with learned people.
 - **thiruviruththam** (part 098): Check me/mk: 3 (heart sees them), 12 (her own heart left), 22 (leafy twig is his), 26 (gods' feet touch ground), 30 (tell the heart), 34, 35 (solvaan=strip), 46, 48 (kuru=boil, not fruit).
 - **thiruviruththam** (part 099): Recheck site me/mk: 68 konrai NOT yet fully in bloom; 77 evening grieves, not mocks; 78 her heart, not daughter; 95 vow=straying from Him; 98 even 'butter-eater' is ungraspable; also 58, 76.
+
+## Sundara Kandam, word and line meanings
+
+One reading only; no second reading yet. Notes on likely misprints and older verse meanings, none of which are changed (the number is the verse counted through the whole text):
+
+- part 001: v46 'udvahan nuru vegena' (uru): likely misprint for ūru (thighs), cf. v47-48. v10 meaning says 'full moon'; parvasu covers full and new moon days.
+- part 002: No clear error in verse meanings (65-128). 109: text "tadā sāditas" (pushed down), but the site's word split reads āsāditaḥ; worth checking against the edition.
+- part 003: No meaning errors found. @140 'viśrāntasya' is unclear (marked '?'; possibly a variant of 'vikrāntasya'). @158-159 repeat lines of @150-151, apparently intentional.
+- part 004: Likely misprints: 238 "daṃṣṭrābhir" (expected daṃṣṭribhiḥ); 241 "aviṣamāṃ" (perhaps viṣamāṃ or aviṣahyāṃ). Both marked (?). No clear error seen in the verse meanings.
+- part 005: @320 'me' likely wrong: doom is OF Ravana (genitive) and all Rakshasas, not 'through' him. @260 'me' ends with a stray quote. @287 rkshasya taken as Jambavan, marked (?).
+- part 006: 379 me: acirasya is 'for a short while', not 'long'. 358 me: mahagraha is usually the Sun, not Rahu. Possible misprints: 339 'neka varna' (eka karna?), 378 'varna rekham' (bana?).
+- part 007: @444: the word split omits printed line 3 (aneka saṃsthāna...); I glossed it anyway. @410: sitān may mean "tethered" (śvetān is already white), not "pale" as in the verse meaning (?).
+- part 008: Minor: @456 me "Indra, whose mount is a horse"; harivahana means Indra of the tawny horses. @499 sankashah (ripples/buds) is uncertain, marked (?). No clear misprints seen.
+- part 009: Likely misprints: @546 'virājitā' for 'virājatā' (with crown); @547 'bhivirājitā' for '-jitam'. @521 'ātta rūpo' uncertain, marked (?). No clear errors seen in the verse meanings.
+- part 010: 614: paradāraparigrahaḥ may mean this host of others' wives, not the taker as in 'me'. 591 vādhrīṇasaka and 592 kṛkala uncertain. No clear misprints.
+- part 011: @654: site meaning "has helplessly given herself to him" reads strongly for upatiṣṭheta; worth review. @690 liṅginaṃ is marked (?). No clear misprint seen.
+- part 012: 730 l.2: "avakīrṇāḥ" is likely a misprint for "avakīrṇā" (agrees with vasudhā). 705 meaning has a stray closing quote. 744 meaning borrows "tiger among monkeys" from 745.
+- part 013: 776 me: takes puspavatamsakaih as falling clusters; likelier the birds of 775, crowned with flowers (glossed so). 805: 'vaktraksi' is likely a misprint for 'vakraksi' (curved).
+- part 014: 854 "me" has a stray closing quote at the end. 895 "me" reads īhāmṛga as "wolves pleasing to the eye"; it may mean ornamental animal figures (marked "?").
+- part 015: 64 verses written. @951 me: "labha mam prapya" is better "accept me and enjoy these", not "win me". @920 "tasmin neva" is oddly spaced for tasminn eva. @899 mandalagra can also mean swords.
+- part 016: @1011 l.3 'vimokṣyase' is likely a misprint or variant of 'na mokṣyase' (you will not escape Rama). Glossed as printed with (?), following the site's meaning.
+- part 017: No clear errors in verse meanings. 1042 l.1 prints 'anayenā bhisampannam' with an odd word break (anayenābhisampannam); 1046 l.4 'dīrghajihvā nakhām' is likewise one compound.
+- part 018: 1132 'sītayā' looks like a misprint for 'sītāyāḥ'. 1102 printed 'vendrasya' is vā+indrasya, but the word split has iva. Verse meanings: nothing clearly wrong.
+- part 019: Minor: @1189 site meaning skips the "na" of "na ca me vihito mṛtyur" (glossed: death is not ordained for me). @1173 l.2 and @1203 l.4 have a likely stray space in a compound.
+- part 020: 1243 me: adaksinah goes with bahuh (her LEFT ARM trembles), not "left side". 1253: cirāya is "in due time", not "soon". 1261: alpabhāgyām may be a misprint for alpabhāgyā.
+- part 021: 64 verses written. @1290 site meaning makes it a question ('Should I speak... Sanskrit?'); the Sanskrit is a statement: 'I will speak refined human speech'. Word glosses follow the statement.
+- part 022: No wrong verse meanings seen. Print nits: 1379 'purā dṛṣṭaṃ' means purā'dṛṣṭaṃ (never seen; avagraha missing); odd spaces in 1351 'praṇipatyo pasṛtya', 1410 'vikrameṇo papannaśca'.
+- part 023: 1438-1441 body-part lists are from commentary tradition by memory, please verify; 1440 aṣṭavaṃśavān marked (?). 1471's line break splits rāma-sugrīvau (odd layout). No clear errors in meanings.
+- part 024: 1529: avagraha in "labhate'mitraiś" may be a misprint for "labhate mitraiś"; printed text and its "me" (enemies) followed, marked (?). 1515 "muditā bhavat" = muditā abhavat.
+- part 025: No clear error in verse meanings. @1602 line 4 "ivātmanaḥ" reads oddly; possibly a variant or misprint of "mahātmanaḥ" (unverified). Kept as printed.
+- part 026: Possible misprints: 1647 l1 "suptā he" (odd "he", perhaps "suptāham"), marked (?); 1666 l1 "apāravāram" (usual reading "apārapāram"?). Verse meanings: no clear errors.
+- part 027: @1698 site meaning says "his mother"; jananyā mama ca is taken as Sita's mother (who gave the jewel). Gloss follows that. @1691 Kauśikī sense marked (?).
+- part 028: No clear errors in the verse meanings. 1737 'mahāsaṅghau' is possibly a misprint for 'mahāsattvau' (unsure); glossed as printed.
+- part 029: No clear errors in the verse meanings. 1848 "astravij jayatāṃ" (cf. 1829 "jayatyatibalo") may be a variant; glossed both ways. 1819 "naśru" is normal sandhi, not a misprint.
+- part 030: No clear error in verse meanings or text. Minor: 1909 "not merely a monkey" softens "naivāhaṃ taṃ kapiṃ manye" (I do not think him a monkey at all).
+- part 031: Likely misprints: 1944 'akṣam' twice (agrataḥ?); 1976 'tato'bhiyogād' (tapo?). 1985 me 'as practised as you': I read saṃyuge na gataśramaḥ, none unwearied in battle.
+- part 032: 2030 l.4 'anyena baddho'pi' may be a misreading of 'nānyena baddho hi' (cf. 2029). 2048 'me' takes vīro as Ravana; grammatically it is Hanuman, the seer.
+- part 033: @2109 me: says "merit does not destroy sin", but printed line 4 "dharmaś cādharmanāśanaḥ" reads "dharma destroys adharma" unless 'na' is carried over from line 1. Glossed literally, noting both.
+- part 034: @2151 site meaning says "destroy him who would bring on the war"; lines read more like "spoil the chance of battle". @2145 "te" and @2171 "svakarmabhiḥ" marked (?).
+- part 035: All 64 verses (2183-2246) written; no clear error or misprint found in the given verse meanings. One word marked (?): prarūḍhair in 2231.
+- part 036: Wrote 036.txt (verses 2247-2311); check prints OK. No wrong verse meanings or likely misprints noticed.
+- part 037: No clear errors in existing meanings. Possible misprints: 2339 "jālormi" (likely jātormi, marked "(?)"); 2338 "mahāgraham" (likely mahāgrāham, crocodile).
+- part 038: Possible misprints kept as printed: 2422 'sādhvīti' (expected sādhviti); 2430 'sā nu bubudhe' (perhaps 'sādhu bubudhe', unsure). No error noticed in the existing verse meanings.
+- part 039: No clear errors in verse meanings or misprints found. 65 verses done (2441-2505). "vikṛṣṭena" (2442) is glossed as "stretching far" and marked (?).
+- part 040: 2514: 'tam āsīnaṃ' (verse meaning 'seated as he was') is a likely misprint or variant; I recall a sword-and-shield reading (carmāsinaṃ), unverified. Marked (?).
+- part 041: 2587: me treats 'sa mahātmā daśānanaḥ' as the object; being nominative, it reads better as 'that Ravana is mighty (by tapas)'. Marked (?): 2580 avaṣṭabdhā, 2601 vyalīkais, 2633 nirviṣayaṃ.
+- part 042: 2649/2650/2682 devamārga: glossed as sky, noting the reading 'backside' (from memory, verify). 2649-50 me 'dragged on their knees' seems off: bruised/rubbed with (monkeys') knees.
+- part 043: No clear errors or misprints found in verses 2698-2761. Output: /home/user/sundarakandam/data/meanings/words/sundarakandam/043.txt
+- part 044: @2771 me: wrong: 'bruvatā...upaśṛṇvataḥ' is Sita's instruction (say this as Sugriva listens), not narration. @2796 line 4 'vyathā' likely misprint for 'vyathām'.
+- part 045: @2839 line 2 is mis-spaced: "vasaikā hamarindama" should read "vasaikāham arindama". No error found in the existing verse meanings.

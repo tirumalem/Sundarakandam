@@ -19,7 +19,7 @@ Families of text, after the template the current page was made with:
   sk  tools/template.html (Sanskrit)      tv  tools/tiruppaavai/template.html (word meanings, upanyasam)
   nl  tools/naalayiram/template.html      tx  shown exactly as typed
 """
-import ast, atexit, base64, contextlib, glob, hashlib, html, importlib.util, io, json, os, re, shutil, sys, tempfile, unicodedata, urllib.parse
+import ast, atexit, base64, contextlib, functools, glob, hashlib, html, importlib.util, io, json, os, re, shutil, sys, tempfile, unicodedata, urllib.parse
 import zlib
 import verses as V
 from collections import Counter
@@ -360,10 +360,30 @@ def word_html(lines, roman, kannada):
                                   for i in sorted(lines)]})
 
 
+@functools.cache
+def word_index():
+    """{the letters of a verse's lines: its word meanings}: a verse met again in another text takes the same meanings.
+    Verses of two lines or more only: a single line such as a name may be meant differently in another place."""
+    base = os.path.join(ROOT, 'data/meanings/words')
+    ids = sorted({os.path.relpath(f, base).split(os.sep)[0].removesuffix('.txt')
+                  for f in glob.glob(os.path.join(base, '**', '*.txt'), recursive=True)})
+    out = {}
+    for id in ids:
+        for lines in read_words(id).values():
+            if len(lines) > 1 and sorted(lines) == list(range(1, len(lines) + 1)) and all(x.get('le') and x.get('lk') for x in lines.values()):
+                out.setdefault(tuple(letters(''.join(g[0] for g in lines[i]['w'])) for i in sorted(lines)), lines)
+    return out
+
+
 def sk_words(id, data):
     """Word and line meanings of a Sanskrit text: "@ N" is the N-th verse, counted through all its parts."""
     verses = [v for s in data for v in s['verses']]
-    for n, lines in read_words(id).items():
+    own = read_words(id)
+    for n, v in enumerate(verses, 1):
+        lines = str(n) not in own and word_index().get(tuple(letters(x) for x in v['e']))
+        if lines:
+            v['wb'] = word_html(lines, lambda k: k.translate(PLAIN_LETTERS), roman_kannada)
+    for n, lines in own.items():
         v = verses[int(n) - 1] if 0 < int(n) <= len(verses) else None
         if not v or not spells(lines, v['e']):
             STALE.append(f'{id} {n}')
