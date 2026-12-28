@@ -1237,7 +1237,7 @@ def utsava_page():
     write('utsava.html', page.replace('const SAID={};\n/*SCRIPT*/', f'const SAID={js(said)};\n{code}'))
     # the settings and the birthdays use the same looks, script changer and small helpers
     between = lambda a, b: page[page.index(a) + len(a):page.index(b)]
-    for name in ('settings.html', 'birthdays.html', 'sankalpam.html', 'aradanam-pers.html', 'aradanam-pers-short.html'):
+    for name in ('settings.html', 'birthdays.html', 'sankalpam.html', 'aradanam-pers.html', 'aradanam-pers-short.html', 'space.html'):
         s = read('tools/site/' + name)
         if '<!--BODY-->' in s:
             s = s.replace('<!--BODY-->', pers(name[:-5]))
@@ -1246,6 +1246,7 @@ def utsava_page():
             assert s.count(mark) <= 1, (name, mark)
             s = s.replace(mark, text)
         write(name, s)
+    write('space-sw.js', read('tools/site/space-sw.js'))
 
 
 def recitation():
