@@ -135,10 +135,25 @@ AGAIN, RULED = [], {True: [], False: []}
 PLAIN = []  # verses shown without hyphens, because the split does not match the print letter for letter
 
 
+def part_file(key, payload):
+    """The script of one part. A part with word meanings is several times the size of its text, and a published site
+    may hold 1 GB, so it is kept compressed: Z(key, base64 of the zlib stream), which reader.js unpacks."""
+    body = js(payload)
+    if any('wb' in v for v in payload.get('verses', ())) or any('blk wm' in x for x in payload.get('items', ())):
+        return f'Z({js(key)},"{base64.b64encode(zlib.compress(body.encode(), 9)).decode()}");\n'
+    return f'T({js(key)},{body});\n'
+
+
+def part_data(t):
+    """What a part's script holds, packed or not."""
+    s = t[t.index(',') + 1:t.rindex(')')]
+    return json.loads(zlib.decompress(base64.b64decode(s[1:-1])) if t.startswith('Z(') else s)
+
+
 def put(id, fam, title, parts, info, sub='', unit='Part', count='verses', **more):
     """parts: [(label, payload, number of verses)]"""
     for i, (_, payload, _) in enumerate(parts, 1):
-        write(f'texts/{id}/{i}.js', f'T({js(f"{id}/{i}")},{js(dict(payload, info=info))});\n')
+        write(f'texts/{id}/{i}.js', part_file(f'{id}/{i}', dict(payload, info=info)))
     DOCS[id] = dict(f=fam, title=title, sub=sub, unit=unit, count=count,
                     parts=[[l, n] for l, _, n in parts], **more)
     # numbered straight through its parts (1-66, 67-127 …): the last number, for "67 of 405"
@@ -775,7 +790,7 @@ def prabandham_map(works, order):
             decads, seen = [], []
             for n in range(1, len(DOCS[doc]['parts']) + 1):
                 t = open(os.path.join(OUT, 'texts', doc, f'{n}.js'), encoding='utf-8').read()
-                for x in json.loads(t[t.index(',') + 1:t.rindex(')')])['items']:
+                for x in part_data(t)['items']:
                     h = re.match(r'<h3 class="dh" id="d[\d.]+">(.*?)</h3>', x)
                     v = re.match(r'<section class="verse" id="p\d+"><div class="num">([\d.]+)<span>Naalaayiram (\d+)', x)
                     if h:
@@ -1084,8 +1099,7 @@ def rite(works, name):
 
 
 def text_part(doc, n):
-    t = read(f'preview/texts/{doc}/{n}.js')
-    return json.loads(t[t.index(',') + 1:t.rindex(')')])
+    return part_data(read(f'preview/texts/{doc}/{n}.js'))
 
 
 # the headings of the opening verses in the three scripts of that page

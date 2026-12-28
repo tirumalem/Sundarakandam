@@ -191,11 +191,32 @@ const weave=(root,[top,low])=>root.querySelectorAll('.verse').forEach(v=>{
   A.before(box);A.classList.add('wv');B.classList.add('wv')});
 
 /* ---- loading: each part is one small script, so pages also open straight from a folder ---- */
-const DATA=window.OFFLINE||{},wait={};
+const DATA=window.OFFLINE||{},wait={},PACK={};
 window.T=(k,v)=>{DATA[k]=v};
+window.Z=(k,s)=>{PACK[k]=s};
+/* a part with word meanings comes compressed (build_site.py part_file) */
+const unpack=async s=>{const b=Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+  return JSON.parse(window.DecompressionStream?await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('deflate'))).text():new TextDecoder().decode(inflate(b.subarray(2))))};
+/* for browsers without DecompressionStream (an iPhone before iOS 16.4): RFC 1951 */
+function inflate(d){let p=0,bit=0,buf=0,last;const out=[];
+  const LB=[3,4,5,6,7,8,9,10,11,13,15,17,19,23,27,31,35,43,51,59,67,83,99,115,131,163,195,227,258],LE=[0,0,0,0,0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4,5,5,5,5,0],
+    DB=[1,2,3,4,5,7,9,13,17,25,33,49,65,97,129,193,257,385,513,769,1025,1537,2049,3073,4097,6145,8193,12289,16385,24577],DE=[0,0,0,0,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13],ORD=[16,17,18,0,8,7,9,6,10,5,11,4,12,3,13,2,14,1,15];
+  const bits=n=>{while(bit<n){buf|=d[p++]<<bit;bit+=8}const v=buf&((1<<n)-1);buf>>>=n;bit-=n;return v};
+  const tree=lens=>{const cnt=new Array(16).fill(0),off=[0,0],sym=[];lens.forEach(l=>cnt[l]++);cnt[0]=0;for(let i=1;i<15;i++)off[i+1]=off[i]+cnt[i];lens.forEach((l,s)=>{if(l)sym[off[l]++]=s});return{cnt,sym}};
+  const dec=t=>{let code=0,first=0,index=0;for(let len=1;len<16;len++){code|=bits(1);const c=t.cnt[len];if(code-first<c)return t.sym[index+code-first];index+=c;first=(first+c)<<1;code<<=1}throw new Error('inflate')};
+  do{last=bits(1);const type=bits(2);
+    if(type===0){buf=bit=0;const n=d[p]|d[p+1]<<8;p+=4;for(let i=0;i<n;i++)out.push(d[p++]);continue}
+    let lit,dist;
+    if(type===1){lit=tree(Array.from({length:288},(_,i)=>i<144?8:i<256?9:i<280?7:8));dist=tree(new Array(30).fill(5))}
+    else{const nl=bits(5)+257,nd=bits(5)+1,nc=bits(4)+4,cl=new Array(19).fill(0),lens=[];for(let i=0;i<nc;i++)cl[ORD[i]]=bits(3);const ct=tree(cl);
+      while(lens.length<nl+nd){const s=dec(ct);if(s<16){lens.push(s);continue}const v=s===16?lens[lens.length-1]:0;let r=s===16?3+bits(2):s===17?3+bits(3):11+bits(7);while(r--)lens.push(v)}
+      lit=tree(lens.slice(0,nl));dist=tree(lens.slice(nl))}
+    for(;;){const s=dec(lit);if(s<256){out.push(s);continue}if(s===256)break;const n=LB[s-257]+bits(LE[s-257]),j=dec(dist),back=DB[j]+bits(DE[j]);for(let i=0;i<n;i++)out.push(out[out.length-back])}
+  }while(!last);
+  return new Uint8Array(out)}
 const load=(id,n)=>{const k=`${id}/${n}`;if(DATA[k])return Promise.resolve(DATA[k]);
   if(id===DAY)return Promise.all(dayPlan(n).filter(x=>x[1]).map(x=>load(x[1],x[2]))).then(()=>DATA[k]={n,info:{foot:`<p>The steps, the schedule and the mark for a finished day are also on the <a href="parayana.html#day-${n}">page of day ${n}</a>.</p>`}});
-  return wait[k]||(wait[k]=new Promise((ok,no)=>{const s=document.createElement('script');s.src=`texts/${k}.js?v=${V}`;s.onload=()=>{s.remove();ok(DATA[k])};s.onerror=()=>{s.remove();delete wait[k];no(new Error('load'))};document.head.append(s)}))};
+  return wait[k]||(wait[k]=new Promise((ok,no)=>{const s=document.createElement('script');s.src=`texts/${k}.js?v=${V}`;s.onload=async()=>{s.remove();try{if(PACK[k]){DATA[k]=await unpack(PACK[k]);delete PACK[k]}ok(DATA[k])}catch(e){delete wait[k];no(e)}};s.onerror=()=>{s.remove();delete wait[k];no(new Error('load'))};document.head.append(s)}))};
 
 /* ---- one page for each day of the 41-day parayana: opening shlokas, sankalpam, the sargas, Hanuman Chalisa and closing shlokas in one
    text, with one set of choices. The verses are those of the texts themselves, so a bookmark set here is also there.
