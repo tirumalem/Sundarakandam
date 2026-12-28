@@ -26,7 +26,7 @@ Every section names its source or author, and every extract keeps its link.
 
 Do them in this order. Each stage can be its own commit, and can go live by itself.
 
-- [ ] 1. Thiruppaavai 1 to 30: word and line meanings for 4 to 30, inner meanings for all (1, 2, 3 and 5 are there as samples)
+- [x] 1. Thiruppaavai 1 to 30: word and line meanings for 4 to 30, inner meanings for all (1, 2, 3 and 5 are there as samples)
 - [ ] 2. The other texts of Dhanur Masam, about 450 verses
 - [ ] 3. Sundara Kandam, sarga by sarga, 2,865 verses
 - [ ] 4. The rest of the Divya Prabandham, about 3,900 pasurams
@@ -34,7 +34,11 @@ Do them in this order. Each stage can be its own commit, and can go live by itse
 - [ ] 6. Bhagavad Gita, Narayaneeyam, the rest of the Ramayana, Bhagavatam
 - [ ] 7. Everything else
 
-The pages for Sanskrit texts (`sk` in `tools/site/reader.js`) have no place for word, line or inner meanings yet. That is needed before stage 3. The Vedic texts need an acharya's guidance before any meaning is written.
+Where this stands (December 28, 2026), on the branch `task/word-line-inner-meanings`, not live:
+
+- **Word and line meanings** are written for all 4,000 pasurams and for every Sanskrit verse except the Vedic texts and one list of names taken from the Sri Suktam. Each had one reading, by its writer (Claude), with a check that the words spell the printed lines. No scholar or Kannada speaker has read them. Sources: `data/meanings/words/`; doubts, likely misprints and older verse meanings that look wrong: `data/meanings/to-check.md`.
+- **Still without them:** the Awadhi texts (Ramcharitmanas, Hanuman Chalisa and the rest) and the Vedic texts, which need an acharya's guidance before any meaning is written.
+- **Inner meanings** are written for Thiruppaavai only. Stages 2 to 7 stay open for them.
 
 For each text also:
 
