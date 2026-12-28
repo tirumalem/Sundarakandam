@@ -1462,7 +1462,8 @@ def main():
         name = f"{fam.lower().replace(' ', '-')}-{seen}.woff2"
         data = re.search(r'base64,([^)]+)\)', b).group(1)
         os.makedirs(os.path.join(OUT, 'assets/fonts'), exist_ok=True)
-        open(os.path.join(OUT, 'assets/fonts', name), 'wb').write(base64.b64decode(data))
+        own = os.path.join(HERE, 'fonts', re.sub(r'-\d+\.woff2$', '.woff2', name))   # the Kannada letters with a lower svara line: svara_font.py
+        open(os.path.join(OUT, 'assets/fonts', name), 'wb').write(open(own, 'rb').read() if os.path.exists(own) else base64.b64decode(data))
         css.append(re.sub(r'url\([^)]*\)', f'url(fonts/{name})', b))
     write('assets/fonts.css', '\n'.join(css) + '\n')
     shutil.copytree(os.path.join(HERE, 'img'), os.path.join(OUT, 'assets/img'), dirs_exist_ok=True)   # free images; sources are named on the page

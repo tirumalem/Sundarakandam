@@ -120,7 +120,7 @@ main.in{padding-top:8px;min-height:70vh}
 .sa{text-decoration:underline;text-decoration-thickness:.075em;text-underline-offset:.16em;text-decoration-skip-ink:none}
 .ss,.sd{position:relative}
 .ss::before,.sd::before{content:"";position:absolute;left:50%;top:.02em;height:.24em;width:0;border-left:.075em solid currentColor}
-.svara .kan .ln{line-height:1.9}.svara .korig p:not(.lbl){line-height:1.85}.svara .orig p:not(.lbl),.svara .dev .ln{line-height:1.75}.svara .inter .kan .ln{line-height:1.8;padding-bottom:.18em}.svara .iast .ln,.svara .simp .ln{line-height:1.65}
+.svara .kan .ln{line-height:2.05}.svara .korig p:not(.lbl){line-height:2.05}.svara .orig p:not(.lbl),.svara .dev .ln{line-height:1.75}.svara .inter .kan .ln{line-height:1.9;padding-bottom:.36em}.svara .iast .ln,.svara .simp .ln{line-height:1.65}
 .sd::before{width:.12em;border-right:.075em solid currentColor;margin-left:-.1em}
 .rep{color:var(--red);font-weight:700;margin-right:.25em}.star{color:var(--soft);margin-left:.2em}.end,.vend{white-space:nowrap}
 .sp{color:var(--soft);font-weight:400;padding:0 .04em}
@@ -202,7 +202,7 @@ dialog::backdrop{background:#0003}
 .cp.cp.cp .row{padding:2px 0;gap:0 4px}.cp.cp.cp .row .n{font-size:11px;padding:0}.cp.cp.cp .w{margin:0 12px 3px 0}.cp.cp.cp .w .k{font-size:calc(16px*var(--fs))}.cp.cp.cp .w .e,.cp.cp.cp .w .ge,.cp.cp.cp .w .gk{font-size:calc(12.5px*var(--fs))}
 .cp.cp.cp .lm .mle,.cp.cp.cp .lm .mlk{font-size:calc(14px*var(--fs));line-height:1.4}
 .cp.cp.cp .sh,.cp.cp.cp .dh{margin:8px 0 2px;padding:0;font-size:calc(17px*var(--fs))}
-.svara .cp.cp.cp .orig p,.svara .cp.cp.cp .dev .ln{line-height:1.5}.svara .cp.cp.cp .korig p,.svara .cp.cp.cp .kan .ln{line-height:1.65}.svara .cp.cp.cp .inter .kan .ln{line-height:1.65;padding-bottom:.1em}.svara .cp.cp.cp .kan,.svara .cp.cp.cp .korig{padding-bottom:6px}
+.svara .cp.cp.cp .orig p,.svara .cp.cp.cp .dev .ln{line-height:1.5}.svara .cp.cp.cp .korig p,.svara .cp.cp.cp .kan .ln{line-height:1.8}.svara .cp.cp.cp .inter .kan .ln{line-height:1.7;padding-bottom:.3em}.svara .cp.cp.cp .kan,.svara .cp.cp.cp .korig{padding-bottom:6px}
 @media print{.cp.cp.cp+.cp{break-before:auto;margin-top:10px}.cp.cp.cp .verse{break-inside:auto}.cp.cp.cp .blk:not(.wm):not(.lm),.cp.cp.cp .row,.cp.cp.cp .lg{break-inside:avoid}.cp.cp.cp .ttl,.cp.cp.cp .sh,.cp.cp.cp .dh{break-after:avoid}}
 #place{font:inherit;min-height:44px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);padding:0 10px}.tarp{margin:14px 0 0}
 
