@@ -32,6 +32,13 @@ const latin=h=>h.replace(/(ai|au|aa|ee|oo|[^\s<>&;])([॒॑᳚])/g,(m,c,a)=>`<s
 const bare=v=>{const f=a=>a.map(x=>x.replace(/[॒॑᳚]/g,''));return {...v,o:f(v.o),ko:f(v.ko),d:f(v.d),e:f(v.e)}};
 /* the English originals of a Tamil verse, as each site prints it: * and ⋆ in grey */
 const engs=v=>[['aen','acharya.org'],['pen','prapatti.com']].map(([k,s])=>v[k]?`<div class="blk ${k}" lang="ta-Latn"><p class="lbl">English (original, ${s})</p>${v[k].map(l=>`<p class="ln">${nb(esc(l)).replace(/\*+|⋆/g,m=>`<span class="bm">${m}</span>`)}</p>`).join('')}</div>`:'').join('');
+/* Original + English (prefs.oe): under each printed line the same line in English. The Prabandham has the English of prapatti.com, whose lines are those
+   of the print; other texts have it from the printed letters, in the spelling of the English split */
+const oel=h=>`<p class="oe" lang="sa-Latn">${h}</p>`,oeOn=()=>prefs.oe==='on',penl=l=>nb(esc(l)).replace(/\s*(?:\*+|⋆)\s*$/,'');
+const below=(ps,E)=>!oeOn()||!E?ps.join(''):ps.length===E.length?ps.map((p,i)=>p+oel(E[i])).join(''):ps.join('')+E.map(oel).join('');
+const underNl=h=>{if(!oeOn())return h;const pen=/<div class="blk pen"[^>]*>([\s\S]*?)<\/div>/.exec(h);if(!pen)return h;
+  const P=t=>t.match(/<p class="(?!lbl)[^>]*>[\s\S]*?<\/p>/g)||[],E=P(pen[1]).map(p=>p.replace(/^<p[^>]*>|<\/p>$/g,'').replace(/\s*(?:<span[^>]*>)?(?:\*+|⋆)(?:<\/span>)?\s*$/,''));
+  return h.replace(/(<div class="blk (?:pkn|ata|pta)"[^>]*>(?:<p class="lbl">[\s\S]*?<\/p>)?)([\s\S]*?)(<\/div>)/g,(m,a,b,c)=>{const ps=P(b);return ps.length?a+below(ps,E)+c:m})};
 const sk=(v,i,data,d)=>{
   if(d.svara&&prefs.sv==='off')v=bare(v);
   const kn=d.tamil?t=>knBase(t.replace(/ऴ/g,'य').replace(/ऱ/g,'र').replace(/ऩ/g,'न')):d.nasal?t=>knBase(t.replace(/([िीेैोौई])ं(?=[\s,]|$)/g,'$1ँ')):knBase;
@@ -39,11 +46,12 @@ const sk=(v,i,data,d)=>{
   /* the Kannada split writes the nasals as the Kannada original does; म् stays before a vowel, also at the start of the next line */
   const split=a=>d.tamil?a.map(kn):a.map((x,i)=>/^[\u0905-\u0914]/.test(a[i+1]||'')&&/म्$/.test(x)?kn(sandhi(x.slice(0,-2))+'म्'):kn(sandhi(x)));
   const plain=a=>a.map(l=>`<p>${nb(esc(l))}</p>`).join(''),same=x=>x;
+  const EN=!oeOn()?null:v.pen?v.pen.map(penl):v.o.map(l=>latin(nb(esc(simple(LETTERS.line(d.nasal?l.replace(/([िीेैोौई])ं(?=[\s,]|$)/g,'$1ँ'):l),d).replace(/\|\|\s*\d+\s*\|\|\s*$/,'||'))))),printed=a=>below(a.map(l=>`<p>${nb(esc(l))}</p>`),EN);
   const k=v.vn===undefined?i+1:v.vn,label=k===''?(d.numbered?`Part ${data.n}`:''):`${d.verse} ${d.numbered&&!d.bare&&data.n?data.n+'.':''}${k}`;
   return {tm:!!v.kt&&v.kt.every(Boolean),k:k===''?'':String(k),html:`<div class="num">${k===''?'':num(k,0x966)}<span>${label}${v.m?' · '+esc(v.m):''}</span>${more}</div><div>
 ${v.h?`<p class="spk" lang="sa">${esc(v.h)} · <span lang="sa-Knda">${kn(v.h)}</span></p>`:''}
-<div class="blk orig" lang="sa"><p class="lbl">Devanagari (as printed)</p>${plain(v.o)}</div>
-<div class="blk korig" lang="sa-Knda"><p class="lbl">${v.ko?'Kannada (original, as printed)':'Kannada (original)'}</p>${plain(v.ko||v.o.map(x=>korig(x,d)))}</div>
+<div class="blk orig" lang="sa"><p class="lbl">Devanagari (as printed)</p>${printed(v.o)}</div>
+<div class="blk korig" lang="sa-Knda"><p class="lbl">${v.ko?'Kannada (original, as printed)':'Kannada (original)'}</p>${printed(v.ko||v.o.map(x=>korig(x,d)))}</div>
 ${engs(v)}
 <div class="blk dev" lang="sa"><p class="lbl">Devanagari (chanting split)</p>${lines(v.d,same,v.k)}</div>
 <div class="blk kan" lang="sa-Knda"><p class="lbl">Kannada (chanting split)</p>${v.kt?sound(lines(v.d.map((x,i)=>v.kt[i]||kn(x)),same,v.k)):lines(split(v.d),same,v.k)}</div>
@@ -66,7 +74,7 @@ const tv=(p,W)=>{
     const start=i===0&&p.twice?`<span class="rep">${mk('**','‡')}</span>`:'';
     const end=last?` <span class="end">${mk(String(p.n),`‖ ${p.n} ‖`)}</span>`:` <span class="star">${half?mk('**','⋆'):mk('*','⋆')}</span>`;
     return `<p class="${cls}${i%2?' ev':''}">${start}${text(l)}${end}</p>`+(half?'<div class="half"></div>':'')}).join('');
-  const chant=k=>marked('ln',l=>l[k].trim()),plain=k=>marked('pl',l=>esc(l[k]));
+  const chant=k=>marked('ln',l=>l[k].trim()),plain=k=>marked('pl',l=>esc(l[k])+(oeOn()&&(k==='ta'||k==='ko')?`<span class="oe" lang="ta-Latn">${esc(l.iast)}</span>`:''));
   
   const w=!p.lines[0].w?'':p.lines.map((l,i)=>`<div class="row"><span class="n">${i+1}</span><div>${l.w.map(([e,k,ge,gk])=>`<span class="w"><span class="k">${esc(k)}</span><span class="e">${esc(e)}</span><span class="ge">${esc(ge)}</span><span class="gk">${esc(gk)}</span></span>`).join('')}</div></div>`).join('');
   const m=!p.lines[0].le?'':p.lines.map((l,i)=>`<div class="row"><span class="n">${i+1}</span><div><span class="mle">${esc(l.le)}</span><span class="mlk" lang="kn">${esc(l.lk)}</span></div></div>`).join('');
@@ -106,7 +114,7 @@ const texts_=(id,n,data)=>{const d=DOCS[id];
   if(d.f==='nl')return data.items.filter(x=>!x.includes('id="pasurams"')).map(x=>{
     if(!x.startsWith('<section')){const t=x.replace(/<[^>]+>/g,'');return {head:x.replace(/ id="[^"]*"/,''),name:t}}
     const k=/<div class="num">([^<]*)/.exec(x)[1].trim();
-    return {tm:!/<div class="num">[^<]*<span>taniyan · Sanskrit/.test(x),k,html:lineEnds(x).replace(/<span>Naalaayiram (\d+)<\/span>/,(s,g)=>s+srcNos(workOf(id),+g)).replace(/^<section[^>]*>/,'').replace(/<\/section>$/,'').replace('</div>',more+'</div>').replace(/<span class="mk">/g,'<span class="bm">').replace(/class="blk mng men( vx)?"/g,'class="blk mng me$1"').replace(/class="blk mng mkn( vx)?"/g,'class="blk mng mk$1"')}});
+    return {tm:!/<div class="num">[^<]*<span>taniyan · Sanskrit/.test(x),k,html:lineEnds(underNl(x)).replace(/<span>Naalaayiram (\d+)<\/span>/,(s,g)=>s+srcNos(workOf(id),+g)).replace(/^<section[^>]*>/,'').replace(/<\/section>$/,'').replace('</div>',more+'</div>').replace(/<span class="mk">/g,'<span class="bm">').replace(/class="blk mng men( vx)?"/g,'class="blk mng me$1"').replace(/class="blk mng mkn( vx)?"/g,'class="blk mng mk$1"')}});
   return [{k:'',html:`<div></div><div>${data.html}</div>`}]};
 /* each verse as "1 of 54": its place in the part that is open; in a text numbered straight through its parts (d.max), in the whole text.
    Taniyans and lines without a number are not counted. The number as printed (15.1) stays beside it */
@@ -171,7 +179,8 @@ const GAPZ=['[ರर]','[ಕ-ಹೞक-हऴळ]'].map(c=>new RegExp(`(${c}[್
 const easyR=h=>prefs.ra==='std'?h:h.replace(/<div class="blk (?:kan|kvib|dev|vib)"[\s\S]*?<\/div>/g,b=>ottu(b,prefs.ra).replace(prefs.ra==='all'?GAPZ[1]:GAPZ[0],'$1$2\u200c'));
 /* the letters: ರ್ apart in its colour, and the sound in English after the letters chosen (letters.js) */
 const helped=(h,tm)=>easyR(h).replace(/<div class="blk (kan|kvib|dev|vib)"[\s\S]*?<\/div>/g,(b,k)=>LETTERS.mark(b,k==='dev'||k==='vib'?'dev':'kan',prefs,tm));
-const draw=list=>list.map(x=>x.html===undefined?x:{...x,html:helped(x.tm?vary(x.html):x.html,x.tm)}).map((x,i)=>x.html===undefined?x.head.replace(/^<h(\d)/,`<h$1 id="i${i}"`):`<section class="verse" id="i${i}">${x.html.replace(more,`<button class="mark" data-mk="${esc(x.k||'~'+i)}" aria-pressed="false" aria-label="Bookmark this verse">☆</button>`+more)}</section>`).join('');
+const helpO=h=>oeOn()?h.replace(/<div class="blk (orig|korig|pkn)"[\s\S]*?<\/div>/g,(b,k)=>LETTERS.mark(b,k==='orig'?'dev':'kan',{...prefs,ra:'std'})):h;
+const draw=list=>list.map(x=>x.html===undefined?x:{...x,html:helpO(helped(x.tm?vary(x.html):x.html,x.tm))}).map((x,i)=>x.html===undefined?x.head.replace(/^<h(\d)/,`<h$1 id="i${i}"`):`<section class="verse" id="i${i}">${x.html.replace(more,`<button class="mark" data-mk="${esc(x.k||'~'+i)}" aria-pressed="false" aria-label="Bookmark this verse">☆</button>`+more)}</section>`).join('');
 
 /* Top and bottom: each split line in the top language with the same line in the bottom one right below it.
    Where a line has two padas, each pada gets its own pair. Built from the two blocks, so the text is the same. */
@@ -250,9 +259,12 @@ const OWN={dev:'देवनागरी',tam:'தமிழ்',kan:'ಕನ್�
 const splits=()=>Object.keys(SPLITS).filter(k=>all().includes(k));
 /* [top, bottom], '' for none: one choice for all texts. A script that this text does not have gives way to the nearest one */
 const NEAR={dev:'tam',tam:'dev',iast:'simp'};
-const pair=()=>{const have=splits();if(!have.length)return['',''];
+const ORIG=/^(ata|pta|orig|korig|pkn)$/,origs=()=>all().filter(k=>ORIG.test(k)&&prefs.on.includes(role(k)));
+/* the split lines can be put away (prefs.sp), but only while the original is shown */
+const pair=()=>prefs.sp==='off'&&origs().length?['','']:chosen();
+const chosen=()=>{const have=splits();if(!have.length)return['',''];
   const p=prefs.two.map((k,i)=>!k||have.includes(k)?k:have.includes(NEAR[k])?NEAR[k]:i?'':'kan');if(p[0]===p[1])p[1]='';
-  return p[0]||p[1]||all().some(k=>/^(ata|pta|orig|korig|pkn)$/.test(k)&&prefs.on.includes(role(k)))?p:['kan','']};
+  return p[0]||p[1]||origs().length?p:['kan','']};
 /* the printed text has other names in the three kinds of text; the choice is one */
 const role=k=>({ata:'orig',pta:'orig',pkn:'korig'})[k]||k;
 const hidden=()=>DOCS[cur.id].f==='tx'?prefs.tx||[]:all().filter(k=>!(k in SPLITS)&&!prefs.on.includes(role(k)));
@@ -264,7 +276,9 @@ const rule=()=>{const a=all(),p=pair(),h=[...hidden().filter(k=>!(k in SPLITS)),
 const apply=()=>{theme();const r=rule();
   css.textContent=r.length?r.map(s=>`#verses .verse:not(.open) ${s}`).join(',')+'{display:none}':'';css.textContent+=tanRule();
   const c=document.body.classList;c.toggle('mid',prefs.split==='mid');c.toggle('plain',prefs.col==='off');c.toggle('brk-pp',prefs.brk==='pp');c.toggle('no-hy',prefs.hy==='off');c.toggle('no-tk',prefs.tk==='off');c.toggle('no-va',VS.every(k=>prefs[k]!=='both'));c.toggle('svara',!!DOCS[cur.id].svara&&prefs.sv!=='off');const p=pair();c.toggle('lay',!!p[1]&&prefs.low!=='verse');if(p[1]){weave($('verses'),p);const t=$('tan');if(t){t.querySelectorAll('.inter').forEach(e=>e.remove());t.querySelectorAll('.wv').forEach(e=>e.classList.remove('wv'));t.querySelectorAll('.verse').forEach(v=>{const s=v.parentNode;const q=p.map(k=>v.querySelector('.blk.'+k)?k:({dev:'tam',tam:'dev'})[k]||k);weave({querySelectorAll:()=>[v]},q)})}}
-  document.querySelectorAll('[data-pos]').forEach(s=>s.value=p[+s.dataset.pos]);
+  const w=splits().length?chosen():p;document.querySelectorAll('[data-pos]').forEach(s=>s.value=w[+s.dataset.pos]);
+  /* with both printed scripts on, the English stands once, under the Kannada */
+  c.toggle('oe1',prefs.on.includes('korig'));const ot=!ORT.some(k=>prefs.on.includes(k))?'off':oeOn()&&origs().length?'e':'o';document.querySelectorAll('[data-ot]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.ot===ot)));
   const h=hidden();
   document.querySelectorAll('[data-k]').forEach(b=>b.type==='checkbox'?b.checked=!h.includes(b.dataset.k):b.setAttribute('aria-pressed',String(!h.includes(b.dataset.k))));
   document.querySelectorAll('[data-set]').forEach(b=>{const [k,v]=b.dataset.set.split(':');b.setAttribute('aria-pressed',String(prefs[k]===v))});
@@ -288,11 +302,15 @@ const toggle=(k,on)=>still(()=>{const f=DOCS[cur.id].f;
     /* a meaning needs a language, and a language needs a meaning to show; without one of the two, both are off */
     const none=g=>!g.some(x=>l.has(x));
     if(WHAT.includes(k)&&none(LANGS)&&on)l.add('me');if(LANGS.includes(k)&&on&&none(WHAT))l.add('vm');if(WHAT.includes(k)&&none(WHAT))LANGS.forEach(x=>l.delete(x));
-    prefs.on=[...l]}
+    prefs.on=[...l];if(!origs().length)prefs.sp='on'}
   apply();keep()});
 
+/* the section Original text: off, the original, or the original with English under each line */
+const ORT=['orig','korig','aen','pen'];
+const setOrig=v=>{prefs.oe=v==='e'?'on':'off';if(v==='off'){prefs.on=prefs.on.filter(k=>!ORT.includes(k));prefs.sp='on'}else if(!origs().length)prefs.on=[...prefs.on,'korig'];redraw();keep()};
+const setSplit=v=>{if(v==='off'&&!origs().length)prefs.on=[...prefs.on,'korig'];prefs.sp=v;redraw();keep()};
 /* the same language in both places swaps the two */
-const setPair=(pos,val)=>{const p=pair();if(val&&p[1-pos]===val){p[1-pos]=p[pos];p[pos]=val;prefs.two=p}else{prefs.two=[...prefs.two];prefs.two[pos]=val}redraw();keep()};
+const setPair=(pos,val)=>{const p=chosen();prefs.sp='on';if(val&&p[1-pos]===val){p[1-pos]=p[pos];p[pos]=val;prefs.two=p}else{prefs.two=[...prefs.two];prefs.two[pos]=val}redraw();keep()};
 const picks=()=>[['First language','First'],['Second, below it','Second']].map(([l,a],i)=>`<label class="pick"><span>${l}</span><select data-pos="${i}" aria-label="${a} language"><option value="">None</option>${splits().map(k=>`<option value="${k}">${OWN[k]}</option>`).join('')}</select></label>`).join('');
 
 /* ---- pages ---- */
@@ -366,12 +384,12 @@ async function route(){
 }
 /* what is chosen now, under the heading of each section: the pressed buttons, ticks and lists in it */
 const sums=()=>document.querySelectorAll('#disp details').forEach(d=>{const l=[];
-  d.querySelectorAll('select,input:checked,[aria-pressed=true],#fs,#pc').forEach(e=>{if(e.closest('[hidden]'))return;
+  d.querySelectorAll('select,input:checked,[aria-pressed=true],#fs,#pc').forEach(e=>{if(e.closest('[hidden]')||e.closest('details')!==d||/^sp:/.test(e.dataset.set))return;
     let t=(e.matches('select')?e.value&&e.selectedOptions[0]?.textContent:(e.closest('label')||e).textContent)||'';
     if(/^(Show|Hide)$/.test(t)){t=t==='Show'?e.parentElement.previousElementSibling?.textContent||'':''}t=t.trim().split(' · ')[0];if(t&&t!=='None')l.push(t)});
-  const m=d.dataset.sec==='mean'&&!d.querySelector('[data-k=me]:checked,[data-k=mk]:checked');d.querySelector('summary small').textContent=d.dataset.sec==='letters'?LETTERS.sum(prefs):m||!l.length?'Off':l.join(' · ')});
+  const m=d.dataset.sec==='mean'&&!d.querySelector('[data-k=me]:checked,[data-k=mk]:checked')||d.dataset.sec==='split'&&prefs.sp==='off'&&origs().length;d.querySelector('summary small').textContent=d.dataset.sec==='letters'?LETTERS.sum(prefs):m||!l.length?'Off':l.join(' · ')});
 /* the sections of Display that are open, until the page is closed */
-const opened=new Set(['lines']);
+const opened=new Set(['orig','split']);
 $('disp').addEventListener('toggle',e=>{const d=e.target;if(d.dataset?.sec&&d.isConnected)opened[d.open?'add':'delete'](d.dataset.sec)},true);
 function shell(d){
   $('name').textContent=short(cur.id);
@@ -383,18 +401,20 @@ function shell(d){
   const SPLIT=set('split',[['full','Full split'],['mid','Middle way']]);
   const h4=(t,x)=>`<h4>${t}</h4>${x}`;
   const WAYS=`<h4>Sounds said in more than one way</h4>${set('v1',[['both','ಶಿ(ಸಿ)'],['a','ಶಿ · shi'],['b','ಸಿ · si']])}${set('v2',[['both','ಟ್ರಿ(ತ್ತಿ)'],['a','ಟ್ರಿ · tri'],['b','ತ್ತಿ · tthi']])}${set('v3',[['both','ನ್ರಿ(ನ್ಡ್ರಿ)'],['a','ನ್ರಿ · nri'],['b','ನ್ಡ್ರಿ · ndri'],['c','ನ್ನಿ · nni']])}<p>For the split lines. The first button shows both, the second sound in small letters: say one of the two, never both. The other buttons write only that sound. ನ್ನಿ is as in everyday Tamil: ಒನ್ನು for ಒನ್ರು, and one ನ after a long vowel, ಮೂನು for ಮೂನ್ರು. Follow your teacher.</p>`;
-  const chosen=splits().length,ticks=(g,o)=>(F.groups.find(x=>x[0]===g)||[0,[]])[1].filter(([k])=>!(k in SPLITS)&&(!o||o.includes(k))).map(([k,t])=>`<label class="ck"><input type="checkbox" data-k="${k}">${t}</label>`).join('');
+  const some_=splits().length,ticks=(g,o)=>(F.groups.find(x=>x[0]===g)||[0,[]])[1].filter(([k])=>!(k in SPLITS)&&(!o||o.includes(k))).map(([k,t])=>`<label class="ck"><input type="checkbox" data-k="${k}">${t}</label>`).join('');
   /* every choice is here, in the same sections in every text; a section or heading is left out where the text has nothing for it */
   const some=(t,x,n='')=>x&&h4(t,x+(n&&`<p>${n}</p>`));
   const part=(id,t,...x)=>{const b=x.filter(Boolean).join('');return b&&`<details data-sec="${id}"${opened.has(id)?' open':''}><summary><span>${t}</span><small></small></summary><div class="dsb">${b}</div></details>`};
   $('disp').innerHTML=`<div class="dh1"><b>Text options</b><button class="pill" data-close>Done</button></div><div class="dp"><p>Tap a heading to open it. These choices stay the same in every text.</p>
-${part('lines','Language and layout',chosen?`<div class="seg two">${picks()}</div>`+h4('Second language comes below',set('low',[['line','Each line'],['verse','The whole verse']])+'<p>Each line: a line, then the same line in the second language. The whole verse: all its lines first, then all of them in the second language.</p>'):'',chosen?some('Also show the text as printed',ticks('Text')):ticks('Text'))}
-${chosen&&['kan','dev'].some(k=>all().includes(k))?part('letters',LETTERS.NAME,LETTERS.panel()):''}
+${some_?part('orig','Original text',`<div class="seg">${[['off','Off'],['o','Original'],['e','Original + English']].map(([k,l])=>`<button class="pill" data-ot="${k}">${l}</button>`).join('')}</div><p>The text as it is printed, not split. Original + English: each printed line with the same line in English below it${tamil?', as prapatti.com prints it':''}.</p>`,h4('Which original',ticks('Text'))):part('orig','Original text',ticks('Text'))}
+${some_?part('split','Split text for chanting',set('sp',[['on','Show'],['off','Hide']]),h4('Language and layout',`<div class="seg two">${picks()}</div>`),h4('Second language comes below',set('low',[['line','Each line'],['verse','The whole verse']])+'<p>Each line: a line, then the same line in the second language. The whole verse: all its lines first, then all of them in the second language.</p>'),
+  ['kan','dev'].some(k=>all().includes(k))?part('letters',LETTERS.NAME,LETTERS.panel()):'',
+  split?h4('Splitting the words',SPLIT+'<p>Full split: every word apart. Middle way: words joined by sandhi stay together.</p>'):'',d.hy?h4('Parts of one word',set('hy',[['on','Hyphen -'],['off','Space']])+'<p>Say the parts together, with no pause.</p>'):'',all().includes('kan')?h4('<span lang="kn">ಒತ್ತಕ್ಷರ / ಸಂಯುಕ್ತಾಕ್ಷರ</span> · <span lang="sa">संयुक्ताक्षरम्</span>',set('ra',[['std','Usual: ಕರ್ಮ, ಭಕ್ತ'],['easy','<span>ರ್ apart: ಕ<b class="rr">ರ್</b>\u200cಮ, ಭಕ್ತ</span>'],['all','<span>All apart: ಕ<b class="rr">ರ್</b>\u200cಮ, ಭಕ್\u200cತ</span>']])+'<p>Joined consonants. Apart is easier to read: each consonant is written where it is said, and <b class="rr">ರ್</b> is bold, in its own colour.</p>'):'',
+  tamil?WAYS:'',d.f==='tv'?h4('Break marks',set('brk',[['ac','acharya.org'],['pp','prapatti.com']])):''):''}
 ${d.f==='tx'?'':part('mean','Meaning',h4('How much',ticks('Meaning',KINDS)),h4('Inner meaning',ticks('Meaning',INNER)+'<p>Samples so far, for Thiruppaavai 1, 2, 3 and 5. From pravachanam: what the speaker says, in short, with the source below. The videos are under Upanyasam at each pāsuram.</p>'),typeof TALKS!=='undefined'&&TALKS[workOf(cur.id)]?h4('Upanyasam videos in the text',set('tk',[['on','Show'],['off','Hide']])+'<p>Upanyasams on the pāsurams, played on this page by YouTube.</p>'):'',h4('Language of the meaning',ticks('Meaning',LANGS)),'<p>Tick one or more of each. Word by word and line by line are written so far for Thiruppallaandu, Thiruppaavai 1 to 3 and Periya Thirumozhi 1.1 and 1.2; everywhere else you see the meaning of the whole verse.</p>',d.f==='tv'?some('To hear and read more',ticks('Understand')):'')}
-${chosen?part('split','Splitting the words',split?h4('Joined words',SPLIT+'<p>Full split: every word apart. Middle way: words joined by sandhi stay together.</p>'):'',d.hy?h4('Parts of one word',set('hy',[['on','Hyphen -'],['off','Space']])+'<p>Say the parts together, with no pause.</p>'):'',all().includes('kan')?h4('<span lang="kn">ಒತ್ತಕ್ಷರ / ಸಂಯುಕ್ತಾಕ್ಷರ</span> · <span lang="sa">संयुक्ताक्षरम्</span>',set('ra',[['std','Usual: ಕರ್ಮ, ಭಕ್ತ'],['easy','<span>ರ್ apart: ಕ<b class="rr">ರ್</b>\u200cಮ, ಭಕ್ತ</span>'],['all','<span>All apart: ಕ<b class="rr">ರ್</b>\u200cಮ, ಭಕ್\u200cತ</span>']])+'<p>Joined consonants. Apart is easier to read: each consonant is written where it is said, and <b class="rr">ರ್</b> is bold, in its own colour.</p>'):'',d.f==='sk'?some('Also show the sandhi undone',ticks('Understand'),'For learning the meaning, not for chanting.'):''):''}
-${part('sound','Sounds and marks',d.svara?h4('Svara marks',set('sv',[['on','Show'],['off','Hide']])):'',chosen&&tamil?WAYS:'',d.f==='tv'?h4('Break marks',set('brk',[['ac','acharya.org'],['pp','prapatti.com']])):'')}
+${d.f==='sk'?part('sound','Svara and sandhi',d.svara?h4('Svara marks',set('sv',[['on','Show'],['off','Hide']])+'<p>The marks of the Vedic tones, over and under the letters, in the original and in the split text.</p>'):'',some('Sandhi undone',ticks('Understand'),'The words as they are before sandhi joins them. For learning the meaning, not for chanting.')):''}
 ${part('look','Text size and colours',h4('Text size',`<div class="seg"><button class="pill" data-fs="-0.1" aria-label="Smaller text">A−</button><button class="pill" data-fs="0" id="fs" aria-label="Default text size"></button><button class="pill" data-fs="0.1" aria-label="Larger text">A+</button></div>`),h4('Page',set('mode',[['auto','Auto'],['light','Light'],['dark','Dark']])),tamil?h4('Sound colours in the lines',set('col',[['on','Colours'],['off','Plain']])):'')}
-${chosen?'<button class="pill" id="usual">Back to the usual view: ಕನ್ನಡ, English below</button>':''}</div>`;
+${some_?'<button class="pill" id="usual">Back to the usual view: ಕನ್ನಡ, English below</button>':''}</div>`;
   $('key').innerHTML=tamil?`<span class="c"><span class="zh">ಯ · zh</span> = ழ</span><span class="c"><span class="r">ರ · r</span> = ற</span><span class="c"><span class="j">green</span> = joined sound</span><span class="vk">ಶಿ<span class="va">(ಸಿ)</span> = say one or the other</span>${d.f==='sk'?'<span class="hk"><b>-</b> say together, no pause</span>':`<span><b>${d.f==='tv'?'<span class="ac">**</span><span class="pp">‡</span>':'**'}</b> chanted twice</span><span><b>⋆</b> end of the line</span><span class="hk"><b>-</b> say together, no pause</span>`}${d.f==='nl'?'<span>ವಾಶಲ್ (ವಾಯಿಲ್) = a second reading: say one of the two</span>':''}`:d.hy?`${d.svara?'<span class="sv"><b lang="sa">स॒</b> low · <b lang="sa">स॑</b> high · <b lang="sa">स᳚</b> high and long</span>':''}<span class="hk"><b>-</b> say together, no pause (in the split lines)</span>`:'';$('key').hidden=!tamil&&!d.hy;
   const unit=d.unit.toLowerCase(),file=location.protocol==='file:';
   $('save').innerHTML=`<div class="dh1"><b>Print or save</b><button class="pill" data-close>Done</button></div><div class="dp">
@@ -487,12 +507,14 @@ document.addEventListener('click',e=>{
   else if(s.hint){LETTERS.tap(s.hint,prefs);redraw();keep()}
   else if(s.k)toggle(s.k,b.getAttribute('aria-pressed')!=='true');
   else if(/^v[123]:/.test(s.set||'')){prefs[s.set.slice(0,2)]=s.set.slice(3);redraw();keep()}
+  else if(s.ot)setOrig(s.ot);
+  else if(/^sp:/.test(s.set||''))setSplit(s.set.slice(3));
   else if(/^low:/.test(s.set||'')){prefs.low=s.set.slice(4);redraw();keep()}
   else if(/^ra:/.test(s.set||'')){prefs.ra=s.set.slice(3);redraw();keep()}
   else if(s.set==='sv:on'||s.set==='sv:off'){prefs.sv=s.set.slice(3);redraw();keep()}
   else if(s.set)still(()=>{const [k,v]=s.set.split(':');prefs[k]=v;apply();keep()});
   else if(s.fs)still(()=>{prefs.fs=+s.fs?Math.min(1.8,Math.max(.7,Math.round((prefs.fs+ +s.fs)*10)/10)):1;apply();keep()});
-  else if(b.id==='usual'){prefs.two=['kan','simp'];prefs.low='line';prefs.on=['vm'];prefs.split='full';prefs.hy='on';prefs.ra='std';LETTERS.reset(prefs);delete prefs.tx;redraw();keep()}
+  else if(b.id==='usual'){prefs.two=['kan','simp'];prefs.low='line';prefs.oe='off';prefs.sp='on';prefs.on=['vm'];prefs.split='full';prefs.hy='on';prefs.ra='std';LETTERS.reset(prefs);delete prefs.tx;redraw();keep()}
   else if(s.go)go(cur.id,+s.go);
   else if(b.classList.contains('more')){const v=b.closest('.verse'),o=v.classList.toggle('open');b.textContent=o?'Show less':'Show all';b.setAttribute('aria-expanded',o);hold(v,Math.max(v.getBoundingClientRect().top,nav()+6))}
   else if(s.sec){leave();go(cur.id,cur.n,s.sec)}

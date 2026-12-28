@@ -106,6 +106,7 @@ main.in{padding-top:8px;min-height:70vh}
 .pta .ln,.ata .ln,.tam .ln,.orig.ta p:not(.lbl){font:500 calc(26px*var(--fs))/1.65 "Noto Serif Tamil","Tamil Sangam MN","Latha","Nirmala UI","Noto Serif",serif}
 .pkn .ln,.kan .ln,.korig p:not(.lbl){font:500 calc(27px*var(--fs))/1.6 var(--kan)}
 .korig p:not(.lbl){margin:0;padding-left:1.2em;text-indent:-1.2em}
+#verses .oe{display:block;margin:0 0 .6em;font:400 calc(22px*var(--fs))/1.45 "Noto Serif",Georgia,serif;color:var(--soft);padding-left:1.2em;text-indent:-1.2em}#verses .cp.cp.cp .oe,.cp.cp.cp#verses .oe{font-size:calc(15px*var(--fs));margin:0 1.1em 0 0!important}.oe1 #verses .orig .oe,.oe1 #verses .ata .oe,.oe1 #verses .pta .oe{display:none}
 .aen .ln,.pen .ln{font:400 calc(25px*var(--fs))/1.5 "Noto Serif",Georgia,serif;margin:0;padding-left:1.2em;text-indent:-1.2em}
 .iast .ln,.iast p:not(.lbl){font:italic 400 calc(27px*var(--fs))/1.5 "Noto Serif",Georgia,serif;margin:0}
 .simp .ln{font:500 calc(26px*var(--fs))/1.5 var(--ui)}
@@ -210,7 +211,7 @@ dialog::backdrop{background:#0003}
 /* the sections of Display: a heading with what is chosen now, opened with a tap */
 #disp details{border-top:1px solid var(--line)}#disp summary{display:grid;grid-template-columns:1fr auto;gap:0 12px;align-items:center;min-height:60px;padding:10px 0;cursor:pointer;list-style:none}#disp summary::-webkit-details-marker{display:none}#disp summary::after{content:"";width:9px;height:9px;margin-right:4px;border:solid var(--soft);border-width:0 2px 2px 0;transform:rotate(45deg);grid-area:1/2/3/3}#disp details[open]>summary::after{transform:rotate(225deg)}
 #disp summary span{font-size:18px;font-weight:600;color:var(--red)}#disp summary small{grid-column:1;font-size:14px;line-height:1.4;color:var(--soft);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#disp details[open]>summary small{display:none}#disp .dsb{padding:0 0 18px}#disp .dsb>h4:first-child{margin-top:2px}
-.dp h4{font-size:15px;margin:16px 0 6px}.dp .two{flex-wrap:nowrap}.dp .two .pick{flex:1;min-width:0}.dp .two .pick select{border:0;height:30px;padding:0}#disp details:last-of-type{border-bottom:1px solid var(--line)}#usual{margin-top:16px}
+.dp h4{font-size:15px;margin:16px 0 6px}.dp .two{flex-wrap:nowrap}.dp .two .pick{flex:1;min-width:0}.dp .two .pick select{border:0;height:30px;padding:0}#disp details:last-of-type{border-bottom:1px solid var(--line)}#usual{margin-top:16px}#disp .dsb details{border:1px solid var(--line);border-radius:12px;margin:18px 0 4px;padding:0 14px}#disp .dsb summary{min-height:52px}#disp .dsb summary span{font-size:16px}
 .stp{margin:10px 0 0;border:1px solid var(--line);border-radius:10px}.stp summary{cursor:pointer;font-weight:600;padding:13px 16px;min-height:48px}.stp iframe{display:block;border:0;width:100%;height:320px;padding:0 16px}
 .dh{scroll-margin-top:calc(var(--nav,60px) + 6px)}@media print{.stp{display:none!important}}
 #colls>.pill:first-child{position:sticky;left:0;z-index:1;background:var(--bg);box-shadow:8px 0 10px -4px var(--bg)}

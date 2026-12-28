@@ -8,7 +8,7 @@ if(site().view!==2){put('ct-prefs',{...site(),view:2,two:['kan','simp'],on:['vm'
 if(!own.view){own.view=2;own.split=true}
 {const p=site(),on=p.on||[];Object.assign(own,{hy:p.hy!=='off',ra:p.ra||'std',me:on.includes('me'),mk:on.includes('mk'),two:SCR[(p.two||[])[1]]||''})}
 const same=(old,s)=>SCR[old]===s?old:KEY[s]||'';
-const saveOwn=()=>{put('ct-ara',{split:own.split,easy:own.easy,inst:own.inst,pr:own.pr,paper:own.paper,view:2});const p=site(),t=p.two||[],on=(p.on||[]).filter(k=>k!=='me'&&k!=='mk');
+const saveOwn=()=>{put('ct-ara',{split:own.split,oe:own.oe,easy:own.easy,inst:own.inst,pr:own.pr,paper:own.paper,view:2});const p=site(),t=p.two||[],on=(p.on||[]).filter(k=>k!=='me'&&k!=='mk');
   put('ct-prefs',{...p,hy:own.hy?'on':'off',ra:own.ra,on:[...on,...['me','mk'].filter(k=>own[k])],two:[same(t[0],scr),same(t[1],own.two)]})};
 let was=scr,lp={};
 const LANG={kn:['ಕನ್ನಡ','sa-Knda'],sa:['देवनागरी','sa'],en:['English','sa-Latn']},TO={sa:deva,en:roman};
@@ -26,13 +26,16 @@ const ottu=(t,how)=>how!=='easy'&&how!=='all'?t:OTTU.reduce((s,[any,r,to])=>(how
 const nasal=t=>t.replace(/ಂ(?=‑(?:([ಕ-ಘ])|([ಚ-ಝ])|([ಟ-ಢ])|([ತ-ಧ])|[ಪ-ಭ]))/g,(m,k,c,T,n)=>(k?'ಙ':c?'ಞ':T?'ಣ':n?'ನ':'ಮ')+'್');
 const line=(t,s)=>SV((x=>own.split&&!own.hy&&!word()?x.replace(/‑/g,' '):x)((o=>own.split&&s!=='en'?ottu(o,own.ra):o)(s==='kn'?t:nasal(t))),TO[s]||(x=>x),svara,pause).replace(/‑/g,'<span class="hy">-</span>');
 /* the letters, as in the other texts (letters.js); not in the text as printed */
-const help=(t,s)=>own.split&&s!=='en'?LETTERS.mark(line(t,s),s==='sa'?'dev':'kan',lp):line(t,s);
-const render=()=>{const two=own.two!==scr&&own.two;lp={...site(),ra:own.ra};LETTERS.paint(lp);
+const help=(t,s)=>(own.split||own.oe)&&s!=='en'?LETTERS.mark(line(t,s),s==='sa'?'dev':'kan',own.split?lp:{...lp,ra:'std'}):line(t,s);
+/* the second language: chosen for the split text; under the original, English or none */
+const second=()=>{const t=own.split?own.two:own.oe?'en':'';return t!==scr&&t};
+const render=()=>{const two=second();lp={...site(),ra:own.ra};LETTERS.paint(lp);
   for(const v of VERSES)v.p.innerHTML=(word()?v.word:own.split?v.split:v.raw).map(t=>{const c=SVARA.test(t)?' class="svl"':'';return`<span${c} lang="${LANG[scr][1]}">${help(t,scr)}</span>${two?`<span class="l2${c&&' svl'}" lang="${LANG[two][1]}">${help(t,two)}</span>`:''}`}).join('');
   $('svb').hidden=!VERSES.some(v=>v.raw.some(t=>SVARA.test(t)));$('psb').hidden=!VERSES.some(v=>v.raw.some(t=>t.includes('¦')));
   const c=document.body.classList;c.toggle('on-me',own.me);c.toggle('on-mk',own.mk);c.toggle('no-inst',!own.inst);c.toggle('no-easy',!own.easy);
   for(const b of document.querySelectorAll('[data-own]')){const[k,x]=b.dataset.own.split(':');b.setAttribute('aria-pressed',String(x===undefined?!!own[k]:(k==='split'&&own.split==='word'&&!PADA?'true':String(own[k]))===x))}
-  for(const b of document.querySelectorAll('[data-two]')){b.hidden=b.dataset.two===scr;b.setAttribute('aria-pressed',String((two||'')===b.dataset.two))}};
+  for(const b of document.querySelectorAll('[data-two]')){b.hidden=b.dataset.two===scr;b.setAttribute('aria-pressed',String((own.two===scr?'':own.two||'')===b.dataset.two))}
+  for(const b of document.querySelectorAll('[data-orig]'))b.setAttribute('aria-pressed',String(b.dataset.orig===(own.split?'off':own.oe&&two?'e':'o')))};
 const plain=script;script=()=>{if(scr!==was){if(own.two===scr)own.two=was;was=scr;saveOwn()}plain();render()};
 
 /* the line of page being read stays where it is when the length of the page changes */
@@ -54,21 +57,21 @@ const head=t=>`<div class="dh"><h2>${t}</h2><button class="pill" data-close>Done
 const seg=(k,o)=>`<div class="seg">${o.map(([v,l])=>`<button class="pill" data-own="${k}:${v}">${l}</button>`).join('')}</div>`;
 const EASY=document.querySelector('.easy');
 const yes=(k,a='Show',b='Hide')=>seg(k,[['true',a],['false',b]]);
-const part=(id,t,b)=>`<details data-sec="${id}"${id==='lines'?' open':''}><summary><span>${t}</span><small></small></summary><div class="dsb">${b}</div></details>`;
+const part=(id,t,b)=>`<details data-sec="${id}"${id==='orig'||id==='split'?' open':''}><summary><span>${t}</span><small></small></summary><div class="dsb">${b}</div></details>`;
 $('disp').innerHTML=head('Text options')+`<p>Tap a heading to open it. These choices stay the same in every text.</p>
-${part('lines','Language and layout',`<h4>First language</h4><div id="topline"></div><h4>Second, below it</h4><div class="seg typed"><button class="pill" data-two="">None</button>${Object.entries(LANG).map(([k,[l,g]])=>`<button class="pill" data-two="${k}" lang="${g}">${l}</button>`).join('')}</div>`)}
+${part('orig','Original text',`<div class="seg">${[['off','Off'],['o','Original'],['e','Original + English']].map(([k,l])=>`<button class="pill" data-orig="${k}">${l}</button>`).join('')}</div><p>The text as printed, not split, in the first language chosen below. Original + English: each line with English below it. This page has either the original or the split text.</p>`)}
+${part('split','Split text for chanting',`${yes('split')}<h4>First language</h4><div id="topline"></div><h4>Second, below it</h4><div class="seg typed"><button class="pill" data-two="">None</button>${Object.entries(LANG).map(([k,[l,g]])=>`<button class="pill" data-two="${k}" lang="${g}">${l}</button>`).join('')}</div>
 ${part('letters',LETTERS.NAME,LETTERS.panel())}
-${part('mean','Meaning',`<h4>English</h4>${yes('me')}<h4 lang="kn">ಕನ್ನಡ</h4>${yes('mk')}`)}
-${part('split','Splitting the words',`<h4>Joined words</h4>${seg('split',[['true','Chanting split'],...(PADA?[['word','Word split']]:[]),['false','As printed']])}${PADA?'<p>Word split: the sandhi undone, for learning the meaning, not for chanting. The Vedic mantras and the Tamil verses stay as printed.</p>':''}
 <h4>Parts of one word</h4>${yes('hy','Hyphen -','Space')}<p>Say the parts together, with no pause.</p>
 <h4><span lang="kn">ಒತ್ತಕ್ಷರ / ಸಂಯುಕ್ತಾಕ್ಷರ</span> · <span lang="sa">संयुक्ताक्षरम्</span></h4>${seg('ra',[['std','Usual: ಕರ್ಮ, ಭಕ್ತ'],['easy','<span>ರ್ apart: ಕ<b class="rr">ರ್</b>\u200cಮ, ಭಕ್ತ</span>'],['all','<span>All apart: ಕ<b class="rr">ರ್</b>\u200cಮ, ಭಕ್\u200cತ</span>']])}<p>Joined consonants. Apart is easier to read: each consonant is written where it is said, and <b class="rr">ರ್</b> is bold, in its own colour.</p>`)}
-${part('sound','Sounds and marks','<div id="marksline" class="seg"></div>')}
+${part('mean','Meaning',`<h4>English</h4>${yes('me')}<h4 lang="kn">ಕನ್ನಡ</h4>${yes('mk')}`)}
+${part('sound','Svara and sandhi',`<div id="marksline" class="seg"></div>${PADA?`<h4>Sandhi undone</h4>${seg('split',[['word','Show'],['true','Hide']])}<p>The word split, for learning the meaning, not for chanting. The Vedic mantras and the Tamil verses stay as printed.</p>`:''}`)}
 ${part('steps','Steps of the puja',`<h4>What to do</h4>${yes('inst')}${EASY?`<h4>Easy guide</h4>${yes('easy')}`:''}`)}
 ${part('look','Text size and colours',`<h4>Text size</h4><div class="seg"><button class="pill" data-z="-.1" aria-label="Smaller text">A−</button><button class="pill" data-z="0" id="pc" aria-label="Default text size"></button><button class="pill" data-z=".1" aria-label="Larger text">A+</button></div>
 <h4>Page</h4><div class="seg">${[['auto','Auto'],['light','Light'],['dark','Dark']].map(([k,l])=>`<button class="pill" data-mode="${k}">${l}</button>`).join('')}</div>`)}`;
 /* what is chosen now, under the heading of each section: the pressed buttons, ticks and lists in it */
 const sums=()=>document.querySelectorAll('#disp details').forEach(d=>{const l=[];
-  d.querySelectorAll('select,input:checked,[aria-pressed=true],#fs,#pc').forEach(e=>{if(e.closest('[hidden]'))return;
+  d.querySelectorAll('select,input:checked,[aria-pressed=true],#fs,#pc').forEach(e=>{if(e.closest('[hidden]')||e.closest('details')!==d||d.dataset.sec==='split'&&!own.split||/^split:(true|false)/.test(e.dataset.own))return;
     let t=(e.matches('select')?e.value&&e.selectedOptions[0]?.textContent:(e.closest('label')||e).textContent)||'';
     if(/^(Show|Hide)$/.test(t)){t=t==='Show'?e.parentElement.previousElementSibling?.textContent||'':''}t=t.trim().split(' · ')[0];if(t&&t!=='None')l.push(t)});
   const m=d.dataset.sec==='mean'&&!d.querySelector('[data-own="me:true"][aria-pressed=true],[data-own="mk:true"][aria-pressed=true]');d.querySelector('summary small').textContent=d.dataset.sec==='letters'?LETTERS.sum(lp):m||!l.length?'Off':l.join(' · ')});
@@ -108,6 +111,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,a');if(!b
   else if('close'in d)b.closest('dialog').close();
   else if(d.hint){const p=site();LETTERS.tap(d.hint,p);put('ct-prefs',p);still(render)}
   else if(d.own){const[k,x]=d.own.split(':');own[k]=x===undefined?!own[k]:x==='true'?true:x==='false'?false:x;saveOwn();still(render)}
+  else if(d.orig){own.split=d.orig==='off'?(own.split||true):false;own.oe=d.orig==='e';if(own.oe&&scr==='en'){scr='kn';put('sk41.script',scr);script()}saveOwn();still(render)}
   else if('two'in d){own.two=d.two;saveOwn();still(render)}
   else if(d.z){still(()=>zoom(+d.z?size+ +d.z:1));pct()}
   else if(d.mode){put('ct-prefs',{...get('ct-prefs',{}),mode:d.mode});theme()}

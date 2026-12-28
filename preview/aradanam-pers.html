@@ -44,7 +44,11 @@ details{border-bottom:1px solid var(--line)}details>summary{cursor:pointer;font-
 footer{padding-block:20px 50px;font-size:15.5px;color:var(--soft)}
 [hidden]{display:none!important}
 .form select{min-height:48px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:0 10px;font-size:17px;width:100%}.gdt table{border-collapse:collapse;width:100%}.gdt th,.gdt td{text-align:left;padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}.gdt td{font-size:15px;line-height:1.5}.gdt th{font:600 15px/1.35 "Noto Sans",sans-serif;color:var(--soft)}.gd{border-bottom:2px solid var(--gold)}
-@media print{.rail{display:none}.wr{break-inside:avoid;break-after:avoid}header{background:none;color:#000}.top,.scr,#days label,.form,.nop{display:none!important}.vow{background:none;border:1px solid #bbb}section,.vow{break-inside:auto}h2,h3,h4{break-after:avoid}body{font-size:13px}}
+.kl{margin:22px 0 4px;padding:6px 12px;background:var(--tint);border-left:4px solid var(--gold);font-size:19px}.kl span{font:500 18px/1.3 var(--serif);color:var(--soft);margin-left:6px}.qk{overflow-x:auto}.qk table{border-collapse:collapse;width:100%}.qk th,.qk td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:8px 10px 8px 0;font:15.5px/1.5 "Noto Sans","Noto Serif Kannada","Noto Serif Devanagari",sans-serif}.qk th{font-weight:600;color:var(--soft)}.qk thead th{color:var(--ink)}
+@media(max-width:560px){.qk thead{display:none}.qk tr{display:grid;grid-template-columns:repeat(3,1fr);gap:0 10px;border-bottom:1px solid var(--line);padding:6px 0}.qk tbody th{grid-column:1/-1;padding:0;border:0}.qk td{border:0;padding:0}.qk td::before{display:block;font-size:13px;color:var(--soft)}.qk td:nth-child(2)::before{content:"Morning"}.qk td:nth-child(3)::before{content:"Midday"}.qk td:nth-child(4)::before{content:"Evening"}}
+@media(min-width:900px){.quick .two{display:grid;grid-template-columns:1fr 1.4fr;gap:0 26px}.quick .in{max-width:1180px}.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:0 26px}}
+@page land{size:landscape;margin:9mm 10mm}
+@media print{#svb,#psb{display:none}.kl{break-after:avoid}.tarp .say{break-inside:avoid}.quick{page:land;--b:12px!important}.quick .in{max-width:none;padding-inline:0}.quick .tri{display:grid;grid-template-columns:repeat(3,1fr);gap:0 16px}.quick h1{font-size:21px;margin:0}.quick .kn{font-size:14px}.quick header{padding:0}.quick #days{display:none}.quick section{padding:5px 0}.quick h2{font-size:17px;margin:0 0 4px}.quick p{margin-bottom:4px}.quick .kl{font-size:13px;margin:6px 0 2px;padding:2px 8px}.quick .kl span{font-size:12.5px}.quick .say{line-height:1.45}.quick .say p{margin-bottom:2px}.quick .two{display:grid;grid-template-columns:1fr 1.4fr;gap:0 16px}.quick .sv{line-height:1.66}.quick .sv+.part{margin-top:4px}.quick .say h4{font-size:11px;margin:5px 0 0}.quick .say .part{font-size:10.5px;line-height:1.35}.quick .qk th,.quick .qk td{font-size:12px;line-height:1.4;padding:1px 10px 1px 0}.quick .tarp:nth-of-type(3){break-before:page}.quick footer{font-size:10px;padding:8px 0 0}.rail{display:none}.wr{break-inside:avoid;break-after:avoid}header{background:none;color:#000}.top,.scr,#days label,.form,.nop{display:none!important}.vow{background:none;border:1px solid #bbb}section,.vow{break-inside:auto}h2,h3,h4{break-after:avoid}body{font-size:13px}}
 
 .keepall{padding-top:14px}.keepall .pill{margin:0}
 :root{--rr:#c2107f;--hint:#00696f}:root[data-theme=dark]{--rr:#ff86cf;--hint:#5fd0d6}@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--rr:#ff86cf;--hint:#5fd0d6}}@media print{:root,:root[data-theme]{--rr:#c2107f!important;--hint:#00696f!important}}
@@ -62,7 +66,7 @@ dialog{border:0;border-radius:16px;background:var(--bg);color:var(--ink);width:m
 @media print{.tb,.qk,.mark,dialog,.nopr,.scr,#svb,#psb,footer{display:none!important}.v{break-inside:avoid}.one main>*{display:none}.one main>.now{display:block}.cpt{font-size:11px!important}.cpt main .st{font-size:14px!important;line-height:1.45;margin:0 0 4px!important}.cpt main .svl{line-height:1.75}.cpt main section{padding:6px 0}.cpt h2{font-size:16px!important;margin:4px 0!important}.cpt h3,.cpt h4,.cpt main p{margin:3px 0!important}.cpt .v .me,.cpt .v .mk,.cpt .l2{font-size:11.5px!important;line-height:1.35}.cpt .added{margin:5px 0;padding-left:8px}}
 dialog h3{font-size:19px;border-top:1px solid var(--line);padding-top:14px;margin-top:18px}dialog h4{font-size:15px;margin:14px 0 6px}dialog .scr{border:0;margin:0;border-radius:0;overflow:visible;width:auto}dialog .scr button{padding:0 16px;border:1.5px solid var(--line)}dialog .scr button[aria-pressed=true]{border-color:var(--gold)}dialog #svb,dialog #psb{margin:0;border-color:var(--line)}
 #disp details{border-top:1px solid var(--line)}#disp summary{display:grid;grid-template-columns:1fr auto;gap:0 12px;align-items:center;min-height:60px;padding:10px 0;cursor:pointer;list-style:none}#disp summary::-webkit-details-marker{display:none}#disp summary::after{content:"";width:9px;height:9px;margin-right:4px;border:solid var(--soft);border-width:0 2px 2px 0;transform:rotate(45deg);grid-area:1/2/3/3}#disp details[open]>summary::after{transform:rotate(225deg)}
-#disp summary span{font-size:18px;font-weight:600}#disp summary small{font-weight:400;grid-column:1;font-size:14px;line-height:1.4;color:var(--soft);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#disp details[open]>summary small{display:none}#disp .dsb{padding:0 0 18px}#disp .dsb>h4:first-child{margin-top:2px}#disp details:last-of-type{border-bottom:1px solid var(--line)}
+#disp summary span{font-size:18px;font-weight:600}#disp summary small{font-weight:400;grid-column:1;font-size:14px;line-height:1.4;color:var(--soft);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#disp details[open]>summary small{display:none}#disp .dsb{padding:0 0 18px}#disp .dsb>h4:first-child{margin-top:2px}#disp details:last-of-type{border-bottom:1px solid var(--line)}#disp .dsb details{border:1px solid var(--line);border-radius:12px;margin:18px 0 4px;padding:0 14px}#disp .dsb summary{min-height:52px}#disp .dsb summary span{font-size:16px}
 </style></head><body>
 <header><div class="in"><div class="top"><a id="back" href="index.html#nitya">← Nityanusandhanam</a><button id="less" aria-label="Smaller text">A−</button><button id="more" aria-label="Larger text">A+</button></div>
 <div class="scr" role="group" aria-label="Script"><button data-s="kn" lang="kn">ಕನ್ನಡ</button><button data-s="sa" lang="sa">देवनागरी</button><button data-s="en" lang="en">English</button></div><button id="svb" hidden></button> <button id="psb" hidden></button>
@@ -1038,7 +1042,7 @@ dialog h3{font-size:19px;border-top:1px solid var(--line);padding-top:14px;margi
 </section>
 </main>
 <footer class="in"><p>A personal copy, in the order followed in one home. The steps marked "Added step" and the lettered headings were put in for this page. For the general form see <a href="utsava.html#aradhanam">Aradhanam at home</a>.</p><p>The mulamantra, the nyasas and the mudras are learnt from one's own acharya. The chanting split and the meanings were written for this site; they are not part of the copy. Check them with your acharya.</p></footer>
-<script src="assets/back.js?v=11124f45"></script><script src="assets/find.js?v=223f2420"></script><script src="assets/letters.js?v=9a3b469f"></script><script src="assets/almanac.js?v=b54fd21f"></script><script src="assets/utsava.js?v=78efc6d3"></script>
+<script src="assets/back.js?v=11124f45"></script><script src="assets/find.js?v=223f2420"></script><script src="assets/letters.js?v=19cb58d8"></script><script src="assets/almanac.js?v=b54fd21f"></script><script src="assets/utsava.js?v=78efc6d3"></script>
 <script>{
 const SAID={"kala":"<p>ಹರಿರೋಂ ತತ್ಸತ್ ಶ್ರೀಗೋವಿಂದ ಗೋವಿಂದ ಗೋವಿಂದ, ಅಸ್ಯ ಶ್ರೀಭಗವತಃ ಮಹಾಪುರುಷಸ್ಯ ಶ್ರೀವಿಷ್ಣೋರಾಜ್ಞಯಾ ಪ್ರವರ್ತಮಾನಸ್ಯ ಅದ್ಯಬ್ರಹ್ಮಣಃ ದ್ವಿತೀಯಪರಾರ್ಧೇ ಶ್ರೀಶ್ವೇತವರಾಹಕಲ್ಪೇ ವೈವಸ್ವತಮನ್ವಂತರೇ ಕಲಿಯುಗೇ ಪ್ರಥಮಪಾದೇ <b>ಜಂಬೂ<\/b>ದ್ವೀಪೇ <b>ಭಾರತ<\/b>ವರ್ಷೇ <b>ಭರತ<\/b>ಖಂಡೇ (<b>ಕ್ರೌಂಚ<\/b>ದ್ವೀಪೇ <b>ರಮಣಕ<\/b>ವರ್ಷೇ <b>ಐಂದ್ರ<\/b>ಖಂಡೇ) ಶಕಾಬ್ದೇ ಮೇರೋಃ <b>ದಕ್ಷಿಣೇ<\/b> (<b>ಪಶ್ಚಿಮೇ<\/b>) ಪಾರ್ಶ್ವೇ, ಅಸ್ಮಿನ್ ವರ್ತಮಾನೇ ಸೌರಮಾನೇನ ಚಾಂದ್ರಮಾನೇನ ಚ ವ್ಯಾವಹಾರಿಕೇ ಪ್ರಭವಾದಿಷಷ್ಟಿಸಂವತ್ಸರಾಣಾಂ ಮಧ್ಯೇ,<\/p>"};
 const deva=t=>t.replace(/ಂ(?=([ಕ-ಘ])|([ಚ-ಝ])|([ಟ-ಢ])|([ತ-ಧ])|[ಪ-ಭ])/g,(m,k,c,T,n)=>(k?'ಙ':c?'ಞ':T?'ಣ':n?'ನ':'ಮ')+'್').replace(/(^|[^ಂ-್])ಓಂ(?![ಂ-್])/g,'$1ॐ').replace(/[ಂ-್]/g,c=>String.fromCodePoint(c.codePointAt(0)-0x380));
@@ -1083,7 +1087,7 @@ if(site().view!==2){put('ct-prefs',{...site(),view:2,two:['kan','simp'],on:['vm'
 if(!own.view){own.view=2;own.split=true}
 {const p=site(),on=p.on||[];Object.assign(own,{hy:p.hy!=='off',ra:p.ra||'std',me:on.includes('me'),mk:on.includes('mk'),two:SCR[(p.two||[])[1]]||''})}
 const same=(old,s)=>SCR[old]===s?old:KEY[s]||'';
-const saveOwn=()=>{put('ct-ara',{split:own.split,easy:own.easy,inst:own.inst,pr:own.pr,paper:own.paper,view:2});const p=site(),t=p.two||[],on=(p.on||[]).filter(k=>k!=='me'&&k!=='mk');
+const saveOwn=()=>{put('ct-ara',{split:own.split,oe:own.oe,easy:own.easy,inst:own.inst,pr:own.pr,paper:own.paper,view:2});const p=site(),t=p.two||[],on=(p.on||[]).filter(k=>k!=='me'&&k!=='mk');
   put('ct-prefs',{...p,hy:own.hy?'on':'off',ra:own.ra,on:[...on,...['me','mk'].filter(k=>own[k])],two:[same(t[0],scr),same(t[1],own.two)]})};
 let was=scr,lp={};
 const LANG={kn:['ಕನ್ನಡ','sa-Knda'],sa:['देवनागरी','sa'],en:['English','sa-Latn']},TO={sa:deva,en:roman};
@@ -1101,13 +1105,16 @@ const ottu=(t,how)=>how!=='easy'&&how!=='all'?t:OTTU.reduce((s,[any,r,to])=>(how
 const nasal=t=>t.replace(/ಂ(?=‑(?:([ಕ-ಘ])|([ಚ-ಝ])|([ಟ-ಢ])|([ತ-ಧ])|[ಪ-ಭ]))/g,(m,k,c,T,n)=>(k?'ಙ':c?'ಞ':T?'ಣ':n?'ನ':'ಮ')+'್');
 const line=(t,s)=>SV((x=>own.split&&!own.hy&&!word()?x.replace(/‑/g,' '):x)((o=>own.split&&s!=='en'?ottu(o,own.ra):o)(s==='kn'?t:nasal(t))),TO[s]||(x=>x),svara,pause).replace(/‑/g,'<span class="hy">-</span>');
 /* the letters, as in the other texts (letters.js); not in the text as printed */
-const help=(t,s)=>own.split&&s!=='en'?LETTERS.mark(line(t,s),s==='sa'?'dev':'kan',lp):line(t,s);
-const render=()=>{const two=own.two!==scr&&own.two;lp={...site(),ra:own.ra};LETTERS.paint(lp);
+const help=(t,s)=>(own.split||own.oe)&&s!=='en'?LETTERS.mark(line(t,s),s==='sa'?'dev':'kan',own.split?lp:{...lp,ra:'std'}):line(t,s);
+/* the second language: chosen for the split text; under the original, English or none */
+const second=()=>{const t=own.split?own.two:own.oe?'en':'';return t!==scr&&t};
+const render=()=>{const two=second();lp={...site(),ra:own.ra};LETTERS.paint(lp);
   for(const v of VERSES)v.p.innerHTML=(word()?v.word:own.split?v.split:v.raw).map(t=>{const c=SVARA.test(t)?' class="svl"':'';return`<span${c} lang="${LANG[scr][1]}">${help(t,scr)}</span>${two?`<span class="l2${c&&' svl'}" lang="${LANG[two][1]}">${help(t,two)}</span>`:''}`}).join('');
   $('svb').hidden=!VERSES.some(v=>v.raw.some(t=>SVARA.test(t)));$('psb').hidden=!VERSES.some(v=>v.raw.some(t=>t.includes('¦')));
   const c=document.body.classList;c.toggle('on-me',own.me);c.toggle('on-mk',own.mk);c.toggle('no-inst',!own.inst);c.toggle('no-easy',!own.easy);
   for(const b of document.querySelectorAll('[data-own]')){const[k,x]=b.dataset.own.split(':');b.setAttribute('aria-pressed',String(x===undefined?!!own[k]:(k==='split'&&own.split==='word'&&!PADA?'true':String(own[k]))===x))}
-  for(const b of document.querySelectorAll('[data-two]')){b.hidden=b.dataset.two===scr;b.setAttribute('aria-pressed',String((two||'')===b.dataset.two))}};
+  for(const b of document.querySelectorAll('[data-two]')){b.hidden=b.dataset.two===scr;b.setAttribute('aria-pressed',String((own.two===scr?'':own.two||'')===b.dataset.two))}
+  for(const b of document.querySelectorAll('[data-orig]'))b.setAttribute('aria-pressed',String(b.dataset.orig===(own.split?'off':own.oe&&two?'e':'o')))};
 const plain=script;script=()=>{if(scr!==was){if(own.two===scr)own.two=was;was=scr;saveOwn()}plain();render()};
 
 /* the line of page being read stays where it is when the length of the page changes */
@@ -1129,21 +1136,21 @@ const head=t=>`<div class="dh"><h2>${t}</h2><button class="pill" data-close>Done
 const seg=(k,o)=>`<div class="seg">${o.map(([v,l])=>`<button class="pill" data-own="${k}:${v}">${l}</button>`).join('')}</div>`;
 const EASY=document.querySelector('.easy');
 const yes=(k,a='Show',b='Hide')=>seg(k,[['true',a],['false',b]]);
-const part=(id,t,b)=>`<details data-sec="${id}"${id==='lines'?' open':''}><summary><span>${t}</span><small></small></summary><div class="dsb">${b}</div></details>`;
+const part=(id,t,b)=>`<details data-sec="${id}"${id==='orig'||id==='split'?' open':''}><summary><span>${t}</span><small></small></summary><div class="dsb">${b}</div></details>`;
 $('disp').innerHTML=head('Text options')+`<p>Tap a heading to open it. These choices stay the same in every text.</p>
-${part('lines','Language and layout',`<h4>First language</h4><div id="topline"></div><h4>Second, below it</h4><div class="seg typed"><button class="pill" data-two="">None</button>${Object.entries(LANG).map(([k,[l,g]])=>`<button class="pill" data-two="${k}" lang="${g}">${l}</button>`).join('')}</div>`)}
+${part('orig','Original text',`<div class="seg">${[['off','Off'],['o','Original'],['e','Original + English']].map(([k,l])=>`<button class="pill" data-orig="${k}">${l}</button>`).join('')}</div><p>The text as printed, not split, in the first language chosen below. Original + English: each line with English below it. This page has either the original or the split text.</p>`)}
+${part('split','Split text for chanting',`${yes('split')}<h4>First language</h4><div id="topline"></div><h4>Second, below it</h4><div class="seg typed"><button class="pill" data-two="">None</button>${Object.entries(LANG).map(([k,[l,g]])=>`<button class="pill" data-two="${k}" lang="${g}">${l}</button>`).join('')}</div>
 ${part('letters',LETTERS.NAME,LETTERS.panel())}
-${part('mean','Meaning',`<h4>English</h4>${yes('me')}<h4 lang="kn">ಕನ್ನಡ</h4>${yes('mk')}`)}
-${part('split','Splitting the words',`<h4>Joined words</h4>${seg('split',[['true','Chanting split'],...(PADA?[['word','Word split']]:[]),['false','As printed']])}${PADA?'<p>Word split: the sandhi undone, for learning the meaning, not for chanting. The Vedic mantras and the Tamil verses stay as printed.</p>':''}
 <h4>Parts of one word</h4>${yes('hy','Hyphen -','Space')}<p>Say the parts together, with no pause.</p>
 <h4><span lang="kn">ಒತ್ತಕ್ಷರ / ಸಂಯುಕ್ತಾಕ್ಷರ</span> · <span lang="sa">संयुक्ताक्षरम्</span></h4>${seg('ra',[['std','Usual: ಕರ್ಮ, ಭಕ್ತ'],['easy','<span>ರ್ apart: ಕ<b class="rr">ರ್</b>\u200cಮ, ಭಕ್ತ</span>'],['all','<span>All apart: ಕ<b class="rr">ರ್</b>\u200cಮ, ಭಕ್\u200cತ</span>']])}<p>Joined consonants. Apart is easier to read: each consonant is written where it is said, and <b class="rr">ರ್</b> is bold, in its own colour.</p>`)}
-${part('sound','Sounds and marks','<div id="marksline" class="seg"></div>')}
+${part('mean','Meaning',`<h4>English</h4>${yes('me')}<h4 lang="kn">ಕನ್ನಡ</h4>${yes('mk')}`)}
+${part('sound','Svara and sandhi',`<div id="marksline" class="seg"></div>${PADA?`<h4>Sandhi undone</h4>${seg('split',[['word','Show'],['true','Hide']])}<p>The word split, for learning the meaning, not for chanting. The Vedic mantras and the Tamil verses stay as printed.</p>`:''}`)}
 ${part('steps','Steps of the puja',`<h4>What to do</h4>${yes('inst')}${EASY?`<h4>Easy guide</h4>${yes('easy')}`:''}`)}
 ${part('look','Text size and colours',`<h4>Text size</h4><div class="seg"><button class="pill" data-z="-.1" aria-label="Smaller text">A−</button><button class="pill" data-z="0" id="pc" aria-label="Default text size"></button><button class="pill" data-z=".1" aria-label="Larger text">A+</button></div>
 <h4>Page</h4><div class="seg">${[['auto','Auto'],['light','Light'],['dark','Dark']].map(([k,l])=>`<button class="pill" data-mode="${k}">${l}</button>`).join('')}</div>`)}`;
 /* what is chosen now, under the heading of each section: the pressed buttons, ticks and lists in it */
 const sums=()=>document.querySelectorAll('#disp details').forEach(d=>{const l=[];
-  d.querySelectorAll('select,input:checked,[aria-pressed=true],#fs,#pc').forEach(e=>{if(e.closest('[hidden]'))return;
+  d.querySelectorAll('select,input:checked,[aria-pressed=true],#fs,#pc').forEach(e=>{if(e.closest('[hidden]')||e.closest('details')!==d||d.dataset.sec==='split'&&!own.split||/^split:(true|false)/.test(e.dataset.own))return;
     let t=(e.matches('select')?e.value&&e.selectedOptions[0]?.textContent:(e.closest('label')||e).textContent)||'';
     if(/^(Show|Hide)$/.test(t)){t=t==='Show'?e.parentElement.previousElementSibling?.textContent||'':''}t=t.trim().split(' · ')[0];if(t&&t!=='None')l.push(t)});
   const m=d.dataset.sec==='mean'&&!d.querySelector('[data-own="me:true"][aria-pressed=true],[data-own="mk:true"][aria-pressed=true]');d.querySelector('summary small').textContent=d.dataset.sec==='letters'?LETTERS.sum(lp):m||!l.length?'Off':l.join(' · ')});
@@ -1183,6 +1190,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,a');if(!b
   else if('close'in d)b.closest('dialog').close();
   else if(d.hint){const p=site();LETTERS.tap(d.hint,p);put('ct-prefs',p);still(render)}
   else if(d.own){const[k,x]=d.own.split(':');own[k]=x===undefined?!own[k]:x==='true'?true:x==='false'?false:x;saveOwn();still(render)}
+  else if(d.orig){own.split=d.orig==='off'?(own.split||true):false;own.oe=d.orig==='e';if(own.oe&&scr==='en'){scr='kn';put('sk41.script',scr);script()}saveOwn();still(render)}
   else if('two'in d){own.two=d.two;saveOwn();still(render)}
   else if(d.z){still(()=>zoom(+d.z?size+ +d.z:1));pct()}
   else if(d.mode){put('ct-prefs',{...get('ct-prefs',{}),mode:d.mode});theme()}

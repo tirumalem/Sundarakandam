@@ -24,6 +24,14 @@ const RR=new RegExp(`(?<![್्])([ರर][್्])(?=\\u200c|(?!${TAG}[${CO}])
 const say=(t,long)=>{let o='',a=false;for(const c of kn(t.replace(/<[^>]*>|[\u200c॒॑᳚]/g,''))){
     if(c in CON){o+=(a?'a':'')+CON[c];a=true}else if(c==='ಋ'){o+='ṛ'}else if(c in VOW){o+=long&&c==='ೇ'?'ē':long&&c==='ೋ'?'ō':VOW[c];a=false}else if(c in END){o+=(a?'a':'')+END[c];a=false}}
   return o+(a?'a':'')};
+/* a whole printed line in exact English letters (IAST), for Original + English: the words stay joined as they are printed */
+const OPEN={'ಅ':'a','ಆ':'ā','ಇ':'i','ಈ':'ī','ಉ':'u','ಊ':'ū','ಋ':'ṛ','ೠ':'ṝ','ಌ':'ḷ','ಎ':'e','ಏ':'e','ಐ':'ai','ಒ':'o','ಓ':'o','ಔ':'au','ಽ':"'"};
+const line=t=>{let o='',a=false;const put=x=>{if(a)o+='a';a=false;o+=x};
+  for(const c0 of t.replace(/\u200c/g,'')){const c=kn(c0);if(c0==='़'){o=o.replace(/h?$/,h=>'\u0323'+h);continue}if(/[॒॑᳚]/.test(c0)){put(c0);continue}if(c0==='ँ'){put('\u0310');continue}
+    if(c in CON){put(CON[c]);a=true}else if(c in VOW){o+=VOW[c];a=false}else put(c in OPEN?OPEN[c]:c in END?END[c]:c==='।'?'|':c==='॥'?'||':c.replace(/[०-९]/,d=>d.charCodeAt(0)-0x966).replace(/[೦-೯]/,d=>d.charCodeAt(0)-0xCE6))}
+  put('');
+  /* a nasal before a letter of its class, and the svara on the vowel, before ṃ and ḥ: as in the split English */
+  return o.replace(/ṃ(?=([kg])|([cj])|([ṭḍ])|([td])|[pb])/g,(m,k,c,T,t)=>k?'ṅ':c?'ñ':T?'ṇ':t?'n':'m').replace(/([ṃḥ])([॒॑᳚]+)/g,'$2$1')};
 const OF={kan:['lk','ok'],dev:['ld','od']};
 const need=p=>{const old=Array.isArray(p.hk)?p.hk:FIVE;   /* hk, hl, hs: one choice for the two, as it was first saved */
   for(const k in OF){const [l,o]=OF[k];if(!Array.isArray(p[l]))p[l]=[...old];p[o]??=p.hl==='off'||(p.hs&&p.hs!=='both'&&p.hs!==k)?'off':'on'}
@@ -37,9 +45,9 @@ const mark=(html,script,p,long)=>{need(p);const apart=p.ra==='easy'||p.ra==='all
     return apart?t.replace(RR,'<b class="rr">$1</b>'):t}).join('')};
 /* the section in Display */
 const btn=(a,v,l,x='')=>`<button class="pill"${x} data-hint="${a}:${v}">${l}</button>`,seg=(a,o)=>`<div class="seg">${o.map(([v,l])=>btn(a,v,l)).join('')}</div>`;
-const NAME='English letters beside the text';
+const NAME='English letters beside the letters';
 const panel=()=>`<h4>Choose for</h4>${seg('lt',[['both','Both'],['kan','<span lang="kn">ಕನ್ನಡ</span>'],['dev','<span lang="sa">देवनागरी</span>']])}<p>Both changes the two together. Tap <span lang="kn">ಕನ್ನಡ</span> or <span lang="sa">देवनागरी</span> to change one by itself; the other stays as it was.</p>
-<h4>English in parentheses</h4>${seg('on',[['on','Show'],['off','Hide']])}<p>The sound of the letters you choose, after the syllable: <span lang="kn">ರಾಘ</span>(gha)<span lang="kn">ವ</span>, <span lang="sa">राघ</span>(gha)<span lang="sa">व</span>. Only in the split lines; the text as printed stays as it is.</p>
+<h4>English in parentheses</h4>${seg('on',[['on','Show'],['off','Hide']])}<p>The sound of the letters you choose, after the syllable: <span lang="kn">ರಾಘ</span>(gha)<span lang="kn">ವ</span>, <span lang="sa">राघ</span>(gha)<span lang="sa">व</span>. Used in the split text and in Original + English; Original alone stays as printed.</p>
 <h4>Which letters</h4><div class="seg">${btn('set','five','<span lang="kn">ಘ ಙ ಛ ಝ ಞ</span><span lang="sa">घ ङ छ झ ञ</span>')}${btn('set','heavy','All with h')}${btn('set','none','Clear')}</div>
 <div class="ltrs">${L.map(([k,c,s])=>btn('key',k,`<span lang="kn">${c}</span> <span lang="sa">${dv(c)}</span><small>${s}</small>`)).join('')}</div>
 <p>Tap a letter to turn it on or off. A dashed edge: on in one of the two scripts. The spelling is the exact one (IAST): <span lang="kn">ಚ</span> ca, <span lang="kn">ಛ</span> cha, <span lang="kn">ಟ</span> ṭa, <span lang="kn">ತ</span> ta. The simple English lines write <span lang="kn">ಚ</span> as cha and <span lang="kn">ಛ</span> as chha.</p>`;
@@ -58,4 +66,4 @@ const paint=p=>{need(p);const A=aims(p),n=f=>A.filter(f).length;
   for(const e of document.querySelectorAll('.ltrs'))e.closest('.dsb').dataset.lt=p.lt};
 const sum=p=>{need(p);const [a,b]=['kan','dev'].map(k=>{const [l,o]=OF[k];return p[o]==='on'&&p[l].length?L.filter(x=>p[l].includes(x[0])).map(x=>k==='kan'?x[1]:dv(x[1])).join(' '):'Off'});
   return a===(b==='Off'?b:kn(b))?a:`ಕನ್ನಡ: ${a} · देवनागरी: ${b}`};
-return {mark,panel,tap,paint,sum,need,NAME,reset(p){for(const k of['lk','ld','ok','od','lt','hk','hl','hs'])delete p[k];need(p)}}})();
+return {mark,line,panel,tap,paint,sum,need,NAME,reset(p){for(const k of['lk','ld','ok','od','lt','hk','hl','hs'])delete p[k];need(p)}}})();

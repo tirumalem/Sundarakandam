@@ -978,7 +978,7 @@ def shraddham(works):
 
 
 def rite(works, name):
-    """data/festivals/upakarma.txt, samidadhanam.txt, homam.txt, darbha.txt, aradhanam.txt or pratishtha.txt as a list of [heading, for whom, [[kind, for whom, ...], ...]]."""
+    """data/festivals/upakarma.txt, samidadhanam.txt, homam.txt, darbha.txt, aradhanam.txt, pratishtha.txt or sandhya.txt as a list of [heading, for whom, [[kind, for whom, ...], ...]]."""
     out, who = [], 'all'
     for n, line in enumerate(read(f'data/festivals/{name}.txt').splitlines(), 1):
         if not line or line.startswith('#'):
@@ -986,7 +986,7 @@ def rite(works, name):
         k, _, v = line.partition(' ')
         c = [x.strip() for x in v.split(' | ')]
         if k == 'only':
-            assert v == 'all' or set(v) <= set('hbn'), (n, line)
+            assert v == 'all' or set(v) <= set('hbnmde'), (n, line)
             who = v
         elif k == '==': out.append([v, who, []])
         elif k in ('p', 'wear', 'tyaga', 'done', 'before', 'offering', 'fig', 'greet', 'main', 'purna'):
@@ -1542,7 +1542,7 @@ def main():
     adhyayana_page(works, prab)
     write('talks.js', f'const TALKS={js(talks(prab))};\n')
     pravachanam_page()
-    write('assets/festivals.js', f'const FEST={js(festivals(works, prab))};\nconst SHR={js(shraddham(works))};\nconst UPA={js(rite(works, "upakarma"))};\nconst SAM={js(rite(works, "samidadhanam"))};\nconst HOM={js(rite(works, "homam"))};\nconst DAR={js(rite(works, "darbha"))};\nconst ARA={js(rite(works, "aradhanam"))};\nconst PRT={js(rite(works, "pratishtha"))};\n')
+    write('assets/festivals.js', f'const FEST={js(festivals(works, prab))};\nconst SHR={js(shraddham(works))};\nconst UPA={js(rite(works, "upakarma"))};\nconst SAM={js(rite(works, "samidadhanam"))};\nconst HOM={js(rite(works, "homam"))};\nconst DAR={js(rite(works, "darbha"))};\nconst ARA={js(rite(works, "aradhanam"))};\nconst PRT={js(rite(works, "pratishtha"))};\nconst SDH={js(rite(works, "sandhya"))};\n')
     mangalam = mangalams(lists['mangalam']['items'])   # also puts the list itself in this order, each text once
     write('catalog.js', f'const PRAB={js(prab)};\nconst V="{texts.hexdigest()[:8]}";\nconst DOCS={js(DOCS)};\nconst WORKS={js(works)};\nconst COLLECTIONS={js(coll)};\nconst LISTS={js(lists)};\nconst HEADS={js(heads)};\nconst ASHTO={js(ashtottarams(lists["ashtottaram"]["items"]))};\nconst MANG={js(mangalam)};\nconst NITYA={js(nitya(works, prab))};\n')
     stamp()
