@@ -995,7 +995,7 @@ def rite(works, name):
         elif k in ('item', 'go', 'ph'):
             assert len(c) == 2, (n, line)
             out[-1][2].append([k, who, *c])
-        elif k in ('say', 'sank', 'row'):
+        elif k in ('say', 'sank', 'row', 'alt', 'more'):
             assert len(c) == 3 and (k != 'sank' or c[1] in 'yg'), (n, line)
             out[-1][2].append([k, who, *c])
         elif k == 'texts':
