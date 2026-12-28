@@ -1061,3 +1061,330 @@ One reading only; no second reading yet. Notes on likely misprints and older ver
 - **yatiraajavaibhavam**: me@32: Yadava dismissed Ramanuja, not the reverse. me@20: likely Ramanuja passed the king's gift to Yadava. Misprints? v19 dṛṣṭā>dṛṣṭvā, v37 vidhāsyābhy>-āmy, v38 aṅgalayaś>aṅgulayaś.
 - **yatiraajavaibhavam**: me: @66 aunt is Pranatartihara's, not Yatisha's; @101 dhṛtvā=wore clay; @103 no 'passing' in text. Misprints? 92 sarve'ṣy, 97 kvāṣāya, 109 nigamantā-, 112 śrutvepy, 114 dāsānusādaṃ
 - **yatiraajavimshati, yogalakshmiinarasimhasuprabhaatam**: 1151 v10: 'bhaktocita' seems to be the Takkan Kulam tank, not 'tanks fit for devotees'; marked (?). v6 'sattva' and v11 'paramottara raṅga' are unclear, also marked (?).
+
+## Stotras and epics, word and line meanings, jobs 559-880
+
+One reading only; no second reading yet. Notes on likely misprints and older verse meanings, none of which are changed (the number is the verse counted through the whole text):
+
+- **ramayana-aranya**: 1152 written (64 verses), check OK. No clear errors seen in the existing verse meanings and no likely misprints.
+- **ramayana-aranya**: 106 line 1: 'mṛtyum' looks like a misprint for 'mṛtyur' (the word split has मृत्युः). Glossed with the printed letters and noted there. No wrong verse meanings found.
+- **ramayana-aranya**: Likely misprints: @131 'nayata' (nayatu?); @178 'ārya dattaḥ' (ārya-vṛttaḥ?); @183 'paṅkaja dhāriṇam' (paṅka-jaṭā-dhāriṇam?). Printed text kept; doubts marked (?) on @178, @183.
+- **ramayana-aranya**: 253 l.3 "prāptaye" likely misprint for "prāpyate" (l.4 "labhate" perhaps "labhyate"). 196 "mahīyasaḥ" may mean "of the great one", not "very large herds"; glossed with (?).
+- **ramayana-aranya**: 1156 @282 line 4: 'yojanā yutam' is likely a misprint for 'yojanāyatam' (a yojana long); glossed 'in extent (?)'. No errors noticed in verse meanings.
+- **ramayana-aranya**: 1157 (@325-389) written; check prints OK. No clear errors in the existing verse meanings and no likely misprints found.
+- **ramayana-aranya**: @452 line 4 "kalahaṃsāś ca" is likely a misprint for "kalahaṃsāṃś ca" (accusative object). Text left unchanged; glossed as object. No errors noted in the verse meanings.
+- **ramayana-aranya**: 1159 passes. No wrong verse meaning found. 458 line 3 "golāṅgūlāś" may be a misprint for accusative "golāṅgūlāṃś" (object of ajanayat); site meaning gives them to Hari.
+- **ramayana-aranya**: Likely misprints: 519 āgrāhya (agrāhya), 557 śūrpanakhyā (śūrpaṇakhyā). 575 me "unmarried": Lakshmana has a wife; said in jest or read as "wife not with him" (noted in gloss).
+- **ramayana-aranya**: ramayana-aranya/1161 (verses 583-647) written; check prints OK. No clear errors or misprints noticed in the site's verse meanings.
+- **ramayana-aranya**: 1162 written, check OK. Minor: me 692 says "Khara waited a little", but text says only that his chariot moved a little way after them; me 656 "A while ago" for idānīm (just now).
+- **ramayana-aranya**: 1163 (verses 713-776) written; check prints OK. No clear errors seen in the site verse meanings or printed lines.
+- **ramayana-aranya**: No clear errors in meanings. 1164.txt written. Input skips verse 839 (names Durjaya etc.), though the book has it; its text matches verse 727 in batch 1163, so likely deduplication.
+- **ramayana-aranya**: No clear errors seen in the verse meanings. Input jumps from @886 to @888; worth confirming that 887 is left out on purpose.
+- **ramayana-aranya**: @932 line 3 "idaṃ vākyaṃ" looks like a misprint for "kharaṃ vākyaṃ" (idam is repeated in line 4, and the site meaning says "to Khara"). Glossed as printed.
+- **ramayana-aranya**: Likely misprints: @1031 'naddha vaidūrya' for 'snigdha'; @1033 'ahatāṅgaiḥ ... taṃ' probably 'āhatāṅgaṃ' (limbs struck), so its 'unbroken' meaning is doubtful. Both flagged (?).
+- **ramayana-aranya**: No clear errors in verse meanings. @1058 line 2 'yutaḥ' does not agree with 'tvāṃ' (possibly 'yutam' or an archaic form); glossed as going with the subject 'you'.
+- **ramayana-aranya**: No clear errors in verse meanings. 1121 "śailāni pravarāṃś" has a gender mismatch (glossed as free usage; possible variant reading). Input has no @1139.
+- **ramayana-aranya**: @1184 line 4 'tadantam upajīvitam' looks like a misprint, perhaps for 'tadantaṃ tava jīvitam' (from memory, unverified); glossed as printed with (?).
+- **ramayana-aranya**: 1286 line 2 "yukta dharmam" is likely a misprint for "yuktā dharmam" (cf. 1242); kept as printed. No errors noticed in the verse meanings.
+- **ramayana-aranya**: All 64 verses (1296-1359) written to ramayana-aranya/1172.txt; check prints OK. No clear errors or misprints noticed in the verse meanings.
+- **ramayana-aranya**: Likely misprints, letters kept as printed: 1381 'kapālau' should probably be 'kalāpau' (quivers); 1374 'mā gataḥ' probably 'māṃ gataḥ'.
+- **ramayana-aranya**: No clear errors seen in the site's verse meanings or printed lines for 1174 (verses 1425-1488).
+- **ramayana-aranya**: @1532 site meaning says ghee swallowed with a fly in it; 'ājyaṃ makṣikayā avagīrṇam' reads as ghee swallowed by a fly (which it cannot digest). @1525 'leḍhi' stands for 2nd person 'lekṣi'.
+- **ramayana-aranya**: 1176: all 65 verses written. No clear misprint or wrong verse meaning found. 1557-1618 input has no 1556.
+- **ramayana-aranya**: No wrong verse meanings noticed. Printed text splits single words oddly (1640 śarā varam = śarāvaram, 1641 raś chadān = uraśchadān); glosses explain the joins.
+- **ramayana-aranya**: 1706 line 1 'vātā bhiratā' looks like a misprint for 'vātābhihatā' (struck by ominous winds); glossed with (?). 1706 'yutāḥ' is from āyutāḥ.
+- **ramayana-aranya**: 1786 (me): "ten crores ... and twenty-two more" should likely read "twenty-two crores more" (I glossed it so). 1807 niṣpando marked (?).
+- **ramayana-aranya**: 1180 written, check OK. Site meanings look sound; no clear misprint. 1859 'sa tvaam sangrhya' is syntactically odd (marked (?)); 'apanesyantu' (1836) is an irregular epic form.
+- **ramayana-aranya**: Likely misprints, kept as printed: 1919 'dukhitaṃ' (for duḥkhitaṃ); 1903 'saṃvṛttā yadi vṛttā' (perhaps 'suvṛttā'), marked (?). Verse meanings show no clear errors.
+- **ramayana-aranya**: No clear errors in the verse meanings or likely misprints. In 1957 line 2 the sense of 'yathā' is unsure and marked (?).
+- **ramayana-aranya**: Likely misprints, text unchanged: 2038 'nā bhipātaḥ' for 'nābhibhātaḥ'; 2047 'na nāsti' perhaps 'na cāsti', 'hatā' perhaps 'hṛtā'; 2020 'devi' perhaps 'devī' (Kaikeyi).
+- **ramayana-aranya**: 1184 (verses 2068-2131) written, check OK. Possible misprint: 2106 line 1 "hī" looks like "hi" (kept as printed). No wrong verse meanings noticed.
+- **ramayana-aranya**: 1185 (verses 2132-2195) passes check. No clear errors or misprints noticed in the existing verse meanings.
+- **ramayana-aranya**: Likely misprints, printed letters kept: 2206 'hatvā' for 'hṛtvā' (carried off); 2211 'śirau' for 'śiro' (head); 2236 'trikośaṃ' for 'trikrośaṃ'. Verse meanings seem fine.
+- **ramayana-aranya**: 2273: "vṛthā" is likely a misprint for "kṛthāḥ/kṛthā" (mā sma trāsaṃ kṛthā). Glossed as printed, with a remark. 2270 "niryuktaḥ" marked (?).
+- **ramayana-aranya**: 2377 l.4 'aika' looks like a mis-split: akṛśāneka = akṛśān + eka. 2382 l.4 'viṭapī' is singular beside plural 'dhāriṇaḥ' (possible misprint). 2367 'agnimukhya' tree identity unsure.
+- **ramayana-aranya**: 2401 line 1 'rurūn apetān ajayān' looks like a misprint for 'apetāpajayān' (free of fear of harm); glossed as printed and marked (?). Site meanings otherwise seem sound.
+- **ramayana-aranya**: No clear error in the verse meanings. In @2470 'O best of men' is Rama addressing Lakshmana, which the me text leaves unstated; glossed so.
+- **ramayana-ayodhya**: 1191: @37 line break looks off (drakṣy- belongs at end of line 3 by metre); kept as printed. Input has no @8. No errors noted in verse meanings.
+- **ramayana-ayodhya**: Likely variant or misprint in @91 line 1: "iti vaḥ" where "iti naḥ" (to us) is expected; marked (?). @67 "me" ends with a stray quote mark.
+- **ramayana-ayodhya**: Verses 131-194 written. No clear errors in the site meanings. Less sure: 146 "kamatas" (taken as "indeed") and 181 "krtasobhi" (taken as "swayed by events"), both marked (?).
+- **ramayana-ayodhya**: 1194 written. @254 'yato jātā': site says 'since her birth'; I gave 'born who knows where', marked (?). @197, @218 look odd but are sandhi, not misprints.
+- **ramayana-ayodhya**: 1195 @292: 'prasahāmi' is likely a misprint for 'prahasāmi' (I laugh at you in my mind), so the site's 'I put up with you only in my mind' is doubtful.
+- **ramayana-ayodhya**: Batch 1196 (ayodhya 325-389) written; check prints OK. No clear errors seen in the existing verse meanings or printed lines.
+- **ramayana-ayodhya**: 1197 (vv. 390-453) written; no clear error in site meanings. @426 'mā rautsīr' is an irregular form, read as 'do not weep' and marked (?).
+- **ramayana-ayodhya**: No clear misprint or wrong meaning found in 454-518. Spacing only: 499 'mā dharmo' = mā adharmo; 507 'mā nṛtaṃ' = mā anṛtaṃ; 472 'tasyai vaṃ' = tasyaivaṃ.
+- **ramayana-ayodhya**: All 64 verses (519-582) written for 1199. No wrong verse meaning or clear misprint noticed; odd spacing (e.g. 'tada satyaṃ' = tad asatyaṃ) is explained in the glosses.
+- **ramayana-ayodhya**: @615 line 3 "svayaṃ cai va" is probably a misprint or variant of "svajaṃ cai va" (the son born of me), from memory of other editions; glossed as printed (myself).
+- **ramayana-ayodhya**: 687: 'vacanāt sukham āyuṣmatām' is likelier 'at your word I will ask the king's welfare', not site's 'I ask your welfare'. 689 'sadā saktaṃ' = sadā + asaktaṃ (unbarred).
+- **ramayana-ayodhya**: 712 line 4: 'upasthitau rathī' has a dual verb form with a singular subject; likely a misprint for 'upasthito rathī'. Flagged with (?) in the gloss.
+- **ramayana-ayodhya**: Wrote /home/user/sundarakandam/data/meanings/words/ramayana-ayodhya/1203.txt (verses 775-839); check prints OK. No clear errors in the site meanings or likely misprints noticed.
+- **ramayana-ayodhya**: No clear errors in the verse meanings. 851 line 4 "ha" is the tail of iha (sandhi). 873 "caraty ayam" may also mean "destroys"; marked (?).
+- **ramayana-ayodhya**: 954 line 3 prints "jānatā dharmaṃ" but means adharmaṃ (sandhi); the input's word split has अधर्मम्. Glossed so. No verse meaning errors noticed.
+- **ramayana-ayodhya**: Likely misprints, glossed with (?): @973 'sambhṛtya' (gathering) for 'saṃhṛtya' (putting away); @1031 'kuryāt tvāṃ' is awkward, perhaps 'kuryās tvaṃ'.
+- **ramayana-ayodhya**: 1067 line 1 'kathaṃ hi ... anugacchati' looks like a misprint or variant (expected 'yathā hi' or 'nānugacchati'); glossed as 'just as'. No errors noticed in the verse meanings.
+- **ramayana-ayodhya**: Likely misprints, kept as printed: 1121 line 2 'bhūta kartṛ' (expected 'bhūtakartā'); 1137 line 4 'sandhitaṃ' looks doubtful (perhaps 'saṃsthitaṃ').
+- **ramayana-ayodhya**: No clear errors in the site's verse meanings or misprints found. All 64 verses (1162-1225) written to words/ramayana-ayodhya/1209.txt.
+- **ramayana-ayodhya**: No serious errors found in verse meanings (1226-1290). No clear misprints; splits like "śrutvā haṃ" and "satyo pabṛṃhitam" are only spacing quirks.
+- **ramayana-ayodhya**: 1211 passes. Likely misprints: 1312 'vijeyaś' probably 'vidheyaś' (marked ? in gloss); 1349 'mātulo'yaṃ' reads better as 'mātulo yaṃ'. No errors noticed in the verse meanings.
+- **ramayana-ayodhya**: Ayodhya 1212: no clear errors in verse meanings. Unsure: 1359 'bhadraka' (bullock breed?); 1400 'sapatnyaḥ' (normally co-wives) taken as 'with wives'.
+- **ramayana-ayodhya**: ayodhya 1213 written, 65 verses, check OK. No clear errors noticed in the existing verse meanings or printed lines.
+- **ramayana-ayodhya**: @1506 line 4: printed "upādadha" is likely a misprint for "upādadhaḥ" (dropped visarga); glossed that way. No errors noticed in the site's verse meanings.
+- **ramayana-ayodhya**: No clear error in verse meanings. 1562 "paramā yattā" may be a misprint for "paramāyastā" (distressed); glossed with (?).
+- **ramayana-ayodhya**: 1216 written; check OK. Input has no verse 1655 (1654 to 1656). Uncertain, marked (?): kaṭhinaṃ (1656), śreṣṭhā (1631). No clear errors seen in the site meanings.
+- **ramayana-ayodhya**: 1733: 'śvapadā' is likely a misprint for 'śvāpadā-'. 1698: 'pravatsyati' is literally 'will dwell away' though the sense is 'banishes'; possibly a variant or misprint, marked (?).
+- **ramayana-ayodhya**: 1218 done. 1780 'brahmā' also glossed as Vishvamitra, marked (?). 1764 'suvarṣa iva lālayan': from memory, some editions read 'trivarṣa iva'; printed text kept.
+- **ramayana-ayodhya**: 1826 line 3 'dharma vyapekṣe' is ambiguous (regard vs disregard of dharma); read as the site does and marked (?). Also (?) in 1830 'uddhata' and 1835 'prahitā'.
+- **ramayana-ayodhya**: Possible misprint: 1911 anālambham (for anālambam, 'without support'?), marked (?). 1902 line 3 'no'dūrād' reads oddly, marked (?). No wrong verse meanings noticed.
+- **ramayana-ayodhya**: All 64 verses of 1221 (ramayana-ayodhya, 1941-2004) written; check prints OK. No wrong verse meanings or likely misprints noticed.
+- **ramayana-ayodhya**: 1222 (2005-2069) done. No wrong verse meanings noticed. 2017 line 4 'nayodhyāṃ' is the doubled n of asmin+ayodhyām, not a negation; glossed so.
+- **ramayana-ayodhya**: 2125 lines 3-4 look misprinted (bhūmau belongs in line 3; apavartā- likely upāvartā-). 2133 sukham may be mukham (?). Verse meanings seem fine.
+- **ramayana-ayodhya**: 1224 done (vv. 2135-2198). No clear misprint or wrong verse meaning. 2187 "kapāla śirasā saha" is glossed as heads grown bare or white with age; the reading is interpretive.
+- **ramayana-ayodhya**: No clear errors seen in verse meanings. Marked (?): 2216 kaṭhina/kājam as spade/basket, and 2233 anantaram (close by).
+- **ramayana-ayodhya**: 2325: site meaning adds "Tell Bharata", but the verse has no Bharata; Rama is telling Sumantra to treat Kausalya as his own mother. 2320 'anurājānam' reading is uncertain, marked (?).
+- **ramayana-ayodhya**: 1227 written, check OK. No errors seen in existing verse meanings. Input numbering jumps from 2350 to 2352 (no 2351); worth a look if unintended.
+- **ramayana-ayodhya**: No clear misprint or wrong verse meaning found. Two glosses marked (?): vṛtteṣu (2409) and kṣantavyā (2434).
+- **ramayana-ayodhya**: 2520 line 3 "api hyakuśalaṃ na syād" reads opposite to the sense; likely misprint (cf. "api hy adya kulaṃ na syād", from memory). 2508 me: mahātmanaḥ is genitive, not vocative.
+- **ramayana-ayodhya**: All 64 verses (2523-2586) written. 2527 'para rātre' is likely vā + apararātre (lost avagraha), glossed so. Verse meanings showed no clear errors.
+- **ramayana-ayodhya**: Job 638 (ID 1231, verses 2587-2650) written; check prints OK. No clear error in the verse meanings and no likely misprint noticed.
+- **ramayana-ayodhya**: @2711 line 5 "jugupsu iva" is likely a misprint for "jugupsur iva" or "jugupsann iva". No error found in the existing verse meanings.
+- **ramayana-ayodhya**: No clear error in the verse meanings. Possible irregularity: @2762 "yajvibhir" (usual Sanskrit form is yajvabhir); kept letter for letter.
+- **ramayana-ayodhya**: No clear errors found in verse meanings or misprints in the printed lines of 1234 (@2781-2844).
+- **ramayana-ayodhya**: 1235 (verses 2845-2909) written; check prints OK. No clear errors or misprints noticed in the printed lines or existing verse meanings.
+- **ramayana-ayodhya**: Verse 2965 line 2: printed 'duḥkhārto'nupapāta' is likely a misprint for 'duḥkhārto nipapāta' (fell down); glossed with (?).
+- **ramayana-ayodhya**: 1237 done. 3017 me: the three pairs are traditionally hunger-thirst, grief-delusion, old age-death, not strictly "opposites". 3028 line 3 is gṛhītvā + akaruṇam (pitilessly), not karuṇam.
+- **ramayana-ayodhya**: No error found in verse meanings. 3039: "holding her" does not name who (Manthara, though the sentence then names Kaikeyi), so it can be misread.
+- **ramayana-ayodhya**: Likely misprints, kept as printed: 3137 'ṣaṣṭhī' should be ṣaṣṭi (sixty); 3162 'yadā na khalu' is probably 'nu khalu'. Existing verse meanings showed no errors.
+- **ramayana-ayodhya**: No errors found in verse meanings or printed lines. The input numbering skips 3216 (3215 to 3217); worth checking whether that verse is missing from the site.
+- **ramayana-ayodhya**: 1241 passes. Likely misprint at @3298 line 1: "cā ruruhas tvanye" should probably read "cāruruhus tvanye" (ca āruruhuḥ); glossed with letters as printed. No verse-meaning errors noticed.
+- **ramayana-ayodhya**: 3341 lines 3-4 'deva gandharvaiś' looks like a misprint for 'devīr gandharvīś' (Apsaras and Gandharva women). No clear errors seen in the verse meanings.
+- **ramayana-ayodhya**: 3400: 'samudreṣu' is likely a misprint for 'samudgeṣu' (caskets). 3397 me: the genitives seem to describe wood-apple-scented buttermilk (lakes in 3398), not wood apple in pots.
+- **ramayana-ayodhya**: No clear errors in the verse meanings or printed text. In 3481, the sense of "puṣpārka" is uncertain (flower/topaz, sun/crystal) and is marked (?).
+- **ramayana-ayodhya**: 3525 line 4 'sa yūthād' looks like a misprint for 'sayūthā' (with their herds); glossed with (?). 3501 Vasvaukasara/Nalini identifications are also marked (?).
+- **ramayana-ayodhya**: 1246 done (65 verses), check OK. No clear errors seen in the existing verse meanings or the printed text.
+- **ramayana-ayodhya**: Likely misprints, kept as printed: 3630 line 4 'abruvan' (expected 'abravīt'); 3668 line 3 'śreṣṭhāc chreṣṭheṣu' (expected 'śreṣṭhāñ śreṣṭheṣu').
+- **ramayana-ayodhya**: 1248 written (65 verses). Possible misprint in 3747 line 3: "sthite rājā" may be "sthite rājan" (rājā duplicates nṛpaḥ); glossed as printed.
+- **ramayana-ayodhya**: Possible slip in site meaning of 3796: sṛmara is rendered "yaks"; it is usually another wild beast or deer (yak is camara). Unsure reading: 3807 "prāk kalanaṃ".
+- **ramayana-ayodhya**: Possible misprints kept as printed: 3873 "arhasi" clashes with "kaścit" (arhati?); 3853 "upasīdati" may be for "avasīdati". No clear error found in verse meanings.
+- **ramayana-ayodhya**: Likely misprints (letters kept): 3885 line 2 'yathā sati' should be 'yathā 'sati' (avagraha lost); 3893 line 3 'striyaḥ' is probably 'striyāḥ'. No wrong verse meaning noticed.
+- **ramayana-ayodhya**: 1252 done (65 verses). 3987: site meaning omits the commentarial sense (I recall, unverified) that such a person be punished like a thief where possible; śakyatamaḥ is marked (?).
+- **ramayana-ayodhya**: No clear errors in the verse meanings. 4054 line 3 "evaṃ" may be a variant of "āryaṃ" (unverified); 4043 "pratiyāsyati" glossed with (?).
+- **ramayana-ayodhya**: @4128 line 1 "caritāṃ sthānān" is a likely misprint for "calitāṃ" (shaken from its place). Kept as printed; glossed with that note.
+- **ramayana-ayodhya**: Possible misprints kept as printed: 4178 "kaścid" (likely "kaccid"); 4206 "patnīṃ ca tam" (likely "tām"). No clear errors in verse meanings.
+- **ramayana-ayodhya**: No clear errors found. Possible variant at 4237: 'vākyaiḥ svair' may be 'vākyais te' (your words have refreshed it all) in other editions; unverified, meaning left as printed.
+- **ramayana-ayodhya**: No misprint or wrong verse meaning noticed in job 1257 (verses 4272-4304).
+- **ramayana-bala**: No error found in verse meanings. All 64 verses done. At 115 I added the traditional auspicious reading (ma-nisada, abode of Lakshmi) beside the plain sense; worth a glance.
+- **ramayana-bala**: Bala 1259 (verses 161-224) written; check passes. No wrong verse meanings or likely misprints noticed.
+- **ramayana-bala**: @251 line 3 'na naliptāṅgo' may be a misprint for 'nāliptāṅgo' (none unanointed); glossed as printed in that sense. No verse meaning found wrong.
+- **ramayana-bala**: No clear errors in verse meanings. 290 "kurvan / nadharmaṃ" is sandhi for kurvan adharmam (not na dharmam). 338 line 3-4 "yathar / ṣyaśṛṅgas" splits oddly; letters kept as printed.
+- **ramayana-bala**: No clear errors in verse meanings or print. 383 'niśāmya' sense marked (?). 398 'kāśyapam' glossed as Vamana; the site says 'a descendant of Kashyapa'.
+- **ramayana-bala**: No definite errors or misprints. Minor: the 436 verse meaning ends mid-sentence and runs into 437.
+- **ramayana-bala**: No clear errors found. 487: 'bāhu-vyasta-parigrahau' may mean girth or spacing of an arm-span; the site's 'as thick as' is one reading.
+- **ramayana-bala**: No clear errors seen in the verse meanings. Printed "aśnīte ti" (578) and "tathe ti" (579) are split spellings of aśnīteti and tatheti.
+- **ramayana-bala**: No wrong verse meanings noticed. Only spacing oddities in printed IAST: 701 "ye ce me" (ye ceme), 708 "cā sanāt" (cāsanāt). Both kept letter for letter and explained in the glosses.
+- **ramayana-bala**: 1267 written, check OK. No clear errors or misprints found in verse meanings. Input numbering skips 784, so no block for it.
+- **ramayana-bala**: 833 'atyardha yojane' likely misprint for 'adhyardha' (1.5 yojanas; meaning says just over half). 805 'kṛtāhnikam' fits Vishvamitra, but meaning gives the daily rites to the princes.
+- **ramayana-bala**: 1269 (64 verses, 857-920) passes. Likely misprint at @876 line 4: "dhṛta karṇāgra" should probably be "hṛta", as the word split has हृत.
+- **ramayana-bala**: 1270 (verses 921-983) written to data/meanings/words/ramayana-bala/1270.txt; check prints OK. No clear errors seen in the existing verse meanings and no likely misprints.
+- **ramayana-bala**: @1046 line 2 'samastāḥ' may be a misprint for 'samarthāḥ' (able): the infinitive 'cyāvayituṃ' has no governing word otherwise; 'able' was supplied in the gloss.
+- **ramayana-bala**: 1272 done. 1050 l.6 "sāstra locanāḥ" is a variant or misprint of "sāsra" (tearful), glossed as tears. 1049 "hariḥ" taken as Vayu (?). No errors found in verse meanings.
+- **ramayana-bala**: No clear errors in the verse meanings. Sandhi splits across lines (1144 'atho māṃ' = atha umām; 1138, 1155 'saho mayā' = saha umayā) are explained in the glosses.
+- **ramayana-bala**: No verse-meaning errors found. Some IAST lines split sandhi words oddly (e.g. "so pādhyāya", "jvalano pamam", "sā surāḥ", "caivo panīyatām"); kept as printed.
+- **ramayana-bala**: No errors found in verse meanings. Likely misprints: avagraha misplaced in 1269 'uktoṃ'śumān' and 1286 'soṃ'śumān' (expected ukto'ṃśumān, so'ṃśumān).
+- **ramayana-bala**: 1325: "apaśyat" is likely a misprint for "apaśyan" (not seeing her). The site meaning "Bhagiratha saw her there" seems wrong; the words file glosses this and follows "not seeing".
+- **ramayana-bala**: 1277 @1383: 'tasya ... mama saumitriṇā' reads oddly (likely mixed text; a known reading is 'saha saumitriṇā tadā'). Glossed tasya with (?).
+- **ramayana-bala**: @1430 me: "destroy the three worlds" is literal; in context trailokya-hantaram likely means slayer of the three worlds' lord, Indra. Output glosses it that way.
+- **ramayana-bala**: 1515 line 2 'prabhān' looks like a slip for prabhām (nasalised before l). 1539 me: 'remain' is not in the Sanskrit, which only says the dīkṣā is twelve days.
+- **ramayana-bala**: 1280 (1556-1618) passes. @1595 line 2 'vasiṣṭhaṃ' is a likely misprint for 'vasiṣṭhaḥ' (he is the one inviting); glossed as printed. Verse meanings seem sound.
+- **ramayana-bala**: 1281: 1635 "balān matto" may mean "by force from me"; the site has only "drunk with power" (both noted in the words). No clear errors or misprints found.
+- **ramayana-bala**: 1282: 1732 line 4 'puruṣo' is likely a misprint for 'paruṣo' (rough-looking), from my recollection of the text; printed letters kept and the gloss flags it with (?).
+- **ramayana-bala**: 1797 line 3 'yat kṛtāni' is likely a misprint for 'mat kṛtāni' (created by me), as the site's meaning assumes; glossed as printed.
+- **ramayana-bala**: 1284: 65 verses pass. @1875 "bhagavan nāha": possibly "bhagavān āha" (the Lord says); glossed as printed, vocative. No errors noticed in the verse meanings.
+- **ramayana-bala**: 1285 (ramayana-bala, verses 1876-1939) passes. No clear misprint; only odd spacing inside sandhi (e.g. "cā bhivardhate", "so pādhyāyaḥ"). In 1895, "sa ca" is taken as Indra, as on the site.
+- **ramayana-bala**: Likely variants/misprints, text kept: 1974 'pūritaṃ' seems 'pūrituṃ' (to string); 1948 'nimer jyeṣṭho' is read 'ṣaṣṭho' (sixth) in some editions (from recall, unchecked).
+- **ramayana-bala**: @2012 line 3 "ūcuḥ" (said) is likely a misprint for "ūṣuḥ" (stayed the night), as the site meaning assumes; glossed with (?). @2059 is not in this job's input.
+- **ramayana-bala**: No clear errors in verse meanings. @2160: "catasṛṇāṃ" lacks its object in these lines (likely in an omitted half-verse), so "hands of the four brides" was supplied as understood.
+- **ramayana-bala**: 1289 @2253: 'me' says the brides shone in silk; śobhitāḥ kṣauma-vāsasaḥ (nominative) grammatically describes the king's wives. The words file follows the grammar.
+- **ramayana-bala**: Wrote ramayana-bala/1290.txt (verses 2259-2270); check prints OK. No clear error or misprint found in the verse meanings or lines.
+- **ramayana-kishkindha**: 1291 @25 line 3: 'pramuditāḥ' is likely a misprint for 'pramuditā' (it describes Sita). Gloss at @27 'bhṛṅgarāja' (drongo) is marked (?).
+- **ramayana-kishkindha**: Likely misprints: 120 l4 needs 'nāyatnena' (na dropped); 123 l1 tyajatāṃ for tyajyatāṃ; 119 l2 rāvaṇaṃ for rāvaṇaḥ. Glossed as printed; verse meanings are fine.
+- **ramayana-kishkindha**: Job 1293 written (verses 130-194). No wrong verse meanings or clear misprints found.
+- **ramayana-kishkindha**: 1294 done (verses 195-259). No wrong verse meaning or clear misprint found; "cārcayasvai tau" (@240) is only an odd split of "cārcayasvaitau".
+- **ramayana-kishkindha**: No wrong verse meaning found. Only spacing splits across sandhi (e.g. 309 "hī dṛśo" = hīdṛśo), handled in the glosses.
+- **ramayana-kishkindha**: v.366 pūrvajo dundubheḥ sutaḥ: site says "elder brother of Dundubhi", skipping sutaḥ; it can also read "elder son of Dundubhi". Marked (?) in the gloss.
+- **ramayana-kishkindha**: 1297 written (65 verses). Minor: @443 'anukta pūrvaṃ' can also mean words Himavan had never spoken before; the site meaning says 'never been told before'. No clear misprints.
+- **ramayana-kishkindha**: @499 line 3 "amuṃ cāpi" leaves no verb; likely misprint for "na muñcāmi" (I keep to Rishyamuka, never leaving it). Glossed as printed.
+- **ramayana-kishkindha**: @520 line 3 'tūrṇaṃ' is likely a misprint for 'tūṇaṃ' (quiver): the arrow returned to the quiver; the site meaning says 'quickly returned to him'. Letters kept as printed.
+- **ramayana-kishkindha**: Wrote 1300.txt (ramayana-kishkindha, verses 583-646). No clear error found in the existing verse meanings and no obvious misprint.
+- **ramayana-kishkindha**: 663 line 4: "sā pīḍa" may be a misprint for "sotpīḍa" (with gushing streams); glossed as printed, marked (?). Its meaning leaves "he" unnamed: it is Sugriva, struck by Vali.
+- **ramayana-kishkindha**: Likely misprints, kept as printed: 728 "pannagenai va ... pāpa vaśaṃ" (usual text "pannageneva ... pāna vaśaṃ", overcome by drink; site meaning follows print); 729 "bhaveḥ" irregular.
+- **ramayana-kishkindha**: 812: samāvidhya may mean Rama shattered the hurled trees and rocks, not the site's 'after they were hurled'. 815: rucitaṃ read as a-rucitam. 832 purobhāgām is uncertain.
+- **ramayana-kishkindha**: No clear errors seen in verse meanings or printed lines of 1304 (verses 837-900).
+- **ramayana-kishkindha**: 1305 (verses 901-964) written. No clear misprints or meaning errors. The dross-and-gold simile in 950 is terse and could be read either way; glossed as the two parting.
+- **ramayana-kishkindha**: Likely misprint in @970 line 1: "vividhāś ca" should probably be "vividhāc ca" (vividhāt, as the word split has). Printed letters were kept and glossed. No wrong verse meanings found.
+- **ramayana-kishkindha**: 1307 written (65 verses), check prints OK. No errors found in the site verse meanings and no clear misprints.
+- **ramayana-kishkindha**: No clear errors found in the verse meanings or printed lines. 1308 written for ramayana-kishkindha, verses 1094-1157.
+- **ramayana-kishkindha**: Possible misprint: @1175 "vivṛtta" may be "nivṛtta". Uncertain senses marked (?): @1159 "prāvṛta", @1175 "āyatana". No clear error in the verse meanings.
+- **ramayana-kishkindha**: 1310 passes. 1249 'darpaṃ vineṣyan' and 1254 'kusumodgatānām' are marked (?). 1239 lines 3-4 are hard; the site's reading was followed. No clear errors in the given meanings.
+- **ramayana-kishkindha**: 1311 written (64 verses), check OK. 1338 line 2 'vānaraḥ' is nominative where an address is expected: possible misprint for 'vānara'. No errors noticed in the site meanings.
+- **ramayana-kishkindha**: @1361 "svasthāna kupitaṃ" (read as su-asthāna, angry without cause) may be a misprint for "tvasthāna". No wrong verse meanings noticed.
+- **ramayana-kishkindha**: 1469: Ghritachi here, but Bala Kanda names Menaka for Vishvamitra's ten years. 1431 'asaktam' and 1427 'gatārthe' are uncertain, marked (?). Verse meanings looked sound.
+- **ramayana-kishkindha**: No clear error or misprint found in the verse meanings (1482-1545).
+- **ramayana-kishkindha**: 1315 (verses 1546-1610) written; check prints OK. No clear errors seen in existing verse meanings and no likely misprint noted.
+- **ramayana-kishkindha**: 1614 'raṃha' may be a misprint for 'rambha' (?). 1668 me says 'his anger' without naming whom; it is taken as sage Aurva's.
+- **ramayana-kishkindha**: No clear errors in the verse meanings. 'Abravanti' (1701) is an obscure place name; 'kavāṭa' (1710) may be the city Kavatapura rather than a gate, noted in its gloss.
+- **ramayana-kishkindha**: 1318: 65 verses done, check OK. Input has no verse 1791 (1790 jumps to 1792). No clear errors seen in the site verse meanings.
+- **ramayana-kishkindha**: No errors found in verse meanings. Input skips @1857 (check numbering). @1867 line 1 "hanuman nasti" is "hanumann asti" (there is), not "nasti".
+- **ramayana-kishkindha**: 1320 written. 1892 meaning "leap whole yojanas" is vague (text: beyond a hundred yojanas). 1881 lines 3-4 belong to 1882. 1888 lines 1-2 repeat 1886.
+- **ramayana-kishkindha**: 1321 (64 verses) written, check OK. No errors seen in verse meanings. 1969 'śilāṃs' is an irregular plural (or misprint for śilāḥ); left as printed and noted in the gloss.
+- **ramayana-kishkindha**: 1322 (64 verses) written. No clear errors seen in site meanings. 2034 'jaghāne śaḥ' = jaghāna īśaḥ; 2052 line 1 is short ('asmin nipatitāḥ'), possibly a text defect.
+- **ramayana-kishkindha**: 1323: @2089 line 3 "suhadbhir" is likely a misprint for "suhṛdbhir"; printed letters kept. No wrong verse meanings noticed.
+- **ramayana-kishkindha**: No clear error in verse meanings or likely misprint. Wrote 1324.txt, all 63 verses (2125-2187).
+- **ramayana-kishkindha**: Possible misprints: 2206 'susamākṛtā' (likely susamāvṛtā); 2215 'sma piśitāśinaḥ' (perhaps smaḥ). Glossed as printed; no clear error in the existing verse meanings.
+- **ramayana-kishkindha**: Likely misprints, marked (?): 2270 line 1 'vitas (perhaps bhavas); 2276 line 1 apyāvāṃ is short/corrupt. Also 2259 '8000 years since' Nishakara died clashes with 2306 'over 100'.
+- **ramayana-kishkindha**: All 64 verses written; no clear misprint or wrong verse meaning found. In 2320, "kshaya" is taken as Ravana's abode, as on the site; it can also mean destruction (noted in the gloss).
+- **ramayana-kishkindha**: No clear error in verse meanings. Possible misprint: 2431 line 3 "hariṣyāmyuru vegena" may be "ūru-vegena" (force of thighs, cf. 2426); glossed as printed.
+- **ramayana-kishkindha**: No errors seen in verse meanings. Odd word breaks in print: 2456 "siṃhā bhihato" (siṃhābhihato), 2460 "sa patāka" (sapatāka). 2458 "karkaśaiḥ" glossed with (?).
+- **ramayana-uttara**: @28 meaning wrong: Indrajit was slain by Lakshmana, not by 'you' in duel. Likely misprints: @41 labdhāḥ (labdhān), pāpracchataś; @48 pyavasan (nyavasan); @59 kintviti (kiṃ nviti).
+- **ramayana-uttara**: 1331 (vv. 65-129) written. No wrong verse meaning found. @123 line 3 'bhuṅkṣitā bhuṅkṣitair' is irregular for 'bubhukṣita-abubhukṣita'; glossed as hungry and not hungry.
+- **ramayana-uttara**: 1332 @175 line 2: "dhīśrī" looks like a misprint for "dhrīśrī" (hrī-śrī); the word split's ही should be ह्री. Letters kept as printed.
+- **ramayana-uttara**: 231 line 4 "tan no mṛtyu kṛtaṃ bhayam" is likely a misprint for "na no" (no fear of death); glossed as printed, read rhetorically. No clear error found in the site verse meanings.
+- **ramayana-uttara**: 1334 (verses 259-323) written, check OK. No errors spotted in the existing verse meanings and no clear misprints.
+- **ramayana-uttara**: 1335 (64 verses, @324-387) written; check prints OK. No clear errors seen in the existing verse meanings and no likely misprints.
+- **ramayana-uttara**: Uttara 433 line 1 "nopatasthe" is likely a misprint for "copatasthe" (she came). The site meaning "did not the goddess Sarasvati come?" is wrong; should be "Thought of, Sarasvati came to his side."
+- **ramayana-uttara**: 1337 done (453-517). Likely misprint at 474 line 3: tatrāpyetan for tavāpyetan; glossed as printed. No clear error found in the site's verse meanings.
+- **ramayana-uttara**: Likely misprints, kept as printed: 549 line 3 'reṇu dhvastām' (expected neuter '-dhvastam' with jyotiḥ); 556 'ekākṣa piṅgalī' (usually 'ekākṣi-'). No verse-meaning errors spotted.
+- **ramayana-uttara**: @623 line break looks wrong: "samabhibhāṣiṣye" should end line 3, leaving line 4 "'sad vṛtteṣveva nirṇayaḥ". Kept as printed.
+- **ramayana-uttara**: Job 747 (1340, verses 647-710) written; check prints OK. No clear errors seen in the existing verse meanings and no likely misprints noted.
+- **ramayana-uttara**: 1341 (ramayana-uttara 711-775) written; check prints OK. No clear errors seen in the existing verse meanings and no likely misprints.
+- **ramayana-uttara**: Likely misprints: v800 'udāhate' for 'udāhṛte'; v780 'nirjitaṃ' (conquered) probably 'sajjitaṃ' (made ready), glossed with (?). No clear errors in existing verse meanings.
+- **ramayana-uttara**: Uttara 840-904 done. No serious meaning errors found. Possible misprint: 873 'avatiṣṭhata' (expected 'avātiṣṭhata'). 861 'deva niṣṭhāna' read as 'abode of the gods'.
+- **ramayana-uttara**: Likely misprints: 908 "sari drumā" (sarid-drumā); 935 "adhyuṣṭaṃ" (adhyuṣitaṃ?). 950 me says "rakshasas", text has singular "rākṣasaṃ".
+- **ramayana-uttara**: 1345 done. @983 line 1 "yathā" looks like a misprint for "vṛthā" (in vain); glossed with (?). No errors noticed in the verse meanings.
+- **ramayana-uttara**: 1346 done (1033-1097). No clear verse-meaning errors. 1094 'kṛtā rambhā' = kṛtārambhā, spaced oddly in print; 1071 'dhṛṣṭaḥ' is sandhi for hṛṣṭaḥ.
+- **ramayana-uttara**: No clear misprint or meaning error found. All 65 verses (1098-1162) of batch 1347 written to words/ramayana-uttara/1347.txt.
+- **ramayana-uttara**: Site meaning of verse 1177 looks wrong: 'kruddhanam' goes with 'raksasam', so it is the Rakshasas who are enraged and never retreat, not 'the gods being enraged at the fame of the Rakshasas'.
+- **ramayana-uttara**: @1274: lines 3-4 look wrongly divided; metre needs "yuddhe" at the end of line 3, not the start of line 4. Printed text was kept as is.
+- **ramayana-uttara**: Likely misprints: 1319 'na tvam ekā bhaviṣyati' (expect bhaviṣyasi); 1300 'karoti sma' with 'you' as subject is odd (maybe karoṣi). Verse meanings looked fine.
+- **ramayana-uttara**: Likely misprints: 1359 'subhekṣaṇām' for 'śubhekṣaṇām'; 1416 'nihanti sma' (singular) with a plural subject, perhaps 'nighnanti'. No wrong verse meanings noticed.
+- **ramayana-uttara**: 1449: plural bhāṣantas vs singular sotsasarja, possible misprint. 1428: apasṛṣṭā likely apasṛtā. 1480: calls Tāra father of Tārā; Kishkindha Kanda names Sushena.
+- **ramayana-uttara**: @1539 line 4 "bālyatayāsyate" is obscure, perhaps a misprint for "bālatayāsya te" ("to you, his being a child"); glossed with (?). Site meaning "lived in childlike innocence" is doubtful.
+- **ramayana-uttara**: No clear error in "me". Possible odd reading: 1586 line 3 "tatrāsyati" (expected "āste"), marked (?). 1608 "mahātmā" could describe Brahma rather than Hanuman.
+- **ramayana-uttara**: 1355 (vv. 1615-1679) passes. 1636 line 1 "eṣ eva" looks misprinted or oddly split (eṣeva = eṣa iva). 1633 arthapada/mahārtha as Varttika/Mahabhashya is marked (?).
+- **ramayana-uttara**: No clear errors found in the verse meanings or printed text. Minor: in 1744, "supāṭalam" as a monkey's name is uncertain and marked (?).
+- **ramayana-uttara**: No significant errors seen in verse meanings. 1770 prints "parāhna" (usually parāhṇa). The sentence in 1808 runs on into the next verse.
+- **ramayana-uttara**: 1813 me: 'always delighted' should read 'always gave delight (to those women)'. 1834 'kathyante' is grammatically odd with accusative 'amuṃ vijayam' (kathayanti expected), possible misprint.
+- **ramayana-uttara**: No clear errors in the site meanings. Uncertain: 1920 "paramā yattā" (glossed with "(?)"). 1914 "dhṛṣṭo" is hṛṣṭaḥ by sandhi, not "bold".
+- **ramayana-uttara**: @1941 line 2 'kṛtaḥ' looks like a misprint for 'kṛtāḥ' (or 'kṛtāni'), agreeing with 'yāni'; glossed as 'kept back, left unsaid'. No clear errors noticed in the verse meanings.
+- **ramayana-uttara**: 1361: likely misprints 2024 l.3 "sa sutā" (ca?), 2033 l.2 "gṛhyam" (grāhyam?). 2051 me gives the tears to Rama; the grammar may mean Lakshmana's eyes. Input has no @2056.
+- **ramayana-uttara**: 1362: 2113 meaning says "in the line of the Ikshvakus"; Nimi is Ikshvaku's own 12th son (cf. 2117). 2129 "sucira prakhyo" may be a misprint for "surucira-prakhyo" (radiant); glossed as printed (?).
+- **ramayana-uttara**: @2189 line 1: 'patnī' (with uśanasaḥ) reads oddly, since Devayani is Ushanas's daughter; possibly a misprint for 'putrī'. Glossed as printed; the site's verse meaning is right.
+- **ramayana-uttara**: No clear error or misprint found. 2228 'vimuktaṃ' (cloth tinged with flower juice) is marked (?). 2253 'icchayāmi' is an irregular old form of icchāmi, left as printed.
+- **ramayana-uttara**: No clear verse-meaning errors. 2301 'dharmā hite' is read as 'ahite' (avagraha not printed). 2268 'nuktas' is 'uktas' with n doubled from rājan; not a negation.
+- **ramayana-uttara**: 1366 done (verses 2322-2385); check prints OK. No clear errors in the existing meanings or misprints found.
+- **ramayana-uttara**: Likely misprints: 2435 'sahāyaṃ' should be nominative 'sahāyas'; 2395 'hāso' probably 'hrāso' (diminution). Site meanings show no clear errors.
+- **ramayana-uttara**: No clear errors or misprints found in the verse meanings or lines. The input jumps from @2459 to @2461 (no 2460), and the output follows the input.
+- **ramayana-uttara**: @2568 me: "filled with heroic armies" likely wrong; śūrasenā is the name of the city/land (Shurasena). @2544 "lord of the god of gods" reads oddly; better "lord of the gods of gods".
+- **ramayana-uttara**: @2629: me says 'five thousand years'; commentators read varṣa as 'day' here (a boy not yet 14). Word gloss follows that; the verse meaning may need fixing.
+- **ramayana-uttara**: Uttara 1371 @2680 'san kliṣṭa karmaṇaḥ': likely misprint for sannakliṣṭa (blameless); glossed so, text unchanged.
+- **ramayana-uttara**: Likely misprint at 2744 line 2: āhatam for āhṛtam (brought); letters kept, noted in gloss. 2739 vittapābhāṃ is an unsure reading, marked (?). Existing verse meanings look sound.
+- **ramayana-uttara**: 1373 written, 65 verses. 2791 line 4 'dadātyābharaṇāni' may be a misprint for 'dadāmy...' (I give); glossed as printed, matching the site meaning. 2835 'upaśrutya' has no stated object.
+- **ramayana-uttara**: 1374 written. Likely misprint in 2895: "abhiprāyād" for "abhiprāyaṃ" (kept as printed). 2853 "sahite" is odd, marked (?). Existing verse meanings looked fine.
+- **ramayana-uttara**: No clear errors or misprints found in 2900-2964. 'abibhyaṃś' (2963) is an irregular epic form, taken as 'were afraid'.
+- **ramayana-uttara**: @3006 'āvyakta padaṃ' may be a misprint for 'avyakta' (indistinct); the site meaning says 'clearly worded'. Left as printed and flagged in the gloss.
+- **ramayana-uttara**: Likely misprints: 3087 'viprāṇāṃ pravarāḥ' (praṇatāḥ, bowing, would fit; glossed (?)). 3057 'bāhliṃ' line has no verb (perhaps 'bāhlyāṃ' with rājā). Verse meanings look sound.
+- **ramayana-uttara**: 3121 'vā pūrva' read as vā apūrva (may be a misprint for cāpūrva). 3151 'saṃvidham' and 3135 'citra' glosses marked (?). No clear errors found in the site's verse meanings.
+- **ramayana-uttara**: No clear errors in verse meanings. 3203 "brahman napāpety" reads as sandhi brahmann+apāpā (word split agrees), not a misprint.
+- **ramayana-uttara**: Text query, unconfirmed: 3272 "brahma ratnāni" may be a misprint for "bahu ratnāni". 3247 "parama ṛṣiṇā" is ambiguous, marked (?). No clear errors seen in the verse meanings.
+- **ramayana-uttara**: Wrote ramayana-uttara/1381.txt. Verse 3286 "me:" starts mid-sentence and has a stray closing quote. Verse 3349 "saṅgraham" is glossed with (?).
+- **ramayana-uttara**: 1382 (verses 3350-3413) written; check prints OK. No clear error found in the existing verse meanings and no likely misprint.
+- **ramayana-uttara**: Likely misprints: 3453 svaṃ (tvaṃ?), 3455 śāsitaś (śāpitaś?), 3471 āyattam (āyatam). 3422: "ubhau" belongs metrically in line 4. Words kept as printed.
+- **ramayana-uttara**: 1384 (60 verses) written; check prints OK. No clear errors seen in the verse meanings and no likely misprints.
+- **ramayana-yuddha**: 1385 (63 verses) written; check prints OK. No clear errors seen in the existing meanings or obvious misprints.
+- **ramayana-yuddha**: @80 "yāsyati jīvitaḥ" may be a variant or misprint of "jīvataḥ" (unsure); kept as printed. @124 "brahma rāśiḥ" glossed with (?). No clear errors seen in the verse meanings.
+- **ramayana-yuddha**: No clear errors in verse meanings. @147 'paśyann api yayau' may be a misprint for 'paśyann abhiyayau' (?). @157 'cūrṇakā' tree is uncertain, marked (?).
+- **ramayana-yuddha**: Likely misprints, kept as printed: 194 'ahatāḥ' (āhatāḥ), 196 'pravalāntam', 235 'sampratipadyantam' (-antām), 240 'kuntalam' (perhaps 'saṅkulam'). Marked (?) where unsure.
+- **ramayana-yuddha**: 1389 written (@254-318), check OK. No clear errors seen in the site's verse meanings or text.
+- **ramayana-yuddha**: 1390 written (verses 319-381); no clear errors or misprints found. 340 'asanmānāc ca suhṛdāṃ' can also mean his disregard of well-wishers, not only their loss of respect.
+- **ramayana-yuddha**: 1391 written (verses 382-445), check prints OK. No clear errors in verse meanings. One gloss is marked (?): yathārtha jātam in verse 441.
+- **ramayana-yuddha**: Likely misprints: @506 'dhṛtā' for 'hṛtā' (word split has hṛtā); @457 line break falls wrongly inside 'mānuṣa-rāja-putrau'. Verse 488 is absent from the input.
+- **ramayana-yuddha**: 1393 written; no clear errors in site meanings. @518 'mitrasya' is amitrasya (a elided, not a misprint); glossed so.
+- **ramayana-yuddha**: @602 line 2 "anucaraḥ saha" looks like a misprint for "anucaraiḥ saha"; glossed as printed. Existing verse meanings showed no substantive error.
+- **ramayana-yuddha**: 1395 written, all 61 verses (639-699). No errors in the site's verse meanings or likely misprints noticed.
+- **ramayana-yuddha**: 1396 (700-764) written. 764 line 3 "utpetatur" is dual with a plural subject, likely misprint (utpetur or abhipetur?). No errors noticed in the verse meanings.
+- **ramayana-yuddha**: @787 'me' says monkeys gazed, but the verb is in @788 (subject: all beings). @788-789 'tāni...vānarāṇām' are the builders. @814 'dhṛtānāṃ' marked (?). Output 1397 written.
+- **ramayana-yuddha**: 1398 (Yuddha 830-891) written, check OK. No clear errors or misprints found in the existing verse meanings.
+- **ramayana-yuddha**: 1399: no clear errors in the verse meanings. 925 line 4 'na ca senāṃ pradhāvati' is uncertain (does not run to the army for support), marked (?).
+- **ramayana-yuddha**: No clear error in the verse meanings (955-1018). The text's "antima girau" (979) may be worth checking against an edition (?). Large numbers śaṅku and vṛnda (991) are left unconverted.
+- **ramayana-yuddha**: 1024: lines 3-4 lack 'śataṃ', so samudra = a thousand mahākharvas there, breaking the lakh pattern; kept as printed. Existing verse meanings otherwise looked sound.
+- **ramayana-yuddha**: Yuddha @1138 line 2: "vinikīryamāṇaḥ" is likely a misprint for "vinikīrya rāvaṇaḥ" (from memory, not verified). Glossed as printed, marked (?).
+- **ramayana-yuddha**: 1196 line 1 'vigataḥ sarva': likely a dropped visarga (sarvaḥ). 1206-07 genitives depend on 'prabhāṃ... paśya' in 1208; the 1207 meaning's 'are seen' is loose.
+- **ramayana-yuddha**: 1252 line 2 "krūro'garhayan": the avagraha may be a misprint for "krūro garhayan" (reproaching); the site meaning says "without reproaching". Glossed as printed, marked (?).
+- **ramayana-yuddha**: Wrote ramayana-yuddha/1405.txt (64 verses, 1272-1335). No clear errors or misprints found in the existing verse meanings.
+- **ramayana-yuddha**: Job 1406 written (verses 1336-1398); check prints OK. No clear errors in the existing verse meanings and no likely misprints noticed.
+- **ramayana-yuddha**: @1441 'abhivartate' with plural 'nakṣatrāṇi' may be a misprint for 'abhivartante' (kept as printed). Input skips @1443. 'saṃvedya' in @1411 is marked (?).
+- **ramayana-yuddha**: 1408 written (63 verses). No clear error in the verse meanings or misprint found.
+- **ramayana-yuddha**: 1409: @1576 "Shatrughna" is a Rakshasa, not Rama's brother; the site meaning should say so to avoid confusion. No other errors noticed.
+- **ramayana-yuddha**: @1643 line 3 'mahātyastas' is a likely misprint for 'mahāyastas' (sorely distressed); kept as printed and marked (?). No errors noticed in the existing verse meanings.
+- **ramayana-yuddha**: 1411 @1673 line 3 "nā nirviṇṇaṃ" is likely a misprint for "nānirbhinnaṃ" (nothing left unpierced); kept as printed and marked (?). No clear error found in the verse meanings.
+- **ramayana-yuddha**: 1746 line 3 "cārayām āsa" is likely a misprint for "kārayām āsa" (marked (?)). The 1724 site meaning ends with a stray closing quotation mark.
+- **ramayana-yuddha**: No clear errors or misprints found. 1847 garuḍādhiṣṭhitau is glossed as 'protected by Garuda', though Garuda has not yet arrived in these verses.
+- **ramayana-yuddha**: 1414.txt passes (65 verses). Verse meanings show no clear error. 1888 line 1 'apare sphoṭya' may stand for āsphoṭya (arm-slapping); kept as printed.
+- **ramayana-yuddha**: 1415 written, check OK. Likely misprint in @1975 line 1: "kuśal ārūḍhās" for "kuśalā rūḍhās"; glossed as printed. No wrong verse meaning found.
+- **ramayana-yuddha**: @2025 line 4 "yutaḥ" (flowers, fruits) agrees with Angada, though the sense suits the tree (yutam?); possible misprint or other reading. No clear errors seen in the site meanings.
+- **ramayana-yuddha**: No clear error found in the verse meanings. 'balavanto vā' in 2069 reads oddly (possibly 'balavanto'tra'); I glossed vā as emphatic.
+- **ramayana-yuddha**: All 62 verses (2106-2167) written for ramayana-yuddha/1418; check prints OK. No clear errors seen in the existing verse meanings or printed lines.
+- **ramayana-yuddha**: 1419 written, 64 verses (2168-2231). No clear errors in verse meanings or print. 2226 kharam (fierce/harshly) is glossed with both senses.
+- **ramayana-yuddha**: 2272: 'bhūmi tale'calaḥ' is likely a misprint for 'bhūmicale' (mountain in an earthquake). 2256 me: 'suparyāpto' with 'ārya' is more likely said of Rama (you are able), not 'I am enough'.
+- **ramayana-yuddha**: 1421 written; check OK. Possibly review @2340: "sa eṣa... mṛtyuḥ" may mean Rama speaking of himself as death, not the struck Lakshmana as the site meaning says (not certain).
+- **ramayana-yuddha**: Likely misprint: 2395 line 4 "rakṣāsy" should be "rakṣāṃsy" (missing anusvara). Kept as printed. 2410 "param" (keenly or merely) marked (?).
+- **ramayana-yuddha**: 1423 written (verses 2425-2488). No clear error in verse meanings. 2447 "evo pahārayan" (upahārayan) lacks the usual augment; read as poetic form.
+- **ramayana-yuddha**: All 65 verses written for 1424. No clear error in verse meanings. 2512 'trāyasve māṃ' is sandhi for trāyasva imāṃ (this city), glossed so; not a misprint.
+- **ramayana-yuddha**: 1425 (65 verses) passes. Likely misprint: verse 2584 line 3 "kalyāni" should be "kalyāṇi" (letters kept as printed). No clear errors seen in the existing verse meanings.
+- **ramayana-yuddha**: 1426 done (verses 2619-2682). 2668 'bhayam ādadat' marked (?). 2672+ and verse meanings seemed sound; no clear misprints.
+- **ramayana-yuddha**: 2712 l.2 'gajottamān' repeats elephants; likely misprint for 'nagottamaḥ' (the peak, subject of 'mamarda'). 2695 'uddiṣṭāḥ' is unsure, marked (?); the site's 'men of renown' may be loose.
+- **ramayana-yuddha**: 1428: verse 2803 lines 1-2 have no finite verb; the text is likely defective or misprinted, so the gloss follows the site's sense. No other errors noted.
+- **ramayana-yuddha**: 1429 written (verses 2809-2871), check prints OK. No clear errors or misprints found in the existing verse meanings; a few split-print forms (e.g. "sarvā maraiḥ") are explained in the glosses.
+- **ramayana-yuddha**: 2907 line 1 prints "tvayā sakṛd": it must be read tvayā + asakṛt (many times), else it says "once". Site meaning is right. No other errors noticed in verse meanings.
+- **ramayana-yuddha**: 2965: "vikīrṇāḥ parvatās taiś ca druma cchinnaiś ca" looks garbled (perhaps "vikīrṇaiḥ parvatāgraiś ca drumaiś chinnaiś ca"). Glossed as printed.
+- **ramayana-yuddha**: All 64 verses (3000-3063) written; no clear errors seen in the verse meanings. 'Matta/Mattanika' is glossed as Mahaparshva.
+- **ramayana-yuddha**: Likely misprints: 3086 'khaḍgī' (khaḍgau); 3108 'hari yauvana' (harir); 3085 'bhaumāni' (bhīmāni?, marked '?'). No errors noticed in the existing verse meanings.
+- **ramayana-yuddha**: @3179 "tatas tat paritaṃ yātā" looks like a misprint (perhaps "tatas te tvaritaṃ yātā"); tat/paritaṃ glossed with (?). No errors noted in the verse meanings.
+- **ramayana-yuddha**: 1435 written; no clear errors. Doubtful: 3208 'samādhi' marked (?); 3209 'hari' in hari-ratha could be Vishnu, Indra or the sun; 3213 'mudgarā yaṣṭi' read as hammers + rods.
+- **ramayana-yuddha**: 64 verses (3257-3320) written to words/ramayana-yuddha/1436.txt. No clear errors in the site verse meanings and no likely misprints noticed.
+- **ramayana-yuddha**: Likely misprints, kept as printed: 3365 'gṛdhnunām' (gṛdhnūnām), 3366 'manyunām' (manyūnām). Unsure glosses marked (?): upanirhāra (3353), aṇḍaja (3363).
+- **ramayana-yuddha**: No clear errors in verse meanings or misprints. Some printed lines split words mid-sandhi (e.g. 'bhayā vahaḥ', 'rathenā bhiyayau'); the glosses explain these.
+- **ramayana-yuddha**: 3507: "varma" (armour) may be a misprint or variant of "carma" (skin), which suits a monkey better; glossed as printed. No clear error found in the verse meanings.
+- **ramayana-yuddha**: 3570: sva-karma-sthaṃ may describe the slain father (at his own duty), not Rama as 'me' has it. 3513: gavāṃ pateḥ could be a bull rather than the sun. Both uncertain; no clear misprint.
+- **ramayana-yuddha**: No clear errors or misprints. Minor: at 3615 the site meaning says "sun-like chariot", but āditya-kalpena more naturally goes with the Brahma weapon; the word glosses follow that.
+- **ramayana-yuddha**: Verse 3702 line 4: "juhavendrajit" (word split "juhava") looks like a misprint for "juhāvendrajit". Glossed as printed. No wrong verse meanings noticed.
+- **ramayana-yuddha**: 3733 'tvayā vinā' is obscure, maybe a misprint for 'tvayā pitā' (unverified); 'vinā' is glossed with (?). 3729 'param' also marked (?).
+- **ramayana-yuddha**: 3784 meaning: 'That hero, by his penance' means Indrajit but can read as Lakshmana. 3830-3832 weapon list runs on into the verb. No clear misprint.
+- **ramayana-yuddha**: 1445 (verses 3834-3896) written; check prints OK. No clear errors in the site meanings or likely misprints noticed.
+- **ramayana-yuddha**: No wrong verse meanings or clear misprints found. Printed text splits some compounds oddly (e.g. 3911 'rākṣasā dhipaḥ', 3897 'sadā nāryaṃ'); glosses explain these.
+- **ramayana-yuddha**: @3976 line 2 "durāsādaḥ" is likely a misprint for "durāsadaḥ" (printed letters kept). No clear error in the existing verse meanings.
+- **ramayana-yuddha**: 1448 done. No meaning errors found. 4058: pada break looks off; "yuddhe'pi" likely ends line 3 ("raudraṃ mahendrajid yuddhe"), leaving line 3 short as printed.
+- **ramayana-yuddha**: 4120: printed "kriyante" is taken as "let them be made" (kriyantām expected; possible misprint). 4108: "śastaṃ" glossed as wounded, marked (?). No errors found in verse meanings.
+- **ramayana-yuddha**: No clear error in verse meanings. @4181 'anirjitā' is odd in sense (possibly a variant of 'aninditā', unverified); glossed per site reading and marked (?).
+- **ramayana-yuddha**: 4239 site meaning: nirṇatodarī is likely 'pot-bellied/protruding', not 'sunken-bellied' (Aranya calls Shurpanakha mahodarī). I used 'pot-bellied'.
+- **ramayana-yuddha**: ID 1452 written (verses 4279-4342). @4330: site meaning says "even once" for ekataḥ, which more likely means "on one side / all together"; marked (?) in the gloss. @4283 "tato vāca" is double sandhi.
+- **ramayana-yuddha**: No clear errors found in verse meanings (4343-4406). check.py prints OK for 1453.
+- **ramayana-yuddha**: 4468 me: 'struck through' is doubtful. bāṇa-rūpāṇi is the object of bhittvā, so the arrows, foiled by Ravana, seem to lose arrow form and enter the earth like serpents. Marked (?) in the gloss.
+- **ramayana-yuddha**: ID 1455 (verses 4472-4534) written and passes check.py. No clear errors found in the existing verse meanings or misprints.
+- **ramayana-yuddha**: No clear errors seen in the site's verse meanings or misprints in the lines. Output written for batch 1456.
+- **ramayana-yuddha**: 1457 (verses 4599-4661): check prints OK. Likely misprint in 4602 line 2, "sa rakṣasaḥ" should probably be "ca rakṣasaḥ"; glossed as "and". Letters kept as printed.
+- **ramayana-yuddha**: No clear error in verse meanings. 4696 line 3 reads maraṇārthāya; some editions may read na raṇārthāya (unverified). Printed text left as is.
+- **ramayana-yuddha**: All 64 verses of 1459 written; check prints OK. No clear misprint or wrong verse meaning found.
+- **ramayana-yuddha**: 1460 passes. @4851 line 1 'yuktaiś' is probably a misprint for 'yuktaś' (Rama, furnished with arrows); glossed as such, line left unchanged. No errors seen in verse meanings.
+- **ramayana-yuddha**: 1461 written. No verse-meaning errors found. 4905 'gandhana gandha vāhaḥ' is obscure, marked (?). 4898 'na' for 'na apare' splits as 'nā pare'.
+- **ramayana-yuddha**: 4937 'dṛṣṭaṃ' likely misprint for 'dhṛṣṭaṃ' (boldly), marked (?). 4959 lines 1-2 have no finite verb (a half-verse seems missing); 'has slain' is supplied.
+- **ramayana-yuddha**: No verse meaning found wrong. 5040 line 1 "tasyā guṇān" must be read "tasya aguṇān" (his vices), as the site meaning does; the spacing only looks like "guṇān".
+- **ramayana-yuddha**: 5084 l.3 'abhyaṣiñcas' looks like a misprint for 'abhyaṣiñcaṃs'. 5073 me: 'gave leave to be taken back' is garbled; Rama gave Matali leave to take the chariot back.
+- **ramayana-yuddha**: No clear errors in verse meanings or misprints. Printed lines often have odd spacing (e.g. "vikṛtā nanāḥ", "vanau kasaḥ"), explained in glosses.
+- **ramayana-yuddha**: 1466 written (5185-5248), check prints OK. Minor: 5223 'me' says 'my great conduct'; 'bahu' more likely goes with 'not given weight'. No clear misprint found.
+- **ramayana-yuddha**: 5273 line 4 "te'moghāḥ": avagraha looks like a misprint for "te moghāḥ" (as printed, "na" reverses the sense). me 5249, 5254: "chief of the gods" should be "chiefs" (plural).
+- **ramayana-yuddha**: No clear errors seen in the existing verse meanings. All 65 verses written to words/ramayana-yuddha/1468.txt.
+- **ramayana-yuddha**: No wrong verse meaning found. 5406 line 4 'bhavatā dharma' = bhavatā + adharma (avagraha not printed). 5438 'mahādevaḥ': commentators may differ (Shiva or ocean lord); gloss says so.
+- **ramayana-yuddha**: No errors found in the verse meanings. 5495: "bhagavan / nayodhyāṃ" prints the sandhi "bhagavann ayodhyāṃ" split across lines; it is not a negation.
+- **ramayana-yuddha**: 5526 me: calls Chaitraratha the garden of the lord of gods; it is Kubera's (Indra's is Nandana, and the verse likens to both). 5565 'triśirās' is nominative where an object is expected.
+- **ramayana-yuddha**: 5606: 'sthānāni' may be a misprint for 'sthalāni' (marked ?). Site meanings: 5576 reads garbled ('Sita disregarded, and she was taken'); 5626 adds 'monkeys are lingering', not in its lines.
+- **ramayana-yuddha**: No error found in the existing verse meanings. Output: /home/user/sundarakandam/data/meanings/words/ramayana-yuddha/1473.txt (28 verses, 5635-5663 range).
