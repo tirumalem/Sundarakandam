@@ -51,7 +51,7 @@ ${engs(v)}
 <div class="blk simp" lang="sa-Latn"><p class="lbl">English (simple)</p>${v.et?sound(lines(v.e.map((x,i)=>v.et[i]||simple(x,d)),same,v.k)):latin(lines(v.e,x=>simple(x,d),v.k))}</div>
 ${d.prose&&!d.svara?'':`<div class="blk vib" lang="sa"><p class="lbl">${d.words?'Word split':'Sandhi vibhajanam'}</p>${plain(v.s)}</div>
 <div class="blk kvib" lang="sa-Knda"><p class="lbl">Kannada (${d.words?'word split':'sandhi vibhajanam'})</p>${plain(v.s.map(x=>kn(sandhi(x))))}</div>`}
-<div class="blk mean"><p class="me"><b>English</b>${esc(v.me)}</p><p class="mk" lang="kn"><b>ಕನ್ನಡ</b>${esc(v.mk)}</p></div></div>`}};
+${v.wb||''}<div class="blk mean${v.wb?' vx':''}">${v.wb?'<p class="lbl">Verse meaning</p>':''}<p class="me"><b>English</b>${esc(v.me)}</p><p class="mk" lang="kn"><b>ಕನ್ನಡ</b>${esc(v.mk)}</p></div></div>`}};
 const yt=s=>'https://www.youtube.com/results?search_query='+encodeURIComponent(s).replace(/%20/g,'+');
 const UPA=(p,W)=>{const fill=t=>String(t).replace(/\{n\}/g,p.n).replace(/\{i\}/g,p.acharya_idx);
   return W.links?W.links.map(([t,l,s,u])=>[t,fill(l),s,u==='koyil'?p.koyil:u.startsWith('yt:')?yt(fill(u.slice(3))):fill(u)]).filter(x=>x[3]):[

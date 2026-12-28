@@ -19,7 +19,7 @@ Families of text, after the template the current page was made with:
   sk  tools/template.html (Sanskrit)      tv  tools/tiruppaavai/template.html (word meanings, upanyasam)
   nl  tools/naalayiram/template.html      tx  shown exactly as typed
 """
-import ast, atexit, base64, contextlib, glob, hashlib, html, io, json, os, re, shutil, sys, tempfile, unicodedata, urllib.parse
+import ast, atexit, base64, contextlib, glob, hashlib, html, importlib.util, io, json, os, re, shutil, sys, tempfile, unicodedata, urllib.parse
 import zlib
 import verses as V
 from collections import Counter
@@ -35,6 +35,9 @@ from middle import middle
 from iast import iast
 import carried, convert, joints
 from printed import roman_kannada
+_spec = importlib.util.spec_from_file_location('prabandham_conv', os.path.join(ROOT, 'tools/prabandham/conv.py'))
+prabandham_conv = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(prabandham_conv)
 DEC = json.JSONDecoder()
 read = lambda p: open(os.path.join(ROOT, p), encoding='utf-8').read()
 squash = lambda s: re.sub(r'\s+', ' ', s).strip()
@@ -312,6 +315,85 @@ def sound_rules(v, all_tamil):
     return True
 
 
+def letters(t):
+    return ''.join(c for c in t.lower() if unicodedata.category(c)[0] in 'LM')
+
+
+STALE = []   # word meanings left out because their words no longer spell the line
+# IAST in plain letters, for the line under each word (as tools/prabandham/build.py writes Sanskrit)
+PLAIN_LETTERS = str.maketrans({'ā': 'aa', 'ī': 'ee', 'ū': 'oo', 'ṛ': 'ri', 'ṃ': 'm', 'ḥ': 'h', 'ṅ': 'n', 'ñ': 'n', 'ṇ': 'n',
+                               'ṭ': 't', 'ḍ': 'd', 'ś': 'sh', 'ṣ': 'sh', 'ḻ': 'l', 'c': 'ch'})
+
+
+def read_words(id):
+    """data/meanings/words/ID.txt and ID/*.txt: {verse: {line number: {w, le, lk}}}, in the format of the Prabandham meanings
+    (tools/prabandham/build.py). The words of a line, together, must spell that line."""
+    out = {}
+    files = [f'data/meanings/words/{id}.txt'] + sorted(f'data/meanings/words/{id}/{os.path.basename(x)}'
+                                                       for x in glob.glob(os.path.join(ROOT, 'data/meanings/words', id, '*.txt')))
+    for f in files:
+        if not os.path.exists(os.path.join(ROOT, f)):
+            continue
+        for block in re.split(r'^@ ', read(f), flags=re.M)[1:]:
+            n, *rows = block.split('\n')
+            lines = out[n.strip()] = {}
+            cur = None
+            for row in rows:
+                k, _, t = row.partition(':')
+                if k.isdigit():
+                    cur = lines[int(k)] = {'w': [[x.strip() for x in g.split(' = ')] for g in t.split(' ; ')]}
+                    assert all(len(g) == 3 for g in cur['w']), (f, n, row)
+                elif k in ('le', 'lk'):
+                    cur[k] = t.strip()
+    return out
+
+
+def spells(lines, printed):
+    """Whether the word lines are complete and spell the printed lines; a chanting correction since then leaves them out."""
+    return sorted(lines) == list(range(1, len(printed) + 1)) and all(
+        lines[i].get('le') and lines[i].get('lk') and letters(''.join(g[0] for g in lines[i]['w'])) == letters(t)
+        for i, t in enumerate(printed, 1))
+
+
+def word_html(lines, roman, kannada):
+    return word_blocks({'lines': [dict(lines[i], w=[[roman(k), kannada(k), ge, gk] for k, ge, gk in lines[i]['w']])
+                                  for i in sorted(lines)]})
+
+
+def sk_words(id, data):
+    """Word and line meanings of a Sanskrit text: "@ N" is the N-th verse, counted through all its parts."""
+    verses = [v for s in data for v in s['verses']]
+    for n, lines in read_words(id).items():
+        v = verses[int(n) - 1] if 0 < int(n) <= len(verses) else None
+        if not v or not spells(lines, v['e']):
+            STALE.append(f'{id} {n}')
+            continue
+        v['wb'] = word_html(lines, lambda k: k.translate(PLAIN_LETTERS), roman_kannada)
+
+
+def nl_words(id, name, files):
+    """Word and line meanings of a work of the 4,000, under the number the page gives each pasuram."""
+    M = read_words(id)
+    if not M:
+        return {}
+    pasurams = json.loads(read(f'naalayiram/data/{name}.json'))['pasurams']
+    labels = [x.strip() for f in files for x in re.findall(r'<section class="verse" id="p\d+"><div class="num">([^<]*)', read(f))]
+    assert len(labels) == len(pasurams), (id, len(labels), len(pasurams))
+    plain = lambda h: re.sub(r'<[^>]+>', '', h)
+
+    def word(k, form):     # as tools/prabandham/build.py word_form: a consonant doubled from the word before is said once
+        return plain(form(k[1:] if k[:2] in prabandham_conv.DOUBLE_JOIN else k))
+    out = {}
+    for label, p in zip(labels, pasurams):
+        if label not in M:
+            continue
+        if not spells(M[label], p['pp']):
+            STALE.append(f'{id} {label}')
+            continue
+        out[label] = word_html(M[label], lambda k: word(k, prabandham_conv.en), lambda k: word(k, prabandham_conv.kn))
+    return out
+
+
 NARAYANIYAM = 'naaraayaniiyam-naaraayaniiyam'
 
 
@@ -350,6 +432,7 @@ def sk_page(file, id, strict=True, tamil=None):
                 marked += hit
                 RULED[hit].append((id, v))
     if tamil: english_original.stotra_text(id, data)
+    sk_words(id, data)
     verse = re.search(r"\$\{k===''\?[^:]*:`(\w+) \$\{", h).group(1)
     sarga = 't' not in data[0]
     many = {'Name': 'names', 'Passage': 'passages'}.get(verse, 'verses')
@@ -1463,7 +1546,10 @@ def main():
         for ver, label in (('acharya', 'acharya.org (Devanagari)'), ('prapatti', 'prapatti.com (Tamil)')):
             fs = ['naalayiram/' + f for f in files if f'-{ver}' in f]
             if fs:
-                nl_page(fs, f'{base}.{ver}', WORDS.get(same.get(base, base), {}), inner(same.get(base, base)))
+                words = WORDS.get(same.get(base, base), {})
+                name = re.sub(r'-(acharya|prapatti)(-\d+)?\.html$', '', files[0])
+                words = nl_words(same.get(base, base), name, ['naalayiram/' + f for f in files if '-prapatti' in f]) | words
+                nl_page(fs, f'{base}.{ver}', words, inner(same.get(base, base)))
                 docs.append([f'{base}.{ver}', label])
         id = same.get(base, base)
         kn, _, ta = name.partition(' · ')
@@ -1513,6 +1599,7 @@ def main():
     print('English originals:', dict(english_original.COUNT))
     print('Naalaayiram split lines against the print:', dict(SAME))
     print(len(lists), 'lists; no hyphens in', len(PLAIN), 'verses:', ', '.join(PLAIN))
+    if STALE: print('word meanings left out, the line has changed:', ', '.join(STALE))
 
 
 if __name__ == '__main__':

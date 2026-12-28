@@ -1,44 +1,284 @@
 # Thiruppalliyezhuchi (Thondaradippodi Aazhvaar).
-# Verse meanings only, for the chanting page. Format: see tools/prabandham/build.py. Written by Claude as
+# Word, line and verse meanings, for the chanting page. Format: see tools/prabandham/build.py. Written by Claude as
 # simple helps for chanting, not from a vyaakhyaanam; to be read by someone who knows the text, the Kannada
-# especially. To add word and line meanings, put 1: / le: / lk: lines under a pasuram (see thiruppallaandu.txt).
+# especially.
 
 @ 1
 me: The sun has reached the peak of the eastern hill. The thick dark is gone and a lovely morning has come. Honey drips as the great flowers open. Gods and kings press in and fill the place before you, and with them their herds of elephants, male and female, and their drums, sounding like the sea with its waves. O Lord of Arangam, rise from your sleep and give us grace.
 mk: ಸೂರ್ಯನು ಪೂರ್ವದಿಕ್ಕಿನ ಶಿಖರವನ್ನು ಸೇರಿದನು. ದಟ್ಟ ಕತ್ತಲೆ ನೀಗಿ ಸುಂದರ ಬೆಳಗಾಯಿತು. ಮಹಾಪುಷ್ಪಗಳೆಲ್ಲ ಅರಳಿ ಜೇನು ಸುರಿಯುತ್ತಿದೆ. ದೇವತೆಗಳೂ ರಾಜರೂ ಗುಂಪಾಗಿ ಬಂದು ನಿನ್ನ ಎದುರು ತುಂಬಿದ್ದಾರೆ. ಅವರೊಡನೆ ಬಂದ ಗಂಡಾನೆ ಹೆಣ್ಣಾನೆಗಳ ಹಿಂಡೂ ಭೇರಿಗಳೂ ಅಲೆಗಳ ಕಡಲಿನಂತೆ ಎಲ್ಲೆಡೆ ಮೊಳಗುತ್ತಿವೆ. ಅರಂಗದ ಒಡೆಯನೇ, ನಿದ್ರೆಯಿಂದ ಎದ್ದು ಅನುಗ್ರಹಿಸು.
+1: kadiravan = the Sun = ಸೂರ್ಯನು ; kuṇadiśai = of the eastern quarter = ಪೂರ್ವದಿಕ್ಕಿನ ; ccigaram = the mountain peak = ಪರ್ವತಶಿಖರಕ್ಕೆ ; vandaṇaindān = has come and reached = ಬಂದು ಸೇರಿದನು
+le: The Sun has come up to the peak of the eastern mountain.
+lk: ಸೂರ್ಯನು ಪೂರ್ವದ ಪರ್ವತಶಿಖರಕ್ಕೆ ಬಂದು ಸೇರಿದನು.
+2: kanai iruḻ = the thick darkness = ದಟ್ಟ ಕತ್ತಲೆ ; aganṟadu = has gone away = ನೀಗಿತು ; kālaiyam pozudāy = it has become the lovely time of morning = ಸುಂದರ ಬೆಳಗಿನ ಹೊತ್ತಾಯಿತು
+le: The thick darkness has gone, and it is now the lovely morning hour.
+lk: ದಟ್ಟ ಕತ್ತಲೆ ನೀಗಿ ಸುಂದರ ಬೆಳಗಿನ ಹೊತ್ತಾಯಿತು.
+3: madu = honey = ಜೇನು ; virindozugina = have opened and are streaming (with it) = ಅರಳಿ ಸುರಿಸುತ್ತಿವೆ ; māmalar ellām = all the great flowers = ಎಲ್ಲ ದೊಡ್ಡ ಹೂಗಳೂ
+le: All the great flowers have opened and honey flows from them.
+lk: ದೊಡ್ಡ ಹೂಗಳೆಲ್ಲ ಅರಳಿ ಅವುಗಳಿಂದ ಜೇನು ಹರಿಯುತ್ತಿದೆ.
+4: vānavar = the gods = ದೇವತೆಗಳು ; araśargaḻ = kings = ರಾಜರು ; vandu vandīṇḍi = coming one after another and crowding together = ಒಬ್ಬರ ಹಿಂದೊಬ್ಬರು ಬಂದು ಗುಂಪುಗೂಡಿ
+le: Gods and kings, coming one after another and crowding together,
+lk: ದೇವತೆಗಳೂ ರಾಜರೂ ಒಬ್ಬರ ಹಿಂದೊಬ್ಬರು ಬಂದು ಗುಂಪುಗೂಡಿ,
+5: edirdiśai = the side facing you = ನಿನ್ನ ಎದುರಿನ ದಿಕ್ಕನ್ನು ; niṟaindanar = have filled = ತುಂಬಿದ್ದಾರೆ ; ivaroḍum = along with them = ಇವರೊಡನೆ ; pugunda = that have entered = ಒಳಗೆ ಬಂದ
+le: have filled the space before you. Along with them have entered
+lk: ನಿನ್ನ ಎದುರಿನ ದಿಕ್ಕನ್ನು ತುಂಬಿದ್ದಾರೆ. ಅವರೊಡನೆ ಒಳಗೆ ಬಂದ
+6: iruṅgaḻiṭrīṭṭamum = herds of great male elephants = ದೊಡ್ಡ ಗಂಡಾನೆಗಳ ಹಿಂಡೂ ; piḍiyoḍu = with female elephants = ಹೆಣ್ಣಾನೆಗಳೊಡನೆ ; muraśum = and great drums = ಭೇರಿಗಳೂ
+le: herds of great tuskers with their she-elephants, and drums:
+lk: ಹೆಣ್ಣಾನೆಗಳೊಡನೆ ಬಂದ ದೊಡ್ಡ ಗಂಡಾನೆಗಳ ಹಿಂಡು, ಮತ್ತು ಭೇರಿಗಳು:
+7: adirdalil = in their booming = ಅವು ಮೊಳಗುವುದರಿಂದ ; alai kaḍal = a sea full of waves = ಅಲೆಗಳ ಕಡಲು ; pōnṟuḻadeṅgum = it is like that everywhere = ಎಲ್ಲೆಡೆ ಅದರಂತೆ ಇದೆ
+le: with their booming it is everywhere like a sea full of waves.
+lk: ಅವುಗಳ ಮೊಳಗಿನಿಂದ ಎಲ್ಲೆಡೆ ಅಲೆಗಳ ಕಡಲಿನಂತಿದೆ.
+8: araṅgattammā = O Lord of Arangam = ಅರಂಗದ ಸ್ವಾಮಿಯೇ ; paḻḻi = from your sleep = ಯೋಗನಿದ್ರೆಯಿಂದ ; ezundaruḻāyē = graciously rise = ಕೃಪೆಮಾಡಿ ಎದ್ದೇಳು
+le: O Lord of Arangam, graciously rise from your sleep.
+lk: ಅರಂಗದ ಸ್ವಾಮಿಯೇ, ಕೃಪೆಮಾಡಿ ನಿದ್ರೆಯಿಂದ ಎದ್ದೇಳು.
 
 @ 2
 me: The east wind blows, touching the rich jasmine on its creepers. The swans on their flower beds have woken and shake the wet dew from their wings. You ended the bitter pain of the elephant caught in the crocodile's cave-like mouth and suffering from its poisonous white teeth. O Lord of Arangam, rise from your sleep and give us grace.
 mk: ದಟ್ಟ ಮಲ್ಲಿಗೆಯ ಬಳ್ಳಿಯ ಹೂಗಳನ್ನು ಸೋಕಿ ಮೂಡಣಗಾಳಿ ಬೀಸುತ್ತಿದೆ. ಹೂಹಾಸಿಗೆಯಲ್ಲಿ ಮಲಗಿದ್ದ ಹಂಸಗಳು ಇಬ್ಬನಿಯಿಂದ ನೆನೆದ ರೆಕ್ಕೆಗಳನ್ನು ಕೊಡವಿ ಎದ್ದವು. ಗುಹೆಯಂಥ ಬಾಯಿಯ ಮೊಸಳೆಯು ನುಂಗುತ್ತಿರಲು, ಅದರ ವಿಷದ ಬಿಳಿ ಹಲ್ಲುಗಳಿಂದ ನೊಂದ ಆನೆಯ ಘೋರ ದುಃಖವನ್ನು ನೀಗಿದ ಅರಂಗದ ಒಡೆಯನೇ, ನಿದ್ರೆಯಿಂದ ಎದ್ದು ಅನುಗ್ರಹಿಸು.
+1: kozuṅgoḍi = thriving creepers = ಸೊಂಪಾದ ಬಳ್ಳಿಗಳ ; mullaiyin = of the jasmine = ಮಲ್ಲಿಗೆಯ ; kozu malaraṇavi = touching the rich blossoms = ಪುಷ್ಟವಾದ ಹೂಗಳನ್ನು ಸೋಕಿ
+le: Brushing the rich blossoms of the thriving jasmine creepers,
+lk: ಸೊಂಪಾದ ಮಲ್ಲಿಗೆ ಬಳ್ಳಿಗಳ ತುಂಬು ಹೂಗಳನ್ನು ಸೋಕಿ,
+2: kūrndadu = is blowing keenly = ಬಲವಾಗಿ ಬೀಸುತ್ತಿದೆ ; kuṇa tiśai = from the east = ಮೂಡಣ ದಿಕ್ಕಿನ ; mārudam = the wind = ಗಾಳಿ ; iduvō = see, here it is = ಇಗೋ ನೋಡು
+le: see, the east wind is blowing.
+lk: ಇಗೋ, ಮೂಡಣಗಾಳಿ ಬೀಸುತ್ತಿದೆ.
+3: ezundana = have woken and risen = ಎಚ್ಚರಗೊಂಡು ಎದ್ದವು ; malar aṇai = on beds of flowers = ಹೂಹಾಸಿಗೆಯಲ್ಲಿ ; ppaḻḻikoṇḍannam = the swans that were sleeping = ಮಲಗಿದ್ದ ಹಂಸಗಳು
+le: The swans that slept on flower beds have risen,
+lk: ಹೂಹಾಸಿಗೆಯಲ್ಲಿ ಮಲಗಿದ್ದ ಹಂಸಗಳು ಎದ್ದವು,
+4: īn pani = in the freshly fallen dew = ಹೊಸದಾಗಿ ಸುರಿದ ಇಬ್ಬನಿಯಿಂದ ; nanainda = drenched = ನೆನೆದ ; tam = their = ತಮ್ಮ ; iruñjiṟagudaṟi = shaking out their large wings = ದೊಡ್ಡ ರೆಕ್ಕೆಗಳನ್ನು ಕೊಡವಿ
+le: shaking their large wings, wet with fresh dew.
+lk: ಹೊಸ ಇಬ್ಬನಿಯಿಂದ ನೆನೆದ ತಮ್ಮ ದೊಡ್ಡ ರೆಕ್ಕೆಗಳನ್ನು ಕೊಡವುತ್ತಾ.
+5: vizuṅgiya = that was swallowing (him) = ನುಂಗುತ್ತಿದ್ದ ; mudalaiyin = of the crocodile = ಮೊಸಳೆಯ ; pilam purai = like a cave = ಗುಹೆಯಂಥ ; pēzvāy = huge gaping mouth = ಅಗಲವಾದ ಬಾಯಿಯ
+le: In the cave-like gaping mouth of the crocodile that was swallowing him,
+lk: ನುಂಗುತ್ತಿದ್ದ ಮೊಸಳೆಯ ಗುಹೆಯಂಥ ಅಗಲ ಬಾಯಿಯಲ್ಲಿ,
+6: veḻḻeyiṟuṟa = as the white teeth sank in = ಬಿಳಿ ಹಲ್ಲುಗಳು ನಾಟಲು ; adan = its = ಅದರ ; viḍattinukkanuṅgi = suffering from the venom = ವಿಷದಿಂದ ನೊಂದು
+le: as its white teeth sank in and he suffered from its venom,
+lk: ಅದರ ಬಿಳಿ ಹಲ್ಲುಗಳು ನಾಟಿ, ವಿಷದಿಂದ ನೊಂದು,
+7: azuṅgiya = who was sunk in distress = ಸಂಕಟದಲ್ಲಿ ಮುಳುಗಿದ್ದ ; ānaiyin = of the elephant = ಆನೆಯ ; arunduyar = unbearable grief = ಸಹಿಸಲಾಗದ ದುಃಖವನ್ನು ; keḍutta = you who removed = ನೀಗಿದ
+le: you removed the unbearable grief of the suffering elephant.
+lk: ಸಂಕಟದಲ್ಲಿದ್ದ ಆನೆಯ ಸಹಿಸಲಾಗದ ದುಃಖವನ್ನು ನೀಗಿದವನೇ.
+8: araṅgattammā = O Lord of Arangam = ಅರಂಗದ ಸ್ವಾಮಿಯೇ ; paḻḻi = from your sleep = ಯೋಗನಿದ್ರೆಯಿಂದ ; ezundaruḻāyē = graciously rise = ಕೃಪೆಮಾಡಿ ಎದ್ದೇಳು
+le: O Lord of Arangam, graciously rise from your sleep.
+lk: ಅರಂಗದ ಸ್ವಾಮಿಯೇ, ಕೃಪೆಮಾಡಿ ನಿದ್ರೆಯಿಂದ ಎದ್ದೇಳು.
 
 @ 3
 me: The sun's light has spread on every side. The crowded stars have lost their sparkle, and the cool moon with its wide glow has grown pale. The spreading dark has gone. The dawn wind blows, splitting the sheaths of the areca palms in the green groves and carrying their scent. O Lord whose broad hand holds the mighty, shining discus, Lord of Arangam, rise from your sleep and give us grace.
 mk: ಸೂರ್ಯನ ಬೆಳಕು ಎಲ್ಲ ದಿಕ್ಕುಗಳಲ್ಲೂ ಹರಡಿತು. ದಟ್ಟವಾಗಿದ್ದ ನಕ್ಷತ್ರಗಳ ಹೊಳಪು ಕುಂದಿತು; ವಿಶಾಲ ಕಾಂತಿಯ ತಂಪು ಚಂದ್ರನೂ ಮಸುಕಾದನು. ಹಬ್ಬಿದ್ದ ಕತ್ತಲೆ ನೀಗಿತು. ಹಸುರು ತೋಪುಗಳ ಅಡಿಕೆಯ ಹೊಂಬಾಳೆಗಳನ್ನು ಸೀಳಿ ಪರಿಮಳವನ್ನು ಹೊತ್ತು ಬೆಳಗಿನ ಗಾಳಿ ಬೀಸುತ್ತಿದೆ. ಬಲಿಷ್ಠವಾಗಿ ಹೊಳೆಯುವ ಚಕ್ರವನ್ನು ವಿಶಾಲ ಕೈಯಲ್ಲಿ ಹಿಡಿದ ಅರಂಗದ ಒಡೆಯನೇ, ನಿದ್ರೆಯಿಂದ ಎದ್ದು ಅನುಗ್ರಹಿಸು.
+1: śuḍar oḻi = the light of the sun's rays = ಸೂರ್ಯಕಿರಣಗಳ ಬೆಳಕು ; parandana = has spread = ಹರಡಿದೆ ; śūz = surrounding = ಸುತ್ತಲಿನ ; tiśai ellām = all directions = ಎಲ್ಲ ದಿಕ್ಕುಗಳಲ್ಲೂ
+le: The sun's light has spread in every direction around.
+lk: ಸೂರ್ಯನ ಬೆಳಕು ಸುತ್ತಲಿನ ಎಲ್ಲ ದಿಕ್ಕುಗಳಲ್ಲೂ ಹರಡಿದೆ.
+2: tunniya tārakai = the thickly crowded stars = ದಟ್ಟವಾಗಿದ್ದ ನಕ್ಷತ್ರಗಳ ; minnoḻi śuruṅgi = their twinkling light has shrunk = ಮಿನುಗುವ ಬೆಳಕು ಕುಂದಿ
+le: The twinkle of the crowded stars has faded,
+lk: ದಟ್ಟವಾಗಿದ್ದ ನಕ್ಷತ್ರಗಳ ಮಿನುಗು ಕುಂದಿದೆ,
+3: paḍar oḻi = with its wide-spread glow = ಹರಡಿದ್ದ ಕಾಂತಿಯ ; paśuttanan = has grown pale = ಮಸುಕಾದನು ; pani madi ivanō = even this cool moon = ಈ ತಂಪು ಚಂದ್ರನೂ
+le: and even the cool moon, with its wide glow, has grown pale.
+lk: ಹರಡಿದ ಕಾಂತಿಯ ಈ ತಂಪು ಚಂದ್ರನೂ ಮಸುಕಾದನು.
+4: pāyiruḻ = the darkness that had spread = ಹಬ್ಬಿದ್ದ ಕತ್ತಲೆ ; aganṟadu = has gone = ನೀಗಿತು ; paim poziṟ = in the green groves = ಹಸುರು ತೋಪುಗಳ ; kamugin = of the areca palms = ಅಡಿಕೆ ಮರಗಳ
+le: The spreading darkness has gone. In the green groves, the areca palms'
+lk: ಹಬ್ಬಿದ್ದ ಕತ್ತಲೆ ನೀಗಿತು. ಹಸುರು ತೋಪುಗಳಲ್ಲಿ ಅಡಿಕೆ ಮರಗಳ
+5: maḍaliḍai kkīṟi = splitting open the sheaths = ಹಾಳೆಗಳ ನಡುವೆ ಸೀಳಿ ; vaṇ pāḻaigaḻ = the rich flower clusters = ಸೊಂಪಾದ ಹೊಂಬಾಳೆಗಳು ; nāṟa = so that they give out fragrance = ಪರಿಮಳ ಬೀರುವಂತೆ
+le: sheaths are split open, and their rich flower clusters give out fragrance,
+lk: ಹಾಳೆಗಳನ್ನು ಸೀಳಿ, ಸೊಂಪಾದ ಹೊಂಬಾಳೆಗಳು ಪರಿಮಳ ಬೀರುವಂತೆ,
+6: vaigaṟai = of the dawn = ನಸುಕಿನ ; kūrndadu = is blowing keenly = ಬಲವಾಗಿ ಬೀಸುತ್ತಿದೆ ; mārudam = the wind = ಗಾಳಿ ; iduvō = see, here it is = ಇಗೋ ನೋಡು
+le: see, the dawn wind is blowing.
+lk: ಇಗೋ, ನಸುಕಿನ ಗಾಳಿ ಬೀಸುತ್ತಿದೆ.
+7: aḍal oḻi = might and radiance = ಬಲ ಮತ್ತು ಕಾಂತಿಯಿಂದ ; tigaz taru = shining = ಹೊಳೆಯುವ ; tigiriyan taḍakkai = whose broad, beautiful hand holds the discus = ಚಕ್ರವನ್ನು ಹಿಡಿದ ಸುಂದರ ವಿಶಾಲ ಕೈಯವನೇ
+le: You whose broad, lovely hand holds the discus blazing with might and light,
+lk: ಬಲ ಮತ್ತು ಕಾಂತಿಯಿಂದ ಹೊಳೆಯುವ ಚಕ್ರವನ್ನು ಸುಂದರ ವಿಶಾಲ ಕೈಯಲ್ಲಿ ಹಿಡಿದವನೇ,
+8: araṅgattammā = O Lord of Arangam = ಅರಂಗದ ಸ್ವಾಮಿಯೇ ; paḻḻi = from your sleep = ಯೋಗನಿದ್ರೆಯಿಂದ ; ezundaruḻāyē = graciously rise = ಕೃಪೆಮಾಡಿ ಎದ್ದೇಳು
+le: O Lord of Arangam, graciously rise from your sleep.
+lk: ಅರಂಗದ ಸ್ವಾಮಿಯೇ, ಕೃಪೆಮಾಡಿ ನಿದ್ರೆಯಿಂದ ಎದ್ದೇಳು.
 
 @ 4
 me: The bamboo flutes of the cowherds letting out their young buffaloes, and the bells of their bulls, mingle and spread on every side. The bees have risen in the fields. Best of the gods, with the bow that destroyed the race of Lanka, you guarded the great sage's sacrifice and gave him the bath that completes it. Our mighty king of Ayodhya, Lord of Arangam, rise from your sleep and give us grace.
 mk: ಎಳೆಯ ಎಮ್ಮೆಗಳನ್ನು ಬಿಡುವ ಗೋವಳರ ಬಿದಿರ ಕೊಳಲಿನ ನಾದವೂ ಎತ್ತುಗಳ ಗಂಟೆಯ ಧ್ವನಿಯೂ ಸೇರಿ ಎಲ್ಲ ದಿಕ್ಕುಗಳಲ್ಲಿ ಹರಡಿತು. ಹೊಲಗಳಲ್ಲಿ ದುಂಬಿಗಳು ಎದ್ದವು. ಲಂಕೆಯ ಕುಲವನ್ನು ನಾಶಮಾಡಿದ ಬಿಲ್ಲನ್ನು ಹಿಡಿದ ದೇವಶ್ರೇಷ್ಠನೇ! ಮಹಾಮುನಿಯ ಯಜ್ಞವನ್ನು ಕಾಪಾಡಿ ಅವಭೃಥಸ್ನಾನ ಮಾಡಿಸಿದ ಪರಾಕ್ರಮಿಯಾದ ನಮ್ಮ ಅಯೋಧ್ಯೆಯ ಅರಸನೇ, ಅರಂಗದ ಒಡೆಯನೇ, ನಿದ್ರೆಯಿಂದ ಎದ್ದು ಅನುಗ್ರಹಿಸು.
+1: mēṭṭiḻa mēdigaḻ = the young buffaloes of the high ground (?) = ಎತ್ತರದ ನೆಲದ ಎಳೆಯ ಎಮ್ಮೆಗಳನ್ನು ; taḻaiviḍum = who untie from the tethers = ಕಟ್ಟು ಬಿಚ್ಚಿ ಬಿಡುವ ; āyargaḻ = of the cowherds = ಗೋವಳರ
+le: The cowherds who untie their young buffaloes:
+lk: ಎಳೆಯ ಎಮ್ಮೆಗಳ ಕಟ್ಟು ಬಿಚ್ಚಿ ಬಿಡುವ ಗೋವಳರ,
+2: vēyṅguzal ōśaiyum = the sound of their bamboo flutes = ಬಿದಿರಿನ ಕೊಳಲಿನ ನಾದವೂ ; viḍai maṇi kkuralum = the ringing of the bells of the bulls = ಎತ್ತುಗಳ ಗಂಟೆಯ ಧ್ವನಿಯೂ
+le: the sound of their bamboo flutes and the ringing of the bulls' bells,
+lk: ಬಿದಿರ ಕೊಳಲಿನ ನಾದವೂ ಎತ್ತುಗಳ ಗಂಟೆಯ ದನಿಯೂ,
+3: īṭṭiya iśai = this music joined together = ಒಟ್ಟುಗೂಡಿದ ಈ ನಾದವು ; tiśai parandana = has spread in all directions = ದಿಕ್ಕುದಿಕ್ಕುಗಳಲ್ಲಿ ಹರಡಿತು ; vayaluḻ = in the fields = ಹೊಲಗಳಲ್ಲಿ
+le: this mingled music has spread on every side. In the fields
+lk: ಸೇರಿದ ಈ ನಾದ ಎಲ್ಲ ದಿಕ್ಕುಗಳಲ್ಲಿ ಹರಡಿತು. ಹೊಲಗಳಲ್ಲಿ
+4: irindana = have flown up = ಎದ್ದು ಹಾರಿದವು ; śurumbinam = the swarms of bees = ದುಂಬಿಗಳ ಹಿಂಡುಗಳು ; ilaṅgaiyar = of the people of Lanka = ಲಂಕೆಯವರ ; kulattai = the clan = ಕುಲವನ್ನು
+le: the swarms of bees have flown up. The clan of the Lankans
+lk: ದುಂಬಿಗಳ ಹಿಂಡು ಎದ್ದು ಹಾರಿತು. ಲಂಕೆಯವರ ಕುಲವನ್ನು
+5: vāṭṭiya = that laid waste = ನಾಶಮಾಡಿದ ; variśilai = with the bound, strong bow = ಕಟ್ಟುಳ್ಳ ಬಲವಾದ ಬಿಲ್ಲಿನ ; vānavarēṟē = O chief of the gods = ದೇವತೆಗಳ ಶ್ರೇಷ್ಠನೇ
+le: was laid waste by your mighty bow, O chief of the gods!
+lk: ನಾಶಮಾಡಿದ ಬಲವಾದ ಬಿಲ್ಲಿನ ದೇವಶ್ರೇಷ್ಠನೇ!
+6: mā muni = of the great sage (Vishvamitra) = ಮಹಾಮುನಿ ವಿಶ್ವಾಮಿತ್ರರ ; vēḻviyai = the sacrifice = ಯಜ್ಞವನ್ನು ; kkāttu = guarding = ಕಾಪಾಡಿ
+le: You guarded the great sage's sacrifice
+lk: ಮಹಾಮುನಿಯ ಯಜ್ಞವನ್ನು ಕಾಪಾಡಿ,
+7: avabiradam āṭṭiya = who had him take the bath that concludes it = ಅವಭೃಥಸ್ನಾನ ಮಾಡಿಸಿದ ; aḍu tiṟal = of foe-destroying strength = ಶತ್ರುಗಳನ್ನು ಅಡಗಿಸುವ ಪರಾಕ್ರಮದ ; ayōtti em araśē = O our king of Ayodhya = ನಮ್ಮ ಅಯೋಧ್ಯೆಯ ಅರಸನೇ
+le: and let him take its closing bath, O our mighty king of Ayodhya!
+lk: ಅವಭೃಥಸ್ನಾನ ಮಾಡಿಸಿದ ಪರಾಕ್ರಮಿಯಾದ ನಮ್ಮ ಅಯೋಧ್ಯೆಯ ಅರಸನೇ!
+8: araṅgattammā = O Lord of Arangam = ಅರಂಗದ ಸ್ವಾಮಿಯೇ ; paḻḻi = from your sleep = ಯೋಗನಿದ್ರೆಯಿಂದ ; ezundaruḻāyē = graciously rise = ಕೃಪೆಮಾಡಿ ಎದ್ದೇಳು
+le: O Lord of Arangam, graciously rise from your sleep.
+lk: ಅರಂಗದ ಸ್ವಾಮಿಯೇ, ಕೃಪೆಮಾಡಿ ನಿದ್ರೆಯಿಂದ ಎದ್ದೇಳು.
 
 @ 5
 me: The birds are calling in the flowering groves. Night has gone and dawn has come. The roar of the sea fills the eastern side. The gods have come to bow at your feet, bringing garlands strung of many flowers on which the bees still hum. O Lord of this temple where the king of Lanka (Vibhishana) worships, O our Lord, rise from your sleep and give us grace.
 mk: ಹೂತೋಪುಗಳಲ್ಲಿ ಹಕ್ಕಿಗಳು ಕೂಗುತ್ತಿವೆ. ಇರುಳು ಹೋಗಿ ಬೆಳಗು ಬಂದಿತು. ಪೂರ್ವದಿಕ್ಕಿನಲ್ಲಿ ಕಡಲಿನ ಮೊರೆತ ತುಂಬಿತು. ಸಂತಸದ ದುಂಬಿಗಳು ಝೇಂಕರಿಸುವ, ಬಗೆಬಗೆಯ ಹೂಗಳಿಂದ ಕಟ್ಟಿದ ಮಾಲೆಗಳನ್ನು ಹಿಡಿದು ನಿನ್ನ ಪಾದಗಳಿಗೆ ನಮಸ್ಕರಿಸಲು ದೇವತೆಗಳು ಬಂದಿದ್ದಾರೆ. ಲಂಕೆಯ ಅರಸನು (ವಿಭೀಷಣನು) ಪೂಜಿಸುವ ದೇವಾಲಯದ ನಮ್ಮ ಸ್ವಾಮಿಯೇ, ನಿದ್ರೆಯಿಂದ ಎದ್ದು ಅನುಗ್ರಹಿಸು.
+1: pulambina = have begun calling = ಕೂಗತೊಡಗಿವೆ ; puṭkaḻum = the birds too = ಹಕ್ಕಿಗಳೂ ; pūm pozilgaḻin vāy = in the flowering groves = ಹೂತೋಪುಗಳಲ್ಲಿ
+le: The birds too are calling in the flowering groves.
+lk: ಹೂತೋಪುಗಳಲ್ಲಿ ಹಕ್ಕಿಗಳೂ ಕೂಗುತ್ತಿವೆ.
+2: pōyiṭru = has gone = ಹೋಯಿತು ; kkaṅgul = the night = ಇರುಳು ; pugundadu = has come in = ಬಂದಿತು ; pulari = the daybreak = ಬೆಳಗು
+le: Night has gone and daybreak has come.
+lk: ಇರುಳು ಹೋಯಿತು, ಬೆಳಗು ಬಂದಿತು.
+3: kalandadu = has spread through = ವ್ಯಾಪಿಸಿದೆ ; kuṇadiśai = the eastern side = ಪೂರ್ವದಿಕ್ಕಿನಲ್ಲಿ ; kkanai kaḍal = of the roaring sea = ಮೊರೆಯುವ ಕಡಲಿನ ; aravam = the sound = ಶಬ್ದ
+le: The sound of the roaring sea fills the east.
+lk: ಮೊರೆಯುವ ಕಡಲಿನ ಶಬ್ದ ಪೂರ್ವದಿಕ್ಕನ್ನು ತುಂಬಿದೆ.
+4: kaḻi vaṇḍu = joyful bees = ಸಂತಸದ ದುಂಬಿಗಳು ; mizaṭriya = in which they hum = ಝೇಂಕರಿಸುವ ; kalambagam = many kinds of flowers = ಬಗೆಬಗೆಯ ಹೂಗಳಿಂದ ; punainda = strung = ಕಟ್ಟಿದ
+le: Strung of many kinds of flowers, with joyful bees humming in them,
+lk: ಸಂತಸದ ದುಂಬಿಗಳು ಝೇಂಕರಿಸುವ, ಬಗೆಬಗೆಯ ಹೂಗಳಿಂದ ಕಟ್ಟಿದ,
+5: alaṅgalan toḍaiyal = beautiful swaying garlands = ತೂಗಾಡುವ ಸುಂದರ ಮಾಲೆಗಳನ್ನು ; koṇḍaḍiyiṇai = carrying them, at your two feet = ಹಿಡಿದು ಪಾದಯುಗಳಕ್ಕೆ ; paṇivān = to bow down = ನಮಸ್ಕರಿಸಲು
+le: lovely swaying garlands are in their hands, to bow at your two feet,
+lk: ತೂಗಾಡುವ ಸುಂದರ ಮಾಲೆಗಳನ್ನು ಹಿಡಿದು ನಿನ್ನ ಎರಡು ಪಾದಗಳಿಗೆ ನಮಿಸಲು,
+6: amarargaḻ = the gods = ದೇವತೆಗಳು ; pugundanar = have entered = ಒಳಗೆ ಬಂದಿದ್ದಾರೆ ; ādalil = therefore = ಆದ್ದರಿಂದ ; ammā = O Lord = ಸ್ವಾಮಿಯೇ
+le: the gods have entered. Therefore, O Lord,
+lk: ದೇವತೆಗಳು ಬಂದಿದ್ದಾರೆ. ಆದ್ದರಿಂದ, ಸ್ವಾಮಿಯೇ,
+7: ilaṅgaiyar kōn = the king of the Lankans (Vibhishana) = ಲಂಕೆಯವರ ಅರಸ ವಿಭೀಷಣನು ; vazipāḍu śey = where he offers worship = ಪೂಜೆ ಸಲ್ಲಿಸುವ ; kōyil = in the temple = ದೇವಾಲಯದಲ್ಲಿರುವ
+le: in the temple where the king of Lanka (Vibhishana) worships,
+lk: ಲಂಕೆಯ ಅರಸ ವಿಭೀಷಣನು ಪೂಜಿಸುವ ದೇವಾಲಯದಲ್ಲಿರುವ
+8: emberumān = O our Lord = ನಮ್ಮ ಸ್ವಾಮಿಯೇ ; paḻḻi = from your sleep = ಯೋಗನಿದ್ರೆಯಿಂದ ; ezundaruḻāyē = graciously rise = ಕೃಪೆಮಾಡಿ ಎದ್ದೇಳು
+le: O our Lord, graciously rise from your sleep.
+lk: ನಮ್ಮ ಸ್ವಾಮಿಯೇ, ಕೃಪೆಮಾಡಿ ನಿದ್ರೆಯಿಂದ ಎದ್ದೇಳು.
 
 @ 6
 me: Are these the Suns with their tall, jewelled chariots? Are these the eleven Rudras who ride the bull? Is this the six-faced one on his peacock? The Maruts and the Vasus have come crowding in. With prancing horses, songs and dances and chariots, the host of young gods has poured in like a flood. Are they all here before your temple, high as a great mountain? O Lord of Arangam, rise from your sleep and give us grace.
 mk: ಮಣಿಮಯವಾದ ಎತ್ತರದ ರಥಗಳೊಡನೆ ಬಂದ ಆದಿತ್ಯರು ಇವರೇ? ವೃಷಭವಾಹನರಾದ ಹನ್ನೊಂದು ರುದ್ರರು ಇವರೇ? ನವಿಲನ್ನೇರಿದ ಆರು ಮುಖದವನು ಇವನೇ? ಮರುತರೂ ವಸುಗಳೂ ಗುಂಪುಗೂಡಿ ಬಂದಿದ್ದಾರೆ. ಕುದುರೆಗಳು, ಹಾಡು ಕುಣಿತಗಳು, ರಥಗಳೊಡನೆ ದೇವಸೇನೆಯು ಪ್ರವಾಹದಂತೆ ನುಗ್ಗಿ ಬಂದಿದೆ. ದೊಡ್ಡ ಪರ್ವತದಂಥ ನಿನ್ನ ದೇವಾಲಯದ ಮುಂದೆ ಇವರೆಲ್ಲ ನಿಂತಿದ್ದಾರೆ. ಅರಂಗದ ಒಡೆಯನೇ, ನಿದ್ರೆಯಿಂದ ಎದ್ದು ಅನುಗ್ರಹಿಸು.
+1: iraviyar = the Suns (the twelve Adityas) = ದ್ವಾದಶಾದಿತ್ಯರು ; maṇi neḍum tēroḍum = with their tall jewelled chariots = ಮಣಿಮಯವಾದ ಎತ್ತರದ ರಥಗಳೊಡನೆ ; ivarō = see, these here = ಇಗೋ ಇವರೇ
+le: Here are the Suns with their tall, jewelled chariots.
+lk: ಮಣಿಮಯವಾದ ಎತ್ತರದ ರಥಗಳೊಡನೆ ಬಂದ ಆದಿತ್ಯರು ಇವರೇ.
+2: iṟaiyavar = the mighty lords = ಪ್ರಭುಗಳಾದ ; padinoru viḍaiyarum = the eleven who ride the bull (the Rudras) = ವೃಷಭವಾಹನರಾದ ಹನ್ನೊಂದು ರುದ್ರರೂ ; ivarō = see, these here = ಇಗೋ ಇವರೇ
+le: Here are the eleven lords who ride the bull, the Rudras.
+lk: ವೃಷಭವಾಹನರಾದ ಹನ್ನೊಂದು ರುದ್ರರು ಇವರೇ.
+3: maruviya mayilinan = he who sits on his peacock = ನವಿಲನ್ನೇರಿದ ; aṟumugan = the six-faced one (Skanda) = ಷಣ್ಮುಖನು ; ivanō = see, this one here = ಇಗೋ ಇವನೇ
+le: Here is the six-faced one, mounted on his peacock.
+lk: ನವಿಲನ್ನೇರಿದ ಷಣ್ಮುಖನು ಇವನೇ.
+4: marudarum = the Maruts = ಮರುತ್ತುಗಳೂ ; vaśukkaḻum = the Vasus = ವಸುಗಳೂ ; vandu vandīṇḍi = coming one after another and crowding in = ಒಬ್ಬರ ಹಿಂದೊಬ್ಬರು ಬಂದು ನೆರೆದು
+le: The Maruts and the Vasus have come and crowded in.
+lk: ಮರುತ್ತುಗಳೂ ವಸುಗಳೂ ಬಂದು ನೆರೆದಿದ್ದಾರೆ.
+5: puraviyōḍāḍalum = horses, and dancing = ಕುದುರೆಗಳೊಡನೆ ಕುಣಿತವೂ ; pāḍalum = singing = ಹಾಡೂ ; tērum = and chariots = ರಥಗಳೂ
+le: With horses, dancing, singing and chariots,
+lk: ಕುದುರೆಗಳು, ಕುಣಿತ, ಹಾಡು, ರಥಗಳೊಡನೆ,
+6: kumara taṇḍam = the army of Kumara (Skanda, the gods' commander) (?) = ಕುಮಾರಸ್ವಾಮಿಯ ಸೇನೆ ; pugundīṇḍiya = that has entered and massed = ಒಳಹೊಕ್ಕು ತುಂಬಿದ ; veḻḻam = like a flood = ಪ್ರವಾಹದಂತೆ
+le: the army of Kumara has poured in and massed like a flood.
+lk: ಕುಮಾರಸ್ವಾಮಿಯ ಸೇನೆ ಪ್ರವಾಹದಂತೆ ನುಗ್ಗಿ ತುಂಬಿದೆ.
+7: aruvarai = a mighty mountain = ದೊಡ್ಡ ಪರ್ವತ ; anaiyanin = your (temple), which is like it = ಅದರಂಥ ನಿನ್ನ ; kōyil mun = before the temple = ದೇವಾಲಯದ ಮುಂದೆ ; ivarō = here they all are = ಇವರೆಲ್ಲ ಇದ್ದಾರೆ
+le: Here they all are before your temple, which is like a mighty mountain.
+lk: ದೊಡ್ಡ ಪರ್ವತದಂಥ ನಿನ್ನ ದೇವಾಲಯದ ಮುಂದೆ ಇವರೆಲ್ಲ ಇದ್ದಾರೆ.
+8: araṅgattammā = O Lord of Arangam = ಅರಂಗದ ಸ್ವಾಮಿಯೇ ; paḻḻi = from your sleep = ಯೋಗನಿದ್ರೆಯಿಂದ ; ezundaruḻāyē = graciously rise = ಕೃಪೆಮಾಡಿ ಎದ್ದೇಳು
+le: O Lord of Arangam, graciously rise from your sleep.
+lk: ಅರಂಗದ ಸ್ವಾಮಿಯೇ, ಕೃಪೆಮಾಡಿ ನಿದ್ರೆಯಿಂದ ಎದ್ದೇಳು.
 
 @ 7
 me: Are these the hosts of gods from heaven? Are these the sages of great penance and the Maruts? Has Indra himself come with his elephant? O our Lord, at the gate of your temple the Gandharvas press and the Vidyadharas push, and the Yakshas stand lost in wonder, all to worship your holy feet. There is no room in the sky or on the ground. O Lord of Arangam, rise from your sleep and give us grace.
 mk: ಸ್ವರ್ಗದ ದೇವತೆಗಳ ಗುಂಪುಗಳು ಇವೇ? ಮಹಾತಪಸ್ಸಿನ ಮುನಿಗಳೂ ಮರುತರೂ ಇವರೇ? ಇಂದ್ರನು ತನ್ನ ಆನೆಯೊಡನೆ ತಾನೂ ಬಂದಿರುವನೇ? ನಮ್ಮ ಸ್ವಾಮಿಯೇ, ನಿನ್ನ ದೇವಾಲಯದ ಬಾಗಿಲಲ್ಲಿ ಗಂಧರ್ವರು ನೂಕುತ್ತ, ವಿದ್ಯಾಧರರು ತಳ್ಳುತ್ತ, ಯಕ್ಷರು ಮೈಮರೆತು ನಿನ್ನ ಶ್ರೀಪಾದಗಳನ್ನು ಸೇವಿಸಲು ನಿಂತಿದ್ದಾರೆ. ಆಕಾಶದಲ್ಲೂ ನೆಲದಲ್ಲೂ ಜಾಗವಿಲ್ಲ. ಅರಂಗದ ಒಡೆಯನೇ, ನಿದ್ರೆಯಿಂದ ಎದ್ದು ಅನುಗ್ರಹಿಸು.
+1: andarattamarargaḻ = of the gods who live in the sky = ಅಂತರಿಕ್ಷದ ದೇವತೆಗಳ ; kūṭṭaṅgaḻ = hosts = ಗುಂಪುಗಳು ; ivaiyō = see, these here = ಇಗೋ ಇವೇ
+le: Here are the hosts of the gods from the sky.
+lk: ಅಂತರಿಕ್ಷದ ದೇವತೆಗಳ ಗುಂಪುಗಳು ಇವೇ.
+2: arundava munivarum = sages of great penance = ಮಹಾತಪಸ್ವಿಗಳಾದ ಮುನಿಗಳೂ ; marudarum = and the Maruts = ಮರುತ್ತುಗಳೂ ; ivarō = see, these here = ಇಗೋ ಇವರೇ
+le: Here are the sages of great penance and the Maruts.
+lk: ಮಹಾತಪಸ್ಸಿನ ಮುನಿಗಳೂ ಮರುತ್ತುಗಳೂ ಇವರೇ.
+3: indiran = of Indra = ಇಂದ್ರನ ; ānaiyum = and his elephant = ಆನೆಯೂ ; tānum = and he himself = ತಾನೂ ; vandivanō = here he has come = ಇಗೋ ಬಂದಿದ್ದಾನೆ
+le: Indra himself has come, and his elephant with him.
+lk: ಇಂದ್ರನ ಆನೆಯೂ ಸ್ವತಃ ಇಂದ್ರನೂ ಬಂದಿದ್ದಾರೆ.
+4: emberumān = O our Lord = ನಮ್ಮ ಸ್ವಾಮಿಯೇ ; un = your = ನಿನ್ನ ; kōyilin vāśal = at the gate of the temple = ದೇವಾಲಯದ ಬಾಗಿಲಲ್ಲಿ
+le: O our Lord, at the gate of your temple,
+lk: ನಮ್ಮ ಸ್ವಾಮಿಯೇ, ನಿನ್ನ ದೇವಾಲಯದ ಬಾಗಿಲಲ್ಲಿ,
+5: śundarar = the Sundaras (celestials, taken as Gandharvas) (?) = ಸುಂದರರೆಂಬ ದೇವಗಣದವರು (ಗಂಧರ್ವರು) ; nerukka = as they press = ಒತ್ತರಿಸುತ್ತಿರಲು ; viccādarar = the Vidyadharas = ವಿದ್ಯಾಧರರು ; nūkka = as they push = ನೂಕುತ್ತಿರಲು
+le: the Sundaras press and the Vidyadharas push,
+lk: ಸುಂದರರು ಒತ್ತರಿಸುತ್ತ, ವಿದ್ಯಾಧರರು ನೂಕುತ್ತ,
+6: iyakkarum = the Yakshas too = ಯಕ್ಷರೂ ; mayaṅginar = are beside themselves = ಮೈಮರೆತಿದ್ದಾರೆ ; tiruvaḍi = your holy feet = ನಿನ್ನ ಶ್ರೀಪಾದಗಳನ್ನು ; ttozuvān = to worship = ಸೇವಿಸಲು
+le: and the Yakshas too are beside themselves, eager to worship your holy feet.
+lk: ಯಕ್ಷರೂ ನಿನ್ನ ಶ್ರೀಪಾದಗಳನ್ನು ಸೇವಿಸುವ ತವಕದಲ್ಲಿ ಮೈಮರೆತಿದ್ದಾರೆ.
+7: andaram = in the sky = ಆಕಾಶದಲ್ಲೂ ; pāriḍam = space on the earth = ಭೂಮಿಯ ಜಾಗದಲ್ಲೂ ; illai = there is no room = ಎಡೆಯಿಲ್ಲ ; maṭriduvō = what a sight this is = ಇದೆಂಥ ನೋಟ
+le: There is no room left in the sky or on the earth. What a sight!
+lk: ಆಕಾಶದಲ್ಲೂ ನೆಲದಲ್ಲೂ ಜಾಗವಿಲ್ಲ. ಇದೆಂಥ ನೋಟ!
+8: araṅgattammā = O Lord of Arangam = ಅರಂಗದ ಸ್ವಾಮಿಯೇ ; paḻḻi = from your sleep = ಯೋಗನಿದ್ರೆಯಿಂದ ; ezundaruḻāyē = graciously rise = ಕೃಪೆಮಾಡಿ ಎದ್ದೇಳು
+le: O Lord of Arangam, graciously rise from your sleep.
+lk: ಅರಂಗದ ಸ್ವಾಮಿಯೇ, ಕೃಪೆಮಾಡಿ ನಿದ್ರೆಯಿಂದ ಎದ್ದೇಳು.
 
 @ 8
 me: The gods offer fragrant durva grass. Good sages have come bringing the great treasures, the cow Kapila, a bright mirror and all else fit for our Lord to look upon. Tumburu and Narada have come. The sun too has appeared, spreading its light, and the darkness is leaving the sky. O Lord of Arangam, rise from your sleep and give us grace.
 mk: ದೇವತೆಗಳು ಪರಿಮಳಿಸುವ ಗರಿಕೆಯನ್ನು ಅರ್ಪಿಸುತ್ತಾರೆ. ಮಹಾನಿಧಿಗಳು, ಕಪಿಲೆ ಹಸು, ಹೊಳೆಯುವ ಕನ್ನಡಿ ಮೊದಲಾಗಿ ಸ್ವಾಮಿಯು ನೋಡಲು ತಕ್ಕ ಮಂಗಳದ್ರವ್ಯಗಳನ್ನು ಹಿಡಿದು ಸನ್ಮುನಿಗಳು ಬಂದಿದ್ದಾರೆ. ತುಂಬುರು ನಾರದರೂ ಬಂದಿದ್ದಾರೆ. ಸೂರ್ಯನೂ ಪ್ರಕಾಶವನ್ನು ಹರಡುತ್ತ ಉದಯಿಸಿದನು; ಆಕಾಶದಿಂದ ಕತ್ತಲೆ ಸರಿಯುತ್ತಿದೆ. ಅರಂಗದ ಒಡೆಯನೇ, ನಿದ್ರೆಯಿಂದ ಎದ್ದು ಅನುಗ್ರಹಿಸು.
+1: vambaviz = that spreads fragrance = ಪರಿಮಳ ಬೀರುವ ; vānavar = the gods = ದೇವತೆಗಳು ; vāyuṟai = durva grass = ಗರಿಕೆಯನ್ನು ; vazaṅga = as they offer = ಅರ್ಪಿಸುತ್ತಿರಲು
+le: As the gods offer fragrant durva grass,
+lk: ದೇವತೆಗಳು ಪರಿಮಳದ ಗರಿಕೆಯನ್ನು ಅರ್ಪಿಸುತ್ತಿರಲು,
+2: mānidi = the great treasures = ಮಹಾನಿಧಿಗಳು ; kapilai = the tawny Kapila cow = ಕಪಿಲೆ ಹಸು ; oṇ kaṇṇāḍi = a bright mirror = ಹೊಳೆಯುವ ಕನ್ನಡಿ ; mudalā = and the rest = ಮೊದಲಾದ
+le: the great treasures, the Kapila cow, a bright mirror and the rest,
+lk: ಮಹಾನಿಧಿಗಳು, ಕಪಿಲೆ ಹಸು, ಹೊಳೆಯುವ ಕನ್ನಡಿ ಮೊದಲಾದ,
+3: emberumān = our Lord = ನಮ್ಮ ಸ್ವಾಮಿ ; paḍimakkalam = the auspicious articles = ಮಂಗಳ ವಸ್ತುಗಳನ್ನು ; kāṇḍaṟku = to look upon = ನೋಡುವುದಕ್ಕೆ
+le: the auspicious things for our Lord to look upon,
+lk: ನಮ್ಮ ಸ್ವಾಮಿಯು ನೋಡಬೇಕಾದ ಮಂಗಳ ವಸ್ತುಗಳನ್ನು,
+4: ēṟpana vāyina = all that are suitable = ತಕ್ಕವಾದವುಗಳನ್ನು ; koṇḍu = bringing = ತಂದುಕೊಂಡು ; nan munivar = the good sages = ಸನ್ಮುನಿಗಳು
+le: whatever is fitting, the good sages have brought.
+lk: ತಕ್ಕ ವಸ್ತುಗಳನ್ನು ಸನ್ಮುನಿಗಳು ತಂದಿದ್ದಾರೆ.
+5: tumburu nāradar = Tumburu and Narada = ತುಂಬುರು ನಾರದರು ; pugundanar = have come in = ಬಂದಿದ್ದಾರೆ ; ivarō = see, here they are = ಇಗೋ ಇವರೇ
+le: See, Tumburu and Narada have come in.
+lk: ಇಗೋ, ತುಂಬುರು ನಾರದರೂ ಬಂದಿದ್ದಾರೆ.
+6: tōnṟinan = has appeared = ಉದಯಿಸಿದನು ; iraviyum = the Sun too = ಸೂರ್ಯನೂ ; tulaṅgoḻi parappi = spreading bright light = ಹೊಳೆಯುವ ಬೆಳಕನ್ನು ಹರಡುತ್ತ
+le: The Sun too has appeared, spreading his bright light,
+lk: ಸೂರ್ಯನೂ ಪ್ರಕಾಶವನ್ನು ಹರಡುತ್ತ ಉದಯಿಸಿದನು,
+7: ambara talattil = from the expanse of the sky = ಆಕಾಶಮಂಡಲದಿಂದ ; ninṟagalginṟadiruḻ = the darkness is withdrawing = ಕತ್ತಲೆ ಸರಿಯುತ್ತಿದೆ ; pōy = and going away = ದೂರ ಹೋಗುತ್ತ
+le: and the darkness is withdrawing from the sky.
+lk: ಆಕಾಶದಿಂದ ಕತ್ತಲೆ ಸರಿದುಹೋಗುತ್ತಿದೆ.
+8: araṅgattammā = O Lord of Arangam = ಅರಂಗದ ಸ್ವಾಮಿಯೇ ; paḻḻi = from your sleep = ಯೋಗನಿದ್ರೆಯಿಂದ ; ezundaruḻāyē = graciously rise = ಕೃಪೆಮಾಡಿ ಎದ್ದೇಳು
+le: O Lord of Arangam, graciously rise from your sleep.
+lk: ಅರಂಗದ ಸ್ವಾಮಿಯೇ, ಕೃಪೆಮಾಡಿ ನಿದ್ರೆಯಿಂದ ಎದ್ದೇಳು.
 
 @ 9
 me: With faultless small drums, one-stringed lutes, mattali drums, harps, flutes and great drums the music fills every side. Kinnaras, Garudas and Gandharvas have sung all night. Great sages, gods, Charanas, Yakshas and Siddhas stand lost in wonder, waiting to worship your holy feet. So, to grant them your morning audience, O Lord of Arangam, rise from your sleep and give us grace.
 mk: ದೋಷವಿಲ್ಲದ ತಣ್ಣುಮೈ, ಏಕತಂತಿ, ಮದ್ದಳೆ, ವೀಣೆ, ಕೊಳಲು, ಮೃದಂಗಗಳ ಸಂಗೀತವು ಎಲ್ಲ ದಿಕ್ಕುಗಳನ್ನು ತುಂಬಿದೆ. ಕಿನ್ನರರು, ಗರುಡರು, ಗಂಧರ್ವರು ರಾತ್ರಿಯೆಲ್ಲ ಹಾಡಿದರು. ಮಹಾಮುನಿಗಳು, ದೇವತೆಗಳು, ಚಾರಣರು, ಯಕ್ಷರು, ಸಿದ್ಧರು ನಿನ್ನ ಶ್ರೀಪಾದಗಳನ್ನು ಸೇವಿಸಲು ಮೈಮರೆತು ನಿಂತಿದ್ದಾರೆ. ಆದ್ದರಿಂದ ಅವರಿಗೆ ಬೆಳಗಿನ ದರ್ಶನವನ್ನು ಕೊಡಲು, ಅರಂಗದ ಒಡೆಯನೇ, ನಿದ್ರೆಯಿಂದ ಎದ್ದು ಅನುಗ್ರಹಿಸು.
+1: ēdamil = faultless = ದೋಷವಿಲ್ಲದ ; taṇṇumai = the small drum = ತಣ್ಣುಮೈ ಎಂಬ ಚಿಕ್ಕ ಡೋಲು ; ekkam = the one-stringed lute = ಏಕತಂತಿ ವಾದ್ಯ ; mattaḻi = the maddala drum = ಮದ್ದಳೆ
+le: Faultless small drums, one-stringed lutes, maddalas,
+lk: ದೋಷವಿಲ್ಲದ ತಣ್ಣುಮೈ, ಏಕತಂತಿ, ಮದ್ದಳೆ,
+2: yāz = the harp-like yaal = ಯಾಳ್ ವೀಣೆ ; kuzal = the flute = ಕೊಳಲು ; muzavamōḍiśai = the music along with that of the great drum = ಮೃದಂಗದೊಡನೆ ಕೂಡಿದ ಸಂಗೀತ ; tiśai kezumi = filling the directions = ದಿಕ್ಕುಗಳನ್ನು ತುಂಬಿ
+le: harps, flutes and great drums make music that fills every side.
+lk: ಯಾಳ್, ಕೊಳಲು, ಮೃದಂಗಗಳ ಸಂಗೀತ ದಿಕ್ಕುಗಳನ್ನು ತುಂಬಿದೆ.
+3: kīdaṅgaḻ = songs = ಗೀತೆಗಳನ್ನು ; pāḍinar = have sung = ಹಾಡಿದರು ; kinnarar = the Kinnaras = ಕಿನ್ನರರು ; keruḍargaḻ = the Garudas = ಗರುಡರು
+le: The Kinnaras and Garudas have sung songs,
+lk: ಕಿನ್ನರರು, ಗರುಡರು ಗೀತೆಗಳನ್ನು ಹಾಡಿದರು,
+4: kandaruvar avar = those Gandharvas = ಆ ಗಂಧರ್ವರು ; kaṅguluḻ ellām = all through the night = ರಾತ್ರಿಯೆಲ್ಲ
+le: and so have the Gandharvas, all night long.
+lk: ಗಂಧರ್ವರೂ ರಾತ್ರಿಯೆಲ್ಲ ಹಾಡಿದರು.
+5: mādavar = great sages = ಮಹಾತಪಸ್ವಿಗಳು ; vānavar = gods = ದೇವತೆಗಳು ; śāraṇar = Charanas = ಚಾರಣರು ; iyakkar = Yakshas = ಯಕ್ಷರು
+le: Great sages, gods, Charanas, Yakshas
+lk: ಮಹಾಮುನಿಗಳು, ದೇವತೆಗಳು, ಚಾರಣರು, ಯಕ್ಷರು,
+6: śittarum = and the Siddhas = ಸಿದ್ಧರೂ ; mayaṅginar = are beside themselves = ಮೈಮರೆತಿದ್ದಾರೆ ; tiruvaḍi = your holy feet = ನಿನ್ನ ಶ್ರೀಪಾದಗಳನ್ನು ; ttozuvān = to worship = ಸೇವಿಸಲು
+le: and Siddhas are beside themselves with longing to worship your holy feet.
+lk: ಸಿದ್ಧರು ನಿನ್ನ ಶ್ರೀಪಾದಗಳನ್ನು ಸೇವಿಸುವ ತವಕದಲ್ಲಿ ಮೈಮರೆತಿದ್ದಾರೆ.
+7: ādalil = therefore = ಆದ್ದರಿಂದ ; avarkku = to them = ಅವರಿಗೆ ; nāḻ ōlakkam = the morning's royal audience = ಬೆಳಗಿನ ಆಸ್ಥಾನದರ್ಶನವನ್ನು ; aruḻa = to grant = ಅನುಗ್ರಹಿಸಲು
+le: So, to grant them your morning audience,
+lk: ಆದ್ದರಿಂದ ಅವರಿಗೆ ಬೆಳಗಿನ ದರ್ಶನವನ್ನು ಕೊಡಲು,
+8: araṅgattammā = O Lord of Arangam = ಅರಂಗದ ಸ್ವಾಮಿಯೇ ; paḻḻi = from your sleep = ಯೋಗನಿದ್ರೆಯಿಂದ ; ezundaruḻāyē = graciously rise = ಕೃಪೆಮಾಡಿ ಎದ್ದೇಳು
+le: O Lord of Arangam, graciously rise from your sleep.
+lk: ಅರಂಗದ ಸ್ವಾಮಿಯೇ, ಕೃಪೆಮಾಡಿ ನಿದ್ರೆಯಿಂದ ಎದ್ದೇಳು.
 
 @ 10
 me: Have the fragrant lotuses opened? Has the sun risen from the sounding sea? Slender-waisted women have come up from the bath, wrung out their curling hair and put on their clothes. O Lord of Arangam amid the waters! This servant, named Thondaradippodi, stands here with his flower basket and well-strung tulasi garlands on his shoulder. Accept him as one worth your pity, and make him serve your devotees. Rise from your sleep!
 mk: ಪರಿಮಳದ ತಾವರೆಗಳು ಅರಳಿದವೇ? ಮೊರೆವ ಕಡಲಿನಿಂದ ಸೂರ್ಯನು ಉದಯಿಸಿದನೇ? ಸಣ್ಣ ನಡುವಿನ ಹೆಂಗಸರು ಸ್ನಾನಮಾಡಿ, ಗುಂಗುರು ಕೂದಲನ್ನು ಹಿಂಡಿ ಕೊಡವಿ, ಬಟ್ಟೆಯುಟ್ಟು ದಡವೇರಿದರು. ನೀರಿನಿಂದ ಸುತ್ತುವರಿದ ಅರಂಗನೇ! ಚೆನ್ನಾಗಿ ಕಟ್ಟಿದ ತುಳಸಿಮಾಲೆಯನ್ನೂ ಹೂಬುಟ್ಟಿಯನ್ನೂ ಹೆಗಲಲ್ಲಿ ಹೊತ್ತು ನಿಂತಿರುವ ತೊಂಡರಡಿಪ್ಪೊಡಿ ಎಂಬ ದಾಸನನ್ನು ಕರುಣೆಗೆ ಪಾತ್ರನೆಂದು ಅನುಗ್ರಹಿಸಿ, ನಿನ್ನ ಭಕ್ತರ ಸೇವೆಗೆ ಸೇರಿಸು. ನಿದ್ರೆಯಿಂದ ಏಳು!
+1: kaḍi malar = fragrant flowers = ಪರಿಮಳದ ಹೂಗಳಾದ ; kkamalaṅgaḻ = the lotuses = ತಾವರೆಗಳು ; malarndana = have opened = ಅರಳಿವೆ ; ivaiyō = see, here they are = ಇಗೋ ನೋಡು
+le: See, the fragrant lotus blooms have opened.
+lk: ಇಗೋ, ಪರಿಮಳದ ತಾವರೆ ಹೂಗಳು ಅರಳಿವೆ.
+2: kadiravan = the Sun = ಸೂರ್ಯನು ; kanai kaḍal = from the roaring sea = ಮೊರೆವ ಕಡಲಿನಿಂದ ; muḻaittanan = has risen = ಉದಯಿಸಿದನು ; ivanō = see, here he is = ಇಗೋ ನೋಡು
+le: See, the Sun has risen from the roaring sea.
+lk: ಇಗೋ, ಮೊರೆವ ಕಡಲಿನಿಂದ ಸೂರ್ಯನು ಉದಯಿಸಿದನು.
+3: tuḍiyiḍaiyār = women with waists slim like a tudi drum = ಡಮರುಗದಂಥ ಸಣ್ಣ ನಡುವಿನ ಹೆಂಗಸರು ; śuri kuzal = their curling hair = ಗುಂಗುರು ಕೂದಲನ್ನು ; pizindudaṟi = wringing and shaking it out = ಹಿಂಡಿ ಕೊಡವಿ
+le: Slender-waisted women have wrung and shaken out their curly hair,
+lk: ಸಣ್ಣ ನಡುವಿನ ಹೆಂಗಸರು ತಮ್ಮ ಗುಂಗುರು ಕೂದಲನ್ನು ಹಿಂಡಿ ಕೊಡವಿ,
+4: tugil uḍuttēṟinar = put on their clothes and come up onto the bank = ಬಟ್ಟೆಯುಟ್ಟು ದಡವೇರಿದರು ; śūz punal = surrounded by water = ನೀರಿನಿಂದ ಸುತ್ತುವರಿದ ; araṅgā = O Lord of Arangam = ಅರಂಗನೇ
+le: dressed, and come up on the bank, O Lord of Arangam ringed by waters!
+lk: ಬಟ್ಟೆಯುಟ್ಟು ದಡವೇರಿದರು. ನೀರಿನಿಂದ ಸುತ್ತುವರಿದ ಅರಂಗನೇ!
+5: toḍai otta = evenly strung = ಅಂದವಾಗಿ ಕಟ್ಟಿದ ; tuḻavamum = tulasi garlands = ತುಳಸಿಮಾಲೆಯೂ ; kūḍaiyum = and the flower basket = ಹೂಬುಟ್ಟಿಯೂ ; polindu = gleaming = ಶೋಭಿಸುತ್ತ
+le: With finely strung tulasi and a flower basket gleaming
+lk: ಅಂದವಾಗಿ ಕಟ್ಟಿದ ತುಳಸಿಮಾಲೆಯೂ ಹೂಬುಟ್ಟಿಯೂ ಶೋಭಿಸುತ್ತ
+6: tōnṟiya tōḻ = on the shoulder where they are seen = ಕಾಣುತ್ತಿರುವ ಹೆಗಲಿನ ; toṇḍar aḍippoḍi = Thondaradippodi, the dust of devotees' feet = ತೊಂಡರಡಿಪ್ಪೊಡಿ, ಭಕ್ತರ ಪಾದಧೂಳಿ ; ennum = who is called = ಎಂಬ ; aḍiyanai = this servant = ದಾಸನನ್ನು
+le: on his shoulder, this servant called Thondaradippodi, the dust of devotees' feet:
+lk: ಕಾಣುತ್ತಿರುವ ಹೆಗಲಿನ, ಭಕ್ತರ ಪಾದಧೂಳಿ (ತೊಂಡರಡಿಪ್ಪೊಡಿ) ಎಂಬ ಈ ದಾಸನನ್ನು,
+7: aḻiyan enṟaruḻi = graciously judging him fit for your mercy = ಕರುಣೆಗೆ ಪಾತ್ರನೆಂದು ದಯೆತೋರಿ ; un = your = ನಿನ್ನ ; aḍiyārkkāṭpaḍuttāy = make him the servant of your devotees = ಭಕ್ತರ ದಾಸನನ್ನಾಗಿ ಮಾಡು
+le: deem him fit for your mercy and make him serve your devotees!
+lk: ಕರುಣೆಗೆ ಪಾತ್ರನೆಂದು ತಿಳಿದು ನಿನ್ನ ಭಕ್ತರ ಸೇವೆಗೆ ಸೇರಿಸು!
+8: paḻḻi = from your sleep = ಯೋಗನಿದ್ರೆಯಿಂದ ; ezundaruḻāyē = graciously rise = ಕೃಪೆಮಾಡಿ ಎದ್ದೇಳು
+le: Graciously rise from your sleep!
+lk: ಕೃಪೆಮಾಡಿ ನಿದ್ರೆಯಿಂದ ಎದ್ದೇಳು!

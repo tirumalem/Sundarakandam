@@ -137,7 +137,14 @@ def build(work):
         lines = []
         for i, l in enumerate(p['lines'], 1):
             if p.get('sa'):
-                lines.append(sanskrit_row(l['sa'])); missing.append(f'{p["n"]}.{i}'); continue
+                row, ml = sanskrit_row(l['sa']), mp['lines'].get(i)
+                if ml:      # word and line meanings of a Sanskrit verse: the words spell it, without the chanting breaks
+                    marked(row['iast'], [g[0] for g in ml['w']], f'{work} {p["n"]} line {i}')
+                    row['w'] = [[plain(sanskrit_row(k)['en']), plain(sanskrit_row(k)['kn']), ge, gk] for k, ge, gk in ml['w']]
+                    row['le'], row['lk'] = ml.get('le', ''), ml.get('lk', '')
+                else:
+                    missing.append(f'{p["n"]}.{i}')
+                lines.append(row); continue
             ml = mp['lines'].get(i)
             line = l['iast']
             if ml:
