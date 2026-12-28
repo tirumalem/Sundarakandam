@@ -26,7 +26,8 @@ const ottu=(t,how)=>how!=='easy'&&how!=='all'?t:OTTU.reduce((s,[any,r,to])=>(how
 const nasal=t=>t.replace(/ಂ(?=‑(?:([ಕ-ಘ])|([ಚ-ಝ])|([ಟ-ಢ])|([ತ-ಧ])|[ಪ-ಭ]))/g,(m,k,c,T,n)=>(k?'ಙ':c?'ಞ':T?'ಣ':n?'ನ':'ಮ')+'್');
 const line=(t,s)=>SV((x=>own.split&&!own.hy&&!word()?x.replace(/‑/g,' '):x)((o=>own.split&&s!=='en'?ottu(o,own.ra):o)(s==='kn'?t:nasal(t))),TO[s]||(x=>x),svara,pause).replace(/‑/g,'<span class="hy">-</span>');
 /* the letters, as in the other texts (letters.js); not in the text as printed */
-const help=(t,s)=>(own.split||own.oe)&&s!=='en'?LETTERS.mark(line(t,s),s==='sa'?'dev':'kan',own.split?lp:{...lp,ra:'std'}):line(t,s);
+const help=(t0,s)=>{const t=ACT.kn(t0);return ACT.tags((own.split||own.oe)&&s!=='en'?LETTERS.mark(line(t,s),s==='sa'?'dev':'kan',own.split?lp:{...lp,ra:'std'}):line(t,s))};
+ACT.mark(document,'main section p:not(.st):not(.me):not(.mk):not(.tag):not(.keep),main section h3,main section h4');
 /* the second language: chosen for the split text; under the original, English or none */
 const second=()=>{const t=own.split?own.two:own.oe?'en':'';return t!==scr&&t};
 const render=()=>{const two=second();lp={...site(),ra:own.ra};LETTERS.paint(lp);
