@@ -382,7 +382,11 @@ def nl_words(id, name, files):
     plain = lambda h: re.sub(r'<[^>]+>', '', h)
 
     def word(k, form):     # as tools/prabandham/build.py word_form: a consonant doubled from the word before is said once
-        return plain(form(k[1:] if k[:2] in prabandham_conv.DOUBLE_JOIN else k))
+        k = k[1:] if k[:2] in prabandham_conv.DOUBLE_JOIN else k
+        try:
+            return plain(form(k))
+        except ValueError:      # it begins with the nasal of the word before (ndigaz), which cannot be written alone
+            return plain(form(k[1:]))
     out = {}
     for label, p in zip(labels, pasurams):
         if label not in M:
