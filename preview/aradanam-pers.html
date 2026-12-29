@@ -1050,23 +1050,23 @@ dialog h3{font-size:19px;border-top:1px solid var(--line);padding-top:14px;margi
 </section>
 </main>
 <footer class="in"><p>What is offered and the main acts are in bold blue. A personal copy, in the order followed in one home. The steps marked "Added step" and the lettered headings were put in for this page. For the general form see <a href="utsava.html#aradhanam">Aradhanam at home</a>.</p><p>The mulamantra, the nyasas and the mudras are learnt from one's own acharya. The chanting split and the meanings were written for this site; they are not part of the copy. Check them with your acharya.</p></footer>
-<script src="assets/back.js?v=5d73ae81"></script><script src="assets/find.js?v=223f2420"></script><script src="assets/letters.js?v=8af15e12"></script><script src="assets/meanings.js?v=1dc9ca57"></script><script src="assets/almanac.js?v=b54fd21f"></script><script src="assets/utsava.js?v=16bd95f7"></script>
+<script src="assets/back.js?v=5d73ae81"></script><script src="assets/find.js?v=223f2420"></script><script src="assets/letters.js?v=4b1e5b5f"></script><script src="assets/meanings.js?v=1dc9ca57"></script><script src="assets/almanac.js?v=b54fd21f"></script><script src="assets/utsava.js?v=16bd95f7"></script>
 <script>{
 const SAID={"kala":"<p>ಹರಿರೋಂ ತತ್ಸತ್ ಶ್ರೀಗೋವಿಂದ ಗೋವಿಂದ ಗೋವಿಂದ, ಅಸ್ಯ ಶ್ರೀಭಗವತಃ ಮಹಾಪುರುಷಸ್ಯ ಶ್ರೀವಿಷ್ಣೋರಾಜ್ಞಯಾ ಪ್ರವರ್ತಮಾನಸ್ಯ ಅದ್ಯಬ್ರಹ್ಮಣಃ ದ್ವಿತೀಯಪರಾರ್ಧೇ ಶ್ರೀಶ್ವೇತವರಾಹಕಲ್ಪೇ ವೈವಸ್ವತಮನ್ವಂತರೇ ಕಲಿಯುಗೇ ಪ್ರಥಮಪಾದೇ <b>ಜಂಬೂ<\/b>ದ್ವೀಪೇ <b>ಭಾರತ<\/b>ವರ್ಷೇ <b>ಭರತ<\/b>ಖಂಡೇ (<b>ಕ್ರೌಂಚ<\/b>ದ್ವೀಪೇ <b>ರಮಣಕ<\/b>ವರ್ಷೇ <b>ಐಂದ್ರ<\/b>ಖಂಡೇ) ಶಕಾಬ್ದೇ ಮೇರೋಃ <b>ದಕ್ಷಿಣೇ<\/b> (<b>ಪಶ್ಚಿಮೇ<\/b>) ಪಾರ್ಶ್ವೇ, ಅಸ್ಮಿನ್ ವರ್ತಮಾನೇ ಸೌರಮಾನೇನ ಚಾಂದ್ರಮಾನೇನ ಚ ವ್ಯಾವಹಾರಿಕೇ ಪ್ರಭವಾದಿಷಷ್ಟಿಸಂವತ್ಸರಾಣಾಂ ಮಧ್ಯೇ,<\/p>"};
 const deva=t=>t.replace(/ಂ(?=([ಕ-ಘ])|([ಚ-ಝ])|([ಟ-ಢ])|([ತ-ಧ])|[ಪ-ಭ])/g,(m,k,c,T,n)=>(k?'ಙ':c?'ಞ':T?'ಣ':n?'ನ':'ಮ')+'್').replace(/(^|[^ಂ-್])ಓಂ(?![ಂ-್])/g,'$1ॐ').replace(/[ಂ-್]/g,c=>String.fromCodePoint(c.codePointAt(0)-0x380));
 /* the simple English of the reader: aa ee oo, ru, sh Sh, ch chh, T D N */
 const C={'ಕ':'k','ಖ':'kh','ಗ':'g','ಘ':'gh','ಙ':'n','ಚ':'ch','ಛ':'chh','ಜ':'j','ಝ':'jh','ಞ':'n','ಟ':'T','ಠ':'Th','ಡ':'D','ಢ':'Dh','ಣ':'N','ತ':'t','ಥ':'th','ದ':'d','ಧ':'dh','ನ':'n','ಪ':'p','ಫ':'ph','ಬ':'b','ಭ':'bh','ಮ':'m','ಯ':'y','ರ':'r','ಲ':'l','ವ':'v','ಶ':'sh','ಷ':'Sh','ಸ':'s','ಹ':'h','ಳ':'L'};
-const V={'ಾ':'aa','ಿ':'i','ೀ':'ee','ು':'u','ೂ':'oo','ೃ':'ru','ೄ':'roo','ೆ':'e','ೇ':'e','ೈ':'ai','ೊ':'o','ೋ':'o','ೌ':'au','್':''},I={'ಅ':'a','ಆ':'aa','ಇ':'i','ಈ':'ee','ಉ':'u','ಊ':'oo','ಋ':'ru','ಎ':'e','ಏ':'e','ಐ':'ai','ಒ':'o','ಓ':'o','ಔ':'au'};
-/* the long vowels as chosen in Text options (ct-prefs): li, ee or ii; lu, oo or uu */
-const longs=()=>{let p={};try{p=JSON.parse(localStorage.getItem('ct-prefs'))||p}catch{}return x=>x.replace('ee',p.li==='ii'?'ii':'ee').replace('oo',p.lu==='uu'?'uu':'oo')};
+const V={'ಾ':'aa','ಿ':'i','ೀ':'ee','ು':'u','ೂ':'oo','ೃ':'ru','ೄ':'roo','ೆ':'e','ೇ':'ē','ೈ':'ai','ೊ':'o','ೋ':'ō','ೌ':'au','್':''},I={'ಅ':'a','ಆ':'aa','ಇ':'i','ಈ':'ee','ಉ':'u','ಊ':'oo','ಋ':'ru','ಎ':'e','ಏ':'ē','ಐ':'ai','ಒ':'o','ಓ':'ō','ಔ':'au'};
+/* the long vowels as chosen in Text options (ct-prefs): li, ee or ii; lu, oo or uu; le, e ē or ee; lo, o ō or oo */
+const longs=()=>{let p={};try{p=JSON.parse(localStorage.getItem('ct-prefs'))||p}catch{}const m={ee:p.li==='ii'?'ii':'ee',oo:p.lu==='uu'?'uu':'oo','ē':{em:'ē',ee:'ee'}[p.le]||'e','ō':{om:'ō',oo:'oo'}[p.lo]||'o'};return x=>x.replace(/ee|oo|ē|ō/,y=>m[y])};
 const roman=(t,end)=>{const L=longs();return t.replace(/ಂ(?=[ಟ-ಢ])/g,'N').replace(/ಂ(?=[ಕ-ನ])/g,'n').replace(/ಂ/g,'m').replace(/([ಕ-ಹ])([ಾ-್]?)/g,(m,c,v)=>C[c]+(v?L(V[v]):'a')).replace(/[ಅ-ಔ]/g,c=>L(I[c]))
- .replace(/(ai|au|aa|ee|oo|ii|uu|a|i|u|e|o)([\u0951\u0952\u1cda]?)ಃ(?=\s*([।॥,]|$))/g,(m,v,s,z)=>v+s+'h'+(!z&&!end?'':({ai:'i',au:'u',aa:'a',ee:'i',oo:'u',ii:'i',uu:'u'}[v]||v))).replace(/ಃ/g,'h').replace(/ಽ/g,"'").replace(/॥/g,'||').replace(/।/g,'|')
+ .replace(/(ai|au|aa|ee|oo|ii|uu|a|i|u|e|o|ē|ō)([\u0951\u0952\u1cda]?)ಃ(?=\s*([।॥,]|$))/g,(m,v,s,z)=>v+s+'h'+(!z&&!end?'':({ai:'i',au:'u',aa:'a',ee:L('ee')==='ee'?'i':'e',oo:L('oo')==='oo'?'u':'o',ii:'i',uu:'u','ē':'e','ō':'o'}[v]||v))).replace(/ಃ/g,'h').replace(/ಽ/g,"'").replace(/॥/g,'||').replace(/।/g,'|')
  /* a long word may break between syllables, with a hyphen */
- .replace(/[a-zA-Z']{16,}/g,w=>w.replace(/(aa|ee|oo|ii|uu|ai|au|[aeiou])([^aeiou]*?)(?=(?:kSh|chh|[kgcjtdpbTDsS]h|[^aeiou])[yrlv]?[aeiou])/g,'$1$2\u00ad'))};
+ .replace(/[a-zA-Zēō']{16,}/g,w=>w.replace(/(aa|ee|oo|ii|uu|ai|au|[aeiouēō])([^aeiouēō]*?)(?=(?:kSh|chh|[kgcjtdpbTDsS]h|[^aeiouēō])[yrlv]?[aeiouēō])/g,'$1$2\u00ad'))};
 /* svaras: Kannada and Devanagari have marks of their own; over and under Latin letters they are drawn by the page.
    Any words with marks are first put in a .sv of their own. pause: show the gold lines, off: leave the marks out */
 const SVARA=/[\u0951\u0952\u1cda]/,SV=(t,f,on,pause)=>{t=on?t:t.replace(/[\u0951\u0952\u1cda]/g,'');const e=x=>x.replace(/[&<>"]/g,c=>'&#'+c.charCodeAt()+';');
- return(f===roman?e(roman(t,true)).replace(/(ai|au|aa|ee|oo|ii|uu|[a-zA-Z])([\u0951\u0952\u1cda])/g,(m,c,a)=>`<span class="${{'\u0952':'sa','\u0951':'ss','\u1cda':'sd'}[a]}">${c}</span>`):e(f(t).replace(/([\u0951\u0952\u1cda])([ಂಃंः])/g,'$2$1'))).replace(/ (?=[।॥|])/g,'\u00a0').replace(/ ?¦ ?/g,pause?' <span class="ps" aria-hidden="true"></span> ':' ')};
+ return(f===roman?e(roman(t,true)).replace(/(ai|au|aa|ee|oo|ii|uu|[a-zA-Zēō])([\u0951\u0952\u1cda])/g,(m,c,a)=>`<span class="${{'\u0952':'sa','\u0951':'ss','\u1cda':'sd'}[a]}">${c}</span>`):e(f(t).replace(/([\u0951\u0952\u1cda])([ಂಃंः])/g,'$2$1'))).replace(/ (?=[।॥|])/g,'\u00a0').replace(/ ?¦ ?/g,pause?' <span class="ps" aria-hidden="true"></span> ':' ')};
 const svaras=(f,on,pause)=>{const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),L=[];while(w.nextNode())if(SVARA.test(w.currentNode.data)&&!w.currentNode.parentElement.closest('.sv,script,style,.typed'))L.push(w.currentNode);
  for(const x of L){const s=document.createElement('span');s.className='sv';s.dataset.t=x.data;x.replaceWith(s)}
  const all=document.querySelectorAll('.sv');for(const e of all)e.innerHTML=SV(e.dataset.t,f,on,pause);return all.length};
@@ -1138,7 +1138,7 @@ const render=()=>{if(own.none&&!second()&&!own.me&&!own.mk)own.none=false;const 
   $('svb').hidden=!VERSES.some(v=>v.raw.some(t=>SVARA.test(t)));$('psb').hidden=!VERSES.some(v=>v.raw.some(t=>t.includes('¦')));$('marksline').previousElementSibling.hidden=$('svb').hidden&&$('psb').hidden;
   const c=document.body.classList;c.toggle('no-st',!!own.none&&!two);c.toggle('on-me',own.me);c.toggle('on-mk',own.mk);c.toggle('no-inst',!own.inst);c.toggle('no-easy',!own.easy);
   for(const b of document.querySelectorAll('[data-own]')){const[k,x]=b.dataset.own.split(':');b.setAttribute('aria-pressed',String(x===undefined?!!own[k]:(k==='split'&&own.split==='word'&&!PADA?'true':String(own[k]))===x))}
-  for(const b of document.querySelectorAll('[data-lv]'))b.setAttribute('aria-pressed',String((lp[b.dataset.lv.slice(0,2)]||(b.dataset.lv[1]==='i'?'ee':'oo'))===b.dataset.lv.slice(3)));
+  LETTERS.paintLv(lp);
   for(const b of document.querySelectorAll('[data-two]')){b.hidden=b.dataset.two===scr;b.setAttribute('aria-pressed',String((own.two===scr?'':own.two||'')===b.dataset.two))}
   for(const b of document.querySelectorAll('[data-orig]'))b.setAttribute('aria-pressed',String(b.dataset.orig===(own.split?'off':own.oe&&two?'e':'o')))};
 const plain=script;document.addEventListener('click',e=>{if(e.target.closest('#topline .scr button')&&own.none){own.none=false;saveOwn();still(render)}},true);script=()=>{if(scr!==was){if(own.two===scr)own.two=was;was=scr;saveOwn()}plain();render()};
@@ -1169,7 +1169,7 @@ ${part('split','Split text for chanting',`${yes('split')}<h4>First language</h4>
 ${part('words','Splitting the words',`<h4>Parts of one word</h4>${yes('hy','Hyphen -','Space')}<p>Say the parts together, with no pause.</p>
 ${PADA?`<h4>Sandhi undone</h4>${seg('split',[['word','Show'],['true','Hide']])}<p>The word split, for learning the meaning, not for chanting. The Vedic mantras and the Tamil verses stay as printed.</p>`:''}`)}
 ${part('sound','Letters and sounds',`<h4><span lang="kn">ಒತ್ತಕ್ಷರ / ಸಂಯುಕ್ತಾಕ್ಷರ</span> · <span lang="sa">संयुक्ताक्षरम्</span></h4>${seg('ra',[['std','Usual: ಕರ್ಮ, ಭಕ್ತ'],['easy','<span>ರ್ apart: ಕ<b class="rr">ರ್</b>\u200cಮ, ಭಕ್ತ</span>'],['all','<span>All apart: ಕ<b class="rr">ರ್</b>\u200cಮ, ಭಕ್\u200cತ</span>']])}<p>Joined consonants. Apart is easier to read: each consonant is written where it is said, and <b class="rr">ರ್</b> is bold, in its own colour.</p>
-<h4>Long vowels in the English lines</h4>${[[['li:ee','ಈ · ee: shree'],['li:ii','ಈ · ii: shrii']],[['lu:oo','ಊ · oo: poojaa'],['lu:uu','ಊ · uu: puujaa']]].map(o=>`<div class="seg">${o.map(([k,l])=>`<button class="pill" data-lv="${k}">${l}</button>`).join('')}</div>`).join('')}<p>Choose each one by itself, in any mix that reads naturally to you, such as ee with uu. The sound is the same.</p>
+${LETTERS.vowels(LETTERS.EX.sa)}
 <h4>Svara and pause marks</h4><div id="marksline" class="seg"></div>`)}
 ${part('letters',LETTERS.NAME,LETTERS.panel())}
 ${part('mean','Meaning',`<button class="pill" data-allm>Make a meaning document</button><p>The meanings of all the verses by themselves, to save as a PDF, print or copy.</p><h4>English</h4>${yes('me')}<h4 lang="kn">ಕನ್ನಡ</h4>${yes('mk')}`)}
@@ -1180,7 +1180,7 @@ ${part('look','Text size and page',`<h4>Text size</h4><div class="seg"><button c
 const sums=()=>document.querySelectorAll('#disp details').forEach(d=>{const l=[];
   d.querySelectorAll('select,input:checked,[aria-pressed=true],#fs,#pc').forEach(e=>{if(e.closest('[hidden]')||e.closest('details')!==d||d.dataset.sec==='split'&&!own.split||/^split:(true|false)/.test(e.dataset.own))return;
     let t=(e.matches('select')?e.value&&e.selectedOptions[0]?.textContent:(e.closest('label')||e).textContent)||'';
-    if(/^(Show|Hide)$/.test(t)){t=t==='Show'?e.parentElement.previousElementSibling?.textContent||'':''}t=e.dataset.lv?e.dataset.lv.slice(3):t.trim().split(' · ')[0];if(t&&t!=='None')l.push(t)});
+    if(/^(Show|Hide)$/.test(t)){t=t==='Show'?e.parentElement.previousElementSibling?.textContent||'':''}t=e.dataset.lv?LETTERS.lv(lp,e.dataset.lv.slice(0,2)):t.trim().split(' · ')[0];if(t&&t!=='None')l.push(t)});
   const m=d.dataset.sec==='mean'&&!d.querySelector('[data-own="me:true"][aria-pressed=true],[data-own="mk:true"][aria-pressed=true]');d.querySelector('summary small').textContent=d.dataset.sec==='letters'?LETTERS.sum(lp):m||!l.length?'Off':l.join(' · ')});
 document.addEventListener('click',()=>setTimeout(sums));
 {const box=document.querySelector('header .scr');box.classList.add('seg');for(const b of box.children)b.classList.add('pill');$('topline').prepend(box);for(const i of['svb','psb']){$(i).classList.add('pill');$('marksline').append($(i))}for(const i of['less','more'])$(i).remove()}
@@ -1219,7 +1219,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,a');if(!b
   else if('allm'in d){$('disp').close();MEANINGS({title:NAME,scopes:[['all','Whole text']],lang:own.mk?own.me?'both':'kn':'en',get:async()=>SECS.flatMap(s=>[{h:secName(s)},...VERSES.filter(v=>s.contains(v.el)).map(v=>({w:v.raw[0].replace(/[\u0951\u0952\u1cda¦]/g,'').slice(0,60),en:v.el.querySelector('.me')?.textContent||'',kn:v.el.querySelector('.mk')?.textContent||''}))])})}
   else if(b.id==='fnone'){own.none=!own.none;if(own.none&&!second()&&!own.me&&!own.mk)own.me=true;saveOwn();plain();still(render)}
   else if(d.hint){const p=site();LETTERS.tap(d.hint,p);put('ct-prefs',p);still(render)}
-  else if(d.lv){put('ct-prefs',{...site(),[d.lv.slice(0,2)]:d.lv.slice(3)});still(()=>script())}
+  else if(d.lv){const p=site();LETTERS.setLv(p,...d.lv.split(':'));put('ct-prefs',p);still(()=>script())}
   else if(d.own){const[k,x]=d.own.split(':');own[k]=x===undefined?!own[k]:x==='true'?true:x==='false'?false:x;saveOwn();still(render)}
   else if(d.orig){own.split=d.orig==='off'?(own.split||true):false;own.oe=d.orig==='e';if(own.oe&&scr==='en'){scr='kn';put('sk41.script',scr);script()}saveOwn();still(render)}
   else if('two'in d){own.two=d.two;if(own.none&&!second()&&!own.me&&!own.mk)own.me=true;saveOwn();still(render)}

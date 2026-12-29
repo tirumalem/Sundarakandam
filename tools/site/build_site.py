@@ -324,6 +324,7 @@ def sound_rules(v, all_tamil):
         if not t: return False
         # a Tamil word inside a Sanskrit verse: only its letters follow the rules
         v['kt'], v['et'] = zip(*(tamil_line(x, False) if TAMIL.search(x) else ('', '') for x in v['d']))
+        v['et'] = tuple(long_marks(*x) for x in zip(v['kt'], v['et']))
         return True
     # the Devanagari and the English of the split follow the same rule; the printed text (o) keeps its letters
     d = no_hanging(v['d'])
@@ -334,6 +335,7 @@ def sound_rules(v, all_tamil):
             if re.search(r'्[ ,]*$', x) and not re.search(r'्[ ,]*$', y): v['e'][i] = re.sub(r'[kctp](?=[ ,]*$)', '', v['e'][i])
     v['d'] = d
     v['kt'], v['et'] = zip(*map(tamil_line, d))
+    v['et'] = tuple(long_marks(*x) for x in zip(v['kt'], v['et']))
     return True
 
 
@@ -481,6 +483,7 @@ def tv_page(file, id):
     english_original.word_pages(ps)
     title = untag(re.search(r'<h1>(.*?)<small', h, re.S).group(1))
     for p in ps:
+        for l in p['lines']: l['en'] = long_marks(l['kn'], l['en'])
         if inner(id).get(str(p['n'])): p['inner'] = inner(id)[str(p['n'])]
     WORDS[id] = {str(p['n']): word_blocks(p) for p in ps if p['lines'][0].get('w')}
     if len(ps) > 150:
@@ -653,6 +656,46 @@ def say_together(x):
     return y
 
 
+KV = dict(zip('ಅಆಇಈಉಊಋಎಏಐಒಓಔ', ['a', 'aa', 'i', 'ee', 'u', 'oo', 'u', 'e', 'ē', 'ai', 'o', 'ō', 'au']))
+KV.update(zip('ಾಿೀುೂೃೄೆೇೈೊೋೌ', ['aa', 'i', 'ee', 'u', 'oo', 'u', 'oo', 'e', 'ē', 'ai', 'o', 'ō', 'au']))
+LONG = dict(lines=0, plain=[])
+
+
+def long_marks(kan, en):
+    """A line of simple English with ē and ō where the same line in Kannada has ಏ and ಓ (they are e and o in the rules;
+    the reader page writes them as chosen in Text options). A line that does not run side by side is left as it is."""
+    k = unicodedata.normalize('NFC', re.sub('<[^>]+>', '', kan))
+    want = [KV[m[2]] if m[2] else KV[m[1]] if m[1] in KV else 'a' for m in re.finditer('([ಅ-ಔಕ-ಹೞಱ])([ಾ-ೌ])?(?!್)', k)]
+    out, i = [], 0
+    for part in re.split('(<[^>]+>)', en):
+        if part.startswith('<'): out.append(part); continue
+        j = 0
+        while j < len(part):
+            if part[j] not in 'aeiou': out.append(part[j]); j += 1; continue
+            w = want[i] if i < len(want) else ''
+            x = part[j:j + len(w)]
+            if not w or x != w.replace('ē', 'e').replace('ō', 'o'):
+                LONG['plain'].append((k, re.sub('<[^>]+>', '', en))); return en
+            out.append(w); j += len(w); i += 1
+    if i != len(want): LONG['plain'].append((k, re.sub('<[^>]+>', '', en))); return en
+    LONG['lines'] += 1
+    return ''.join(out)
+
+
+def long_item(x):
+    """The same for a verse as the 4,000 has it: the lines of its Kannada and its simple English."""
+    b = {k: re.search(rf'<div class="blk {k}"[^>]*>(?:(?!<div class="blk ).)*', x, re.S) for k in ('kan', 'simp')}
+    if not all(b.values()): return x
+    row = re.compile(r'<p class="ln[^"]*">(.*?)</p>', re.S)
+    K, E = (row.findall(b[k].group()) for k in ('kan', 'simp'))
+    if len(K) != len(E): LONG['plain'].append((x[:60], len(K), len(E))); return x
+    it = iter(zip(K, E))
+    def one(m):
+        a, e = next(it)
+        return m.group().replace(e, long_marks(a, e), 1) if e else m.group()
+    return x[:b['simp'].start()] + row.sub(one, b['simp'].group()) + x[b['simp'].end():]
+
+
 def join_mark(x):
     """The hyphen before a word that is said together with the word before it: ಮಾರ್ಗಯಿ-ತ್ತಿಂಗಳ್, and where a u drops
     also the whole word as it is said, ಮೈಯಿಟ್ಟು-ಎಯುದೋಂ (ಮೈಯಿಟ್ಟೆಯುದೋಂ)."""
@@ -671,7 +714,7 @@ def nl_page(files, id, words={}, blocks={}):
             info = dict(note=note, foot=foot)
             a = re.search(r'<h1>(.*?)<small>(.*?)</small>', h, re.S)
             title, sub = untag(a.group(1)), untag(a.group(2))
-        items = [with_inner(with_words(join_mark(say_together(x)), words), blocks) for x in english_original.naalayiram(original_kannada(SEC.findall(m), id), id)]
+        items = [with_inner(with_words(long_item(join_mark(say_together(x))), words), blocks) for x in english_original.naalayiram(original_kannada(SEC.findall(m), id), id)]
         items = english_original.both_prints(items, id)
         # nothing of the text may be left behind
         assert sum(x.startswith('<section') for x in items) == m.count('<section'), f
@@ -1075,6 +1118,7 @@ def adhyayana(works, prab):
             no, t = v.split(' | ')
             t = t.split(' / ')
             K, E = zip(*(tamil_line(x) for x in no_hanging([stotra.deva(x, 'tamil') for x in t])))
+            E = [long_marks(*x) for x in zip(K, E)]
             P = lambda a: ''.join(f'<p>{colour(x)}</p>' for x in a)
             upa.append([no, 1, [P(K), P(joined([*map(tamil, t)])), P(E)]])
         elif k == 'text':
@@ -1110,6 +1154,7 @@ def adhyayana(works, prab):
             else:                # Sanskrit: in its own letters where the page is in Tamil
                 rows = [[re.sub(r'\|', '।', convert.sanskrit_kannada(x.replace('||', '॥'))) for x in v['pen']], v['o'],
                         [convert.sanskrit_english(x) for x in v['pen']]]
+                rows[2] = [long_marks(*x) for x in zip(rows[0], rows[2])]
             out.append([v.get('h', ''), 0, [''.join(f'<p>{x}</p>' for x in r) for r in rows]])
         for x in out: x[0] = x[0] and OPENING[x[0]]
         return out
@@ -1580,6 +1625,7 @@ def main():
     print('built again from data/prapatti:', len(AGAIN), 'texts; sound rules in', len(RULED[True]), 'verses, Sanskrit verses in the same texts', len(RULED[False]))
     print('English originals:', dict(english_original.COUNT))
     print('Naalaayiram split lines against the print:', dict(SAME))
+    print(f"long e and o in simple English: {LONG['lines']} lines, {len(LONG['plain'])} left plain", LONG['plain'][:4])
     print(len(lists), 'lists; no hyphens in', len(PLAIN), 'verses:', ', '.join(PLAIN))
 
 
