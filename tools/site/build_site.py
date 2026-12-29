@@ -653,6 +653,11 @@ def say_together(x):
     return y
 
 
+def join_mark(x):
+    """The hyphen before a green word: it is said together with the word before it (ಮಾರ್ಗಯಿ-ತ್ತಿಂಗಳ್, ಮೈಯಿಟ್ಟು-ಎಯುದೋಂ)."""
+    return x.replace(' <span class="j">', HY + '<span class="j">')
+
+
 def nl_page(files, id, words={}, blocks={}):
     parts, info, title, sub = [], None, '', ''
     for i, f in enumerate(files, 1):
@@ -664,7 +669,7 @@ def nl_page(files, id, words={}, blocks={}):
             info = dict(note=note, foot=foot)
             a = re.search(r'<h1>(.*?)<small>(.*?)</small>', h, re.S)
             title, sub = untag(a.group(1)), untag(a.group(2))
-        items = [with_inner(with_words(say_together(x), words), blocks) for x in english_original.naalayiram(original_kannada(SEC.findall(m), id), id)]
+        items = [with_inner(with_words(join_mark(say_together(x)), words), blocks) for x in english_original.naalayiram(original_kannada(SEC.findall(m), id), id)]
         items = english_original.both_prints(items, id)
         # nothing of the text may be left behind
         assert sum(x.startswith('<section') for x in items) == m.count('<section'), f
@@ -1051,7 +1056,7 @@ def adhyayana(works, prab):
                 if i: L[i - 1] += m[1] + '்'
         return L
     tamil = lambda r: re.sub(r' ([கசதப])்(?=\1)', r'\1் ', convert.tamil_from_sound(convert.from_prapatti(r)))
-    colour = lambda t: re.sub(r'<(/?)([zrj])>', lambda m: '</span>' if m[1] else f'<span class="{dict(z="zh").get(m[2], m[2])}">', t).replace(' +', ' ')
+    colour = lambda t: re.sub(r'<(/?)([zrj])>', lambda m: '</span>' if m[1] else f'<span class="{dict(z="zh").get(m[2], m[2])}">', t).replace(' +', HY)
     for id in prab:
         for n in range(1, len(DOCS[doc[id]]['parts']) + 1):
             for x in text_part(doc[id], n)['items']:

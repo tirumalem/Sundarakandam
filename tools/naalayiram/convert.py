@@ -83,11 +83,14 @@ DOUBLE = re.compile(r'^(kk|cc|tt|pp|ṭṭ|ṟṟ|ññ|ṅṅ)')
 
 
 def join_words(text):
-    """[(word, joined)] where joined = this word starts with a doubled consonant and is
-    written onto the word before it (mārgaḻi ttiṅgaḷ -> mārgaḻittiṅgaḷ)."""
+    """[(word, joined)] where joined = this word is said together with the word before it: 'j' where it starts with a
+    doubled consonant (mārgaḻi ttiṅgaḷ), 'u' where the u before it drops (maiyiṭṭu +eḻudōm, see join_dropped_u)."""
     out = []
     for w in text.split():
-        joined = bool(out) and bool(DOUBLE.match(w)) and out[-1][0][-1:].isalpha()
+        if w[0] == '+':
+            out.append((w[1:], 'u'))
+            continue
+        joined = bool(out) and bool(DOUBLE.match(w)) and out[-1][0][-1:].isalpha() and 'j'
         out.append((w, joined))
     return out
 
@@ -276,7 +279,8 @@ def english(text, join=False):
     for w, joined in words:
         pieces, toks = _english_word(w)
         if joined:                               # green over the doubled consonant: tth, pp, cch, kk
-            pieces = [(pieces[0][0] + pieces[1][0], 'j')] + pieces[2:]
+            n = 2 if joined == 'j' else 1
+            pieces = [(''.join(t for t, _ in pieces[:n]), 'j')] + pieces[n:]
         h = ''.join(_wrap(t, c) for t, c in _merge(pieces))
         if joined:
             parts[-1] += ' ' + h              # it stays a word of its own, as printed: ಮಾರ್ಗಯಿ ತ್ತಿಂಗಳ್
@@ -291,7 +295,7 @@ def iast(text, join=False):
     parts = []
     for w, joined in join_words(text):
         if joined:
-            d = DOUBLE.match(w).group()
+            d = DOUBLE.match(w).group() if joined == 'j' else tokens(w)[0]
             parts[-1] += f' <span class="j">{html.escape(d)}</span>' + html.escape(w[len(d):])
         else:
             parts.append(html.escape(w))
@@ -562,10 +566,11 @@ def like_original(ac, pp):
 
 
 @lru_cache(maxsize=None)
-def join_dropped_u(ac, pp):
+def join_dropped_u(ac, pp, apart=False):
     """acharya.org writes words apart that are chanted as one: a final u is dropped before a vowel (kīśenṟu eṅgum is said
     kīśenṟeṅgum). Where the original `pp` has the vowel right after that consonant, inside a word, `ac` is written so
-    too. Where the original says both vowels, or starts a new word, the two words stay apart. Both in sound form."""
+    too. Where the original says both vowels, or starts a new word, the two words stay apart. Both in sound form.
+    apart: the two stay two words, the second marked with + (kīśenṟu +eṅgum), for the Full split."""
     import difflib
     A, P = _letters(ac), _letters(pp)
     key = lambda L: [_KEY.get(t, t) for t, _ in L]
@@ -594,7 +599,10 @@ def join_dropped_u(ac, pp):
             x, y = amap.get(n - 2), amap.get(n + 1)
             if x is not None and x + 1 < len(P) and kp[x + 1] == ka[n] and not P[x + 1][1] \
                     and (y == x + 2 or y is None and amap.get(n) == x + 1) or seen(n):
-                out[-1] = out[-1][:-1] + w
+                if apart:
+                    out.append('+' + w)
+                else:
+                    out[-1] = out[-1][:-1] + w
                 n += len(_letters(w))
                 continue
         out.append(w)
