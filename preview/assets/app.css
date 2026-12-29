@@ -157,6 +157,8 @@ body:not(.lay) .inter,.lay .wv{display:none!important}
 .upa ul{margin:0;padding-left:1.2em}.upa li{margin:0 0 6px;font-size:16px}.upa a{font-weight:600}.upa .src{display:block;font-size:14px;color:var(--soft)}
 .upa .typ{display:inline-block;font-size:13px;font-weight:600;color:var(--soft);margin-right:6px}
 .src{color:var(--soft)}.st{font-size:calc(24px*var(--fs));line-height:1.7}.hd{color:var(--red)}
+/* all the parts on one page */
+.pt+.pt{margin-top:44px;border-top:3px solid var(--gold)}.pt .pth{scroll-margin-top:calc(var(--nav,120px) + 6px)}.pt .pth h2{font-size:clamp(24px,3.4vw,32px)}.pgap{overflow:hidden;color:var(--soft)}
 @media screen{.verse{content-visibility:auto;contain-intrinsic-size:auto var(--vh,420px)}}
 
 /* display and save panels */

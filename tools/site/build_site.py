@@ -9,6 +9,7 @@ preview/texts/, shown by one reader (read.html), so the fonts, styles and script
   index.html      the library: search, collections, continue reading
   read.html       the reader, for every text
   pravachanam.html  summaries, talks and written meanings of all texts, by the groups of the site
+  summaries.js    short summaries by groups of verses, for the meaning document, from data/meanings/groups
   talks.js        upanyasams on the 4,000, shown in their place in the texts, from data/meanings/talks.txt
   adhyayana.html  the 4,000 in the 21 days of the Adhyayana Utsavam, from data/festivals/adhyayana.txt
   parayana.html   the 41-day parayana, day by day (only if tools/site/parayana.html is there)
@@ -1555,6 +1556,10 @@ def main():
     prab = prabandham_map(works, order)
     adhyayana_page(works, prab)
     write('talks.js', f'const TALKS={js(talks(prab))};\n')
+    # the summaries for the meaning document: before the verse a group begins with
+    write('summaries.js', 'const SUMS=' + js({k: dict(
+        by='Written by AI in our own words and checked against: ' + '; '.join(r[0] for r in g['refs']) + '. Not checked by a scholar.',
+        rows=[[str(r[0]), str(r[1]), *r[2:]] for r in g['rows']]) for k, g in groups().items()}) + ';\n')
     pravachanam_page()
     write('assets/festivals.js', f'const FEST={js(festivals(works, prab))};\nconst SHR={js(shraddham(works))};\nconst UPA={js(rite(works, "upakarma"))};\nconst SAM={js(rite(works, "samidadhanam"))};\nconst HOM={js(rite(works, "homam"))};\nconst DAR={js(rite(works, "darbha"))};\nconst ARA={js(rite(works, "aradhanam"))};\nconst PRT={js(rite(works, "pratishtha"))};\nconst SDH={js(rite(works, "sandhya"))};\nconst PRA={js(rite(works, "sankalpa"))};\nconst PDAYS={js(parayana_days())};\n')
     mangalam = mangalams(lists['mangalam']['items'])   # also puts the list itself in this order, each text once

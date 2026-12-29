@@ -67,7 +67,7 @@ ${part('split','Split text for chanting',`${yes('split')}<h4>First language</h4>
 ${part('letters',LETTERS.NAME,LETTERS.panel())}
 <h4>Parts of one word</h4>${yes('hy','Hyphen -','Space')}<p>Say the parts together, with no pause.</p>
 <h4><span lang="kn">ಒತ್ತಕ್ಷರ / ಸಂಯುಕ್ತಾಕ್ಷರ</span> · <span lang="sa">संयुक्ताक्षरम्</span></h4>${seg('ra',[['std','Usual: ಕರ್ಮ, ಭಕ್ತ'],['easy','<span>ರ್ apart: ಕ<b class="rr">ರ್</b>\u200cಮ, ಭಕ್ತ</span>'],['all','<span>All apart: ಕ<b class="rr">ರ್</b>\u200cಮ, ಭಕ್\u200cತ</span>']])}<p>Joined consonants. Apart is easier to read: each consonant is written where it is said, and <b class="rr">ರ್</b> is bold, in its own colour.</p>`)}
-${part('mean','Meaning',`<button class="pill" data-allm>Meanings of all the verses</button><p>Only the meanings, to read, copy, print or save.</p><h4>English</h4>${yes('me')}<h4 lang="kn">ಕನ್ನಡ</h4>${yes('mk')}`)}
+${part('mean','Meaning',`<button class="pill" data-allm>Make a meaning document</button><p>The meanings of all the verses by themselves, to save as a PDF, print or copy.</p><h4>English</h4>${yes('me')}<h4 lang="kn">ಕನ್ನಡ</h4>${yes('mk')}`)}
 ${part('sound','Svara and sandhi',`<div id="marksline" class="seg"></div>${PADA?`<h4>Sandhi undone</h4>${seg('split',[['word','Show'],['true','Hide']])}<p>The word split, for learning the meaning, not for chanting. The Vedic mantras and the Tamil verses stay as printed.</p>`:''}`)}
 ${part('steps','Steps of the puja',`<h4>What to do</h4>${yes('inst')}${EASY?`<h4>Easy guide</h4>${yes('easy')}`:''}`)}
 ${part('look','Text size and colours',`<h4>Text size</h4><div class="seg"><button class="pill" data-z="-.1" aria-label="Smaller text">A−</button><button class="pill" data-z="0" id="pc" aria-label="Default text size"></button><button class="pill" data-z=".1" aria-label="Larger text">A+</button></div>
@@ -127,5 +127,5 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,a');if(!b
   else if(b.id==='doPrint')print_();else if(b.id==='doOff')offline();
   else if(b.closest('.bm')){$('marks').close()}
   else if(b.id==='less'||b.id==='more')pct()});
-document.querySelector('main').insertAdjacentHTML('afterbegin',keepRow.replace('keepall','keepall nopr').replace('</div>','<button class="pill" data-allm>Meanings of all the verses</button></div>'));
+document.querySelector('main').insertAdjacentHTML('afterbegin',keepRow.replace('keepall','keepall nopr').replace('</div>','<button class="pill" data-allm>Meaning document</button></div>'));
 theme();pct();paint();
