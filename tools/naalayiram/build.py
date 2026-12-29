@@ -85,7 +85,7 @@ VERSIONS = {
         'title': 'acharya.org text',
         'note': ('Each line is one chanting part and ends where the prapatti.com print ends its line; the half-verse gap is the ** of acharya.org. Full split: the words '
                  'as the original and acharya.org write them apart, a doubled sound whole on the second word. Middle way: a final u that drops before a vowel is left out '
-                 'and the two words are written as one. Green after a hyphen: say the word together with the one before; at a vowel, drop the u before it. Take a breath at the end of each line, so a doubled sound is not carried over from one line to the next; the small gap is the half-verse. Devanagari, '
+                 'and the two words are written as one. Green after a hyphen: say the word together with the one before, no letter changes. Violet after a hyphen: the u before it drops, and the words are said as one, as written in the parentheses. Take a breath at the end of each line, so a doubled sound is not carried over from one line to the next; the small gap is the half-verse. Devanagari, '
                  'Kannada and English are made from the acharya.org letters by fixed rules, so every script says '
                  'the same sounds; the letter ಶ (ś) and the spaces between words follow the Kannada original. Sample for checking: not yet compared with a printed book. '
                  'தமிழ் (as printed): the acharya.org Tamil book, its own lines, words and * marks, not split.'),

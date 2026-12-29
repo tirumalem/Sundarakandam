@@ -199,14 +199,31 @@ def _wrap(text, cls):
     return f'<span class="{cls}">{t}</span>' if cls else t
 
 
+def _chains(words):
+    """[(word, joined, said)]: said = the whole word as it is said, at the last word of a row of words joined by dropping
+    a u: maiyiṭṭu +eḻudōm, maiyiṭṭeḻudōm."""
+    out, whole = [], ''
+    for i, (w, joined) in enumerate(words):
+        whole = whole[:-1] + w if joined == 'u' else w
+        last = joined == 'u' and not (i + 1 < len(words) and words[i + 1][1] == 'u')
+        out.append((w, joined, re.sub(r'\W+$', '', whole) if last else ''))
+    return out
+
+
+def _said(x):
+    """The place of the whole word after the words it is made of; build_site.py writes it there in parentheses:
+    ಮೈಯಿಟ್ಟು-ಎಯುದೋಂ (ಮೈಯಿಟ್ಟೆಯುದೋಂ)."""
+    return f'<span class="uj" data-j="{html.escape(x)}"></span>' if x else ''
+
+
 def _render_indic(text, T, join):
     words = join_words(text) if join else [(w, False) for w in text.split()]
     parts = []
-    for w, joined in words:
+    for w, joined, said in _chains(words):
         pieces = _indic(w, T)
         if joined:                               # the first written syllable of a joined word is green
-            pieces[0] = (pieces[0][0], 'j')
-        h = ''.join(_wrap(t, c) for t, c in _merge(pieces))
+            pieces[0] = (pieces[0][0], 'j' if joined == 'j' else 'sj')
+        h = ''.join(_wrap(t, c) for t, c in _merge(pieces)) + _said(''.join(t for t, _ in _indic(said, T)))
         if joined:
             parts[-1] += ' ' + h              # it stays a word of its own, as printed: ಮಾರ್ಗಯಿ ತ್ತಿಂಗಳ್
         else:
@@ -276,12 +293,12 @@ def _english_word(word):
 def english(text, join=False):
     words = join_words(text) if join else [(w, False) for w in text.split()]
     parts = []
-    for w, joined in words:
+    for w, joined, said in _chains(words):
         pieces, toks = _english_word(w)
         if joined:                               # green over the doubled consonant: tth, pp, cch, kk
             n = 2 if joined == 'j' else 1
-            pieces = [(''.join(t for t, _ in pieces[:n]), 'j')] + pieces[n:]
-        h = ''.join(_wrap(t, c) for t, c in _merge(pieces))
+            pieces = [(''.join(t for t, _ in pieces[:n]), 'j' if joined == 'j' else 'sj')] + pieces[n:]
+        h = ''.join(_wrap(t, c) for t, c in _merge(pieces)) + _said(''.join(t for t, _ in _english_word(said)[0]))
         if joined:
             parts[-1] += ' ' + h              # it stays a word of its own, as printed: ಮಾರ್ಗಯಿ ತ್ತಿಂಗಳ್
         else:
@@ -293,10 +310,10 @@ def iast(text, join=False):
     if not join:
         return html.escape(text, quote=False)
     parts = []
-    for w, joined in join_words(text):
+    for w, joined, said in _chains(join_words(text)):
         if joined:
             d = DOUBLE.match(w).group() if joined == 'j' else tokens(w)[0]
-            parts[-1] += f' <span class="j">{html.escape(d)}</span>' + html.escape(w[len(d):])
+            parts[-1] += ' ' + _wrap(d, 'j' if joined == 'j' else 'sj') + html.escape(w[len(d):]) + _said(said)
         else:
             parts.append(html.escape(w))
     return ' '.join(parts)

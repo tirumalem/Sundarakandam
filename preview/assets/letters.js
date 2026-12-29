@@ -48,7 +48,7 @@ const real=(m,i,t)=>{let c=(/<span class="(\w+)">[^<]*$/.exec(t.slice(Math.max(0
 /* html of split lines in one script (kan or dev). The second sounds in parentheses, (ಸಿ), are left as they are */
 const mark=(html,script,p,long,tamil=long)=>{need(p);const apart=p.ra==='easy'||p.ra==='all',[l,o]=OF[script],want=p[o]==='on'?p[l].filter(k=>!tamil||p.tl!=='off'||!TK.includes(k)).map(k=>KEY[k]).filter(Boolean):[];
   if(!apart&&!want.length)return html;
-  return html.split(/(<span class="va">[^<]*<\/span>)/).map((t,i)=>{if(i%2)return t;
+  return html.split(/(<span class="(?:va|uj)">[^<]*<\/span>)/).map((t,i)=>{if(i%2)return t;
     if(want.length)t=t.replace(ONE,(m,...a)=>{const q=real(m,a.at(-2),a.at(-1)),k=kn(q);return want.some(w=>k.includes(w)||(w==='ಋ'&&k.includes('ೃ')))?`${m}<span class="hint" lang="sa-Latn">(${say(q,long)})</span>`:m});
     return apart?t.replace(RR,'<b class="rr">$1</b>'):t}).join('')};
 /* the section in Display */

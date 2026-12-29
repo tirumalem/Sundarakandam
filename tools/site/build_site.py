@@ -654,8 +654,10 @@ def say_together(x):
 
 
 def join_mark(x):
-    """The hyphen before a green word: it is said together with the word before it (ಮಾರ್ಗಯಿ-ತ್ತಿಂಗಳ್, ಮೈಯಿಟ್ಟು-ಎಯುದೋಂ)."""
-    return x.replace(' <span class="j">', HY + '<span class="j">')
+    """The hyphen before a word that is said together with the word before it: ಮಾರ್ಗಯಿ-ತ್ತಿಂಗಳ್, and where a u drops
+    also the whole word as it is said, ಮೈಯಿಟ್ಟು-ಎಯುದೋಂ (ಮೈಯಿಟ್ಟೆಯುದೋಂ)."""
+    x = re.sub(r'<span class="uj" data-j="([^"]*)"></span>', r'<span class="uj"> (\1)</span>', x)
+    return re.sub(r' (?=<span class="s?j">)', lambda _: HY, x)
 
 
 def nl_page(files, id, words={}, blocks={}):
