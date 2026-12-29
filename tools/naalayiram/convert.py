@@ -205,7 +205,7 @@ def _render_indic(text, T, join):
             pieces[0] = (pieces[0][0], 'j')
         h = ''.join(_wrap(t, c) for t, c in _merge(pieces))
         if joined:
-            parts[-1] += h
+            parts[-1] += ' ' + h              # it stays a word of its own, as printed: ಮಾರ್ಗಯಿ ತ್ತಿಂಗಳ್
         else:
             parts.append(h)
     return ' '.join(parts)
@@ -279,7 +279,7 @@ def english(text, join=False):
             pieces = [(pieces[0][0] + pieces[1][0], 'j')] + pieces[2:]
         h = ''.join(_wrap(t, c) for t, c in _merge(pieces))
         if joined:
-            parts[-1] += h
+            parts[-1] += ' ' + h              # it stays a word of its own, as printed: ಮಾರ್ಗಯಿ ತ್ತಿಂಗಳ್
         else:
             parts.append(h)
     return ' '.join(parts)
@@ -292,7 +292,7 @@ def iast(text, join=False):
     for w, joined in join_words(text):
         if joined:
             d = DOUBLE.match(w).group()
-            parts[-1] += f'<span class="j">{html.escape(d)}</span>' + html.escape(w[len(d):])
+            parts[-1] += f' <span class="j">{html.escape(d)}</span>' + html.escape(w[len(d):])
         else:
             parts.append(html.escape(w))
     return ' '.join(parts)
@@ -305,17 +305,15 @@ TA_SIGN = 'ாிீுூெேைொோௌ'
 
 
 def tamil_join(text, join=True):
-    """Join a word starting with the second half of a doubled consonant (மார்கழித் திங்கள்) to the
-    word before, green over the joined letters: மார்கழி<த்தி>ங்கள்."""
+    """The two words of a doubled consonant (மார்கழித் திங்கள்) stay apart as printed; its first half is green:
+    மார்கழி<த்> திங்கள்."""
     words = []                                   # each: list of (text, class)
     for w in text.split():
         prev = words[-1][-1][0] if words else ''
         if join and len(prev) >= 2 and prev[-1] == '்' and prev[-2] in 'கசதபடற' and w[0] == prev[-2]:
-            n = 2 if len(w) > 1 and w[1] in TA_SIGN else 1
             words[-1][-1] = (prev[:-2], words[-1][-1][1])
-            words[-1] += [(prev[-2:] + w[:n], 'j'), (w[n:], '')]
-        else:
-            words.append([(w, '')])
+            words[-1].append((prev[-2:], 'j'))
+        words.append([(w, '')])
     return ' '.join(''.join(_wrap(t, c) for t, c in ws if t) for ws in words)
 
 

@@ -84,8 +84,8 @@ VERSIONS = {
         'printed': [('ata', 'தமிழ் (as printed, acharya.org)', 'ac_ta', 'ta')],
         'title': 'acharya.org text',
         'note': ('Each line is one chanting part and ends where the prapatti.com print ends its line; the half-verse gap is the ** of acharya.org. Full split: the words '
-                 'as the original and acharya.org write them apart, a doubled sound whole on the second word. Middle way: a doubled sound split across two words is joined '
-                 '(green). Take a breath at the end of each line, so a doubled sound is not carried over from one line to the next; the small gap is the half-verse. Devanagari, '
+                 'as the original and acharya.org write them apart, a doubled sound whole on the second word. Middle way: the same words, with the doubled sound in '
+                 'green. Take a breath at the end of each line, so a doubled sound is not carried over from one line to the next; the small gap is the half-verse. Devanagari, '
                  'Kannada and English are made from the acharya.org letters by fixed rules, so every script says '
                  'the same sounds; the letter ಶ (ś) and the spaces between words follow the Kannada original. Sample for checking: not yet compared with a printed book. '
                  'தமிழ் (as printed): the acharya.org Tamil book, its own lines, words and * marks, not split.'),
@@ -100,7 +100,7 @@ VERSIONS = {
         'note': ('The prapatti.com text. Each line ends where its print ends the line; the half-verse gap is the ** of acharya.org. '
                  'Full split: long words are cut into chunks where acharya.org has a word break, without changing '
                  'any letter; a doubled sound is written whole on the second word, as in the Kannada print. Middle way: the words as prapatti.com writes them, with '
-                 'a word that starts with a doubled sound joined to the word before (green). Take a breath at the '
+                 'the doubled sound at the start of a word in green. Take a breath at the '
                  'end of each line; the small gap is the half-verse. The chanted-twice marks are prapatti.com\'s own. '
                  'Kannada and English follow TIRUPPAAVAI-RULES.md. '
                  'Sample for checking: not yet compared with a printed book. '
