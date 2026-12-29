@@ -210,10 +210,19 @@ def _chains(words):
     return out
 
 
-def _said(x):
+def _said(x, at=()):
     """The place of the whole word after the words it is made of; build_site.py writes it there in parentheses:
-    ಮೈಯಿಟ್ಟು-ಎಯುದೋಂ (ಮೈಯಿಟ್ಟೆಯುದೋಂ)."""
-    return f'<span class="uj" data-j="{html.escape(x)}"></span>' if x else ''
+    ಮೈಯಿಟ್ಟು-ಎಯುದೋಂ (ಮೈಯಿಟ್ಟೆಯುದೋಂ). at: where the English word has an r for ற."""
+    more = f' data-r="{",".join(map(str, at))}"' if at else ''
+    return f'<span class="uj" data-j="{html.escape(x)}"{more}></span>' if x else ''
+
+
+def _said_english(said):
+    x, at = '', []
+    for t, c in _english_word(said)[0]:
+        if c == 'r': at.append(len(x))
+        x += t
+    return _said(x, at)
 
 
 def _render_indic(text, T, join):
@@ -298,7 +307,7 @@ def english(text, join=False):
         if joined:                               # green over the doubled consonant: tth, pp, cch, kk
             n = 2 if joined == 'j' else 1
             pieces = [(''.join(t for t, _ in pieces[:n]), 'j' if joined == 'j' else 'sj')] + pieces[n:]
-        h = ''.join(_wrap(t, c) for t, c in _merge(pieces)) + _said(''.join(t for t, _ in _english_word(said)[0]))
+        h = ''.join(_wrap(t, c) for t, c in _merge(pieces)) + _said_english(said)
         if joined:
             parts[-1] += ' ' + h              # it stays a word of its own, as printed: ಮಾರ್ಗಯಿ ತ್ತಿಂಗಳ್
         else:

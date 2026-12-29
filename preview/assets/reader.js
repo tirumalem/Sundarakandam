@@ -212,7 +212,8 @@ const helped=(h,tm)=>easyR(h).replace(/<div class="blk (kan|kvib|dev|vib)"[\s\S]
 const helpO=(h,tm)=>engToo()?h.replace(/<div class="blk (orig|korig|pkn|akn)[ "][\s\S]*?<\/div>/g,(b,k)=>LETTERS.mark(b,k==='orig'?'dev':'kan',{...prefs,ra:'std'},undefined,tm)):h;
 /* simple English: the long vowels as chosen (LETTERS.lv). The lines carry ē and ō for the long ones. Last of all, for the rules above look for ee and oo */
 const longV=h=>{const m={ee:LETTERS.lv(prefs,'li'),oo:LETTERS.lv(prefs,'lu'),'ē':LETTERS.lv(prefs,'le'),'ō':LETTERS.lv(prefs,'lo')};
-  return h.replace(/<div class="blk (?:simp"|pen"[^>]*lang="sa-Latn")(?:<div class="half"><\/div>|(?!<\/div>)[\s\S])*/g,b=>b.replace(/(<p class="lbl">[\s\S]*?<\/p>|<[^>]*>)|ee|oo|[ēōṭḍṇḷ]/g,(x,t)=>t||m[x]||LETTERS.top(prefs,x)))};
+  const R=LETTERS.rra(prefs),rr=b=>R==='r'?b:b.replace(/(<span class="r">)r(?=<)/g,'$1'+R).replace(/(<span class="va">\(nd)r/g,'$1'+R);
+  return h.replace(/<div class="blk (?:simp"|pen"[^>]*lang="sa-Latn")(?:<div class="half"><\/div>|(?!<\/div>)[\s\S])*/g,b=>rr(b).replace(/(<p class="lbl">[\s\S]*?<\/p>|<[^>]*>)|ee|oo|[ēōṭḍṇḷ]/g,(x,t)=>t||m[x]||LETTERS.top(prefs,x)))};
 const draw=list=>list.map(x=>x.html===undefined?x:{...x,html:duo(longV(helpO(helped(x.tm?vary(x.html):x.html,x.tm),x.tm)))}).map((x,i)=>x.html===undefined?x.head.replace(/^<h(\d)/,`<h$1 id="i${i}"`):`<section class="verse" id="i${i}">${x.html.replace(more,`<button class="mark" data-mk="${esc(x.k||'~'+i)}" aria-pressed="false" aria-label="Bookmark this verse">☆</button>`+more)}</section>`).join('');
 
 /* Top and bottom: each split line in the top language with the same line in the bottom one right below it.
@@ -520,7 +521,7 @@ async function route(){
 const sums=()=>document.querySelectorAll('#disp details').forEach(d=>{const l=[];
   d.querySelectorAll('select,input:checked,[aria-pressed=true],#fs,#pc').forEach(e=>{if(e.closest('[hidden]')||e.closest('details')!==d||/^(sp|slow|olow|low):/.test(e.dataset.set))return;
     let t=(e.matches('select')?e.value&&e.selectedOptions[0]?.textContent:(e.closest('label')||e).textContent)||'';
-    if(/^(Show|Hide)$/.test(t)){t=t==='Show'?e.parentElement.previousElementSibling?.textContent||'':''}t=e.dataset.lv?e.dataset.lv.startsWith('rt')?{n:'n l',cap:'N L',dot:'ṇ ḷ'}[LETTERS.lv(prefs,'rt')]:LETTERS.lv(prefs,e.dataset.lv.slice(0,2)):t.trim().split(' · ')[0];if(t&&t!=='None')l.push(t)});
+    if(/^(Show|Hide)$/.test(t)){t=t==='Show'?e.parentElement.previousElementSibling?.textContent||'':''}t=e.dataset.lv?e.dataset.lv.startsWith('rt')?{n:'n l r',cap:'N L R',dot:'ṇ ḷ ṟ'}[LETTERS.lv(prefs,'rt')]:LETTERS.lv(prefs,e.dataset.lv.slice(0,2)):t.trim().split(' · ')[0];if(t&&t!=='None')l.push(t)});
   const m=d.dataset.sec==='orig'&&DOCS[cur.id].f!=='tx'&&!origs().length||d.dataset.sec==='mean'&&!d.querySelector('[data-k=me]:checked,[data-k=mk]:checked')||d.dataset.sec==='split'&&!pair().some(Boolean);d.querySelector('summary small').textContent=d.dataset.sec==='letters'?LETTERS.sum(prefs,['tv','nl'].includes(DOCS[cur.id].f)||DOCS[cur.id].col):m||!l.length?'Off':l.join(' · ')});
 /* the sections of Display that are open, until the page is closed */
 const opened=new Set(['orig','split']);

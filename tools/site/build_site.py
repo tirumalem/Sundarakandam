@@ -734,7 +734,11 @@ def long_item(x):
 def join_mark(x):
     """The hyphen before a word that is said together with the word before it: ಮಾರ್ಗಯಿ-ತ್ತಿಂಗಳ್, and where a u drops
     also the whole word as it is said, ಮೈಯಿಟ್ಟು-ಎಯುದೋಂ (ಮೈಯಿಟ್ಟೆಯುದೋಂ)."""
-    x = re.sub(r'<span class="uj" data-j="([^"]*)"></span>', r'<span class="uj"> (\1)</span>', x)
+    def whole(m):
+        w, at = m[1], [int(i) for i in (m[2] or '').split(',') if i]
+        assert all(w[i] == 'r' for i in at) and '&' not in w, w
+        return '<span class="uj"> (' + ''.join('<span class="r">r</span>' if i in at else c for i, c in enumerate(w)) + ')</span>'
+    x = re.sub(r'<span class="uj" data-j="([^"]*)"(?: data-r="([^"]*)")?></span>', whole, x)
     return re.sub(r' (?=<span class="s?j">)', lambda _: HY, x)
 
 
