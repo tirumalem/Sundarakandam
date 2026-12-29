@@ -63,8 +63,8 @@ const SECTIONS=[['Every day',['nitya','=utsava.html#sandhya|Sandhyavandanam|Morn
  ['Divya Prabandham',['prabandham','=adhyayana.html#schedule|Adhyayana Utsavam|The 4,000 in 21 days','dhanur']],
  ['Stotras and Vedas',['stotras',`=#stotras/mangalam|Mangalam|${LISTS.mangalam.items.length} texts, on gods and acharyas`,'vedasattru','desika','ashtottaram','vedic']],
  ['Puranas and Gita',['ramayana','bhagavatam','gita','narayaneeyam']],
- ['Festivals',['festivals','=utsava.html#upakarma|Avani Avittam|New thread and Gayatri Japam']],
- ['Rites',['tarpanam','homam','upavita']],
+ ['Festivals and rites',['festivals','homam','upavita','=utsava.html#upakarma|Avani Avittam|New thread and Gayatri Japam']],
+ ['Tarpanam',['tarpanam','=utsava.html#tarpanam/shraddham|Yearly shraddham|At home, with homa']],
  ['General',['=utsava.html#practice|Sankalpa|All sankalpams in one place, phrase by phrase','=utsava.html#temple|Temple pooja sankalpam|For a man and a woman, with blanks','ashirvadam','=pravachanam.html|Pravachanam|Talks, summaries and written meanings, by group']],
  ['Your family',['=birthdays.html|Star birthdays|Dates and sankalpam','=sankalpam.html|Names for the sankalpam|Typed once, used on every page','=space.html|My documents|Your own files, kept on this device','=settings.html|Settings|Place, family and display','=settings.html#share|Share with another device|Settings, names and birthdays']]];
 const about=k=>SETS[k]?(k==='ashirvadam'?'Blessings after a puja':'From the four Vedas to the blessing'):k==='stotras'?`${HEADS.flatMap(h=>h[1]).length} categories`:k==='festivals'?`${FEST.length} with steps and sankalpam`:k==='tarpanam'?'Steps and sankalpam by day':k==='homam'?'Steps and darbha placements':k==='upavita'?'Pratishtha and putting it on':texts(k==='nitya'?NITYA.ten.length:OWN[k]?LISTS[k].items.length:COLLECTIONS.find(c=>c[0]===k)[2].length);

@@ -1,7 +1,7 @@
 /* Reading features for a visitor's own page or text file, opened in My documents (space.html).
    DOC(cfg) runs inside the frame of the document, which is apart from this site; it is put there as text, after letters.js. It changes only what is
-   shown, never the file. Text inside [data-keep], such as a meaning in Kannada, keeps its own letters. A document can have choices of its own: groups of buttons, [role=group][aria-label], inside [data-choices]. They are shown in Text options, and a press there presses the button here. The two sides speak by messages: {doc:'set',o} {doc:'find',q,step} {doc:'go',i,t} {doc:'here'} {doc:'print'} {doc:'choose',i} go in,
-   {doc:'ready',own,heads,indic,choices} {doc:'choices',choices} {doc:'found',n,at} {doc:'here',i,t} {doc:'keep',k,v} come out. */
+   shown, never the file. Text inside [data-keep], such as a meaning in Kannada, keeps its own letters. A document can have choices of its own: groups of buttons, [role=group][aria-label], inside [data-choices]. They are shown in Text options, and a press there presses the button here. The two sides speak by messages: {doc:'set',o} {doc:'find',q,step} {doc:'go',i,t} {doc:'here'} {doc:'print'} {doc:'choose',i} {doc:'meanings'} go in,
+   {doc:'ready',own,heads,indic,choices,mean} {doc:'meanings',rows} {doc:'choices',choices} {doc:'found',n,at} {doc:'here',i,t} {doc:'keep',k,v} come out. */
 function DOC(cfg){
 const out=m=>parent.postMessage(m,'*');
 /* a frame apart from the site has no storage; what the document keeps is kept for it by the page around it */
@@ -26,7 +26,16 @@ function read(){const w=document.createTreeWalker(document.body,NodeFilter.SHOW_
  for(const b of B)b.t=b.n.map(x=>x.t).join('')}
 /* one text as html: the consonants apart, and the sound of the chosen letters after them */
 const dress=t=>{t=ottu(t,o.ra);return LETTERS.mark(esc(t),/[\u0c80-\u0cff]/.test(t)?'kan':'dev',{...o.p,ra:o.ra})};
-function draw(){const f=TO[o.s]||TO[''];
+/* the meanings written in a document: [data-meaning=en or kn], or the classes me and mk of the pages made for this site */
+const MG='[data-meaning],.me,.mk',tongue=e=>e.dataset.meaning||(e.matches('.mk')?'kn':'en');
+const meanings=()=>{const R=[];let P=null,r;for(const e of document.querySelectorAll('h1,h2,h3,'+MG)){if(e.closest('header,nav,dialog')||e.parentElement.closest(MG))continue;const t=e.textContent.replace(/\s+/g,' ').trim();
+  if(!e.matches(MG)){R.push({h:B.filter(b=>e.contains(b.e)).map(b=>b.n.filter(x=>b.e!==e||x.n.parentElement.closest('small')===null||getComputedStyle(x.n.parentElement).display!=='block').map(x=>x.n.data).join('').trim()).filter(Boolean).join(' · ').slice(0,160)||t.slice(0,160)});P=null;continue}
+  const k=tongue(e);if(P!==e.parentElement||r[k]){P=e.parentElement;const f=B.find(b=>b.t.trim()&&P.contains(b.e)&&!b.e.closest(MG+',.src'));r={w:f?f.t.replace(SV,'').replace(/\s+/g,' ').trim().slice(0,60):'',en:'',kn:''};R.push(r)}r[k]=t}return R};
+/* first language None, where there are meanings: the second language alone, or no lines at all */
+const bare=()=>o.s==='none'&&!!document.querySelector(MG);
+function draw(){const none=bare(),o=none?{...O(),s:O().l2,l2:''}:O(),f=TO[o.s]||TO[''];const away=none&&!o.s;
+ for(const b of B)b.e.classList.toggle('doc-off',away&&b.n.some(x=>x.k)&&!/[A-Za-z]{3}/.test(b.t)&&!b.e.closest('h1,h2,h3,h4,nav,header')&&!b.e.querySelector(MG));
+ if(away&&![...document.querySelectorAll(MG)].some(e=>e.getClientRects().length)){const b=document.querySelector('[data-choices] button[data-shows=meaning][aria-pressed=false]');if(b){b.click();out({doc:'choices',choices:choices()})}}
  for(const x of N){let t=o.sv?x.t:x.t.replace(SV,'');t=f(t);let el=x.n;
   if(o.p&&o.s!=='en'){t=ottu(t,o.ra);const h=dress(t);if(h.includes('<')){el=document.createElement('span');el.innerHTML=h}}
   if(el===x.n){if(x.at&&x.at!==x.n){x.at.replaceWith(x.n)}if(x.n.data!==t)x.n.data=t}else (x.at||x.n).replaceWith(el);x.at=el}
@@ -40,6 +49,7 @@ const to=(e,mid)=>{e.scrollIntoView({block:mid?'center':'start'});if(!mid)scroll
 const top=()=>{const y=bar()+4;let i=B.findIndex(b=>!b.e.closest('header')&&(r=>r.height&&r.bottom>y)(b.e.getBoundingClientRect()));return Math.max(0,i)};
 /* the document's own choices: [[heading, [[number of the button, label, is it on]]]] */
 const own2=()=>[...document.querySelectorAll('[data-choices] button')],choices=()=>{const Q=own2();return[...document.querySelectorAll('[data-choices] [role=group]')].map(g=>[g.getAttribute('aria-label')||'',[...g.querySelectorAll('button')].map(b=>[Q.indexOf(b),b.textContent.trim(),b.getAttribute('aria-pressed')==='true'])])};
+const O=()=>o;
 function hold(f){const b=B[top()],y=b&&b.e.getBoundingClientRect().top;f();if(b&&scrollY>4)scrollBy(0,b.e.getBoundingClientRect().top-y)}
 function find(q,step){if(q!=null){for(const b of hits)b.e.classList.remove('doc-hit','doc-now');const k=plain(q);hits=k.length>1?B.filter(b=>!b.e.closest('header')&&b.e.getClientRects().length&&(b.p??=plain(b.t)).includes(k)):[];for(const b of hits)b.e.classList.add('doc-hit');
    const from=top();at=hits.findIndex(b=>B.indexOf(b)>=from);if(at<0)at=0;step=0}
@@ -50,10 +60,11 @@ addEventListener('message',e=>{if(e.source!==parent||!e.data||!e.data.doc)return
  else if(m.doc==='go'){const b=B[m.i]&&(m.t==null||B[m.i].t.trim().startsWith(m.t))?B[m.i]:B.find(b=>b.t.trim().startsWith(m.t));if(b)to(b.e)}
  else if(m.doc==='here'){const i=top();if(B[i])out({doc:'here',i,t:B[i].t.trim().slice(0,60)})}
  else if(m.doc==='choose'){own2()[m.i]?.click();out({doc:'choices',choices:choices()})}
+ else if(m.doc==='meanings')out({doc:'meanings',rows:meanings()});
  else if(m.doc==='print')print()});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!e.defaultPrevented)out({doc:'close'})});
-const start=()=>{const c=document.createElement('style');c.textContent='.doc-l2{display:block;font-size:.82em;line-height:1.6;opacity:.78;text-indent:0;font-weight:400;margin-bottom:.3em}.hint{color:#00696f;font:400 .62em/1 system-ui,sans-serif;margin:0 .1em 0 .05em}b.rr{color:#c2107f;font-weight:700}html.doc-dark{filter:invert(.92) hue-rotate(180deg);background:#fff}html.doc-dark img,html.doc-dark video{filter:invert(1) hue-rotate(180deg)}.doc-hit{background:#ffe9a8!important;color:#2a0f08!important}.doc-now{outline:3px solid #e2a32a;outline-offset:2px}@media print{html{zoom:1!important;filter:none!important}html.doc-dark img{filter:none!important}.doc-hit{background:none!important}.doc-now{outline:0}}';
+const start=()=>{const c=document.createElement('style');c.textContent='.doc-l2{display:block;font-size:.82em;line-height:1.6;opacity:.78;text-indent:0;font-weight:400;margin-bottom:.3em}.hint{color:#00696f;font:400 .62em/1 system-ui,sans-serif;margin:0 .1em 0 .05em}b.rr{color:#c2107f;font-weight:700}html.doc-dark{filter:invert(.92) hue-rotate(180deg);background:#fff}html.doc-dark img,html.doc-dark video{filter:invert(1) hue-rotate(180deg)}.doc-off{display:none!important}.doc-hit{background:#ffe9a8!important;color:#2a0f08!important}.doc-now{outline:3px solid #e2a32a;outline-offset:2px}@media print{html{zoom:1!important;filter:none!important}html.doc-dark img{filter:none!important}.doc-hit{background:none!important}.doc-now{outline:0}}';
  document.head.append(c);own=!!document.querySelector('#opt #script');if(own2().length)document.documentElement.classList.add('doc-choices');read();
  const heads=B.map((b,i)=>[i,b]).filter(([,b])=>/^H[1-3]$/.test(b.e.tagName)&&!b.e.closest('header')).slice(0,300).map(([i,b])=>[i,b.t.trim().slice(0,80),+b.e.tagName[1]]);
- out({doc:'ready',own,heads,indic:N.length>0,choices:choices()})};
+ out({doc:'ready',own,heads,indic:N.length>0,choices:choices(),mean:document.querySelectorAll(MG).length})};
 document.readyState==='loading'?addEventListener('DOMContentLoaded',()=>setTimeout(start)):setTimeout(start)}
