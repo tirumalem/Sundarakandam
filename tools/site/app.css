@@ -148,6 +148,7 @@ body:not(.lay) .inter,.lay .wv,.brd{display:none!important}
 .pick{display:flex;flex-direction:column;justify-content:center;min-height:48px;border:1.5px solid var(--line);border-radius:14px;padding:3px 4px 0 10px;font-size:11px;line-height:1.3;color:var(--soft)}
 .pick select{border:0;background:var(--bg);color:var(--ink);font:600 15px var(--ui);height:28px;width:100%;min-width:0;padding:0}
 .seg .pick{min-width:9em}
+.ltrs.off{opacity:.45}
 .hy{color:var(--soft);font-weight:400;padding:0 .06em}.hy:has(+.ns+.j){color:var(--j);font-weight:700}body:not(.no-hy) .ns,.no-hy .hy,.no-hy .hk{display:none}
 .pp{display:none}.brk-pp .pp{display:inline}.brk-pp .ac,.brk-pp .half{display:none}:not(.brk-pp)>* p.ev{margin-left:1.2em}.brk-pp p.ev{margin-left:0!important}
 .mid .g,.mid .sp,.mid .sf,body:not(.mid) .sm{display:none}

@@ -206,8 +206,8 @@ const GAPZ=['[ರर]','[ಕ-ಹೞक-हऴळ]'].map(c=>new RegExp(`(${c}[್
 const easyR=h=>prefs.ra==='std'?h:h.replace(/<div class="blk (?:kan|kvib|dev|vib)"[\s\S]*?<\/div>/g,b=>ottu(b,prefs.ra).replace(prefs.ra==='all'?GAPZ[1]:GAPZ[0],'$1$2\u200c'));
 /* the letters: ರ್ apart in its colour, and the sound in English after the letters chosen (letters.js) */
 const helped=(h,tm)=>easyR(h).replace(/<div class="blk (kan|kvib|dev|vib)"[\s\S]*?<\/div>/g,(b,k)=>LETTERS.mark(b,k==='dev'||k==='vib'?'dev':'kan',prefs,tm));
-const helpO=h=>engToo()?h.replace(/<div class="blk (orig|korig|pkn|akn)[ "][\s\S]*?<\/div>/g,(b,k)=>LETTERS.mark(b,k==='orig'?'dev':'kan',{...prefs,ra:'std'})):h;
-const draw=list=>list.map(x=>x.html===undefined?x:{...x,html:duo(helpO(helped(x.tm?vary(x.html):x.html,x.tm)))}).map((x,i)=>x.html===undefined?x.head.replace(/^<h(\d)/,`<h$1 id="i${i}"`):`<section class="verse" id="i${i}">${x.html.replace(more,`<button class="mark" data-mk="${esc(x.k||'~'+i)}" aria-pressed="false" aria-label="Bookmark this verse">☆</button>`+more)}</section>`).join('');
+const helpO=(h,tm)=>engToo()?h.replace(/<div class="blk (orig|korig|pkn|akn)[ "][\s\S]*?<\/div>/g,(b,k)=>LETTERS.mark(b,k==='orig'?'dev':'kan',{...prefs,ra:'std'},undefined,tm)):h;
+const draw=list=>list.map(x=>x.html===undefined?x:{...x,html:duo(helpO(helped(x.tm?vary(x.html):x.html,x.tm),x.tm))}).map((x,i)=>x.html===undefined?x.head.replace(/^<h(\d)/,`<h$1 id="i${i}"`):`<section class="verse" id="i${i}">${x.html.replace(more,`<button class="mark" data-mk="${esc(x.k||'~'+i)}" aria-pressed="false" aria-label="Bookmark this verse">☆</button>`+more)}</section>`).join('');
 
 /* Top and bottom: each split line in the top language with the same line in the bottom one right below it.
    Where a line has two padas, each pada gets its own pair. Built from the two blocks, so the text is the same. */

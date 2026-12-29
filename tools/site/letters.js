@@ -16,6 +16,7 @@ const L=[['k','ಕ','ka'],['kh','ಖ','kha'],['g','ಗ','ga'],['gh','ಘ','gha']
 /* in Tamil texts, first in the list: [key, Tamil, how the split writes it in Kannada and Devanagari, sound]. ழ is written ಯ and ற is written ರ,
    told from a real ಯ and ರ by their colour (class zh, r); the printed Kannada has ೞ and ಱ. The other three are the letters of the list below */
 const TA=[['zh','ழ','ಯ','य','zha'],['rr','ற','ರ','र','ṟa'],['L','ள','ಳ','ळ','ḷa'],['N','ண','ಣ','ण','ṇa'],['Y','ஞ','ಞ','ञ','ña']];
+const TK=TA.map(x=>x[0]);   /* tl 'off': these five have no English in Tamil texts; the letters chosen are kept */
 const HEAVY=['kh','gh','C','J','Th','Dh','th','dh','ph','bh'];
 const dv=t=>[...t].map(c=>String.fromCharCode(c.charCodeAt(0)-0x380)).join('');
 const kn=t=>t.replace(/[\u0901-\u0963]/g,c=>c==='ऴ'?'ೞ':c==='ऩ'?'ನ':String.fromCharCode(c.charCodeAt(0)+0x380));
@@ -45,7 +46,7 @@ const aims=p=>p.lt==='both'?['kan','dev']:[p.lt];
 const real=(m,i,t)=>{let c=(/<span class="(\w+)">[^<]*$/.exec(t.slice(Math.max(0,i-80),i))||[])[1];
   return m.split(/(<[^>]*>)/).map((x,n)=>{if(n%2){c=(/class="(\w+)"/.exec(x)||[])[1];return''}return c==='zh'?x.replace(/[ಯय]/g,'ೞ'):c==='r'?x.replace(/[ರर]/g,'ಱ'):x}).join('')};
 /* html of split lines in one script (kan or dev). The second sounds in parentheses, (ಸಿ), are left as they are */
-const mark=(html,script,p,long)=>{need(p);const apart=p.ra==='easy'||p.ra==='all',[l,o]=OF[script],want=p[o]==='on'?p[l].map(k=>KEY[k]).filter(Boolean):[];
+const mark=(html,script,p,long,tamil=long)=>{need(p);const apart=p.ra==='easy'||p.ra==='all',[l,o]=OF[script],want=p[o]==='on'?p[l].filter(k=>!tamil||p.tl!=='off'||!TK.includes(k)).map(k=>KEY[k]).filter(Boolean):[];
   if(!apart&&!want.length)return html;
   return html.split(/(<span class="va">[^<]*<\/span>)/).map((t,i)=>{if(i%2)return t;
     if(want.length)t=t.replace(ONE,(m,...a)=>{const q=real(m,a.at(-2),a.at(-1)),k=kn(q);return want.some(w=>k.includes(w)||(w==='ಋ'&&k.includes('ೃ')))?`${m}<span class="hint" lang="sa-Latn">(${say(q,long)})</span>`:m});
@@ -56,24 +57,28 @@ const NAME='English letters beside the letters';
 const panel=tamil=>`<h4>Choose for</h4>${seg('lt',[['both','Both'],['kan','<span lang="kn">ಕನ್ನಡ</span>'],['dev','<span lang="sa">देवनागरी</span>']])}<p>Both changes the two together. Tap <span lang="kn">ಕನ್ನಡ</span> or <span lang="sa">देवनागरी</span> to change one by itself; the other stays as it was.</p>
 <h4>English in parentheses</h4>${seg('on',[['on','Show'],['off','Hide']])}<p>The sound of the letters you choose, after the syllable: <span lang="kn">ರಾಘ</span>(gha)<span lang="kn">ವ</span>, <span lang="sa">राघ</span>(gha)<span lang="sa">व</span>. Used in the split text and in Original + English; Original alone stays as printed.</p>
 <h4>Which letters</h4><div class="seg">${btn('set','five','<span lang="kn">ಘ ಙ ಛ ಝ ಞ</span><span lang="sa">घ ङ छ झ ञ</span>')}${btn('set','heavy','All with h')}${btn('set','none','Clear')}</div>
-${tamil?`<p><b>Tamil letters</b>, as this site writes them:</p><div class="ltrs">${TA.map(([k,t,c,d,s])=>btn('key',k,`<span lang="ta">${t}</span> <span lang="kn">${c}</span> <span lang="sa">${d}</span><small>${s}</small>`)).join('')}</div><p><span lang="ta">ழ</span> and <span lang="ta">ற</span> are apart from a plain <span lang="kn">ಯ</span> and <span lang="kn">ರ</span>: <span lang="kn">ಮಾರ್ಗಯಿ</span>(zhi).</p><p><b>All letters</b></p>`:''}<div class="ltrs">${L.map(([k,c,s])=>btn('key',k,`<span lang="kn">${c}</span> <span lang="sa">${dv(c)}</span><small>${s}</small>`)).join('')}</div>
+${tamil?`<h4>Tamil letters</h4>${seg('tl',[['on','Include English'],['off','Leave it out']])}<p>Tap the letters that should have their English beside them. Leave it out hides it for these five and keeps your choice.</p><div class="ltrs tal">${TA.map(([k,t,c,d,s])=>btn('key',k,`<span lang="ta">${t}</span> <span lang="kn">${c}</span> <span lang="sa">${d}</span><small>${s}</small>`)).join('')}</div><p><span lang="ta">ழ</span> and <span lang="ta">ற</span> are apart from a plain <span lang="kn">ಯ</span> and <span lang="kn">ರ</span>: <span lang="kn">ಮಾರ್ಗಯಿ</span>(zhi).</p><p><b>All letters</b></p>`:''}<div class="ltrs">${L.map(([k,c,s])=>btn('key',k,`<span lang="kn">${c}</span> <span lang="sa">${dv(c)}</span><small>${s}</small>`)).join('')}</div>
 <p>Tap a letter to turn it on or off. A dashed edge: on in one of the two scripts. The spelling is the exact one (IAST): <span lang="kn">ಚ</span> ca, <span lang="kn">ಛ</span> cha, <span lang="kn">ಟ</span> ṭa, <span lang="kn">ತ</span> ta. The simple English lines write <span lang="kn">ಚ</span> as cha and <span lang="kn">ಛ</span> as chha.</p>`;
 const SETS={five:FIVE,heavy:HEAVY,none:[]},same=(a,b)=>a.length===b.length&&a.every(x=>b.includes(x));
 /* a tap on one of its buttons, "key:gh": changes the choice of the script, or of both */
 const tap=(v,p)=>{need(p);const [a,x]=v.split(':'),A=aims(p);
   if(a==='lt'){p.lt=x;return}
+  if(a==='tl'){p.tl=x;if(x==='on')for(const k of A)if(p[OF[k][0]].some(y=>TK.includes(y)))p[OF[k][1]]='on';return}
+  /* a tap on one of the five while they are left out: they are included again, and this one is on */
+  if(a==='key'&&TK.includes(x)&&p.tl==='off'&&document.querySelector('.tal')){p.tl='on';if(A.every(k=>p[OF[k][0]].includes(x)&&p[OF[k][1]]==='on'))return}
   if(a==='on'){for(const k of A)p[OF[k][1]]=x;return}
   /* a script hidden by itself stays hidden when a letter is chosen for both */
   const every=A.every(k=>p[OF[k][0]].includes(x)),dark=A.every(k=>p[OF[k][1]]==='off');
   for(const k of A){const [l,o]=OF[k],was=p[l].filter(y=>y!==x);p[l]=a==='set'?[...SETS[x]]:every?was:[...was,x];if(dark&&p[l].length&&!(a==='key'&&every))p[o]='on'}};
 const paint=p=>{need(p);const A=aims(p),n=f=>A.filter(f).length;
   for(const b of document.querySelectorAll('[data-hint]')){const [a,x]=b.dataset.hint.split(':'),
-      c=a==='lt'?(p.lt===x)*A.length:n(k=>{const [l,o]=OF[k];return a==='on'?p[o]===x:a==='set'?same(p[l],SETS[x]):p[l].includes(x)});
+      c=a==='lt'?(p.lt===x)*A.length:a==='tl'?((p.tl||'on')===x)*A.length:n(k=>{const [l,o]=OF[k];return a==='on'?p[o]===x:a==='set'?same(p[l],SETS[x]):p[l].includes(x)});
     b.setAttribute('aria-pressed',c===A.length?'true':c&&a==='key'?'mixed':'false')}
+  for(const e of document.querySelectorAll('.tal'))e.classList.toggle('off',p.tl==='off');
   for(const e of document.querySelectorAll('.ltrs'))e.closest('.dsb').dataset.lt=p.lt};
-const sum=(p,tamil)=>{need(p);const [a,b]=['kan','dev'].map(k=>{const [l,o]=OF[k];return p[o]==='on'&&p[l].length?[...(tamil?TA.slice(0,2):[]),...L].filter(x=>p[l].includes(x[0])).map(x=>x[1]>'\u0c00'?k==='kan'?x[1]:dv(x[1]):x[1]).join(' ')||'Off':'Off'});
+const sum=(p,tamil)=>{need(p);const [a,b]=['kan','dev'].map(k=>{const [l,o]=OF[k];return p[o]==='on'&&p[l].length?[...(tamil?TA.slice(0,2):[]),...L].filter(x=>p[l].includes(x[0])&&!(tamil&&p.tl==='off'&&TK.includes(x[0]))).map(x=>x[1]>'\u0c00'?k==='kan'?x[1]:dv(x[1]):x[1]).join(' ')||'Off':'Off'});
   return a===(b==='Off'?b:kn(b))?a:`ಕನ್ನಡ: ${a} · देवनागरी: ${b}`};
 /* joined consonants apart, as in the splits: 'easy' writes ರ್ where it is said (ಹರ್‌ಮ್ಯ), 'all' does so for the first consonant of every ottu after a vowel */
 const OTTU=[['ಅ-ಔಕ-ಹೞಽಾ-ೌ','ಕ-ಹೞ','್','ರ','ಕ್ಷ|ಜ್ಞ'],['अ-औक-हऴळऽा-ौ','क-हऴळ','्','र','क्ष|ज्ञ']].map(([v,c,x,r,k])=>[new RegExp(`([${v}॒॑᳚])(?!${k})([${c}]${x})(?=[${c}])`,'g'),new RegExp(`${r}${x}(?=[${c}])`,'g'),r+x+'\u200c']);
 const ottu=(t,how)=>how!=='easy'&&how!=='all'?t:OTTU.reduce((s,[any,r,to])=>(how==='all'?s.replace(any,'$1$2\u200c'):s).replace(r,to),t);
-return {mark,ottu,line,panel,tap,paint,sum,need,NAME,reset(p){for(const k of['lk','ld','ok','od','lt','hk','hl','hs'])delete p[k];need(p)}}})();
+return {mark,ottu,line,panel,tap,paint,sum,need,NAME,reset(p){for(const k of['lk','ld','ok','od','lt','tl','hk','hl','hs'])delete p[k];need(p)}}})();
