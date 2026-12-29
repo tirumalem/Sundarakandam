@@ -31,7 +31,8 @@
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
 const KIND={html:'Page',htm:'Page',pdf:'PDF',txt:'Text',md:'Text',jpg:'Picture',jpeg:'Picture',png:'Picture',webp:'Picture',gif:'Picture',svg:'Picture',heic:'Picture'};
 const MIME={pdf:'application/pdf',jpg:'image/jpeg',jpeg:'image/jpeg',png:'image/png',webp:'image/webp',gif:'image/gif',svg:'image/svg+xml',heic:'image/heic'};
-const ext=n=>n.split('.').pop().toLowerCase(),say=t=>{$('msg').textContent=t||''};
+/* a folder named "source" holds working files, so it is left out of the lists */
+const work=p=>p.split('/').slice(0,-1).some(x=>x.toLowerCase()==='source'),ext=n=>n.split('.').pop().toLowerCase(),say=t=>{$('msg').textContent=t||''};
 /* spaces: {id,name,dir} where dir is the folder on the device, or missing when copies are kept in this browser.
    files: the copies, {id,space,path,data} */
 const db=new Promise((ok,no)=>{const r=indexedDB.open('my-documents',1);r.onupgradeneeded=()=>{r.result.createObjectStore('spaces',{keyPath:'id',autoIncrement:true});r.result.createObjectStore('files',{keyPath:'id',autoIncrement:true}).createIndex('space','space')};r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
@@ -41,7 +42,7 @@ const spaces=()=>run('spaces','readonly',s=>s.getAll()),keep=o=>run('spaces','re
 const copies=async id=>{const t=(await db).transaction('files'),L=[];return new Promise((ok,no)=>{t.objectStore('files').index('space').openCursor(IDBKeyRange.only(id)).onsuccess=e=>{const c=e.target.result;if(c){L.push({id:c.value.id,path:c.value.path});c.continue()}else ok(L)};t.onerror=()=>no(t.error)})};
 let now=null,list=[],url='',loc=null; /* loc: the place chosen for a new space, {dir} or {files,from} */
 const canPick=()=>!!window.showDirectoryPicker,canDir='webkitdirectory' in $('dir')&&!/iPhone|iPad|Android/.test(navigator.userAgent)&&!(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
-async function walk(d,base='',depth=0,out=[]){for await(const[n,h]of d.entries()){if(out.length>=500)break;if(n[0]==='.')continue;if(h.kind==='file'){if(KIND[ext(n)])out.push({path:base+n,h})}else if(depth<4)await walk(h,base+n+'/',depth+1,out)}return out}
+async function walk(d,base='',depth=0,out=[]){for await(const[n,h]of d.entries()){if(out.length>=500)break;if(n[0]==='.')continue;if(h.kind==='file'){if(KIND[ext(n)])out.push({path:base+n,h})}else if(depth<4&&n.toLowerCase()!=='source')await walk(h,base+n+'/',depth+1,out)}return out}
 const sort=L=>L.sort((a,b)=>a.path.localeCompare(b.path,undefined,{numeric:true}));
 async function home(){now=null;loc=null;const L=await spaces();
  $('main').innerHTML=`<h2>${L.length?'Choose a space':'Make your first space'}</h2><p>A space is a named folder of documents, such as one for each person or each puja. It can hold web pages, PDFs, pictures and plain text.</p>
@@ -58,13 +59,15 @@ async function space(id){const s=(await spaces()).find(x=>x.id===id);if(!s){loca
  $('main').innerHTML=`<p><a href="#" class="pill">← All spaces</a></p><h2>${esc(s.name)}</h2>
 ${ask?`<p>The browser asks once more before it reads the folder “${esc(s.dir.name)}”.</p><div class="acts"><button class="go" id="allow">Open the folder</button></div>`:lost?`<p>The folder “${esc(s.dir.name)}” was not found. It may have been moved or renamed. Choose it again.</p>`
  :list.length?`<ul class="sp">${list.map((f,i)=>{const p=f.path.split('/'),n=p.pop();return `<li><button class="open" data-f="${i}"><b>${esc(n.replace(/\.[^.]+$/,''))}</b><small>${KIND[ext(n)]}${p.length?' · '+esc(p.join(' / ')):''}</small></button>${s.dir?'':`<button class="x" data-x="${i}" aria-label="Remove ${esc(n)}">×</button>`}</li>`}).join('')}</ul>`:`<p>${s.dir?'There are no pages, PDFs, pictures or text files in this folder.':'No documents yet.'}</p>`}
-<div class="acts">${canPick()||canDir&&!s.dir?`<button class="go" id="folder">${s.dir?'Choose another folder':'Choose a folder'}</button>`:''}${s.dir?'':'<button class="go" id="add">Add files</button>'}</div>
-<p class="small">${s.dir?'The files stay in the folder. A file you change or add there shows here the next time you open the space.':(canPick()?'A folder is read where it is. Files that you add are copied':'The files are copied')+' into this browser. Clearing the browser\'s data removes the copies, and some phones clear them after weeks without a visit, so keep the originals.'}</p>
+<div class="acts">${s.dir&&!ask?'<button class="go" id="again">Refresh the list</button>':''}${canPick()||canDir&&!s.dir?`<button class="${s.dir?'pill':'go'}" id="folder">${s.dir?'Choose another folder':'Choose a folder'}</button>`:''}${s.dir?'':'<button class="go" id="add">Add files</button>'}</div>
+<p class="small">${s.dir?'The files stay in the folder. A file you change or add there shows here when you press Refresh, or the next time you open the space. A folder named “source” is left out.':(canPick()?'A folder is read where it is. Files that you add are copied':'The files are copied')+' into this browser. Clearing the browser\'s data removes the copies, and some phones clear them after weeks without a visit, so keep the originals.'}</p>
 <div class="acts"><button class="pill" id="ren">Rename the space</button><button class="pill" id="del">Remove the space</button></div>`}
 const route=()=>{shut();say();const id=+location.hash.slice(1);return id?space(id):home()};
-async function add(files){const id=now.id,L=[...files].filter(f=>KIND[ext(f.name)]&&!/(^|\/)\./.test(f.webkitRelativePath||f.name)),old=new Map((await copies(id)).map(x=>[x.path,x.id]));let n=0;
- try{for(const f of L){const path=f.webkitRelativePath?f.webkitRelativePath.split('/').slice(1).join('/'):f.name,o={space:id,path,data:await f.arrayBuffer()};if(old.has(path))o.id=old.get(path);await run('files','readwrite',s=>s.put(o));n++}
-  navigator.storage?.persist?.();await space(id);say(`${n} ${n===1?'file':'files'} added.${files.length>n?` ${files.length-n} left out: not a page, PDF, picture or text file.`:''}`)}
+/* the path inside the chosen folder */
+const inner=f=>f.webkitRelativePath?f.webkitRelativePath.split('/').slice(1).join('/'):f.name;
+async function add(files){const id=now.id,L=[...files].filter(f=>KIND[ext(f.name)]&&!/(^|\/)\./.test(f.webkitRelativePath||f.name)&&!work(inner(f))),old=new Map((await copies(id)).map(x=>[x.path,x.id]));let n=0;
+ try{for(const f of L){const path=inner(f),o={space:id,path,data:await f.arrayBuffer()};if(old.has(path))o.id=old.get(path);await run('files','readwrite',s=>s.put(o));n++}
+  navigator.storage?.persist?.();await space(id);say(`${n} ${n===1?'file':'files'} added.${files.length>n?` ${files.length-n} left out: not a page, PDF, picture or text file, or in a folder named “source”.`:''}`)}
  catch(e){await space(id);say(`Only ${n} of ${L.length} files were added. ${e&&e.name==='QuotaExceededError'?'This browser has no more room.':'The browser could not keep the rest.'}`)}}
 const bytes=async f=>f.h?(await f.h.getFile()).arrayBuffer():(await run('files','readonly',s=>s.get(f.id))).data;
 function shut(){if($('view').hidden)return;$('view').hidden=true;$('doc').innerHTML='';$('tab').hidden=true;document.body.style.overflow='';if(url)URL.revokeObjectURL(url);url=''}
@@ -87,10 +90,11 @@ document.addEventListener('click',async e=>{const b=e.target.closest('button');i
  else if(b.id==='tab'||'tab' in d)window.open(url,'_blank');
  else if(b.id==='close')history.back();
  else if(b.id==='folder')pick();else if(b.id==='add')$('files').click();
+ else if(b.id==='again'){const s=now,old=new Set(list.map(f=>f.path));b.disabled=true;await space(s.id);if(!$('again'))return;const n=list.filter(f=>!old.has(f.path)).length,g=old.size+n-list.length;say(`List refreshed: ${n||g?[n&&n+' new',g&&g+' gone'].filter(Boolean).join(', '):'no new files'}.`);$('again').focus()}
  else if(b.id==='allow'){if(await now.dir.requestPermission({mode:'read'})==='granted')space(now.id);else say('The browser was not allowed to read the folder.')}
  else if(b.id==='ren'){const n=(prompt('New name of the space',now.name)||'').trim();if(n){await keep({...now,name:n});space(now.id)}}
  else if(b.id==='del'){if(confirm(now.dir?`Remove the space “${now.name}”? The folder and its files stay as they are.`:`Remove the space “${now.name}” and the copies of its files in this browser?`)){for(const c of await copies(now.id))await run('files','readwrite',s=>s.delete(c.id));await run('spaces','readwrite',s=>s.delete(now.id));location.hash=''}}});
-for(const i of['files','dir'])$(i).addEventListener('change',e=>{const L=[...e.target.files];e.target.value='';if(!L.length)return;if(now)return add(L);const from=i==='dir'?(L[0].webkitRelativePath||'').split('/')[0]:'',n=L.filter(f=>KIND[ext(f.name)]).length;place({files:L,from},(from?`Folder: ${from}`:'Files, copied into this browser')+` (${n} ${n===1?'document':'documents'})`,from)});
+for(const i of['files','dir'])$(i).addEventListener('change',e=>{const L=[...e.target.files];e.target.value='';if(!L.length)return;if(now)return add(L);const from=i==='dir'?(L[0].webkitRelativePath||'').split('/')[0]:'',n=L.filter(f=>KIND[ext(f.name)]&&!work(inner(f))).length;place({files:L,from},(from?`Folder: ${from}`:'Files, copied into this browser')+` (${n} ${n===1?'document':'documents'})`,from)});
 /* the back button closes the open document first */
 addEventListener('popstate',()=>{if(!$('view').hidden)shut()});addEventListener('hashchange',route);addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('view').hidden)history.back()});
 db.then(route,()=>say('This browser does not let the page keep anything, so spaces cannot be made. Private windows often do this.'));
