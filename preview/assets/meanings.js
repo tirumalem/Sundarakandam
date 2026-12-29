@@ -11,13 +11,14 @@ const CSS=`#mgd{border:0;border-radius:16px;background:var(--bg,#fff);color:var(
 /* what the document holds. A row has en and kn for the whole verse, and more[kind] = [{t: small heading, en, kn, by: source}] for the others;
    a summary is a row of its own, {sum:1, t, tk, en, kn, by}, before its first verse */
 const KIND=[['vm','Whole verse'],['wm','Word by word'],['lm','Line by line'],['ia','Inner meaning, written by AI'],['ip','Inner meaning, from pravachanam'],['sum','Summary by chapter']];
-const LAB={vm:'Meaning',wm:'Word by word',lm:'Line by line',ia:'Inner meaning, written by AI',ip:'Inner meaning, from pravachanam'};
+const LAB={wm:'Word by word',lm:'Line by line',ia:'Inner meaning, written by AI',ip:'Inner meaning, from pravachanam'};
 const ok=x=>lang==='both'?x.en||x.kn:x[lang],bits=(r,k)=>(k==='vm'?[r]:r.more?.[k]||[]).filter(ok);
 const chosen=r=>r.h?[]:r.sum?kinds.has('sum')&&ok(r)?[['sum',[r]]]:[]:KIND.filter(([k])=>k!=='sum'&&kinds.has(k)).map(([k])=>[k,bits(r,k)]).filter(x=>x[1].length);
 const has=r=>chosen(r).length>0,there=k=>rows.some(r=>!r.h&&(k==='sum'?r.sum:!r.sum&&(k==='vm'?r.en||r.kn:r.more?.[k]?.length)));
 const two=x=>[lang!=='kn'&&x.en&&['en',x.en],lang!=='en'&&x.kn&&['kn',x.kn]].filter(Boolean);
-/* the kind is named above it when more than one kind is chosen, or when it is written by AI or taken from a talk */
-const named=k=>k!=='sum'&&(/^i/.test(k)||[...kinds].filter(x=>x!=='sum').length>1);
+/* the kind is named above it when more than one kind is chosen, or when it is written by AI or taken from a talk. The whole verse comes
+   first, right beside the number, and needs no name */
+const named=k=>k!=='sum'&&k!=='vm'&&(/^i/.test(k)||[...kinds].filter(x=>x!=='sum').length>1);
 const list=R=>`<div class="mgl">${R.map(r=>{if(r.h)return`<h3>${esc(r.h)}</h3>`;
   const body=chosen(r).map(([k,B])=>(named(k)?`<p class="k">${LAB[k]}</p>`:'')+B.map(x=>(!r.sum&&x.t?`<p class="k t">${esc(x.t)}</p>`:'')+two(x).map(([l,t])=>String(t).split('\n').map(p=>`<p lang="${l}">${esc(p)}</p>`).join('')).join('')+(x.by?`<p class="by">${esc(x.by)}</p>`:'')).join('')).join('');
   return r.sum?`<div class="ms"><b>Summary: ${esc([lang!=='kn'&&r.t,lang!=='en'&&r.tk].filter(Boolean).join(' · '))}</b>${body}</div>`:`<div class="mr${r.n?'':' nw'}${body.length>1500?' lg':''}"><b>${esc(r.n||r.w||'')}</b><div>${body}</div></div>`}).join('')}</div>`;
