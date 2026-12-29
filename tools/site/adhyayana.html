@@ -46,7 +46,7 @@ const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return
 let done=new Set(get('ad21.done',[])),size=get('sk41.size',1),scr=get('ad21.script',0),way=get('ad21.way','vad'),cur=1;
 const at=d=>new Date(d.date+'T12:00:00Z'),say=(d,o)=>new Intl.DateTimeFormat('en-US',{timeZone:'UTC',...o}).format(at(d));
 const long=d=>say(d,{weekday:'long',month:'long',day:'numeric',year:'numeric'});
-const now=()=>{const t=new Date(),k=[t.getFullYear(),t.getMonth()+1,t.getDate()].map(x=>String(x).padStart(2,'0')).join('-');return D.findIndex(d=>d.date===k)+1};
+const now=()=>{const t=dayHere(),k=[t.y,t.m,t.d].map(x=>String(x).padStart(2,'0')).join('-');return D.findIndex(d=>d.date===k)+1};
 const start=()=>now()||(new Date()>at(D[N-1])?N:1);
 const P=get('ct-prefs',{}),want=['acharya','prapatti'].find(v=>String(get('ct-prab','')).includes(v))||'prapatti';
 document.documentElement.classList.toggle('no-hy',P.hy==='off');

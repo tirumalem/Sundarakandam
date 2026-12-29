@@ -34,3 +34,7 @@ const use=()=>{if(window!==top)return;const k=key(location.href);if(k===counted)
 use();addEventListener('hashchange',use);
 /* for a page that writes the link itself */
 return(href,label)=>{const a=link();a.href=href;a.dataset.own=label;show()}})();
+/* the date today at the place chosen beside "Today" or in Settings, for the pages that count days; without a choice, the date of the device.
+   The time zones are those of PLACES in almanac.js */
+window.dayHere=()=>{const Z={in:'Asia/Kolkata',us:'America/New_York',uc:'America/Chicago',um:'America/Denver',up:'America/Los_Angeles',ca:'America/Toronto',uk:'Europe/London',eu:'Europe/Berlin',ae:'Asia/Dubai',sg:'Asia/Singapore',au:'Australia/Sydney',nz:'Pacific/Auckland'},get=k=>{try{return JSON.parse(localStorage.getItem(k))}catch{}},k=get('ct-place'),d=new Date();
+ try{const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:k==='here'?get('ct-here')?.tz:Object.hasOwn(Z,k)?Z[k]:undefined,year:'numeric',month:'numeric',day:'numeric'}).formatToParts(d).map(x=>[x.type,+x.value]));return{y:p.year,m:p.month,d:p.day}}catch{return{y:d.getFullYear(),m:d.getMonth()+1,d:d.getDate()}}};

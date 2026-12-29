@@ -13,7 +13,7 @@ const block=(name,ids,num)=>ids.length?`<h2 class="grp">${esc(name)}<small>${ids
 const sankalpam=()=>{const d=parayana(),pill=(h,l,c='')=>`<a class="pill${c}" href="parayana.html${h}">${l}</a>`;
   return `<h2 class="grp">Sankalpam by date<small>41 days, December 13, 2026 to January 22, 2027</small></h2><ul class="list one"><li><a href="parayana.html${d?'':'#schedule'}"><b>ಸುಂದರಕಾಂಡ ಪಾರಾಯಣ ಸಂಕಲ್ಪ</b><strong>Sundara Kandam 41-day parayana sankalpam</strong><em>The full sankalpam for each day, with its tithi, nakshatra and sargas.</em></a><div class="vers">${d?pill('#day-'+d.n,`Today, day ${d.n}`,' solid'):''}${pill('#schedule','All 41 dates')}${pill('#shlokas','Opening and closing shlokas')}<a class="pill" href="sankalpam.html">Names for the sankalpam</a></div></li></ul>`};
 /* the 4,000 in the 21 days of the Adhyayana Utsavam of December 2026 */
-const ADH='2026-12-10',adhyayana=()=>{const d=new Date(),n=Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.parse(ADH))/864e5)+1;return n>0&&n<22?n:0};
+const ADH='2026-12-10',adhyayana=()=>{const d=dayHere(),n=Math.round((Date.UTC(d.y,d.m-1,d.d)-Date.parse(ADH))/864e5)+1;return n>0&&n<22?n:0};
 const adhCard=()=>{const n=adhyayana();return `<h2 class="grp">Adhyayana Utsavam<small>21 days, December 10 to 30, 2026</small></h2><ul class="list one"><li><a href="adhyayana.html${n?'':'#schedule'}"><b>ಅಧ್ಯಯನ ಉತ್ಸವ · அத்யயன உற்சவம்</b><strong>The 4,000 day by day</strong><em>What to chant each day, with the taniyans, the closing verses and the sattrumurai.</em></a><div class="vers">${n?`<a class="pill solid" href="adhyayana.html#day-${n}">Today, day ${n}</a>`:''}<a class="pill" href="adhyayana.html#schedule">All 21 days</a></div></li></ul>`};
 /* lists made for this site from passages of its texts (the number of a mantra is the running one of the reader): name, Kannada, what to know, and groups of [address, Kannada, name, what it is] */
 const SETS={ashirvadam:['Ashirvadam','ಆಶೀರ್ವಾದ','Blessings said over the family at the end of a puja, homam or parayana, when prasadam and akshata are given. The elders or the priest say them, and the others answer ತಥಾಸ್ತು, may it be so.',
@@ -62,8 +62,9 @@ const SECTIONS=[['Every day',['nitya','=utsava.html#sandhya|Sandhyavandanam|Morn
  ['Ramayana and Hanuman',['sundara','=parayana.html#schedule|41-day parayana|All dates and sankalpam','ramayana','hanuman']],
  ['Divya Prabandham',['prabandham','=adhyayana.html#schedule|Adhyayana Utsavam|The 4,000 in 21 days','dhanur']],
  ['Stotras and Vedas',['stotras',`=#stotras/mangalam|Mangalam|${LISTS.mangalam.items.length} texts, on gods and acharyas`,'vedasattru','desika','ashtottaram','vedic']],
- ['Puranas and Gita',['bhagavatam','gita','narayaneeyam']],
- ['Festivals and rites',['festivals','tarpanam','homam','upavita','=utsava.html#upakarma|Avani Avittam|New thread and Gayatri Japam']],
+ ['Puranas and Gita',['ramayana','bhagavatam','gita','narayaneeyam']],
+ ['Festivals',['festivals','=utsava.html#upakarma|Avani Avittam|New thread and Gayatri Japam']],
+ ['Rites',['tarpanam','homam','upavita']],
  ['General',['=utsava.html#practice|Sankalpa|All sankalpams in one place, phrase by phrase','=utsava.html#temple|Temple pooja sankalpam|For a man and a woman, with blanks','ashirvadam','=pravachanam.html|Pravachanam|Talks, summaries and written meanings, by group']],
  ['Your family',['=birthdays.html|Star birthdays|Dates and sankalpam','=sankalpam.html|Names for the sankalpam|Typed once, used on every page','=space.html|My documents|Your own files, kept on this device','=settings.html|Settings|Place, family and display','=settings.html#share|Share with another device|Settings, names and birthdays']]];
 const about=k=>SETS[k]?(k==='ashirvadam'?'Blessings after a puja':'From the four Vedas to the blessing'):k==='stotras'?`${HEADS.flatMap(h=>h[1]).length} categories`:k==='festivals'?`${FEST.length} with steps and sankalpam`:k==='tarpanam'?'Steps and sankalpam by day':k==='homam'?'Steps and darbha placements':k==='upavita'?'Pratishtha and putting it on':texts(k==='nitya'?NITYA.ten.length:OWN[k]?LISTS[k].items.length:COLLECTIONS.find(c=>c[0]===k)[2].length);
@@ -202,17 +203,27 @@ const toThousand=()=>{const t=coll==='prabandham'&&$('th'+cat);if(t)t.scrollInto
 $('out').addEventListener('click',e=>{const a=e.target.closest('.four a');if(a&&a.getAttribute('href')===location.hash){e.preventDefault();toThousand()}});
 addEventListener('hashchange',()=>{$('q').value='';pick(location.hash.slice(1));if(toThousand());else if(cat)$('colls').scrollIntoView();else if(scrollY>$('colls').offsetTop)$('colls').scrollIntoView()});
 /* Today: the last place read, today's part of the 41 days and of the Adhyayana Utsavam, the next festival, star birthdays of the week */
-const last=store.get('ct-last',null),day=parayana();
+const last=store.get('ct-last',null);let day=parayana();
 const tcard=(href,top,b,at='',d='')=>`<a href="${href}"><span>${top}</span><b>${b}</b>${at?`<span>${at}</span>`:''}${d?`<span class="d">${d}</span>`:''}</a>`;
 const festCard=()=>{const now=UT.today(P()),on=FEST.map(f=>[UT.now(f,now,P()),f]).find(x=>x[0]);
   const n=FEST.map(f=>[UT.dates(f.rule,now,P())[0],f]).filter(x=>x[0]&&!(on&&x[1]===on[1])).sort((a,b)=>a[0].t0-b[0].t0)[0];
   return (on?tcard('utsava.html#'+on[1].id,'Festival, now',esc(on[1].name),`Day ${on[0][1]}`):'')+(n?tcard('utsava.html#'+n[1].id,'Next festival',esc(n[1].name.replace(/^Every /,'')),[UT.show(n[0],{weekday:'short',month:'short',day:'numeric'}),until(n[0],now)].filter(Boolean).join(' · ')):'')};
-const soon=UT.BDAY().flatMap(b=>{try{const x=UT.nextBday(b)[0];return x&&x.days<=7?[[x,b]]:[]}catch{return[]}}).sort((a,b)=>a[0].days-b[0].days);
-$('now').innerHTML='<h2>Today</h2>'+(last?tcard(esc(/\.html#/.test(last.hash)?last.hash:'read.html#'+last.hash),'Continue reading',esc(last.name),esc(last.at)):tcard('read.html#sundarakandam','Start reading','Sundara Kandam','68 sargas, 2,865 verses'))
+const soonest=()=>UT.BDAY().flatMap(b=>{try{const x=UT.nextBday(b)[0];return x&&x.days<=7?[[x,b]]:[]}catch{return[]}}).sort((a,b)=>a[0].days-b[0].days);
+/* the place for the day, the tithi and the sunrise: by the clock of the device until one is chosen; the choice stays until it is changed here or in Settings */
+const placeRow=()=>{const p=P(),o=x=>new Intl.DateTimeFormat('en-US',{timeZone:p.tz,...x}).format(new Date());
+  return `<div class="wh"><h2>Today</h2><label><span class="sr">Place and time zone</span><select id="wh">${UT.options()}<option value="ask">${store.get('ct-here',null)?'Find my exact location again…':'Use my exact location…'}</option></select></label><p><time>${o({weekday:'long',month:'long',day:'numeric'})}, ${o({hour:'numeric',minute:'2-digit',timeZoneName:'short'})}</time> · <a href="settings.html">More in Settings</a></p><p id="whm" role="status"></p></div>`};
+const today=()=>{day=parayana();const soon=soonest();$('now').innerHTML=placeRow()+(last?tcard(esc(/\.html#/.test(last.hash)?last.hash:'read.html#'+last.hash),'Continue reading',esc(last.name),esc(last.at)):tcard('read.html#sundarakandam','Start reading','Sundara Kandam','68 sargas, 2,865 verses'))
  +(day?tcard('read.html#parayana-day/'+day.n,'41-day parayana',`Day ${day.n}: ${day.sargas.length>1?'sargas':'sarga'} ${day.sargas.join(' and ')}`,'','Sankalpam, opening shlokas, sargas, closing shlokas'):'')
  +(adhyayana()?tcard('adhyayana.html','Adhyayana Utsavam',`Day ${adhyayana()} of 21`,'','Divya Prabandham: taniyans, texts, closing verses, sattrumurai'):'')
  +festCard()
- +(soon.length?tcard('birthdays.html','Star birthday',esc(soon[0][1].n),soon[0][0].days===0?'today':soon[0][0].days===1?'tomorrow':UT.show(soon[0][0].D)+(soon.length>1?` · ${soon.length-1} more this week`:'')):'');
+ +(soon.length?tcard('birthdays.html','Star birthday',esc(soon[0][1].n),soon[0][0].days===0?'today':soon[0][0].days===1?'tomorrow':UT.show(soon[0][0].D)+(soon.length>1?` · ${soon.length-1} more this week`:'')):'')};
+today();
+const placed=k=>{store.set('ct-place',k);today();draw();$('wh').focus()};
+$('now').addEventListener('change',e=>{if(e.target.id!=='wh')return;const v=e.target.value;if(v!=='ask')return placed(v);
+  const say=t=>{today();$('whm').textContent=t};say('Finding your location…');if(!navigator.geolocation)return say('This browser cannot give the location. Choose the nearest place.');
+  navigator.geolocation.getCurrentPosition(g=>{store.set('ct-here',{lat:+g.coords.latitude.toFixed(2),lon:+g.coords.longitude.toFixed(2),tz:Intl.DateTimeFormat().resolvedOptions().timeZone});placed('here');$('whm').textContent='Saved on this device, to about a kilometre.'},()=>say('The location was not given. Choose the nearest place.'),{timeout:15000})});
+/* a page left open: the time and the day move on */
+addEventListener('visibilitychange',()=>{if(!document.hidden&&document.activeElement?.id!=='wh')today()});
 $('count').textContent=Object.keys(WORKS).length.toLocaleString('en');
 pick(location.hash.slice(1));
 /* inside the search box of another page (find.js): only the results, and their links open in the whole window */
