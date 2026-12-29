@@ -161,7 +161,7 @@ const signs=(a,b)=>`((?:[${a}]|)${b}?)(?![${a}\u0ccd\u094d])`,KS=signs('\u0cbe-\
 const VARY={
   kan:[['ಶ'+KS,'ಸ$1','','v1'],['(?<!್)ಟ್ರ'+KS,'ತ್ತ$1','','v2'],['ನ್ರ'+KS,'ನ್ಡ್ರ$1','r','v3']],
   dev:[['श'+DS,'स$1','','v1'],['(?<!्)ट्र'+DS,'त्त$1','','v2'],['न्[रऱ]'+DS,'न्ड्र$1','r','v3']],
-  simp:[['s'+EV,'sh$1','','v1'],['(?<![b-df-hj-np-tv-z])tr'+EV,'tth$1','','v2'],['nr'+EV,'ndr$1','r','v3']]};
+  simp:[['s'+EV,'sh$1','','v1'],['(?<![b-df-hj-np-tv-zṭḍṇḷ])tr'+EV,'tth$1','','v2'],['nr'+EV,'ndr$1','r','v3']]};
 for(const k in VARY)VARY[k]=VARY[k].map(([a,...b])=>[new RegExp(a,'g'),...b]);
 const NN={kan:['ನ್ನ','ನ',/[ಆಈಊಏಐಓಔಾೀೂೇೈೋೌ]$/],dev:['न्न','न',/[आईऊएऐओऔाीूेैोौ]$/],simp:['nn','n',/(aa|ee|oo|ai|au|ē|ō)$/]};
 const VS=['v1','v2','v3'];if(prefs.va!==undefined){if(prefs.va==='off')VS.forEach(k=>prefs[k]='a');delete prefs.va}
@@ -212,7 +212,7 @@ const helped=(h,tm)=>easyR(h).replace(/<div class="blk (kan|kvib|dev|vib)"[\s\S]
 const helpO=(h,tm)=>engToo()?h.replace(/<div class="blk (orig|korig|pkn|akn)[ "][\s\S]*?<\/div>/g,(b,k)=>LETTERS.mark(b,k==='orig'?'dev':'kan',{...prefs,ra:'std'},undefined,tm)):h;
 /* simple English: the long vowels as chosen (LETTERS.lv). The lines carry ē and ō for the long ones. Last of all, for the rules above look for ee and oo */
 const longV=h=>{const m={ee:LETTERS.lv(prefs,'li'),oo:LETTERS.lv(prefs,'lu'),'ē':LETTERS.lv(prefs,'le'),'ō':LETTERS.lv(prefs,'lo')};
-  return h.replace(/<div class="blk (?:simp"|pen"[^>]*lang="sa-Latn")(?:<div class="half"><\/div>|(?!<\/div>)[\s\S])*/g,b=>b.replace(/(<p class="lbl">[\s\S]*?<\/p>|<[^>]*>)|ee|oo|ē|ō/g,(x,t)=>t||m[x]))};
+  return h.replace(/<div class="blk (?:simp"|pen"[^>]*lang="sa-Latn")(?:<div class="half"><\/div>|(?!<\/div>)[\s\S])*/g,b=>b.replace(/(<p class="lbl">[\s\S]*?<\/p>|<[^>]*>)|ee|oo|[ēōṭḍṇḷ]/g,(x,t)=>t||m[x]||LETTERS.top(prefs,x)))};
 const draw=list=>list.map(x=>x.html===undefined?x:{...x,html:duo(longV(helpO(helped(x.tm?vary(x.html):x.html,x.tm),x.tm)))}).map((x,i)=>x.html===undefined?x.head.replace(/^<h(\d)/,`<h$1 id="i${i}"`):`<section class="verse" id="i${i}">${x.html.replace(more,`<button class="mark" data-mk="${esc(x.k||'~'+i)}" aria-pressed="false" aria-label="Bookmark this verse">☆</button>`+more)}</section>`).join('');
 
 /* Top and bottom: each split line in the top language with the same line in the bottom one right below it.
@@ -520,7 +520,7 @@ async function route(){
 const sums=()=>document.querySelectorAll('#disp details').forEach(d=>{const l=[];
   d.querySelectorAll('select,input:checked,[aria-pressed=true],#fs,#pc').forEach(e=>{if(e.closest('[hidden]')||e.closest('details')!==d||/^(sp|slow|olow|low):/.test(e.dataset.set))return;
     let t=(e.matches('select')?e.value&&e.selectedOptions[0]?.textContent:(e.closest('label')||e).textContent)||'';
-    if(/^(Show|Hide)$/.test(t)){t=t==='Show'?e.parentElement.previousElementSibling?.textContent||'':''}t=e.dataset.lv?LETTERS.lv(prefs,e.dataset.lv.slice(0,2)):t.trim().split(' · ')[0];if(t&&t!=='None')l.push(t)});
+    if(/^(Show|Hide)$/.test(t)){t=t==='Show'?e.parentElement.previousElementSibling?.textContent||'':''}t=e.dataset.lv?e.dataset.lv.startsWith('rt')?{n:'n l',cap:'N L',dot:'ṇ ḷ'}[LETTERS.lv(prefs,'rt')]:LETTERS.lv(prefs,e.dataset.lv.slice(0,2)):t.trim().split(' · ')[0];if(t&&t!=='None')l.push(t)});
   const m=d.dataset.sec==='orig'&&DOCS[cur.id].f!=='tx'&&!origs().length||d.dataset.sec==='mean'&&!d.querySelector('[data-k=me]:checked,[data-k=mk]:checked')||d.dataset.sec==='split'&&!pair().some(Boolean);d.querySelector('summary small').textContent=d.dataset.sec==='letters'?LETTERS.sum(prefs,['tv','nl'].includes(DOCS[cur.id].f)||DOCS[cur.id].col):m||!l.length?'Off':l.join(' · ')});
 /* the sections of Display that are open, until the page is closed */
 const opened=new Set(['orig','split']);
@@ -547,7 +547,7 @@ ${some_?part('split','Split text for chanting',set('sp',[['on','Show'],['off','H
 ${part('words','Splitting the words',...some_?[split?h4('How far',SPLIT+'<p>Full split: every word apart. Middle way: words joined by sandhi stay together.'+(tamil?' In both, a green word after a hyphen is said together with the word before it. In the Full split of the acharya.org version, violet shows where a u drops, with the whole word as it is said in parentheses.':'')+'</p>'):'',
   d.hy?h4('Parts of one word',set('hy',[['on','Hyphen -'],['off','Space']])+'<p>Say the parts together, with no pause.</p>'):'',d.f==='tv'?h4('Break marks',set('brk',[['ac','acharya.org'],['pp','prapatti.com']])):'']:[],d.f==='sk'?some('Sandhi undone',ticks('Understand'),'The words as they are before sandhi joins them. For learning the meaning, not for chanting.'):'')}
 ${part('sound','Letters and sounds',...some_?[all().includes('kan')?h4('<span lang="kn">ಒತ್ತಕ್ಷರ / ಸಂಯುಕ್ತಾಕ್ಷರ</span> · <span lang="sa">संयुक्ताक्षरम्</span>',set('ra',[['std','Usual: ಕರ್ಮ, ಭಕ್ತ'],['easy','<span>ರ್ apart: ಕ<b class="rr">ರ್</b>\u200cಮ, ಭಕ್ತ</span>'],['all','<span>All apart: ಕ<b class="rr">ರ್</b>\u200cಮ, ಭಕ್\u200cತ</span>']])+'<p>Joined consonants. Apart is easier to read: each consonant is written where it is said, and <b class="rr">ರ್</b> is bold, in its own colour.</p>'):'',
-  tamil?WAYS:'']:[],tamil?h4('Sound colours in the lines',set('col',[['on','Colours'],['off','Plain']])):'',some_&&all().includes('simp')?LETTERS.vowels(LETTERS.EX[tamil?'ta':'sa']):'',d.svara?h4('Svara marks',set('sv',[['on','Show'],['off','Hide']])+'<p>The marks of the Vedic tones, over and under the letters, in the original and in the split text.</p>'):'')}
+  tamil?WAYS:'']:[],tamil?h4('Sound colours in the lines',set('col',[['on','Colours'],['off','Plain']])):'',some_&&all().includes('simp')?LETTERS.vowels(LETTERS.EX[tamil?'ta':'sa'])+(tamil?LETTERS.tops():''):'',d.svara?h4('Svara marks',set('sv',[['on','Show'],['off','Hide']])+'<p>The marks of the Vedic tones, over and under the letters, in the original and in the split text.</p>'):'')}
 ${some_&&['kan','dev'].some(k=>all().includes(k))?part('letters',LETTERS.NAME,LETTERS.panel(tamil)):''}
 ${d.f==='tx'?'':part('mean','Meaning',h4('Language of the meaning',ticks('Meaning',LANGS)),h4('How much',ticks('Meaning',KINDS)),h4('Inner meaning',ticks('Meaning',INNER)+'<p>Samples so far, for Thiruppaavai 1, 2, 3 and 5. From pravachanam: what the speaker says, in short, with the source below. The videos are under Upanyasam at each pāsuram.</p>'),'<p>Tick one or more of each. Word by word and line by line are written so far for Thiruppallaandu, Thiruppaavai 1 to 3 and Periya Thirumozhi 1.1 and 1.2; everywhere else you see the meaning of the whole verse.</p>',d.f==='tv'?some('To hear and read more',ticks('Understand')):'',typeof TALKS!=='undefined'&&TALKS[workOf(cur.id)]?h4('Upanyasam videos in the text',set('tk',[['on','Show'],['off','Hide']])+'<p>Upanyasams on the pāsurams, played on this page by YouTube.</p>'):'',h4('The meanings by themselves','<button class="pill" data-allm>Make a meaning document</button><p>All the verses, to save as a PDF, print or copy. Choose there what to include: whole verse, word by word, line by line, inner meaning, or a summary by chapter. It begins with what is ticked above.</p>'))}
 ${part('look','Text size and page',h4('Text size',`<div class="seg"><button class="pill" data-fs="-0.1" aria-label="Smaller text">A−</button><button class="pill" data-fs="0" id="fs" aria-label="Default text size"></button><button class="pill" data-fs="0.1" aria-label="Larger text">A+</button></div>`),h4('Page',set('mode',[['auto','Auto'],['light','Light'],['dark','Dark']])))}
@@ -676,7 +676,7 @@ document.addEventListener('click',e=>{
   else if(s.set==='sv:on'||s.set==='sv:off'){prefs.sv=s.set.slice(3);redraw();keep()}
   else if(s.set)still(()=>{const [k,v]=s.set.split(':');prefs[k]=v;apply();keep()});
   else if(s.fs)still(()=>{prefs.fs=+s.fs?Math.min(1.8,Math.max(.7,Math.round((prefs.fs+ +s.fs)*10)/10)):1;apply();keep()});
-  else if(b.id==='usual'){prefs.two=['kan','simp'];prefs.low='line';prefs.ot=['',''];prefs.olow='line';prefs.slow='verse';prefs.sp='on';prefs.on=['vm'];prefs.split='full';prefs.hy='on';prefs.ra='std';prefs.li='ee';prefs.lu='oo';prefs.le='e';prefs.lo='o';LETTERS.reset(prefs);delete prefs.tx;redraw();keep()}
+  else if(b.id==='usual'){prefs.two=['kan','simp'];prefs.low='line';prefs.ot=['',''];prefs.olow='line';prefs.slow='verse';prefs.sp='on';prefs.on=['vm'];prefs.split='full';prefs.hy='on';prefs.ra='std';prefs.li='ee';prefs.lu='oo';prefs.le='e';prefs.lo='o';prefs.rt='n';LETTERS.reset(prefs);delete prefs.tx;redraw();keep()}
   else if(s.go)go(cur.id,+s.go);
   else if(b.classList.contains('more')){const v=b.closest('.verse'),o=v.classList.toggle('open');b.textContent=o?'Show less':'Show all';b.setAttribute('aria-expanded',o);hold(v,Math.max(v.getBoundingClientRect().top,nav()+6))}
   else if(s.sec){leave();go(cur.id,cur.n,s.sec)}

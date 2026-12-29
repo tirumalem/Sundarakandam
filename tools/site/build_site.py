@@ -658,7 +658,42 @@ def say_together(x):
 
 KV = dict(zip('ಅಆಇಈಉಊಋಎಏಐಒಓಔ', ['a', 'aa', 'i', 'ee', 'u', 'oo', 'u', 'e', 'ē', 'ai', 'o', 'ō', 'au']))
 KV.update(zip('ಾಿೀುೂೃೄೆೇೈೊೋೌ', ['aa', 'i', 'ee', 'u', 'oo', 'u', 'oo', 'e', 'ē', 'ai', 'o', 'ō', 'au']))
-LONG = dict(lines=0, plain=[])
+LONG = dict(lines=0, plain=[], tops=0, odd=Counter())
+# how the rules write each Kannada consonant in simple English
+KC = {'ಕ': 'k', 'ಖ': 'kh', 'ಗ': 'g', 'ಘ': 'gh', 'ಙ': 'ng|n', 'ಚ': 'ch|c', 'ಛ': 'chh|ch', 'ಜ': 'j', 'ಝ': 'jh', 'ಞ': 'nj|n', 'ಟ': '[tT]', 'ಠ': 'Th|th',
+      'ಡ': '[dD]', 'ಢ': 'Dh|dh', 'ಣ': '[nN]', 'ತ': 'th|t', 'ಥ': 'th', 'ದ': 'dh|d', 'ಧ': 'dh', 'ನ': 'n', 'ಪ': 'p', 'ಫ': 'ph', 'ಬ': 'b', 'ಭ': 'bh', 'ಮ': 'm',
+      'ಯ': 'zh|y', 'ೞ': 'zh', 'ರ': 'r', 'ಱ': 'r', 'ಲ': 'l', 'ವ': 'v', 'ಶ': 'sh|s', 'ಷ': 'Sh|sh', 'ಸ': 's', 'ಹ': 'h', 'ಳ': '[lL]', 'ಂ': 'm|ng|nj|n', 'ಃ': 'h'}
+TOPS = {'t': 'ṭ', 'd': 'ḍ', 'n': 'ṇ', 'l': 'ḷ'}
+
+
+def top_marks(k, en):
+    """The same line with ṭ ḍ ṇ ḷ where the Kannada has ಟ ಡ ಣ ಳ (t d n l in the rules). ಟ್ರ for ற்ற is no ṭ and stays tr."""
+    groups = ['']
+    for m in re.finditer('([ಅ-ಔ])|([ಕ-ಹೞಱ])([ಾ-ೌ್])?|([ಂಃ])', k):
+        if m[1]: groups.append('')
+        elif m[4]: groups[-1] += m[4]
+        else:
+            groups[-1] += m[2]
+            if m[3] != '್': groups.append('')
+    pos, i = [[]], 0
+    chars = list(en)
+    tags = [(m.start(), m.end()) for m in re.finditer('<[^>]*>', en)]
+    skip = {x for a, b in tags for x in range(a, b)}
+    while i < len(en):
+        if i in skip or not en[i].isalpha(): i += 1; continue
+        v = re.compile('aa|ee|oo|ai|au|[aeiouēō]').match(en, i)
+        if v: pos.append([]); i = v.end(); continue
+        pos[-1].append(i); i += 1
+    if len(pos) != len(groups): LONG['odd']['groups'] += 1; return en
+    for g, at in zip(groups, pos):
+        if not re.search('[ಟಡಣಳ]', g): continue
+        m = re.fullmatch(''.join(f'({KC[c]})' for c in g), ''.join(en[x] for x in at))
+        if not m: LONG['odd'][g + ' ' + ''.join(en[x] for x in at)] += 1; continue
+        for j, c in enumerate(g):
+            if (c in 'ಟಡಣಳ' and g[j:j + 2] != 'ಟರ') or c == 'ಂ' and g[j + 1:j + 2] in ('ಟ', 'ಡ') and m[j + 1] == 'n':
+                x = at[m.start(j + 1)]
+                if chars[x] in TOPS: chars[x] = TOPS[chars[x]]; LONG['tops'] += 1
+    return ''.join(chars)
 
 
 def long_marks(kan, en):
@@ -679,7 +714,7 @@ def long_marks(kan, en):
             out.append(w); j += len(w); i += 1
     if i != len(want): LONG['plain'].append((k, re.sub('<[^>]+>', '', en))); return en
     LONG['lines'] += 1
-    return ''.join(out)
+    return top_marks(k, ''.join(out))
 
 
 def long_item(x):
@@ -1625,7 +1660,7 @@ def main():
     print('built again from data/prapatti:', len(AGAIN), 'texts; sound rules in', len(RULED[True]), 'verses, Sanskrit verses in the same texts', len(RULED[False]))
     print('English originals:', dict(english_original.COUNT))
     print('Naalaayiram split lines against the print:', dict(SAME))
-    print(f"long e and o in simple English: {LONG['lines']} lines, {len(LONG['plain'])} left plain", LONG['plain'][:4])
+    print(f"long e and o in simple English: {LONG['lines']} lines, {len(LONG['plain'])} left plain", LONG['plain'][:4], LONG['tops'], 'letters of the ಟ row; not matched', LONG['odd'].most_common(12))
     print(len(lists), 'lists; no hyphens in', len(PLAIN), 'verses:', ', '.join(PLAIN))
 
 
