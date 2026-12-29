@@ -37,6 +37,7 @@ const render=()=>{if(own.none&&!second()&&!own.me&&!own.mk)own.none=false;const 
   $('svb').hidden=!VERSES.some(v=>v.raw.some(t=>SVARA.test(t)));$('psb').hidden=!VERSES.some(v=>v.raw.some(t=>t.includes('¦')));$('marksline').previousElementSibling.hidden=$('svb').hidden&&$('psb').hidden;
   const c=document.body.classList;c.toggle('no-st',!!own.none&&!two);c.toggle('on-me',own.me);c.toggle('on-mk',own.mk);c.toggle('no-inst',!own.inst);c.toggle('no-easy',!own.easy);
   for(const b of document.querySelectorAll('[data-own]')){const[k,x]=b.dataset.own.split(':');b.setAttribute('aria-pressed',String(x===undefined?!!own[k]:(k==='split'&&own.split==='word'&&!PADA?'true':String(own[k]))===x))}
+  for(const b of document.querySelectorAll('[data-lv]'))b.setAttribute('aria-pressed',String((lp[b.dataset.lv.slice(0,2)]||(b.dataset.lv[1]==='i'?'ee':'oo'))===b.dataset.lv.slice(3)));
   for(const b of document.querySelectorAll('[data-two]')){b.hidden=b.dataset.two===scr;b.setAttribute('aria-pressed',String((own.two===scr?'':own.two||'')===b.dataset.two))}
   for(const b of document.querySelectorAll('[data-orig]'))b.setAttribute('aria-pressed',String(b.dataset.orig===(own.split?'off':own.oe&&two?'e':'o')))};
 const plain=script;document.addEventListener('click',e=>{if(e.target.closest('#topline .scr button')&&own.none){own.none=false;saveOwn();still(render)}},true);script=()=>{if(scr!==was){if(own.two===scr)own.two=was;was=scr;saveOwn()}plain();render()};
@@ -67,6 +68,7 @@ ${part('split','Split text for chanting',`${yes('split')}<h4>First language</h4>
 ${part('words','Splitting the words',`<h4>Parts of one word</h4>${yes('hy','Hyphen -','Space')}<p>Say the parts together, with no pause.</p>
 ${PADA?`<h4>Sandhi undone</h4>${seg('split',[['word','Show'],['true','Hide']])}<p>The word split, for learning the meaning, not for chanting. The Vedic mantras and the Tamil verses stay as printed.</p>`:''}`)}
 ${part('sound','Letters and sounds',`<h4><span lang="kn">ಒತ್ತಕ್ಷರ / ಸಂಯುಕ್ತಾಕ್ಷರ</span> · <span lang="sa">संयुक्ताक्षरम्</span></h4>${seg('ra',[['std','Usual: ಕರ್ಮ, ಭಕ್ತ'],['easy','<span>ರ್ apart: ಕ<b class="rr">ರ್</b>\u200cಮ, ಭಕ್ತ</span>'],['all','<span>All apart: ಕ<b class="rr">ರ್</b>\u200cಮ, ಭಕ್\u200cತ</span>']])}<p>Joined consonants. Apart is easier to read: each consonant is written where it is said, and <b class="rr">ರ್</b> is bold, in its own colour.</p>
+<h4>Long vowels in the English lines</h4>${[[['li:ee','ಈ · ee: shree'],['li:ii','ಈ · ii: shrii']],[['lu:oo','ಊ · oo: poojaa'],['lu:uu','ಊ · uu: puujaa']]].map(o=>`<div class="seg">${o.map(([k,l])=>`<button class="pill" data-lv="${k}">${l}</button>`).join('')}</div>`).join('')}<p>Choose each one by itself, in any mix that reads naturally to you, such as ee with uu. The sound is the same.</p>
 <h4>Svara and pause marks</h4><div id="marksline" class="seg"></div>
 ${part('letters',LETTERS.NAME,LETTERS.panel())}`)}
 ${part('mean','Meaning',`<button class="pill" data-allm>Make a meaning document</button><p>The meanings of all the verses by themselves, to save as a PDF, print or copy.</p><h4>English</h4>${yes('me')}<h4 lang="kn">ಕನ್ನಡ</h4>${yes('mk')}`)}
@@ -116,6 +118,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,a');if(!b
   else if('allm'in d){$('disp').close();MEANINGS({title:NAME,scopes:[['all','Whole text']],lang:own.mk?own.me?'both':'kn':'en',get:async()=>SECS.flatMap(s=>[{h:secName(s)},...VERSES.filter(v=>s.contains(v.el)).map(v=>({w:v.raw[0].replace(/[\u0951\u0952\u1cda¦]/g,'').slice(0,60),en:v.el.querySelector('.me')?.textContent||'',kn:v.el.querySelector('.mk')?.textContent||''}))])})}
   else if(b.id==='fnone'){own.none=!own.none;if(own.none&&!second()&&!own.me&&!own.mk)own.me=true;saveOwn();plain();still(render)}
   else if(d.hint){const p=site();LETTERS.tap(d.hint,p);put('ct-prefs',p);still(render)}
+  else if(d.lv){put('ct-prefs',{...site(),[d.lv.slice(0,2)]:d.lv.slice(3)});still(()=>script())}
   else if(d.own){const[k,x]=d.own.split(':');own[k]=x===undefined?!own[k]:x==='true'?true:x==='false'?false:x;saveOwn();still(render)}
   else if(d.orig){own.split=d.orig==='off'?(own.split||true):false;own.oe=d.orig==='e';if(own.oe&&scr==='en'){scr='kn';put('sk41.script',scr);script()}saveOwn();still(render)}
   else if('two'in d){own.two=d.two;if(own.none&&!second()&&!own.me&&!own.mk)own.me=true;saveOwn();still(render)}
