@@ -1,6 +1,6 @@
 /* Reading features for a visitor's own page or text file, opened in My documents (space.html).
    DOC(cfg) runs inside the frame of the document, which is apart from this site; it is put there as text, after letters.js. It changes only what is
-   shown, never the file. The two sides speak by messages: {doc:'set',o} {doc:'find',q,step} {doc:'go',i,t} {doc:'here'} {doc:'print'} go in,
+   shown, never the file. Text inside [data-keep], such as a meaning in Kannada, keeps its own letters. The two sides speak by messages: {doc:'set',o} {doc:'find',q,step} {doc:'go',i,t} {doc:'here'} {doc:'print'} go in,
    {doc:'ready',own,heads,indic} {doc:'found',n,at} {doc:'here',i,t} {doc:'keep',k,v} come out. */
 function DOC(cfg){
 const out=m=>parent.postMessage(m,'*');
@@ -22,7 +22,7 @@ const plain=t=>toEn(t.replace(SV,'')).normalize('NFD').replace(/[\u0300-\u036f]/
 let N=[],B=[],o={s:'',l2:'',sv:true,ra:'std',p:null,z:1,dark:false},hits=[],at=-1,own=false;
 const block=e=>{while(e!==document.body&&/^(inline|contents|ruby)/.test(getComputedStyle(e).display))e=e.parentElement;return e};
 function read(){const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,n=>!n.data.trim()||n.parentElement.closest(SKIP)?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT),M=new Map();
- while(w.nextNode()){const n=w.currentNode,e=block(n.parentElement);let b=M.get(e);if(!b){M.set(e,b={e,n:[],l2:null});B.push(b)}const x={n,t:n.data,k:INDIC.test(n.data)};b.n.push(x);if(x.k)N.push(x)}
+ while(w.nextNode()){const n=w.currentNode,e=block(n.parentElement);let b=M.get(e);if(!b){M.set(e,b={e,n:[],l2:null});B.push(b)}const x={n,t:n.data,k:INDIC.test(n.data)&&!n.parentElement.closest('[data-keep]')};b.n.push(x);if(x.k)N.push(x)}
  for(const b of B)b.t=b.n.map(x=>x.t).join('')}
 /* one text as html: the consonants apart, and the sound of the chosen letters after them */
 const dress=t=>{t=ottu(t,o.ra);return LETTERS.mark(esc(t),/[\u0c80-\u0cff]/.test(t)?'kan':'dev',{...o.p,ra:o.ra})};
@@ -39,7 +39,7 @@ const bar=()=>{const h=[...document.querySelectorAll('body>header,body>nav')].fi
 const to=(e,mid)=>{e.scrollIntoView({block:mid?'center':'start'});if(!mid)scrollBy(0,-bar()-8)};
 const top=()=>{const y=bar()+4;let i=B.findIndex(b=>!b.e.closest('header')&&(r=>r.height&&r.bottom>y)(b.e.getBoundingClientRect()));return Math.max(0,i)};
 function hold(f){const b=B[top()],y=b&&b.e.getBoundingClientRect().top;f();if(b&&scrollY>4)scrollBy(0,b.e.getBoundingClientRect().top-y)}
-function find(q,step){if(q!=null){for(const b of hits)b.e.classList.remove('doc-hit','doc-now');const k=plain(q);hits=k.length>1?B.filter(b=>!b.e.closest('header')&&(b.p??=plain(b.t)).includes(k)):[];for(const b of hits)b.e.classList.add('doc-hit');
+function find(q,step){if(q!=null){for(const b of hits)b.e.classList.remove('doc-hit','doc-now');const k=plain(q);hits=k.length>1?B.filter(b=>!b.e.closest('header')&&b.e.getClientRects().length&&(b.p??=plain(b.t)).includes(k)):[];for(const b of hits)b.e.classList.add('doc-hit');
    const from=top();at=hits.findIndex(b=>B.indexOf(b)>=from);if(at<0)at=0;step=0}
  if(hits.length){hits[at]?.e.classList.remove('doc-now');at=(at+(step||0)+hits.length)%hits.length;hits[at].e.classList.add('doc-now');to(hits[at].e,true)}out({doc:'found',n:hits.length,at})}
 addEventListener('message',e=>{if(e.source!==parent||!e.data||!e.data.doc)return;const m=e.data;
