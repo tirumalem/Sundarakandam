@@ -69,8 +69,8 @@ ${part('words','Splitting the words',`<h4>Parts of one word</h4>${yes('hy','Hyph
 ${PADA?`<h4>Sandhi undone</h4>${seg('split',[['word','Show'],['true','Hide']])}<p>The word split, for learning the meaning, not for chanting. The Vedic mantras and the Tamil verses stay as printed.</p>`:''}`)}
 ${part('sound','Letters and sounds',`<h4><span lang="kn">ಒತ್ತಕ್ಷರ / ಸಂಯುಕ್ತಾಕ್ಷರ</span> · <span lang="sa">संयुक्ताक्षरम्</span></h4>${seg('ra',[['std','Usual: ಕರ್ಮ, ಭಕ್ತ'],['easy','<span>ರ್ apart: ಕ<b class="rr">ರ್</b>\u200cಮ, ಭಕ್ತ</span>'],['all','<span>All apart: ಕ<b class="rr">ರ್</b>\u200cಮ, ಭಕ್\u200cತ</span>']])}<p>Joined consonants. Apart is easier to read: each consonant is written where it is said, and <b class="rr">ರ್</b> is bold, in its own colour.</p>
 <h4>Long vowels in the English lines</h4>${[[['li:ee','ಈ · ee: shree'],['li:ii','ಈ · ii: shrii']],[['lu:oo','ಊ · oo: poojaa'],['lu:uu','ಊ · uu: puujaa']]].map(o=>`<div class="seg">${o.map(([k,l])=>`<button class="pill" data-lv="${k}">${l}</button>`).join('')}</div>`).join('')}<p>Choose each one by itself, in any mix that reads naturally to you, such as ee with uu. The sound is the same.</p>
-<h4>Svara and pause marks</h4><div id="marksline" class="seg"></div>
-${part('letters',LETTERS.NAME,LETTERS.panel())}`)}
+<h4>Svara and pause marks</h4><div id="marksline" class="seg"></div>`)}
+${part('letters',LETTERS.NAME,LETTERS.panel())}
 ${part('mean','Meaning',`<button class="pill" data-allm>Make a meaning document</button><p>The meanings of all the verses by themselves, to save as a PDF, print or copy.</p><h4>English</h4>${yes('me')}<h4 lang="kn">ಕನ್ನಡ</h4>${yes('mk')}`)}
 ${part('steps','Steps of the puja',`<h4>What to do</h4>${yes('inst')}${EASY?`<h4>Easy guide</h4>${yes('easy')}`:''}`)}
 ${part('look','Text size and page',`<h4>Text size</h4><div class="seg"><button class="pill" data-z="-.1" aria-label="Smaller text">A−</button><button class="pill" data-z="0" id="pc" aria-label="Default text size"></button><button class="pill" data-z=".1" aria-label="Larger text">A+</button></div>
@@ -79,7 +79,7 @@ ${part('look','Text size and page',`<h4>Text size</h4><div class="seg"><button c
 const sums=()=>document.querySelectorAll('#disp details').forEach(d=>{const l=[];
   d.querySelectorAll('select,input:checked,[aria-pressed=true],#fs,#pc').forEach(e=>{if(e.closest('[hidden]')||e.closest('details')!==d||d.dataset.sec==='split'&&!own.split||/^split:(true|false)/.test(e.dataset.own))return;
     let t=(e.matches('select')?e.value&&e.selectedOptions[0]?.textContent:(e.closest('label')||e).textContent)||'';
-    if(/^(Show|Hide)$/.test(t)){t=t==='Show'?e.parentElement.previousElementSibling?.textContent||'':''}t=t.trim().split(' · ')[0];if(t&&t!=='None')l.push(t)});
+    if(/^(Show|Hide)$/.test(t)){t=t==='Show'?e.parentElement.previousElementSibling?.textContent||'':''}t=e.dataset.lv?e.dataset.lv.slice(3):t.trim().split(' · ')[0];if(t&&t!=='None')l.push(t)});
   const m=d.dataset.sec==='mean'&&!d.querySelector('[data-own="me:true"][aria-pressed=true],[data-own="mk:true"][aria-pressed=true]');d.querySelector('summary small').textContent=d.dataset.sec==='letters'?LETTERS.sum(lp):m||!l.length?'Off':l.join(' · ')});
 document.addEventListener('click',()=>setTimeout(sums));
 {const box=document.querySelector('header .scr');box.classList.add('seg');for(const b of box.children)b.classList.add('pill');$('topline').prepend(box);for(const i of['svb','psb']){$(i).classList.add('pill');$('marksline').append($(i))}for(const i of['less','more'])$(i).remove()}
