@@ -105,7 +105,7 @@ const P=()=>UT.place();
 /* change the script: Kannada letters only; names typed by the reader stay as typed */
 const KN=new WeakMap();
 function script(){document.documentElement.dataset.scr=scr;const f={sa:deva,en:roman}[scr]||(t=>t),w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
- while(w.nextNode()){const x=w.currentNode,p=x.parentElement;if(p.closest('.scr,script,style,.typed,.sv'))continue;let k=KN.get(x);if(k===undefined){if(!/[ಂ-್।॥]/.test(x.data))continue;KN.set(x,k=x.data)}const y=f(k,!x.nextSibling);if(x.data!==y)x.data=y}
+ while(w.nextNode()){const x=w.currentNode,p=x.parentElement;if(p.closest('.scr,script,style,.typed,.sv,#panel'))continue;let k=KN.get(x);if(k===undefined){if(!/[ಂ-್।॥]/.test(x.data))continue;KN.set(x,k=x.data)}const y=f(k,!x.nextSibling);if(x.data!==y)x.data=y}
  const sv=svaras({sa:deva,en:roman}[scr]||(t=>t),svara,pause);
  $('svb').hidden=$('psb').hidden=!sv;document.body.classList.toggle('nopause',!pause);$('psb').setAttribute('aria-pressed',String(pause));$('psb').textContent=pause?'Pause marks: shown':'Pause marks: hidden';$('svb').setAttribute('aria-pressed',String(svara));$('svb').textContent=svara?'Svara marks: shown':'Svara marks: hidden';
  for(const b of document.querySelectorAll('.scr button'))b.setAttribute('aria-pressed',String(b.dataset.s===scr))}
@@ -255,4 +255,4 @@ document.addEventListener('click',e=>{const c=e.target.closest('#towns li[data-i
  else if(s.ics)give(s.ics==='all'?L:[L[+s.ics]])});
 const zoom=z=>{size=Math.min(1.6,Math.max(.8,z));put('sk41.size',size);document.documentElement.style.setProperty('--k',size);document.querySelector('main').style.zoom=size};
 zoom(size);form();draw()}
-</script><script src="assets/panel.js?v=6ea5d121"></script></body></html>
+</script><script src="assets/panel.js?v=8a3a5faf"></script></body></html>

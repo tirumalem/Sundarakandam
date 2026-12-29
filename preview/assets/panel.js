@@ -14,4 +14,6 @@ const btn=document.createElement('button');btn.id='dispBtn';btn.textContent='Tex
 const tone=()=>{const m=get().mode||'auto',r=document.documentElement;if(m==='auto')delete r.dataset.theme;else r.dataset.theme=m;for(const e of d.querySelectorAll('[data-tone]'))e.setAttribute('aria-pressed',String(e.dataset.tone===m))};
 document.addEventListener('click',e=>{if(e.target===d)return d.close();const t=e.target.closest('button');if(!t)return;
   if(t===btn)d.showModal();else if('shut'in t.dataset)d.close();else if(t.dataset.tone){try{localStorage.setItem('ct-prefs',JSON.stringify({...get(),mode:t.dataset.tone}))}catch{}tone()}});
-tone()})();
+tone();
+/* a page may add its own choices to the panel */
+dispatchEvent(new Event('panel'))})();

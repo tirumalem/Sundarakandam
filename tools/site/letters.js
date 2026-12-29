@@ -66,4 +66,7 @@ const paint=p=>{need(p);const A=aims(p),n=f=>A.filter(f).length;
   for(const e of document.querySelectorAll('.ltrs'))e.closest('.dsb').dataset.lt=p.lt};
 const sum=p=>{need(p);const [a,b]=['kan','dev'].map(k=>{const [l,o]=OF[k];return p[o]==='on'&&p[l].length?L.filter(x=>p[l].includes(x[0])).map(x=>k==='kan'?x[1]:dv(x[1])).join(' '):'Off'});
   return a===(b==='Off'?b:kn(b))?a:`ಕನ್ನಡ: ${a} · देवनागरी: ${b}`};
-return {mark,line,panel,tap,paint,sum,need,NAME,reset(p){for(const k of['lk','ld','ok','od','lt','hk','hl','hs'])delete p[k];need(p)}}})();
+/* joined consonants apart, as in the splits: 'easy' writes ರ್ where it is said (ಹರ್‌ಮ್ಯ), 'all' does so for the first consonant of every ottu after a vowel */
+const OTTU=[['ಅ-ಔಕ-ಹೞಽಾ-ೌ','ಕ-ಹೞ','್','ರ','ಕ್ಷ|ಜ್ಞ'],['अ-औक-हऴळऽा-ौ','क-हऴळ','्','र','क्ष|ज्ञ']].map(([v,c,x,r,k])=>[new RegExp(`([${v}॒॑᳚])(?!${k})([${c}]${x})(?=[${c}])`,'g'),new RegExp(`${r}${x}(?=[${c}])`,'g'),r+x+'\u200c']);
+const ottu=(t,how)=>how!=='easy'&&how!=='all'?t:OTTU.reduce((s,[any,r,to])=>(how==='all'?s.replace(any,'$1$2\u200c'):s).replace(r,to),t);
+return {mark,ottu,line,panel,tap,paint,sum,need,NAME,reset(p){for(const k of['lk','ld','ok','od','lt','hk','hl','hs'])delete p[k];need(p)}}})();
