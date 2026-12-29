@@ -9,7 +9,7 @@ the Naalaayiram, found by its letters."""
 import glob, html, json, os, re, unicodedata
 from collections import Counter, defaultdict
 from difflib import SequenceMatcher
-import stotra
+import convert, stotra
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 load = lambda p: json.load(open(os.path.join(ROOT, p), encoding='utf-8'))
@@ -46,6 +46,7 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'naalayiram/data/*.json'))):
     WORK[w] = d
     for p in d['pasurams']:
         p['aen'], p['pen'] = ac_lines(p), pp_lines(p, (pr.get(p['n']) or {}).get('pp_ta'))
+        p['print'] = pr.get(p['n']) or {}
         k = letters(''.join(p['pp']))
         PAS.setdefault(k, p['aen'])
         FIRST[k[:9]].append(k)
@@ -99,6 +100,69 @@ def naalayiram(items, id):
             y = re.sub(r'(<div class="blk pkn".*?</div>)', lambda k: k.group() + ''.join(bl), x, count=1, flags=re.S)
             assert y != x, (id, x[:60])
             x = y; COUNT['Naalaayiram ' + ver] += 1
+        out.append(x)
+    return out
+
+
+NASAL = {'ಕಗ': 'ಙ್', 'ಚಜ': 'ಞ್', 'ಟಡ': 'ಣ್', 'ತದ': 'ನ್', 'ಪಬ': 'ಮ್'}
+
+
+def generated_kannada(ac, pp):
+    """acharya.org's lines in Kannada letters. They print no Kannada: it is made from their English letters by the rules of
+    the split text, with their own words, not split, and with the letters ೞ and ಱ as prapatti.com's Kannada print has them.
+    pp: the same lines of prapatti.com, which tell ś from s."""
+    snd = [convert.from_acharya(l) for l in ac]
+    said = convert.like_original(' '.join(snd), ' '.join(convert.from_prapatti(l) for l in pp)).replace(' ', '')
+    it, out = iter(said), []
+    for l in snd:
+        t = re.sub(r'ś(?= c)', 'c', ''.join(c if c == ' ' else next(it) for c in l))
+        h = re.sub(r'<span class="(zh|r)">(.*?)</span>', lambda m: re.sub('(?<!್)ಯ', 'ೞ', m[2]) if m[1] == 'zh' else m[2].replace('ಟ್ರ', '\0').replace('ರ', 'ಱ').replace('\0', 'ಟ್ರ'), convert.kannada(t))
+        h = re.sub(r'<[^>]+>', '', h)
+        out.append(re.sub('(?<=್)ಂ(?=([ಕಗಚಜಟಡತದಪಬ]))', lambda m: next(n for k, n in NASAL.items() if m[1] in k), h))
+    assert next(it, None) is None, ac
+    return out
+
+
+LBL = {'ata': 'தமிழ் (original, acharya.org)', 'akn': 'ಕನ್ನಡ (generated, acharya.org)', 'aen': 'English (original, acharya.org)',
+       'pta': 'தமிழ் (original, prapatti.com)', 'pkn': 'ಕನ್ನಡ (original, prapatti.com)', 'pen': 'English (original, prapatti.com)'}
+
+
+def both_prints(items, id):
+    """Both versions of a work get the originals of both sites, so that the original of either can stand above the split
+    of either; and acharya.org's text in Kannada letters. The site of the version stands first."""
+    work, ver = id.split('.')
+    d, out = WORK[work], []
+    pas = {p['n']: p for p in d['pasurams']}
+    for x in items:
+        m = re.match(r'<section class="verse" id="([pt])(\d+)"', x)
+        if m:
+            n, get = int(m.group(2)), {}
+            for k in LBL:
+                b = re.search(rf'<div class="blk {k}".*?</div>', x, re.S)
+                if b: get[k] = b.group(); x = x.replace(b.group(), '\0', 1) if '\0' not in x else x.replace(b.group(), '', 1)
+            if m.group(1) == 'p':
+                p = pas[n]
+                end = re.search(r' <span class="vend">[^<]*</span>', get['aen']).group()
+                assert p['print'].get('pp_ta') and p['print'].get('ac_ta') and len(p['ac']) == len(p['pp']), (id, n)
+                if 'pta' not in get: get['pta'] = block('pta', '', p['print']['pp_ta'], end, p.get('twice_pp', p['twice']))
+                if 'ata' not in get: get['ata'] = block('ata', '', p['print']['ac_ta'], end)
+                mark = [re.search(r' \*+$', l) for l in p['aen']]
+                kn = [k + (e.group() if e else '') for k, e in zip(generated_kannada(p['ac'], p['pp']), mark)]
+                if p['twice']: kn[0] = '** ' + kn[0]
+                get['akn'] = block('akn', '', kn, end)
+            else:
+                if ver == 'acharya': a = d['taniyans_ac'][n - 1]; b = d['taniyans_pp'][a['pp']] if a.get('pp') is not None else None
+                else: b = d['taniyans_pp'][n - 1]; a = next((t for t in d['taniyans_ac'] if t.get('pp') == n - 1), None)
+                if a and a['kind'] == 'ta': get['akn'] = block('akn', '', generated_kannada(a['ac'], b['pp'] if b else []))
+                # a Sanskrit taniyan is the same in both: acharya.org's English letters lose its sounds
+                else: get['akn'] = get['pkn'].replace('class="blk pkn"', 'class="blk akn same"')
+            for k in get:
+                get[k] = re.sub(r'<p class="lbl">.*?</p>', f'<p class="lbl">{LBL["pkn" if " same" in get[k][:30] else k]}</p>', get[k], count=1)
+                get[k] = re.sub(r' lang="[^"]*"', ' lang="%s"' % ('kn' if k[1:] == 'kn' else 'ta' if k[1:] == 'ta' else 'ta-Latn'), get[k], count=1)
+            order = sorted(get, key=lambda k: (k[0] != ver[0], list(LBL).index(k)))
+            assert x.count('\0') == 1, (id, n)
+            x = x.replace('\0', ''.join(get[k] for k in order))
+            COUNT['generated Kannada'] += 1
         out.append(x)
     return out
 

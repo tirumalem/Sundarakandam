@@ -665,6 +665,7 @@ def nl_page(files, id, words={}, blocks={}):
             a = re.search(r'<h1>(.*?)<small>(.*?)</small>', h, re.S)
             title, sub = untag(a.group(1)), untag(a.group(2))
         items = [with_inner(with_words(say_together(x), words), blocks) for x in english_original.naalayiram(original_kannada(SEC.findall(m), id), id)]
+        items = english_original.both_prints(items, id)
         # nothing of the text may be left behind
         assert sum(x.startswith('<section') for x in items) == m.count('<section'), f
         n = sum('id="p' in x[:60] for x in items if x.startswith('<section'))
@@ -1498,7 +1499,7 @@ def main():
         if 'const SARGAS=' in h: sk_page(f, id)
         elif 'const DATA=' in h: tv_page(f, id)
         else: tx_page(f, id)
-        works[id] = dict(c, docs=[[id, 'Word meanings' if DOCS[id]['f'] == 'tv' else '']])
+        works[id] = dict(c, docs=[[id, 'Word by word' if DOCS[id]['f'] == 'tv' else '']])
 
     # Naalaayiram: join each work's two versions, and the page with word meanings, into one entry
     nl = read('naalayiram/index.html')
@@ -1515,7 +1516,7 @@ def main():
         used.update(files)
         base = re.sub(r'-(acharya|prapatti)(-\d+)?\.html$', '', files[0])
         docs = []
-        for ver, label in (('acharya', 'acharya.org (Devanagari)'), ('prapatti', 'prapatti.com (Tamil)')):
+        for ver, label in (('acharya', 'acharya.org'), ('prapatti', 'prapatti.com')):
             fs = ['naalayiram/' + f for f in files if f'-{ver}' in f]
             if fs:
                 nl_page(fs, f'{base}.{ver}', WORDS.get(same.get(base, base), {}), inner(same.get(base, base)))
