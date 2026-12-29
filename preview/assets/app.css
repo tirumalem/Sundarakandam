@@ -139,7 +139,8 @@ main.in{padding-top:8px;min-height:70vh}
 .ltrs{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:10px}.ltrs .pill{display:block;text-align:center;padding:6px 0;min-height:56px;border-radius:12px;font-size:17px;line-height:1.35;white-space:nowrap;width:auto;margin:0}.ltrs small{display:block;font-size:13px;font-weight:400}
 .va{color:var(--soft);font-weight:400;font-size:.72em}.no-va .vk{display:none}
 .plain .zh,.plain .r,.plain .j{color:inherit;font-weight:inherit}.plain .key .c{display:none}
-body:not(.lay) .inter,.lay .wv{display:none!important}
+body:not(.lay) .inter,.lay .wv,.brd{display:none!important}
+.bg{margin-bottom:20px;break-inside:avoid}.bg.hv{margin-bottom:34px}.bg>div:first-child{margin-bottom:.3em}.bg .oe{margin-bottom:.2em!important}.bg .inter .lg,.bg .inter .lg.hv{margin-bottom:0!important}.bg .le{margin-bottom:0!important}
 .lg{display:flex;flex-wrap:wrap;gap:12px 34px;margin-bottom:14px}.lg.hv{margin-bottom:28px}.lg .pd{display:inline}
 .inter .ln{line-height:1.45}.inter .simp .ln,.inter .iast .ln{line-height:1.4}
 /* the bottom language is smaller and lighter, so the eye follows the top one */
