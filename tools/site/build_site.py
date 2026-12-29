@@ -992,7 +992,7 @@ def rite(works, name):
         elif k in ('p', 'wear', 'tyaga', 'done', 'before', 'offering', 'fig', 'greet', 'main', 'purna', 'table'):
             assert k != 'fig' or re.search(rf'^ ?{v}:', read('tools/site/utsava.html'), re.M), (n, line)
             out[-1][2].append([k, who, v])
-        elif k in ('item', 'go', 'ph'):
+        elif k in ('item', 'go', 'ph', 'why'):
             assert len(c) == 2, (n, line)
             out[-1][2].append([k, who, *c])
         elif k in ('say', 'sank', 'row', 'alt', 'more'):

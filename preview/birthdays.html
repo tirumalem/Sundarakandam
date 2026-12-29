@@ -109,7 +109,8 @@ function script(){document.documentElement.dataset.scr=scr;const f={sa:deva,en:r
  const sv=svaras({sa:deva,en:roman}[scr]||(t=>t),svara,pause);
  $('svb').hidden=$('psb').hidden=!sv;document.body.classList.toggle('nopause',!pause);$('psb').setAttribute('aria-pressed',String(pause));$('psb').textContent=pause?'Pause marks: shown':'Pause marks: hidden';$('svb').setAttribute('aria-pressed',String(svara));$('svb').textContent=svara?'Svara marks: shown':'Svara marks: hidden';
  for(const b of document.querySelectorAll('.scr button'))b.setAttribute('aria-pressed',String(b.dataset.s===scr))}
-const lines=t=>t.replace(/\{(.*?)\|.*?\}/g,'$1').split(' / ').map(x=>SVARA.test(x)&&!x.includes('<')?`<span class="sv" style="display:block" data-t="${x}"></span>`:`<span style="display:block">${x}</span>`).join('');
+/* [[…]]: the other reading of the word before it */
+const lines=t=>t.replace(/\{(.*?)\|.*?\}/g,'$1').replace(/\[\[(.*?)\]\]/g,'<span class="alr"> ($1)</span>').split(' / ').map(x=>SVARA.test(x)&&!x.includes('<')?`<span class="sv" style="display:block" data-t="${x}"></span>`:`<span style="display:block">${x}</span>`).join('');
 /* Aradhanam: what is offered and the main acts stand out in bold and colour (class act). en: in the English steps and headings.
    kn: in the short Kannada lines that offer something, set between two private characters that tags() turns into tags after the script is changed */
 const ACT=(()=>{
