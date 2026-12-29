@@ -5,11 +5,13 @@
 <link rel="stylesheet" href="assets/fonts.css">
 <style>
 /*STYLE*/
-.sp{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:10px}
-.sp li{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:12px}
-.sp .open{flex:1;min-width:0;min-height:60px;padding:10px 14px;text-align:left;border:0;background:none;color:var(--ink);font:inherit;cursor:pointer;overflow-wrap:anywhere}
-.sp .open b{display:block;font-size:18px;line-height:1.35}.sp .open small{color:var(--soft);font-size:14px}.sp li:hover{border-color:var(--red)}
-.sp .two{flex:none;margin:0 12px 0 0;min-height:44px}@media(max-width:480px){.sp li:has(.two){flex-wrap:wrap}.sp li:has(.two) .open{flex-basis:70%}.sp .two{margin:0 14px 12px}}.sp .x{flex:none;min-width:48px;min-height:48px;border:0;background:none;color:var(--soft);font-size:22px;cursor:pointer}
+.sp{list-style:none;margin:0 0 14px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:0 24px}
+.sp li{display:flex;flex-wrap:wrap;align-items:center;gap:0 6px;border-bottom:1px solid var(--line);margin:0;padding:0;min-width:0}.sp li[hidden]{display:none}
+.fm{display:flex;flex-wrap:wrap;gap:6px;padding:3px 0}.sp .open{flex:1 1 130px;min-width:0;min-height:50px;padding:7px 0;text-align:left;border:0;background:none;color:var(--ink);font:inherit;cursor:pointer;overflow-wrap:anywhere}
+.sp .open b{display:block;font-size:17px;line-height:1.3;font-weight:600}.sp .open small{color:var(--soft);font-size:13.5px;line-height:1.35}.sp .open:hover b{text-decoration:underline}
+.sp .two{flex:none;margin:0;min-height:44px;min-width:44px;padding:0 10px;font-size:14.5px}.sp .x{display:none;flex:none;min-width:44px;min-height:44px;border:0;background:none;color:var(--red);font-size:22px;cursor:pointer}.del .sp .x{display:block}
+#flt{width:100%;min-height:46px;border:1.5px solid var(--line);border-radius:10px;padding:0 12px;margin:0 0 8px;background:var(--bg);color:var(--ink);font:inherit}
+#main details>summary{cursor:pointer;min-height:48px;padding:11px 0;font-weight:700;font-size:17px;border-bottom:1px solid var(--line)}#main details>summary small{font-weight:400;color:var(--soft);font-size:14px}#main details[hidden]{display:none}#main details>.in2{padding:12px 0 0}
 .step{margin:20px 0 6px;font-size:18px;font-weight:700}#loc{border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 12px;overflow-wrap:anywhere}#loc.set{border-color:var(--gold)}#loc.need{border-color:var(--red)}
 .acts{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px}.acts button{margin:0}
 #msg:not(:empty){border-left:4px solid var(--gold);padding:8px 14px;background:var(--panel)}
@@ -31,7 +33,7 @@ dialog{border:0;border-radius:16px;background:var(--bg);color:var(--ink);width:m
 <header><div class="in"><div class="top"><a id="back" href="index.html">← Home</a></div>
 <h1>My documents</h1><p class="kn">Your own files, in a space of your own on this device</p></div></header>
 <main class="in"><p id="msg" role="status"></p><section id="main"></section>
-<section><h2>Reading</h2><p>Web pages and text files open with a search, bookmarks, text options and print: the letters in Kannada, Devanagari or English, a second line below, the sound of chosen letters in English, joined consonants apart, svara marks, the text size and a dark page. Only what is shown changes, never the file. PDFs and pictures open as they are. The chanting split and the meanings are there only in a file that has them written in it. When such a file is called “Name (split and meaning)” and lies beside “Name”, it opens from the same row.</p></section>
+<section><h2>Reading</h2><p>Web pages and text files open with a search, bookmarks, text options and print: the letters in Kannada, Devanagari or English, a second line below, the sound of chosen letters in English, joined consonants apart, svara marks, the text size and a dark page. Only what is shown changes, never the file. PDFs and pictures open as they are. The chanting split and the meanings are there only in a file that has them written in it. When such a file is called “Name (split and meaning)” and lies beside “Name”, it opens from the same row. A page, a PDF and a text of the same name share one row too.</p></section>
 <section><h2>Where the files are kept</h2><p>Nothing is uploaded. This site has no copy of your files and cannot see them. On another phone or computer, copy the files there first and make a space on it.</p>
 <p>After the first visit this page also opens without internet.</p></section></main>
 <div id="view" role="dialog" aria-modal="true" aria-labelledby="vname" hidden><div class="bar"><button class="pill" id="close">← Close</button><b id="vname"></b><button class="pill ic" id="dfind" aria-label="Search in this document" aria-expanded="false" hidden>Search</button><button class="pill ic" id="dmark" aria-label="Bookmarks and sections" hidden>★</button><button class="pill" id="dopt" hidden>Text options</button><button class="pill" id="dprint" hidden>Print</button><button class="pill" id="tab" hidden>Open in a new tab</button></div><div class="fb" id="fb" hidden><input type="search" id="fq" aria-label="Search in this document" placeholder="ಕನ್ನಡ, देवनागरी or English letters" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><span id="fn" role="status"></span><button class="pill" id="fp" aria-label="Previous">↑</button><button class="pill" id="fx" aria-label="Next">↓</button></div><div id="doc"></div></div>
@@ -44,8 +46,17 @@ const KIND={html:'Page',htm:'Page',pdf:'PDF',txt:'Text',md:'Text',jpg:'Picture',
 const MIME={pdf:'application/pdf',jpg:'image/jpeg',jpeg:'image/jpeg',png:'image/png',webp:'image/webp',gif:'image/gif',svg:'image/svg+xml',heic:'image/heic'};
 /* a folder named "source" holds working files, so it is left out of the lists */
 const work=p=>p.split('/').slice(0,-1).some(x=>x.toLowerCase()==='source'),ext=n=>n.split('.').pop().toLowerCase(),say=t=>{$('msg').textContent=t||''};
-/* "X (split and meaning).html" is a companion of X: it opens from the row of X, the page before the PDF. {index of X: index of the companion} */
-const pairs=L=>{const M=new Map(),key=p=>p.replace(/\.[^.]+$/,'').trim().toLowerCase();L.forEach((f,j)=>{const m=/^(.*?)[\s_-]*\(?split and meanings?\)?$/.exec(key(f.path));if(!m||!m[1]||m[1].endsWith('/'))return;const S=L.map((g,i)=>[g,i]).filter(([g,i])=>i!==j&&key(g.path)===m[1]&&!M.has(i)),b=S.find(([g])=>KIND[ext(g.path)]==='Page')||S[0];if(b)M.set(b[1],j)});return M};
+/* one row for each document: files with the same name (page, PDF, text) share it, and so does "X (split and meaning)" with X. The page opens first.
+   -> [{dir, name, L: [[index in the list, label]]}], the first of L is what the row opens */
+const RANK=['Page','PDF','Text','Picture'],kind=f=>KIND[ext(f.path)],SPLIT=/^(.*?)[\s_-]*\(?split and meanings?\)?$/;
+const rows=L=>{const M=new Map(),key=p=>p.replace(/\.[^.]+$/,'').trim().toLowerCase(),names=new Set(L.map(f=>key(f.path)));
+ L.forEach((f,i)=>{const k=key(f.path),m=SPLIT.exec(k),of=m&&m[1]&&!m[1].endsWith('/')&&names.has(m[1])?m[1]:k,p=f.path.split('/'),n=p.pop();if(!M.has(of))M.set(of,{dir:p.join(' / '),F:[]});const g=M.get(of);g.F.push({i,split:of!==k,k:kind(f),n});if(of===k)g.name??=n.replace(/\.[^.]+$/,'')});
+ return [...M.values()].map(g=>{g.F.sort((a,b)=>a.split-b.split||RANK.indexOf(a.k)-RANK.indexOf(b.k));const seen={};g.L=g.F.map(x=>{const l=x.split?'Split and meaning'+(x.k==='Page'?'':', '+x.k):x.k,d=seen[l];seen[l]=1;return[x.i,d?l+' '+ext(x.n):l]});return g})};
+/* folders that are open or closed, while the page is open: "space|folder" */
+const folds=new Map();
+const files=(s,L)=>{const G=rows(L),dirs=[...new Set(G.map(g=>g.dir))].sort((a,b)=>a===''?-1:b===''?1:0),x=(i,l)=>s.dir?'':`<button class="x" data-x="${i}" aria-label="Remove ${esc(L[i].path.split('/').pop())}">×</button>`;
+ const ul=G=>`<ul class="sp">${G.map(g=>{const[[i,l],...R]=g.L;return `<li data-n="${esc((g.dir+' '+g.name).toLowerCase())}"><button class="open" data-f="${i}"><b>${esc(g.name)}</b><small>${l}</small></button>${x(i)}${R.length?'<span class="fm">':''}${R.map(([j,l])=>`<button class="pill two" data-f="${j}" aria-label="${esc(g.name)}, ${l}">${l}</button>${x(j)}`).join('')}${R.length?'</span>':''}</li>`}).join('')}</ul>`;
+ return (G.length>8?`<input type="search" id="flt" aria-label="Find a document in this space" placeholder="Find among ${G.length} documents" autocomplete="off">`:'')+dirs.map(d=>{const H=G.filter(g=>g.dir===d);if(d===''||dirs.length===1&&H.length<=12)return (d?`<p class="small">${esc(d)}</p>`:'')+ul(H);const k=s.id+'|'+d;return `<details data-d="${esc(k)}"${(folds.has(k)?folds.get(k):G.length<=12)?' open':''}><summary>${esc(d)} <small>${H.length}</small></summary>${ul(H)}</details>`}).join('')+(G.length>8?'<p id="nof" hidden>No document has that name.</p>':'')};
 /* a space that reads a folder has the name of the folder */
 const title=s=>s.dir?s.dir.name:s.name;
 /* spaces: {id,name,dir} where dir is the folder on the device, or missing when copies are kept in this browser.
@@ -60,24 +71,23 @@ const canPick=()=>!!window.showDirectoryPicker,canDir='webkitdirectory' in $('di
 async function walk(d,base='',depth=0,out=[]){for await(const[n,h]of d.entries()){if(out.length>=500)break;if(n[0]==='.')continue;if(h.kind==='file'){if(KIND[ext(n)])out.push({path:base+n,h})}else if(depth<4&&n.toLowerCase()!=='source')await walk(h,base+n+'/',depth+1,out)}return out}
 const sort=L=>L.sort((a,b)=>a.path.localeCompare(b.path,undefined,{numeric:true}));
 async function home(){now=null;loc=null;const L=await spaces();
- $('main').innerHTML=`<h2>${L.length?'Choose a space':'Make your first space'}</h2><p>A space is a named folder of documents, such as one for each person or each puja. It can hold web pages, PDFs, pictures and plain text.</p>
-<ul class="sp">${L.map(s=>`<li><button class="open" data-s="${s.id}"><b>${esc(title(s))}</b><small>${s.dir?'Folder on this device'+(s.name===s.dir.name?'':' · you named it '+esc(s.name)):'Kept in this browser'}</small></button></li>`).join('')}</ul>
-${L.length?'<h2>Make a new space</h2>':''}<p class="step">1. Choose the location</p><p id="loc" role="status">No location chosen yet.</p>
+ $('main').innerHTML=`${L.length?`<h2>Your spaces</h2><ul class="sp">${L.map(s=>`<li><button class="open" data-s="${s.id}"><b>${esc(title(s))}</b><small>${s.dir?'Folder on this device'+(s.name===s.dir.name?'':' · you named it '+esc(s.name)):'Copies in this browser'}</small></button></li>`).join('')}</ul><details><summary>Make a new space</summary><div class="in2">`:'<h2>Make your first space</h2>'}<p>A space is a named folder of documents, such as one for each person or each puja. It can hold web pages, PDFs, pictures and plain text.</p>
+<p class="step">1. Choose the location</p><p id="loc" role="status">No location chosen yet.</p>
 <div class="acts">${canPick()||canDir?'<button class="go" id="folder">Choose a folder</button>':''}<button class="${canPick()||canDir?'pill':'go'}" id="add">Choose files${canPick()||canDir?' instead':''}</button></div>
 <p class="small">${canPick()?'A folder is read where it is, and nothing is copied. Files chosen one by one are copied into this browser.':canDir?'This browser copies the files of the folder, as they are today. In Chrome or Edge the folder itself is read, so later changes show too.':'The files are copied into this browser. Choose several at a time by selecting them all.'}</p>
-<p class="step" id="s2">2. Give it a name</p><form class="form" id="new"><label id="nl">Name of the new space<input type="text" id="name" maxlength="60" required autocomplete="off"></label></form><button class="go" id="make" form="new">Make the space</button>`}
+<p class="step" id="s2">2. Give it a name</p><form class="form" id="new"><label id="nl">Name of the new space<input type="text" id="name" maxlength="60" required autocomplete="off"></label></form><button class="go" id="make" form="new">Make the space</button>${L.length?'</div></details>':''}`}
 /* shows the chosen place, and offers its name for the space */
 function place(o,text,name){loc=o;const p=$('loc');p.className='set';p.textContent=text;if($('folder'))$('folder').textContent=o.dir||o.from?'Choose another folder':'Choose a folder';const d=!!o.dir;$('nl').hidden=d;$('name').required=!d;$('s2').textContent=d?`2. The space takes the name of the folder: ${name}`:'2. Give it a name';if(name&&(d||!$('name').value.trim()))$('name').value=name.slice(0,60)}
 async function space(id){const s=(await spaces()).find(x=>x.id===id);if(!s){location.hash='';return home()}now=s;list=[];let ask=false,lost=false;
  if(s.dir){if(await s.dir.queryPermission({mode:'read'})!=='granted')ask=true;else try{list=sort(await walk(s.dir))}catch{lost=true}}else list=sort(await copies(id));
- if(now!==s)return;const M2=pairs(list),P2=new Set(M2.values());
+ if(now!==s)return;$('main').classList.remove('del');
  $('main').innerHTML=`<p><a href="#" class="pill">← All spaces</a></p><h2>${esc(title(s))}</h2>
 <div class="acts"><button class="go" id="again">↻ Refresh</button></div><p class="small">${s.dir?ask?`Press Refresh to open the folder “${esc(s.dir.name)}”. The browser asks for your permission once more.`:'Shows the files added to the folder, changed or removed since you opened it.':canPick()?'This space holds copies, so it does not see new files by itself. Press Refresh and choose the folder they came from. After that the space reads the folder, and Refresh needs one press.':canDir?'This space holds copies. Press Refresh and choose the folder again: new files are added and changed ones are replaced.':'This space holds copies. Press Refresh and choose the files again: new ones are added and changed ones are replaced.'}</p>
 ${ask?'':lost?`<p id="lost">The folder “${esc(s.dir.name)}” was not found. It may have been moved or renamed. Choose it again.</p>`
- :list.length?`<ul class="sp">${list.map((f,i)=>{if(P2.has(i))return '';const j=M2.get(i),p=f.path.split('/'),n=p.pop();return `<li><button class="open" data-f="${i}"><b>${esc(n.replace(/\.[^.]+$/,''))}</b><small>${KIND[ext(n)]}${p.length?' · '+esc(p.join(' / ')):''}</small></button>${j===undefined?'':`<button class="pill two" data-f="${j}">Split and meaning</button>`}${s.dir?'':`<button class="x" data-x="${i}" aria-label="Remove ${esc(n)}">×</button>`}</li>`}).join('')}</ul>`:`<p>${s.dir?'There are no pages, PDFs, pictures or text files in this folder.':'No documents yet.'}</p>`}
-<div class="acts">${canPick()||canDir&&!s.dir?`<button class="pill" id="folder">${s.dir?'Choose another folder':'Choose a folder'}</button>`:''}${s.dir?'':'<button class="pill" id="add">Add files</button>'}</div>
+ :list.length?files(s,list):`<p>${s.dir?'There are no pages, PDFs, pictures or text files in this folder.':'No documents yet.'}</p>`}
+<details${ask||list.length&&!lost?'':' open'}><summary>Manage this space</summary><div class="in2"><div class="acts">${canPick()||canDir&&!s.dir?`<button class="pill" id="folder">${s.dir?'Choose another folder':'Choose a folder'}</button>`:''}${s.dir?'':'<button class="pill" id="add">Add files</button>'}${s.dir||!list.length?'':'<button class="pill" id="rem" aria-pressed="false">Remove files</button>'}</div>
 <p class="small">${s.dir?'The files stay in the folder. A file you change or add there shows here when you press Refresh at the top, or the next time you open the space. A folder named “source” is left out.':(canPick()?'A folder is read where it is. Files that you add are copied':'The files are copied')+' into this browser. Clearing the browser\'s data removes the copies, and some phones clear them after weeks without a visit, so keep the originals.'}</p>
-<div class="acts">${s.dir?'':'<button class="pill" id="ren">Rename the space</button>'}<button class="pill" id="del">Remove the space</button></div>`}
+<div class="acts">${s.dir?'':'<button class="pill" id="ren">Rename the space</button>'}<button class="pill" id="del">Remove the space</button></div></div></details>`}
 const route=()=>{shut();say();const id=+location.hash.slice(1);return id?space(id):home()};
 /* the path inside the chosen folder */
 const inner=f=>f.webkitRelativePath?f.webkitRelativePath.split('/').slice(1).join('/'):f.name;
@@ -147,16 +157,23 @@ document.addEventListener('submit',async e=>{e.preventDefault();const name=$('na
  const o=loc;loc=null;$('make').disabled=true;const id=await keep(o.dir?{name,dir:o.dir}:{name});history.pushState(null,'','#'+id);say();await space(id);if(o.files)await add(o.files)});
 document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
  if(d.s)location.hash=d.s;else if(d.f)show(list[d.f]);
- else if(d.x){const f=list[d.x];if(confirm(`Remove “${f.path}” from this space?`)){await run('files','readwrite',s=>s.delete(f.id));forget(now.id+'|'+f.path);space(now.id)}}
+ else if(d.x){const f=list[d.x];if(confirm(`Remove “${f.path}” from this space?`)){await run('files','readwrite',s=>s.delete(f.id));forget(now.id+'|'+f.path);await space(now.id);if($('rem'))$('rem').click()}}
  else if(b.id==='tab'||'tab' in d)window.open(url,'_blank');
  else if(b.id==='close')history.back();
  else if(b.id==='folder')pick();else if(b.id==='add')$('files').click();
+ else if(b.id==='rem'){const on=$('main').classList.toggle('del');b.setAttribute('aria-pressed',on);b.textContent=on?'Done removing':'Remove files';if(on){say('Press the × beside a file to remove it from this space.');$('msg').scrollIntoView({block:'center'})}else say()}
  else if(b.id==='again'){const s=now;say();if(!s.dir){if(canPick())pick();else $(canDir?'dir':'files').click();return}
   const ok=await s.dir.queryPermission({mode:'read'})==='granted';if(!ok&&await s.dir.requestPermission({mode:'read'})!=='granted')return say('The browser was not allowed to read the folder.');
   const old=new Set(list.map(f=>f.path));b.disabled=true;await space(s.id);if(!$('again'))return;$('again').focus();if(!ok||$('lost'))return;const n=list.filter(f=>!old.has(f.path)).length,g=old.size+n-list.length;say(`Refreshed: ${n||g?[n&&n+' new',g&&g+' gone'].filter(Boolean).join(', '):'no new files'}.`)}
  else if(b.id==='ren'){const n=(prompt('New name of the space',now.name)||'').trim();if(n){await keep({...now,name:n});space(now.id)}}
  else if(b.id==='del'){if(confirm(now.dir?`Remove the space “${title(now)}”? The folder and its files stay as they are.`:`Remove the space “${now.name}” and the copies of its files in this browser?`)){for(const c of await copies(now.id))await run('files','readwrite',s=>s.delete(c.id));await run('spaces','readwrite',s=>s.delete(now.id));forget(now.id+'|');location.hash=''}}});
 for(const i of['files','dir'])$(i).addEventListener('change',e=>{const L=[...e.target.files];e.target.value='';if(!L.length)return;if(now)return add(L);const from=i==='dir'?(L[0].webkitRelativePath||'').split('/')[0]:'',n=L.filter(f=>KIND[ext(f.name)]&&!work(inner(f))).length;place({files:L,from},(from?`Folder: ${from}`:'Files, copied into this browser')+` (${n} ${n===1?'document':'documents'})`,from)});
+/* the filter of a long list opens every folder that has a match */
+$('main').addEventListener('input',e=>{if(e.target.id!=='flt')return;const W=e.target.value.trim().toLowerCase().split(/\s+/).filter(Boolean);let n=0;
+ for(const l of $('main').querySelectorAll('li[data-n]')){l.hidden=!W.every(w=>l.dataset.n.includes(w));n+=!l.hidden}
+ for(const d of $('main').querySelectorAll('details[data-d]')){d.hidden=!d.querySelector('li:not([hidden])');const k=d.dataset.d;d.open=W.length?true:folds.has(k)?folds.get(k):$('main').querySelectorAll('li[data-n]').length<=12}
+ $('nof').hidden=!!n});
+$('main').addEventListener('click',e=>{const m=e.target.closest('details[data-d]>summary');if(m&&!$('flt')?.value)folds.set(m.parentNode.dataset.d,!m.parentNode.open)});
 /* the back button closes the open document first */
 addEventListener('popstate',()=>{if(!$('view').hidden)shut()});addEventListener('hashchange',route);addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('view').hidden&&!$('dd').open)history.back()});
 db.then(route,()=>say('This browser does not let the page keep anything, so spaces cannot be made. Private windows often do this.'));
