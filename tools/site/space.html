@@ -121,7 +121,7 @@ function options(){const v=view(),at=$('dd').scrollTop,L3=[['kn',K],['sa',D_],['
   +sec('letters',LETTERS.NAME,LETTERS.panel().replace(' Used in the split text and in Original + English; Original alone stays as printed.',''))
   +sec('join','<span lang="kn">ಒತ್ತಕ್ಷರ / ಸಂಯುಕ್ತಾಕ್ಷರ</span>',`${seg('ra',[['std','Usual: ಕರ್ಮ, ಭಕ್ತ'],['easy','<span>ರ್ apart: ಕ<b class="rr">ರ್</b>\u200cಮ, ಭಕ್ತ</span>'],['all','<span>All apart: ಕ<b class="rr">ರ್</b>\u200cಮ, ಭಕ್\u200cತ</span>']],v)}<p>Joined consonants. Apart is easier to read: each consonant is written where it is said, and <b class="rr">ರ್</b> is bold, in its own colour.</p>`)
   +sec('sound','Svara marks',seg('sv',[[true,'Shown'],[false,'Hidden']],v)):'')
-  +sec('look','Text size and colours',`<h4>Text size</h4><div class="seg"><button class="pill" data-z="-1" aria-label="Smaller text">A−</button><button class="pill" data-z="0" aria-label="Default text size">${Math.round(v.z*100)}%</button><button class="pill" data-z="1" aria-label="Larger text">A+</button></div><h4>Page</h4>${seg('dark',[[false,'As in the file'],[true,'Dark']],v)}`)
+  +sec('look','Text size and page',`<h4>Text size</h4><div class="seg"><button class="pill" data-z="-1" aria-label="Smaller text">A−</button><button class="pill" data-z="0" aria-label="Default text size">${Math.round(v.z*100)}%</button><button class="pill" data-z="1" aria-label="Larger text">A+</button></div><h4>Page</h4>${seg('dark',[[false,'As in the file'],[true,'Dark']],v)}`)
   +'<p><button class="pill" data-reset>Back to the file as it is</button></p>';
  paintAll(v);$('dd').scrollTop=at}
 /* what is chosen, under each heading */
