@@ -101,7 +101,7 @@ const sk=(v,i,data,d)=>{
   /* the end of a half line: a hyphen where the print writes its last word together with the next one (सान्त्वमिदं), else a comma, or nothing in prose */
   const on=v.d.map((l,i)=>{const w=x=>x.replace(/[\ue021-\ue039]/g,''),a=w(l).split(' ').at(-1).replace(/^[अ-औ](?=.)/,''),b=w(v.d[i+1]||'').split(' ')[0].replace(/(.)्$/,'$1');return !d.tamil&&!v.kt&&!!a&&!!b&&!/[।॥|,;]/.test(a)&&v.o.some(o=>o.includes(fuse(a,b)))}),
     tie=(i,c)=>on[i]?`<span class="hy">-</span><span class="ns">${c}</span>`:c;
-  const lines=(p,f,k)=>d.prose||v.pr?p.map((l,i)=>`<p class="ln">${pada(f(l),k&&k[i],v.h2&&v.h2[i],v.g&&v.g[i])}${tie(i,'')}</p>`).join(''):Array.from({length:p.length>>1},(_,x)=>2*x).map(i=>`<p class="ln"><span class="pd">${pada(f(p[i]),k&&k[i],v.h2&&v.h2[i],v.g&&v.g[i])}${tie(i,',')}</span> <span class="pd">${pada(f(p[i+1]),k&&k[i+1],v.h2&&v.h2[i+1],v.g&&v.g[i+1])}</span></p>`).join('');
+  const lines=(p,f,k)=>d.prose||v.pr?p.map((l,i)=>`<p class="ln">${pada(f(l),k&&k[i],v.h2&&v.h2[i],v.g&&v.g[i])}${tie(i,'')}</p>`).join(''):Array.from({length:p.length>>1},(_,x)=>2*x).map(i=>`<p class="ln"><span class="pd">${pada(f(p[i]),k&&k[i],v.h2&&v.h2[i],v.g&&v.g[i])}${tie(i,',')}</span>${on[i]?'<wbr><span class="ns"> </span>':' '}<span class="pd">${pada(f(p[i+1]),k&&k[i+1],v.h2&&v.h2[i+1],v.g&&v.g[i+1])}</span></p>`).join('');
   /* the Kannada split writes the nasals as the Kannada original does; म् stays before a vowel, also at the start of the next line */
   const split=a=>d.tamil?a.map(kn):a.map((x,i)=>/^[\u0905-\u0914]/.test(a[i+1]||'')&&/म्$/.test(x)?kn(sandhi(x.slice(0,-2))+'म्'):kn(sandhi(x)));
   const plain=a=>a.map(l=>`<p>${nb(esc(l))}</p>`).join(''),same=x=>x;
@@ -268,6 +268,7 @@ const weave=(root,[top,low])=>root.querySelectorAll('.verse').forEach(v=>{
     const two=k.querySelector(':scope>.pd')&&k.querySelectorAll('.pd').length===E[i].querySelectorAll('.pd').length;
     const kc=two?cut(k):[[...k.childNodes]],ec=two?cut(E[i]):[[...E[i].childNodes]];
     kc.forEach((x,j)=>{const c=document.createElement('div');c.className='pr';c.append(cell(A,top,x,k.className),cell(B,low,ec[j],E[i].className));g.append(c)});
+    if(kc.length===2&&kc[0][0].innerHTML?.endsWith('<span class="ns">,</span>'))g.classList.add('jn');
     box.append(g)});
   A.before(box);A.classList.add('wv');B.classList.add('wv')});
 
@@ -288,7 +289,11 @@ const braid=(root,[top])=>root.querySelectorAll('.verse').forEach(v=>{if(v.query
     put(A,O.slice(i,x).flatMap(p=>p.nextElementSibling?.className==='oe'?[p,p.nextElementSibling]:[p]));put(B,S.slice(j,y));
     if(S[y-1].matches('.hv')||S[y-1].nextElementSibling?.className==='half')g.classList.add('hv');box.append(g);i=x;j=y}
   A.before(box);A.classList.add('brd');B.classList.add('brd')});
-const dress=(root,p,line=prefs.slow==='line')=>{if(p[1])weave(root,p);if(line&&p[0]&&origs().length)braid(root,p)};
+/* two halves joined by a hyphen (.jn) stand in one piece, with no gap, wherever there is room for them side by side; else one under the other */
+const joinW=typeof ResizeObserver==='undefined'?null:new ResizeObserver(es=>{const L=[];
+  for(const {target:t} of es){const J=[...t.querySelectorAll('.jn')],k=t.clientWidth+'/'+J.map(g=>getComputedStyle(g.querySelector('p')).fontSize)[0];if(!t.clientWidth||t._jw===k)continue;t._jw=k;L.push(...J)}
+  L.forEach(g=>g.classList.remove('one'));const side=L.map(g=>g.children[0].offsetTop===g.children[1].offsetTop);L.forEach((g,i)=>g.classList.toggle('one',side[i]))});
+const dress=(root,p,line=prefs.slow==='line')=>{if(p[1])weave(root,p);if(line&&p[0]&&origs().length)braid(root,p);if(joinW)root.querySelectorAll('.inter').forEach(e=>{if(e.querySelector('.jn'))joinW.observe(e)})};
 
 /* ---- loading: each part is one small script, so pages also open straight from a folder ---- */
 const DATA=window.OFFLINE||{},wait={};
@@ -636,6 +641,8 @@ const sheet=async scope=>{
     const p=document.createElement('div');p.className='sheet-part'+(prefs.pr==='compact'?' cp':'');
     p.innerHTML=`<div class="ttl"><h2>${esc(d.title)}</h2><p>${esc([d.parts.length>1?partName(d,n):'',d.sub].filter(Boolean).join(' · '))}</p></div>`+draw(l).replace(/ id="i\d+"/g,'');box.append(p)}
   dress(box,pair(),prefs.slow==='line'&&prefs.pr!=='compact');box.querySelectorAll('.wv,.brd').forEach(e=>e.remove());
+  /* on paper the halves joined by a hyphen are one line of text */
+  if(prefs.hy!=='off')box.querySelectorAll('.jn').forEach(g=>{const [a,b]=g.children;[0,1].forEach(i=>a.children[i].querySelector('p').append(...b.children[i].querySelector('p').childNodes));b.remove()});
   const off=rule();box.querySelectorAll(off.join(',')).forEach(e=>e.remove());
   box.querySelectorAll('.more,.mark,.upa,.stp,.tk,.tkp').forEach(e=>e.remove());
   if(prefs.pr==='compact')box.querySelectorAll('.lbl,.by,.num span:not(.of),.mean b,.half').forEach(e=>e.remove());
