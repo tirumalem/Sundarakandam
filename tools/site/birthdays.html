@@ -28,7 +28,7 @@ button.go,button.pill{color:var(--ink);background:var(--bg)}button.go.main{backg
 <div id="list"></div>
 <section class="rem" id="rem"></section>
 </main>
-<footer class="in"><p>The star birthday is the day in the birth month on which the birth star is there after sunrise. When the star comes twice in that month the second day is kept, as many families do. Dates follow the Vakya reckoning, like the rest of this site. Your almanac or purohita has the last word.</p><p>The gotras are put together from <a href="https://ibiblio.org/sripedia/kbhtml/Gotra.html" target="_blank" rel="noopener">SriPedia</a>, <a href="https://en.wikipedia.org/wiki/Pravaras" target="_blank" rel="noopener">Wikipedia</a> and <a href="https://trsiyengar.com/?p=362" target="_blank" rel="noopener">Srivaishnavam Practices</a>. There are more, and spellings differ. A married woman has her husband's gotra. Use the name as your family says it.</p><p>Cities from <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>).</p></footer>
+<footer class="in"><p>The star birthday is the day in the birth month on which the birth star is there after sunrise. When the star comes twice in that month the second day is kept, as many families do. Dates follow the panchangam chosen in <a href="settings.html#panchangam">Settings</a>, like the rest of this site. Your almanac or purohita has the last word.</p><p>The gotras are put together from <a href="https://ibiblio.org/sripedia/kbhtml/Gotra.html" target="_blank" rel="noopener">SriPedia</a>, <a href="https://en.wikipedia.org/wiki/Pravaras" target="_blank" rel="noopener">Wikipedia</a> and <a href="https://trsiyengar.com/?p=362" target="_blank" rel="noopener">Srivaishnavam Practices</a>. There are more, and spellings differ. A married woman has her husband's gotra. Use the name as your family says it.</p><p>Cities from <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>).</p></footer>
 <ul id="towns" role="listbox" aria-label="Cities" hidden></ul>
 <script src="assets/back.js"></script><script src="assets/find.js"></script><script src="assets/almanac.js"></script><script src="assets/utsava.js"></script>
 <script>{
@@ -82,20 +82,13 @@ ${R.length>1?later(R):''}
 <p style="margin:14px 0 0"><button class="pill" data-ics="${i}">Add reminders to my calendar</button><button class="pill" data-edit="${i}">Edit in the grid</button><button class="pill" data-del="${i}">Remove</button></p></section>`}
 
 /* ---- the city: the list is fetched when the box is first used, and nothing typed leaves the device ---- */
-let cur=null,cities=null,hits=[],on=-1,asked;
-const fold=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f.']/g,'').replace(/[^a-z0-9]+/g,' ').trim();
-const load=()=>asked??=new Promise(ok=>{const s=document.createElement('script');s.src='assets/cities.js';s.onload=()=>{cities=CITY.rows.split('\n').map(r=>{const[n,a,z,lat,lon,o='']=r.split('|'),[st,c,ab]=CITY.areas[a].split('|');
-  return{p:{name:[n,st,c].filter(Boolean).join(', '),lat:+lat,lon:+lon,tz:CITY.zones[z]},n:fold(n),o:o?o.split(',').map(fold):[],w:' '+fold([n,o,st,c,ab].join(' '))}});ok()};s.onerror=()=>{asked=undefined;s.remove();ok()};document.head.append(s)});
-/* best first: the whole name, then names that begin so, then any words of name, state and land; larger towns first in each */
-function find(t){const q=fold(t),f=fold(t.split(',')[0]);if(q.length<2)return[];const W=q.split(' '),R=[[],[],[],[]];
- for(const c of cities||[])if(W.every(w=>c.w.includes(' '+w)))R[c.n===f||c.o.includes(f)?0:c.n.startsWith(f)?1:c.o.some(o=>o.startsWith(f))?2:3].push(c.p);
- const wide=Object.entries(A.PLACES).filter(([,p])=>W.every(w=>(' '+fold(p.name)).includes(' '+w))).map(([k,p])=>({key:k,name:p.name+', city not known'}));
- return wide.some(x=>fold(A.PLACES[x.key].name)===q)?[...wide,...R.flat().slice(0,30)]:[...R.flat().slice(0,30),...wide]}
+let cur=null,hits=[],on=-1;
+const{fold,load,find}=UT.towns;
 const rowOf=e=>e.closest('#bg tr');
 function place(){const u=$('towns');if(u.hidden||!cur)return;const b=cur.getBoundingClientRect(),w=Math.min(Math.max(b.width,280),innerWidth-16),low=innerHeight-b.bottom;u.style.width=w+'px';u.style.left=Math.max(8,Math.min(b.left,innerWidth-w-8))+'px';u.style.maxHeight=Math.max(110,Math.min(310,Math.max(low,b.top)-12))+'px';if(low>220||low>b.top){u.style.top=b.bottom+2+'px';u.style.bottom='auto'}else{u.style.bottom=innerHeight-b.top+2+'px';u.style.top='auto'}}
 function towns(){const u=$('towns');if(!cur){u.hidden=true;return}const q=fold(cur.value).length>1&&!rowOf(cur).p;hits=q?find(cur.value):[];if(on>=hits.length)on=-1;
  u.hidden=!q;cur.setAttribute('aria-expanded',q);
- u.innerHTML=hits.length?hits.map((p,i)=>`<li role="option" id="tw${i}" data-i="${i}" aria-selected="${i===on}">${esc(p.name)}</li>`).join(''):`<li class="no">${cities?'No such city here. Try another spelling or the nearest town.':asked?'Looking…':'The city list did not load. Type India or US East to use the wide area.'}</li>`;place();
+ u.innerHTML=hits.length?hits.map((p,i)=>`<li role="option" id="tw${i}" data-i="${i}" aria-selected="${i===on}">${esc(p.name)}</li>`).join(''):`<li class="no">${UT.towns.ready?'No such city here. Try another spelling or the nearest town.':UT.towns.asked?'Looking…':'The city list did not load. Type India or US East to use the wide area.'}</li>`;place();
  if(on>=0){cur.setAttribute('aria-activedescendant','tw'+on);$('tw'+on).scrollIntoView({block:'nearest'})}else cur.removeAttribute('aria-activedescendant')}
 const choose=i=>{const p=hits[i],f=cur;if(!p||!f)return;rowOf(f).p=p.key||p;f.value=p.key?A.PLACES[p.key].name:p.name;f.removeAttribute('aria-invalid');on=-1;towns();changed(rowOf(f))};
 document.addEventListener('focusin',e=>{if(e.target.name!=='town')return;cur=e.target;on=-1;load().then(()=>cur===e.target&&towns())});
@@ -181,7 +174,7 @@ async function give(W){const t=ics(W),name='star-birthdays.ics',f=new File([t],n
 document.addEventListener('change',e=>{const f=e.target;if(f.id==='when'){rem=f.value;put('ct-bday-remind',rem);return}const tr=f.closest('#bg tr');if(!tr)return;const at=n=>tr.querySelector(`[name=${n}]`);
  if(f.name==='g'){const v=f.value.trim().toLowerCase(),x=UT.GOTRA.flat().find(x=>x[0].toLowerCase()===v);if(x)f.value=x[1]}
  if(f.name==='s')at('r').innerHTML=opts(signs(f.value).map(([k,l])=>[k,k===''?'':l]),at('r').value);if(f.name==='m')at('bm').innerHTML=opts(months(f.value).map(([k,l])=>[k,k===''?'':l]),'');
- let odd=false;if(f.name==='town'){if(f.value.trim()&&!tr.p){const H=cities?find(f.value):[];if(H.length===1){tr.p=H[0].key||H[0];f.value=H[0].name}else odd=true}odd?f.setAttribute('aria-invalid',true):f.removeAttribute('aria-invalid')}
+ let odd=false;if(f.name==='town'){if(f.value.trim()&&!tr.p){const H=find(f.value);if(H.length===1){tr.p=H[0].key||H[0];f.value=H[0].name}else odd=true}odd?f.setAttribute('aria-invalid',true):f.removeAttribute('aria-invalid')}
  changed(tr);if(odd)say('Choose the city from the list that opens while you type. Until then the row has no city.')});
 document.addEventListener('click',e=>{const c=e.target.closest('#towns li[data-i]');if(c)return choose(+c.dataset.i);const b=e.target.closest('button');for(const q of document.querySelectorAll('[data-sure]'))if(q!==b){delete q.dataset.sure;q.textContent=q.dataset.x==null?'Remove':'×'}if(!b)return;const s=b.dataset;
  if(s.s){scr=s.s;put('sk41.script',scr);script()}else if(b.id==='less')zoom(size-.1);else if(b.id==='more')zoom(size+.1);

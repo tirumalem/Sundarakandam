@@ -5,7 +5,7 @@ const A=typeof ALM!=='undefined'?ALM:require('./almanac.js');
 const ti=t=>Math.floor(A.tithi(t)),nk=t=>Math.floor(A.nak(t))+1;
 /* the days from a year ahead of `from` back to ten days before it, with what the rules ask for */
 const books={};
-const book=(from,p)=>{const k=[from.y,from.m,from.d,p.lat,p.lon,p.tz].join();return books[k]??=(()=>{const L=[];let D=A.plus(from,-10);
+const book=(from,p)=>{const k=[A.drik,from.y,from.m,from.d,p.lat,p.lon,p.tz].join();return books[k]??=(()=>{const L=[];let D=A.plus(from,-10);
   for(let i=0;i<455;i++){L.push(D);D.at??={aruna:ti(D.aruna),up:ti(D.up),noon:ti(D.noon),apar:ti(D.apar),prad:ti(D.prad),mid:ti(D.mid),n:nk(D.up),np:nk(D.prad)};D=A.plus(D,1)}return L})()};
 const month=D=>D.lun??=A.lunar(D.up);
 /* the lunar month a tithi of this day belongs to: the day can begin in the month before */
@@ -37,7 +37,7 @@ const RULES={
   lstar:(L,i,[m,n,at])=>{n=+n;const h=x=>x.at.h??=nk(x.up+4*36e5),ok=x=>x&&h(x)===n&&month(x).m===+m&&!month(x).extra;if(!ok(L[i])||ok(L[i-1]))return false;
     const S=at==='last'?1:-1;for(let j=25;j<30;j++)if(ok(L[i+S*j]))return false;return true},
   tithi:(L,i,[m,t,at='up'])=>{m=+m;t=t-1;const D=L[i];const ok=j=>L[j]&&L[j].at[at]===t;
-    if(at==='apar'?!afternoon(L,i,t):ok(i)?(at==='up'?ok(i-1):ok(i+1)):!(L[i].at[at]===t-1&&L[i+1]&&L[i+1].at[at]===t+1))return false;
+    if(at==='apar'?!afternoon(L,i,t):ok(i)?(at==='up'?ok(i-1):ok(i+1)):!(L[i].at[at]===(t+29)%30&&L[i+1]&&L[i+1].at[at]===(t+1)%30))return false;
     const M=monthOf(D,t);return M.m===m&&!M.extra},
   ekadashi:(L,i,[m,half])=>{for(const e of half?[half==='1'?10:25]:[10,25])if(eka(L,i,e)&&(!m||month(L[i]).m===+m&&!month(L[i]).extra))return true;return false},
   'dhanus-ekadashi':(L,i)=>L[i].saura===9&&eka(L,i,10),
@@ -110,9 +110,9 @@ const ZONE={in:/Kolkata|Calcutta/,up:/Los_Angeles|Vancouver|Tijuana/,um:/Denver|
 const auto=()=>{const tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'America/New_York',k=Object.keys(ZONE).find(x=>ZONE[x].test(tz));if(k)return{...A.PLACES[k],tz,key:k};
   /* a zone not listed: the middle of the zone, so only the sunrise is approximate */
   const o=A.local(Date.UTC(2026,0,15),{tz}),h=(Date.UTC(o.year,o.month-1,o.day,o.hour,o.minute)-Date.UTC(2026,0,15))/36e5;return{name:tz.split('/').pop().replace(/_/g,' ')+' (sunrise approximate)',lat:/^Australia|^Antarctica/.test(tz)?-28:22,lon:h*15,tz,key:'zone'}};
-const place=()=>{const k=read('ct-place','auto'),h=k==='here'&&read('ct-here',null);return h?{...h,name:'My location',key:'here'}:A.PLACES[k]?{...A.PLACES[k],key:k}:auto()};
+const place=()=>{const k=read('ct-place','auto'),h=k==='here'&&read('ct-here',null);return h?{...h,name:String(h.name||'My location').replace(/[<>&"]/g,''),key:'here'}:A.PLACES[k]?{...A.PLACES[k],key:k}:auto()};
 const options=()=>{const k=read('ct-place','auto'),on=k==='here'?read('ct-here',null)?'here':'auto':A.PLACES[k]?k:'auto';
-  return[['auto','Automatic: '+auto().name],...(read('ct-here',null)?[['here','My location']]:[]),...Object.entries(A.PLACES).map(([i,p])=>[i,p.name])].map(([i,n])=>`<option value="${i}"${i===on?' selected':''}>${esc(n)}</option>`).join('')};
+  return[['auto','Automatic: '+auto().name],...(read('ct-here',null)?[['here',String(read('ct-here',null).name||'My location')]]:[]),...Object.entries(A.PLACES).map(([i,p])=>[i,p.name])].map(([i,n])=>`<option value="${i}"${i===on?' selected':''}>${esc(n)}</option>`).join('')};
 const typed=t=>t&&String(t).trim()?`<b class="typed">${esc(String(t).trim())}</b>`:'<span class="blank"></span>';
 /* the names of the land in the sankalpa: those of India or America, or one's own */
 const land=()=>{const l=read('ct-land',{}).use;if(l)return l;const p=place();return p.tz==='Asia/Kolkata'||p.tz==='Asia/Calcutta'?'in':/^America\/|^Pacific\/Honolulu/.test(p.tz)&&p.lat>7?'us':'own'};
@@ -209,5 +209,22 @@ const panchang=D=>{const c=t=>clock(t,D.p,D),run=(f,n,nm)=>{const L=A.spans(f,n,
   return{short:[['Tithi',run(A.tithi,30,t=>(t===14||t===29?'':t<15?'Shukla ':'Krishna ')+tname(t))],['Nakshatra',run(A.nak,27,n=>NE[n])],['Sun',`rises ${c(D.up)}, sets ${c(D.down)}`],['Rahu kalam',part([8,2,7,5,6,4,3])]],
    rest:[['Vara','Bhanu Indu Bhauma Saumya Guru Bhrigu Sthira'.split(' ')[D.wd]+' vara'],['Yoga',run(t=>A.mod(A.nak(t)+A.rasi(t)*2.25,27),27,i=>YO[i])],['Karana',run(t=>A.tithi(t)*2,60,karana)],['Yamagandam',part([5,4,3,2,1,7,6])],['Gulika kalam',part([7,6,5,4,3,2,1])],
     ['Solar month',SN[s-1].split(',')[0]],['Lunar month',(m.extra?'Adhika ':'')+LE[m.m-1]+', '+(ti(D.up)<15?'bright half':'dark half')],['Season',`${RI[Math.floor((s-1)/2)]}, ${s>=4&&s<=9?'Dakshinayana':'Uttarayana'}`],['Year',ys+(yl!==ys?` (lunar: ${yl})`:'')]]}};
-return{A,panchang,mahaName,tname,tithiAt:ti,MONTHS:SN.map(x=>x.split(',')[0]),sign,now,dates,today,words,TARP,tarpDays,STARS,SN,show,clock,covers,place,options,land,kala,kamya,filled,self,signs,RE,NE,GOTRA,gname,REL,NAMES,asked,esc,typed,read,born,birthplace,yearly,nextBday,nextStar,BDAY,starDays,LISTS,useOf,listOf,use,choice,wishFor,people,named,isNamed,inFamily,NK,RA,LM,Y,SM,RT,VS,TI,drik,birth}})();
+/* what the panchangam shown is, in words */
+const reck=()=>A.drik?'Drik (Thirukkanitham), the true places of the sun and moon with the Lahiri ayanamsha. Worked out by this site and checked against <a href="https://www.drikpanchang.com/" target="_blank" rel="noopener">Drik Panchang</a>.':'Vakya. Worked out by this site and fitted to a printed Vakya calendar for April 2026 to May 2027.';
+/* cities by name: the list is fetched when first used, and nothing typed leaves the device */
+let cities=null,asking;
+const fold=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f.']/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+const load=()=>asking??=new Promise(ok=>{const s=document.createElement('script');s.src='assets/cities.js';s.onload=()=>{cities=CITY.rows.split('\n').map(r=>{const[n,a,z,lat,lon,o='']=r.split('|'),[st,c,ab]=CITY.areas[a].split('|');
+  return{p:{name:[n,st,c].filter(Boolean).join(', '),lat:+lat,lon:+lon,tz:CITY.zones[z]},n:fold(n),o:o?o.split(',').map(fold):[],w:' '+fold([n,o,st,c,ab].join(' '))}});ok()};s.onerror=()=>{asking=undefined;s.remove();ok()};document.head.append(s)});
+/* best first: the whole name, then names that begin so, then any words of name, state and land; larger towns first in each */
+function find(t){const q=fold(t),f=fold(t.split(',')[0]);if(q.length<2)return[];const W=q.split(' '),R=[[],[],[],[]];
+ for(const c of cities||[])if(W.every(w=>c.w.includes(' '+w)))R[c.n===f||c.o.includes(f)?0:c.n.startsWith(f)?1:c.o.some(o=>o.startsWith(f))?2:3].push(c.p);
+ const wide=Object.entries(A.PLACES).filter(([,p])=>W.every(w=>(' '+fold(p.name)).includes(' '+w))).map(([k,p])=>({key:k,name:p.name+', city not known'}));
+ return wide.some(x=>fold(A.PLACES[x.key].name)===q)?[...wide,...R.flat().slice(0,30)]:[...R.flat().slice(0,30),...wide]}
+const towns={fold,load,find,get ready(){return!!cities},get asked(){return!!asking}};
+/* the reader's own printed copy, a PDF or a picture: kept in this browser only, to open beside the page. It is not read by the site */
+const odb=()=>new Promise((ok,no)=>{const r=indexedDB.open('my-panchangam',1);r.onupgradeneeded=()=>r.result.createObjectStore('f');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
+const ostore=async(m,f)=>{const d=await odb();try{return await new Promise((ok,no)=>{const t=d.transaction('f',m),q=f(t.objectStore('f'));t.oncomplete=()=>ok(q.result);t.onerror=t.onabort=()=>no(t.error)})}finally{d.close()}};
+let ourl='';const copy={get:()=>ostore('readonly',s=>s.get('copy')).catch(()=>null),put:f=>ostore('readwrite',s=>s.put({name:f.name,file:f},'copy')),del:()=>ostore('readwrite',s=>s.delete('copy')),url:f=>{if(ourl)URL.revokeObjectURL(ourl);return ourl=URL.createObjectURL(f.file)}};
+return{A,reck,towns,copy,panchang,mahaName,tname,tithiAt:ti,MONTHS:SN.map(x=>x.split(',')[0]),sign,now,dates,today,words,TARP,tarpDays,STARS,SN,show,clock,covers,place,options,land,kala,kamya,filled,self,signs,RE,NE,GOTRA,gname,REL,NAMES,asked,esc,typed,read,born,birthplace,yearly,nextBday,nextStar,BDAY,starDays,LISTS,useOf,listOf,use,choice,wishFor,people,named,isNamed,inFamily,NK,RA,LM,Y,SM,RT,VS,TI,drik,birth}})();
 if(typeof module!=='undefined')module.exports=UT;

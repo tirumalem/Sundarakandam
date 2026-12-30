@@ -239,14 +239,14 @@ const nm=x=>`<b class="typed">${UT.esc(x.b.n)}</b>`;
 const bnote=n=>stars().filter(x=>x.n===n).map(x=>`<div class="n1 bd"><b>Star birthday today:</b> ${nm(x)}, ${UT.NE[x.x.b.star]} nakshatra${x.x.age>0?`, ${x.x.age} years`:''}.${UT.isNamed(x.b.n)?' The name is underlined in the sankalpam below.':' <a href="sankalpam.html#birthdays">Add this name to the sankalpam</a>'}</div>`).join('');
 /* the calendar printed here is for US East. For another place the tithi, nakshatra, months and sunrise are computed */
 const TN='ಪ್ರಥಮಾ ದ್ವಿತೀಯಾ ತೃತೀಯಾ ಚತುರ್ಥೀ ಪಂಚಮೀ ಷಷ್ಠೀ ಸಪ್ತಮೀ ಅಷ್ಟಮೀ ನವಮೀ ದಶಮೀ ಏಕಾದಶೀ ದ್ವಾದಶೀ ತ್ರಯೋದಶೀ ಚತುರ್ದಶೀ'.split(' '),tname=i=>i===14?'ಪೂರ್ಣಿಮಾ':i===29?'ಅಮಾವಾಸ್ಯಾ':(i<15?'ಶುಕ್ಲ ':'ಕೃಷ್ಣ ')+TN[i%15];
-const almanac=d=>{const p=UT.place();if(p.key==='us')return d;
+const almanac=d=>{const p=UT.place();if(p.key==='us'&&!UT.A.drik)return d;
  const A=UT.A,u=new Date(Date.UTC(2026,11,12+d.n)),E=A.day(u.getUTCFullYear(),u.getUTCMonth()+1,u.getUTCDate(),p),end=A.plus(E,1).t0-6e4;
  const at=t=>UT.clock(t,p,E).replace(' next day',' (ಮರುದಿನ)');
  const row=(h,f,n,name)=>{const S=A.spans(f,n,E.up,end);return `<tr><th>${h}</th><td>${S.length===1?`${name(S[0][0])} — ಇಡೀ ದಿನ <span class="small">(${at(S[0][3])} ವರೆಗೆ)</span>`:S.map((x,i)=>`<div class="r${i?' ch':''}"><span>${i?`▲ ${at(S[i-1][2])} ನಂತರ`:`${at(x[1])} – ${at(x[2])}`}</span><b>${name(x[0])}</b></div>`).join('')}</td></tr>`};
  const lm=t=>{const x=A.lunar(t);return(x.extra?'ಅಧಿಕ ':'')+UT.LM[x.m-1]},sm=t=>['ವೃಶ್ಚಿಕ','ಧನುಸ್','ಮಕರ'][Math.floor(A.rasi(t))-7],two=(f,a,b)=>f(a)===f(b)?f(a):f(a)+' → '+f(b);
  const w=UT.words(E,E.up,end,'').trim().replace(' ಪುಣ್ಯನಕ್ಷತ್ರ,','</p>\n<p>ಪುಣ್ಯನಕ್ಷತ್ರ,');
  return{...d,tb:row('ತಿಥಿ',A.tithi,30,tname)+row('ನಕ್ಷತ್ರ',A.nak,27,i=>UT.NK[i])+`<tr><th>ಮಾಸ</th><td>ಸೌರ: ${two(sm,E.up,end)} &nbsp;·&nbsp; ಚಾಂದ್ರ: ${two(lm,E.up+6e4,end)} &nbsp;·&nbsp; ಸೂರ್ಯೋದಯ ${at(E.up)}</td></tr>`,k:d.k.map(x=>({...x,b:`<p>${w}</p>\n`+x.b.slice(x.b.indexOf('<p class="vow">'))}))}};
-const where=()=>{const p=UT.place();return `<p class="small">${p.key==='us'?'Times for US East, from the printed calendar.':`Times for ${UT.esc(p.name)}, computed by the Vakya reckoning. They can differ from your almanac by some minutes.`}</p><p><a class="go ghost" href="settings.html">Settings: place, family and names</a></p>`};
+const where=()=>{const p=UT.place();return `<p class="small">${p.key==='us'&&!UT.A.drik?'Times for US East, from the printed calendar.':`Times for ${UT.esc(p.name)}, computed by the ${UT.A.called} reckoning. They can differ from your almanac by some minutes.`}</p><p><a class="go ghost" href="settings.html">Settings: place, family and names</a></p>`};
 const SRC={};for(const i of['sv-open','sv-close']){const N=[...$(i).querySelectorAll('.n')].filter(e=>/^\d+$/.test(e.textContent));for(const e of N)e.textContent+=' of '+N.length;SRC[i]=$(i).querySelector('.say').innerHTML}
 const verses=id=>SRC[id];
 /* the page is written in Kannada script. Sanskrit is changed letter by letter; what is Kannada language is put in English */
