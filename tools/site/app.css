@@ -1,8 +1,8 @@
 /* Chanting texts. White page, kumkum band, turmeric hairlines; the verses set large. */
-:root{color-scheme:light;--bg:#fff;--ink:#1b1513;--soft:#5b4f4a;--red:#a8141a;--band:#8e1016;--gold:#e2a32a;--panel:#fbf4ea;--line:#eadccb;--onred:#fff;--zh:#c0261c;--r:#0062ff;--rbg:#d9e8ff;--j:#1a7f37;--sj:#7b2fb5;--alt:#b45f00;--rep:#8e44ad;--rr:#c2107f;--hint:#00696f;--fs:1;
+:root{color-scheme:light;--bg:#fff;--ink:#1b1513;--soft:#5b4f4a;--red:#a8141a;--band:#8e1016;--gold:#e2a32a;--panel:#fbf4ea;--line:#eadccb;--onred:#fff;--zh:#c0261c;--r:#0062ff;--rbg:#d9e8ff;--j:#1a7f37;--sj:#7b2fb5;--alt:#b45f00;--rep:#8e44ad;--rr:#c2107f;--hint:#00696f;--tg:#c4ecd0;--fs:1;
  --deva:"Noto Serif Devanagari","Noto Serif Tamil","Tamil Sangam MN","Noto Serif Kannada","Noto Serif",serif;--kan:"Noto Serif Kannada","Noto Sans Kannada","Noto Serif Tamil","Noto Serif",serif;--ui:"Noto Sans","Noto Sans Kannada",system-ui,sans-serif}
-:root[data-mode=dark]{color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--line:#3a2f2b;--onred:#1b0e0e;--zh:#ff8a7a;--r:#6fb1ff;--rbg:#173763;--j:#6fd68a;--sj:#d29cf0;--alt:#ffb04d;--rep:#d29cf0;--rr:#ff86cf;--hint:#5fd0d6}
-@media(prefers-color-scheme:dark){:root:not([data-mode=light]){color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--line:#3a2f2b;--onred:#1b0e0e;--zh:#ff8a7a;--r:#6fb1ff;--rbg:#173763;--j:#6fd68a;--sj:#d29cf0;--alt:#ffb04d;--rep:#d29cf0;--rr:#ff86cf;--hint:#5fd0d6}}
+:root[data-mode=dark]{color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--line:#3a2f2b;--onred:#1b0e0e;--zh:#ff8a7a;--r:#6fb1ff;--rbg:#173763;--j:#6fd68a;--sj:#d29cf0;--alt:#ffb04d;--rep:#d29cf0;--rr:#ff86cf;--hint:#5fd0d6;--tg:#1d5232}
+@media(prefers-color-scheme:dark){:root:not([data-mode=light]){color-scheme:dark;--bg:#141012;--ink:#f1e9e4;--soft:#c2b4ad;--red:#ff7a6b;--band:#3a0d10;--gold:#b98420;--panel:#1f191b;--line:#3a2f2b;--onred:#1b0e0e;--zh:#ff8a7a;--r:#6fb1ff;--rbg:#173763;--j:#6fd68a;--sj:#d29cf0;--alt:#ffb04d;--rep:#d29cf0;--rr:#ff86cf;--hint:#5fd0d6;--tg:#1d5232}}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 var(--ui);overflow-x:clip}
@@ -253,3 +253,6 @@ body.find .top,body.find #used,body.find #now,body.find #colls,body.find .foot,b
 @media(prefers-color-scheme:dark){:root:not([data-mode=light]) .sv1{color:#ffa56b}:root:not([data-mode=light]) .sv2{color:#8fbcff}:root:not([data-mode=light]) .sv3{color:#86d79d}}
 /* the visarga while chanting */
 .vb{color:#1f5fb8;font-weight:700}.vs{color:#7a3f94;font:400 .62em var(--sans,system-ui),sans-serif}:root[data-mode=dark] .vb{color:#8fbcff}:root[data-mode=dark] .vs{color:#d9a8ee}@media(prefers-color-scheme:dark){:root:not([data-mode=light]) .vb{color:#8fbcff}:root:not([data-mode=light]) .vs{color:#d9a8ee}}
+/* what is said together, when Text options has the green box */
+.tg{background:var(--tg);border-radius:.25em;padding:0 .16em;-webkit-box-decoration-break:clone;box-decoration-break:clone;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.jo .inter .ln{margin-bottom:.34em}

@@ -20,7 +20,7 @@ const SET=[[1,'two.0',['kan','','dev','tam','simp','iast'],3],[2,'two.1',['simp'
  [33,'lk',{all:LET,usual:FIVE},40],[34,'ld',{all:LET,usual:FIVE},40],
  [40,'ct-ara:split',[true,false,'word'],2],[41,'ct-ara:oe',[false,true],1],[42,'ct-ara:easy',[true,false],1],[43,'ct-ara:inst',[true,false],1],
  [44,'ct-svara',[true,false],1],[45,'ct-pause',[true,false],1],
- [46,'brs',['new','old'],1],[47,'vs',['plus','hy'],1],[48,'st',OO,1],[49,'ox',['off','3','row','two'],2],[50,'ro',OO,1],[51,'vg',['off','on'],1],[52,'hw',['under','side'],1],[53,'ch',['off','a','c'],2]];
+ [46,'brs',['new','old'],1],[47,'vs',['plus','hy'],1],[48,'st',OO,1],[49,'ox',['off','3','row','two'],2],[50,'ro',OO,1],[51,'vg',['off','on'],1],[52,'hw',['under','side'],1],[53,'ch',['off','a','c'],2],[54,'jo',['off','on'],1]];
 /* the value of a choice as it is kept, and as a number (0 = the usual one) */
 const load=()=>({p:read('ct-prefs',{})||{},a:read('ct-ara',{})||{},s:read('ct-svara',true),w:read('ct-pause',true)});
 const value=(S,k)=>k==='ct-svara'?S.s:k==='ct-pause'?S.w:k.startsWith('ct-ara:')?S.a[k.slice(7)]:/\.\d$/.test(k)?S.p[k.slice(0,-2)]?.[+k.at(-1)]:S.p[k];
