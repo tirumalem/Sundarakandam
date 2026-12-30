@@ -44,6 +44,8 @@ const VLET=/((?:[ಕ-ಹೞक-हऴळ][್्]\u200c?)*(?:[ಕ-ಹೞक-ह�
 const breath=h=>prefs.vg!=='on'?h:h.replace(VLET,'<span class="vb">$1</span>$2').replace(/\ue021/g,'').replace(/[\ue030-\ue039]/g,c=>`<span class="vs" lang="sa-Latn">(${VSOUND[c.charCodeAt()-0xe030]})</span>`);
 /* a letter that is joined to the next one after all has no colour of its own */
 const unmark=w=>w.replace(/([्್])\ue021$/,'$1');
+/* how far the words are split, for the headings */
+const way=()=>prefs.split==='mid'?'middle way':'full';
 const pada=(t,m,h,z)=>{const w=t.split(' '),W=[w[0]],M=[],H=[];let hit=false;
   if(z&&prefs.brs!=='old'){const no=prefs.split==='mid'?'014':'0';
     for(let i=1;i<w.length;i++){const a=W[W.length-1];if(!z[i-1]||!no.includes(z[i-1])){W.push(w[i]);H.push(h?h[i-1]||'0':'0')}else W[W.length-1]=fuse(unmark(a),w[i])}
@@ -112,10 +114,10 @@ ${v.h?`<p class="spk" lang="sa">${esc(v.h)} · <span lang="sa-Knda">${kn(v.h)}</
 <div class="blk orig" lang="sa"><p class="lbl">Devanagari (${d.pen?'original, prapatti.com':'as printed'})</p>${printed(v.o)}</div>
 <div class="blk korig" lang="sa-Knda"><p class="lbl">Kannada (original${d.pen?', prapatti.com':''})</p>${printed(v.ko||v.o.map(x=>korig(x,d)))}</div>
 ${EN||engs(v)}
-<div class="blk dev" lang="sa"><p class="lbl">Devanagari (chanting split)</p>${lines(v.d,same,v.k)}</div>
-<div class="blk kan" lang="sa-Knda"><p class="lbl">Kannada (chanting split)</p>${v.kt?sound(lines(v.d.map((x,i)=>v.kt[i]||kn(x)),same,v.k)):lines(split(v.d),same,v.k)}</div>
+<div class="blk dev" lang="sa"><p class="lbl">Devanagari (chanting split: ${way()})</p>${lines(v.d,same,v.k)}</div>
+<div class="blk kan" lang="sa-Knda"><p class="lbl">Kannada (chanting split: ${way()})</p>${v.kt?sound(lines(v.d.map((x,i)=>v.kt[i]||kn(x)),same,v.k)):lines(split(v.d),same,v.k)}</div>
 <div class="blk iast" lang="sa-Latn"><p class="lbl">English (IAST, exact)</p>${latin(lines(v.e,same,v.k))}</div>
-<div class="blk simp" lang="sa-Latn"><p class="lbl">English (simple)</p>${v.et?sound(lines(v.e.map((x,i)=>v.et[i]||simple(x,d)),same,v.k)):latin(lines(v.e,x=>simple(x,d),v.k))}</div>
+<div class="blk simp" lang="sa-Latn"><p class="lbl">English (simple, split: ${way()})</p>${v.et?sound(lines(v.e.map((x,i)=>v.et[i]||simple(x,d)),same,v.k)):latin(lines(v.e,x=>simple(x,d),v.k))}</div>
 ${d.prose&&!d.svara?'':`<div class="blk vib" lang="sa"><p class="lbl">${d.words?'Word split':'Sandhi vibhajanam'}</p>${plain(undone(v,d))}</div>
 <div class="blk kvib" lang="sa-Knda"><p class="lbl">Kannada (${d.words?'word split':'sandhi vibhajanam'})</p>${plain(undone(v,d).map(x=>kn(sandhi(x))))}</div>`}
 <div class="blk mean"><p class="me"><b>English</b>${esc(v.me)}</p><p class="mk" lang="kn"><b>ಕನ್ನಡ</b>${esc(v.mk)}</p></div></div>`}};
@@ -142,8 +144,8 @@ const tv=(p,W)=>{
 <div class="blk orig ta" lang="ta"><p class="lbl">${p.sa?'Sanskrit':'Tamil'} (original, prapatti.com)</p>${plain('ta')}</div>
 <div class="blk korig" lang="kn"><p class="lbl">Kannada (original, prapatti.com)</p>${plain('ko')}</div>
 ${p.sa?'':engs({aen:p.aen,pen:p.lines.map(l=>l.iast)})}
-<div class="blk kan" lang="kn"><p class="lbl">Kannada (chanting split)</p>${chant('kn')}</div>
-<div class="blk simp" lang="ta-Latn"><p class="lbl">English (chanting split)</p>${chant('en')}</div>
+<div class="blk kan" lang="kn"><p class="lbl">Kannada (chanting split: ${way()})</p>${chant('kn')}</div>
+<div class="blk simp" lang="ta-Latn"><p class="lbl">English (chanting split: ${way()})</p>${chant('en')}</div>
 <div class="blk iast" lang="ta-Latn"><p class="lbl">English (IAST, as printed)</p>${plain('iast')}</div>
 ${w&&`<div class="blk wm"><p class="lbl">Word by word meaning</p>${w}</div>`}
 ${m&&`<div class="blk lm"><p class="lbl">Line by line meaning</p>${m}</div>`}
@@ -259,7 +261,7 @@ const weave=(root,[top,low])=>root.querySelectorAll('.verse').forEach(v=>{
   /* the other way: the whole verse in the top language, then the whole verse in the bottom one */
   if(prefs.low==='verse'){A.after(B);return}
   const ps=b=>[...b.querySelectorAll('p:not(.lbl)')],K=ps(A),E=ps(B);if(K.length!==E.length){A.after(B);return}
-  const box=document.createElement('div');box.className='blk inter';box.innerHTML=`<p class="lbl">${SPLITS[top]} and ${SPLITS[low]} (chanting split)</p>`;
+  const box=document.createElement('div');box.className='blk inter';box.innerHTML=`<p class="lbl">${SPLITS[top]} and ${SPLITS[low]} (chanting split: ${way()})</p>`;
   const cell=(b,s,kids,cls)=>{const d=document.createElement('div'),p=document.createElement('p');d.className=s;d.lang=b.lang;p.className=cls;p.append(...kids.map(x=>x.cloneNode(true)));d.append(p);return d};
   K.forEach((k,i)=>{const g=document.createElement('div');g.className='lg'+(k.nextElementSibling?.className==='half'?' hv':'');
     /* the comma after the first pada is a text node: keep it with its pada */
