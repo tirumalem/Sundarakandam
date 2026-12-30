@@ -3,11 +3,12 @@ split ("d") with the words of the word split ("s"), see joints.py.
 
 g   one mark for each break of a "d" line
       2   between two words                               shown by Full split and by Middle way
-      1   between the parts of one word, both whole       shown by Full split
-      3   the same in a long word, where it is cut best      shown by Full split and by Middle way
-      4   as 1, 5 as 2 or 3: a break that the chanting split did not have, put into a long word here. The reader leaves both
+      1   the sound changes there: between the parts of one word (चतुष् कलश्), or before च, तु … joined to it (विनीतश् च)
+                                                          shown by Full split only
+      3   between the parts of one word, with no change      shown by Full split and by Middle way
+      4   as 1, 5 as 2 or 3: a break that the chanting split did not have, put into a word here. The reader leaves both
           out where the splits are to be as they were before
-      0   inside a merged vowel: वेदान्ता चार्य               never shown, वेदान्ताचार्य
+      0   inside a merged vowel: वेदान्ता चार्य               never shown, वेदान्ताचार्य; also where a part cannot stand by itself, see bound()
 p   one mark for each space or hyphen of an "s" line
       A-Z the sound changes where the two meet, सहस्र + अक्षः, ततः + रावण: the letter is the kind of sandhi, see TYPES
       +   the same, of a kind that is not told
@@ -104,11 +105,6 @@ def kind(w, y, A, M, at):
     return None
 
 
-SYL = re.compile('[\u0905-\u0914\u0960]|[\u0915-\u0939\u0933\u0934](?![\u093c\u200c]*\u094d)')
-LONG = 8  # syllables, a quarter of a shloka: a longer word is cut also by the Middle way
-
-
-FULL = 3  # the same for the Full split
 SAFE = set('.jIJKMNPL')  # kinds of joints at which both words can stand by themselves
 
 
@@ -116,18 +112,24 @@ SAFE = set('.jIJKMNPL')  # kinds of joints at which both words can stand by them
 PREFIX = {''.join(c for c, _ in sounds(x)) for x in 'प्र परा अप सम् सं अनु अव निस् निर् निः दुस् दुर् दुः वि आ नि अधि अपि अति सु उत् उद् अभि प्रति परि उप'.split()} - {'अपइ'}
 
 
-def even(size, long):
-    """The breaks (0 = after the first size) at which pieces of these sizes are cut: as few as leave none longer than `long`, if that
-    can be, none of one syllable, the pieces as even as can be."""
-    best = []
-    for x in range(len(size)):
-        o, n = [], 0
-        for y in range(x, -1, -1):
-            n += size[y]
-            e, k, q, c = best[y - 1] if y else (0, 0, 0, ())
-            o.append((e + max(0, n - long) + (100 if n < 2 and len(size) > 1 else 0), k + 1, q + n * n, c + ((y - 1,) if y else ())))
-        best.append(min(o))
-    return best[-1][3]
+# first parts that are not cut off: सलक्ष्मणः (with Lakshmana) is not स लक्ष्मणः (he, Lakshmana)
+SMALL = {''.join(c for c, _ in sounds(x)) for x in 'स सु त्रि द्वि नृ'.split()}
+# words that stay with the word before them in the Middle way where the sound changes: विनीतश्च
+AFTER = {''.join(c for c, _ in sounds(x)) for x in 'च तु हि वा'.split()}
+# names, the first part and how the second starts
+NAMES = [tuple(''.join(c for c, _ in sounds(x))[:n] for x, n in ((a, 99), (b, 3))) for a, b in (
+    ('दश', 'ग्रीव'), ('जन', 'स्थान'), ('मधु', 'वन'), ('यजुः', 'वेद'), ('यजुर्', 'वेद'), ('धनुः', 'वेद'), ('धनुर्', 'वेद'), ('ऋक्', 'वेद'), ('ऋग्', 'वेद'),
+    ('साम', 'वेद'), ('अथर्व', 'वेद'), ('आयुः', 'वेद'), ('आयुर्', 'वेद'))]
+# पूर्वजेन, हृदिस्थं: the root words -ज -ग -द -प -स्थ -घ्न -ज्ञ with any ending
+ROOTS = {''.join(c for c, _ in sounds(a + b)) for a in 'ज ग द प स्थ घ्न ज्ञ'.split()
+         for b in ['', 'ः', 'ं', 'म्', 'ा', 'ो', 'ौ', 'े', 'ाः', 'ां', 'ाम्', 'ान्', 'ानि', 'ेन', 'ाय', 'ात्', 'स्य', 'ेषु', 'ैः']}
+
+
+def bound(a, b):
+    """Whether two parts of one word (their sounds) stay together, since apart one of them is no word or means something else"""
+    a, b = ''.join(a), ''.join(b)
+    return a in PREFIX or a in SMALL or b in ROOTS or sum(c in VOWELS for c in b) < 2 and b not in AFTER \
+        or a[-1:] in 'ईऊ' and b[:2] in ('कृ', 'कऋ', 'भू', 'भऊ') or any(a == x and b.startswith(y) for x, y in NAMES)
 
 
 def missing(v, A, B, M, W, iast):
@@ -136,10 +138,10 @@ def missing(v, A, B, M, W, iast):
     at, C = 0, {}
     for n, (y, line, k, sep) in enumerate(W):
         if n and sep and v['p'][line][k] in SAFE and None not in (M[at], M[at - 1]) and M[at] == M[at - 1] + 1 and A[M[at]] == B[at] != 'ऽ' \
-                and not (sep == '-' and ''.join(W[n - 1][0]) in PREFIX):
+                and not (sep == '-' and bound(W[n - 1][0], y)):
             q = M[at]
             if q > 1 and A[q] in VOWELS and A[q - 1] in NASAL and A[q - 2] == A[q - 1]: q -= 1     # सन् नभि, not सन्न् अभि
-            C[q] = '4' if sep == '-' else '5'
+            C[q] = '5' if sep != '-' or v['p'][line][k] == 'j' else '4'
         at += len(y)
     base = 0
     for i, line in enumerate(D):
@@ -155,8 +157,7 @@ def missing(v, A, B, M, W, iast):
             while b < len(g) and g[b] == '0': b += 1
             Q = [q for q in range(first[a] + 1, first[b + 1]) if q in C and q not in first]
             ends = [first[a], *Q, first[b + 1]]
-            syl = [sum(c in VOWELS for c in A[p:q]) for p, q in zip(ends, ends[1:])]
-            if Q and sum(syl) > FULL: put += [Q[x] for x in even(syl, FULL)]
+            put += [q for p, q, z in zip(ends, ends[1:], ends[2:]) if min(sum(c in VOWELS for c in A[x:y]) for x, y in ((p, q), (q, z)))]
             a = b + 1
         for q in reversed(put):
             x = next(x for x in range(len(ch)) if first[x] < q < first[x + 1])
@@ -171,20 +172,29 @@ def missing(v, A, B, M, W, iast):
         if iast: E[i] = ' '.join(e)
 
 
-def cut(line, g):
-    """Marks the breaks where a long word is best cut: as few as leave no piece longer than LONG if that can be, the pieces as even as can be."""
-    size, g = [len(SYL.findall(x)) for x in line.split(' ')], list(g)
-    a = 0
-    while a < len(size):
-        b = a
-        while b < len(g) and g[b] not in '25': b += 1
-        at = [x for x in range(a, b) if g[x] in '14']
-        ends = [a, *(x + 1 for x in at), b + 1]
-        syl = [sum(size[p:q]) for p, q in zip(ends, ends[1:])]
-        if at and sum(syl) > LONG:
-            for y in even(syl, LONG): g[at[y]] = '3' if g[at[y]] == '1' else '5'
-        a = b + 1
-    return ''.join(g)
+def settle(v, A, B, M, W):
+    """What the Middle way shows: all breaks but those inside a word, or before च, where the sound changes. And no break at all where a part
+    cannot stand by itself (bound), or where the न् of प्रविशन् is doubled before a vowel: प्रविशन्नभ्र is no नभ्र."""
+    at, J = 0, {}
+    for n, (y, line, k, sep) in enumerate(W):
+        if n and sep and M[at] is not None: J[M[at]] = (v['p'][line][k], sep, W[n - 1][0], y)
+        at += len(y)
+    base = 0
+    for i, line in enumerate(v['d']):
+        ch, g = line.split(' '), list(v['g'][i])
+        for x, z in enumerate(g):
+            base += len(sounds(ch[x]))
+            if z in '45': continue
+            c, sep, a, y = J.get(base, (None,) * 4)
+            joined = v['h2'][i][x:x + 1] == '1'
+            two = J.get(base + 1)
+            if z in '12' and not c and two and joined and two[3][0] in VOWELS and A[base] == A[base - 1] and A[base] in 'नङण' and A[base + 1] == two[3][0]: g[x] = '0'
+            elif z == '2':
+                if joined and sep == ' ' and c != '.' and ''.join(y) in AFTER and ch[x].endswith('्'): g[x] = '1'
+            elif z == '1' and c:
+                g[x] = '0' if sep == '-' and bound(a, y) else '3' if c == 'j' else '1'
+        base += len(sounds(ch[-1]))
+        v['g'][i] = ''.join(g)
 
 
 def visarga(v, A, B, M, W):
@@ -257,6 +267,6 @@ def fix(v, iast=None, add=True):
             else: G[i] += start.get(p, '1' if J.get(p) else '0')
     v['g'], v['p'] = G, [''.join(x) for x in P]
     if add: missing(v, A, B, M, W, iast)
-    v['g'] = [cut(line, g) for line, g in zip(v['d'], v['g'])]
+    settle(v, A, B, M, W)
     visarga(v, A, B, M, W)
     return True
