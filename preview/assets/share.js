@@ -7,14 +7,14 @@ const many=(n,w)=>`${n} ${w}${n===1?'':'s'}`,people=L=>L.map(x=>x.n||x.name).fil
 const PARTS=[['view','Text options',['ct-prefs','sk41.script','sk41.size','ct-svara','ct-pause','ct-kalai','ct-prab','ad21.script','ad21.way','ct-ara','ct-profs','ct-prof'],d=>'Languages, split, marks, text size, colours'+(d['ct-profs']?.length?', and '+many(d['ct-profs'].length,'profile'):'')],
  ['place','Place',['ct-place','ct-here','ct-land'],d=>d['ct-place']==='here'?'Your exact location, to about a kilometre':UT.A.PLACES[d['ct-place']]?.name||'Automatic'],
  ['self','You and your family',['ct-self'],d=>{const s=d['ct-self']||{};return[esc(s.name||''),people(s.fam||[])].filter(Boolean).join(', ')||'Veda, stage of life and the wish'}],
- ['names','Gotra, and names for tarpanam and shraddham',['ct-pitru'],()=>'Names of the ancestors, yearly shraddham'],
+ ['names','Gotra, and names for tarpanam and shraddham',['ct-pitru','ct-kin'],d=>'Names of the ancestors, yearly shraddham'+(some(d['ct-kin'])?`, ${many(d['ct-kin'].length,'other')} for Mahalaya`:'')],
  ['bday','Star birthdays',['ct-bday','ct-bday-remind','ct-bday-order'],d=>people(d['ct-bday']||[])],
  ['sank','Names for the sankalpam',['ct-sank','ct-sanks','ct-sankuse'],d=>[people(d['ct-sank']||[]),many((d['ct-sanks']||[]).length+1,'list')].filter(Boolean).join('. ')],
  ['marks','Bookmarks',['ct-marks'],d=>many((d['ct-marks']||[]).length,'bookmark')],
  ['done','Days marked as done',['sk41.done','ad21.done'],d=>many((d['sk41.done']||[]).length+(d['ad21.done']||[]).length,'day')]];
 /* a part is there when its first list or any of its values is filled */
 const main={bday:'ct-bday',sank:'ct-sank',self:'ct-self',names:'ct-pitru',marks:'ct-marks'};
-const has=(p,d)=>main[p[0]]?some(d[main[p[0]]])||p[0]==='sank'&&some(d['ct-sanks']):p[2].some(k=>some(d[k]));
+const has=(p,d)=>main[p[0]]?some(d[main[p[0]]])||p[0]==='sank'&&some(d['ct-sanks'])||p[0]==='names'&&some(d['ct-kin']):p[2].some(k=>some(d[k]));
 const mine=ids=>Object.fromEntries(PARTS.filter(p=>ids.includes(p[0])).flatMap(p=>p[2]).map(k=>[k,read(k,null)]).filter(x=>some(x[1])));
 const local=()=>mine(PARTS.map(p=>p[0]));
 
@@ -31,7 +31,7 @@ const days=n=>L=>{const o=list(L,x=>Number.isInteger(x)&&x>0&&x<=n&&x);return o&
 const word=v=>/^[\w.-]{0,24}$/.test(v)?v:undefined,yes=v=>typeof v==='boolean'?v:undefined;
 const CLEAN={'ct-prefs':o=>obj(o,o=>Object.fromEntries(Object.entries(o).filter(([k])=>/^\w{1,8}$/.test(k)).map(([k,v])=>[k,Array.isArray(v)?v.slice(0,40).filter(x=>typeof x==='string'&&word(x)!=null):typeof v==='string'?word(v):typeof v==='number'?(k==='fs'?Math.min(2.4,Math.max(.6,v)):v):undefined]).filter(x=>x[1]!==undefined))),
  'sk41.script':one('kn','sa','en'),'sk41.size':v=>v>=.8&&v<=1.6?+v:undefined,'ct-svara':yes,'ct-pause':yes,'ct-kalai':one('vad','ten'),'ct-prab':v=>typeof v==='string'?word(v):undefined,'ad21.script':one(0,1,2),'ad21.way':one('vad','ten'),'ct-ara':flat,'ct-profs':L=>PROFILES.clean(L),'ct-prof':v=>typeof v==='string'?str(v,30):undefined,
- 'ct-place':v=>v==='auto'||v==='here'||Object.hasOwn(UT.A.PLACES,v)?v:undefined,'ct-here':spot,'ct-land':flat,'ct-pitru':flat,'ct-bday-remind':one('0','1','3','7'),'ct-bday-order':one('next','own'),
+ 'ct-place':v=>v==='auto'||v==='here'||Object.hasOwn(UT.A.PLACES,v)?v:undefined,'ct-here':spot,'ct-land':flat,'ct-pitru':flat,'ct-kin':L=>list(L,x=>obj(x,x=>{const r=str(x.r,40),n=str(x.n,80).trim(),g=str(x.g,60).trim();return r?{r,...(n?{n}:{}),...(g?{g}:{})}:undefined})),'ct-bday-remind':one('0','1','3','7'),'ct-bday-order':one('next','own'),
  'ct-self':o=>obj(o,o=>{const s=person(o),f=list(o.fam,x=>obj(x,person));delete s.rel;if(f?.length)s.fam=f;return s}),'ct-bday':L=>list(L,born),'ct-sank':L=>list(L,x=>obj(x,person)),'ct-sanks':L=>list(L,x=>obj(x,x=>/^\w{1,16}$/.test(x.id)&&str(x.n,60).trim()?{id:x.id,n:str(x.n,60).trim(),L:list(x.L,y=>obj(y,person))||[],...(x.solo?{solo:1}:{}),...(str(x.wish).trim()?{wish:str(x.wish).trim()}:{})}:undefined)),'ct-sankuse':o=>obj(o,o=>Object.fromEntries(Object.entries(o).filter(([k,v])=>/^[\w-]{1,30}$/.test(k)&&/^(-|\w{0,16})$/.test(v)))),
  'ct-marks':L=>list(L,m=>Array.isArray(m)&&/^[\p{L}\p{M}\p{N}_.\-~#\/%?=]{1,200}$/u.test(m[0])&&!m[0].startsWith('/')?[m[0],str(m[1]),str(m[2])]:0),'sk41.done':days(41),'ad21.done':days(21)};
 const clean=o=>Object.fromEntries(Object.entries(CLEAN).filter(([k])=>o&&typeof o==='object'&&Object.hasOwn(o,k)).map(([k,f])=>{try{return[k,f(o[k])]}catch{return[k,undefined]}}).filter(x=>some(x[1])));
@@ -72,7 +72,7 @@ function show(d){come=d;const me=local(),P=PARTS.filter(p=>has(p,d));if(!P.lengt
 ${d['ct-self']||d['ct-pitru']||d['ct-sank']?'<p class="small"><b>If this device belongs to someone else in the family:</b> “You” and the relationships are as the sender sees them, and the ancestors are the sender\'s. Leave those out, or correct them below afterwards.</p>':''}<button class="go main" id="gotYes">Use the ticked parts here</button><button class="go" id="gotNo">Do not use</button><p id="gotMsg" role="status"></p>`;got.scrollIntoView();got.querySelector('h2').tabIndex=-1;got.querySelector('h2').focus({preventScroll:true})}
 const fail=()=>{got.hidden=false;got.innerHTML='<h2>The settings could not be read</h2><p>The link or file is not complete. Ask for it again, or scan the code.</p><button class="go" id="gotNo">Close</button>';got.scrollIntoView()};
 const merge=(k,v)=>{const o=read(k,null);if(k==='ct-bday'||k==='ct-sank'){const f=k==='ct-bday'?'n':'name',L=(o||[]).slice();for(const x of v){const i=L.findIndex(y=>same(y[f],x[f]));i<0?L.push(x):L[i]=x}return L}
- if(k==='ct-sanks')return[...(o||[]).filter(x=>!v.some(y=>y.id===x.id)),...v];if(k==='ct-sankuse')return{...o,...v};if(k==='ct-profs')return PROFILES.clean([...v,...(o||[])]);if(k==='ct-marks')return[...v,...(o||[]).filter(m=>!v.some(x=>x[0]===m[0]))];if(k==='sk41.done'||k==='ad21.done')return[...new Set([...(o||[]),...v])].sort((a,b)=>a-b);return k==='ct-prefs'?{...o,...v}:v};
+ if(k==='ct-kin')return[...(o||[]),...v.filter(x=>!(o||[]).some(y=>y.r===x.r&&same(y.n||'',x.n||'')))];if(k==='ct-sanks')return[...(o||[]).filter(x=>!v.some(y=>y.id===x.id)),...v];if(k==='ct-sankuse')return{...o,...v};if(k==='ct-profs')return PROFILES.clean([...v,...(o||[])]);if(k==='ct-marks')return[...v,...(o||[]).filter(m=>!v.some(x=>x[0]===m[0]))];if(k==='sk41.done'||k==='ad21.done')return[...new Set([...(o||[]),...v])].sort((a,b)=>a-b);return k==='ct-prefs'?{...o,...v}:v};
 function take(){const ids=picked(got),K=PARTS.filter(p=>ids.includes(p[0])).flatMap(p=>p[2]).filter(k=>k in come);if(!K.length){$('gotMsg').textContent='Tick at least one part.';return}
  const was=Object.fromEntries(K.map(k=>[k,localStorage.getItem(k)]));
  try{for(const k of K)put(k,merge(k,come[k]))}catch{for(const k in was)was[k]===null?localStorage.removeItem(k):localStorage.setItem(k,was[k]);$('gotMsg').textContent='This browser does not let the site save anything. Is it a private window?';return}
