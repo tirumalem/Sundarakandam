@@ -26,7 +26,7 @@ button.go,button.pill{color:var(--ink);background:var(--bg)}button.go.main{backg
 <section id="add"></section>
 <section class="rem" id="rem"></section>
 </main>
-<footer class="in"><p>The star birthday is the day in the birth month on which the birth star is there after sunrise. When the star comes twice in that month the second day is kept, as many families do. Dates follow the Vakya reckoning, like the rest of this site. Your almanac or purohita has the last word.</p><p>Cities from <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>).</p></footer>
+<footer class="in"><p>The star birthday is the day in the birth month on which the birth star is there after sunrise. When the star comes twice in that month the second day is kept, as many families do. Dates follow the Vakya reckoning, like the rest of this site. Your almanac or purohita has the last word.</p><p>The gotras are put together from <a href="https://ibiblio.org/sripedia/kbhtml/Gotra.html" target="_blank" rel="noopener">SriPedia</a>, <a href="https://en.wikipedia.org/wiki/Pravaras" target="_blank" rel="noopener">Wikipedia</a> and <a href="https://trsiyengar.com/?p=362" target="_blank" rel="noopener">Srivaishnavam Practices</a>. There are more, and spellings differ. A married woman has her husband's gotra. Use the name as your family says it.</p><p>Cities from <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>).</p></footer>
 <script src="assets/back.js"></script><script src="assets/find.js"></script><script src="assets/almanac.js"></script><script src="assets/utsava.js"></script>
 <script>{
 /*SCRIPT*/
@@ -35,6 +35,7 @@ let L=UT.BDAY(),edit=-1,sure='',rem=get('ct-bday-remind','1'),own=get('ct-bday-o
 const save=()=>put('ct-bday',L),FULL={weekday:'long',month:'long',day:'numeric',year:'numeric'};
 const plural=(n,w)=>`${n} ${w}${n===1?'':'s'}`,inDays=n=>n===0?'today':n===1?'tomorrow':`in ${plural(n,'day')}`;
 const star=n=>`${UT.NE[n]} (${UT.NK[n]})`,rashi=n=>n==null?'':`${UT.RE[n]} (${UT.RA[n]})`;
+const got=x=>x.g?`Gotra: <b>${esc(UT.gname(x.g))}</b><br>`:'';
 const nm=x=>`<b class="typed">${esc(x.n)}</b>`,date=d=>{const[y,m,g]=d.split('-');return UT.show({y:+y,m:+m,d:+g},{month:'long',day:'numeric',year:'numeric'})};
 const month=(x,b)=>b.month==null?'not entered':x.m==='l'?`lunar month ${UT.LM[b.month-1]}`:`solar month ${UT.MONTHS[b.month-1]}`;
 /* until when the star is there on that day */
@@ -50,7 +51,7 @@ const need=b=>[b.star==null?'the nakshatra':'',b.month==null?'the birth month':'
 function part(x,i){const b=UT.born(x),R=UT.nextBday(x,11),r=R[0],n=b.star==null||r?null:UT.nextStar(b.star),w=when(x);
  return`<section class="pp"><h2>${nm(x)}</h2>
 ${r?`<p class="nx">${UT.show(r.D,FULL)}</p><p>${inDays(r.days)[0].toUpperCase()+inDays(r.days).slice(1)}. ${r.age>0?`Completes ${plural(r.age,'year')}.`:''} <span class="tm">The star is there until ${until(r)}.</span></p>`:n?`<p>${UT.NE[b.star]} comes next on <b>${UT.show(n,FULL)}</b>, and about every 27 days.</p>`:''}
-<p>${b.star==null?'':`Star: <b>${star(b.star)}</b><br>`}${b.sign==null?'':`Rashi: <b>${rashi(b.sign)}</b><br>`}${b.month==null?'':`Birth month: ${month(x,b)}`}</p>
+<p>${got(x)}${b.star==null?'':`Star: <b>${star(b.star)}</b><br>`}${b.sign==null?'':`Rashi: <b>${rashi(b.sign)}</b><br>`}${b.month==null?'':`Birth month: ${month(x,b)}`}</p>
 ${r?'':`<div class="warn"><p>To find the yearly star birthday, add ${need(b)}${b.star==null?', or the whole birth date':', or the birth date'}.</p><button class="pill" data-edit="${i}">Add details</button></div>`}
 ${r&&r.D.first?`<p class="small">The star comes twice in this month, also on ${UT.show(r.D.first,{weekday:'long',month:'long',day:'numeric'})}. The second day is kept here. Some families keep the first.</p>`:''}
 ${w||x.t||x.p?`<p class="small">Born: ${[w,x.t?clock(x.t):'',x.p?esc(UT.birthplace(x).name):''].filter(Boolean).join(', ')}.</p>`:''}
@@ -71,7 +72,7 @@ function card(x,i){if(!x.d)return part(x,i);const R=UT.nextBday(x,11),r=R[0],b=U
  const pick=S=>S.map(n=>`<button class="pill" data-pick="${i},${n}">Use ${star(n)}</button>`).join('');
  return`<section class="pp"><h2>${nm(x)}</h2>
 ${r?`<p class="nx">${UT.show(r.D,FULL)}</p><p>${inDays(r.days)[0].toUpperCase()+inDays(r.days).slice(1)}. ${r.age>0?`Completes ${plural(r.age,'year')}.`:''} <span class="tm">The star is there until ${until(r)}.</span></p>`:'<p>No day was found in the coming year. Ask your purohita.</p>'}
-<p>Star: <b>${star(b.star)}</b>${b.own?' (your choice)':''}${b.sign==null?'':`<br>Rashi: <b>${rashi(b.sign)}</b>`}<br>Birth month: ${month(x,b)}</p>
+<p>${got(x)}Star: <b>${star(b.star)}</b>${b.own?' (your choice)':''}${b.sign==null?'':`<br>Rashi: <b>${rashi(b.sign)}</b>`}<br>Birth month: ${month(x,b)}</p>
 ${r&&r.D.first?`<p class="small">The star comes twice in this month, also on ${UT.show(r.D.first,{weekday:'long',month:'long',day:'numeric'})}. The second day is kept here. Some families keep the first.</p>`:''}
 ${doubt?`<div class="warn"><p><b>Please check this star.</b> The Vakya almanac gives ${star(b.star)}. Most computer almanacs give ${star(b.star2)}, because the star was changing near the time of birth. Look at the horoscope and choose:</p>${pick([b.star,b.star2])}</div>`:''}
 ${open?`<div class="warn"><p><b>No birth time is given.</b> On that day the star could be one of these. The one at noon is used until you choose or add the time.</p>${pick(b.from)}</div>`:''}
@@ -106,10 +107,15 @@ const LUN=UT.yearly({},'yf').months,opts=(L,v)=>L.map(([k,l])=>`<option value="$
 /* the rashis a star can lie in; all twelve while the star is not chosen */
 const signs=s=>[['','Not known'],...(s===''||s==null?UT.RE.map((n,i)=>[i,n]):UT.signs(+s).map(i=>[i,UT.RE[i]]))];
 const months=m=>[['','Not known'],...(m==='l'?LUN:UT.MONTHS).map((n,i)=>[i+1,n])];
+/* the gotra: one of the list, or typed */
+const GO=UT.GOTRA.flat().map(x=>x[1]),gots=g=>{const o=X=>X.map(([e,k])=>`<option value="${k}"${k===g?' selected':''}>${e} (${k})</option>`).join('');
+ return`<option value="">Not known</option><optgroup label="Main gotras">${o(UT.GOTRA[0])}</optgroup><optgroup label="More gotras">${o(UT.GOTRA[1])}</optgroup><option value="*"${g&&!GO.includes(g)?' selected':''}>Another gotra: type it</option>`};
 function form(){const x=L[edit]||{n:'',m:'s'},[y,mo,da]=x.d?x.d.split('-').map(Number):[x.y,x.mo,x.da];
  town=x.p||null;
  $('add').innerHTML=`<h2>${L[edit]?'Change the entry':'Add a person'}</h2><p>Only the name is needed. Fill in what you know and leave the rest.</p><form id="f"><div class="form">
 <label>Name<input type="text" name="n" required autocomplete="off" value="${esc(x.n)}"></label>
+<label>Gotra<select name="g">${gots(x.g)}</select></label>
+<label id="gol"${x.g&&!GO.includes(x.g)?'':' hidden'}>Name of the gotra<input type="text" name="go" autocomplete="off" maxlength="60" value="${esc(x.g&&!GO.includes(x.g)?x.g:'')}"></label>
 <label>Nakshatra (birth star)<select name="s">${opts([['','Not known'],...UT.NE.map((n,i)=>[i,n])],x.s)}</select></label>
 <label>Rashi<select name="r">${opts(signs(x.s),x.r)}</select></label>
 <fieldset class="dob"><legend>Date of birth, or the part you know</legend><div><select name="mo" aria-label="Month">${opts([['','Month'],...GM.map((n,i)=>[i+1,n])],mo)}</select><input type="text" inputmode="numeric" pattern="[0-9]{1,2}" maxlength="2" name="da" aria-label="Day" placeholder="Day" autocomplete="off" value="${esc(da||'')}"><input type="text" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" name="y" aria-label="Year" placeholder="Year" autocomplete="off" value="${esc(y||'')}"></div></fieldset>
@@ -120,7 +126,7 @@ function form(){const x=L[edit]||{n:'',m:'s'},[y,mo,da]=x.d?x.d.split('-').map(N
 <p class="small">The nakshatra and the birth month are enough for the yearly day. With the whole birth date both are worked out; the time and the city make them exact. For a village, choose the nearest town.</p>
 <div id="calc" role="status"></div><button class="go main">${L[edit]?'Save the changes':'Add'}</button>${L[edit]?'<button type="button" class="go" id="cancel">Cancel</button>':''}</form>`;calc()}
 /* the entry as the form has it: empty things are left out, and a whole date is kept as d */
-function entry(){const v={};for(const[k,t]of new FormData($('f')))if(t.trim()!=='')v[k]=t.trim();v.m=v.m||'s';if(town)v.p=town;
+function entry(){const v={};for(const[k,t]of new FormData($('f')))if(t.trim()!=='')v[k]=t.trim();v.m=v.m||'s';if(v.g==='*')v.go?v.g=v.go:delete v.g;delete v.go;if(town)v.p=town;
  if(v.y&&v.mo&&v.da){v.d=`${v.y}-${v.mo.padStart(2,'0')}-${v.da.padStart(2,'0')}`;delete v.y;delete v.mo;delete v.da}
  if(v.d||(v.mo&&v.da&&v.m!=='l'))delete v.bm;return v}
 /* a day that is not in the calendar is refused; without the year February has 29 days */
@@ -162,7 +168,7 @@ async function give(W){const t=ics(W),name='star-birthdays.ics',f=new File([t],n
  $('got').textContent='The file star-birthdays.ics is saved. Open it to add the days to your calendar.'}
 
 document.addEventListener('submit',e=>{e.preventDefault();const v=entry();if(!v.n)return;const was=edit;if(L[edit])L[edit]=v;else L.push(v);edit=-1;sure='';save();form();draw();if(was<0)$('list').scrollIntoView();else scrollTo(0,0)});
-document.addEventListener('change',e=>{const f=e.target.form;if(f?.id==='f'&&e.target.id!=='town'){if(e.target.name==='s')f.r.innerHTML=opts(signs(f.s.value),f.r.value);if(e.target.name==='m')f.bm.innerHTML=opts(months(f.m.value),'');calc()}if(e.target.id==='when'){rem=e.target.value;put('ct-bday-remind',rem)}});
+document.addEventListener('change',e=>{const f=e.target.form;if(f?.id==='f'&&e.target.id!=='town'){if(e.target.name==='g'){$('gol').hidden=f.g.value!=='*';if(f.g.value==='*')f.go.focus()}if(e.target.name==='s')f.r.innerHTML=opts(signs(f.s.value),f.r.value);if(e.target.name==='m')f.bm.innerHTML=opts(months(f.m.value),'');calc()}if(e.target.id==='when'){rem=e.target.value;put('ct-bday-remind',rem)}});
 document.addEventListener('click',e=>{const c=e.target.closest('#towns li[data-i]');if(c)return choose(+c.dataset.i);const b=e.target.closest('button');if(!b)return;const s=b.dataset;if(s.del!==sure&&sure!==''){sure='';if(s.del==null)draw()}
  if(s.s){scr=s.s;put('sk41.script',scr);script()}else if(b.id==='less')zoom(size-.1);else if(b.id==='more')zoom(size+.1);
  else if(s.edit){edit=+s.edit;form();draw();$('add').scrollIntoView();document.querySelector('[name=n]').focus()}

@@ -25,7 +25,7 @@ const flat=o=>obj(o,o=>Object.fromEntries(Object.entries(o).filter(([k,v])=>/^[a
 const spot=p=>obj(p,p=>Math.abs(p.lat)<=66&&Math.abs(p.lon)<=180&&zone(p.tz)?{...(p.name?{name:str(p.name)}:{}),lat:+p.lat,lon:+p.lon,tz:p.tz}:undefined);
 const person=x=>{const o=flat(x)||{};if(!num(o.nk,0,26))delete o.nk;if(o.nk==null||!num(o.ra,0,11))delete o.ra;if(o.rel&&!Object.hasOwn(UT.REL,o.rel)&&!['m','f'].includes(o.rel))o.rel='';return o};
 const real=d=>/^\d{4}-\d\d-\d\d$/.test(d)&&+d.slice(0,4)>=1900&&+d.slice(0,4)<=2100&&!isNaN(new Date(d+'T00:00Z'))&&new Date(d+'T00:00Z').toISOString().slice(0,10)===d;
-const born=x=>obj(x,x=>{const o={n:str(x.n).trim(),m:x.m==='l'?'l':'s'};if(!o.n)return;if(real(x.d))o.d=x.d;if(/^\d\d:\d\d$/.test(x.t)&&x.t<'24')o.t=x.t;const p=typeof x.p==='string'&&Object.hasOwn(UT.A.PLACES,x.p)?x.p:spot(x.p);if(p)o.p=p;
+const born=x=>obj(x,x=>{const o={n:str(x.n).trim(),m:x.m==='l'?'l':'s'};if(!o.n)return;const g=str(x.g,60).trim();if(g)o.g=g;if(real(x.d))o.d=x.d;if(/^\d\d:\d\d$/.test(x.t)&&x.t<'24')o.t=x.t;const p=typeof x.p==='string'&&Object.hasOwn(UT.A.PLACES,x.p)?x.p:spot(x.p);if(p)o.p=p;
  for(const[k,a,b]of[['s',0,26],['r',0,11],['bm',1,12],['mo',1,12],['da',1,31],['y',1900,2100]])if(num(x[k],a,b))o[k]=String(x[k]);return o});
 const days=n=>L=>{const o=list(L,x=>Number.isInteger(x)&&x>0&&x<=n&&x);return o&&[...new Set(o)]},one=(...L)=>v=>L.includes(v)?v:undefined;
 const word=v=>/^[\w.-]{0,24}$/.test(v)?v:undefined,yes=v=>typeof v==='boolean'?v:undefined;
