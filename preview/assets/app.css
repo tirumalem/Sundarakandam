@@ -249,7 +249,7 @@ body.find .top,body.find #used,body.find #now,body.find #colls,body.find .foot,b
 /* the kind of a sandhi, small under its + */
 .sn{display:inline-flex;flex-direction:column;align-items:center;vertical-align:top;line-height:1.2;white-space:nowrap}.sn b{font-weight:700;line-height:inherit}.sn i{font-style:normal;font-weight:500;font-size:.5em;line-height:1.2}.vib .sn b,.kvib .sn b{line-height:1.6}
 .sv1{color:#a3410b}.sv2{color:#1f5fb8}.sv3{color:#27743f}
-:root[data-theme=dark] .sv1{color:#ffa56b}:root[data-theme=dark] .sv2{color:#8fbcff}:root[data-theme=dark] .sv3{color:#86d79d}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .sv1{color:#ffa56b}:root:not([data-theme=light]) .sv2{color:#8fbcff}:root:not([data-theme=light]) .sv3{color:#86d79d}}
+:root[data-mode=dark] .sv1{color:#ffa56b}:root[data-mode=dark] .sv2{color:#8fbcff}:root[data-mode=dark] .sv3{color:#86d79d}
+@media(prefers-color-scheme:dark){:root:not([data-mode=light]) .sv1{color:#ffa56b}:root:not([data-mode=light]) .sv2{color:#8fbcff}:root:not([data-mode=light]) .sv3{color:#86d79d}}
 /* the visarga while chanting */
-.vb{color:#1f5fb8;font-weight:700}.vs{color:#7a3f94;font:400 .62em var(--sans,system-ui),sans-serif}:root[data-theme=dark] .vb{color:#8fbcff}:root[data-theme=dark] .vs{color:#d9a8ee}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .vb{color:#8fbcff}:root:not([data-theme=light]) .vs{color:#d9a8ee}}
+.vb{color:#1f5fb8;font-weight:700}.vs{color:#7a3f94;font:400 .62em var(--sans,system-ui),sans-serif}:root[data-mode=dark] .vb{color:#8fbcff}:root[data-mode=dark] .vs{color:#d9a8ee}@media(prefers-color-scheme:dark){:root:not([data-mode=light]) .vb{color:#8fbcff}:root:not([data-mode=light]) .vs{color:#d9a8ee}}
