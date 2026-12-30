@@ -142,12 +142,20 @@ const self=()=>read('ct-self',{}),filled=()=>{const s=self();return !!(s.name||s
 /* the names for the 41-day sankalpam (ct-sank), a list of its own: {rel,name,g,nk,ra,on}. rel: a relationship, or m or f for a man or woman who is not
    family. on 'b': named only on the star birthday. `now` are the names whose star birthday it is */
 const alike=(a,b)=>String(a||'').trim().toLowerCase()===String(b||'').trim().toLowerCase();
-const inFamily=n=>{const s=self();return !!n&&(alike(s.name,n)||(s.fam||[]).some(x=>REL[x.rel]&&alike(x.name,n)))};
-const SANK=()=>read('ct-sank',[]),isNamed=n=>inFamily(n)||SANK().some(x=>x.rel&&alike(x.name,n));
-const named=(now=[])=>{const on=n=>now.some(y=>alike(y,n));return Object.assign(SANK().filter(x=>x.rel&&!inFamily(x.name)&&(x.on!=='b'||on(x.name))).map(x=>({...x,now:on(x.name)})),{on})};
+const inFamily=(n,solo)=>{const s=self();return !!n&&(alike(s.name,n)||!solo&&(s.fam||[]).some(x=>REL[x.rel]&&alike(x.name,n)))};
+/* more lists can be made (ct-sanks): {id,n: its name,L: the names,solo: 1 when the family of Settings is not said with it,wish}. The first list is ct-sank.
+   Which list a pooja uses is in ct-sankuse, by page: '' the first list, '-' no names. The 41-day parayana has the first list, all others none, until one is chosen */
+const LISTS=()=>[{id:'',n:'Main list',L:read('ct-sank',[])},...read('ct-sanks',[])];
+const useOf=p=>{const u=read('ct-sankuse',{})[p],d=p==='parayana'?'':'-';return u==null||u!=='-'&&!LISTS().some(x=>x.id===u)?d:u};
+const listOf=id=>LISTS().find(x=>x.id===id)||LISTS()[0];
+const isNamed=n=>{const T=listOf(useOf('parayana'));return inFamily(n,T.solo)||(T.L||[]).some(x=>x.rel&&alike(x.name,n));}
+const named=(now=[],T=listOf(useOf('parayana')))=>{const on=n=>now.some(y=>alike(y,n));return Object.assign((T.L||[]).filter(x=>x.rel&&!inFamily(x.name,T.solo)&&(x.on!=='b'||on(x.name))).map(x=>({...x,now:on(x.name)})),{on,solo:T.solo,wish:T.wish})};
+/* the family one by one, then the others of the list; `but` is a name that is said elsewhere */
+const people=(more,but)=>{const s=self(),on=more.on||(()=>false),ok=x=>!but||!alike(x.name,but),fam=[...(more.solo?[]:s.fam||[]).map(x=>({...x,now:on(x.name)})),...more].filter(x=>REL[x.rel]&&ok(x)),rest=more.filter(x=>!REL[x.rel]&&ok(x));
+  return[fam.map(x=>', '+person(x,REL[x.rel][1]==='f',REL[x.rel][2])).join(''),rest.map(x=>', '+person(x,x.rel==='f','')).join('')+(rest.length?' ಚ':'')]};
 /* the optional line for a wish: oneself, the family one by one, those of the list `more`, and the wish */
-const kamya=(more=[])=>{const s=self(),f=s.sex==='f',on=more.on||(()=>false),fam=[...(s.fam||[]).map(x=>({...x,now:on(x.name)})),...more].filter(x=>REL[x.rel]),rest=more.filter(x=>!REL[x.rel]);
-  return `${person({...s,rel:'',now:on(s.name)},f,'ಮಮ')}${fam.map(x=>', '+person(x,REL[x.rel][1]==='f',REL[x.rel][2])).join('')}, ${f?'ಸಕುಟುಂಬಾಯಾಃ':'ಸಕುಟುಂಬಸ್ಯ'}${rest.map(x=>', '+person(x,x.rel==='f','')).join('')}${rest.length?' ಚ':''} ಕ್ಷೇಮಸ್ಥೈರ್ಯ ವೀರ್ಯ ವಿಜಯ ಆಯುರಾರೋಗ್ಯ ಐಶ್ವರ್ಯಾಭಿವೃದ್ಧ್ಯರ್ಥಂ${(filled()||more.length)&&!s.wish?'':` ${typed(s.wish)} ಸಿದ್ಧ್ಯರ್ಥಂ ಚ`}`};
+const kamya=(more=[])=>{const s=self(),f=s.sex==='f',on=more.on||(()=>false),[fam,rest]=people(more),wish=more.wish||s.wish;
+  return `${person({...s,rel:'',now:on(s.name)},f,'ಮಮ')}${fam}, ${f?'ಸಕುಟುಂಬಾಯಾಃ':'ಸಕುಟುಂಬಸ್ಯ'}${rest} ಕ್ಷೇಮಸ್ಥೈರ್ಯ ವೀರ್ಯ ವಿಜಯ ಆಯುರಾರೋಗ್ಯ ಐಶ್ವರ್ಯಾಭಿವೃದ್ಧ್ಯರ್ಥಂ${(filled()||more.length)&&!wish?'':` ${typed(wish)} ಸಿದ್ಧ್ಯರ್ಥಂ ಚ`}`};
 /* ---- star birthdays ---- */
 /* the moon as most almanac programs have it: true longitude (largest terms) less the Lahiri ayanamsa, in stars from Ashwini */
 const drik=t=>{const T=(t/864e5+2440587.5+70/86400-2451545)/36525,q=Math.PI/180,D=297.8501921+445267.1114034*T,M=357.5291092+35999.0502909*T,m=134.9633964+477198.8675055*T,F=93.272095+483202.0175233*T;let l=218.3164477+481267.88123421*T;
@@ -182,9 +190,13 @@ const nextBday=(x,years=1,from)=>{const p=place(),b=born(x),f=from||today(p);ret
 /* the next day of a star in any month */
 const nextStar=n=>{const p=place(),f=today(p);return SN.flatMap((_,i)=>dates(`star ${i+1} ${n+1}`,f,p)).sort((a,b)=>a.t0-b.t0)[0]};
 /* the star birthdays of the list that fall in the days from a day on: [{n: which day, b: the entry, x: as nextBday}] */
+/* the list a pooja uses: its choice on the page, and the optional line in its sankalpam. D is the day: a name said only on the star birthday comes on that day */
+const use=(p,id)=>{const u=read('ct-sankuse',{});u[p]=id;try{localStorage.setItem('ct-sankuse',JSON.stringify(u))}catch{}};
+const choice=(p,l='Names in the sankalpam')=>{const u=useOf(p);return`<label class="nop">${l}<select data-names="${p}">${[...(p==='parayana'?[]:[{id:'-',n:'No names'}]),...LISTS()].map(x=>`<option class="typed" value="${esc(x.id)}"${x.id===u?' selected':''}>${esc(x.n)}</option>`).join('')}</select></label>`};
+const wishFor=(p,D)=>{const u=useOf(p);return u==='-'?'':kamya(named(starDays(D,1).map(x=>x.b.n),listOf(u)))};
 const starDays=(from,days)=>BDAY().flatMap(b=>{try{const x=nextBday(b,1,from)[0];return x&&x.days<days?[{n:x.days+1,b,x}]:[]}catch{return[]}}).sort((a,b)=>a.n-b.n);
 const NAMES=[['g','Your gotra'],['f1','Father'],['f2','Father\'s father'],['f3','Father\'s grandfather'],['m1','Mother'],['m2','Father\'s mother'],['m3','Father\'s grandmother'],['m4','Father\'s great-grandmother'],['mg','Mother\'s father\'s gotra'],['a1','Mother\'s father'],['a2','His father'],['a3','His grandfather'],['b1','Mother\'s mother'],['b2','Mother\'s father\'s mother'],['b3','His grandmother'],['b4','His great-grandmother']];
 /* a living mother (or her mother) is not named, so she is not asked for; the generation before takes her place */
 const asked=N=>NAMES.filter(([k])=>N.ma?k!=='m1':k!=='m4').filter(([k])=>N.mm?k!=='b1':k!=='b4').filter(([k])=>!N.mf||!/^(mg|a|b)/.test(k));
-return{A,mahaName,tname,tithiAt:ti,MONTHS:SN.map(x=>x.split(',')[0]),sign,now,dates,today,words,TARP,tarpDays,STARS,SN,show,clock,covers,place,options,land,kala,kamya,filled,self,signs,RE,NE,GOTRA,gname,REL,NAMES,asked,esc,typed,read,born,birthplace,yearly,nextBday,nextStar,BDAY,starDays,SANK,named,isNamed,inFamily,NK,RA,LM,Y,SM,RT,VS,TI,drik,birth}})();
+return{A,mahaName,tname,tithiAt:ti,MONTHS:SN.map(x=>x.split(',')[0]),sign,now,dates,today,words,TARP,tarpDays,STARS,SN,show,clock,covers,place,options,land,kala,kamya,filled,self,signs,RE,NE,GOTRA,gname,REL,NAMES,asked,esc,typed,read,born,birthplace,yearly,nextBday,nextStar,BDAY,starDays,LISTS,useOf,listOf,use,choice,wishFor,people,named,isNamed,inFamily,NK,RA,LM,Y,SM,RT,VS,TI,drik,birth}})();
 if(typeof module!=='undefined')module.exports=UT;
