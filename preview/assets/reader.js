@@ -4,11 +4,11 @@
 const knBase=t=>[...t].map(c=>{const o=c.codePointAt(0);return (o>=0x0901&&o<=0x094D)||(o>=0x0966&&o<=0x096F)?String.fromCodePoint(o+0x380):c}).join('');
 /* the printed Devanagari line in Kannada, as the prapatti.com Kannada PDFs write it: ಂ for a final म् and for a nasal
    before a consonant of its own class, except after र् and ऴ् (ಶಾರ್ಙ್ಗ, ವಾೞ್ನ್ದ) */
-const korig=(t,d)=>{t=t.replace(/([रऴ]्)?(म्(?=[^\u0900-\u0963]|$)|ङ्(?=[क-घ])|ञ्(?=[च-झ])|ण्(?=[ट-ढ])|न्(?=[त-ध])|म्(?=[प-भ]))/g,(m,r)=>r?m:'ं').replace(/ॐ/g,'ओं').replace(/\((k|kh|g|gh|ṅ|c|ch)a\)/g,(m,c)=>`(${{k:'क',kh:'ख',g:'ग',gh:'घ','ṅ':'ङ',c:'च',ch:'छ'}[c]})`).replace(/ऩ/g,'न');
+const korig=(t,d)=>{t=t.replace(/([रऴ]्)?((?<!\))म्(?=[^\u0900-\u0963]|$)|ङ्(?=[क-घ])|ञ्(?=[च-झ])|ण्(?=[ट-ढ])|न्(?=[त-ध])|म्(?=[प-भ]))/g,(m,r)=>r?m:'ं').replace(/ॐ/g,'ओं').replace(/\((k|kh|g|gh|ṅ|c|ch)a\)/g,(m,c)=>`(${{k:'क',kh:'ख',g:'ग',gh:'घ','ṅ':'ङ',c:'च',ch:'छ'}[c]})`).replace(/ऩ/g,'न');
   if(d.nasal)t=t.replace(/([िीेैोौई])ं(?=[\s,]|$)/g,'$1ँ');
   return knBase(t.replace(/ऴ/g,'ೞ')).replace(/[\u0960-\u0963]/g,c=>String.fromCodePoint(c.codePointAt(0)+0x380))};
 /* the word split in Kannada letters: ಂ as in the printed Kannada, but ಮ್ before a word that starts with a vowel */
-const sandhi=t=>t.replace(/म्(?=[^\u0900-\u0963]|$)(?![\s+-]+[\u0905-\u0914])|([रऴ]्)?(ङ्(?=[क-घ])|ञ्(?=[च-झ])|ण्(?=[ट-ढ])|न्(?=[त-ध])|म्(?=[प-भ]))/g,(m,r)=>r?m:'ं').replace(/ॐ/g,'ओं').replace(/([॒॑᳚]+)ं/g,'ं$1');
+const sandhi=t=>t.replace(/(?<!\))म्(?=[^\u0900-\u0963]|$)(?![\s+-]+[\u0905-\u0914])|([रऴ]्)?(ङ्(?=[क-घ])|ञ्(?=[च-झ])|ण्(?=[ट-ढ])|न्(?=[त-ध])|म्(?=[प-भ]))/g,(m,r)=>r?m:'ं').replace(/ॐ/g,'ओं').replace(/([॒॑᳚]+)ं/g,'ं$1');
 const ECHO={ai:'i',au:'u','ā':'a','ī':'i','ū':'u',a:'a',i:'i',u:'u','ē':'e','ō':'o','ṛ':'i'};
 const simple=(t,d)=>{
   /* e and o are always long in Sanskrit */
