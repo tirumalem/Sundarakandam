@@ -34,7 +34,7 @@ sys.path.append(os.path.join(ROOT, 'tools/naalayiram'))   # last: it has a build
 import build, english_original, epic, icons, joinmerger, prapatti_site, stotra, vedic
 from middle import middle
 from iast import iast
-import carried, convert, joints
+import carried, convert, joints, kinds
 from printed import roman_kannada
 DEC = json.JSONDecoder()
 read = lambda p: open(os.path.join(ROOT, p), encoding='utf-8').read()
@@ -154,11 +154,16 @@ MIXED = {'deshikamangalaashaasanakrama', 'aachaaryavaibhavashatakam'}
 
 DOCS = {}
 AGAIN, RULED = [], {True: [], False: []}
+UNSURE = []  # verses whose word split does not fit closely enough to tell the kinds of breaks (kinds.py)
 PLAIN = []  # verses shown without hyphens, because the split does not match the print letter for letter
 
 
 def put(id, fam, title, parts, info, sub='', unit='Part', count='verses', **more):
     """parts: [(label, payload, number of verses)]"""
+    if fam == 'sk' and not more.get('tamil') and not more.get('words'):
+        for _, payload, _ in parts:
+            for v in payload.get('verses', ()):
+                if v.get('s') and v.get('d') and not v.get('kt') and not TAMIL.search(''.join(v['d'])) and not kinds.fix(v, iast): UNSURE.append(id)
     for i, (_, payload, _) in enumerate(parts, 1):
         write(f'texts/{id}/{i}.js', f'T({js(f"{id}/{i}")},{js(dict(payload, info=info))});\n')
     DOCS[id] = dict(f=fam, title=title, sub=sub, unit=unit, count=count,
@@ -1666,6 +1671,7 @@ def main():
     print('English originals:', dict(english_original.COUNT))
     print('Naalaayiram split lines against the print:', dict(SAME))
     print(f"long e and o in simple English: {LONG['lines']} lines, {len(LONG['plain'])} left plain", LONG['plain'][:4], LONG['tops'], 'letters of the ಟ row; not matched', LONG['odd'].most_common(12))
+    print('kinds of breaks not told in', len(UNSURE), 'verses:', ', '.join(sorted(set(UNSURE))))
     print(len(lists), 'lists; no hyphens in', len(PLAIN), 'verses:', ', '.join(PLAIN))
 
 

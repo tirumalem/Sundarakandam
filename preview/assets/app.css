@@ -243,3 +243,8 @@ body.find .top,body.find #used,body.find #now,body.find #colls,body.find .foot,b
 .tkp{flex:0 0 100%;max-width:640px;margin:6px 0 12px}.tkp iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:10px;background:#000}
 .tkp p{display:flex;flex-wrap:wrap;gap:4px 18px;margin:4px 0 0;font:14px var(--ui)}.tkp p a,.tkp button{min-height:44px;display:inline-flex;align-items:center;color:var(--soft);font:600 14px var(--ui)}
 .no-tk .tk{display:none}@media print{.tk,.tkp{display:none!important}}
+/* the kind of a sandhi, small under its + */
+.sn{display:inline-flex;flex-direction:column;align-items:center;vertical-align:top;line-height:1.2;white-space:nowrap}.sn b{font-weight:700;line-height:inherit}.sn i{font-style:normal;font-weight:500;font-size:.5em;line-height:1.2}.vib .sn b,.kvib .sn b{line-height:1.6}
+.sv1{color:#a3410b}.sv2{color:#1f5fb8}.sv3{color:#27743f}
+:root[data-theme=dark] .sv1{color:#ffa56b}:root[data-theme=dark] .sv2{color:#8fbcff}:root[data-theme=dark] .sv3{color:#86d79d}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .sv1{color:#ffa56b}:root:not([data-theme=light]) .sv2{color:#8fbcff}:root:not([data-theme=light]) .sv3{color:#86d79d}}
