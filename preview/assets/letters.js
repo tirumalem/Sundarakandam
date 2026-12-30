@@ -56,11 +56,11 @@ const UNDER='display:inline-grid;justify-items:center;max-width:100%;text-indent
 const clumps=(html,p)=>html.split(/(<[^>]*>)/).map((t,i)=>i%2?t:t.replace(TIED,(m,w,end)=>dense(w,p.ox)?`<span class="uw" style="${UNDER}"><span>${w}${end}</span><span class="hint" style="font-size:.5em;line-height:1.2;margin:0" lang="sa-Latn">${easy(w,p)}</span></span>`:m)).join('');
 /* the sound of one letter under its syllable. Nothing here is a box of its own, so that a word is never broken in the middle: the English hangs from
    the syllable, and the empty piece before it makes the line deep enough. q may begin with the end of a coloured span: that part stays outside */
-/* low: in a text with svaras the English stands below the line of the low svara */
-const DEEP=low=>`<span class="hint" aria-hidden="true" style="font-size:.5em;line-height:1;vertical-align:-${low?2.7:2.2}em;margin:0">\u2060</span>`,
+/* low: in a text with svaras the English stands below the line of the low svara; ott: below the ottakshara of its letter, or a sign that hangs as low (ವೈ, ವೃ) */
+const DEEP=(low,ott)=>`<span class="hint" aria-hidden="true" style="font-size:.5em;line-height:1;vertical-align:-${low?2.7:ott?2.6:2.2}em;margin:0">\u2060</span>`,
   HANG='position:absolute;top:100%;left:50%;transform:translateX(-50%);font-size:.5em;line-height:1;white-space:nowrap;text-indent:0;word-spacing:0;margin:';
-const below=(m,t,low)=>{const i=m.lastIndexOf('>')+1,pad=Math.max(0,t.length-(/[ṃḥ]/.test(t)?5:4))*.12;
-  return `${m.slice(0,i)}<span class="hu" style="position:relative${pad?`;padding:0 ${pad.toFixed(2)}em`:''}">${m.slice(i)}${DEEP(low)}<span class="hint" style="${HANG}${low?'.5em':'-.45em'} 0 0" lang="sa-Latn">${t}</span></span>`};
+const below=(m,t,low)=>{const ott=/[್्](?:<[^>]*>)*[ಕ-ಹೞक-हऴ]|[ೈೃೄ]/.test(m);const i=m.lastIndexOf('>')+1,pad=Math.max(0,t.length-(/[ṃḥ]/.test(t)?5:4))*.12;
+  return `${m.slice(0,i)}<span class="hu" style="position:relative${pad?`;padding:0 ${pad.toFixed(2)}em`:''}">${m.slice(i)}${DEEP(low,ott)}<span class="hint" style="${HANG}${low?'.5em':ott?'.2em':'-.45em'} 0 0" lang="sa-Latn">${t}</span></span>`};
 /* html of split lines in one script (kan or dev). The second sounds in parentheses, (ಸಿ), are left as they are */
 const mark=(html,script,p,long,tamil=long)=>{need(p);const apart=p.ra==='easy'||p.ra==='all',[l,o]=OF[script],want=p[o]==='on'?p[l].filter(k=>!tamil||p.tl!=='off'||!TK.includes(k)).map(k=>KEY[k]).filter(Boolean):[];
   if(!tamil&&/^(3|row|two)$/.test(p.ox))html=clumps(html,p);
