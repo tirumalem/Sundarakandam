@@ -335,16 +335,17 @@ const load=(id,n)=>{const k=`${id}/${n}`;if(DATA[k])return Promise.resolve(DATA[
 /* ---- one page for each day of the 41-day parayana: opening shlokas, sankalpam, the sargas, Hanuman Chalisa and closing shlokas in one
    text, with one set of choices. The verses are those of the texts themselves, so a bookmark set here is also there.
    The parts that parayana.html writes itself (sankalpam and the steps of the puja) open in place */
+/* a 1 at the end: the first sarga of the next day, read after those of the day. Day 41 has none after it */
 const DAY='parayana-day',dayPlan=n=>[['begin'],['open','ramayana-parayana-slokas',1,'Opening shlokas'],['sankalpam'],...(n===1?[['sankshepa','sankshepa-ramayanam',1,'Sankshepa Ramayanam']]:[]),
-  ...(n<=27?[2*n-1,2*n]:[27+n]).map(x=>[String(x),'sundarakandam',x,'Sarga '+x]),...(n===41?[['last']]:[]),['chalisa','hanuman-chalisa',1,'Hanuman Chalisa'],['food'],['close','ramayana-parayana-samapana',1,'Closing shlokas'],['offer']];
+  ...(n<=27?[2*n-1,2*n]:[27+n]).map(x=>[String(x),'sundarakandam',x,'Sarga '+x]),...(n<41?(x=>[[String(x),'sundarakandam',x,'Sarga '+x,1]])(n<28?2*n+1:28+n):[['last']]),['chalisa','hanuman-chalisa',1,'Hanuman Chalisa'],['food'],['close','ramayana-parayana-samapana',1,'Closing shlokas'],['offer']];
 const STEPS={begin:['Before you begin','Achamana, pranayama, waking the Lord (open the samputam) and guru parampara','acha,prana,wake,guru'],sankalpam:['Sankalpam','Sankalpam of the day','sank'],last:['After the last sarga','What to do on day 41','last'],food:['Offering','Offer food, gandham, dhupam, deepam and harati','food,arati'],offer:['Samarpane','Samarpane','offer-s']};
 const DAYDOCS=['ramayana-parayana-slokas','sankshepa-ramayanam','sundarakandam','hanuman-chalisa','ramayana-parayana-samapana'];
 if(DAYDOCS.every(i=>DOCS[i])){const S=DOCS.sundarakandam;DOCS[DAY]={f:'sk',title:'41-day Sundara Kandam parayana',sub:'',unit:'Day',count:'verses',verse:'Verse',hy:true,first:1,
-  parts:Array.from({length:41},(_,i)=>{const P=dayPlan(i+1).filter(x=>x[1]),s=P.filter(x=>x[1]==='sundarakandam').map(x=>x[2]);return[`Day ${i+1}: ${s.length>1?'sargas':'sarga'} ${s.join(', ')}`,P.reduce((a,x)=>a+DOCS[x[1]].parts[x[2]-1][1],0)]})}}
-const dayItems=n=>dayPlan(n).flatMap(([tag,id,p,name])=>{
+  parts:Array.from({length:41},(_,i)=>{const P=dayPlan(i+1).filter(x=>x[1]),s=P.filter(x=>x[1]==='sundarakandam'&&!x[4]).map(x=>x[2]);return[`Day ${i+1}: ${s.length>1?'sargas':'sarga'} ${s.join(', ')}`,P.reduce((a,x)=>a+DOCS[x[1]].parts[x[2]-1][1],0)]})}}
+const dayItems=n=>dayPlan(n).flatMap(([tag,id,p,name,next])=>{
   if(!id){const [h,t,only]=STEPS[tag];return window.OFFLINE?[]:[{k:tag,name:h,head:`<h3 class="sh">${h}</h3><details class="stp" data-src="parayana.html?only=${only}#day-${n}"><summary>${t}</summary></details>`}]}
   const r=id==='sundarakandam'&&DOCS[id].rec;
-  return [{k:id==='sundarakandam'?'sarga-'+tag:tag,name,head:`<h3 class="sh">${name}</h3>${r?`<a class="vid" href="https://www.youtube.com/watch?v=${esc(r[p-1])}" target="_blank" rel="noopener">▶ Listen to ${name.toLowerCase()}</a>`:''}`},
+  return [{k:id==='sundarakandam'?'sarga-'+tag:tag,name,head:`<h3 class="sh">${name}${next?' <small>the first sarga of tomorrow, to carry on into the next day</small>':''}</h3>${r?`<a class="vid" href="https://www.youtube.com/watch?v=${esc(r[p-1])}" target="_blank" rel="noopener">▶ Listen to ${name.toLowerCase()}</a>`:''}`},
     ...items(id,p,DATA[`${id}/${p}`]).map((x,i)=>x.html===undefined?x:{...x,k:x.k?`${tag}.${x.k}`:'',src:[id,p,x.k||'~'+i],opt:(id==='sundarakandam'?tag+'.':name.replace(/ shlokas| Ramayanam|Hanuman /,'')+' ')+x.k,lab:`${name}, ${x.k?'verse '+x.k:'card '+(i+1)}`})]});
 /* ---- Thiruppaavai, short, for each day of Margazhi: Thiruppallaandu 1 and 2, Thiruppaavai 1, the verse before, the verse of the day twice,
    the verse after, Thiruppaavai 29 and 30, the verse of the day again, and Thiruppallaandu 1 and 2 again. A verse that has its place already is not said once more.
