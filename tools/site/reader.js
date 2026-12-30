@@ -48,21 +48,26 @@ const unmark=w=>w.replace(/([्್])\ue021$/,'$1');
 const learns=d=>d.f==='sk'&&!d.tamil&&!d.words,chants=()=>prefs.split!=='mid'&&prefs.ch!=='off';
 const way=()=>prefs.split==='mid'?'middle way':!learns(DOCS[cur.id])?'full':prefs.ch==='a'?'full chant':prefs.ch==='c'?'full chant, as printed':'full learn';
 /* Full chant (prefs.ch): the breaks of the Full split, written the way they are said. Where the print has two words together, a last consonant goes to
-   the vowel after it: आपम्-आपाम्-अपः, आप-मापा-मपः. With 'c' it goes to a consonant too, चतु-ष्कल, but a nasal before a consonant of its own row stays.
+   the vowel after it: आपम्-आपाम्-अपः, आप-मापा-मपः. With 'c' it goes to a consonant too, चतु-ष्कल, but a nasal before a consonant of its own row stays,
+   and so does the ग् that is said gum: रुद्राणाग्-स्थाने, अजीताग्-श्च.
    A single short letter left over is said with the piece after it: यद्-आस्ते, यदास्ते. The Devanagari and the IAST are changed alike, before
    anything is made from them; on: the half lines whose last word the print writes together with the next line */
 const CV=/((?:[क-हळ]़?्)+)\ue021?$/,LV=/((?:[kgcjṭḍtdpb]h?|[ṅñṇnmyrlḷvśṣsh])+)$/,LEFT=/^[ऽ]?(?:[क-हळ]्)*(?:[क-हळ][िुृ]?|[अइउऋ])[॒॑᳚]*$/;
-const chanted=(v,on)=>{if(!v.g||!v.h2)return v;const D=v.d.map(l=>l.split(' ')),L=v.e.map(l=>l.split(' ')),G=[...v.g];
+const chanted=(v,on)=>{if(!v.g||!v.h2)return v;const D=v.d.map(l=>l.split(' ')),L=v.e.map(l=>l.split(' ')),G=[...v.g],H=[...v.h2];
+  /* what the Full split writes together is put together first */
+  D.forEach((w,i)=>{const z=G[i],h=H[i];if(!z||L[i].length!==w.length||!z.includes('0'))return;const a=[w[0]],b=[L[i][0]];let g='',k='';
+    for(let j=1;j<w.length;j++)if(z[j-1]==='0'){a.push(fuse(unmark(a.pop()),w[j]));b.push(b.pop()+L[i][j])}else{a.push(w[j]);b.push(L[i][j]);g+=z[j-1]||'';k+=h[j-1]||''}D[i]=a;L[i]=b;G[i]=g;H[i]=k});
   const move=(i,j,x,y)=>{const A=D[i],B=D[x],m=CV.exec(A[j]),q=LV.exec(L[i][j]);if(!m||!q)return false;
     const vow=B[y][0] in FUSE,cons=/^[क-हळ]/.test(B[y]),run=m[1].match(/[क-हळ]़?्/g),lat=q[1].match(/[kgcjṭḍtdpb]h?|./g);if(!vow&&(prefs.ch!=='c'||!cons)||run.length!==lat.length)return false;
     /* before a vowel the last one only; before a consonant all that would be written under one another */
     let k=vow?1:run.length;if(!vow&&/^[ङञणनम]/.test(run.at(-1))&&/^[क-भ]/.test(B[y])&&!/^[ङञणनम]/.test(B[y]))return false;
+    if(!vow)run.forEach((c,n)=>{if(c==='ग्'&&/^[शषसह]/.test(run[n+1]||B[y]))k=run.length-n-1});if(!k)return false;
     const a=A[j].slice(0,m.index)+run.slice(0,-k).join('');if(!/[क-हळअ-औ]/.test(a))return false;
     const c=run.slice(-k).join('');A[j]=a;B[y]=vow?fuse(c,B[y]):c+B[y];const t=lat.slice(-k).join('');L[i][j]=L[i][j].slice(0,-t.length);L[x][y]=t+L[x][y];return true};
   D.forEach((w,i)=>{if(L[i].length!==w.length)return;const z=[...(G[i]||'')];
-    for(let j=0;j<w.length-1;j++)if(z[j]&&z[j]!=='0'&&v.h2[i][j]==='1'&&move(i,j,i,j+1)&&LEFT.test(w[j])&&(!j||z[j-1]!=='0'))z[j]='0';
+    for(let j=0;j<w.length-1;j++)if(z[j]&&z[j]!=='0'&&H[i][j]==='1'&&move(i,j,i,j+1)&&LEFT.test(w[j])&&(!j||z[j-1]!=='0'))z[j]='0';
     if(on[i]&&D[i+1]&&L[i+1].length===D[i+1].length)move(i,w.length-1,i+1,0);G[i]=z.join('')});
-  return {...v,d:D.map(w=>w.join(' ')),e:L.map(w=>w.join(' ')),g:G}};
+  return {...v,d:D.map(w=>w.join(' ')),e:L.map(w=>w.join(' ')),h2:H,g:G}};
 const pada=(t,m,h,z,zz)=>{const w=t.split(' '),W=[w[0]],M=[],H=[];let hit=false;
   if(z&&(prefs.brs!=='old'||zz)){const no=prefs.split==='mid'?'014':'0';
     for(let i=1;i<w.length;i++){const a=W[W.length-1];if(!z[i-1]||!no.includes(z[i-1])){W.push(w[i]);H.push(h?h[i-1]||'0':'0')}else W[W.length-1]=fuse(unmark(a),w[i])}
