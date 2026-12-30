@@ -226,13 +226,17 @@ const soonest=()=>UT.BDAY().flatMap(b=>{try{const x=UT.nextBday(b)[0];return x&&
 /* the place for the day, the tithi and the sunrise: by the clock of the device until one is chosen; the choice stays until it is changed here or in Settings */
 const placeRow=()=>{const p=P(),o=x=>new Intl.DateTimeFormat('en-US',{timeZone:p.tz,...x}).format(new Date());
   return `<div class="wh"><h2>Today</h2><label><span class="sr">Place and time zone</span><select id="wh">${UT.options()}<option value="ask">${store.get('ct-here',null)?'Find my exact location again…':'Use my exact location…'}</option></select></label><p><time>${o({weekday:'long',month:'long',day:'numeric'})}, ${o({hour:'numeric',minute:'2-digit',timeZoneName:'short'})}</time> · <a href="settings.html">More in Settings</a></p><p id="whm" role="status"></p></div>`};
-const today=()=>{day=parayana();const soon=soonest();$('now').innerHTML=placeRow()+(last?tcard(esc(/\.html#/.test(last.hash)?last.hash:'read.html#'+last.hash),'Continue reading',esc(last.name),esc(last.at)):tcard('read.html#sundarakandam','Start reading','Sundara Kandam','68 sargas, 2,865 verses'))
+/* the panchangam of the day at that place; whether the rest is open is kept */
+const panch=()=>{const X=UT.panchang(UT.today(P())),L=R=>`<dl>${R.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`;
+  return `<section class="pan" aria-label="Panchangam of the day">${L(X.short)}<details id="pan"${store.get('ct-pan',0)?' open':''}><summary>Full panchangam</summary>${L(X.rest)}<p>By the Vakya reckoning, from sunrise to the next sunrise. A Drik panchangam can differ by some hours. Follow the one your family uses. <a href="utsava.html#practice">Sankalpam for the day</a></p></details></section>`};
+const today=()=>{day=parayana();const soon=soonest();$('now').innerHTML=placeRow()+panch()+(last?tcard(esc(/\.html#/.test(last.hash)?last.hash:'read.html#'+last.hash),'Continue reading',esc(last.name),esc(last.at)):tcard('read.html#sundarakandam','Start reading','Sundara Kandam','68 sargas, 2,865 verses'))
  +(day?tcard('read.html#parayana-day/'+day.n,'41-day parayana',`Day ${day.n}: ${day.sargas.length>1?'sargas':'sarga'} ${day.sargas.join(' and ')}`,'','Sankalpam, opening shlokas, sargas, closing shlokas'):'')
  +(margazhi()?tcard(shortTo()+'/'+margazhi(),'Margazhi',`Thiruppaavai ${margazhi()}, short`,'','With the verses before and after it, the first, the last two and Thiruppallaandu'):'')
  +(adhyayana()?tcard('adhyayana.html','Adhyayana Utsavam',`Day ${adhyayana()} of 21`,'','Divya Prabandham: taniyans, texts, closing verses, sattrumurai'):'')
  +festCard()
  +(soon.length?tcard('birthdays.html','Star birthday',esc(soon[0][1].n),soon[0][0].days===0?'today':soon[0][0].days===1?'tomorrow':UT.show(soon[0][0].D)+(soon.length>1?` · ${soon.length-1} more this week`:'')):'')};
 today();
+$('now').addEventListener('toggle',e=>{if(e.target.id==='pan')store.set('ct-pan',e.target.open?1:0)},true);
 const placed=k=>{store.set('ct-place',k);today();draw();$('wh').focus()};
 $('now').addEventListener('change',e=>{if(e.target.id!=='wh')return;const v=e.target.value;if(v!=='ask')return placed(v);
   const say=t=>{today();$('whm').textContent=t};say('Finding your location…');if(!navigator.geolocation)return say('This browser cannot give the location. Choose the nearest place.');
