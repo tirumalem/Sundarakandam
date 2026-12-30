@@ -41,7 +41,7 @@ const visarga=v=>{const said=(l,i,n)=>{
   return {...v,d:v.d.map((l,i)=>{const at={};for(const [,n,c] of (v.b?.[i]||'').matchAll(/(\d+)([I-L])/g))at[n]=c==='L'?'\ue022':'\ue021';
     let o='';for(let n=0;n<=l.length;n++){o+=at[n]||'';if(l[n]==='ः'){let e=n+1;while(/[॒॑᳚]/.test(l[e]||''))e++;o+=l.slice(n,e)+String.fromCharCode(0xe030+said(l,i,n));n=e-1}else o+=l[n]||''}return o})}};
 const RINGS='<svg class="vn" viewBox="0 0 14 22" role="img" aria-label="visarga, not said"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="7" cy="6" r="3"/><circle cx="7" cy="16" r="3"/><path d="M1 18 13 4"/></g></svg>';
-const VLET=/((?:[ಕ-ಹೞक-हऴळ][್्]\u200c?)*(?:[ಕ-ಹೞक-हऴळ][ಾ-ೌा-ौ]?|[ಅ-ಔअ-औ])[॒॑᳚]*|[ಕ-ಹೞक-हऴळ][್्]\u200c?)((?:<\/?[^>]*>|\([^()<]*\))*)\ue021/g;
+const VLET=/((?:[ಕ-ಹೞक-हऴळ][್्]\u200c?)*(?:[ಕ-ಹೞक-हऴळ][ಾ-ೌा-ौ]?|[ಅ-ಔअ-औ])[॒॑᳚]*|[ಕ-ಹೞक-हऴळ][್्]\u200c?)((?:<span class="hint"[^>]*>[^<]*<\/span>|<\/?[^>]*>|\([^()<]*\))*)\ue021/g;
 const breath=h=>prefs.vg!=='on'?h:h.replace(VLET,'<span class="vb">$1</span>$2').replace(/\ue021/g,'').replace(/\ue022/g,RINGS).replace(/[\ue030-\ue039]/g,c=>`<span class="vs" lang="sa-Latn">(${VSOUND[c.charCodeAt()-0xe030]})</span>`);
 /* a letter that is joined to the next one after all has no colour of its own */
 const unmark=w=>w.replace(/([्್])\ue021$/,'$1');
