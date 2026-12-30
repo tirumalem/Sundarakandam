@@ -117,10 +117,10 @@ const typed=t=>t&&String(t).trim()?`<b class="typed">${esc(String(t).trim())}</b
 /* the names of the land in the sankalpa: those of India or America, or one's own */
 const land=()=>{const l=read('ct-land',{}).use;if(l)return l;const p=place();return p.tz==='Asia/Kolkata'||p.tz==='Asia/Calcutta'?'in':/^America\/|^Pacific\/Honolulu/.test(p.tz)&&p.lat>7?'us':'own'};
 const kala=t=>{const l=land(),w=read('ct-land',{});t=t.replace(/<p class="small">.*?<\/p>\s*/s,'');
-  if(l==='in')return t.replace(/ \((?:<b>ಕ್ರೌಂಚ|<b>ಪಶ್ಚಿಮೇ).*?\)/g,'');
-  /* America: Jambu dvipa first, the Krauncha words after it in ( ) */
+  if(l==='in')return t.replace(/ \(<b>ಕ್ರೌಂಚ.*?\)/,'');
+  /* America: the words of India whole, up to dakshine parshve, then those of America whole in ( ) */
   if(l==='us')return t;
-  return t.replace(/<b>ಜಂಬೂ.*?ಖಂಡೇ \(.*?\)/,()=>`${typed(w.d)===typed('')?'<b>ಜಂಬೂ</b>':typed(w.d)+' '}ದ್ವೀಪೇ ${typed(w.v)} ವರ್ಷೇ ${typed(w.k)} ಖಂಡೇ`).replace(/<b>ದಕ್ಷಿಣೇ<\/b> \(.*?\)/,()=>typed(w.m))};
+  return t.replace(/<b>ಜಂಬೂ.*?ಖಂಡೇ/,()=>`${typed(w.d)===typed('')?'<b>ಜಂಬೂ</b>':typed(w.d)+' '}ದ್ವೀಪೇ ${typed(w.v)} ವರ್ಷೇ ${typed(w.k)} ಖಂಡೇ`).replace(/<b>ದಕ್ಷಿಣೇ<\/b> ಪಾರ್ಶ್ವೇ \(.*?\)/,()=>typed(w.m)+' ಪಾರ್ಶ್ವೇ')};
 /* the family: gotra with the names of the ancestors (ct-pitru), the rest in ct-self */
 const RA='ಮೇಷ ವೃಷಭ ಮಿಥುನ ಕಟಕ ಸಿಂಹ ಕನ್ಯಾ ತುಲಾ ವೃಶ್ಚಿಕ ಧನೂ ಮಕರ ಕುಂಭ ಮೀನ'.split(' '),RE='Mesha Vrishabha Mithuna Kataka Simha Kanya Tula Vrischika Dhanus Makara Kumbha Meena'.split(' ');
 const NE='Ashwini Bharani Krittika Rohini Mrigashira Ardra Punarvasu Pushya Ashlesha Magha Purva_Phalguni Uttara_Phalguni Hasta Chitra Swati Vishakha Anuradha Jyeshtha Mula Purva_Ashadha Uttara_Ashadha Shravana Dhanishtha Shatabhisha Purva_Bhadrapada Uttara_Bhadrapada Revati'.split(' ').map(x=>x.replace('_',' '));
