@@ -63,6 +63,7 @@ const EASY=document.querySelector('.easy');
 const yes=(k,a='Show',b='Hide')=>seg(k,[['true',a],['false',b]]);
 const part=(id,t,b)=>`<details data-sec="${id}"${id==='orig'||id==='split'?' open':''}><summary><span>${t}</span><small></small></summary><div class="dsb">${b}</div></details>`;
 $('disp').innerHTML=head('Text options')+`<p>Tap a heading to open it. These choices stay the same in every text.</p>
+${part('prof','Profiles',PROFILES.html())}
 ${part('orig','Original text',`<div class="seg">${[['off','Off'],['o','Original'],['e','Original + English']].map(([k,l])=>`<button class="pill" data-orig="${k}">${l}</button>`).join('')}</div><p>The text as printed, not split, in the first language chosen below. Original + English: each line with English below it. This page has either the original or the split text.</p>`)}
 ${part('split','Split text for chanting',`${yes('split')}<h4>First language</h4><div id="topline" class="seg"><button class="pill" id="fnone">None</button></div><p>None shows the second language alone, or only the meaning.</p><h4>Second, below it</h4><div class="seg typed"><button class="pill" data-two="">None</button>${Object.entries(LANG).map(([k,[l,g]])=>`<button class="pill" data-two="${k}" lang="${g}">${l}</button>`).join('')}</div>`)}
 ${part('words','Splitting the words',`<h4>Parts of one word</h4>${yes('hy','Hyphen -','Space')}<p>Say the parts together, with no pause.</p>
@@ -76,7 +77,7 @@ ${part('steps','Steps of the puja',`<h4>What to do</h4>${yes('inst')}${EASY?`<h4
 ${part('look','Text size and page',`<h4>Text size</h4><div class="seg"><button class="pill" data-z="-.1" aria-label="Smaller text">A−</button><button class="pill" data-z="0" id="pc" aria-label="Default text size"></button><button class="pill" data-z=".1" aria-label="Larger text">A+</button></div>
 <h4>Page</h4><div class="seg">${[['auto','Auto'],['light','Light'],['dark','Dark']].map(([k,l])=>`<button class="pill" data-mode="${k}">${l}</button>`).join('')}</div>`)}`;
 /* what is chosen now, under the heading of each section: the pressed buttons, ticks and lists in it */
-const sums=()=>document.querySelectorAll('#disp details').forEach(d=>{const l=[];
+const sums=()=>document.querySelectorAll('#disp details').forEach(d=>{const l=[];if(d.dataset.sec==='prof'){d.querySelector('summary small').textContent=PROFILES.sum();return}
   d.querySelectorAll('select,input:checked,[aria-pressed=true],#fs,#pc').forEach(e=>{if(e.closest('[hidden]')||e.closest('details')!==d||d.dataset.sec==='split'&&!own.split||/^split:(true|false)/.test(e.dataset.own))return;
     let t=(e.matches('select')?e.value&&e.selectedOptions[0]?.textContent:(e.closest('label')||e).textContent)||'';
     if(/^(Show|Hide)$/.test(t)){t=t==='Show'?e.parentElement.previousElementSibling?.textContent||'':''}t=e.dataset.lv?LETTERS.lv(lp,e.dataset.lv.slice(0,2)):t.trim().split(' · ')[0];if(t&&t!=='None')l.push(t)});
