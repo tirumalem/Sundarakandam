@@ -47,10 +47,10 @@ const real=(m,i,t)=>{let c=(/<span class="(\w+)">[^<]*$/.exec(t.slice(Math.max(0
   return m.split(/(<[^>]*>)/).map((x,n)=>{if(n%2){c=(/class="(\w+)"/.exec(x)||[])[1];return''}return c==='zh'?x.replace(/[ಯय]/g,'ೞ'):c==='r'?x.replace(/[ರर]/g,'ಱ'):x}).join('')};
 /* words with several ottaksharas, with the whole word in English after them: ಕಾರ್ತ್ಸ್ನ್ಯಂ (kaartsnyam). p.ox: '3', three or more consonants
    joined together; 'row', also two syllables with an ottakshara one after the other; 'two', also two such syllables anywhere in the word; anything else, off */
-const ONEC='[ಕ-ಹೞ]',SY=new RegExp(`(?:${ONEC}್)*${ONEC}(?!್)`,'g'),WORD=/[\u0901-\u0963\u0971-\u097f\u0c80-\u0ce3\u200c॒॑᳚]+/g;
-const dense=(w,how)=>{const n=(kn(w.replace(/[\u200c॒॑᳚]/g,'')).match(SY)||[]).map(x=>x.split('್').length-1);return n.some((x,i)=>x>1||how==='row'&&x&&n[i+1]>0)||how==='two'&&n.filter(x=>x).length>1};
+const ONEC='[ಕ-ಹೞ]',SY=new RegExp(`(?:${ONEC}್)*${ONEC}(?!್)`,'g'),WORD=/[\u0901-\u0963\u0971-\u097f\u0c80-\u0ce3\u200c॒॑᳚\ue021\ue022\ue030-\ue039]+/g;
+const dense=(w,how)=>{w=w.replace(/[\ue021-\ue039]/g,'');const n=(kn(w.replace(/[\u200c॒॑᳚]/g,'')).match(SY)||[]).map(x=>x.split('್').length-1);return n.some((x,i)=>x>1||how==='row'&&x&&n[i+1]>0)||how==='two'&&n.filter(x=>x).length>1};
 const easy=(w,p)=>{const m={'ā':'aa','ī':lv(p,'li'),'ū':lv(p,'lu'),e:lv(p,'le'),o:lv(p,'lo'),'ṛ':'ru','ṝ':'roo','ḷ':'lu','ṣ':'Sh','ś':'sh','ṃ':'m','ḥ':'h','ṭ':'T','ḍ':'D','ṇ':'N','ñ':'n','ṅ':'n',ch:'chh',c:'ch','\u0310':'n',"'":''};
-  return line(w.replace(/[॒॑᳚]/g,'').replace(/[ळಳ]/g,'ल')).replace(/ch|[āīūeoṛṝḷṣśṃḥṭḍṇñṅc'\u0310]/g,x=>m[x])};
+  return line(w.replace(/[॒॑᳚\ue021-\ue039]/g,'').replace(/[ळಳ]/g,'ल')).replace(/ch|[āīūeoṛṝḷṣśṃḥṭḍṇñṅc'\u0310]/g,x=>m[x])};
 const clumps=(html,p)=>html.split(/(<[^>]*>)/).map((t,i)=>i%2?t:t.replace(WORD,w=>dense(w,p.ox)?`${w}<span class="hint" lang="sa-Latn">(${easy(w,p)})</span>`:w)).join('');
 /* html of split lines in one script (kan or dev). The second sounds in parentheses, (ಸಿ), are left as they are */
 const mark=(html,script,p,long,tamil=long)=>{need(p);const apart=p.ra==='easy'||p.ra==='all',[l,o]=OF[script],want=p[o]==='on'?p[l].filter(k=>!tamil||p.tl!=='off'||!TK.includes(k)).map(k=>KEY[k]).filter(Boolean):[];

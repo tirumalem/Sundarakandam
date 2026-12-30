@@ -29,8 +29,8 @@ def dv(t):
 
 def kannada(t):
     """A printed Devanagari line as the prapatti.com Kannada PDF writes it: ಂ for a final म्, for a nasal before a
-    consonant of its own class (not after the bracket of ओ(४)म्, where a font cannot draw it), for ङ् always and for म् before य (ಗ್ರಾಂಯಾಶ್ಚ)."""
-    t = re.sub(r'(?<!\))म्(?=\s|$)|ङ्|ञ्(?=[च-झ])|ण्(?=[ट-ढ])|न्(?=[त-ध])|म्(?=[प-भय])', 'ं', t)
+    consonant of its own class (not after the bracket of ओ(४)म् or at the start of a line, where it has no letter to stand on), for ङ् always and for म् before य (ಗ್ರಾಂಯಾಶ್ಚ)."""
+    t = re.sub(r'(?<![(){}\[\]\s])(?<!^)(?:म्(?=\s|$)|ङ्|ञ्(?=[च-झ])|ण्(?=[ट-ढ])|न्(?=[त-ध])|म्(?=[प-भय]))', 'ं', t)
     t = re.sub(f'([{SVARA}])ं', r'ं\1', t)
     return ''.join(chr(ord(c) + 0x380) if 'ँ' <= c <= '्' or '०' <= c <= '९' else c for c in t)
 

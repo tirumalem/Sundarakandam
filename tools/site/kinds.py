@@ -12,7 +12,9 @@ p   one mark for each space or hyphen of an "s" line
       A-Z the sound changes where the two meet, सहस्र + अक्षः, ततः + रावण: the letter is the kind of sandhi, see TYPES
       +   the same, of a kind that is not told
       j   parts of one word with no sandhi, written together: सहस्रपात्
-      .   left as it is"""
+      .   left as it is
+b   for each "d" line where the visarga of a word is not written: the place in the line and the kind, "5I12L" = after 5 letters it has become
+    ओ, after 12 it is not said (I ओ, J र्, K श् ष् स्, L not said). Only where there is one"""
 import re
 
 import joints as jn
@@ -185,8 +187,34 @@ def cut(line, g):
     return ''.join(g)
 
 
+def visarga(v, A, B, M, W):
+    """Writes v['b'], see above. J and K only at the end of a written word: inside one the letter is joined to the next."""
+    D, at, out = v['d'], 0, [[] for _ in v['d']]
+    S = [sounds(x) for x in D]
+    base = [sum(map(len, S[:i])) for i in range(len(S))]
+    for n, (y, line, k, sep) in enumerate(W):
+        if n and sep and W[n - 1][0][-1] == 'ः' and v['p'][line][k] in 'IJKL':
+            c, f, l = v['p'][line][k], at, at - 1
+            while f < at + len(y) and M[f] is None: f += 1
+            while l >= at - len(W[n - 1][0]) and M[l] is None: l -= 1
+            if f < at + len(y) and l >= at - len(W[n - 1][0]) and M[l] < M[f]:
+                a, z = M[l], M[f]
+                want = {'I': 'ओ', 'J': 'र', 'K': 'शषस'}.get(c)
+                # the last sound that is still of the first word
+                q = next((x for x in range(a, z + (c == 'K')) if A[x] in want), None) if want else z - 1 if f == at else a
+                if q is not None and (c != 'L' or A[q] in VOWELS):
+                    i = max(x for x in range(len(D)) if base[x] <= q and S[x])
+                    here = S[i][q - base[i]:]
+                    if here:
+                        x = here[0][1] + 1
+                        while x < len(D[i]) and D[i][x] in '\u093c\u094d\u0951\u0952\u1cda': x += 1
+                        if c in 'IL' or D[i][x - 1] == '्' and D[i][x:x + 1] in ('', ' '): out[i].append((x, c))
+        at += len(y)
+    if any(out): v['b'] = [''.join(f'{x}{c}' for x, c in sorted(set(o))) for o in out]
+
+
 def fix(v, iast=None, add=True):
-    """Writes v['g'] and v['p']. Returns False if the word split does not fit the verse closely enough to tell."""
+    """Writes v['g'], v['p'] and v['b']. Returns False if the word split does not fit the verse closely enough to tell."""
     d, s = v['d'], v['s']
     h = v.get('h2')
     if not h: return False
@@ -230,4 +258,5 @@ def fix(v, iast=None, add=True):
     v['g'], v['p'] = G, [''.join(x) for x in P]
     if add: missing(v, A, B, M, W, iast)
     v['g'] = [cut(line, g) for line, g in zip(v['d'], v['g'])]
+    visarga(v, A, B, M, W)
     return True
