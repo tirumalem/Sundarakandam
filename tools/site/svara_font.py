@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Makes fonts/noto-sans-kannada.woff2 and fonts/noto-serif-kannada.woff2: the site's two Kannada fonts (SIL Open Font License) with the line of the anudatta (U+0952)
-equally low under every letter, clear of the letters written below.
+equally low under every letter, clear of the letters written below, and the marks above (U+0951, U+1CDA) equally high over every letter.
 The font moves that line with anchors, and Safari and Chrome do not apply them alike: after vocalic r, ai and the anusvara Safari leaves the
-line inside the letter. So the line is drawn at its final height and the anchors move it sideways only.
+line inside the letter, and the marks above sink into it (also after the repha). So all are drawn at their final height and the
+anchors move them sideways only.
 Needed only when the font changes. On a Mac with swift and node:  python3 tools/site/svara_font.py"""
 import base64, pathlib, re, struct, subprocess, tempfile
 H = pathlib.Path(__file__).parent; TOP = {'Noto Sans Kannada': -578, 'Noto Serif Kannada': -685}
@@ -39,6 +40,39 @@ def points(b):
             V.append(v)
         C.append(V)
     return [f & 1 for f in F], *C
+def rise(b, dy):
+    """a plain glyph, moved up by dy: the same points in the same order"""
+    k, x0, y0, x1, y1 = U('5h', b); assert k > 0
+    n = U('H', b, 8 + 2 * k)[0] + 1; o = at = 12 + 2 * k + U('H', b, 10 + 2 * k)[0]; F = []
+    while len(F) < n:
+        f = b[o]; o += 1; F.append(f)
+        if f & 8: F += [f] * b[o]; o += 1
+    y = o + sum(1 if f & 2 else 0 if f & 16 else 2 for f in F); f = F[0]
+    first = (b[y] if f & 32 else -b[y]) if f & 4 else 0 if f & 32 else U('h', b, y)[0]
+    flags = bytes([F[0] & ~0x2C]) + bytes(f & ~8 for f in F[1:])   # the first height as a whole number, no repeats
+    return struct.pack('>5h', k, x0, y0 + dy, x1, y1 + dy) + b[10:at] + flags + b[o:y] + struct.pack('>h', first + dy) + b[y + (1 if f & 4 else 0 if f & 32 else 2):]
+def above(T, G, b):
+    """the marks above: every glyph that shares their anchor is drawn as high as the anchors would lift it"""
+    M0 = {cmap(T, 0x951), cmap(T, 0x1CDA)}; LL = U('H', b, 8)[0]; dy = None; group = set(); ones = []; old = bytes(b)   # two tables can share one anchor
+    for i in range(U('H', b, LL)[0]):
+        lk = LL + U('H', b, LL + 2 + 2 * i)[0]; typ, _, m = U('3H', b, lk)
+        for j in range(m):
+            st = lk + U('H', b, lk + 6 + 2 * j)[0]; t = typ
+            if t == 9: t = U('H', b, st + 2)[0]; st += U('I', b, st + 4)[0]
+            if t not in (1, 4): continue
+            M = cov(b, st + U('H', b, st + 2)[0])
+            if not M0 & set(M): continue
+            if t == 1: ones.append((st, M)); continue
+            kl, ma, ba = U('3H', b, st + 6); q = lambda x: U('2H', b, st + ma + 2 + 4 * x); B = st + ba; at = {q(M.index(g)) for g in M0}
+            assert len(at) == 1; cl, ao = at.pop(); same = {M[x] for x in range(len(M)) if q(x)[1] == ao}
+            ys = [U('h', b, B + a + 4)[0] for x in range(U('H', b, B)[0]) for a in U('H', b, B + 2 + 2 * (x * kl + cl)) if a]; y = max(set(ys), key=ys.count)
+            d = y - U('h', old, st + ma + ao + 4)[0]; assert dy in (None, d) and group in (set(), same); dy, group = d, same
+            struct.pack_into('>h', b, st + ma + ao + 4, y)
+    for g in group: G[g] = rise(G[g], dy)
+    for st, M in ones:   # lifted by hand where there is no anchor: not needed now
+        assert U('H', b, st)[0] == 2
+        for g in group & set(M): struct.pack_into('>h', b, st + 8 + 2 * M.index(g), 0)
+    return max(U('h', G[g], 8)[0] for g in group)
 def lower(T, TOP):
     T = dict(T); g = cmap(T, 0x952); n = U('H', T['maxp'], 4)[0]; long = U('h', T['head'], 50)[0]
     L = U(f'{n + 1}I', T['loca']) if long else [2 * x for x in U(f'{n + 1}H', T['loca'])]
@@ -48,11 +82,12 @@ def lower(T, TOP):
     step = lambda V: struct.pack(f'>{len(V)}h', *(b - a for a, b in zip([0] + V, V)))   # the same points in the same order, so that the weights of a variable font still fit
     G[g] = struct.pack('>5hHH', 1, x0, y0, x1, y1, len(on) - 1, 0) + bytes(on) + step(X) + step(Y)
     for x in LOW: assert U('2h', G[x], 6) and points(G[x])[1] == X; G[x] = G[g]
+    b = bytearray(T['GPOS']); high = above(T, G, b)
     o, glyf = [0], b''
     for x in G: glyf += x + b'\0' * (-len(x) % 4); o.append(len(glyf))
     T['glyf'] = glyf; T['loca'] = struct.pack(f'>{n + 1}I', *o)
-    h = bytearray(T['head']); struct.pack_into('>h', h, 50, 1); struct.pack_into('>h', h, 38, min(U('h', h, 38)[0], y0)); T['head'] = bytes(h)
-    b = bytearray(T['GPOS']); LL = U('H', b, 8)[0]; done = []
+    h = bytearray(T['head']); struct.pack_into('>h', h, 50, 1); struct.pack_into('>h', h, 38, min(U('h', h, 38)[0], y0)); struct.pack_into('>h', h, 42, max(U('h', h, 42)[0], high)); T['head'] = bytes(h)
+    LL = U('H', b, 8)[0]; done = []
     for i in range(U('H', b, LL)[0]):
         lk = LL + U('H', b, LL + 2 + 2 * i)[0]; typ, _, m = U('3H', b, lk)
         for j in range(m):

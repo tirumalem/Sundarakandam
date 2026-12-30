@@ -1557,7 +1557,8 @@ def main():
         os.makedirs(os.path.join(OUT, 'assets/fonts'), exist_ok=True)
         own = os.path.join(HERE, 'fonts', re.sub(r'-\d+\.woff2$', '.woff2', name))   # the Kannada letters with a lower svara line: svara_font.py
         open(os.path.join(OUT, 'assets/fonts', name), 'wb').write(open(own, 'rb').read() if os.path.exists(own) else base64.b64decode(data))
-        css.append(re.sub(r'url\([^)]*\)', f'url(fonts/{name})', b))
+        v = hashlib.sha256(open(os.path.join(OUT, 'assets/fonts', name), 'rb').read()).hexdigest()[:8]   # so that a changed font is fetched anew
+        css.append(re.sub(r'url\([^)]*\)', f'url(fonts/{name}?v={v})', b))
     write('assets/fonts.css', '\n'.join(css) + '\n')
     shutil.copytree(os.path.join(HERE, 'img'), os.path.join(OUT, 'assets/img'), dirs_exist_ok=True)   # free images; sources are named on the page
     for f in ('app.css', 'common.js', 'letters.js', 'space-doc.js', 'meanings.js', 'reader.js', 'home.js', 'almanac.js', 'utsava.js', 'cities.js', 'back.js', 'find.js', 'panel.js', 'qr.js', 'share.js', 'profiles.js'):
