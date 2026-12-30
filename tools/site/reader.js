@@ -28,7 +28,7 @@ const fuse=(a,b)=>/[्್]$/.test(a)&&b[0] in FUSE?a.slice(0,-1)+FUSE[b[0]]+b.s
 /* the words with the sandhi undone: + where a sound changes, parts of a word with no sandhi written together (v.p, kinds.py) */
 /* the kinds of sandhi, in the order of the letters A to Y of kinds.py: of vowels (8), of the visarga (4), of consonants */
 const SANDHI='सवर्णदीर्घ गुण वृद्धि यण् पूर्वरूप पररूप अयवायाव यलोप विसर्ग·ओ विसर्ग·र् विसर्ग·स् विसर्ग·लोप जश्त्व श्चुत्व ष्टुत्व अनुनासिक ङमुट् परसवर्ण चर्त्व पूर्वसवर्ण षत्व णत्व छत्व तुगागम न्·स्'.split(' ');
-const named=h=>h.replace(/<div class="blk (k?)vib"[\s\S]*?<\/div>/g,(b,k)=>b.replace(/\ue000([A-Y])/g,(m,c)=>{const i=c.charCodeAt()-65,t=SANDHI[i].replace('·',' → '),n=ottu(k?knBase(t):t,prefs.ra);return `<span class="sn ${i<8?'sv1':i<12?'sv2':'sv3'}"><b>+</b><i>${n}</i></span>`}));
+const named=h=>h.replace(/<div class="blk (k?)vib"[\s\S]*?<\/div>/g,(b,k)=>b.replace(/\ue000([A-Y])/g,(m,c)=>{const i=c.charCodeAt()-65,t=SANDHI[i].replace('·',' → '),n=k?knBase(t):t;return `<span class="sn ${i<8?'sv1':i<12?'sv2':'sv3'}"><b>+</b><i>${n}</i></span>`}));
 const undone=(v,d)=>!v.p||d.words||prefs.vs==='hy'?v.s:v.s.map((l,i)=>{let n=0;return l.split(/([ -])/).reduce((a,x,j)=>{if(!(j%2))return j&&a.j?{t:fuse(a.t,x)}:{t:a.t+x};const c=v.p[i][n++];return c==='j'?{t:a.t,j:1}:{t:a.t+(c==='.'?x:prefs.st==='off'||c==='+'?' + ':` \ue000${c} `)}},{t:''}).t});
 /* The visarga while chanting (prefs.vg): marks are put into the split lines here, as single letters of the private range, and drawn last of all by
    breath(). \ue021 the letter before has come from a visarga, \ue022 a visarga is not said (both from v.b, kinds.py), \ue030 and on: how a written one sounds */
@@ -97,7 +97,11 @@ const sk=(v,i,data,d)=>{
   if(prefs.vg==='on'&&!d.words&&!d.tamil&&!v.kt)v=visarga(v);
   if(d.svara&&prefs.sv==='off')v=bare(v);
   const kn=d.tamil?t=>knBase(t.replace(/ऴ/g,'य').replace(/ऱ/g,'र').replace(/ऩ/g,'न')):d.nasal?t=>knBase(t.replace(/([िीेैोौई])ं(?=[\s,]|$)/g,'$1ँ')):knBase;
-  const lines=(p,f,k)=>d.prose||v.pr?p.map((l,i)=>`<p class="ln">${pada(f(l),k&&k[i],v.h2&&v.h2[i],v.g&&v.g[i])}</p>`).join(''):Array.from({length:p.length>>1},(_,x)=>2*x).map(i=>`<p class="ln"><span class="pd">${pada(f(p[i]),k&&k[i],v.h2&&v.h2[i],v.g&&v.g[i])},</span> <span class="pd">${pada(f(p[i+1]),k&&k[i+1],v.h2&&v.h2[i+1],v.g&&v.g[i+1])}</span></p>`).join('');
+  /* (the first vowel of the last word and the last ् of the next may be written into their own neighbours: रामं यथातत्त्वमाख्यातुमुप-) */
+  /* the end of a half line: a hyphen where the print writes its last word together with the next one (सान्त्वमिदं), else a comma, or nothing in prose */
+  const on=v.d.map((l,i)=>{const w=x=>x.replace(/[\ue021-\ue039]/g,''),a=w(l).split(' ').at(-1).replace(/^[अ-औ](?=.)/,''),b=w(v.d[i+1]||'').split(' ')[0].replace(/(.)्$/,'$1');return !d.tamil&&!v.kt&&!!a&&!!b&&!/[।॥|,;]/.test(a)&&v.o.some(o=>o.includes(fuse(a,b)))}),
+    tie=(i,c)=>on[i]?`<span class="hy">-</span><span class="ns">${c}</span>`:c;
+  const lines=(p,f,k)=>d.prose||v.pr?p.map((l,i)=>`<p class="ln">${pada(f(l),k&&k[i],v.h2&&v.h2[i],v.g&&v.g[i])}${tie(i,'')}</p>`).join(''):Array.from({length:p.length>>1},(_,x)=>2*x).map(i=>`<p class="ln"><span class="pd">${pada(f(p[i]),k&&k[i],v.h2&&v.h2[i],v.g&&v.g[i])}${tie(i,',')}</span> <span class="pd">${pada(f(p[i+1]),k&&k[i+1],v.h2&&v.h2[i+1],v.g&&v.g[i+1])}</span></p>`).join('');
   /* the Kannada split writes the nasals as the Kannada original does; म् stays before a vowel, also at the start of the next line */
   const split=a=>d.tamil?a.map(kn):a.map((x,i)=>/^[\u0905-\u0914]/.test(a[i+1]||'')&&/म्$/.test(x)?kn(sandhi(x.slice(0,-2))+'म्'):kn(sandhi(x)));
   const plain=a=>a.map(l=>`<p>${nb(esc(l))}</p>`).join(''),same=x=>x;
@@ -235,9 +239,9 @@ const OTTU=[['ಅ-ಔಕ-ಹೞಽಾ-ೌ','ಕ-ಹೞ','್','ರ','ಕ್ಷ|�
 const ottu=(t,how)=>how!=='easy'&&how!=='all'?t:OTTU.reduce((s,[any,r,to])=>(how==='all'?s.replace(any,'$1$2\u200c'):s).replace(r,to),t);
 /* the same across a gap that the Middle way hides: ದಂತರ್ + ನಿಶಾಯಾಃ */
 const GAPZ=['[ರर]','[ಕ-ಹೞक-हऴळ]'].map(c=>new RegExp(`(${c}[್्])(<span class="g">(?: |<span class="hy">-</span><span class="ns"> </span>)</span>)(?=[ಕ-ಹೞक-हऴळ])`,'g'));
-const easyR=h=>prefs.ra==='std'?h:h.replace(/<div class="blk (?:kan|kvib|dev|vib)"[\s\S]*?<\/div>/g,b=>ottu(b,prefs.ra).replace(prefs.ra==='all'?GAPZ[1]:GAPZ[0],'$1$2\u200c'));
+const easyR=h=>prefs.ra==='std'?h:h.replace(/<div class="blk (?:kan|dev)"[\s\S]*?<\/div>/g,b=>ottu(b,prefs.ra).replace(prefs.ra==='all'?GAPZ[1]:GAPZ[0],'$1$2\u200c'));
 /* the letters: ರ್ apart in its colour, and the sound in English after the letters chosen (letters.js) */
-const helped=(h,tm)=>easyR(h).replace(/<div class="blk (kan|kvib|dev|vib)"[\s\S]*?<\/div>/g,(b,k)=>LETTERS.mark(b,k==='dev'||k==='vib'?'dev':'kan',prefs,tm));
+const helped=(h,tm)=>easyR(h).replace(/<div class="blk (kan|dev)"[\s\S]*?<\/div>/g,(b,k)=>LETTERS.mark(b,k,prefs,tm));
 const ON=/<div class="blk (orig|korig|pkn|akn)[ "][\s\S]*?<\/div>/g;
 const helpO=(h,tm)=>{const e=engToo(),r=!tm&&prefs.ra!=='std'&&prefs.ro!=='off',ox=!tm&&(prefs.ox||'off')!=='off';if(!e&&!r&&!ox)return h;
   if(r)h=h.replace(/<p class="spk"[\s\S]*?<\/p>/g,b=>ottu(b,prefs.ra));
