@@ -252,6 +252,6 @@ body.find .top,body.find #used,body.find #now,body.find #colls,body.find .foot,b
 :root[data-theme=dark] .sv1{color:#ffa56b}:root[data-theme=dark] .sv2{color:#8fbcff}:root[data-theme=dark] .sv3{color:#86d79d}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .sv1{color:#ffa56b}:root:not([data-theme=light]) .sv2{color:#8fbcff}:root:not([data-theme=light]) .sv3{color:#86d79d}}
 /* the visarga while chanting */
-.vb{color:#1f5fb8;font-weight:700}.vs{color:#7a3f94;font:400 .62em var(--sans,system-ui),sans-serif}.vn{width:.6em;height:.95em;vertical-align:-.12em;margin:0 .1em;color:#8a8175}
+.vb{color:#1f5fb8;font-weight:700}.vs{color:#7a3f94;font:400 .62em var(--sans,system-ui),sans-serif}.vn{width:.36em;height:.57em;vertical-align:-.02em;margin:0 0 0 .04em;color:#8a8175}
 :root[data-theme=dark] .vb{color:#8fbcff}:root[data-theme=dark] .vs{color:#d9a8ee}:root[data-theme=dark] .vn{color:#a89c8c}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .vb{color:#8fbcff}:root:not([data-theme=light]) .vs{color:#d9a8ee}:root:not([data-theme=light]) .vn{color:#a89c8c}}
