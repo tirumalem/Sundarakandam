@@ -3,7 +3,7 @@ const $=id=>document.getElementById(id);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
 /* first visit: carry over the size and colour mode chosen on the older pages */
-const prefs=Object.assign({fs:1,mode:'auto',split:'full',brs:'new',vs:'plus',st:'on',ro:'on',vg:'off',col:'on',brk:'ac',hy:'on',v1:'both',v2:'b',v3:'both',sv:'on',ra:'std',tk:'on',li:'ee',lu:'oo',le:'e',lo:'o',rt:'n',pr:'normal',whole:'off',two:['kan','simp'],low:'line',ot:['',''],olow:'line',slow:'verse',sp:'on',on:['vm']},(o=>({fs:o.fs||1,mode:o.mode||'auto',split:o.split||'full'}))(store.get('sk-settings',{})||{}),store.get('ct-prefs',{}));
+const prefs=Object.assign({fs:1,mode:'auto',split:'full',ch:'off',brs:'new',vs:'plus',st:'on',ro:'on',vg:'off',col:'on',brk:'ac',hy:'on',v1:'both',v2:'b',v3:'both',sv:'on',ra:'std',tk:'on',li:'ee',lu:'oo',le:'e',lo:'o',rt:'n',pr:'normal',whole:'off',two:['kan','simp'],low:'line',ot:['',''],olow:'line',slow:'verse',sp:'on',on:['vm']},(o=>({fs:o.fs||1,mode:o.mode||'auto',split:o.split||'full'}))(store.get('sk-settings',{})||{}),store.get('ct-prefs',{}));
 /* ற்ற is chanted tt (pōtti, not pōtri): both ways used to be the first choice, and it was saved with the others */
 if(!prefs.tt){prefs.tt=1;if(prefs.v2==='both')prefs.v2='b'}
 /* the originals used to be ticks among prefs.on, with English below each line as a choice of its own */
