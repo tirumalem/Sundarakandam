@@ -25,6 +25,17 @@ const SETS={ashirvadam:['Ashirvadam','ಆಶೀರ್ವಾದ','Blessings said 
   ['The end of the Vedas: the Upanishads',[['taittiriiyopanishat/16','ಭೃಗುವಲ್ಲೀ','Taittiriya Upanishad: Bhrigu Valli','Its last chapter'],['taittiriiyopanishat/16/125','ಅಹಮನ್ನಮಹಮನ್ನಂ','Aham annam','The closing song of the Bhrigu Valli alone, for a short sattrumurai'],['mahaanaaraayanopanishat_dra/4','ಮಹಾನಾರಾಯಣೋಪನಿಷತ್','Mahanarayana Upanishad: the end','Anuvakas 12 to 49, then the last ones on the page after it']]],
   ['Peace, flowers and blessing',[['udakashaanti/6/390','ತಚ್ಛಂ ಯೋರಾವೃಣೀಮಹೇ','Tachchham yor avrinimahe','The prayer for peace to all beings'],['shaantipanchakam','ಶಾಂತಿಪಂಚಕ','Shanti Panchakam','The five peace prayers'],['mantrapushpam','ಮಂತ್ರಪುಷ್ಪ','Mantrapushpam','Said with flowers in the hand'],['#ashirvadam','ಆಶೀರ್ವಾದ','Ashirvadam','The blessings, as the prasadam is given']]],
   ['Then the sattrumurai of the Prabandham',[['saattrumurai-vad','ಶಾತ್ತುಮುರೈ','Sattrumurai, Vadakalai','The last pasurams, vaazhi and mangalam'],['saattumurai','ಶಾತ್ತುಮುರೈ','Sattrumurai, Thenkalai','The last pasurams and vaazhi']]]]]};
+/* the Vedic texts by kind: [name, what it holds, the texts in order]. A name with a * stands for every text that begins so; a text in no group is shown at the end */
+const VEDIC=[['Pancha Suktam and Narayana Suktam','The five together on one page, then each by itself.','panchasuuktam purushasuuktam naaraayanasuuktam vishnusuuktam sriisuuktam bhuusuuktam niilaasuuktam'],
+ ['Other suktams','For purity, food, good fortune, the stars and creation.','pavamaanasuuktam aghamarshanasuuktam_dp bhaagyasuuktam annasuuktam nakshatrasuuktam vishvakarmasuuktam naasadiiyasuuktam'],
+ ['Upanishads','','taittiriiyopanishat mahaanaaraayanopanishat_dra naaraayanopanishat'],
+ ['Shanti and blessing','Prayers for peace and well-being, and the mantras said with flowers.','shaantipanchakam ghoshashaanti udakashaanti svastivaachanam mantrapushpam'],
+ ['Mantras for rites','Ekagnikandam has the mantras of the household rites, such as marriage; the Krimidhvamsana mantras are against worms.','ekaagnikaandam_* krimidhvamsanamantraa'],
+ ['Taittiriya Aranyakam','Prashnas 1 to 5. The Taittiriya and Mahanarayana Upanishads come from its later prashnas.','aaranyakam_*'],
+ ...['first','second','third'].map((n,i)=>['Taittiriya Brahmana '+(i+1),`The ${n} ashtaka, by prashna.`,`braahmanam_${i+1}_*`])];
+const vedic=()=>{const all=LISTS.vedic.items,done=new Set,G=VEDIC.map(([n,t,l])=>[n,t,l.split(' ').flatMap(w=>w.endsWith('*')?all.filter(x=>typeof x==='string'&&x.startsWith(w.slice(0,-1))):all.filter(x=>x===w))]);
+  for(const g of G)for(const x of g[2])done.add(x);const left=all.filter(x=>!done.has(x));if(left.length)G.push(['More Vedic texts','',left]);
+  return `<div class="vers jump">${G.map((g,i)=>`<button class="pill" data-jump="v${i}">${esc(g[0])}</button>`).join('')}</div>`+G.map(([n,t,l],i)=>block(n,l).replace('<h2 class="grp">',`<h2 class="grp" id="v${i}">`).replace('</h2>','</h2>'+(t?`<p class="gnote">${esc(t)}</p>`:''))).join('')};
 const setRow=([a,kn,en,what])=>`<li><a href="${a[0]==='#'?a:'read.html#'+a}"><b>${esc(kn)}</b><strong>${esc(en)}</strong><em>${esc(what)}</em></a></li>`;
 const setView=k=>{const[n,kn,t,g]=SETS[k];return `<h2 class="grp">${esc(n)}<small>${esc(kn)}</small></h2><p class="gnote">${esc(t)}</p>${g.map(([h,l])=>`<h2 class="grp">${esc(h)}</h2><ul class="list one">${l.map(setRow).join('')}</ul>`).join('')}`};
 const setCard=k=>setRow(['#'+k,SETS[k][1],SETS[k][0],SETS[k][3].map(g=>g[0]).join('; ')]);
@@ -67,7 +78,7 @@ const SECTIONS=[['Every day',['nitya','=utsava.html#sandhya|Sandhyavandanam|Morn
  ['Tarpanam',['tarpanam','=utsava.html#tarpanam/shraddham|Yearly shraddham|At home, with homa']],
  ['General',['=utsava.html#practice|Sankalpa|All sankalpams in one place, phrase by phrase','=utsava.html#temple|Temple pooja sankalpam|For a man and a woman, with blanks','ashirvadam','=pravachanam.html|Pravachanam|Talks, summaries and written meanings, by group']],
  ['Your family',['=birthdays.html|Star birthdays|Dates and sankalpam','=sankalpam.html|Names for the sankalpam|Typed once, used on every page','=space.html|My documents|Your own files, kept on this device','=settings.html|Settings|Place, family and display','=settings.html#share|Share with another device|Settings, names and birthdays']]];
-const about=k=>SETS[k]?(k==='ashirvadam'?'Blessings after a puja':'From the four Vedas to the blessing'):k==='stotras'?`${HEADS.flatMap(h=>h[1]).length} categories`:k==='festivals'?`${FEST.length} with steps and sankalpam`:k==='tarpanam'?'Steps and sankalpam by day':k==='homam'?'Steps and darbha placements':k==='upavita'?'Pratishtha and putting it on':texts(k==='nitya'?NITYA.ten.length:OWN[k]?LISTS[k].items.length:COLLECTIONS.find(c=>c[0]===k)[2].length);
+const about=k=>SETS[k]?(k==='ashirvadam'?'Blessings after a puja':'From the four Vedas to the blessing'):k==='stotras'?`${HEADS.flatMap(h=>h[1]).length} categories`:k==='festivals'?`${FEST.length} with steps and sankalpam`:k==='tarpanam'?'Steps and sankalpam by day':k==='homam'?'Steps and darbha placements':k==='vedic'?`${LISTS.vedic.items.length} texts in ${VEDIC.length} categories`:k==='upavita'?'Pratishtha and putting it on':texts(k==='nitya'?NITYA.ten.length:OWN[k]?LISTS[k].items.length:COLLECTIONS.find(c=>c[0]===k)[2].length);
 const overview=()=>{const left=VIEWS.map(v=>v[0]).filter(k=>!SECTIONS.some(x=>x[1].includes(k)));
   return [...SECTIONS,...(left.length?[['More',left]]:[])].map(([h,ks])=>`<h2 class="grp">${h}</h2><div class="cats">${ks.map(k=>k[0]==='='?dcard(...k.slice(1).split('|')):dcard('#'+k,VIEWS.find(v=>v[0]===k)[1],about(k))).join('')}</div>`).join('')};
 /* Divya Prabandham: its start page, one thousand, one Aazhvaar, or the decads of one long work */
@@ -179,7 +190,7 @@ const draw=()=>{
   if(coll==='all'){const l=marks();$('out').innerHTML=(l.length?`<h2 class="grp">Bookmarks<small>${l.length} kept on this device</small></h2>${markList(l,'read.html#')}`:'')+overview()}
   else if(coll==='stotras')$('out').innerHTML=cat==='mangalam'?upTo+mang():cat?upTo+block(LISTS[cat].name,LISTS[cat].items)+(cat==='hanuman'?slow():''):grid();
   else if(SETS[coll])$('out').innerHTML=setView(coll);
-  else if(coll==='vedic'){const l=LISTS.vedic.items;$('out').innerHTML=block('Split for chanting, with meanings',l.filter(x=>typeof x==='string'))+block('To be added (PDFs on prapatti.com)',l.filter(x=>typeof x!=='string'))}
+  else if(coll==='vedic')$('out').innerHTML=vedic();
   else if(coll==='nitya')$('out').innerHTML=nitya(cat);
   else if(coll==='festivals')$('out').innerHTML=utsava();
   else if(coll==='tarpanam')$('out').innerHTML=tarpana();
