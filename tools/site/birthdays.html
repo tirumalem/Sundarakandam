@@ -14,12 +14,14 @@ button.go,button.pill{color:var(--ink);background:var(--bg)}button.go.main{backg
 .town{position:relative}.town ul{position:absolute;z-index:5;left:0;right:0;top:100%;margin:4px 0 0;padding:0;list-style:none;background:var(--bg);border:1.5px solid var(--line);border-radius:9px;overflow:auto;max-height:310px}
 .town li{padding:12px 14px;min-height:48px;cursor:pointer;color:var(--ink);font-size:17px;border-bottom:1px solid var(--line)}.town li:last-child{border:0}.town li[aria-selected=true],.town li:hover{background:var(--tint)}.town li.no{cursor:default;color:var(--soft)}
 .dob{border:0;padding:0;margin:0;min-width:0}.dob legend{padding:0;font-size:15px;color:var(--soft);margin-bottom:3px}.dob div{display:grid;grid-template-columns:1.5fr .8fr 1fr;gap:8px}.form input[type=text][inputmode]{min-width:0;width:100%}.form [hidden]{display:none}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0}#ord button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#2a0f08}#ord ol{list-style:none;padding:0;margin:10px 0 0;max-width:480px}#ord li{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px solid var(--line)}#ord li b{min-width:0;overflow-wrap:anywhere;font-size:18px}#ord li span{flex:none;display:flex;gap:8px}#ord li button{min-width:52px;min-height:48px;margin:0;padding:0;font-size:20px;justify-content:center;text-align:center}#ord button[disabled]{opacity:.35;cursor:default}
 </style></head><body>
 <header><div class="in"><div class="top"><a id="back" href="index.html">← Home</a><button id="less" aria-label="Smaller text">A−</button><button id="more" aria-label="Larger text">A+</button></div>
 <div class="scr" role="group" aria-label="Script"><button data-s="kn" lang="kn">ಕನ್ನಡ</button><button data-s="sa" lang="sa">देवनागरी</button><button data-s="en" lang="en">English</button></div><button id="svb" hidden></button><button id="psb" hidden></button>
 <h1>Star birthdays</h1><p class="kn">ಜನ್ಮನಕ್ಷತ್ರ</p></div></header>
 <main class="in">
 <section><p>Enter a name and whatever you know: the nakshatra, or the birth date and time. This page finds the day the birth star comes back each year.</p><p class="small" id="where"></p><p><a class="go" href="sankalpam.html#birthdays">Add names from here to the sankalpam</a></p></section>
+<section id="ord" role="group" aria-label="Order of the names" hidden></section><p id="said" role="status" class="vh"></p>
 <div id="list"></div>
 <section id="add"></section>
 <section class="rem" id="rem"></section>
@@ -29,7 +31,7 @@ button.go,button.pill{color:var(--ink);background:var(--bg)}button.go.main{backg
 <script>{
 /*SCRIPT*/
 /*SHARED*/
-let L=UT.BDAY(),edit=-1,sure='',rem=get('ct-bday-remind','1');
+let L=UT.BDAY(),edit=-1,sure='',rem=get('ct-bday-remind','1'),own=get('ct-bday-order','next')==='own';
 const save=()=>put('ct-bday',L),FULL={weekday:'long',month:'long',day:'numeric',year:'numeric'};
 const plural=(n,w)=>`${n} ${w}${n===1?'':'s'}`,inDays=n=>n===0?'today':n===1?'tomorrow':`in ${plural(n,'day')}`;
 const star=n=>`${UT.NE[n]} (${UT.NK[n]})`,rashi=n=>n==null?'':`${UT.RE[n]} (${UT.RA[n]})`;
@@ -54,6 +56,13 @@ ${r&&r.D.first?`<p class="small">The star comes twice in this month, also on ${U
 ${w||x.t||x.p?`<p class="small">Born: ${[w,x.t?clock(x.t):'',x.p?esc(UT.birthplace(x).name):''].filter(Boolean).join(', ')}.</p>`:''}
 ${R.length>1?later(R):''}
 <p style="margin:14px 0 0">${r?`<button class="pill" data-ics="${i}">Add reminders to my calendar</button>`:''}<button class="pill" data-edit="${i}">Edit</button><button class="pill" data-del="${i}">${sure===String(i)?'Tap again to remove':'Remove'}</button></p></section>`}
+/* the order: by the next birthday, or the owner's own, with a short list of the names to move them in */
+const shown=()=>{const o=L.map((x,i)=>[i,UT.nextBday(x,1)[0]?.days??999]);return own?o:o.sort((a,b)=>a[1]-b[1])};
+let seen=[];
+const moves=i=>{const k=seen.indexOf(i),b=(by,t,w,no)=>`<button class="pill" data-move="${i},${by}" aria-label="Move ${esc(L[i].n)} ${w}"${no?' disabled':''}>${t}</button>`;
+ return`<li>${nm(L[i])}<span>${b(-1,'↑','up',!k)}${b(1,'↓','down',k===seen.length-1)}</span></li>`};
+function move(i,by){const k=seen.indexOf(i),O=[...seen];if(k<0||!(k+by in O))return;[O[k],O[k+by]]=[O[k+by],O[k]];const e=L[edit];L=O.map(n=>L[n]);edit=e?L.indexOf(e):-1;save();draw();
+ const c=$('ord').querySelectorAll('li')[k+by];(c.querySelector(`[data-move$=",${by}"]:not([disabled])`)||c.querySelector('[data-move]:not([disabled])')).focus();$('said').textContent=`${L[k+by].n} is now number ${k+by+1} of ${L.length}.`}
 const clock=t=>new Intl.DateTimeFormat('en-US',{timeZone:'UTC',hour:'numeric',minute:'2-digit'}).format(Date.UTC(2000,0,1,...t.split(':').map(Number)));
 const later=R=>`<details><summary>The following years</summary><ul class="yrs">${R.slice(1).map(q=>`<li><b>${UT.show(q.D,{weekday:'short',month:'long',day:'numeric',year:'numeric'})}</b><span>${[q.age>0?`completes ${q.age}`:'',q.D.first?`also ${UT.show(q.D.first,{month:'short',day:'numeric'})}`:''].filter(Boolean).join(', ')}</span></li>`).join('')}</ul></details>`;
 
@@ -127,7 +136,8 @@ function calc(){const c=$('calc'),ok=days(),v=entry();$('bml').hidden=!!v.d||!!(
  two?`<p class="small">Most computer almanacs give ${star(b.star2)}, rashi ${rashi(b.sign2)}. Check the horoscope, and choose the birth star above if it differs.</p>`:!v.t&&v.s==null?`<p class="small">No time is given, so this is for noon.${b.from.length>1?` On that day the star could be ${b.from.map(star).join(' or ')}.`:''} Add the time to be sure.</p>`:''}${v.p?'':`<p class="small">No city is given, so this is for ${esc(P().name)}. Add the city to be sure.</p>`}</div>`}
 
 function draw(){$('where').innerHTML=`Dates are for: ${esc(P().name)}. <a href="settings.html">Change the place in Settings</a>`;
- const order=L.map((x,i)=>[i,UT.nextBday(x,1)[0]?.days??999]).sort((a,b)=>a[1]-b[1]);
+ const order=shown();seen=order.map(x=>x[0]);
+ $('ord').hidden=L.length<2;$('ord').innerHTML=`<p style="margin:0 0 4px">Order of the names</p><button class="pill" data-ord="next" aria-pressed="${!own}">Next birthday first</button><button class="pill" data-ord="own" aria-pressed="${own}">My order</button>${own?`<ol>${seen.map(moves).join('')}</ol>`:'<p class="small">Choose My order to move the names up and down.</p>'}`;
  $('list').innerHTML=order.map(([i])=>card(L[i],i)).join('');
  $('rem').hidden=!order.some(x=>x[1]<999);
  $('rem').innerHTML=`<h2>Reminders</h2><label>Remind me<select id="when">${[['0','On the morning'],['1','1 day before, and on the morning'],['3','3 days before, and on the morning'],['7','7 days before, and on the morning']].map(([k,l])=>`<option value="${k}"${k===rem?' selected':''}>${l}</option>`).join('')}</select></label>
@@ -159,6 +169,8 @@ document.addEventListener('click',e=>{const c=e.target.closest('#towns li[data-i
  else if(b.id==='cancel'){edit=-1;form()}
  else if(s.pick){const[i,n]=s.pick.split(',');L[i].s=n;save();draw();if(edit===+i)form()}
  else if(s.del){if(sure!==s.del){sure=s.del;draw();document.querySelector(`[data-del="${s.del}"]`).focus()}else{L.splice(+s.del,1);sure='';edit=-1;save();form();draw()}}
+ else if(s.move){const[i,by]=s.move.split(',').map(Number);move(i,by)}
+ else if(s.ord){own=s.ord==='own';put('ct-bday-order',s.ord);draw();document.querySelector(`[data-ord="${s.ord}"]`).focus()}
  else if(s.ics)give(s.ics==='all'?L:[L[+s.ics]])});
 const zoom=z=>{size=Math.min(1.6,Math.max(.8,z));put('sk41.size',size);document.documentElement.style.setProperty('--k',size);document.querySelector('main').style.zoom=size};
 zoom(size);form();draw()}

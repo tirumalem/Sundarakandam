@@ -8,7 +8,7 @@ const PARTS=[['view','Text options',['ct-prefs','sk41.script','sk41.size','ct-sv
  ['place','Place',['ct-place','ct-here','ct-land'],d=>d['ct-place']==='here'?'Your exact location, to about a kilometre':UT.A.PLACES[d['ct-place']]?.name||'Automatic'],
  ['self','You and your family',['ct-self'],d=>{const s=d['ct-self']||{};return[esc(s.name||''),people(s.fam||[])].filter(Boolean).join(', ')||'Veda, stage of life and the wish'}],
  ['names','Gotra, and names for tarpanam and shraddham',['ct-pitru'],()=>'Names of the ancestors, yearly shraddham'],
- ['bday','Star birthdays',['ct-bday','ct-bday-remind'],d=>people(d['ct-bday']||[])],
+ ['bday','Star birthdays',['ct-bday','ct-bday-remind','ct-bday-order'],d=>people(d['ct-bday']||[])],
  ['sank','Names for the sankalpam',['ct-sank'],d=>people(d['ct-sank']||[])],
  ['marks','Bookmarks',['ct-marks'],d=>many((d['ct-marks']||[]).length,'bookmark')],
  ['done','Days marked as done',['sk41.done','ad21.done'],d=>many((d['sk41.done']||[]).length+(d['ad21.done']||[]).length,'day')]];
@@ -31,7 +31,7 @@ const days=n=>L=>{const o=list(L,x=>Number.isInteger(x)&&x>0&&x<=n&&x);return o&
 const word=v=>/^[\w.-]{0,24}$/.test(v)?v:undefined,yes=v=>typeof v==='boolean'?v:undefined;
 const CLEAN={'ct-prefs':o=>obj(o,o=>Object.fromEntries(Object.entries(o).filter(([k])=>/^\w{1,8}$/.test(k)).map(([k,v])=>[k,Array.isArray(v)?v.slice(0,40).filter(x=>typeof x==='string'&&word(x)!=null):typeof v==='string'?word(v):typeof v==='number'?(k==='fs'?Math.min(2.4,Math.max(.6,v)):v):undefined]).filter(x=>x[1]!==undefined))),
  'sk41.script':one('kn','sa','en'),'sk41.size':v=>v>=.8&&v<=1.6?+v:undefined,'ct-svara':yes,'ct-pause':yes,'ct-kalai':one('vad','ten'),'ct-prab':v=>typeof v==='string'?word(v):undefined,'ad21.script':one(0,1,2),'ad21.way':one('vad','ten'),'ct-ara':flat,'ct-profs':L=>PROFILES.clean(L),'ct-prof':v=>typeof v==='string'?str(v,30):undefined,
- 'ct-place':v=>v==='auto'||v==='here'||Object.hasOwn(UT.A.PLACES,v)?v:undefined,'ct-here':spot,'ct-land':flat,'ct-pitru':flat,'ct-bday-remind':one('0','1','3','7'),
+ 'ct-place':v=>v==='auto'||v==='here'||Object.hasOwn(UT.A.PLACES,v)?v:undefined,'ct-here':spot,'ct-land':flat,'ct-pitru':flat,'ct-bday-remind':one('0','1','3','7'),'ct-bday-order':one('next','own'),
  'ct-self':o=>obj(o,o=>{const s=person(o),f=list(o.fam,x=>obj(x,person));delete s.rel;if(f?.length)s.fam=f;return s}),'ct-bday':L=>list(L,born),'ct-sank':L=>list(L,x=>obj(x,person)),
  'ct-marks':L=>list(L,m=>Array.isArray(m)&&/^[\p{L}\p{M}\p{N}_.\-~#\/%?=]{1,200}$/u.test(m[0])&&!m[0].startsWith('/')?[m[0],str(m[1]),str(m[2])]:0),'sk41.done':days(41),'ad21.done':days(21)};
 const clean=o=>Object.fromEntries(Object.entries(CLEAN).filter(([k])=>o&&typeof o==='object'&&Object.hasOwn(o,k)).map(([k,f])=>{try{return[k,f(o[k])]}catch{return[k,undefined]}}).filter(x=>some(x[1])));
