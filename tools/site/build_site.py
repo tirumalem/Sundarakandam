@@ -1333,6 +1333,8 @@ def utsava_page():
     code = p[p.index('const deva='):p.index('/* the recitation of each sarga')]
     assert page.count('const SAID={};\n/*SCRIPT*/') == 1
     write('utsava.html', page.replace('const SAID={};\n/*SCRIPT*/', f'const SAID={js(said)};\n{code}'))
+    # the sankalpam of the day on the main page: the same words and the same change of letters
+    write('assets/sankalpa.js', f'/* Made by the build from parayana.html */\nconst SANK=(()=>{{\n{code}\nreturn{{deva,roman,kala:{js(said["kala"])}}}}})();\n')
     # the settings and the birthdays use the same looks, script changer and small helpers
     between = lambda a, b: page[page.index(a) + len(a):page.index(b)]
     for name in ('settings.html', 'birthdays.html', 'sankalpam.html', 'aradanam-pers.html', 'aradanam-pers-short.html', 'space.html'):

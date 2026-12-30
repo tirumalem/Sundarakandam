@@ -227,16 +227,24 @@ const soonest=()=>UT.BDAY().flatMap(b=>{try{const x=UT.nextBday(b)[0];return x&&
 const placeRow=()=>{const p=P(),o=x=>new Intl.DateTimeFormat('en-US',{timeZone:p.tz,...x}).format(new Date());
   return `<div class="wh"><h2>Today</h2><label><span class="sr">Place and time zone</span><select id="wh"><option value="ask">${store.get('ct-here',null)?'Find my current location again…':'Use my current location…'}</option><option value="city">Type a city…</option>${UT.options()}</select></label><p><time>${o({weekday:'long',month:'long',day:'numeric'})}, ${o({hour:'numeric',minute:'2-digit',timeZoneName:'short'})}</time> · <a href="settings.html">More in Settings</a></p><p id="whm" role="status"></p></div>`};
 /* the panchangam of the day at that place; whether the rest is open is kept */
+const LET=[['kn','ಕನ್ನಡ'],['sa','संस्कृतम्'],['en','English']];
+/* the sankalpam of the day, up to the words for what is done. Open at first where it fits beside the panchangam */
+const sank=()=>{const D=UT.today(P());return `<details class="snk" id="snk"${store.get('ct-snk',innerWidth>=900?1:0)?' open':''}><summary>Sankalpam for today</summary><div class="let" role="group" aria-label="Letters">${LET.map(([k,l])=>`<button data-let="${k}">${l}</button>`).join('')}</div><div id="snkt">${UT.kala(SANK.kala)}<p>${UT.words(D,D.up,D.down,'<span class="cue">then your rite, ending with karishye</span>')}</p></div><p class="src"><a href="utsava.html#practice">All sankalpams, and other days</a> · <a href="sankalpam.html">Add names</a></p></details>`};
+const KNL=new WeakMap(),letters=()=>{const s=store.get('sk41.script','kn'),f={sa:SANK.deva,en:SANK.roman}[s]||(t=>t),w=document.createTreeWalker($('snkt'),NodeFilter.SHOW_TEXT);
+  while(w.nextNode()){const x=w.currentNode;if(x.parentElement.closest('.typed'))continue;if(!KNL.has(x))KNL.set(x,x.data);x.data=f(KNL.get(x),!x.nextSibling)}
+  $('snkt').lang={sa:'sa',en:'sa-Latn'}[s]||'sa-Knda';for(const b of document.querySelectorAll('[data-let]'))b.setAttribute('aria-pressed',String(b.dataset.let===s))};
 const panch=()=>{const X=UT.panchang(UT.today(P())),L=R=>`<dl>${R.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`;
-  return `<section class="pan" aria-label="Panchangam of the day">${L(X.short)}<details id="pan"${store.get('ct-pan',0)?' open':''}><summary>Full panchangam</summary>${L(X.rest)}<p>From sunrise to the next sunrise.</p></details><p class="src"><b>Source:</b> ${UT.reck()} <a href="settings.html#panchangam">Change it, or add your own copy</a> · <a href="utsava.html#practice">Sankalpam for the day</a><span id="own"></span></p></section>`};
+  return `<section class="pan" aria-label="Panchangam and sankalpam of the day"><div>${L(X.short)}<details id="pan"${store.get('ct-pan',0)?' open':''}><summary>Full panchangam</summary>${L(X.rest)}<p>From sunrise to the next sunrise.</p></details><p class="src"><b>Source:</b> ${UT.reck()} <a href="settings.html#panchangam">Change it, or add your own copy</a><span id="own"></span></p></div>${sank()}</section>`};
 const own=async()=>{const f=await UT.copy.get(),o=$('own');if(f&&o)o.innerHTML=` · <a href="${UT.copy.url(f)}" target="_blank" rel="noopener">Open my copy: ${esc(f.name)}</a>`};
 const today=()=>{day=parayana();const soon=soonest();$('now').innerHTML=placeRow()+panch()+(last?tcard(esc(/\.html#/.test(last.hash)?last.hash:'read.html#'+last.hash),'Continue reading',esc(last.name),esc(last.at)):tcard('read.html#sundarakandam','Start reading','Sundara Kandam','68 sargas, 2,865 verses'))
  +(day?tcard('read.html#parayana-day/'+day.n,'41-day parayana',`Day ${day.n}: ${day.sargas.length>1?'sargas':'sarga'} ${day.sargas.join(' and ')}`,'','Sankalpam, opening shlokas, sargas, closing shlokas'):'')
  +(margazhi()?tcard(shortTo()+'/'+margazhi(),'Margazhi',`Thiruppaavai ${margazhi()}, short`,'','With the verses before and after it, the first, the last two and Thiruppallaandu'):'')
  +(adhyayana()?tcard('adhyayana.html','Adhyayana Utsavam',`Day ${adhyayana()} of 21`,'','Divya Prabandham: taniyans, texts, closing verses, sattrumurai'):'')
  +festCard()
- +(soon.length?tcard('birthdays.html','Star birthday',esc(soon[0][1].n),soon[0][0].days===0?'today':soon[0][0].days===1?'tomorrow':UT.show(soon[0][0].D)+(soon.length>1?` · ${soon.length-1} more this week`:'')):'');own()};
+ +(soon.length?tcard('birthdays.html','Star birthday',esc(soon[0][1].n),soon[0][0].days===0?'today':soon[0][0].days===1?'tomorrow':UT.show(soon[0][0].D)+(soon.length>1?` · ${soon.length-1} more this week`:'')):'');letters();own()};
 today();
+$('now').addEventListener('click',e=>{const b=e.target.closest('[data-let]');if(b){store.set('sk41.script',b.dataset.let);letters()}});
+$('now').addEventListener('toggle',e=>{if(e.target.id==='snk')store.set('ct-snk',e.target.open?1:0)},true);
 $('now').addEventListener('toggle',e=>{if(e.target.id==='pan')store.set('ct-pan',e.target.open?1:0)},true);
 const placed=k=>{store.set('ct-place',k);today();draw();$('wh').focus()};
 $('now').addEventListener('change',e=>{if(e.target.id!=='wh')return;const v=e.target.value;if(v==='city'){location.href='settings.html#place';return}if(v!=='ask')return placed(v);
