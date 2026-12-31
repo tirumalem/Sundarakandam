@@ -28,7 +28,7 @@ h1{font:600 clamp(32px,7vw,50px)/1.1 "Noto Serif Kannada","Noto Serif Devanagari
 #beads .done span{background:#fff;color:#5f0a0f}
 #beads .now span{box-shadow:0 0 0 3px var(--gold)}
 #beads [aria-current] span{background:var(--gold);color:#2a0f08;font-weight:700}
-#steps{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+#steps{position:sticky;top:var(--tb,0px);z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
 #steps .in{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none}
 #steps button{flex:none;padding:6px 0;min-height:52px;color:var(--soft)}
 #steps button:hover{color:var(--ink)}
@@ -124,4 +124,4 @@ const draw=()=>{at('lang').innerHTML=[['','All languages'],['Kannada','ಕನ್
 const route=()=>{const h=decodeURIComponent(location.hash.slice(1));cur=TABS.find(t=>t[0]===h||t[2].some(g=>g[1].includes(h)))||TABS[0];draw();const e=cur[0]!==h&&at(h);if(e)e.scrollIntoView();else scrollTo(0,0)};
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.t)location.hash=b.dataset.t;else if('l' in b.dataset){lang=b.dataset.l;draw()}});
 addEventListener('hashchange',route);route()}
-</script><script src="assets/panel.js?v=eb089977"></script></body></html>
+</script><script src="assets/bar.js?v=7532f925"></script><script src="assets/panel.js?v=36ec0416"></script></body></html>

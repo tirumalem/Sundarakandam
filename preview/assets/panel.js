@@ -16,4 +16,19 @@ document.addEventListener('click',e=>{if(e.target===d)return d.close();const t=e
   if(t===btn)d.showModal();else if('shut'in t.dataset)d.close();else if(t.dataset.tone){try{localStorage.setItem('ct-prefs',JSON.stringify({...get(),mode:t.dataset.tone}))}catch{}tone()}});
 tone();
 /* a page may add its own choices to the panel */
-dispatchEvent(new Event('panel'))})();
+dispatchEvent(new Event('panel'));
+/* the choices made most often, in a bar that stays at the top, as on the reading page (bar.js). Each list presses the buttons of the panel, or of the page.
+   The settings page has no text to read, so it has none */
+if(typeof BAR==='undefined'||document.getElementById('profiles'))return;
+let tb=document.querySelector('nav.tb');if(!tb){tb=document.createElement('nav');tb.className='tb';tb.setAttribute('aria-label','Text choices');tb.style.cssText='position:sticky;top:0;z-index:5';document.querySelector('header').after(tb)}
+tb.classList.add('rb','nop');const el=document.createElement('div');el.className='in';el.id='qbar';tb.append(el);
+new ResizeObserver(()=>document.documentElement.style.setProperty('--tb',tb.offsetHeight+'px')).observe(tb);
+const B=(s,r=d)=>[...r.querySelectorAll(s)],name=b=>b.textContent.trim(),pick=(l,L,t)=>({l,t,o:L.map((b,i)=>[i,name(b)]).filter((_,i)=>!L[i].hidden),v:Math.max(0,L.findIndex(b=>b.getAttribute('aria-pressed')==='true')),set:v=>L[v].click(),hide:L.length<2}),
+ /* a button that says "Svara marks: shown" */
+ flip=b=>{const[l,v]=name(b).split(': ');return{l,o:[['shown','Shown'],['hidden','Hidden']],v,set:x=>{if(x!==name(b).split(': ')[1])b.click()},hide:b.hidden||!v}};
+const bar=()=>{const scr=B('.scr button'),two=B('[data-two]'),marks=[...B('#svb,#psb,[data-alt]'),...B('main .svb',document).slice(0,1)].filter(b=>/: /.test(name(b)));
+ BAR(el,[['Text',[pick(two.length?'Language 1':'Language',scr),...(two.length?[pick('Language 2',two)]:[])]],
+  ...(B('[data-ra]').length&&typeof LETTERS!=='undefined'?[BARLETTERS(get(),get().ra||'std',q=>{localStorage.setItem('ct-prefs',JSON.stringify({...(q.p||get()),...(q.ra?{ra:q.ra}:{})}));dispatchEvent(new Event('letters'))})]:[]),
+  ...(marks.length?[['Marks',marks.map(flip)]]:[])])};
+let due=0;const soon=()=>{if(!due)due=requestAnimationFrame(()=>{due=0;bar()})};bar();
+new MutationObserver(soon).observe(d,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['aria-pressed','hidden']});addEventListener('hashchange',()=>setTimeout(soon));document.addEventListener('click',()=>setTimeout(soon))})();

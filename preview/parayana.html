@@ -28,7 +28,7 @@ h1{font:600 clamp(32px,7vw,50px)/1.1 "Noto Serif Kannada","Noto Serif Devanagari
 #beads .done span{background:#fff;color:#5f0a0f}
 #beads .now span{box-shadow:0 0 0 3px var(--gold)}
 #beads [aria-current] span{background:var(--gold);color:#2a0f08;font-weight:700}
-#steps{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+#steps{position:sticky;top:var(--tb,0px);z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
 #steps .in{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none}
 #steps button{flex:none;padding:6px 0;min-height:52px;color:var(--soft)}
 #steps button:hover{color:var(--ink)}
@@ -334,4 +334,4 @@ if(ONLY.length){document.documentElement.classList.add('only');const b=document.
  new ResizeObserver(()=>parent.postMessage({stepHeight:document.body.offsetHeight},'*')).observe(document.body);
  addEventListener('storage',e=>{if(e.key==='sk41.script'&&get(e.key,scr)!==scr||e.key==='sk41.size'&&get(e.key,size)!==size||e.key==='ct-prefs'&&(get(e.key,{}).mode||'auto')!==(document.documentElement.dataset.theme||'auto'))location.reload()})}
 zoom(size);route()}
-</script><script src="assets/panel.js?v=eb089977"></script></body></html>
+</script><script src="assets/bar.js?v=7532f925"></script><script src="assets/panel.js?v=36ec0416"></script></body></html>

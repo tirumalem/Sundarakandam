@@ -61,7 +61,7 @@ footer{padding-block:20px 50px;font-size:15.5px;color:var(--soft)}
 .alr{color:var(--soft);font-size:.92em}.no{color:var(--link);font-variant-numeric:tabular-nums}.why{font-size:15px;line-height:1.5;color:var(--soft);margin:2px 0 12px}.why b{font-weight:500}.noalt .alr,.noalt .why,.noalt .alt2{display:none}
 .tb{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}.tb .in{padding-block:6px}.tb #tabs:empty{display:none}.tb .tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0}.tb .pill{flex:none;margin:0;padding:0 11px;font-size:15.5px;min-height:44px}
 @media(max-width:560px){.tb .pill{padding:0 8px;font-size:14.5px}.tb .pill span{display:none}.tb .tabs{gap:5px}}@media screen and (max-width:640px){.rct td .l2{grid-column:2}}
-.tb .tr{display:flex;gap:6px;align-items:center}.tb #tabs:not(:empty)+.tr{padding-top:0}.tb select{flex:1;min-width:0;min-height:44px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:0 8px;font:inherit;font-size:16px}.tb button{flex:none;width:auto;min-height:44px;margin:0;padding:0 10px;border:1.5px solid var(--line);border-radius:9px;background:none;color:var(--ink);font-weight:600;font-size:15px}
+.tb .tr[hidden]{display:none}.say p,.kx,.l2{text-wrap:pretty}.kx,.l2{text-wrap:balance}.tb .tr{display:flex;gap:6px;align-items:center}.tb #tabs:not(:empty)+.tr{padding-top:0}.tb select{flex:1;min-width:0;min-height:44px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:0 8px;font:inherit;font-size:16px}.tb button{flex:none;width:auto;min-height:44px;margin:0;padding:0 10px;border:1.5px solid var(--line);border-radius:9px;background:none;color:var(--ink);font-weight:600;font-size:15px}
 body:not(.away) .tb button{display:none}
 :root{--rr:light-dark(#c2107f,#ff86cf);--hint:light-dark(#00696f,#5fd0d6)}.rr{color:var(--rr);font-weight:700}[aria-pressed=true] .rr{color:inherit}.hint{color:var(--hint);font:400 .62em/1 "Noto Sans",system-ui,sans-serif;letter-spacing:0;font-style:normal;margin:0 .1em 0 .05em}.l2{display:block;font-size:.84em;line-height:1.6;color:var(--soft);font-weight:400;margin-bottom:.35em}
 @media print{:root,:root[data-theme]{--rr:#c2107f!important;--hint:#00696f!important}}
@@ -71,7 +71,7 @@ body:not(.away) .tb button{display:none}
 <header><div class="in"><div class="top"><a id="back" href="index.html#festivals">← Festivals</a><button id="less" aria-label="Smaller text">A−</button><button id="more" aria-label="Larger text">A+</button></div>
 <div class="scr" role="group" aria-label="Script"><button data-s="kn" lang="kn">ಕನ್ನಡ</button><button data-s="sa" lang="sa">देवनागरी</button><button data-s="en" lang="en">English</button></div><button id="svb" hidden></button> <button id="psb" hidden></button>
 <h1 id="ttl"></h1><p class="kn" id="kn"></p></div></header>
-<nav class="tb nop" id="tb" aria-label="Page tools" hidden><div class="in" id="tabs"></div><div class="in tr"><select id="goto" aria-label="Go to a step"></select><button data-tb="opt">Text options</button><button data-tb="top" aria-label="Back to the top">↑ Top</button></div></nav>
+<nav class="tb nop" id="tb" aria-label="Page tools"><div class="in" id="tabs"></div><div class="in tr"><select id="goto" aria-label="Go to a step"></select><button data-tb="opt">Text options</button><button data-tb="top" aria-label="Back to the top">↑ Top</button></div></nav>
 <div class="in" id="days"></div>
 <main class="in" id="out"></main>
 <footer class="in" id="foot"></footer>
@@ -212,11 +212,12 @@ addEventListener('panel',()=>{const G=document.querySelectorAll('#panel .grp');
  G[0].insertAdjacentHTML('beforeend',`<h4>Second, below it</h4><div>${[['','None'],['kn','ಕನ್ನಡ'],['sa','देवनागरी'],['en','English']].map(([k,l])=>`<button data-two="${k}">${l}</button>`).join('')}</div>`);
  G[1].insertAdjacentHTML('beforeend',`<button data-alt></button><h4><span lang="kn">ಒತ್ತಕ್ಷರ / ಸಂಯುಕ್ತಾಕ್ಷರ</span> · <span lang="sa">संयुक्ताक्षरम्</span></h4><div><button data-ra="std">Usual: ಕರ್ಮ, ಭಕ್ತ · <span lang="sa">कर्म, भक्त</span></button><button data-ra="easy">ರ್ apart: ಕ<b class="rr">ರ್</b>\u200cಮ, ಭಕ್ತ · <span lang="sa">क<b class="rr">र्</b>\u200cम, भक्त</span></button><button data-ra="all">All apart: ಕ<b class="rr">ರ್</b>\u200cಮ, ಭಕ್\u200cತ · <span lang="sa">क<b class="rr">र्</b>\u200cम, भक्\u200cत</span></button></div><details><summary>${LETTERS.NAME}<br><small id="lsum" class="small"></small></summary><div class="dsb">${LETTERS.panel()}</div></details>`);
  $('panel').addEventListener('click',e=>{const d=e.target.closest('button')?.dataset;if(!d)return;if('two'in d)put('sk41.two',d.two);else if(d.ra)put('ct-prefs',{...prefs(),ra:d.ra});else if(d.hint){const p=prefs();LETTERS.tap(d.hint,p);put('ct-prefs',p)}else return;still(script)});shown()});
+addEventListener('letters',()=>still(script));
 /* ---- the bar that stays at the top: the pages of the sandhya, the steps, Text options and the way back up ---- */
 const steps=()=>[...$('out').querySelectorAll('section>h2')];
-const topBar=sand=>{$('tabs').innerHTML=sand===null?'':snav(sand);const L=steps();$('tb').hidden=sand===null&&L.length<4;$('goto').innerHTML='<option value="">Go to…</option>'+L.map((h,i)=>`<option value="${i}">${esc(wordsOf(h))}</option>`).join('');
+const topBar=sand=>{$('tabs').innerHTML=sand===null?'':snav(sand);const L=steps();$('tb').querySelector('.tr').hidden=sand===null&&L.length<4;$('goto').innerHTML='<option value="">Go to…</option>'+L.map((h,i)=>`<option value="${i}">${esc(wordsOf(h))}</option>`).join('');
  const c=$('tabs').querySelector('[aria-current]');if(c)c.parentNode.scrollLeft=c.offsetLeft-c.parentNode.offsetLeft-40;fit()};
-const fit=()=>{document.documentElement.style.scrollPaddingTop=$('tb').hidden?'':$('tb').offsetHeight+8+'px'};
+const fit=()=>{document.documentElement.style.scrollPaddingTop=$('tb').offsetHeight+8+'px'};
 const here=()=>{const y=$('tb').offsetHeight+30;let k='';steps().forEach((h,i)=>{if(h.getBoundingClientRect().top<y)k=String(i)});if($('goto').value!==k&&document.activeElement!==$('goto'))$('goto').value=k};
 let wait=0;addEventListener('scroll',()=>{if(!wait)wait=requestAnimationFrame(()=>{wait=0;here()})},{passive:true});
 new IntersectionObserver(([x])=>document.body.classList.toggle('away',!x.isIntersecting)).observe(document.querySelector('header .top'));new ResizeObserver(fit).observe($('tb'));
@@ -674,4 +675,4 @@ document.addEventListener('keydown',e=>{const f=e.target;if(e.key!=='Enter'||e.i
 new ResizeObserver(rail).observe($('out'));
 let old=location.hash;addEventListener('hashchange',()=>{const k=old.split('/').slice(0,old.startsWith('#tarp')?2:1).join('/');route(location.hash.startsWith(k));old=location.hash});
 zoom(size);route()}
-</script><script src="assets/panel.js?v=eb089977"></script></body></html>
+</script><script src="assets/bar.js?v=7532f925"></script><script src="assets/panel.js?v=36ec0416"></script></body></html>
