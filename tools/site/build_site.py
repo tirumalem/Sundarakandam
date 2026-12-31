@@ -1077,7 +1077,7 @@ def shraddham(works):
 
 
 def rite(works, name):
-    """data/festivals/upakarma.txt, samidadhanam.txt, homam.txt, darbha.txt, aradhanam.txt, pratishtha.txt, sandhya.txt or sankalpa.txt as a list of [heading, for whom, [[kind, for whom, ...], ...]]."""
+    """data/festivals/upakarma.txt, samidadhanam.txt, brahmayajna.txt, homam.txt, darbha.txt, aradhanam.txt, pratishtha.txt, sandhya.txt or sankalpa.txt as a list of [heading, for whom, [[kind, for whom, ...], ...]]."""
     out, who = [], 'all'
     for n, line in enumerate(read(f'data/festivals/{name}.txt').splitlines(), 1):
         if not line or line.startswith('#'):
@@ -1786,7 +1786,7 @@ def main():
         by='Written by AI in our own words and checked against: ' + '; '.join(r[0] for r in g['refs']) + '. Not checked by a scholar.',
         rows=[[str(r[0]), str(r[1]), *r[2:]] for r in g['rows']]) for k, g in groups().items()}) + ';\n')
     pravachanam_page()
-    write('assets/festivals.js', f'const FEST={js(festivals(works, prab))};\nconst SHR={js(shraddham(works))};\nconst UPA={js(rite(works, "upakarma"))};\nconst SAM={js(rite(works, "samidadhanam"))};\nconst HOM={js(rite(works, "homam"))};\nconst DAR={js(rite(works, "darbha"))};\nconst ARA={js(rite(works, "aradhanam"))};\nconst PRT={js(rite(works, "pratishtha"))};\nconst SDH={js(rite(works, "sandhya"))};\nconst PRA={js(rite(works, "sankalpa"))};\nconst PDAYS={js(parayana_days())};\n')
+    write('assets/festivals.js', f'const FEST={js(festivals(works, prab))};\nconst SHR={js(shraddham(works))};\nconst UPA={js(rite(works, "upakarma"))};\nconst SAM={js(rite(works, "samidadhanam"))};\nconst BRY={js(rite(works, "brahmayajna"))};\nconst HOM={js(rite(works, "homam"))};\nconst DAR={js(rite(works, "darbha"))};\nconst ARA={js(rite(works, "aradhanam"))};\nconst PRT={js(rite(works, "pratishtha"))};\nconst SDH={js(rite(works, "sandhya"))};\nconst PRA={js(rite(works, "sankalpa"))};\nconst PDAYS={js(parayana_days())};\n')
     mangalam = mangalams(lists['mangalam']['items'])   # also puts the list itself in this order, each text once
     write('catalog.js', f'const PRAB={js(prab)};\nconst V="{texts.hexdigest()[:8]}";\nconst DOCS={js(DOCS)};\nconst WORKS={js(works)};\nconst COLLECTIONS={js(coll)};\nconst LISTS={js(lists)};\nconst HEADS={js(heads)};\nconst ASHTO={js(ashtottarams(lists["ashtottaram"]["items"]))};\nconst MANG={js(mangalam)};\nconst NITYA={js(nitya(works, prab))};\n')
     practice_pages()   # after the texts: its links into them are checked
