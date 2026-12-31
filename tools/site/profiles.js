@@ -9,6 +9,8 @@ const esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
    a number, the order of the values or the bits; new values go at the end of a list and new choices take a new number */
 const two=o=>[o,'verse'==o?'line':'verse'],OO=['on','off'];
 const LET=['k','kh','g','gh','G','c','C','j','J','Y','T','Th','D','Dh','N','t','th','d','dh','n','p','ph','b','bh','m','y','r','l','v','z','S','s','h','L','R','zh','rr'],FIVE=['gh','G','C','J','Y'];
+/* a third original (o:) in l2 and a third split language (s:) in l3; codes made on 31 December 2026 may have them the other way round. New ones only at the end, 16 at most */
+const LN=['','o:orig','o:korig','o:ata','o:akn','o:aen','o:pen','s:dev','s:tam','s:kan','s:simp','s:iast'];
 const SET=[[1,'two.0',['kan','','dev','tam','simp','iast'],3],[2,'two.1',['simp','','dev','tam','kan','iast'],3],
  [3,'ot.0',['','orig','korig','ata','akn','aen','pen','pta','pkn'],4],[4,'ot.1',['','orig','korig','ata','akn','aen','pen','pta','pkn'],4],
  [5,'on',{all:['vm','me','mk','wm','lm','ia','ip','upa','vib','kvib'],usual:['vm']},14],
@@ -20,7 +22,7 @@ const SET=[[1,'two.0',['kan','','dev','tam','simp','iast'],3],[2,'two.1',['simp'
  [33,'lk',{all:LET,usual:FIVE},40],[34,'ld',{all:LET,usual:FIVE},40],
  [40,'ct-ara:split',[true,false,'word'],2],[41,'ct-ara:oe',[false,true],1],[42,'ct-ara:easy',[true,false],1],[43,'ct-ara:inst',[true,false],1],
  [44,'ct-svara',[true,false],1],[45,'ct-pause',[true,false],1],
- [46,'brs',['new','old'],1],[47,'vs',['plus','hy'],1],[48,'st',OO,1],[49,'ox',['off','3','row','two'],2],[50,'ro',OO,1],[51,'vg',['off','on'],1],[52,'hw',['under','side'],1],[53,'ch',['off','a','c'],2],[54,'jo',['off','on'],1],[55,'an',OO,1],[56,'aft',['off','on'],1],[57,'sl',['off','on'],1],[58,'qk',OO,1]];
+ [46,'brs',['new','old'],1],[47,'vs',['plus','hy'],1],[48,'st',OO,1],[49,'ox',['off','3','row','two'],2],[50,'ro',OO,1],[51,'vg',['off','on'],1],[52,'hw',['under','side'],1],[53,'ch',['off','a','c'],2],[54,'jo',['off','on'],1],[55,'an',OO,1],[56,'aft',['off','on'],1],[57,'sl',['off','on'],1],[58,'qk',OO,1],[59,'l2',LN,4],[60,'l3',LN,4],[61,'vh',['h','c'],1],[62,'cut',OO,1]];
 /* the value of a choice as it is kept, and as a number (0 = the usual one) */
 const load=()=>({p:read('ct-prefs',{})||{},a:read('ct-ara',{})||{},s:read('ct-svara',true),w:read('ct-pause',true)});
 const value=(S,k)=>k==='ct-svara'?S.s:k==='ct-pause'?S.w:k.startsWith('ct-ara:')?S.a[k.slice(7)]:/\.\d$/.test(k)?S.p[k.slice(0,-2)]?.[+k.at(-1)]:S.p[k];

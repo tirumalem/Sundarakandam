@@ -28,7 +28,7 @@ h1{font:600 clamp(32px,7vw,50px)/1.1 "Noto Serif Kannada","Noto Serif Devanagari
 #beads .done span{background:#fff;color:#5f0a0f}
 #beads .now span{box-shadow:0 0 0 3px var(--gold)}
 #beads [aria-current] span{background:var(--gold);color:#2a0f08;font-weight:700}
-#steps{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+#steps{position:sticky;top:var(--tb,0px);z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
 #steps .in{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none}
 #steps button{flex:none;padding:6px 0;min-height:52px;color:var(--soft)}
 #steps button:hover{color:var(--ink)}
@@ -70,7 +70,16 @@ table th{width:72px;font-weight:600;color:var(--soft)}.r{display:flex;flex-wrap:
 .sv{line-height:2.1}.sv,.sv span{display:inline!important}.svb{border:1.5px solid var(--gold);border-radius:10px;padding:0 16px;min-height:44px;margin:4px 0 10px}
 .sa{text-decoration:underline;text-decoration-thickness:.075em;text-underline-offset:.16em;text-decoration-skip-ink:none}.ss,.sd{position:relative}.ss::before,.sd::before{content:"";position:absolute;left:50%;top:.02em;height:.24em;width:0;border-left:.075em solid currentColor}.sd::before{width:.12em;border-right:.075em solid currentColor;margin-left:-.1em}
 /* ?only=sank,…: these parts alone, for the page of the day in the reader */
-.only header,.only #steps,.only footer,.only .nav{display:none}.only .in{padding-inline:0}.only #v-day>*{display:none}.only #v-day>.shown{display:block;padding:14px 0}.only #v-day>.shown:last-child{border:0}
+.only header,.only #steps,.only footer,.only .nav,.only nav.tb{display:none}.only .in{padding-inline:0;max-width:none}.only #v-day>*{display:none}.only #v-day>.shown{display:block;padding:14px 0}.only #v-day>.shown:last-child{border:0}
+/* there they look like the sargas (app.css): the letters, their size and colours, the name at the left where the number of a verse is, the second language under each line */
+.only{--bg:light-dark(#fff,#141012);--ink:light-dark(#1b1513,#f1e9e4);--soft:light-dark(#5b4f4a,#c2b4ad);--line:light-dark(#eadccb,#3a2f2b);--b:27px;--kf:"Noto Serif Kannada","Noto Sans Kannada","Noto Serif",serif;--df:"Noto Serif Devanagari","Noto Serif",serif;--ef:"Noto Sans","Noto Sans Kannada",system-ui,sans-serif}.only[data-scr=sa]{--b:32px}.only[data-scr=en]{--b:26px}
+.only #v-day>.shown{display:grid;grid-template-columns:92px minmax(0,1fr);gap:0 24px;padding:26px 0}.only #v-day>.shown>*{grid-column:2;justify-self:start;max-width:100%}.only #v-day>.shown>:is(.say,table,.opt,.note,.n1){justify-self:stretch}
+.only #v-day>.shown>h2{grid-column:1;grid-row:1/span 40;font:600 calc(17px*var(--k))/1.35 var(--ef);color:light-dark(#a8141a,#ff7a6b);margin:0;overflow-wrap:anywhere}.only h2 small{display:block;font-size:13px;line-height:1.5;margin:4px 0 0}
+.only.one #v-day>.shown>h2{display:none}
+.only .say{font-family:var(--kf);font-weight:500;line-height:1.6}.only[data-scr=sa] .say{font-family:var(--df);line-height:1.55}.only[data-scr=en] .say{font-family:var(--ef);line-height:1.5}.only .say .sv{line-height:2.05}.only .say p{margin:0 0 20px;text-wrap:pretty}
+.only .say :is(.small,.lbl,.alt i),.only .say h3{font-family:var(--ef);font-weight:400}.only .say .small{font-size:calc(19px*var(--k));line-height:1.6;color:var(--ink);max-width:62ch}.only :is(th,td){font-size:calc(19px*var(--k))}.only .say h3{font-size:17px;font-weight:600}
+.l2{display:block;color:var(--soft);font:500 calc(22px*var(--k))/1.4 var(--ef);margin:-3px 0 12px}.l2.kn{font-family:var(--kf)}.l2.sa{font:500 calc(26px*var(--k))/1.5 var(--df)}.l2+br{display:none}.l2 .hl{text-decoration:none}
+@media(max-width:720px){.only #v-day>.shown{display:block;padding:20px 0}.only #v-day>.shown>h2{margin-bottom:10px}.only h2 small{display:inline;margin-left:8px}}
 .whole{display:block;padding:16px 18px;border-radius:12px;background:var(--red);color:#fff;text-decoration:none}.whole b{display:block;font-size:20px}@media print{.whole{display:none}}
 
 body{font-family:"Noto Sans","Noto Sans Kannada","Kannada Sangam MN","Noto Sans Tamil","Tamil Sangam MN","Nirmala UI","Noto Serif Devanagari",sans-serif}
@@ -177,4 +186,4 @@ $('rows').addEventListener('change',e=>save(+e.target.dataset.c));
 addEventListener('hashchange',()=>route());
 let seen=now();setInterval(()=>{const t=now();if(t!==seen){seen=t;if(!location.hash)route();else marks()}},30000);
 rows();zoom(size);route()}
-</script><script src="assets/panel.js?v=eb089977"></script></body></html>
+</script><script src="assets/bar.js?v=4efb60c5"></script><script src="assets/panel.js?v=76f1ede0"></script></body></html>

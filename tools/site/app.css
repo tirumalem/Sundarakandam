@@ -104,11 +104,11 @@ main.in{padding-top:8px;min-height:70vh}
 .by{font:600 14px var(--ui);color:var(--soft);margin:0 0 10px}
 .spk{margin:0 0 10px;font:600 calc(20px*var(--fs))/1.4 var(--deva);color:var(--red)}
 /* letters of Kannada fonts are taller than Devanagari and Latin ones at the same size: 27, 32 and 27 look about equal */
-.orig p:not(.lbl){overflow-wrap:break-word;margin:0;font:500 calc(31px*var(--fs))/1.6 var(--deva)}
+.orig p:not(.lbl){overflow-wrap:break-word;margin:0;padding-left:1.2em;text-indent:-1.2em;font:500 calc(31px*var(--fs))/1.6 var(--deva)}
 .ln{margin:0;padding-left:1.2em;text-indent:-1.2em;overflow-wrap:break-word}
 .le::after{content:"\00a0⋆";font-size:1.15em;line-height:1;color:var(--soft);font-weight:400;font-style:normal}.le{padding-left:1.9em;text-indent:-1.9em}.le:not(.inter .le){margin-bottom:.35em}.inter .lg:has(.le),.inter .lg:has(.vend){margin-bottom:20px}.inter .lg.hv:has(.le){margin-bottom:34px}
-.pd{display:inline-block;max-width:100%;text-indent:0;vertical-align:top;word-spacing:.25em}
-.pd+.pd{margin-left:.5em}
+.pd{display:inline-block;max-width:100%;text-indent:0;vertical-align:top}
+.pd+.pd{margin-left:.3em}
 .dev .ln{font:500 calc(32px*var(--fs))/1.55 var(--deva)}
 .pta .ln,.ata .ln,.tam .ln,.orig.ta p:not(.lbl){font:500 calc(26px*var(--fs))/1.65 "Noto Serif Tamil","Tamil Sangam MN","Latha","Nirmala UI","Noto Serif",serif}
 .pkn .ln,.akn .ln,.kan .ln,.korig p:not(.lbl){font:500 calc(27px*var(--fs))/1.6 var(--kan)}
@@ -142,9 +142,9 @@ main.in{padding-top:8px;min-height:70vh}
 .plain .zh,.plain .r,.plain .j,.plain .sj,.plain .uj{color:inherit;background:none;font-weight:inherit}.plain .r::before,.uj .r::before{content:none}.plain .key .c{display:none}
 body:not(.lay) .inter,.lay .wv,.brd{display:none!important}
 .bg{margin-bottom:20px;break-inside:avoid}.bg.hv{margin-bottom:34px}.bg>div:first-child{margin-bottom:.3em}.bg .oe{margin-bottom:.2em!important}.bg .inter .lg,.bg .inter .lg.hv{margin-bottom:0!important}.bg .le{margin-bottom:0!important}
-.lg{display:flex;flex-wrap:wrap;gap:12px 34px;margin-bottom:14px}.lg.hv{margin-bottom:28px}.lg .pd{display:inline}
+.lg{display:flex;flex-wrap:wrap;gap:12px 18px;margin-bottom:14px}.lg.hv{margin-bottom:28px}.lg .pd{display:inline}
 /* two halves of a line joined by a hyphen: the first language in one piece, the second below it (reader.js, joinW) */
-body:not(.no-hy) .one{gap:0!important}body:not(.no-hy) .one>.pr{display:contents}body:not(.no-hy) .one>.pr>:first-child{order:1}body:not(.no-hy) .one::after{content:'';flex:0 0 100%;order:2}body:not(.no-hy) .one>.pr>:last-child{order:3}body:not(.no-hy) .one>.pr:first-child p{margin-right:0!important}
+.lg.mz p{white-space:nowrap;text-wrap:nowrap}.lg.one{gap:0!important}.lg.one>.pr{display:contents}.lg.one>.pr>:first-child{order:1}.lg.one::after{content:'';flex:0 0 100%;order:2}.lg.one>.pr>:nth-child(2){order:3}.lg.one:has(.pr>:nth-child(3))::before{content:'';flex:0 0 100%;order:4}.lg.one>.pr>:nth-child(3){order:5}.lg.one>.pr:first-child p{margin-right:.32em}body:not(.no-hy) .lg.one.jn>.pr:first-child p{margin-right:0!important}
 .inter .ln{line-height:1.45}.inter .simp .ln,.inter .iast .ln{line-height:1.4}
 /* the bottom language is smaller and lighter, so the eye follows the top one */
 .inter .pr>div+div .ln{color:var(--soft);font-size:calc(22px*var(--fs))}.inter .pr>div+div.dev .ln{font-size:calc(26px*var(--fs))}
@@ -228,7 +228,7 @@ dialog::backdrop{background:#0003}
 #disp details{border-top:1px solid var(--line)}#disp summary{display:grid;grid-template-columns:1fr auto;gap:0 12px;align-items:center;min-height:60px;padding:10px 0;cursor:pointer;list-style:none}#disp summary::-webkit-details-marker{display:none}#disp summary::after{content:"";width:9px;height:9px;margin-right:4px;border:solid var(--soft);border-width:0 2px 2px 0;transform:rotate(45deg);grid-area:1/2/3/3}#disp details[open]>summary::after{transform:rotate(225deg)}
 #disp summary span{font-size:18px;font-weight:600;color:var(--red)}#disp summary small{grid-column:1;font-size:14px;line-height:1.4;color:var(--soft);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#disp details[open]>summary small{display:none}#disp .dsb{padding:0 0 18px}#disp .dsb>h4:first-child{margin-top:2px}
 .dp h4{font-size:15px;margin:16px 0 6px}.dp .two{flex-wrap:nowrap}.dp .two .pick{flex:1;min-width:0}.dp .two .pick select{border:0;height:30px;padding:0}#disp details:last-of-type{border-bottom:1px solid var(--line)}#usual{margin-top:16px}
-.stp{margin:10px 0 0;border:1px solid var(--line);border-radius:10px}.stp summary{cursor:pointer;font-weight:600;padding:13px 16px;min-height:48px}.stp iframe{display:block;border:0;width:100%;height:320px;padding:0 16px}
+.stp{margin:0}.stp summary{cursor:pointer;font-size:15px;color:var(--soft);padding:11px 0;min-height:44px}.stp[open] summary{border-bottom:1px solid var(--line)}.stp iframe{display:block;border:0;width:100%;height:320px}
 .dh{scroll-margin-top:calc(var(--nav,60px) + 6px)}@media print{.stp{display:none!important}}
 #colls>.pill:first-child{position:sticky;left:0;z-index:1;background:var(--bg);box-shadow:8px 0 10px -4px var(--bg)}
 body.find .top,body.find #used,body.find #now,body.find #colls,body.find .foot,body.find.home1:not(.inside) #out{display:none}body.find #out{padding-bottom:30px}body.find .grp{margin-top:16px}
@@ -263,3 +263,19 @@ body.find .top,body.find #used,body.find #now,body.find #colls,body.find .foot,b
 #tools .qk select{border:0;padding:0;height:24px;background:none;color:#fff6ef;font:600 15px var(--ui);max-width:7.5em;cursor:pointer}#tools .qk option{color:#1b1513;background:#fff}
 #tools .sw,#tools .tbn{flex:none}
 .dp .dg{font:600 13px var(--ui);letter-spacing:.02em;color:var(--soft);margin:24px 0 8px}.dp .dg:first-of-type{margin-top:14px}
+/* up to three lines, one under the other: original and split to compare */
+.trio .bg>div{margin:0 0 .12em}.trio .bg>div+div:not(.inter) p{color:var(--soft);font-size:calc(22px*var(--fs))}.trio .bg>div+div.dev p,.trio .bg>div+div.orig p{font-size:calc(24px*var(--fs))}.trio .bg p{margin-bottom:.1em!important}
+.trio.tall>.blk{margin-bottom:12px}#tools .qk span{white-space:nowrap}
+/* the bar in sections: the originals, the split, then the meaning */
+#tools .qg{flex:none;display:flex;height:44px;border:1.5px solid #ffffff59;border-radius:12px}#tools .qg .qk{height:auto;border:0;border-radius:10px;padding:2px 2px 0 9px}#tools .qg .qk+.qk{border-left:1px solid #ffffff33;border-radius:0}#tools .qg .qk:focus-within{box-shadow:inset 0 0 0 2px var(--gold)}#tools .qk[hidden]{display:none}#tools .qg select{field-sizing:content;min-width:3.6em}#tools .qk:not(.qg .qk) select{field-sizing:content}#tools .tbn{padding:0 10px}
+@media(min-width:641px){#tools{flex-wrap:wrap}#tools .qg{max-width:100%;overflow-x:auto;scrollbar-width:none;box-sizing:border-box}#tools .qg .qk{flex:none}}
+/* a line too long for the page breaks into even pieces: no word alone on the next line */
+#verses .ln,#sheet .ln,.orig p:not(.lbl),.korig p:not(.lbl),#verses .oe{text-wrap:balance}
+/* the QR code of the site: small at the top of the main page, large when tapped */
+#qr{float:right;margin:0 0 8px 16px;padding:0;border:0;background:none;cursor:pointer;line-height:0;border-radius:10px}#qr img{width:104px;height:104px;border-radius:10px;box-shadow:0 0 0 2px #d9a02a}
+dialog#qrd{margin:auto;width:min(440px,94vw);height:auto;max-height:96dvh;overflow:auto;padding:20px;border-radius:16px;text-align:center}#qrd h2{margin:0 0 4px;font-size:23px}#qrd p{margin:0 0 12px}#qrd img{display:block;width:min(360px,100%,58dvh);height:auto;margin:0 auto 12px}#qrd .ad{font-size:15px;color:var(--soft);overflow-wrap:anywhere}#qrd .bt{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:0}#qrd .pill{min-height:44px;margin:0;cursor:pointer}dialog#qrd::backdrop{background:#0008}
+@media(max-width:560px){#qr{margin-left:12px}#qr img{width:76px;height:76px}}@media print{#qr{display:none}}
+/* the mantra for plucking tulasi, in the panchangam */
+.pan .tm{margin:8px 0}#tmt{color:var(--ink);font-size:19px;line-height:1.75;margin:4px 0}.pan .tm p{margin:4px 0}
+/* the panchangam of a second place */
+.pan .two{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;border-top:1px solid var(--line);margin-top:10px;padding-top:10px}.pan .two label{font-weight:600;font-size:16px}.pan .two :is(select,input){min-height:44px;max-width:100%;padding:0 10px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);font:600 16px var(--ui)}.pan .two span{font-size:15px;color:var(--soft)}.at2{margin-top:10px}.at2 h3{margin:0;font-size:19px}.pan .at2>p{margin:2px 0 8px}

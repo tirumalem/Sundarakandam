@@ -80,7 +80,7 @@ HEADS = [('Deities', 'hayagriva'), ('Alvars', 'poigai-azhvar'), ('Acharyas, ashr
 EXTRA = {'rama': 'sankshepa-ramayanam sundarakandam rama-pattabhishekam', 'hanuman': 'hanuman-prarthana sankat-mochan awadhi-sundarakandam-path maaruti-raaya dehi-mangalam', 'mangalam': 'dehi-mangalam vrmahaadesikanmangalam'}
 # Texts of data/prapatti that no list of prapatti.com has, and the page they are first listed on
 START = 'divya-prabandham-arambham'
-MORE = ('more', 'Other stotras', 'vishnu-sahasranamam aditya-hridayam')
+MORE = ('more', 'Other stotras', 'vishnu-sahasranamam aditya-hridayam tulasi-stotram')
 
 # The mangalams, by whom they are on: "= part", then name | texts. Decided from the verses themselves, not only the titles.
 MANGALAM = """
@@ -1040,6 +1040,9 @@ def stotra_lists(works, own):
     heads[-1][1].append(MORE[0])
     sk_page(page_again(START), START, strict=False, tamil=True)
     meta = json.loads(read(f'data/prapatti/{START}/text.json'))
+    # from other sites, not a text of prapatti.com
+    sk_page(page_again('tulasi-stotram'), 'tulasi-stotram', strict=False)
+    works['tulasi-stotram'] = dict(h='श्रीतुलसीस्तोत्रम्', kn='ಶ್ರೀತುಲಸೀಸ್ತೋತ್ರಮ್', en='Tulasi Stotram', what='Pundarika · 15 verses', group='Stotras', docs=[['tulasi-stotram', '']])
     works[START] = dict(h='திவ்யப்ரபந்த தொடக்கம்', kn=tamil_name(stotra.deva(meta['name'], 'tamil')), en=meta['en'], what=meta['what'], group='Divya Prabandham', docs=[[START, '']])
     listed = {i for l in lists.values() for i in l['items'] if isinstance(i, str)} | {START}
     built = {f[:-5] for f in os.listdir(os.path.join(ROOT, 'stotras')) if f.endswith('.html')} - {'index'} - set(lists)
@@ -1209,7 +1212,7 @@ def shraddham(works):
 
 
 def rite(works, name):
-    """data/festivals/upakarma.txt, samidadhanam.txt, homam.txt, darbha.txt, aradhanam.txt, pratishtha.txt, sandhya.txt or sankalpa.txt as a list of [heading, for whom, [[kind, for whom, ...], ...]]."""
+    """data/festivals/upakarma.txt, samidadhanam.txt, brahmayajna.txt, homam.txt, darbha.txt, aradhanam.txt, pratishtha.txt, sandhya.txt or sankalpa.txt as a list of [heading, for whom, [[kind, for whom, ...], ...]]."""
     out, who = [], 'all'
     for n, line in enumerate(read(f'data/festivals/{name}.txt').splitlines(), 1):
         if not line or line.startswith('#'):
@@ -1465,6 +1468,19 @@ def utsava_page():
     said['guru'] += '\n' + said.pop('guru-more')
     said['kala'] = re.sub(r'<p class="small">.*?</p>\s*', '', said['kala'], flags=re.S)
     code = p[p.index('const deva='):p.index('/* the recitation of each sarga')]
+    # the words that are split for chanting on these pages: every split must give back the printed word, letter for letter
+    signs, cuts = dict(zip('ಅಆಇಈಉಊಋಏಐಓಔ', ('', *'ಾಿೀುೂೃೇೈೋೌ'))), []
+    for line in read('data/festivals/splits.txt').splitlines():
+        if not line or line[0] == '#':
+            continue
+        word, _, cut = line.partition(' = ')
+        whole = functools.reduce(lambda a, x: a[:-1] + signs[x[0]] + x[1:] if a.endswith('್') and x[0] in signs else a + x, (cut or word).split('-'))
+        plain = lambda s: re.sub('(ಮ್|ಙ್|ಞ್|ಣ್|ನ್)(?=[ಕ-ಹ])', 'ಂ', re.sub('[॒॑᳚]', '', s))
+        assert '-' in (cut or word) and (not cut or plain(whole) == plain(word)), ('splits.txt: not the letters of the printed word', line)
+        cuts.append(f'{word}={cut}' if cut else word)
+    cutter = read('tools/site/cut.js')
+    assert cutter.count("const LIST=''") == 1
+    write('assets/cut.js', cutter.replace("const LIST=''", f"const LIST='{' '.join(cuts)}'"))
     assert page.count('const SAID={};\n/*SCRIPT*/') == 1
     write('utsava.html', page.replace('const SAID={};\n/*SCRIPT*/', f'const SAID={js(said)};\n{code}'))
     # the sankalpam of the day on the main page: the same words and the same change of letters
@@ -1484,7 +1500,7 @@ def utsava_page():
 
 
 def practice_pages():
-    """achara.html and learn.html from data/achara/achara.txt and data/learn/learn.txt. Every heading must name its source: the build stops when one does not."""
+    """achara.html, dinachari.html and learn.html from data/achara/achara.txt, data/achara/day.txt and data/learn/learn.txt. Every heading must name its source: the build stops when one does not."""
     e = lambda s: html.escape(s, quote=False)
     codes = {}
     for line in read('data/achara/sources.txt').splitlines():
@@ -1492,12 +1508,13 @@ def practice_pages():
             c, name, url = [x.strip() for x in line.split(' | ')]
             codes[c] = (name, url)
     used = set()
+    WHO = {'m': 'Head of the house', 'w': 'Lady of the house', 'b': 'Son with the thread', 'c': 'Children', 'e': 'Elders'}
 
     def link(url, words):
         return f'<a href="{url}"' + (' target="_blank" rel="noopener"' if url.startswith('http') else '') + f'>{e(words)}</a>'
 
     def page(name):
-        out, nav, open_, sourced, lst, table = [], [], None, True, False, False
+        out, nav, open_, sourced, lst, table, card = [], [], None, True, False, False, False
         def shut():
             nonlocal lst, table
             out.append('</ul>' if lst else '</table>' if table else '')
@@ -1509,16 +1526,41 @@ def practice_pages():
             c = [x.strip() for x in v.split(' | ')]
             if k != 'li' and lst or k != 'tab' and table:
                 shut()
-            if k in ('==', 'h', 'alvar'):
+            if k in ('==', 'h', 'alvar', 'do'):
                 assert sourced, f'{name} line {n}: no source for "{open_}"'
             if k == '==':
-                assert len(c) == 3, (name, n)
-                out.append(('</section>' if nav else '') + f'<section id="{c[0]}"><h2>{e(c[1])} <span class="kh" lang="kn">{c[2]}</span></h2><!--{c[0]}-->')
+                assert len(c) in (3, 4), (name, n)
+                if card:
+                    out.append('</div>')
+                    card = False
+                out.append(('</section>' if nav else '') + f'<section id="{c[0]}"><h2>{e(c[1])} <span class="kh" lang="kn">{c[2]}</span></h2>' + (f'<p class="when" data-when="{c[3]}"></p>' if len(c) == 4 else '') + f'<!--{c[0]}-->')
                 nav.append(f'<a class="pill" href="#{c[0]}">{e(c[1])}</a>')
             elif k == 'h':
                 open_, sourced = v, False
                 out.append(f'<h3>{e(v)}</h3>')
-            elif k == 'p': out.append(f'<p>{e(v)}</p>')
+            elif k == 'do':     # one thing done in the day: id, title, Kannada, who
+                assert len(c) == 4 and set(c[3]) <= set(WHO), (name, n)
+                open_, sourced = c[1], False
+                out.append(('</div>' if card else '') + f'<div class="do" id="{c[0]}" data-who="{c[3]}"><h3>{e(c[1])} <span class="kh" lang="kn">{c[2]}</span></h3><p class="who">{"All at home" if len(c[3]) == len(WHO) else ", ".join(WHO[x] for x in c[3])}</p>')
+                card = True
+            elif k == 'why': out.append(f'<p class="why"><b>Why:</b> {e(v)}</p>')
+            elif k == 'for':
+                w, _, t = v.partition(' ')
+                assert set(w) <= set(WHO), (name, n)
+                out.append(f'<p class="for" data-who="{w}"><b>{" and ".join(WHO[x] for x in w)}:</b> {e(t)}</p>')
+            elif k == 'p': out.append(f'<p{" class=all" if card else ""}>{e(v)}</p>')
+            elif k == 'you':     # the part of one person, in place of the general words when they are chosen
+                w, _, t = v.partition(' ')
+                assert set(w) <= set(WHO), (name, n)
+                out.append(f'<p class="you" data-who="{w}" hidden>{e(t)}</p>')
+            elif k == 'say':     # a prayer in the three letters, with its meaning
+                assert len(c) == 4, (name, n)
+                m = re.match(r'([mwbce]+): ', c[0])
+                sa = c[1].replace(' / ', '<br>')
+                kan = re.sub(r'ಙ್(?=[ಕ-ಘ])|ಞ್(?=[ಚ-ಝ])|ಣ್(?=[ಟ-ಢ])|ನ್(?=[ತ-ಧ])|ಮ್(?=[ಪ-ಭ])', 'ಂ', prapatti_site.kn(sa))
+                rom = iast(sa).replace('oṃ ', 'om ').replace('ॐ', 'om')
+                out.append(f'<div class="say" data-who="{m.group(1) if m else "mwbce"}"><h4>{e(c[0][m.end():] if m else c[0])}</h4><p class="v" lang="kn">{kan}</p><p class="v" lang="sa">{sa}</p><p class="v" lang="sa-Latn">{rom}</p>'
+                           f'<p class="m">{e(c[2])}</p><p class="m" lang="kn">{c[3]}</p></div>')
             elif k == 'n': out.append(f'<p class="note"><b>Note:</b> {e(v)}</p>')
             elif k == 'kn': out.append(f'<p lang="kn">{e(v)}</p>')
             elif k == 'li':
@@ -1552,16 +1594,16 @@ def practice_pages():
                 raise SystemExit(f'{name} line {n}: {line}')
         assert sourced, f'{name}: no source for "{open_}"'
         shut()
-        return '\n'.join(out) + '</section>', ''.join(nav)
+        return '\n'.join(out) + ('</div>' if card else '') + '</section>', ''.join(nav)
 
     looks = read('tools/site/utsava.html')
     looks = looks[looks.index('<style>') + 7:looks.index('</style>')]
-    for f, data in (('achara.html', 'data/achara/achara.txt'), ('learn.html', 'data/learn/learn.txt')):
+    for f, data in (('achara.html', 'data/achara/achara.txt'), ('dinachari.html', 'data/achara/day.txt'), ('learn.html', 'data/learn/learn.txt')):
         body, nav = page(data)
         write(f, read('tools/site/' + f).replace('/*STYLE*/', looks).replace('<!--NAV-->', nav).replace('<!--BODY-->', body))
     assert used == set(codes), set(codes) - used
     # links into the texts must open on a verse that is there
-    for f in ('achara.html', 'learn.html'):
+    for f in ('achara.html', 'dinachari.html', 'learn.html'):
         for doc in re.findall(r'href="read\.html#([^"/]+)', read('preview/' + f)):
             assert os.path.isdir(os.path.join(OUT, 'texts', doc)), (f, doc)
 
@@ -1786,7 +1828,7 @@ def main():
         css.append(re.sub(r'url\([^)]*\)', f'url(fonts/{name}?v={v})', b))
     write('assets/fonts.css', '\n'.join(css) + '\n')
     shutil.copytree(os.path.join(HERE, 'img'), os.path.join(OUT, 'assets/img'), dirs_exist_ok=True)   # free images; sources are named on the page
-    for f in ('app.css', 'common.js', 'letters.js', 'space-doc.js', 'meanings.js', 'reader.js', 'home.js', 'almanac.js', 'eclipse.js', 'utsava.js', 'cities.js', 'back.js', 'find.js', 'panel.js', 'qr.js', 'share.js', 'profiles.js', 'taniyan.js'):
+    for f in ('app.css', 'common.js', 'letters.js', 'bar.js', 'steps-kn.js', 'space-doc.js', 'meanings.js', 'reader.js', 'home.js', 'almanac.js', 'eclipse.js', 'utsava.js', 'cities.js', 'back.js', 'find.js', 'panel.js', 'qr.js', 'share.js', 'profiles.js', 'taniyan.js', 'site-qr.svg'):
         shutil.copy(os.path.join(HERE, f), os.path.join(OUT, 'assets', f))
     for f in ('index.html', 'read.html', 'parayana.html'):
         if os.path.exists(os.path.join(HERE, f)):
@@ -1882,7 +1924,7 @@ def main():
         by='Written by AI in our own words and checked against: ' + '; '.join(r[0] for r in g['refs']) + '. Not checked by a scholar.',
         rows=[[str(r[0]), str(r[1]), *r[2:]] for r in g['rows']]) for k, g in groups().items()}) + ';\n')
     pravachanam_page()
-    write('assets/festivals.js', f'const FEST={js(festivals(works, prab))};\nconst SHR={js(shraddham(works))};\nconst UPA={js(rite(works, "upakarma"))};\nconst SAM={js(rite(works, "samidadhanam"))};\nconst HOM={js(rite(works, "homam"))};\nconst DAR={js(rite(works, "darbha"))};\nconst ARA={js(rite(works, "aradhanam"))};\nconst PRT={js(rite(works, "pratishtha"))};\nconst SDH={js(rite(works, "sandhya"))};\nconst PRA={js(rite(works, "sankalpa"))};\nconst PDAYS={js(parayana_days())};\n')
+    write('assets/festivals.js', f'const FEST={js(festivals(works, prab))};\nconst SHR={js(shraddham(works))};\nconst UPA={js(rite(works, "upakarma"))};\nconst SAM={js(rite(works, "samidadhanam"))};\nconst BRY={js(rite(works, "brahmayajna"))};\nconst HOM={js(rite(works, "homam"))};\nconst DAR={js(rite(works, "darbha"))};\nconst ARA={js(rite(works, "aradhanam"))};\nconst PRT={js(rite(works, "pratishtha"))};\nconst SDH={js(rite(works, "sandhya"))};\nconst PRA={js(rite(works, "sankalpa"))};\nconst PDAYS={js(parayana_days())};\n')
     mangalam = mangalams(lists['mangalam']['items'])   # also puts the list itself in this order, each text once
     write('catalog.js', f'const PRAB={js(prab)};\nconst V="{texts.hexdigest()[:8]}";\nconst DOCS={js(DOCS)};\nconst WORKS={js(works)};\nconst COLLECTIONS={js(coll)};\nconst LISTS={js(lists)};\nconst HEADS={js(heads)};\nconst ASHTO={js(ashtottarams(lists["ashtottaram"]["items"]))};\nconst MANG={js(mangalam)};\nconst NITYA={js(nitya(works, prab))};\n')
     practice_pages()   # after the texts: its links into them are checked

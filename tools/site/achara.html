@@ -15,16 +15,18 @@ table{border-collapse:collapse;width:100%;margin:0 0 12px}th,td{border:1px solid
 <!--BODY-->
 </main>
 <footer class="in"><p>Written with AI in our own words from the sources named. Not checked by a scholar. Families and acharyas differ: where yours says it otherwise, follow them.</p></footer>
-<script src="assets/back.js"></script><script src="assets/find.js"></script><script src="assets/almanac.js"></script><script src="assets/utsava.js"></script>
+<script src="assets/back.js"></script><script src="assets/find.js"></script><script src="assets/almanac.js"></script><script src="assets/festivals.js"></script><script src="assets/utsava.js"></script>
 <script>{
 const $=i=>document.getElementById(i),esc=UT.esc,p=UT.place(),A=UT.A;
 const zoom=k=>{k=Math.min(1.8,Math.max(.8,k));document.documentElement.style.setProperty('--k',k);try{localStorage.setItem('sk41.size',JSON.stringify(k))}catch{}};let size=+UT.read('sk41.size',1)||1;zoom(size);
 $('less').onclick=()=>zoom(size=Math.max(.8,size-.1));$('more').onclick=()=>zoom(size=Math.min(1.8,size+.1));
 const LONG={weekday:'long',month:'long',day:'numeric',year:'numeric'},iso=D=>`${D.y}-${String(D.m).padStart(2,'0')}-${String(D.d).padStart(2,'0')}`;
 const where=`${esc(p.name)}, by the ${A.called} reckoning. <a href="settings.html#place">Change the place</a> · <a href="settings.html#panchangam">Change the panchangam</a>`;
-const today=D=>{$('today').innerHTML=`<h2>Today's practice <span class="kh" lang="kn">ಇಂದಿನ ಅನುಷ್ಠಾನ</span></h2><label class="day">Day<input type="date" id="date" value="${iso(D)}"></label><p><b>${UT.show(D,LONG)}</b>. ${UT.panchang(D).short.slice(0,2).map(x=>x[1]).join('; ')}.</p><table>${UT.practice(D,p).map(([k,t])=>`<tr><th>${k}</th><td>${esc(t)}</td></tr>`).join('')}</table><p class="small">For ${where}</p><p class="small">Tulasi and haircut go by the tithi and star at sunrise. Eclipses are on <a href="utsava.html#grahana">their own page</a>. The rules and their sources are below.</p>`;
+const today=D=>{$('today').innerHTML=`<h2>Today's practice <span class="kh" lang="kn">ಇಂದಿನ ಅನುಷ್ಠಾನ</span></h2><label class="day">Day<input type="date" id="date" value="${iso(D)}"></label><p><b>${UT.show(D,LONG)}</b>. ${UT.panchang(D).short.slice(0,2).map(x=>x[1]).join('; ')}.</p><table>${UT.practice(D,p).map(([k,t])=>`<tr><th>${k}</th><td>${esc(t)}</td></tr>`).join('')}${UT.food(D,p).slice(0,-1).map(([k,t])=>`<tr><th>Food: ${esc(k)}</th><td>${esc(t)}</td></tr>`).join('')}</table><p class="small"><a href="#food">Food, all the rules and their sources</a></p><p class="small">For ${where}</p><p><a href="dinachari.html">The day at home, for each person</a> · <a href="#tulasi">The mantra for plucking tulasi</a></p><p class="small">Tulasi and haircut go by the tithi and star at sunrise. Eclipses are on <a href="utsava.html#grahana">their own page</a>. The rules and their sources are below.</p>`;
  $('date').onchange=e=>{const v=e.target.value.split('-').map(Number);if(v.length===3&&v[0]>1900&&v[0]<2200){today(A.day(...v,p));$('date').focus()}}};
 const D=UT.today(p);today(D);
 const h=$('ekadashi').querySelector('h2');h.insertAdjacentHTML('afterend',`<h3>The next ones</h3><table><tr><th>Fast</th><th>Break the fast</th></tr>${UT.fasts(D,p,6).map(([F,x])=>`<tr><td>${UT.show(F)}</td><td>${UT.show(x.N)}, ${x.words}.${x.short?' <b>Short Dvadashi.</b>':''}</td></tr>`).join('')}</table><p class="small">For ${where}</p>`);
+{const M=UT.meets(D,p,366);$('food').querySelector('h2').insertAdjacentHTML('afterend',`<h3>A festival and a tarpanam together, the next ones</h3>${M.length?`<table><tr><th>Day and tarpanam</th><th>Festival, and its food</th></tr>${M.map(([d,t,F])=>`<tr><td><b>${UT.show(d)}</b><br>${esc(t.split(',')[0])}</td><td>${F.map(f=>`<a href="utsava.html#${f.id}">${esc(f.name)}</a>: ${esc(f.food)}`).join('<br>')}</td></tr>`).join('')}</table>`:'<p>None in the next year.</p>'}<p class="small">For ${where}</p>`)}
+for(const x of document.querySelectorAll('h3'))if(x.textContent==='The mantra for plucking tulasi')x.id='tulasi';
 if(location.hash.length>1)document.getElementById(location.hash.slice(1))?.scrollIntoView()}
 </script></body></html>
