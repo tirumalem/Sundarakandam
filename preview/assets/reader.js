@@ -294,6 +294,7 @@ const weft=(B,P,i)=>{const g=document.createElement('div'),k=P[0][i];g.className
   const cut=p=>{const out=[];[...p.childNodes].forEach(n=>{if(n.className==='pd'||!out.length)out.push([n]);else if(n.textContent.trim())out[out.length-1].push(n)});return out};
   const n=k.querySelectorAll('.pd').length,two=k.querySelector(':scope>.pd')&&P.every(p=>p[i].querySelectorAll('.pd').length===n),C=P.map(p=>two?cut(p[i]):[[...p[i].childNodes]]);
   C[0].forEach((_,j)=>{const c=document.createElement('div');c.className='pr';c.append(...B.map((b,x)=>cell(b,C[x][j],P[x][i].className)));g.append(c)});
+  if(C[0].length===2)g.classList.add('hh');
   if(C[0].length===2&&C[0][0][0].innerHTML?.endsWith('<span class="ns">,</span>'))g.classList.add('jn');return g};
 const paras=b=>[...b.querySelectorAll('p:not(.lbl):not(.oe)')];
 const weave=(root,[top,low])=>root.querySelectorAll('.verse').forEach(v=>{
@@ -323,10 +324,12 @@ const braid=(root,[top])=>root.querySelectorAll('.verse').forEach(v=>{if(v.query
     put(A,O.slice(i,x).flatMap(p=>p.nextElementSibling?.className==='oe'?[p,p.nextElementSibling]:[p]));put(B,S.slice(j,y));
     if(S[y-1].matches('.hv')||S[y-1].nextElementSibling?.className==='half')g.classList.add('hv');box.append(g);i=x;j=y}
   A.before(box);A.classList.add('brd');B.classList.add('brd')});
-/* two halves joined by a hyphen (.jn) stand in one piece, with no gap, wherever there is room for them side by side; else one under the other */
+/* the two halves of a line (.hh) stand as one line in each language, with a plain space, or in one piece where a hyphen joins them (.jn), wherever there is room for them side by side; else one under the other */
 const joinW=typeof ResizeObserver==='undefined'?null:new ResizeObserver(es=>{const L=[];
-  for(const {target:t} of es){const J=[...t.querySelectorAll('.jn')],k=t.clientWidth+'/'+J.map(g=>getComputedStyle(g.querySelector('p')).fontSize)[0];if(!t.clientWidth||t._jw===k)continue;t._jw=k;L.push(...J)}
-  L.forEach(g=>g.classList.remove('one'));const side=L.map(g=>g.children[0].offsetTop===g.children[1].offsetTop);L.forEach((g,i)=>g.classList.toggle('one',side[i]))});
+  for(const {target:t} of es){const J=[...t.querySelectorAll('.hh')],k=t.clientWidth+'/'+J.map(g=>getComputedStyle(g.querySelector('p')).fontSize)[0];if(!t.clientWidth||t._jw===k)continue;t._jw=k;L.push(...J)}
+  L.forEach(g=>{g.classList.remove('one');g.classList.add('mz')});
+  const wide=p=>{const r=document.createRange();r.selectNodeContents(p);return r.getBoundingClientRect().width},side=L.map(g=>{const [a,b]=[...g.children].map(c=>[...c.querySelectorAll('p')]);return a.every((p,i)=>wide(p)+wide(b[i])+.4*parseFloat(getComputedStyle(p).fontSize)<=g.clientWidth)});
+  L.forEach((g,i)=>{g.classList.remove('mz');g.classList.toggle('one',side[i])})});
 /* With a third original or a third split language: up to three of each, one under the other. The originals and the split keep their own choice
    (each line, or the whole verse); with the split below each line of the original (prefs.slow) all of them stand together, line by line */
 const triple=()=>!!(ori3()[2]||shown3()[2]);
@@ -351,7 +354,7 @@ const trio=(root,by)=>{const O3=ori3().filter(Boolean).map(k=>'o:'+k),S3=shown3(
           const I=document.createElement('div');I.className='inter';for(let i=j;i<y;i++)I.append(weft(run.map(x=>x.b),run.map(x=>P.get(x)),i));g.append(I)}
         if(base[y-1].nextElementSibling?.className==='half')g.classList.add('hv');box.append(g);j=y}}
     R[0].b.before(box);R.forEach(r=>r.b.classList.add('brd'))}})};
-const dress=(root,p,line=prefs.slow==='line',by=true)=>{if(triple())trio(root,by);else{if(p[1])weave(root,p);if(line&&p[0]&&ori().some(Boolean))braid(root,p)}if(joinW)root.querySelectorAll('.inter').forEach(e=>{if(e.querySelector('.jn'))joinW.observe(e)})};
+const dress=(root,p,line=prefs.slow==='line',by=true)=>{if(triple())trio(root,by);else{if(p[1])weave(root,p);if(line&&p[0]&&ori().some(Boolean))braid(root,p)}if(joinW)root.querySelectorAll('.inter').forEach(e=>{if(e.querySelector('.hh'))joinW.observe(e)})};
 
 /* ---- loading: each part is one small script, so pages also open straight from a folder ---- */
 const DATA=window.OFFLINE||{},wait={};
@@ -485,7 +488,7 @@ const apply=()=>{theme();const r=rule();
   const solo=!p.some(Boolean)&&!origs().length&&meant();c.toggle('solo',solo);c.toggle('solo1',solo&&KINDS.every(k=>k==='vm'||!prefs.on.includes(k)));{dress($('verses'),p);const t=$('tan');if(t){t.querySelectorAll('.trio,.inter,.braid').forEach(e=>e.remove());t.querySelectorAll('.wv,.brd').forEach(e=>e.classList.remove('wv','brd'));t.querySelectorAll('.verse').forEach(v=>{const s=v.parentNode;const q=p.map(k=>v.querySelector('.blk.'+k)?k:({dev:'tam',tam:'dev'})[k]||k);dress({querySelectorAll:()=>[v]},q)})}}
   if(DOCS[cur.id].f!=='tx'){const w=away()?['','','']:chosen3();document.querySelectorAll('[data-pos]').forEach(s=>s.value=w[+s.dataset.pos])}
   /* with both printed scripts on, the English stands once, under the Kannada */
-  const many={olow:ori3()[1],low:shown3()[1],slow:origs().length&&shown3().length,ra:1},hq=$('tools').offsetHeight;document.querySelectorAll('[data-qp]').forEach(s=>{const k=s.dataset.qp;s.value=prefs[k];s.parentNode.hidden=!many[k]});if($('tools').offsetHeight!==hq)bar();
+  const many={olow:ori3()[1],low:shown3()[1],slow:origs().length&&shown3().length,ra:1,ox:1},hq=$('tools').offsetHeight;document.querySelectorAll('[data-qp]').forEach(s=>{const k=s.dataset.qp;s.value=prefs[k]||'off';s.parentNode.hidden=!many[k]});document.querySelectorAll('[data-ql]').forEach(s=>s.value=LETTERS.shown(prefs)?'on':'off');if($('tools').offsetHeight!==hq)bar();
   const oo=ori3();document.querySelectorAll('[data-opos]').forEach(s=>s.value=oo[+s.dataset.opos]);
   document.querySelectorAll('[data-qm]').forEach(s=>s.value=meant()?LANGS.filter(k=>prefs.on.includes(k)&&all().includes(k)).join(','):'');document.querySelectorAll('[data-qs]').forEach(s=>s.value=prefs.split==='mid'?'mid':learns(DOCS[cur.id])?prefs.ch:'full');
   const h=hidden();
@@ -591,7 +594,8 @@ const quick=d=>{if(prefs.qk==='off'||d.f==='tx')return'';const q=(l,at,o)=>`<lab
     /* where the next one stands: shown only while there is more than one to place (apply) */
     place=(l,k,t)=>q(l,`data-qp="${k}" title="${t}"`,[['line','Each line'],['verse','Whole verse']]);
   return(O.length?`<div class="qg" role="group" aria-label="Original text">${three('Original','opos',O)}${place('2, 3 below','olow','Where the second and third original stand')}</div>`:'')+
-    (L.length?`<div class="qg" role="group" aria-label="Split for chanting">${three('Split','pos',L)}${place('2, 3 below','low','Where the second and third language of the split stand')}${O.length?place('Below original','slow','Where the split stands'):''}${q('How far','data-qs',learns(d)?[['off','Full learn'],['a','Full chant'],['c','As printed'],['mid','Middle way']]:[['full','Full'],['mid','Middle way']])}${all().includes('kan')?q('Joined ರ್ (r)','data-qp="ra" title="Joined consonants: as usual, or written apart"',[['std','Usual'],['easy','ರ್ apart'],['all','All apart']]):''}</div>`:'')+
+    (L.length?`<div class="qg" role="group" aria-label="Split for chanting">${three('Split','pos',L)}${place('2, 3 below','low','Where the second and third language of the split stand')}${O.length?place('Below original','slow','Where the split stands'):''}${q('How far','data-qs',learns(d)?[['off','Full learn'],['a','Full chant'],['c','As printed'],['mid','Middle way']]:[['full','Full'],['mid','Middle way']])}</div>`:'')+
+    (L.length&&all().includes('kan')?`<div class="qg" role="group" aria-label="Letters">${q('Joined ರ್ (r)','data-qp="ra" title="Joined consonants: as usual, or written apart"',[['std','Usual'],['easy','ರ್ apart'],['all','All apart']])}${['tv','nl'].includes(d.f)||d.col?'':q('ಒತ್ತಕ್ಷರ in English','data-qp="ox" title="Words with many ottaksharas, with the whole word in English under them"',[['off','Hide'],['3','3 joined'],['row','2 in a row'],['two','2 anywhere']])}${q('English letters','data-ql title="The sound of the letters you chose, in small English"',[['on','Show'],['off','Hide']])}</div>`:'')+
     (mean.length?q('Meaning','data-qm',[['','Off'],...mean.map(k=>[k,k==='me'?'English':'ಕನ್ನಡ']),...(mean.length>1?[['me,mk','Both']]:[])]):'')};
 const setMean=v=>still(()=>{const l=v?v.split(','):[];prefs.on=[...prefs.on.filter(k=>!LANGS.includes(k)),...l];if(l.length&&!WHAT.some(k=>prefs.on.includes(k)))prefs.on.push('vm');if(!origs().length&&!meant())prefs.sp='on';apply();keep()});
 /* one line under the bar, always on the screen: the version, one part or all, and the meanings */
@@ -864,7 +868,7 @@ document.addEventListener('click',e=>{
 document.addEventListener('change',e=>{const t=e.target;
   if('qm' in t.dataset)setMean(t.value);
   else if('qs' in t.dataset){const v=t.value;prefs.split=v==='mid'?'mid':'full';if(v!=='mid'&&v!=='full')prefs.ch=v;redraw();keep()}
-  else if(t.dataset.pos)setPair(+t.dataset.pos,t.value);else if(t.dataset.qp){prefs[t.dataset.qp]=t.value;redraw();keep()}else if(t.dataset.opos)setOri(+t.dataset.opos,t.value);
+  else if(t.dataset.pos)setPair(+t.dataset.pos,t.value);else if('ql'in t.dataset){LETTERS.show(t.value,prefs);redraw();keep()}else if(t.dataset.qp){prefs[t.dataset.qp]=t.value;redraw();keep()}else if(t.dataset.opos)setOri(+t.dataset.opos,t.value);
   else if(t.type==='checkbox'&&t.dataset.k)toggle(t.dataset.k,t.checked);
   else if(t.id==='part'){leave();go(cur.id,+t.value)}
   else if(t.id==='verse'){leave();const v=t.value;t.blur();go(cur.id,cur.n,v)}});

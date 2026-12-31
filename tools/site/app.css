@@ -104,11 +104,11 @@ main.in{padding-top:8px;min-height:70vh}
 .by{font:600 14px var(--ui);color:var(--soft);margin:0 0 10px}
 .spk{margin:0 0 10px;font:600 calc(20px*var(--fs))/1.4 var(--deva);color:var(--red)}
 /* letters of Kannada fonts are taller than Devanagari and Latin ones at the same size: 27, 32 and 27 look about equal */
-.orig p:not(.lbl){overflow-wrap:break-word;margin:0;font:500 calc(31px*var(--fs))/1.6 var(--deva)}
+.orig p:not(.lbl){overflow-wrap:break-word;margin:0;padding-left:1.2em;text-indent:-1.2em;font:500 calc(31px*var(--fs))/1.6 var(--deva)}
 .ln{margin:0;padding-left:1.2em;text-indent:-1.2em;overflow-wrap:break-word}
 .le::after{content:"\00a0⋆";font-size:1.15em;line-height:1;color:var(--soft);font-weight:400;font-style:normal}.le{padding-left:1.9em;text-indent:-1.9em}.le:not(.inter .le){margin-bottom:.35em}.inter .lg:has(.le),.inter .lg:has(.vend){margin-bottom:20px}.inter .lg.hv:has(.le){margin-bottom:34px}
-.pd{display:inline-block;max-width:100%;text-indent:0;vertical-align:top;word-spacing:.25em}
-.pd+.pd{margin-left:.5em}
+.pd{display:inline-block;max-width:100%;text-indent:0;vertical-align:top}
+.pd+.pd{margin-left:.3em}
 .dev .ln{font:500 calc(32px*var(--fs))/1.55 var(--deva)}
 .pta .ln,.ata .ln,.tam .ln,.orig.ta p:not(.lbl){font:500 calc(26px*var(--fs))/1.65 "Noto Serif Tamil","Tamil Sangam MN","Latha","Nirmala UI","Noto Serif",serif}
 .pkn .ln,.akn .ln,.kan .ln,.korig p:not(.lbl){font:500 calc(27px*var(--fs))/1.6 var(--kan)}
@@ -142,9 +142,9 @@ main.in{padding-top:8px;min-height:70vh}
 .plain .zh,.plain .r,.plain .j,.plain .sj,.plain .uj{color:inherit;background:none;font-weight:inherit}.plain .r::before,.uj .r::before{content:none}.plain .key .c{display:none}
 body:not(.lay) .inter,.lay .wv,.brd{display:none!important}
 .bg{margin-bottom:20px;break-inside:avoid}.bg.hv{margin-bottom:34px}.bg>div:first-child{margin-bottom:.3em}.bg .oe{margin-bottom:.2em!important}.bg .inter .lg,.bg .inter .lg.hv{margin-bottom:0!important}.bg .le{margin-bottom:0!important}
-.lg{display:flex;flex-wrap:wrap;gap:12px 34px;margin-bottom:14px}.lg.hv{margin-bottom:28px}.lg .pd{display:inline}
+.lg{display:flex;flex-wrap:wrap;gap:12px 18px;margin-bottom:14px}.lg.hv{margin-bottom:28px}.lg .pd{display:inline}
 /* two halves of a line joined by a hyphen: the first language in one piece, the second below it (reader.js, joinW) */
-body:not(.no-hy) .one{gap:0!important}body:not(.no-hy) .one>.pr{display:contents}body:not(.no-hy) .one>.pr>:first-child{order:1}body:not(.no-hy) .one::after{content:'';flex:0 0 100%;order:2}body:not(.no-hy) .one>.pr>:nth-child(2){order:3}body:not(.no-hy) .one:has(.pr>:nth-child(3))::before{content:'';flex:0 0 100%;order:4}body:not(.no-hy) .one>.pr>:nth-child(3){order:5}body:not(.no-hy) .one>.pr:first-child p{margin-right:0!important}
+.lg.mz p{white-space:nowrap;text-wrap:nowrap}.lg.one{gap:0!important}.lg.one>.pr{display:contents}.lg.one>.pr>:first-child{order:1}.lg.one::after{content:'';flex:0 0 100%;order:2}.lg.one>.pr>:nth-child(2){order:3}.lg.one:has(.pr>:nth-child(3))::before{content:'';flex:0 0 100%;order:4}.lg.one>.pr>:nth-child(3){order:5}.lg.one>.pr:first-child p{margin-right:.32em}body:not(.no-hy) .lg.one.jn>.pr:first-child p{margin-right:0!important}
 .inter .ln{line-height:1.45}.inter .simp .ln,.inter .iast .ln{line-height:1.4}
 /* the bottom language is smaller and lighter, so the eye follows the top one */
 .inter .pr>div+div .ln{color:var(--soft);font-size:calc(22px*var(--fs))}.inter .pr>div+div.dev .ln{font-size:calc(26px*var(--fs))}
@@ -269,3 +269,5 @@ body.find .top,body.find #used,body.find #now,body.find #colls,body.find .foot,b
 /* the bar in sections: the originals, the split, then the meaning */
 #tools .qg{flex:none;display:flex;height:44px;border:1.5px solid #ffffff59;border-radius:12px}#tools .qg .qk{height:auto;border:0;border-radius:10px;padding:2px 2px 0 9px}#tools .qg .qk+.qk{border-left:1px solid #ffffff33;border-radius:0}#tools .qg .qk:focus-within{box-shadow:inset 0 0 0 2px var(--gold)}#tools .qk[hidden]{display:none}#tools .qg select{field-sizing:content;min-width:3.6em}#tools .qk:not(.qg .qk) select{field-sizing:content}#tools .tbn{padding:0 10px}
 @media(min-width:641px){#tools{flex-wrap:wrap}#tools .qg{max-width:100%;overflow-x:auto;scrollbar-width:none;box-sizing:border-box}#tools .qg .qk{flex:none}}
+/* a line too long for the page breaks into even pieces: no word alone on the next line */
+#verses .ln,#sheet .ln,.orig p:not(.lbl),.korig p:not(.lbl),#verses .oe{text-wrap:balance}
