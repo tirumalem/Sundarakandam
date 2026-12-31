@@ -256,3 +256,4 @@ body.find .top,body.find #used,body.find #now,body.find #colls,body.find .foot,b
 /* what is said together, when Text options has the green box */
 .tg{background:var(--tg);border-radius:.25em;padding:0 .16em;-webkit-box-decoration-break:clone;box-decoration-break:clone;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .jo .inter .ln{margin-bottom:.34em}
+.anadh{border-left:3px solid var(--gold);padding:4px 0 4px 12px;margin:10px 0;font-size:16px}.no-an .anadh{display:none}@media print{.anadh{display:none}}
