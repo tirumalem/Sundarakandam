@@ -77,7 +77,7 @@ const SECTIONS=[['Every day',['nitya','=achara.html#today|Today\'s practice|What
  ['Festivals and rites',['festivals','homam','upavita','=utsava.html#upakarma|Avani Avittam|New thread and Gayatri Japam','=achara.html#ekadashi|Ekadashi and Dvadashi|The next dates, the fast, and when to break it']],
  ['Tarpanam',['tarpanam','=utsava.html#tarpanam/mahalaya|Mahalaya|Every day of the fortnight, with its sankalpam','=utsava.html#tarpanam/shraddham|Yearly shraddham|At home, with homa','=utsava.html#grahana|Eclipses|The rules, and the next ones seen from your place']],
  ['General',['=learn.html|Learn|For children, the Alvars, and the parts of prayer','=utsava.html#practice|Sankalpa|All sankalpams in one place, phrase by phrase','=utsava.html#temple|Temple pooja sankalpam|For a man and a woman, with blanks','ashirvadam','=pravachanam.html|Pravachanam|Talks, summaries and written meanings, by group']],
- ['Your family',['=birthdays.html|Star birthdays|Dates and sankalpam','=sankalpam.html|Names for the sankalpam|Typed once, used on every page','=space.html|My documents|Your own files, kept on this device','=settings.html|Settings|Place, family and display','=settings.html#share|Share with another device|Settings, names and birthdays']]];
+ ['Your family',['=birthdays.html|Star birthdays|Dates and sankalpam','=sankalpam.html|Names for the sankalpam|Typed once, used on every page','=sankalpam.html#plan|My poojas|Mark the days on a calendar and follow them','=space.html|My documents|Your own files, kept on this device','=settings.html|Settings|Place, family and display','=settings.html#share|Share with another device|Settings, names and birthdays']]];
 const about=k=>SETS[k]?(k==='ashirvadam'?'Blessings after a puja':'From the four Vedas to the blessing'):k==='stotras'?`${HEADS.flatMap(h=>h[1]).length} categories`:k==='festivals'?`${FEST.length} with steps and sankalpam`:k==='tarpanam'?'Steps and sankalpam by day':k==='homam'?'Steps and darbha placements':k==='vedic'?`${LISTS.vedic.items.length} texts in ${VEDIC.length} categories`:k==='upavita'?'Pratishtha and putting it on':texts(k==='nitya'?NITYA.ten.length:OWN[k]?LISTS[k].items.length:COLLECTIONS.find(c=>c[0]===k)[2].length);
 const overview=()=>{const left=VIEWS.map(v=>v[0]).filter(k=>!SECTIONS.some(x=>x[1].includes(k)));
   return [...SECTIONS,...(left.length?[['More',left]]:[])].map(([h,ks])=>`<h2 class="grp">${h}</h2><div class="cats">${ks.map(k=>k[0]==='='?dcard(...k.slice(1).split('|')):dcard('#'+k,VIEWS.find(v=>v[0]===k)[1],about(k))).join('')}</div>`).join('')};
@@ -234,6 +234,7 @@ const tcard=(href,top,b,at='',d='')=>`<a href="${href}"><span>${top}</span><b>${
 const festCard=()=>{const now=UT.today(P()),on=FEST.map(f=>[UT.now(f,now,P()),f]).find(x=>x[0]);
   const n=FEST.map(f=>[UT.dates(f.rule,now,P())[0],f]).filter(x=>x[0]&&!(on&&x[1]===on[1])).sort((a,b)=>a[0].t0-b[0].t0)[0];
   return (on?tcard('utsava.html#'+on[1].id,'Festival, now',esc(on[1].name),`Day ${on[0][1]}`):'')+(n?tcard('utsava.html#'+n[1].id,'Next festival',esc(n[1].name.replace(/^Every /,'')),[UT.show(n[0],{weekday:'short',month:'short',day:'numeric'}),until(n[0],now)].filter(Boolean).join(' · ')):'')};
+const dueCard=()=>{const L=UT.poojasDue(),x=L[0];return x?tcard('sankalpam.html#p-'+x[2].id,'My pooja',esc(UT.poojaName(x[2])),(x[0]===0?'today':x[0]===1?'tomorrow':`in ${x[0]} days`)+(L.length>1?` · ${L.length-1} more this week`:'')):''};
 const soonest=()=>UT.BDAY().flatMap(b=>{try{const x=UT.nextBday(b)[0];return x&&x.days<=7?[[x,b]]:[]}catch{return[]}}).sort((a,b)=>a[0].days-b[0].days);
 /* the place for the day, the tithi and the sunrise: by the clock of the device until one is chosen; the choice stays until it is changed here or in Settings */
 const placeRow=()=>{const p=P(),o=x=>new Intl.DateTimeFormat('en-US',{timeZone:p.tz,...x}).format(new Date());
@@ -260,7 +261,7 @@ const today=()=>{day=parayana();const soon=soonest();$('now').innerHTML=placeRow
  +(day?tcard('read.html#parayana-day/'+day.n,'41-day parayana',`Day ${day.n}: ${day.sargas.length>1?'sargas':'sarga'} ${day.sargas.join(' and ')}`,'','Sankalpam, opening shlokas, sargas, closing shlokas'):'')
  +(margazhi()?tcard(shortTo()+'/'+margazhi(),'Margazhi',`Thiruppaavai ${margazhi()}, short`,'','With the verses before and after it, the first, the last two and Thiruppallaandu'):'')
  +(adhyayana()?tcard('adhyayana.html','Adhyayana Utsavam',`Day ${adhyayana()} of 21`,'','Divya Prabandham: taniyans, texts, closing verses, sattrumurai'):'')
- +festCard()
+ +dueCard()+festCard()
  +(soon.length?tcard('birthdays.html','Star birthday',esc(soon[0][1].n),soon[0][0].days===0?'today':soon[0][0].days===1?'tomorrow':UT.show(soon[0][0].D)+(soon.length>1?` · ${soon.length-1} more this week`:'')):'');letters();own()};
 today();
 $('now').addEventListener('click',e=>{const b=e.target.closest('[data-let]');if(b){store.set('sk41.script',b.dataset.let);letters()}});
