@@ -86,7 +86,7 @@ document.addEventListener('click',()=>setTimeout(sums));
 {const box=document.querySelector('header .scr');box.classList.add('seg');for(const b of box.children)b.classList.add('pill');$('topline').prepend(box);for(const i of['svb','psb']){$(i).classList.add('pill');$('marksline').append($(i))}for(const i of['less','more'])$(i).remove()}
 $('save').innerHTML=head('Print or save')+`<h3>How much</h3><select id="scope" aria-label="How much to print"><option value="all">Whole text</option><option value="one">Only the section I am reading</option></select>
 <h3>Paper size</h3>${seg('paper',[['A4','A4'],['letter','Letter']])}<h3>Layout</h3>${seg('pr',[['normal','Normal'],['compact','Compact']])}
-<p>The print has the script, split and meanings now on the page.</p><div class="seg"><button class="pill" id="doPrint">Print, or save as PDF</button><button class="pill" id="doOff"${window.OFFLINE||location.protocol==='file:'?' hidden':''}>Download offline copy</button></div>
+<p>The print has the script, split and meanings now on the page.</p>${typeof TOC!=='undefined'?TOC.pick():''}<div class="seg"><button class="pill" id="doPrint">Print, or save as PDF</button><button class="pill" id="doOff"${window.OFFLINE||location.protocol==='file:'?' hidden':''}>Download offline copy</button></div>
 <p id="msg" role="status">For a PDF, choose “Save as PDF” in the print window. The offline copy is one file with this whole page; it opens without internet.</p>`;
 $('goto').innerHTML=SECS.map(s=>`<option value="${s.id}">${esc(secName(s))}</option>`).join('');
 
@@ -106,6 +106,10 @@ const offline=async()=>{$('msg').textContent='Preparing the offline copy…';
   catch{$('msg').textContent='The copy was not made. Check your connection, then try again.'}};
 const print_=()=>{const c=document.body.classList;SECS.forEach(s=>s.classList.toggle('now',s===cur));c.toggle('one',$('scope').value==='one');c.toggle('cpt',own.pr==='compact');
   let p=$('pageSize');if(!p){p=document.createElement('style');p.id='pageSize';document.head.append(p)}p.textContent=`@page{size:${own.paper};margin:${own.pr==='compact'?'10mm':'14mm'}}`;
+  /* the index of its sections (meanings.js), only on paper; one section needs none */
+  $('ptoc')?.remove();const m=document.querySelector('main');
+  if($('scope').value!=='one'&&typeof TOC!=='undefined'){if(!$('tocCss')){const s=document.createElement('style');s.id='tocCss';s.textContent='@media screen{#ptoc{display:none}}@media print{body:has(>.toc-side){padding-left:35mm!important}#ptoc a{color:inherit;text-decoration:none}}'+TOC.css.slice(0,TOC.css.indexOf('@media screen'))+TOC.css.slice(TOC.css.indexOf('@media print'));document.head.append(s)}
+    m.insertAdjacentHTML('beforebegin',TOC.nav(SECS.map(s=>({id:s.id,t:secName(s)}))));const n=m.previousElementSibling;if(n?.matches('.toc'))n.id='ptoc'}
   $('save').close();document.fonts.ready.then(()=>window.print())};
 
 let cur=SECS[0],timer;

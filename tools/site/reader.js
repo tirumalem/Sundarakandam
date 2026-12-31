@@ -63,6 +63,8 @@ const chanted=(v,on)=>{if(!v.g||!v.h2)return v;const D=v.d.map(l=>l.split(' ')),
     for(let j=1;j<w.length;j++)if(z[j-1]==='0'){a.push(fuse(unmark(a.pop()),w[j]));b.push(b.pop()+L[i][j])}else{a.push(w[j]);b.push(L[i][j]);g+=z[j-1]||'';k+=h[j-1]||''}D[i]=a;L[i]=b;G[i]=g;H[i]=k});
   const move=(i,j,x,y)=>{const A=D[i],B=D[x],m=CV.exec(A[j]),q=LV.exec(L[i][j]);if(!m||!q)return false;
     const vow=B[y][0] in FUSE,cons=/^[क-हळ]/.test(B[y]),run=m[1].match(/[क-हळ]़?्/g),lat=q[1].match(/[kgcjṭḍtdpb]h?|./g);if(!vow&&(prefs.ch!=='c'||!cons)||run.length!==lat.length)return false;
+    /* shrimad is a word of respect, said whole: श्रीमद्-वाल्मीकीय, not श्रीम-द्वाल्मीकीय */
+    if(!vow&&/^श्रीम(?:द्|त्|न्|च्|ल्)$/.test(A[j]))return false;
     /* before a vowel the last one only; before a consonant all that would be written under one another */
     let k=vow?1:run.length;if(!vow&&/^[ङञणनम]/.test(run.at(-1))&&/^[क-भ]/.test(B[y])&&!/^[ङञणनम]/.test(B[y]))return false;
     if(!vow)run.forEach((c,n)=>{if(c==='ग्'&&/^[शषसह]/.test(run[n+1]||B[y]))k=run.length-n-1});if(!k)return false;
@@ -667,7 +669,7 @@ ${some_?'<button class="pill" id="usual">Back to the usual view: ಕನ್ನಡ
   $('save').innerHTML=`<div class="dh1"><b>Print or save</b><button class="pill" data-close>Done</button></div><div class="dp">
 <h3>How much</h3><div class="stack"><select id="scope" aria-label="How much to print">${many?`<option value="part">This ${unit}</option>`:''}<option value="all">${isShort(cur.id)?'All 30 days':'Whole text'}</option>${d.f==='tx'?'':'<option value="one">Only the verse I am reading</option>'}</select>
 <select id="paper" aria-label="Paper size"><option value="A4">A4</option><option value="letter">Letter</option></select></div>
-<h3>Layout</h3>${set('pr',[['normal','Normal'],['compact','Compact']])}<p>Compact: smaller text, small gaps and no heading above each block, so more fits on a page.</p>
+<h3>Layout</h3>${set('pr',[['normal','Normal'],['compact','Compact']])}<p>Compact: smaller text, small gaps and no heading above each block, so more fits on a page.</p>${TOC.pick()}
 <p>Both use the scripts, meanings, split and text size now on the page.</p>
 <div class="stack"><button class="pill solid" id="doPrint">Print, or save as PDF</button>
 <p>To get a PDF, choose “Save as PDF” in the print window. On an iPhone, tap Share there, then Save to Files.</p><button class="pill" id="doHtml"${file?' hidden':''}>Download print-ready page</button><button class="pill" id="doOff"${file||window.OFFLINE?' hidden':''}>Download offline copy</button></div>
@@ -713,7 +715,13 @@ const sheet=async scope=>{
   box.querySelectorAll('.more,.mark,.upa,.stp,.tk,.tkp').forEach(e=>e.remove());
   if(prefs.pr==='compact')box.querySelectorAll('.lbl,.by,.num span:not(.of),.mean b,.half').forEach(e=>e.remove());
   if(prefs.pr==='compact')box.querySelectorAll('.num').forEach(e=>{const o=e.querySelector('.of'),k=((e.firstChild||{}).data||'').trim();if(k.length>3)e.parentNode.classList.add('wn');if(o)o.textContent=/ (\d+ )?(of \d+)$/.exec(' '+o.textContent)[2]});
-  return box};
+  /* the index: the parts and the headings in them, or the verses by number where there are none. One verse needs none */
+  if(scope==='one')return box;
+  const L=[],P=[...box.children],sub=e=>e.textContent.replace(e.querySelector('small')?.textContent||'\0','').trim();
+  P.forEach((p,i)=>{if(P.length>1){p.id='p'+i;L.push({id:p.id,t:partName(d,ns[i])})}
+    p.querySelectorAll('.sh:not(.aft),.dh').forEach((h,k)=>{h.id=`p${i}h${k}`;L.push({id:h.id,t:sub(h),sub:P.length>1})})});
+  if(L.length<2){L.length=0;P[0].querySelectorAll('.verse').forEach((v,k)=>{const t=(v.querySelector('.num')?.firstChild?.data||'').trim();if(/\d|[०-९೦-೯]/.test(t)){v.id='v'+k;L.push({id:v.id,t:String(cur.list.find(x=>x.k&&v.textContent&&LETTERS&&x.html!==undefined&&(/<div class="num">([^<]*)/.exec(x.html)||[])[1]?.trim()===t)?.k||t),num:1})}})}
+  const w=document.createElement('div'),m=document.createElement('div');w.className='tocw';m.className='tocm';w.innerHTML=TOC.nav(L);m.append(...P);w.append(m);box.append(w);return box};
 const PAGE=()=>`@page{size:${$('paper').value};margin:${prefs.pr==='compact'?'10mm':'14mm'}}`;
 const file=(name,data,type)=>{const a=document.createElement('a');a.href=URL.createObjectURL(data instanceof Blob?data:new Blob([data],{type}));a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),6e4)};
 const fname=(scope,ext)=>`${short(cur.id).replace(/[^\w]+/g,'-')}${scope==='all'?'':'-'+partName(DOCS[cur.id],cur.n).replace(/[^\w.]+/g,'-').replace(/^-|-$/g,'')}.${ext}`;
@@ -723,9 +731,9 @@ const HEAD=t=>`<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta 
 const jobs={
   async doPrint(scope){const n=DOCS[cur.id].parts.reduce((a,p)=>a+p[1],0);
     if(scope==='all'&&n>300&&!confirm(`The whole text is ${n.toLocaleString('en')} ${DOCS[cur.id].count}, so the PDF will be very long. To make it shorter, turn off the scripts you do not need first. Continue?`))return;
-    const s=$('sheet');s.replaceChildren(await sheet(scope));let p=$('page');if(!p){p=document.createElement('style');p.id='page';document.head.append(p)}p.textContent=PAGE();
+    const s=$('sheet');s.replaceChildren(await sheet(scope));let p=$('page');if(!p){p=document.createElement('style');p.id='page';document.head.append(p)}p.textContent=PAGE()+TOC.css;
     await document.fonts.ready;$('save').close();window.print()},
-  async doHtml(scope){msg('Preparing the page…');const b=await sheet(scope);file(fname(scope,'html'),`${HEAD(short(cur.id))}${await styles()}<style>${PAGE()}:root{--fs:${prefs.fs}}body{max-width:780px;margin:24px auto;padding:0 16px}@media print{body>*:not(#sheet){display:block!important}body{margin:0;padding:0;max-width:none}}</style></head><body class="${document.body.className}">${b.outerHTML}</body></html>`,'text/html;charset=utf-8');msg('Saved. Open it and choose Print, then Save as PDF.')},
+  async doHtml(scope){msg('Preparing the page…');const b=await sheet(scope);file(fname(scope,'html'),`${HEAD(short(cur.id))}${await styles()}<style>${PAGE()}:root{--fs:${prefs.fs}}body{margin:0}@media print{body>*:not(#sheet):not(script){display:block!important}body{margin:0;padding:0;max-width:none}}${TOC.css}</style></head><body class="${document.body.className}">${b.outerHTML}<script>${TOC.js}<\/script></body></html>`,'text/html;charset=utf-8');msg('Saved. Open it and choose Print, then Save as PDF.')},
   async doOff(){msg('Preparing the offline copy…');const id=cur.id,ids=id===DAY?DAYDOCS:isShort(id)?shortDocs(id):id===SK?[id,AFTER[0]]:[id],o={},D={},W={};
     for(const j of ids){D[j]=DOCS[j];for(let i=1;i<=DOCS[j].parts.length;i++)o[`${j}/${i}`]=await load(j,i);
       const [k,w]=Object.entries(WORKS).find(([,w])=>w.docs.some(x=>x[0]===j));W[k]={...w,docs:w.docs.filter(x=>ids.includes(x[0]))}}
@@ -735,12 +743,21 @@ const jobs={
     file(short(id).replace(/[^\w]+/g,'-')+'-offline.html',`${HEAD(short(id))}${await styles()}</head>${part.replace(/<a class="home"[^>]*>.*?<\/a>/,'')}<script>window.OFFLINE=${J(o)};const SUMS=${J(typeof SUMS==='undefined'?{}:SUMS)};const DOCS=${J(D)};const WORKS=${J(W)};if(!location.hash)location.replace('#${id}${isShort(id)?'':'/1'}')<\/script><script>${await src('assets/common.js')}<\/script><script>${await src('assets/letters.js')}<\/script><script>${await src('assets/profiles.js')}<\/script><script>${await src('assets/meanings.js')}<\/script><script>${await src('assets/reader.js')}<\/script></body></html>`,'text/html;charset=utf-8');msg('Saved. Share this one file; it needs no internet.')}};
 
 /* the whole-verse meanings by themselves (meanings.js). The number of a verse is the one beside it on the page */
-const meaningsOf=async(scope,say)=>{const id=cur.id,d=DOCS[id],many=d.parts.length>1,ns=scope==='all'?d.parts.map((_,i)=>i+1):[cur.n],out=[],T=document.createElement('template');let was=false;
+/* All 41 days, or all 30 of the short Thiruppaavai: what is said every day comes once, before and after the sargas or verses.
+   Each piece: its heading, the text, its part, the verses (all where none are named) */
+const oncePlan=id=>id===DAY?[['Opening shlokas','ramayana-parayana-slokas',1],['Sankshepa Ramayanam, on day 1','sankshepa-ramayanam',1],...DOCS[SK].parts.map((_,i)=>[`Sarga ${i+1} · day ${i<54?(i>>1)+1:i-26}`,SK,i+1]),['Hanuman Chalisa','hanuman-chalisa',1],['Closing shlokas','ramayana-parayana-samapana',1]]
+  :(([t,p])=>[['Opening and closing: Thiruppallaandu 1 and 2',p,1,['1','2']],['Thiruppaavai',t,1,Array.from({length:30},(_,i)=>String(i+1))]])(shortDocs(id));
+/* the sarga or chapter a verse is in, for its number: 35.1. From the name of the part, for a part can stand before chapter 1 */
+const chap=(d,n)=>(/^(?:Sarga|Adhyaya|Chapter|Dashaka) (\d+)(?![\d–-])/.exec(partName(d,n))||[])[1];
+const vno=(x,c)=>{const k=String(x.k||'').replace(/^(?:[a-z]+|after-\d+)\.(?=\d)/,'');return c&&/^\d+(?:[–-]\d+)?$/.test(k)?`${c}.${k}`:k};
+const meaningsOf=async(scope,say)=>{const id=cur.id,d=DOCS[id],many=d.parts.length>1,once=isMix(id)&&scope==='all'&&oncePlan(id),ns=once?once.map((_,i)=>i+1):scope==='all'?d.parts.map((_,i)=>i+1):[cur.n],said=new Set(),out=[],T=document.createElement('template');let was=false;
   /* summaries.js: before the verse a group begins with, or at the head of part n when it is written for '#n' */
   const S=typeof SUMS!=='undefined'&&SUMS[workOf(id)],sum=k=>{for(const[a,b,t,tk,en,kn]of S?S.rows:[])if(a===k)out.push({sum:1,t:b?`${t} (${a} to ${b})`:t,tk,en,kn,by:S.by})};
-  for(let i=0;i<ns.length;i+=8){if(ns.length>8)say(`Collecting the meanings: ${i} of ${ns.length} parts…`);const G=await Promise.all(ns.slice(i,i+8).map(n=>load(id,n)));
-    G.forEach((data,j)=>{const n=ns[i+j];if(many)out.push({h:partName(d,n),top:1});sum('#'+n);
-      for(const x of items(id,n,data)){if(x.html===undefined){if(x.name)out.push({h:x.name});continue}
+  for(let i=0;i<ns.length;i+=8){if(ns.length>8)say(`Collecting the meanings: ${i} of ${ns.length} parts…`);const G=await Promise.all(ns.slice(i,i+8).map(n=>once?load(once[n-1][1],once[n-1][2]):load(id,n)));
+    G.forEach((data,j)=>{const n=ns[i+j];const[oh,oi,op,ok]=once?once[n-1]:[],c=once?oi===SK&&op:chap(d,n);if(once)out.push({h:oh,top:1});else if(many)out.push({h:partName(d,n),top:1});if(!once)sum('#'+n);
+      for(const x of once?[...(oi===SK&&op===1?sargaLine('before',1):[]),...items(oi,op,data).filter(x=>!ok||ok.includes(x.k)),...(oi===SK&&op===1?sargaLine('after',1):[])]:items(id,n,data)){if(x.html===undefined){if(x.name)out.push({h:x.name});continue}
+        /* in a day, a verse said more than once has its meaning where it is said first; the lines that name the sarga, once too */
+        const ln=/^(before|after)-\d+\.line$/.exec(x.k||''),key=ln?ln[1]:x.src&&x.src.join('/');if((isMix(id)||ln)&&key){if(said.has(key))continue;said.add(key)}else if(!once&&/^after-\d+\./.test(x.k||'')){const y=x.src.join('/');if(said.has(y))continue;said.add(y)}
         T.innerHTML=x.html;const more={},Q=(e,q)=>[...e.querySelectorAll(q)],tx=e=>e?e.textContent.replace(/\s+/g,' ').trim():'',C=T.content;
         const W_=Q(C,'.wm .row').map(r=>Q(r,'.w').map(w=>[tx(w.querySelector('.k')),tx(w.querySelector('.e')),tx(w.querySelector('.ge')),tx(w.querySelector('.gk'))]));
         if(W_.length)more.wm=[{en:W_.map(l=>l.map(w=>`${w[1]}: ${w[2]}`).join('; ')).join('\n'),kn:W_.map(l=>l.map(w=>`${w[0]}: ${w[3]}`).join('; ')).join('\n')}];
@@ -748,9 +765,10 @@ const meaningsOf=async(scope,say)=>{const id=cur.id,d=DOCS[id],many=d.parts.leng
         for(const k of['ia','ip']){const I=Q(C,`.${k} .in1`).map(e=>({t:tx(e.querySelector('.from>b'))==='In the light of Vishishtadvaita'?'In the light of Vishishtadvaita':'',en:tx(e.querySelector('.mle')),kn:tx(e.querySelector('.mlk')),by:Q(e,'.from').map(f=>[...f.childNodes].map(n=>n.nodeName==='BR'?'; ':n.textContent).join('').replace(/ ↗/g,'').replace('Text sources; ','Text sources: ').trim()).filter(t=>t&&t!=='In the light of Vishishtadvaita').join(' ')}));if(I.length)more[k]=I}
         C.querySelectorAll('.lbl,.ia,.ip,.upa,.tk,.mean b').forEach(e=>e.remove());
         const t=k=>[...T.content.querySelectorAll('.mean .'+k+',.mng.'+k)].map(e=>e.textContent.trim()).filter(Boolean).join(' ');
-        const tan=/^T/.test(x.k)&&d.f!=='sk';if(was&&!tan)out.push({h:'Pāsurams'});was=tan;if(!tan)sum(String(x.k));
-        out.push({n:tan?'Taniyan '+x.k.slice(1):String(x.k||'').replace(/^[a-z]+\.(?=\d)/,''),w:x.lab||'',en:t('me'),kn:t('mk'),more})}})}
+        const tan=/^T/.test(x.k)&&d.f!=='sk';if(was&&!tan)out.push({h:'Pāsurams'});was=tan;if(!tan&&!once)sum(String(x.k));
+        out.push({n:tan?'Taniyan '+x.k.slice(1):ln?'':vno(x,c),w:!x.k&&(oi||x.src?.[0]||id)==='hanuman-chalisa'?'Doha':ln||!isMix(id)?x.lab||'':'',en:t('me'),kn:t('mk'),more})}})}
   return out};
+
 const openMeanings=()=>{const d=DOCS[cur.id],on=k=>prefs.on.includes(k);$('disp').close();
   MEANINGS({title:short(cur.id),scopes:d.parts.length>1?[['part',partName(d,cur.n)],['all',cur.id===DAY?'All 41 days':isShort(cur.id)?'All 30 days':'Whole text']][cur.whole?'reverse':'slice']():[['all','Whole text']],lang:on('mk')?on('me')?'both':'kn':'en',kinds:LANGS.some(on)?WHAT.filter(on):['vm'],get:meaningsOf})};
 
