@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%238e1016'/%3E%3Cpath d='M5.6 4.6Q7.5 4 9.4 4.6V15.5C9.4 20.4 12 23 16 23S22.6 20.4 22.6 15.5V4.6Q24.5 4 26.4 4.6V16C26.4 23.4 22.4 28 16 28S5.6 23.4 5.6 16Z' fill='%23fff'/%3E%3Cpath d='M16 4.6C17.7 10 18.3 17 17.9 23.4H14.1C13.7 17 14.3 10 16 4.6Z' fill='%23ffc22e'/%3E%3C/svg%3E">
+<title>The day at home</title>
+<link rel="stylesheet" href="assets/fonts.css?v=594e9663">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141012);--ink:light-dark(#2a0f08,#fbeee6);--soft:light-dark(#76463a,#d9ab9b);--line:light-dark(#eadccb,#3a2f2b);--red:light-dark(#8e1016,#3a0d10);--link:light-dark(#8e1016,#f0b9a8);--tint:light-dark(#fbf4ea,#1f191b);--gold:#e2a32a;--act:light-dark(#1f4e9e,#8fbaff);--wL:light-dark(#157a50,#58c994);--wR:light-dark(#c8440f,#ff8a55);--wN:light-dark(#6d42b8,#b99af2);--k:1;--b:18px;--serif:"Noto Serif Kannada","Noto Serif Devanagari","Noto Serif",serif}
+.act{color:var(--act);font-weight:700}@media print{:root,:root[data-theme]{--act:#1f4e9e!important}.act{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}:root[data-scr=sa]{--b:21.5px}:root[data-scr=en]{--b:20px}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Noto Sans","Noto Sans Kannada","Kannada Sangam MN","Noto Serif Devanagari",sans-serif;overflow-x:clip;overflow-wrap:anywhere}
+button,select,input{font:inherit;color:inherit}button{background:none;border:0;cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.in{max-width:820px;margin:auto;padding-inline:18px}
+header{background:var(--red);color:#fff;padding-bottom:18px}
+.top{display:flex;align-items:center;gap:14px;padding-top:8px}.top a{color:inherit;text-decoration:none;font-weight:600;min-height:44px;display:flex;align-items:center;margin-right:auto}.top button{width:44px}
+#svb,#psb{border:1.5px solid #ffffff80;border-radius:10px;padding:0 16px;margin-top:10px}.sv{line-height:2.1}.nopause .pn{display:none}.wr{display:flex;align-items:center;gap:12px;margin:18px 0 14px;padding:6px 14px 6px 8px;border:2px solid;border-radius:10px;background:var(--bg);font:16px/1.4 "Noto Sans",sans-serif}.wL{border-color:var(--wL)}.wR{border-color:var(--wR)}.wN{border-color:var(--wN)}.wr svg{flex:none;width:44px;height:72px}.wr b,.wr small{display:block}.wr small{font-size:15px;color:var(--soft)}#out{position:relative}.iL,.iR{border-bottom:3px solid var(--wL)}.iR{border-color:var(--wR)}.rail i{position:absolute;left:5px;width:5px;border-radius:3px}.ps{display:inline-block;height:1.05em;border-left:2px solid var(--gold);margin:0 .12em;vertical-align:-.2em}.pic{margin:6px 0 18px}.pic img{display:block;max-width:min(100%,300px);height:auto;border-radius:10px}.pic figcaption{font-size:14px;line-height:1.5;color:var(--soft);margin-top:6px}.plan{display:block;width:100%;max-width:420px;height:auto;margin:6px 0 16px}.plan text{font:600 15px "Noto Sans",sans-serif;fill:currentColor}.plan .lt{font-weight:400}.sa{text-decoration:underline;text-decoration-thickness:.075em;text-underline-offset:.16em;text-decoration-skip-ink:none}.ss,.sd{position:relative}.ss::before,.sd::before{content:"";position:absolute;left:50%;top:.02em;height:.24em;width:0;border-left:.075em solid currentColor}.sd::before{width:.12em;border-right:.075em solid currentColor;margin-left:-.1em}
+.scr{display:flex;width:max-content;max-width:100%;margin-top:6px;border:1.5px solid #ffffff80;border-radius:10px;overflow:hidden}.scr button{padding:0 16px}.scr button+button{border-left:1.5px solid #ffffff80}.scr [aria-pressed=true]{background:var(--gold);color:#2a0f08;font-weight:700}
+h1{font:600 clamp(29px,6.6vw,46px)/1.15 var(--serif);margin:18px 0 4px}
+.kn{font:500 clamp(19px,4.6vw,26px)/1.35 var(--serif);margin:0}
+#days{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:end;padding-block:18px;border-bottom:1px solid var(--line)}
+#days label{display:grid;font-size:15px;color:var(--soft);gap:4px}#days select,#days input{min-height:48px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:0 10px;font-size:17px;max-width:100%}
+.dates{flex:1 1 100%;margin:0;padding:0;list-style:none}.dates li{display:flex;flex-wrap:wrap;gap:0 10px;padding:3px 0}.dates b{min-width:9.5em}.dates span{color:var(--soft)}
+section{padding:24px 0;border-bottom:1px solid var(--line)}
+h2{font:600 25px/1.25 var(--serif);margin:0 0 10px}h3{font-size:18px;margin:22px 0 6px}
+p{margin:0 0 12px}ol,ul{margin:0;padding-left:1.4em}li{padding-left:.2em}ol li{margin-bottom:10px}
+.say{font-size:calc(var(--b)*var(--k));line-height:1.85}.say p{margin-bottom:12px}.say .me{font-size:16px;line-height:1.55;color:var(--soft)}.say h4{font:600 16px/1.5 inherit;font-size:16px;margin:18px 0 2px;font-family:"Noto Sans",sans-serif}
+.nml{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:end;margin:0 0 16px}.nml label{display:grid;gap:4px;font-size:15px;color:var(--soft)}.nml select{min-height:48px;max-width:100%;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:0 10px;font-size:17px}#kg{border-collapse:collapse;width:100%;table-layout:fixed;margin:0 0 12px}#kg th,#kg td{border:1px solid var(--line);padding:0;text-align:left;vertical-align:middle}#kg thead th{background:var(--tint);padding:9px 8px;font-size:15px}#kg tbody th{font-weight:500;font-size:16px;line-height:1.35;padding:6px 8px;overflow-wrap:anywhere}#kg tbody th i{margin-right:6px;font-style:normal;font-size:14px;color:var(--soft)}#kg .more th{padding-left:36px;color:var(--soft)}#kg .gh th{background:var(--tint);font-size:15px;color:var(--soft)}#kg th:nth-child(1){width:38%}#kg thead th:last-child{width:46px}#kg label{display:flex;gap:7px;align-items:flex-start;cursor:pointer}#kg input[type=checkbox]{flex:none;width:20px;height:20px;margin:1px 0 0;accent-color:var(--gold)}#kg .off :is(th,td){background:var(--tint)}#kg .off :is(label span,small,[data-g],button){opacity:.4}#kg .off label span{text-decoration:line-through}#kg button[disabled]{cursor:default}#kg button[data-sure]{font-size:13px;background:var(--gold);color:#2a0f08}#kg input[type=text]{display:block;width:100%;box-sizing:border-box;min-height:48px;border:0;border-radius:0;background:var(--bg);color:var(--ink);padding:0 8px;font-size:17px}#kg input:focus{outline:2px solid var(--gold);outline-offset:-2px}#kg input::placeholder{color:var(--soft);opacity:.75;font-size:15px}#kg button{display:block;width:100%;min-height:48px;border:0;background:none;color:var(--ink);font-size:24px;font-weight:700;cursor:pointer}#kg button:hover,#kg button:focus-visible{background:var(--tint)}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.say .opt{border:1px dashed var(--soft);border-radius:8px;padding:8px 14px;margin:12px 0}
+.vow{background:var(--tint);border-radius:10px;padding:14px 16px;margin:0 0 16px}.vow h3{margin-top:0;font-family:"Noto Sans",sans-serif}
+.hl{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.alt{display:inline-block;vertical-align:middle;margin:4px 2px;border-radius:8px;background:var(--bg);padding:2px 12px;line-height:1.6}.alt>span{display:block}.alt i{font-style:normal;font-size:14px;color:var(--soft);display:inline-block;min-width:112px}
+.it{margin:6px 0;padding-left:14px;border-left:3px solid var(--line)}.tabs a:not(.pill)[aria-current]{background:var(--tint);font-weight:700}
+.blank{display:inline-block;width:5em;max-width:100%;border-bottom:1.5px solid var(--soft)}
+.say .part{display:block;font-size:15px;line-height:1.5;color:var(--soft)}
+.links{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:0 24px}.links li{border-bottom:1px solid var(--line);padding:0}
+.links a{display:block;padding:10px 0;color:inherit;text-decoration:none;min-height:48px}.links strong{display:block;color:var(--link)}.links em{font-style:normal;color:var(--soft);font-size:15.5px}
+.links a:hover strong{text-decoration:underline}main a,#days a:not(.pill),footer a{color:var(--link)}
+details{border-bottom:1px solid var(--line)}details>summary{cursor:pointer;font-weight:600;padding:13px 0}details[open]{padding-bottom:14px}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px 16px;margin-bottom:14px}.form label{display:grid;font-size:15px;color:var(--soft);gap:3px}.form input[type=text]{min-height:48px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:0 10px;font-size:17px;width:100%}
+.chk{display:flex;gap:12px;align-items:center;min-height:48px}.chk input{width:24px;height:24px;accent-color:var(--red);flex:none}
+.pill{display:inline-flex;align-items:center;min-height:44px;border:1.5px solid var(--line);border-radius:9px;padding:0 14px;margin:0 8px 8px 0;text-decoration:none;color:var(--ink)}.pill[aria-current]{background:var(--gold);border-color:var(--gold);color:#2a0f08;font-weight:600}
+.small{font-size:15.5px;color:var(--soft)}.go{display:inline-flex;align-items:center;min-height:48px;padding:8px 18px;border:2px solid var(--gold);border-radius:10px;font-weight:700;text-decoration:none;margin:4px 8px 8px 0}main a.go{color:var(--ink)}.has{display:block}.has .typed{font-weight:600}
+footer{padding-block:20px 50px;font-size:15.5px;color:var(--soft)}
+[hidden]{display:none!important}
+.form select{min-height:48px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:0 10px;font-size:17px;width:100%}.gdt table{border-collapse:collapse;width:100%}.gdt th,.gdt td{text-align:left;padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}.gdt td{font-size:15px;line-height:1.5}.gdt th{font:600 15px/1.35 "Noto Sans",sans-serif;color:var(--soft)}.gd{border-bottom:2px solid var(--gold)}
+.kl{margin:22px 0 4px;padding:6px 12px;background:var(--tint);border-left:4px solid var(--gold);font-size:19px}.kl span{font:500 18px/1.3 var(--serif);color:var(--soft);margin-left:6px}.qk{overflow-x:auto}.qk table{border-collapse:collapse;width:100%}.qk th,.qk td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:8px 10px 8px 0;font:15.5px/1.5 "Noto Sans","Noto Serif Kannada","Noto Serif Devanagari",sans-serif}.qk th{font-weight:600;color:var(--soft)}.qk thead th{color:var(--ink)}
+@media(max-width:560px){.qk thead{display:none}.qk tr{display:grid;grid-template-columns:repeat(3,1fr);gap:0 10px;border-bottom:1px solid var(--line);padding:6px 0}.qk tbody th{grid-column:1/-1;padding:0;border:0}.qk td{border:0;padding:0}.qk td::before{display:block;font-size:13px;color:var(--soft)}.qk td:nth-child(2)::before{content:"Morning"}.qk td:nth-child(3)::before{content:"Midday"}.qk td:nth-child(4)::before{content:"Evening"}}
+@media(min-width:900px){.quick .two{display:grid;grid-template-columns:1fr 1.4fr;gap:0 26px}.quick .in{max-width:1180px}.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:0 26px}}
+.oth{border-left:3px solid var(--line);padding-left:12px;margin-left:2px}.oth h4{font-weight:500}.tag{font:600 12px/1.6 "Noto Sans",sans-serif;border:1px solid var(--soft);color:var(--soft);border-radius:6px;padding:0 6px;margin-right:4px;white-space:nowrap}
+.cue{display:inline-block;font:600 .68em/1.5 "Noto Sans",sans-serif;color:var(--soft);border:1.5px dashed var(--soft);border-radius:6px;padding:0 7px;margin:0 2px;vertical-align:middle}
+.prac .kx{font-size:calc(var(--b)*1.08*var(--k));line-height:1.75;margin:0}.prac .en{font-size:15.5px;line-height:1.45;color:var(--soft);margin:0}.prac .tt{font-weight:600;font-size:16px;margin:0}.phs>div,.rows>div{border-bottom:1px solid var(--line);padding:9px 0}
+.rct table{border-collapse:collapse;width:100%;margin:8px 0}.rct th,.rct td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:8px 12px 8px 0}.rct td{font-size:calc(var(--b)*.95*var(--k));line-height:1.6}.rct th{font:600 15px/1.45 "Noto Sans",sans-serif}.rct thead i{display:block;font-style:normal;font-weight:400;font-size:13px;color:var(--soft)}.rct .g th{background:var(--tint);border-left:4px solid var(--gold);padding:6px 12px;font-size:17px}.rct tr{break-inside:avoid}@media print{.rct th,.rct td{padding-block:4px}}@media print,screen and (min-width:641px){.rct table{table-layout:fixed}.rct thead th:first-child{width:21%}.rct thead th:nth-child(2){width:19%}.rct thead th:nth-child(3){width:17%}.rct thead th:last-child{width:19%}}.rcf{border-bottom:0}.rcf h2{margin:0}@media screen and (max-width:640px){.rct thead{display:none}.rct tr{display:block;border-bottom:1px solid var(--line);padding:8px 0}.rct th,.rct td{display:block;border:0;padding:0}.rct tr.g{padding:0;border:0;margin-top:10px}.rct td{display:grid;grid-template-columns:76px 1fr;align-items:baseline}.rct td::before{content:attr(data-l);font:14px/1.5 "Noto Sans",sans-serif;color:var(--soft)}}.rcd h2 .kx{font-size:1em;line-height:1.4}.to{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:4px 18px;border-top:1px solid var(--line);padding:9px 0}.to i{font-style:normal;font-size:14px;color:var(--soft)}.rcd .vi{color:var(--act)}@media screen and (max-width:640px){.to{grid-template-columns:1fr}.to>div{display:grid;grid-template-columns:52px 1fr;align-items:baseline}}@media print{.rcd{break-inside:avoid}.to{padding:3px 0}}
+.wl{list-style:none;padding:0;margin:0 0 14px;display:grid;grid-template-columns:repeat(2,1fr);gap:0 18px}.wl li{padding:5px 0;border-bottom:1px solid var(--line)}.wl b{display:block;font:500 calc(17px*var(--k))/1.6 var(--serif)}.wl span{display:block;font-size:14.5px;line-height:1.35;color:var(--soft)}.wl.days{grid-template-columns:1fr}
+@media(min-width:700px){.phs>div{display:grid;grid-template-columns:1.15fr 1fr;gap:0 24px;align-items:center}.rows>div{display:grid;grid-template-columns:190px 1fr;gap:2px 20px}.rows .tt{grid-row:1/3}.wl.five{grid-template-columns:repeat(5,1fr)}.wl.four{grid-template-columns:repeat(4,1fr)}.wl.three{grid-template-columns:repeat(3,1fr)}.wl.days{grid-template-columns:1fr 1fr}}
+@page prac{size:portrait;margin:11mm 14mm}
+@page land{size:landscape;margin:9mm 10mm}
+@media print{.vows{break-before:page}.prac{page:prac;--b:15px!important}.prac .in{max-width:none;padding-inline:0}.prac #days{display:none}.prac header{padding:0}.prac h1{font-size:25px;margin:0}.prac section{padding:9px 0}.prac h2{font-size:19px;margin:0 0 6px}.prac p{font-size:12.5px}.prac .en,.prac .tt{font-size:12px}.prac .kx{line-height:1.6}.phs>div,.rows>div{break-inside:avoid;padding:3px 0}.prac .phs>div{display:grid;grid-template-columns:1.15fr 1fr;gap:0 20px;align-items:center}.prac .rows>div{display:grid;grid-template-columns:130px 1fr;gap:0 16px}.rows .tt{grid-row:1/3}.prac .kl{font-size:13px;margin:8px 0 2px;padding:2px 8px}.wl li{padding:1px 0;break-inside:avoid}.wl b{font-size:13.5px;line-height:1.5}.wl span{font-size:10.5px}.wl{margin-bottom:6px}.wl.five{grid-template-columns:repeat(6,1fr)}.wl.four{grid-template-columns:repeat(4,1fr)}.wl.three{grid-template-columns:repeat(3,1fr)}.wl.days{grid-template-columns:1fr 1fr}.wl.days li{display:grid;grid-template-columns:2fr 5fr}.prac h2,.prac h3,.prac h3+.small,.prac h2+p:not(:last-child),.quick h2,.quick h2+p,.quick .kl{break-after:avoid}.prac p,.prac .vow{break-inside:avoid}.prac h3+.small{margin:2px 0}.wl{break-before:avoid}.wl.days span{grid-column:1/-1}.prac footer{font-size:10.5px;padding:8px 0}.prac footer p{font-size:10.5px}#svb,#psb{display:none}.kl{break-after:avoid}.tarp .say{break-inside:avoid}.quick{page:land;--b:12px!important}.quick .in{max-width:none;padding-inline:0}.quick .tri{display:grid;grid-template-columns:repeat(3,1fr);gap:0 16px}.quick h1{font-size:21px;margin:0}.quick .kn{font-size:14px}.quick header{padding:0}.quick #days{display:none}.quick section{padding:5px 0}.quick h2{font-size:17px;margin:0 0 4px}.quick p{margin-bottom:4px}.quick .kl{font-size:13px;margin:6px 0 2px;padding:2px 8px}.quick .kl span{font-size:12.5px}.quick .say{line-height:1.45}.quick .say p{margin-bottom:2px}.quick .two{display:grid;grid-template-columns:1fr 1.4fr;gap:0 16px}.quick .sv{line-height:1.66}.quick .sv+.part{margin-top:4px}.quick .say h4{font-size:11px;margin:5px 0 0}.quick .say .part{font-size:10.5px;line-height:1.35}.quick .qk th,.quick .qk td{font-size:12px;line-height:1.4;padding:1px 10px 1px 0}.quick .tarp:nth-of-type(3){break-before:page}.quick footer{font-size:10px;padding:8px 0 0}.rail{display:none}.wr{break-inside:avoid;break-after:avoid}header{background:none;color:#000}.top,.scr,#days label,.form,.nop{display:none!important}.vow{background:none;border:1px solid #bbb}section,.vow{break-inside:auto}h2,h3,h4{break-after:avoid}body{font-size:13px}}
+
+.kh{font-weight:500;color:var(--soft);font-size:.8em}#nav{display:flex;flex-wrap:wrap;gap:8px;padding-block:14px;border-bottom:1px solid var(--line)}section{scroll-margin-top:8px}.pill{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:22px;color:inherit;text-decoration:none;font-weight:600}
+main{font-size:calc(17px*var(--k,1))}main ul{margin-bottom:12px}main li{margin-bottom:6px}.srcs{font-size:14.5px;color:var(--soft)}.srcs a,.note a{color:inherit}.note{border-left:3px solid var(--gold);padding-left:12px;color:var(--soft)}.al{color:var(--soft);margin-bottom:4px}
+table{border-collapse:collapse;width:100%;margin:0 0 12px}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th:first-child,td:first-child{white-space:nowrap;overflow-wrap:normal}#days td:first-child,#days th:first-child{white-space:normal}.learnv{background:var(--tint);border-radius:10px;padding:14px 16px;margin:0 0 14px;font-size:1.15em;line-height:1.8}.learnv p{margin-bottom:8px}.ask{border:1.5px solid var(--gold);border-radius:10px;padding:12px 14px}
+.day{display:grid;gap:4px;font-size:15px;color:var(--soft);width:max-content;max-width:100%;margin-bottom:12px}.day input{min-height:48px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:0 10px;font-size:17px}.do{border:1.5px solid var(--line);border-radius:12px;padding:14px 16px 4px;margin:0 0 14px;scroll-margin-top:8px}.do h3{margin:0 0 2px}.who,.when{color:var(--soft);font-size:15px;margin-bottom:8px}.for{border-left:3px solid var(--line);padding-left:12px}.why{background:var(--tint);border-radius:8px;padding:10px 12px}[hidden]{display:none!important}#who{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}#who .pill{font:600 1em inherit;font-family:inherit;background:none;cursor:pointer}#who .pill[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#2a0f08}.do .srcs{margin-bottom:10px}@media print{#nav,#who{display:none}.do{break-inside:avoid}}</style></head><body>
+<header><div class="in"><div class="top"><a href="index.html">← Home</a><button id="less" aria-label="Smaller text">A−</button><button id="more" aria-label="Larger text">A+</button></div>
+<h1>The day at home</h1><p class="kn" lang="kn">ದಿನಚರಿ</p></div></header>
+<nav class="in" id="nav" aria-label="Parts of this page"><a class="pill" href="#dawn">Before sunrise</a><a class="pill" href="#morning">Morning</a><a class="pill" href="#day">Day</a><a class="pill" href="#evening">Evening</a><a class="pill" href="#night">Night</a></nav>
+<main class="in"><section id="start"><p>What each person at home does from waking to sleep, and why. Choose who you are.</p><div role="group" aria-label="Who" id="who"></div><p class="small" id="now"></p><div id="todo"></div></section>
+<section id="dawn"><h2>Before sunrise <span class="kh" lang="kn">ಉಷಃಕಾಲ</span></h2><p class="when" data-when="aruna"></p><!--dawn-->
+<div class="do" id="wake" data-who="mwbce"><h3>Wake with the name of Hari <span class="kh" lang="kn">ಹರಿನಾಮಸ್ಮರಣೆ</span></h3><p class="who">All at home</p>
+<p>Rise before the sun if you can. Before anything else say Hari seven times.</p>
+<p class="for" data-who="c"><b>Children:</b> Say Hari, Hari with your mother or father.</p>
+<p class="why"><b>Why:</b> The mind comes out of the dark of sleep and grows calm, and the first thought of the day is the Lord. Andal hears the sages wake and say Hari.</p>
+<p><a href="read.html#tiruppaavai.acharya/1/6">Thiruppavai 6</a></p>
+<p class="srcs"><b>Source:</b> <a href="https://ibiblio.org/sripedia/ebooks/vdesikan/sri_vaishnava_dinachari/index.html" target="_blank" rel="noopener">Swami Desikan, Vaishnava Dinasari, with notes by V. Sadagopan</a>, pasuram 1; <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a></p>
+</div><div class="do" id="wash" data-who="mwbce"><h3>Clean yourself <span class="kh" lang="kn">ಶೌಚ, ದಂತಧಾವನ</span></h3><p class="who">All at home</p>
+<p>Use the bathroom, wash the hands and feet, brush the teeth and rinse the mouth.</p>
+<p class="for" data-who="mb"><b>Head of the house and Son with the thread:</b> The thread goes around the ear before you use the bathroom. Achamanam comes after.</p>
+<p class="why"><b>Why:</b> Worship is done with a clean body and a clean mouth.</p>
+<p><a href="achara.html#rules">The rules for the bathroom, bath and achamanam</a></p>
+<p class="srcs"><b>Source:</b> <a href="https://granthams.koyil.org/2026/03/30/srivaishnava-daily-routine-english/" target="_blank" rel="noopener">koyil.org, Srivaishnava daily routine</a>; <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a>; <a href="https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/sarva-prastutiH/1/05/16_abhojyAdi/" target="_blank" rel="noopener">Apastamba Dharma Sutra 1.5.16</a></p>
+</div><div class="do" id="bath" data-who="mwbce"><h3>Bathe <span class="kh" lang="kn">ಸ್ನಾನ</span></h3><p class="who">All at home</p>
+<p>Think of the holy rivers while you bathe.</p>
+<p class="for" data-who="mb"><b>Head of the house and Son with the thread:</b> Do achamanam and pranayamam first, and say the sankalpam for the morning bath.</p>
+<p class="for" data-who="m"><b>Head of the house:</b> A head bath every day if you can, and always if your father has passed away.</p>
+<p class="for" data-who="b"><b>Son with the thread:</b> A student need not pour water over the head every day.</p>
+<p class="for" data-who="e"><b>Elders:</b> If you are not well, leave out the head bath.</p>
+<p class="why"><b>Why:</b> The bath makes one fit for the rites of the day. Its sankalpam says so: karmanyata siddhi, fitness for the work.</p>
+<p class="srcs"><b>Source:</b> <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a>; <a href="https://granthams.koyil.org/2026/03/30/srivaishnava-daily-routine-english/" target="_blank" rel="noopener">koyil.org, Srivaishnava daily routine</a></p>
+</div><div class="do" id="namam" data-who="mwbce"><h3>Put on the namam <span class="kh" lang="kn">ಊರ್ಧ್ವಪುಂಡ್ರ</span></h3><p class="who">All at home</p>
+<p>With each mark say one of the names of the Lord, and with the srichurnam the names of the Mother.</p>
+<p class="for" data-who="wc"><b>Lady of the house and Children:</b> Wear it as is the custom in your home.</p>
+<p class="why"><b>Why:</b> It is worn before sandhyavandanam and worship. Swami Desikan says to keep it on also in sleep.</p>
+<p><a href="read.html#desika-prabandham-pannirunaamam">Panniru Namam of Swami Desikan, on the twelve names</a></p>
+<p class="srcs"><b>Source:</b> <a href="https://granthams.koyil.org/2026/03/30/srivaishnava-daily-routine-english/" target="_blank" rel="noopener">koyil.org, Srivaishnava daily routine</a>; <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a></p>
+</div><div class="do" id="kolam" data-who="wc"><h3>Clean the doorstep and draw the kolam <span class="kh" lang="kn">ರಂಗೋಲಿ</span></h3><p class="who">Lady of the house, Children</p>
+<p>Sweep the ground, sprinkle water, and draw the kolam with rice flour: at the door, before the Lord and by the tulasi.</p>
+<p class="for" data-who="c"><b>Children:</b> Begin with a small one of a few dots.</p>
+<p class="why"><b>Why:</b> Andal begins her vow this way: she cleans the ground, draws a fine mandala and adorns the street with white sand, for the Lord to come. At home it welcomes Lakshmi, and the rice flour feeds ants and birds.</p>
+<p class="note"><b>Note:</b> Do not draw the Lord's form where people may step on it.</p>
+<p><a href="read.html#naachchiyaar-thirumozhi.acharya/1/1">Nachiyar Thirumozhi 1.1</a></p>
+<p class="srcs"><b>Source:</b> <a href="read.html#naachchiyaar-thirumozhi.acharya/1/1">Nachiyar Thirumozhi 1.1</a>; <a href="https://en.wikipedia.org/wiki/Kolam" target="_blank" rel="noopener">Wikipedia, Kolam</a>; <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a></p>
+</div><div class="do" id="tulasi" data-who="mwbce"><h3>Water the tulasi <span class="kh" lang="kn">ತುಲಸೀಸೇವೆ</span></h3><p class="who">All at home</p>
+<p>After the bath, water the tulasi, light a lamp near it, walk round it and bow. After sunrise, on the days when it is allowed, pluck what the worship needs, with the mantra.</p>
+<p class="why"><b>Why:</b> The Padma Purana praises one who gives her water, most of all in the heat of summer. She is dear to Keshava, and her leaves are for His worship. Swami Desikan says we gather flowers, water and food for the Lord, and not for ourselves.</p>
+<p><a href="achara.html#tulasi">The mantra for plucking, and the days not to pluck</a></p>
+<p class="srcs"><b>Source:</b> <a href="https://sanskritdocuments.org/doc_devii/shatAnandaproktaMtulasIstavamAhAtmyam.html" target="_blank" rel="noopener">Padma Purana, Srishti Khanda 61, the hymn to Tulasi</a>; <a href="https://www.wisdomlib.org/hinduism/book/the-padma-purana/d/doc365865.html" target="_blank" rel="noopener">Padma Purana, Kriya Yoga Sara 24</a>; <a href="https://ibiblio.org/sripedia/ebooks/vdesikan/sri_vaishnava_dinachari/index.html" target="_blank" rel="noopener">Swami Desikan, Vaishnava Dinasari, with notes by V. Sadagopan</a>, pasuram 3; <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a></p>
+</div><div class="do" id="lamp" data-who="mwce"><h3>Light the lamp before the Lord <span class="kh" lang="kn">ದೀಪಾರೋಪಣ</span></h3><p class="who">Head of the house, Lady of the house, Children, Elders</p>
+<p>Use two wicks twisted together. Say a verse of the Alvars while you light it.</p>
+<p class="for" data-who="c"><b>Children:</b> Light it only with a grown-up beside you.</p>
+<p class="why"><b>Why:</b> Two Alvars lit a lamp to find Him in the dark. For Poygai Alvar the earth is the lamp, the sea is the ghee and the sun is the flame. For Bhutath Alvar love is the lamp, longing is the ghee and the melting mind is the wick.</p>
+<p><a href="read.html#mudhal-thiruvandhaadhi.acharya/1/1">Poygai Alvar's verse</a></p>
+<p><a href="read.html#irandaam-thiruvandhaadhi.acharya/1/1">Bhutath Alvar's verse</a></p>
+<p class="srcs"><b>Source:</b> <a href="read.html#mudhal-thiruvandhaadhi.acharya/1/1">Mudhal Thiruvandhadhi 1</a>; <a href="read.html#irandaam-thiruvandhaadhi.acharya/1/1">Irandam Thiruvandhadhi 1</a>; <a href="https://granthams.koyil.org/2026/03/30/srivaishnava-daily-routine-english/" target="_blank" rel="noopener">koyil.org, Srivaishnava daily routine</a>; <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a></p>
+</div><div class="do" id="sandhya1" data-who="mbe"><h3>Morning sandhyavandanam <span class="kh" lang="kn">ಪ್ರಾತಃಸಂಧ್ಯಾವಂದನ</span></h3><p class="who">Head of the house, Son with the thread, Elders</p>
+<p>Arghyam, Gayatri japam and upasthanam, with the thread on.</p>
+<p class="for" data-who="e"><b>Elders:</b> For one who has the thread. Do what your health allows.</p>
+<p class="why"><b>Why:</b> It is a daily duty, with or without a wish. We do it as our service to the Lord, at the time where night and day meet.</p>
+<p><a href="utsava.html#sandhya">Sandhyavandanam with its mantras</a></p>
+<p class="srcs"><b>Source:</b> <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a>; <a href="utsava.html#sandhya">Sandhyavandanam, on this site, with its sources</a></p>
+</div><div class="do" id="ashtakshara" data-who="wc"><h3>Prayer at the time of sandhya <span class="kh" lang="kn">ಸಂಧ್ಯಾಕಾಲಪ್ರಾರ್ಥನೆ</span></h3><p class="who">Lady of the house, Children</p>
+<p>Sit for a few minutes before the Lord with your acharya's taniyan and a stotra.</p>
+<p class="for" data-who="w"><b>Lady of the house:</b> One who has received the Tirumantra from her acharya says it at this time.</p>
+<p class="for" data-who="c"><b>Children:</b> The mantras of sandhyavandanam are taught only after the upanayanam. Until then, sit by and say a small verse.</p>
+<p class="why"><b>Why:</b> It is the same meeting of night and day, and the same Lord.</p>
+<p class="note"><b>Note:</b> The answers we follow say that women say the Tirumantra in place of sandhyavandanam. Another answer there says that women do no japam. Ask your acharya.</p>
+<p class="srcs"><b>Source:</b> <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a></p>
+</div><div class="do" id="samidh" data-who="b"><h3>Samidadhanam <span class="kh" lang="kn">ಸಮಿದಾಧಾನ</span></h3><p class="who">Son with the thread</p>
+<p>After sandhyavandanam, offer the samidhs in the fire.</p>
+<p class="why"><b>Why:</b> It is the student's own duty, from the upanayanam until marriage. A householder does not do it.</p>
+<p><a href="utsava.html#samidadhanam">Samidadhanam with its mantras</a></p>
+<p class="srcs"><b>Source:</b> <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a>; <a href="utsava.html#samidadhanam">Samidadhanam, on this site, with its sources</a></p>
+</div>
+</section><section id="morning"><h2>Morning <span class="kh" lang="kn">ಪ್ರಾತಃಕಾಲ</span></h2><p class="when" data-when="up"></p><!--morning-->
+<div class="do" id="open" data-who="mwbce"><h3>Wake the Lord and ask His leave <span class="kh" lang="kn">ಅಭಿಗಮನ</span></h3><p class="who">All at home</p>
+<p>Bow before the Lord, say the suprabhatam, and ask for a day of service without obstacles.</p>
+<p class="why"><b>Why:</b> This is abhigamanam, going near Him, the first of the five parts of the day. We are sorry for the time we have wasted, and take refuge at His feet with mind, speech and body.</p>
+<p><a href="read.html#tiruppalliyezhuchchi.acharya">Thiruppalliyezhuchi</a></p>
+<p><a href="read.html#venkateshasuprabhaatam-all">Venkatesha Suprabhatam</a></p>
+<p class="srcs"><b>Source:</b> <a href="https://ibiblio.org/sripedia/ebooks/vdesikan/sri_vaishnava_dinachari/index.html" target="_blank" rel="noopener">Swami Desikan, Vaishnava Dinasari, with notes by V. Sadagopan</a>, pasurams 1 and 2; <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a></p>
+</div><div class="do" id="cook" data-who="wm"><h3>Cook for the Lord first <span class="kh" lang="kn">ಮಡಿ ಅಡುಗೆ</span></h3><p class="who">Lady of the house, Head of the house</p>
+<p>Cook after the bath and do not taste before the offering.</p>
+<p class="why"><b>Why:</b> Those who eat what remains after the offering are freed from sin. Those who cook only for themselves eat sin.</p>
+<p><a href="read.html#bhagavad-gita/4/13">Bhagavad Gita 3.13</a></p>
+<p class="srcs"><b>Source:</b> <a href="read.html#bhagavad-gita/4/13">Bhagavad Gita 3</a>, verse 13</p>
+</div><div class="do" id="brahmayajna" data-who="m"><h3>Brahma Yajna and tarpanam <span class="kh" lang="kn">ಬ್ರಹ್ಮಯಜ್ಞ, ದೇವರ್ಷಿತರ್ಪಣ</span></h3><p class="who">Head of the house</p>
+<p>Say your daily portion of the Veda, then the tarpanam to the devas, the rishis and the ancestors. Do it as you were taught.</p>
+<p class="why"><b>Why:</b> The Veda has come down to us because the rishis went on reciting it.</p>
+<p class="note"><b>Note:</b> In many homes this is done after the midday sandhya.</p>
+<p class="srcs"><b>Source:</b> <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a></p>
+</div><div class="do" id="aradhanam" data-who="mwbce"><h3>Aradhanam <span class="kh" lang="kn">ಭಗವದಾರಾಧನ</span></h3><p class="who">All at home</p>
+<p>The Lord is bathed, dressed, praised and given food. All at home can be there and sing.</p>
+<p class="for" data-who="w"><b>Lady of the house:</b> Make the flowers, lamp and food ready. When no man can do it, a woman may offer the food without touching the Lord, with the pasuram Koodarai vellum seer. By custom she does not ring the bell.</p>
+<p class="for" data-who="b"><b>Son with the thread:</b> You may do it when the elders are away, if you have had samashrayanam and have been taught.</p>
+<p class="for" data-who="c"><b>Children:</b> Bring a flower or a tulasi leaf, and sing one pasuram.</p>
+<p class="for" data-who="m"><b>Head of the house:</b> On a busy day do a short one before you leave, with milk or fruit later.</p>
+<p class="why"><b>Why:</b> This is ijya, worship, the heart of the day. A leaf, a flower, a fruit or water given with love, He accepts.</p>
+<p><a href="utsava.html#aradhanam">Aradhanam step by step</a></p>
+<p><a href="read.html#tiruppaavai.acharya/1/27">Koodarai vellum seer, Thiruppavai 27</a></p>
+<p class="srcs"><b>Source:</b> <a href="https://ibiblio.org/sripedia/ebooks/vdesikan/sri_vaishnava_dinachari/index.html" target="_blank" rel="noopener">Swami Desikan, Vaishnava Dinasari, with notes by V. Sadagopan</a>; <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a>; <a href="utsava.html#aradhanam">Aradhanam, on this site, with its sources</a>; <a href="read.html#bhagavad-gita/10/26">Bhagavad Gita 9</a>, verse 26</p>
+</div><div class="do" id="stotra" data-who="mwbce"><h3>Say the prayers of the day <span class="kh" lang="kn">ನಿತ್ಯಾನುಸಂಧಾನ</span></h3><p class="who">All at home</p>
+<p>The taniyans, Thiruppallandu, Thiruppavai, and a stotra of Swami Desikan.</p>
+<p class="for" data-who="c"><b>Children:</b> Learn one verse at a time.</p>
+<p class="for" data-who="wc"><b>Lady of the house and Children:</b> The names of the Sahasranamam are not said one by one with Om and namah.</p>
+<p class="why"><b>Why:</b> The words of the Alvars and the acharyas make the mind pure for worship.</p>
+<p><a href="index.html#nitya">Nityanusandhanam and the other daily texts</a></p>
+<p class="srcs"><b>Source:</b> <a href="https://ibiblio.org/sripedia/ebooks/vdesikan/sri_vaishnava_dinachari/index.html" target="_blank" rel="noopener">Swami Desikan, Vaishnava Dinasari, with notes by V. Sadagopan</a>; <a href="https://granthams.koyil.org/2026/03/30/srivaishnava-daily-routine-english/" target="_blank" rel="noopener">koyil.org, Srivaishnava daily routine</a>; <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a></p>
+</div><div class="do" id="eat" data-who="mwbce"><h3>Take the prasadam <span class="kh" lang="kn">ಪ್ರಸಾದ</span></h3><p class="who">All at home</p>
+<p>Say Govinda before you eat. Eat only what has been offered.</p>
+<p class="for" data-who="mb"><b>Head of the house and Son with the thread:</b> Do parishechanam first, and achamanam after.</p>
+<p class="why"><b>Why:</b> The food is then His gift, and not ours.</p>
+<p class="srcs"><b>Source:</b> <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a>; <a href="read.html#bhagavad-gita/4/13">Bhagavad Gita 3</a>, verse 13</p>
+</div>
+</section><section id="day"><h2>Day <span class="kh" lang="kn">ಹಗಲು</span></h2><p class="when" data-when="noon"></p><!--day-->
+<div class="do" id="work" data-who="mwbc"><h3>Work and study <span class="kh" lang="kn">ಉದ್ಯೋಗ, ಅಧ್ಯಯನ</span></h3><p class="who">Head of the house, Lady of the house, Son with the thread, Children</p>
+<p>Earn, run the home or study, and do it honestly.</p>
+<p class="for" data-who="bc"><b>Son with the thread and Children:</b> Before you study, say a verse to Hayagriva, the Lord of learning.</p>
+<p class="why"><b>Why:</b> What is used for the Lord must come by right ways. Swami Desikan says His devotees do not take a path that is not righteous.</p>
+<p><a href="read.html#hayagriva-stotram">Hayagriva Stotram</a></p>
+<p class="srcs"><b>Source:</b> <a href="https://ibiblio.org/sripedia/ebooks/vdesikan/sri_vaishnava_dinachari/index.html" target="_blank" rel="noopener">Swami Desikan, Vaishnava Dinasari, with notes by V. Sadagopan</a>, pasuram 4; <a href="read.html#hayagriva-stotram">Hayagriva Stotram</a></p>
+</div><div class="do" id="sandhya2" data-who="mbe"><h3>Midday sandhya <span class="kh" lang="kn">ಮಾಧ್ಯಾಹ್ನಿಕ</span></h3><p class="who">Head of the house, Son with the thread, Elders</p>
+<p>Madhyahnikam, at midday where you are.</p>
+<p class="why"><b>Why:</b> It is the second of the three sandhyas. If it was done before sunrise it has to be done again in its own time.</p>
+<p><a href="utsava.html#sandhya">Madhyahnikam with its mantras</a></p>
+<p class="srcs"><b>Source:</b> <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a>; <a href="utsava.html#sandhya">Sandhyavandanam, on this site, with its sources</a></p>
+</div><div class="do" id="read" data-who="mwbce"><h3>Read and learn <span class="kh" lang="kn">ಸ್ವಾಧ್ಯಾಯ</span></h3><p class="who">All at home</p>
+<p>A sarga of the Ramayana, a chapter of the Gita, a pasuram with its meaning, or a talk.</p>
+<p class="why"><b>Why:</b> This is svadhyaya. Swami Desikan's devotees spend this time on the three rahasyams, the Itihasas, the Puranas and the Alvars, and explain them to each other.</p>
+<p><a href="parayana.html">The Sundara Kandam of the day</a></p>
+<p><a href="index.html#gita">Gita</a></p>
+<p><a href="learn.html">Stories and lessons for children</a></p>
+<p class="srcs"><b>Source:</b> <a href="https://ibiblio.org/sripedia/ebooks/vdesikan/sri_vaishnava_dinachari/index.html" target="_blank" rel="noopener">Swami Desikan, Vaishnava Dinasari, with notes by V. Sadagopan</a>, pasurams 7 and 8</p>
+</div>
+</section><section id="evening"><h2>Evening <span class="kh" lang="kn">ಸಾಯಂಕಾಲ</span></h2><p class="when" data-when="down"></p><!--evening-->
+<div class="do" id="lamp2" data-who="mwce"><h3>Light the lamps, also near the tulasi <span class="kh" lang="kn">ಸಂಧ್ಯಾದೀಪ, ತುಲಸೀದೀಪ</span></h3><p class="who">Head of the house, Lady of the house, Children, Elders</p>
+<p>At dusk light the lamp before the Lord, and one at the foot of the tulasi.</p>
+<p class="why"><b>Why:</b> The Padma Purana says that one who puts a lamp at the root of the tulasi at twilight goes with the family to Vishnu's abode.</p>
+<p><a href="read.html#mudhal-thiruvandhaadhi.acharya/1/1">A verse for lighting the lamp</a></p>
+<p class="srcs"><b>Source:</b> <a href="https://www.wisdomlib.org/hinduism/book/the-padma-purana/d/doc365865.html" target="_blank" rel="noopener">Padma Purana, Kriya Yoga Sara 24</a>; <a href="https://granthams.koyil.org/2026/03/30/srivaishnava-daily-routine-english/" target="_blank" rel="noopener">koyil.org, Srivaishnava daily routine</a></p>
+</div><div class="do" id="sandhya3" data-who="mbe"><h3>Evening sandhyavandanam <span class="kh" lang="kn">ಸಾಯಂಸಂಧ್ಯಾವಂದನ</span></h3><p class="who">Head of the house, Son with the thread, Elders</p>
+<p>Begin around sunset. At this hour one does not sleep, eat or study the Veda.</p>
+<p class="for" data-who="b"><b>Son with the thread:</b> Samidadhanam comes after it.</p>
+<p class="why"><b>Why:</b> Day and night meet again, and we end the day as we began it.</p>
+<p><a href="utsava.html#sandhya">Evening sandhyavandanam with its mantras</a></p>
+<p class="srcs"><b>Source:</b> <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a>; <a href="utsava.html#sandhya">Sandhyavandanam, on this site, with its sources</a></p>
+</div><div class="do" id="evening" data-who="mwbce"><h3>Sing before the Lord and close the shrine <span class="kh" lang="kn">ಸಾಯಮಾರಾಧನ, ಶಾತ್ತುಮುರೈ</span></h3><p class="who">All at home</p>
+<p>Offer milk or fruit. Sing together, end with the shatrumurai, and lay the Lord to rest.</p>
+<p class="why"><b>Why:</b> In Thiruppallandu Periyalvar does not ask for anything. He wishes the Lord long life, and we join him.</p>
+<p><a href="read.html#tiruppallaandu.acharya/1/1">Thiruppallandu</a></p>
+<p class="srcs"><b>Source:</b> <a href="https://granthams.koyil.org/2026/03/30/srivaishnava-daily-routine-english/" target="_blank" rel="noopener">koyil.org, Srivaishnava daily routine</a>; <a href="read.html#tiruppallaandu.acharya/1/1">Thiruppallandu</a></p>
+</div><div class="do" id="family" data-who="mwbce"><h3>Eat and talk together <span class="kh" lang="kn">ಸತ್ಸಂಗ</span></h3><p class="who">All at home</p>
+<p>Take the prasadam together and talk about the Lord, the Alvars or a story of the day.</p>
+<p class="for" data-who="e"><b>Elders:</b> Tell the children how it was done in your home.</p>
+<p class="why"><b>Why:</b> What is shared at home is passed on.</p>
+<p><a href="learn.html">A story to tell</a></p>
+<p class="srcs"><b>Source:</b> <a href="https://granthams.koyil.org/2026/03/30/srivaishnava-daily-routine-english/" target="_blank" rel="noopener">koyil.org, Srivaishnava daily routine</a></p>
+</div>
+</section><section id="night"><h2>Night <span class="kh" lang="kn">ರಾತ್ರಿ</span></h2><p class="when" data-when="night"></p><!--night-->
+<div class="do" id="sleep" data-who="mwbce"><h3>Sleep at His feet <span class="kh" lang="kn">ಯೋಗ, ಶಯನ</span></h3><p class="who">All at home</p>
+<p>Think of the Lord's form and His feet. Ask Him to keep His feet on your head until you wake. Rest by ten.</p>
+<p class="for" data-who="mbe"><b>Head of the house and Son with the thread and Elders:</b> Do not wash the namam off before sleep.</p>
+<p class="why"><b>Why:</b> This is yogam, the last of the five parts. The day ends where it began, with Him.</p>
+<p class="srcs"><b>Source:</b> <a href="https://ibiblio.org/sripedia/ebooks/vdesikan/sri_vaishnava_dinachari/index.html" target="_blank" rel="noopener">Swami Desikan, Vaishnava Dinasari, with notes by V. Sadagopan</a>, pasurams 9 and 10; <a href="https://granthams.koyil.org/2026/03/30/srivaishnava-daily-routine-english/" target="_blank" rel="noopener">koyil.org, Srivaishnava daily routine</a>; <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a></p>
+</div></section>
+</main>
+<footer class="in"><p>Written with AI in our own words from the sources named. Not checked by a scholar. Families and acharyas differ: where yours says it otherwise, follow them. Do what your health and work allow, and add the rest over time.</p></footer>
+<script src="assets/back.js?v=5d73ae81"></script><script src="assets/find.js?v=223f2420"></script><script src="assets/almanac.js?v=81ae9479"></script><script src="assets/utsava.js?v=65f4b5dc"></script>
+<script>{
+const $=i=>document.getElementById(i),esc=UT.esc,p=UT.place(),A=UT.A;
+const zoom=k=>{k=Math.min(1.8,Math.max(.8,k));document.documentElement.style.setProperty('--k',k);try{localStorage.setItem('sk41.size',JSON.stringify(k))}catch{}};let size=+UT.read('sk41.size',1)||1;zoom(size);
+$('less').onclick=()=>zoom(size=Math.max(.8,size-.1));$('more').onclick=()=>zoom(size=Math.min(1.8,size+.1));
+const WHO=[['','Everyone'],['m','Head of the house'],['w','Lady of the house'],['b','Son with the thread'],['c','Children'],['e','Elders']],NOTE={m:'Other grown men at home do the same, except the aradhanam, which one of them does for all.',w:'Other grown women at home do the same and share the work.',b:'From the upanayanam until marriage.',c:'Girls, and boys before the upanayanam.',e:'As much as health allows. Sandhyavandanam is for men with the thread. If the elder is also the head of the house, look at that list.'};
+let me=UT.read('ct-day','');if(!WHO.some(x=>x[0]===me))me='';
+const draw=()=>{$('who').innerHTML=WHO.map(([k,t])=>`<button class="pill" data-w="${k}" aria-pressed="${k===me}">${t}</button>`).join('');
+ for(const x of document.querySelectorAll('.do,.for'))x.hidden=!!me&&!x.dataset.who.includes(me);for(const x of document.querySelectorAll('.who'))x.hidden=!!me;for(const x of document.querySelectorAll('.for b'))x.hidden=!!me;
+ for(const s of document.querySelectorAll('main section[id]')){const D=s.querySelectorAll('.do');if(D.length)s.hidden=[...D].every(x=>x.hidden)}
+ $('now').textContent=(NOTE[me]?NOTE[me]+' ':'')+`${document.querySelectorAll('.do:not([hidden])').length} things in the day.`};
+$('who').addEventListener('click',e=>{const b=e.target.closest('[data-w]');if(!b)return;me=b.dataset.w;try{localStorage.setItem('ct-day',JSON.stringify(me))}catch{}draw();document.querySelector(`[data-w="${me}"]`).focus({preventScroll:true})});
+const D=UT.today(p),c=t=>UT.clock(t,D.p,D),T={aruna:`From about ${c(D.aruna)}, 96 minutes before sunrise`,up:`Sunrise ${c(D.up)}`,noon:`Midday ${c(D.noon)}`,down:`Sunset ${c(D.down)}`,night:'After the evening meal'};
+for(const x of document.querySelectorAll('[data-when]'))x.textContent=T[x.dataset.when]+(x.dataset.when==='aruna'?` today in ${p.name}`:'')+'.';
+const P=UT.practice(D,p).filter(x=>x[2]),X=UT.poojasDue(0);
+$('todo').innerHTML=`<h3>Also today, ${UT.show(D,{weekday:'long',month:'long',day:'numeric'})}</h3>${P.length||X.length?`<ul>${P.map(([k,t])=>`<li><b>${k}:</b> ${esc(t)}</li>`).join('')}${X.map(x=>`<li><b>My pooja:</b> <a href="sankalpam.html#p-${esc(x[2].id)}">${esc(UT.poojaName(x[2]))}</a></li>`).join('')}</ul>`:'<p>Nothing beyond the daily practice.</p>'}<p><a href="achara.html#today">Today's practice and the rules</a> · <a href="sankalpam.html#plan">My poojas</a></p>`;
+draw();
+if(location.hash.length>1)document.getElementById(location.hash.slice(1))?.scrollIntoView()}
+</script></body></html>

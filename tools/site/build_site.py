@@ -1363,7 +1363,7 @@ def utsava_page():
 
 
 def practice_pages():
-    """achara.html and learn.html from data/achara/achara.txt and data/learn/learn.txt. Every heading must name its source: the build stops when one does not."""
+    """achara.html, dinachari.html and learn.html from data/achara/achara.txt, data/achara/day.txt and data/learn/learn.txt. Every heading must name its source: the build stops when one does not."""
     e = lambda s: html.escape(s, quote=False)
     codes = {}
     for line in read('data/achara/sources.txt').splitlines():
@@ -1371,12 +1371,13 @@ def practice_pages():
             c, name, url = [x.strip() for x in line.split(' | ')]
             codes[c] = (name, url)
     used = set()
+    WHO = {'m': 'Head of the house', 'w': 'Lady of the house', 'b': 'Son with the thread', 'c': 'Children', 'e': 'Elders'}
 
     def link(url, words):
         return f'<a href="{url}"' + (' target="_blank" rel="noopener"' if url.startswith('http') else '') + f'>{e(words)}</a>'
 
     def page(name):
-        out, nav, open_, sourced, lst, table = [], [], None, True, False, False
+        out, nav, open_, sourced, lst, table, card = [], [], None, True, False, False, False
         def shut():
             nonlocal lst, table
             out.append('</ul>' if lst else '</table>' if table else '')
@@ -1388,15 +1389,28 @@ def practice_pages():
             c = [x.strip() for x in v.split(' | ')]
             if k != 'li' and lst or k != 'tab' and table:
                 shut()
-            if k in ('==', 'h', 'alvar'):
+            if k in ('==', 'h', 'alvar', 'do'):
                 assert sourced, f'{name} line {n}: no source for "{open_}"'
             if k == '==':
-                assert len(c) == 3, (name, n)
-                out.append(('</section>' if nav else '') + f'<section id="{c[0]}"><h2>{e(c[1])} <span class="kh" lang="kn">{c[2]}</span></h2><!--{c[0]}-->')
+                assert len(c) in (3, 4), (name, n)
+                if card:
+                    out.append('</div>')
+                    card = False
+                out.append(('</section>' if nav else '') + f'<section id="{c[0]}"><h2>{e(c[1])} <span class="kh" lang="kn">{c[2]}</span></h2>' + (f'<p class="when" data-when="{c[3]}"></p>' if len(c) == 4 else '') + f'<!--{c[0]}-->')
                 nav.append(f'<a class="pill" href="#{c[0]}">{e(c[1])}</a>')
             elif k == 'h':
                 open_, sourced = v, False
                 out.append(f'<h3>{e(v)}</h3>')
+            elif k == 'do':     # one thing done in the day: id, title, Kannada, who
+                assert len(c) == 4 and set(c[3]) <= set(WHO), (name, n)
+                open_, sourced = c[1], False
+                out.append(('</div>' if card else '') + f'<div class="do" id="{c[0]}" data-who="{c[3]}"><h3>{e(c[1])} <span class="kh" lang="kn">{c[2]}</span></h3><p class="who">{"All at home" if len(c[3]) == len(WHO) else ", ".join(WHO[x] for x in c[3])}</p>')
+                card = True
+            elif k == 'why': out.append(f'<p class="why"><b>Why:</b> {e(v)}</p>')
+            elif k == 'for':
+                w, _, t = v.partition(' ')
+                assert set(w) <= set(WHO), (name, n)
+                out.append(f'<p class="for" data-who="{w}"><b>{" and ".join(WHO[x] for x in w)}:</b> {e(t)}</p>')
             elif k == 'p': out.append(f'<p>{e(v)}</p>')
             elif k == 'n': out.append(f'<p class="note"><b>Note:</b> {e(v)}</p>')
             elif k == 'kn': out.append(f'<p lang="kn">{e(v)}</p>')
@@ -1431,16 +1445,16 @@ def practice_pages():
                 raise SystemExit(f'{name} line {n}: {line}')
         assert sourced, f'{name}: no source for "{open_}"'
         shut()
-        return '\n'.join(out) + '</section>', ''.join(nav)
+        return '\n'.join(out) + ('</div>' if card else '') + '</section>', ''.join(nav)
 
     looks = read('tools/site/utsava.html')
     looks = looks[looks.index('<style>') + 7:looks.index('</style>')]
-    for f, data in (('achara.html', 'data/achara/achara.txt'), ('learn.html', 'data/learn/learn.txt')):
+    for f, data in (('achara.html', 'data/achara/achara.txt'), ('dinachari.html', 'data/achara/day.txt'), ('learn.html', 'data/learn/learn.txt')):
         body, nav = page(data)
         write(f, read('tools/site/' + f).replace('/*STYLE*/', looks).replace('<!--NAV-->', nav).replace('<!--BODY-->', body))
     assert used == set(codes), set(codes) - used
     # links into the texts must open on a verse that is there
-    for f in ('achara.html', 'learn.html'):
+    for f in ('achara.html', 'dinachari.html', 'learn.html'):
         for doc in re.findall(r'href="read\.html#([^"/]+)', read('preview/' + f)):
             assert os.path.isdir(os.path.join(OUT, 'texts', doc)), (f, doc)
 
