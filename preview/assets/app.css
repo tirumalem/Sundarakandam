@@ -277,3 +277,5 @@ dialog#qrd{margin:auto;width:min(440px,94vw);height:auto;max-height:96dvh;overfl
 @media(max-width:560px){#qr{margin-left:12px}#qr img{width:76px;height:76px}}@media print{#qr{display:none}}
 /* the mantra for plucking tulasi, in the panchangam */
 .pan .tm{margin:8px 0}#tmt{color:var(--ink);font-size:19px;line-height:1.75;margin:4px 0}.pan .tm p{margin:4px 0}
+/* the panchangam of a second place */
+.pan .two{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;border-top:1px solid var(--line);margin-top:10px;padding-top:10px}.pan .two label{font-weight:600;font-size:16px}.pan .two :is(select,input){min-height:44px;max-width:100%;padding:0 10px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);font:600 16px var(--ui)}.pan .two span{font-size:15px;color:var(--soft)}.at2{margin-top:10px}.at2 h3{margin:0;font-size:19px}.pan .at2>p{margin:2px 0 8px}

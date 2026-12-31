@@ -247,15 +247,20 @@ const KNL=new WeakMap(),letters=()=>{CUT.undo();const s=store.get('sk41.script',
   for(const r of roots){const w=document.createTreeWalker(r,NodeFilter.SHOW_TEXT);while(w.nextNode()){const x=w.currentNode;if(x.parentElement.closest('.typed'))continue;if(!KNL.has(x))KNL.set(x,x.data);const k=KNL.get(x);x.data=f(CUT.at(x.parentElement)?CUT.say(k):k,!x.nextSibling)}r.lang={sa:'sa',en:'sa-Latn'}[s]||'sa-Knda'}CUT.paint();
   for(const b of document.querySelectorAll('[data-let]'))b.setAttribute('aria-pressed',String(b.dataset.let===s))};
 /* what the day asks for and what to avoid (UT.practice), as two rows of the panchangam. They are there every day */
-const doDont=()=>{const L=UT.practice(UT.today(P()),P()),g=k=>L.find(x=>x[0]===k),why=x=>` (${esc(x[1].replace(/^.*?: |\.$/g,''))})`,yes=[],no=[],tu=g('Tulasi'),hc=g('Haircut'),ve=g('Veda');
+const doDont=(p,second)=>{const L=UT.practice(UT.today(p),p),g=k=>L.find(x=>x[0]===k),why=x=>` (${esc(x[1].replace(/^.*?: |\.$/g,''))})`,yes=[],no=[],tu=g('Tulasi'),hc=g('Haircut'),ve=g('Veda');
   for(const x of L)if(!/^(Tulasi|Haircut|Veda)$/.test(x[0]))yes.push(`<strong>${x[0]}.</strong> ${esc(x[1])}`);
   tu[2]?no.push('<strong>Plucking tulasi</strong>'+why(tu)):yes.push('<strong>Tulasi</strong> may be plucked, in the morning after sunrise.');
   hc[2]?no.push('<strong>Haircut</strong>'+why(hc)):yes.push(/^A good/.test(hc[1])?'<strong>Haircut</strong>: a good day for it.':'<strong>Haircut</strong> is allowed; Monday and Wednesday are better.');
   if(ve[2])no.push('<strong>Veda study</strong>'+why(ve));
   const row=(k,A)=>A.length?`<div><dt>${k}</dt><dd><ul>${A.map(x=>`<li>${x}</li>`).join('')}</ul></dd></div>`:'';
-  return `<dl class="dd">${row('Do',yes)}${row('Avoid',no)}</dl><details class="tm"${tu[2]?'':' open'}><summary>Mantra for plucking tulasi</summary><p id="tmt">ತುಲಸ್ಯಮೃತಜನ್ಮಾಸಿ ಸದಾ ತ್ವಂ ಕೇಶವಪ್ರಿಯೇ ।<br>ಕೇಶವಾರ್ಥಂ ಚಿನೋಮಿ ತ್ವಾಂ ವರದಾ ಭವ ಶೋಭನೇ ॥</p><p class="src">O Tulasi, born of the nectar and always dear to Keshava, I pluck you for His worship. Be gracious to us. <a href="achara.html#tulasi">Source, and the rules</a></p></details><p class="ddm"><a href="achara.html#today">Other days, the rules and their sources</a></p>`};
+  return `<dl class="dd">${row('Do',yes)}${row('Avoid',no)}</dl>`+(second?'':`<details class="tm"${tu[2]?'':' open'}><summary>Mantra for plucking tulasi</summary><p id="tmt">ತುಲಸ್ಯಮೃತಜನ್ಮಾಸಿ ಸದಾ ತ್ವಂ ಕೇಶವಪ್ರಿಯೇ ।<br>ಕೇಶವಾರ್ಥಂ ಚಿನೋಮಿ ತ್ವಾಂ ವರದಾ ಭವ ಶೋಭನೇ ॥</p><p class="src">O Tulasi, born of the nectar and always dear to Keshava, I pluck you for His worship. Be gracious to us. <a href="achara.html#tulasi">Source, and the rules</a></p></details><p class="ddm"><a href="achara.html#today">Other days, the rules and their sources</a></p>`)};
+/* the same day at a second place, for family elsewhere: chosen under the panchangam */
+let ask2=false,said2='';
+const second=L=>{const p=UT.place2(),k=store.get('ct-place2',''),X=p&&UT.panchang(UT.today(p)),o=x=>new Intl.DateTimeFormat('en-US',{timeZone:p.tz,...x}).format(new Date());
+  return `<div class="two"><label for="wh2">Second place</label><select id="wh2"><option value="">None</option>${typeof k==='object'&&p?`<option value="=" selected>${esc(p.name)}</option>`:''}<option value="city"${ask2?' selected':''}>Type a city…</option>${Object.entries(UT.A.PLACES).map(([i,x])=>`<option value="${i}"${k===i&&!ask2?' selected':''}>${esc(x.name)}</option>`).join('')}</select>${ask2?'<input id="city2" type="text" list="cities2" placeholder="City" aria-label="City of the second place" autocomplete="off"><datalist id="cities2"></datalist>':''}<span id="wh2m" role="status">${esc(said2)}</span></div>`
+   +(p?`<div class="at2"><h3>${esc(p.name)}</h3><p>${o({weekday:'long',month:'long',day:'numeric'})}, ${o({hour:'numeric',minute:'2-digit',timeZoneName:'short'})}</p>${L(X.short)}${doDont(p,1)}<details class="tm"><summary>Full panchangam, ${esc(p.name)}</summary>${L(X.rest)}</details></div>`:'')};
 const panch=()=>{const X=UT.panchang(UT.today(P())),L=R=>`<dl>${R.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`;
-  return `<section class="pan" aria-label="Panchangam and sankalpam of the day"><div>${L(X.short)}${doDont()}<details id="pan"${store.get('ct-pan',0)?' open':''}><summary>Full panchangam</summary>${L(X.rest)}<p>From sunrise to the next sunrise.</p></details><details class="tm" id="psrc"><summary>Source</summary><p class="src">${UT.reck()} <a href="settings.html#panchangam">Change it, or add your own copy</a><span id="own"></span></p></details></div>${sank()}</section>`};
+  return `<section class="pan" aria-label="Panchangam and sankalpam of the day"><div>${L(X.short)}${doDont(P())}<details id="pan"${store.get('ct-pan',0)?' open':''}><summary>Full panchangam</summary>${L(X.rest)}<p>From sunrise to the next sunrise.</p></details><details class="tm" id="psrc"><summary>Source</summary><p class="src">${UT.reck()} <a href="settings.html#panchangam">Change it, or add your own copy</a><span id="own"></span></p></details>${second(L)}</div>${sank()}</section>`};
 const own=async()=>{const f=await UT.copy.get(),o=$('own');if(f&&o)o.innerHTML=` · <a href="${UT.copy.url(f)}" target="_blank" rel="noopener">Open my copy: ${esc(f.name)}</a>`};
 const today=()=>{day=parayana();const soon=soonest();$('now').innerHTML=placeRow()+panch()+(last?tcard(esc(/\.html#/.test(last.hash)?last.hash:'read.html#'+last.hash),'Continue reading',esc(last.name),esc(last.at)):tcard('read.html#sundarakandam','Start reading','Sundara Kandam','68 sargas, 2,865 verses'))
  +(day?tcard('read.html#parayana-day/'+day.n,'41-day parayana',`Day ${day.n}: ${day.sargas.length>1?'sargas':'sarga'} ${day.sargas.join(' and ')}`,'','Sankalpam, opening shlokas, sargas, closing shlokas'):'')
@@ -268,11 +273,17 @@ $('now').addEventListener('click',e=>{const b=e.target.closest('[data-let]');if(
 $('now').addEventListener('toggle',e=>{if(e.target.id==='snk')store.set('ct-snk',e.target.open?1:0)},true);
 $('now').addEventListener('toggle',e=>{if(e.target.id==='pan')store.set('ct-pan',e.target.open?1:0)},true);
 const placed=k=>{store.set('ct-place',k);today();draw();$('wh').focus()};
+/* the second place: from the list, or a city found in the list of towns */
+let hits2=[];const find2=()=>UT.towns.load().then(()=>{const t=$('city2');if(!t)return;hits2=t.value.trim().length>1?UT.towns.find(t.value):[];$('cities2').innerHTML=hits2.map(x=>`<option value="${esc(x.name)}"></option>`).join('')});
+const set2=v=>{ask2=false;store.set('ct-place2',v);today();$('wh2').focus({preventScroll:true})};
+$('now').addEventListener('input',e=>{if(e.target.id==='city2')find2()});
+$('now').addEventListener('change',e=>{const v=e.target.value;if(e.target.id==='wh2'){said2='';if(v==='city'){ask2=true;today();$('city2').focus({preventScroll:true});UT.towns.load()}else if(v!=='=')set2(v)}
+  else if(e.target.id==='city2'&&v.trim())find2().then(()=>{const f=UT.towns.fold,x=hits2.find(x=>f(x.name)===f(v))||(hits2.length===1?hits2[0]:null);if(x){said2='';set2(x.key||{name:x.name,lat:x.lat,lon:x.lon,tz:x.tz})}else $('wh2m').textContent=hits2.length?'Choose one from the list.':'Not found. Try a larger town nearby.'})});
 $('now').addEventListener('change',e=>{if(e.target.id!=='wh')return;const v=e.target.value;if(v==='city'){location.href='settings.html#place';return}if(v!=='ask')return placed(v);
   const say=t=>{today();$('whm').textContent=t};say('Finding your location…');if(!navigator.geolocation)return say('This browser cannot give the location. Choose the nearest place.');
   navigator.geolocation.getCurrentPosition(g=>{store.set('ct-here',{lat:+g.coords.latitude.toFixed(2),lon:+g.coords.longitude.toFixed(2),tz:Intl.DateTimeFormat().resolvedOptions().timeZone});placed('here');$('whm').textContent='Saved on this device, to about a kilometre.'},()=>say('The location was not given. Choose the nearest place.'),{timeout:15000})});
 /* a page left open: the time and the day move on */
-addEventListener('visibilitychange',()=>{if(!document.hidden&&document.activeElement?.id!=='wh')today()});
+addEventListener('visibilitychange',()=>{if(!document.hidden&&!/^(wh2?|city2)$/.test(document.activeElement?.id||''))today()});
 $('count').textContent=Object.keys(WORKS).length.toLocaleString('en');
 pick(location.hash.slice(1));
 /* inside the search box of another page (find.js): only the results, and their links open in the whole window */
