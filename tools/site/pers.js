@@ -108,9 +108,9 @@ const print_=()=>{const c=document.body.classList;SECS.forEach(s=>s.classList.to
   let p=$('pageSize');if(!p){p=document.createElement('style');p.id='pageSize';document.head.append(p)}p.textContent=`@page{size:${own.paper};margin:${own.pr==='compact'?'10mm':'14mm'}}`;
   /* the index of its sections (meanings.js), only on paper; one section needs none */
   $('ptoc')?.remove();const m=document.querySelector('main');
-  if($('scope').value!=='one'&&typeof TOC!=='undefined'){if(!$('tocCss')){const s=document.createElement('style');s.id='tocCss';s.textContent='@media screen{#ptoc{display:none}}@media print{body:has(>.toc-side){padding-left:35mm!important}#ptoc a{color:inherit;text-decoration:none}}'+TOC.css.slice(0,TOC.css.indexOf('@media screen'))+TOC.css.slice(TOC.css.indexOf('@media print'));document.head.append(s)}
+  if($('scope').value!=='one'&&typeof TOC!=='undefined'){if(!$('tocCss')){const s=document.createElement('style');s.id='tocCss';s.textContent='@media screen{#ptoc,.tocx{display:none}}@media print{body:has(>.toc-side){padding-left:35mm!important}#ptoc a{color:inherit;text-decoration:none}}'+TOC.css.slice(0,TOC.css.indexOf('@media screen'))+TOC.css.slice(TOC.css.indexOf('@media print'));document.head.append(s)}
     m.insertAdjacentHTML('beforebegin',TOC.nav(SECS.map(s=>({id:s.id,t:secName(s)}))));const n=m.previousElementSibling;if(n?.matches('.toc'))n.id='ptoc'}
-  $('save').close();document.fonts.ready.then(()=>window.print())};
+  $('save').close();document.fonts.ready.then(()=>{if(typeof TOC!=='undefined')TOC.fill();window.print()})};
 
 let cur=SECS[0],timer;
 const place=()=>{cur=now();if(document.activeElement!==$('goto'))$('goto').value=cur.id;

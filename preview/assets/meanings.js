@@ -1,26 +1,45 @@
 /* The index of a document that is printed or saved: its headings, or the numbers of its verses where it has no more than one heading.
    In a saved page it stands on the left (on a phone, under Contents at the top). On paper and in a PDF, as chosen: down the left side of
-   every page, on a page of its own at the front, or nowhere. A list too long for the side goes to the front.
+   every page, on a page of its own at the front, or nowhere. Of a list too long for the side only the main headings stand there, or every
+   second, third … one.
    TOC.nav([{id, t, sub, num}]) gives the index; the text beside it goes in an element with class tocm */
 const TOC=(()=>{const esc=t=>String(t).replace(/[&<>"]/g,c=>`&#${c.charCodeAt(0)};`),SIDE=88,KEY='ct-toc';
-/* Safari does not repeat the side on every page, so there the front page is the usual choice */
-const safari=/^((?!chrome|chromium|crios|android|fxios|firefox).)*safari/i.test(navigator.userAgent);
-const mode=()=>{let v=null;try{v=JSON.parse(localStorage.getItem(KEY))}catch{}return['side','front','off'].includes(v)?v:safari?'front':'side'};
+/* Safari, and every browser on an iPhone, does not repeat the side on every page. There each page gets a copy of its own: boxes that float one
+   under the other, each too tall to share a page. The pages are counted first, by measuring the text as it will be on paper */
+const fill=()=>{document.querySelectorAll('.tocx').forEach(e=>e.remove());const n=document.querySelector('.toc-side'),u=navigator.userAgent;
+  if(!n||!/AppleWebKit/.test(u)||/Chrome|Chromium|Android/.test(u))return;
+  const root=document.documentElement;root.classList.add('tocf');
+  const css=[...document.styleSheets].flatMap(s=>{try{return[...s.cssRules]}catch{return[]}}),pg=css.filter(r=>r.type===6).map(r=>r.cssText).join(' '),mm=/letter/i.test(pg)?[215.9,279.4]:[210,297],m=+(/margin:\s*([\d.]+)mm/.exec(pg)||[])[1]||14,px=96/25.4*.94; /* Safari prints that much larger */
+  const M=css.filter(r=>r.type===4&&/print|screen/.test(r.media.mediaText)).map(r=>[r,r.media.mediaText]),b=document.body,was=b.style.cssText;
+  M.forEach(([r,t])=>{r.media.mediaText=/print/.test(t)?'all':'not all'});b.style.cssText=was+`;width:${(mm[0]-2*m)*px}px!important;box-sizing:border-box!important`;
+  let pages=1;const H=(mm[1]-2*m)*px,box=n.nextElementSibling,y0=box?box.getBoundingClientRect().top:0;let end=H,add=0;
+  const walk=e=>{for(const c of e.children){const s=getComputedStyle(c);if(s.display==='none'||s.position==='absolute'||s.position==='fixed')continue;const r=c.getBoundingClientRect();if(!r.height)continue;
+      const top=()=>r.top-y0+add;if(/page|always/.test(s.breakBefore)&&top()>end-H+1){add+=end-top();end+=H;pages++}
+      while(top()>=end){end+=H;pages++}
+      if(top()+r.height<=end)continue;
+      if(s.breakInside.startsWith('avoid')&&r.height<H){add+=end-top();end+=H;pages++}
+      else if([...c.children].some(k=>!/^inline|^contents/.test(getComputedStyle(k).display)))walk(c);
+      else while(top()+r.height>end){end+=H;pages++}}};
+  if(box)walk(box);
+  M.forEach(([r,t])=>{r.media.mediaText=t});b.style.cssText=was;
+  const c=n.cloneNode(true);c.removeAttribute('id');c.classList.add('tocx');c.setAttribute('aria-hidden','true');c.querySelectorAll('.x').forEach(e=>e.remove());for(let i=1;i<pages;i++)n.after(c.cloneNode(true))};
+const mode=()=>{let v=null;try{v=JSON.parse(localStorage.getItem(KEY))}catch{}return['side','front','off'].includes(v)?v:'side'};
 const css=`.toc a{display:block;color:inherit;text-decoration:none;padding:5px 8px;border-radius:6px}.toc a.s{padding-left:22px}.toc summary{font-weight:600;padding:6px 8px;cursor:pointer}.toc.num div{display:flex;flex-wrap:wrap}
-@media screen{.tocw{display:grid;grid-template-columns:230px minmax(0,1fr);gap:0 28px;max-width:1080px;margin:0 auto;padding:0 16px}.toc{position:sticky;top:0;align-self:start;height:100vh;overflow:auto;box-sizing:border-box;padding:16px 10px 16px 0;border-right:1px solid #d9c9b5;font:15px/1.35 system-ui,sans-serif}.toc a:hover{background:#8881}.toc a:focus-visible,.toc summary:focus-visible{outline:2px solid #b8860b}
+@media screen{.tocx{display:none!important}.tocw{display:grid;grid-template-columns:230px minmax(0,1fr);gap:0 28px;max-width:1080px;margin:0 auto;padding:0 16px}.toc{position:sticky;top:0;align-self:start;height:100vh;overflow:auto;box-sizing:border-box;padding:16px 10px 16px 0;border-right:1px solid #d9c9b5;font:15px/1.35 system-ui,sans-serif}.toc a:hover{background:#8881}.toc a:focus-visible,.toc summary:focus-visible{outline:2px solid #b8860b}
 .tocm{min-width:0;padding:16px 0 60px}.tocm [id]{scroll-margin-top:16px}}
 @media screen and (max-width:760px){.tocw{display:block}.toc{height:auto;max-height:70vh;padding:4px 0;border:0;border-bottom:1px solid #d9c9b5;background:var(--bg,#fff);z-index:3}.toc a{padding:10px 8px}.toc a.s{padding-left:22px}.tocm [id]{scroll-margin-top:56px}}
 @media print{.toc{color:#333;font-family:system-ui,sans-serif}.toc details::details-content{content-visibility:visible;height:auto}.toc summary{list-style:none;padding:0 0 3px}.toc summary::-webkit-details-marker{display:none}.toc a{padding:0;border-radius:0}.toc-off{display:none!important}
-.toc-side{position:fixed;left:0;top:0;width:31mm;font-size:var(--tf);line-height:1.22;border-right:.3mm solid #d9c9b5;padding-right:1mm;box-sizing:border-box}.toc-side a{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.toc-side a.s{padding-left:2.5mm}.toc-side.num a{width:8mm}.toc-side+.tocm{margin-left:35mm}.toc-side+.tocm .sheet-part:not(.cp) .verse{display:block}.toc-side+.tocm .sheet-part:not(.cp) .num{display:flex;flex-wrap:wrap;gap:0 10px;align-items:baseline;margin:0 0 4px}
+.toc-side{position:fixed;left:0;top:0;width:31mm;font-size:var(--tf);line-height:1.22;border-right:.3mm solid #d9c9b5;padding-right:1mm;box-sizing:border-box}.toc-side a{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.toc-side a.s{padding-left:2.5mm}.toc-side.num a{width:8mm}.toc-side a.x{display:none}.tocf .toc-side{position:static;float:left;clear:left;break-inside:avoid;height:62vh}.tocf body>.toc-side{margin-left:-35mm}.toc-side+.tocm{margin-left:35mm}.toc-side+.tocm .sheet-part:not(.cp) .verse{display:block}.toc-side+.tocm .sheet-part:not(.cp) .num{display:flex;flex-wrap:wrap;gap:0 10px;align-items:baseline;margin:0 0 4px}
 .toc-front{break-after:page;font-size:10.5pt;line-height:1.5}.toc-front summary{font-size:15pt}.toc-front:not(.num) div{columns:2;column-gap:10mm}.toc-front a{break-inside:avoid}.toc-front a.s{padding-left:5mm}.toc-front.num{break-after:auto;margin-bottom:6mm}.toc-front.num a{margin-right:3mm}}`;
 /* the size of the letters at the side: as large as the page has room for, in points */
-const nav=L=>{if(L.length<2)return'';const num=L[0].num,rows=num?Math.ceil(L.length/3):L.length,m=mode(),side=rows<=SIDE,at=m==='side'&&!side?'front':m;
-  return`<nav class="toc toc-${at}${num?' num':''}" style="--tf:${Math.min(9,Math.floor(640/(rows+2)/1.22*10)/10)}pt" aria-label="Contents"><details open><summary>Contents</summary><div>${L.map(x=>`<a href="#${x.id}"${x.sub?' class="s"':''}>${esc(x.t)}</a>`).join('')}</div></details></nav>`};
+const nav=L=>{if(L.length<2)return'';const num=L[0].num,room=num?SIDE*3:SIDE;let K=L;if(K.length>room&&L.some(x=>!x.sub))K=L.filter(x=>!x.sub);
+  if(K.length>room){const k=Math.ceil(K.length/room);K=K.filter((_,i)=>i%k===0)}const keep=new Set(K),rows=num?Math.ceil(K.length/3):K.length,at=mode();
+  return`<nav class="toc toc-${at}${num?' num':''}" style="--tf:${Math.min(9,Math.floor(640/(rows+2)/1.22*10)/10)}pt" aria-label="Contents"><details open><summary>Contents</summary><div>${L.map(x=>`<a href="#${x.id}"${x.sub||!keep.has(x)?` class="${x.sub?'s':''}${keep.has(x)?'':' x'}"`:''}>${esc(x.t)}</a>`).join('')}</div></details></nav>`};
 const pick=()=>`<label class="tocp">Index in the PDF or on paper <select data-toc>${[['side','On the left of every page'],['front','On the first page'],['off','None']].map(([v,l])=>`<option value="${v}"${v===mode()?' selected':''}>${l}</option>`).join('')}</select></label>`;
 document.addEventListener('change',e=>{if(e.target.matches?.('[data-toc]'))try{localStorage.setItem(KEY,JSON.stringify(e.target.value))}catch{}},true);
 /* in a saved page: on a phone the list is closed at first and after a choice */
-const js=`(()=>{const d=document.querySelector('.toc details'),m=matchMedia('(max-width:760px)');if(!d)return;const f=()=>{d.open=!m.matches};f();m.addEventListener('change',f);d.addEventListener('click',e=>{if(e.target.closest('a')&&m.matches)d.open=false});let was;addEventListener('beforeprint',()=>{was=d.open;d.open=true});addEventListener('afterprint',()=>{d.open=was})})()`;
-return{nav,pick,css,js}})();
+const js=`const tocFill=${fill};(()=>{const d=document.querySelector('.toc details'),m=matchMedia('(max-width:760px)');if(!d)return;const f=()=>{d.open=!m.matches};f();m.addEventListener('change',f);d.addEventListener('click',e=>{if(e.target.closest('a')&&m.matches)d.open=false});let was;addEventListener('beforeprint',()=>{was=d.open;d.open=true;tocFill()});addEventListener('afterprint',()=>{d.open=was})})()`;
+return{nav,pick,css,js,fill}})();
 /* The meanings of all the verses of a text by themselves, to read, copy, print or save. Used by read.html, the Aradhanam pages and My documents.
    MEANINGS({title, scopes:[[key, label]], lang:'en'|'kn'|'both', kinds:['vm', …], get}) opens the window. get(scope, say) gives the rows, in order:
    {h} for a heading and {n, w, en, kn} for a verse: its number, or its first words where it has none, and the two meanings */
@@ -66,7 +85,7 @@ const load=async()=>{const my=++turn;rows=[];paint();D.querySelector('.ml').inne
   try{const R=await o.get(scope,t=>my===turn&&say(t));if(my!==turn)return;rows=R;show()}catch{if(my===turn)say('Not every part loaded. Check your connection, then choose again.')}};
 const DO={
   async copy(){const t=text();try{await navigator.clipboard.writeText(t)}catch{const a=document.createElement('textarea');a.value=t;D.append(a);a.select();const ok=document.execCommand('copy');a.remove();if(!ok)return say('This browser did not allow copying. Use Save as text.')}say('Copied. Paste it where you want it.')},
-  print(){let s=document.getElementById('mgs');if(!s){s=document.createElement('div');s.id='mgs';document.body.append(s)}s.innerHTML=doc();const r=document.documentElement;D.close();r.classList.add('mgp');addEventListener('afterprint',()=>{r.classList.remove('mgp');s.innerHTML=''},{once:true});document.fonts.ready.then(()=>print())},
+  print(){let s=document.getElementById('mgs');if(!s){s=document.createElement('div');s.id='mgs';document.body.append(s)}s.innerHTML=doc();const r=document.documentElement;D.close();r.classList.add('mgp');addEventListener('afterprint',()=>{r.classList.remove('mgp');s.innerHTML=''},{once:true});document.fonts.ready.then(()=>{TOC.fill();print()})},
   page(){give(`<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(o.title)} - meanings</title><style>body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,"Noto Sans Kannada","Kannada Sangam MN",sans-serif;color-scheme:light dark;--bg:#fff;--ink:#1b1513;--soft:#555;--red:#a8141a;--gold:#e2b04a}@media screen and (prefers-color-scheme:dark){body{--bg:#141011;--ink:#f4ece6;--soft:#c4b5ab;--red:#ff7a6b}}h2{font-size:24px;margin:0 0 12px}@page{margin:14mm}${CSS.slice(CSS.indexOf('.mgl h3'),CSS.indexOf('#mgs{display'))}${TOC.css}</style></head><body>${doc()}<script>${TOC.js}<\/script></body></html>`,'html','text/html')},
   save(){give('\ufeff'+text(),'txt','text/plain')}};
 const give=(t,ext,type)=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:type+';charset=utf-8'}));a.download=o.title.replace(/[\\/:*?"<>|]+/g,' ').trim().slice(0,80)+' - meanings.'+ext;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),6e4);say(ext==='html'?'Saved. Open the file in any browser; it needs no internet.':'Saved as a text file.')};

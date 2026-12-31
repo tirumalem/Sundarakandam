@@ -759,7 +759,7 @@ const jobs={
   async doPrint(scope){const n=DOCS[cur.id].parts.reduce((a,p)=>a+p[1],0);
     if(scope==='all'&&n>300&&!confirm(`The whole text is ${n.toLocaleString('en')} ${DOCS[cur.id].count}, so the PDF will be very long. To make it shorter, turn off the scripts you do not need first. Continue?`))return;
     const s=$('sheet');s.replaceChildren(await sheet(scope));let p=$('page');if(!p){p=document.createElement('style');p.id='page';document.head.append(p)}p.textContent=PAGE()+TOC.css;
-    await document.fonts.ready;$('save').close();window.print()},
+    await document.fonts.ready;$('save').close();TOC.fill();window.print()},
   async doHtml(scope){msg('Preparing the page…');const b=await sheet(scope);file(fname(scope,'html'),`${HEAD(short(cur.id))}${await styles()}<style>${PAGE()}:root{--fs:${prefs.fs}}body{margin:0}@media print{body>*:not(#sheet):not(script){display:block!important}body{margin:0;padding:0;max-width:none}}${TOC.css}</style></head><body class="${document.body.className}">${b.outerHTML}<script>${TOC.js}<\/script></body></html>`,'text/html;charset=utf-8');msg('Saved. Open it and choose Print, then Save as PDF.')},
   async doOff(){msg('Preparing the offline copy…');const id=cur.id,ids=id===DAY?DAYDOCS:isShort(id)?shortDocs(id):id===SK?[id,AFTER[0]]:[id],o={},D={},W={};
     for(const j of ids){D[j]=DOCS[j];for(let i=1;i<=DOCS[j].parts.length;i++)o[`${j}/${i}`]=await load(j,i);
