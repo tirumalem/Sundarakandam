@@ -271,3 +271,9 @@ body.find .top,body.find #used,body.find #now,body.find #colls,body.find .foot,b
 @media(min-width:641px){#tools{flex-wrap:wrap}#tools .qg{max-width:100%;overflow-x:auto;scrollbar-width:none;box-sizing:border-box}#tools .qg .qk{flex:none}}
 /* a line too long for the page breaks into even pieces: no word alone on the next line */
 #verses .ln,#sheet .ln,.orig p:not(.lbl),.korig p:not(.lbl),#verses .oe{text-wrap:balance}
+/* the QR code of the site: small at the top of the main page, large when tapped */
+#qr{float:right;margin:0 0 8px 16px;padding:0;border:0;background:none;cursor:pointer;line-height:0;border-radius:10px}#qr img{width:104px;height:104px;border-radius:10px;box-shadow:0 0 0 2px #d9a02a}
+dialog#qrd{margin:auto;width:min(440px,94vw);height:auto;max-height:96dvh;overflow:auto;padding:20px;border-radius:16px;text-align:center}#qrd h2{margin:0 0 4px;font-size:23px}#qrd p{margin:0 0 12px}#qrd img{display:block;width:min(360px,100%,58dvh);height:auto;margin:0 auto 12px}#qrd .ad{font-size:15px;color:var(--soft);overflow-wrap:anywhere}#qrd .bt{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:0}#qrd .pill{min-height:44px;margin:0;cursor:pointer}dialog#qrd::backdrop{background:#0008}
+@media(max-width:560px){#qr{margin-left:12px}#qr img{width:76px;height:76px}}@media print{#qr{display:none}}
+/* the mantra for plucking tulasi, in the panchangam */
+.pan .tm{margin:8px 0}#tmt{color:var(--ink);font-size:19px;line-height:1.75;margin:4px 0}.pan .tm p{margin:4px 0}

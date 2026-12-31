@@ -243,9 +243,9 @@ const placeRow=()=>{const p=P(),o=x=>new Intl.DateTimeFormat('en-US',{timeZone:p
 const LET=[['kn','ಕನ್ನಡ'],['sa','संस्कृतम्'],['en','English']];
 /* the sankalpam of the day, up to the words for what is done. Its row stands under the panchangam, open at first on a wide page */
 const sank=()=>{const D=UT.today(P());return `<details class="snk" id="snk"${store.get('ct-snk',innerWidth>=900?1:0)?' open':''}><summary>Sankalpam for today</summary><div class="let" role="group" aria-label="Letters">${LET.map(([k,l])=>`<button data-let="${k}">${l}</button>`).join('')}</div><div id="snkt">${UT.kala(SANK.kala)}<p>${UT.words(D,D.up,D.down,'<span class="cue">then your rite, ending with karishye</span>')}</p></div><p class="src"><a href="utsava.html#practice">All sankalpams, and other days</a> · <a href="sankalpam.html">Add names</a></p></details>`};
-const KNL=new WeakMap(),letters=()=>{CUT.undo();const s=store.get('sk41.script','kn'),f={sa:SANK.deva,en:SANK.roman}[s]||(t=>t),w=document.createTreeWalker($('snkt'),NodeFilter.SHOW_TEXT);
-  while(w.nextNode()){const x=w.currentNode;if(x.parentElement.closest('.typed'))continue;if(!KNL.has(x))KNL.set(x,x.data);const k=KNL.get(x);x.data=f(CUT.at(x.parentElement)?CUT.say(k):k,!x.nextSibling)}CUT.paint();
-  $('snkt').lang={sa:'sa',en:'sa-Latn'}[s]||'sa-Knda';for(const b of document.querySelectorAll('[data-let]'))b.setAttribute('aria-pressed',String(b.dataset.let===s))};
+const KNL=new WeakMap(),letters=()=>{CUT.undo();const s=store.get('sk41.script','kn'),f={sa:SANK.deva,en:SANK.roman}[s]||(t=>t),roots=[$('snkt'),$('tmt')].filter(Boolean);
+  for(const r of roots){const w=document.createTreeWalker(r,NodeFilter.SHOW_TEXT);while(w.nextNode()){const x=w.currentNode;if(x.parentElement.closest('.typed'))continue;if(!KNL.has(x))KNL.set(x,x.data);const k=KNL.get(x);x.data=f(CUT.at(x.parentElement)?CUT.say(k):k,!x.nextSibling)}r.lang={sa:'sa',en:'sa-Latn'}[s]||'sa-Knda'}CUT.paint();
+  for(const b of document.querySelectorAll('[data-let]'))b.setAttribute('aria-pressed',String(b.dataset.let===s))};
 /* what the day asks for and what to avoid (UT.practice), as two rows of the panchangam. They are there every day */
 const doDont=()=>{const L=UT.practice(UT.today(P()),P()),g=k=>L.find(x=>x[0]===k),why=x=>` (${esc(x[1].replace(/^.*?: |\.$/g,''))})`,yes=[],no=[],tu=g('Tulasi'),hc=g('Haircut'),ve=g('Veda');
   for(const x of L)if(!/^(Tulasi|Haircut|Veda)$/.test(x[0]))yes.push(`<strong>${x[0]}.</strong> ${esc(x[1])}`);
@@ -253,9 +253,9 @@ const doDont=()=>{const L=UT.practice(UT.today(P()),P()),g=k=>L.find(x=>x[0]===k
   hc[2]?no.push('<strong>Haircut</strong>'+why(hc)):yes.push(/^A good/.test(hc[1])?'<strong>Haircut</strong>: a good day for it.':'<strong>Haircut</strong> is allowed; Monday and Wednesday are better.');
   if(ve[2])no.push('<strong>Veda study</strong>'+why(ve));
   const row=(k,A)=>A.length?`<div><dt>${k}</dt><dd><ul>${A.map(x=>`<li>${x}</li>`).join('')}</ul></dd></div>`:'';
-  return `<dl class="dd">${row('Do',yes)}${row('Avoid',no)}</dl><p class="ddm"><a href="achara.html#today">Other days, the rules and their sources</a></p>`};
+  return `<dl class="dd">${row('Do',yes)}${row('Avoid',no)}</dl><details class="tm"${tu[2]?'':' open'}><summary>Mantra for plucking tulasi</summary><p id="tmt">ತುಲಸ್ಯಮೃತಜನ್ಮಾಸಿ ಸದಾ ತ್ವಂ ಕೇಶವಪ್ರಿಯೇ ।<br>ಕೇಶವಾರ್ಥಂ ಚಿನೋಮಿ ತ್ವಾಂ ವರದಾ ಭವ ಶೋಭನೇ ॥</p><p class="src">O Tulasi, born of the nectar and always dear to Keshava, I pluck you for His worship. Be gracious to us. <a href="achara.html#tulasi">Source, and the rules</a></p></details><p class="ddm"><a href="achara.html#today">Other days, the rules and their sources</a></p>`};
 const panch=()=>{const X=UT.panchang(UT.today(P())),L=R=>`<dl>${R.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`;
-  return `<section class="pan" aria-label="Panchangam and sankalpam of the day"><div>${L(X.short)}${doDont()}<details id="pan"${store.get('ct-pan',0)?' open':''}><summary>Full panchangam</summary>${L(X.rest)}<p>From sunrise to the next sunrise.</p></details><p class="src"><b>Source:</b> ${UT.reck()} <a href="settings.html#panchangam">Change it, or add your own copy</a><span id="own"></span></p></div>${sank()}</section>`};
+  return `<section class="pan" aria-label="Panchangam and sankalpam of the day"><div>${L(X.short)}${doDont()}<details id="pan"${store.get('ct-pan',0)?' open':''}><summary>Full panchangam</summary>${L(X.rest)}<p>From sunrise to the next sunrise.</p></details><details class="tm" id="psrc"><summary>Source</summary><p class="src">${UT.reck()} <a href="settings.html#panchangam">Change it, or add your own copy</a><span id="own"></span></p></details></div>${sank()}</section>`};
 const own=async()=>{const f=await UT.copy.get(),o=$('own');if(f&&o)o.innerHTML=` · <a href="${UT.copy.url(f)}" target="_blank" rel="noopener">Open my copy: ${esc(f.name)}</a>`};
 const today=()=>{day=parayana();const soon=soonest();$('now').innerHTML=placeRow()+panch()+(last?tcard(esc(/\.html#/.test(last.hash)?last.hash:'read.html#'+last.hash),'Continue reading',esc(last.name),esc(last.at)):tcard('read.html#sundarakandam','Start reading','Sundara Kandam','68 sargas, 2,865 verses'))
  +(day?tcard('read.html#parayana-day/'+day.n,'41-day parayana',`Day ${day.n}: ${day.sargas.length>1?'sargas':'sarga'} ${day.sargas.join(' and ')}`,'','Sankalpam, opening shlokas, sargas, closing shlokas'):'')
@@ -281,3 +281,8 @@ if(new URLSearchParams(location.search).has('find')&&window!==top){document.body
   document.addEventListener('click',e=>{if(e.target.closest('a')&&!e.metaKey&&!e.ctrlKey)setTimeout(()=>parent.postMessage('found','*'))})}
 document.fonts.ready.then(toThousand);
 }
+/* the QR code of the site */
+{const d=document.getElementById('qrd'),b=document.getElementById('qr'),at='https://tirumalem.github.io/Sundarakandam/preview/';if(d&&b){const by=id=>document.getElementById(id);
+ b.addEventListener('click',()=>d.showModal());by('qrx').addEventListener('click',()=>d.close());d.addEventListener('click',e=>{if(e.target===d)d.close()});
+ if(navigator.share){by('qrshare').hidden=false;by('qrshare').addEventListener('click',()=>navigator.share({title:'Srivaishnava Documents',url:at}).catch(()=>{}))}
+ by('qrsave').addEventListener('click',()=>{const c=document.createElement('canvas');c.width=c.height=1100;c.getContext('2d').drawImage(d.querySelector('img'),0,0,1100,1100);const a=document.createElement('a');a.href=c.toDataURL('image/png');a.download='srivaishnava-documents-qr.png';document.body.append(a);a.click();a.remove()})}}
