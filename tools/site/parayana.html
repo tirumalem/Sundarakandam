@@ -68,7 +68,16 @@ table th{width:72px;font-weight:600;color:var(--soft)}.r{display:flex;flex-wrap:
 .sv{line-height:2.1}.sv,.sv span{display:inline!important}.svb{border:1.5px solid var(--gold);border-radius:10px;padding:0 16px;min-height:44px;margin:4px 0 10px}
 .sa{text-decoration:underline;text-decoration-thickness:.075em;text-underline-offset:.16em;text-decoration-skip-ink:none}.ss,.sd{position:relative}.ss::before,.sd::before{content:"";position:absolute;left:50%;top:.02em;height:.24em;width:0;border-left:.075em solid currentColor}.sd::before{width:.12em;border-right:.075em solid currentColor;margin-left:-.1em}
 /* ?only=sank,…: these parts alone, for the page of the day in the reader */
-.only header,.only #steps,.only footer,.only .nav,.only nav.tb{display:none}.only .in{padding-inline:0}.only #v-day>*{display:none}.only #v-day>.shown{display:block;padding:14px 0}.only #v-day>.shown:last-child{border:0}
+.only header,.only #steps,.only footer,.only .nav,.only nav.tb{display:none}.only .in{padding-inline:0;max-width:none}.only #v-day>*{display:none}.only #v-day>.shown{display:block;padding:14px 0}.only #v-day>.shown:last-child{border:0}
+/* there they look like the sargas (app.css): the letters, their size and colours, the name at the left where the number of a verse is, the second language under each line */
+.only{--bg:light-dark(#fff,#141012);--ink:light-dark(#1b1513,#f1e9e4);--soft:light-dark(#5b4f4a,#c2b4ad);--line:light-dark(#eadccb,#3a2f2b);--b:27px;--kf:"Noto Serif Kannada","Noto Sans Kannada","Noto Serif",serif;--df:"Noto Serif Devanagari","Noto Serif",serif;--ef:"Noto Sans","Noto Sans Kannada",system-ui,sans-serif}.only[data-scr=sa]{--b:32px}.only[data-scr=en]{--b:26px}
+.only #v-day>.shown{display:grid;grid-template-columns:92px minmax(0,1fr);gap:0 24px;padding:26px 0}.only #v-day>.shown>*{grid-column:2;justify-self:start;max-width:100%}.only #v-day>.shown>:is(.say,table,.opt,.note,.n1){justify-self:stretch}
+.only #v-day>.shown>h2{grid-column:1;grid-row:1/span 40;font:600 calc(17px*var(--k))/1.35 var(--ef);color:light-dark(#a8141a,#ff7a6b);margin:0;overflow-wrap:anywhere}.only h2 small{display:block;font-size:13px;line-height:1.5;margin:4px 0 0}
+.only.one #v-day>.shown>h2{display:none}
+.only .say{font-family:var(--kf);font-weight:500;line-height:1.6}.only[data-scr=sa] .say{font-family:var(--df);line-height:1.55}.only[data-scr=en] .say{font-family:var(--ef);line-height:1.5}.only .say .sv{line-height:2.05}.only .say p{margin:0 0 20px;text-wrap:pretty}
+.only .say :is(.small,.lbl,.alt i),.only .say h3{font-family:var(--ef);font-weight:400}.only .say .small{font-size:calc(19px*var(--k));line-height:1.6;color:var(--ink);max-width:62ch}.only :is(th,td){font-size:calc(19px*var(--k))}.only .say h3{font-size:17px;font-weight:600}
+.l2{display:block;color:var(--soft);font:500 calc(22px*var(--k))/1.4 var(--ef);margin:-3px 0 12px}.l2.kn{font-family:var(--kf)}.l2.sa{font:500 calc(26px*var(--k))/1.5 var(--df)}.l2+br{display:none}.l2 .hl{text-decoration:none}
+@media(max-width:720px){.only #v-day>.shown{display:block;padding:20px 0}.only #v-day>.shown>h2{margin-bottom:10px}.only h2 small{display:inline;margin-left:8px}}
 .whole{display:block;padding:16px 18px;border-radius:12px;background:var(--red);color:#fff;text-decoration:none}.whole b{display:block;font-size:20px}@media print{.whole{display:none}}
 </style></head><body>
 <header><div class="in"><div class="top"><a id="back" href="index.html#sundara">← Sundara Kandam</a><b>ಸುಂದರಕಾಂಡ ಪಾರಾಯಣ</b>
@@ -286,9 +295,22 @@ const listen=(x,t,c)=>`<a class="${c}" href="https://www.youtube.com/watch?v=${R
 const recs=s=>REC.length?`<details class="rec"><summary>All 68 sarga recordings</summary><p>Brahmasri Srirama Ghanapatigal, with the words in Sanskrit. Today's sargas are marked. <a href="${REC_ALL}" target="_blank" rel="noopener">Whole series on YouTube</a></p><div>${REC.map((_,i)=>listen(i+1,i+1,s.includes(String(i+1))?'on':'')).join('')}</div></details>`:'';
 let scr=get('sk41.script','kn');
 const KN=new WeakMap(),bars=t=>t.replace(/ (?=[।॥|])/g,'\u00a0');
-function script(){CUT.undo();document.documentElement.dataset.scr=scr;const f={sa:(t,p)=>deva(cutOf(words(t),p)),en:(t,p,e)=>roman(cutOf(words(t),p),e)}[scr]||cutOf,on=get('ct-svara',true);svaras({sa:deva,en:roman}[scr]||(t=>t),on);for(const b of document.querySelectorAll('.svb')){b.setAttribute('aria-pressed',String(on));b.textContent=on?'Svara marks: shown':'Svara marks: hidden'}const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+/* inside the page of the day: the second language of the split under each line, or under the whole verse, as chosen for the sargas. A line with English words in it has none */
+const look=()=>{const p=get('ct-prefs',{});return[(p.two||['kan','simp'])[1]||'',p.low||'line'].join()};
+/* a long chain of names (… ನಮಃ । … ನಮಃ ।) in short lines, so that the second language can stand under each */
+function chains(){document.documentElement.classList.toggle('one',ONLY.length===1);
+ for(const e of document.querySelectorAll('#v-day>.shown .say p'))for(const x of [...e.childNodes]){if(x.nodeType!==3)continue;const L=[];for(const m of x.data.match(/[^।]+(।|$)/g)||[])if(L.length&&(L.at(-1)+m).length<=44)L[L.length-1]+=m;else L.push(m);
+  if((x.data.match(/।/g)||[]).length>2&&L.length>1)x.replaceWith(...L.flatMap((l,i)=>i?[document.createElement('br'),l.trimStart()]:[l]))}}
+function under(){if(!ONLY.length)return;const[t,low]=look().split(','),to={kan:'kn',dev:'sa',simp:'en',iast:'en'}[t],on=get('ct-svara',true);if(!to||to===scr)return;
+ const g={kn:t=>t,sa:deva,en:roman}[to],conv=(x,e)=>{if(x.nodeType===3){const k=KN.get(x),d=document.createElement('span');if(k===undefined)return x.cloneNode();return document.createTextNode(bars(g(cutOf(to==='kn'?k:words(k),x.parentElement),!x.nextSibling&&!(/^[BI]$/.test(e.tagName)&&e.nextSibling))))}
+  if(x.matches('.sv')){const s=document.createElement('span');s.innerHTML=SV(cutOf(x.dataset.t,x),g,on);return s}
+  const c=x.cloneNode(x.matches('.typed'));c.removeAttribute('id');if(!x.matches('.typed'))for(const y of x.childNodes)c.append(conv(y,x));return c};
+ for(const e of document.querySelectorAll('#v-day>.shown .say p')){if(!CUT.at(e)||e.querySelector('.alt'))continue;const all=[...e.childNodes],G=[[]];if(/[a-z]{3}/i.test(all.map(x=>KN.get(x)??(x.dataset?.t||x.textContent)).join(' '))&&!e.querySelector('.typed'))continue;
+  for(const x of all)x.nodeName==='BR'&&low==='line'?G.push([]):G.at(-1).push(x);
+  for(const l of G){if(!l.some(x=>/\S/.test(x.textContent)))continue;const s=document.createElement('span');s.className='l2 '+to;s.append(...l.map(x=>conv(x,e)));l.at(-1).after(s)}}}
+function script(){CUT.undo();for(const e of document.querySelectorAll('#v-day .l2'))e.remove();document.documentElement.dataset.scr=scr;const f={sa:(t,p)=>deva(cutOf(words(t),p)),en:(t,p,e)=>roman(cutOf(words(t),p),e)}[scr]||cutOf,on=get('ct-svara',true);svaras({sa:deva,en:roman}[scr]||(t=>t),on);for(const b of document.querySelectorAll('.svb')){b.setAttribute('aria-pressed',String(on));b.textContent=on?'Svara marks: shown':'Svara marks: hidden'}const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
  while(w.nextNode()){const x=w.currentNode,p=x.parentElement;if(p.closest('.scr,script,style,.typed,.sv'))continue;let k=KN.get(x);if(k===undefined){if(!/[ಂ-್]/.test(x.data)&&!/[।॥]/.test(x.data))continue;KN.set(x,k=x.data)}const y=bars(f(k,p,!x.nextSibling&&!(/^[BI]$/.test(p.tagName)&&p.nextSibling)));if(x.data!==y)x.data=y}
- for(const b of document.querySelectorAll('.scr button'))b.setAttribute('aria-pressed',String(b.dataset.s===scr));CUT.paint()}
+ for(const b of document.querySelectorAll('.scr button'))b.setAttribute('aria-pressed',String(b.dataset.s===scr));under();CUT.paint()}
 const parts=[['acha','Achamana'],['prana','Pranayama'],['wake','Waking the Lord'],['guru','Guru parampara'],['open','Opening shlokas'],['sank','Sankalpam'],['read','Read'],['chalisa','Hanuman Chalisa'],['food','Offer food'],['arati','Gandham to harati'],['close','Samapana shlokas'],['offer-s','Samarpane']];
 document.querySelector('#steps .in').innerHTML=parts.map(([i,l])=>`<button data-to="${i}">${l}</button>`).join('');
 $('beads').innerHTML=D.map(d=>`<button data-day="${d.n}" aria-label="Day ${d.n}, ${d.date}"><span>${d.n}</span></button>`).join('');
@@ -315,7 +337,7 @@ ${n===41?`<section id="p-last">${T('last')}</section>`:''}<section id="p-chalisa
 <section id="p-arati"><h2>Gandham, dhupam, deepam, harati <small>ಗಂಧ, ಧೂಪ, ದೀಪ, ಹಾರತಿ</small></h2><button class="svb"></button><div class="say">${T('arati')}</div></section>
 <section id="p-close"><h2>Samapana shlokas <small>ಸಮಾಪನ ಶ್ಲೋಕಗಳು</small></h2><p><a class="go more" href="read.html#parayana-day/${n}/close">Open Samapana with split and meanings</a></p><div class="say">${verses('sv-close')}</div></section>
 <section id="p-offer-s"><h2>Samarpane</h2><div class="say">${T('offer')}</div></section>
-<div class="nav">${n>1?`<button data-day="${n-1}">← Day ${n-1}</button>`:'<span></span>'}${n<41?`<button data-day="${n+1}">Day ${n+1} →</button>`:''}</div>`;for(const i of ONLY)$('p-'+i)?.classList.add('shown');live()}
+<div class="nav">${n>1?`<button data-day="${n-1}">← Day ${n-1}</button>`:'<span></span>'}${n<41?`<button data-day="${n+1}">Day ${n+1} →</button>`:''}</div>`;for(const i of ONLY)$('p-'+i)?.classList.add('shown');if(ONLY.length)chains();live()}
 function route(){const h=location.hash.slice(1),v=h==='schedule'||h==='shlokas'?h:'day',m=h.match(/^day-(\d+)$/),n=m&&m[1]>=1&&m[1]<=41?+m[1]:today();
  for(const i of['day','schedule','shlokas'])$('v-'+i).hidden=i!==v;$('steps').hidden=$('beads').hidden=v!=='day';
  if(v==='day')day(n);else{$('ttl').textContent=v==='schedule'?'Schedule':'Shlokas';$('when').textContent=v==='schedule'?'December 13, 2026 to January 22, 2027':'ಆರಂಭ ಹಾಗೂ ಸಮಾಪ್ತಿ ಶ್ಲೋಕಗಳು'}
@@ -333,6 +355,6 @@ addEventListener('hashchange',route);addEventListener('letters',()=>{const y=scr
 let seen=ny().n;setInterval(()=>{const t=ny().n;if(t!==seen){seen=t;if(!/^#(day-|sch|shl)/.test(location.hash))route();else marks()}live()},30000);
 if(ONLY.length){document.documentElement.classList.add('only');const b=document.createElement('base');b.target='_top';document.head.append(b);
  new ResizeObserver(()=>parent.postMessage({stepHeight:document.body.offsetHeight},'*')).observe(document.body);
- const was=CUT.seen();addEventListener('storage',e=>{if(e.key==='ct-prefs'&&CUT.seen()!==was||e.key==='sk41.script'&&get(e.key,scr)!==scr||e.key==='sk41.size'&&get(e.key,size)!==size||e.key==='ct-prefs'&&(get(e.key,{}).mode||'auto')!==(document.documentElement.dataset.theme||'auto'))location.reload()})}
+ const was=CUT.seen()+look();addEventListener('storage',e=>{if(e.key==='ct-prefs'&&CUT.seen()+look()!==was||e.key==='sk41.script'&&get(e.key,scr)!==scr||e.key==='sk41.size'&&get(e.key,size)!==size||e.key==='ct-prefs'&&(get(e.key,{}).mode||'auto')!==(document.documentElement.dataset.theme||'auto'))location.reload()})}
 zoom(size);route()}
 </script><script src="assets/bar.js"></script><script src="assets/panel.js"></script></body></html>
