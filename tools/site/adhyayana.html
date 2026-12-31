@@ -38,7 +38,7 @@ body{font-family:"Noto Sans","Noto Sans Kannada","Kannada Sangam MN","Noto Sans 
 <h3>Practice differs</h3><p>In some homes the 4,000 are not recited at home in these weeks, only at the temple. The order of a temple, and what is said twice, also differ. Follow your acharya and the leader of your goshti.</p>
 <p class="small">Schedule: one temple's programme for December 2026. Times are as it gives them; check them with your temple. Texts and the ‡ marks: prapatti.com. Practice: <a href="https://granthams.koyil.org/2013/11/23/anadhyayana-kalam-and-adhyayana-uthsavam/" target="_blank" rel="noopener">koyil.org on the Adhyayana Utsavam</a>.</p></section></div>
 </main>
-<script src="assets/back.js"></script><script src="assets/find.js"></script>
+<script src="assets/back.js"></script><script src="assets/find.js"></script><script src="assets/taniyan.js"></script>
 <script>{
 /*DATA*/
 const D=A.days,N=D.length,$=i=>document.getElementById(i);
@@ -76,7 +76,7 @@ function day(n){cur=n;const d=D[n-1],T=d.text;for(const t of T)t.dec=t.dec||[];
  $('ttl').textContent=`Day ${n} · ${say(d,{month:'long',day:'numeric'})}`;$('when').textContent=(n===now()?'Today, ':'')+`${say(d,{weekday:'long'})}, ${d.time}`;
  const tan=T.filter(t=>A.tan[t.id]);
  $('v-day').innerHTML=`<section id="p-begin">${d.also||d.note?`<div class="n1">${[d.also,d.note].filter(Boolean).join('<br>')}</div>`:''}<h2>Begin</h2>${ways}<div class="say">${run(A.begin[way])}</div></section>
-<section id="p-tan" class="tan"><h2>Taniyans</h2><p>Say the taniyans of each text before it.</p>${tan.map(t=>`<details><summary>${title({...t,h:''})}</summary><div class="say">${run(A.tan[t.id])}</div></details>`).join('')}</section>
+<section id="p-tan" class="tan"><h2>Taniyans</h2><p>Say the taniyans of each text before it.</p>${tan.map(t=>`<details><summary>${title({...t,h:''})}</summary><div class="say">${run(A.tan[t.id])}${t.id==='naachchiyaar-thirumozhi'&&way==='ten'?TAN2.note+run([['',0,TAN2.lines]]):''}</div></details>`).join('')}</section>
 <section id="read"><h2>Chant, in this order</h2>${T.map(text).join('')}<p></p><button class="go ghost" id="mark"></button></section>
 <section id="p-close"><h2>Closing verses</h2><p>The first verse and the last two of each text recited today.</p><div class="say cl">${T.map(t=>`<h3>${title(t)}</h3>${closing(t)}`).join('')}</div></section>
 <section id="p-end"><h2>Sattrumurai</h2><p>Said after the offering of food and the harati.</p>${ways}<div class="say">${run(A.end[way])}</div><p><a class="go" href="read.html#${way==='vad'?'saattrumurai-vad':'saattumurai'}">Open with meanings</a></p></section>
