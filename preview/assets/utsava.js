@@ -48,6 +48,10 @@ const RULES={
   /* the fortnight of Mahalaya: the dark half of Bhadrapada by the tithi of the afternoon */
   mahapaksha:(L,i)=>{const t=L[i].at.apar;if(t<15)return false;const M=monthOf(L[i],t);return M.m===6&&!M.extra},
   amavasya:(L,i)=>afternoon(L,i,29),
+  /* a star each time it comes, four hours after sunrise; if it misses that hour on both days, the evening it is there */
+  monthstar:(L,i,[n])=>{n=+n;const h=x=>x.at.h??=nk(x.up+4*36e5);return h(L[i])===n?h(L[i-1])!==n:h(L[i])%27+1===n&&h(L[i+1])===n%27+1},
+  /* a weekday (0 is Sunday) in a solar month */
+  weekday:(L,i,[m,d])=>L[i].saura===+m&&L[i].wd===+d,
   'dhanus-amavasya':(L,i)=>L[i].saura===9&&afternoon(L,i,29),
   /* Bharani in the dark half of Bhadrapada */
   mahabharani:(L,i)=>nk(L[i].apar)===2&&L[i].at.apar>=15&&month(L[i]).m===6&&!month(L[i]).extra&&nk(L[i-1].apar)!==2,
@@ -198,6 +202,33 @@ const starDays=(from,days)=>BDAY().flatMap(b=>{try{const x=nextBday(b,1,from)[0]
 /* the poojas a person has planned (ct-poojas): {id,k: a kind of POOJA, 'f:' and a festival, or 'own', n and w: its own name and Sanskrit,l: the list of names ('-' none),d: its days as 2027-01-05,x: those that are done}.
    POOJA: [name, as it is said in the sankalpam, the page with the steps and what that page calls its list] */
 const POOJA={aradhanam:['Aradhanam (pooja) at home','ಶ್ರೀಭಗವದಾರಾಧನಂ','utsava.html#aradhanam'],homam:['Homam at home','ಹೋಮಂ','utsava.html#homam','homam'],a108:['Archana, 108 names','ಅಷ್ಟೋತ್ತರಶತನಾಮಾರ್ಚನಂ','index.html#ashtottaram'],a1000:['Archana, 1,000 names','ಸಹಸ್ರನಾಮಾರ್ಚನಂ','read.html#vishnu-sahasranamam'],vsn:['Vishnu Sahasranama parayana','ಶ್ರೀವಿಷ್ಣುಸಹಸ್ರನಾಮಸ್ತೋತ್ರಪಾರಾಯಣಂ','read.html#vishnu-sahasranamam'],sundara:['Sundara Kandam parayana','ಶ್ರೀಮದ್ರಾಮಾಯಣಸುಂದರಕಾಂಡಪಾರಾಯಣಂ','read.html#sundarakandam'],temple:['Temple pooja','ವಿಶೇಷಪೂಜಾಂ','utsava.html#temple','temple'],special:['Special pooja','ವಿಶೇಷಪೂಜಾಂ']};
+/* the common ones, each with its days: n days, or until the day before a rule, or n days of a rule; start: the rule of the first day, off days from it; part: what is read each day; src: where the days are from */
+const SARGAS=L=>L.map(([a,b,x])=>[`sargas ${a} to ${b}`+(x||''),`read.html#sundarakandam/${a}`]),VPURAM='https://www.ibiblio.org/sripedia/srirangasri/archives/mar04/msg00047.html';
+Object.assign(POOJA,{
+ s9:['Sundara Kandam in 9 days','ಶ್ರೀಮದ್ರಾಮಾಯಣಸುಂದರಕಾಂಡನವಾಹಪಾರಾಯಣಂ','read.html#sundarakandam','',{n:9,part:SARGAS([[1,5],[6,15],[16,20],[21,26],[27,33],[34,40],[41,52],[53,60],[61,68,', then the Pattabhisheka sarga']]),src:['SriPedia, V. Sadagopan',VPURAM],note:'Often read in the nine days that end on Rama Navami.'}],
+ s10:['Sundara Kandam, 7 sargas a day','ಶ್ರೀಮದ್ರಾಮಾಯಣಸುಂದರಕಾಂಡಪಾರಾಯಣಂ','read.html#sundarakandam','',{n:10,part:SARGAS([...Array(10)].map((_,i)=>[i*7+1,Math.min(68,i*7+7),i===9?', then the Pattabhisheka sarga':''])),src:['SriPedia, V. Sadagopan','https://ibiblio.org/sripedia/oppiliappan/archives/may04/msg00139.html']}],
+ r9:['Whole Ramayana in 9 days','ಶ್ರೀಮದ್ರಾಮಾಯಣನವಾಹಪಾರಾಯಣಂ','index.html#ramayana','',{n:9,src:['Hindu Blog','https://www.hindu-blog.com/2023/04/navaha-parayanam-in-hindu-religion-non.html'],note:'It ends with the Pattabhisheka. The source does not say how much to read each day.'}],
+ r27:['Whole Ramayana in 27 days','ಶ್ರೀಮದ್ರಾಮಾಯಣಪಾರಾಯಣಂ','index.html#ramayana','',{n:27,start:'monthstar 7',src:['Statue of Equality, the ashram of Chinna Jeeyar Swami','https://statueofequality.org/?p=51548'],note:'From one Punarvasu, the star of Sri Rama, to the next. Then comes the Pattabhisheka. That is about 20 sargas a day.'}],
+ b7:['Bhagavatam in 7 days (saptaham)','ಶ್ರೀಮದ್ಭಾಗವತಸಪ್ತಾಹಪಾರಾಯಣಂ','read.html#bhagavatam-01','',{n:7,part:[['skandha 1 to 3.22','01'],['3.23 to 5.12','03/23'],['5.13 to the end of skandha 7','05/13'],['8.1 to 10.3, the birth of Krishna','08'],['10.4 to 10.54, the wedding of Rukmini','10/4'],['10.55 to 11.13','10/55'],['11.14 to the end of skandha 12','11/14']].map(([t,x])=>[t,'read.html#bhagavatam-'+x]),src:['The Indian Dharma','https://theindiandharma.org/2019/06/24/episode-14-shrimad-bhaagawatha-puraana-seven-important-parts-saptaaham'],note:'Other traditions stop at other chapters on some days.'}],
+ tp:['Thiruppavai in Dhanurmasa','ಧನುರ್ಮಾಸೇ ಅರುಣೋದಯಕಾಲೇ ವಿಶೇಷಾರಾಧನಂ ಶ್ರೀವ್ರತಪ್ರಬಂಧಪಾರಾಯಣಂ ಚ','utsava.html#dhanurmasa','',{start:'sank 9',until:'sank 10',in:9,src:['Dhanurmasa, on this site, with its sources','utsava.html#dhanurmasa'],note:'Until the day before Makara Sankranti, 29 or 30 days.'}],
+ ad:['Adhyayana Utsavam, 21 days','ಅಧ್ಯಯನೋತ್ಸವೇ ದಿವ್ಯಪ್ರಬಂಧಪಾರಾಯಣಂ','adhyayana.html','',{n:21,start:'dhanus-ekadashi',off:-10,src:['koyil.org','https://granthams.koyil.org/2013/11/anadhyayana-kalam-and-adhyayana-uthsavam/'],note:'Ten days before Vaikuntha Ekadashi, ten from that day, and the last day. What is recited each day is on its page.'}],
+ nv:['Navaratri, 9 days','ಶರನ್ನವರಾತ್ರಮಹೋತ್ಸವೇ ಶ್ರೀಮಹಾಲಕ್ಷ್ಮೀಸಮೇತಶ್ರೀಮನ್ನಾರಾಯಣವಿಶೇಷಾರಾಧನಂ','utsava.html#navaratri','',{n:9,start:'tithi 7 1 up',src:['Navaratri, on this site, with its sources','utsava.html#navaratri'],note:'Vijayadashami is the day after. It has its own sankalpam on the same page.'}],
+ pv:['Pavitrotsavam, 3 days','ಪವಿತ್ರೋತ್ಸವಾಂಗಂ ವಿಶೇಷಾರಾಧನಂ','utsava.html#temple','',{n:3,start:'ekadashi 5 1',src:['Tirumala Tirupati Devasthanams','https://tirumala.org/Pavithrotsavam.aspx'],note:'From Ekadashi in Shravana, as at Tirumala. Other temples have other days and lengths, so ask yours.'}],
+ ek:['Ekadashi, both in each month','ಏಕಾದಶೀಮುಪೋಷ್ಯ ದ್ವಾದಶ್ಯಾಂ ಪಾರಣಾಂ','utsava.html#ekadashi','',{n:24,rule:'ekadashi',src:['Every Ekadashi, on this site, with its sources','utsava.html#ekadashi']}],
+ sv:['Thiruvonam (Shravana) vratam, each month','ಶ್ರವಣವ್ರತಂ','','',{n:12,rule:'monthstar 22',src:['Hindu Blog','https://www.hindu-blog.com/2015/04/sravana-vratham-procedure-how-to.html'],note:'A fast like that of Ekadashi, from sunrise to the next sunrise.'}],
+ sw:['Swati, Lakshmi Narasimha, each month','ಶ್ರೀಲಕ್ಷ್ಮೀನೃಸಿಂಹವಿಶೇಷಾರಾಧನಂ','utsava.html#aradhanam','',{n:12,rule:'monthstar 15',src:['Hindu Blog, on Ahobilam','https://www.hindu-blog.com/2025/01/ahobilam-narasimha-temple-swathi.html'],note:'His birth star, kept every month with a thirumanjanam at Ahobilam.'}],
+ pu:['Purattasi Saturdays, Srinivasa','ಶ್ರೀನಿವಾಸವಿಶೇಷಾರಾಧನಂ','utsava.html#aradhanam','',{n:5,rule:'weekday 6 6',src:['Thanjavur Parampara','https://thanjavurparampara.com/post/2016/10/25/purattasi-shani-kizhamai-mavilaku-mavu-poojai'],note:'Four or five Saturdays. The lamp of rice flour (mavilakku) is on one of them, often the first, third or fifth. Tap the others to leave them out.'}]});
+/* the first day a common pooja would begin, from a day on */
+const planStart=(k,D)=>{const c=POOJA[k]?.[4];if(!c?.start||c.in&&D.saura===c.in)return D;const o=c.off||0;return dates(c.start,A.plus(D,-o),D.p).map(x=>A.plus(x,o)).find(x=>x.t0>=D.t0)||D};
+/* its days from the first one; n when another number is chosen. The days of a rule end where a season ends */
+const planDays=(k,D,n)=>{const c=POOJA[k]?.[4]||{},run=m=>[...Array(m)].map((_,i)=>A.plus(D,i));
+ if(c.rule){const o=[];for(const x of dates(c.rule,D,D.p)){if(o.length>=(n||c.n)||o.length&&x.t0-o.at(-1).t0>45*864e5)break;o.push(x)}return o}
+ if(c.until&&!n){const e=dates(c.until,A.plus(D,1),D.p)[0],m=e?Math.round((e.t0-D.t0)/864e5):30;return run(Math.min(108,m>32?30:m))}
+ return run(n||c.n||1)};
+/* what is read on a day of it: [words, address] */
+const planPart=(x,d)=>{const c=POOJA[x.k]?.[4];if(!c)return null;
+ if(x.k==='tp'){const D=A.day(...d.split('-').map(Number),place()),f=typeof FEST==='undefined'?null:FEST.find(f=>f.id==='dhanurmasa'),r=f&&now(f,D,D.p);if(!r)return null;const n=Math.min(30,r[1]);return[n===29&&A.plus(D,1).saura===10?'pasurams 29 and 30':`pasuram ${n}`,`read.html#tiruppaavai.acharya/1/${n}`]}
+ return c.part?.[x.d.indexOf(d)]||null};
 const poojas=()=>{const L=read('ct-poojas',[]);return Array.isArray(L)?L.filter(x=>x&&Array.isArray(x.d)&&x.d.length):[]};
 const festOf=x=>typeof FEST==='undefined'||!/^f:/.test(x.k)?null:FEST.find(f=>f.id===x.k.slice(2));
 const poojaName=x=>x.k==='own'?x.n||'Pooja':POOJA[x.k]?.[0]||festOf(x)?.name||'Pooja';
@@ -254,5 +285,5 @@ const towns={fold,load,find,get ready(){return!!cities},get asked(){return!!aski
 const odb=()=>new Promise((ok,no)=>{const r=indexedDB.open('my-panchangam',1);r.onupgradeneeded=()=>r.result.createObjectStore('f');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
 const ostore=async(m,f)=>{const d=await odb();try{return await new Promise((ok,no)=>{const t=d.transaction('f',m),q=f(t.objectStore('f'));t.oncomplete=()=>ok(q.result);t.onerror=t.onabort=()=>no(t.error)})}finally{d.close()}};
 let ourl='';const copy={get:()=>ostore('readonly',s=>s.get('copy')).catch(()=>null),put:f=>ostore('readwrite',s=>s.put({name:f.name,file:f},'copy')),del:()=>ostore('readwrite',s=>s.delete('copy')),url:f=>{if(ourl)URL.revokeObjectURL(ourl);return ourl=URL.createObjectURL(f.file)}};
-return{A,POOJA,poojas,poojaName,festOf,isoOf,poojasDue,practice,fasts,reck,towns,copy,panchang,mahaName,tname,tithiAt:ti,MONTHS:SN.map(x=>x.split(',')[0]),sign,now,dates,today,words,TARP,tarpDays,STARS,SN,show,clock,covers,place,options,land,kala,kamya,filled,self,signs,RE,NE,GOTRA,gname,REL,NAMES,asked,esc,typed,read,born,birthplace,yearly,nextBday,nextStar,BDAY,starDays,LISTS,useOf,listOf,use,choice,wishFor,people,named,isNamed,inFamily,NK,RA,LM,Y,SM,RT,VS,TI,drik,birth}})();
+return{A,planStart,planDays,planPart,POOJA,poojas,poojaName,festOf,isoOf,poojasDue,practice,fasts,reck,towns,copy,panchang,mahaName,tname,tithiAt:ti,MONTHS:SN.map(x=>x.split(',')[0]),sign,now,dates,today,words,TARP,tarpDays,STARS,SN,show,clock,covers,place,options,land,kala,kamya,filled,self,signs,RE,NE,GOTRA,gname,REL,NAMES,asked,esc,typed,read,born,birthplace,yearly,nextBday,nextStar,BDAY,starDays,LISTS,useOf,listOf,use,choice,wishFor,people,named,isNamed,inFamily,NK,RA,LM,Y,SM,RT,VS,TI,drik,birth}})();
 if(typeof module!=='undefined')module.exports=UT;

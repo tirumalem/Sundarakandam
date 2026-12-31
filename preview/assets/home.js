@@ -234,7 +234,7 @@ const tcard=(href,top,b,at='',d='')=>`<a href="${href}"><span>${top}</span><b>${
 const festCard=()=>{const now=UT.today(P()),on=FEST.map(f=>[UT.now(f,now,P()),f]).find(x=>x[0]);
   const n=FEST.map(f=>[UT.dates(f.rule,now,P())[0],f]).filter(x=>x[0]&&!(on&&x[1]===on[1])).sort((a,b)=>a[0].t0-b[0].t0)[0];
   return (on?tcard('utsava.html#'+on[1].id,'Festival, now',esc(on[1].name),`Day ${on[0][1]}`):'')+(n?tcard('utsava.html#'+n[1].id,'Next festival',esc(n[1].name.replace(/^Every /,'')),[UT.show(n[0],{weekday:'short',month:'short',day:'numeric'}),until(n[0],now)].filter(Boolean).join(' · ')):'')};
-const dueCard=()=>{const L=UT.poojasDue(),x=L[0];return x?tcard('sankalpam.html#p-'+x[2].id,'My pooja',esc(UT.poojaName(x[2])),(x[0]===0?'today':x[0]===1?'tomorrow':`in ${x[0]} days`)+(L.length>1?` · ${L.length-1} more this week`:'')):''};
+const dueCard=()=>{const L=UT.poojasDue(),x=L[0];return x?tcard('sankalpam.html#p-'+x[2].id,'My pooja',esc(UT.poojaName(x[2])+(UT.planPart(x[2],x[1])?': '+UT.planPart(x[2],x[1])[0]:'')),(x[0]===0?'today':x[0]===1?'tomorrow':`in ${x[0]} days`)+(L.length>1?` · ${L.length-1} more this week`:'')):''};
 const soonest=()=>UT.BDAY().flatMap(b=>{try{const x=UT.nextBday(b)[0];return x&&x.days<=7?[[x,b]]:[]}catch{return[]}}).sort((a,b)=>a[0].days-b[0].days);
 /* the place for the day, the tithi and the sunrise: by the clock of the device until one is chosen; the choice stays until it is changed here or in Settings */
 const placeRow=()=>{const p=P(),o=x=>new Intl.DateTimeFormat('en-US',{timeZone:p.tz,...x}).format(new Date());
