@@ -77,7 +77,7 @@ HEADS = [('Deities', 'hayagriva'), ('Alvars', 'poigai-azhvar'), ('Acharyas, ashr
 EXTRA = {'rama': 'sankshepa-ramayanam sundarakandam rama-pattabhishekam', 'hanuman': 'hanuman-prarthana sankat-mochan awadhi-sundarakandam-path maaruti-raaya dehi-mangalam', 'mangalam': 'dehi-mangalam vrmahaadesikanmangalam'}
 # Texts of data/prapatti that no list of prapatti.com has, and the page they are first listed on
 START = 'divya-prabandham-arambham'
-MORE = ('more', 'Other stotras', 'vishnu-sahasranamam aditya-hridayam')
+MORE = ('more', 'Other stotras', 'vishnu-sahasranamam aditya-hridayam tulasi-stotram')
 
 # The mangalams, by whom they are on: "= part", then name | texts. Decided from the verses themselves, not only the titles.
 MANGALAM = """
@@ -905,6 +905,9 @@ def stotra_lists(works, own):
     heads[-1][1].append(MORE[0])
     sk_page(page_again(START), START, strict=False, tamil=True)
     meta = json.loads(read(f'data/prapatti/{START}/text.json'))
+    # from other sites, not a text of prapatti.com
+    sk_page(page_again('tulasi-stotram'), 'tulasi-stotram', strict=False)
+    works['tulasi-stotram'] = dict(h='श्रीतुलसीस्तोत्रम्', kn='ಶ್ರೀತುಲಸೀಸ್ತೋತ್ರಮ್', en='Tulasi Stotram', what='Pundarika · 15 verses', group='Stotras', docs=[['tulasi-stotram', '']])
     works[START] = dict(h='திவ்யப்ரபந்த தொடக்கம்', kn=tamil_name(stotra.deva(meta['name'], 'tamil')), en=meta['en'], what=meta['what'], group='Divya Prabandham', docs=[[START, '']])
     listed = {i for l in lists.values() for i in l['items'] if isinstance(i, str)} | {START}
     built = {f[:-5] for f in os.listdir(os.path.join(ROOT, 'stotras')) if f.endswith('.html')} - {'index'} - set(lists)
@@ -1411,7 +1414,19 @@ def practice_pages():
                 w, _, t = v.partition(' ')
                 assert set(w) <= set(WHO), (name, n)
                 out.append(f'<p class="for" data-who="{w}"><b>{" and ".join(WHO[x] for x in w)}:</b> {e(t)}</p>')
-            elif k == 'p': out.append(f'<p>{e(v)}</p>')
+            elif k == 'p': out.append(f'<p{" class=all" if card else ""}>{e(v)}</p>')
+            elif k == 'you':     # the part of one person, in place of the general words when they are chosen
+                w, _, t = v.partition(' ')
+                assert set(w) <= set(WHO), (name, n)
+                out.append(f'<p class="you" data-who="{w}" hidden>{e(t)}</p>')
+            elif k == 'say':     # a prayer in the three letters, with its meaning
+                assert len(c) == 4, (name, n)
+                m = re.match(r'([mwbce]+): ', c[0])
+                sa = c[1].replace(' / ', '<br>')
+                kan = re.sub(r'ಙ್(?=[ಕ-ಘ])|ಞ್(?=[ಚ-ಝ])|ಣ್(?=[ಟ-ಢ])|ನ್(?=[ತ-ಧ])|ಮ್(?=[ಪ-ಭ])', 'ಂ', prapatti_site.kn(sa))
+                rom = iast(sa).replace('oṃ ', 'om ').replace('ॐ', 'om')
+                out.append(f'<div class="say" data-who="{m.group(1) if m else "mwbce"}"><h4>{e(c[0][m.end():] if m else c[0])}</h4><p class="v" lang="kn">{kan}</p><p class="v" lang="sa">{sa}</p><p class="v" lang="sa-Latn">{rom}</p>'
+                           f'<p class="m">{e(c[2])}</p><p class="m" lang="kn">{c[3]}</p></div>')
             elif k == 'n': out.append(f'<p class="note"><b>Note:</b> {e(v)}</p>')
             elif k == 'kn': out.append(f'<p lang="kn">{e(v)}</p>')
             elif k == 'li':

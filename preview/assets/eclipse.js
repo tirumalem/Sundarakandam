@@ -1,6 +1,7 @@
 /* Eclipses seen from a place, from 2027 to 2036: when they begin and end there, and whether the sun or moon rises or sets eclipsed.
    The numbers are NASA's (Eclipse Predictions by Fred Espenak and Chris O'Byrne, NASA's GSFC, eclipse.gsfc.nasa.gov/JSEX and /JLEX);
-   the reckoning is the usual one with the Besselian elements. Only eclipses in the full shadow are here: in a penumbral one nothing is seen to be bitten off. */
+   the reckoning is the usual one with the Besselian elements. The tables have only eclipses in the full shadow: in a penumbral one nothing is seen to be bitten off, and FAINT has just their days.
+   full, f0, f1: total or annular there, and when; p0, p1: the moon enters and leaves the faint outer shadow (0 when it is not up). */
 const ECL=(()=>{
 /* sun: day (Julian), hour, then the elements x, y (four terms each), d, mu, l1, l2 (three each) and the two cone angles */
 const SUN=[
@@ -49,15 +50,17 @@ const start=(jd,h)=>{const t=(jd-2440587.5)*864e5,d=Math.round((t-h*36e5)/864e5)
 const solar=(e,p)=>{const t0=start(e[0],e[1]),X=e.slice(2,6),Y=e.slice(6,10),D=e.slice(10,13),M=e.slice(13,16),L1=e.slice(16,19),L2=e.slice(19,22);
   const u=Math.atan(.99664719*Math.tan(p.lat*R)),rs=.99664719*Math.sin(u),rc=Math.cos(u);
   return{t0,at:h=>{const d=poly(D,h),H=poly(M,h)+p.lon-.00417807*DT,z=rs*sin(d)+rc*cos(H)*cos(d),m=Math.hypot(poly(X,h)-rc*sin(H),poly(Y,h)-rs*cos(d)+rc*cos(H)*sin(d)),a=poly(L1,h)-z*e[22],b=poly(L2,h)-z*e[23];
-    return{part:(a-m)/(a+b),up:Math.asin(sin(d)*sin(p.lat)+cos(d)*cos(p.lat)*cos(H))/R>-.833}}}};
+    return{part:(a-m)/(a+b),full:m<Math.abs(b)?b<0?'Total':'Annular':'',up:Math.asin(sin(d)*sin(p.lat)+cos(d)*cos(p.lat)*cos(H))/R>-.833}}}};
 const lunar=(e,p)=>{const t0=start(e[0],e[1]);return{t0,at:h=>{const t=t0+h*36e5,g=280.46061837+360.98564736629*(t/864e5+2440587.5-2451545),d=poly(e.slice(13,16),h),H=g+p.lon-poly(e.slice(10,13),h);
-    return{part:h>=e[4]&&h<=e[8]?1:0,up:Math.asin(sin(d)*sin(p.lat)+cos(d)*cos(p.lat)*cos(H))/R>.125}}}};
+    return{part:h>=e[4]&&h<=e[8]?1:0,full:e[5]&&h>=e[5]&&h<=e[7]?'Total':'',up:Math.asin(sin(d)*sin(p.lat)+cos(d)*cos(p.lat)*cos(H))/R>.125}}}};
 /* one eclipse at a place: a, b first and last touch; from, to the part of it that is seen; rises, sets: eclipsed at that time */
-const seen=(kind,e,p)=>{const o=(kind==='sun'?solar:lunar)(e,p),M=1/60;let a,b,from,to,best=0,mid,all=0;
-  for(let h=-5;h<=5;h+=M){const q=o.at(h);if(q.part<=0)continue;a??=h;b=h;if(kind==='sun'&&q.part>all)all=q.part,mid=h;if(q.up){from??=h;to=h;if(q.part>best)best=q.part}}
-  if(from==null)return;const T=h=>o.t0+h*36e5;if(kind==='moon'){a=e[4];b=e[8];mid=e[6];best=e[2]}
-  const rises=from-a>2*M,sets=b-to>2*M;return{kind,a:T(a),b:T(b),mid:T(mid),from:T(rises?from:a),to:T(sets?to:b),rises,sets,part:best}};
+const seen=(kind,e,p)=>{const o=(kind==='sun'?solar:lunar)(e,p),M=1/60;let a,b,from,to,best=0,mid,all=0,full='',f0,f1,p0=1,p1=1;
+  for(let h=-5;h<=5;h+=M){const q=o.at(h);if(q.part<=0)continue;a??=h;b=h;if(kind==='sun'&&q.part>all)all=q.part,mid=h;if(q.up&&q.full){full=q.full;f0??=h;f1=h}if(q.up){from??=h;to=h;if(q.part>best)best=q.part}}
+  if(from==null)return;const T=h=>o.t0+h*36e5;if(kind==='moon'){a=e[4];b=e[8];mid=e[6];best=e[2];p0=o.at(e[3]).up;p1=o.at(e[9]).up;if(full){f0=Math.max(f0,e[5]);f1=Math.min(f1,e[7])}}
+  const rises=from-a>2*M,sets=b-to>2*M;return{kind,a:T(a),b:T(b),mid:T(mid),from:T(rises?from:a),to:T(sets?to:b),rises,sets,part:best,full,...(full?{f0:T(f0),f1:T(f1)}:{}),...(kind==='moon'?{p0:p0?T(e[3]):0,p1:p1?T(e[9]):0}:{})}};
 /* those still to end after t, the first ones first */
 const next=(p,t,n=6)=>[...SUN.map(e=>['sun',e]),...MOON.map(e=>['moon',e])].sort((x,y)=>x[1][0]-y[1][0]).filter(x=>(x[1][0]-2440587.5)*864e5>t-6*36e5).map(x=>seen(...x,p)).filter(x=>x&&x.to>t).slice(0,n);
-return{next}})();
+/* the middle of the penumbral ones, NASA's LEcat5; their dynamical time is near enough for the day */
+const FAINT=['2027-02-20T23:13','2027-07-18T16:03','2027-08-17T07:14','2030-12-09T22:28','2031-05-07T03:51','2031-06-05T11:44','2031-10-30T07:45','2034-04-03T19:06','2035-02-22T09:05'].map(x=>Date.parse(x+'Z'));
+return{next,FAINT}})();
 if(typeof module!=='undefined')module.exports=ECL;

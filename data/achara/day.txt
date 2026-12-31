@@ -1,48 +1,80 @@
 # The page dinachari.html. The same form as achara.txt, with:
 #   part id | title | Kannada | when: aruna, up, noon, down or night, the time shown under the title      do id | title | Kannada | who      why reason      for who | words said only to them
+#   you who words: that person's own part, shown in place of the general words when they are chosen
+#   say [who:] title | the prayer in Devanagari, / between lines | meaning | meaning in Kannada
 #   who: m a man with the thread, w a woman, b a boy with the thread, c a girl or a small child, e an elder; more than one letter together
 # In our own words from the sources named; put together with AI, not checked by a scholar.
 == dawn | Before sunrise | ಉಷಃಕಾಲ | aruna
 do wake | Wake with the name of Hari | ಹರಿನಾಮಸ್ಮರಣೆ | mwbce
 p Rise before the sun if you can. Before anything else say Hari seven times.
-for c Say Hari, Hari with your mother or father.
+you m Rise first, before the sun. Say Hari seven times, and think of what you will offer the Lord today.
+you w Say Hari seven times before you begin the work of the house.
+you b Rise before the sun and say Hari seven times before you look at a phone or a book.
+you c Say Hari, Hari with your mother or father, and greet the elders.
+you e Say Hari seven times. If you wake long before the others, stay with the names of the Lord or a stotra you know by heart.
+say Setting your feet on the floor | ॐ नमः क्षितिधराय । | Om, salutations to Him who holds up the earth. | ಭೂಮಿಯನ್ನು ಧರಿಸಿರುವವನಿಗೆ ನಮಸ್ಕಾರ.
+say mwbe: Hari who came for Gajendra | ग्राहग्रस्ते गजेन्द्रे रुवति सरभसं तार्क्ष्यमारुह्य धावन् / व्याघूर्णन् माल्यभूषावसनपरिकरो मेघगम्भीरघोषः । / आबिभ्राणो रथाङ्गं शरमसिमभयं शङ्खचापौ सखेटौ / हस्तैः कौमोदकीमप्यवतु हरिरसावंहसां संहतेर्नः ॥ | When Gajendra, caught by the crocodile, cried out, Hari rushed to him on Garuda with His weapons in His hands. May He guard us from all our sins. | ಮೊಸಳೆಯ ಹಿಡಿತದಲ್ಲಿದ್ದ ಗಜೇಂದ್ರನು ಕೂಗಿದಾಗ ಗರುಡನನ್ನೇರಿ ಆಯುಧಗಳೊಂದಿಗೆ ಧಾವಿಸಿದ ಹರಿಯು ನಮ್ಮನ್ನು ಪಾಪಗಳ ರಾಶಿಯಿಂದ ಕಾಪಾಡಲಿ.
 why The mind comes out of the dark of sleep and grows calm, and the first thought of the day is the Lord. Andal hears the sages wake and say Hari.
 go read.html#tiruppaavai.acharya/1/6 | Thiruppavai 6
-src DD pasuram 1, SU
+go read.html#slokadvayam/2/1 | Shlokadvayam, with its splits
+src DD pasuram 1, SU, RA getting up from sleep, SL
 do wash | Clean yourself | ಶೌಚ, ದಂತಧಾವನ | mwbce
 p Use the bathroom, wash the hands and feet, brush the teeth and rinse the mouth.
+you c Brush your teeth, wash your face, hands and feet, and rinse your mouth.
+say mbe: Cleaning the teeth, said of old to the twig | आयुर्बलं यशो वर्चः प्रजाः पशुवसूनि च । / ब्रह्म प्रज्ञां च मेधां च त्वं नो देहि वनस्पते ॥ | O tree, give us long life, strength, good name, brightness, children, cattle and wealth, knowledge of God, wisdom and a good mind. | ವನಸ್ಪತಿಯೇ, ನಮಗೆ ಆಯುಸ್ಸು, ಬಲ, ಯಶಸ್ಸು, ತೇಜಸ್ಸು, ಸಂತಾನ, ಪಶು, ಸಂಪತ್ತು, ಬ್ರಹ್ಮಜ್ಞಾನ, ಪ್ರಜ್ಞೆ ಮತ್ತು ಮೇಧೆಯನ್ನು ಕೊಡು.
 for mb The thread goes around the ear before you use the bathroom. Achamanam comes after.
 why Worship is done with a clean body and a clean mouth.
 go achara.html#rules | The rules for the bathroom, bath and achamanam
-src KR, SU, AP16
+src KR, SU, AP16, RA cleaning of the teeth
 do bath | Bathe | ಸ್ನಾನ | mwbce
 p Think of the holy rivers while you bathe.
+you w Bathe before you cook, draw the kolam or touch the things of worship. Think of the holy rivers.
+you c Bathe before prayers and before school, and say the names of the rivers.
+you e Bathe as your health allows, and think of the holy rivers.
+say The holy rivers | गङ्गे च यमुने चैव गोदावरि सरस्वति । / नर्मदे सिन्धु कावेरि जलेऽस्मिन् सन्निधिं कुरु ॥ | Ganga, Yamuna, Godavari, Sarasvati, Narmada, Sindhu and Kaveri, be present in this water. | ಗಂಗೆ, ಯಮುನೆ, ಗೋದಾವರಿ, ಸರಸ್ವತಿ, ನರ್ಮದೆ, ಸಿಂಧು, ಕಾವೇರಿ, ಈ ನೀರಿನಲ್ಲಿ ಸನ್ನಿಹಿತರಾಗಿ.
 for mb Do achamanam and pranayamam first, and say the sankalpam for the morning bath.
 for m A head bath every day if you can, and always if your father has passed away.
 for b A student need not pour water over the head every day.
 for e If you are not well, leave out the head bath.
 why The bath makes one fit for the rites of the day. Its sankalpam says so: karmanyata siddhi, fitness for the work.
-src SU, KR
+go utsava.html#practice | The sankalpam for the bath
+src SU, KR, AR
 do namam | Put on the namam | ಊರ್ಧ್ವಪುಂಡ್ರ | mwbce
 p With each mark say one of the names of the Lord, and with the srichurnam the names of the Mother.
+you mb Put on all twelve, with a name of the Lord at each, before sandhyavandanam.
+you e Put it on after the bath, with a name of the Lord at each mark.
+say The twelve names of the Lord | ॐ केशवाय नमः । ॐ नारायणाय नमः । ॐ माधवाय नमः । / ॐ गोविन्दाय नमः । ॐ विष्णवे नमः । ॐ मधुसूदनाय नमः । / ॐ त्रिविक्रमाय नमः । ॐ वामनाय नमः । ॐ श्रीधराय नमः । / ॐ हृषीकेशाय नमः । ॐ पद्मनाभाय नमः । ॐ दामोदराय नमः ॥ | One name for each mark, in this order. | ಪ್ರತಿ ಪುಂಡ್ರಕ್ಕೂ ಒಂದು ನಾಮ, ಇದೇ ಕ್ರಮದಲ್ಲಿ.
 for wc Wear it as is the custom in your home.
 why It is worn before sandhyavandanam and worship. Swami Desikan says to keep it on also in sleep.
 go read.html#desika-prabandham-pannirunaamam | Panniru Namam of Swami Desikan, on the twelve names
-src KR, SU
+src KR, SU, RA putting on the urdhva pundram
 do kolam | Clean the doorstep and draw the kolam | ರಂಗೋಲಿ | wc
 p Sweep the ground, sprinkle water, and draw the kolam with rice flour: at the door, before the Lord and by the tulasi.
-for c Begin with a small one of a few dots.
+you w Sweep the ground, sprinkle water, and draw the kolam at the door, before the Lord and by the tulasi. Let a child draw one beside yours.
+you c Help your mother: sweep a small place and draw a kolam of a few dots with rice flour.
 why Andal begins her vow this way: she cleans the ground, draws a fine mandala and adorns the street with white sand, for the Lord to come. At home it welcomes Lakshmi, and the rice flour feeds ants and birds.
 n Do not draw the Lord's form where people may step on it.
 go read.html#naachchiyaar-thirumozhi.acharya/1/1 | Nachiyar Thirumozhi 1.1
 src NT, KO, SU
 do tulasi | Water the tulasi | ತುಲಸೀಸೇವೆ | mwbce
 p After the bath, water the tulasi, light a lamp near it, walk round it and bow. After sunrise, on the days when it is allowed, pluck what the worship needs, with the mantra.
+you m Pluck what the aradhanam needs, after sunrise, on the days when it is allowed, with the mantra.
+you w Water the tulasi, light a lamp near it, walk round it and bow. Set the leaves ready for the worship if they are plucked.
+you b Bring the water, and pluck the leaves for the elder who does the worship, with the mantra.
+you c Pour a little water for the tulasi, walk round with your mother and bow. Do not pull the leaves.
+you e Sit by the tulasi, water it, and say the stotram. You can teach the children the mantra.
+say Watering, walking round and bowing | नमस्तुलसि कल्याणि नमो विष्णुप्रिये शुभे । / नमो मोक्षप्रदे देवि नमः सम्पत्प्रदायिके ॥ | Salutations, auspicious Tulasi, pure one dear to Vishnu. Salutations, Devi, who helps us to moksha and gives prosperity. | ಮಂಗಳೆಯಾದ ತುಲಸಿಯೇ, ವಿಷ್ಣುವಿಗೆ ಪ್ರಿಯಳೇ, ನಮಸ್ಕಾರ. ಮೋಕ್ಷವನ್ನೂ ಸಂಪತ್ತನ್ನೂ ಕೊಡುವ ದೇವಿಯೇ, ನಮಸ್ಕಾರ.
+say mwbe: Plucking | तुलस्यमृतजन्मासि सदा त्वं केशवप्रिये । / केशवार्थं चिनोमि त्वां वरदा भव शोभने ॥ / मोक्षैकहेतोर्धरणिप्रसूते विष्णोः समस्तस्य गुरोः प्रिये ते । / आराधनार्थं पुरुषोत्तमस्य लुनामि पत्रं तुलसि क्षमस्व ॥ | O Tulasi, born of the nectar and always dear to Keshava, I pluck you for Keshava. Beautiful one, be gracious to us. Born of the earth, dear to Vishnu, the teacher of all and the one cause of moksha, I pluck your leaf to worship Purushottama. Forgive me. | ತುಲಸಿಯೇ, ಅಮೃತದಿಂದ ಹುಟ್ಟಿದವಳೇ, ಕೇಶವನಿಗೆ ಪ್ರಿಯಳೇ, ಕೇಶವನಿಗಾಗಿ ನಿನ್ನನ್ನು ಕೊಯ್ಯುತ್ತೇನೆ, ವರವನ್ನು ಕೊಡು. ಭೂಮಿಯಿಂದ ಹುಟ್ಟಿದವಳೇ, ಮೋಕ್ಷಕ್ಕೆ ಒಂದೇ ಕಾರಣನೂ ಎಲ್ಲರ ಗುರುವೂ ಆದ ವಿಷ್ಣುವಿಗೆ ಪ್ರಿಯಳೇ, ಪುರುಷೋತ್ತಮನ ಆರಾಧನೆಗಾಗಿ ನಿನ್ನ ಎಲೆಯನ್ನು ಕೊಯ್ಯುತ್ತೇನೆ, ಕ್ಷಮಿಸು.
 why The Padma Purana praises one who gives her water, most of all in the heat of summer. She is dear to Keshava, and her leaves are for His worship. Swami Desikan says we gather flowers, water and food for the Lord, and not for ourselves.
-go achara.html#tulasi | The mantra for plucking, and the days not to pluck
-src PT, PP, DD pasuram 3, SU
+go achara.html#tulasi | The days not to pluck, and other wordings
+go read.html#tulasi-stotram | Tulasi Stotram, the longer prayer, 15 verses
+src PT, PP, DD pasuram 3, SU, RA upadanam, TS
 do lamp | Light the lamp before the Lord | ದೀಪಾರೋಪಣ | mwce
 p Use two wicks twisted together. Say a verse of the Alvars while you light it.
+you m Light it before the aradhanam if it is not yet lit.
+you w Light the lamp before the Lord with two wicks twisted together, and say a verse of the Alvars.
+you c Fold your hands while the lamp is lit, and say the verse with your mother.
+you e Light it, or sit by, and say the verse for the others to follow.
 for c Light it only with a grown-up beside you.
 why Two Alvars lit a lamp to find Him in the dark. For Poygai Alvar the earth is the lamp, the sea is the ghee and the sun is the flame. For Bhutath Alvar love is the lamp, longing is the ghee and the melting mind is the wick.
 go read.html#mudhal-thiruvandhaadhi.acharya/1/1 | Poygai Alvar's verse
@@ -50,12 +82,18 @@ go read.html#irandaam-thiruvandhaadhi.acharya/1/1 | Bhutath Alvar's verse
 src MT, IT, KR, SU
 do sandhya1 | Morning sandhyavandanam | ಪ್ರಾತಃಸಂಧ್ಯಾವಂದನ | mbe
 p Arghyam, Gayatri japam and upasthanam, with the thread on.
+you m Do it on time, before the day's work: arghyam, Gayatri japam and upasthanam.
+you b Do it every day before school or college. If time is short, ask your acharya for the shortest right form.
+you e Do it as your health allows, seated if you need to.
 for e For one who has the thread. Do what your health allows.
 why It is a daily duty, with or without a wish. We do it as our service to the Lord, at the time where night and day meet.
 go utsava.html#sandhya | Sandhyavandanam with its mantras
+go utsava.html#practice | The sankalpams for the three sandhyas
 src SU, SD
 do ashtakshara | Prayer at the time of sandhya | ಸಂಧ್ಯಾಕಾಲಪ್ರಾರ್ಥನೆ | wc
 p Sit for a few minutes before the Lord with your acharya's taniyan and a stotra.
+you c Sit by quietly while the elders do sandhyavandanam, and say this small verse.
+say The taniyan of Swami Desikan | श्रीमान् वेङ्कटनाथार्यः कवितार्किककेसरी । / वेदान्ताचार्यवर्यो मे सन्निधत्तां सदा हृदि ॥ | May Venkatanatha, the lion among poets and thinkers, best of the teachers of Vedanta, be always present in my heart. | ಕವಿಗಳಿಗೂ ತಾರ್ಕಿಕರಿಗೂ ಸಿಂಹನಾದ, ವೇದಾಂತಾಚಾರ್ಯರಲ್ಲಿ ಶ್ರೇಷ್ಠನಾದ ಶ್ರೀ ವೇಂಕಟನಾಥನು ನನ್ನ ಹೃದಯದಲ್ಲಿ ಸದಾ ನೆಲೆಸಲಿ.
 for w One who has received the Tirumantra from her acharya says it at this time.
 for c The mantras of sandhyavandanam are taught only after the upanayanam. Until then, sit by and say a small verse.
 why It is the same meeting of night and day, and the same Lord.
@@ -69,12 +107,20 @@ src SU, SM
 == morning | Morning | ಪ್ರಾತಃಕಾಲ | up
 do open | Wake the Lord and ask His leave | ಅಭಿಗಮನ | mwbce
 p Bow before the Lord, say the suprabhatam, and ask for a day of service without obstacles.
+you m Open the shrine, bow, say the verse, and ask for a day of service without obstacles.
+you w Bow before the Lord and say the suprabhatam while the house wakes.
+you b Bow, say the verse, and help to clean the lamps and vessels.
+you c Come and say good morning to the Lord with this verse.
+you e Say the suprabhatam aloud, so that the house wakes to it.
+say Waking the Lord | कौसल्या सुप्रजा राम पूर्वा सन्ध्या प्रवर्तते । / उत्तिष्ठ नरशार्दूल कर्तव्यं दैवमाह्निकम् ॥ | Rama, good son of Kausalya, the dawn is here. Rise, tiger among men; the day's worship is to be done. | ಕೌಸಲ್ಯೆಯ ಸುಪುತ್ರನಾದ ರಾಮನೇ, ಪ್ರಾತಃಸಂಧ್ಯೆ ಬಂದಿದೆ. ನರಶ್ರೇಷ್ಠನೇ, ಏಳು, ದಿನದ ಆರಾಧನೆಯನ್ನು ಮಾಡಬೇಕಾಗಿದೆ.
 why This is abhigamanam, going near Him, the first of the five parts of the day. We are sorry for the time we have wasted, and take refuge at His feet with mind, speech and body.
 go read.html#tiruppalliyezhuchchi.acharya | Thiruppalliyezhuchi
 go read.html#venkateshasuprabhaatam-all | Venkatesha Suprabhatam
-src DD pasurams 1 and 2, SU
+src DD pasurams 1 and 2, SU, AR, RA abhigamanam
 do cook | Cook for the Lord first | ಮಡಿ ಅಡುಗೆ | wm
 p Cook after the bath and do not taste before the offering.
+you m Help in the kitchen, or cook, after the bath. Do not taste before the offering.
+you w Cook after the bath, with the Lord in mind, and do not taste before the offering. Set His portion apart first.
 why Those who eat what remains after the offering are freed from sin. Those who cook only for themselves eat sin.
 go read.html#bhagavad-gita/4/13 | Bhagavad Gita 3.13
 src G3 verse 13
@@ -85,9 +131,14 @@ n In many homes this is done after the midday sandhya.
 src SU
 do aradhanam | Aradhanam | ಭಗವದಾರಾಧನ | mwbce
 p The Lord is bathed, dressed, praised and given food. All at home can be there and sing.
-for w Make the flowers, lamp and food ready. When no man can do it, a woman may offer the food without touching the Lord, with the pasuram Koodarai vellum seer. By custom she does not ring the bell.
+you m Do the aradhanam for the whole house, with the arghyam, bath, dress, praise and food.
+you w Make the flowers, lamp and food ready, be there, and sing.
+you b Help: bring the water, ring the bell when asked, and learn the order by watching.
+you c Bring a flower or a tulasi leaf, sit in front, and sing one pasuram.
+you e Do it yourself or sit by and guide. Say the pasurams for the others to follow.
+say Offering with love | पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति । / तदहं भक्त्युपहृतमश्नामि प्रयतात्मनः ॥ | A leaf, a flower, a fruit or water: when one offers it to Me with love, I accept that gift of love. | ಎಲೆ, ಹೂವು, ಹಣ್ಣು ಅಥವಾ ನೀರನ್ನು ಯಾರು ಭಕ್ತಿಯಿಂದ ಅರ್ಪಿಸುತ್ತಾರೋ, ಆ ಭಕ್ತಿಯ ಕಾಣಿಕೆಯನ್ನು ನಾನು ಸ್ವೀಕರಿಸುತ್ತೇನೆ.
+for w When no man can do it, a woman may offer the food without touching the Lord, with the pasuram Koodarai vellum seer. By custom she does not ring the bell.
 for b You may do it when the elders are away, if you have had samashrayanam and have been taught.
-for c Bring a flower or a tulasi leaf, and sing one pasuram.
 for m On a busy day do a short one before you leave, with milk or fruit later.
 why This is ijya, worship, the heart of the day. A leaf, a flower, a fruit or water given with love, He accepts.
 go utsava.html#aradhanam | Aradhanam step by step
@@ -95,19 +146,37 @@ go read.html#tiruppaavai.acharya/1/27 | Koodarai vellum seer, Thiruppavai 27
 src DD, SU, AR, G9 verse 26
 do stotra | Say the prayers of the day | ನಿತ್ಯಾನುಸಂಧಾನ | mwbce
 p The taniyans, Thiruppallandu, Thiruppavai, and a stotra of Swami Desikan.
-for c Learn one verse at a time.
+you m Lead the taniyans, Thiruppallandu, Thiruppavai and a stotra of Swami Desikan after the aradhanam.
+you w Say them with the others, or while you work in the kitchen: a stotra you know by heart goes well with the work.
+you b Say them with the elders, and learn a new pasuram or verse each week.
+you c Say one verse today, and the same one tomorrow until you know it.
+you e This can be your main time of the day: say the texts slowly, and add the Sahasranamam.
 for wc The names of the Sahasranamam are not said one by one with Om and namah.
 why The words of the Alvars and the acharyas make the mind pure for worship.
 go index.html#nitya | Nityanusandhanam and the other daily texts
+go read.html#vishnu-sahasranamam | Vishnu Sahasranamam
 src DD, KR, SU
 do eat | Take the prasadam | ಪ್ರಸಾದ | mwbce
 p Say Govinda before you eat. Eat only what has been offered.
+you w Serve the prasadam, say Govinda, and eat what has been offered.
+you c Say Govinda, then eat. Try not to waste any of it.
+you e Say Govinda before you eat. Eat what your health allows from what has been offered.
+say Before the meal | अहं वैश्वानरो भूत्वा प्राणिनां देहमाश्रितः । / प्राणापानसमायुक्तः पचाम्यन्नं चतुर्विधम् ॥ | As the fire within all that live, joined with the breath, I digest the four kinds of food. The Lord says this in the Gita. | ಎಲ್ಲ ಪ್ರಾಣಿಗಳ ದೇಹದಲ್ಲಿ ವೈಶ್ವಾನರ ಅಗ್ನಿಯಾಗಿದ್ದು, ಪ್ರಾಣಾಪಾನಗಳೊಂದಿಗೆ ನಾಲ್ಕು ವಿಧದ ಅನ್ನವನ್ನು ನಾನೇ ಪಚನ ಮಾಡುತ್ತೇನೆ, ಎನ್ನುತ್ತಾನೆ ಗೀತೆಯಲ್ಲಿ ಭಗವಂತ.
+say mb: Parishechanam: sprinkling round the leaf | ॐ भूर्भुवस्सुवः । / सत्यं त्वर्तेन परिषिञ्चामि ॥ | By day. At night say ಋತಂ ತ್ವಾ ಸತ್ಯೇನ (ritam tva satyena) in place of satyam tvartena. | ಹಗಲಿನಲ್ಲಿ. ರಾತ್ರಿ "ಋತಂ ತ್ವಾ ಸತ್ಯೇನ ಪರಿಷಿಂಚಾಮಿ" ಎಂದು ಹೇಳುವುದು.
+say mb: The sip before, and the five small morsels | अमृतोपस्तरणमसि ॥ / प्राणाय स्वाहा । अपानाय स्वाहा । व्यानाय स्वाहा । / उदानाय स्वाहा । समानाय स्वाहा ॥ | Offered to the five breaths, and so to the Lord within. | ಐದು ಪ್ರಾಣಗಳಿಗೆ, ಹಾಗೆ ಅಂತರ್ಯಾಮಿಯಾದ ಭಗವಂತನಿಗೆ ಅರ್ಪಣೆ.
+say mb: The sip after the meal | अमृतापिधानमसि ॥ | You are the cover of the nectar. | ನೀನು ಅಮೃತದ ಮುಚ್ಚಳವಾಗಿದ್ದೀಯೆ.
 for mb Do parishechanam first, and achamanam after.
 why The food is then His gift, and not ours.
-src SU, G3 verse 13
+go read.html#bhagavad-gita/16 | Bhagavad Gita 15
+src SU, G3 verse 13, RA bhojanam, G15 verse 14
 == day | Day | ಹಗಲು | noon
 do work | Work and study | ಉದ್ಯೋಗ, ಅಧ್ಯಯನ | mwbc
 p Earn, run the home or study, and do it honestly.
+you m Earn by honest work, and keep a part of it for the Lord, His devotees and those in need.
+you w Run the home or go to work, and do it as service.
+you b Study with care, the school's lessons and the Veda or stotras you have been taught.
+you c Go to school, listen well and be kind. Say the verse before you open your books.
+say bc: Before study | ज्ञानानन्दमयं देवं निर्मलस्फटिकाकृतिम् । / आधारं सर्वविद्यानां हयग्रीवमुपास्महे ॥ | We worship Hayagriva, made of knowledge and bliss, clear as pure crystal, the support of all learning. | ಜ್ಞಾನಾನಂದಮಯನೂ, ನಿರ್ಮಲ ಸ್ಫಟಿಕದಂತಿರುವವನೂ, ಎಲ್ಲ ವಿದ್ಯೆಗಳಿಗೆ ಆಧಾರನೂ ಆದ ಹಯಗ್ರೀವನನ್ನು ಉಪಾಸಿಸುತ್ತೇವೆ.
 for bc Before you study, say a verse to Hayagriva, the Lord of learning.
 why What is used for the Lord must come by right ways. Swami Desikan says His devotees do not take a path that is not righteous.
 go read.html#hayagriva-stotram | Hayagriva Stotram
@@ -119,6 +188,11 @@ go utsava.html#sandhya | Madhyahnikam with its mantras
 src SU, SD
 do read | Read and learn | ಸ್ವಾಧ್ಯಾಯ | mwbce
 p A sarga of the Ramayana, a chapter of the Gita, a pasuram with its meaning, or a talk.
+you m Read a sarga of the Ramayana or a chapter of the Gita, or listen to a talk on the way to work.
+you w Read or listen: a sarga, a pasuram with its meaning, or a talk while you work.
+you b Learn the meaning of one verse a day.
+you c Hear or read one story, and tell it to someone.
+you e Read, and tell the others what you read. This is the time for the works of the acharyas.
 why This is svadhyaya. Swami Desikan's devotees spend this time on the three rahasyams, the Itihasas, the Puranas and the Alvars, and explain them to each other.
 go parayana.html | The Sundara Kandam of the day
 go index.html#gita | Gita
@@ -127,9 +201,15 @@ src DD pasurams 7 and 8
 == evening | Evening | ಸಾಯಂಕಾಲ | down
 do lamp2 | Light the lamps, also near the tulasi | ಸಂಧ್ಯಾದೀಪ, ತುಲಸೀದೀಪ | mwce
 p At dusk light the lamp before the Lord, and one at the foot of the tulasi.
+you m Be home for the lamp when you can, and bow.
+you w At dusk light the lamp before the Lord and one at the foot of the tulasi.
+you c Carry the wick or the flowers, with a grown-up beside you, and bow to the tulasi.
+you e Light the lamp, or sit by it and say the names of the Lord.
+say By the tulasi | तुलसि श्रीसखि शुभे पापहारिणि पुण्यदे । / नमस्ते नारदनुते नारायणमनःप्रिये ॥ | O Tulasi, friend of Sri, pure one, who take away sin and give merit, praised by Narada and dear to the heart of Narayana, salutations to you. | ಶ್ರೀದೇವಿಯ ಸಖಿಯಾದ ತುಲಸಿಯೇ, ಪಾಪವನ್ನು ಕಳೆದು ಪುಣ್ಯವನ್ನು ಕೊಡುವವಳೇ, ನಾರದನಿಂದ ಸ್ತುತಳೇ, ನಾರಾಯಣನ ಮನಸ್ಸಿಗೆ ಪ್ರಿಯಳೇ, ನಿನಗೆ ನಮಸ್ಕಾರ.
 why The Padma Purana says that one who puts a lamp at the root of the tulasi at twilight goes with the family to Vishnu's abode.
 go read.html#mudhal-thiruvandhaadhi.acharya/1/1 | A verse for lighting the lamp
-src PP, KR
+go read.html#tulasi-stotram | Tulasi Stotram, 15 verses
+src PP, KR, TS
 do sandhya3 | Evening sandhyavandanam | ಸಾಯಂಸಂಧ್ಯಾವಂದನ | mbe
 p Begin around sunset. At this hour one does not sleep, eat or study the Veda.
 for b Samidadhanam comes after it.
@@ -138,18 +218,32 @@ go utsava.html#sandhya | Evening sandhyavandanam with its mantras
 src SU, SD
 do evening | Sing before the Lord and close the shrine | ಸಾಯಮಾರಾಧನ, ಶಾತ್ತುಮುರೈ | mwbce
 p Offer milk or fruit. Sing together, end with the shatrumurai, and lay the Lord to rest.
+you m Offer milk or fruit, lead the shatrumurai, and lay the Lord to rest.
+you w Make the milk or fruit ready, and sing with the others.
+you b Sing the shatrumurai with the elders, and help to close the shrine.
+you c Sing Pallandu pallandu, and say good night to the Lord.
+you e Sing with the children, and give them the prasadam.
 why In Thiruppallandu Periyalvar does not ask for anything. He wishes the Lord long life, and we join him.
 go read.html#tiruppallaandu.acharya/1/1 | Thiruppallandu
+go read.html#tiruppaavai.acharya/1/29 | Thiruppavai 29 and 30, for the shatrumurai
 src KR, TL
 do family | Eat and talk together | ಸತ್ಸಂಗ | mwbce
 p Take the prasadam together and talk about the Lord, the Alvars or a story of the day.
-for e Tell the children how it was done in your home.
+you m Eat with the family, without a screen, and ask each one what they learnt.
+you b Tell the younger ones a story you have read.
+you c Ask a grandparent for a story.
+you e Tell the children how it was done in your home, and a story of the acharyas.
 why What is shared at home is passed on.
 go learn.html | A story to tell
 src KR
 == night | Night | ರಾತ್ರಿ | night
 do sleep | Sleep at His feet | ಯೋಗ, ಶಯನ | mwbce
 p Think of the Lord's form and His feet. Ask Him to keep His feet on your head until you wake. Rest by ten.
+you c Say the verse with your mother or father, think of the Lord, and sleep early.
+say Thinking of His form | शान्ताकारं भुजगशयनं पद्मनाभं सुरेशं / विश्वाधारं गगनसदृशं मेघवर्णं शुभाङ्गम् । / लक्ष्मीकान्तं कमलनयनं योगिहृद्ध्यानगम्यं / वन्दे विष्णुं भवभयहरं सर्वलोकैकनाथम् ॥ | I bow to Vishnu, calm in form, resting on the serpent, with the lotus at His navel, Lord of the gods, the support of all, wide as the sky, dark as a cloud, beloved of Lakshmi, lotus-eyed, reached by yogis in meditation, who takes away the fear of this life, the one Lord of all worlds. | ಶಾಂತಸ್ವರೂಪನೂ, ಆದಿಶೇಷನ ಮೇಲೆ ಮಲಗಿರುವವನೂ, ಪದ್ಮನಾಭನೂ, ದೇವೇಶನೂ, ವಿಶ್ವಕ್ಕೆ ಆಧಾರನೂ, ಮೇಘವರ್ಣನೂ, ಲಕ್ಷ್ಮೀಪತಿಯೂ, ಕಮಲನಯನನೂ, ಸಂಸಾರಭಯವನ್ನು ಕಳೆಯುವವನೂ, ಎಲ್ಲ ಲೋಕಗಳ ಒಡೆಯನೂ ಆದ ವಿಷ್ಣುವಿಗೆ ವಂದಿಸುತ್ತೇನೆ.
 for mbe Do not wash the namam off before sleep.
 why This is yogam, the last of the five parts. The day ends where it began, with Him.
-src DD pasurams 9 and 10, KR, SU
+go read.html#amalanaadhipiraan.acharya | Amalanadhipiran
+go read.html#vaikuntha-gadyam | Vaikuntha Gadyam
+go read.html#bhagavad-dhyana-sopanam | Bhagavad Dhyana Sopanam
+src DD pasurams 9 and 10, KR, SU, RA yoga, VS dhyanam
