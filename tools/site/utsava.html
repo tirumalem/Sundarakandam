@@ -73,7 +73,7 @@ body:not(.away) .tb button{display:none}
 <div class="in" id="days"></div>
 <main class="in" id="out"></main>
 <footer class="in" id="foot"></footer>
-<script src="assets/back.js"></script><script src="assets/find.js"></script><script src="catalog.js"></script><script src="assets/almanac.js"></script><script src="assets/eclipse.js"></script><script src="assets/festivals.js"></script><script src="assets/utsava.js"></script><script src="assets/letters.js"></script>
+<script src="assets/back.js"></script><script src="assets/find.js"></script><script src="catalog.js"></script><script src="assets/almanac.js"></script><script src="assets/eclipse.js"></script><script src="assets/festivals.js"></script><script src="assets/utsava.js"></script><script src="assets/letters.js"></script><script src="assets/cut.js"></script>
 <script>{
 const SAID={};
 /*SCRIPT*/
@@ -84,11 +84,11 @@ const A=UT.A;let scr=get('sk41.script','kn'),size=get('sk41.size',1),svara=get('
 const P=()=>UT.place();
 /* change the script: Kannada letters only; names typed by the reader stay as typed */
 const KN=new WeakMap();
-function script(){document.documentElement.dataset.scr=scr;const f={sa:deva,en:roman}[scr]||(t=>t),w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
- while(w.nextNode()){const x=w.currentNode,p=x.parentElement;if(p.closest('.scr,script,style,.typed,.sv,#panel'))continue;let k=KN.get(x);if(k===undefined){if(!/[ಂ-್।॥]/.test(x.data))continue;KN.set(x,k=x.data)}const y=f(k,!x.nextSibling);if(x.data!==y)x.data=y}
+function script(){if(typeof CUT!=='undefined')CUT.undo();document.documentElement.dataset.scr=scr;const f={sa:deva,en:roman}[scr]||(t=>t),w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+ while(w.nextNode()){const x=w.currentNode,p=x.parentElement;if(p.closest('.scr,script,style,.typed,.sv,#panel'))continue;let k=KN.get(x);if(k===undefined){if(!/[ಂ-್।॥]/.test(x.data))continue;KN.set(x,k=x.data)}const y=f(cutOf(k,p),!x.nextSibling);if(x.data!==y)x.data=y}
  const sv=svaras({sa:deva,en:roman}[scr]||(t=>t),svara,pause);
  $('svb').hidden=$('psb').hidden=!sv;document.body.classList.toggle('nopause',!pause);$('psb').setAttribute('aria-pressed',String(pause));$('psb').textContent=pause?'Pause marks: shown':'Pause marks: hidden';$('svb').setAttribute('aria-pressed',String(svara));$('svb').textContent=svara?'Svara marks: shown':'Svara marks: hidden';
- for(const b of document.querySelectorAll('.scr button'))b.setAttribute('aria-pressed',String(b.dataset.s===scr))}
+ for(const b of document.querySelectorAll('.scr button'))b.setAttribute('aria-pressed',String(b.dataset.s===scr));if(typeof CUT!=='undefined'&&!document.getElementById('goto'))CUT.paint()}
 /* [[…]]: the other reading of the word before it */
 const lines=t=>t.replace(/\{(.*?)\|.*?\}/g,'$1').replace(/\[\[(.*?)\]\]/g,'<span class="alr"> ($1)</span>').split(' / ').map(x=>SVARA.test(x)&&!x.includes('<')?`<span class="sv" style="display:block" data-t="${x}"></span>`:`<span style="display:block">${x}</span>`).join('');
 /* Aradhanam: what is offered and the main acts stand out in bold and colour (class act). en: in the English steps and headings.
@@ -178,15 +178,15 @@ const lineOf=e=>{const L=[...e.children].filter(c=>c.tagName==='SPAN'&&c.style.d
 const wordsOf=n=>n.nodeType===3?KN.get(n)??n.data:n.nodeType!==1||n.matches('.part,.l2,.cue,small')||n.matches('.alr')&&!alts()?'':n.matches('.sv')?n.dataset.t:n.matches('.blank')?' ____ ':[...n.childNodes].map(wordsOf).join('');
 /* the line at the top of the window stays where it is when lines are added or taken away */
 const still=f=>{const y0=$('tb').getBoundingClientRect().bottom+4,L=scrollY>200?[...$('out').querySelectorAll('.say p,.kx,h2,section>p')]:[],e=L.find(x=>x.getBoundingClientRect().bottom>y0),y=e&&e.getBoundingClientRect().top;f();if(e?.isConnected)scrollBy(0,e.getBoundingClientRect().top-y)};
-script=()=>{for(const[a,b]of undo)a.replaceWith(b);undo=[];for(const e of $('out').querySelectorAll('.l2'))e.remove();plain();
+script=()=>{CUT.undo();for(const[a,b]of undo)a.replaceWith(b);undo=[];for(const e of $('out').querySelectorAll('.l2'))e.remove();plain();
  const p=prefs(),two=get('sk41.two',''),ra=p.ra||'std',in2=(h,s)=>s==='en'?h:LETTERS.mark(LETTERS.ottu(h,ra),s==='sa'?'dev':'kan',{...p,ra});
  for(const b of $('out').querySelectorAll('.say p:not(.me):not(.small),.kx,.rct td'))for(const e of lineOf(b)){const t=wordsOf(e).replace(/\s+/g,' ').trim();if(!/[ಂ-್]/.test(t))continue;
-  if(two&&two!==scr){const s=document.createElement('span');s.className='l2';s.lang={kn:'sa-Knda',sa:'sa',en:'sa-Latn'}[two];s.innerHTML=in2(SV(t,FN[two]||(x=>x),svara,pause),two);const q=e===b&&[...b.children].find(c=>c.matches('.part'));q?q.before(s):e.append(s)}
+  if(two&&two!==scr){const s=document.createElement('span');s.className='l2';s.lang={kn:'sa-Knda',sa:'sa',en:'sa-Latn'}[two];s.innerHTML=in2(SV(cutOf(t,e),FN[two]||(x=>x),svara,pause),two);const q=e===b&&[...b.children].find(c=>c.matches('.part'));q?q.before(s):e.append(s)}
   if(scr==='en')continue;
   for(const v of e.matches('.sv')?[e]:e.querySelectorAll('.sv')){const l=v.querySelector(':scope>.l2');l?.remove();v.innerHTML=in2(v.innerHTML,scr);if(l)v.append(l)}
   const w=document.createTreeWalker(e,NodeFilter.SHOW_TEXT),L=[];while(w.nextNode())if(KN.has(w.currentNode)&&!w.currentNode.parentElement.closest('.part,.l2,.sv,small'))L.push(w.currentNode);
   for(const x of L){const h=in2(esc(x.data),scr);if(h===esc(x.data))continue;const s=document.createElement('span');s.innerHTML=h;x.replaceWith(s);undo.push([s,x])}}
- shown()};
+ CUT.paint();shown()};
 const shown=()=>{const al=alts();document.body.classList.toggle('noalt',!al);for(const b of document.querySelectorAll('[data-alt]')){b.hidden=!$('out').querySelector('.alr,.alt2');b.textContent='Other readings: '+(al?'shown':'hidden');b.setAttribute('aria-pressed',String(al))}const p=prefs(),two=get('sk41.two','');for(const b of document.querySelectorAll('[data-two]')){b.hidden=b.dataset.two===scr;b.setAttribute('aria-pressed',String((two===scr?'':two)===b.dataset.two))}for(const b of document.querySelectorAll('[data-ra]'))b.setAttribute('aria-pressed',String((p.ra||'std')===b.dataset.ra));if(document.querySelector('[data-hint]')){LETTERS.paint(p);$('lsum').textContent=LETTERS.sum(p)}};
 document.addEventListener('click',e=>{if(e.target.closest('[data-alt]')){put('sk41.alts',!alts());still(script)}});
 addEventListener('panel',()=>{const G=document.querySelectorAll('#panel .grp');

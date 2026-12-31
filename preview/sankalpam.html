@@ -72,7 +72,7 @@ button.go.main,main a.go.main{background:var(--gold);color:#2a0f08}.pill[aria-pr
 <section id="lists"></section><section id="list"></section><section id="birthdays"></section><section id="days"></section><section id="said"></section>
 </main>
 <footer class="in"><p>Everything you enter stays on this device, in this browser. It is not sent anywhere. To erase it, use Settings.</p></footer>
-<script src="assets/back.js?v=5d73ae81"></script><script src="assets/find.js?v=223f2420"></script><script src="assets/almanac.js?v=81ae9479"></script><script src="assets/utsava.js?v=22e5e5da"></script>
+<script src="assets/back.js?v=5d73ae81"></script><script src="assets/find.js?v=223f2420"></script><script src="assets/almanac.js?v=81ae9479"></script><script src="assets/utsava.js?v=22e5e5da"></script><script src="assets/cut.js?v=540f03c7"></script>
 <script>{
 const SAID={"kala":"<p>ಹರಿರೋಂ ತತ್ಸತ್ ಶ್ರೀಗೋವಿಂದ ಗೋವಿಂದ ಗೋವಿಂದ, ಅಸ್ಯ ಶ್ರೀಭಗವತಃ ಮಹಾಪುರುಷಸ್ಯ ಶ್ರೀವಿಷ್ಣೋರಾಜ್ಞಯಾ ಪ್ರವರ್ತಮಾನಸ್ಯ ಅದ್ಯಬ್ರಹ್ಮಣಃ ದ್ವಿತೀಯಪರಾರ್ಧೇ ಶ್ರೀಶ್ವೇತವರಾಹಕಲ್ಪೇ ವೈವಸ್ವತಮನ್ವಂತರೇ ಕಲಿಯುಗೇ ಪ್ರಥಮಪಾದೇ <b>ಜಂಬೂ<\/b>ದ್ವೀಪೇ <b>ಭಾರತ<\/b>ವರ್ಷೇ <b>ಭರತ<\/b>ಖಂಡೇ ಶಕಾಬ್ದೇ ಮೇರೋಃ <b>ದಕ್ಷಿಣೇ<\/b> ಪಾರ್ಶ್ವೇ (<b>ಕ್ರೌಂಚ<\/b>ದ್ವೀಪೇ <b>ರಮಣಕ<\/b>ವರ್ಷೇ <b>ಐಂದ್ರ<\/b>ಖಂಡೇ ಶಕಾಬ್ದೇ ಮೇರೋಃ <b>ಪಶ್ಚಿಮೇ<\/b> ಪಾರ್ಶ್ವೇ), ಅಸ್ಮಿನ್ ವರ್ತಮಾನೇ ಸೌರಮಾನೇನ ಚಾಂದ್ರಮಾನೇನ ಚ ವ್ಯಾವಹಾರಿಕೇ ಪ್ರಭವಾದಿಷಷ್ಟಿಸಂವತ್ಸರಾಣಾಂ ಮಧ್ಯೇ,<\/p>"};
 const deva=t=>t.replace(/ಂ(?=([ಕ-ಘ])|([ಚ-ಝ])|([ಟ-ಢ])|([ತ-ಧ])|[ಪ-ಭ])/g,(m,k,c,T,n)=>(k?'ಙ':c?'ಞ':T?'ಣ':n?'ನ':'ಮ')+'್').replace(/(^|[^ಂ-್])ಓಂ(?![ಂ-್])/g,'$1ॐ').replace(/[ಂ-್]/g,c=>String.fromCodePoint(c.codePointAt(0)-0x380));
@@ -80,8 +80,9 @@ const deva=t=>t.replace(/ಂ(?=([ಕ-ಘ])|([ಚ-ಝ])|([ಟ-ಢ])|([ತ-ಧ])|[
 const C={'ಕ':'k','ಖ':'kh','ಗ':'g','ಘ':'gh','ಙ':'n','ಚ':'ch','ಛ':'chh','ಜ':'j','ಝ':'jh','ಞ':'n','ಟ':'T','ಠ':'Th','ಡ':'D','ಢ':'Dh','ಣ':'N','ತ':'t','ಥ':'th','ದ':'d','ಧ':'dh','ನ':'n','ಪ':'p','ಫ':'ph','ಬ':'b','ಭ':'bh','ಮ':'m','ಯ':'y','ರ':'r','ಲ':'l','ವ':'v','ಶ':'sh','ಷ':'Sh','ಸ':'s','ಹ':'h','ಳ':'L'};
 const V={'ಾ':'aa','ಿ':'i','ೀ':'ee','ು':'u','ೂ':'oo','ೃ':'ru','ೄ':'roo','ೆ':'e','ೇ':'ē','ೈ':'ai','ೊ':'o','ೋ':'ō','ೌ':'au','್':''},I={'ಅ':'a','ಆ':'aa','ಇ':'i','ಈ':'ee','ಉ':'u','ಊ':'oo','ಋ':'ru','ಎ':'e','ಏ':'ē','ಐ':'ai','ಒ':'o','ಓ':'ō','ಔ':'au'};
 /* the long vowels as chosen in Text options (ct-prefs): li, ee or ii; lu, oo or uu; le, e ē ee or E; lo, o ō oo or O */
-const longs=()=>{let p={};try{p=JSON.parse(localStorage.getItem('ct-prefs'))||p}catch{}const m={ee:p.li==='ii'?'ii':'ee',oo:p.lu==='uu'?'uu':'oo','ē':{em:'ē',ee:'ee',ec:'E'}[p.le]||'e','ō':{om:'ō',oo:'oo',oc:'O'}[p.lo]||'o'};return x=>x.replace(/ee|oo|ē|ō/,y=>m[y])};
-const roman=(t,end)=>{const L=longs();return t.replace(/ಂ(?=[ಟ-ಢ])/g,'N').replace(/ಂ(?=[ಕ-ನ])/g,'n').replace(/ಂ/g,'m').replace(/([ಕ-ಹ])([ಾ-್]?)/g,(m,c,v)=>C[c]+(v?L(V[v]):'a')).replace(/[ಅ-ಔ]/g,c=>L(I[c]))
+const longs=()=>{let p={};try{p=JSON.parse(localStorage.getItem('ct-prefs'))||p}catch{}longs.vh=p.vh==='c';const m={ee:p.li==='ii'?'ii':'ee',oo:p.lu==='uu'?'uu':'oo','ē':{em:'ē',ee:'ee',ec:'E'}[p.le]||'e','ō':{om:'ō',oo:'oo',oc:'O'}[p.lo]||'o'};return x=>x.replace(/ee|oo|ē|ō/,y=>m[y])};
+/* vh 'c': the visarga is written : in English too, nama: */
+const roman=(t,end)=>{const L=longs();if(longs.vh)t=t.replace(/ಃ([\u0951\u0952\u1cda]+)/g,'$1ಃ').replace(/ಃ/g,':');return t.replace(/ಂ(?=[ಟ-ಢ])/g,'N').replace(/ಂ(?=[ಕ-ನ])/g,'n').replace(/ಂ/g,'m').replace(/([ಕ-ಹ])([ಾ-್]?)/g,(m,c,v)=>C[c]+(v?L(V[v]):'a')).replace(/[ಅ-ಔ]/g,c=>L(I[c]))
  .replace(/(ai|au|aa|ee|oo|ii|uu|a|i|u|e|o|ē|ō|E|O)([\u0951\u0952\u1cda]?)ಃ(?=\s*([।॥,]|$))/g,(m,v,s,z)=>v+s+'h'+(!z&&!end?'':({ai:'i',au:'u',aa:'a',ee:L('ee')==='ee'?'i':'e',oo:L('oo')==='oo'?'u':'o',ii:'i',uu:'u','ē':'e','ō':'o',E:'e',O:'o'}[v]||v))).replace(/ಃ/g,'h').replace(/ಽ/g,"'").replace(/॥/g,'||').replace(/।/g,'|')
  /* a long word may break between syllables, with a hyphen */
  .replace(/[a-zA-Zēō']{16,}/g,w=>w.replace(/(aa|ee|oo|ii|uu|ai|au|[aeiouēōEO])([^aeiouēōEO]*?)(?=(?:kSh|chh|[kgcjtdpbTDsS]h|[^aeiouēōEO])[yrlv]?[aeiouēōEO])/g,'$1$2\u00ad'))};
@@ -89,9 +90,11 @@ const roman=(t,end)=>{const L=longs();return t.replace(/ಂ(?=[ಟ-ಢ])/g,'N').
    Any words with marks are first put in a .sv of their own. pause: show the gold lines, off: leave the marks out */
 const SVARA=/[\u0951\u0952\u1cda]/,SV=(t,f,on,pause)=>{t=on?t:t.replace(/[\u0951\u0952\u1cda]/g,'');const e=x=>x.replace(/[&<>"]/g,c=>'&#'+c.charCodeAt()+';');
  return(f===roman?e(roman(t,true)).replace(/(ai|au|aa|ee|oo|ii|uu|[a-zA-Zēō])([\u0951\u0952\u1cda])/g,(m,c,a)=>`<span class="${{'\u0952':'sa','\u0951':'ss','\u1cda':'sd'}[a]}">${c}</span>`):e(f(t).replace(/([\u0951\u0952\u1cda])([ಂಃंः])/g,'$2$1'))).replace(/ (?=[।॥|])/g,'\u00a0').replace(/ ?¦ ?/g,pause?' <span class="ps" aria-hidden="true"></span> ':' ')};
+/* the split for chanting (cut.js), on the pages that have it, in the words to say */
+const cutOf=(t,e)=>typeof CUT!=='undefined'&&CUT.at(e)?CUT.say(t):t;
 const svaras=(f,on,pause)=>{const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),L=[];while(w.nextNode())if(SVARA.test(w.currentNode.data)&&!w.currentNode.parentElement.closest('.sv,script,style,.typed'))L.push(w.currentNode);
  for(const x of L){const s=document.createElement('span');s.className='sv';s.dataset.t=x.data;x.replaceWith(s)}
- const all=document.querySelectorAll('.sv');for(const e of all)e.innerHTML=SV(e.dataset.t,f,on,pause);return all.length};
+ const all=document.querySelectorAll('.sv');for(const e of all)e.innerHTML=SV(cutOf(e.dataset.t,e),f,on,pause);return all.length};
 
 
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -100,11 +103,11 @@ const A=UT.A;let scr=get('sk41.script','kn'),size=get('sk41.size',1),svara=get('
 const P=()=>UT.place();
 /* change the script: Kannada letters only; names typed by the reader stay as typed */
 const KN=new WeakMap();
-function script(){document.documentElement.dataset.scr=scr;const f={sa:deva,en:roman}[scr]||(t=>t),w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
- while(w.nextNode()){const x=w.currentNode,p=x.parentElement;if(p.closest('.scr,script,style,.typed,.sv,#panel'))continue;let k=KN.get(x);if(k===undefined){if(!/[ಂ-್।॥]/.test(x.data))continue;KN.set(x,k=x.data)}const y=f(k,!x.nextSibling);if(x.data!==y)x.data=y}
+function script(){if(typeof CUT!=='undefined')CUT.undo();document.documentElement.dataset.scr=scr;const f={sa:deva,en:roman}[scr]||(t=>t),w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+ while(w.nextNode()){const x=w.currentNode,p=x.parentElement;if(p.closest('.scr,script,style,.typed,.sv,#panel'))continue;let k=KN.get(x);if(k===undefined){if(!/[ಂ-್।॥]/.test(x.data))continue;KN.set(x,k=x.data)}const y=f(cutOf(k,p),!x.nextSibling);if(x.data!==y)x.data=y}
  const sv=svaras({sa:deva,en:roman}[scr]||(t=>t),svara,pause);
  $('svb').hidden=$('psb').hidden=!sv;document.body.classList.toggle('nopause',!pause);$('psb').setAttribute('aria-pressed',String(pause));$('psb').textContent=pause?'Pause marks: shown':'Pause marks: hidden';$('svb').setAttribute('aria-pressed',String(svara));$('svb').textContent=svara?'Svara marks: shown':'Svara marks: hidden';
- for(const b of document.querySelectorAll('.scr button'))b.setAttribute('aria-pressed',String(b.dataset.s===scr))}
+ for(const b of document.querySelectorAll('.scr button'))b.setAttribute('aria-pressed',String(b.dataset.s===scr));if(typeof CUT!=='undefined'&&!document.getElementById('goto'))CUT.paint()}
 /* [[…]]: the other reading of the word before it */
 const lines=t=>t.replace(/\{(.*?)\|.*?\}/g,'$1').replace(/\[\[(.*?)\]\]/g,'<span class="alr"> ($1)</span>').split(' / ').map(x=>SVARA.test(x)&&!x.includes('<')?`<span class="sv" style="display:block" data-t="${x}"></span>`:`<span style="display:block">${x}</span>`).join('');
 /* Aradhanam: what is offered and the main acts stand out in bold and colour (class act). en: in the English steps and headings.
@@ -145,6 +148,7 @@ function days(){const S=UT.starDays(START,41);$('days').hidden=!UT.BDAY().length
  $('days').innerHTML=`<h2>Star birthdays in the 41 days</h2>${S.length?`<ul class="dates">${S.map(x=>`<li><b>${UT.show(x.x.D)}, day ${x.n}</b><span>${typed(x.b.n)}, ${UT.NE[x.x.b.star]}${UT.isNamed(x.b.n)?'':', not named yet'}</span> <a href="parayana.html#day-${x.n}">Open the sankalpam</a></li>`).join('')}</ul>`:`<p>None falls between ${UT.show(START)} and ${UT.show(A.plus(START,40))}.</p>`}`}
 function said(){const once=L.filter(x=>x.rel&&x.on==='b').map(x=>x.name).filter(Boolean);$('said').innerHTML=`<h2>How it is said</h2><div class="say vow"><p>${UT.kamya(UT.named([],T))}</p></div>${once.length?`<p>Only on the star birthday: ${list(once)}.</p>`:''}${UT.useOf('parayana')===T.id?`<a class="go main" href="parayana.html">Open today's sankalpam</a>`:''}`}
 const open=id=>{gone=false;msg='';load(id);put('ct-sankcur',T.id);if(want()!=null)history.replaceState(null,'',location.pathname);all()};
+addEventListener('letters',()=>script());
 const all=()=>{lists();people();birthdays();days();said();script()};
 /* draw again and put the reader back where they were */
 const again=()=>{const a=document.activeElement,q=a&&(a.id?'#'+a.id:a.dataset?.m!=null?`[data-m="${a.dataset.m}"][data-f="${a.dataset.f}"]`:'');all();if(q)document.querySelector(q)?.focus({preventScroll:true})};
@@ -162,4 +166,4 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
  else if(b.dataset.del){if(!b.dataset.sure){b.dataset.sure=1;b.textContent='Tap again to remove';return}L.splice(+b.dataset.del,1);msg='';save();all()}});
 const zoom=z=>{size=Math.min(1.6,Math.max(.8,z));put('sk41.size',size);document.documentElement.style.setProperty('--k',size)};
 zoom(size);all();if(location.hash.length>1&&want()==null)document.getElementById(location.hash.slice(1))?.scrollIntoView()}
-</script><script src="assets/bar.js?v=7532f925"></script><script src="assets/panel.js?v=36ec0416"></script></body></html>
+</script><script src="assets/bar.js?v=4efb60c5"></script><script src="assets/panel.js?v=f1e6999f"></script></body></html>

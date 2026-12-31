@@ -242,8 +242,8 @@ const placeRow=()=>{const p=P(),o=x=>new Intl.DateTimeFormat('en-US',{timeZone:p
 const LET=[['kn','ಕನ್ನಡ'],['sa','संस्कृतम्'],['en','English']];
 /* the sankalpam of the day, up to the words for what is done. Its row stands under the panchangam, open at first on a wide page */
 const sank=()=>{const D=UT.today(P());return `<details class="snk" id="snk"${store.get('ct-snk',innerWidth>=900?1:0)?' open':''}><summary>Sankalpam for today</summary><div class="let" role="group" aria-label="Letters">${LET.map(([k,l])=>`<button data-let="${k}">${l}</button>`).join('')}</div><div id="snkt">${UT.kala(SANK.kala)}<p>${UT.words(D,D.up,D.down,'<span class="cue">then your rite, ending with karishye</span>')}</p></div><p class="src"><a href="utsava.html#practice">All sankalpams, and other days</a> · <a href="sankalpam.html">Add names</a></p></details>`};
-const KNL=new WeakMap(),letters=()=>{const s=store.get('sk41.script','kn'),f={sa:SANK.deva,en:SANK.roman}[s]||(t=>t),w=document.createTreeWalker($('snkt'),NodeFilter.SHOW_TEXT);
-  while(w.nextNode()){const x=w.currentNode;if(x.parentElement.closest('.typed'))continue;if(!KNL.has(x))KNL.set(x,x.data);x.data=f(KNL.get(x),!x.nextSibling)}
+const KNL=new WeakMap(),letters=()=>{CUT.undo();const s=store.get('sk41.script','kn'),f={sa:SANK.deva,en:SANK.roman}[s]||(t=>t),w=document.createTreeWalker($('snkt'),NodeFilter.SHOW_TEXT);
+  while(w.nextNode()){const x=w.currentNode;if(x.parentElement.closest('.typed'))continue;if(!KNL.has(x))KNL.set(x,x.data);const k=KNL.get(x);x.data=f(CUT.at(x.parentElement)?CUT.say(k):k,!x.nextSibling)}CUT.paint();
   $('snkt').lang={sa:'sa',en:'sa-Latn'}[s]||'sa-Knda';for(const b of document.querySelectorAll('[data-let]'))b.setAttribute('aria-pressed',String(b.dataset.let===s))};
 /* what the day asks for and what to avoid (UT.practice), as two rows of the panchangam. They are there every day */
 const doDont=()=>{const L=UT.practice(UT.today(P()),P()),g=k=>L.find(x=>x[0]===k),why=x=>` (${esc(x[1].replace(/^.*?: |\.$/g,''))})`,yes=[],no=[],tu=g('Tulasi'),hc=g('Haircut'),ve=g('Veda');

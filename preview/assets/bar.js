@@ -15,6 +15,7 @@ return(el,groups)=>{if(!document.getElementById('barCss')){const s=document.crea
   el.classList.add('qbar','typed');el.hidden=!L.some(x=>!x.hide);
   el.querySelectorAll('select').forEach((s,i)=>{const x=L[i];s.value=String(x.v??'');s.parentNode.hidden=!!x.hide;s.onchange=()=>x.set(s.value)})}})();
 /* the group for the letters (letters.js), the same everywhere. p: the choices; done(p) keeps them and draws the text again */
-const BARLETTERS=(p,ra,done)=>['Letters',[{l:'Joined ರ್ (r)',t:'Joined consonants: as usual, or written apart',o:[['std','Usual'],['easy','ರ್ apart'],['all','All apart']],v:ra,set:v=>done({ra:v})},
+const BARLETTERS=(p,ra,done,plain)=>['Letters',[{l:'Joined ರ್ (r)',t:'Joined consonants: as usual, or written apart',o:[['std','Usual'],['easy','ರ್ apart'],['all','All apart']],v:ra,set:v=>done({ra:v})},
   {l:'ಒತ್ತಕ್ಷರ in English',t:'Words with many ottaksharas, with the whole word in English under them',o:[['off','Hide'],['3','3 joined'],['row','2 in a row'],['two','2 anywhere']],v:p.ox||'off',set:v=>{const q=structuredClone(p);LETTERS.tap('ox:'+v,q);done({p:q})}},
-  {l:'English letters',t:'The sound of the letters you chose, in small English',o:[['on','Show'],['off','Hide']],v:LETTERS.shown(structuredClone(p))?'on':'off',set:v=>{const q=structuredClone(p);LETTERS.show(v,q);done({p:q})}}]];
+  {l:'English letters',t:'The sound of the letters you chose, in small English',o:[['on','Show'],['off','Hide']],v:LETTERS.shown(structuredClone(p))?'on':'off',set:v=>{const q=structuredClone(p);LETTERS.show(v,q);done({p:q})}},
+  {l:'Visarga in English',t:'The visarga in the English lines: as h, or with its sign',o:[['h','h: namaha'],['c',': nama:']],v:p.vh||'h',set:v=>done({p:{...p,vh:v}}),hide:plain}]];

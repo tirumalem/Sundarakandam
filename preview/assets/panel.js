@@ -26,9 +26,9 @@ new ResizeObserver(()=>document.documentElement.style.setProperty('--tb',tb.offs
 const B=(s,r=d)=>[...r.querySelectorAll(s)],name=b=>b.textContent.trim(),pick=(l,L,t)=>({l,t,o:L.map((b,i)=>[i,name(b)]).filter((_,i)=>!L[i].hidden),v:Math.max(0,L.findIndex(b=>b.getAttribute('aria-pressed')==='true')),set:v=>L[v].click(),hide:L.length<2}),
  /* a button that says "Svara marks: shown" */
  flip=b=>{const[l,v]=name(b).split(': ');return{l,o:[['shown','Shown'],['hidden','Hidden']],v,set:x=>{if(x!==name(b).split(': ')[1])b.click()},hide:b.hidden||!v}};
-const bar=()=>{const scr=B('.scr button'),two=B('[data-two]'),marks=[...B('#svb,#psb,[data-alt]'),...B('main .svb',document).slice(0,1)].filter(b=>/: /.test(name(b)));
+const bar=()=>{const scr=B('.scr button'),two=B('[data-two]'),marks=[...B('#svb,#psb,[data-alt],[data-pf]'),...B('main .svb',document).slice(0,1)].filter(b=>/: /.test(name(b)));
  BAR(el,[['Text',[pick(two.length?'Language 1':'Language',scr),...(two.length?[pick('Language 2',two)]:[])]],
   ...(B('[data-ra]').length&&typeof LETTERS!=='undefined'?[BARLETTERS(get(),get().ra||'std',q=>{localStorage.setItem('ct-prefs',JSON.stringify({...(q.p||get()),...(q.ra?{ra:q.ra}:{})}));dispatchEvent(new Event('letters'))})]:[]),
-  ...(marks.length?[['Marks',marks.map(flip)]]:[])])};
+  ...(marks.length?[['Split and marks',marks.map(flip)]]:[])])};
 let due=0;const soon=()=>{if(!due)due=requestAnimationFrame(()=>{due=0;bar()})};bar();
 new MutationObserver(soon).observe(d,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['aria-pressed','hidden']});addEventListener('hashchange',()=>setTimeout(soon));document.addEventListener('click',()=>setTimeout(soon))})();

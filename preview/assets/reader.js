@@ -12,7 +12,7 @@ const sandhi=t=>t.replace(/(?<!\))म्(?=[^\u0900-\u0963]|$)(?![\s+-]+[\u0905-
 const ECHO={ai:'i',au:'u','ā':'a','ī':'i','ū':'u',a:'a',i:'i',u:'u','ē':'e','ō':'o','ṛ':'i'};
 const simple=(t,d)=>{
   /* e and o are always long in Sanskrit */
-  t=t.replace(/e/g,'ē').replace(/o/g,'ō').replace(d.dot?/(ai|au|ā|ī|ū|a|i|u|ē|ō|ṛ)([॒॑᳚]?)ḥ(,?\s*\|*\s*)$/:/(ai|au|ā|ī|ū|a|i|u|ē|ō|ṛ)([॒॑᳚]?)ḥ(\s*\|*\s*)$/,(m,v,a,s)=>v+a+'ḥ'+ECHO[v]+s).replace(/ch|c/g,m=>m==='ch'?'chh':'ch').replace(/ā/g,'aa').replace(/ī/g,'ee').replace(/ū/g,'oo').replace(/ṛ/g,'ru').replace(/ṣ/g,'Sh').replace(/ś/g,'sh').replace(/ṃ/g,'m').replace(/ḥ/g,'h').replace(/ṭ/g,'T');
+  t=t.replace(/e/g,'ē').replace(/o/g,'ō').replace(d.dot?/(ai|au|ā|ī|ū|a|i|u|ē|ō|ṛ)([॒॑᳚]?)ḥ(,?\s*\|*\s*)$/:/(ai|au|ā|ī|ū|a|i|u|ē|ō|ṛ)([॒॑᳚]?)ḥ(\s*\|*\s*)$/,(m,v,a,s)=>v+a+'ḥ'+(prefs.vh==='c'?'':ECHO[v])+s).replace(/ch|c/g,m=>m==='ch'?'chh':'ch').replace(/ā/g,'aa').replace(/ī/g,'ee').replace(/ū/g,'oo').replace(/ṛ/g,'ru').replace(/ṣ/g,'Sh').replace(/ś/g,'sh').replace(/ṃ/g,'m').replace(/ḥ/g,prefs.vh==='c'?':':'h').replace(/ṭ/g,'T');
   t=d.nasal?t.replace(/ḍ\u0323?/g,'D').replace(/\u0310/g,'n'):t.replace(/ḍ/g,'D');
   return t.replace(/ṇ/g,'N').replace(/[ñṅ]/g,'n')};
 const num=(n,z)=>String(n).replace(/\d/g,d=>String.fromCodePoint(z+ +d));
@@ -391,7 +391,7 @@ const sargaLine=(w,s)=>{if(prefs.sl!=='on')return[];const v=SAID[w](NTH[s-1]),na
 /* drawn again, with the list of verses */
 const anew=()=>{redraw();$('verse').innerHTML=vopts(DOCS[cur.id]);mark()};
 const dayItems=n=>dayPlan(n).flatMap(([tag,id,p,name,next])=>{
-  if(!id){const [h,t,only]=STEPS[tag];return window.OFFLINE?[]:[{k:tag,name:h,head:`<h3 class="sh">${h}</h3><details class="stp" data-src="parayana.html?only=${only}#day-${n}"><summary>${t}</summary></details>`}]}
+  if(!id){const [h,t,only]=STEPS[tag];return window.OFFLINE?[]:[{k:tag,name:h,head:`<h3 class="sh">${h}</h3><details class="stp" open data-src="parayana.html?only=${only}#day-${n}"><summary>${t}</summary></details>`}]}
   const r=id==='sundarakandam'&&DOCS[id].rec;
   return [{k:id==='sundarakandam'?'sarga-'+tag:tag,name,head:`<h3 class="sh">${name}${next?' <small>the first sarga of tomorrow, to carry on into the next day</small>':''}</h3>${r?`<a class="vid" href="https://www.youtube.com/watch?v=${esc(r[p-1])}" target="_blank" rel="noopener">▶ Listen to ${name.toLowerCase()}</a>`:''}`},
     ...(id==='sundarakandam'?sargaLine('before',p):[]),...items(id,p,DATA[`${id}/${p}`]).map((x,i)=>x.html===undefined?x:{...x,k:x.k?`${tag}.${x.k}`:'',src:[id,p,x.k||'~'+i],opt:(id==='sundarakandam'?tag+'.':name.replace(/ shlokas| Ramayanam|Hanuman /,'')+' ')+x.k,lab:`${name}, ${x.k?'verse '+x.k:'card '+(i+1)}`}),...(id==='sundarakandam'?sargaLine('after',p):[]),...(id==='sundarakandam'&&prefs.aft==='on'?afterSarga(p):[])]});
@@ -434,7 +434,10 @@ const secNow=()=>{const l=secHeads();if(!l.length)return;/* the end of the page:
 /* a step is loaded when it is opened, and is as tall as what it holds */
 document.addEventListener('toggle',e=>{const t=e.target;if(!t.classList?.contains('stp')||!t.open||t.querySelector('iframe'))return;
   const f=document.createElement('iframe');f.title=t.querySelector('summary').textContent;f.src=t.dataset.src;t.append(f)},true);
-addEventListener('message',e=>{if(!e.data||typeof e.data.stepHeight!=='number')return;for(const f of document.querySelectorAll('.stp iframe'))if(f.contentWindow===e.source)f.style.height=Math.min(3e4,Math.ceil(e.data.stepHeight))+'px'});
+addEventListener('message',e=>{if(!e.data||typeof e.data.stepHeight!=='number')return;for(const f of document.querySelectorAll('.stp iframe'))if(f.contentWindow===e.source){
+  /* a step above that grows does not push the page being read away */
+  const h=Math.min(3e4,Math.ceil(e.data.stepHeight))+'px';if(f.style.height===h)return;const q=scrollY>5&&f.getBoundingClientRect().bottom<$('verses').getBoundingClientRect().bottom?[...document.querySelectorAll('#verses .sh,#verses .verse')].find(x=>x.getBoundingClientRect().top>=0):null,p=held||(q&&f.getBoundingClientRect().bottom<=q.getBoundingClientRect().top&&f.getBoundingClientRect().top<0?[q,q.getBoundingClientRect().top]:null);
+  f.style.height=h;if(p)hold(...p)}});
 
 /* ---- what can be shown ---- */
 /* the meaning, the same choices in every text: how much of it, and in which language. Only some pasurams have word and line meanings;
@@ -488,7 +491,7 @@ const apply=()=>{theme();const r=rule();
   const solo=!p.some(Boolean)&&!origs().length&&meant();c.toggle('solo',solo);c.toggle('solo1',solo&&KINDS.every(k=>k==='vm'||!prefs.on.includes(k)));{dress($('verses'),p);const t=$('tan');if(t){t.querySelectorAll('.trio,.inter,.braid').forEach(e=>e.remove());t.querySelectorAll('.wv,.brd').forEach(e=>e.classList.remove('wv','brd'));t.querySelectorAll('.verse').forEach(v=>{const s=v.parentNode;const q=p.map(k=>v.querySelector('.blk.'+k)?k:({dev:'tam',tam:'dev'})[k]||k);dress({querySelectorAll:()=>[v]},q)})}}
   if(DOCS[cur.id].f!=='tx'){const w=away()?['','','']:chosen3();document.querySelectorAll('[data-pos]').forEach(s=>s.value=w[+s.dataset.pos])}
   /* with both printed scripts on, the English stands once, under the Kannada */
-  const many={olow:ori3()[1],low:shown3()[1],slow:origs().length&&shown3().length,ra:1,ox:1},hq=$('tools').offsetHeight;document.querySelectorAll('[data-qp]').forEach(s=>{const k=s.dataset.qp;s.value=prefs[k]||'off';s.parentNode.hidden=!many[k]});document.querySelectorAll('[data-ql]').forEach(s=>s.value=LETTERS.shown(prefs)?'on':'off');if($('tools').offsetHeight!==hq)bar();
+  const many={olow:ori3()[1],low:shown3()[1],slow:origs().length&&shown3().length,ra:1,ox:1,jo:shown3().length,vh:shown3().includes('simp')||origs().includes('pen')},hq=$('tools').offsetHeight;document.querySelectorAll('[data-qp]').forEach(s=>{const k=s.dataset.qp;s.value=prefs[k]||(k==='vh'?'h':'off');s.parentNode.hidden=!many[k]});document.querySelectorAll('[data-ql]').forEach(s=>s.value=LETTERS.shown(prefs)?'on':'off');if($('tools').offsetHeight!==hq)bar();
   const oo=ori3();document.querySelectorAll('[data-opos]').forEach(s=>s.value=oo[+s.dataset.opos]);
   document.querySelectorAll('[data-qm]').forEach(s=>s.value=meant()?LANGS.filter(k=>prefs.on.includes(k)&&all().includes(k)).join(','):'');document.querySelectorAll('[data-qs]').forEach(s=>s.value=prefs.split==='mid'?'mid':learns(DOCS[cur.id])?prefs.ch:'full');
   const h=hidden();
@@ -594,8 +597,8 @@ const quick=d=>{if(prefs.qk==='off'||d.f==='tx')return'';const q=(l,at,o)=>`<lab
     /* where the next one stands: shown only while there is more than one to place (apply) */
     place=(l,k,t)=>q(l,`data-qp="${k}" title="${t}"`,[['line','Each line'],['verse','Whole verse']]);
   return(O.length?`<div class="qg" role="group" aria-label="Original text">${three('Original','opos',O)}${place('2, 3 below','olow','Where the second and third original stand')}</div>`:'')+
-    (L.length?`<div class="qg" role="group" aria-label="Split for chanting">${three('Split','pos',L)}${place('2, 3 below','low','Where the second and third language of the split stand')}${O.length?place('Below original','slow','Where the split stands'):''}${q('How far','data-qs',learns(d)?[['off','Full learn'],['a','Full chant'],['c','As printed'],['mid','Middle way']]:[['full','Full'],['mid','Middle way']])}</div>`:'')+
-    (L.length&&all().includes('kan')?`<div class="qg" role="group" aria-label="Letters">${q('Joined ರ್ (r)','data-qp="ra" title="Joined consonants: as usual, or written apart"',[['std','Usual'],['easy','ರ್ apart'],['all','All apart']])}${['tv','nl'].includes(d.f)||d.col?'':q('ಒತ್ತಕ್ಷರ in English','data-qp="ox" title="Words with many ottaksharas, with the whole word in English under them"',[['off','Hide'],['3','3 joined'],['row','2 in a row'],['two','2 anywhere']])}${q('English letters','data-ql title="The sound of the letters you chose, in small English"',[['on','Show'],['off','Hide']])}</div>`:'')+
+    (L.length?`<div class="qg" role="group" aria-label="Split for chanting">${three('Split','pos',L)}${place('2, 3 below','low','Where the second and third language of the split stand')}${O.length?place('Below original','slow','Where the split stands'):''}${q('How far','data-qs',learns(d)?[['off','Full learn'],['a','Full chant'],['c','As printed'],['mid','Middle way']]:[['full','Full'],['mid','Middle way']])}${learns(d)?q('Joined words','data-qp="jo" title="The words joined by a hyphen, said in one go"',[['off','Plain'],['on','Green']]):''}</div>`:'')+
+    (L.length&&all().includes('kan')?`<div class="qg" role="group" aria-label="Letters">${q('Joined ರ್ (r)','data-qp="ra" title="Joined consonants: as usual, or written apart"',[['std','Usual'],['easy','ರ್ apart'],['all','All apart']])}${['tv','nl'].includes(d.f)||d.col?'':q('ಒತ್ತಕ್ಷರ in English','data-qp="ox" title="Words with many ottaksharas, with the whole word in English under them"',[['off','Hide'],['3','3 joined'],['row','2 in a row'],['two','2 anywhere']])}${learns(d)&&all().includes('simp')?q('Visarga in English','data-qp="vh" title="The visarga in the English lines: as h, or with its sign"',[['h','h: namaha'],['c',': nama:']]):''}${q('English letters','data-ql title="The sound of the letters you chose, in small English"',[['on','Show'],['off','Hide']])}</div>`:'')+
     (mean.length?q('Meaning','data-qm',[['','Off'],...mean.map(k=>[k,k==='me'?'English':'ಕನ್ನಡ']),...(mean.length>1?[['me,mk','Both']]:[])]):'')};
 const setMean=v=>still(()=>{const l=v?v.split(','):[];prefs.on=[...prefs.on.filter(k=>!LANGS.includes(k)),...l];if(l.length&&!WHAT.some(k=>prefs.on.includes(k)))prefs.on.push('vm');if(!origs().length&&!meant())prefs.sp='on';apply();keep()});
 /* one line under the bar, always on the screen: the version, one part or all, and the meanings */
@@ -849,7 +852,7 @@ document.addEventListener('click',e=>{
   else if(/^qk:/.test(s.set||''))still(()=>{prefs.qk=s.set.slice(3);tools();apply();keep()});
   else if(s.set)still(()=>{const [k,v]=s.set.split(':');prefs[k]=v;apply();keep()});
   else if(s.fs)still(()=>{prefs.fs=+s.fs?Math.min(1.8,Math.max(.7,Math.round((prefs.fs+ +s.fs)*10)/10)):1;apply();keep()});
-  else if(b.id==='usual'){prefs.two=['kan','simp'];prefs.l2='';prefs.l3='';prefs.low='line';prefs.ot=['',''];prefs.olow='line';prefs.slow='verse';prefs.sp='on';prefs.on=['vm'];prefs.split='full';prefs.ch='off';prefs.jo='off';prefs.brs='new';prefs.vs='plus';prefs.st='on';prefs.ro='on';prefs.vg='off';prefs.aft='off';prefs.sl='off';prefs.qk='on';prefs.hy='on';prefs.ra='std';prefs.li='ee';prefs.lu='oo';prefs.le='e';prefs.lo='o';prefs.rt='n';delete prefs.rr;LETTERS.reset(prefs);delete prefs.tx;redraw();keep()}
+  else if(b.id==='usual'){prefs.two=['kan','simp'];prefs.l2='';prefs.l3='';prefs.low='line';prefs.ot=['',''];prefs.olow='line';prefs.slow='verse';prefs.sp='on';prefs.on=['vm'];prefs.split='full';prefs.ch='off';prefs.jo='off';prefs.brs='new';prefs.vs='plus';prefs.st='on';prefs.ro='on';prefs.vg='off';prefs.aft='off';prefs.sl='off';prefs.qk='on';prefs.hy='on';prefs.ra='std';prefs.li='ee';prefs.lu='oo';prefs.le='e';prefs.lo='o';prefs.rt='n';delete prefs.rr;delete prefs.vh;delete prefs.cut;LETTERS.reset(prefs);delete prefs.tx;redraw();keep()}
   else if(s.go)go(cur.id,+s.go);
   else if(b.classList.contains('more')){const v=b.closest('.verse'),o=v.classList.toggle('open');b.textContent=o?'Show less':'Show all';b.setAttribute('aria-expanded',o);hold(v,Math.max(v.getBoundingClientRect().top,nav()+6))}
   else if(s.sec){leave();go(cur.id,cur.n,s.sec)}

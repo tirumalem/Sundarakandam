@@ -148,7 +148,7 @@ const dbar=()=>{const el=$('dbar');if(!doc||!doc.ready||doc.own||!doc.indic&&!do
  BAR(el,[...(doc.indic?[['Text',[{l:'Letters 1',o:[['','As in file'],...L3,...(doc.mean?[['none','None']]:[])],v:v.s,set:set('s')},{l:'Letters 2',o:[['','None'],...L3],v:v.l2,set:set('l2')},{l:'Letters 3',o:[['','None'],...L3],v:v.l3,set:set('l3')}]]]:[]),
   ...(one.length?[['In this document',one.map(([t,L])=>doc.multi?.has(t)?{...short(t),o:[['','None'],...L.map(([i,l])=>[i,l]),[L.map(b=>b[0]).join(),'Both']],v:on(L).map(b=>b[0]).join(),set:v=>{const W=v.split(',').filter(Boolean).map(Number);for(const b of L)if(W.includes(b[0])!==b[2])tell({doc:'choose',i:b[0]})}}
    :{...short(t),o:L.map(([i,l])=>[i,l]),v:on(L)[0][0],set:i=>tell({doc:'choose',i:+i})})]]:[]),
-  ...(doc.indic?[BARLETTERS(v.p,v.ra,q=>{setView(q);if($('dd').open)options()}),['Marks',[{l:'Svara marks',o:[['true','Shown'],['false','Hidden']],v:String(v.sv),set:x=>set('sv')(x==='true')}]]]:[])])};
+  ...(doc.indic?[BARLETTERS(v.p,v.ra,q=>{setView(q);if($('dd').open)options()},true),['Marks',[{l:'Svara marks',o:[['true','Shown'],['false','Hidden']],v:String(v.sv),set:x=>set('sv')(x==='true')}]]]:[])])};
 /* the choices a document has of its own, made safe: numbers, short texts, yes or no */
 const chs=C=>Array.isArray(C)?C.slice(0,12).filter(g=>Array.isArray(g)&&Array.isArray(g[1])).map(g=>[String(g[0]).slice(0,60),g[1].slice(0,12).filter(Array.isArray).map(b=>[+b[0]||0,String(b[1]).slice(0,40),!!b[2]])]):[];
 /* what a document sends is only ever shown as text */

@@ -19,7 +19,7 @@ const setOrig=(i,v)=>{const L=origs(),j=v?L.indexOf(v):-1;if(j>=0)L[j]=L[i];L[i]
 const splitsNow=()=>{if(!own.split)return[];const L=[own.none?'':scr,own.two,own.s3];return L.filter((x,i)=>x&&L.indexOf(x)===i&&!(i&&own.none&&x===L[0]))};
 const setSplit=(i,v)=>{const L=own.split?[own.none?'':scr,own.two,own.s3]:['','',''],j=v?L.indexOf(v):-1;if(j>=0)L[j]=L[i];L[i]=v;if(!L[1]&&L[2]){L[1]=L[2];L[2]=''}
   own.split=own.split||true;own.none=!L[0];own.two=L[1];own.s3=L[2];if(!L.some(Boolean)&&!origs().length&&!own.me&&!own.mk)own.me=true;if(L[0]&&L[0]!==scr){scr=was=L[0];put('sk41.script',scr)}saveOwn();still(()=>{plain();render()})};
-let was=scr,lp={};
+let was=scr,lp={};addEventListener('letters',()=>still(render));
 const LANG={kn:['ಕನ್ನಡ','sa-Knda'],sa:['देवनागरी','sa'],en:['English','sa-Latn']},TO={sa:deva,en:roman};
 const VERSES=[...document.querySelectorAll('.v')].map(el=>{const p=el.querySelector('.st'),raw=[...p.children].map(x=>x.dataset.t||x.textContent);
   return{el,p,raw,split:p.dataset.s?p.dataset.s.split('\n'):raw,word:p.dataset.p?p.dataset.p.split('\n'):raw}});
@@ -52,7 +52,7 @@ const render=()=>{if(own.split&&own.none&&!splitsNow().length&&!origs().length&&
   for(const b of document.querySelectorAll('[data-two]')){b.hidden=b.dataset.two===scr;b.setAttribute('aria-pressed',String((own.two===scr?'':own.two||'')===b.dataset.two))}
   for(const b of document.querySelectorAll('[data-three]')){const x=b.dataset.three;b.hidden=!!x&&(x===scr||x===own.two);b.setAttribute('aria-pressed',String((S[2]||'')===x))}
   for(const b of document.querySelectorAll('[data-orig]')){const[i,x]=b.dataset.orig.split(':');b.hidden=+i>O.length;b.setAttribute('aria-pressed',String((O[i]||'')===x))}
-  for(const b of document.querySelectorAll('[data-place]')){const[k,x]=b.dataset.place.split(':');b.setAttribute('aria-pressed',String((p[k]||(k==='slow'?'verse':'line'))===x))}};
+  for(const b of document.querySelectorAll('[data-place]')){const[k,x]=b.dataset.place.split(':');b.setAttribute('aria-pressed',String((p[k]||(k==='slow'?'verse':'line'))===x))}CUT.paint()};
 /* the choices made most often, in the bar at the top (bar.js), as on the reading page */
 const PLACE=[['line','Each line'],['verse','Whole verse']],setPlace=(k,v)=>{put('ct-prefs',{...site(),[k]:v});still(render)};
 const bars=(O,S,p)=>{let el=$('qbar');if(!el){el=document.createElement('div');el.id='qbar';el.className='in';const tb=document.querySelector('.tb');tb.classList.add('rb');tb.append(el);let first=true;new ResizeObserver(()=>{document.documentElement.style.setProperty('--tb',tb.offsetHeight+8+'px');
@@ -61,7 +61,8 @@ const bars=(O,S,p)=>{let el=$('qbar');if(!el){el=document.createElement('div');e
   const LG=['kn','sa','en'].map(k=>[k,LANG[k][0]]),none=['','None'],sp=own.split?[own.none?'':scr,own.two===scr?'':own.two,S[2]||'']:['','',''];
   BAR(el,[['Original text',[...[0,1,2].map(i=>({l:'Original '+(i+1),o:[none,...LG],v:O[i],set:v=>setOrig(i,v)})),{l:'2, 3 below',o:PLACE,v:p.olow||'line',set:v=>setPlace('olow',v),hide:O.length<2}]],
    ['Split for chanting',[...[0,1,2].map(i=>({l:'Split '+(i+1),o:[none,...LG],v:sp[i],set:v=>setSplit(i,v)})),{l:'2, 3 below',o:PLACE,v:p.low||'line',set:v=>setPlace('low',v),hide:S.length<2},{l:'Below original',o:PLACE,v:p.slow||'verse',set:v=>setPlace('slow',v),hide:!O.length||!S.length},
-     {l:'How far',o:[['true','Chanting'],['word','Sandhi undone']],v:String(own.split),set:v=>{own.split=v==='word'?v:true;saveOwn();still(render)},hide:!PADA||!own.split}]],
+     {l:'How far',o:[['true','Chanting'],['word','Sandhi undone']],v:String(own.split),set:v=>{own.split=v==='word'?v:true;saveOwn();still(render)},hide:!PADA||!own.split},
+     {l:'Joined words',t:'The words joined by a hyphen, said in one go',o:[['off','Plain'],['on','Green']],v:p.jo||'off',set:v=>{put('ct-prefs',{...site(),jo:v});still(render)},hide:!own.split}]],
    BARLETTERS(p,own.ra,q=>{if(q.ra)own.ra=q.ra;else put('ct-prefs',q.p);saveOwn();still(render)}),
    ['Meaning',[{l:'Meaning',o:[['','Off'],['me','English'],['mk','ಕನ್ನಡ'],['me,mk','Both']],v:[own.me&&'me',own.mk&&'mk'].filter(Boolean).join(),set:v=>{own.me=v.includes('me');own.mk=v.includes('mk');saveOwn();still(render)}}]]])};
 const plain=script;document.addEventListener('click',e=>{if(e.target.closest('#topline .scr button')&&own.none){own.none=false;saveOwn();still(render)}},true);script=()=>{if(scr!==was){if(own.two===scr)own.two=was;if(own.s3===scr)own.s3=was;was=scr;saveOwn()}plain();render()};
@@ -91,7 +92,7 @@ $('disp').innerHTML=head('Text options')+`<p>Tap a heading to open it. These cho
 ${part('prof','Profiles',PROFILES.html())}
 ${part('orig','Original text',`${[0,1,2].map(i=>`<h4>${['First','Second','Third'][i]}</h4><div class="seg typed">${[['','None'],...Object.entries(LANG).map(([k,[l]])=>[k,l])].map(([k,l])=>`<button class="pill" data-orig="${i}:${k}"${k?` lang="${LANG[k][1]}"`:''}>${l}</button>`).join('')}</div>`).join('')}<h4>Second and third</h4>${place('olow','Below each line','After the whole verse')}<p>The text as printed, not split.</p>`)}
 ${part('split','Split text for chanting',`${yes('split')}<h4>First language</h4><div id="topline" class="seg"><button class="pill" id="fnone">None</button></div><h4>Second, below it</h4><div class="seg typed"><button class="pill" data-two="">None</button>${Object.entries(LANG).map(([k,[l,g]])=>`<button class="pill" data-two="${k}" lang="${g}">${l}</button>`).join('')}</div><h4>Third</h4><div class="seg typed"><button class="pill" data-three="">None</button>${Object.entries(LANG).map(([k,[l,g]])=>`<button class="pill" data-three="${k}" lang="${g}">${l}</button>`).join('')}</div><h4>Second and third</h4>${place('low','Below each line','After the whole verse')}<h4>With the original</h4>${place('slow','Below each line of it','After the whole verse')}`)}
-${part('words','Splitting the words',`<h4>Parts of one word</h4>${yes('hy','Hyphen -','Space')}<p>Say the parts together, with no pause.</p>
+${part('words','Splitting the words',`<h4>Parts of one word</h4>${yes('hy','Hyphen -','Space')}<p>Say the parts together, with no pause.</p><button class="pill" data-pf="jo:Joined words in green"></button>
 ${PADA?`<h4>Sandhi undone</h4>${seg('split',[['word','Show'],['true','Hide']])}<p>The word split, for learning the meaning, not for chanting. The Vedic mantras and the Tamil verses stay as printed.</p>`:''}`)}
 ${part('sound','Letters and sounds',`<h4><span lang="kn">ಒತ್ತಕ್ಷರ / ಸಂಯುಕ್ತಾಕ್ಷರ</span> · <span lang="sa">संयुक्ताक्षरम्</span></h4>${seg('ra',[['std','<span>Usual: ಕರ್ಮ, ಭಕ್ತ · <span lang="sa">कर्म, भक्त</span></span>'],['easy','<span>ರ್ apart: ಕ<b class="rr">ರ್</b>\u200cಮ, ಭಕ್ತ · <span lang="sa">क<b class="rr">र्</b>\u200cम, भक्त</span></span>'],['all','<span>All apart: ಕ<b class="rr">ರ್</b>\u200cಮ, ಭಕ್\u200cತ · <span lang="sa">क<b class="rr">र्</b>\u200cम, भक्\u200cत</span></span>']])}<p>Joined consonants. Apart is easier to read: each consonant is written where it is said, and <b class="rr">ರ್</b> is bold, in its own colour.</p>
 ${LETTERS.vowels(LETTERS.EX.sa)}

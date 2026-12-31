@@ -20,7 +20,7 @@ Families of text, after the template the current page was made with:
   sk  tools/template.html (Sanskrit)      tv  tools/tiruppaavai/template.html (word meanings, upanyasam)
   nl  tools/naalayiram/template.html      tx  shown exactly as typed
 """
-import ast, atexit, base64, contextlib, glob, hashlib, html, io, json, os, re, shutil, sys, tempfile, unicodedata, urllib.parse
+import ast, atexit, base64, contextlib, functools, glob, hashlib, html, io, json, os, re, shutil, sys, tempfile, unicodedata, urllib.parse
 import zlib
 import verses as V
 from collections import Counter
@@ -1331,6 +1331,19 @@ def utsava_page():
     said['guru'] += '\n' + said.pop('guru-more')
     said['kala'] = re.sub(r'<p class="small">.*?</p>\s*', '', said['kala'], flags=re.S)
     code = p[p.index('const deva='):p.index('/* the recitation of each sarga')]
+    # the words that are split for chanting on these pages: every split must give back the printed word, letter for letter
+    signs, cuts = dict(zip('ಅಆಇಈಉಊಋಏಐಓಔ', ('', *'ಾಿೀುೂೃೇೈೋೌ'))), []
+    for line in read('data/festivals/splits.txt').splitlines():
+        if not line or line[0] == '#':
+            continue
+        word, _, cut = line.partition(' = ')
+        whole = functools.reduce(lambda a, x: a[:-1] + signs[x[0]] + x[1:] if a.endswith('್') and x[0] in signs else a + x, (cut or word).split('-'))
+        plain = lambda s: re.sub('(ಮ್|ಙ್|ಞ್|ಣ್|ನ್)(?=[ಕ-ಹ])', 'ಂ', re.sub('[॒॑᳚]', '', s))
+        assert '-' in (cut or word) and (not cut or plain(whole) == plain(word)), ('splits.txt: not the letters of the printed word', line)
+        cuts.append(f'{word}={cut}' if cut else word)
+    cutter = read('tools/site/cut.js')
+    assert cutter.count("const LIST=''") == 1
+    write('assets/cut.js', cutter.replace("const LIST=''", f"const LIST='{' '.join(cuts)}'"))
     assert page.count('const SAID={};\n/*SCRIPT*/') == 1
     write('utsava.html', page.replace('const SAID={};\n/*SCRIPT*/', f'const SAID={js(said)};\n{code}'))
     # the sankalpam of the day on the main page: the same words and the same change of letters

@@ -18,7 +18,7 @@ button.go.main,main a.go.main{background:var(--gold);color:#2a0f08}.pill[aria-pr
 <section id="lists"></section><section id="list"></section><section id="birthdays"></section><section id="days"></section><section id="said"></section>
 </main>
 <footer class="in"><p>Everything you enter stays on this device, in this browser. It is not sent anywhere. To erase it, use Settings.</p></footer>
-<script src="assets/back.js"></script><script src="assets/find.js"></script><script src="assets/almanac.js"></script><script src="assets/utsava.js"></script>
+<script src="assets/back.js"></script><script src="assets/find.js"></script><script src="assets/almanac.js"></script><script src="assets/utsava.js"></script><script src="assets/cut.js"></script>
 <script>{
 /*SCRIPT*/
 /*SHARED*/
@@ -48,6 +48,7 @@ function days(){const S=UT.starDays(START,41);$('days').hidden=!UT.BDAY().length
  $('days').innerHTML=`<h2>Star birthdays in the 41 days</h2>${S.length?`<ul class="dates">${S.map(x=>`<li><b>${UT.show(x.x.D)}, day ${x.n}</b><span>${typed(x.b.n)}, ${UT.NE[x.x.b.star]}${UT.isNamed(x.b.n)?'':', not named yet'}</span> <a href="parayana.html#day-${x.n}">Open the sankalpam</a></li>`).join('')}</ul>`:`<p>None falls between ${UT.show(START)} and ${UT.show(A.plus(START,40))}.</p>`}`}
 function said(){const once=L.filter(x=>x.rel&&x.on==='b').map(x=>x.name).filter(Boolean);$('said').innerHTML=`<h2>How it is said</h2><div class="say vow"><p>${UT.kamya(UT.named([],T))}</p></div>${once.length?`<p>Only on the star birthday: ${list(once)}.</p>`:''}${UT.useOf('parayana')===T.id?`<a class="go main" href="parayana.html">Open today's sankalpam</a>`:''}`}
 const open=id=>{gone=false;msg='';load(id);put('ct-sankcur',T.id);if(want()!=null)history.replaceState(null,'',location.pathname);all()};
+addEventListener('letters',()=>script());
 const all=()=>{lists();people();birthdays();days();said();script()};
 /* draw again and put the reader back where they were */
 const again=()=>{const a=document.activeElement,q=a&&(a.id?'#'+a.id:a.dataset?.m!=null?`[data-m="${a.dataset.m}"][data-f="${a.dataset.f}"]`:'');all();if(q)document.querySelector(q)?.focus({preventScroll:true})};
