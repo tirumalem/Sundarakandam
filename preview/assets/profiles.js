@@ -9,7 +9,7 @@ const esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
    a number, the order of the values or the bits; new values go at the end of a list and new choices take a new number */
 const two=o=>[o,'verse'==o?'line':'verse'],OO=['on','off'];
 const LET=['k','kh','g','gh','G','c','C','j','J','Y','T','Th','D','Dh','N','t','th','d','dh','n','p','ph','b','bh','m','y','r','l','v','z','S','s','h','L','R','zh','rr'],FIVE=['gh','G','C','J','Y'];
-/* lines 2 and 3: an original (o:) or a split (s:). New ones only at the end, 16 at most */
+/* a third original (o:) in l2 and a third split language (s:) in l3; codes made on 31 December 2026 may have them the other way round. New ones only at the end, 16 at most */
 const LN=['','o:orig','o:korig','o:ata','o:akn','o:aen','o:pen','s:dev','s:tam','s:kan','s:simp','s:iast'];
 const SET=[[1,'two.0',['kan','','dev','tam','simp','iast'],3],[2,'two.1',['simp','','dev','tam','kan','iast'],3],
  [3,'ot.0',['','orig','korig','ata','akn','aen','pen','pta','pkn'],4],[4,'ot.1',['','orig','korig','ata','akn','aen','pen','pta','pkn'],4],

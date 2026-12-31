@@ -144,7 +144,7 @@ body:not(.lay) .inter,.lay .wv,.brd{display:none!important}
 .bg{margin-bottom:20px;break-inside:avoid}.bg.hv{margin-bottom:34px}.bg>div:first-child{margin-bottom:.3em}.bg .oe{margin-bottom:.2em!important}.bg .inter .lg,.bg .inter .lg.hv{margin-bottom:0!important}.bg .le{margin-bottom:0!important}
 .lg{display:flex;flex-wrap:wrap;gap:12px 34px;margin-bottom:14px}.lg.hv{margin-bottom:28px}.lg .pd{display:inline}
 /* two halves of a line joined by a hyphen: the first language in one piece, the second below it (reader.js, joinW) */
-body:not(.no-hy) .one{gap:0!important}body:not(.no-hy) .one>.pr{display:contents}body:not(.no-hy) .one>.pr>:first-child{order:1}body:not(.no-hy) .one::after{content:'';flex:0 0 100%;order:2}body:not(.no-hy) .one>.pr>:last-child{order:3}body:not(.no-hy) .one>.pr:first-child p{margin-right:0!important}
+body:not(.no-hy) .one{gap:0!important}body:not(.no-hy) .one>.pr{display:contents}body:not(.no-hy) .one>.pr>:first-child{order:1}body:not(.no-hy) .one::after{content:'';flex:0 0 100%;order:2}body:not(.no-hy) .one>.pr>:nth-child(2){order:3}body:not(.no-hy) .one:has(.pr>:nth-child(3))::before{content:'';flex:0 0 100%;order:4}body:not(.no-hy) .one>.pr>:nth-child(3){order:5}body:not(.no-hy) .one>.pr:first-child p{margin-right:0!important}
 .inter .ln{line-height:1.45}.inter .simp .ln,.inter .iast .ln{line-height:1.4}
 /* the bottom language is smaller and lighter, so the eye follows the top one */
 .inter .pr>div+div .ln{color:var(--soft);font-size:calc(22px*var(--fs))}.inter .pr>div+div.dev .ln{font-size:calc(26px*var(--fs))}
@@ -266,3 +266,6 @@ body.find .top,body.find #used,body.find #now,body.find #colls,body.find .foot,b
 /* up to three lines, one under the other: original and split to compare */
 .trio .bg>div{margin:0 0 .12em}.trio .bg>div+div:not(.inter) p{color:var(--soft);font-size:calc(22px*var(--fs))}.trio .bg>div+div.dev p,.trio .bg>div+div.orig p{font-size:calc(24px*var(--fs))}.trio .bg p{margin-bottom:.1em!important}
 .trio.tall>.blk{margin-bottom:12px}#tools .qk span{white-space:nowrap}
+/* the bar in sections: the originals, the split, then the meaning */
+#tools .qg{flex:none;display:flex;height:44px;border:1.5px solid #ffffff59;border-radius:12px}#tools .qg .qk{height:auto;border:0;border-radius:10px;padding:2px 2px 0 9px}#tools .qg .qk+.qk{border-left:1px solid #ffffff33;border-radius:0}#tools .qg .qk:focus-within{box-shadow:inset 0 0 0 2px var(--gold)}#tools .qg select{field-sizing:content;min-width:3.6em}#tools .qk:not(.qg .qk) select{field-sizing:content}#tools .tbn{padding:0 10px}
+@media(min-width:641px){#tools{flex-wrap:wrap}}
