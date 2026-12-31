@@ -1,0 +1,182 @@
+# The sankalpams of this site in one place, for practice. The wording is that of the other pages: only hyphens were put in at the joins of the words.
+# tools/check_sankalpa.py compares every line with them. ph Kannada | English: one phrase of the common part. row title | Kannada | English: one ending.
+# [word]: a place to fill in. table: a list made by the page
+== 1. How a sankalpam is built
+p Every sankalpam has the same five parts. Learn parts 1, 2 and 3 once. After that only the words of the day and the ending change.
+item Part 1 | Who gives the command, and where in time and space we are. It is always the same.
+item Part 2 | The day: year, half year, season, month, fortnight, tithi, weekday and star. Look these up in the almanac.
+item Part 3 | At the command of the Lord and for His joy. It is always the same.
+item Part 4 | For whom, only when a person is named: gotra, star, rashi and name.
+item Part 5 | What I shall do. It ends in ಕರಿಷ್ಯೇ, "I shall do".
+p How to practise: say one phrase at a time until it is easy, then join two, then a whole part. A hyphen joins the parts of one word: do not stop there. First do achamana, pranayama and the guru parampara. Hold the right hand over the left on the right thigh while you say the sankalpam.
+== 2. Part 1: time and place
+ph ಹರಿರೋಂ ತತ್ಸತ್ | Hari Om, that is the truth
+ph ಶ್ರೀ-ಗೋವಿಂದ ಗೋವಿಂದ ಗೋವಿಂದ, | Govinda, Govinda, Govinda
+ph ಅಸ್ಯ ಶ್ರೀ-ಭಗವತಃ ಮಹಾ-ಪುರುಷಸ್ಯ | of the Lord, the supreme Person
+ph ಶ್ರೀ-ವಿಷ್ಣೋರಾಜ್ಞಯಾ ಪ್ರವರ್ತಮಾನಸ್ಯ | who goes on by the command of Vishnu
+ph ಅದ್ಯ-ಬ್ರಹ್ಮಣಃ ದ್ವಿತೀಯ-ಪರಾರ್ಧೇ | in the second half of the life of the present Brahma
+ph ಶ್ರೀ-ಶ್ವೇತ-ವರಾಹ-ಕಲ್ಪೇ | in the kalpa of the white Varaha
+ph ವೈವಸ್ವತ-ಮನ್ವಂತರೇ | in the time of Vaivasvata Manu
+ph ಕಲಿ-ಯುಗೇ ಪ್ರಥಮ-ಪಾದೇ | in the first quarter of the Kali age
+ph ಜಂಬೂ-ದ್ವೀಪೇ ಭಾರತ-ವರ್ಷೇ ಭರತ-ಖಂಡೇ | in India: in Jambu dvipa, Bharata varsha, Bharata khanda
+ph ಶಕಾಬ್ದೇ ಮೇರೋಃ ದಕ್ಷಿಣೇ ಪಾರ್ಶ್ವೇ | in the Shaka era, on the south side of Meru
+ph (ಕ್ರೌಂಚ-ದ್ವೀಪೇ ರಮಣಕ-ವರ್ಷೇ ಐಂದ್ರ-ಖಂಡೇ ಶಕಾಬ್ದೇ ಮೇರೋಃ ಪಶ್ಚಿಮೇ ಪಾರ್ಶ್ವೇ), | in America, say this in place of the two lines above: in Krauncha dvipa, Ramanaka varsha, Aindra khanda, in the Shaka era, on the west side of Meru
+ph ಅಸ್ಮಿನ್ ವರ್ತಮಾನೇ | in this present time
+ph ಸೌರ-ಮಾನೇನ ಚಾಂದ್ರ-ಮಾನೇನ ಚ ವ್ಯಾವಹಾರಿಕೇ | which is counted by the sun and by the moon
+ph ಪ್ರಭವಾದಿ-ಷಷ್ಟಿ-ಸಂವತ್ಸರಾಣಾಂ ಮಧ್ಯೇ, | among the sixty years that begin with Prabhava
+== 3. Part 2: the day
+p Put the words of the day where a name stands in a box. The lists are under 5, The words of the day.
+ph ಶ್ರೀ [year] ನಾಮ-ಸಂವತ್ಸರೇ, | in the year named so
+ph [half year] , [season] , | in this half of the year, in this season
+ph ಸೌರ-ಮಾನೇನ [solar month] ಮಾಸೇ, | in this month by the sun
+ph ಚಾಂದ್ರ-ಮಾನೇನ [lunar month] ಮಾಸೇ, | in this month by the moon
+ph [fortnight] , [tithi] ಪುಣ್ಯ-ತಿಥೌ, | in this fortnight, on this holy tithi
+ph [weekday] ವಾಸರ-ಯುಕ್ತಾಯಾಂ, | with this weekday
+ph [star] ನಕ್ಷತ್ರ-ಯುಕ್ತಾಯಾಂ, | with this star
+ph ಪುಣ್ಯ-ನಕ್ಷತ್ರ, ಪುಣ್ಯ-ಯೋಗ, ಪುಣ್ಯ-ಕರಣ, | with holy star, yoga and karana
+ph ವಿಷ್ಣು-ನಕ್ಷತ್ರ ವಿಷ್ಣು-ಯೋಗ ವಿಷ್ಣು-ಕರಣ | all of them Vishnu's own
+ph ಏವಂ-ಗುಣ ವಿಶೇಷಣ ವಿಶಿಷ್ಟಾಯಾಂ, | marked by such good qualities
+ph ಅಸ್ಯಾಂ [tithi] ಪುಣ್ಯ-ತಿಥೌ, | on this holy tithi
+== 4. Part 3: at His command, for His joy
+ph ಶ್ರೀ-ಭಗವದಾಜ್ಞಯಾ | at the command of the Lord
+ph ಶ್ರೀಮನ್ನಾರಾಯಣ-ಪ್ರೀತ್ಯರ್ಥಂ, | for the joy of Sriman Narayana
+p The ending of the day follows here.
+== 5. The words of the day
+table all
+== 6. One day in full
+p Read this aloud when the phrases are easy. Only the ending is missing: take one from the lists below.
+table example
+== 7. Part 4: when a person is named
+p Said for a birthday, a temple pooja or a wish. Fill in the names. In a pooja for oneself start with ಮಮ, "my".
+row A man or a boy | ಮಮ [gotra] ಗೋತ್ರೋದ್ಭವಸ್ಯ [star] ನಕ್ಷತ್ರೇ [rashi] ರಾಶೌ ಜಾತಸ್ಯ [name] ನಾಮಧೇಯಸ್ಯ ಸಕುಟುಂಬಸ್ಯ | of me, born in this gotra, under this star and rashi, named so, with my family
+row A woman or a girl | ಮಮ [gotra] ಗೋತ್ರೋದ್ಭವಾಯಾಃ [star] ನಕ್ಷತ್ರೇ [rashi] ರಾಶೌ ಜಾತಾಯಾಃ [name] ನಾಮ್ನ್ಯಾಃ ಸಕುಟುಂಬಾಯಾಃ | the same, with the endings for a woman
+row What is asked | ಕ್ಷೇಮ ಸ್ಥೈರ್ಯ ವೀರ್ಯ ವಿಜಯ ಆಯುರಾರೋಗ್ಯ ಐಶ್ವರ್ಯಾಭಿವೃದ್ಧ್ಯರ್ಥಂ, [wish] ಸಿದ್ಧ್ಯರ್ಥಂ ಚ, | for well-being, firmness, strength, victory, long life, health and prosperity to grow, and for this wish
+row In the temple | ಅಸ್ಮಿನ್ ದೇವಾಲಯೇ [Lord] ಸನ್ನಿಧೌ [Lord] ಪ್ರೀತ್ಯರ್ಥಂ [pooja] ಕರಿಷ್ಯೇ | in this temple, before this Lord and for His joy, I shall have this pooja done
+row The pooja: 108 names | ಅಷ್ಟೋತ್ತರ-ಶತ-ನಾಮಾರ್ಚನಂ | archana with 108 names
+row The pooja: 1,000 names | ಸಹಸ್ರ-ನಾಮಾರ್ಚನಂ | archana with 1,000 names
+row The pooja: others | ಆರಾಧನಂ, ತಿರುಮಂಜನಂ, ಕಲ್ಯಾಣೋತ್ಸವಂ, ವಿಶೇಷ-ಪೂಜಾಂ | aradhanam, thirumanjanam, Kalyana Utsavam, special pooja
+== 8. Endings for every day
+p Sandhyavandanam has its own short sankalpams, without parts 1 and 2. Each begins ಶ್ರೀಭಗವದಾಜ್ಞಯಾ ಶ್ರೀಮನ್ನಾರಾಯಣಪ್ರೀತ್ಯರ್ಥಂ. Other readings are on the Sandhyavandanam page.
+row Start of each sandhya sankalpam | ಶ್ರೀ-ಭಗವದಾಜ್ಞಯಾ ಶ್ರೀಮನ್ನಾರಾಯಣ-ಪ್ರೀತ್ಯರ್ಥಂ | at the command of the Lord and for the joy of Sriman Narayana. Also said: ಭಗವತ್ಪ್ರೀತ್ಯರ್ಥಂ
+row Sandhya, morning | ಪ್ರಾತಃ ಸಂಧ್ಯಾಮುಪಾಸಿಷ್ಯೇ | I shall worship at the morning sandhya
+row Sandhya, midday | ಮಾಧ್ಯಾಹ್ನಿಕ-ಸಂಧ್ಯಾಮುಪಾಸಿಷ್ಯೇ | I shall worship at the midday sandhya
+row Sandhya, evening | ಸಾಯಂ ಸಂಧ್ಯಾಮುಪಾಸಿಷ್ಯೇ | I shall worship at the evening sandhya
+row Arghyam | ಪ್ರಾತಃ ಸಂಧ್ಯಾ (ಮಾಧ್ಯಾಹ್ನಿಕ-ಸಂಧ್ಯಾ, ಸಾಯಂ ಸಂಧ್ಯಾ) ಅರ್ಘ್ಯ-ಪ್ರದಾನಂ ಕರಿಷ್ಯೇ | I shall offer arghyam at the morning (midday, evening) sandhya
+row Arghyam when late, morning | ಪ್ರಾತಃ ಸಂಧ್ಯಾ ಕಾಲಾತೀತ-ಪ್ರಾಯಶ್ಚಿತ್ತಾರ್ಥಂ / ತುರೀಯ ಅರ್ಘ್ಯ-ಪ್ರದಾನಂ ಕರಿಷ್ಯೇ | to make up for the time that has passed, a fourth arghyam
+row Arghyam when late, midday | ಮಾಧ್ಯಾಹ್ನಿಕ-ಸಂಧ್ಯಾ ಕಾಲಾತೀತ-ಪ್ರಾಯಶ್ಚಿತ್ತಾರ್ಥಂ / ಅರ್ಘ್ಯ-ಪ್ರದಾನಂ ಕರಿಷ್ಯೇ | the same at midday
+row Arghyam when late, evening | ಸಾಯಂ ಸಂಧ್ಯಾ ಕಾಲಾತೀತ-ಪ್ರಾಯಶ್ಚಿತ್ತಾರ್ಥಂ / ತುರೀಯ ಅರ್ಘ್ಯ-ಪ್ರದಾನಂ ಕರಿಷ್ಯೇ | the same in the evening
+row Gayatri japam: the number | ಅಷ್ಟೋತ್ತರ-ಶತ-ಸಂಖ್ಯಯಾ (ಅಷ್ಟಾವಿಂಶತಿ-ಸಂಖ್ಯಯಾ) | 108 times (28), said after the word for the sandhya. For 1,008: ಅಷ್ಟೋತ್ತರ-ಸಹಸ್ರ-ಸಂಖ್ಯಯಾ
+row Gayatri japam, morning | ಪ್ರಾತಃ ಸಂಧ್ಯಾ [number] ಗಾಯತ್ರೀ-ಮಹಾ-ಮಂತ್ರ-ಜಪಂ ಕರಿಷ್ಯೇ | I shall do the Gayatri japam of the morning sandhya
+row Gayatri japam, midday | ಮಾಧ್ಯಾಹ್ನಿಕ-ಸಂಧ್ಯಾ [number] ಗಾಯತ್ರೀ-ಮಹಾ-ಮಂತ್ರ-ಜಪಂ ಕರಿಷ್ಯೇ | of the midday sandhya
+row Gayatri japam, evening | ಸಾಯಂ ಸಂಧ್ಯಾ [number] ಗಾಯತ್ರೀ-ಮಹಾ-ಮಂತ್ರ-ಜಪಂ ಕರಿಷ್ಯೇ | of the evening sandhya
+row Upasthanam, morning | ಪ್ರಾತಃ ಸಂಧ್ಯಾ ಗಾಯತ್ರೀ ಉಪಸ್ಥಾನಂ ಕರಿಷ್ಯೇ | I shall do the upasthanam of the morning sandhya
+row Upasthanam, midday | ಮಾಧ್ಯಾಹ್ನಿಕ-ಸಂಧ್ಯಾ ಗಾಯತ್ರೀ ಉಪಸ್ಥಾನಂ ಕರಿಷ್ಯೇ | of the midday sandhya
+row Upasthanam, evening | ಸಾಯಂ ಸಂಧ್ಯಾ ಗಾಯತ್ರೀ ಉಪಸ್ಥಾನಂ ಕರಿಷ್ಯೇ | of the evening sandhya
+row Aradhanam at home | ಶ್ರೀ-ಭಗವದಾಜ್ಞಯಾ ಶ್ರೀಮನ್ನಾರಾಯಣ-ಪ್ರೀತ್ಯರ್ಥಂ ಇಜ್ಯಾ-ಕಾಲಿಕಂ ಭಗವದಾರಾಧನಂ ಕರಿಷ್ಯೇ | I shall do the worship of the Lord at the time of ijya
+row Aradhanam, the longer form | ಓಂ ಕೃತಂಚ ಕರಿಷ್ಯಾಮಿ ಭಗವನ್ ನಿತ್ಯೇನ ಭಗವತ್ಪ್ರೀತ್ಯರ್ಥೇನ / ಮಹಾ-ವಿಭೂತಿ-ಚಾತುರಾತ್ಮ್ಯ-ಭಗವದ್ವಾಸುದೇವ-ಪಾದಾರವಿಂದಾರ್ಚನೇನ / ಇಜ್ಯಯಾ ಭಗವತ್ಕರ್ಮಣಾ ಭಗವಂತಂ ವಾಸುದೇವಮರ್ಚಯಿಷ್ಯಾಮಿ | for His joy alone I shall worship the lotus feet of Vasudeva, by this daily worship which is His own work
+row Samidadhanam, morning | ಪ್ರಾತಸ್ಸಮಿಧ ಆಧಾಸ್ಯೇ | I shall lay the samits on the fire in the morning
+row Samidadhanam, evening | ಸಾಯಂ ಸಮಿಧ ಆಧಾಸ್ಯೇ | the same in the evening
+row Homam at home | [deity] ಪ್ರಸಾದ-ಸಿದ್ಧ್ಯರ್ಥಂ [deity] ಹೋಮ-ಕರ್ಮ ಯಥಾ-ಶಕ್ತಿ ಕರಿಷ್ಯೇ | to gain the grace of this form of the Lord, I shall do His homam as well as I can
+== 9. Endings for the parayana
+row Added to part 3 | ಭಗವತ್ಕೈಂಕರ್ಯ-ರೂಪಂ ಶ್ರೀಮನ್ನಾರಾಯಣ-ಪ್ರೀತ್ಯರ್ಥಂ / ಶ್ರೀ-ಸೀತಾ-ಲಕ್ಷ್ಮಣ-ಭರತ-ಶತ್ರುಘ್ನ-ಹನುಮತ್ಸಮೇತ / ಶ್ರೀ-ರಾಮಚಂದ್ರ-ಪ್ರೀತ್ಯರ್ಥಂ, | as service to the Lord, for the joy of Narayana and of Rama with Sita, Lakshmana, Bharata, Shatrughna and Hanuman
+row Day 1, Sankshepa Ramayanam | ಅದ್ಯ ಆರಪ್ಸ್ಯಮಾನಸ್ಯ ಏಕ-ಚತ್ವಾರಿಂಶದ್ದಿನಾತ್ಮಕಸ್ಯ / ಸುಂದರ-ಕಾಂಡ-ಮಂಡಲ-ಪಾರಾಯಣಸ್ಯ ಪೂರ್ವಾಂಗತ್ವೇನ / ಶ್ರೀಮದ್ವಾಲ್ಮೀಕಿ-ರಾಮಾಯಣೇ ಬಾಲ-ಕಾಂಡೇ / ಪ್ರಥಮ-ಸರ್ಗಾತ್ಮಕಂ ಸಂಕ್ಷೇಪ-ರಾಮಾಯಣ-ಪಾರಾಯಣಂ ಕರಿಷ್ಯೇ | as the opening of the 41-day Sundara Kandam parayana that begins today, I shall recite the first sarga of the Bala Kandam
+row Day 1, the great sankalpam | ಅದ್ಯ-ಪ್ರಭೃತಿ ಏಕ-ಚತ್ವಾರಿಂಶದ್ದಿನ-ಪರ್ಯಂತಂ ಮಂಡಲ-ಕಾಲೇ / ಆದ್ಯೇಷು ಸಪ್ತವಿಂಶತಿ-ದಿನೇಷು ಪ್ರತಿ-ದಿನಂ ಸರ್ಗ-ದ್ವಯಮ್, / ಅನಂತರೇಷು ಚತುರ್ದಶ-ದಿನೇಷು ಪ್ರತಿ-ದಿನಮ್ ಏಕೈಕಂ ಸರ್ಗಂ ಚ ಇತಿ ಕ್ರಮೇಣ / ಅಷ್ಟಷಷ್ಟಿ-ಸರ್ಗಾತ್ಮಕಸ್ಯ ಶ್ರೀಮದ್ವಾಲ್ಮೀಕಿ-ರಾಮಾಯಣಾಂತರ್ಗತಸ್ಯ / ಸುಂದರ-ಕಾಂಡಸ್ಯ ಪಾರಾಯಣಂ ಯಥಾ-ಶಕ್ತಿ ಕರಿಷ್ಯೇ । / ತದಂಗತಯಾ ಅದ್ಯ ಪ್ರಥಮೇ ದಿನೇ ಶ್ರೀಮದ್ವಾಲ್ಮೀಕಿ-ರಾಮಾಯಣೇ ಸುಂದರ-ಕಾಂಡೇ / ಪ್ರಥಮ-ದ್ವಿತೀಯ-ಸರ್ಗಯೋಃ | from today for 41 days, two sargas a day for the first 27 days and one a day for the next 14, I shall recite the 68 sargas of the Sundara Kandam as well as I can. As part of it, today, sargas 1 and 2: end with ಪಾರಾಯಣಂ ಕರಿಷ್ಯೇ
+row Days 2 to 41 | ಏಕ-ಚತ್ವಾರಿಂಶದ್ದಿನಾತ್ಮಕೇ ಸುಂದರ-ಕಾಂಡ-ಮಂಡಲ-ಪಾರಾಯಣೇ / ಅದ್ಯ [day] ದಿನೇ ಶ್ರೀಮದ್ವಾಲ್ಮೀಕಿ-ರಾಮಾಯಣೇ ಸುಂದರ-ಕಾಂಡೇ / [sargas] ಪಾರಾಯಣಂ ಕರಿಷ್ಯೇ | in the 41-day parayana, on this day, I shall recite these sargas. The two words for each day are below
+table days
+== 10. Endings for the yajnopavita, Upakarma and Gayatri Japam
+row Changing the thread | ಶ್ರೌತ-ಸ್ಮಾರ್ತ-ವಿಹಿತ-ನಿತ್ಯ-ಕರ್ಮಾನುಷ್ಠಾನ-ಯೋಗ್ಯತಾ-ಸಿದ್ಧ್ಯರ್ಥಂ / ಯಜ್ಞೋಪವೀತ-ಧಾರಣಂ ಕರಿಷ್ಯೇ | to be fit for the daily duties given by the Veda and the smritis, I put on the yajnopavita
+row Second thread, a householder | ಗಾರ್ಹಸ್ಥ್ಯಾರ್ಥಂ ದ್ವಿತೀಯ-ಯಜ್ಞೋಪವೀತ-ಧಾರಣಂ ಕರಿಷ್ಯೇ | for the life of a householder, the second yajnopavita
+row Consecrating new threads | ಯಜ್ಞೋಪವೀತ-ಪ್ರತಿಷ್ಠಾಂ ಕರಿಷ್ಯೇ | I shall do the pratishtha of the yajnopavita
+row Kamokarshit japam | ತೈಷ್ಯಾಂ ಪೌರ್ಣಮಾಸ್ಯಾಂ ಅಧ್ಯಾಯೋತ್ಸರ್ಜನಾಕರಣ-ಪ್ರಾಯಶ್ಚಿತ್ತಾರ್ಥಂ / ಅಷ್ಟೋತ್ತರ-ಸಹಸ್ರ-ಸಂಖ್ಯಯಾ (ಅಷ್ಟೋತ್ತರ-ಶತ-ಸಂಖ್ಯಯಾ) / ಕಾಮೋಽಕಾರ್ಷೀನ್ಮನ್ಯುರಕಾರ್ಷೀತ್ ಇತಿ ಮಹಾ-ಮಂತ್ರ-ಜಪಂ ಕರಿಷ್ಯೇ | to make up for not doing the utsarjana of Vedic study on the Taishya full moon, japam 1,008 (108) times
+row Upakarma | ಶ್ರಾವಣ್ಯಾಂ ಪೌರ್ಣಮಾಸ್ಯಾಂ ಅಧ್ಯಾಯೋಪಾಕರ್ಮ ಕರಿಷ್ಯೇ, / ತದಂಗಂ ಕಾಂಡರ್ಷಿ-ತರ್ಪಣಂ ಕರಿಷ್ಯೇ, / ತದಂಗಂ ಯಜ್ಞೋಪವೀತ-ಧಾರಣಂ ಕರಿಷ್ಯೇ, / ತದಂಗಂ ಸ್ನಾನಂ ಕರಿಷ್ಯೇ | on the Shravana full moon I begin Vedic study again, with the tarpanam to the kanda rishis, the new thread and the bath as its parts
+row Upakarma, a brahmachari adds | ತದಂಗತಯಾ ಮೌಂಜ್ಯಜಿನ-ದಂಡ-ಧಾರಣಾನಿ ಕರಿಷ್ಯೇ | and I put on the munja girdle, the deerskin and the staff
+row Gayatri Japam, the next day | ಮಿಥ್ಯಾಧೀತ-ಪ್ರಾಯಶ್ಚಿತ್ತಾರ್ಥಂ ಅಷ್ಟೋತ್ತರ-ಸಹಸ್ರ-ಸಂಖ್ಯಯಾ / ಗಾಯತ್ರೀ-ಮಹಾ-ಮಂತ್ರ-ಜಪಂ ಕರಿಷ್ಯೇ | to make up for faults in study, the Gayatri 1,008 times
+== 11. Endings for festivals
+p In the order of the year from Chithirai. Where two or three are given, each is said before its own act.
+row Tamil New Year | ನೂತನ-ಸಂವತ್ಸರಾರಂಭೇ ವಿಶೇಷ-ತಿರುವಾರಾಧನಂ ಕರಿಷ್ಯೇ | at the start of the new year, special worship
+row Ramanuja Jayanti | ಶ್ರೀ-ಭಗವದ್ರಾಮಾನುಜ-ಜಯಂತೀ-ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ | special worship for the birth star of Ramanuja
+row Akshaya Tritiya | ಅಕ್ಷಯ-ತೃತೀಯಾ-ಪುಣ್ಯ-ಕಾಲೇ ಶ್ರೀ-ಲಕ್ಷ್ಮೀ-ನಾರಾಯಣ-ವಿಶೇಷಾರಾಧನಂ / ಯಥಾ-ಶಕ್ತಿ ದಾನಂ ಚ ಕರಿಷ್ಯೇ | worship of Lakshmi Narayana, and giving as I am able
+row Narasimha Jayanti, fast | ಶ್ರೀ-ನೃಸಿಂಹ-ಜಯಂತೀಮುಪೋಷ್ಯ ಪಾರಣಾಂ ಕರಿಷ್ಯೇ | I shall fast for Narasimha Jayanti and then break the fast
+row Narasimha Jayanti, evening | ಶ್ರೀ-ನೃಸಿಂಹ-ಜಯಂತೀ-ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ | special worship for Narasimha Jayanti
+row Nammazhvar, Vaikasi Visakam | ಶ್ರೀ-ಶಠಕೋಪ-ಮುನೇಃ ತಿರುನಕ್ಷತ್ರ-ಮಹೋತ್ಸವೇ ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ | special worship on the birth star of Nammazhvar
+row Sudarshana Jayanti | ಶ್ರೀ-ಸುದರ್ಶನ-ಜಯಂತೀ-ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ | special worship for Sudarshana Jayanti
+row Prathama Ekadashi, fast | ಪ್ರಥಮೈಕಾದಶೀಮುಪೋಷ್ಯ ದ್ವಾದಶ್ಯಾಂ ಪಾರಣಾಂ ಕರಿಷ್ಯೇ | I shall fast on the first Ekadashi and break the fast on Dvadashi
+row Chaturmasya | ಚಾತುರ್ಮಾಸ್ಯ-ವ್ರತಂ ಯಥಾ-ಶಕ್ತಿ ಕರಿಷ್ಯೇ | the four-month vow, as well as I can
+row Aadi 18 | ಕಾವೇರೀ-ಪೂಜಾ-ಪೂರ್ವಕಂ ಶ್ರೀ-ರಂಗನಾಥ-ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ | after the pooja of the Kaveri, worship of Ranganatha
+row Andal, Thiruvadippooram | ಶ್ರೀ-ಗೋದಾ-ದೇವೀ-ಜಯಂತೀ-ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ | special worship on the birth star of Andal
+row Garuda Panchami | ಶ್ರೀ-ಗರುಡ-ಪಂಚಮೀ-ಪುಣ್ಯ-ಕಾಲೇ ಶ್ರೀ-ವೈನತೇಯ-ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ | worship of Garuda, son of Vinata
+row Varamahalakshmi Vrata | ಶ್ರೀ-ವರ-ಮಹಾಲಕ್ಷ್ಮೀ-ವ್ರತಾಂಗಂ ಶ್ರೀ-ಲಕ್ಷ್ಮೀ-ನಾರಾಯಣ-ಪೂಜಾಂ ಕರಿಷ್ಯೇ | as part of the vrata, the pooja of Lakshmi Narayana
+row Hayagriva Jayanti | ಶ್ರೀ-ಲಕ್ಷ್ಮೀ-ಹಯಗ್ರೀವ-ಜಯಂತೀ-ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ | special worship for Hayagriva Jayanti
+row Sri Jayanti, fast | ಶ್ರೀ-ಜಯಂತೀಮುಪೋಷ್ಯ ಪಾರಣಾಂ ಕರಿಷ್ಯೇ | I shall fast for Sri Jayanti and then break the fast
+row Sri Jayanti, evening | ಶ್ರೀ-ಜಯಂತೀ-ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ | special worship for Sri Jayanti
+row Sri Jayanti, arghyam | ಶ್ರೀ-ಜಯಂತೀ-ಪುಣ್ಯ-ಕಾಲೇ ಶ್ರೀ-ಕೃಷ್ಣಾರ್ಘ್ಯ-ಪ್ರದಾನಂ / ಚಂದ್ರಾರ್ಘ್ಯ-ಪ್ರದಾನಂ ಚ ಕರಿಷ್ಯೇ | arghyam to Krishna and to the moon
+row Vamana Jayanti | ಶ್ರೀ-ವಾಮನ-ಜಯಂತೀ-ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ | special worship for Vamana Jayanti
+row Ananta Padmanabha Vrata | ಶ್ರೀಮದನಂತ-ಪದ್ಮನಾಭ-ವ್ರತಾಂಗಂ / ಶ್ರೀಮದನಂತ-ಪದ್ಮನಾಭ-ಪೂಜಾಂ ಕರಿಷ್ಯೇ | as part of the vrata, the pooja of Ananta Padmanabha
+row Swami Desika | ಶ್ರೀಮದ್ವೇದಾಂತ-ದೇಶಿಕ-ತಿರುನಕ್ಷತ್ರ-ಮಹೋತ್ಸವೇ ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ | special worship on the birth star of Swami Desika
+row Navaratri, nine days | ಶರನ್ನವರಾತ್ರ-ಮಹೋತ್ಸವೇ ಶ್ರೀ-ಮಹಾಲಕ್ಷ್ಮೀ-ಸಮೇತ- / ಶ್ರೀಮನ್ನಾರಾಯಣ-ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ | in the autumn Navaratri, worship of Narayana with Mahalakshmi
+row Vijayadashami | ವಿಜಯ-ದಶಮೀ-ಪುಣ್ಯ-ಕಾಲೇ ಶ್ರೀ-ಲಕ್ಷ್ಮೀ-ಹಯಗ್ರೀವ-ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ | worship of Lakshmi Hayagriva
+row Deepavali, oil bath | ನರಕ-ಚತುರ್ದಶೀ-ಪುಣ್ಯ-ಕಾಲೇ ಅಭ್ಯಂಗ-ಸ್ನಾನಂ ಕರಿಷ್ಯೇ | the oil bath of Naraka Chaturdashi
+row Deepavali, worship | ದೀಪಾವಳೀ-ಮಹೋತ್ಸವೇ ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ | special worship for Deepavali
+row Kaishika Ekadashi, fast | ಉತ್ಥಾನೈಕಾದಶೀಮುಪೋಷ್ಯ ದ್ವಾದಶ್ಯಾಂ ಪಾರಣಾಂ ಕರಿಷ್ಯೇ | I shall fast on the Ekadashi of His waking and break the fast on Dvadashi
+row Utthana Dvadashi | ಉತ್ಥಾನ-ದ್ವಾದಶೀ-ಪುಣ್ಯ-ಕಾಲೇ / ತುಲಸೀ-ಸಹಿತ-ಶ್ರೀಮನ್ನಾರಾಯಣ-ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ | worship of Narayana with Tulasi
+row Thirukkarthikai, worship | ಕೃತ್ತಿಕಾ-ದೀಪ-ಮಹೋತ್ಸವೇ ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ | special worship for the lamps of Krittika
+row Thirukkarthikai, lamps | ಶ್ರೀಮನ್ನಾರಾಯಣ-ಪ್ರೀತ್ಯರ್ಥಂ ಕೃತ್ತಿಕಾ-ದೀಪ-ಪ್ರದಾನಂ ಕರಿಷ್ಯೇ | for the joy of Narayana I offer the lamps
+row Dhanurmasa, first day | ಧನುರ್ಮಾಸ-ವ್ರತಾಂಗಂ ಪ್ರತಿ-ದಿನಂ ಅರುಣೋದಯ-ಕಾಲೇ ವಿಶೇಷಾರಾಧನಂ / ಶ್ರೀ-ವ್ರತ-ಪ್ರಬಂಧ-ಪಾರಾಯಣಂ ಚ ಕರಿಷ್ಯೇ | each day at dawn, special worship and the chanting of Thiruppaavai
+row Dhanurmasa, each day | ಧನುರ್ಮಾಸೇ ಅರುಣೋದಯ-ಕಾಲೇ ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ | special worship at dawn in Dhanurmasa
+row Vaikuntha Ekadashi, fast | ಶ್ರೀ-ವೈಕುಂಠೈಕಾದಶೀಮುಪೋಷ್ಯ ದ್ವಾದಶ್ಯಾಂ ಪಾರಣಾಂ ಕರಿಷ್ಯೇ | I shall fast on Vaikuntha Ekadashi and break the fast on Dvadashi
+row Vaikuntha Ekadashi, worship | ಶ್ರೀ-ವೈಕುಂಠೈಕಾದಶೀ-ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ | special worship for Vaikuntha Ekadashi
+row Hanuman Jayanti | ಶ್ರೀ-ಹನುಮಜ್ಜಯಂತೀ-ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ | special worship for Hanuman Jayanti
+row Koodaraivalli | ಧನುರ್ಮಾಸೇ ಶ್ರೀ-ಗೋದಾ-ರಂಗನಾಥ-ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ | worship of Andal and Ranganatha in Dhanurmasa
+row Bhogi, Andal's wedding | ಶ್ರೀ-ಗೋದಾ-ರಂಗನಾಥ-ಕಲ್ಯಾಣ-ಮಹೋತ್ಸವೇ ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ | special worship for the wedding of Andal and Ranganatha
+row Makara Sankranti | ಮಕರ-ಸಂಕ್ರಮಣ-ಪುಣ್ಯ-ಕಾಲೇ ಶ್ರೀ-ಸೂರ್ಯನಾರಾಯಣ-ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ | worship of Surya Narayana
+row Ratha Saptami, bath | ರಥ-ಸಪ್ತಮೀ-ಪುಣ್ಯ-ಕಾಲೇ ಸಪ್ತಾರ್ಕ-ಪತ್ರ-ಸ್ನಾನಂ ಕರಿಷ್ಯೇ | the bath with seven arka leaves
+row Ratha Saptami, arghyam | ರಥ-ಸಪ್ತಮೀ-ಪುಣ್ಯ-ಕಾಲೇ ಶ್ರೀ-ಸೂರ್ಯನಾರಾಯಣಾಯ ಅರ್ಘ್ಯ-ಪ್ರದಾನಂ ಕರಿಷ್ಯೇ | arghyam to Surya Narayana
+row Maasi Magam | ಮಾಘ-ಮಘಾ-ಪುಣ್ಯ-ಕಾಲೇ ತೀರ್ಥ-ಸ್ನಾನಂ ಕರಿಷ್ಯೇ | the bath in holy water
+row Karadaiyan Nonbu | ಸಾವಿತ್ರೀ-ವ್ರತಾಂಗಂ ಶ್ರೀ-ಲಕ್ಷ್ಮೀ-ನಾರಾಯಣ-ಪೂಜಾಂ ಕರಿಷ್ಯೇ | as part of the Savitri vrata, the pooja of Lakshmi Narayana
+row Panguni Uthiram | ಶ್ರೀ-ರಂಗನಾಯಿಕಾ-ಜಯಂತೀ-ಮಹೋತ್ಸವೇ ದಿವ್ಯ-ದಂಪತ್ಯೋಃ ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ | worship of the divine couple on the birth star of Ranganayaki
+row Chandramana Yugadi | ಚಾಂದ್ರಮಾನ-ಯುಗಾದಿ-ಮಹೋತ್ಸವೇ ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ | special worship for the lunar new year
+row Rama Navami, fast | ಶ್ರೀ-ರಾಮ-ನವಮೀಮುಪೋಷ್ಯ ಪಾರಣಾಂ ಕರಿಷ್ಯೇ | I shall fast for Rama Navami and then break the fast
+row Rama Navami, worship | ಶ್ರೀ-ರಾಮ-ನವಮೀ-ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ | special worship for Rama Navami
+row Every Ekadashi | ಏಕಾದಶೀಮುಪೋಷ್ಯ ದ್ವಾದಶ್ಯಾಂ ಪಾರಣಾಂ ಕರಿಷ್ಯೇ | I shall fast on Ekadashi and break the fast on Dvadashi
+row Azhvars and acharyas | ತಿರುನಕ್ಷತ್ರ-ಮಹೋತ್ಸವೇ ವಿಶೇಷಾರಾಧನಂ ಕರಿಷ್ಯೇ | special worship on the birth star of an Azhvar or acharya
+== 12. Endings for tarpanam and shraddham
+p For those whose father is no longer living. The thread is on the right shoulder (prachinaviti) for the names and the ending. After part 3 come the names of both sides, then the ending of the day.
+row Father's side | [gotra] ಗೋತ್ರಾಣಾಂ [father] [his father] [his grandfather] ಶರ್ಮಣಾಂ / ವಸು-ರುದ್ರಾದಿತ್ಯ-ಸ್ವರೂಪಾಣಾಂ ಭಗವದಾತ್ಮಕಾನಾಂ / ಸಪತ್ನೀಕಾನಾಂ ಅಸ್ಮತ್ ಪಿತೃ-ಪಿತಾಮಹ-ಪ್ರಪಿತಾಮಹಾನಾಂ, | of my father, grandfather and great-grandfather with their wives, who are as the Vasus, Rudras and Adityas and have the Lord as their self. If the mother is living, see the tarpanam page
+row Mother's side | [gotra] ಗೋತ್ರಾಣಾಂ [mother's father] [his father] [his grandfather] ಶರ್ಮಣಾಂ / ವಸು-ರುದ್ರಾದಿತ್ಯ-ಸ್ವರೂಪಾಣಾಂ ಭಗವದಾತ್ಮಕಾನಾಂ / ಸಪತ್ನೀಕಾನಾಂ ಅಸ್ಮನ್ಮಾತಾಮಹ ಮಾತುಃ ಪಿತಾಮಹ ಮಾತುಃ ಪ್ರಪಿತಾಮಹಾನಾಂ / ವರ್ಗ-ದ್ವಯ-ಪಿತೄಣಾಂ ಚ | and of my mother's father, his father and grandfather: the ancestors of both sides
+row Amavasya | ದರ್ಶ-ಶ್ರಾದ್ಧಂ ತಿಲ-ತರ್ಪಣ-ರೂಪೇಣ ಕರಿಷ್ಯೇ | I shall do the darsha shraddham in the form of tarpanam with sesame
+row Sankramana, any month | [rashi] ಸಂಕ್ರಮಣ-ಪುಣ್ಯ-ಕಾಲೇ [rashi] ಸಂಕ್ರಮಣ-ಶ್ರಾದ್ಧಂ / ತಿಲ-ತರ್ಪಣ-ರೂಪೇಣ ಕರಿಷ್ಯೇ | when the sun enters this rashi. For Dhanus the word is ಚಾಪ
+row Uttarayana, Makara | ಉತ್ತರಾಯಣ-ಪುಣ್ಯ-ಕಾಲೇ ಮಕರ-ಸಂಕ್ರಮಣ-ಶ್ರಾದ್ಧಂ / ತಿಲ-ತರ್ಪಣ-ರೂಪೇಣ ಕರಿಷ್ಯೇ | at the start of Uttarayana
+row Dakshinayana, Kataka | ದಕ್ಷಿಣಾಯನ-ಪುಣ್ಯ-ಕಾಲೇ ಕಟಕ-ಸಂಕ್ರಮಣ-ಪುಣ್ಯ-ಕಾಲ-ಶ್ರಾದ್ಧಂ / ತಿಲ-ತರ್ಪಣ-ರೂಪೇಣ ಕರಿಷ್ಯೇ | at the start of Dakshinayana
+row Mahalaya, added to the names | ಪಿತೃವ್ಯ-ಮಾತುಲಾದಿ ವರ್ಗ-ದ್ವಯಾವಶಿಷ್ಟಾನಾಂ ಸರ್ವೇಷಾಂ ಕಾರುಣ್ಯ-ಪಿತೄಣಾಂ | and of all the other departed relatives of both sides, uncles and the rest
+row Mahalaya | ಆಷಾಢ್ಯಾದಿ-ಪಂಚ-ಮಹಾಪರ-ಪಕ್ಷೇ / ಸಕೃನ್ಮಹಾಲಯಾಖ್ಯ-ಶ್ರಾದ್ಧಂ ತಿಲ-ತರ್ಪಣ-ರೂಪೇಣ ಕರಿಷ್ಯೇ | in the great dark fortnight, the shraddham called Mahalaya
+row Mahalaya, sun in Kanya | ಕನ್ಯಾ-ಗತೇ ಸವಿತರಿ | when the sun is in Kanya, said first
+row Mahalaya on Bharani | ಮಹಾಭರಣೀ-ಪುಣ್ಯ-ಕಾಲೇ | after ಪಕ್ಷೇ
+row Mahalaya on Ashtami | ಮಧ್ಯಾಷ್ಟಮೀ-ಪುಣ್ಯ-ಕಾಲೇ | after ಪಕ್ಷೇ
+row Mahalaya on Trayodashi with Magha | ಗಜಚ್ಛಾಯಾ-ಪುಣ್ಯ-ಕಾಲೇ | after ಪಕ್ಷೇ
+row Mahalaya Amavasya | ಮಹಾಲಯಾಮಾವಾಸ್ಯಾ-ಪುಣ್ಯ-ಕಾಲೇ | after ಪಕ್ಷೇ
+row Ashtaka | ಅಷ್ಟಕಾ-ಶ್ರಾದ್ಧಂ ತಿಲ-ತರ್ಪಣ-ರೂಪೇಣ ಕರಿಷ್ಯೇ | on the dark eighth days of winter
+row Anvashtaka | ಅನ್ವಷ್ಟಕಾ-ಶ್ರಾದ್ಧಂ ತಿಲ-ತರ್ಪಣ-ರೂಪೇಣ ಕರಿಷ್ಯೇ | on the day after
+row Solar eclipse | ಸೂರ್ಯೋಪರಾಗ-ಪುಣ್ಯ-ಕಾಲೇ ಸೂರ್ಯೋಪರಾಗ-ಶ್ರಾದ್ಧಂ / ತಿಲ-ತರ್ಪಣ-ರೂಪೇಣ ಕರಿಷ್ಯೇ | at an eclipse of the sun
+row Lunar eclipse | ಸೋಮೋಪರಾಗ-ಪುಣ್ಯ-ಕಾಲೇ ಸೋಮೋಪರಾಗ-ಶ್ರಾದ್ಧಂ / ತಿಲ-ತರ್ಪಣ-ರೂಪೇಣ ಕರಿಷ್ಯೇ | at an eclipse of the moon
+row Yugadi days | ಯುಗಾದಿ-ಪುಣ್ಯ-ಕಾಲ-ಶ್ರಾದ್ಧ-ಪ್ರತಿನಿಧಿ ತಿಲ-ತರ್ಪಣಂ ಅದ್ಯ ಕರಿಷ್ಯೇ | tarpanam in place of the shraddham of a Yugadi day
+row Manvadi days | ಮನ್ವಾದಿ-ಪುಣ್ಯ-ಕಾಲ-ಶ್ರಾದ್ಧ-ಪ್ರತಿನಿಧಿ ತಿಲ-ತರ್ಪಣಂ ಅದ್ಯ ಕರಿಷ್ಯೇ | the same on a Manvadi day
+row Vyatipata | ವ್ಯತೀಪಾತ-ಪುಣ್ಯ-ಕಾಲ-ಶ್ರಾದ್ಧ-ಪ್ರತಿನಿಧಿ ತಿಲ-ತರ್ಪಣಂ ಅದ್ಯ ಕರಿಷ್ಯೇ | the same on Vyatipata yoga
+row Vaidhriti | ವೈಧೃತಿ-ಪುಣ್ಯ-ಕಾಲ-ಶ್ರಾದ್ಧ-ಪ್ರತಿನಿಧಿ ತಿಲ-ತರ್ಪಣಂ ಅದ್ಯ ಕರಿಷ್ಯೇ | the same on Vaidhriti yoga
+row Yearly shraddham, father | [gotra] ಗೋತ್ರಸ್ಯ [name] ಶರ್ಮಣಃ ಮಮ ಪಿತುಃ / ಪ್ರತ್ಯಾಬ್ದಿಕ-ಶ್ರಾದ್ಧಂ ಕರಿಷ್ಯೇ | the yearly shraddham of my father
+row Yearly shraddham, mother | [gotra] ಗೋತ್ರಾಯಾಃ [name] ನಾಮ್ನ್ಯಾಃ ಮಮ ಮಾತುಃ / ಪ್ರತ್ಯಾಬ್ದಿಕ-ಶ್ರಾದ್ಧಂ ಕರಿಷ್ಯೇ | the yearly shraddham of my mother
+row Yearly shraddham, giving money | ಪ್ರತ್ಯಾಬ್ದಿಕ-ಶ್ರಾದ್ಧಂ ಹಿರಣ್ಯ-ರೂಪೇಣ ಅದ್ಯ ಕರಿಷ್ಯೇ | in the form of gold, when the full rite cannot be done
+row Pinda pradanam | ಶ್ರಾದ್ಧಾಂತೇ ಶ್ರಾದ್ಧೀಯ-ಪಿಂಡ-ಪ್ರದಾನಂ ಕರಿಷ್ಯೇ | at the end of the shraddham I give the pindas
+row The day after | ಪೂರ್ವೇದ್ಯುಃ ಕೃತ-ಪ್ರತ್ಯಾಬ್ದಿಕ-ಶ್ರಾದ್ಧಾಂಗಂ / ಅದ್ಯ ಪರೇಽಹನಿ-ತರ್ಪಣಂ ಕರಿಷ್ಯೇ | the tarpanam that completes the shraddham done yesterday
+== 13. Sattvika tyagam, before and after
+p A Srivaishnava gives the act to the Lord before he begins and again when it is done. Only the name of the act and the last word change.
+ph ಭಗವಾನೇವ | the Lord Himself
+ph ಸ್ವ-ನಿಯಾಮ್ಯ-ಸ್ವರೂಪ-ಸ್ಥಿತಿ-ಪ್ರವೃತ್ತಿ-ಸ್ವ-ಶೇಷತೈಕ-ರಸೇನ | through one whose being, life and acts He rules, and whose one joy is to be His
+ph ಅನೇನ ಆತ್ಮನಾ | through this self
+ph ಸ್ವಕೀಯೈಶ್ಚ ಉಪಕರಣೈಃ | with means that are His own
+ph ಸ್ವಾರಾಧನೈಕ-ಪ್ರಯೋಜನಾಯ | only for His own worship
+ph ಪರಮ-ಪುರುಷಃ ಸರ್ವ-ಶೇಷೀ ಶ್ರಿಯಃ-ಪತಿಃ | the supreme Person, the Lord of all, the husband of Sri
+ph ಸ್ವ-ಶೇಷ-ಭೂತಮಿದಂ [act] ಕರ್ಮ | this act, which belongs to Him. The name ends in ಆಖ್ಯಂ, as in ಭಗವದಾರಾಧನಾಖ್ಯಂ
+ph ಸ್ವಸ್ಮೈ ಸ್ವ-ಪ್ರೀತಯೇ ಸ್ವಯಮೇವ | for Himself, for His own joy, by Himself
+ph ಕಾರಯತಿ ॥ | He has it done: say this before the act
+ph ಕಾರಿತವಾನ್ ॥ | He has had it done: say this after the act
+row To close | ಸರ್ವಂ ಶ್ರೀ-ಕೃಷ್ಣಾರ್ಪಣಮಸ್ತು ॥ | may it all be an offering to Krishna

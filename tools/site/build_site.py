@@ -9,6 +9,7 @@ preview/texts/, shown by one reader (read.html), so the fonts, styles and script
   index.html      the library: search, collections, continue reading
   read.html       the reader, for every text
   pravachanam.html  summaries, talks and written meanings of all texts, by the groups of the site
+  summaries.js    short summaries by groups of verses, for the meaning document, from data/meanings/groups
   talks.js        upanyasams on the 4,000, shown in their place in the texts, from data/meanings/talks.txt
   adhyayana.html  the 4,000 in the 21 days of the Adhyayana Utsavam, from data/festivals/adhyayana.txt
   parayana.html   the 41-day parayana, day by day (only if tools/site/parayana.html is there)
@@ -33,7 +34,7 @@ sys.path.append(os.path.join(ROOT, 'tools/naalayiram'))   # last: it has a build
 import build, english_original, epic, icons, joinmerger, prapatti_site, stotra, vedic
 from middle import middle
 from iast import iast
-import carried, convert, joints
+import carried, convert, joints, kinds
 from printed import roman_kannada
 _spec = importlib.util.spec_from_file_location('prabandham_conv', os.path.join(ROOT, 'tools/prabandham/conv.py'))
 prabandham_conv = importlib.util.module_from_spec(_spec)
@@ -76,10 +77,34 @@ def index_lists():
 # The stotras by category are the prapatti.com lists in stotras/. The headings its 37 categories stand under here,
 # each with the first category of its run, and this site's own texts that prapatti.com does not list:
 HEADS = [('Deities', 'hayagriva'), ('Alvars', 'poigai-azhvar'), ('Acharyas, ashrams and poets', 'ramanuja'), ('Kinds of stotra', 'suprabhatam')]
-EXTRA = {'rama': 'sankshepa-ramayanam sundarakandam rama-pattabhishekam', 'hanuman': 'hanuman-prarthana sankat-mochan awadhi-sundarakandam-path maaruti-raaya dehi-mangalam'}
+EXTRA = {'rama': 'sankshepa-ramayanam sundarakandam rama-pattabhishekam', 'hanuman': 'hanuman-prarthana sankat-mochan awadhi-sundarakandam-path maaruti-raaya dehi-mangalam', 'mangalam': 'dehi-mangalam vrmahaadesikanmangalam'}
 # Texts of data/prapatti that no list of prapatti.com has, and the page they are first listed on
 START = 'divya-prabandham-arambham'
 MORE = ('more', 'Other stotras', 'vishnu-sahasranamam aditya-hridayam')
+
+# The mangalams, by whom they are on: "= part", then name | texts. Decided from the verses themselves, not only the titles.
+MANGALAM = """
+= Gods
+The Lord at several temples | divyadesha-mangalashasanam mangalashasanam muktakamangalam
+Venkatesha, Srinivasa | venkateshasuprabhaatam-all venkateshamangalaashaasanam venkateshamangalaashtakam sriinivaasamangalaashaasanam sriinivaasamangalam-ds mayuurapuravenkateshamangalam
+Ranganatha | ranganaathamangalam ranganaathamangalaashaasanam toyaadriranganaathamangalaashaasanam
+Varadaraja, Kanchi | devaraajamangalam
+Narasimha | nrisimhamangalam nrisimhamangalanavaratnamaalikaa nrusimhamangalam lakshmiinrusimhamangalaashaasanam navanaarasimhamangalaashaasanam simhaachalamangalam mattapallimangalaashtakam nangainallurmangalam
+Hayagriva | lakshmiihayagriivamangalam lakshmiihayavadanamangalam nangainalluurhayagriivamangalam
+Rama | mangalashlokaraamaayanam sriiraamamangalam raamamangalaashaasanam sriiraamabhadramangalaashaasanam raamabhadramangalaashaasanam
+Krishna | krishnamangalam krishnamangalam1 krishnamangalaashaasanam raajagopaalasvaamimangalam guruvaayupuriishamangalastava guruvaayupuriishamanimangalastava
+The Lord by the name of one temple | aakaashanagariishamangalam aaraavamudanmangalaashaasanam aparyaaptaamrutamangalaashaasanam viiraraaghavamangalam vanjulavalliivaasudevasuprabhaatam-all tiruttolaivillimangalampaasurangal muktinaathamangalam
+Lakshmi | mahaalakshmiimangalam saubhaagyalakshmiimangalam
+Sudarshana | cakraraajamangalam
+Hanuman | anjaneya-mangalashtakam aanjaneyamangalaashtakam1 yantroddhaarakamangalaashtakam dehi-mangalam
+= Acharyas
+The line of acharyas | aacaaryamangalam
+Sri Ramanuja | yatiraajamangalam
+Swami Vedanta Desika | desika-mangalam deshikamangalaashaasanakrama vedantadesikasstotramaala
+Ahobila Matham | aadivanshatakopamangalam
+Andavan Ashramam | gopaalaaryamahaadesikamangalam vrmahaadesikanmangalam periyaandavanmangalam chinnaandavanmangalam kaadandetimangalam aakuuraandavanmangalam mysoreaandavanmangalam sriimushnamaandavanmangalam sriimushnamaandavanmangalam1
+Thathacharyas | ayyaakumaarataatadesikamangalam mangalapanchadashii
+"""
 
 # The index of the ashtottarams, by whom they are on: group, then name | Devanagari | the PDFs of data/prapatti/catalog.json
 # (without what all their names share), each with =its own label where one of a pair needs it.
@@ -132,6 +157,7 @@ MIXED = {'deshikamangalaashaasanakrama', 'aachaaryavaibhavashatakam'}
 
 DOCS = {}
 AGAIN, RULED = [], {True: [], False: []}
+UNSURE = []  # verses whose word split does not fit closely enough to tell the kinds of breaks (kinds.py)
 PLAIN = []  # verses shown without hyphens, because the split does not match the print letter for letter
 
 
@@ -152,6 +178,10 @@ def part_data(t):
 
 def put(id, fam, title, parts, info, sub='', unit='Part', count='verses', **more):
     """parts: [(label, payload, number of verses)]"""
+    if fam == 'sk' and not more.get('tamil') and not more.get('words'):
+        for _, payload, _ in parts:
+            for v in payload.get('verses', ()):
+                if v.get('s') and v.get('d') and not v.get('kt') and not TAMIL.search(''.join(v['d'])) and not kinds.fix(v, iast): UNSURE.append(id)
     for i, (_, payload, _) in enumerate(parts, 1):
         write(f'texts/{id}/{i}.js', part_file(f'{id}/{i}', dict(payload, info=info)))
     DOCS[id] = dict(f=fam, title=title, sub=sub, unit=unit, count=count,
@@ -317,6 +347,7 @@ def sound_rules(v, all_tamil):
         if not t: return False
         # a Tamil word inside a Sanskrit verse: only its letters follow the rules
         v['kt'], v['et'] = zip(*(tamil_line(x, False) if TAMIL.search(x) else ('', '') for x in v['d']))
+        v['et'] = tuple(long_marks(*x) for x in zip(v['kt'], v['et']))
         return True
     # the Devanagari and the English of the split follow the same rule; the printed text (o) keeps its letters
     d = no_hanging(v['d'])
@@ -327,6 +358,7 @@ def sound_rules(v, all_tamil):
             if re.search(r'्[ ,]*$', x) and not re.search(r'्[ ,]*$', y): v['e'][i] = re.sub(r'[kctp](?=[ ,]*$)', '', v['e'][i])
     v['d'] = d
     v['kt'], v['et'] = zip(*map(tamil_line, d))
+    v['et'] = tuple(long_marks(*x) for x in zip(v['kt'], v['et']))
     return True
 
 
@@ -591,6 +623,7 @@ def tv_page(file, id):
     english_original.word_pages(ps)
     title = untag(re.search(r'<h1>(.*?)<small', h, re.S).group(1))
     for p in ps:
+        for l in p['lines']: l['en'] = long_marks(l['kn'], l['en'])
         if inner(id).get(str(p['n'])): p['inner'] = inner(id)[str(p['n'])]
     WORDS[id] = {str(p['n']): word_blocks(p) for p in ps if p['lines'][0].get('w')}
     if len(ps) > 150:
@@ -763,6 +796,92 @@ def say_together(x):
     return y
 
 
+KV = dict(zip('ಅಆಇಈಉಊಋಎಏಐಒಓಔ', ['a', 'aa', 'i', 'ee', 'u', 'oo', 'u', 'e', 'ē', 'ai', 'o', 'ō', 'au']))
+KV.update(zip('ಾಿೀುೂೃೄೆೇೈೊೋೌ', ['aa', 'i', 'ee', 'u', 'oo', 'u', 'oo', 'e', 'ē', 'ai', 'o', 'ō', 'au']))
+LONG = dict(lines=0, plain=[], tops=0, odd=Counter())
+# how the rules write each Kannada consonant in simple English
+KC = {'ಕ': 'k', 'ಖ': 'kh', 'ಗ': 'g', 'ಘ': 'gh', 'ಙ': 'ng|n', 'ಚ': 'ch|c', 'ಛ': 'chh|ch', 'ಜ': 'j', 'ಝ': 'jh', 'ಞ': 'nj|n', 'ಟ': '[tT]', 'ಠ': 'Th|th',
+      'ಡ': '[dD]', 'ಢ': 'Dh|dh', 'ಣ': '[nN]', 'ತ': 'th|t', 'ಥ': 'th', 'ದ': 'dh|d', 'ಧ': 'dh', 'ನ': 'n', 'ಪ': 'p', 'ಫ': 'ph', 'ಬ': 'b', 'ಭ': 'bh', 'ಮ': 'm',
+      'ಯ': 'zh|y', 'ೞ': 'zh', 'ರ': 'r', 'ಱ': 'r', 'ಲ': 'l', 'ವ': 'v', 'ಶ': 'sh|s', 'ಷ': 'Sh|sh', 'ಸ': 's', 'ಹ': 'h', 'ಳ': '[lL]', 'ಂ': 'm|ng|nj|n', 'ಃ': 'h'}
+TOPS = {'t': 'ṭ', 'd': 'ḍ', 'n': 'ṇ', 'l': 'ḷ'}
+
+
+def top_marks(k, en):
+    """The same line with ṭ ḍ ṇ ḷ where the Kannada has ಟ ಡ ಣ ಳ (t d n l in the rules). ಟ್ರ for ற்ற is no ṭ and stays tr."""
+    groups = ['']
+    for m in re.finditer('([ಅ-ಔ])|([ಕ-ಹೞಱ])([ಾ-ೌ್])?|([ಂಃ])', k):
+        if m[1]: groups.append('')
+        elif m[4]: groups[-1] += m[4]
+        else:
+            groups[-1] += m[2]
+            if m[3] != '್': groups.append('')
+    pos, i = [[]], 0
+    chars = list(en)
+    tags = [(m.start(), m.end()) for m in re.finditer('<[^>]*>', en)]
+    skip = {x for a, b in tags for x in range(a, b)}
+    while i < len(en):
+        if i in skip or not en[i].isalpha(): i += 1; continue
+        v = re.compile('aa|ee|oo|ai|au|[aeiouēō]').match(en, i)
+        if v: pos.append([]); i = v.end(); continue
+        pos[-1].append(i); i += 1
+    if len(pos) != len(groups): LONG['odd']['groups'] += 1; return en
+    for g, at in zip(groups, pos):
+        if not re.search('[ಟಡಣಳ]', g): continue
+        m = re.fullmatch(''.join(f'({KC[c]})' for c in g), ''.join(en[x] for x in at))
+        if not m: LONG['odd'][g + ' ' + ''.join(en[x] for x in at)] += 1; continue
+        for j, c in enumerate(g):
+            if (c in 'ಟಡಣಳ' and g[j:j + 2] != 'ಟರ') or c == 'ಂ' and g[j + 1:j + 2] in ('ಟ', 'ಡ') and m[j + 1] == 'n':
+                x = at[m.start(j + 1)]
+                if chars[x] in TOPS: chars[x] = TOPS[chars[x]]; LONG['tops'] += 1
+    return ''.join(chars)
+
+
+def long_marks(kan, en):
+    """A line of simple English with ē and ō where the same line in Kannada has ಏ and ಓ (they are e and o in the rules;
+    the reader page writes them as chosen in Text options). A line that does not run side by side is left as it is."""
+    k = unicodedata.normalize('NFC', re.sub('<[^>]+>', '', kan))
+    want = [KV[m[2]] if m[2] else KV[m[1]] if m[1] in KV else 'a' for m in re.finditer('([ಅ-ಔಕ-ಹೞಱ])([ಾ-ೌ])?(?!್)', k)]
+    out, i = [], 0
+    for part in re.split('(<[^>]+>)', en):
+        if part.startswith('<'): out.append(part); continue
+        j = 0
+        while j < len(part):
+            if part[j] not in 'aeiou': out.append(part[j]); j += 1; continue
+            w = want[i] if i < len(want) else ''
+            x = part[j:j + len(w)]
+            if not w or x != w.replace('ē', 'e').replace('ō', 'o'):
+                LONG['plain'].append((k, re.sub('<[^>]+>', '', en))); return en
+            out.append(w); j += len(w); i += 1
+    if i != len(want): LONG['plain'].append((k, re.sub('<[^>]+>', '', en))); return en
+    LONG['lines'] += 1
+    return top_marks(k, ''.join(out))
+
+
+def long_item(x):
+    """The same for a verse as the 4,000 has it: the lines of its Kannada and its simple English."""
+    b = {k: re.search(rf'<div class="blk {k}"[^>]*>(?:(?!<div class="blk ).)*', x, re.S) for k in ('kan', 'simp')}
+    if not all(b.values()): return x
+    row = re.compile(r'<p class="ln[^"]*">(.*?)</p>', re.S)
+    K, E = (row.findall(b[k].group()) for k in ('kan', 'simp'))
+    if len(K) != len(E): LONG['plain'].append((x[:60], len(K), len(E))); return x
+    it = iter(zip(K, E))
+    def one(m):
+        a, e = next(it)
+        return m.group().replace(e, long_marks(a, e), 1) if e else m.group()
+    return x[:b['simp'].start()] + row.sub(one, b['simp'].group()) + x[b['simp'].end():]
+
+
+def join_mark(x):
+    """The hyphen before a word that is said together with the word before it: ಮಾರ್ಗಯಿ-ತ್ತಿಂಗಳ್, and where a u drops
+    also the whole word as it is said, ಮೈಯಿಟ್ಟು-ಎಯುದೋಂ (ಮೈಯಿಟ್ಟೆಯುದೋಂ)."""
+    def whole(m):
+        w, at = m[1], [int(i) for i in (m[2] or '').split(',') if i]
+        assert all(w[i] == 'r' for i in at) and '&' not in w, w
+        return '<span class="uj"> (' + ''.join('<span class="r">r</span>' if i in at else c for i, c in enumerate(w)) + ')</span>'
+    x = re.sub(r'<span class="uj" data-j="([^"]*)"(?: data-r="([^"]*)")?></span>', whole, x)
+    return re.sub(r' (?=<span class="s?j">)', lambda _: HY, x)
+
+
 def nl_page(files, id, words={}, blocks={}):
     parts, info, title, sub = [], None, '', ''
     for i, f in enumerate(files, 1):
@@ -774,7 +893,8 @@ def nl_page(files, id, words={}, blocks={}):
             info = dict(note=note, foot=foot)
             a = re.search(r'<h1>(.*?)<small>(.*?)</small>', h, re.S)
             title, sub = untag(a.group(1)), untag(a.group(2))
-        items = [with_inner(with_words(say_together(x), words), blocks) for x in english_original.naalayiram(original_kannada(SEC.findall(m), id), id)]
+        items = [with_inner(with_words(long_item(join_mark(say_together(x))), words), blocks) for x in english_original.naalayiram(original_kannada(SEC.findall(m), id), id)]
+        items = english_original.both_prints(items, id)
         # nothing of the text may be left behind
         assert sum(x.startswith('<section') for x in items) == m.count('<section'), f
         n = sum('id="p' in x[:60] for x in items if x.startswith('<section'))
@@ -930,6 +1050,21 @@ def stotra_lists(works, own):
     return lists, heads
 
 
+def mangalams(items):
+    """MANGALAM as [[part, [[name, [item of the category, ...]], ...]], ...]. Every item of the category is in it once."""
+    at = {i if isinstance(i, str) else i['list']: i for i in items}
+    out = []
+    for line in MANGALAM.strip().splitlines():
+        if line.startswith('= '):
+            out.append([line[2:], []])
+        else:
+            name, ids = line.split(' | ')
+            out[-1][1].append([name, [at.pop(i) for i in ids.split()]])
+    assert not at, at
+    items[:] = [i for _, g in out for _, l in g for i in l]
+    return out
+
+
 def ashtottarams(items):
     """ASHTO as [[group, [[Devanagari, Kannada, name, [[text id or PDF address, kind, label], ...]], ...]], ...].
     Every text of the category is in it once."""
@@ -1074,7 +1209,7 @@ def shraddham(works):
 
 
 def rite(works, name):
-    """data/festivals/upakarma.txt, samidadhanam.txt, homam.txt, darbha.txt, aradhanam.txt or pratishtha.txt as a list of [heading, for whom, [[kind, for whom, ...], ...]]."""
+    """data/festivals/upakarma.txt, samidadhanam.txt, homam.txt, darbha.txt, aradhanam.txt, pratishtha.txt, sandhya.txt or sankalpa.txt as a list of [heading, for whom, [[kind, for whom, ...], ...]]."""
     out, who = [], 'all'
     for n, line in enumerate(read(f'data/festivals/{name}.txt').splitlines(), 1):
         if not line or line.startswith('#'):
@@ -1082,17 +1217,17 @@ def rite(works, name):
         k, _, v = line.partition(' ')
         c = [x.strip() for x in v.split(' | ')]
         if k == 'only':
-            assert v == 'all' or set(v) <= set('hbn'), (n, line)
+            assert v == 'all' or set(v) <= set('hbnmde'), (n, line)
             who = v
         elif k == '==': out.append([v, who, []])
-        elif k in ('p', 'wear', 'tyaga', 'done', 'before', 'offering', 'fig', 'greet', 'main', 'purna'):
+        elif k in ('p', 'wear', 'tyaga', 'done', 'before', 'offering', 'fig', 'greet', 'main', 'purna', 'table'):
             assert k != 'fig' or re.search(rf'^ ?{v}:', read('tools/site/utsava.html'), re.M), (n, line)
             out[-1][2].append([k, who, v])
-        elif k in ('item', 'go'):
+        elif k in ('item', 'go', 'ph', 'why'):
             assert len(c) == 2, (n, line)
             out[-1][2].append([k, who, *c])
-        elif k in ('say', 'sank'):
-            assert len(c) == 3 and (k == 'say' or c[1] in 'yg'), (n, line)
+        elif k in ('say', 'sank', 'row', 'alt', 'more'):
+            assert len(c) == 3 and (k != 'sank' or c[1] in 'yg'), (n, line)
             out[-1][2].append([k, who, *c])
         elif k == 'texts':
             assert all(x.strip() in works for x in v.split(',')), (n, line)
@@ -1100,6 +1235,18 @@ def rite(works, name):
         else:
             raise SystemExit(f'{name}.txt line {n}: {line}')
     assert who == 'all'
+    return out
+
+
+def parayana_days():
+    """[day, sargas, the word of the day, the words of its sargas] for days 2 to 41, from the sankalpams in parayana.html."""
+    s = read('tools/site/parayana.html')
+    days = json.loads(s[s.index('const D=[') + 8:s.index('];\n', s.index('const D=[')) + 1])
+    out = []
+    for d in days[1:]:
+        vow = re.sub(r'<[^>]+>', '', d['k'][0]['b'].split('<p class="vow">')[1])
+        out.append([d['n'], d['s'], *re.search(r'ಅದ್ಯ (\S+) ದಿನೇ .*?ಸುಂದರಕಾಂಡೇ (\S+) \(', vow).groups()])
+    assert [x[0] for x in out] == list(range(2, 42))
     return out
 
 
@@ -1132,7 +1279,7 @@ def adhyayana(works, prab):
                 if i: L[i - 1] += m[1] + '்'
         return L
     tamil = lambda r: re.sub(r' ([கசதப])்(?=\1)', r'\1் ', convert.tamil_from_sound(convert.from_prapatti(r)))
-    colour = lambda t: re.sub(r'<(/?)([zrj])>', lambda m: '</span>' if m[1] else f'<span class="{dict(z="zh").get(m[2], m[2])}">', t).replace(' +', ' ')
+    colour = lambda t: re.sub(r'<(/?)([zrj])>', lambda m: '</span>' if m[1] else f'<span class="{dict(z="zh").get(m[2], m[2])}">', t).replace(' +', HY)
     for id in prab:
         for n in range(1, len(DOCS[doc[id]]['parts']) + 1):
             for x in text_part(doc[id], n)['items']:
@@ -1149,6 +1296,7 @@ def adhyayana(works, prab):
             no, t = v.split(' | ')
             t = t.split(' / ')
             K, E = zip(*(tamil_line(x) for x in no_hanging([stotra.deva(x, 'tamil') for x in t])))
+            E = [long_marks(*x) for x in zip(K, E)]
             P = lambda a: ''.join(f'<p>{colour(x)}</p>' for x in a)
             upa.append([no, 1, [P(K), P(joined([*map(tamil, t)])), P(E)]])
         elif k == 'text':
@@ -1184,6 +1332,7 @@ def adhyayana(works, prab):
             else:                # Sanskrit: in its own letters where the page is in Tamil
                 rows = [[re.sub(r'\|', '।', convert.sanskrit_kannada(x.replace('||', '॥'))) for x in v['pen']], v['o'],
                         [convert.sanskrit_english(x) for x in v['pen']]]
+                rows[2] = [long_marks(*x) for x in zip(rows[0], rows[2])]
             out.append([v.get('h', ''), 0, [''.join(f'<p>{x}</p>' for x in r) for r in rows]])
         for x in out: x[0] = x[0] and OPENING[x[0]]
         return out
@@ -1312,14 +1461,17 @@ def pers(name):
 def utsava_page():
     """utsava.html with the words and the script changer of the parayana page, so that they are written once."""
     p, page = read('tools/site/parayana.html'), read('tools/site/utsava.html')
-    said = {k: re.search(rf'<template id="{k}">(.*?)</template>', p, re.S).group(1) for k in ('acha', 'prana', 'guru', 'kala')}
+    said = {k: re.search(rf'<template id="{k}">(.*?)</template>', p, re.S).group(1) for k in ('acha', 'prana', 'guru', 'guru-more', 'kala')}
+    said['guru'] += '\n' + said.pop('guru-more')
     said['kala'] = re.sub(r'<p class="small">.*?</p>\s*', '', said['kala'], flags=re.S)
     code = p[p.index('const deva='):p.index('/* the recitation of each sarga')]
     assert page.count('const SAID={};\n/*SCRIPT*/') == 1
     write('utsava.html', page.replace('const SAID={};\n/*SCRIPT*/', f'const SAID={js(said)};\n{code}'))
+    # the sankalpam of the day on the main page: the same words and the same change of letters
+    write('assets/sankalpa.js', f'/* Made by the build from parayana.html */\nconst SANK=(()=>{{\n{code}\nreturn{{deva,roman,kala:{js(said["kala"])}}}}})();\n')
     # the settings and the birthdays use the same looks, script changer and small helpers
     between = lambda a, b: page[page.index(a) + len(a):page.index(b)]
-    for name in ('settings.html', 'birthdays.html', 'sankalpam.html', 'aradanam-pers.html', 'aradanam-pers-short.html'):
+    for name in ('settings.html', 'birthdays.html', 'sankalpam.html', 'aradanam-pers.html', 'aradanam-pers-short.html', 'space.html'):
         s = read('tools/site/' + name)
         if '<!--BODY-->' in s:
             s = s.replace('<!--BODY-->', pers(name[:-5]))
@@ -1328,6 +1480,90 @@ def utsava_page():
             assert s.count(mark) <= 1, (name, mark)
             s = s.replace(mark, text)
         write(name, s)
+    write('space-sw.js', read('tools/site/space-sw.js'))
+
+
+def practice_pages():
+    """achara.html and learn.html from data/achara/achara.txt and data/learn/learn.txt. Every heading must name its source: the build stops when one does not."""
+    e = lambda s: html.escape(s, quote=False)
+    codes = {}
+    for line in read('data/achara/sources.txt').splitlines():
+        if line and line[0] != '#':
+            c, name, url = [x.strip() for x in line.split(' | ')]
+            codes[c] = (name, url)
+    used = set()
+
+    def link(url, words):
+        return f'<a href="{url}"' + (' target="_blank" rel="noopener"' if url.startswith('http') else '') + f'>{e(words)}</a>'
+
+    def page(name):
+        out, nav, open_, sourced, lst, table = [], [], None, True, False, False
+        def shut():
+            nonlocal lst, table
+            out.append('</ul>' if lst else '</table>' if table else '')
+            lst = table = False
+        for n, line in enumerate(read(name).splitlines(), 1):
+            if not line or line[0] == '#':
+                continue
+            k, _, v = line.partition(' ')
+            c = [x.strip() for x in v.split(' | ')]
+            if k != 'li' and lst or k != 'tab' and table:
+                shut()
+            if k in ('==', 'h', 'alvar'):
+                assert sourced, f'{name} line {n}: no source for "{open_}"'
+            if k == '==':
+                assert len(c) == 3, (name, n)
+                out.append(('</section>' if nav else '') + f'<section id="{c[0]}"><h2>{e(c[1])} <span class="kh" lang="kn">{c[2]}</span></h2><!--{c[0]}-->')
+                nav.append(f'<a class="pill" href="#{c[0]}">{e(c[1])}</a>')
+            elif k == 'h':
+                open_, sourced = v, False
+                out.append(f'<h3>{e(v)}</h3>')
+            elif k == 'p': out.append(f'<p>{e(v)}</p>')
+            elif k == 'n': out.append(f'<p class="note"><b>Note:</b> {e(v)}</p>')
+            elif k == 'kn': out.append(f'<p lang="kn">{e(v)}</p>')
+            elif k == 'li':
+                out.append(('' if lst else '<ul>') + f'<li>{e(v)}</li>')
+                lst = True
+            elif k == 'tab':
+                c = [x.strip() for x in v.split('|')]
+                tag = 'th' if not c[0] else 'td'
+                out.append(('' if table else '<table>') + '<tr>' + ''.join(f'<{"th" if not i else tag}>{e(x)}</{"th" if not i else tag}>' for i, x in enumerate(c)) + '</tr>')
+                table = True
+            elif k == 'go': out.append(f'<p>{link(c[0], c[1])}</p>')
+            elif k == 'verse':
+                out.append('<div class="learnv">' + ''.join(f'<p lang="{l}">{e(x).replace(" / ", "<br>")}</p>' for l, x in zip(('kn', 'sa', 'sa-Latn'), c)) + '</div>')
+            elif k == 'ask': out.append(f'<p class="ask"><b>To think about:</b> {e(c[0])}<br><span lang="kn">{e(c[1])}</span></p>')
+            elif k == 'alvar':
+                assert len(c) == 8 and os.path.isdir(os.path.join(OUT, 'texts', c[3])), (name, n)
+                open_, sourced = c[0], False
+                out.append(f'<h3>{e(c[0])}</h3><p class="al"><span data-star="{c[4]}"></span> · {e(c[1])}</p><p>{e(c[5])} {link(c[7], "Pasuram " + c[6])}</p><p class="al">Works: {link("read.html#" + c[3], c[2])}</p>')
+            elif k == 'src':
+                got = [x.strip().partition(' ') for x in v.split(',') if x.strip()]
+                bits = []
+                for code, _, place in got:
+                    if code in codes:
+                        used.add(code)
+                        bits.append(link(codes[code][1], codes[code][0]) + (', ' + e(place) if place else ''))
+                    else:   # a comma within the place of the one before
+                        bits[-1] += ', ' + e((code + ' ' + place).strip())
+                out.append('<p class="srcs"><b>Source:</b> ' + '; '.join(bits) + '</p>')
+                sourced = True
+            else:
+                raise SystemExit(f'{name} line {n}: {line}')
+        assert sourced, f'{name}: no source for "{open_}"'
+        shut()
+        return '\n'.join(out) + '</section>', ''.join(nav)
+
+    looks = read('tools/site/utsava.html')
+    looks = looks[looks.index('<style>') + 7:looks.index('</style>')]
+    for f, data in (('achara.html', 'data/achara/achara.txt'), ('learn.html', 'data/learn/learn.txt')):
+        body, nav = page(data)
+        write(f, read('tools/site/' + f).replace('/*STYLE*/', looks).replace('<!--NAV-->', nav).replace('<!--BODY-->', body))
+    assert used == set(codes), set(codes) - used
+    # links into the texts must open on a verse that is there
+    for f in ('achara.html', 'learn.html'):
+        for doc in re.findall(r'href="read\.html#([^"/]+)', read('preview/' + f)):
+            assert os.path.isdir(os.path.join(OUT, 'texts', doc)), (f, doc)
 
 
 def recitation():
@@ -1544,11 +1780,13 @@ def main():
         name = f"{fam.lower().replace(' ', '-')}-{seen}.woff2"
         data = re.search(r'base64,([^)]+)\)', b).group(1)
         os.makedirs(os.path.join(OUT, 'assets/fonts'), exist_ok=True)
-        open(os.path.join(OUT, 'assets/fonts', name), 'wb').write(base64.b64decode(data))
-        css.append(re.sub(r'url\([^)]*\)', f'url(fonts/{name})', b))
+        own = os.path.join(HERE, 'fonts', re.sub(r'-\d+\.woff2$', '.woff2', name))   # the Kannada letters with a lower svara line: svara_font.py
+        open(os.path.join(OUT, 'assets/fonts', name), 'wb').write(open(own, 'rb').read() if os.path.exists(own) else base64.b64decode(data))
+        v = hashlib.sha256(open(os.path.join(OUT, 'assets/fonts', name), 'rb').read()).hexdigest()[:8]   # so that a changed font is fetched anew
+        css.append(re.sub(r'url\([^)]*\)', f'url(fonts/{name}?v={v})', b))
     write('assets/fonts.css', '\n'.join(css) + '\n')
     shutil.copytree(os.path.join(HERE, 'img'), os.path.join(OUT, 'assets/img'), dirs_exist_ok=True)   # free images; sources are named on the page
-    for f in ('app.css', 'common.js', 'reader.js', 'home.js', 'almanac.js', 'utsava.js', 'cities.js', 'back.js', 'find.js', 'panel.js', 'qr.js', 'share.js'):
+    for f in ('app.css', 'common.js', 'letters.js', 'space-doc.js', 'meanings.js', 'reader.js', 'home.js', 'almanac.js', 'eclipse.js', 'utsava.js', 'cities.js', 'back.js', 'find.js', 'panel.js', 'qr.js', 'share.js', 'profiles.js', 'taniyan.js'):
         shutil.copy(os.path.join(HERE, f), os.path.join(OUT, 'assets', f))
     for f in ('index.html', 'read.html', 'parayana.html'):
         if os.path.exists(os.path.join(HERE, f)):
@@ -1578,7 +1816,7 @@ def main():
         if 'const SARGAS=' in h: sk_page(f, id)
         elif 'const DATA=' in h: tv_page(f, id)
         else: tx_page(f, id)
-        works[id] = dict(c, docs=[[id, 'Word meanings' if DOCS[id]['f'] == 'tv' else '']])
+        works[id] = dict(c, docs=[[id, 'Word by word' if DOCS[id]['f'] == 'tv' else '']])
 
     # Naalaayiram: join each work's two versions, and the page with word meanings, into one entry
     nl = read('naalayiram/index.html')
@@ -1595,7 +1833,7 @@ def main():
         used.update(files)
         base = re.sub(r'-(acharya|prapatti)(-\d+)?\.html$', '', files[0])
         docs = []
-        for ver, label in (('acharya', 'acharya.org (Devanagari)'), ('prapatti', 'prapatti.com (Tamil)')):
+        for ver, label in (('acharya', 'acharya.org'), ('prapatti', 'prapatti.com')):
             fs = ['naalayiram/' + f for f in files if f'-{ver}' in f]
             if fs:
                 words = WORDS.get(same.get(base, base), {})
@@ -1639,9 +1877,15 @@ def main():
     prab = prabandham_map(works, order)
     adhyayana_page(works, prab)
     write('talks.js', f'const TALKS={js(talks(prab))};\n')
+    # the summaries for the meaning document: before the verse a group begins with
+    write('summaries.js', 'const SUMS=' + js({k: dict(
+        by='Written by AI in our own words and checked against: ' + '; '.join(r[0] for r in g['refs']) + '. Not checked by a scholar.',
+        rows=[[str(r[0]), str(r[1]), *r[2:]] for r in g['rows']]) for k, g in groups().items()}) + ';\n')
     pravachanam_page()
-    write('assets/festivals.js', f'const FEST={js(festivals(works, prab))};\nconst SHR={js(shraddham(works))};\nconst UPA={js(rite(works, "upakarma"))};\nconst SAM={js(rite(works, "samidadhanam"))};\nconst HOM={js(rite(works, "homam"))};\nconst DAR={js(rite(works, "darbha"))};\nconst ARA={js(rite(works, "aradhanam"))};\nconst PRT={js(rite(works, "pratishtha"))};\n')
-    write('catalog.js', f'const PRAB={js(prab)};\nconst V="{texts.hexdigest()[:8]}";\nconst DOCS={js(DOCS)};\nconst WORKS={js(works)};\nconst COLLECTIONS={js(coll)};\nconst LISTS={js(lists)};\nconst HEADS={js(heads)};\nconst ASHTO={js(ashtottarams(lists["ashtottaram"]["items"]))};\nconst NITYA={js(nitya(works, prab))};\n')
+    write('assets/festivals.js', f'const FEST={js(festivals(works, prab))};\nconst SHR={js(shraddham(works))};\nconst UPA={js(rite(works, "upakarma"))};\nconst SAM={js(rite(works, "samidadhanam"))};\nconst HOM={js(rite(works, "homam"))};\nconst DAR={js(rite(works, "darbha"))};\nconst ARA={js(rite(works, "aradhanam"))};\nconst PRT={js(rite(works, "pratishtha"))};\nconst SDH={js(rite(works, "sandhya"))};\nconst PRA={js(rite(works, "sankalpa"))};\nconst PDAYS={js(parayana_days())};\n')
+    mangalam = mangalams(lists['mangalam']['items'])   # also puts the list itself in this order, each text once
+    write('catalog.js', f'const PRAB={js(prab)};\nconst V="{texts.hexdigest()[:8]}";\nconst DOCS={js(DOCS)};\nconst WORKS={js(works)};\nconst COLLECTIONS={js(coll)};\nconst LISTS={js(lists)};\nconst HEADS={js(heads)};\nconst ASHTO={js(ashtottarams(lists["ashtottaram"]["items"]))};\nconst MANG={js(mangalam)};\nconst NITYA={js(nitya(works, prab))};\n')
+    practice_pages()   # after the texts: its links into them are checked
     stamp()
     icons.main()
     size = lambda d: sum(os.path.getsize(os.path.join(a, f)) for a, _, fs in os.walk(d) for f in fs)
@@ -1650,6 +1894,8 @@ def main():
     print('built again from data/prapatti:', len(AGAIN), 'texts; sound rules in', len(RULED[True]), 'verses, Sanskrit verses in the same texts', len(RULED[False]))
     print('English originals:', dict(english_original.COUNT))
     print('Naalaayiram split lines against the print:', dict(SAME))
+    print(f"long e and o in simple English: {LONG['lines']} lines, {len(LONG['plain'])} left plain", LONG['plain'][:4], LONG['tops'], 'letters of the ಟ row; not matched', LONG['odd'].most_common(12))
+    print('kinds of breaks not told in', len(UNSURE), 'verses:', ', '.join(sorted(set(UNSURE))))
     print(len(lists), 'lists; no hyphens in', len(PLAIN), 'verses:', ', '.join(PLAIN))
     if STALE: print('word meanings left out, the line has changed:', ', '.join(STALE))
 

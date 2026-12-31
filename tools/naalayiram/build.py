@@ -63,13 +63,13 @@ KN_DIGITS = str.maketrans('0123456789', '೦೧೨೩೪೫೬೭೮೯')
 # text, for two readings) is drawn in each block, in the Full split ('full') and Middle way ('mid').
 
 def _ac_sound(s, mode, pp_line):
-    snd = join_dropped_u(like_original(double_on_second(from_acharya(s)), from_prapatti(pp_line)), from_prapatti(pp_line))
-    return (snd, False) if mode == 'full' else (middle_acharya(snd), True)
+    snd = join_dropped_u(like_original(double_on_second(from_acharya(s)), from_prapatti(pp_line)), from_prapatti(pp_line), mode == 'full')
+    return (snd, True) if mode == 'full' else (middle_acharya(snd), True)
 
 
 def _pp_sound(s, mode, ac_line):
     snd = from_prapatti(s)
-    return (full_split(snd, from_acharya(ac_line)), False) if mode == 'full' else (snd, True)
+    return (full_split(snd, from_acharya(ac_line)), True) if mode == 'full' else (snd, True)
 
 
 SCRIPT = {'dev': devanagari, 'kan': kannada, 'iast': iast, 'simp': english}
@@ -83,9 +83,9 @@ VERSIONS = {
                 'iast': lambda n: f' || {n} ||', 'simp': lambda n: f' || {n} ||'},
         'printed': [('ata', 'தமிழ் (as printed, acharya.org)', 'ac_ta', 'ta')],
         'title': 'acharya.org text',
-        'note': ('Each line is one chanting part, as marked with * in the acharya.org text. Full split: the words '
-                 'as the original and acharya.org write them apart, a doubled sound whole on the second word. Middle way: a doubled sound split across two words is joined '
-                 '(green). Take a breath at the end of each line, so a doubled sound is not carried over from one line to the next; the small gap is the half-verse. Devanagari, '
+        'note': ('Each line is one chanting part and ends where the prapatti.com print ends its line; the half-verse gap is the ** of acharya.org. Full split: the words '
+                 'as the original and acharya.org write them apart, a doubled sound whole on the second word. Middle way: a final u that drops before a vowel is left out '
+                 'and the two words are written as one. Green after a hyphen: say the word together with the one before, no letter changes. Violet after a hyphen: the u before it drops, and the words are said as one, as written in the parentheses. Take a breath at the end of each line, so a doubled sound is not carried over from one line to the next; the small gap is the half-verse. Devanagari, '
                  'Kannada and English are made from the acharya.org letters by fixed rules, so every script says '
                  'the same sounds; the letter ಶ (ś) and the spaces between words follow the Kannada original. Sample for checking: not yet compared with a printed book. '
                  'தமிழ் (as printed): the acharya.org Tamil book, its own lines, words and * marks, not split.'),
@@ -97,10 +97,10 @@ VERSIONS = {
         'end': {k: (lambda n: f' ‖ {n} ‖') for k in ('tam', 'kan', 'simp')},
         'printed': [('pta', 'தமிழ் (as printed)', 'pp_ta', 'ta'), ('pkn', 'ಕನ್ನಡ (as printed)', 'pp_kn', 'kn')],
         'title': 'prapatti.com text',
-        'note': ('The prapatti.com text, cut into the same chanting lines as the acharya.org text (its * marks). '
+        'note': ('The prapatti.com text. Each line ends where its print ends the line; the half-verse gap is the ** of acharya.org. '
                  'Full split: long words are cut into chunks where acharya.org has a word break, without changing '
-                 'any letter; a doubled sound is written whole on the second word, as in the Kannada print. Middle way: the words as prapatti.com writes them, with '
-                 'a word that starts with a doubled sound joined to the word before (green). Take a breath at the '
+                 'any letter; a doubled sound is written whole on the second word, as in the Kannada print. Middle way: the words as prapatti.com writes them. '
+                 'Green after a hyphen: a doubled sound, said together with the word before. Take a breath at the '
                  'end of each line; the small gap is the half-verse. The chanted-twice marks are prapatti.com\'s own. '
                  'Kannada and English follow TIRUPPAAVAI-RULES.md. '
                  'Sample for checking: not yet compared with a printed book. '
@@ -121,7 +121,7 @@ def piece(ver, key, text, ta, mode, other):
             return tamil_join(ta)
         snd, _ = _pp_sound(text, mode, other)
         t = tamil_split(snd, ta)
-        return html.escape(t) if t else tamil_join(ta, join=False)
+        return re.sub(r'(([கசதபடற])்)(?= \2)', r'<span class="j">\1</span>', html.escape(t) if t else tamil_join(ta, join=False))
     snd, join = _pp_sound(text, mode, other)
     if mode == 'full':            # the Tamil line above keeps the halves apart, as Tamil is printed
         snd = double_on_second(snd)
@@ -471,13 +471,13 @@ def page(ver, w, d, part, pas, nparts):
     if ver == 'acharya':
         foot = (f'<p>Text and chanting marks: Nalayira DivyaPrabandham, {BOOK[w["ac_book"]]}, '
                 f'<a href="{s["acharya"]}">acharya.org</a> (TCA Venkatesan); as printed in Tamil: the same book in '
-                f'<a href="{s["acharya"].replace("-en.pdf", "-ta.pdf")}">Tamil</a>. Two readings in orange are from the '
+                f'<a href="{s["acharya"].replace("-en.pdf", "-ta.pdf")}">Tamil</a>. Second readings in parentheses are from the '
                 f'prapatti.com text (Sunder Kidāmbi).</p>')
     else:
         foot = (f'<p>Text: <a href="{s["roman"]}">prapatti.com Roman</a>, <a href="{s["tamil"]}">Tamil</a> and '
                 f'<a href="{s["tamil"].replace("/slokas/tamil/", "/slokas/kannada/")}">Kannada</a> '
-                f'editions (Sunder Kidāmbi). Chanting lines: <a href="{s["acharya"]}">acharya.org</a>. '
-                f'Two readings in orange: the second is the acharya.org reading.</p>')
+                f'editions (Sunder Kidāmbi). Half verses and word breaks: <a href="{s["acharya"]}">acharya.org</a>. '
+                f'Second readings in parentheses are those of acharya.org.</p>')
     has_pr = {key for key, _, field, _ in V['printed'] if any((p.get('printed') or {}).get(field) for p in pas)}
     has_m = any(p.get('mean') for p in pas)
     foot += ('<p>Built by tools/naalayiram/build.py from naalayiram/data/'

@@ -16,7 +16,15 @@ const uj=t=>t/864e5+719163+75.7683/360+eot(t)/360,pos=(u,p)=>360*mod((u-CR)/p,1)
 const eqs=u=>Math.asin(sin(pos(u,AY)-0.9088)*13.547/360)/R;   // the sun's equation; a twentieth of it moves the moon too
 const rasi=t=>{const u=uj(t);return mod(pos(u,YR)+0.1408-eqs(u))/30};
 const chandra=t=>{const u=uj(t);return mod(pos(u,MO)-0.4052-Math.asin(sin(pos(u,AM)+2.803)*31.3374/360)/R-eqs(u)*0.0495)};
-const tithi=t=>mod(chandra(t)-rasi(t)*30)/12,nak=t=>chandra(t)*27/360;
+/* the other reckoning, Drik (Thirukkanitham): the true sun and moon, sidereal by the Lahiri ayanamsha. The moon by the main terms of Meeus,
+   Astronomical Algorithms, ch. 47: [D, M, M', F, millionths of a degree]; checked against drikpanchang.com */
+const ML=[[0,0,1,0,6288774],[2,0,-1,0,1274027],[2,0,0,0,658314],[0,0,2,0,213618],[0,1,0,0,-185116],[0,0,0,2,-114332],[2,0,-2,0,58793],[2,-1,-1,0,57066],[2,0,1,0,53322],[2,-1,0,0,45758],[0,1,-1,0,-40923],[1,0,0,0,-34720],[0,1,1,0,-30383],[2,0,0,-2,15327],[0,0,1,2,-12528],[0,0,1,-2,10980],[4,0,-1,0,10675],[0,0,3,0,10034],[4,0,-2,0,8548],[2,1,-1,0,-7888],[2,1,0,0,-6766],[1,0,-1,0,-5163],[1,1,0,0,4987],[2,-1,1,0,4036],[2,0,2,0,3994],[4,0,0,0,3861],[2,0,-3,0,3665],[0,1,-2,0,-2689],[2,0,-1,2,-2602],[2,-1,-2,0,2390],[1,0,1,0,-2348],[2,-2,0,0,2236],[0,1,2,0,-2120],[0,2,0,0,-2069],[2,-2,-1,0,2048],[2,0,1,-2,-1773],[2,0,0,2,-1595],[4,-1,-1,0,1215],[0,0,2,2,-1110]];
+const ayan=c=>23.85306+1.396971*c,moon=t=>{const c=T(t),d=297.8501921+445267.1114034*c-.0018819*c*c,m=357.5291092+35999.0502909*c,a=134.9633964+477198.8675055*c+.0087414*c*c,f=93.272095+483202.0175233*c-.0036539*c*c;
+  return 218.3164477+481267.88123421*c-.0015786*c*c+ML.reduce((s,[D,M,A,F,k])=>s+k*sin(D*d+M*m+A*a+F*f),0)/1e6};
+/* which of the two is used: the one chosen on this device */
+let drik=false;const use=k=>{drik=k==='drik'};try{use(JSON.parse(localStorage.getItem('ct-panch')))}catch{}
+const surya=t=>drik?mod(sun(t)-ayan(T(t)))/30:rasi(t),soma=t=>drik?mod(moon(t)-ayan(T(t))):chandra(t);
+const tithi=t=>mod(soma(t)-surya(t)*30)/12,nak=t=>soma(t)*27/360;
 /* local time: midnight of a date (y, m 1-12, d) at a place, in milliseconds UTC */
 const off={};const local=(t,p)=>{const f=off[p.tz]??=new Intl.DateTimeFormat('en-US',{timeZone:p.tz,hourCycle:'h23',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric',second:'numeric'});
   const o={};for(const x of f.formatToParts(t))o[x.type]=+x.value;return o};
@@ -37,15 +45,15 @@ const lunar=t=>{
   let a=t-tithi(t)*0.984353*864e5;for(let i=0;i<6;i++){let e=tithi(a);if(e>15)e-=30;a-=e*0.984353*864e5}
   if(a>t)a-=29.53*864e5;for(let i=0;i<6;i++){let e=tithi(a);if(e>15)e-=30;a-=e*0.984353*864e5}
   let b=a+29.53*864e5;for(let i=0;i<6;i++){let e=tithi(b);if(e>15)e-=30;b-=e*0.984353*864e5}
-  const r=Math.floor(rasi(a)),q=Math.floor(rasi(b));return{m:(r+1)%12+1,extra:r===q,from:a,to:b}};
+  const r=Math.floor(surya(a)),q=Math.floor(surya(b));return{m:(r+1)%12+1,extra:r===q,from:a,to:b}};
 /* a day at a place, with the moments that decide which day a festival falls on */
 const cache={};
-const day=(y,m,d,p)=>{const k=[y,m,d,p.lat,p.lon,p.tz].join();if(cache[k])return cache[k];const t0=midnight(y,m,d,p),n=new Date(Date.UTC(y,m-1,d+1)),t1=midnight(n.getUTCFullYear(),n.getUTCMonth()+1,n.getUTCDate(),p);
+const day=(y,m,d,p)=>{const k=[drik,y,m,d,p.lat,p.lon,p.tz].join();if(cache[k])return cache[k];const t0=midnight(y,m,d,p),n=new Date(Date.UTC(y,m-1,d+1)),t1=midnight(n.getUTCFullYear(),n.getUTCMonth()+1,n.getUTCDate(),p);
   const up=rise(t0,p,-1),down=rise(t0,p,1),up2=rise(t1,p,-1),L=down-up;
   return cache[k]={y,m,d,p,t0,up,down,up2,aruna:up-96*6e4,noon:up+L/2,apar:up+L*.7,prad:down+36*6e4,mid:(down+up2)/2,wd:new Date(Date.UTC(y,m-1,d)).getUTCDay(),
-    saura:Math.floor(rasi(down))+1,saura0:Math.floor(rasi(up))+1}};
+    saura:Math.floor(surya(down))+1,saura0:Math.floor(surya(up))+1}};
 const plus=(D,n)=>{const x=new Date(Date.UTC(D.y,D.m-1,D.d+n));return day(x.getUTCFullYear(),x.getUTCMonth()+1,x.getUTCDate(),D.p)};
 /* the year's name: number in the cycle of sixty. solar: from Mesha; lunar: from Chaitra */
 const year=(D,kind)=>{const c=lunar(D.up),after=kind==='solar'?!(D.m<4||D.m===4&&D.saura===12):!(D.m<=2||D.m<=5&&c.m>=10);return mod((after?D.y:D.y-1)-1987,60)};
-return{PLACES,sun,tithi,nak,rasi,local,midnight,rise,next,spans,lunar,day,plus,year,mod}})();
+return{PLACES,use,get drik(){return drik},get called(){return drik?'Drik':'Vakya'},sun,tithi,nak,rasi:surya,local,midnight,rise,next,spans,lunar,day,plus,year,mod}})();
 if(typeof module!=='undefined')module.exports=ALM;

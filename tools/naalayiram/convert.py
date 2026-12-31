@@ -83,11 +83,14 @@ DOUBLE = re.compile(r'^(kk|cc|tt|pp|ṭṭ|ṟṟ|ññ|ṅṅ)')
 
 
 def join_words(text):
-    """[(word, joined)] where joined = this word starts with a doubled consonant and is
-    written onto the word before it (mārgaḻi ttiṅgaḷ -> mārgaḻittiṅgaḷ)."""
+    """[(word, joined)] where joined = this word is said together with the word before it: 'j' where it starts with a
+    doubled consonant (mārgaḻi ttiṅgaḷ), 'u' where the u before it drops (maiyiṭṭu +eḻudōm, see join_dropped_u)."""
     out = []
     for w in text.split():
-        joined = bool(out) and bool(DOUBLE.match(w)) and out[-1][0][-1:].isalpha()
+        if w[0] == '+':
+            out.append((w[1:], 'u'))
+            continue
+        joined = bool(out) and bool(DOUBLE.match(w)) and out[-1][0][-1:].isalpha() and 'j'
         out.append((w, joined))
     return out
 
@@ -196,16 +199,42 @@ def _wrap(text, cls):
     return f'<span class="{cls}">{t}</span>' if cls else t
 
 
+def _chains(words):
+    """[(word, joined, said)]: said = the whole word as it is said, at the last word of a row of words joined by dropping
+    a u: maiyiṭṭu +eḻudōm, maiyiṭṭeḻudōm."""
+    out, whole = [], ''
+    for i, (w, joined) in enumerate(words):
+        whole = whole[:-1] + w if joined == 'u' else w
+        last = joined == 'u' and not (i + 1 < len(words) and words[i + 1][1] == 'u')
+        out.append((w, joined, re.sub(r'\W+$', '', whole) if last else ''))
+    return out
+
+
+def _said(x, at=()):
+    """The place of the whole word after the words it is made of; build_site.py writes it there in parentheses:
+    ಮೈಯಿಟ್ಟು-ಎಯುದೋಂ (ಮೈಯಿಟ್ಟೆಯುದೋಂ). at: where the English word has an r for ற."""
+    more = f' data-r="{",".join(map(str, at))}"' if at else ''
+    return f'<span class="uj" data-j="{html.escape(x)}"{more}></span>' if x else ''
+
+
+def _said_english(said):
+    x, at = '', []
+    for t, c in _english_word(said)[0]:
+        if c == 'r': at.append(len(x))
+        x += t
+    return _said(x, at)
+
+
 def _render_indic(text, T, join):
     words = join_words(text) if join else [(w, False) for w in text.split()]
     parts = []
-    for w, joined in words:
+    for w, joined, said in _chains(words):
         pieces = _indic(w, T)
         if joined:                               # the first written syllable of a joined word is green
-            pieces[0] = (pieces[0][0], 'j')
-        h = ''.join(_wrap(t, c) for t, c in _merge(pieces))
+            pieces[0] = (pieces[0][0], 'j' if joined == 'j' else 'sj')
+        h = ''.join(_wrap(t, c) for t, c in _merge(pieces)) + _said(''.join(t for t, _ in _indic(said, T)))
         if joined:
-            parts[-1] += h
+            parts[-1] += ' ' + h              # it stays a word of its own, as printed: ಮಾರ್ಗಯಿ ತ್ತಿಂಗಳ್
         else:
             parts.append(h)
     return ' '.join(parts)
@@ -273,13 +302,14 @@ def _english_word(word):
 def english(text, join=False):
     words = join_words(text) if join else [(w, False) for w in text.split()]
     parts = []
-    for w, joined in words:
+    for w, joined, said in _chains(words):
         pieces, toks = _english_word(w)
         if joined:                               # green over the doubled consonant: tth, pp, cch, kk
-            pieces = [(pieces[0][0] + pieces[1][0], 'j')] + pieces[2:]
-        h = ''.join(_wrap(t, c) for t, c in _merge(pieces))
+            n = 2 if joined == 'j' else 1
+            pieces = [(''.join(t for t, _ in pieces[:n]), 'j' if joined == 'j' else 'sj')] + pieces[n:]
+        h = ''.join(_wrap(t, c) for t, c in _merge(pieces)) + _said_english(said)
         if joined:
-            parts[-1] += h
+            parts[-1] += ' ' + h              # it stays a word of its own, as printed: ಮಾರ್ಗಯಿ ತ್ತಿಂಗಳ್
         else:
             parts.append(h)
     return ' '.join(parts)
@@ -289,10 +319,10 @@ def iast(text, join=False):
     if not join:
         return html.escape(text, quote=False)
     parts = []
-    for w, joined in join_words(text):
+    for w, joined, said in _chains(join_words(text)):
         if joined:
-            d = DOUBLE.match(w).group()
-            parts[-1] += f'<span class="j">{html.escape(d)}</span>' + html.escape(w[len(d):])
+            d = DOUBLE.match(w).group() if joined == 'j' else tokens(w)[0]
+            parts[-1] += ' ' + _wrap(d, 'j' if joined == 'j' else 'sj') + html.escape(w[len(d):]) + _said(said)
         else:
             parts.append(html.escape(w))
     return ' '.join(parts)
@@ -305,17 +335,15 @@ TA_SIGN = 'ாிீுூெேைொோௌ'
 
 
 def tamil_join(text, join=True):
-    """Join a word starting with the second half of a doubled consonant (மார்கழித் திங்கள்) to the
-    word before, green over the joined letters: மார்கழி<த்தி>ங்கள்."""
+    """The two words of a doubled consonant (மார்கழித் திங்கள்) stay apart as printed; its first half is green:
+    மார்கழி<த்> திங்கள்."""
     words = []                                   # each: list of (text, class)
     for w in text.split():
         prev = words[-1][-1][0] if words else ''
         if join and len(prev) >= 2 and prev[-1] == '்' and prev[-2] in 'கசதபடற' and w[0] == prev[-2]:
-            n = 2 if len(w) > 1 and w[1] in TA_SIGN else 1
             words[-1][-1] = (prev[:-2], words[-1][-1][1])
-            words[-1] += [(prev[-2:] + w[:n], 'j'), (w[n:], '')]
-        else:
-            words.append([(w, '')])
+            words[-1].append((prev[-2:], 'j'))
+        words.append([(w, '')])
     return ' '.join(''.join(_wrap(t, c) for t, c in ws if t) for ws in words)
 
 
@@ -564,10 +592,11 @@ def like_original(ac, pp):
 
 
 @lru_cache(maxsize=None)
-def join_dropped_u(ac, pp):
+def join_dropped_u(ac, pp, apart=False):
     """acharya.org writes words apart that are chanted as one: a final u is dropped before a vowel (kīśenṟu eṅgum is said
     kīśenṟeṅgum). Where the original `pp` has the vowel right after that consonant, inside a word, `ac` is written so
-    too. Where the original says both vowels, or starts a new word, the two words stay apart. Both in sound form."""
+    too. Where the original says both vowels, or starts a new word, the two words stay apart. Both in sound form.
+    apart: the two stay two words, the second marked with + (kīśenṟu +eṅgum), for the Full split."""
     import difflib
     A, P = _letters(ac), _letters(pp)
     key = lambda L: [_KEY.get(t, t) for t, _ in L]
@@ -596,7 +625,10 @@ def join_dropped_u(ac, pp):
             x, y = amap.get(n - 2), amap.get(n + 1)
             if x is not None and x + 1 < len(P) and kp[x + 1] == ka[n] and not P[x + 1][1] \
                     and (y == x + 2 or y is None and amap.get(n) == x + 1) or seen(n):
-                out[-1] = out[-1][:-1] + w
+                if apart:
+                    out.append('+' + w)
+                else:
+                    out[-1] = out[-1][:-1] + w
                 n += len(_letters(w))
                 continue
         out.append(w)

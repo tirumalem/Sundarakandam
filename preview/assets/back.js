@@ -20,8 +20,21 @@ document.addEventListener('click',e=>{const a=e.target.closest('a#back,a.home');
 addEventListener('popstate',()=>{if(leaving&&key(location.href)===leaving)history.back();else leaving=false;setTimeout(show)});
 addEventListener('hashchange',()=>setTimeout(show));
 /* a page kept by the browser is drawn again when the names or settings were changed on the page after it */
-const kept=()=>{try{return JSON.stringify(Object.keys(localStorage).filter(k=>/^ct-/.test(k)&&k!=='ct-last').sort().map(k=>[k,localStorage[k]]))}catch{return''}};let was='';
+const kept=()=>{try{return JSON.stringify(Object.keys(localStorage).filter(k=>/^ct-/.test(k)&&k!=='ct-last'&&k!=='ct-used').sort().map(k=>[k,localStorage[k]]))}catch{return''}};let was='';
 addEventListener('pagehide',()=>{was=kept()});
 addEventListener('pageshow',e=>{leaving=false;if(e.persisted&&was!==kept())location.reload();else show()});
+/* What is used most, for the list on the start page. A page counts once it has been open for ten seconds, and again only after half an hour.
+   ct-used, on this device: {page: [score, time, its title]}. The score halves in 30 days, so old habits make room for new ones */
+let timer=0,counted='';
+const use=()=>{if(window!==top)return;const k=key(location.href);if(k===counted)return;clearTimeout(timer);if(/^(index|settings)\.html/.test(k))return;
+  timer=setTimeout(function go(){if(document.hidden){timer=setTimeout(go,5000);return}counted=k;
+    try{const o=JSON.parse(localStorage.getItem('ct-used'))||{},t=Date.now(),old=o[k];if(old&&t-old[1]<18e5)return;
+      o[k]=[(old?old[0]*.5**((t-old[1])/2592e6):0)+1,t,document.title];
+      localStorage.setItem('ct-used',JSON.stringify(Object.fromEntries(Object.entries(o).sort((a,b)=>b[1][1]-a[1][1]).slice(0,80))))}catch{}},10000)};
+use();addEventListener('hashchange',use);
 /* for a page that writes the link itself */
 return(href,label)=>{const a=link();a.href=href;a.dataset.own=label;show()}})();
+/* the date today at the place chosen beside "Today" or in Settings, for the pages that count days; without a choice, the date of the device.
+   The time zones are those of PLACES in almanac.js */
+window.dayHere=()=>{const Z={in:'Asia/Kolkata',us:'America/New_York',uc:'America/Chicago',um:'America/Denver',up:'America/Los_Angeles',ca:'America/Toronto',uk:'Europe/London',eu:'Europe/Berlin',ae:'Asia/Dubai',sg:'Asia/Singapore',au:'Australia/Sydney',nz:'Pacific/Auckland'},get=k=>{try{return JSON.parse(localStorage.getItem(k))}catch{}},k=get('ct-place'),d=new Date();
+ try{const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:k==='here'?get('ct-here')?.tz:Object.hasOwn(Z,k)?Z[k]:undefined,year:'numeric',month:'numeric',day:'numeric'}).formatToParts(d).map(x=>[x.type,+x.value]));return{y:p.year,m:p.month,d:p.day}}catch{return{y:d.getFullYear(),m:d.getMonth()+1,d:d.getDate()}}};

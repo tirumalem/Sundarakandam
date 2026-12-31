@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%238e1016'/%3E%3Cpath d='M5.6 4.6Q7.5 4 9.4 4.6V15.5C9.4 20.4 12 23 16 23S22.6 20.4 22.6 15.5V4.6Q24.5 4 26.4 4.6V16C26.4 23.4 22.4 28 16 28S5.6 23.4 5.6 16Z' fill='%23fff'/%3E%3Cpath d='M16 4.6C17.7 10 18.3 17 17.9 23.4H14.1C13.7 17 14.3 10 16 4.6Z' fill='%23ffc22e'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/img/namam-vadakalai-48.png">
+<link rel="apple-touch-icon" href="assets/img/namam-vadakalai.png">
+<title>Daily practice</title>
+<link rel="stylesheet" href="assets/fonts.css?v=594e9663">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141012);--ink:light-dark(#2a0f08,#fbeee6);--soft:light-dark(#76463a,#d9ab9b);--line:light-dark(#eadccb,#3a2f2b);--red:light-dark(#8e1016,#3a0d10);--link:light-dark(#8e1016,#f0b9a8);--tint:light-dark(#fbf4ea,#1f191b);--gold:#e2a32a;--act:light-dark(#1f4e9e,#8fbaff);--wL:light-dark(#157a50,#58c994);--wR:light-dark(#c8440f,#ff8a55);--wN:light-dark(#6d42b8,#b99af2);--k:1;--b:18px;--serif:"Noto Serif Kannada","Noto Serif Devanagari","Noto Serif",serif}
+.act{color:var(--act);font-weight:700}@media print{:root,:root[data-theme]{--act:#1f4e9e!important}.act{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}:root[data-scr=sa]{--b:21.5px}:root[data-scr=en]{--b:20px}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Noto Sans","Noto Sans Kannada","Kannada Sangam MN","Noto Serif Devanagari",sans-serif;overflow-x:clip;overflow-wrap:anywhere}
+button,select,input{font:inherit;color:inherit}button{background:none;border:0;cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.in{max-width:820px;margin:auto;padding-inline:18px}
+header{background:var(--red);color:#fff;padding-bottom:18px}
+.top{display:flex;align-items:center;gap:14px;padding-top:8px}.top a{color:inherit;text-decoration:none;font-weight:600;min-height:44px;display:flex;align-items:center;margin-right:auto}.top button{width:44px}
+#svb,#psb{border:1.5px solid #ffffff80;border-radius:10px;padding:0 16px;margin-top:10px}.sv{line-height:2.1}.nopause .pn{display:none}.wr{display:flex;align-items:center;gap:12px;margin:18px 0 14px;padding:6px 14px 6px 8px;border:2px solid;border-radius:10px;background:var(--bg);font:16px/1.4 "Noto Sans",sans-serif}.wL{border-color:var(--wL)}.wR{border-color:var(--wR)}.wN{border-color:var(--wN)}.wr svg{flex:none;width:44px;height:72px}.wr b,.wr small{display:block}.wr small{font-size:15px;color:var(--soft)}#out{position:relative}.iL,.iR{border-bottom:3px solid var(--wL)}.iR{border-color:var(--wR)}.rail i{position:absolute;left:5px;width:5px;border-radius:3px}.ps{display:inline-block;height:1.05em;border-left:2px solid var(--gold);margin:0 .12em;vertical-align:-.2em}.pic{margin:6px 0 18px}.pic img{display:block;max-width:min(100%,300px);height:auto;border-radius:10px}.pic figcaption{font-size:14px;line-height:1.5;color:var(--soft);margin-top:6px}.plan{display:block;width:100%;max-width:420px;height:auto;margin:6px 0 16px}.plan text{font:600 15px "Noto Sans",sans-serif;fill:currentColor}.plan .lt{font-weight:400}.sa{text-decoration:underline;text-decoration-thickness:.075em;text-underline-offset:.16em;text-decoration-skip-ink:none}.ss,.sd{position:relative}.ss::before,.sd::before{content:"";position:absolute;left:50%;top:.02em;height:.24em;width:0;border-left:.075em solid currentColor}.sd::before{width:.12em;border-right:.075em solid currentColor;margin-left:-.1em}
+.scr{display:flex;width:max-content;max-width:100%;margin-top:6px;border:1.5px solid #ffffff80;border-radius:10px;overflow:hidden}.scr button{padding:0 16px}.scr button+button{border-left:1.5px solid #ffffff80}.scr [aria-pressed=true]{background:var(--gold);color:#2a0f08;font-weight:700}
+h1{font:600 clamp(29px,6.6vw,46px)/1.15 var(--serif);margin:18px 0 4px}
+.kn{font:500 clamp(19px,4.6vw,26px)/1.35 var(--serif);margin:0}
+#days{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:end;padding-block:18px;border-bottom:1px solid var(--line)}
+#days label{display:grid;font-size:15px;color:var(--soft);gap:4px}#days select,#days input{min-height:48px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:0 10px;font-size:17px;max-width:100%}
+.dates{flex:1 1 100%;margin:0;padding:0;list-style:none}.dates li{display:flex;flex-wrap:wrap;gap:0 10px;padding:3px 0}.dates b{min-width:9.5em}.dates span{color:var(--soft)}
+section{padding:24px 0;border-bottom:1px solid var(--line)}
+h2{font:600 25px/1.25 var(--serif);margin:0 0 10px}h3{font-size:18px;margin:22px 0 6px}
+p{margin:0 0 12px}ol,ul{margin:0;padding-left:1.4em}li{padding-left:.2em}ol li{margin-bottom:10px}
+.say{font-size:calc(var(--b)*var(--k));line-height:1.85}.say p{margin-bottom:12px}.say .me{font-size:16px;line-height:1.55;color:var(--soft)}.say h4{font:600 16px/1.5 inherit;font-size:16px;margin:18px 0 2px;font-family:"Noto Sans",sans-serif}
+.nml{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:end;margin:0 0 16px}.nml label{display:grid;gap:4px;font-size:15px;color:var(--soft)}.nml select{min-height:48px;max-width:100%;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:0 10px;font-size:17px}#kg{border-collapse:collapse;width:100%;table-layout:fixed;margin:0 0 12px}#kg th,#kg td{border:1px solid var(--line);padding:0;text-align:left;vertical-align:middle}#kg thead th{background:var(--tint);padding:9px 8px;font-size:15px}#kg tbody th{font-weight:500;font-size:16px;line-height:1.35;padding:6px 8px;overflow-wrap:anywhere}#kg tbody th i{margin-right:6px;font-style:normal;font-size:14px;color:var(--soft)}#kg .more th{padding-left:36px;color:var(--soft)}#kg .gh th{background:var(--tint);font-size:15px;color:var(--soft)}#kg th:nth-child(1){width:38%}#kg thead th:last-child{width:46px}#kg label{display:flex;gap:7px;align-items:flex-start;cursor:pointer}#kg input[type=checkbox]{flex:none;width:20px;height:20px;margin:1px 0 0;accent-color:var(--gold)}#kg .off :is(th,td){background:var(--tint)}#kg .off :is(label span,small,[data-g],button){opacity:.4}#kg .off label span{text-decoration:line-through}#kg button[disabled]{cursor:default}#kg button[data-sure]{font-size:13px;background:var(--gold);color:#2a0f08}#kg input[type=text]{display:block;width:100%;box-sizing:border-box;min-height:48px;border:0;border-radius:0;background:var(--bg);color:var(--ink);padding:0 8px;font-size:17px}#kg input:focus{outline:2px solid var(--gold);outline-offset:-2px}#kg input::placeholder{color:var(--soft);opacity:.75;font-size:15px}#kg button{display:block;width:100%;min-height:48px;border:0;background:none;color:var(--ink);font-size:24px;font-weight:700;cursor:pointer}#kg button:hover,#kg button:focus-visible{background:var(--tint)}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.say .opt{border:1px dashed var(--soft);border-radius:8px;padding:8px 14px;margin:12px 0}
+.vow{background:var(--tint);border-radius:10px;padding:14px 16px;margin:0 0 16px}.vow h3{margin-top:0;font-family:"Noto Sans",sans-serif}
+.hl{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.alt{display:inline-block;vertical-align:middle;margin:4px 2px;border-radius:8px;background:var(--bg);padding:2px 12px;line-height:1.6}.alt>span{display:block}.alt i{font-style:normal;font-size:14px;color:var(--soft);display:inline-block;min-width:112px}
+.it{margin:6px 0;padding-left:14px;border-left:3px solid var(--line)}.tabs a:not(.pill)[aria-current]{background:var(--tint);font-weight:700}
+.blank{display:inline-block;width:5em;max-width:100%;border-bottom:1.5px solid var(--soft)}
+.say .part{display:block;font-size:15px;line-height:1.5;color:var(--soft)}
+.links{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:0 24px}.links li{border-bottom:1px solid var(--line);padding:0}
+.links a{display:block;padding:10px 0;color:inherit;text-decoration:none;min-height:48px}.links strong{display:block;color:var(--link)}.links em{font-style:normal;color:var(--soft);font-size:15.5px}
+.links a:hover strong{text-decoration:underline}main a,#days a:not(.pill),footer a{color:var(--link)}
+details{border-bottom:1px solid var(--line)}details>summary{cursor:pointer;font-weight:600;padding:13px 0}details[open]{padding-bottom:14px}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px 16px;margin-bottom:14px}.form label{display:grid;font-size:15px;color:var(--soft);gap:3px}.form input[type=text]{min-height:48px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:0 10px;font-size:17px;width:100%}
+.chk{display:flex;gap:12px;align-items:center;min-height:48px}.chk input{width:24px;height:24px;accent-color:var(--red);flex:none}
+.pill{display:inline-flex;align-items:center;min-height:44px;border:1.5px solid var(--line);border-radius:9px;padding:0 14px;margin:0 8px 8px 0;text-decoration:none;color:var(--ink)}.pill[aria-current]{background:var(--gold);border-color:var(--gold);color:#2a0f08;font-weight:600}
+.small{font-size:15.5px;color:var(--soft)}.go{display:inline-flex;align-items:center;min-height:48px;padding:8px 18px;border:2px solid var(--gold);border-radius:10px;font-weight:700;text-decoration:none;margin:4px 8px 8px 0}main a.go{color:var(--ink)}.has{display:block}.has .typed{font-weight:600}
+footer{padding-block:20px 50px;font-size:15.5px;color:var(--soft)}
+[hidden]{display:none!important}
+.form select{min-height:48px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:0 10px;font-size:17px;width:100%}.gdt table{border-collapse:collapse;width:100%}.gdt th,.gdt td{text-align:left;padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}.gdt td{font-size:15px;line-height:1.5}.gdt th{font:600 15px/1.35 "Noto Sans",sans-serif;color:var(--soft)}.gd{border-bottom:2px solid var(--gold)}
+.kl{margin:22px 0 4px;padding:6px 12px;background:var(--tint);border-left:4px solid var(--gold);font-size:19px}.kl span{font:500 18px/1.3 var(--serif);color:var(--soft);margin-left:6px}.qk{overflow-x:auto}.qk table{border-collapse:collapse;width:100%}.qk th,.qk td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:8px 10px 8px 0;font:15.5px/1.5 "Noto Sans","Noto Serif Kannada","Noto Serif Devanagari",sans-serif}.qk th{font-weight:600;color:var(--soft)}.qk thead th{color:var(--ink)}
+@media(max-width:560px){.qk thead{display:none}.qk tr{display:grid;grid-template-columns:repeat(3,1fr);gap:0 10px;border-bottom:1px solid var(--line);padding:6px 0}.qk tbody th{grid-column:1/-1;padding:0;border:0}.qk td{border:0;padding:0}.qk td::before{display:block;font-size:13px;color:var(--soft)}.qk td:nth-child(2)::before{content:"Morning"}.qk td:nth-child(3)::before{content:"Midday"}.qk td:nth-child(4)::before{content:"Evening"}}
+@media(min-width:900px){.quick .two{display:grid;grid-template-columns:1fr 1.4fr;gap:0 26px}.quick .in{max-width:1180px}.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:0 26px}}
+.oth{border-left:3px solid var(--line);padding-left:12px;margin-left:2px}.oth h4{font-weight:500}.tag{font:600 12px/1.6 "Noto Sans",sans-serif;border:1px solid var(--soft);color:var(--soft);border-radius:6px;padding:0 6px;margin-right:4px;white-space:nowrap}
+.cue{display:inline-block;font:600 .68em/1.5 "Noto Sans",sans-serif;color:var(--soft);border:1.5px dashed var(--soft);border-radius:6px;padding:0 7px;margin:0 2px;vertical-align:middle}
+.prac .kx{font-size:calc(var(--b)*1.08*var(--k));line-height:1.75;margin:0}.prac .en{font-size:15.5px;line-height:1.45;color:var(--soft);margin:0}.prac .tt{font-weight:600;font-size:16px;margin:0}.phs>div,.rows>div{border-bottom:1px solid var(--line);padding:9px 0}
+.rct table{border-collapse:collapse;width:100%;margin:8px 0}.rct th,.rct td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:8px 12px 8px 0}.rct td{font-size:calc(var(--b)*.95*var(--k));line-height:1.6}.rct th{font:600 15px/1.45 "Noto Sans",sans-serif}.rct thead i{display:block;font-style:normal;font-weight:400;font-size:13px;color:var(--soft)}.rct .g th{background:var(--tint);border-left:4px solid var(--gold);padding:6px 12px;font-size:17px}.rct tr{break-inside:avoid}@media print{.rct th,.rct td{padding-block:4px}}@media print,screen and (min-width:641px){.rct table{table-layout:fixed}.rct thead th:first-child{width:21%}.rct thead th:nth-child(2){width:19%}.rct thead th:nth-child(3){width:17%}.rct thead th:last-child{width:19%}}.rcf{border-bottom:0}.rcf h2{margin:0}@media screen and (max-width:640px){.rct thead{display:none}.rct tr{display:block;border-bottom:1px solid var(--line);padding:8px 0}.rct th,.rct td{display:block;border:0;padding:0}.rct tr.g{padding:0;border:0;margin-top:10px}.rct td{display:grid;grid-template-columns:76px 1fr;align-items:baseline}.rct td::before{content:attr(data-l);font:14px/1.5 "Noto Sans",sans-serif;color:var(--soft)}}.rcd h2 .kx{font-size:1em;line-height:1.4}.to{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:4px 18px;border-top:1px solid var(--line);padding:9px 0}.to i{font-style:normal;font-size:14px;color:var(--soft)}.rcd .vi{color:var(--act)}@media screen and (max-width:640px){.to{grid-template-columns:1fr}.to>div{display:grid;grid-template-columns:52px 1fr;align-items:baseline}}@media print{.rcd{break-inside:avoid}.to{padding:3px 0}}
+.wl{list-style:none;padding:0;margin:0 0 14px;display:grid;grid-template-columns:repeat(2,1fr);gap:0 18px}.wl li{padding:5px 0;border-bottom:1px solid var(--line)}.wl b{display:block;font:500 calc(17px*var(--k))/1.6 var(--serif)}.wl span{display:block;font-size:14.5px;line-height:1.35;color:var(--soft)}.wl.days{grid-template-columns:1fr}
+@media(min-width:700px){.phs>div{display:grid;grid-template-columns:1.15fr 1fr;gap:0 24px;align-items:center}.rows>div{display:grid;grid-template-columns:190px 1fr;gap:2px 20px}.rows .tt{grid-row:1/3}.wl.five{grid-template-columns:repeat(5,1fr)}.wl.four{grid-template-columns:repeat(4,1fr)}.wl.three{grid-template-columns:repeat(3,1fr)}.wl.days{grid-template-columns:1fr 1fr}}
+@page prac{size:portrait;margin:11mm 14mm}
+@page land{size:landscape;margin:9mm 10mm}
+@media print{.vows{break-before:page}.prac{page:prac;--b:15px!important}.prac .in{max-width:none;padding-inline:0}.prac #days{display:none}.prac header{padding:0}.prac h1{font-size:25px;margin:0}.prac section{padding:9px 0}.prac h2{font-size:19px;margin:0 0 6px}.prac p{font-size:12.5px}.prac .en,.prac .tt{font-size:12px}.prac .kx{line-height:1.6}.phs>div,.rows>div{break-inside:avoid;padding:3px 0}.prac .phs>div{display:grid;grid-template-columns:1.15fr 1fr;gap:0 20px;align-items:center}.prac .rows>div{display:grid;grid-template-columns:130px 1fr;gap:0 16px}.rows .tt{grid-row:1/3}.prac .kl{font-size:13px;margin:8px 0 2px;padding:2px 8px}.wl li{padding:1px 0;break-inside:avoid}.wl b{font-size:13.5px;line-height:1.5}.wl span{font-size:10.5px}.wl{margin-bottom:6px}.wl.five{grid-template-columns:repeat(6,1fr)}.wl.four{grid-template-columns:repeat(4,1fr)}.wl.three{grid-template-columns:repeat(3,1fr)}.wl.days{grid-template-columns:1fr 1fr}.wl.days li{display:grid;grid-template-columns:2fr 5fr}.prac h2,.prac h3,.prac h3+.small,.prac h2+p:not(:last-child),.quick h2,.quick h2+p,.quick .kl{break-after:avoid}.prac p,.prac .vow{break-inside:avoid}.prac h3+.small{margin:2px 0}.wl{break-before:avoid}.wl.days span{grid-column:1/-1}.prac footer{font-size:10.5px;padding:8px 0}.prac footer p{font-size:10.5px}#svb,#psb{display:none}.kl{break-after:avoid}.tarp .say{break-inside:avoid}.quick{page:land;--b:12px!important}.quick .in{max-width:none;padding-inline:0}.quick .tri{display:grid;grid-template-columns:repeat(3,1fr);gap:0 16px}.quick h1{font-size:21px;margin:0}.quick .kn{font-size:14px}.quick header{padding:0}.quick #days{display:none}.quick section{padding:5px 0}.quick h2{font-size:17px;margin:0 0 4px}.quick p{margin-bottom:4px}.quick .kl{font-size:13px;margin:6px 0 2px;padding:2px 8px}.quick .kl span{font-size:12.5px}.quick .say{line-height:1.45}.quick .say p{margin-bottom:2px}.quick .two{display:grid;grid-template-columns:1fr 1.4fr;gap:0 16px}.quick .sv{line-height:1.66}.quick .sv+.part{margin-top:4px}.quick .say h4{font-size:11px;margin:5px 0 0}.quick .say .part{font-size:10.5px;line-height:1.35}.quick .qk th,.quick .qk td{font-size:12px;line-height:1.4;padding:1px 10px 1px 0}.quick .tarp:nth-of-type(3){break-before:page}.quick footer{font-size:10px;padding:8px 0 0}.rail{display:none}.wr{break-inside:avoid;break-after:avoid}header{background:none;color:#000}.top,.scr,#days label,.form,.nop{display:none!important}.vow{background:none;border:1px solid #bbb}section,.vow{break-inside:auto}h2,h3,h4{break-after:avoid}body{font-size:13px}}
+
+.kh{font-weight:500;color:var(--soft);font-size:.8em}#nav{display:flex;flex-wrap:wrap;gap:8px;padding-block:14px;border-bottom:1px solid var(--line)}section{scroll-margin-top:8px}.pill{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:22px;color:inherit;text-decoration:none;font-weight:600}
+main{font-size:calc(17px*var(--k,1))}main ul{margin-bottom:12px}main li{margin-bottom:6px}.srcs{font-size:14.5px;color:var(--soft)}.srcs a,.note a{color:inherit}.note{border-left:3px solid var(--gold);padding-left:12px;color:var(--soft)}.al{color:var(--soft);margin-bottom:4px}
+table{border-collapse:collapse;width:100%;margin:0 0 12px}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th:first-child,td:first-child{white-space:nowrap;overflow-wrap:normal}#days td:first-child,#days th:first-child{white-space:normal}.learnv{background:var(--tint);border-radius:10px;padding:14px 16px;margin:0 0 14px;font-size:1.15em;line-height:1.8}.learnv p{margin-bottom:8px}.ask{border:1.5px solid var(--gold);border-radius:10px;padding:12px 14px}
+.day{display:grid;gap:4px;font-size:15px;color:var(--soft);width:max-content;max-width:100%;margin-bottom:12px}.day input{min-height:48px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:0 10px;font-size:17px}@media print{#nav,.day{display:none}}</style></head><body>
+<header><div class="in"><div class="top"><a href="index.html">← Home</a><button id="less" aria-label="Smaller text">A−</button><button id="more" aria-label="Larger text">A+</button></div>
+<h1>Daily practice</h1><p class="kn" lang="kn">ನಿತ್ಯಾನುಷ್ಠಾನ</p></div></header>
+<nav class="in" id="nav" aria-label="Parts of this page"><a class="pill" href="#today">Today's practice</a><a class="pill" href="#ekadashi">Ekadashi and Dvadashi</a><a class="pill" href="#rules">Daily rules</a><a class="pill" href="#anadhyayana">When to recite</a><a class="pill" href="#days">What each day asks for</a></nav>
+<main class="in"><section id="today"></section>
+<section id="ekadashi"><h2>Ekadashi and Dvadashi <span class="kh" lang="kn">ಏಕಾದಶೀ, ದ್ವಾದಶೀ</span></h2><!--ekadashi-->
+<h3>The fast</h3>
+<p>Best without water. If that is not possible, water; if not, fruit and milk; if not, a light tiffin.</p>
+<ul><li>Cooked rice is not eaten by anyone, not even as rice prasadam such as curd rice or puliyodarai. Wheat, such as chapati, may be eaten.</li>
+<li>It is kept in both halves of the month, also during ashaucha, and by women during their period.</li>
+<li>One who fasts takes the Lord's tirtham once, and puts the tulasi behind the ear without eating it.</li>
+<li>Children, the old, the sick and expectant mothers eat what they need. With diabetes or regular medicine, ask your doctor before you fast.</li>
+</ul>
+<p class="srcs"><b>Source:</b> <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a></p>
+<p><a href="utsava.html#ekadashi">The vow, the verse and the texts for the day</a></p>
+<h3>Which day</h3>
+<p>Vaishnavas do not fast on an Ekadashi that the tenth tithi touches in the 96 minutes before sunrise. The fast then moves to the next day, so it can be a day later than in a general calendar. The dates above follow this.</p>
+<p class="srcs"><b>Source:</b> <a href="utsava.html#ekadashi">Every Ekadashi, on this site, with its sources</a></p>
+<p class="note"><b>Note:</b> The dates above are computed by this site. Confirm them with your panchangam or acharya.</p>
+<h3>If a shraddham falls on Ekadashi</h3>
+<p>It is done as usual. The one who does it does not eat the rice: he smells the last morsel and puts it down.</p>
+<p class="srcs"><b>Source:</b> <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a></p>
+<h3>Breaking the fast on Dvadashi</h3>
+<ul><li>The first quarter of Dvadashi is Harivasara. It counts as Ekadashi, so eat only after it ends, and before Dvadashi ends.</li>
+<li>First do sandhyavandanam and aradhanam. Honour the acharya's padukas where the family has them.</li>
+<li>Take the tirtham and offer the food.</li>
+<li>Do parishechanam to plain rice with ghee.</li>
+<li>Begin with sundakkai fried in ghee, agathi keerai and nellikai, without salt. Then the meal, without tamarind.</li>
+<li>If there is a tarpanam that day, do it first and then break the fast.</li>
+</ul>
+<p class="srcs"><b>Source:</b> <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a></p>
+<p class="note"><b>Note:</b> Lemon: elders do not use it on this day; some do.</p>
+<h3>A short Dvadashi</h3>
+<p>When Dvadashi ends soon after sunrise, finish everything up to aradhanam early, even before sunrise, and break the fast in time. What was done before sunrise for midday is done again at midday.</p>
+<p class="srcs"><b>Source:</b> <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a></p>
+<h3>Other fasts broken in this way</h3>
+<p>Those of the Munitraya sampradaya also fast on Sri Jayanti, Rama Navami and Narasimha Jayanti, and break the fast the next day with the same food.</p>
+<p class="srcs"><b>Source:</b> <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a></p>
+</section><section id="rules"><h2>Daily rules <span class="kh" lang="kn">ನಿತ್ಯಾಚಾರ</span></h2><!--rules-->
+<h3>Plucking tulasi</h3>
+<ul><li>Not on Tuesday or Friday.</li>
+<li>Not on Amavasya, on the first day of a solar month when tarpanam is done, or on Dvadashi.</li>
+<li>Better not on Manvadi and Yugadi days; this is not kept strictly.</li>
+<li>Pluck in the morning after sunrise, not in the afternoon. It may be plucked the morning before.</li>
+</ul>
+<p class="srcs"><b>Source:</b> <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a></p>
+<p class="note"><b>Note:</b> On Ekadashi it may be plucked. Some elders do not, if Dvadashi begins the same day. Some also leave out Saturday and Sunday.</p>
+<h3>Haircut and shaving</h3>
+<ul><li>Best on Monday and Wednesday. Never on Tuesday or Saturday.</li>
+<li>Not on Shashthi, Ashtami, Ekadashi, Dvadashi, Chaturdashi, Purnima or Amavasya, nor on a fasting day.</li>
+<li>Not under the stars Bharani and Krittika.</li>
+<li>Not on a day of tarpanam, nor by a husband while his wife is expecting.</li>
+<li>Change the yajnopavita after a haircut.</li>
+</ul>
+<p class="srcs"><b>Source:</b> <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a></p>
+<p class="note"><b>Note:</b> Friday is avoided above all by one whose mother is living. Chaturthi is not favoured.</p>
+<h3>Bath and oil bath</h3>
+<ul><li>A man takes a head bath every day if he can, and always if his father has passed away. The sick may leave it out.</li>
+<li>Oil bath: Saturday for men, Friday for women, after eight in the morning and after sandhyavandanam.</li>
+<li>No oil bath on Ekadashi and other fasting days, Purnima or Amavasya.</li>
+</ul>
+<p class="srcs"><b>Source:</b> <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a></p>
+<h3>Using the bathroom</h3>
+<ul><li>Before: put the yajnopavita around the ear.</li>
+<li>Keep silent about sacred things. The names of the gods are not said until one is clean again.</li>
+<li>Take off your shoes, and cover the head.</li>
+<li>Face north to pass urine and south to pass stool. Do not face fire, the sun, water, a cow or images of the gods.</li>
+<li>Never in water, on a path, on a ploughed field, or in the shade where people rest.</li>
+<li>After: wash well, wash hands and feet, then do achamanam.</li>
+</ul>
+<p class="srcs"><b>Source:</b> <a href="https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/sarva-prastutiH/1/11/30_snAtakaH/" target="_blank" rel="noopener">Apastamba Dharma Sutra 1.11.30</a>, sutras 14 to 20; <a href="https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/sarva-prastutiH/1/11/31_snAtakaH/" target="_blank" rel="noopener">Apastamba Dharma Sutra 1.11.31</a>, sutras 1 to 4; <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a>, the thread on the ear, and washing before achamanam</p>
+<p class="note"><b>Note:</b> The sutra speaks of open country. In a flat or an office keep what can be kept: the thread, silence, washing and achamanam.</p>
+<h3>Achamanam</h3>
+<ul><li>Sit down. Do not do it standing or bent forward.</li>
+<li>Sip a little water three times, with the three mantras.</li>
+<li>Wipe the lips, sprinkle water, and touch the feet, the head, the eyes, the nose and the ears. Then wash the hands.</li>
+<li>Do it also before a meal.</li>
+</ul>
+<p class="srcs"><b>Source:</b> <a href="https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/sarva-prastutiH/1/05/16_abhojyAdi/" target="_blank" rel="noopener">Apastamba Dharma Sutra 1.5.16</a>, sutras 1 to 9; <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a>, the three mantras</p>
+<p><a href="utsava.html#sandhya">Achamanam with its mantras, in the sandhyavandanam</a></p>
+<h3>Ashaucha, after a birth or a death</h3>
+<ul><li>Sandhyavandanam is still done, in the short form: Gayatri ten times, with the mantras in the mind and not aloud.</li>
+<li>Wear the namam. Srichurnam that has been consecrated is not used in this time.</li>
+<li>A child or someone without ashaucha lights the lamp.</li>
+<li>Ekadashi is still kept, and so is eclipse tarpanam.</li>
+<li>The Divya Prabandham is not recited.</li>
+</ul>
+<p class="srcs"><b>Source:</b> <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a></p>
+<p class="note"><b>Note:</b> The number of days depends on the relation, and families differ. This page gives no table: ask your acharya or purohita.</p>
+<h3>On a journey</h3>
+<p>When water and a place cannot be had, sandhyavandanam may be done in the mind. Lack of time is not a reason to shorten it on other days.</p>
+<p class="srcs"><b>Source:</b> <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a></p>
+<h3>Lamp</h3>
+<p>Use two strands twisted together. If there is only one, fold it and bind the two tips.</p>
+<p class="srcs"><b>Source:</b> <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a></p>
+<h3>Food</h3>
+<ul><li>Eat facing east.</li>
+<li>Offer the food first. Fruit that someone has bitten or that was offered before is not offered.</li>
+<li>In a house where someone has died, do not eat before the ten days are over.</li>
+</ul>
+<p class="srcs"><b>Source:</b> <a href="https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/sarva-prastutiH/1/11/31_snAtakaH/" target="_blank" rel="noopener">Apastamba Dharma Sutra 1.11.31</a>, sutra 1; <a href="https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/sarva-prastutiH/1/05/16_abhojyAdi/" target="_blank" rel="noopener">Apastamba Dharma Sutra 1.5.16</a>, sutra 18; <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a>, fruit for offering</p>
+</section><section id="anadhyayana"><h2>When to recite <span class="kh" lang="kn">ಅಧ್ಯಯನ, ಅನಧ್ಯಯನ</span></h2><!--anadhyayana-->
+<h3>Two meanings</h3>
+<p>Anadhyayana means a time when study stops. For the Veda it is certain days and events. For the Divya Prabandham it is one season of the year, around the Adhyayana Utsavam. The two are not the same.</p>
+<p class="srcs"><b>Source:</b> <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a></p>
+<h3>Home and temple</h3>
+<table><tr><th></th><th>At home</th><th>In the temple</th></tr>
+<tr><th>Veda, on anadhyayana days</th><td>Not recited</td><td>The daily recitation goes on</td></tr>
+<tr><th>Veda, at sunset (pradosha)</th><td>Not studied</td><td>Goes on where it is the custom</td></tr>
+<tr><th>Maha Pradosha</th><td>Silence; not even the Vishnu Sahasranamam</td><td>An arranged recitation goes on</td></tr>
+<tr><th>Divya Prabandham, in its season</th><td>Not recited; Thiruppavai and Thiruppalliyezhuchi are, in Margazhi</td><td>See the Adhyayana Utsavam page</td></tr>
+</table>
+<p class="srcs"><b>Source:</b> <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a></p>
+<p><a href="adhyayana.html#schedule">Adhyayana Utsavam</a></p>
+<h3>Days without Veda study</h3>
+<ul><li>Amavasya and the fourteenth tithi before it.</li>
+<li>The full moons of Phalguna, Ashadha and Karttika, and the day before each.</li>
+<li>Three days at Upakarma, at Utsarga, at the Ashtaka shraddham, and when a guru passes away.</li>
+<li>Twelve days when mother, father or teacher passes away.</li>
+<li>An eclipse, an earthquake, a whirlwind, a falling meteor or a fire nearby: until the same hour the next day.</li>
+</ul>
+<p class="srcs"><b>Source:</b> <a href="https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/sarva-prastutiH/1/03/09_naimittikAnadhyAyaH/" target="_blank" rel="noopener">Apastamba Dharma Sutra 1.3.9, with Haradatta and Bühler's translation</a>, sutra 28; <a href="https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/sarva-prastutiH/1/03/10_anadhyAyAH/" target="_blank" rel="noopener">Apastamba Dharma Sutra 1.3.10</a>, sutras 1 to 4; <a href="https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/sarva-prastutiH/1/03/11_anadhyAyAH/" target="_blank" rel="noopener">Apastamba Dharma Sutra 1.3.11</a>, sutra 30</p>
+<p class="note"><b>Note:</b> Many also leave out the first, eighth and fourteenth tithis and every full moon. Follow your teacher.</p>
+<h3>Times and places without Veda study</h3>
+<ul><li>In the twilight, and in the evening after eating.</li>
+<li>During thunder, lightning and storm. After thunder in the evening, not that night.</li>
+<li>On a main road, near a burial ground, or in a place with a foul smell.</li>
+<li>While in water, while anointing oneself, or with wet hands.</li>
+<li>Where weeping, music or other loud sounds mix with the voice.</li>
+</ul>
+<p class="srcs"><b>Source:</b> <a href="https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/sarva-prastutiH/1/03/09_naimittikAnadhyAyaH/" target="_blank" rel="noopener">Apastamba Dharma Sutra 1.3.9, with Haradatta and Bühler's translation</a>, sutras 4 to 23; <a href="https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/sarva-prastutiH/1/03/10_anadhyAyAH/" target="_blank" rel="noopener">Apastamba Dharma Sutra 1.3.10</a>, sutras 19 to 27; <a href="https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/sarva-prastutiH/1/03/11_anadhyAyAH/" target="_blank" rel="noopener">Apastamba Dharma Sutra 1.3.11</a>, sutras 8 to 17</p>
+<p class="note"><b>Note:</b> The sutra also has rules about the people and villages of its time. They are left out here.</p>
+<h3>What still goes on</h3>
+<p>The daily portion of Brahma Yajna is said in the mind on such days, and not aloud.</p>
+<p class="srcs"><b>Source:</b> <a href="https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/sarva-prastutiH/1/03/11_anadhyAyAH/" target="_blank" rel="noopener">Apastamba Dharma Sutra 1.3.11</a>, sutra 24</p>
+<p class="note"><b>Note:</b> Whether mantras within a rite, such as sandhya, aradhanam and tarpanam, are free from the rule: we have not found a source yet. Ask your acharya.</p>
+<h3>When the Divya Prabandham is not recited</h3>
+<p>In its anadhyayana season, at the time of sandhya, and during ashaucha. The works and stotras of the acharyas may be learnt and recited in that season.</p>
+<p class="srcs"><b>Source:</b> <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a></p>
+</section><section id="days"><h2>What each day asks for <span class="kh" lang="kn">ದಿನದ ಅನುಷ್ಠಾನ</span></h2><!--days-->
+<h3>By the almanac</h3>
+<p>This tradition worships Narayana every day, so the day's practice goes by the tithi, the star and the month, not by a different god for each weekday.</p>
+<table><tr><th>Every day</th><td>Sandhyavandanam, aradhanam, Nityanusandhanam</td></tr>
+<tr><th>Ekadashi</th><td>Fast</td></tr>
+<tr><th>Dvadashi</th><td>Break the fast in time; no tulasi plucked</td></tr>
+<tr><th>Amavasya, first day of a solar month</th><td>Tarpanam; no tulasi, no haircut</td></tr>
+<tr><th>Eclipse</th><td>Bath, japa, tarpanam</td></tr>
+<tr><th>Shravana star</th><td>Shravana vratam, where the family keeps it</td></tr>
+<tr><th>Star of an Alvar or acharya</th><td>His taniyan and his work</td></tr>
+</table>
+<p class="srcs"><b>Source:</b> <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a>; <a href="index.html#festivals">The festival and tarpanam pages of this site, with their sources</a></p>
+<p><a href="index.html#festivals">Festivals, with steps and sankalpam</a></p>
+<h3>Shravana vratam</h3>
+<p>Shravana, Thiruvonam, is the star of the Lord.</p>
+<ul><li>Bathe in the morning, visit the temple, and recite stotras.</li>
+<li>Eat once. If needed, take fruit in the second half of the day. For Oppiliappan the food is without salt.</li>
+<li>No entertainment and no new clothes on that day.</li>
+</ul>
+<p class="srcs"><b>Source:</b> <a href="https://sudarsanam.sampradayamanjari.org/acaram-anushtanam/" target="_blank" rel="noopener">Sudarsanam, answers on acharam and anushthanam</a></p>
+<p class="note"><b>Note:</b> The day: when the star lasts 12 nazhigai (4 hours 48 minutes) after sunrise. If it does not, the day before. This is the custom of the Oppiliappan temple.</p>
+</section>
+</main>
+<footer class="in"><p>Written with AI in our own words from the sources named. Not checked by a scholar. Families and acharyas differ: where yours says it otherwise, follow them.</p></footer>
+<script src="assets/back.js?v=5d73ae81"></script><script src="assets/find.js?v=223f2420"></script><script src="assets/almanac.js?v=81ae9479"></script><script src="assets/utsava.js?v=22e5e5da"></script>
+<script>{
+const $=i=>document.getElementById(i),esc=UT.esc,p=UT.place(),A=UT.A;
+const zoom=k=>{k=Math.min(1.8,Math.max(.8,k));document.documentElement.style.setProperty('--k',k);try{localStorage.setItem('sk41.size',JSON.stringify(k))}catch{}};let size=+UT.read('sk41.size',1)||1;zoom(size);
+$('less').onclick=()=>zoom(size=Math.max(.8,size-.1));$('more').onclick=()=>zoom(size=Math.min(1.8,size+.1));
+const LONG={weekday:'long',month:'long',day:'numeric',year:'numeric'},iso=D=>`${D.y}-${String(D.m).padStart(2,'0')}-${String(D.d).padStart(2,'0')}`;
+const where=`${esc(p.name)}, by the ${A.called} reckoning. <a href="settings.html#place">Change the place</a> · <a href="settings.html#panchangam">Change the panchangam</a>`;
+const today=D=>{$('today').innerHTML=`<h2>Today's practice <span class="kh" lang="kn">ಇಂದಿನ ಅನುಷ್ಠಾನ</span></h2><label class="day">Day<input type="date" id="date" value="${iso(D)}"></label><p><b>${UT.show(D,LONG)}</b>. ${UT.panchang(D).short.slice(0,2).map(x=>x[1]).join('; ')}.</p><table>${UT.practice(D,p).map(([k,t])=>`<tr><th>${k}</th><td>${esc(t)}</td></tr>`).join('')}</table><p class="small">For ${where}</p><p class="small">Tulasi and haircut go by the tithi and star at sunrise. Eclipses are on <a href="utsava.html#grahana">their own page</a>. The rules and their sources are below.</p>`;
+ $('date').onchange=e=>{const v=e.target.value.split('-').map(Number);if(v.length===3&&v[0]>1900&&v[0]<2200){today(A.day(...v,p));$('date').focus()}}};
+const D=UT.today(p);today(D);
+const h=$('ekadashi').querySelector('h2');h.insertAdjacentHTML('afterend',`<h3>The next ones</h3><table><tr><th>Fast</th><th>Break the fast</th></tr>${UT.fasts(D,p,6).map(([F,x])=>`<tr><td>${UT.show(F)}</td><td>${UT.show(x.N)}, ${x.words}.${x.short?' <b>Short Dvadashi.</b>':''}</td></tr>`).join('')}</table><p class="small">For ${where}</p>`);
+if(location.hash.length>1)document.getElementById(location.hash.slice(1))?.scrollIntoView()}
+</script></body></html>
