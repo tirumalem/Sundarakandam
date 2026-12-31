@@ -223,7 +223,7 @@ const practice=(D,p)=>{const L=book(D,p),i=10,o=[],up=ti(D.up),n=nk(D.up),fast=R
   const day=['','','Tuesday','','','Friday',''][D.wd],dv=up===11||up===26,tu=[day,dv&&'Dvadashi',(up===29||T==='Amavasya')&&'Amavasya',/^Sank/.test(T)&&'the first day of a solar month'].filter(Boolean);
   o.push(['Tulasi',tu.length?`Do not pluck it today: ${tu.join(', ')}.`:'May be plucked today, in the morning after sunrise.',tu.length?1:0]);
   const w={5:'Shashthi',7:'Ashtami',10:'Ekadashi',11:'Dvadashi',13:'Chaturdashi',14:'Purnima'}[up%15]||(up===29?'Amavasya':''),hc=[D.wd===2?'Tuesday':D.wd===6?'Saturday':D.wd===5?'Friday':'',up===29?'Amavasya':up===14?'Purnima':w,fast&&w!=='Ekadashi'&&'a fasting day',n===2?'Bharani':n===3?'Krittika':'',T&&'a tarpanam day'].filter(Boolean);
-  o.push(['Haircut',hc.length?`Not today: ${hc.join(', ')}.`:D.wd===1||D.wd===3?'A good day for it.':'Allowed, but Monday and Wednesday are better.',0]);
+  o.push(['Haircut',hc.length?`Not today: ${hc.join(', ')}.`:D.wd===1||D.wd===3?'A good day for it.':'Allowed, but Monday and Wednesday are better.',hc.length?1:0]);
   const m=month(D).m,ec=up===29||up===28?'Amavasya'+(up===28?' tomorrow':''):FULL.includes(m)&&(up===14||up===13)?'the full moon of '+LE[m-1]+(up===13?' tomorrow':''):'';
   o.push(['Veda',ec?`No Veda study: ${ec}.`:'No bar to study by the tithi. Not at sunset.',ec?1:0]);
   return o};
