@@ -263,3 +263,6 @@ body.find .top,body.find #used,body.find #now,body.find #colls,body.find .foot,b
 #tools .qk select{border:0;padding:0;height:24px;background:none;color:#fff6ef;font:600 15px var(--ui);max-width:7.5em;cursor:pointer}#tools .qk option{color:#1b1513;background:#fff}
 #tools .sw,#tools .tbn{flex:none}
 .dp .dg{font:600 13px var(--ui);letter-spacing:.02em;color:var(--soft);margin:24px 0 8px}.dp .dg:first-of-type{margin-top:14px}
+/* up to three lines, one under the other: original and split to compare */
+.trio .bg>div{margin:0 0 .12em}.trio .bg>div+div:not(.inter) p{color:var(--soft);font-size:calc(22px*var(--fs))}.trio .bg>div+div.dev p,.trio .bg>div+div.orig p{font-size:calc(24px*var(--fs))}.trio .bg p{margin-bottom:.1em!important}
+.trio.tall>.blk{margin-bottom:12px}#tools .qk span{white-space:nowrap}
