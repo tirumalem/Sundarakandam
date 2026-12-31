@@ -485,6 +485,7 @@ const apply=()=>{theme();const r=rule();
   const solo=!p.some(Boolean)&&!origs().length&&meant();c.toggle('solo',solo);c.toggle('solo1',solo&&KINDS.every(k=>k==='vm'||!prefs.on.includes(k)));{dress($('verses'),p);const t=$('tan');if(t){t.querySelectorAll('.trio,.inter,.braid').forEach(e=>e.remove());t.querySelectorAll('.wv,.brd').forEach(e=>e.classList.remove('wv','brd'));t.querySelectorAll('.verse').forEach(v=>{const s=v.parentNode;const q=p.map(k=>v.querySelector('.blk.'+k)?k:({dev:'tam',tam:'dev'})[k]||k);dress({querySelectorAll:()=>[v]},q)})}}
   if(DOCS[cur.id].f!=='tx'){const w=away()?['','','']:chosen3();document.querySelectorAll('[data-pos]').forEach(s=>s.value=w[+s.dataset.pos])}
   /* with both printed scripts on, the English stands once, under the Kannada */
+  const many={olow:ori3()[1],low:shown3()[1],slow:origs().length&&shown3().length},hq=$('tools').offsetHeight;document.querySelectorAll('[data-qp]').forEach(s=>{const k=s.dataset.qp;s.value=prefs[k];s.parentNode.hidden=!many[k]});if($('tools').offsetHeight!==hq)bar();
   const oo=ori3();document.querySelectorAll('[data-opos]').forEach(s=>s.value=oo[+s.dataset.opos]);
   document.querySelectorAll('[data-qm]').forEach(s=>s.value=meant()?LANGS.filter(k=>prefs.on.includes(k)&&all().includes(k)).join(','):'');document.querySelectorAll('[data-qs]').forEach(s=>s.value=prefs.split==='mid'?'mid':learns(DOCS[cur.id])?prefs.ch:'full');
   const h=hidden();
@@ -586,9 +587,11 @@ const versions=()=>{const w=Object.values(WORKS).find(w=>w.docs.some(x=>x[0]===c
 const verSeg=()=>{const v=versions().filter(x=>DOCS[x[0]].f==='nl');return v.length>1?`<div class="sw" role="group" aria-label="Text from">${v.map(([i,l])=>`<button data-ver="${esc(i)}" aria-pressed="${i===cur.id}">${esc(l)}</button>`).join('')}</div>`:''};
 /* the choices made most often, in the bar too: three originals, three languages of the split and how far its words are split, then the meaning. The same as in Text options, which has them all */
 const quick=d=>{if(prefs.qk==='off'||d.f==='tx')return'';const q=(l,at,o)=>`<label class="qk"><span>${l}</span><select ${at}>${o.map(([v,t])=>`<option value="${v}">${t}</option>`).join('')}</select></label>`,L=splits().map(k=>[k,OWN[k]]),mean=cur.list.some(x=>/class="m[ek]"/.test(x.html||''))?all().filter(k=>LANGS.includes(k)):[];
-  const three=(l,at,o)=>[0,1,2].map(i=>q(`${l} ${i+1}`,`data-${at}="${i}"`,[['','None'],...o])).join(''),O=oall().map(k=>[k,oname(k)]);
-  return(O.length?`<div class="qg" role="group" aria-label="Original text">${three('Original','opos',O)}</div>`:'')+
-    (L.length?`<div class="qg" role="group" aria-label="Split for chanting">${three('Split','pos',L)}${q('How far','data-qs',learns(d)?[['off','Full learn'],['a','Full chant'],['c','As printed'],['mid','Middle way']]:[['full','Full'],['mid','Middle way']])}</div>`:'')+
+  const three=(l,at,o)=>[0,1,2].map(i=>q(`${l} ${i+1}`,`data-${at}="${i}"`,[['','None'],...o])).join(''),O=oall().map(k=>[k,oname(k)]),
+    /* where the next one stands: shown only while there is more than one to place (apply) */
+    place=(l,k,t)=>q(l,`data-qp="${k}" title="${t}"`,[['line','Each line'],['verse','Whole verse']]);
+  return(O.length?`<div class="qg" role="group" aria-label="Original text">${three('Original','opos',O)}${place('2, 3 below','olow','Where the second and third original stand')}</div>`:'')+
+    (L.length?`<div class="qg" role="group" aria-label="Split for chanting">${three('Split','pos',L)}${place('2, 3 below','low','Where the second and third language of the split stand')}${O.length?place('Below original','slow','Where the split stands'):''}${q('How far','data-qs',learns(d)?[['off','Full learn'],['a','Full chant'],['c','As printed'],['mid','Middle way']]:[['full','Full'],['mid','Middle way']])}</div>`:'')+
     (mean.length?q('Meaning','data-qm',[['','Off'],...mean.map(k=>[k,k==='me'?'English':'ಕನ್ನಡ']),...(mean.length>1?[['me,mk','Both']]:[])]):'')};
 const setMean=v=>still(()=>{const l=v?v.split(','):[];prefs.on=[...prefs.on.filter(k=>!LANGS.includes(k)),...l];if(l.length&&!WHAT.some(k=>prefs.on.includes(k)))prefs.on.push('vm');if(!origs().length&&!meant())prefs.sp='on';apply();keep()});
 /* one line under the bar, always on the screen: the version, one part or all, and the meanings */
@@ -861,7 +864,7 @@ document.addEventListener('click',e=>{
 document.addEventListener('change',e=>{const t=e.target;
   if('qm' in t.dataset)setMean(t.value);
   else if('qs' in t.dataset){const v=t.value;prefs.split=v==='mid'?'mid':'full';if(v!=='mid'&&v!=='full')prefs.ch=v;redraw();keep()}
-  else if(t.dataset.pos)setPair(+t.dataset.pos,t.value);else if(t.dataset.opos)setOri(+t.dataset.opos,t.value);
+  else if(t.dataset.pos)setPair(+t.dataset.pos,t.value);else if(t.dataset.qp){prefs[t.dataset.qp]=t.value;redraw();keep()}else if(t.dataset.opos)setOri(+t.dataset.opos,t.value);
   else if(t.type==='checkbox'&&t.dataset.k)toggle(t.dataset.k,t.checked);
   else if(t.id==='part'){leave();go(cur.id,+t.value)}
   else if(t.id==='verse'){leave();const v=t.value;t.blur();go(cur.id,cur.n,v)}});
