@@ -209,6 +209,25 @@ const panchang=D=>{const c=t=>clock(t,D.p,D),run=(f,n,nm)=>{const L=A.spans(f,n,
   return{short:[['Tithi',run(A.tithi,30,t=>(t===14||t===29?'':t<15?'Shukla ':'Krishna ')+tname(t))],['Nakshatra',run(A.nak,27,n=>NE[n])],['Sun',`rises ${c(D.up)}, sets ${c(D.down)}`],['Rahu kalam',part([8,2,7,5,6,4,3])],['Yamagandam',part([5,4,3,2,1,7,6])],['Gulika kalam',part([7,6,5,4,3,2,1])]],
    rest:[['Vara','Bhanu Indu Bhauma Saumya Guru Bhrigu Sthira'.split(' ')[D.wd]+' vara'],['Yoga',run(t=>A.mod(A.nak(t)+A.rasi(t)*2.25,27),27,i=>YO[i])],['Karana',run(t=>A.tithi(t)*2,60,karana)],
     ['Solar month',SN[s-1].split(',')[0]],['Lunar month',(m.extra?'Adhika ':'')+LE[m.m-1]+', '+(ti(D.up)<15?'bright half':'dark half')],['Season',`${RI[Math.floor((s-1)/2)]}, ${s>=4&&s<=9?'Dakshinayana':'Uttarayana'}`],['Year',ys+(yl!==ys?` (lunar: ${yl})`:'')]]}};
+/* ---- what the day asks for and what to avoid: the rules and their sources are in data/achara/achara.txt ---- */
+/* the morning after a fast: from sunrise or the end of Harivasara (the first quarter of Dvadashi) to the end of Dvadashi */
+const parana=(F,p)=>{const N=A.plus(F,1),s=A.spans(A.tithi,30,N.up-216e6,N.up+108e6).filter(x=>(x[0]===11||x[0]===26)&&x[1]<N.down).at(-1),q=s[1]+(s[3]-s[1])/4,from=Math.max(N.up,q),c=t=>clock(t,p,N);
+  return{N,from,to:s[3],late:s[3]<=N.up,short:s[3]>N.up&&s[3]-N.up<72e5,hari:q>N.up,words:s[3]<=N.up?`soon after sunrise, ${c(N.up)}. Dvadashi has ended before sunrise`:`from ${c(from)}${q>N.up?', when Harivasara ends,':''} to ${c(s[3])}, when Dvadashi ends`}};
+const FULL=[12,4,8];
+/* [kind, words, 1 = also on the main page] */
+const practice=(D,p)=>{const L=book(D,p),i=10,o=[],up=ti(D.up),n=nk(D.up),fast=RULES.ekadashi(L,i,[]),after=RULES.ekadashi(L,i-1,[]),tarp=tarpDays(['darsha','sankramana','mahalaya'],D,p)[0],T=tarp&&tarp[0].t0===D.t0?tarp[2]:'';
+  if(fast)o.push(['Ekadashi','The day of the fast. Break it tomorrow '+parana(D,p).words+'.',1]);
+  if(after){const x=parana(L[i-1],p);o.push(['Dvadashi',`Break the fast ${x.words}.${x.short?' It is a short Dvadashi: do the rites early.':''}${T?' Do the tarpanam first.':''}`,1])}
+  if(T)o.push(['Tarpanam',T.replace(/^\w/,c=>c.toUpperCase())+'.',1]);
+  const h=x=>nk(x.up+1728e4);if(h(D)===22&&h(L[i-1])!==22||h(D)===21&&h(L[i+1])===23)o.push(['Shravana','Vratam, where the family keeps it.',1]);
+  const day=['','','Tuesday','','','Friday',''][D.wd],dv=up===11||up===26,tu=[day,dv&&'Dvadashi',(up===29||T==='Amavasya')&&'Amavasya',/^Sank/.test(T)&&'the first day of a solar month'].filter(Boolean);
+  o.push(['Tulasi',tu.length?`Do not pluck it today: ${tu.join(', ')}.`:'May be plucked today, in the morning after sunrise.',tu.length?1:0]);
+  const w={5:'Shashthi',7:'Ashtami',10:'Ekadashi',11:'Dvadashi',13:'Chaturdashi',14:'Purnima'}[up%15]||(up===29?'Amavasya':''),hc=[D.wd===2?'Tuesday':D.wd===6?'Saturday':D.wd===5?'Friday':'',up===29?'Amavasya':up===14?'Purnima':w,fast&&w!=='Ekadashi'&&'a fasting day',n===2?'Bharani':n===3?'Krittika':'',T&&'a tarpanam day'].filter(Boolean);
+  o.push(['Haircut',hc.length?`Not today: ${hc.join(', ')}.`:D.wd===1||D.wd===3?'A good day for it.':'Allowed, but Monday and Wednesday are better.',0]);
+  const m=month(D).m,ec=up===29||up===28?'Amavasya'+(up===28?' tomorrow':''):FULL.includes(m)&&(up===14||up===13)?'the full moon of '+LE[m-1]+(up===13?' tomorrow':''):'';
+  o.push(['Veda',ec?`No Veda study: ${ec}.`:'No bar to study by the tithi. Not at sunset.',ec?1:0]);
+  return o};
+const fasts=(D,p,n)=>{const L=dates('ekadashi',D,p).slice(0,n);return L.map(F=>[F,parana(F,p)])};
 /* what the panchangam shown is, in words */
 const reck=()=>A.drik?'Drik (Thirukkanitham), the true places of the sun and moon with the Lahiri ayanamsha. Worked out by this site and checked against <a href="https://www.drikpanchang.com/" target="_blank" rel="noopener">Drik Panchang</a>.':'Vakya. Worked out by this site and fitted to a printed Vakya calendar for April 2026 to May 2027.';
 /* cities by name: the list is fetched when first used, and nothing typed leaves the device */
@@ -226,5 +245,5 @@ const towns={fold,load,find,get ready(){return!!cities},get asked(){return!!aski
 const odb=()=>new Promise((ok,no)=>{const r=indexedDB.open('my-panchangam',1);r.onupgradeneeded=()=>r.result.createObjectStore('f');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
 const ostore=async(m,f)=>{const d=await odb();try{return await new Promise((ok,no)=>{const t=d.transaction('f',m),q=f(t.objectStore('f'));t.oncomplete=()=>ok(q.result);t.onerror=t.onabort=()=>no(t.error)})}finally{d.close()}};
 let ourl='';const copy={get:()=>ostore('readonly',s=>s.get('copy')).catch(()=>null),put:f=>ostore('readwrite',s=>s.put({name:f.name,file:f},'copy')),del:()=>ostore('readwrite',s=>s.delete('copy')),url:f=>{if(ourl)URL.revokeObjectURL(ourl);return ourl=URL.createObjectURL(f.file)}};
-return{A,reck,towns,copy,panchang,mahaName,tname,tithiAt:ti,MONTHS:SN.map(x=>x.split(',')[0]),sign,now,dates,today,words,TARP,tarpDays,STARS,SN,show,clock,covers,place,options,land,kala,kamya,filled,self,signs,RE,NE,GOTRA,gname,REL,NAMES,asked,esc,typed,read,born,birthplace,yearly,nextBday,nextStar,BDAY,starDays,LISTS,useOf,listOf,use,choice,wishFor,people,named,isNamed,inFamily,NK,RA,LM,Y,SM,RT,VS,TI,drik,birth}})();
+return{A,practice,fasts,reck,towns,copy,panchang,mahaName,tname,tithiAt:ti,MONTHS:SN.map(x=>x.split(',')[0]),sign,now,dates,today,words,TARP,tarpDays,STARS,SN,show,clock,covers,place,options,land,kala,kamya,filled,self,signs,RE,NE,GOTRA,gname,REL,NAMES,asked,esc,typed,read,born,birthplace,yearly,nextBday,nextStar,BDAY,starDays,LISTS,useOf,listOf,use,choice,wishFor,people,named,isNamed,inFamily,NK,RA,LM,Y,SM,RT,VS,TI,drik,birth}})();
 if(typeof module!=='undefined')module.exports=UT;

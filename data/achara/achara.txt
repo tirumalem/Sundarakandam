@@ -1,0 +1,145 @@
+# The page achara.html. Read by practice_pages() in tools/site/build_site.py.
+#   == id | title | Kannada      h heading      p paragraph      li line      n where sources or families differ      tab cell | cell ...      go address | words
+#   src code [place], code [place]      Every heading needs one: the build stops without it. The codes are in sources.txt.
+# In our own words from the sources named; put together with AI, not checked by a scholar.
+== ekadashi | Ekadashi and Dvadashi | ಏಕಾದಶೀ, ದ್ವಾದಶೀ
+h The fast
+p Best without water. If that is not possible, water; if not, fruit and milk; if not, a light tiffin.
+li Cooked rice is not eaten by anyone, not even as rice prasadam such as curd rice or puliyodarai. Wheat, such as chapati, may be eaten.
+li It is kept in both halves of the month, also during ashaucha, and by women during their period.
+li One who fasts takes the Lord's tirtham once, and puts the tulasi behind the ear without eating it.
+li Children, the old, the sick and expectant mothers eat what they need. With diabetes or regular medicine, ask your doctor before you fast.
+src SU
+go utsava.html#ekadashi | The vow, the verse and the texts for the day
+h Which day
+p Vaishnavas do not fast on an Ekadashi that the tenth tithi touches in the 96 minutes before sunrise. The fast then moves to the next day, so it can be a day later than in a general calendar. The dates above follow this.
+src EK
+n The dates above are computed by this site. Confirm them with your panchangam or acharya.
+h If a shraddham falls on Ekadashi
+p It is done as usual. The one who does it does not eat the rice: he smells the last morsel and puts it down.
+src SU
+h Breaking the fast on Dvadashi
+li The first quarter of Dvadashi is Harivasara. It counts as Ekadashi, so eat only after it ends, and before Dvadashi ends.
+li First do sandhyavandanam and aradhanam. Honour the acharya's padukas where the family has them.
+li Take the tirtham and offer the food.
+li Do parishechanam to plain rice with ghee.
+li Begin with sundakkai fried in ghee, agathi keerai and nellikai, without salt. Then the meal, without tamarind.
+li If there is a tarpanam that day, do it first and then break the fast.
+src SU
+n Lemon: elders do not use it on this day; some do.
+h A short Dvadashi
+p When Dvadashi ends soon after sunrise, finish everything up to aradhanam early, even before sunrise, and break the fast in time. What was done before sunrise for midday is done again at midday.
+src SU
+h Other fasts broken in this way
+p Those of the Munitraya sampradaya also fast on Sri Jayanti, Rama Navami and Narasimha Jayanti, and break the fast the next day with the same food.
+src SU
+== rules | Daily rules | ನಿತ್ಯಾಚಾರ
+h Plucking tulasi
+li Not on Tuesday or Friday.
+li Not on Amavasya, on the first day of a solar month when tarpanam is done, or on Dvadashi.
+li Better not on Manvadi and Yugadi days; this is not kept strictly.
+li Pluck in the morning after sunrise, not in the afternoon. It may be plucked the morning before.
+src SU
+n On Ekadashi it may be plucked. Some elders do not, if Dvadashi begins the same day. Some also leave out Saturday and Sunday.
+h Haircut and shaving
+li Best on Monday and Wednesday. Never on Tuesday or Saturday.
+li Not on Shashthi, Ashtami, Ekadashi, Dvadashi, Chaturdashi, Purnima or Amavasya, nor on a fasting day.
+li Not under the stars Bharani and Krittika.
+li Not on a day of tarpanam, nor by a husband while his wife is expecting.
+li Change the yajnopavita after a haircut.
+src SU
+n Friday is avoided above all by one whose mother is living. Chaturthi is not favoured.
+h Bath and oil bath
+li A man takes a head bath every day if he can, and always if his father has passed away. The sick may leave it out.
+li Oil bath: Saturday for men, Friday for women, after eight in the morning and after sandhyavandanam.
+li No oil bath on Ekadashi and other fasting days, Purnima or Amavasya.
+src SU
+h Using the bathroom
+li Before: put the yajnopavita around the ear.
+li Keep silent about sacred things. The names of the gods are not said until one is clean again.
+li Take off your shoes, and cover the head.
+li Face north to pass urine and south to pass stool. Do not face fire, the sun, water, a cow or images of the gods.
+li Never in water, on a path, on a ploughed field, or in the shade where people rest.
+li After: wash well, wash hands and feet, then do achamanam.
+src AP30 sutras 14 to 20, AP31 sutras 1 to 4, SU the thread on the ear, and washing before achamanam
+n The sutra speaks of open country. In a flat or an office keep what can be kept: the thread, silence, washing and achamanam.
+h Achamanam
+li Sit down. Do not do it standing or bent forward.
+li Sip a little water three times, with the three mantras.
+li Wipe the lips, sprinkle water, and touch the feet, the head, the eyes, the nose and the ears. Then wash the hands.
+li Do it also before a meal.
+src AP16 sutras 1 to 9, SU the three mantras
+go utsava.html#sandhya | Achamanam with its mantras, in the sandhyavandanam
+h Ashaucha, after a birth or a death
+li Sandhyavandanam is still done, in the short form: Gayatri ten times, with the mantras in the mind and not aloud.
+li Wear the namam. Srichurnam that has been consecrated is not used in this time.
+li A child or someone without ashaucha lights the lamp.
+li Ekadashi is still kept, and so is eclipse tarpanam.
+li The Divya Prabandham is not recited.
+src SU
+n The number of days depends on the relation, and families differ. This page gives no table: ask your acharya or purohita.
+h On a journey
+p When water and a place cannot be had, sandhyavandanam may be done in the mind. Lack of time is not a reason to shorten it on other days.
+src SU
+h Lamp
+p Use two strands twisted together. If there is only one, fold it and bind the two tips.
+src SU
+h Food
+li Eat facing east.
+li Offer the food first. Fruit that someone has bitten or that was offered before is not offered.
+li In a house where someone has died, do not eat before the ten days are over.
+src AP31 sutra 1, AP16 sutra 18, SU fruit for offering
+== anadhyayana | When to recite | ಅಧ್ಯಯನ, ಅನಧ್ಯಯನ
+h Two meanings
+p Anadhyayana means a time when study stops. For the Veda it is certain days and events. For the Divya Prabandham it is one season of the year, around the Adhyayana Utsavam. The two are not the same.
+src SU
+h Home and temple
+tab  | At home | In the temple
+tab Veda, on anadhyayana days | Not recited | The daily recitation goes on
+tab Veda, at sunset (pradosha) | Not studied | Goes on where it is the custom
+tab Maha Pradosha | Silence; not even the Vishnu Sahasranamam | An arranged recitation goes on
+tab Divya Prabandham, in its season | Not recited; Thiruppavai and Thiruppalliyezhuchi are, in Margazhi | See the Adhyayana Utsavam page
+src SU
+go adhyayana.html#schedule | Adhyayana Utsavam
+h Days without Veda study
+li Amavasya and the fourteenth tithi before it.
+li The full moons of Phalguna, Ashadha and Karttika, and the day before each.
+li Three days at Upakarma, at Utsarga, at the Ashtaka shraddham, and when a guru passes away.
+li Twelve days when mother, father or teacher passes away.
+li An eclipse, an earthquake, a whirlwind, a falling meteor or a fire nearby: until the same hour the next day.
+src AP9 sutra 28, AP10 sutras 1 to 4, AP11 sutra 30
+n Many also leave out the first, eighth and fourteenth tithis and every full moon. Follow your teacher.
+h Times and places without Veda study
+li In the twilight, and in the evening after eating.
+li During thunder, lightning and storm. After thunder in the evening, not that night.
+li On a main road, near a burial ground, or in a place with a foul smell.
+li While in water, while anointing oneself, or with wet hands.
+li Where weeping, music or other loud sounds mix with the voice.
+src AP9 sutras 4 to 23, AP10 sutras 19 to 27, AP11 sutras 8 to 17
+n The sutra also has rules about the people and villages of its time. They are left out here.
+h What still goes on
+p The daily portion of Brahma Yajna is said in the mind on such days, and not aloud.
+src AP11 sutra 24
+n Whether mantras within a rite, such as sandhya, aradhanam and tarpanam, are free from the rule: we have not found a source yet. Ask your acharya.
+h When the Divya Prabandham is not recited
+p In its anadhyayana season, at the time of sandhya, and during ashaucha. The works and stotras of the acharyas may be learnt and recited in that season.
+src SU
+== days | What each day asks for | ದಿನದ ಅನುಷ್ಠಾನ
+h By the almanac
+p This tradition worships Narayana every day, so the day's practice goes by the tithi, the star and the month, not by a different god for each weekday.
+tab Every day | Sandhyavandanam, aradhanam, Nityanusandhanam
+tab Ekadashi | Fast
+tab Dvadashi | Break the fast in time; no tulasi plucked
+tab Amavasya, first day of a solar month | Tarpanam; no tulasi, no haircut
+tab Eclipse | Bath, japa, tarpanam
+tab Shravana star | Shravana vratam, where the family keeps it
+tab Star of an Alvar or acharya | His taniyan and his work
+src SU, FE
+go index.html#festivals | Festivals, with steps and sankalpam
+h Shravana vratam
+p Shravana, Thiruvonam, is the star of the Lord.
+li Bathe in the morning, visit the temple, and recite stotras.
+li Eat once. If needed, take fruit in the second half of the day. For Oppiliappan the food is without salt.
+li No entertainment and no new clothes on that day.
+src SU
+n The day: when the star lasts 12 nazhigai (4 hours 48 minutes) after sunrise. If it does not, the day before. This is the custom of the Oppiliappan temple.

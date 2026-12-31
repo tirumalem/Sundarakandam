@@ -1,0 +1,68 @@
+# The page learn.html. The same form as data/achara/achara.txt, with:  kn the paragraph before it in Kannada      verse Kannada | Devanagari | English letters      ask question | Kannada
+#   alvar name | place | work | text id | solar month and star | teaching | pasuram number | pasuram address       (each one needs its own src after it)
+== children | For children | ಮಕ್ಕಳಿಗಾಗಿ
+h Vibhishana: the promise at the sea
+p Ravana, the king of Lanka, had taken Sita away. His brother Vibhishana told him, "Give her back to Rama." Ravana got angry and shouted at him. So Vibhishana left his home and flew over the sea to Rama.
+kn ಲಂಕೆಯ ರಾಜ ರಾವಣ ಸೀತೆಯನ್ನು ಕದ್ದೊಯ್ದಿದ್ದ. ಅವನ ತಮ್ಮ ವಿಭೀಷಣ, "ಅವಳನ್ನು ರಾಮನಿಗೆ ಹಿಂದಿರುಗಿಸು" ಎಂದು ಹೇಳಿದ. ರಾವಣ ಕೋಪದಿಂದ ಬೈದ. ಆಗ ವಿಭೀಷಣ ಮನೆ ಬಿಟ್ಟು, ಸಮುದ್ರ ದಾಟಿ ರಾಮನ ಬಳಿಗೆ ಬಂದ.
+p Sugriva was afraid. "He is Ravana's brother. It may be a trick!" But Hanuman said, "His face and his words are honest."
+kn ಸುಗ್ರೀವನಿಗೆ ಭಯವಾಯಿತು. "ಇವನು ರಾವಣನ ತಮ್ಮ. ಇದು ಮೋಸ ಇರಬಹುದು!" ಆದರೆ ಹನುಮಂತ, "ಇವನ ಮುಖ, ಮಾತು ಎರಡೂ ಪ್ರಾಮಾಣಿಕವಾಗಿವೆ" ಎಂದ.
+p Then Rama made a promise. "If anyone comes to me even once and says, I am yours, I keep him safe from everyone. This is my vow." He even said, "Bring him, even if he is Ravana himself."
+kn ಆಗ ರಾಮ ಒಂದು ಮಾತು ಕೊಟ್ಟ. "ಯಾರಾದರೂ ಒಂದೇ ಒಂದು ಸಲ ಬಂದು, ನಾನು ನಿನ್ನವನು ಎಂದರೆ, ಅವರನ್ನು ಎಲ್ಲರಿಂದಲೂ ಕಾಪಾಡುತ್ತೇನೆ. ಇದು ನನ್ನ ವ್ರತ." "ರಾವಣನೇ ಬಂದರೂ ಕರೆದುಕೊಂಡು ಬಾ" ಎಂದೂ ಹೇಳಿದ.
+p Going to the Lord and saying "I am yours" is called sharanagati. We do not have to be big or clever. He is waiting for us to come.
+kn ಭಗವಂತನ ಬಳಿ ಹೋಗಿ "ನಾನು ನಿನ್ನವನು" ಎನ್ನುವುದೇ ಶರಣಾಗತಿ. ಅದಕ್ಕೆ ನಾವು ದೊಡ್ಡವರೂ ಜಾಣರೂ ಆಗಿರಬೇಕಿಲ್ಲ. ನಾವು ಬರಲೆಂದು ಅವನು ಕಾಯುತ್ತಿದ್ದಾನೆ.
+verse ಸಕೃದೇವ ಪ್ರಪನ್ನಾಯ ತವಾಸ್ಮೀತಿ ಚ ಯಾಚತೇ । / ಅಭಯಂ ಸರ್ವಭೂತೇಭ್ಯೋ ದದಾಮ್ಯೇತದ್ ವ್ರತಂ ಮಮ ॥ | सकृदेव प्रपन्नाय तवास्मीति च याचते । / अभयं सर्वभूतेभ्यो ददाम्येतद् व्रतं मम ॥ | sakṛdeva prapannāya tavāsmīti ca yācate / abhayaṃ sarvabhūtebhyo dadāmyetad vrataṃ mama
+ask Rama did not ask Vibhishana to prove that he was good. Why do you think he said yes at once? | ವಿಭೀಷಣ ಒಳ್ಳೆಯವನೆಂದು ತೋರಿಸು ಎಂದು ರಾಮ ಕೇಳಲಿಲ್ಲ. ಅವನು ಕೂಡಲೇ ಒಪ್ಪಿದ್ದು ಏಕೆ?
+src YK 18.33 and 34, YK17 Hanuman's words
+== alvars | The twelve Alvars | ಹನ್ನೆರಡು ಆಳ್ವಾರರು
+alvar Poigai Alvar | Kanchipuram (Thiruvekka) | Mudhal Thiruvandhaadhi | mudhal-thiruvandhaadhi.acharya | 7 22 | He makes the earth a lamp, the sea its ghee and the sun its flame. The whole world is a light that shows the Lord. | 1 | read.html#mudhal-thiruvandhaadhi.acharya/1/1
+src KA
+alvar Bhoothath Alvar | Thirukkadalmallai (Mahabalipuram) | Irandaam Thiruvandhaadhi | irandaam-thiruvandhaadhi.acharya | 7 23 | His lamp is within: love is the bowl, longing the ghee, and the melting heart the wick. | 1 | read.html#irandaam-thiruvandhaadhi.acharya/1/1
+src KA
+alvar Pey Alvar | Thirumayilai (Mylapore) | Moonraam Thiruvandhaadhi | moonraam-thiruvandhaadhi.acharya | 7 24 | By those two lamps he sees: first Sri, then the golden form, the discus and the conch. | 1 | read.html#moonraam-thiruvandhaadhi.acharya/1/1
+src KA
+alvar Thirumazhisai Alvar | Thirumazhisai | Naanmugan Thiruvandhaadhi, Thiruchchandha Viruththam | naanmugan-thiruvandhaadhi.acharya | 10 10 | Narayana made Brahma, and Brahma made Shankara. Narayana is the first cause of all. | 1 | read.html#naanmugan-thiruvandhaadhi.acharya/1/1
+src KA
+alvar Nammalvar | Alvar Thirunagari | Thiruvaaymozhi, Thiruviruththam, Thiruvaasiriyam, Periya Thiruvandhaadhi | thiruvaaymozhi.acharya | 2 16 | The Lord, whose goodness has no higher, gave him clear knowledge and love by His own grace. "Bow at His shining feet and rise, my mind." | 1.1.1 | read.html#thiruvaaymozhi.acharya/1/1.1.1
+src KA
+alvar Madhurakavi Alvar | Thirukkolur | Kanninun Siruththaambu | kanninun-siruththaambu.acharya | 1 14 | "I know no other god" than his teacher Nammalvar. Devotion to the acharya is enough. | 2 | read.html#kanninun-siruththaambu.acharya/1/2
+src KA
+alvar Kulasekara Alvar | Thiruvanjikkalam | Perumaal Thirumozhi, Mukunda Mala | perumaal-thirumozhi.acharya | 11 7 | To see the gathering of the Lord's true devotees is the reward of having eyes. | 2.1 | read.html#perumaal-thirumozhi.acharya/1/2.1
+src KA
+alvar Periyalvar | Srivilliputhur | Thiruppallaandu, Periyaazhvaar Thirumozhi | tiruppallaandu.acharya | 3 15 | He does not ask for anything. He wishes the Lord Himself well: may You live for many years. | 1 | read.html#tiruppallaandu.acharya/1/1
+src KA
+alvar Andal | Srivilliputhur | Thiruppaavai, Naachchiyaar Thirumozhi | tiruppaavai.acharya | 4 11 | "In every birth may we belong to You and serve only You. Turn away our other wishes." | 29 | read.html#tiruppaavai.acharya/1/29
+src KA
+alvar Thondaradippodi Alvar | Thirumandangudi | Thirumaalai, Thiruppalliyezhuchi | thirumaalai.acharya | 9 18 | The sweetness of calling His names is worth more than the rule of Indra's heaven. | 2 | read.html#thirumaalai.acharya/1/2
+src KA
+alvar Thiruppaan Alvar | Uraiyur | Amalanaadhipiraan | amalanaadhipiraan.acharya | 8 4 | He sings what he sees, from the lotus feet upwards. "The eyes that saw my nectar will see nothing else." | 10 | read.html#amalanaadhipiraan.acharya/1/10
+src KA
+alvar Thirumangai Alvar | Thirukkuraiyalur | Periya Thirumozhi and five more | periya-thirumozhi.acharya | 8 3 | He ran after pleasures, was tired, and found the name Narayana. It does more good than one's own mother. | 1.1.9 | read.html#periya-thirumozhi.acharya/1/1.1.9
+src KA
+== prayer | The parts of prayer | ಪೂಜೆಯ ಅಂಗಗಳು
+h Why we do it: satvika tyaga
+p At the start and at the end we say that the Lord Himself does this act, for Himself and for His own joy. It is our service, not a trade. A duty done because it ought to be done, without holding on to its fruit, is the best kind of giving up.
+src G18 verse 9, G9 verse 27
+h Achamanam
+p Sipping water three times and touching the parts of the body. It makes one fit to begin.
+src AP15 sutra 2, AP16 sutras 2 to 8
+h Bath and namam
+p A bath comes first, because worship is done with a clean body. The namam is put on before sandhyavandanam. Swami Desikan says to keep it on also in sleep.
+src SU
+h Sankalpam
+p We say the place, the year, the month, the tithi and the star, and then what we are about to do. It turns a habit into a promise, made for the pleasure of Sriman Narayana.
+src SK
+h Japam
+p Saying a mantra again and again with the mind on it. Among sacrifices, the Lord calls Himself the sacrifice of japa.
+src G10 verse 25
+h Flowers, leaves and water
+p What we give can be small. A leaf, a flower, a fruit or water given with love, He accepts. Andal says: scatter pure flowers, sing with the mouth and think of Him in the mind, and past faults burn like cotton in fire.
+src G9 verse 26, TP 5
+h Offering food
+p We offer first and eat what remains. The Gita says that those who eat what remains after the offering are freed from sin, and those who cook only for themselves eat sin.
+src G3 verse 13
+h Walking round and bowing
+p Walk slowly, never running, an even number of times and at least twice. Bow an even number of times too. Join both hands; do not greet with one. The Gita says: think of Me, be devoted, worship, bow to Me, and you will come to Me.
+src SU, G9 verse 34
+h Singing His names
+p Great souls are always singing of Him, firm in their vows and bowing with love. What a stotra gives is told in its own closing verses, the phala shruti.
+src G9 verse 14, VS

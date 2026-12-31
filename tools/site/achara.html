@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%238e1016'/%3E%3Cpath d='M5.6 4.6Q7.5 4 9.4 4.6V15.5C9.4 20.4 12 23 16 23S22.6 20.4 22.6 15.5V4.6Q24.5 4 26.4 4.6V16C26.4 23.4 22.4 28 16 28S5.6 23.4 5.6 16Z' fill='%23fff'/%3E%3Cpath d='M16 4.6C17.7 10 18.3 17 17.9 23.4H14.1C13.7 17 14.3 10 16 4.6Z' fill='%23ffc22e'/%3E%3C/svg%3E">
+<title>Daily practice</title>
+<link rel="stylesheet" href="assets/fonts.css">
+<style>/*STYLE*/
+.kh{font-weight:500;color:var(--soft);font-size:.8em}#nav{display:flex;flex-wrap:wrap;gap:8px;padding-block:14px;border-bottom:1px solid var(--line)}section{scroll-margin-top:8px}.pill{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:22px;color:inherit;text-decoration:none;font-weight:600}
+main{font-size:calc(17px*var(--k,1))}main ul{margin-bottom:12px}main li{margin-bottom:6px}.srcs{font-size:14.5px;color:var(--soft)}.srcs a,.note a{color:inherit}.note{border-left:3px solid var(--gold);padding-left:12px;color:var(--soft)}.al{color:var(--soft);margin-bottom:4px}
+table{border-collapse:collapse;width:100%;margin:0 0 12px}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th:first-child,td:first-child{white-space:nowrap;overflow-wrap:normal}#days td:first-child,#days th:first-child{white-space:normal}.learnv{background:var(--tint);border-radius:10px;padding:14px 16px;margin:0 0 14px;font-size:1.15em;line-height:1.8}.learnv p{margin-bottom:8px}.ask{border:1.5px solid var(--gold);border-radius:10px;padding:12px 14px}
+.day{display:grid;gap:4px;font-size:15px;color:var(--soft);width:max-content;max-width:100%;margin-bottom:12px}.day input{min-height:48px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:0 10px;font-size:17px}@media print{#nav,.day{display:none}}</style></head><body>
+<header><div class="in"><div class="top"><a href="index.html">← Home</a><button id="less" aria-label="Smaller text">A−</button><button id="more" aria-label="Larger text">A+</button></div>
+<h1>Daily practice</h1><p class="kn" lang="kn">ನಿತ್ಯಾನುಷ್ಠಾನ</p></div></header>
+<nav class="in" id="nav" aria-label="Parts of this page"><a class="pill" href="#today">Today's practice</a><!--NAV--></nav>
+<main class="in"><section id="today"></section>
+<!--BODY-->
+</main>
+<footer class="in"><p>Written with AI in our own words from the sources named. Not checked by a scholar. Families and acharyas differ: where yours says it otherwise, follow them.</p></footer>
+<script src="assets/back.js"></script><script src="assets/find.js"></script><script src="assets/almanac.js"></script><script src="assets/utsava.js"></script>
+<script>{
+const $=i=>document.getElementById(i),esc=UT.esc,p=UT.place(),A=UT.A;
+const zoom=k=>{k=Math.min(1.8,Math.max(.8,k));document.documentElement.style.setProperty('--k',k);try{localStorage.setItem('sk41.size',JSON.stringify(k))}catch{}};let size=+UT.read('sk41.size',1)||1;zoom(size);
+$('less').onclick=()=>zoom(size=Math.max(.8,size-.1));$('more').onclick=()=>zoom(size=Math.min(1.8,size+.1));
+const LONG={weekday:'long',month:'long',day:'numeric',year:'numeric'},iso=D=>`${D.y}-${String(D.m).padStart(2,'0')}-${String(D.d).padStart(2,'0')}`;
+const where=`${esc(p.name)}, by the ${A.called} reckoning. <a href="settings.html#place">Change the place</a> · <a href="settings.html#panchangam">Change the panchangam</a>`;
+const today=D=>{$('today').innerHTML=`<h2>Today's practice <span class="kh" lang="kn">ಇಂದಿನ ಅನುಷ್ಠಾನ</span></h2><label class="day">Day<input type="date" id="date" value="${iso(D)}"></label><p><b>${UT.show(D,LONG)}</b>. ${UT.panchang(D).short.slice(0,2).map(x=>x[1]).join('; ')}.</p><table>${UT.practice(D,p).map(([k,t])=>`<tr><th>${k}</th><td>${esc(t)}</td></tr>`).join('')}</table><p class="small">For ${where}</p><p class="small">Tulasi and haircut go by the tithi and star at sunrise. Eclipses are on <a href="utsava.html#grahana">their own page</a>. The rules and their sources are below.</p>`;
+ $('date').onchange=e=>{const v=e.target.value.split('-').map(Number);if(v.length===3&&v[0]>1900&&v[0]<2200){today(A.day(...v,p));$('date').focus()}}};
+const D=UT.today(p);today(D);
+const h=$('ekadashi').querySelector('h2');h.insertAdjacentHTML('afterend',`<h3>The next ones</h3><table><tr><th>Fast</th><th>Break the fast</th></tr>${UT.fasts(D,p,6).map(([F,x])=>`<tr><td>${UT.show(F)}</td><td>${UT.show(x.N)}, ${x.words}.${x.short?' <b>Short Dvadashi.</b>':''}</td></tr>`).join('')}</table><p class="small">For ${where}</p>`);
+if(location.hash.length>1)document.getElementById(location.hash.slice(1))?.scrollIntoView()}
+</script></body></html>

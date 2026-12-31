@@ -1349,6 +1349,89 @@ def utsava_page():
     write('space-sw.js', read('tools/site/space-sw.js'))
 
 
+def practice_pages():
+    """achara.html and learn.html from data/achara/achara.txt and data/learn/learn.txt. Every heading must name its source: the build stops when one does not."""
+    e = lambda s: html.escape(s, quote=False)
+    codes = {}
+    for line in read('data/achara/sources.txt').splitlines():
+        if line and line[0] != '#':
+            c, name, url = [x.strip() for x in line.split(' | ')]
+            codes[c] = (name, url)
+    used = set()
+
+    def link(url, words):
+        return f'<a href="{url}"' + (' target="_blank" rel="noopener"' if url.startswith('http') else '') + f'>{e(words)}</a>'
+
+    def page(name):
+        out, nav, open_, sourced, lst, table = [], [], None, True, False, False
+        def shut():
+            nonlocal lst, table
+            out.append('</ul>' if lst else '</table>' if table else '')
+            lst = table = False
+        for n, line in enumerate(read(name).splitlines(), 1):
+            if not line or line[0] == '#':
+                continue
+            k, _, v = line.partition(' ')
+            c = [x.strip() for x in v.split(' | ')]
+            if k != 'li' and lst or k != 'tab' and table:
+                shut()
+            if k in ('==', 'h', 'alvar'):
+                assert sourced, f'{name} line {n}: no source for "{open_}"'
+            if k == '==':
+                assert len(c) == 3, (name, n)
+                out.append(('</section>' if nav else '') + f'<section id="{c[0]}"><h2>{e(c[1])} <span class="kh" lang="kn">{c[2]}</span></h2><!--{c[0]}-->')
+                nav.append(f'<a class="pill" href="#{c[0]}">{e(c[1])}</a>')
+            elif k == 'h':
+                open_, sourced = v, False
+                out.append(f'<h3>{e(v)}</h3>')
+            elif k == 'p': out.append(f'<p>{e(v)}</p>')
+            elif k == 'n': out.append(f'<p class="note"><b>Note:</b> {e(v)}</p>')
+            elif k == 'kn': out.append(f'<p lang="kn">{e(v)}</p>')
+            elif k == 'li':
+                out.append(('' if lst else '<ul>') + f'<li>{e(v)}</li>')
+                lst = True
+            elif k == 'tab':
+                c = [x.strip() for x in v.split('|')]
+                tag = 'th' if not c[0] else 'td'
+                out.append(('' if table else '<table>') + '<tr>' + ''.join(f'<{"th" if not i else tag}>{e(x)}</{"th" if not i else tag}>' for i, x in enumerate(c)) + '</tr>')
+                table = True
+            elif k == 'go': out.append(f'<p>{link(c[0], c[1])}</p>')
+            elif k == 'verse':
+                out.append('<div class="learnv">' + ''.join(f'<p lang="{l}">{e(x).replace(" / ", "<br>")}</p>' for l, x in zip(('kn', 'sa', 'sa-Latn'), c)) + '</div>')
+            elif k == 'ask': out.append(f'<p class="ask"><b>To think about:</b> {e(c[0])}<br><span lang="kn">{e(c[1])}</span></p>')
+            elif k == 'alvar':
+                assert len(c) == 8 and os.path.isdir(os.path.join(OUT, 'texts', c[3])), (name, n)
+                open_, sourced = c[0], False
+                out.append(f'<h3>{e(c[0])}</h3><p class="al"><span data-star="{c[4]}"></span> · {e(c[1])}</p><p>{e(c[5])} {link(c[7], "Pasuram " + c[6])}</p><p class="al">Works: {link("read.html#" + c[3], c[2])}</p>')
+            elif k == 'src':
+                got = [x.strip().partition(' ') for x in v.split(',') if x.strip()]
+                bits = []
+                for code, _, place in got:
+                    if code in codes:
+                        used.add(code)
+                        bits.append(link(codes[code][1], codes[code][0]) + (', ' + e(place) if place else ''))
+                    else:   # a comma within the place of the one before
+                        bits[-1] += ', ' + e((code + ' ' + place).strip())
+                out.append('<p class="srcs"><b>Source:</b> ' + '; '.join(bits) + '</p>')
+                sourced = True
+            else:
+                raise SystemExit(f'{name} line {n}: {line}')
+        assert sourced, f'{name}: no source for "{open_}"'
+        shut()
+        return '\n'.join(out) + '</section>', ''.join(nav)
+
+    looks = read('tools/site/utsava.html')
+    looks = looks[looks.index('<style>') + 7:looks.index('</style>')]
+    for f, data in (('achara.html', 'data/achara/achara.txt'), ('learn.html', 'data/learn/learn.txt')):
+        body, nav = page(data)
+        write(f, read('tools/site/' + f).replace('/*STYLE*/', looks).replace('<!--NAV-->', nav).replace('<!--BODY-->', body))
+    assert used == set(codes), set(codes) - used
+    # links into the texts must open on a verse that is there
+    for f in ('achara.html', 'learn.html'):
+        for doc in re.findall(r'href="read\.html#([^"/]+)', read('preview/' + f)):
+            assert os.path.isdir(os.path.join(OUT, 'texts', doc)), (f, doc)
+
+
 def recitation():
     """data/links/sundara-recitation.txt: the address of the series, and one YouTube video for each sarga."""
     lines = read('data/links/sundara-recitation.txt').splitlines()
@@ -1664,6 +1747,7 @@ def main():
     write('assets/festivals.js', f'const FEST={js(festivals(works, prab))};\nconst SHR={js(shraddham(works))};\nconst UPA={js(rite(works, "upakarma"))};\nconst SAM={js(rite(works, "samidadhanam"))};\nconst HOM={js(rite(works, "homam"))};\nconst DAR={js(rite(works, "darbha"))};\nconst ARA={js(rite(works, "aradhanam"))};\nconst PRT={js(rite(works, "pratishtha"))};\nconst SDH={js(rite(works, "sandhya"))};\nconst PRA={js(rite(works, "sankalpa"))};\nconst PDAYS={js(parayana_days())};\n')
     mangalam = mangalams(lists['mangalam']['items'])   # also puts the list itself in this order, each text once
     write('catalog.js', f'const PRAB={js(prab)};\nconst V="{texts.hexdigest()[:8]}";\nconst DOCS={js(DOCS)};\nconst WORKS={js(works)};\nconst COLLECTIONS={js(coll)};\nconst LISTS={js(lists)};\nconst HEADS={js(heads)};\nconst ASHTO={js(ashtottarams(lists["ashtottaram"]["items"]))};\nconst MANG={js(mangalam)};\nconst NITYA={js(nitya(works, prab))};\n')
+    practice_pages()   # after the texts: its links into them are checked
     stamp()
     icons.main()
     size = lambda d: sum(os.path.getsize(os.path.join(a, f)) for a, _, fs in os.walk(d) for f in fs)
