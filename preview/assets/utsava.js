@@ -256,6 +256,19 @@ const panchang=D=>{const c=t=>clock(t,D.p,D),run=(f,n,nm)=>{const L=A.spans(f,n,
 const parana=(F,p)=>{const N=A.plus(F,1),s=A.spans(A.tithi,30,N.up-216e6,N.up+108e6).filter(x=>(x[0]===11||x[0]===26)&&x[1]<N.down).at(-1),q=s[1]+(s[3]-s[1])/4,from=Math.max(N.up,q),c=t=>clock(t,p,N);
   return{N,from,to:s[3],late:s[3]<=N.up,short:s[3]>N.up&&s[3]-N.up<72e5,hari:q>N.up,words:s[3]<=N.up?`soon after sunrise, ${c(N.up)}. Dvadashi has ended before sunrise`:`from ${c(from)}${q>N.up?', when Harivasara ends,':''} to ${c(s[3])}, when Dvadashi ends`}};
 const FULL=[12,4,8];
+/* Veda study by the tithi at sunrise: why there is none on this day, or '' */
+const vedaBar=D=>{const up=ti(D.up),m=month(D).m;return up===29||up===28?'Amavasya'+(up===28?' tomorrow':''):FULL.includes(m)&&(up===14||up===13)?'the full moon of '+LE[m-1]+(up===13?' tomorrow':''):''};
+/* the season without the Divya Prabandham at home: from the day after Krittika of the solar Karttika (Thirukkarthigai) to the day the 4,000 begins again,
+   the day after the 21 of the Adhyayana Utsavam, which is 11 days after Vaikuntha Ekadashi. null when it is over for the solar year of D; hasta: the Hasta of Makara, when some begin again */
+const seasons={},season=(D,p)=>{const y=D.m<3?D.y-1:D.y,k=[A.drik,y,p.lat,p.lon,p.tz].join();return seasons[k]??=(()=>{const f=A.day(y,11,10,p),K=dates('star 8 3 prad',f,p)[0],E=K&&dates('dhanus-ekadashi',K,p)[0];return E&&{deepam:K,from:A.plus(K,1),utsava:A.plus(E,-10),to:A.plus(E,11),hasta:dates('star 10 13',f,p)[0]}})()};
+/* the two kinds of study on a day, for the panchangam: [name, may it be recited, words] */
+const study=(D,p)=>{const L=book(D,p),bar=vedaBar(D),up=ti(D.up),n=L.findIndex((x,i)=>i>10&&vedaBar(x)),S=season(D,p),d=x=>show(x,{weekday:'long',month:'long',day:'numeric'}),custom={0:'Prathama',7:'Ashtami',13:'Chaturdashi',14:'Purnima'}[up%15];
+  const veda=bar?`No study today: ${bar}.`:`Study day.${custom?` Many leave out ${custom}.`:''} Next day without study: ${d(L[n])}.`;
+  let nal='Recited.';if(S){const t=D.t0;
+    if(t>=S.from.t0&&t<S.to.t0)nal=`Not recited at home until ${d(S.to)}.${D.saura===9?' Thiruppavai and Thiruppalliyezhuchi are, in Margazhi.':''}${t>=S.utsava.t0?` Day ${Math.round((t-S.utsava.t0)/864e5)+1} of the Adhyayana Utsavam.`:''}`;
+    else if(t>=S.to.t0&&S.hasta&&t<S.hasta.t0)nal=`Recited${t===S.to.t0?' again from today':' again'}. Some homes wait until ${d(S.hasta)}, the Hasta of the month of Thai.`;
+    else if(t<S.from.t0&&S.from.t0-t<30*864e5)nal=`Recited. It stops at home from ${d(S.from)}, the day after Thirukkarthigai.`}
+  return[['Veda',!bar,veda],['Nalayiram',!/^Not/.test(nal),nal]]};
 /* [kind, words, 1 = also on the main page] */
 const practice=(D,p)=>{const L=book(D,p),i=10,o=[],up=ti(D.up),n=nk(D.up),fast=RULES.ekadashi(L,i,[]),after=RULES.ekadashi(L,i-1,[]),tarp=tarpDays(['darsha','sankramana','mahalaya'],D,p)[0],T=tarp&&tarp[0].t0===D.t0?tarp[2]:'';
   if(fast)o.push(['Ekadashi','The day of the fast. Break it tomorrow '+parana(D,p).words+'.',1]);
@@ -266,8 +279,9 @@ const practice=(D,p)=>{const L=book(D,p),i=10,o=[],up=ti(D.up),n=nk(D.up),fast=R
   o.push(['Tulasi',tu.length?`Do not pluck it today: ${tu.join(', ')}.`:'May be plucked today, in the morning after sunrise.',tu.length?1:0]);
   const w={5:'Shashthi',7:'Ashtami',10:'Ekadashi',11:'Dvadashi',13:'Chaturdashi',14:'Purnima'}[up%15]||(up===29?'Amavasya':''),hc=[D.wd===2?'Tuesday':D.wd===6?'Saturday':D.wd===5?'Friday':'',up===29?'Amavasya':up===14?'Purnima':w,fast&&w!=='Ekadashi'&&'a fasting day',n===2?'Bharani':n===3?'Krittika':'',T&&'a tarpanam day'].filter(Boolean);
   o.push(['Haircut',hc.length?`Not today: ${hc.join(', ')}.`:D.wd===1||D.wd===3?'A good day for it.':'Allowed, but Monday and Wednesday are better.',hc.length?1:0]);
-  const m=month(D).m,ec=up===29||up===28?'Amavasya'+(up===28?' tomorrow':''):FULL.includes(m)&&(up===14||up===13)?'the full moon of '+LE[m-1]+(up===13?' tomorrow':''):'';
+  const ec=vedaBar(D);
   o.push(['Veda',ec?`No Veda study: ${ec}.`:'No bar to study by the tithi. Not at sunset.',ec?1:0]);
+  const na=study(D,p)[1];o.push(['Divya Prabandham',na[2],na[1]?0:1]);
   return o};
 const fasts=(D,p,n)=>{const L=dates('ekadashi',D,p).slice(0,n);return L.map(F=>[F,parana(F,p)])};
 /* what the panchangam shown is, in words */
@@ -287,5 +301,5 @@ const towns={fold,load,find,get ready(){return!!cities},get asked(){return!!aski
 const odb=()=>new Promise((ok,no)=>{const r=indexedDB.open('my-panchangam',1);r.onupgradeneeded=()=>r.result.createObjectStore('f');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
 const ostore=async(m,f)=>{const d=await odb();try{return await new Promise((ok,no)=>{const t=d.transaction('f',m),q=f(t.objectStore('f'));t.oncomplete=()=>ok(q.result);t.onerror=t.onabort=()=>no(t.error)})}finally{d.close()}};
 let ourl='';const copy={get:()=>ostore('readonly',s=>s.get('copy')).catch(()=>null),put:f=>ostore('readwrite',s=>s.put({name:f.name,file:f},'copy')),del:()=>ostore('readwrite',s=>s.delete('copy')),url:f=>{if(ourl)URL.revokeObjectURL(ourl);return ourl=URL.createObjectURL(f.file)}};
-return{A,place2,planStart,planDays,planPart,POOJA,poojas,poojaName,festOf,isoOf,poojasDue,practice,fasts,reck,towns,copy,panchang,mahaName,tname,tithiAt:ti,MONTHS:SN.map(x=>x.split(',')[0]),sign,now,dates,today,words,TARP,tarpDays,STARS,SN,show,clock,covers,place,options,land,kala,kamya,filled,self,signs,RE,NE,GOTRA,gname,REL,NAMES,asked,esc,typed,read,born,birthplace,yearly,nextBday,nextStar,BDAY,starDays,LISTS,useOf,listOf,use,choice,wishFor,people,named,isNamed,inFamily,NK,RA,LM,Y,SM,RT,VS,TI,drik,birth}})();
+return{A,study,season,place2,planStart,planDays,planPart,POOJA,poojas,poojaName,festOf,isoOf,poojasDue,practice,fasts,reck,towns,copy,panchang,mahaName,tname,tithiAt:ti,MONTHS:SN.map(x=>x.split(',')[0]),sign,now,dates,today,words,TARP,tarpDays,STARS,SN,show,clock,covers,place,options,land,kala,kamya,filled,self,signs,RE,NE,GOTRA,gname,REL,NAMES,asked,esc,typed,read,born,birthplace,yearly,nextBday,nextStar,BDAY,starDays,LISTS,useOf,listOf,use,choice,wishFor,people,named,isNamed,inFamily,NK,RA,LM,Y,SM,RT,VS,TI,drik,birth}})();
 if(typeof module!=='undefined')module.exports=UT;

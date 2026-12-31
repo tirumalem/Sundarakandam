@@ -247,13 +247,12 @@ const KNL=new WeakMap(),letters=()=>{CUT.undo();const s=store.get('sk41.script',
   for(const r of roots){const w=document.createTreeWalker(r,NodeFilter.SHOW_TEXT);while(w.nextNode()){const x=w.currentNode;if(x.parentElement.closest('.typed'))continue;if(!KNL.has(x))KNL.set(x,x.data);const k=KNL.get(x);x.data=f(CUT.at(x.parentElement)?CUT.say(k):k,!x.nextSibling)}r.lang={sa:'sa',en:'sa-Latn'}[s]||'sa-Knda'}CUT.paint();
   for(const b of document.querySelectorAll('[data-let]'))b.setAttribute('aria-pressed',String(b.dataset.let===s))};
 /* what the day asks for and what to avoid (UT.practice), as two rows of the panchangam. They are there every day */
-const doDont=(p,second)=>{const L=UT.practice(UT.today(p),p),g=k=>L.find(x=>x[0]===k),why=x=>` (${esc(x[1].replace(/^.*?: |\.$/g,''))})`,yes=[],no=[],tu=g('Tulasi'),hc=g('Haircut'),ve=g('Veda');
-  for(const x of L)if(!/^(Tulasi|Haircut|Veda)$/.test(x[0]))yes.push(`<strong>${x[0]}.</strong> ${esc(x[1])}`);
+const doDont=(p,second)=>{const L=UT.practice(UT.today(p),p),g=k=>L.find(x=>x[0]===k),why=x=>` (${esc(x[1].replace(/^.*?: |\.$/g,''))})`,yes=[],no=[],tu=g('Tulasi'),hc=g('Haircut');
+  for(const x of L)if(!/^(Tulasi|Haircut|Veda|Divya Prabandham)$/.test(x[0]))yes.push(`<strong>${x[0]}.</strong> ${esc(x[1])}`);
   tu[2]?no.push('<strong>Plucking tulasi</strong>'+why(tu)):yes.push('<strong>Tulasi</strong> may be plucked, in the morning after sunrise.');
   hc[2]?no.push('<strong>Haircut</strong>'+why(hc)):yes.push(/^A good/.test(hc[1])?'<strong>Haircut</strong>: a good day for it.':'<strong>Haircut</strong> is allowed; Monday and Wednesday are better.');
-  if(ve[2])no.push('<strong>Veda study</strong>'+why(ve));
   const row=(k,A)=>A.length?`<div><dt>${k}</dt><dd><ul>${A.map(x=>`<li>${x}</li>`).join('')}</ul></dd></div>`:'';
-  return `<dl class="dd">${row('Do',yes)}${row('Avoid',no)}</dl>`+(second?'':`<details class="tm"${tu[2]?'':' open'}><summary>Mantra for plucking tulasi</summary><p id="tmt">ತುಲಸ್ಯಮೃತಜನ್ಮಾಸಿ ಸದಾ ತ್ವಂ ಕೇಶವಪ್ರಿಯೇ ।<br>ಕೇಶವಾರ್ಥಂ ಚಿನೋಮಿ ತ್ವಾಂ ವರದಾ ಭವ ಶೋಭನೇ ॥</p><p class="src">O Tulasi, born of the nectar and always dear to Keshava, I pluck you for His worship. Be gracious to us. <a href="achara.html#tulasi">Source, and the rules</a></p></details><p class="ddm"><a href="achara.html#today">Other days, the rules and their sources</a></p>`)};
+  return `<dl class="dd">${row('Do',yes)}${row('Avoid',no)}${UT.study(UT.today(p),p).map(([k,ok,t])=>`<div><dt>${k}</dt><dd>${esc(t).replace(/^[^.:]+/,m=>`<strong>${m}</strong>`)}</dd></div>`).join('')}</dl>`+(second?'':`<details class="tm"${tu[2]?'':' open'}><summary>Mantra for plucking tulasi</summary><p id="tmt">ತುಲಸ್ಯಮೃತಜನ್ಮಾಸಿ ಸದಾ ತ್ವಂ ಕೇಶವಪ್ರಿಯೇ ।<br>ಕೇಶವಾರ್ಥಂ ಚಿನೋಮಿ ತ್ವಾಂ ವರದಾ ಭವ ಶೋಭನೇ ॥</p><p class="src">O Tulasi, born of the nectar and always dear to Keshava, I pluck you for His worship. Be gracious to us. <a href="achara.html#tulasi">Source, and the rules</a></p></details><p class="ddm"><a href="achara.html#today">Other days, the rules and their sources</a></p>`)};
 /* the same day at a second place, for family elsewhere: chosen under the panchangam */
 let ask2=false,said2='';
 const second=L=>{const p=UT.place2(),k=store.get('ct-place2',''),X=p&&UT.panchang(UT.today(p)),o=x=>new Intl.DateTimeFormat('en-US',{timeZone:p.tz,...x}).format(new Date());
