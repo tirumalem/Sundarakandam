@@ -165,7 +165,7 @@ def part_file(key, payload):
     """The script of one part. A part with word meanings is several times the size of its text, and a published site
     may hold 1 GB, so it is kept compressed: Z(key, base64 of the zlib stream), which reader.js unpacks."""
     body = js(payload)
-    if any('wb' in v for v in payload.get('verses', ())) or any('blk wm' in x for x in payload.get('items', ())):
+    if any('wb' in v or 'in' in v for v in payload.get('verses', ())) or any('blk wm' in x for x in payload.get('items', ())):
         return f'Z({js(key)},"{base64.b64encode(zlib.compress(body.encode(), 9)).decode()}");\n'
     return f'T({js(key)},{body});\n'
 
@@ -438,7 +438,10 @@ def sanskrit_kannada(k):
 def sk_words(id, data):
     """Word and line meanings of a Sanskrit text: "@ N" is the N-th verse, counted through all its parts."""
     verses = [v for s in data for v in s['verses']]
-    own = read_words(id)
+    own, I = read_words(id), inner(id)
+    for n, v in enumerate(verses, 1):     # "verse N" of data/meanings/inner: counted like the words
+        if str(n) in I:
+            v['in'] = I[str(n)]
     for n, v in enumerate(verses, 1):
         lines = str(n) not in own and word_index().get(tuple(letters(x) for x in v['e']))
         if lines:
