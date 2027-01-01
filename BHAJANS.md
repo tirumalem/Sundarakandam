@@ -8,23 +8,30 @@ Songs to Hanuman, Rama, Krishna, Narayana, Srinivasa and Lakshmi, to sing at hom
 - For each song: the words in Kannada, Sanskrit and English letters, the refrain marked, a meaning in Kannada and English, the composer, the language and the source
 - **Videos in the page:** two or three for each song, as small cards with the singer's name and the length. A tap plays the chosen one in the page, in YouTube's own player (`youtube-nocookie.com`, as the reading page does). The choice is remembered on the device. Nothing loads from YouTube before a tap, and nothing is copied
 - The same bar at the top and the same Text options as the other pages
-- Songs the site has already are linked, not written again: Hanuman Chalisa, Bajrang Baan, Maaruti Raaya, Nama Ramayanam, Bhaja Govindam, Govinda Damodara Stotram, Krishnashtakam, Pallandu, the mangalams
+- Songs the site has already are linked, not written again: Hanuman Chalisa, Sundarkand Path, Bajrang Baan, Maaruti Raaya, Nama Ramayanam, Bhaja Govindam, Govinda Damodara Stotram, Krishnashtakam, Pallandu, the mangalams
 - A group of short Srivaishnava chants for singing together: names of the Lord, the Azhwars and the acharyas
 
 ## Songs and videos to pick from
 
-The owner's rule: **M.S. Subbulakshmi's recording is used wherever there is one.** It stands first, marked as chosen, and plays first on the page; the others are there to pick instead. No recording of hers was found for the songs without that mark. For those the owner says which to keep, by number. Each was checked on December 31, 2026: it opens and may be embedded. They were matched by title and singer and **have not been listened to**. The composers come from general knowledge and the video titles; check each in a written source.
+The owner's rule: **M.S. Subbulakshmi's recording is used wherever there is one.** It stands first, marked as chosen, and plays first on the page; the others are there to pick instead. For Sundarkand Path it is Ashwinkumar Pathak, and Rasraj Ji Maharaj stands beside her for Hanuman Chalisa. No recording of hers was found for the songs without the mark. For those the owner says which to keep, by number. Each was checked on December 31, 2026: it opens and may be embedded. They were matched by title and singer and **have not been listened to**. The composers come from general knowledge and the video titles; check each in a written source.
 
 
 ### Hanuman
 
 
 **Hanuman Chalisa** · Tulsidas · Awadhi  
-On the site already (`hanuman-chalisa`): link to it and add the video.
+On the site already (`hanuman-chalisa`): link to it and add the videos. The owner asked for both M.S. Subbulakshmi and Rasraj Ji Maharaj.
 
-| [<img src="https://i.ytimg.com/vi/IYur26JAAqo/mqdefault.jpg" width="200" alt="M.S. Subbulakshmi">](https://www.youtube.com/watch?v=IYur26JAAqo) |
-|---|
-| **1** ✓ **chosen** · M.S. Subbulakshmi<br>10:07 · `IYur26JAAqo` |
+| [<img src="https://i.ytimg.com/vi/IYur26JAAqo/mqdefault.jpg" width="200" alt="M.S. Subbulakshmi">](https://www.youtube.com/watch?v=IYur26JAAqo) | [<img src="https://i.ytimg.com/vi/BLlTFapgvOo/mqdefault.jpg" width="200" alt="Rasraj Ji Maharaj">](https://www.youtube.com/watch?v=BLlTFapgvOo) | [<img src="https://i.ytimg.com/vi/Yq5E2v_8D0Q/mqdefault.jpg" width="200" alt="Rasraj Ji Maharaj, 11 times">](https://www.youtube.com/watch?v=Yq5E2v_8D0Q) |
+|---|---|---|
+| **1** ✓ **chosen** · M.S. Subbulakshmi<br>10:07 · `IYur26JAAqo` | **2** ✓ **chosen** · Rasraj Ji Maharaj<br>4:18 · `BLlTFapgvOo` | **3** Rasraj Ji Maharaj, 11 times<br>47:15 · `Yq5E2v_8D0Q` |
+
+**Sundarkand Path** · Tulsidas, Ramcharitmanas · Awadhi  
+On the site already (`awadhi-sundarakandam-path`): link to it and add the videos. The owner asked for Ashwinkumar Pathak. The one on his own channel (`bzi735yAse4`) may not be embedded, so it stays a link.
+
+| [<img src="https://i.ytimg.com/vi/3bBXbmvHteU/mqdefault.jpg" width="200" alt="Ashwinkumar Pathak, with Chalisa and Aarti">](https://www.youtube.com/watch?v=3bBXbmvHteU) | [<img src="https://i.ytimg.com/vi/-zkJa4tz3WU/mqdefault.jpg" width="200" alt="Ashwinkumar Pathak, unhurried">](https://www.youtube.com/watch?v=-zkJa4tz3WU) | [<img src="https://i.ytimg.com/vi/QjSpUgnEPLU/mqdefault.jpg" width="200" alt="Ashwinkumar Pathak, with the words in Hindi">](https://www.youtube.com/watch?v=QjSpUgnEPLU) |
+|---|---|---|
+| **1** ✓ **chosen** · Ashwinkumar Pathak, with Chalisa and Aarti<br>101:21 · `3bBXbmvHteU` | **2** Ashwinkumar Pathak, unhurried<br>109:56 · `-zkJa4tz3WU` | **3** Ashwinkumar Pathak, with the words in Hindi<br>103:52 · `QjSpUgnEPLU` |
 
 **Veera Hanuma bahu parakrama** · Purandaradasa · Kannada
 
