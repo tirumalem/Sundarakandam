@@ -1,6 +1,6 @@
-# Task: word, line and inner meanings for all texts
+# Task: inner meanings, summaries and a check by a scholar
 
-The meanings are **not written yet**, apart from the samples for Thiruppaavai 1, 2, 3 and 5. This file is the task.
+The word by word and line by line meanings are **written and live** (pull request 1, merged December 31, 2026). This file is what is left.
 
 ## What is wanted
 
@@ -16,34 +16,46 @@ Every section names its source or author, and every extract keeps its link.
 
 ## Already live
 
+- **Word and line meanings** in English and Kannada for all 4,000 pasurams, Sundara Kandam, the rest of the Ramayana, the Gita, Bhagavatam, Narayaneeyam, and the Desika and other stotras. They are in Text options > Meaning. Sources: `data/meanings/words/`. Each had one reading, by its writer (Claude), with a check that the words spell the printed lines. No scholar or Kannada speaker has read them.
 - Display > Meaning has the two inner meanings. Both are off until ticked.
-- `data/meanings/inner/tiruppaavai.txt` has the samples: for each of the four pasurams an AI-written meaning, and four to six extracts from the English talk of Dushyanth Sridhar on it. In Thiruppaavai 1 to 3 every kind of meaning can be seen together.
+- `data/meanings/inner/tiruppaavai.txt`: an AI-written inner meaning for each of the 30 pasurams, and text from pravachanam for 1, 2, 3 and 5, from the English talks of Dushyanth Sridhar.
 - Talks play inside the text, in YouTube's own player. A talk on several pasurams stands before the first of them; a talk on one pasuram stands after its lines. They are set out by language. Display > Meaning > Upanyasam videos in the text hides them. The list is `data/meanings/talks.txt` (455 entries), built into `preview/talks.js`. Each language has its own row, with two talks shown and the others under "more".
 - `pravachanam.html`, on the main page under Every day: talks, summaries and written meanings of all texts, by the groups of the site, with a choice of language. Thiruppaavai has summaries of its six groups of pasurams, in `data/meanings/groups/tiruppaavai.txt`; the other texts have only their links so far.
 - The series of the chosen speakers are added in `data/links/links.txt`.
 
-## Stages
+## What is left
 
-Do them in this order. Each stage can be its own commit, and can go live by itself.
+Each line can be its own commit, and can go live by itself when the owner says yes.
 
-- [x] 1. Thiruppaavai 1 to 30: word and line meanings for 4 to 30, inner meanings for all (1, 2, 3 and 5 are there as samples)
-- [ ] 2. The other texts of Dhanur Masam, about 450 verses
-- [ ] 3. Sundara Kandam, sarga by sarga, 2,865 verses
-- [ ] 4. The rest of the Divya Prabandham, about 3,900 pasurams
-- [ ] 5. Desika stotras and the other stotras
-- [ ] 6. Bhagavad Gita, Narayaneeyam, the rest of the Ramayana, Bhagavatam
-- [ ] 7. Everything else
+Inner meanings, written by AI and checked against commentaries:
 
-Where this stands (December 28, 2026), on the branch `task/word-line-inner-meanings`, not live:
+- [x] Thiruppaavai
+- [x] The other texts of Dhanur Masam: 213 verses done. 52 are left out, no commentary on them was found: all 19 of Srinivasa Gadyam, 7 of Saattumurai, 7 of Mangalasasanam, 13 of Goda Chatusloki and the like
+- [ ] The rest of the Divya Prabandham, about 3,500 pasurams
+- [ ] Sundara Kandam, sarga by sarga, 2,865 verses
+- [ ] Desika stotras and the other stotras
+- [ ] Bhagavad Gita, then Narayaneeyam, the rest of the Ramayana, Bhagavatam
 
-- **Word and line meanings** are written for all 4,000 pasurams and for every Sanskrit verse except the Vedic texts and one list of names taken from the Sri Suktam. Each had one reading, by its writer (Claude), with a check that the words spell the printed lines. No scholar or Kannada speaker has read them. Sources: `data/meanings/words/`; doubts, likely misprints and older verse meanings that look wrong: `data/meanings/to-check.md`.
-- **Still without them:** the Awadhi texts (Ramcharitmanas, Hanuman Chalisa and the rest) and the Vedic texts, which need an acharya's guidance before any meaning is written.
-- **Inner meanings** are written for Thiruppaavai only. Stages 2 to 7 stay open for them.
+Inner meanings from pravachanam:
 
-For each text also:
+- [ ] Thiruppaavai 4 and 6 to 30 (1, 2, 3 and 5 are there)
+- [ ] The other texts, where there is a good talk
 
-- [ ] A short summary of each group (thirumozhi, sarga or chapter) for `pravachanam.html`, in `data/meanings/groups/ID.txt`; Thiruppaavai is done as the sample
-- [ ] Talks in Kannada and Tamil beside the English ones, where there are any. Kannada was found so far for all 30 of Thiruppaavai (Elayavilli Sriram Swami), and hardly any for the other prabandhams
+Summaries and talks:
+
+- [ ] A short summary of each group (thirumozhi, sarga or chapter) for `pravachanam.html`, in `data/meanings/groups/ID.txt`. Thiruppaavai is done as the sample. Sundara Kandam: the owner said not now; ask before starting
+- [ ] Talks in Kannada and Tamil beside the English ones, where there are any. All 30 of Thiruppaavai have them; there are few for the other prabandhams
+
+Texts without word and line meanings:
+
+- [x] Ramcharitmanas, Hanuman Chalisa and the other Awadhi texts
+- [ ] The Vedic texts: **only after an acharya has given guidance.** Do not start them alone
+
+Checking:
+
+- [ ] A scholar reads the doubtful places in `data/meanings/to-check.md` and the words marked "(?)" on the pages
+- [ ] Older verse meanings that `to-check.md` reports as wrong are looked at and corrected, each with its source
+- [ ] The Kannada is read by someone who speaks it
 
 ## Speakers chosen
 

@@ -1630,3 +1630,115 @@ One reading only; no second reading yet. Notes on likely misprints and older ver
 - **raamaayanam-uttarakaandam**: No errors found in existing verse meanings. In 3228, 'naigamān' is taken as Vedic scholars; 'townsmen' is also possible (noted in the gloss).
 - **raamaayanam-yuddhakaandam**: No clear errors. 593: "there" in the site meaning is not in the Sanskrit; its sense is that kinsmen stay united at first, then fear splits them. 92 colophon ordinals match.
 - **raamaayanam-yuddhakaandam**: 1712 written and passes. No wrong verse meanings or likely misprints noticed; most verses are sarga colophons (93-128).
+
+## Ramcharitmanas, Hanuman Chalisa and the other Awadhi texts, word and line meanings
+
+One reading only; no second reading yet. Notes on likely misprints and older verse meanings, none of which are changed (the number is the verse counted through the whole text):
+
+- **raamacharitamaanasa-baalakaanda**: Wrote 1713 and 1714; no clear errors seen in the verse meanings. Marked uncertain (?): "mārava" (Malwa) and "sakṛta" (1714 @50, @69).
+- **raamacharitamaanasa-baalakaanda**: 1715 and 1716 (@80-154) written; check prints OK. No clear errors seen in the existing verse meanings or source lines.
+- **raamacharitamaanasa-baalakaanda**: 1717@180 'me' names courtesan Pingala, text says only ganikā. 1717@177 'me' has a recitation-rest note absent from the lines. 1718@210 bharanī (peahen/charm) marked (?).
+- **raamacharitamaanasa-baalakaanda**: Site meaning @254 reads "saints and their singing of the Lord's names"; the line can also mean singing the glories of the virtuous, saints and the Name, which I followed.
+- **raamacharitamaanasa-baalakaanda**: 1721 and 1722 written; check OK. Minor: 1722 @355 "me" adds a recitation-rest colophon not in its printed lines. In @349, sandhi "ajādi" is kept as one word.
+- **raamacharitamaanasa-baalakaanda**: Both files (1723: verses 376-411; 1724: 412-447) pass check.py. No wrong verse meanings or likely misprints noticed.
+- **raamacharitamaanasa-baalakaanda**: 1725 and 1726 written; check prints OK. Minor: me: for 456 says "devoted wife" where the text says bhagata (devotee, meaning Sati).
+- **raamacharitamaanasa-baalakaanda**: 1727 @546 me: "never miss their mark" seems wrong; bacana nahi jahi = Hari never gives up his teasing. @530 me opens with a month-recitation rest note that likely belongs after @529.
+- **raamacharitamaanasa-baalakaanda**: 1729 and 1730 pass. Minor: 591 'me' says she could not look at her husband; the text says his lotus feet. Speaker quotes in some 'me' are editorial.
+- **raamacharitamaanasa-baalakaanda**: 1731 and 1732 written; check prints OK. No clear errors in the verse meanings. 696's meaning opens with a recitation-break note that is not in its printed lines.
+- **raamacharitamaanasa-baalakaanda**: 1734 @780 me: "neither wonder nor joy" looks wrong; bisamaya paired with haraṣa means sorrow/regret, so "neither sorrow nor joy". Word files use that reading.
+- **raamacharitamaanasa-baalakaanda**: 1735 and 1736 written. @860 "me:" opens with a fifth-rest (monthly recitation) note that is not in its printed lines. No wrong meanings or misprints noticed.
+- **raamacharitamaanasa-baalakaanda**: 1738 @926 me: "bhulāba nija" means your losing your way, not "if you forget yourself". 1737 @906 line 2: "bhū lahi̐" looks misprinted for "bhūlahi̐" (are deceived).
+- **raamacharitamaanasa-baalakaanda**: 1739, 1740 written; check OK. Verse 1023 "me:" includes a month-long-recitation rest note absent from the printed lines (editorial, not verse text). No wrong meanings noticed.
+- **raamacharitamaanasa-baalakaanda**: 1741, 1742 pass. Verse 1094 prints "basiṣṭa" (likely misprint for basiṣṭha); kept as printed. No errors noticed in the existing verse meanings.
+- **raamacharitamaanasa-baalakaanda**: Wrote 1743.txt and 1744.txt (verses 1098-1169). No clear errors seen in the verse meanings and no likely misprints.
+- **raamacharitamaanasa-baalakaanda**: Minor, unsure: @1178 'a̐bārī' is 'canopies' in the site meaning; likelier balconies/upper galleries. @1182 'paṭa' ('doors') may mean curtains. Both marked (?) in the word lines.
+- **raamacharitamaanasa-baalakaanda**: 1747 and 1748 written; check prints OK for both. No wrong verse meanings or likely misprints noticed.
+- **raamacharitamaanasa-baalakaanda**: 1749 and 1750 pass. No meaning errors noticed; 1749 @1315 "me:" opens with a recitation-rest rubric that is not in the printed lines.
+- **raamacharitamaanasa-baalakaanda**: Minor: @1410 me has gold "in the hands of" a miser; Awadhi "kara" reads more naturally as "of" (a miser's gold, kept hidden). No other problems noted in 1751/1752.
+- **raamacharitamaanasa-baalakaanda**: 1754 v1509 site meaning misreads kaisē̐...jaisē̐ as a question ("How can he be foul..."); it is a simile: foul mind in a fair body, like a gold pot of poison. Files left unchanged on site.
+- **raamacharitamaanasa-baalakaanda**: Both files (1755, 1756) pass. Possible misprint at 1598 line 6: "prīti kai prīti suhāī" may be "prīti kai rīti suhāī" (custom of love) in some editions; not verified, kept as printed.
+- **raamacharitamaanasa-baalakaanda**: 1757, 1758 written. @1641 "me" opens with a recitation-rest note not in the verse lines (check placement). @1629 "sarava ... phaharāhī̐" sense uncertain, marked (?).
+- **raamacharitamaanasa-baalakaanda**: 1759 and 1760 written; check prints OK. No clear misprints or wrong verse meanings noticed.
+- **raamacharitamaanasa-baalakaanda**: 1810 me: "cooked provisions" should likely be raw meal supplies (sīdhā). 1771 line 4 "ḍhīṭyō" is likely a misprint for ḍhīṭhyō. 1811 "susārā" (beds or provisions) marked (?).
+- **raamacharitamaanasa-baalakaanda**: 1763 and 1764 written, check OK. No errors seen in verse meanings. 1865 "birava" is unsure, marked (?).
+- **raamacharitamaanasa-baalakaanda**: Both files (1765: @1887-1922, 1766: @1923-1958) pass the check. No clear errors found in the existing verse meanings, and no likely misprints noticed.
+- **raamacharitamaanasa-ayodhyaakaanda**: Wrote 1767 and 1768 (ayodhyaakaanda); check prints OK. No definite errors or misprints noticed in the existing meanings or printed lines.
+- **raamacharitamaanasa-ayodhyaakaanda**: 1769 and 1770 written; check prints OK. No clear misprints or wrong verse meanings found. "adhara budhi" (v.84) is glossed with "(?)".
+- **raamacharitamaanasa-ayodhyaakaanda**: 1771, 1772 pass. Minor: 1772 @194 "gayau sukhāī" means he dried up with dread, not "struck dumb". Marked (?): "anu" in @153, "nahārū" in @185.
+- **raamacharitamaanasa-ayodhyaakaanda**: 1773 and 1774 written; check prints OK. No clear errors or misprints noticed in the existing verse meanings.
+- **raamacharitamaanasa-ayodhyaakaanda**: 1776 @340 me: 'tāta bayāri' is a hot wind; the added 'dear one' reads tāta twice. 1776 @337 me adds 'take me with you', not in the verse. No misprint found.
+- **raamacharitamaanasa-ayodhyaakaanda**: 1777 and 1778 written. Minor: 1778 @416 verse meaning (not checked word-for-word on site) may say "husband's" house; sasurārī is the in-laws' home. No misprints spotted.
+- **raamacharitamaanasa-ayodhyaakaanda**: 1779 and 1780 written; check.py prints OK for both. No errors noticed in the site's verse meanings and no likely misprints.
+- **raamacharitamaanasa-ayodhyaakaanda**: 1781 @512 me: "mōha" is bewilderment/delusion, not "wonder". @508 me: "tulasīdāsa nātha" is better read "O Lord of Tulsidas" than "says Tulasidasa".
+- **raamacharitamaanasa-ayodhyaakaanda**: 1783 @590: the site's verse meaning opens with a recitation colophon not in its printed lines; it may belong after doha @589.
+- **raamacharitamaanasa-ayodhyaakaanda**: 1785 and 1786 pass. No meaning errors noted; verse 676's site meaning carries a parayana-rest note that is not in its printed lines.
+- **raamacharitamaanasa-ayodhyaakaanda**: 754 me: 'rāu sunāi' means 'having announced he would be king', not 'I, the king, pronounced'. 749 me: chest fills with grief, no beating. 736 l.1 'puchihahi̐' likely misprint for 'pū̐chihahi̐'.
+- **raamacharitamaanasa-ayodhyaakaanda**: 1789 and 1790 written, check prints OK. No clear errors in the verse meanings or printed lines. "niti" (815 line 7) is glossed with (?).
+- **raamacharitamaanasa-ayodhyaakaanda**: 1791 v885 line 1: "parama" is likely a misprint for "marama"; the verse meaning ("your supreme devotion... he will think well") then fits poorly: it is whoever learns your heart and Rama's.
+- **raamacharitamaanasa-ayodhyaakaanda**: 1793 and 1794 written; check prints OK. 977 line 1 prints "tē hi", likely a misprint for "tēhi" (kept as printed). No clear errors noticed in the existing verse meanings.
+- **raamacharitamaanasa-ayodhyaakaanda**: 1795 and 1796 check OK. Minor: verse 1042 "me" says Bharata wished to hide "in some house"; the text says the house of shyness (sakuca gṛha̐).
+- **raamacharitamaanasa-ayodhyaakaanda**: 1090 'me' opens with the parayana rest note, likely belonging after 1089. 1123 'me' takes 'subhāgī' as Bharata; likelier the woman speaking (followed in words).
+- **raamacharitamaanasa-ayodhyaakaanda**: Minor: me 1165 reads pravāna as 'proof of his strength' (rather: oath sure to be fulfilled); me 1196 opens with the reading-rest colophon, which is not in that verse's lines.
+- **raamacharitamaanasa-ayodhyaakaanda**: me 1263: "the good honour love" is part of the Kols' speech, not narration. me 1270: line 8 is reversed; iron floats carrying the gourd/boat (laukā sense unsure), not a boat floating with iron.
+- **raamacharitamaanasa-ayodhyaakaanda**: Ayodhya 1356 site meaning: "give everyone a protector by staying" should be "by returning to Ayodhya". 1350: "could anyone be made good" is loose; sense is "could any good come".
+- **raamacharitamaanasa-ayodhyaakaanda**: 1422 me: 'sakṛta' means swans are only at Manasa, not 'only once'. 1425 me: the command rules creation, upkeep, dissolution, and also poison and nectar, not just their birth and end.
+- **raamacharitamaanasa-ayodhyaakaanda**: 1807, 1808 written. Minor: 1499 me makes mati source of 'the world'; better: source of the world-like host of virtues. 1504 'sāi̐ dōhāī̐' read as disloyalty, marked (?).
+- **raamacharitamaanasa-ayodhyaakaanda**: 1809 and 1810 written and pass check. No clear errors seen in existing verse meanings; "kurāī̐" (1571) is marked (?) in the gloss.
+- **raamacharitamaanasa-ayodhyaakaanda**: Check verse me: 1639 says strength waned, but balu and face glow stay the same; 1611 'mothers-in-law' is likely just Sunayana; 1650 me adds a recitation-rest note not in the lines.
+- **raamacharitamaanasa-aranyakaanda**: 1813 and 1814 written; check OK. No clear errors in the verse meanings seen. Minor: 1813@1 'brahma kulaṃ' (rendered 'born in Brahma's line') can also be read in other ways.
+- **raamacharitamaanasa-aranyakaanda**: Both pass. Verse 125 me: "sīva" shown as "Shiva, the Lord"; here it means Ishvara as opposed to jiva, so "Shiva" may mislead. Words file glosses it as Ishvara.
+- **raamacharitamaanasa-aranyakaanda**: Both files pass (1817, 1818: Aranyakanda verses 149-224). No real errors seen in the verse meanings. Minor: 185 'as if to hunt' adds an 'as if' not in the line.
+- **raamacharitamaanasa-aranyakaanda**: 1820 @280 'me' error: aghārī is vocative 'O destroyer of sin' (to Rama), not 'I am... sinful'. Minor, @264: balam apramēyam = 'of immeasurable strength', not 'strength itself'.
+- **raamacharitamaanasa-aranyakaanda**: 1822 @341: existing meaning reads 'sukha mandā' as 'leaves them joyless'; usually it describes woman, giver of base pleasure (words follow that). @334 saharōsā marked (?).
+- **raamacharitamaanasa-kishkindhaakaanda**: 1823 and 1824 written (72 verses); check prints OK. No clear errors or misprints noticed in the verse meanings or text.
+- **raamacharitamaanasa-kishkindhaakaanda**: 1825 and 1826 written; check prints OK. No clear error or misprint found in the verse meanings; only @116 "pride and delusion are released" reads awkwardly (better "drop away").
+- **raamacharitamaanasa-kishkindhaakaanda**: 1828 @194: the site meaning opens with "The twenty-third rest in the month-long reading", which is not in the printed lines (possibly a dropped rest marker).
+- **raamacharitamaanasa-sundarakaanda**: 1829 @33 (Sundarakanda): the site's meaning says "heavy Mount Sumeru", but the text reads garuḍ̣a, Kakbhushundi addressing Garuda ("O Garuda, Sumeru is like dust"). Glossed as the address.
+- **raamacharitamaanasa-sundarakaanda**: 1831 and 1832 written; check prints OK. Minor: 'me' for @129 reads literally, but Hanuman's praise of Ravana's fame against Vali is ironic. No misprints spotted.
+- **raamacharitamaanasa-sundarakaanda**: 1833 and 1834 written; both pass the check. I spotted no clear error in the existing verse meanings and no likely misprint.
+- **raamacharitamaanasa-sundarakaanda**: 1836 v282 site meaning says "his own sighs"; nij svās is usually taken as Vibhishana's own breath, i.e. his words of counsel, fanning Ravana's anger. Files 1835 and 1836 both written.
+- **raamacharitamaanasa-sundarakaanda**: me: 335 adds "quotes a saying" (not in text); 344 adds a "24th rest" line absent from the printed lines; 321 "this little ascetic" is better "the younger ascetic (Lakshmana)".
+- **raamacharitamaanasa-lankaakaanda**: No clear errors found. 1840 @77 "me" adds a nine-day-reading rest note that is not in the printed lines; worth confirming.
+- **raamacharitamaanasa-lankaakaanda**: 1842 @148 'me' likely reversed: 'tēhi̐ ... apakārā' means Hanuman did Ravana no harm (sarcasm), not 'you did him no harm'. @135 'bada' is likely 'tell me', not 'great'.
+- **raamacharitamaanasa-lankaakaanda**: Wrote 1843 and 1844. In 1843 @178 the site meaning says Ravana 'conquered' Sahasrabahu, Bali and Vali without marking the irony (all three beat him); the gloss marks it. @179 'pūrā' marked (?).
+- **raamacharitamaanasa-lankaakaanda**: Lanka 233 'me' is misleading: 'His followers are Angada and Hanuman' reads as the messenger's (Angada's own); the line means Rama, whose servants they are. 1845, 1846 written.
+- **raamacharitamaanasa-lankaakaanda**: 1847 v327 me: "mṛtaka dhūma" (dead smoke) is usually read as ash; "dull smoke" misses this. Words follow "ash". 1848 v370 "ēka kumārā" is glossed "the one, the cherished son" (Sumitra had two).
+- **raamacharitamaanasa-lankaakaanda**: 1849 and 1850 written; check prints OK. Saw no clear error in the existing verse meanings or misprint in the printed lines.
+- **raamacharitamaanasa-lankaakaanda**: 1851 and 1852 written; check prints OK. No clear errors or misprints found in the verse meanings. One doubtful word is marked (?): tātē at 1852 @504.
+- **raamacharitamaanasa-lankaakaanda**: 1854 me: @553 khappar is skull, not shield; khagga likely birds, not swords. @572 kaṃpati is the ocean (omitted). @566 karahi chamā reads as 'pardon me', not 'be forbearing'.
+- **raamacharitamaanasa-lankaakaanda**: 1855 and 1856 written. 1856 @623 verse meaning opens with the 26th month-long-reading rest marker, which likely belongs after @622. @627 māra: glossed 'strikes'; some read it as Kama.
+- **raamacharitamaanasa-lankaakaanda**: 1857 and 1858 check OK. Minor nuance in existing meaning @724: 'yet you are none of them' is nearer 'yet you never turned into them'. No other errors noticed.
+- **raamacharitamaanasa-lankaakaanda**: No errors found in the verse meanings. 804's meaning adds a 27th recitation-rest note that is not in the printed lines.
+- **raamacharitamaanasa-uttarakaanda**: 1861 and 1862 written; check prints OK. No clear errors or misprints noticed in the verse meanings.
+- **raamacharitamaanasa-uttarakaanda**: 1863 and 1864 (Uttarakanda verses 80-116 and 117-153) written; check prints OK. Nothing noticed that looks wrong in the existing meanings or like a misprint.
+- **raamacharitamaanasa-uttarakaanda**: 1866 @203 'me': 'akāma' is read as desire leaving; the line more naturally means that bowing to Rama without selfish desire sheds 'mine'. Glossed that way; 'me' not edited.
+- **raamacharitamaanasa-uttarakaanda**: Uttarakaanda verse 290 existing meaning: "in all the ages of the world only two" reads "juga" twice; here "jaga juga" is just "in the world, two". Both files (1867, 1868) written.
+- **raamacharitamaanasa-uttarakaanda**: 1869 and 1870 (Uttarakand 297-370) written; check prints OK for both. No clear error or misprint found in the verse meanings or printed lines.
+- **raamacharitamaanasa-uttarakaanda**: 1871 and 1872 written; check prints OK. No clear errors or misprints seen. "pari" (415) and "nibēhī" (424) are marked (?) as uncertain glosses.
+- **raamacharitamaanasa-uttarakaanda**: 1874 fine. 1873 @472: site meaning says "sixteen full moons"; ṣōḍasa here is the full moon with its 16 digits (kalas), as I glossed it. Site meaning left unchanged.
+- **raamacharitamaanasa-uttarakaanda**: 1875 @536 "me" likely wrong: "jala kai cikanāī" is the smoothness water gives, which does not last, not oil failing to stay on water. Both files written; "me" lines unchanged.
+- **raamacharitamaanasa-uttarakaanda**: 1877 verse 619: printed lines 3-4 break mid-word (parabañcana / tāti = parabañcanatā + ati); glossed as such. No wrong verse meanings noticed.
+- **raamacharitamaanasa-uttarakaanda**: 1879 and 1880 written; check prints OK. No clear errors in the existing verse meanings or likely misprints noticed.
+- **raamacharitamaanasa-uttarakaanda**: 1882 @814 "me:" calls faith in the guru's words the medicine; the medicine is bhakti (@815). Minor: 1881 @756 "sama" is likely śama (mental restraint), not equanimity.
+- **raamacharitamaanasa-uttarakaanda**: Both written (1883, 1884). Minor: 831 me "He is the one whose greatness" means Rama, reads as Bhushundi. 869 "sata pañca" is disputed (five or seven, 105, 500); marked (?).
+- **awadhi-sundarakandam-path, hanuman-chalisa**: No clear errors in verse meanings or misprints. Glosses marked (?): jhā̐pai (1885 @468), sakārē (@475), jama kārē (@477).
+- **hanumaanabaahuka**: me errors: v4 Sun made an excuse; v12 l6 'who could harm him?'; v13 no 'worlds are his'; v18 like lion cub; v19 he ignored Ravana's face; v40 snapped, not 'doubt'; v41 pati=honour
+- **hanumaanabajarangabaana, sankat-mochan**: 1889, 1890 pass. Sankat Mochan v6: poem and site meaning give the serpent noose to Ravana; in the Ramayana it is Indrajit's. Left as the poet says. 'mara' (Bajrang Baan v17) marked (?).
+
+## Tulasi Stotram and the Sri Suktam names, word and line meanings
+
+One reading only. Not changed: name 34 "ṛdhyai" looks like a misprint for "ṛddhyai"; name 50 "tuṣṭaye" may need to be "puṣṭaye" (the Sri Suktam reads "puṣṭiṃ"). In Tulasi Stotram, the meaning at verse 7 adds "pure", and at verse 12 leaves out the goddesses in "devī-deva-manaḥ-priyā".
+
+## The Divya Prabandham, inner meanings
+
+Only verses with a Thenkalai and a separate Vadakalai source are on the site. Those with one school only are in `data/meanings/inner-one-school/`, not built into the site until the owner says so. Several "Vadakalai" e-books on sadagopan.org say they follow Periyavachan Pillai (Thenkalai); they are not counted as a second view.
+
+Site meanings the commentary writers reported as different (none changed):
+
+- **thiruchchandha-viruththam** (1 to 30): Check site meanings: v4 (commentary: 33 consonants, 16 vowels, 5 more, not 36/15); v28 (Sumali, not Malyavan).
+- **mudhal-thiruvandhaadhi** (1 to 33): CAUTION: it says it follows Periyavachan Pillai via S. Krishnaswami Iyengar, so it is not an independent Vadakalai reading. No verse left out. Site meaning of v6 looks wrong: "I, the Lord..." should be "Him, sea-hued, I...".
+- **irandaam-thiruvandhaadhi** (1 to 33): Site's plain meaning differs from the commentaries at 15 (bare-ground sleep) and 26 (the abode is Venkatam).
+- **naanmugan-thiruvandhaadhi** (1 to 32): Check site meanings: 4 (both reject Shiva as equal sharer; site says accept), 24 (Arjuna praised, not "Shveta as commander"), 29 (vast/wondrous form, not "a son"), 32 (reading differs).
+- **periya-thiruvandhaadhi** (1 to 29): Check site meanings 15, 19, 28: koyil reads them differently.
+- **siriya-thirumadal** (1 to 40): Check verse 2's site meaning: it says the middle goal is wealth; the commentaries take love.
+- **periya-thirumadal** (1 to 26): Site meaning differs from commentary at 3 (stars garland Bhudevi's hair) and 6 (Brahma received the Vedas).

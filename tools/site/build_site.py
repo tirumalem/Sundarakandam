@@ -34,7 +34,7 @@ sys.path.append(os.path.join(ROOT, 'tools/naalayiram'))   # last: it has a build
 import build, english_original, epic, icons, joinmerger, prapatti_site, stotra, vedic
 from middle import middle
 from iast import iast
-import carried, convert, joints, kinds
+import bhajan_pages, carried, convert, joints, kinds
 from printed import roman_kannada
 _spec = importlib.util.spec_from_file_location('prabandham_conv', os.path.join(ROOT, 'tools/prabandham/conv.py'))
 prabandham_conv = importlib.util.module_from_spec(_spec)
@@ -165,7 +165,7 @@ def part_file(key, payload):
     """The script of one part. A part with word meanings is several times the size of its text, and a published site
     may hold 1 GB, so it is kept compressed: Z(key, base64 of the zlib stream), which reader.js unpacks."""
     body = js(payload)
-    if any('wb' in v for v in payload.get('verses', ())) or any('blk wm' in x for x in payload.get('items', ())):
+    if any('wb' in v or 'in' in v for v in payload.get('verses', ())) or any('blk wm' in x for x in payload.get('items', ())):
         return f'Z({js(key)},"{base64.b64encode(zlib.compress(body.encode(), 9)).decode()}");\n'
     return f'T({js(key)},{body});\n'
 
@@ -369,7 +369,7 @@ def letters(t):
 STALE = []   # word meanings left out because their words no longer spell the line
 # IAST in plain letters, for the line under each word (as tools/prabandham/build.py writes Sanskrit)
 PLAIN_LETTERS = str.maketrans({'ā': 'aa', 'ī': 'ee', 'ū': 'oo', 'ṛ': 'ri', 'ṃ': 'm', 'ḥ': 'h', 'ṅ': 'n', 'ñ': 'n', 'ṇ': 'n',
-                               'ṭ': 't', 'ḍ': 'd', 'ś': 'sh', 'ṣ': 'sh', 'ḻ': 'l', 'c': 'ch'})
+                               'ṭ': 't', 'ḍ': 'd', 'ś': 'sh', 'ṣ': 'sh', 'ḻ': 'l', 'c': 'ch', 'ē': 'e', 'ō': 'o'})
 
 
 def read_words(id):
@@ -438,7 +438,10 @@ def sanskrit_kannada(k):
 def sk_words(id, data):
     """Word and line meanings of a Sanskrit text: "@ N" is the N-th verse, counted through all its parts."""
     verses = [v for s in data for v in s['verses']]
-    own = read_words(id)
+    own, I = read_words(id), inner(id)
+    for n, v in enumerate(verses, 1):     # "verse N" of data/meanings/inner: counted like the words
+        if str(n) in I:
+            v['in'] = I[str(n)]
     for n, v in enumerate(verses, 1):
         lines = str(n) not in own and word_index().get(tuple(letters(x) for x in v['e']))
         if lines:
@@ -1608,6 +1611,21 @@ def practice_pages():
             assert os.path.isdir(os.path.join(OUT, 'texts', doc)), (f, doc)
 
 
+def bhajans(works, lists):
+    """One text for each song of data/bhajans, and their list; the home page groups them by BHAJAN_GROUPS."""
+    V, groups = bhajan_pages.videos(ROOT), {}
+    for s in bhajan_pages.songs(ROOT):
+        id = 'bhajan-' + s['slug']
+        w = None if s['site'] else bhajan_pages.words(ROOT, s['slug'])
+        body = bhajan_pages.page(s, V.get(s['slug'], []), w, lambda d: d in DOCS)
+        put(id, 'tx', s['title'], [(s['title'], dict(html=body), 0)], dict(note='', foot=''), count='lines', bh=1)
+        what = ' · '.join(x for x in (s['composer'], s['language']) if x) + '.'
+        works[id] = dict(h=s['kn'], kn=s['kn'], en=s['title'], what=what, group='Bhajans', docs=[[id, '']])
+        groups.setdefault(s['group'], []).append(id)
+    lists['bhajans'] = dict(name='Bhajans', items=[i for g, _ in bhajan_pages.GROUPS for i in groups.get(g, [])])
+    return [[name, groups[g]] for g, name in bhajan_pages.GROUPS if g in groups]
+
+
 def recitation():
     """data/links/sundara-recitation.txt: the address of the series, and one YouTube video for each sarga."""
     lines = read('data/links/sundara-recitation.txt').splitlines()
@@ -1828,7 +1846,7 @@ def main():
         css.append(re.sub(r'url\([^)]*\)', f'url(fonts/{name}?v={v})', b))
     write('assets/fonts.css', '\n'.join(css) + '\n')
     shutil.copytree(os.path.join(HERE, 'img'), os.path.join(OUT, 'assets/img'), dirs_exist_ok=True)   # free images; sources are named on the page
-    for f in ('app.css', 'common.js', 'letters.js', 'bar.js', 'steps-kn.js', 'space-doc.js', 'meanings.js', 'reader.js', 'home.js', 'almanac.js', 'eclipse.js', 'utsava.js', 'cities.js', 'back.js', 'find.js', 'panel.js', 'qr.js', 'share.js', 'profiles.js', 'taniyan.js', 'site-qr.svg'):
+    for f in ('app.css', 'common.js', 'letters.js', 'bar.js', 'steps-kn.js', 'space-doc.js', 'meanings.js', 'reader.js', 'home.js', 'almanac.js', 'eclipse.js', 'utsava.js', 'cities.js', 'back.js', 'find.js', 'panel.js', 'qr.js', 'share.js', 'profiles.js', 'taniyan.js', 'bhajan.js', 'site-qr.svg'):
         shutil.copy(os.path.join(HERE, f), os.path.join(OUT, 'assets', f))
     for f in ('index.html', 'read.html', 'parayana.html'):
         if os.path.exists(os.path.join(HERE, f)):
@@ -1910,6 +1928,7 @@ def main():
     for c in coll:
         assert all(i in works for i in c[2]), c
     text_links(works)
+    bhaj = bhajans(works, lists)
     rec = recitation()[1]
     assert len(DOCS['sundarakandam']['parts']) == len(rec)
     DOCS['sundarakandam']['rec'] = rec
@@ -1926,7 +1945,7 @@ def main():
     pravachanam_page()
     write('assets/festivals.js', f'const FEST={js(festivals(works, prab))};\nconst SHR={js(shraddham(works))};\nconst UPA={js(rite(works, "upakarma"))};\nconst SAM={js(rite(works, "samidadhanam"))};\nconst BRY={js(rite(works, "brahmayajna"))};\nconst HOM={js(rite(works, "homam"))};\nconst DAR={js(rite(works, "darbha"))};\nconst ARA={js(rite(works, "aradhanam"))};\nconst PRT={js(rite(works, "pratishtha"))};\nconst SDH={js(rite(works, "sandhya"))};\nconst PRA={js(rite(works, "sankalpa"))};\nconst PDAYS={js(parayana_days())};\n')
     mangalam = mangalams(lists['mangalam']['items'])   # also puts the list itself in this order, each text once
-    write('catalog.js', f'const PRAB={js(prab)};\nconst V="{texts.hexdigest()[:8]}";\nconst DOCS={js(DOCS)};\nconst WORKS={js(works)};\nconst COLLECTIONS={js(coll)};\nconst LISTS={js(lists)};\nconst HEADS={js(heads)};\nconst ASHTO={js(ashtottarams(lists["ashtottaram"]["items"]))};\nconst MANG={js(mangalam)};\nconst NITYA={js(nitya(works, prab))};\n')
+    write('catalog.js', f'const PRAB={js(prab)};\nconst V="{texts.hexdigest()[:8]}";\nconst DOCS={js(DOCS)};\nconst WORKS={js(works)};\nconst COLLECTIONS={js(coll)};\nconst LISTS={js(lists)};\nconst BHAJANS={js(bhaj)};\nconst HEADS={js(heads)};\nconst ASHTO={js(ashtottarams(lists["ashtottaram"]["items"]))};\nconst MANG={js(mangalam)};\nconst NITYA={js(nitya(works, prab))};\n')
     practice_pages()   # after the texts: its links into them are checked
     stamp()
     icons.main()
