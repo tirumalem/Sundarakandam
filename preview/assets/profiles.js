@@ -43,7 +43,9 @@ const unpack=t=>{t=tidy(t);if(!/^[0-9A-HJKMNP-TV-Z]{3,80}$/.test(t)||sum(t.slice
   const N={};let at=3,last=0;while(b.length-at>=6){const i=parseInt(b.slice(at,at+6),2);at+=6;if(!i)break;const S=SET.find(x=>x[0]===(i===35?33:i));if(!S||b.length-at<S[3])return null;
     const n=parseInt(b.slice(at,at+S[3]),2);at+=S[3];if(!n||S[0]<=last||n>=(Array.isArray(S[2])?S[2].length:2**S[2].all.length+1))return null;last=S[0];N[S[0]]=n;if(i===35)N[34]=n}
   return /1/.test(b.slice(at))||b.length-at>=11?null:N};
-const numbers=()=>{const S=load();return Object.fromEntries(SET.map(([i,k,L])=>[i,nr(L,value(S,k))]))};
+const numbers=()=>{const S=load();const N=Object.fromEntries(SET.map(([i,k,L])=>[i,nr(L,value(S,k))]));
+  /* how long words are written (37) is in the code only with Long words only */
+  if(S.p.ch!=='long')N[37]=0;else if(!S.p.lb)N[37]=1;return N};
 const now=()=>pack(numbers()),show=c=>c.match(/.{1,4}/g).join('-');
 const back=(L,n)=>Array.isArray(L)?L[n]:n?L.all.filter((k,i)=>Math.floor((n-1)/2**i)%2):[...L.usual];
 const SCR={kan:'kn',dev:'sa',tam:'sa',simp:'en',iast:'en'};
@@ -51,6 +53,7 @@ function apply(c){const N=unpack(c);if(!N)return false;const S=load(),p=S.p,a=S.
   for(const k of['hk','hl','hs'])delete p[k];p.two=['kan','simp'];p.ot=['',''];
   for(const[i,k,L]of SET){const v=back(L,N[i]||0);
     if(k==='ct-svara'||k==='ct-pause')V[k]=v;else if(k.startsWith('ct-ara:'))a[k.slice(7)]=v;else if(/\.\d$/.test(k))p[k.slice(0,-2)][+k.at(-1)]=v;else if(v===undefined)delete p[k];else p[k]=v}
+  if(p.ch!=='long')p.lb='a';p.lf=1;
   p.view=2;p.tt=1;a.view=2;put('ct-prefs',p);put('ct-ara',a);put('ct-svara',V['ct-svara']);put('ct-pause',V['ct-pause']);
   put('sk41.size',Math.min(1.6,Math.max(.8,p.fs)));if(SCR[p.two[0]])put('sk41.script',SCR[p.two[0]]);return true}
 

@@ -3,7 +3,7 @@ const $=id=>document.getElementById(id);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
 /* first visit: carry over the size and colour mode chosen on the older pages */
-const prefs=Object.assign({fs:1,mode:'auto',split:'full',ch:'off',len:'4',lb:'off',jo:'off',brs:'new',vs:'plus',st:'on',ro:'on',vg:'off',an:'on',aft:'off',sl:'off',qk:'on',l2:'',l3:'',col:'on',brk:'ac',hy:'on',v1:'both',v2:'b',v3:'both',sv:'on',ra:'std',tk:'on',li:'ee',lu:'oo',le:'e',lo:'o',rt:'n',pr:'normal',whole:'off',two:['kan','simp'],low:'line',ot:['',''],olow:'line',slow:'verse',sp:'on',on:['vm']},(o=>({fs:o.fs||1,mode:o.mode||'auto',split:o.split||'full'}))(store.get('sk-settings',{})||{}),store.get('ct-prefs',{}));
+const prefs=Object.assign({fs:1,mode:'auto',split:'full',ch:'off',len:'4',lb:'a',jo:'off',brs:'new',vs:'plus',st:'on',ro:'on',vg:'off',an:'on',aft:'off',sl:'off',qk:'on',l2:'',l3:'',col:'on',brk:'ac',hy:'on',v1:'both',v2:'b',v3:'both',sv:'on',ra:'std',tk:'on',li:'ee',lu:'oo',le:'e',lo:'o',rt:'n',pr:'normal',whole:'off',two:['kan','simp'],low:'line',ot:['',''],olow:'line',slow:'verse',sp:'on',on:['vm']},(o=>({fs:o.fs||1,mode:o.mode||'auto',split:o.split||'full'}))(store.get('sk-settings',{})||{}),store.get('ct-prefs',{}));
 /* ற்ற is chanted tt (pōtti, not pōtri): both ways used to be the first choice, and it was saved with the others */
 if(!prefs.tt){prefs.tt=1;if(prefs.v2==='both')prefs.v2='b'}
 /* the originals used to be ticks among prefs.on, with English below each line as a choice of its own */
@@ -12,6 +12,8 @@ if(!prefs.tt){prefs.tt=1;if(prefs.v2==='both')prefs.v2='b'}
    the pages that are not texts (parayana, festivals, Aradhanam), which keep them as sk41.script and sk41.size */
 const SCRIPT={kan:'kn',dev:'sa',tam:'sa',simp:'en',iast:'en'},small=()=>Math.min(1.6,Math.max(.8,prefs.fs));
 const keep=()=>{store.set('ct-prefs',prefs);store.set('sk41.size',small());const s=SCRIPT[prefs.two[0]];if(s)store.set('sk41.script',s)};
+/* Long words only is written as in Full chant unless another way is chosen; for its first day, 31 December 2026, it was Full learn, and that was saved with the other choices */
+if(!prefs.lf){prefs.lf=1;if(prefs.lb==='off'){prefs.lb='a';if(store.get('ct-prefs',null))store.set('ct-prefs',prefs)}}
 if(prefs.view!==2){for(const k of['pair','hide','lay','eo','kv'])delete prefs[k];prefs.view=2;prefs.two=['kan','simp'];prefs.on=['vm'];if(prefs.fs===1)prefs.fs=store.get('sk41.size',1);keep()}
 else{const s=store.get('sk41.script',''),z=store.get('sk41.size',0),top=prefs.two[0];
   if(z&&z!==small())prefs.fs=z;
