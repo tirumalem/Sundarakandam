@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%238e1016'/%3E%3Cpath d='M5.6 4.6Q7.5 4 9.4 4.6V15.5C9.4 20.4 12 23 16 23S22.6 20.4 22.6 15.5V4.6Q24.5 4 26.4 4.6V16C26.4 23.4 22.4 28 16 28S5.6 23.4 5.6 16Z' fill='%23fff'/%3E%3Cpath d='M16 4.6C17.7 10 18.3 17 17.9 23.4H14.1C13.7 17 14.3 10 16 4.6Z' fill='%23ffc22e'/%3E%3C/svg%3E">
+<title>My videos</title>
+<link rel="stylesheet" href="assets/fonts.css">
+<style>/*STYLE*/
+#add,.ed{display:grid;gap:12px;max-width:640px}#add label,.ed label{display:grid;gap:3px;font-size:15px;color:var(--soft)}textarea,main input{width:100%;min-height:48px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:10px;font:inherit;font-size:17px}textarea{min-height:96px;resize:vertical}
+button.pill{color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:22px;padding:0 16px;font-weight:600}button.main{background:var(--gold);border-color:var(--gold);color:#2a0f08}button[aria-pressed=true]{background:var(--gold);color:#2a0f08}.ed select{width:100%;min-height:48px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:0 10px;font-size:17px}#lists .ed{margin:0 0 16px}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}
+#stage{margin:0 0 16px}#stage[hidden]{display:none}#stage iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#000}#stage p{margin:8px 0}#stage a{color:inherit}
+#vl{list-style:none;padding:0;margin:0}#vl li{display:flex;flex-wrap:wrap;align-items:center;gap:0 4px;border-bottom:1px solid var(--line);padding:6px 0}#vl .pl{flex:1 1 220px;text-align:left;min-height:48px;font-weight:600;padding:4px 8px}#vl li.on .pl{color:var(--link)}#vl small{display:block;font-weight:400;color:var(--soft)}#vl .mv{min-width:44px;min-height:48px}#vl .mv:disabled{opacity:.3}#vl .ed{flex:1 0 100%;padding:8px 0}
+@media(max-width:560px){#vl .pl{flex-basis:100%}}#msg:empty{display:none}#msg{border-left:4px solid var(--gold);padding-left:12px}
+</style></head><body>
+<header><div class="in"><div class="top"><a href="index.html">← Home</a><button id="less" aria-label="Smaller text">A−</button><button id="more" aria-label="Larger text">A+</button></div>
+<h1>My videos</h1><p class="kn" lang="kn">ನನ್ನ ವೀಡಿಯೊಗಳು</p></div></header>
+<main class="in">
+<section id="play"><div id="stage" hidden></div><div id="lists"></div><div class="row" id="ctl"></div><p id="msg" role="status"></p><ol id="vl"></ol></section>
+<section><h2 id="to">Add videos</h2><form id="add"><label>YouTube links, one on each line<textarea name="u" required placeholder="https://www.youtube.com/watch?v=…" autocapitalize="off" autocomplete="off" spellcheck="false"></textarea></label><label>Name, if you want your own (for one link)<input name="n" maxlength="100" autocomplete="off"></label><div><button class="pill main">Add to my list</button></div></form></section>
+</main>
+<footer class="in"><p>Your lists are kept on this device only. To take them to another one, use <a href="settings.html#share">Share with another device</a>. When you add a link, this page asks YouTube for the name of the video. The videos play in YouTube's own player, which may show advertisements; the site cannot remove them.</p></footer>
+<script src="assets/back.js"></script><script src="assets/find.js"></script><script src="assets/almanac.js"></script><script src="assets/utsava.js"></script>
+<script>{
+/* ct-vlists: [{n: name of the list, L: its videos}]. A video is {v: video, t: start in seconds, n: name} or {l: YouTube playlist, n: name}; only these are kept from a link.
+   ct-vids is the single list of the first version of this page: it is taken in as a list and then removed */
+const $=i=>document.getElementById(i),esc=UT.esc,TUBE='https://www.youtube-nocookie.com',put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}};
+const zoom=k=>{k=Math.min(1.8,Math.max(.8,k));document.documentElement.style.setProperty('--k',k);put('sk41.size',k);return k};let size=zoom(+UT.read('sk41.size',1)||1);
+$('less').onclick=()=>size=zoom(size-.1);$('more').onclick=()=>size=zoom(size+.1);
+const arr=x=>Array.isArray(x)?x:[],good=x=>arr(x).filter(x=>x&&(x.v||x.l)),like=(a,b)=>a.toLowerCase()===b.toLowerCase(),FIRST='My list';
+let Q=arr(UT.read('ct-vlists',[])).filter(q=>q&&q.n).map(q=>({n:String(q.n),L:good(q.L)}));const old=good(UT.read('ct-vids',[]));
+if(old.length){const q=Q.find(q=>like(q.n,FIRST));if(q)q.L.push(...old.filter(x=>!q.L.some(y=>y.v===x.v&&y.l===x.l)));else Q.unshift({n:FIRST,L:old});if(put('ct-vlists',Q))localStorage.removeItem('ct-vids')}
+if(!Q.length)Q=[{n:FIRST,L:[]}];
+/* at: the list on the screen, and L its videos; from: the list that is playing, which goes on while another is looked at. form: 'new' or 'ren' while a name is typed */
+let at=Math.max(0,Q.findIndex(q=>q.n===UT.read('ct-vlist-at',''))),L=Q[at].L,from=null,form='',again=UT.read('ct-vids-again',false)===true,cur=null,seen=false,edit=null,gone=null;
+const look=i=>{at=Math.min(Math.max(0,i),Q.length-1);L=Q[at].L;edit=null;form='';put('ct-vlist-at',Q[at].n)};
+const secs=t=>{if(!t)return 0;if(/^\d+$/.test(t))return +t;const m=/^(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s)?$/.exec(t);return m?(+m[1]||0)*3600+(+m[2]||0)*60+(+m[3]||0):0};
+/* a YouTube link in its usual forms, or nothing. A list that comes along with a video is left out */
+const parse=s=>{let u;try{u=new URL(/^https?:\/\//i.test(s)?s:'https://'+s)}catch{return null}
+ const h=u.hostname.replace(/^(www|m|music)\./,''),p=u.pathname.split('/').filter(Boolean),tube=h==='youtube.com'||h==='youtube-nocookie.com';
+ const v=h==='youtu.be'?p[0]:tube?p[0]==='watch'?u.searchParams.get('v'):['shorts','embed','live'].includes(p[0])?p[1]:'':'';
+ if(/^[\w-]{11}$/.test(v||'')&&v!=='videoseries'){const t=secs(u.searchParams.get('t')||u.searchParams.get('start'));return{v,...(t?{t}:{})}}
+ const l=tube&&u.searchParams.get('list');return l&&/^(PL|OL|UU|FL)[\w-]{8,60}$/.test(l)?{l}:null};
+const href=x=>x.l?`https://www.youtube.com/playlist?list=${x.l}`:`https://www.youtube.com/watch?v=${x.v}${x.t?'&t='+x.t:''}`,name=x=>x.n||(x.l?'YouTube playlist':'Video '+((Q.find(q=>q.L.includes(x))?.L.indexOf(x)??0)+1));
+const say=(t,undo)=>{$('msg').innerHTML=t?esc(t)+(undo?' <button class="pill" data-a="undo">Undo</button>':''):''};
+const save=()=>{if(!put('ct-vlists',Q))say('This browser did not keep the list. Private windows often do not.')};
+const draw=()=>{$('lists').innerHTML=`<div class="row" role="group" aria-label="Lists">${Q.map((q,i)=>`<button class="pill" data-a="look" data-i="${i}" aria-pressed="${i===at}">${cur&&q===from?'♪ ':''}${esc(q.n)} (${q.L.length})</button>`).join('')}<button class="pill" data-a="new" aria-expanded="${form==='new'}">+ New list</button></div>${form?`<form class="ed" id="lf"><label>${form==='new'?'Name of the new list':'New name of this list'}<input name="n" required maxlength="40" autocomplete="off" value="${form==='ren'?esc(Q[at].n):''}" placeholder="Such as Morning, or Bhajans"></label><div class="row"><button class="pill main">${form==='new'?'Make the list':'Save'}</button><button type="button" class="pill" data-a="cancel">Cancel</button></div></form>`:''}<h2>${esc(Q[at].n)}</h2><div class="row"><button class="pill" data-a="ren">Rename</button>${Q.length>1?`<button class="pill" data-a="left"${at?'':' disabled'} aria-label="Move this list earlier">←</button><button class="pill" data-a="right"${at<Q.length-1?'':' disabled'} aria-label="Move this list later">→</button><button class="pill" data-a="dell">Remove this list</button>`:''}</div>`;$('to').textContent='Add videos to '+Q[at].n;
+ $('ctl').innerHTML=L.length?`<button class="pill main" data-a="all">▶ Play all</button><button class="pill" data-a="prev">Previous</button><button class="pill" data-a="next">Next</button><button class="pill" data-a="again" aria-pressed="${again}">Repeat the list</button>`:'';
+ $('vl').innerHTML=L.map((x,i)=>`<li class="${x===cur?'on':''}"><button class="pl" data-a="play" data-i="${i}"${x===cur?' aria-current="true"':''}>${x===cur?'♪':'▶'} ${esc(name(x))}${x.l?'<small>YouTube playlist</small>':''}</button><button class="mv" data-a="up" data-i="${i}" aria-label="Move up: ${esc(name(x))}"${i?'':' disabled'}>↑</button><button class="mv" data-a="down" data-i="${i}" aria-label="Move down: ${esc(name(x))}"${i<L.length-1?'':' disabled'}>↓</button><button class="mv" data-a="edit" data-i="${i}" aria-expanded="${x===edit}" aria-label="Edit: ${esc(name(x))}">✎</button><button class="mv" data-a="del" data-i="${i}" aria-label="Remove: ${esc(name(x))}">✕</button>${x===edit?`<form class="ed" data-i="${i}"><label>Name<input name="n" maxlength="100" value="${esc(x.n||'')}"></label><label>Link<input name="u" inputmode="url" autocapitalize="off" value="${esc(href(x))}"></label>${Q.length>1?`<label>List<select name="q">${Q.map((q,j)=>`<option value="${j}"${j===at?' selected':''}>${esc(q.n)}</option>`).join('')}</select></label>`:''}<div class="row"><button class="pill main">Save</button><button type="button" class="pill" data-a="edit" data-i="${i}">Cancel</button></div></form>`:''}</li>`).join('')||'<li>This list is empty. Add the first link below.</li>'};
+const tell=(f,...a)=>$('stage').querySelector('iframe')?.contentWindow?.postMessage(JSON.stringify({event:'command',func:f,args:a}),TUBE);
+/* the next video opens in the same player, so that the browser lets it start by itself */
+const play=(x,q=Q[at])=>{const was=cur,S=$('stage');cur=x;from=q;seen=false;say('');
+ if(was&&!was.l&&!x.l&&!S.hidden)tell('loadVideoById',x.v,x.t||0);
+ else{S.innerHTML=`<iframe src="${TUBE}/embed/${x.l?`videoseries?list=${x.l}&`:x.v+'?'}autoplay=1&enablejsapi=1&playsinline=1${x.t?'&start='+x.t:''}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><p></p>`;
+  const f=S.firstChild;f.onload=()=>{f.contentWindow?.postMessage('{"event":"listening","id":1,"channel":"widget"}',TUBE);tell('addEventListener','onError')}}
+ S.hidden=false;S.firstChild.title=name(x);S.lastChild.innerHTML=`<b>${esc(name(x))}</b> · <a href="${esc(href(x))}" target="_blank" rel="noopener">Open in YouTube ↗</a> · <button class="pill" data-a="stop">Close</button>`;draw()};
+const stop=()=>{cur=from=null;$('stage').hidden=true;$('stage').innerHTML='';draw()};
+const step=(d,self)=>{const q=cur&&from||Q[at],W=q.L;if(!W.length)return;let i=W.indexOf(cur)+d;if(i<0)i=self?0:W.length-1;if(i>=W.length){if(self&&!again){say(`That was the last video of ${q.n}.`);return}i=0}play(W[i],q)};
+addEventListener('message',e=>{if(e.origin!==TUBE||e.source!==$('stage').querySelector('iframe')?.contentWindow||!cur)return;let m;try{m=JSON.parse(e.data)}catch{return}
+ if(m.event==='onError'){const n=name(cur),W=from.L,only=W.length<2||W.indexOf(cur)===W.length-1;if(!only)step(1,true);say(`${n}: YouTube does not play this here. ${only?'Open it in YouTube.':'Went on to the next one.'}`);return}
+ const s=m.info?.playerState;if(s===1)seen=true;else if(s===0&&seen&&!cur.l){seen=false;step(1,true)}});
+/* the name, as YouTube gives it */
+const title=async x=>{if(x.n)return;try{const r=await fetch('https://www.youtube.com/oembed?format=json&url='+encodeURIComponent(href({v:x.v,l:x.l}))),t=r.ok&&(await r.json()).title;if(t&&!x.n&&Q.some(q=>q.L.includes(x))){x.n=String(t).slice(0,100);save();if(!edit&&!form)draw()}}catch{}};
+$('add').addEventListener('submit',e=>{e.preventDefault();const f=e.target,W=f.elements.u.value.split(/[\s,]+/).filter(Boolean),bad=[],N=[];let twice=0;
+ for(const w of W){const x=parse(w);if(!x)bad.push(w);else if([...L,...N].some(y=>y.v===x.v&&y.l===x.l))twice++;else N.push(x)}
+ const n=f.elements.n.value.trim();if(n&&N.length===1)N[0].n=n;L.push(...N);f.elements.u.value=bad.join('\n');f.elements.n.value=bad.length?n:'';
+ say([N.length?`${N.length} added.`:'',twice?`${twice} already in this list.`:'',bad.length?`${bad.length} left in the box: not a YouTube link.`:''].filter(Boolean).join(' '));save();draw();N.forEach(title);$('msg').scrollIntoView({block:'nearest'})});
+$('vl').addEventListener('submit',e=>{e.preventDefault();const x=L[e.target.dataset.i],u=parse(e.target.elements.u.value.trim());if(!u){say('This is not a YouTube link.');return}
+ const to=Q[e.target.elements.q?.value??at]||Q[at],moved=to!==Q[at];if(moved&&to.L.some(y=>y.v===u.v&&y.l===u.l)){say(`It is already in ${to.n}.`);return}
+ const other=u.v!==x.v||u.l!==x.l,n=e.target.elements.n.value.trim();delete x.v;delete x.l;delete x.t;Object.assign(x,u);if(n&&!(other&&n===x.n))x.n=n;else delete x.n;edit=null;if(moved){L.splice(L.indexOf(x),1);to.L.push(x);if(x===cur)from=to}save();say(moved?`Moved to ${to.n}.`:'Saved.');if(x===cur&&other)stop();draw();title(x)});
+/* the name of a new list, or a new name */
+$('lists').addEventListener('submit',e=>{e.preventDefault();const n=e.target.elements.n.value.replace(/\s+/g,' ').trim(),me=form==='ren'?Q[at]:null;if(!n)return;if(Q.some(q=>q!==me&&like(q.n,n))){say(`There is already a list named ${n}.`);return}
+ if(me){me.n=n;look(at)}else{Q.push({n,L:[]});look(Q.length-1)}save();say(me?'Saved.':`${n} is made. Add its videos below.`);draw();$('lists').querySelector('[aria-pressed=true]').focus()});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a,i=+b.dataset.i,x=L[i];
+ if(a==='play')play(x);else if(a==='all')play(L[0]);else if(a==='next')step(1);else if(a==='prev')step(-1);else if(a==='stop')stop();
+ else if(a==='again'){again=!again;put('ct-vids-again',again);draw()}
+ else if(a==='edit'){edit=edit===x?null:x;draw();$('vl').querySelector('.ed input')?.focus()}
+ else if(a==='del'){{const W=L;gone=()=>W.splice(i,0,x)}L.splice(i,1);if(x===cur)stop();if(x===edit)edit=null;save();draw();say(`Removed: ${x.n||'the video'}.`,true)}
+ else if(a==='look'){look(i);say('');draw();$('lists').querySelector('[aria-pressed=true]').focus()}
+ else if(a==='new'||a==='ren'){form=form===a?'':a;draw();$('lists').querySelector('#lf input')?.focus()}
+ else if(a==='cancel'){form='';draw()}
+ else if(a==='left'||a==='right'){const j=at+(a==='left'?-1:1),[q]=Q.splice(at,1);Q.splice(j,0,q);look(j);save();draw();const t=$('lists').querySelector(`[data-a=${a}]`);(t.disabled?$('lists').querySelector('[aria-pressed=true]'):t).focus()}
+ else if(a==='dell'){const j=at,q=Q[j];Q.splice(j,1);gone=()=>{Q.splice(j,0,q);look(j)};look(j);if(q===from)stop();save();draw();say(`Removed the list ${q.n}.`,true)}
+ else if(a==='undo'&&gone){gone();gone=null;save();say('');draw()}
+ else if(a==='up'||a==='down'){const j=i+(a==='up'?-1:1);L.splice(i,1);L.splice(j,0,x);save();draw();const t=$('vl').querySelector(`[data-a=${a}][data-i="${j}"]`);(t.disabled?t.parentNode.querySelector('.pl'):t).focus()}});
+draw();
+}</script></body></html>

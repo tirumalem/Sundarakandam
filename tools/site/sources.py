@@ -21,7 +21,7 @@ for i, w in WORKS.items():
         if not SHOWS.search(info.get('note', '') + info.get('foot', '')):
             known = 'prapatti.com' if os.path.isdir(os.path.join(ROOT, 'data/prapatti', doc)) else 'data/' + next((x for x in ('epics', 'vedic') if os.path.isdir(os.path.join(ROOT, 'data', x, doc))), '')
             kinds.setdefault((w.get('group') or 'Other', known), []).append(w['en'])
-pages = [f for f in sorted(os.listdir(os.path.join(ROOT, 'preview'))) if f.endswith('.html') and not re.search(r'[Ss]ource|written by AI|Written with AI', read('preview/' + f)) and f not in ('index.html', 'read.html', 'settings.html', 'space.html', 'birthdays.html', 'sankalpam.html')]
+pages = [f for f in sorted(os.listdir(os.path.join(ROOT, 'preview'))) if f.endswith('.html') and not re.search(r'[Ss]ource|written by AI|Written with AI', read('preview/' + f)) and f not in ('index.html', 'read.html', 'settings.html', 'space.html', 'birthdays.html', 'sankalpam.html', 'videos.html')]
 out = ['# Sources to find', '', 'Made by `python3 tools/site/sources.py`. Texts whose own page does not name a source yet.',
        'Where the files say which site a text came from, that is given. Nothing is guessed; the rest has to be looked up.', '',
        f'{sum(map(len, kinds.values()))} of {len(WORKS)} texts, in groups.', '']
