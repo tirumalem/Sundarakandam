@@ -31,7 +31,7 @@ Inner meanings, written by AI and checked against commentaries:
 
 - [x] Thiruppaavai
 - [x] The other texts of Dhanur Masam: 213 verses done. 52 are left out, no commentary on them was found: all 19 of Srinivasa Gadyam, 7 of Saattumurai, 7 of Mangalasasanam, 13 of Goda Chatusloki and the like
-- [ ] The rest of the Divya Prabandham, about 3,500 pasurams
+- [x] The rest of the Divya Prabandham: 3,865 of 3,917 pasurams have one; the others have no commentary that was found. Where only one school's commentary exists, the page says so
 - [ ] Sundara Kandam, sarga by sarga, 2,865 verses
 - [ ] Desika stotras and the other stotras
 - [ ] Bhagavad Gita, then Narayaneeyam, the rest of the Ramayana, Bhagavatam

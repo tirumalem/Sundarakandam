@@ -591,9 +591,13 @@ def inner(id):
         x = ''
         if v['ai']:
             assert v['va'] and v['ref'], (f, no)      # nothing written by AI without what it was checked against
+            schools = {'Vadakalai' if r[0].endswith('(Vadakalai)') else 'Thenkalai' for r in v['ref']
+                       if r[0].endswith(('(Vadakalai)', '(Thenkalai)', 'follows Periyavachan Pillai)'))}
+            one = schools.pop() if len(schools) == 1 else ''
             refs = ''.join(f'<br><a href="{e(u)}" target="_blank" rel="noopener">{e(a)} ↗</a>' for a, u in v['ref'])
             x += (f'<div class="blk ia"><p class="lbl">Inner meaning, written by AI</p><div class="in1">{both(v["ai"])}</div>'
                   f'<div class="in1"><p class="from"><b>In the light of Vishishtadvaita</b></p>{both(v["va"])}'
+                  + (f'<p class="from">A commentary of one school only was found for this: {one}.</p>' if one else '') +
                   f'<p class="from">Written by AI and checked against these texts. Not checked by a scholar.</p><p class="from"><b>Text sources</b>{refs}</p></div></div>')
         if v['ats']:
             x += '<div class="blk ip"><p class="lbl">Inner meaning, from pravachanam</p>'
