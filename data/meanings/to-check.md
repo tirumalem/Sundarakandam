@@ -1728,3 +1728,17 @@ One reading only; no second reading yet. Notes on likely misprints and older ver
 ## Tulasi Stotram and the Sri Suktam names, word and line meanings
 
 One reading only. Not changed: name 34 "ṛdhyai" looks like a misprint for "ṛddhyai"; name 50 "tuṣṭaye" may need to be "puṣṭaye" (the Sri Suktam reads "puṣṭiṃ"). In Tulasi Stotram, the meaning at verse 7 adds "pure", and at verse 12 leaves out the goddesses in "devī-deva-manaḥ-priyā".
+
+## The Divya Prabandham, inner meanings
+
+Only verses with a Thenkalai and a separate Vadakalai source are on the site. Those with one school only are in `data/meanings/inner-one-school/`, not built into the site until the owner says so. Several "Vadakalai" e-books on sadagopan.org say they follow Periyavachan Pillai (Thenkalai); they are not counted as a second view.
+
+Site meanings the commentary writers reported as different (none changed):
+
+- **thiruchchandha-viruththam** (1 to 30): Check site meanings: v4 (commentary: 33 consonants, 16 vowels, 5 more, not 36/15); v28 (Sumali, not Malyavan).
+- **mudhal-thiruvandhaadhi** (1 to 33): CAUTION: it says it follows Periyavachan Pillai via S. Krishnaswami Iyengar, so it is not an independent Vadakalai reading. No verse left out. Site meaning of v6 looks wrong: "I, the Lord..." should be "Him, sea-hued, I...".
+- **irandaam-thiruvandhaadhi** (1 to 33): Site's plain meaning differs from the commentaries at 15 (bare-ground sleep) and 26 (the abode is Venkatam).
+- **naanmugan-thiruvandhaadhi** (1 to 32): Check site meanings: 4 (both reject Shiva as equal sharer; site says accept), 24 (Arjuna praised, not "Shveta as commander"), 29 (vast/wondrous form, not "a son"), 32 (reading differs).
+- **periya-thiruvandhaadhi** (1 to 29): Check site meanings 15, 19, 28: koyil reads them differently.
+- **siriya-thirumadal** (1 to 40): Check verse 2's site meaning: it says the middle goal is wealth; the commentaries take love.
+- **periya-thirumadal** (1 to 26): Site meaning differs from commentary at 3 (stars garland Bhudevi's hair) and 6 (Brahma received the Vedas).
