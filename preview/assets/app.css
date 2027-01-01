@@ -289,3 +289,5 @@ dialog#qrd{margin:auto;width:min(440px,94vw);height:auto;max-height:96dvh;overfl
 .bhs{margin:22px 0;padding-left:12px;border-left:3px solid transparent}.bhs.ref{border-left-color:var(--gold)}.bhs h4{margin:0 0 8px;color:var(--red);font-size:17px}.bhs .blk{margin-bottom:10px}.bhs p{margin:0 0 2px}
 .bhwait,.bhsrc{color:var(--soft)}.bhsrc{font-size:15px}.bhsrc a{color:inherit}
 @media print{.bhv,.bhgo{display:none!important}}
+/* the language of the texts, at the top of the start page */
+.lng{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px;font-size:16px}.lng button{min-height:44px;padding:0 16px;border:1.5px solid rgba(255,246,239,.55);border-radius:22px;background:none;color:inherit;font:inherit;cursor:pointer}.lng button[aria-pressed=true]{background:#fff6ef;color:#3a120c;border-color:#fff6ef;font-weight:600}

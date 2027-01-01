@@ -1,3 +1,18 @@
+/* The language of the site: letters for the texts, chosen on the start page and kept as sk41.script (kn, sa, en), with the first line of the
+   texts in ct-prefs and the letters of the Adhyayana page in ad21.script. A new visitor starts in English; what was chosen before stays. */
+window.LANGUAGE=(()=>{const K={en:'simp',kn:'kan',sa:'dev'},OF={kan:'kn',dev:'sa',tam:'sa',simp:'en',iast:'en'},AD={kn:0,sa:1,en:2};
+const get=k=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+if(get('ct-prefs')===null&&get('sk41.script')===null){put('ct-prefs',{view:2,lf:1,two:['simp','kan'],on:['vm'],...(get('sk41.size')?{fs:get('sk41.size')}:{})});put('sk41.script','en');if(get('ad21.script')===null)put('ad21.script',2)}
+/* the chosen language becomes the first line; if it had another line, the two change places */
+const PAIR={en:['simp','kan'],sa:['dev','simp'],kn:['kan','simp']};
+const set=s=>{const p=get('ct-prefs')||{view:2,lf:1,on:['vm']},two=[...(p.two||['kan','simp'])],old=two[0];
+  /* still as the site starts: the usual two lines of the other language, so that trying the buttons changes nothing else */
+  if(!/^s:/.test(p.l2||'')&&!/^s:/.test(p.l3||'')&&Object.values(PAIR).some(x=>x.join()===two.join())){p.two=PAIR[s]}else
+  if(OF[old]!==s){const x=['l2','l3'].find(k=>OF[String(p[k]||'').replace(/^s:/,'')]===s);let k=K[s];
+    if(OF[two[1]]===s){k=two[1];two[1]=old}else if(x){k=p[x].slice(2);p[x]=old?'s:'+old:''}
+    two[0]=k;p.two=two}
+  p.sp='on';put('ct-prefs',p);put('sk41.script',s);put('ad21.script',AD[s]);return p};
+return{set,now:()=>{const s=get('sk41.script');return K[s]?s:'kn'},pair:()=>[...(PAIR[get('sk41.script')]||PAIR.kn)]}})();
 /* The link at the top left goes to the page the reader came from. Its own address (the start page or a list on it) is for a page that was
    opened directly. Days, dates and sargas of one page are not pages of their own, so one tap leaves them all. */
 const BACK=(()=>{

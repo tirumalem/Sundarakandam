@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%238e1016'/%3E%3Cpath d='M5.6 4.6Q7.5 4 9.4 4.6V15.5C9.4 20.4 12 23 16 23S22.6 20.4 22.6 15.5V4.6Q24.5 4 26.4 4.6V16C26.4 23.4 22.4 28 16 28S5.6 23.4 5.6 16Z' fill='%23fff'/%3E%3Cpath d='M16 4.6C17.7 10 18.3 17 17.9 23.4H14.1C13.7 17 14.3 10 16 4.6Z' fill='%23ffc22e'/%3E%3C/svg%3E">
+<title>Suggestions</title>
+<link rel="stylesheet" href="assets/fonts.css">
+<style>/*STYLE*/
+.f{display:grid;gap:12px;max-width:640px}.f label{display:grid;gap:3px;font-size:15px;color:var(--soft)}textarea,main input,main select{width:100%;min-height:48px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:10px;font:inherit;font-size:17px}textarea{min-height:88px;resize:vertical}
+.pill{color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:22px;padding:0 16px;font-weight:600;min-height:44px}.main{background:var(--gold);border-color:var(--gold);color:#2a0f08}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.L{list-style:none;padding:0;margin:0}.L>li{border-bottom:1px solid var(--line);padding:12px 0}.L b{font-size:18px}.L p{margin:4px 0;overflow-wrap:anywhere}.tag{display:inline-block;border:1px solid var(--line);border-radius:12px;padding:0 10px;font-size:14px;color:var(--soft);margin-left:6px}
+[role=status]:empty{display:none}[role=status]{border-left:4px solid var(--gold);padding-left:12px}.hp{position:absolute;left:-9999px}
+</style></head><body>
+<header><div class="in"><div class="top"><a href="index.html">← Home</a><button id="less" aria-label="Smaller text">A−</button><button id="more" aria-label="Larger text">A+</button></div>
+<h1>Suggestions</h1><p class="kn" lang="kn">ಸಲಹೆಗಳು</p></div></header>
+<main class="in">
+<section id="sug"><h2>Suggest something for the site</h2><p>A bhajan, a text or a video you would like to see here. Each one is looked at before it is added.</p>
+<form class="f" id="sf"></form><p id="msg" role="status"></p></section>
+<section id="all"><h2>The list</h2><div id="list"></div></section>
+</main>
+<footer class="in"><p>What you send goes to a private list, kept with Google, that the keeper of the site reads. No account is needed and your name is not asked. What is chosen is shown in the list above, for everyone.</p></footer>
+<script src="assets/back.js"></script><script src="assets/find.js"></script><script src="assets/almanac.js"></script><script src="assets/utsava.js"></script>
+<script>{
+/* the reviewed list, from data/suggestions/suggestions.txt, and the keeper's Google Form, from data/suggestions/form.txt: {id, and the number of the question for each field} */
+const SUG=[],FORM=null;
+/* A suggestion: {k: kind, n: name, l: [links], p: page, t: note}. It may be begun on another page (#new=…, from My links); a link can be written by anyone,
+   so clean() keeps only these fields, short, and only web addresses, and everything is escaped */
+const $=i=>document.getElementById(i),esc=UT.esc,put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+const zoom=k=>{k=Math.min(1.8,Math.max(.8,k));document.documentElement.style.setProperty('--k',k);put('sk41.size',k);return k};let size=zoom(+UT.read('sk41.size',1)||1);
+$('less').onclick=()=>size=zoom(size-.1);$('more').onclick=()=>size=zoom(size+.1);
+const KIND={bhajan:'Bhajan',text:'Text or stotra',video:'Video or recording',other:'Something else'},STATE={new:'To look at',yes:'To be added',added:'Added',no:'Not now'};
+const one=(s,n)=>String(s??'').replace(/\s+/g,' ').trim().slice(0,n),web=s=>{try{const u=new URL(/^https?:\/\//i.test(s)?s:'https://'+s);return/^https?:$/.test(u.protocol)&&u.hostname.includes('.')&&!u.username&&u.href.length<=500?u.href:''}catch{return''}};
+const clean=x=>{if(!x||typeof x!=='object')return null;const o={k:Object.hasOwn(KIND,x.k)?x.k:'other',n:one(x.n,100),p:one(x.p,90),l:[...new Set((Array.isArray(x.l)?x.l:[]).slice(0,10).map(web).filter(Boolean))],t:one(x.t,500)};return o.n?o:null};
+const open_=s=>{try{return clean(JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0)))))}catch{return null}};
+let page='';
+const blank=x=>{page=x.p||'';$('sf').innerHTML=`<label>What is it<select name="k">${Object.entries(KIND).map(([k,v])=>`<option value="${k}"${x.k===k?' selected':''}>${v}</option>`).join('')}</select></label><label>Name<input name="n" required maxlength="100" autocomplete="off" value="${esc(x.n||'')}"></label><label>Link, if you have one<textarea name="l" autocapitalize="off" spellcheck="false" placeholder="A video, or a page with the words">${esc((x.l||[]).join('\n'))}</textarea></label><label>Anything else, if you like<textarea name="t" maxlength="500">${esc(x.t||'')}</textarea></label><input class="hp" name="h" tabindex="-1" autocomplete="off" aria-hidden="true">${page?`<p class="small">For: ${esc(page)}</p>`:''}<div><button class="pill main">Send</button></div>`};
+/* Google answers without saying whether it kept the row, so only a lost connection is noticed here */
+const send=async x=>{if(!FORM)throw 0;const b=new URLSearchParams();for(const[k,v]of Object.entries({k:KIND[x.k],n:x.n,l:x.l.join('\n'),p:x.p,t:x.t}))if(v&&FORM[k])b.set('entry.'+FORM[k],v);
+ await fetch(`https://docs.google.com/forms/d/e/${FORM.id}/formResponse`,{method:'POST',mode:'no-cors',body:b})};
+$('sf').onsubmit=async e=>{e.preventDefault();const f=e.target.elements,w=f.l.value.split(/\s+/).filter(Boolean),bad=w.find(s=>!web(s)),x=clean({k:f.k.value,n:f.n.value,p:page,l:w,t:f.t.value}),B=e.target.querySelector('button');
+ if(!x||bad){$('msg').textContent=x?'This is not a web address: '+bad.slice(0,80):'Please give it a name.';return}
+ if(f.h.value)return;B.disabled=true;$('msg').textContent='Sending…';
+ try{await send(x);blank({k:x.k});$('msg').textContent=`Sent: ${x.n}. Thank you.`}catch{B.disabled=false;$('msg').textContent=FORM?'It could not be sent. Please check the connection and try again.':'Sending is not ready yet. Please come back soon.'}};
+$('list').innerHTML=SUG.length?['new','yes','added','no'].map(s=>[s,SUG.filter(x=>x.s===s)]).filter(x=>x[1].length).map(([s,A])=>`<h3>${STATE[s]} (${A.length})</h3><ul class="L">${A.map(x=>`<li><b>${esc(x.n)}</b><span class="tag">${KIND[x.k]}</span>${x.p?`<p>For: ${esc(x.p)}</p>`:''}${x.l.map(u=>`<p><a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(u.replace(/^https?:\/\/(www\.)?/,''))}</a></p>`).join('')}${x.t?`<p>${esc(x.t)}</p>`:''}${x.at?`<p><a href="${esc(x.at)}">Open it</a></p>`:''}</li>`).join('')}</ul>`).join(''):'<p>Nothing is in the list yet.</p>';
+const go=()=>{const h=location.hash.slice(1),x=h.startsWith('new=')&&open_(h.slice(4));if(h.startsWith('new='))history.replaceState(null,'',location.pathname+location.search);blank(x||{k:Object.hasOwn(KIND,h)?h:'bhajan'})};
+go();addEventListener('hashchange',()=>/^(new=|(bhajan|text|video)$)/.test(location.hash.slice(1))&&go());
+}</script>
+</body></html>

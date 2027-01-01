@@ -1,0 +1,10 @@
+# Suggestions for the site: bhajans, texts, videos. Shown on preview/suggestions.html, which is PUBLIC: no names of people who sent them.
+# What arrives is in the private Google Sheet of the keeper of the site. What they have looked at and want shown goes below, newest first.
+#   == Name
+#   kind: bhajan | text | video | other
+#   state: new (waiting) | yes (to be added) | added | no (not taken)
+#   date: 2027-01-01
+#   page: the page it belongs to        (may be left out, like all below)
+#   link: https://...                   (one line for each link)
+#   note: a few words
+#   at: read.html#...                   where it is on the site, when added

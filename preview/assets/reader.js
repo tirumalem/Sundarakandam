@@ -121,7 +121,7 @@ const refit=(A,B)=>{const a=A.map(syl),w=B.join(' ').split(/[\s\u00a0]+/).filter
 const OHID=new RegExp(`class="blk (?=(?:${ORT.join('|')})[ "])`,'g');
 /* the words of a line without its marks and second readings */
 const lineOf1=p=>{const c=p.cloneNode(true);c.querySelectorAll('.bm,.mk,.star,.rep,.vend,.end,.va,.uj,.vk,.hint,.sm').forEach(x=>x.remove());return c.textContent.trim()},lineOf=b=>[...b.querySelectorAll('p:not(.lbl)')].map(lineOf1);
-const duo=html=>{const [a,b]=ori();if(!a)return html.replace(OHID,'class="blk oh ');
+const duo=html=>{if(DOCS[cur.id].f==='tx')return html;/* these have no first and second original */const [a,b]=ori();if(!a)return html.replace(OHID,'class="blk oh ');
   const t=document.createElement('template');t.innerHTML=html;const bl=[...t.content.querySelectorAll('.blk')].filter(e=>ORT.some(k=>e.classList.contains(k)));if(!bl.length)return html;
   /* a taniyan has no Tamil print here: its Kannada stands in */
   const get=k=>k&&(bl.find(e=>e.classList.contains(k))||bl.find(e=>e.matches('.pkn,.korig'))),A=get(a);let B=get(b);if(!A)return html;
@@ -523,6 +523,8 @@ const rule=()=>{const a=all(),p=pair(),h=[...hidden().filter(k=>!(k in SPLITS)),
   off.push('.oh');return off};
 const apply=()=>{theme();const r=rule();
   css.textContent=r.length?r.map(s=>`#verses .verse:not(.open) ${s}`).join(',')+'{display:none}':'';css.textContent+=tanRule();
+  /* the songs of the Bhajans: the words in the language of the site stand first */
+  if(DOCS[cur.id].bh)css.textContent+=`#verses .bhs{display:flex;flex-direction:column}#verses .bhs>h4{order:-3}#verses .bhs>.${{en:'eng',kn:'korig',sa:'sdev'}[LANGUAGE.now()]}{order:-2}#verses .bhs>:is(.eng,.korig,.sdev):not(.${{en:'eng',kn:'korig',sa:'sdev'}[LANGUAGE.now()]}){order:-1}${LANGUAGE.now()==='kn'?'#verses .bhs>.bme{order:1}':''}`;
   const c=document.body.classList;c.toggle('mid',prefs.split==='mid');c.toggle('no-an',prefs.an==='off');c.toggle('jo',prefs.jo==='on'&&learns(DOCS[cur.id]));c.toggle('plain',prefs.col==='off');c.toggle('brk-pp',prefs.brk==='pp');c.toggle('no-hy',prefs.hy==='off');c.toggle('no-tk',prefs.tk==='off');c.toggle('no-va',VS.every(k=>prefs[k]!=='both'));c.toggle('svara',!!DOCS[cur.id].svara&&prefs.sv!=='off');const p=pair();c.toggle('lay',triple()||!!p[1]&&prefs.low!=='verse');
   /* the meaning alone on the page needs no heading at every verse */
   const solo=!p.some(Boolean)&&!origs().length&&meant();c.toggle('solo',solo);c.toggle('solo1',solo&&KINDS.every(k=>k==='vm'||!prefs.on.includes(k)));{dress($('verses'),p);const t=$('tan');if(t){t.querySelectorAll('.trio,.inter,.braid').forEach(e=>e.remove());t.querySelectorAll('.wv,.brd').forEach(e=>e.classList.remove('wv','brd'));t.querySelectorAll('.verse').forEach(v=>{const s=v.parentNode;const q=p.map(k=>v.querySelector('.blk.'+k)?k:({dev:'tam',tam:'dev'})[k]||k);dress({querySelectorAll:()=>[v]},q)})}}
@@ -895,7 +897,7 @@ document.addEventListener('click',e=>{
   else if(/^qk:/.test(s.set||''))still(()=>{prefs.qk=s.set.slice(3);tools();apply();keep()});
   else if(s.set)still(()=>{const [k,v]=s.set.split(':');prefs[k]=v;apply();keep()});
   else if(s.fs)still(()=>{prefs.fs=+s.fs?Math.min(1.8,Math.max(.7,Math.round((prefs.fs+ +s.fs)*10)/10)):1;apply();keep()});
-  else if(b.id==='usual'){prefs.two=['kan','simp'];prefs.l2='';prefs.l3='';prefs.low='line';prefs.ot=['',''];prefs.olow='line';prefs.slow='verse';prefs.sp='on';prefs.on=['vm'];prefs.split='full';prefs.ch='off';prefs.len='4';prefs.lb='a';prefs.jo='off';prefs.brs='new';prefs.vs='plus';prefs.st='on';prefs.ro='on';prefs.vg='off';prefs.aft='off';prefs.sl='off';prefs.qk='on';prefs.hy='on';prefs.ra='std';prefs.li='ee';prefs.lu='oo';prefs.le='e';prefs.lo='o';prefs.rt='n';delete prefs.rr;delete prefs.vh;delete prefs.cut;LETTERS.reset(prefs);delete prefs.tx;redraw();keep()}
+  else if(b.id==='usual'){prefs.two=LANGUAGE.pair();prefs.l2='';prefs.l3='';prefs.low='line';prefs.ot=['',''];prefs.olow='line';prefs.slow='verse';prefs.sp='on';prefs.on=['vm'];prefs.split='full';prefs.ch='off';prefs.len='4';prefs.lb='a';prefs.jo='off';prefs.brs='new';prefs.vs='plus';prefs.st='on';prefs.ro='on';prefs.vg='off';prefs.aft='off';prefs.sl='off';prefs.qk='on';prefs.hy='on';prefs.ra='std';prefs.li='ee';prefs.lu='oo';prefs.le='e';prefs.lo='o';prefs.rt='n';delete prefs.rr;delete prefs.vh;delete prefs.cut;LETTERS.reset(prefs);delete prefs.tx;redraw();keep()}
   else if(s.go)go(cur.id,+s.go);
   else if(b.classList.contains('more')){const v=b.closest('.verse'),o=v.classList.toggle('open');b.textContent=o?'Show less':'Show all';b.setAttribute('aria-expanded',o);hold(v,Math.max(v.getBoundingClientRect().top,nav()+6))}
   else if(s.sec){leave();go(cur.id,cur.n,s.sec)}
