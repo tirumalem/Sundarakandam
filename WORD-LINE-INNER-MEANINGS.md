@@ -43,7 +43,7 @@ Inner meanings from pravachanam:
 
 Summaries and talks:
 
-- [ ] A short summary of each group (thirumozhi, sarga or chapter) for `pravachanam.html`, in `data/meanings/groups/ID.txt`. Thiruppaavai is done as the sample. Sundara Kandam: the owner said not now; ask before starting
+- [x] A short summary of each group (thirumozhi, sarga or chapter) for `pravachanam.html`, in `data/meanings/groups/ID.txt` (done, January 1, 2027: the thirumozhis, the 68 sargas of Sundara Kandam and the 18 chapters of the Gita, written by AI from the meanings on this site)
 - [ ] Talks in Kannada and Tamil beside the English ones, where there are any. All 30 of Thiruppaavai have them; there are few for the other prabandhams
 
 Texts without word and line meanings:
@@ -54,7 +54,7 @@ Texts without word and line meanings:
 Checking:
 
 - [ ] A scholar reads the doubtful places in `data/meanings/to-check.md` and the words marked "(?)" on the pages
-- [x] Older verse meanings that `to-check.md` reports as wrong are looked at and corrected, each with its source (750, listed in `data/meanings/corrections.md`; disputed readings left. The doubts the stotra writers raised afterwards are still open)
+- [x] Older verse meanings that `to-check.md` reports as wrong are looked at and corrected, each with its source (750, listed in `data/meanings/corrections.md`; disputed readings left. The doubts the stotra writers raised afterwards were checked too: 108 more corrected)
 - [ ] The Kannada is read by someone who speaks it
 
 ## Speakers chosen

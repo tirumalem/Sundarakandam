@@ -2252,3 +2252,330 @@ From the doubts in `to-check.md`. Checked and written by AI; not checked by a sc
 - **periya-thirumadal.prapatti 6**: The commentary explains padaiththanan as obtained, since the Vedas have no author. Source: https://divyaprabandham.koyil.org/index.php/2019/08/periya-thirumadal-10/
   - was: And Brahma in turn first created the four Vedas.
   - now: And Brahma in turn first received the four Vedas.
+
+## From the doubts of the stotra writers
+
+- **hayagriva-stotram 4**: 'pratipad' of the Riks is the word that gives their meaning, not a 'true word'. Source: Printed words 'pratipadam ṛcāṃ'; V. Sadagopan and V. V. S. Hayagriva Stotram e-books, https://www.sadagopan.org/ebook/pdf/Hayagriva%20Stotram.pdf and https://www.sadagopan.org/ebook/pdf/Hayagriva%20Stotram%20-%20VVS.pdf
+  - was: That sound is the gathering of the Samas, the true word of the Riks,
+  - now: That sound is the gathering of the Samas, the word-by-word meaning of the Riks,
+- **daya-shatakam 63**: 'vivitsā' here is the craving to get, not the desire to know. Source: Daya Satakam e-book and MRS Part 7 (both read vivitsa as greed for wealth and pleasures), https://www.sadagopan.org/ebook/pdf/Daya%20Satakam.pdf and https://www.sadagopan.org/ebook/pdf/Daya%20Satakam%20-%20MRS%20-%20Part%207.pdf
+  - was: even when their hearts are made pure by the going of the ghoul of the desire to know,
+  - now: even when their hearts are made pure by the going of the ghoul of craving,
+- **daya-shatakam 88**: The single glance is anyone's sight of the bridge, which removes sins; it is not the glance that divided the ocean. Source: Printed words 'sakṛd avekṣaṇāt ... setunā'; Daya Satakam e-book and MRS Part 9, https://www.sadagopan.org/ebook/pdf/Daya%20Satakam.pdf and https://www.sadagopan.org/ebook/pdf/Daya%20Satakam%20-%20MRS%20-%20Part%209.pdf
+  - was: Then, by you, with a single glance, the ocean was at once divided by the bridge, which became the means of removing many great sins.
+  - now: Then, by you, the ocean was divided by the bridge, a single sight of which at once removes many great sins.
+- **daya-shatakam 89**: The sins slip past his sight (he overlooks them); his glances do not knock them off. Source: Daya Satakam e-book and MRS Part 9 (the faults slip by unnoticed), https://www.sadagopan.org/ebook/pdf/Daya%20Satakam.pdf and https://www.sadagopan.org/ebook/pdf/Daya%20Satakam%20-%20MRS%20-%20Part%209.pdf
+  - was: under the pretence of being drunk, his glances made the sins of those who bowed to him fall away,
+  - now: under the pretence of being drunk, his glance slipped past the sins of those who bowed to him, so that he did not notice them,
+- **daya-shatakam 99**: The phrase is about repeated surrender paining Daya, not about her standing by those who laid down a burden. Source: Printed words 'aruntuda bhara nyasanānuvṛttiḥ'; Daya Satakam e-book and MRS Part 10, https://www.sadagopan.org/ebook/pdf/Daya%20Satakam.pdf and https://www.sadagopan.org/ebook/pdf/Daya%20Satakam%20-%20MRS%20-%20Part%2010.pdf
+  - was: O Daya, you who stand by those who have laid down the burden that pained them, touch me with his glances, which are your play-lotuses.
+  - now: O Daya, you who are pained when the surrender of one's burden is made over and over again, touch me with his glances, which are your play-lotuses.
+- **sri-stuti 10**: The Vedas in question face Hari; the verse does not say they speak plainly of the goddess. Source: Printed words 'harau saṃmukhīnāṃ śrutīnāṃ'; Sri Stuti e-books of A. Srinivasaraghavan (English, book p. 60) and V. Sadagopan, https://www.sadagopan.org/ebook/pdf/Sri%20Stuti%20-%20ASR.pdf and https://www.sadagopan.org/ebook/pdf/Sri%20Stuti%20-%20VS.pdf
+  - was: held firm in the meaning of the Vedas that speak plainly of you, are our deity.
+  - now: held firm in the deeper purport of the Vedas that speak of Hari, are our deity.
+- **nyasa-tilakam 23**: The one assured by the words to Arjuna and Vibhishana is Ramanuja, not the speaker. Source: Printed words 'pratyāyya lakṣmaṇa muner bhavatā vitīrṇam'; Nyasa Thilakam e-book, https://www.sadagopan.org/ebook/pdf/Nyasa%20Thilakam.pdf
+  - was: Your words spoken to Arjuna and to Vibhishana have made me sure, and I have heard of the boon you granted to the sage Lakshmana, Ramanuja.
+  - now: I have heard of the boon you granted to the sage Lakshmana, Ramanuja, after assuring him with your words spoken to Arjuna and to Vibhishana.
+- **saranagati-dipika 50**: 'āstām' sets the speaker's own surrender aside as redundant; it does not ask that it stand. Source: Printed words 'āstāṃ prapattir ... punar ukta upāya eṣaḥ'; Saranagathi Deepikai e-book, https://www.sadagopan.org/ebook/pdf/Saranagathi%20Deepikai.pdf
+  - was: Let my surrender here, made with my teacher as witness, stand.
+  - now: Let the surrender made here by myself, with my teacher as witness, be set aside.
+- **varadaraja-panchashat 9**: It is the gods who taste with their eyes by seeing him, not the Lord who merely looks on. Source: Printed words 'adhyakṣite makha patau tvayi cakṣuṣaiva'; Varadaraja Panchasat e-book, https://www.sadagopan.org/ebook/pdf/Varadaraja%20Panchasat.pdf
+  - was: when you, the lord of sacrifice, presided over Brahma's sacrifice and merely looked on, they tasted the sweetness of his offerings.
+  - now: when you, the lord of sacrifice, appeared before their eyes at Brahma's sacrifice, they tasted the sweetness of his offerings with their eyes alone, just by seeing you.
+- **devanayaka-panchashat 41**: The third comparison, kaḷācikā, was left out. Source: Printed words 'kāhaḷa niṣaṅga kaḷācikābhaṃ'; Devanayaka Panchasat e-book, https://www.sadagopan.org/ebook/pdf/Devanayaka%20Panchasat.pdf
+  - was: They look like the trumpet and the quiver of Kama, the god of love.
+  - now: They look like the trumpet, the quiver and the kalanji vessel of Kama, the god of love.
+- **achyuta-shatakam 37**: 'saṅkalpita' sins are those done with intent; the verse has no 'only thought of'. Source: Printed words 'saṅkappia duriāi vi'; Achyuta Satakam e-book, https://www.sadagopan.org/ebook/pdf/Achyuta%20Satakam.pdf
+  - was: it takes away even the sins that one has only thought of doing.
+  - now: it takes away even the sins that one has done deliberately.
+- **achyuta-shatakam 89**: The chaya and commentary read the Kaustubha mirror as seen by Lakshmi, not as thrilling at her nearness. Source: Verse words lacchi pulaiam; Achyuta Satakam commentary (its sloka 87), chaya 'lakshmi drushtam', https://www.sadagopan.org/ebook/pdf/Achyuta%20Satakam.pdf
+  - was: shining with light, and thrilling at the nearness of Lakshmi.
+  - now: shining with light, for Lakshmi to gaze upon.
+- **achyuta-shatakam 93**: The plea is to make the poet's words true (saccam), which the meaning had turned into 'Truly'. Source: Verse words kunasu ... saccam; Achyuta Satakam commentary (its sloka 91), https://www.sadagopan.org/ebook/pdf/Achyuta%20Satakam.pdf
+  - was: by your own host of good qualities make me wholly yours. Truly, you are always free to do as you will.
+  - now: I am in your hands: by your own host of good qualities make these words of mine come true. You are always free to do as you will.
+- **achyuta-shatakam 94**: The verse names no sea of samsara for the poet; his monkey-like daring is longing for the Lord's feet. Source: Verse words; Achyuta Satakam commentary (its sloka 92), https://www.sadagopan.org/ebook/pdf/Achyuta%20Satakam.pdf
+  - was: I too long to cross the sea of samsara.
+  - now: I too reach for what is far beyond me.
+- **achyuta-shatakam 97**: The verse says nectar-mouthed, in contrast to the poisonous snakes; it does not name gods. Source: Verse words amia muha (nectar-mouthed); Achyuta Satakam commentary (its sloka 95), https://www.sadagopan.org/ebook/pdf/Achyuta%20Satakam.pdf
+  - was: who are like the gods whose food is nectar.
+  - now: on whose lips is nectar.
+- **garuda-panchashat 2**: The verse names both the plain and the reversed 'pakshi'. Source: Verse words pakshi vyatyasta pakshi; Garuda Panchasat commentary (its sloka 1), https://www.sadagopan.org/ebook/pdf/Garuda%20Panchasat.pdf
+  - was: the two syllables of the word "pakshi" set in reverse,
+  - now: the two syllables of the word "pakshi", taken as they are or in reverse,
+- **garuda-panchashat 6**: The targets are Indra's enemies, not Indra and his army. Source: Verse words dasha shata nayana arati (foes of Indra); Garuda Panchasat commentary (its sloka 5), https://www.sadagopan.org/ebook/pdf/Garuda%20Panchasat.pdf
+  - was: and his wing-tips play in his battle with thousand-eyed Indra and his thousands.
+  - now: and his wing-tips sport, taking as their targets the thousands of demons, the foes of thousand-eyed Indra.
+- **garuda-panchashat 8**: For Garuda, the verse's subject, the words mean his colours; only the punned Lord sense was given. Source: Verse words varna vyaktih; Garuda Panchasat commentary (its sloka 7), https://www.sadagopan.org/ebook/pdf/Garuda%20Panchasat.pdf
+  - was: and from his face, arms, thighs and feet he brings forth the many different classes of beings.
+  - now: and his face, arms, thighs and feet show wonderful colours of many kinds, just as the four classes of men came forth from those limbs of the Lord.
+- **garuda-panchashat 22**: bhakta graha is the seizing of Indra's food, not gods siding with him. Source: Verse words sutrama bhakta graha kalaha; Garuda Panchasat commentary (its sloka 21), https://www.sadagopan.org/ebook/pdf/Garuda%20Panchasat.pdf
+  - was: In his fight with the gods who sided with Indra,
+  - now: In the battle he fought to seize Indra's food, the nectar,
+- **garuda-panchashat 30**: He gathers in his own limbs to swoop; the verse does not speak of the serpents' limbs. Source: Verse words svangair angani rundhan; Garuda Panchasat commentary (its sloka 29), https://www.sadagopan.org/ebook/pdf/Garuda%20Panchasat.pdf
+  - was: and pins their limbs down with his own.
+  - now: and draws his own limbs in close against one another.
+- **garuda-panchashat 33**: asphotita is the slapping of the arms, not a wing-beat. Source: Verse word asphotitam (arm-slap); Garuda Panchasat commentary (its sloka 32), https://www.sadagopan.org/ebook/pdf/Garuda%20Panchasat.pdf
+  - was: May the clap of the wings of the lord of birds protect us.
+  - now: May the slap of the lord of birds upon his own arms, his challenge to battle, protect us.
+- **yatiraja-saptati 7**: In this line of teachers natha is Nathamuni, whose disciple Pundarikaksha was. Source: Verse words natha bhave vyavasthitam; Yathiraja Saptati commentary (its sloka 6), https://www.sadagopan.org/ebook/pdf/Yathiraja%20Saptati.pdf
+  - was: who stood firm in the place of master and protector.
+  - now: who stood firm in the mind and teaching of his master, Nathamuni.
+- **yatiraja-saptati 33**: samaya here means doctrines, not ages. Source: Verse word samayaih; Yathiraja Saptati commentary (its sloka 32), https://www.sadagopan.org/ebook/pdf/Yathiraja%20Saptati.pdf
+  - was: The all-pervading Lord wishes to play in the world through the different ages.
+  - now: The all-pervading Lord wishes to make sport in the world by means of many differing doctrines.
+- **yatiraja-saptati 38**: mushtindhaya is one who drinks by fistfuls, not one who holds in the fist. Source: Verse word mushtindhayah; Yathiraja Saptati commentary (its sloka 37), https://www.sadagopan.org/ebook/pdf/Yathiraja%20Saptati.pdf
+  - was: The sage Lakshmana holds in his fist the whole of the Vedas,
+  - now: The sage Lakshmana drinks in by the handful the whole of the Vedas,
+- **yatiraja-saptati 47**: nirasha here is the desireless seeker, not one in despair. Source: Verse word nirasha; Yathiraja Saptati commentary (its sloka 46), https://www.sadagopan.org/ebook/pdf/Yathiraja%20Saptati.pdf
+  - was: and a great treasure for those who have lost hope.
+  - now: and a great treasure for those who are free of worldly desire.
+- **yatiraja-saptati 59**: The Vedas' greatness descends into his words; they do not lower the Vedas. Source: Verse words nyancan nigama garimanah (a compound qualifying the words); Yathiraja Saptati commentary (its sloka 58), https://www.sadagopan.org/ebook/pdf/Yathiraja%20Saptati.pdf
+  - was: which bring low even the weight of the Vedas,
+  - now: into which the whole weight of the Vedas comes down,
+- **yatiraja-saptati 64**: anidam-pradesha-niyata means not confined to a region; no other world is mentioned. Source: Verse words a sindhor anidam pradesha niyata; Yathiraja Saptati commentary (its sloka 63), https://www.sadagopan.org/ebook/pdf/Yathiraja%20Saptati.pdf
+  - was: so our fame stays awake as far as the ocean, and even in the realm beyond this world.
+  - now: so our fame stays awake as far as the ocean, confined to no one region.
+- **yatiraja-saptati 68**: The compound describes the poet's mind mastering Ramanuja's words through pure instruction. Source: Verse words shuddhadesha vashamvadikrita yati kshonisha vanishata; Yathiraja Saptati commentary (its sloka 67), https://www.sadagopan.org/ebook/pdf/Yathiraja%20Saptati.pdf
+  - was: My mind's straying outside has been turned back by the mastery of speech of the king of ascetics, which he made obedient to pure scripture.
+  - now: Through pure teaching my mind has gained command of the words of the king of ascetics, and its straying outside has been turned back.
+- **yatiraja-saptati 70**: The studies are Desika's own; the verse has no word for the opponents boasting. Source: Verse's first-person verbs and itthaM; Yathiraja Saptati commentary (its sloka 69), https://www.sadagopan.org/ebook/pdf/Yathiraja%20Saptati.pdf
+  - was: "I have fully studied Kanada's teaching; I have learnt the logic of Akshapada; I have become thick with Mimamsa; again and again I have explained Sankhya and Yoga." So boast those travellers in the wilderness of many false systems that the king of ascetics has broken, blinded by the night of inner delusion. Ah! What is there in them, however small, for us to worry about?
+  - now: I have fully studied Kanada's teaching; I have learnt the logic of Akshapada; I have grown strong in Mimamsa; again and again I have explained Sankhya and Yoga. This being so, ah, what is there, however small, for us to worry about from those travellers in the wilderness of many false systems that the king of ascetics has broken, blinded by the night of inner delusion?
+- **bhagavad-dhyana-sopanam 4**: kalaci is read as a vessel, not a quiver. Source: Verse word kalacim; Bhagavad Dhyana Sopanam commentaries (vessel), https://www.sadagopan.org/ebook/pdf/Bhagavad%20Dhyana%20Sopanam%20-%20VVS.pdf
+  - was: it is a quiver holding the play of beauty,
+  - now: it is a vessel holding the play of beauty,
+- **paramartha-stuti 6**: The sacrifice of protection is the Lord's own, performable by none other. Source: Verse words tvad ananya sevaniyah; Paramartha Stuti commentary (its sloka 5), https://www.sadagopan.org/ebook/pdf/Paramartha%20Stuti.pdf
+  - was: That dharma is to be served by those who have none but you.
+  - now: That dharma can be performed by no one but you.
+- **dashavatara-stotram 7**: The foot leads the advance of Bali's fame; it does not attack it. Source: Verse words yasho nasira dhati bhata; Dasavatara Stotram commentaries, https://www.sadagopan.org/ebook/pdf/Dasavatara%20Stotram.pdf and https://www.sadagopan.org/ebook/pdf/Dasavatara%20Stotram%20-%20VVS.pdf
+  - was: It was the front-line warrior in the attack on the fame of the generous demon Bali,
+  - now: It was the champion charging in the front ranks to spread the fame of the generous demon Bali,
+- **dashavatara-stotram 9**: hari means taking away or surpassing the flames' play, not playing amid them. Source: Verse words jvala jala vihara hari vishikha; Dasavatara Stotram commentaries, https://www.sadagopan.org/ebook/pdf/Dasavatara%20Stotram.pdf and https://www.sadagopan.org/ebook/pdf/Dasavatara%20Stotram%20-%20VVS.pdf
+  - was: which played beautifully amid the flames of a doomsday fire skilled in drying up the waters of the ocean.
+  - now: which outdo the play of the flames of the doomsday fire that is skilled in drying up the waters of the ocean.
+- **dashavatara-stotram 13**: Both commentaries read kalka vahana as the white horse he rides. Source: Verse words kalka vahana dasha; Dasavatara Stotram commentaries, https://www.sadagopan.org/ebook/pdf/Dasavatara%20Stotram.pdf and https://www.sadagopan.org/ebook/pdf/Dasavatara%20Stotram%20-%20VVS.pdf
+  - was: O Kalki in the role of carrying away sin
+  - now: O Kalki in your guise as the rider of the white horse
+- **panchastavam 79**: The verse calls Sri herself the strivers' attainment; 'through her' is not in it. Source: Verse words yatama yatamana siddhih; Sri Vaikuntha Stavam commentary (its sloka 78), https://www.sadagopan.org/ebook/pdf/Sri%20Vaikuntha%20Stavam.pdf
+  - was: and through her, those who strive gain their goal.
+  - now: and she herself is the goal that those who strive attain.
+- **panchastavam 112**: padam is the Lord's essential nature, not His bodily form; the Kannada already says so. Source: Verse words nityam padam; Athimanusha Stavam commentary (sloka 7: divyatma svarupa), https://www.sadagopan.org/ebook/pdf/Athimanusha%20Stavam.pdf
+  - was: because Your eternal form is the seat of wholly auspicious qualities
+  - now: because Your eternal divine nature is the seat of wholly auspicious qualities
+- **panchastavam 163**: 'anayas' means you brought, and the commentary says the children returned in their own form and age. Source: Atimanusha Stavam, English commentary by V. Sadagopan, https://www.sadagopan.org/ebook/pdf/Athimanusha%20Stavam.pdf
+  - was: Ah, how then did You lead away that very body of Your own?
+  - now: Ah, how did You bring them back in those very bodies that had been their own?
+- **panchastavam 294**: The verse says 'harita varana' (green elephant) and the commentary identifies Nambi's blind-born grandfather, not Nambi. Source: Sundarabahu Stavam vol. 2, commentary by V. Sadagopan, https://www.sadagopan.org/ebook/pdf/Sundarabahu%20Stavam%20v2.pdf
+  - was: to the devotee whose name means the servant of the elephant (Gajēndradāsa, Tirukkacci Nambi)
+  - now: to the devotee whose name means the servant of the green elephant (Harita Vāraṇa Bhṛtya, said to be the grandfather of Tirukkacci Nambi, born blind)
+- **panchastavam 319**: 'sthagayasi' means you cover or hide; the commentary says the Lord hides his qualities. Source: Varadaraja Stavam vol. 1, commentary by V. Sadagopan, https://www.sadagopan.org/ebook/pdf/Varadaraja%20Stavam%20v1.pdf
+  - was: Even so, O lord of Karigiri, full of excellent qualities, You outshine them all.
+  - now: Yet, O lord of Karigiri, though You are full of excellent qualities, You keep them veiled.
+- **panchastavam 404**: 'devyah dasas tava' is 'servant of your Goddess'; there is no 'and'. Source: Varadaraja Stavam vol. 2, commentary by V. Sadagopan, https://www.sadagopan.org/ebook/pdf/Varadaraja%20Stavam%20v2.pdf
+  - was: and he was the servant of the Goddess and of you.
+  - now: and he too was the servant of your Goddess.
+- **panchastavam 418**: The feet and lineage in the first half are Ramanuja's, not Kuresha's. Source: Varadaraja Stavam vol. 1, commentary by V. Sadagopan, https://www.sadagopan.org/ebook/pdf/Varadaraja%20Stavam%20v1.pdf ; the verse's own 'yasya ... so'yam ramanuja' correlative
+  - was: The later teachers reached liberation by taking refuge in his two lotus feet, and the earlier teachers by bowing their heads into his lineage. Even the sage Rāmānuja considered his own liberation to be in his hand because of his bond with him.
+  - now: The later teachers reached liberation by taking refuge in Rāmānuja's two lotus feet, and the earlier teachers through their bond with him, who bowed his head to them. Even that sage Rāmānuja considered his own liberation to be in his hand because of his bond with Kūranātha.
+- **rangaraajastavam 14**: The commentary, Tamil and English, reads the ending as 'how shall we praise him? We cannot'. Source: Rangaraja Stavam Purvam v1, comments by V. N. Vedanta Desikan and V. Sadagopan, https://www.sadagopan.org/ebook/pdf/Rangaraja%20Stavam%20-%20Purvam%20v1.pdf
+  - was: Since that is so, we shall praise him; why should we be unable to?
+  - now: Since that is so, how are we to praise him? We cannot.
+- **rangaraajastavam 59**: 'vetra-vara' is the excellent staff (the entrance rod), not a doorkeeper. Source: Rangaraja Stavam Purvam v1, comments by V. N. Vedanta Desikan and V. Sadagopan, https://www.sadagopan.org/ebook/pdf/Rangaraja%20Stavam%20-%20Purvam%20v1.pdf
+  - was: In this way the chief doorkeeper with his staff draws the senses back from things of passing worth to the Lord, who is enjoyable for his own sake. I go to him.
+  - now: I go to the excellent staff at the entrance, which in this way draws the senses back from things of passing worth to the Lord, who is enjoyable for his own sake.
+- **rangaraajastavam 76**: 'ahipati-sayanena atmana' is the Lord's own reclining form, not Shesha. Source: Rangaraja Stavam Purvam v2, comments by V. N. Vedanta Desikan and V. Sadagopan, https://www.sadagopan.org/ebook/pdf/Rangaraja%20Stavam%20-%20Purvam%20v2.pdf
+  - was: by the serpent king who is his own bed behind,
+  - now: by his own self reclining on the serpent king behind,
+- **rangaraajastavam 114**: The verse has 'nakha' (claw, nail), not shell, as the commentary also says. Source: Rangaraja Stavam Purvam v2, comments by V. N. Vedanta Desikan and V. Sadagopan, https://www.sadagopan.org/ebook/pdf/Rangaraja%20Stavam%20-%20Purvam%20v2.pdf
+  - was: mixed with a tortoise shell and a tiger's claw
+  - now: mixed with a tortoise's claw and a tiger's claw
+- **rangaraajastavam 122**: 'vaibhushanyam' is the ornaments' radiance, not a place without ornaments. Source: Rangaraja Stavam Purvam v2, comments by V. N. Vedanta Desikan and V. Sadagopan, https://www.sadagopan.org/ebook/pdf/Rangaraja%20Stavam%20-%20Purvam%20v2.pdf
+  - was: The beauty of the Lord's limbs spreads everywhere as if wild with joy. Somewhere it sank into a place that wears no ornaments at all. I think that this is what became the pair of knees of the Lord whose lofty temple is glorious Śrīraṅga: there his beauty itself is the only ornament.
+  - now: The radiance of the Lord's limbs, plunged beneath the radiance of his ornaments, surges about as if wild and bulges out in one place. I think that this is what became the pair of knees of the Lord whose lofty temple is glorious Śrīraṅga.
+- **rangaraajastavam 128**: The golden lotuses are mistaken for Brahma's faces, not for the feet. Source: Rangaraja Stavam Purvam v2, comments by V. N. Vedanta Desikan and V. Sadagopan, https://www.sadagopan.org/ebook/pdf/Rangaraja%20Stavam%20-%20Purvam%20v2.pdf
+  - was: Around them lie thick the golden lotuses offered by Rāma and Sītā, so that Brahmā and the other gods, bowing in daily worship, cannot tell which are the flowers and which the feet.
+  - now: Close around them lie thick the golden lotuses offered by Rāma and Sītā, which can be mistaken for the cluster of Brahmā's faces bowed in daily worship.
+- **rangaraajastavam 171**: The verse gives the doer and the experiencer ('bhoktuh') as two separate examples. Source: Rangaraja Stavam Uttaram v1, comments by V. N. Vedanta Desikan and V. Sadagopan, https://www.sadagopan.org/ebook/pdf/Rangaraja%20Stavam%20-%20Uttaram%20v1.pdf
+  - was: a doer who uses helping causes that are under his own control, like his own body;
+  - now: a maker who looks to the helping causes under his own control, or one who experiences and looks to his own body;
+- **rangaraajastavam 174**: The noose of hope is the Lord's own fond hope that drives his work, not one he frees fools from. Source: Rangaraja Stavam Uttaram v1, comments by V. N. Vedanta Desikan and V. Sadagopan, https://www.sadagopan.org/ebook/pdf/Rangaraja%20Stavam%20-%20Uttaram%20v1.pdf
+  - was: O friend of all, who dwell in Ranga: all your activity is meant to free the worlds of the most foolish from the nooses of vain hopes. If it were not so, the flow of the seasons and their signs, ever watchful in creation, preservation and the rest, would never go on so steadily under the rule of you who never tire.
+  - now: O friend of all, who dwell in Ranga: if all your activity did not spring from the noose of a stubborn hope that holds you concerning these worlds full of fools, your unwearied wakefulness in creation, preservation and the rest could never go on without break, as regularly as the seasons return with their signs.
+- **rangaraajastavam 186**: 'tam' (him, Garuda) is the object, and both the Tamil and English comments say the Lord lifted him. Source: Rangaraja Stavam Uttaram v2, comments by V. N. Vedanta Desikan and V. Sadagopan, https://www.sadagopan.org/ebook/pdf/Rangaraja%20Stavam%20-%20Uttaram%20v2.pdf
+  - was: you sprang up and rose off his back.
+  - now: you rose up and even lifted Garuda along with you.
+- **rangaraajastavam 193**: 'rundhe' is a present indicative, not a wish. Source: Rangaraja Stavam Uttaram v2, comments by V. N. Vedanta Desikan and V. Sadagopan, https://www.sadagopan.org/ebook/pdf/Rangaraja%20Stavam%20-%20Uttaram%20v2.pdf
+  - was: May that Lion among men hold back our sins here.
+  - now: That Lion among men holds back our sins here.
+- **rangaraajastavam 195**: 'vihati' is failure, not shame, and both the bounty and the plea are what is saved from it. Source: Rangaraja Stavam Uttaram v2, comments by V. N. Vedanta Desikan and V. Sadagopan, https://www.sadagopan.org/ebook/pdf/Rangaraja%20Stavam%20-%20Uttaram%20v2.pdf
+  - was: To wipe out the shame of Indra having to beg because of the demon Bali's generosity, you became Vamana, a beggar.
+  - now: So that neither the demon Bali's generosity nor Indra's plea should go in vain, you became Vamana, a beggar.
+- **rangaraajastavam 227**: The six waves are the six things the compound lists; hunger and thirst are not in it. Source: Rangaraja Stavam Uttaram v2, comments by V. N. Vedanta Desikan and V. Sadagopan, https://www.sadagopan.org/ebook/pdf/Rangaraja%20Stavam%20-%20Uttaram%20v2.pdf
+  - was: Tossed on the waves of the womb, birth, old age, death, affliction, karma and the six surges of hunger, thirst and the rest,
+  - now: Tossed on the six waves of the womb, birth, old age, death, affliction and karma,
+- **rangaraajastavam 233**: The fish-and-water image marks the help as superfluous, against the water shed in a desert. Source: Rangaraja Stavam Uttaram v2, comments by V. N. Vedanta Desikan and V. Sadagopan, https://www.sadagopan.org/ebook/pdf/Rangaraja%20Stavam%20-%20Uttaram%20v2.pdf
+  - was: By the maxim of the fish and the water, you sustain those who possess action, knowledge, devotion and detachment, since they cannot live without you.
+  - now: Your sustaining those who possess action, knowledge, devotion and detachment is like giving water to a fish, which has no need of it.
+- **gunaratnakosham 47**: The verse has no cream; the pieces added to the milk are sugar candy. Source: Verse words valaya śakalair dugdhaṃ; V. Sadagopan, Guna Ratna Kosam e-book, Slokam 46 (sugar candy bits added to milk), www.sadagopan.org
+  - was: It is like milk made richer with rings of cream
+  - now: It is like milk made sweeter with bits of sugar candy
+- **dramidopanishattaatparyaratnaavali 16**: bālya-guptān means those who hide their greatness by being like children. Source: Tatparya Ratnavali e-book vol. 1 on Tiruvaymozhi 1.4.7 (bālya guptān), www.sadagopan.org
+  - was: bearing the Lord's marks on their bodies; guarded from childhood;
+  - now: bearing the Lord's marks on their bodies; hiding their greatness in childlike simplicity;
+- **dramidopanishattaatparyaratnaavali 18**: The phrase speaks of his regard for exclusive devotees, not for things set apart. Source: Tatparya Ratnavali e-book vol. 1 on Tiruvaymozhi 1.6.5 (sva-viṣaya-niyateṣv ādarāt), www.sadagopan.org
+  - was: he values what is set apart for him;
+  - now: he cherishes those who are devoted to him alone;
+- **dramidopanishattaatparyaratnaavali 26**: sneha here is his affection, which yields much fruit at once; it is not ghee mixed with fruits. Source: Tatparya Ratnavali e-book vol. 2 on Desikan's phrase, www.sadagopan.org (2.3.8, sapadi bahu phala sneham)
+  - was: he is at once like many fruits mixed with ghee;
+  - now: out of affection he grants at once the fruit of many births of effort;
+- **dramidopanishattaatparyaratnaavali 27**: sat-prekṣā is what is protected (the look or insight of the good), not the means of protecting. Source: Tatparya Ratnavali e-book vol. 2 on Desikan's phrase, www.sadagopan.org (2.4.10, sat prekṣā rakṣitāram)
+  - was: who protects with a gracious look;
+  - now: who guards the clear vision of the good;
+- **dramidopanishattaatparyaratnaavali 128**: The site's varṇyā is a corrupt form of adhamarṇā, debtors. Source: Dramidopanishat Saram e-book (kasyānyasyādhamarṇā vayam, 'under any obligation to anyone else'), www.sadagopan.org
+  - was: To whom else should we now belong?
+  - now: To whom else do we now owe any debt?
+- **dramidopanishattaatparyaratnaavali 131**: The phrase is that sorrow (śoka) became verse; 'verse became verse' comes from a misprinted first word. Source: Dramidopanishat Saram e-book (śokaḥ ślokatvam abhyāgata, 'out of the surging pity of Valmiki gushed forth slokas'), www.sadagopan.org
+  - was: Of the sage it may be said that his verse truly became verse.
+  - now: As it is said that sorrow turned into verse (with Valmiki), so it was with the sage.
+- **paadukaasahasram-paadukaasahasram 15**: narma is jest: the poet is mocking himself, not praising his verse. Source: V. Sadagopan, Sri Ranganatha Paduka Sahasram e-book, www.sadagopan.org (narmāsvādiṣu: forefront of men given to word-play as an idle sport)
+  - was: among those who enjoy such delightful verse.
+  - now: among those who relish jest and idle word-play.
+- **paadukaasahasram-paadukaasahasram 33**: padyena means by verse, balancing 'by bearing his name'. Source: V. Sadagopan, Sri Ranganatha Paduka Sahasram e-book, www.sadagopan.org (padhyEna tava AsIt: by composing hymns on you)
+  - was: became Yours through his bond with the Lord's feet
+  - now: became Yours by his verses
+- **paadukaasahasram-paadukaasahasram 48**: A devotee carries the sandals (yatra kvacit bibhrati), and the gods therefore tremble. Source: V. Sadagopan, Sri Ranganatha Paduka Sahasram e-book, www.sadagopan.org (when someone in devotion bears the Paduka on his head, the Devas shake in fear)
+  - was: The host of gods carries them, wherever they may be found, on heads bowed low with devotion. For the gods tremble with fear that within two or three of Brahma's moments their positions may be overturned, and their courage is shaken.
+  - now: Whenever anyone, anywhere, bears them on a head bowed low with devotion, the host of gods loses its courage, trembling with fear that within two or three of Brahma's moments their positions may be overturned.
+- **paadukaasahasram-paadukaasahasram 70**: amara-śambhalī are the courtesans of the gods, not pleasures acting as a go-between. Source: V. Sadagopan, Sri Ranganatha Paduka Sahasram e-book, www.sadagopan.org (amara-śambhalī-vibhramān: pleasures of divine damsels, apsaras)
+  - was: the alluring charms that heavenly pleasures hold out like a go-between.
+  - now: the coquettish charms of the courtesans of heaven, the apsaras.
+- **paadukaasahasram-paadukaasahasram 76**: tad api kṣamase na kim asks why she does not tolerate it; the site reverses the sense. Source: V. Sadagopan, Sri Ranganatha Paduka Sahasram e-book, www.sadagopan.org (how is it you do not let the others serve on the chiefs of the Devas)
+  - was: Is it not for that reason that you patiently bear being placed even on the crowns of others, the lords of the gods?
+  - now: Why then, even so, do you not bear to have any others set upon the crowns of the lords of the gods?
+- **paadukaasahasram-paadukaasahasram 80**: parikarma is adornment: the Lord's feet are the Padukas' ornament. Source: V. Sadagopan, Sri Ranganatha Paduka Sahasram e-book, www.sadagopan.org (parikarma koṭi lagnam: of the category of jewellery)
+  - was: to be placed only in the rank of your helpers in that service.
+  - now: to belong among your ornaments.
+- **vishnu-sahasranamam 63**: Bhattar's nimiṣa closes his eyes to the enemies of devotees; overlooking devotees' faults is the later name avijñātā. Source: N. Krishnamachari, Vishnu Sahasranama e-book vol. 1, name 215 nimisha, after Bhattar, www.sadagopan.org
+  - was: who shuts his eyes to the faults of devotees;
+  - now: who closes his eyes to those who oppose his devotees;
+- **vishnu-sahasranamam 123**: durāvāsa is one whose dwelling is hard to attain (or who is hard to lodge in the mind), not hard to live with. Source: N. Krishnamachari, Vishnu Sahasranama e-book vol. 4, name 786 durāvāsa, www.sadagopan.org
+  - was: hard to dwell with; slayer of evil foes.
+  - now: whose abode is hard to reach; slayer of evil foes.
+- **paadukaasahasram-paadukaasahasram 172**: jalardram bharatopanitam is the wet fan Bharata offered to revive Lakshmi; the verse has no coronation water. Source: V. Sadagopan's Paduka Sahasram e-book, sloka 155; https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: surely it was to revive her that you accepted her when Bharata brought her to you, still wet with the water of the coronation, like one sprinkled with water to bring her round.
+  - now: surely it was to revive her that you accepted the water-moistened fan that Bharata brought to you.
+- **paadukaasahasram-paadukaasahasram 250**: rakshas tat is the one rakshasa, Ravana, not a race. Source: V. Sadagopan's Paduka Sahasram e-book, sloka 227; https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: who destroyed that rakshasa race. Their arms, burning with the heat of boundless pride,
+  - now: who destroyed that rakshasa, Ravana. His arms, burning with the heat of boundless pride,
+- **paadukaasahasram-paadukaasahasram 269**: nabhi-padme is 'in the navel lotus', where the eyes' half-open beauty is reflected. Source: V. Sadagopan's Paduka Sahasram e-book, sloka 243; https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: O Lord, near the lotus of Your navel, let them behold the beauty of Your eyes,
+  - now: O Lord, in the half-open lotus of Your navel, let them behold the beauty of Your eyes,
+- **paadukaasahasram-paadukaasahasram 270**: The commentators read sesha-siddhanta, which fixes a muhurta, as Adisesha's astrology; nothing supports an agama. Source: V. Sadagopan's Paduka Sahasram e-book, sloka 244; https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: the auspicious hour fixed by the agama taught by Shesha is drawing near.
+  - now: the auspicious hour fixed by the astrology that Shesha taught is drawing near.
+- **paadukaasahasram-paadukaasahasram 280**: Shauri here is Ranganatha, whose Paduka is praised, not Krishna. Source: V. Sadagopan's Paduka Sahasram e-book, sloka 251; https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: all the loving play of Krishna, the Lord born in the line of Shura.
+  - now: all the loving play of Shauri, the Lord of Srirangam.
+- **paadukaasahasram-paadukaasahasram 308**: vyuha here is the Lord's vyuha forms, not processional formations. Source: V. Sadagopan's Paduka Sahasram e-book, sloka 276; https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: which follow the order of the processional formations.
+  - now: which follow the order of His vyuha forms.
+- **paadukaasahasram-paadukaasahasram 309**: mandeshu is set against mahatsu, so it means small steps (as Vamana), not slow ones. Source: V. Sadagopan's Paduka Sahasram e-book, sloka 277; https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: both in his slow steps and in his giant strides as Trivikrama.
+  - now: both in his small steps and in his giant strides as Trivikrama.
+- **paadukaasahasram-paadukaasahasram 326**: antas-tritiya-nayanaih says the third eye is already within; only the extra faces are yet to appear. Source: V. Sadagopan's Paduka Sahasram e-book, sloka 294; https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: Those heads will one day bear a third eye within, as Shiva's does, or sprout extra lotus faces, as Brahma's does.
+  - now: Those heads already hold a third eye hidden within, like Shiva's, or are about to sprout extra lotus faces, like Brahma's.
+- **paadukaasahasram-paadukaasahasram 377**: syamalanam (genitive plural) describes the Rudras, not the crescents. Source: V. Sadagopan's Paduka Sahasram e-book, sloka 342; https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: the crescent moons that touch you when Shiva bows, crescents darkened on their left side, where his body has turned into his dark beloved Parvati.
+  - now: the crescent moons that touch you when the Rudras bow, Rudras who are dark on the left side, where their bodies have turned into the fair-limbed Parvati.
+- **paadukaasahasram-paadukaasahasram 383**: snapita-vapusho agrees with te: the Paduka, not the bees, is bathed in flowers. Source: V. Sadagopan's Paduka Sahasram e-book, sloka 348; https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: The bees of the Nandana garden, their bodies bathed in heavenly flowers, delight our ears
+  - now: Your body has been bathed in heavenly flowers, and the bees of the Nandana garden delight our ears
+- **paadukaasahasram-paadukaasahasram 396**: astu kim punar idam poses a paradox (how can rajas give sattva?), not 'what wonder'. Source: V. Sadagopan's Paduka Sahasram e-book, sloka 358; https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: What wonder is it, then, that by your dust men become full of pure sattva?
+  - now: Let that be; but how is it that by your dust, itself called rajas, men become full of pure sattva?
+- **paadukaasahasram-paadukaasahasram 491**: yat ... etat are correlatives: what she repeats is the poet's 'thousand', not the words 'What is this?'. Source: V. Sadagopan's Paduka Sahasram e-book, sloka 450; https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: Unable to bear this, do you now keep repeating with your sweet sound, "What is this?"
+  - now: Is it that, unable to accept such a limit, you now keep repeating that "thousand" after me with your sweet sound?
+- **paadukaasahasram-paadukaasahasram 548**: te ... padaih means those bearers show the splendour on their own feet. Source: V. Sadagopan's Paduka Sahasram e-book, sloka 504; https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: That very same splendour is shown back on your own surfaces, which are coloured by the crest-jewels of Indra and the other gods as they bow to you.
+  - now: Those same beings then display that very splendour on their own feet, which are coloured by the crest-jewels of Indra and the other gods as they bow before them.
+- **paadukaasahasram-paadukaasahasram 601**: maya-kirata is Shiva in his hunter guise, bowing to the Paduka. Source: V. Sadagopan's Paduka Sahasram e-book, sloka 554; https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: on the crown of the Lord when he takes the guise of a hunter.
+  - now: on the crown of Shiva, who once took a hunter's guise, as he bows to you.
+- **paadukaasahasram-paadukaasahasram 643**: mangala-devata is the goddess of auspiciousness (Lakshmi); the planet Mars is not in the verse. Source: V. Sadagopan's Paduka Sahasram e-book, sloka 593; https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: deity of auspiciousness, like the red planet Mangala.
+  - now: deity of auspiciousness, like Lakshmi herself.
+- **paadukaasahasram-paadukaasahasram 669**: kanakapaga is the Kaveri, whitened by the Paduka's pearls (bhavadiya mauktika), not the Paduka herself. Source: Printed words of the verse; Paduka Sahasram e-book with V. Sadagopan's notes, slokam 616, https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: the golden river that is you, streaked with the white light of your pearls, always becomes equal
+  - now: the golden river Kaveri, streaked with the white light of your pearls, always becomes equal
+- **paadukaasahasram-paadukaasahasram 674**: pota-patri is the vessel itself, not its captain. Source: Printed words of the verse; Paduka Sahasram e-book with V. Sadagopan's notes, slokam 621, https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: become the ship's captain who carries across the ocean of darkness the people tossed about by its many waves.
+  - now: become the ship that carries across the ocean of darkness the people tossed about by its many waves.
+- **paadukaasahasram-paadukaasahasram 706**: The one that becomes a pearl among the freed is the yogi's own soul surrendered (nyasta) to the Paduka, not the Lord. Source: Printed words of the verse; Paduka Sahasram e-book with V. Sadagopan's notes, slokam 653, https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: Among them is one special gem: the Lord, the inner self of the yogis whose darkness is removed by the light of the self, always placed in you so that his own host of qualities may shine forth.
+  - now: Among them one becomes such a gem: the inner self of yogis whose darkness is removed by the light of the self, when it is surrendered to you for ever so that its own host of qualities may shine forth.
+- **paadukaasahasram-paadukaasahasram 761**: The second sense of dakshina gati is a graceful, dexterous gait; nothing speaks of moving on His right. Source: Printed words of the verse; Paduka Sahasram e-book with V. Sadagopan's notes, slokam 702, https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: you take the southern path, that is, you move on His right;
+  - now: you take the southern path, which also means that you walk with a graceful, skilful gait;
+- **paadukaasahasram-paadukaasahasram 781**: The time of departure is Brahma's own leave-taking, as with the gods in the verse before; the Lord is not named as setting out. Source: Printed words of the verse; Paduka Sahasram e-book with V. Sadagopan's notes, slokam 719, https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: when the Lord sets out, Brahma sees his own body reflected
+  - now: as he is about to take his leave, Brahma sees his own body reflected
+- **paadukaasahasram-paadukaasahasram 801**: The verse says the Paduka's own pure gold has the peacock-neck glow; the Lord's body as its source is not there. Source: Printed words of the verse; Paduka Sahasram e-book with V. Sadagopan's notes, slokam 736, https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: which has taken on the blue-green glow of a peacock's neck from the Lord's dark body, you adorn
+  - now: which has the blue-green glow of a peacock's neck, you adorn
+- **paadukaasahasram-paadukaasahasram 868**: The debaters' claim is about pada (a word) not being a means of knowledge; the foot enters only through the pun. Source: Printed words of the verse; Paduka Sahasram e-book with V. Sadagopan's notes, slokam 794, https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: Some debaters hold that the Lord's foot is beyond any measure or proof.
+  - now: Some debaters hold that a pada, a word taken by itself, is no proof; but pada also means a foot.
+- **paadukaasahasram-paadukaasahasram 870**: The tree is the Lord (padapasya madhudvishah); the verse does not mention the foot. Source: Printed words of the verse; Paduka Sahasram e-book with V. Sadagopan's notes, slokam 796, https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: you shine like the water basin around a tree, the foot of the enemy of Madhu.
+  - now: you shine like the water basin around a tree, the tree who is the enemy of Madhu himself.
+- **paadukaasahasram-paadukaasahasram 886**: The foot itself is the Paduka's crown (with the toe-knob as her parasol); no crowns are bound to the foot. Source: Printed words of the verse; Paduka Sahasram e-book with V. Sadagopan's notes, slokam 809, https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: you always bear the Lord's foot, which shines with the crowns bound to it and is well known to Lakshmi.
+  - now: you always bear on your head the Lord's foot, which adorns you like a crown set firmly there and is well known to Lakshmi.
+- **paadukaasahasram-paadukaasahasram 897**: The adorning sandal paste is on the bathed Paduka, not on the Lord's foot. Source: Printed words of the verse; Paduka Sahasram e-book with V. Sadagopan's notes, slokam 817, https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: made by the sandal paste applied to his foot after the bath, which sticks to you.
+  - now: made in the sandal paste with which you are adorned after the bath, and which clings to you.
+- **paadukaasahasram-paadukaasahasram 906**: punyam is a noun, Parashurama's merit, a second target beside the ocean, not an adjective 'holy'. Source: Printed words of the verse; Paduka Sahasram e-book with V. Sadagopan's notes, slokam 823, https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: the ocean became a holy target for his arrow;
+  - now: Parashurama's store of merit, and the ocean too, became targets for his arrow;
+- **paadukaasahasram-paadukaasahasram 961**: bhumika garudena kalpita is a guise taken by Garuda (winged, golden); there are no emeralds or floor. Source: Printed words of the verse; Paduka Sahasram e-book with V. Sadagopan's notes, slokam 875, https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: golden and patterned with clusters of gems like leaves, you shine like a floor laid by Garuda with emeralds, fit for the Lord's walking to and fro in the pleasure pavilion.
+  - now: golden, with the light of your clustered gems spread like wings, you shine like another form taken on by Garuda, fit for carrying the Lord to and fro in the pleasure pavilion.
+- **paadukaasahasram-paadukaasahasram 965**: pravritti-vinivartana is ceasing or holding back from action, not going forth and coming back. Source: Printed words of the verse; Paduka Sahasram e-book with V. Sadagopan's notes, slokam 879, https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: This is fitting, since you yourself go forth and come back for them, and so they need not strive on their own.
+  - now: This is fitting, for striving of their own would make you hold back, while you act for them once they give it up.
+- **paadukaasahasram-paadukaasahasram 979**: nija-chandra is the Paduka's own (golden) light; moonstones and the Lord's toenails are not in the verse. Source: Printed words of the verse; Paduka Sahasram e-book with V. Sadagopan's notes, slokam 893, https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: in the full light of your own moon (your moonstones and the Lord's toenails)
+  - now: in the full light of your own moon (chandra also means gold: your own golden glow)
+- **paadukaasahasram-paadukaasahasram 1006**: The verse runs through the seven cases of 'a' (acc., instr., dat., abl., gen., loc.); 'came from him' was dropped and 'unlike any other' added. Source: Printed words of the verse; Paduka Sahasram e-book with V. Sadagopan's notes, slokam 917, https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: she to whom the Lord, called "a", resorts and whom he wears; she who goes with her master and who moves for his coming and going; she who exists for his honour, and who is unlike any other.
+  - now: she to whom the Lord, called "a", resorts and who bears him; she who moves by him, who is for him and who came from him; she who exists for his honour, and who is to be attained in him.
+- **paadukaasahasram-paadukaasahasram 1008**: Those protected from ills are the gods (gada-pa amara), not 'the lowly'. Source: Printed words of the verse; Paduka Sahasram e-book with V. Sadagopan's notes, slokam 919, https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: has shone forth, guarding the lowly from their ills.
+  - now: has shone forth, guarding the gods from their ills.
+- **paadukaasahasram-paadukaasahasram 1010**: vibhu-upasti-saparata means she is the culmination of the Lord's worship. Source: Printed words of the verse; Paduka Sahasram e-book with V. Sadagopan's notes, slokam 921, https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: She is the guardian of the Lord and has the power to carry us across.
+  - now: In her the worship of the Lord reaches its furthest limit and completion.
+- **paadukaasahasram-paadukaasahasram 1012**: shrutau means in the Veda. Source: Printed words of the verse; Paduka Sahasram e-book with V. Sadagopan's notes, slokam 923, https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: The Paduka is seen in the sacred story together with Raghava,
+  - now: The Paduka is seen in the Vedas together with Raghava,
+- **paadukaasahasram-paadukaasahasram 1016**: The words are adhva-riramsa, a wish to move along the paths, not delighting sacrificers. Source: Printed words of the verse; Paduka Sahasram e-book with V. Sadagopan's notes, slokam 927, https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: gladdens those who perform sacrifices,
+  - now: loves to roam the paths with the Lord,
+- **paadukaasahasram-paadukaasahasram 1019**: agata-ra madake gavi is read as wealthy, amid joy-giving rays; nothing says 'free from attachment'. Source: Printed words of the verse; Paduka Sahasram e-book with V. Sadagopan's notes, slokam 930, https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: and she is free from attachment even amid intoxicating speech.
+  - now: and she is rich in wealth, dwelling amid gladdening rays.
+- **paadukaasahasram-paadukaasahasram 1035**: styana means dense, rich, not stale. Source: Printed words of the verse; Paduka Sahasram e-book with V. Sadagopan's notes, slokam 946, https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: You are never content with stale pleasures;
+  - now: You are never sated with the deep bliss of touching the Lord's feet;
+- **paadukaasahasram-paadukaasahasram 1036**: sahasakari-avana-asha is the wish to protect one who acts rashly, not a fire to rash deeds. Source: Printed words of the verse; Paduka Sahasram e-book with V. Sadagopan's notes, slokam 947, https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: She is a fire to the forest of rash deeds;
+  - now: She longs to protect even a devotee who acts rashly, as Bharata did;
+- **paadukaasahasram-paadukaasahasram 1054**: The verse does not say 'my virtues'; the commentary places my offences among the Lord's virtues. Source: Printed words of the verse; Paduka Sahasram e-book with V. Sadagopan's notes, slokam 962, https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: when you yourself count my offences among my virtues,
+  - now: when you yourself count my offences among the Lord's own virtues,
+- **paadukaasahasram-paadukaasahasram 1086**: The poet finds himself laughable for mere imitation and asks to be changed from that, not into it. Source: Printed words of the verse; Paduka Sahasram e-book with V. Sadagopan's notes, slokam 991, https://www.sadagopan.org/ebook/pdf/Paduka%20Sahasram.pdf
+  - was: transform me into one who, by trying to copy the ways of people devoted to Hari's lotus feet, makes himself a figure of fond amusement, and so becomes worth watching for those in Bharata's circle,
+  - now: change me, who am laughable even to myself for merely copying the ways of people devoted to Hari's lotus feet, into one worth looking upon for those in Bharata's circle,

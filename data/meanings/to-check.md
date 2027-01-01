@@ -1743,7 +1743,7 @@ Site meanings the commentary writers reported as different (none changed):
 - **siriya-thirumadal** (1 to 40): Check verse 2's site meaning: it says the middle goal is wealth; the commentaries take love.
 - **periya-thirumadal** (1 to 26): Site meaning differs from commentary at 3 (stars garland Bhudevi's hair) and 6 (Brahma received the Vedas).
 
-## Doubts raised while writing the inner meanings of the stotras (not yet corrected)
+## Doubts raised while writing the inner meanings of the stotras (looked at; the clear ones are corrected, see corrections.md)
 
 A verse number is the running number of the verse in its text.
 

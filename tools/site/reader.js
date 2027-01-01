@@ -818,7 +818,7 @@ const jobs={
     const s=$('sheet');s.replaceChildren(await sheet(scope));let p=$('page');if(!p){p=document.createElement('style');p.id='page';document.head.append(p)}p.textContent=PAGE()+TOC.css;
     await document.fonts.ready;$('save').close();TOC.fill();window.print()},
   async doHtml(scope){msg('Preparing the page…');const b=await sheet(scope);file(fname(scope,'html'),`${HEAD(short(cur.id))}${await styles()}<style>${PAGE()}:root{--fs:${prefs.fs}}body{margin:0}@media print{body>*:not(#sheet):not(script){display:block!important}body{margin:0;padding:0;max-width:none}}${TOC.css}</style></head><body class="${document.body.className}">${b.outerHTML}<script>${TOC.js}<\/script></body></html>`,'text/html;charset=utf-8');msg('Saved. Open it and choose Print, then Save as PDF.')},
-  async doOff(){msg('Preparing the offline copy…');const id=cur.id,ids=id===DAY?DAYDOCS:isShort(id)?shortDocs(id):id===SK?[id,AFTER[0]]:[id],o={},D={},W={};
+  async doOff(){msg('Preparing the offline copy…');await needSums();const id=cur.id,ids=id===DAY?DAYDOCS:isShort(id)?shortDocs(id):id===SK?[id,AFTER[0]]:[id],o={},D={},W={};
     for(const j of ids){D[j]=DOCS[j];for(let i=1;i<=DOCS[j].parts.length;i++)o[`${j}/${i}`]=await load(j,i);
       const [k,w]=Object.entries(WORKS).find(([,w])=>w.docs.some(x=>x[0]===j));W[k]={...w,docs:w.docs.filter(x=>ids.includes(x[0]))}}
     const J=x=>JSON.stringify(x).replace(/</g,'\\u003c');
@@ -834,7 +834,9 @@ const oncePlan=id=>id===DAY?[['Opening shlokas','ramayana-parayana-slokas',1],['
 /* the sarga or chapter a verse is in, for its number: 35.1. From the name of the part, for a part can stand before chapter 1 */
 const chap=(d,n)=>(/^(?:Sarga|Adhyaya|Chapter|Dashaka) (\d+)(?![\d–-])/.exec(partName(d,n))||[])[1];
 const vno=(x,c)=>{const k=String(x.k||'').replace(/^(?:[a-z]+|after-\d+)\.(?=\d)/,'');return c&&/^\d+(?:[–-]\d+)?$/.test(k)?`${c}.${k}`:k};
-const meaningsOf=async(scope,say)=>{const id=cur.id,d=DOCS[id],many=d.parts.length>1,once=isMix(id)&&scope==='all'&&oncePlan(id),ns=once?once.map((_,i)=>i+1):scope==='all'?d.parts.map((_,i)=>i+1):[cur.n],said=new Set(),out=[],T=document.createElement('template');let was=false;
+/* the summaries are long: fetched only when a document of meanings or an offline copy is made */
+const needSums=()=>typeof SUMS!=='undefined'||new Promise(r=>{const s=document.createElement('script');s.src='summaries.js';s.onload=s.onerror=r;document.head.append(s)});
+const meaningsOf=async(scope,say)=>{await needSums();const id=cur.id,d=DOCS[id],many=d.parts.length>1,once=isMix(id)&&scope==='all'&&oncePlan(id),ns=once?once.map((_,i)=>i+1):scope==='all'?d.parts.map((_,i)=>i+1):[cur.n],said=new Set(),out=[],T=document.createElement('template');let was=false;
   /* summaries.js: before the verse a group begins with, or at the head of part n when it is written for '#n' */
   const S=typeof SUMS!=='undefined'&&SUMS[workOf(id)],sum=k=>{for(const[a,b,t,tk,en,kn]of S?S.rows:[])if(a===k)out.push({sum:1,t:b?`${t} (${a} to ${b})`:t,tk,en,kn,by:S.by})};
   for(let i=0;i<ns.length;i+=8){if(ns.length>8)say(`Collecting the meanings: ${i} of ${ns.length} parts…`);const G=await Promise.all(ns.slice(i,i+8).map(n=>once?load(once[n-1][1],once[n-1][2]):load(id,n)));

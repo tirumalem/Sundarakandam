@@ -1698,13 +1698,16 @@ def talks(prab):
 
 
 def groups():
-    """data/meanings/groups/TEXT.txt: {text: dict(source, rows=[[from, to, English heading, Kannada heading, English, Kannada]])}"""
+    """data/meanings/groups/TEXT.txt: {text: dict(unit, source, refs, rows=[[from, to, English heading, Kannada heading, English, Kannada]])}.
+    Without a "unit" line from and to are pasurams of the work; with "unit Thirumozhi" too; with "unit Sarga" or "Chapter" they
+    are the number of that sarga or chapter."""
     out = {}
     for f in sorted(glob.glob(os.path.join(ROOT, 'data/meanings/groups/*.txt'))):
-        d = out[os.path.basename(f)[:-4]] = dict(source=None, refs=[], rows=[])
+        d = out[os.path.basename(f)[:-4]] = dict(unit=None, source=None, refs=[], rows=[])
         for l in open(f, encoding='utf-8').read().splitlines():
             k, _, t = l.partition(' ')
             if k == 'ref': d['refs'].append([x.strip() for x in t.split('|')])
+            elif k == 'unit': d['unit'] = t
             elif k == 'source': d['source'] = [x.strip() for x in t.split('|')]
             elif k == 'group':
                 nos, en, kn = [x.strip() for x in t.split('|')]
@@ -1715,11 +1718,35 @@ def groups():
     return out
 
 
-def pravachanam_page():
+def placed_groups(works, prab):
+    """(for the meaning document, for pravachanam.html): the groups with their places. In a text a group stands before a
+    verse, or at the head of a part ('#n'); on the page it has its name and opens where it begins."""
+    sums, page = {}, groups()
+    for w, g in page.items():
+        unit, rows = g['unit'], []
+        for row in g['rows']:
+            a, b = row[:2]
+            if not unit:
+                rows.append([str(a), str(b), *row[2:]])
+            elif unit == 'Thirumozhi':
+                dec = next(x for x in prab[w]['dec'] if x[5] - prab[w]['nos'][0] + 1 == a)
+                doc = next(x[0] for x in works[w]['docs'] if x[0].endswith('.prapatti'))
+                rows.append([f'{dec[0]}.1', f'{dec[0]}.{b - a + 1}', *row[2:]])
+                row += [f'{unit} {dec[0]}', f'{doc}/{dec[4]}/{dec[0]}.1']
+            else:
+                n = a + (unit == 'Chapter')       # the Gita has its dhyana verses before chapter 1
+                assert DOCS[w]['parts'][n - 1][0] == f'{unit} {a}', (w, a, DOCS[w]['parts'][n - 1][0])
+                rows.append([f'#{n}', '', *row[2:]])
+                row += [f'{unit} {a}', f'{w}/{n}']
+        sums[w] = dict(by='Written by AI in our own words and checked against: ' + '; '.join(r[0] for r in g['refs']) + '. Not checked by a scholar.', rows=rows)
+    return sums, page
+
+
+def pravachanam_page(placed):
     """pravachanam.html: summaries, talks and written meanings by the groups of the site, with the looks of the parayana page."""
     p, page = read('tools/site/parayana.html'), read('tools/site/pravachanam.html')
     assert page.count('/*STYLE*/') == page.count('/*DATA*/') == 1
-    write('pravachanam.html', page.replace('/*STYLE*/', p[p.index('<style>') + 7:p.index('</style>')]).replace('/*DATA*/', f'const GROUPS={js(groups())};'))
+    write('pravachanam.html', page.replace('/*STYLE*/', p[p.index('<style>') + 7:p.index('</style>')]).replace('/*DATA*/', f'const GROUPS={js(placed)};'))
 
 
 def text_links(works):
@@ -1985,10 +2012,9 @@ def main():
     adhyayana_page(works, prab)
     write('talks.js', f'const TALKS={js(talks(prab))};\n')
     # the summaries for the meaning document: before the verse a group begins with
-    write('summaries.js', 'const SUMS=' + js({k: dict(
-        by='Written by AI in our own words and checked against: ' + '; '.join(r[0] for r in g['refs']) + '. Not checked by a scholar.',
-        rows=[[str(r[0]), str(r[1]), *r[2:]] for r in g['rows']]) for k, g in groups().items()}) + ';\n')
-    pravachanam_page()
+    sums, placed = placed_groups(works, prab)
+    write('summaries.js', f'const SUMS={js(sums)};\n')
+    pravachanam_page(placed)
     write('assets/festivals.js', f'const FEST={js(festivals(works, prab))};\nconst SHR={js(shraddham(works))};\nconst UPA={js(rite(works, "upakarma"))};\nconst SAM={js(rite(works, "samidadhanam"))};\nconst BRY={js(rite(works, "brahmayajna"))};\nconst HOM={js(rite(works, "homam"))};\nconst DAR={js(rite(works, "darbha"))};\nconst ARA={js(rite(works, "aradhanam"))};\nconst PRT={js(rite(works, "pratishtha"))};\nconst SDH={js(rite(works, "sandhya"))};\nconst PRA={js(rite(works, "sankalpa"))};\nconst PDAYS={js(parayana_days())};\n')
     mangalam = mangalams(lists['mangalam']['items'])   # also puts the list itself in this order, each text once
     write('catalog.js', f'const PRAB={js(prab)};\nconst V="{texts.hexdigest()[:8]}";\nconst DOCS={js(DOCS)};\nconst WORKS={js(works)};\nconst COLLECTIONS={js(coll)};\nconst LISTS={js(lists)};\nconst BHAJANS={js(bhaj)};\nconst HEADS={js(heads)};\nconst ASHTO={js(ashtottarams(lists["ashtottaram"]["items"]))};\nconst MANG={js(mangalam)};\nconst NITYA={js(nitya(works, prab))};\n')
