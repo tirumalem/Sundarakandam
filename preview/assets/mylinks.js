@@ -30,9 +30,12 @@ const css=document.createElement('style');css.textContent=`#mylinks{min-height:4
 
 let host=document.getElementById('mylinks');
 if(!host){const m=document.querySelector('main');if(!m)return;host=document.createElement('div');host.id='mylinks';host.className='in';m.before(host)}
-host.innerHTML='<details class="ml"><summary></summary><div class="box"><div class="stage" hidden></div><div class="top2"></div><ul></ul><p class="msg" role="status"></p><form class="add"></form><p class="small">These links are kept on this device only. To take them to another one, use <a href="settings.html#share" style="color:inherit">Share with another device</a>.</p></div></details>';
+host.innerHTML='<details class="ml"><summary></summary><div class="box"><div class="stage" hidden></div><div class="top2"></div><ul></ul><p class="msg" role="status"></p><form class="add"></form><div class="sg"></div><p class="small">These links are kept on this device only. To take them to another one, use <a href="settings.html#share" style="color:inherit">Share with another device</a>.</p></div></details>';
 const q=s=>host.querySelector(s),D=q('details'),stage=q('.stage'),ul=q('ul');
-let page='',n='',cur=null,seen=false,edit=null,back=null,L=[];
+/* a good public link can be suggested for the site: GitHub opens with the page and the links filled in, and nothing is sent before the person
+   sends it there. The open issues whose title begins "Link:" are the list the keeper of the site goes through */
+const ISSUE='https://github.com/tirumalem/Sundarakandam/issues/new';
+let sug=false,page='',n='',cur=null,seen=false,edit=null,back=null,L=[];
 /* the name of the part being read, for a text that has several */
 const part=()=>{const s=document.getElementById('part');return reads&&s&&s.options.length>1?s.options[s.selectedIndex]?.textContent||'':''},whole=()=>!!document.querySelector('#verses>.pt');
 const pname=p=>{const s=document.getElementById('part');return[...(s?.options||[])].find(o=>o.value===p)?.textContent||'Part '+p};
@@ -43,7 +46,9 @@ const only=(x,id)=>part()?`<label class="ck"><input type="checkbox" name="p"${x?
 const list=()=>{const S=shown(),P=plays();q('summary').textContent=`My links${S.length?` (${S.length})`:''}`;
   q('.top2').innerHTML=P.length>1?'<div class="row"><button type="button" class="b main" data-ml="all">▶ Play all</button><button type="button" class="b" data-ml="prev">Previous</button><button type="button" class="b" data-ml="next">Next</button></div>':'';
   ul.innerHTML=S.map((x,i)=>{const nm=esc(name(x)),sub=[x.l?'YouTube playlist':'',x.p?'Only for '+esc(pname(x.p)):''].filter(Boolean).join(' · '),in_=`<span>${x===cur?'♪':x.u?'↗':'▶'} ${nm}</span>${sub?`<small>${sub}</small>`:''}`;
-    return`<li class="${x===cur?'on':''}">${x.u?`<a class="pl" href="${esc(href(x))}" target="_blank" rel="noopener noreferrer">${in_}</a>`:`<button type="button" class="pl" data-ml="play" data-i="${i}">${in_}</button>`}<button type="button" class="mv" data-ml="up" data-i="${i}" aria-label="Move up: ${nm}"${i?'':' disabled'}>↑</button><button type="button" class="mv" data-ml="down" data-i="${i}" aria-label="Move down: ${nm}"${i<S.length-1?'':' disabled'}>↓</button><button type="button" class="mv" data-ml="edit" data-i="${i}" aria-expanded="${x===edit}" aria-label="Edit: ${nm}">✎</button><button type="button" class="mv" data-ml="del" data-i="${i}" aria-label="Remove: ${nm}">✕</button>${x===edit?`<form class="ed"><label>Name<input name="n" maxlength="100" value="${esc(x.n||'')}"></label><label>Link<input name="u" value="${esc(href(x))}" inputmode="url" autocapitalize="off"></label>${only(x)}<div class="row"><button class="b main">Save</button><button type="button" class="b" data-ml="edit" data-i="${i}">Cancel</button></div></form>`:''}</li>`}).join('')};
+    return`<li class="${x===cur?'on':''}">${x.u?`<a class="pl" href="${esc(href(x))}" target="_blank" rel="noopener noreferrer">${in_}</a>`:`<button type="button" class="pl" data-ml="play" data-i="${i}">${in_}</button>`}<button type="button" class="mv" data-ml="up" data-i="${i}" aria-label="Move up: ${nm}"${i?'':' disabled'}>↑</button><button type="button" class="mv" data-ml="down" data-i="${i}" aria-label="Move down: ${nm}"${i<S.length-1?'':' disabled'}>↓</button><button type="button" class="mv" data-ml="edit" data-i="${i}" aria-expanded="${x===edit}" aria-label="Edit: ${nm}">✎</button><button type="button" class="mv" data-ml="del" data-i="${i}" aria-label="Remove: ${nm}">✕</button>${x===edit?`<form class="ed"><label>Name<input name="n" maxlength="100" value="${esc(x.n||'')}"></label><label>Link<input name="u" value="${esc(href(x))}" inputmode="url" autocapitalize="off"></label>${only(x)}<div class="row"><button class="b main">Save</button><button type="button" class="b" data-ml="edit" data-i="${i}">Cancel</button></div></form>`:''}</li>`}).join('');suggest()};
+const where=()=>document.title.replace(/\s+/g,' ').trim().slice(0,90);
+const suggest=()=>{const S=shown();if(!S.length)sug=false;q('.sg').innerHTML=!S.length?'':!sug?'<button type="button" class="b" data-ml="sug">Suggest a link for the site</button>':`<form class="sf"><b>Suggest for ${esc(where())}</b>${S.map((x,i)=>`<label class="ck"><input type="checkbox" name="s" value="${i}"${S.length===1?' checked':''}>${esc(name(x))}</label>`).join('')}<label>Why it is good, if you like<input name="why" maxlength="300" autocomplete="off"></label><p class="small">The keeper of the site looks at each suggestion before anything is added. GitHub opens in a new tab with this filled in; you send it there, with a free GitHub account. Suggestions are public, so choose only links that everyone may see.</p><div class="row"><button class="b main">Go on to GitHub ↗</button><button type="button" class="b" data-ml="sug">Cancel</button></div></form>`};
 const form=()=>{const f=q('.add'),u=f.elements.u?.value||'',m=f.elements.n?.value||'';f.innerHTML=`<label>Add links, one on each line: YouTube, or any web page<textarea name="u" required placeholder="https://…" autocapitalize="off" autocomplete="off" spellcheck="false"></textarea></label><label>Name, if you want your own (for one link)<input name="n" maxlength="100" autocomplete="off"></label>${only()}<div><button class="b main">Add</button></div>`;f.elements.u.value=u;f.elements.n.value=m};
 const tell=(f,...a)=>stage.querySelector('iframe')?.contentWindow?.postMessage(JSON.stringify({event:'command',func:f,args:a}),TUBE);
 const play=x=>{const was=cur;cur=x;seen=false;say('');
@@ -58,7 +63,11 @@ addEventListener('message',e=>{if(e.origin!==TUBE||!cur||e.source!==stage.queryS
   const s=m.info?.playerState;if(s===1)seen=true;else if(s===0&&seen&&cur.v){seen=false;step(1,true)}});
 /* the name, as YouTube gives it */
 const title=async(x,pg)=>{if(x.n||x.u)return;try{const r=await fetch('https://www.youtube.com/oembed?format=json&url='+encodeURIComponent(href({v:x.v,l:x.l}))),t=r.ok&&(await r.json()).title;if(t&&!x.n&&pg===page&&L.includes(x)){x.n=String(t).slice(0,100);save();if(!edit)list()}}catch{}};
-host.addEventListener('submit',e=>{e.preventDefault();e.stopPropagation();const f=e.target,m=f.elements.n.value.trim();
+host.addEventListener('submit',e=>{e.preventDefault();e.stopPropagation();const f=e.target;
+  if(f.classList.contains('sf')){const S=shown(),P=[...f.querySelectorAll('[name=s]:checked')].map(c=>S[c.value]);if(!P.length){say('Choose a link first.');return}
+    const plain=t=>String(t).replace(/[\[\]<>@`\n]/g,' ').trim(),why=plain(f.elements.why.value),b=`Page: ${where()}\nPlace: ${page}${n&&part()?' / '+n:''}\n\n${P.map(x=>`- ${plain(name(x))}\n  ${href({...x,t:0})}`).join('\n')}${why?'\n\nWhy: '+why:''}\n`;
+    open(ISSUE+'?title='+encodeURIComponent('Link: '+where())+'&body='+encodeURIComponent(b),'_blank','noopener');sug=false;suggest();say('GitHub has opened in a new tab. Press the button there to send it.');return}
+  const m=f.elements.n.value.trim();
   if(f.classList.contains('add')){const p=f.elements.p?.checked?n:'',bad=[],N=[];let twice=0;
     for(const w of f.elements.u.value.split(/\s+/).filter(Boolean)){const x=parse(w);if(!x){bad.push(w);continue}if(p)x.p=p;[...L,...N].some(y=>same(x,y))?twice++:N.push(x)}
     if(m&&N.length===1)N[0].n=m;L.push(...N);f.elements.u.value=bad.join('\n');f.elements.n.value=bad.length?m:'';
@@ -67,7 +76,7 @@ host.addEventListener('submit',e=>{e.preventDefault();e.stopPropagation();const 
   const other=u.v!==x.v||u.l!==x.l||u.u!==x.u,p=f.elements.p?(f.elements.p.checked?x.p||n:''):x.p;if(p)u.p=p;if(L.some(y=>y!==x&&same(y,u))){say('This link is already here.');return}
   const old=x.n;for(const k of['v','l','u','t','p','n'])delete x[k];Object.assign(x,u);if(m&&!(other&&m===old))x.n=m;edit=null;save();say('Saved.');if(x===cur&&other)stop();list();title(x,page)});
 host.addEventListener('click',e=>{e.stopPropagation();const b=e.target.closest('[data-ml]');if(!b)return;const a=b.dataset.ml,i=+b.dataset.i,S=shown(),x=S[i];
-  if(a==='play')play(x);else if(a==='all')play(plays()[0]);else if(a==='next')step(1);else if(a==='prev')step(-1);else if(a==='stop')stop();
+  if(a==='sug'){sug=!sug;suggest();q('.sg input,.sg button')?.focus()}else if(a==='play')play(x);else if(a==='all')play(plays()[0]);else if(a==='next')step(1);else if(a==='prev')step(-1);else if(a==='stop')stop();
   else if(a==='edit'){edit=edit===x?null:x;list();ul.querySelector('.ed input')?.focus()}
   else if(a==='del'){const j=L.indexOf(x),W=L;back=()=>W.splice(j,0,x);L.splice(j,1);if(x===cur)stop();if(x===edit)edit=null;save();list();say(`Removed: ${name(x)}.`,true)}
   else if(a==='undo'&&back){back();back=null;save();say('');list()}
@@ -75,7 +84,7 @@ host.addEventListener('click',e=>{e.stopPropagation();const b=e.target.closest('
 host.addEventListener('change',e=>e.stopPropagation());host.addEventListener('input',e=>e.stopPropagation());host.addEventListener('keydown',e=>e.stopPropagation());
 /* another text, or another part of it: a video goes on while the text is the same */
 const go=()=>{const[p,m]=at();if(p===page&&m===n)return;const fresh=p!==page;page=p;n=m;host.hidden=!p;if(!p)return;
-  if(fresh){const o=all()[p];L=(Array.isArray(o)?o:[]).filter(x=>x&&(x.v||x.l||x.u));edit=back=null;say('');stop();D.open=false;q('.add').reset()}
+  if(fresh){const o=all()[p];L=(Array.isArray(o)?o:[]).filter(x=>x&&(x.v||x.l||x.u));edit=back=null;sug=false;say('');stop();D.open=false;q('.add').reset()}
   else if(edit&&!shown().includes(edit))edit=null;
   list();form()};
 /* the lists are read again when the page is shown again: they may have changed in another tab */

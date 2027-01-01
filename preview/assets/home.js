@@ -223,7 +223,7 @@ $('q').addEventListener('input',draw);
 $('out').addEventListener('change',e=>{if(e.target.id==='place'){store.set('ct-place',e.target.value);draw();$('place').focus()}});
 $('out').addEventListener('click',e=>{const b=e.target.closest('[data-jump]');if(b)$(b.dataset.jump).scrollIntoView()});
 /* coming back from the reader, show the favourites as they are now */
-addEventListener('pageshow',e=>{if(e.persisted)draw()});
+addEventListener('pageshow',e=>{if(e.persisted){Object.assign(prefs,store.get('ct-prefs',{}));draw();letters()}});
 $('out').addEventListener('submit',e=>{e.preventDefault();const r=byNumber($('pn').value);
   if(r&&r.rows.length===1)location.href=purl(r.rows[0]);
   else $('pnres').innerHTML=r&&nrows(r)||`<p>No pāsuram has the number “${esc($('pn').value)}”.</p>`});
@@ -248,7 +248,11 @@ const LET=[['kn','ಕನ್ನಡ'],['sa','संस्कृतम्'],['en','
 const sank=()=>{const D=UT.today(P());return `<details class="snk" id="snk"${store.get('ct-snk',innerWidth>=900?1:0)?' open':''}><summary>Sankalpam for today</summary><div class="let" role="group" aria-label="Letters">${LET.map(([k,l])=>`<button data-let="${k}">${l}</button>`).join('')}</div><div id="snkt">${UT.kala(SANK.kala)}<p>${UT.words(D,D.up,D.down,'<span class="cue">then your rite, ending with karishye</span>')}</p></div><p class="src"><a href="utsava.html#practice">All sankalpams, and other days</a> · <a href="sankalpam.html">Add names</a></p></details>`};
 const KNL=new WeakMap(),letters=()=>{CUT.undo();const s=store.get('sk41.script','kn'),f={sa:SANK.deva,en:SANK.roman}[s]||(t=>t),roots=[$('snkt'),$('tmt')].filter(Boolean);
   for(const r of roots){const w=document.createTreeWalker(r,NodeFilter.SHOW_TEXT);while(w.nextNode()){const x=w.currentNode;if(x.parentElement.closest('.typed'))continue;if(!KNL.has(x))KNL.set(x,x.data);const k=KNL.get(x);x.data=f(CUT.at(x.parentElement)?CUT.say(k):k,!x.nextSibling)}r.lang={sa:'sa',en:'sa-Latn'}[s]||'sa-Knda'}CUT.paint();
-  for(const b of document.querySelectorAll('[data-let]'))b.setAttribute('aria-pressed',String(b.dataset.let===s))};
+  for(const b of document.querySelectorAll('[data-let]'))b.setAttribute('aria-pressed',String(b.dataset.let===s));
+  for(const b of document.querySelectorAll('[data-lng]'))b.setAttribute('aria-pressed',String(b.dataset.lng===LANGUAGE.now()))};
+/* one language for the whole site: the choice at the top and the one at the sankalpam are the same */
+const speak=s=>{Object.assign(prefs,LANGUAGE.set(s));letters()};
+$('lng').addEventListener('click',e=>{const b=e.target.closest('[data-lng]');if(b)speak(b.dataset.lng)});
 /* what the day asks for and what to avoid (UT.practice), as two rows of the panchangam. They are there every day */
 const doDont=(p,second)=>{const L=UT.practice(UT.today(p),p),g=k=>L.find(x=>x[0]===k),why=x=>` (${esc(x[1].replace(/^.*?: |\.$/g,''))})`,yes=[],no=[],tu=g('Tulasi'),hc=g('Haircut');
   for(const x of L)if(!/^(Tulasi|Haircut|Veda|Divya Prabandham)$/.test(x[0]))yes.push(`<strong>${x[0]}.</strong> ${esc(x[1])}`);
@@ -272,7 +276,7 @@ const today=()=>{day=parayana();const soon=soonest();$('now').innerHTML=placeRow
  +dueCard()+festCard()
  +(soon.length?tcard('birthdays.html','Star birthday',esc(soon[0][1].n),soon[0][0].days===0?'today':soon[0][0].days===1?'tomorrow':UT.show(soon[0][0].D)+(soon.length>1?` · ${soon.length-1} more this week`:'')):'');letters();own()};
 today();
-$('now').addEventListener('click',e=>{const b=e.target.closest('[data-let]');if(b){store.set('sk41.script',b.dataset.let);letters()}});
+$('now').addEventListener('click',e=>{const b=e.target.closest('[data-let]');if(b)speak(b.dataset.let)});
 $('now').addEventListener('toggle',e=>{if(e.target.id==='snk')store.set('ct-snk',e.target.open?1:0)},true);
 $('now').addEventListener('toggle',e=>{if(e.target.id==='pan')store.set('ct-pan',e.target.open?1:0)},true);
 const placed=k=>{store.set('ct-place',k);today();draw();$('wh').focus()};
