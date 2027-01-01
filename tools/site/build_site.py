@@ -403,7 +403,8 @@ def spells(lines, printed):
 
 
 def word_html(lines, roman, kannada):
-    return word_blocks({'lines': [dict(lines[i], w=[[roman(k), kannada(k), ge, gk] for k, ge, gk in lines[i]['w']])
+    # the words are shown without the pitch marks, as a word alone has its own accent; the printed line keeps them
+    return word_blocks({'lines': [dict(lines[i], w=[[roman(SVARA.sub('', k)), kannada(SVARA.sub('', k)), ge, gk] for k, ge, gk in lines[i]['w']])
                                   for i in sorted(lines)]})
 
 
@@ -427,12 +428,21 @@ def bare_word(k):
     return ''.join(c for c in k if c in "-'’" or unicodedata.category(c)[0] not in 'PS').strip()
 
 
+SVARA = re.compile(r'[\u0951-\u0954\u1cd0-\u1cff]|\([0-9]\)')   # Vedic pitch marks, and the (4) of a drawn-out Om
+
+
 def sanskrit_kannada(k):
     """A Sanskrit word in Kannada letters, written as its verse is: ೇ and ೋ for e and o, which are always long, ಽ for
     the avagraha, and an anusvara for a nasal before a stop of its own class."""
     d = stotra.deva(bare_word(k).replace('’', "'").replace('‘', '').lower())
     kn = ''.join(chr(ord(c) + 0x380) if 0x901 <= ord(c) <= 0x963 and c not in '।॥' else c for c in d)
     return re.sub('ಙ್(?=[ಕ-ಘ])|ಞ್(?=[ಚ-ಝ])|ಣ್(?=[ಟ-ಢ])|ನ್(?=[ತ-ಧ])|ಮ್(?=[ಪ-ಭ])', 'ಂ', kn)
+
+
+@functools.cache
+def literal_ids():
+    """data/meanings/literal.txt: the texts whose word and line meanings are a literal translation made without a commentary."""
+    return {x.strip() for x in read('data/meanings/literal.txt').splitlines() if x.strip() and x[0] != '#'}
 
 
 def sk_words(id, data):
@@ -452,6 +462,10 @@ def sk_words(id, data):
             STALE.append(f'{id} {n}')
             continue
         v['wb'] = word_html(lines, lambda k: bare_word(k).translate(PLAIN_LETTERS), sanskrit_kannada)
+    if id in literal_ids():
+        for v in verses:
+            if 'wb' in v:
+                v['wb'] = re.sub(r'(<p class="lbl">(?:Word by word|Line by line) meaning)</p>', r'\1 · literal, without a commentary</p>', v['wb'])
 
 
 def nl_words(id, name, files):
@@ -519,7 +533,8 @@ def sk_page(file, id, strict=True, tamil=None):
                 marked += hit
                 RULED[hit].append((id, v))
     if tamil: english_original.stotra_text(id, data)
-    sk_words(id, data)
+    if not os.path.exists(os.path.join(ROOT, 'data/vedic', id, 'text.txt')):   # else vedic_texts() makes its page
+        sk_words(id, data)
     verse = re.search(r"\$\{k===''\?[^:]*:`(\w+) \$\{", h).group(1)
     sarga = 't' not in data[0]
     many = {'Name': 'names', 'Passage': 'passages'}.get(verse, 'verses')
@@ -1801,6 +1816,7 @@ def vedic_texts(works):
         for i, label in enumerate(labels):
             vs = [{k: x for k, x in v.items() if k != 'pt'} for v in verses if v['pt'] == i]
             parts.append((label, dict(n=i + 1, name=name, verses=vs), sum(v['vn'] != '' for v in vs)))
+        sk_words(slug, [s for _, s, _ in parts])
         unit = 'Anuvaka' if any('Anuvaka' in label for label in labels) else 'Part'
         put(slug, 'sk', f'{name} · {kn}', parts, info, head['sub'], unit=unit, count='mantras', prose=True, verse='Mantra', hy=True,
             numbered=False, bare=False, nasal=False, tamil=False, words=False, col=False, dot=False, first=1, svara=True)

@@ -1879,3 +1879,73 @@ Numbers above 100 are mostly the running number of the verse in the text.
 - **मोक्षसन्न्यासयोगो नाम अष्टादशोऽध्यायः**: Only Gita Bhashya + Tatparya Chandrika, ch.18 part 1, used (Vadakalai); no Thenkalai source. Site meanings differing from Ramanuja: 18.12 pretya = after the act, not after death; 18.13 sankhya = Vedic reasoning, not the Sankhya school; 18.14 daiva = the Supreme Self; 18.20 one like nature of many selves, not one reality; 18.35 mada = intoxication, not conceit; 18.37 serenity of mind turned to the self.
 - **मोक्षसन्न्यासयोगो नाम अष्टादशोऽध्यायः**: Only Ramanuja's Bhashya with Tatparya Chandrika (ch.18 e-books); no Thenkalai. Gitartha Sangraham only translates the verses, so not cited. Check site: 685-686 'one with Brahman' (Ramanuja: experiencing one's true self); 703 'liberated' (freed from sins blocking bhakti; joins devotees); 681 'freedom from action' (steady meditation); 679 (he reads own/other duty as karma/jnana yoga).
 - **श्रीमद्भगवद्गीता**: All 23 are Gita Mahatmya verses. Found no commentary on them (sadagopan.org library, Saroja Ramanujam's Gita, site-limited searches), so out/22.txt is empty by rule 5; none used. githa.koyil.org is not on the allowed list and was not opened. No site meaning looks clearly wrong; in 733 'prokta' may be a typo for 'proktaṃ'.
+
+## Vedic texts, literal translation (January 1, 2027)
+
+Notes of likely misprints and of verse meanings to look at; nothing in the sacred text has been changed. "From memory" means no source was looked up.
+
+- Bhu suktam v9 line 3 'śvo pari dhattaṃ gāya' looks corrupt (glossed '?'); v8 site meaning's 'bearer of the mountains' is not clear in the bracketed reading.
+- 1932 and 1933 pass; doubtful forms marked (?). Existing meanings not systematically checked. Scratch sk/vd/build.py is shared and collided with another agent; I moved to vd/j18/.
+- 1912, 1913 pass. Variant readings printed as text lines (@168, 169, 174, 186); @219 'gharmayi' may be a misprint. Uncertain Vedic words marked (?). No clear error found in site meanings.
+- 1938, 1939 written; check OK. Unsure forms marked (?): śagma, pṛṣṭhebhyaḥ, vavakṣur (plural; site meaning reads it as Indra carrying wealth), triśalam, kuśī, vy aleśiṣi, anayaggs.
+- No verse meaning found wrong; no clear misprint. Marked (?) as unsure: vāro and śyetī (@158-159), vicchāyati (@192).
+- 1900 @26: 'ṣaḍ udyamā' likely means 'six are twins' (cf. RV 1.164.15), but site says 'active seers'. 1901 @136 'vājam' vs RV 9.73.3 'vācam' (may be the TA reading). Hard forms marked (?).
+- Possible misprint: 1906 @44 'abhi śasta enaḥ' (AV 6.120.2 has 'abhiśastyā naḥ', from memory). Uncertain Vedic forms are marked (?). No clear error seen in site meanings.
+- Likely misprints, kept as printed: ekaagnikaandam 155 "uvācaret" (word split has upa-ā-caret); 133 "parikṣapam" (probably parikṣavam, sneeze). Uncertain Vedic forms marked "(?)".
+- 1963: input skips @24; @48 'nā'tā॑rīr asya' looks like a misprint for '...rīd'; @47 split 'अयोध्या इव' is doubtful (RV 1.32.6 has ayoddheva). Hard words are marked (?).
+- 1944, 1945 pass. No clear errors seen in the site's meanings. Uncertain forms are marked (?), e.g. 1944 'upa jāmyai harate', 'udvāro', 'savātyau'.
+- Possible misprint, unchanged: 1968 @218 has tātṛpur ("were satisfied"); Rigveda 10.15.9 reads tātṛṣur ("thirsted"), from memory. Hard Vedic forms are marked (?).
+- Likely misprint: 1956 v37 line 5 'yasyā॒ tmann' (parallels have ''tmann). Copied as printed. Doubtful forms are marked (?). No clear error seen in the verse meanings I spot-checked.
+- 1974 v94: "nṛvadbhyo'kṣā" looks like a misprint (RV 4.56.1 has "ruvad dhokṣā", from memory); glossed as printed with (?). A few other hard Vedic words also carry (?).
+- 1950 and 1951 written; check OK. No clear errors seen in existing meanings or misprints. "(?)" marks two hard forms: svagakrtyai (v74) and uhante (v141).
+- 1980 input has no @36 (jumps 35 to 37). 1980 @8 'adhyakṣāḥ' (plural with singular Vāyu): possible misprint. Marked (?): 1980 @18, @58, @62; 1981 @87, @111.
+- 3.4 @32 has an empty printed line 8 ("||"), likely an extraction slip; glossed as an end marker. Uncertain words are marked (?), mostly in the 3.4 list of persons.
+- 2005, 2006 pass check. Doubtful words marked (?). Verse 197's last sentence runs into 198 line 1, so 198's site meaning ("This firm foundation comes where...") reads oddly.
+- 1999 input has no verse 24 (23 then 25). 2000 @101 "catṛṣu" may be a misprint for "caturṣu". @86 site meaning opens oddly. A few rare epithets marked (?).
+- 1993 v21 line 1 'amū॒ham a॑smi': unclear form (cf. marriage mantra 'amo 'ham asmi'), possible misprint; glossed with (?). No clear error seen in the existing meanings.
+- 2011 and 2012 pass. Unsure words marked (?), e.g. v52 "aso", v94 "anudeshyam". v116 and v118 assign rains/autumn to tail and left wing differently; copied as printed.
+- 2031, 2032 pass. Likely misprint: 2032 @294 line 3 'bahu॒dā' (split reads bahudhā). Obscure words marked (?), notably 2031 @154 line 5.
+- From memory, likely misprints: @66 amṛtād for anṛtād (me: follows it); @81 yad for yo vedādau; @122 juṣamāṇā for nudamānā; @127 lacks "namaḥ śreṣṭhāya", "namo balāya".
+- Likely misprints, translated as intended: @99 line 7 repeats line 6 (standard text has it once); @137 lines 1 and 3 print 'nagṃ for 'nnagṃ (annam).
+- 1928 v208 l5 "sā'bhā॑geyam" is possibly a misprint (bhāgadheyam expected?); not changed. Hard Vedic words in 1928-1929 are marked (?).
+- Likely misprint: verse 252 line 2 'a॒b īṣṭa॑kā', expected 'ab iṣṭakā' (water-bricks). Uncertain forms are marked (?), e.g. 160 'vārād', 251 'sā praṇīte'yam'.
+- 1908, 1909 pass; hard forms marked (?). aaranyakam_03 @106 existing meaning adds "the universe... a greater one", not in the printed lines (they say he arose from Vishvakarman).
+- 1934 and 1935 written, check OK. Unsure, marked (?): abhīṣṇāt, iṣṭarga, arṣṭuḥ, nīta-, vīta-pṛṣṭhāḥ, kaśaḥ. Saw no clear error in site meanings.
+- 1914, 1915 written (121 verses). No clear error seen in existing meanings. Uncertain forms marked (?): nari (v28), asvinapravayah (v17), acchambatkaram (v34), saghyasam (v73).
+- 1940, 1941 written; check OK. No clear errors in site meanings. Possible misprint: 1941 @71 line 3 a॑muṣmi॑n (expected a॒muṣmi॑n). (?) marks unsure words in 1940 @30, @47.
+- 1946, 1947 written. No clear errors seen in existing meanings or text. Unsure Vedic words are marked (?), e.g. krayī (1946@124), maḷhām (1947@21), tanā (1947@43).
+- 1959 input has no verses @9 or @83 (check source). @8 printed 'ū॒rau' may be a misprint for 'urau' (cf. RV 10.131.1). Hard Vedic forms are marked (?).
+- Obscure words marked (?), e.g. 1922 @140, 145, 215. No verse-meaning errors confirmed. Shared scratch vd/build.py and show.py may have been overwritten between agents; mine are in vd/j13.
+- 1952, 1953 pass. No clear errors in site meanings or misprints seen. Marked (?): karuṇyataraḥ, apratikhyātam, jajanat, parīttiḥ, ṛddhiparimitam.
+- 1976 @257 l1 "vi॑car tu॒ragṃ" is unclear (possible misprint), marked (?). Also (?) on uncertain forms, e.g. vāja-bastyau, prāsacīr. No clear errors seen in site meanings.
+- 1971 @126 ca ratha- reads as carathaṃ (moving herds), not chariot. Likely misprints: @117 vanuṣvad (manuṣvad), @124 pratīdayat (pradī-), @99 śvicī- (śvitī-). 1970 @52-56 pipṛgdhi=unite.
+- 1964, 1965 done. 1964 @139 'vṛtvā' is likely a misprint for 'vṛtrā' (RV 7.19.4); kept as printed. Obscure forms marked (?), e.g. 1964 @121, 1965 @48-57.
+- 1989 and 1990 pass; no clear error or misprint found in the inputs. Hard words marked (?), e.g. vivāsasi, āsyasva, aurṇot, śaṅgaye, atrasnū, apravede, turīpam.
+- 1982/1983 pass. @181 'ni mruktyai' is uncertain (marked ?); the site meaning reads it as 'not get free'. Lines that only list cue words (146,172,211,219-221) are glossed as fragments.
+- 1995 @123 line 2: 'brā᳚hmaṇaḥ' likely lacks an avagraha ('brāhmaṇaḥ, non-Brahmin); translated that way. Hard forms are marked (?).
+- 2007 @66 line 1 "ihi॒" is possibly a misprint for "ehi" (the index quotes "asāv ehi"); marked (?). Uncertain forms also carry (?).
+- 2001, 2002 written; check OK. No clear errors seen in site meanings. Uncertain words marked (?): e.g. purandhi, masūsya, añjyeta, bhuvo, jajñi, tejanī, anvabhavat.
+- 2013 and 2014 pass. No clear errors or misprints seen in the existing meanings; uncertain Vedic forms are marked (?).
+- 2033-2035 written. Unsure, marked (?): 392 brahmā, 397 vīrān, 399 ihayāma (possible misprint), 382 kaśaḥ, 379 vīta-pṛṣṭhāḥ. No clear error seen in site meanings.
+- Likely misprints: naasadiiya @3 "agre prake" lacks avagraha (apraketam); naaraayanopanishat @12 "tadid āvan mātram" (taḍidābha-?); shaantipanchakam @22 "bhajayate" (bhājayata).
+- No clear errors in existing meanings. Inputs skip @137 (136 then 138): worth checking. Uncertain forms marked (?): dhnuvate (@160), paḍbīśo (@173).
+- 1923-1925 pass check.py. Uncertain words are marked (?). ghoshashaanti input has no verses 14 or 21; check whether that gap is intended.
+- Input jumps 374 to 376. @339 'tad yuyota' may be a misprint (RV 7.101.5 has 'taj jujoṣat', from memory). @317 word split 'āghātukāni' should be 'aghātukāni'. Unsure words marked (?).
+- 1897 likely misprints: v70 "mita dhyūn" (RV 9.94.4 mitadrau), v71 "san dhattaṃ" (santatyai?), v80 alt "mahyagī" (mahyaṅgī). Obscure words marked (?), esp. v80.
+- braahmanam_1_04 verse meanings 167 and 168 say "the brown summary"; "brown" looks like a stray word. Hard Vedic forms in both files are marked (?).
+- 1930 and 1931 written; check prints OK. Marked (?) as unsure: purūcīr, ṛñjate, āparārdhāth, apivatīm, eṣya, one 'asyai'. No clear error or misprint noticed in the existing meanings.
+- Likely misprints, kept as printed: 1911 @135 'ahīnam' (expected ahīnām), @91 'pitṛṇām' (pitṝṇām). @133 'soma' reads as vocative; site meaning has 'Gandharva of Soma'. Unsure words marked (?).
+- 1916, 1917 written; check OK. Verses 148,180,217,247 are catchword lists. Hard forms carry (?). Only sampled site meanings; e.g. 186 "Protect him well" reads freer than the words.
+- 1954 and 1955 pass. No clear errors seen in site meanings. Marked (?): udārāḥ (v120, 141), āvayat (153, 156), parāñcam (152), 'yathā gopāyata' (148).
+- 1948 and 1949 written; no clear errors or misprints noticed. A few forms marked (?): sagṃśara (1.8), ṛcchati and vyantān (2.1).
+- 1979 has no @154 in its input (Yama reward lines expected there; check source). Uncertain, marked (?): bhuvah 82.4, rksha 95.1/177.1, harase/bharase 168.4.
+- 1972 (51) and 1973 (83) written, check OK. 2_08 input jumps from verse 57 to 59 (no 58). Doubtful Vedic forms are marked (?).
+- 1960 @97: 'me' calls the Brahman priest 'Indra by name'; 'indro nāma' seems to mean Indra himself, not the priest. Hard Vedic forms (e.g. 1961 @182-183) are marked (?).
+- @132 line 3: printed mīvi॒tā may be a misprint for mīvatā (cf. VS 28.13; from memory, unchecked). Marked (?). No error found in the site's verse meanings.
+- 1997 and 1998 pass. Input 1998 jumps from verse 360 to 362 (possibly numbering only). Doubtful forms marked "(?)". No clear error seen in existing meanings.
+- 1991 and 1992 written; check OK. No clear errors seen in site meanings or printed text. Hard ritual words are marked (?), e.g. 3.6 verses 19, 56, 100, 115.
+- 1985: no @ 72 in the input (71 then 73). Verse 71 'me' is garbled: "with 'and two more' words counted" (line says only 'and two'). Hard words are marked (?).
+- 3.11 'me' says 'as in the rite of the Angirases'; the text says only 'like Angiras'. In 3.10 @128, a catchword list, 'veda' and 'na' (ardhamaseshu) are marked (?).
+- Bhagya Suktam: input 2016 omits verses 6-8, which data/vedic/bhaagyasuuktam/text.txt has, so they got no word meanings. Uncertain Vedic forms are marked (?).
+- 2003, 2004 pass. No definite errors or misprints seen. FYI 2004 vv.91-95 are sexually explicit and rendered literally (clinical terms); owner may want to review. Obscure words marked (?).
+- 2029 v79: line 1 prints agṃha॑ṃsaḥ (extra ṃ), line 4 munca॒ntv (for muñcantv); likely misprints. Uncertain words are marked (?).

@@ -49,7 +49,7 @@ Summaries and talks:
 Texts without word and line meanings:
 
 - [x] Ramcharitmanas, Hanuman Chalisa and the other Awadhi texts
-- [ ] The Vedic texts: **only after an acharya has given guidance.** Do not start them alone
+- [ ] The Vedic texts: **only after an acharya has given guidance.** Do not start them alone (the owner, January 1, 2027: there is guidance; give literal translations, and teachers give the rest. Then: a literal translation for now, without commentaries. Word and line meanings are done so, marked on the page; no inner meanings)
 
 Checking:
 
