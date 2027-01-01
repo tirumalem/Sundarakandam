@@ -33,7 +33,7 @@ Inner meanings, written by AI and checked against commentaries:
 - [x] The other texts of Dhanur Masam: 213 verses done. 52 are left out, no commentary on them was found: all 19 of Srinivasa Gadyam, 7 of Saattumurai, 7 of Mangalasasanam, 13 of Goda Chatusloki and the like
 - [x] The rest of the Divya Prabandham: 3,865 of 3,917 pasurams have one; the others have no commentary that was found. Where only one school's commentary exists, the page says so
 - [ ] Sundara Kandam, sarga by sarga, 2,865 verses
-- [ ] Desika stotras and the other stotras
+- [ ] Desika stotras and the other stotras (done, January 1, 2027: 2,802 verses of Swami Desikan's, Kuresha's and Bhattar's stotras, Mukunda Mala, Paduka Sahasram and the Vishnu Sahasranamam, where a commentary was found. The other stotras remain)
 - [ ] Bhagavad Gita, then Narayaneeyam, the rest of the Ramayana, Bhagavatam
 
 Inner meanings from pravachanam:
@@ -54,7 +54,7 @@ Texts without word and line meanings:
 Checking:
 
 - [ ] A scholar reads the doubtful places in `data/meanings/to-check.md` and the words marked "(?)" on the pages
-- [ ] Older verse meanings that `to-check.md` reports as wrong are looked at and corrected, each with its source
+- [x] Older verse meanings that `to-check.md` reports as wrong are looked at and corrected, each with its source (750, listed in `data/meanings/corrections.md`; disputed readings left. The doubts the stotra writers raised afterwards are still open)
 - [ ] The Kannada is read by someone who speaks it
 
 ## Speakers chosen

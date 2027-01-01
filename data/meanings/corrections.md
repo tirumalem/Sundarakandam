@@ -1,0 +1,2254 @@
+# Verse meanings corrected
+
+From the doubts in `to-check.md`. Checked and written by AI; not checked by a scholar.
+
+- **krishna-ashtottara 63**: The name says he wears the cloth Kubja pulled. Source: kubjā-kṛṣṭāmbara-dhara; site data/epics/bhagavatam-10/042.txt (Bhagavatam 10.42)
+  - was: he who drew Kubja to himself, and who wears fine clothes.
+  - now: he who wears the upper cloth that Kubja pulled.
+- **goda-ashtottara 64**: sakthi means thigh, not limb. Source: printed words of the verse
+  - was: she whose limbs are like golden plantain stems.
+  - now: she whose thighs are like golden plantain stems.
+- **goda-ashtottara 66**: suśroṇī means shapely hips, not form. Source: printed words of the verse
+  - was: she of full, graceful form.
+  - now: she of full, shapely hips.
+- **srinivasa-gadyam 3**: The sins and sickness were Kumara's, from slaying Taraka. Source: printed words of the verse (kumāra tāraka samāpanodaya ... vihāpana)
+  - was: where the famed Kumaradhara cures old age, sickness and great sins, and gave back youth
+  - now: where the famed Kumaradhara freed Kumara of the sin, great distress and sickness that came of slaying Taraka, and gave back youth
+- **srinivasa-gadyam 6**: Ramanuja gave the discus and conch, not buildings; the home is the chest. Source: printed words of the verse (rāmānuja kṛta ... ari dara; nija rāmālaya)
+  - was: He wears a garland of forest flowers, like a festoon of fresh leaves on his own lovely home, whose buildings the great teacher Ramanuja had made.
+  - now: In his hands shine the discus and conch that Ramanuja gave him. He wears a garland of forest flowers, like a festoon of fresh leaves on his chest, the home of his Lakshmi, who is like a chain of pure gold.
+- **srinivasa-gadyam 7**: mukula is the bud, not the stem. Source: printed words of the verse (kadaḷī mukula)
+  - was: and his shins humble the plantain stem.
+  - now: and his shins humble the big plantain bud.
+- **raghuvira-gadyam 6**: The Ganga is the honey flowing from his feet; nothing says holier than it. Source: printed words of the verse (vibudha sarid ati bahuḷa madhu gaḷana)
+  - was: The dust of your graceful lotus feet, holier than the Ganga that dances on the crown of moon-crested Shiva,
+  - now: The dust of your graceful lotus feet, from which flows as abundant honey the Ganga that dances on the crown of moon-crested Shiva,
+- **raghuvira-gadyam 14**: The wounds are Rama's own. Source: printed words of the verse (viropita vikaṭa vīravraṇa)
+  - was: healed your heroes' wounds with her firm embrace.
+  - now: healed your wounds of valour with her firm embrace.
+- **raghuvira-gadyam 22**: The shame is at having to fight monkeys, not at losing. Source: printed words of the verse (akṛtacara vanacara raṇakaraṇa vailakṣya)
+  - was: who had shut their eyes in shame at losing to forest-dwelling monkeys in a war never seen before.
+  - now: whose eyes narrowed in shame at having to fight forest-dwelling monkeys, a thing they had never done before.
+- **raghuvira-gadyam 23**: The witness is the younger brother who slew Indrajit. Source: printed words of the verse (maghavajid abhihanana kṛd anuja sākṣika)
+  - was: (Lakshmana's) duel with the rakshasa Indrajit had his slayer Indra for witness: Indrajit had come out angered by the roar of the countless monkeys, a sea of waves, rushing to break up his evil fire rite.
+  - now: Your duel with the rakshasa (Ravana) was witnessed by your younger brother, who had slain Indrajit when he came out angered by the roar of the countless monkeys, a sea of waves, rushing to break up his evil fire rite.
+- **raghuvira-gadyam 25**: It is Rama who is gladdened by the praise. Source: printed words of the verse (surapati nuti mudita)
+  - was: Shiva and the other gods came and rejoiced in praising you.
+  - now: Shiva and the other gods came to you, and you were gladdened by their praise.
+- **raghuvira-gadyam 28**: The lines were restored a hundredfold; the might is not what is measured. Source: printed words of the verse (pūrvakāla prabhava śataguṇa pratiṣṭhāpita dhārmika rājavaṃśa)
+  - was: With a might a hundred times that of old, you set righteous royal lines firmly again, where Parashurama, angered at his father's killing, had destroyed the kings.
+  - now: Where Parashurama, angered at his father's killing, had destroyed the kings, you set righteous royal lines firmly again, a hundred times greater than before.
+- **raghuvira-gadyam 29**: The humbled Gandharvas are the singers of the victory songs. Source: printed words of the verse (bharata kharvita garva gandharva yūtha gīta vijaya gāthā)
+  - was: Hundreds of songs tell how Bharata, devoted to good conduct, humbled the proud Gandharvas.
+  - now: The Gandharvas, whose pride was humbled by Bharata, devoted to good conduct, sing hundreds of songs of your victories.
+- **raghuvira-gadyam 31**: dhanika here means blessed with birth in Saketa, not rich people. Source: printed words of the verse (sāketa janapada jani dhanika jaṅgama)
+  - was: to the people of Saketa, rich and poor, and to every moving and unmoving creature there.
+  - now: to all the moving beings blessed with birth in the land of Saketa, and to every other creature there.
+- **sriranga-gadyam 5**: The tendencies lead to the wrong knowledge and action. Source: printed words of the verse (tad viparyaya jñāna kriyānuguṇa ... pāpavāsanā)
+  - was: of beginningless sinful tendencies and of the wrong knowledge and action that oppose these.
+  - now: of beginningless sinful tendencies that lead to knowledge and action opposed to these.
+- **thiruppalliyezhuchi 6**: kumara taṇḍam is Kumara's army. Source: printed words of the verse (kumara taṇḍam)
+  - was: the host of young gods has poured in like a flood.
+  - now: the army of Kumara has poured in like a flood.
+- **kanninun-siruththambu 11**: It is Nammalvar who loves all who have reached the loving Lord. Source: printed words of the verse; https://divyaprabandham.koyil.org/index.php/2015/02/kanninun-chiruth-thambu-11-anban-thannai/
+  - was: The Lord is full of love, and loves all who come to him; Nambi of southern Kurugur is full of love for that Lord.
+  - now: Nambi of southern Kurugur is full of love for all who have taken refuge in the loving Lord.
+- **saattumurai 16**: In Kannada ಶ್ರೀಮಂತ reads as a rich man; śrī here is glory. Source: printed words of the verse (śrīman śrīraṅgaśriyam)
+  - was: ಶ್ರೀಮಂತನಾದ ಸ್ವಾಮಿಯೇ, ಶ್ರೀರಂಗದ ಸಂಪತ್ತನ್ನು
+  - now: ಶ್ರೀಯುತನಾದ ಸ್ವಾಮಿಯೇ, ಶ್ರೀರಂಗದ ವೈಭವವನ್ನು
+- **irandaam-thiruvandhaadhi 6**: "Rightly" goes with knowing him; there is no "him who knows all". Source: printed words of the verse; https://divyaprabandham.koyil.org/index.php/2017/10/irandam-thiruvandhadhi-6/
+  - was: and with minds full of longing rightly recite and praise the names of him who knows all, will see
+  - now: and with minds full of longing, knowing him rightly, recite his names and praise him, will see
+- **irandaam-thiruvandhaadhi 11**: The joys are the lesser, middling ones of those who serve other gods. Source: printed words of the verse; https://divyaprabandham.koyil.org/index.php/2017/10/irandam-thiruvandhadhi-11/
+  - was: The immortals stand at your door, worship your feet, and live every day in unbroken joy.
+  - now: Those who wait at the doors of the gods and worship their feet get, day after day, only lesser joys that fall short of the highest.
+- **irandaam-thiruvandhaadhi 14**: paṇḍi is the belly, not a house. Source: printed words of the verse; https://divyaprabandham.koyil.org/index.php/2017/10/irandam-thiruvandhadhi-14/
+  - was: do not speak of those who live here building up great homes and gathering blame and sin.
+  - now: do not speak of those who live here only to fill bellies as big as great cities, gathering blame and sin.
+- **irandaam-thiruvandhaadhi 16**: We ready the lake; only he can send the rain. Source: printed words of the verse; https://divyaprabandham.koyil.org/index.php/2017/10/irandam-thiruvandhadhi-16/
+  - was: Even if he does not know who have become his servants, Thirumaal is the one to be held firmly in the mind. Who else but he, who turns the high ground of the forest into a lake, can make the rain pour?
+  - now: Even if one does not know that one is his servant, it is right to hold Thirumaal fully in the mind. We can only make the high ground of the forest into a lake; who else but he can make the rain pour?
+- **irandaam-thiruvandhaadhi 29**: The words about drinking are his, and the result is that mothers cannot trust. Source: printed words of the verse; https://divyaprabandham.koyil.org/index.php/2017/10/irandam-thiruvandhadhi-29/
+  - was: She took you up as her son and said, "He will drink his fill from my fine breast"; you drank, and dealt with her so that the mother never recovered.
+  - now: She took you up as her own son to nurse you at her fine breast; saying, "I will drink my fill," you drank, and so acted that a mother could no longer trust her child.
+- **irandaam-thiruvandhaadhi 45**: The verse is about pride in wealth and grief at its loss, not doubt whether he exists. Source: printed words of the verse; https://divyaprabandham.koyil.org/index.php/2017/11/irandam-thiruvandhadhi-45-uladhenru-irumavar/
+  - was: Those who have always worshipped the feet of the Lord of Venkatam, who is the Veda beyond all measure and whose feet are touched by the crowns of the gods, stand proud and firm, saying "He is there." They never go near the weakness of doubt that asks, "Is he there, or is he not?"
+  - now: Those who have given themselves to the feet of the Lord of Venkatam, who is spoken of by the boundless Vedas and whose feet are touched by the crowns of the gods, are not puffed up, thinking "We have wealth," nor do they go anywhere near losing heart, saying "What we had is gone."
+- **irandaam-thiruvandhaadhi 88**: The verse says the door closes on those who do not take his way. Source: printed words of the verse; https://divyaprabandham.koyil.org/index.php/2018/02/irandam-thiruvandhadhi-88/
+  - was: Now I know that the door of the guarded city of the gods has opened, but only for those who walk the unfailing path of my father of southern Thiruvarangam. Once they have left behind the thorny hell that never lets go, it opens for them even before they arrive.
+  - now: Now I know: except for those who walk the unfailing way of my father of southern Thiruvarangam, the door of the guarded city of the immortals is shut, before they can rid themselves of the thorny hell that never lets go and reach it.
+- **irandaam-thiruvandhaadhi 90**: āḻēnē means "shall I not rule?", not "would I still want". Source: printed words of the verse; https://divyaprabandham.koyil.org/index.php/2018/02/irandam-thiruvandhadhi-90/
+  - was: would I still want to rule this earth? Would I still seek to become lord even of the gods and go to live in the world of heaven?
+  - now: shall I not rule this earth? Shall I not become a god even to the gods and live in the world of heaven?
+- **moonraam-thiruvandhaadhi 29**: There is no "O heart"; it is Yashoda who approaches him and nurses him. Source: koyil.org word-by-word page for this pasuram (divyaprabandham.koyil.org, moonram thiruvandhadhi); printed words of the verse
+  - was: The cowherd woman picked up the Lord who had drunk the demoness's milk and, without fear, gave him her own breast. O heart, reach him, whose lovely form is dark as night, whose sweet mouth is red as coral, and whose words are a baby's prattle.
+  - now: The cowherd woman went close to him, whose lovely form is dark as night, whose sweet mouth is red as coral and whose words are a baby's prattle; she picked up the Lord who had drunk the demoness's milk and, without fear, gave him her own breast.
+- **moonraam-thiruvandhaadhi 23**: mālāy is love-struck, not "like a garland". Source: koyil.org word-by-word page for this pasuram (divyaprabandham.koyil.org, moonram thiruvandhadhi); printed words of the verse
+  - was: my mind comes, itself become like a tulasi garland, full of love.
+  - now: my mind turns, wholly immersed and bewildered with love.
+- **moonraam-thiruvandhaadhi 17**: sellāda are the days yet to come, which also become true days. Source: koyil.org word-by-word page for this pasuram (divyaprabandham.koyil.org, moonram thiruvandhadhi); printed words of the verse
+  - was: The days that have passed do not count; the day on which one says "the red-eyed Maal is our Maal", every such day, is a true day.
+  - now: Once there comes a day on which one says "the red-eyed Maal is our Maal", the days gone by, the days yet to come, every day, become true days.
+- **moonraam-thiruvandhaadhi 41**: pozil here is the worlds, not groves. Source: koyil.org word-by-word page for this pasuram (divyaprabandham.koyil.org, moonram thiruvandhadhi); printed words of the verse
+  - was: and his feet covered all eight directions and all the dense groves.
+  - now: and his feet covered all eight directions and all the crowded worlds.
+- **moonraam-thiruvandhaadhi 60**: piṇai describes the twin marudha trees, not herds. Source: koyil.org word-by-word page for this pasuram (divyaprabandham.koyil.org, moonram thiruvandhadhi); printed words of the verse
+  - was: Long ago he fully protected the cows and their herds, went between the marudha trees
+  - now: Long ago he protected all the cows without leaving one out, went between the twin marudha trees
+- **moonraam-thiruvandhaadhi 94**: ponRAmai is "so that I do not perish", not "undying". Source: koyil.org word-by-word page for this pasuram (divyaprabandham.koyil.org, moonram thiruvandhadhi); printed words of the verse
+  - was: The undying Mayan entered my heart, and there
+  - now: So that I would not perish, Mayan entered my heart, and there
+- **moonraam-thiruvandhaadhi 100**: The verse takes refuge in Thiru, whom he embraces. Source: koyil.org word-by-word page for this pasuram (divyaprabandham.koyil.org, moonram thiruvandhadhi); printed words of the verse
+  - was: Our refuge forever is the Lord who holds the discus, whose mountain-like chest wears a garland of cool tulasi. He is embraced by Thiru, the Lady who sits on the honey-filled flower, whose long, lovely lotus eyes flash like lightning in a sky full of dark clouds.
+  - now: Our refuge for ever is Thiru, the Lady who sits on the honey-filled flower, whose long, lovely lotus eyes flash like lightning in a sky full of dark clouds, and whom the discus-bearer, with a garland of cool tulasi on his mountain-like chest, holds in his embrace.
+- **mudhal-thiruvandhaadhi 27**: kār kōḍu is the conch that sounds like a cloud, not black bulls' horns. Source: koyil.org word-by-word page for this pasuram (kār kōḍu, the cloud-voiced conch); printed words of the verse
+  - was: These are the hands of the one who held up a mountain as an umbrella, split open the mouth of the horse, shot through the seven maraa trees with his bow, broke the tusks of the murderous battle elephant, felled the flowering kurundha tree, and seized the horns of the dark bulls.
+  - now: These are the hands of him who holds the conch that sounds like a rain cloud: the hands that held up a mountain as an umbrella, split open the mouth of the horse, shot through the seven maraa trees with a bow, broke the tusks of the murderous battle elephant, and felled the flowering kurundha tree.
+- **mudhal-thiruvandhaadhi 82**: pārasi is Dvadashi. Source: printed words of the verse; https://divyaprabandham.koyil.org/index.php/2017/08/mudhal-thiruvandhadhi-82/
+  - was: On festival days, women with sword-like eyes
+  - now: On Dvadashi days, women with sword-like eyes
+- **mudhal-thiruvandhaadhi 89**: The Alvar asks who equals him, not who is his own. Source: printed words of the verse; https://divyaprabandham.koyil.org/index.php/2017/09/mudhal-thiruvandhadhi-89/
+  - was: Who else is there to be my own? My Lord alone is like himself; there is no other. Besides this, I have a boon:
+  - now: Who is there to equal me? Even my Lord is a match only for himself, not for me. For I have this boon:
+- **mudhal-thiruvandhaadhi 74**: Vishnu is the protector of Shiva; the two do not protect together. Source: printed words of the verse; https://divyaprabandham.koyil.org/index.php/2017/08/mudhal-thiruvandhadhi-74/
+  - was: He with the bull, and he who rides the bird; he who burned the forts, and he who tore open the chest; he smeared with ash, and he of the shining gem color; he who has a lady as one half, and he who has the flower lady; he of long matted hair, and he of the tall crown; he who bears the Ganga, and he of the long striding foot: these together are our protection.
+  - now: Shiva has the bull, burned the forts, is smeared with ash, has a lady as one half, has long matted hair and bears the Ganga. Vishnu rides the bird, tore open the chest, has the colour of a shining gem, has the flower lady, wears the tall crown and has the long striding foot. He, Vishnu, is the protector of Shiva.
+- **naachchiyaar-thirumozhi 11**: The line is an ironic question, not "only if". Source: koyil.org word-by-word page for this pasuram (divyaprabandham.koyil.org, nachchiyar thirumozhi); printed words of the verse
+  - was: Only if our mother-in-law has you as her son will our suffering end.
+  - now: If our mother-in-law has borne such a one as you for her son, will our torment ever end?
+- **naachchiyaar-thirumozhi 19**: mey-ppiṇakku is a bodily tussle. Source: koyil.org word-by-word page for this pasuram (divyaprabandham.koyil.org, nachchiyar thirumozhi); printed words of the verse
+  - was: If you seize us and start a real quarrel
+  - now: If you catch hold of us and wrestle body to body
+- **naachchiyaar-thirumozhi 39**: It was one stride each, not one step for both. Source: koyil.org word-by-word page for this pasuram (divyaprabandham.koyil.org, nachchiyar thirumozhi); printed words of the verse
+  - was: took the heavens and the earth with a single step.
+  - now: took the heavens and the earth, each with one stride.
+- **naachchiyaar-thirumozhi 79**: ulaṅgu is a large gnat, not a disease. Source: koyil.org word-by-word page for this pasuram (divyaprabandham.koyil.org, nachchiyar thirumozhi); printed words of the verse
+  - was: Like a wood-apple hollowed out by disease,
+  - now: Like a wood-apple eaten hollow by huge gnats,
+- **naachchiyaar-thirumozhi 75**: The closing line asks how she can bear it. Source: koyil.org word-by-word page for this pasuram (divyaprabandham.koyil.org, nachchiyar thirumozhi); printed words of the verse
+  - was: and here I stay in the depth of night, a target for the southern breeze.
+  - now: how am I to stay here in the depth of night, a target for the southern breeze?
+- **naachchiyaar-thirumozhi 76**: The closing line is a question. Source: koyil.org word-by-word page for this pasuram (divyaprabandham.koyil.org, nachchiyar thirumozhi); printed words of the verse
+  - was: O merciful clouds, I keep my life alive only by singing the qualities of my Govindan of Thiruvenkatam with its cool waterfalls.
+  - now: O merciful clouds, how can I keep my life by only singing the qualities of my Govindan of Thiruvenkatam with its cool waterfalls?
+- **naachchiyaar-thirumozhi 86**: He seizes her bangles, not her. Source: koyil.org word-by-word page for this pasuram (divyaprabandham.koyil.org, nachchiyar thirumozhi); printed words of the verse
+  - was: has entered the home of me, a girl of striped bangles, and seized me by force. Is that just?
+  - now: has come into my house and snatched away my striped bangles by force. Is that just?
+- **naachchiyaar-thirumozhi 101**: He is held in her heart, not she in his. Source: koyil.org word-by-word page for this pasuram (divyaprabandham.koyil.org, nachchiyar thirumozhi); printed words of the verse
+  - was: can you make the beautiful Lord who stands in Thiruvenkatam of good springs hold me so close that I am held within his heart, press me tight and crush me, and then pour yourself down?
+  - now: can you bring the beautiful Lord who stands in Thiruvenkatam of good springs into my heart, so that I hold him close there while he crushes me in his embrace, and then pour yourself down?
+- **naachchiyaar-thirumozhi 105**: ammanaimīr addresses ladies; there is no ball game. Source: koyil.org word-by-word page for this pasuram (divyaprabandham.koyil.org, nachchiyar thirumozhi); printed words of the verse
+  - was: O lovely girls playing the ammanai ball game!
+  - now: O lovely ladies!
+- **naachchiyaar-thirumozhi 106**: Irony: it is his want he fills with her bangles. Source: koyil.org word-by-word page for this pasuram (divyaprabandham.koyil.org, nachchiyar thirumozhi); printed words of the verse
+  - was: Will he not take away the sorrow I suffer over my lovely bangles?
+  - now: Is it with my lovely bangles, then, that he will end his own want?
+- **naachchiyaar-thirumozhi 128**: tazai are feather parasols. Source: koyil.org word-by-word page for this pasuram (divyaprabandham.koyil.org, nachchiyar thirumozhi); printed words of the verse
+  - was: as he comes behind the herds through the leafy groves
+  - now: as he comes behind the herds under a grove of peacock-feather parasols
+- **naachchiyaar-thirumozhi 142**: vīṭṭai is a home, not destruction. Source: koyil.org word-by-word page for this pasuram (divyaprabandham.koyil.org, nachchiyar thirumozhi); printed words of the verse
+  - was: "Did you see the Pure One with the cool great lotus navel, who brought forth Brahma and the others first, saying 'Create the world', and who plays at destroying it too?"
+  - now: "Did you see the Pure One at play, who made a home of the cool great lotus of his navel and brought forth Brahma and the others, saying 'Create the world'?"
+- **naanmugan-thiruvandhaadhi 18**: Depending on his devotees outdoes even praising him; it is not about other gods. Source: koyil.org word-by-word page for this pasuram (divyaprabandham.koyil.org, nanmugan thiruvandhadhi); printed words of the verse
+  - was: There are those who praise, as the one above all, the mighty lion who with his sharp nails tore into two halves the chest of the hostile demon. Can the penance of those who cling to other gods ever win over such people?
+  - now: The penance of those who depend on the devotees will surely win over even those who praise, as a thing apart, the mighty lion who with his sharp nails tore into two halves the chest of the hostile demon.
+- **naanmugan-thiruvandhaadhi 50**: māyan urai is his word, which is in the heart. Source: koyil.org word-by-word page for this pasuram (divyaprabandham.koyil.org, nanmugan thiruvandhadhi); printed words of the verse
+  - was: For in my heart is Kannan, who lies on the river bank, the wondrous one who lies on the ocean, and who lies in the words of praise.
+  - now: For in my heart lies the word of Kannan who reclines on the river bank, of the wondrous one who reclines on the ocean.
+- **naanmugan-thiruvandhaadhi 12**: The four are the kinds of birth, not the Vedas. Source: koyil.org word-by-word page for this pasuram (divyaprabandham.koyil.org, nanmugan thiruvandhadhi); printed words of the verse
+  - was: You resolved that those who do not honour the four Vedas should go and fall.
+  - now: You resolved that those who do not regard you should go and fall into the four kinds of birth.
+- **naanmugan-thiruvandhaadhi 40**: veṟpu eṉṟu is "as a mere hill". Source: koyil.org word-by-word page for this pasuram (divyaprabandham.koyil.org, nanmugan thiruvandhadhi); printed words of the verse
+  - was: I sang of Venkatam, calling it the holy mountain.
+  - now: I sang of Venkatam, merely naming it as a hill.
+- **naanmugan-thiruvandhaadhi 63**: It was Adisesha who taught the star lore. Source: koyil.org word-by-word page for this pasuram (divyaprabandham.koyil.org, nanmugan thiruvandhadhi); printed words of the verse
+  - was: And so I spent my time on you, who rest on the fierce serpent and who told at length the lore of the hosts of stars and of war:
+  - now: And so I spent my time on you, who dwell within the fierce serpent Adisesha that taught at length the movements of the hosts of stars:
+- **naanmugan-thiruvandhaadhi 68**: The verse says even if they forget the name. Source: koyil.org word-by-word page for this pasuram (divyaprabandham.koyil.org, nanmugan thiruvandhadhi); printed words of the verse
+  - was: Those people who hold to the name of the Lord and who never, even by forgetting, worship other gods, bow to them and pass by them as you would pass holy men.
+  - now: Those people who, even if they forget the Lord's name, do not worship other gods: bow to them and pass by them humbly, as holy men would.
+- **naanmugan-thiruvandhaadhi 93**: The verse does not speak of the flood water draining. Source: koyil.org word-by-word page for this pasuram (divyaprabandham.koyil.org, nanmugan thiruvandhadhi); printed words of the verse
+  - was: who, when the waters of the great flood had drained away, gave bodies to the many living beings and cared for them!
+  - now: who, when at the great deluge the many living beings had lost their bodies and senses, gave them bodies again and cared for them!
+- **periya-thirumadal 17**: The breeze, not the women, wears the pollen. Source: printed words of the verse (Tamil syntax of the lines)
+  - was: They wear the small fragrant pollen of the bright blue lilies, scattered when the swans trample them,
+  - now: Wearing the small fragrant pollen of the bright blue lilies, scattered when the swans trample them,
+- **periya-thirumadal 18**: The breeze slaps its shoulders and is followed by the bees. Source: printed words of the verse (Tamil syntax of the lines)
+  - was: they playfully strike their shoulders with fragrant mandaara flowers, while jewel-bright bees from the kalpaka blossoms follow behind them, and a sweet, gentle flower breeze enters and dries the fragrant sandal paste on their young breasts.
+  - now: slapping its shoulders with clustered, fragrant mandaara flowers, with jewel-bright bees from the kalpaka blossoms following behind it, a sweet, gentle flower breeze enters and dries the fragrant sandal paste on young breasts.
+- **periya-thirumadal 45**: The lotus simile belongs to the chest, mouth, feet, hands and eyes, not the ornaments. Source: printed words of the verse (Tamil syntax of the lines)
+  - was: Like a forest of golden lotuses blooming on a sapphire mountain, his hanging sacred thread, his armlets, his lasting earrings, his necklace and his tall crown shone and spread their light,
+  - now: All these shone and spread their light like a forest of golden lotuses blooming on a sapphire mountain. There too were his hanging sacred thread, his armlets, his lasting earrings, his necklace and his tall crown,
+- **periya-thirumozhi 29**: valam koḷ is circling in worship, not victorious. Source: printed words of the verse; https://divyaprabandham.koyil.org/index.php/2021/02/periya-thirumozhi-1-3-9/
+  - was: where victorious devotees, holding garlands of cool thulasi,
+  - now: where devotees who walk round it in worship, holding garlands of cool thulasi,
+- **periya-thirumozhi 83**: anṟē is "right then", not "today". Source: printed words of the verse; https://divyaprabandham.koyil.org/index.php/2021/06/periya-thirumozhi-1-9-3/
+  - was: this very day I have come and reached you.
+  - now: that very moment I have come and reached you.
+- **periya-thirumozhi 136**: The sense is that none equals him. Source: printed words of the verse; https://divyaprabandham.koyil.org/index.php/2021/09/periya-thirumozhi-2-4-6/
+  - was: He is of such greatness that there is none but him for you.
+  - now: His greatness is such that it is said of him, "There is none equal to you."
+- **periya-thirumozhi 155**: It is the heart that is not to bow to the Jains' lord. Source: printed words of the verse; https://divyaprabandham.koyil.org/index.php/2021/11/periya-thirumozhi-2-6-5/
+  - was: The Jain fools with small peacock-feather brooms, and others like them, do not bow to that Lord who is called the lord of all knowledge.
+  - now: Do not bow to the one whom the Jain fools with small peacock-feather brooms, and others like them, call the lord of all knowledge.
+- **periya-thirumozhi 329**: kaḷaṅkani is the karonda (ಕವಳೆ) fruit; ಕಳಲೆ is a bamboo shoot. Source: printed words of the verse; https://divyaprabandham.koyil.org/index.php/2023/03/periya-thirumozhi-4-3-9/
+  - was: "ಕಳಲೆಹಣ್ಣಿನ ಬಣ್ಣದವನೇ! ಕಣ್ಣನೇ!
+  - now: "ಕವಳೆಹಣ್ಣಿನ ಬಣ್ಣದವನೇ! ಕಣ್ಣನೇ!
+- **periya-thirumozhi 421**: mām pozil is a mango grove. Source: printed words of the verse; https://divyaprabandham.koyil.org/index.php/2023/07/periya-thirumozhi-5-3-1/
+  - was: the southern breeze enters the great groves beside the public halls
+  - now: the southern breeze enters the mango groves beside the public halls
+- **periya-thirumozhi 424**: mām pozil is a mango grove. Source: printed words of the verse; https://divyaprabandham.koyil.org/index.php/2023/08/periya-thirumozhi-5-3-4/
+  - was: from pecking the tender shoots in the great groves
+  - now: from pecking the tender shoots in the mango groves
+- **periya-thirumozhi 441**: vāy veruvi is babbling, not crying in fear. Source: printed words of the verse; https://divyaprabandham.koyil.org/index.php/2023/11/periya-thirumozhi-5-5-1/
+  - was: now cries out in fear, "Venkatame!
+  - now: now babbles as if in delirium, "Venkatame!
+- **periya-thirumozhi 444**: pēy māya is "so that the demoness died". Source: printed words of the verse; https://divyaprabandham.koyil.org/index.php/2023/11/periya-thirumozhi-5-5-4/
+  - was: who drank from the deceitful demoness's breast and swallowed this world.
+  - now: who drank from the demoness's breast so that she died, and who swallowed this world.
+- **periya-thirumozhi 462**: guṇaṅgaḷ are qualities that they praise, not works. Source: printed words of the verse; https://divyaprabandham.koyil.org/index.php/2024/12/periya-thirumozhi-5-7-2/
+  - was: He has Indra, Brahma and Eesan carry out his countless works;
+  - now: Indra, Brahma and Eesan praise his countless qualities;
+- **periya-thirumozhi 564**: oḷiyā means stealthily. Source: printed words of the verse; https://divyaprabandham.koyil.org/index.php/2025/08/periya-thirumozhi-6-7-4/
+  - was: Saying that he kept on eating butter,
+  - now: Saying that he had eaten butter on the sly,
+- **periya-thirumozhi 614**: aṟiyādirundaṟiyēn is "I was never unaware". Source: printed words of the verse; https://divyaprabandham.koyil.org/index.php/2025/09/periya-thirumozhi-7-2-4/
+  - was: yet I, your servant, did not know that you were dwelling there.
+  - now: and I, your servant, have never been unaware that you dwell there.
+- **periya-thirumozhi 638**: Death and sin spare the one who thinks of those devotees. Source: printed words of the verse; https://divyaprabandham.koyil.org/index.php/2025/10/periya-thirumozhi-7-4-8/
+  - was: I know that cruel death will not devour them, and endless sins will not come near them.
+  - now: I know that cruel death will not devour one who so thinks of them, and endless sins will not come near.
+- **periya-thirumozhi 670**: The word is kanni (unfailing), not kaṇṇi (garland). Source: printed words of the verse; https://divyaprabandham.koyil.org/index.php/2025/11/periya-thirumozhi-7-7-10/
+  - was: Kalikanri of strong shoulders that always wear garlands,
+  - now: Kalikanri of ever-unfailing strong shoulders,
+- **periya-thirumozhi 688**: Parrots learn the women's speech. Source: printed words of the verse; https://divyaprabandham.koyil.org/index.php/2026/01/periya-thirumozhi-7-9-8/
+  - was: where parrot-like young girls chatter with their red lips
+  - now: where parrots learn the speech of young women's red lips
+- **periya-thirumozhi 810**: kaṭal perum paṭai is an army vast as the sea. Source: printed words of the verse; https://divyaprabandham.koyil.org/index.php/2026/08/periya-thirumozhi-9-1-10/
+  - was: he went across the sea with a great army and,
+  - now: he went with an army vast as the sea and,
+- **periya-thirumozhi 833**: The words do not speak of coming back. Source: printed words of the verse; https://divyaprabandham.koyil.org/index.php/2026/10/periya-thirumozhi-9-4-3/
+  - was: will it stay there, not knowing when to come back?
+  - now: will it stand waiting there, not knowing the right moment?
+- **periya-thirumozhi 844**: veṇ nāgu aṇaindu is joining a white young cow. Source: printed words of the verse; https://divyaprabandham.koyil.org/index.php/2026/10/periya-thirumozhi-9-5-4/
+  - was: adorned with black beads and white shells,
+  - now: adorned with black beads and nestling against a white young cow,
+- **periya-thirumozhi 848**: eydu is to shoot arrows. Source: printed words of the verse; https://divyaprabandham.koyil.org/index.php/2026/11/periya-thirumozhi-9-5-8/
+  - was: and comes in this way to reach me,
+  - now: and comes in this way to shoot at me,
+- **periya-thirumozhi 874**: 'ninaindavar manam koNDa koyil' is the temple dear to the one who willed Tadaka's death. Source: Words of the verse itself
+  - was: He takes the hearts of those who think of him, and his temple is cool Maalirunjolai
+  - now: The temple that he who willed this has taken to his heart is cool Maalirunjolai
+- **periya-thirumozhi 896**: evalam is skill in archery, not power to command. Source: Koyil word meanings of 9.5.8 (evalam = ability to shoot): https://divyaprabandham.koyil.org/index.php/2026/11/periya-thirumozhi-9-5-8/
+  - was: and he ended that king's power to command
+  - now: and he put an end to that king's might as an archer
+- **periya-thirumozhi 912**: The two shoulders and one head are Rama's, not the speakers'. Source: Words of the verse itself
+  - was: with just two matching shoulders and one head, we did not live on his side.
+  - now: we did not live on the side of the One who has just two matching shoulders and one head.
+- **periya-thirumozhi 916**: The queen is the speakers' lord's (Rama's), not withheld by 'your chief'. Source: Words of the verse itself
+  - was: Even to that very monkey your chief would not hand back the queen.
+  - now: Yet your lord's queen was not handed back even to that very monkey.
+- **periya-thirumozhi 942**: tadippa means to swell (with joy). Source: Words of the verse itself
+  - was: so that the mothers' hearts are troubled.
+  - now: so that the mothers' hearts swell with joy.
+- **periya-thirumozhi 971**: The waist is likened to a snake for slenderness, not to a hood. Source: Words of the verse itself
+  - was: when the girls with waists like a snake's hood begged you
+  - now: when the girls with waists slender as a snake begged you
+- **periya-thirumozhi 1026**: karai is a mortar describing the legs, not a stain. Source: Words of the verse itself
+  - was: He showed grace to the elephant with great feet and ichor-stained face;
+  - now: He showed grace to the elephant with thick, mortar-like legs;
+- **periya-thiruvandhaadhi 2**: 'maal' here is our bewilderment, not the Lord addressed. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2018/10/periya-thiruvandhadhi-2/
+  - was: see, our Maal, these are just our ways.
+  - now: see, these are only our own bewilderment.
+- **periya-thiruvandhaadhi 3**: The verse speaks of taking up and giving up, not removing blocks. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2018/10/periya-thiruvandhadhi-3/
+  - was: I cannot by myself remove all these blocks that stand in my way.
+  - now: I cannot by myself take up the one or give up the other.
+- **periya-thiruvandhaadhi 13**: The verse says such giving is not against custom; masters lose their own for servants. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2018/10/periya-thiruvandhadhi-13/
+  - was: O Lord, we have seen that when your devotees ask, you even take the side against what is fair and give up fairness itself.
+  - now: O Lord, it is nothing against custom, nor a bargain: we have seen masters even lose what is theirs when their servants ask.
+- **periya-thiruvandhaadhi 26**: It is the poet and his heart who agree to drive out the sins with the Lord's grace. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2018/10/periya-thiruvandhadhi-26/
+  - was: I and my heart are now of one mind. Our Lord, whose great body is like darkness, will drive away our mighty sins, beating them with the stick called grace that he has given, so that they flee into the forests and the hills.
+  - now: I and my heart have now agreed together to drive away our mighty sins, beating them with the stick called grace, given by our Lord whose great body is like darkness, so that they flee into the forests and the hills.
+- **periya-thiruvandhaadhi 28**: The sentence is conditional: our eyes will see when the inner eye perceives. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2018/10/periya-thiruvandhadhi-28/
+  - was: Some day our eyes will surely see the dark form of the Lord who holds the discus, even though today we do not see it. That form, which the outer eye can never see, the inner eye called the heart sees by knowing him.
+  - now: The day the inner eye called the heart truly perceives that form, which the outer eye can never see, that very day our eyes too will see the dark form of the Lord who holds the discus; it is only now that we do not see it.
+- **periya-thiruvandhaadhi 30**: It is the sins that would tuck in their clothes and stand aside, not the Lord. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2018/10/periya-thiruvandhadhi-30/
+  - was: Now that my red-eyed Maal stands there in my small heart, tucking up his garment and settling in, is it not fitting that the mighty sins should step back and leave?
+  - now: My small heart hardly has room even for the glories of my red-eyed Maal; so rather than standing aside there, meekly tucking in their clothes, is it not better that the mighty sins take their steps back and go?
+- **periya-thiruvandhaadhi 46**: The place of no return is the goal (the Lord), not hell. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2018/10/periya-thiruvandhadhi-46/
+  - was: as your only refuge, to save you from falling into the cruel hell, the great place from which there is no escape.
+  - now: as the great goal from which there is no return, and as the refuge that saves you from falling into cruel hell.
+- **periya-thiruvandhaadhi 57**: The words give a swirling flood of blood filling low ground; 'weak places' and 'flesh' are not there. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2018/10/periya-thiruvandhadhi-57/
+  - was: grasped him at his weak places, and tore open his chest, so that a flood of blood and flesh surged everywhere and his life came to an end.
+  - now: and tore open his chest, so that his glory came to an end and a flood of blood surged, swirling, into the low places everywhere.
+- **periya-thiruvandhaadhi 58**: The verse asks for not forgetting as his wealth. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2018/10/periya-thiruvandhadhi-58/
+  - was: what I want beside you is that I never forget you.
+  - now: the wealth I ask for is that I never forget you.
+- **periya-thiruvandhaadhi 60**: The verse leaves the choice to the heart: follow or do not. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2018/10/periya-thiruvandhadhi-60/
+  - was: O my heart, without turning to look at anything else, follow and stand firm behind the wondrous Lord who wears the honeyed thulasi.
+  - now: O my heart, follow the wondrous Lord who wears the honeyed thulasi, without turning to look at anything else, or do not follow him, as you will.
+- **periya-thiruvandhaadhi 81**: The lack is of companions to enjoy his glories, not of other support. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2018/10/periya-thiruvandhadhi-81/
+  - was: that these unworthy servants have no support at all other than his glories.
+  - now: that these servants are unworthy and have no companion even for dwelling on his glories.
+- **periya-thiruvandhaadhi 84**: 'Where are you' is the cry to the Lord, not a question to fate. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2018/10/periya-thiruvandhadhi-84/
+  - was: you do not join them. O ruinous fate, where did you come from? My heart, not praising him, stay that way if you can bear it.
+  - now: you do not join them. What a ruinous fate! My heart, if you can bear it, stay there without praising him and crying to him, "Where are you?"
+- **periyaazhvaar-thirumozhi 39**: The verse names a bordered cloth and golden bangles. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2025/07/periyazhwar-thirumozhi-1-3-8/
+  - was: with a golden dagger, heavy bangles, a gem ornament
+  - now: with a golden dagger, a fine bordered cloth, golden bangles, a gem ornament
+- **periyaazhvaar-thirumozhi 17**: What is plucked and carried off is the tusks. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2025/06/periyazhwar-thirumozhi-1-2-7/
+  - was: overpowered him, snatched it away and ran off.
+  - now: overpowered him, plucked out the elephant's tusks and ran off with them.
+- **periyaazhvaar-thirumozhi 64**: The child is to clap on the chief's lap. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2025/08/periyazhwar-thirumozhi-1-6-2/
+  - was: slip down from my hip and go clap your hands, chappaani, before the king of your cowherds.
+  - now: slip down from my hip and clap your hands, chappaani, on the lap of the king of your cowherds.
+- **periyaazhvaar-thirumozhi 49**: The line invites the moon to see its fault and become fit to serve. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2025/08/periyazhwar-thirumozhi-1-4-8/
+  - was: If you commit the fault of belittling him, you will surely pay for it yourself.
+  - now: If you see that belittling him was a fault, you too will be fit to serve him.
+- **periyaazhvaar-thirumozhi 97**: The second ornament is a coral one for the forearm, not a waist ornament. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2025/09/periyazhwar-thirumozhi-1-9-2/
+  - was: Tying on tinkling bells and a waist ornament
+  - now: Tying on tinkling bells and a little coral wristlet
+- **periyaazhvaar-thirumozhi 100**: The shade is a parasol of peacock feathers, not a leaf grove. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2025/09/periyazhwar-thirumozhi-1-9-5/
+  - was: he plays beneath the grove of dark leaves that make many shady spots
+  - now: he plays under a dark canopy of many-eyed peacock feathers, shady as a grove
+- **periyaazhvaar-thirumozhi 136**: The headache is the mother's worry for the child, not part of his speech. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2025/11/periyazhwar-thirumozhi-2-3-10/
+  - was: You said, "What do these women or you lose? If my ears swell and burn and do not heal, my head will ache." So I let it go; was that not my fault?
+  - now: You said, "What do these women or you lose if my ears swell and burn?" I let it be when you were little, thinking your head would ache if you could not bear it; was that not my fault?
+- **periyaazhvaar-thirumozhi 140**: The dirt stays on him and rubs off as he lies; he is not rubbing it hard in. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2025/11/periyazhwar-thirumozhi-2-4-1/
+  - was: I will not let you lie down tonight rubbing them hard into your body.
+  - now: I tell you firmly, I will not let you lie down to sleep tonight rubbing yourself with all this on you.
+- **periyaazhvaar-thirumozhi 162**: The curls are the child's own hair; no girls are mentioned. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2026/01/periyazhwar-thirumozhi-2-6-3/
+  - was: Leaving behind the girls with curly hair, he runs ahead to graze the little calves.
+  - now: His thick curls parting as he goes, he runs ahead to graze the little calves.
+- **periyaazhvaar-thirumozhi 223**: The turmeric belongs to his roaming and is not a means to stop it. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2026/03/periyazhwar-thirumozhi-3-2-2/
+  - was: Instead of rubbing him with turmeric paste so that he would not roam the village with the girls, breaking their little sand houses and doing mischief everywhere, why did I send my child
+  - now: Instead of letting him roam the village with the girls, smeared with clinging turmeric, breaking their little sand houses and doing mischief everywhere, why did I send my child
+- **periyaazhvaar-thirumozhi 232**: tOnRi is the glory lily. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2026/04/periyazhwar-thirumozhi-3-3-1/
+  - was: and in the other ear a red thondri flower above it;
+  - now: and in the other ear a red glory lily flower;
+- **periyaazhvaar-thirumozhi 277**: The innocence described is the daughter's. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2026/05/periyazhwar-thirumozhi-3-7-4/
+  - was: A boy who looks poor and innocent came and tricked my daughter
+  - now: A young boy came and tricked my simple, unknowing daughter
+- **periyaazhvaar-thirumozhi 307**: Sita bound Rama with the jasmine garland, not the reverse. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2026/06/periyazhwar-thirumozhi-3-10-2/
+  - was: he bound you with a great jasmine garland.
+  - now: you bound him with a great jasmine garland.
+- **periyaazhvaar-thirumozhi 314**: The far-famed one is King Janaka, whose sacrifice it was. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2026/06/periyazhwar-thirumozhi-3-10-9/
+  - was: saw the ring of him whose fame fills all directions, who, on the day he went to the fire sacrifice, broke the bow in the middle of the great assembly.
+  - now: saw the ring of the one who broke the bow in the middle of the great assembly on the day he went to the fire sacrifice of the king whose fame fills all directions.
+- **periyaazhvaar-thirumozhi 289**: The words are a direction to sit upright, not praise. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2026/06/periyazhwar-thirumozhi-3-8-5/
+  - was: embrace my daughter and say, "You are a stately one"?
+  - now: embrace my daughter and say, "Sit up straight"?
+- **periyaazhvaar-thirumozhi 359**: The verse is not a command; it praises those who call the Lord's names instead of relatives at death. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2026/08/periyazhwar-thirumozhi-4-5-1/
+  - was: Do not let your mind run wherever desire leads, bewildered by "mother, father, my sons, my land, my wife with fragrant long hair," and then at the moment of death lie with your mouth shut. Those who say "Kesava! Purushothama!" and "Faultless One who became the boar!" gain a greatness that is beyond us to describe.
+  - now: Their minds may run wherever desire leads; yet if at the moment of death they do not open their mouths to cry in bewilderment, "Mother, father, my sons, my land, my wife with fragrant long hair!", but say "Kesava! Purushothama!" and "Faultless One who became the boar!", the greatness they gain is beyond us to describe.
+- **periyaazhvaar-thirumozhi 322**: The verse offers a small clue. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2026/07/periyazhwar-thirumozhi-4-1-7/
+  - was: come, I will tell you the signs of your Lord:
+  - now: come, I will give you a small clue:
+- **periyaazhvaar-thirumozhi 365**: The messengers come like bull-tamers, not humble attendants. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2026/08/periyazhwar-thirumozhi-4-5-7/
+  - was: come in like humble attendants, then tie you with strong rope
+  - now: burst in like men who subdue bulls, then tie you with strong rope
+- **periyaazhvaar-thirumozhi 400**: The flowers sway gently; they do not grow weary. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2026/10/periyazhwar-thirumozhi-4-9-1/
+  - was: are swayed by the wind until they grow weary.
+  - now: sway gently in the wind.
+- **periyaazhvaar-thirumozhi 402**: Souls pass through the sun's orb on the way up. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2026/10/periyazhwar-thirumozhi-4-9-3/
+  - was: He lifts his devotees up into the orb of the bright sun
+  - now: He lifts his devotees up through the orb of the bright sun
+- **periyaazhvaar-thirumozhi 418**: Krishna's birthplace is Mathura, not the Tamil city of Madurai. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2026/10/periyazhwar-thirumozhi-4-10-8/
+  - was: Great wonder-worker born in Madhurai!
+  - now: Great wonder-worker born in Mathura!
+- **periyaazhvaar-thirumozhi 425**: The poet dwells under the Lord's feet; nothing is set aside as an enclosure. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2026/10/periyazhwar-thirumozhi-5-1-5/
+  - was: all these I have set aside, without regret, as an enclosure under your golden feet.
+  - now: I have made my home under your golden feet, and there I have all of these, lacking nothing.
+- **periyaazhvaar-thirumozhi 431**: The refrain says the town is now protected, unlike before; the old wording suggests the guard has lapsed. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2026/11/periyazhwar-thirumozhi-5-2-1/
+  - was: and lies here with his hooded serpent bed. The guarding of this town is not what it was before.
+  - now: and lies here with his hooded serpent bed. Things are not as before: this town is now guarded.
+- **periyaazhvaar-thirumozhi 432**: The refrain says the town is now protected, unlike before; the old wording suggests the guard has lapsed. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2026/11/periyazhwar-thirumozhi-5-2-1/
+  - was: ancient wise, the nectar of his devotees. The guarding of this town is not what it was before.
+  - now: ancient wise, the nectar of his devotees. Things are not as before: this town is now guarded.
+- **periyaazhvaar-thirumozhi 433**: The refrain says the town is now protected, unlike before; the old wording suggests the guard has lapsed. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2026/11/periyazhwar-thirumozhi-5-2-1/
+  - was: trained me, and took me into his service. The guarding of this town is not what it was before.
+  - now: trained me, and took me into his service. Things are not as before: this town is now guarded.
+- **periyaazhvaar-thirumozhi 434**: The refrain says the town is now protected, unlike before; the old wording suggests the guard has lapsed. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2026/11/periyazhwar-thirumozhi-5-2-1/
+  - was: save yourselves before you come to harm. The guarding of this town is not what it was before.
+  - now: save yourselves before you come to harm. Things are not as before: this town is now guarded.
+- **periyaazhvaar-thirumozhi 435**: The refrain says the town is now protected, unlike before; the old wording suggests the guard has lapsed. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2026/11/periyazhwar-thirumozhi-5-2-1/
+  - was: live inside me, do not delay; walk away! The guarding of this town is not what it was before.
+  - now: live inside me, do not delay; walk away! Things are not as before: this town is now guarded.
+- **periyaazhvaar-thirumozhi 436**: The refrain says the town is now protected, unlike before; the old wording suggests the guard has lapsed. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2026/11/periyazhwar-thirumozhi-5-2-1/
+  - was: foothold for you here, you see; walk away! The guarding of this town is not what it was before.
+  - now: foothold for you here, you see; walk away! Things are not as before: this town is now guarded.
+- **periyaazhvaar-thirumozhi 437**: The refrain says the town is now protected, unlike before; the old wording suggests the guard has lapsed. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2026/11/periyazhwar-thirumozhi-5-2-1/
+  - was: past deeds and saved me from disgrace. The guarding of this town is not what it was before.
+  - now: past deeds and saved me from disgrace. Things are not as before: this town is now guarded.
+- **periyaazhvaar-thirumozhi 438**: The refrain says the town is now protected, unlike before; the old wording suggests the guard has lapsed. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2026/11/periyazhwar-thirumozhi-5-2-1/
+  - was: the seal of his feet on the top of my head. The guarding of this town is not what it was before.
+  - now: the seal of his feet on the top of my head. Things are not as before: this town is now guarded.
+- **perumaal-thirumozhi 2**: The canopy is of unfading flowers. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2023/05/perumal-thirumozhi-1-2/
+  - was: like a canopy over its unfading, flower-like heads.
+  - now: like a canopy of unfading flowers overhead.
+- **perumaal-thirumozhi 21**: Lakshmi's flower is the lotus. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2023/06/perumal-thirumozhi-2-10/
+  - was: the Lord of the lady of the great lily flower.
+  - now: the Lord of the lady of the great lotus flower.
+- **perumaal-thirumozhi 28**: It is the red-eyed Maal who removed that mind. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2023/06/perumal-thirumozhi-3-7/
+  - was: I have given up that mind which joins with anyone in any way at all. Calling to the red-eyed Maal,
+  - now: The red-eyed Maal has removed from me that mind which would join with anyone in any way at all. Calling out,
+- **perumaal-thirumozhi 72**: The king is Kamsa of Mathura; 'mallai' means prosperous. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2023/08/perumal-thirumozhi-7-11/
+  - was: He sent the king of the great city of Mallai to the heavens
+  - now: He sent Kamsa, king of the great and prosperous city of Mathura, to the heavens
+- **raamaanusa-nootrandhaadhi 14**: Ramanuja praises those who recite Kulasekhara's verses, not the author himself. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2020/05/ (ramanusa-nurrandhadhi-pasurams-11-20-simple)
+  - was: praises only the feet of the great one, the guardian of Kolli, who sang learned poems in which every word is well set.
+  - now: praises only the feet of the great ones who sing the learned poems, every word well set, that the guardian of Kolli gave.
+- **raamaanusa-nootrandhaadhi 22**: kanal is the fire god, listed separately from the three-eyed one. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2020/05/ (ramanusa-nurrandhadhi-pasurams-21-30-simple)
+  - was: the elephant-faced one, the three-eyed one blazing with fire,
+  - now: the elephant-faced one, the fire god, the three-eyed one,
+- **raamaanusa-nootrandhaadhi 58**: mey vittu means leaving the body. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2020/05/ (ramanusa-nurrandhadhi-pasurams-51-60-simple)
+  - was: and that souls lose their true nature and become one with the first Supreme.
+  - now: and that souls, on leaving the body, become one with the first Supreme.
+- **raamaanusa-nootrandhaadhi 60**: yogam here is a gathering of the wise. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2020/05/ (ramanusa-nurrandhadhi-pasurams-51-60-simple)
+  - was: enters and stays in every meditation of the true sages who know;
+  - now: enters and stays in every gathering of the true sages who know;
+- **raamaanusa-nootrandhaadhi 62**: The elders praise the great Lord and themselves withhold help from the unattached; there is no second set of godlike men. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2020/05/ (ramanusa-nurrandhadhi-pasurams-61-70-simple)
+  - was: For I hold the feet of the elders who praise those great, godlike ones who do no good at all to the lowly who do not cling to the lasting, great flower feet of our Raamaanusa.
+  - now: For I hold the feet of those elders who praise the great Lord and who do no good at all to the lowly who do not cling to the lasting, great flower feet of our Raamaanusa.
+- **raamaanusa-nootrandhaadhi 95**: The commentary compares: even the Lord does not show this much affection. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2020/05/ (ramanusa-nurrandhadhi-pasurams-91-100-simple)
+  - was: So that even he might be free of worry,
+  - now: In such a way that even he seems less loving beside him,
+- **thiruchchandha-viruththam 16**: The words name the higher, lower and mixed kinds of beings, not atoms and stages. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2023/10/thiruchchandha-viruththam-16/
+  - was: At first you appear as tiny atoms, then as a mixed mass, then as the kinds of beings and as light.
+  - now: You appear with your radiant form among the highest beings, the lowliest and those in between.
+- **thiruchchandha-viruththam 21**: surar includes the gods; it does not mean mighty asuras alone. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2023/10/thiruchchandha-viruththam-21/
+  - was: what did the mighty asuras standing there do?
+  - now: what did the gods and asuras who stood there do?
+- **thiruchchandha-viruththam 60**: It is the bees (ten) that rise and settle, not the Lord. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2024/01/thiruchchandha-viruththam-60/
+  - was: You stand there, then rise and sit. Are you not also Thirumaal who lies in Thirukkudandai, with its rich, wide tanks and its flower groves full of honey and thick green leaves?
+  - now: You stand there. Are you not also Thirumaal who lies in Thirukkudandai, with its rich, wide tanks and its thick, leafy flower groves where bees rise, settle again and make their home?
+- **thiruchchandha-viruththam 68**: onRum here is clinging to one of the two lower (rajas, tamas) rewards. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2024/01/thiruchchandha-viruththam-68/
+  - was: lowly people gain not even one of the two good ones;
+  - now: lowly people cling to one of the two lesser ones;
+- **thiruchchandha-viruththam 80**: The verse has only Dhenuka; vAsi describes his form. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2024/01/thiruchchandha-viruththam-80/
+  - was: Kesi came as a horse, and Dhenukan came against you without love; you destroyed them and ended their days.
+  - now: Dhenukan came against you without love in the form of an ass; you destroyed him and ended his days.
+- **thiruchchandha-viruththam 105**: venRa kAlam is all-conquering Time; no feet are mentioned there. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2024/02/thiruchchandha-viruththam-105/
+  - was: showing that the earth lies nowhere but under your eyes, and your feet won it all.
+  - now: showing that the earth lies nowhere but under your eyes; you are all-conquering Time.
+- **thiruchchandha-viruththam 113**: Shiva ate from the skull; the skull did not feed. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2024/03/thiruchchandha-viruththam-113/
+  - was: was in great torment for his sin, as a white skull clung to him and fed, troubling his senses.
+  - now: was in great torment for his sin, eating from a white skull that clung to him, his senses bewildered.
+- **thirumaalai 45**: The elephant was killed in Mathura. Source: Koyil word meanings: https://divyaprabandham.koyil.org/ (thirumalai-45)
+  - was: In the great city of Madurai, with its rich, rising white mansions,
+  - now: In the great city of Mathura, with its rich, rising white mansions,
+- **thirunedundhaandagam 5**: 'kAmaru sIr' qualifies the asura Bali, not the foot. Source: Koyil word meanings: https://divyaprabandham.koyil.org/ (thirunedunthandakam-5)
+  - was: The other foot, of lovely glory, went beyond all that the asura could imagine,
+  - now: The other foot went beyond all that the asura of lovely fame could imagine,
+- **thirunedundhaandagam 9**: Vishnu gives Shiva a place on his side, not the reverse. Source: Koyil word meanings: https://divyaprabandham.koyil.org/ (thirunedunthandakam-9-part-1)
+  - was: You who dwell in one side of the body of Shiva,
+  - now: You who give one side of your body to Shiva,
+- **thiruvaasiriyam 3**: The words are 'viLang(u) agalaththu', a radiant chest, not gems in the sea. Source: Koyil word meanings: https://divyaprabandham.koyil.org/ (thiruvasiriyam-3)
+  - was: He is the one great God who churned the cool, roaring ocean where bright gems shine,
+  - now: He is the one great God of the radiant chest who churned the cool, roaring ocean,
+- **thiruvaasiriyam 5**: iru means great here, not two. Source: Koyil word meanings: https://divyaprabandham.koyil.org/ (thiruvasiriyam-5)
+  - was: shining like two thousand suns blossoming together,
+  - now: shining like a thousand great suns blossoming together,
+- **thiruvaaymozhi 25**: Lines 1-6 describe the gods who still cannot know him, not the Lord. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2015/06/thiruvaimozhi-1-3-3-amaivudai-araneri/
+  - was: Through all the true paths of dharma he stands high, with none higher than him. He is the ground on which the creation and destruction of the worlds go on without a break. He himself is the gods and all things and all beings. Who can know the wonder of Naaranan?
+  - now: Even the gods, who have risen high without peer through the whole path of dharma and hold the power to create and destroy the worlds without a break, cannot know the wonder of Naaranan, who is himself all things and all beings. Who, then, can know it?
+- **thiruvaaymozhi 28**: The opening lines describe the self, not the Lord. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2015/06/thiruvaimozhi-1-3-6-unarnthu-unarnthu/
+  - was: O beings! Even if you study again and again his wondrous state, which goes down, spreads far and rises high, the true state of the Lord is hard to know.
+  - now: O beings! Even if, by knowing and knowing, you come to know the wondrous state of the self, whose knowledge spreads down, wide and high, the true state of the Lord is still hard to know.
+- **thiruvaaymozhi 29**: iru pasai is attachment to the two, Brahma and Rudra. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2015/07/thiruvaimozhi-1-3-7-onrenap-palavena/
+  - was: think on them, and cut off your two-sided doubt.
+  - now: think on them, and cut off your attachment to the other two.
+- **thiruvaaymozhi 42**: 'uraiththu IrAy' is 'tell him and then cut'; the telling was omitted. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2015/07/thiruvaimozhi-1-4-9-nadatha-malar/
+  - was: O cold wind blowing all around! You are cutting my body apart.
+  - now: O cold wind blowing all around! First go and tell him this, and then split my body apart.
+- **thiruvaaymozhi 71**: viDavE seydhu is doing sly, roguish acts, not letting a glance go. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-7-5-viduveno-en-vilakkai/
+  - was: the Lord who plays his pranks and then gazes at the young cowherd girls, letting his glance go deep into their eyes?
+  - now: the Lord who plays his pranks and, up to his roguish ways, gazes into the eyes of the young cowherd girls?
+- **thiruvaaymozhi 101**: The love is the worshipper's, as the condition of his standing there. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-2-kannulle-nirkum/
+  - was: Out of his love he stands within my eyes; if I even think of worshipping him, he comes.
+  - now: When one worships him with love, he stands within one's very eyes; at the mere thought of him he comes.
+- **thiruvaaymozhi 115**: vAnam here is the rain cloud. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2015/11/thiruvaimozhi-2-1-5-uzhithoruzhi/
+  - was: O sky, long may you live! Age after age you gather water for the world
+  - now: O cloud, long may you live! Age after age you carry water for the world
+- **thiruvaaymozhi 121**: sOrAdha goes with all things (none left out). Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2015/11/thiruvaimozhi-2-1-11-soratha-epporutkum/
+  - was: to the unfailing light who is the origin of all things.
+  - now: to the light who is the origin of all things without exception.
+- **thiruvaaymozhi 159**: nErA says coral and lotus do not equal him. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-5-5-ara-amudhamay/
+  - was: His mouth is matchless red coral; his eyes, feet and hands are lotuses;
+  - now: Red coral is no match for his lips, nor the lotus for his eyes, feet and hands;
+- **thiruvaaymozhi 197**: The o's list places he pervades; they are not questions about what he is. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-8-8-kanbar-ar/
+  - was: Is he the far-off liberation, or is he the soul? He is present in all things, lacking in no direction, and he is spread out everywhere.
+  - now: In the far-off world of liberation, in souls and in all other things, he leaves no place out, and he is spread out everywhere.
+- **thiruvaaymozhi 199**: naragu IRA is 'with hell as the end', not a further thing. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-8-10-sirmai-kol/
+  - was: Glorious liberation, heaven and hell and all that lies at their end, the kindly gods and those in between,
+  - now: From glorious liberation and heaven down to hell, with the kindly gods and those in between,
+- **thiruvaaymozhi 213**: tAzhchchi is the women's coy submissiveness, not scorn. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-2-sadhirila-madavar/
+  - was: Paying no heed to the scorn of clever young women,
+  - now: Paying no heed to the coy, yielding ways of clever young women,
+- **thiruvaaymozhi 223**: The face's radiance became the crown, as the feet's became the lotus. Source: Words of the verse itself (muDich chOdhiyAy unadhu mugach chOdhi malarndhadhuvO)
+  - was: has the radiance of your crown blossomed out as the radiance of your face?
+  - now: has the radiance of your face blossomed out as the radiance of your crown?
+- **thiruvaaymozhi 226**: malar thalai is most plainly 'wide'. Source: Words of the verse itself (malar thalai mA gyAlam); koyil notes the lotus reading as an alternative
+  - was: you gave this great world, set on the lotus,
+  - now: you gave this great, wide-spread world
+- **thiruvaaymozhi 231**: The question is conditional on his having saved by will alone. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-3-1-9-mazhungadha/
+  - was: Your weapon is knowledge that never dims. If you grant your grace to those who serve you in this flowering world, will your shining radiance not be hidden?
+  - now: Had you protected your servants in this flowering world with your unfailing knowledge alone as your weapon, would not your shining radiance have been dimmed?
+- **thiruvaaymozhi 271**: 'en savippAr manisarE' asks what japa they mutter and whether they are men. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2016/09/thiruvaimozhi-3-5-5-sadhu-sanaththai/
+  - was: why do they go about prattling before those who have studied and understood?
+  - now: what japa can they be muttering before those who have studied and understood? Are they men at all?
+- **thiruvaaymozhi 295**: nAL is day after day, always. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-7-7-sanma-sanmantharam/
+  - was: bring us to our true state and save us now.
+  - now: bring us to our true state and save us day after day.
+- **thiruvaaymozhi 327**: 'than theyva nilai ulagil puga uykkum' brings his divinity into the world. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2016/11/thiruvaimozhi-3-10-6-thuyaril-sudaroli/
+  - was: and leads us to enter his divine world.
+  - now: and makes his divine nature known in the world.
+- **thiruvaaymozhi 337**: EzhaiyAr here are the women who once desired them. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2016/11/thiruvaimozhi-4-1-5-panimin-thiruvarul/
+  - was: while many poor people despise them.
+  - now: while the many women scorn them.
+- **thiruvaaymozhi 368**: mey vEvAL is negative: the body does not burn. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-4-3-ariyum-sendhiyai/
+  - was: "Achyuta," while her body burns.
+  - now: "Achyuta," yet her body is not burnt.
+- **thiruvaaymozhi 399**: kUviyum koLLAy means 'you do not even call me'. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2017/03/thiruvaimozhi-4-7-1-seelamillach-chiriyan/
+  - was: even when I call you, you do not take me to you.
+  - now: you do not even call me to you and take me.
+- **thiruvaaymozhi 440**: The schools collectively cannot measure him; he is not said to be them. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2017/05/thiruvaimozhi-4-10-9-vilambum/
+  - was: He is the six schools of faith that people speak of, and he is also beyond them, hard to measure and to see.
+  - now: The six schools of faith that people speak of, and others like them, cannot measure or see him.
+- **thiruvaaymozhi 450**: ina nAL is 'now'. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2017/05/thiruvaimozhi-5-1-8-melath-thevargalum/
+  - was: came and on that day settled firmly in the mind of me
+  - now: came and has now settled firmly in the mind of me
+- **thiruvaaymozhi 489**: thisaikkum is 'is bewildered', not 'faces his direction'. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2017/07/thiruvaimozhi-5-5-3-ninridum-thisaikkum/
+  - was: saying that I stand facing his direction and melt away.
+  - now: saying that I stand stunned, grow bewildered and waste away.
+- **thiruvaaymozhi 513**: tevvam is the host of foes. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-7-5-eydhak-kuvudhal/
+  - was: who stands within each and every thing and plays your tricks!
+  - now: who goes and stands among all kinds of harmful foes and plays your tricks on them!
+- **thiruvaaymozhi 522**: The request covers all the days of life, not only the last. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-8-3-en-nan-seygen/
+  - was: On whatever day my precious days of life run out, on that day make sure that I go holding fast to your feet.
+  - now: However many are the days my soul has to live, see that all those days pass with me holding fast to your feet.
+- **thiruvaaymozhi 549**: The Lord is the one seated within Brahma. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2017/09/thiruvaimozhi-5-10-8-thiru-uruvu/
+  - was: the works of creation that the four-faced Brahma did, seated within the womb of the red lotus from your navel;
+  - now: the works of creation you did, seated within the four-faced Brahma on the red lotus from your navel;
+- **thiruvaaymozhi 571**: piNakki (mingling at the dissolution) was omitted. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2017/11/thiruvaimozhi-6-2-8-pinakki-yavaiyum/
+  - was: who made all things and all beings different from one another without fail,
+  - now: who mingle all things and beings into one at the dissolution and make them different again without fail,
+- **thiruvaaymozhi 578**: kai thavamE asks whether there is any deceit; nothing else is called deceit. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2017/11/thiruvaimozhi-6-3-4-punniyam-pavam/
+  - was: See and receive only his sweet grace; everything else is deceit.
+  - now: See for yourselves his sweet grace; there is no deceit in this.
+- **thiruvaaymozhi 583**: iguL is not a sister. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2017/11/thiruvaimozhi-6-3-9-ennappan-enakkay/
+  - was: My father became my father, my sister and the mother who bore me;
+  - now: My father became my father, my foster mother and the mother who bore me;
+- **thiruvaaymozhi 594**: malakku nA is a tongue that stirs or bewilders him. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2018/01/thiruvaimozhi-6-4-9-kalakka-ezh-kadal/
+  - was: For me, whose tongue melts in praising him, is there any rival on this earth?
+  - now: For me, whose tongue can overwhelm him with delight, is there any rival on this earth?
+- **thiruvaaymozhi 600**: oRkam is shyness or restraint. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2018/02/thiruvaimozhi-6-5-4-nirkum-nanmarai-vanar/
+  - was: She lacks nothing; rejoicing again and again,
+  - now: She holds nothing back; rejoicing again and again,
+- **thiruvaaymozhi 631**: The feast follows the errand: come back and then eat. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2018/05/thiruvaimozhi-6-8-2-maiyamar/
+  - was: O parrots! Will you not sit on my hand, before the women with long sword-like eyes lined with collyrium, and eat every day sweet rice rich with ghee, along with milk? Then see my Lord with fruit-red lips and the discus in his hand, tell him of my true love, and come running back quickly.
+  - now: O parrots! Will you not see my Lord with fruit-red lips and the discus in his hand, tell him of my true love and come running back quickly, and then sit on my hand, before the women with long sword-like eyes lined with collyrium, and eat every day sweet rice rich with ghee, along with milk?
+- **thiruvaaymozhi 654**: maruL is bewitchment, not grace. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2018/06/thiruvaimozhi-6-10-3-vannam-arul-kol/
+  - was: O you of the hue of a beautiful dark cloud, gracious in colour!
+  - now: O you with the bewitching hue of a beautiful dark cloud!
+- **thiruvaaymozhi 657**: meyn is the body. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2018/06/thiruvaimozhi-6-10-6-en-nale/
+  - was: and worship you with true tongue and mind.
+  - now: and worship you with body, tongue and mind.
+- **thiruvaaymozhi 690**: eydAn is negative. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2018/08/thiruvaimozhi-7-3-6-kalampera-ennai/
+  - was: stands before me and seems to have come almost within reach of my hands.
+  - now: stands before me, yet he does not come within reach of my hands.
+- **thiruvaaymozhi 696**: Uzhi ezha is a new time beginning, not the world's end. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2018/08/thiruvaimozhi-7-4-1-azhi-ezha/
+  - was: his crown and his foot rose high: this is how my father, rising like the end of an age, took the whole world with his steps.
+  - now: his crown and his foot rose high, and a new age dawned: this is how my father took the whole world with his steps.
+- **thiruvaaymozhi 699**: The printed word is ULi (a roar), not Uzhi (age). Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2018/08/thiruvaimozhi-7-4-4-nalum-ezha/
+  - was: all were drawn up when, as the end of the age came, my father ate the world as his food.
+  - now: all were drawn up when, with a great roar, my father ate the world as his food.
+- **thiruvaaymozhi 749**: alli describes the tulasi garland; no lilies. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2018/10/thiruvaimozhi-7-8-10-illai-nunukkangale/
+  - was: whose chest is adorned with a garland of tulasi and lilies!
+  - now: whose chest is adorned with a garland of tender, petalled tulasi!
+- **thiruvaaymozhi 769**: onRumO asks whether it will come about. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2018/11/thiruvaimozhi-7-10-8-anri-marronrilam/
+  - was: If we go around it with one mind, can evil deeds come near us? They will no longer cling to our hearts.
+  - now: Will it be possible for us to go there and circle it with one mind? If we do, evil deeds will no longer cling to our hearts.
+- **thiruvaaymozhi 776**: aRivu onRum sangippan: doubts even the one knowledge. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2019/01/thiruvaimozhi-8-1-4-umar-ugandhu/
+  - was: yet I, a sinner of little knowledge, have doubts.
+  - now: yet I, a sinner, doubt even the one thing I know.
+- **thiruvaaymozhi 797**: The hands are the worshipper's. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2019/02/thiruvaimozhi-8-3-3-alumalar/
+  - was: I cannot see his feet, his shoulders and his hands so as to worship them to my heart's content.
+  - now: I cannot see his feet and shoulders so as to worship them till my hands have had their fill.
+- **thiruvaaymozhi 799**: ippadi is 'this earth', not 'like this'. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2019/02/thiruvaimozhi-8-3-5-kodiyar-mada/
+  - was: of having grown tall and strode across the worlds like this?
+  - now: of having grown tall and measured this earth?
+- **thiruvaaymozhi 814**: pugazhvu illai: this is no exaggerated praise. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-4-9-padaippodu-keduppu/
+  - was: there is nothing apart from him, and all things are he himself.
+  - now: this is no mere praise: all things are he himself.
+- **thiruvaaymozhi 831**: ena is 'my' (my strong karma), not 'I said'. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-6-4-mayap-piran/
+  - was: As soon as I said "Wondrous Lord", he wiped out my strong karma completely,
+  - now: The wondrous Lord wiped out my strong karma completely,
+- **thiruvaaymozhi 842**: mayakkAn is negative: he will not delude. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-7-4-maya-mayakku/
+  - was: The wondrous one, who bewitches with his magic, outwitted me.
+  - now: He will not deceive me and bewilder me with any magic delusion.
+- **thiruvaaymozhi 858**: illai allarE means such yogis do exist. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-8-9-kudirragil/
+  - was: Even the yogis who make release their goal in their own single way, and roam about through future, present and past, are as good as not being there at all.
+  - now: And there certainly are yogis who fashion a release of their own kind and roam about through future, present and past.
+- **thiruvaaymozhi 865**: The verse says her new beauty defies thought, not that she ignores dress. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-9-5-punai-izhaigal/
+  - was: Wearing fine jewels, putting on her clothes, fresh adornment: she has no thought of any of these. When I stop and think about her, I see
+  - now: The beauty of the jewels she wears and the clothes she puts on, and her fresh glow, are more than can be imagined. When I stop and think about her, I see
+- **thiruvaaymozhi 878**: muni mAp piramam is the supreme Brahman, not the sage Brahma. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-10-7-thanimap-pugazhe/
+  - was: became the first seed, Brahma the great sage, and made all three worlds sprout.
+  - now: became the first seed, the great Brahman who willed creation, and made all three worlds sprout.
+- **thiruvaaymozhi 896**: asaiya is the body tiring, not an invitation to stir. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-2-3-kidandha-nal/
+  - was: how long will you go on lying? Let your holy body stir.
+  - now: how long will you go on lying, till your holy body grows weary?
+- **thiruvaaymozhi 927**: The line is addressed to the cuckoos who are taking her life away, not to rescuers. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-5-1-innuyirch-chevalum/
+  - was: Even those who would call him and give me back my life would not need to torment me this much.
+  - now: Even if you mean to call my life out of me and hand it to him, do you need to go this far?
+- **thiruvaaymozhi 952**: oLi agaRRi is taking away the lustre from the clouds. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-7-4-thirumeni-adikalukku/
+  - was: would he, with the radiance of his holy body, push you away and drive you out of the clear sky?
+  - now: would he strip you of the lustre of his holy body that you wear and drive you out of the clear sky?
+- **thiruvaaymozhi 956**: kanak koL is heavy/massive, not golden. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-7-8-enakkonru-paniyirgal/
+  - was: ringed by strong golden walls,
+  - now: ringed by massive, strong walls,
+- **thiruvaaymozhi 971**: thavarum is 'pierces', not 'spreads'. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2019/09/thiruvaimozhi-9-9-1-malligai-kamazh/
+  - was: The rich kurinji music spreads all around, alas!
+  - now: The rich kurinji music bores into us, alas!
+- **thiruvaaymozhi 1000**: thadam here is a pool (as in the next verse), not a mountain. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2019/10/thiruvaimozhi-10-1-8-thuyar-kedum/
+  - was: is the great one like a mountain of emerald,
+  - now: is the great one like a pool of emerald,
+- **thiruvaaymozhi 1009**: amarar kOn is Vishvaksena here, and the Adhi is the source of the gods. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2019/10/thiruvaimozhi-10-2-6-amararay/
+  - was: where the First Lord dwells, for those who roam as immortals there, Indra, king of the gods, offers worship,
+  - now: where the one who is the source of those who roam as gods dwells, the chief of the eternal ones (Vishvaksena) offers worship,
+- **thiruvaaymozhi 1017**: vevvuyir is hot breath or sighs. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2019/10/thiruvaimozhi-10-3-3-vivan-nin/
+  - was: with this cruel life clinging on, my soul burns.
+  - now: heaving hot sighs, my soul burns.
+- **thiruvaaymozhi 1020**: It is his feet, not a hand, that are to be placed on their heads. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2019/11/thiruvaimozhi-10-3-6-adichchiyom/
+  - was: Place it on the heads of us servants, Kanna with the discus! We hold on to your beautiful feet;
+  - now: Place your beautiful feet on the heads of us servants, Kanna with the discus! We hold on to them;
+- **thiruvaaymozhi 1027**: 'thiru mey uRaiginRa' is Sri dwelling on his body, not the town Thirumeyyam. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2019/11/thiruvaimozhi-10-4-2-perumaiyane/
+  - was: The red-eyed Maal who ever dwells in holy Thirumeyyam
+  - now: The red-eyed Maal, on whose holy body Lakshmi ever dwells,
+- **thiruvaaymozhi 1055**: 'karudum iDam porudu' describes the discus, not river water. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2020/02/thiruvaimozhi-10-6-8-meynninru/
+  - was: he holds the discus in his hand. At Thiruvaattaaru, where the river's waters dash against the banks wherever they please, his holy form is like a dark hill.
+  - now: he holds in his hand the discus that strikes wherever he wills. At Thiruvaattaaru his holy form is like a firm, dark mountain.
+- **thiruvaaymozhi 1081**: The seven worlds are the subject holding up gifts. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2020/03/thiruvaimozhi-10-9-1-suzh-visumbani/
+  - was: rejoicing to see the people of my father who holds the wealth of all seven worlds, Naaranan of lasting fame.
+  - now: and the seven worlds held up rich gifts, all rejoicing to see the people of my father, Naaranan of lasting fame.
+- **thiruvaaymozhi 1101**: It is the Azhvar's longing that is called greater than all. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2020/03/thiruvaimozhi-10-10-10-suzhndhu-aganru/
+  - was: You, greater than all these, have surrounded me so fully that my longing has come to an end!
+  - now: My longing is greater even than all these, and you have surrounded me so fully that it has come to rest!
+- **thiruviruththam 3**: It is the heart that sees the consorts; they do not see it. Source: Koyil word meanings and commentary: https://divyaprabandham.koyil.org/index.php/2020/11/thiruviruththam-3/
+  - was: Will they see my heart and keep it there, or will it come back to me?
+  - now: Seeing them, will my heart stay there, or will it come back to me?
+- **thiruviruththam 12**: nal nenjinAr is her own heart, not another person. Source: Koyil word meanings and commentary: https://divyaprabandham.koyil.org/index.php/2021/01/thiruviruththam-12/
+  - was: All this is the unique wealth left behind by the one of good heart, who is drawn to the cool, lovely thulasi of Kannan, our Lord with the cutting discus, and who has gone away.
+  - now: All this is the unique wealth that my good heart left behind when it went off after the cool, lovely thulasi of Kannan, our Lord with the cutting discus.
+- **thiruviruththam 22**: The friends are teasing the man about the twig he holds. Source: Koyil word meanings and commentary: https://divyaprabandham.koyil.org/index.php/2021/01/thiruviruththam-22/
+  - was: We do not use leafy branches in our hands or small slings of string. You come, sir, asking about the hunt and about an elephant pierced with arrows.
+  - now: Sir, what you hold in your hand is only a leafy twig, and we see no scar of a bowstring on it; yet you talk of your hunt and ask about an elephant pierced with arrows.
+- **thiruviruththam 26**: kAl nilam thOyndhu describes the celestials' feet. Source: Koyil word meanings and commentary: https://divyaprabandham.koyil.org/index.php/2021/01/thiruviruththam-26/
+  - was: whom the celestials worship as he sets his feet on the earth.
+  - now: where the celestials come down, set their feet on the earth and worship him.
+- **thiruviruththam 30**: The message is to be given to her heart, not to the Lord. Source: Koyil word meanings and commentary: https://divyaprabandham.koyil.org/index.php/2021/01/thiruviruththam-30/
+  - was: speak of me, and say to him, "Will you not go to her even now? Is this right?"
+  - now: speak of me to it, and say, "Will you not go back to her even now? Is this right?"
+- **thiruviruththam 35**: sOlvAn is 'to steal', not 'to tell'. Source: Koyil word meanings and commentary: https://divyaprabandham.koyil.org/index.php/2021/01/thiruviruththam-35/
+  - was: As if to tell all that is given to those whose minds are set on the thulasi of Maal who measured the worlds, a cold north wind comes in and searches through everything.
+  - now: To steal away all that has been granted to those whose minds are set on the thulasi of Maal who measured the worlds, a cold north wind comes in and prowls about.
+- **thiruviruththam 46**: viDavO amaiyum advises dropping the plan. Source: Koyil word meanings and commentary: https://divyaprabandham.koyil.org/index.php/2021/02/thiruviruththam-46/
+  - was: We called this simple heart our own, and I sent it with one errand in mind; can those who send their heart away bear to lose it?
+  - now: Those who mean to send their heart on an errand, thinking it obedient and their own, had better give up the idea!
+- **thiruviruththam 48**: kuru is a boil or sore, not a fruit, and the worm does not stand for the world. Source: Koyil word meanings and commentary: https://divyaprabandham.koyil.org/index.php/2021/02/thiruviruththam-48/
+  - was: The world is like a worm inside a soft fruit, which glows in its colour and moves about only there; what can it know?
+  - now: A soft-bodied worm born in a festering sore moves about only there; what can it know of the world?
+- **thiruviruththam 58**: azhaRu is mud, not blaze. Source: Koyil word meanings and commentary: https://divyaprabandham.koyil.org/index.php/2021/02/thiruviruththam-58/
+  - was: He is the lotus-eyed one, bright as blazing lotus flowers,
+  - now: He is the one with eyes like lotuses blossoming from the mire,
+- **thiruviruththam 68**: malarndE ozhindhila: they have not yet fully blossomed. Source: Koyil word meanings and commentary: https://divyaprabandham.koyil.org/index.php/2021/03/thiruviruththam-68/
+  - was: The strong kondrai trees have not merely blossomed; they hang out garlands and golden flower circlets, dangling down to the ground like a leafy bower on its poles. They have bloomed to welcome the return of the one who united with you.
+  - now: The harsh kondrai trees have not yet burst into full flower, to hang garlands and golden flower circlets down to the ground from their leafy bowers; they are only in bud, waiting for the return of the one who united with you.
+- **thiruviruththam 76**: pOdhinaiyum carries naiyum, 'pining'. Source: Koyil word meanings and commentary: https://divyaprabandham.koyil.org/index.php/2021/03/thiruviruththam-76/
+  - was: which went off seeking even the garland of beautiful, cool thulasi
+  - now: which is pining for the very buds of the garland of beautiful, cool thulasi
+- **thiruviruththam 77**: The evening lingers mourning on the battlefield where its king fell. Source: Koyil word meanings and commentary: https://divyaprabandham.koyil.org/index.php/2021/03/thiruviruththam-77/
+  - was: and stands there mocking.
+  - now: and stands there grieving.
+- **thiruviruththam 78**: maDa nenjinAr is her own heart, not a daughter. Source: Koyil word meanings and commentary: https://divyaprabandham.koyil.org/index.php/2021/03/thiruviruththam-78/
+  - was: The mother says: the strength and greatness he showed in killing the tormenting Naraka and cutting off the strong shoulders of Baana are not things we can describe. And oh, the pain that my simple-hearted girl, wasting away for the flowering thulasi worn by the Lord whose form shines like a dark mountain, has given us and gone!
+  - now: The heroine says: the strength and greatness he showed in killing the tormenting Naraka and cutting off the strong shoulders of Baana are not things we can describe. And oh, the pain that my simple heart, wasting away for the flowering thulasi worn by the Lord whose form shines like a dark mountain, has left me with and gone!
+- **thiruviruththam 95**: The vow is the soul's habit of straying, which he removes. Source: Koyil word meanings and commentary: https://divyaprabandham.koyil.org/index.php/2021/04/thiruviruththam-95/
+  - was: and who grants the good release to those who keep the vow of giving up every attachment.
+  - now: and who frees the soul from its settled habit of clinging to anything at all and straying from him.
+- **thiruviruththam 98**: Even the butter-eating cannot be grasped; the verse does not reject the name. Source: Koyil word meanings and commentary: https://divyaprabandham.koyil.org/index.php/2021/04/thiruviruththam-98/
+  - was: His wondrous ways cannot be rightly grasped by the mind; and so to call him "the one who ate butter" is a lowly word.
+  - now: Even the lowly-sounding words about him, that he ate butter, hold a wonder of his that the mind cannot rightly grasp.
+- **sundarakandam 320**: rAvaNasya is genitive: the destruction is Ravana's too. Source: The Sanskrit words of the verse
+  - was: through the wicked king Ravana, destruction has come upon all the Rakshasas.
+  - now: destruction has come upon the wicked king Ravana and all the Rakshasas.
+- **sundarakandam 379**: manda ivAcirasya is 'dull for a short while'. Source: The Sanskrit words of the verse
+  - was: the monkey was stricken with grief and, for a long while, became dejected and slow.
+  - now: the monkey was long stricken with grief and for a short while grew dull and dejected.
+- **sundarakandam 456**: hari-vAhana is Indra of the tawny horses. Source: The Sanskrit words of the verse
+  - was: and in Indra, whose mount is a horse,
+  - now: and in Indra, lord of the tawny horses,
+- **sundarakandam 614**: para-dAra-parigraha is the other man's wives, whom he has just seen. Source: valmikiramayan.net word meanings: https://www.valmikiramayan.net/utf8/sundara/sarga11/sundarasans11.htm and the printed verse
+  - was: yet here I have seen this man who took another's wife.
+  - now: yet here I have looked upon this gathering of another man's wives.
+- **sundarakandam 654**: upatiShTheta is 'would wait upon', not 'has given herself'. Source: valmikiramayan.net word meanings: https://www.valmikiramayan.net/utf8/sundara/sarga13/sundarasans13.htm and the printed verse
+  - was: has helplessly given herself to him?
+  - now: could now, in her helplessness, be waiting upon him?
+- **sundarakandam 776**: puShpAvataMsakaiH describes the birds of the previous verse. Source: valmikiramayan.net word meanings: https://www.valmikiramayan.net/utf8/sundara/sarga15/sundarasans15.htm and the printed verse
+  - was: as hundreds of bright flower-clusters came tumbling down;
+  - now: by hundreds of bright birds, crowned with blossoms, that kept flying out;
+- **sundarakandam 1189**: na ca me vihito mRtyuH: death is not ordained for me. Source: The Sanskrit words of the verse
+  - was: yet the death ordained for me passes me by in this sorrow.
+  - now: yet, even in this overwhelming sorrow, no death has been ordained for me.
+- **sundarakandam 1243**: adakShiNaH agrees with bAhuH: the left arm. Source: The Sanskrit words of the verse
+  - was: the left side of this gracious lady thrills a little; suddenly one of Vaidehi's arms trembles;
+  - now: the left arm of this gracious Vaidehi thrills a little and suddenly trembles, that one arm;
+- **sundarakandam 1253**: cirAya is 'after a time, at last', not 'soon'. Source: The Sanskrit words of the verse
+  - was: the two months will soon be over,
+  - now: the two months will at last run out,
+- **sundarakandam 1290**: udAhariShyAmi is a statement, 'I will speak'. Source: The Sanskrit words of the verse
+  - was: Should I speak here in refined human speech, in Sanskrit?
+  - now: Yet I will speak here in refined human speech, in Sanskrit.
+- **sundarakandam 2048**: vIraH (nominative) is Hanuman the seer; Ravana is the accusative. Source: The Sanskrit words of the verse
+  - was: that mighty hero, splendid with his ten heads,
+  - now: and the hero Hanuman saw him, mighty, splendid with his ten heads,
+- **sundarakandam 2649**: jAnubhiH is instrumental: bruised with knees. Source: The Sanskrit words of the verse
+  - was: dragged along on their knees and flung up into the sky.
+  - now: battered by the monkeys' knees and flung up into the sky.
+- **sundarakandam 2650**: jAnubhiH is instrumental: bruised with knees. Source: The Sanskrit words of the verse
+  - was: and we were dragged along on our knees and flung up into the sky.
+  - now: and we were battered by their knees and flung up into the sky.
+- **sundarakandam 2771**: bruvatA ... upashRNvataH is still Sita's instruction, not narration. Source: The Sanskrit words of the verse
+  - was: 'And this, guarded with care, is to be given to him.' Relating her words in this way, with Sugriva listening, Hanuman went on:
+  - now: 'And this, guarded with care, is to be given to him, while you say these words in Sugriva's hearing.'
+- **ramayana-parayana-slokas 32**: The last sentence is not in the verse (the same text also serves ramayana-parayana-samapana 18 and hanuman-prarthana 8). Source: The Sanskrit words of the verse
+  - was: and skill in speech all come from simply remembering Hanuman. No one surpasses him in knowledge, strength, devotion, valour, fame, service and modesty.
+  - now: and skill in speech all come from simply remembering Hanuman.
+- **daya-shatakam 108**: yad-vidheya: the Lord's will is obedient to Daya. Source: The Sanskrit words of the verse
+  - was: He is subject to the Lord, and the order of the verses here fell by chance from the wish-tree of the Lord's will,
+  - now: The order of the verses here fell by chance from the wish-tree of the Lord's will, a will that obeys Daya,
+- **bhu-stuti 32**: amRta-varSha-maitrIm bhajantu means 'be like a shower of nectar'. Source: The Sanskrit words of the verse
+  - was: and show me a friendship like a shower of sweet nectar.
+  - now: and fall upon me like a shower of sweet nectar.
+- **saranagati-dipika 57**: nirvivikShu is 'desiring to enjoy', not 'to enter'. Source: The Sanskrit words of the verse
+  - was: Now I long to enter into you; fulfil my purpose in you alone.
+  - now: Now, longing for true enjoyment, I ask you to fulfil that longing in you alone.
+- **varadaraja-panchashat 2**: kalpa-shAkhI is the wish-giving tree (that has branches), not a branch. Source: The Sanskrit words of the verse
+  - was: He is the branch of the wish-giving tree on which
+  - now: He is the wish-giving tree on which
+- **garuda-panchashat 5**: varaH sparshitaH is 'a boon was given', not 'better' and 'touched'. Source: The Sanskrit words of the verse
+  - was: Who is the better bearer? By whom is each touched, for whom, from whom, whose is the glory of battle,
+  - now: Who is the mount? Who gave a boon, and to whom? From whom does whose glory in battle come,
+- **yatiraja-saptati 21**: anukalpa-bhUta-murabhit-padam: Murari's feet are the substitute. Source: The Sanskrit words of the verse
+  - was: For the good they stand in place of the feet of Murari.
+  - now: For the good, even the feet of Murari are only a second choice beside them.
+- **yatiraja-saptati 39**: atItya agrees with the Brahman that is falling, not with the sage. Source: The Sanskrit words of the verse
+  - was: He crossed the mire of Kapardin's (Shiva's) doctrine, the snare of Kapila's fancies, and the hard-to-pass inner workings of the machine of the system ascribed to Druhina (Brahma). The Supreme Brahman was falling into the deceitful mouth of wrong views, and this sage Lakshmana, skilled in taking it by the hand, is victorious.
+  - now: The Supreme Brahman, having got past the mire of Kapardin's (Shiva's) doctrine, the snare of Kapila's fancies and the hard-to-pass inner workings of the machine of the system ascribed to Druhina (Brahma), was falling into the deceitful mouth of wrong views; this sage Lakshmana, skilled in taking it by the hand, is victorious.
+- **naaraayaniiyam-naaraayaniiyam 258**: The co-wives are the boy's mother's, the king's other wives. Source: The Sanskrit words of the verse
+  - was: by the band of his co-wives,
+  - now: by the band of his mother's co-wives,
+- **naaraayaniiyam-naaraayaniiyam 351**: khecaraiH nanRte: the sky-beings themselves danced. Source: The Sanskrit words of the verse
+  - was: there was much dancing along with the beings of the sky,
+  - now: the beings of the sky danced and danced,
+- **naaraayaniiyam-naaraayaniiyam 424**: AshAsitApti is the gaining of what was hoped for. Source: The Sanskrit words of the verse
+  - was: were overcome with longing to gain what they had hoped for.
+  - now: were overcome with joy at gaining what they had hoped for.
+- **naaraayaniiyam-naaraayaniiyam 595**: vadham dhainukam is the slaying of Dhenuka. Source: The Sanskrit words of the verse
+  - was: how can I today kill one who belongs to Dhenuka (also dhainuka)?
+  - now: how can I today carry out the slaying of Dhenuka (also 'dhainuka')?
+- **naaraayaniiyam-naaraayaniiyam 805**: kva nu vIkShitaH syAt asks where he will be seen. Source: The Sanskrit words of the verse
+  - was: What will he say to me? Where shall I be seen by him?
+  - now: What will he say to me? Where, I wonder, will he be seen?
+- **naaraayaniiyam-naaraayaniiyam 957**: rAja-yudhvA means having made the king fight. Source: The Sanskrit words of the verse (rAja-yudhvan: one who made the king fight)
+  - was: you yourself stood by with Arjuna, watching, though you too were a royal warrior.
+  - now: you yourself, having set the king to fight, stood by with Arjuna, watching.
+- **naaraayaniiyam-naaraayaniiyam 1036**: yAni is 'may I attain', not a relative pronoun. Source: The Sanskrit words of the verse
+  - was: I shall perform them only as offerings to you, O Lord, for such actions amount to freedom from action.
+  - now: I shall perform them only as offerings to you, O Lord, and so may I reach freedom from action.
+- **aacaaryapanchaashat 32**: There is no word for 'like'; the stream itself makes the honey tremble. Source: The Sanskrit words of the verse
+  - was: is like the play of the young breeze that roams the caves of the Malaya hills, which makes the honey tremble on the bending madhavi creepers.
+  - now: makes the honey tremble on the madhavi creepers that bend under the play of the young breeze roaming the caves of the Malaya hills.
+- **aachaaryaavataaraghattaartha 13**: shrotroH is 'of the two hearers', not of ears. Source: The Sanskrit words of the verse
+  - was: They are enough for the ears of us two.
+  - now: They are enough for the two of us who listen.
+- **aachaaryasaptashatii 48**: The locative absolute is about the mountain. Source: The Sanskrit words of the verse
+  - was: the gods for a moment mistook you for white foam
+  - now: the gods for a moment mistook the mountain for white foam
+- **aachaaryasaptashatii 88**: kRShi-tAntaH is a farmer tired by tilling. Source: The Sanskrit words of the verse
+  - was: As a farmer who has ploughed his land deeply rejoices to see it
+  - now: As a farmer wearied by much tilling rejoices to see his land
+- **aachaaryasaptashatii 229**: The wonder is that dust made it dustless; virajas never means 'full of dust'. Source: The Sanskrit words of the verse
+  - was: But that it became "full of dust" (virajas) through the dust of their feet as well, that is a wonder!
+  - now: But that it became dust-free (virajas) through the very dust of their feet as well, that is a wonder!
+- **aachaaryasaptashatii 361**: tatra-bhavataH is the honorific 'to your honour'. Source: The Sanskrit words of the verse
+  - was: Vidyaranya, who is there, wishes to have wealth given to you.
+  - now: Vidyaranya wishes to have wealth given to your honour.
+- **aachaaryasaptashatii 441**: AkAra is the long letter A. Source: The Sanskrit words of the verse
+  - was: "Akara, the letter a, is surely long.
+  - now: "Akara, the letter ā, is surely long.
+- **aachaaryasaptashatii 551**: ashiShat (from shAs) is 'instructed, told'. Source: The Sanskrit words of the verse
+  - was: He blessed the steadfast noble one.
+  - now: He instructed the steadfast noble one.
+- **aachaaryasaptashatii 638**: ahibhaya is danger from one's own side, not a snake-like danger. Source: The Sanskrit words of the verse (ahi-bhaya is the lexical term for danger from one's own side, Amarakosha)
+  - was: and knew nothing of the danger creeping up on them like a snake.
+  - now: and knew nothing even of the danger of treachery from their own side.
+- **aachaaryasaptashatii 643**: vardhita-sura-kautukam (neuter) describes the settling, not the feminine dust. Source: The Sanskrit words of the verse
+  - was: The dust raised by the horses' hooves, which had stirred the curiosity of the gods watching the battle, was laid by the streams of blood pouring from throats cut open by the edges of weapons.
+  - now: The dust raised by the horses' hooves was laid by the streams of blood pouring from throats cut open by the edges of weapons, and the gods grew all the more eager to watch.
+- **aakkuuraandavanvaazittirunaamam 1**: shrutyanta-saumitri-yogine salutes Vedanta Ramanuja himself. Source: The Sanskrit words of the verse
+  - was: Salutations to the ascetic who was devoted to Vedanta Ramanuja, the Lakshmana of the Upanishads,
+  - now: Salutations to the ascetic Vedanta Ramanuja, the Lakshmana of the Upanishads,
+- **aakkuuraandavanvaazittirunaamam 3**: Er-anga is 'fine angas', not Srirangam. Source: The Tamil/manipravalam words of the verse
+  - was: May the four Vedas of beautiful Srirangam flourish,
+  - now: May the four Vedas with their fine auxiliaries (angas) flourish,
+- **aakkuuraandavanvaazittirunaamam 5**: vAchAn is sandhi of AchAn, 'teacher', not a name. Source: The Tamil/manipravalam words of the verse
+  - was: on the abundant greatness of Vachan.
+  - now: on the abundant greatness of the teacher.
+- **siriya-thirumadal 8**: The garland is worn by Sattan, to whom the vow is made; it is not put on the girl. Source: Koyil word meanings: https://divyaprabandham.koyil.org/index.php/2020/03/siriya-thirumadal-14/
+  - was: and to put on me a fragrant garland of red kurinji flowers, she even made a vow of a kind she should never have made.
+  - now: and to Sattan (Ayyanar), who wears a fragrant garland of red kurinji flowers, she even made a vow of a kind she had never made before.
+- **siriya-thirumadal 40**: The rest translated Kambar's separate verse, which is not part of the printed lines. Source: Koyil: https://divyaprabandham.koyil.org/index.php/2020/05/siriya-thirumadal-65/
+  - was: and even if the townspeople mock me in the big street, I will not stop riding the madal made of the stems of the flowering palmyra. O you with bright foreheads, so that the whole world knows, until he holds me close, I will ride the madal so that the public squares resound, at Thirunaraiyur, where he stands who once grew tall and measured the whole earth.
+  - now: and even if the townspeople mock me in the big street, I will not stop riding the madal made of the stems of the flowering palmyra.
+- **aanjaneyanavaratnamaalaastotram 5**: The verse says 'priyān na sambhavet duḥkham' (no sorrow arises), so the meaning was reversed. Source: printed verse as given on the site
+  - was: Sorrow arises from what is dear to us, and still greater fear from what is not dear.
+  - now: For them no sorrow arises from what is dear, nor any great fear from what is not dear.
+- **aaryaavrittam 10**: 'yad vaśe ... taṃ patim' is a relative clause about the husband, not about the goddess. Source: printed verse as given on the site
+  - was: Power, knowledge, inspiration, forms and all activity are ever under your control. You alone are able to lift up good people; so please show me your husband.
+  - now: You alone are able to lift up good people; so please show me your husband, under whose control power, knowledge, inspiration, forms and all activity ever are.
+- **adhikaranasaaraavalii 4**: 'viśayam' (with ś) is doubt, the member of an adhikarana, not the subject matter. Source: printed verse as given on the site
+  - was: lack of connection, wrong subject, fruitlessness
+  - now: lack of connection, doubt, fruitlessness
+- **adhikaranasaaraavalii 7**: 'praśamita-viśaye' means with its doubts settled (viśaya = doubt). Source: printed verse as given on the site
+  - was: which calms the longing for sense objects and is joined to its object of worship
+  - now: whose doubts have been settled and which is joined to its object of worship
+- **adhikaranasaaraavalii 9**: 'viśayam' (with ś) means doubt, not subject. Source: printed verse as given on the site
+  - was: Study of the Veda with its limbs gives rise to the subject;
+  - now: Study of the Veda with its limbs itself gives rise to the doubt that calls for inquiry;
+- **adhikaranasaaraavalii 41**: The broken-horned/hornless cow is the objector's example (as in Sri Bhashya on 1.1.2); the answer starts only at 'asat'. Source: printed verse as given on the site
+  - was: Answer: as in "a cow with a broken horn, a hornless cow", the word for the thing that has the qualities is one here. Objection:
+  - now: Just as "the broken-horned cow" and "the hornless cow" are different animals although one word, "cow", names them, so the one word "Brahman" would not keep it one. Further,
+- **adhikaranasaaraavalii 52**: The words are 'sad-ādy-ukti-siddha-anuvādāt' (texts beginning with Sat), not 'sadā yukti'. Source: printed verse as given on the site
+  - was: the word "from which" is always a restatement of what sound reasoning confirms.
+  - now: the word "from which" restates what is established by texts such as "Being (Sat) alone was this in the beginning".
+- **adhikaranasaaraavalii 75**: 'asmin niraṃśe' is the partless Brahman of the objector, not the anandamaya, or the argument does not follow. Source: printed verse as given on the site
+  - was: Objection: this one made of bliss has no body and no parts, so it has no head, wings, tail or anything of the kind; therefore "the tail, the support" spoken of here must be the supreme Brahman.
+  - now: Objection: this Brahman has no body and no parts, so it can have no head, wings, tail or anything of the kind; therefore the one made of bliss, which has them, is not Brahman, and the supreme Brahman is what is spoken of here as "the tail, the support".
+- **adhikaranasaaraavalii 80**: Śeṣāśana ('eater of the remnants') is Vishvaksena, not Garuda. Source: printed verse as given on the site
+  - was: the forms of Shesha, Garuda and the others
+  - now: the forms of Shesha, Vishvaksena and the others
+- **adhikaranasaaraavalii 101**: 'aindrī-naya' is the Mimamsa maxim of the Aindri verse (aindryā gārhapatyam), not an 'Indra section'. Source: printed verse as given on the site
+  - was: By the method of the Indra section, since the marks found there cannot be explained otherwise,
+  - now: As in the Mimamsa maxim of the Aindri verse (a verse to Indra that is applied to the household fire); and since the marks found there cannot be explained otherwise,
+- **adhikaranasaaraavalii 108**: 'ādya pāda' is the first pada (1.1), outside the three later padas just mentioned. Source: printed verse as given on the site
+  - was: Some, however, hold that the first of these padas deals with passages whose marks are extremely unclear.
+  - now: Some, however, hold that the first pada of the chapter deals with passages whose marks are extremely unclear.
+- **adhikaranasaaraavalii 108**: 'prācya-tārtīya-mānaiḥ' = the proofs of the third chapter of Purva Mimamsa, not two padas. Source: printed verse as given on the site
+  - was: set by the fixed strength of the arguments of the earlier and the third padas.
+  - now: set by the fixed relative strengths of the proofs taught in the third chapter of the earlier Mimamsa (direct statement, mark, sentence and so on).
+- **adhikaranasaaraavalii 152**: 'na tv anyo'sty agnihotrī' is a contrast (Sri Bhashya 1.3.7), not a likeness. Source: printed verse as given on the site
+  - was: ; just as there is no other fire-sacrificer there.
+  - now: . It is not as with "he who speaks the truth is a fire-sacrificer", where no second fire-sacrificer is meant.
+- **adhikaranasaaraavalii 207**: 'bālāky-ajñāta-tattvāntaram upadiśataḥ ... taj-jñātoktir nirarthā' was garbled. Source: printed verse as given on the site
+  - was: If Ajatashatru were teaching here some principle other than the one Balaki did not know, the statement that it is now known would be pointless.
+  - now: Since Ajatashatru is here teaching a further principle that Balaki did not know, it would be pointless for him to speak of what Balaki already knows.
+- **adhikaranasaaraavalii 232**: What is rejected is 'upaniṣadām ānyaparye', the Upanishads' having another purport. Source: printed verse as given on the site
+  - was: The Upanishad itself has set aside the ground on which the semblance of those systems rests.
+  - now: It has already been denied that the Upanishads themselves have some other purport, from which the semblance of those systems could arise.
+- **adhikaranasaaraavalii 280**: The words are 'ubhaya-acetanatve' (both being non-knowers); 'ubhayā cetanatve' does not construe. Source: printed verse as given on the site
+  - was: When consciousness belongs to the Purusha alone, how could this work in either way?
+  - now: When neither of the two is a knower, how could such a superimposition by reflection and the like come about?
+- **adhikaranasaaraavalii 318**: 'śāpa-duṣṭa-arhaḥ' = fit for those struck by a curse. Source: printed verse as given on the site
+  - was: so it is said to deserve the taint of a curse.
+  - now: so it is said to be fit only for those blighted by a curse.
+- **adhikaranasaaraavalii 327**: 'anupaṭhitaḥ' means is repeated, the opposite of 'does not repeat'. Source: printed verse as given on the site
+  - was: The order of creation taught in the Veda, even where the Tantra does not itself repeat it, must not be imagined as contradicted.
+  - now: The Tantra itself repeats the order of creation taught in the Veda, so nothing contrary to it is to be supposed.
+- **adhikaranasaaraavalii 337**: 'śruty-utthān' = arising from (relying on) Shruti, not against it. Source: printed verse as given on the site
+  - was: Checking these, who rise up against scripture, with scriptural texts,
+  - now: Checking these, who rise up citing scripture, with scriptural texts,
+- **adhikaranasaaraavalii 346**: The printed sutra has 'śruteḥ' (Sri Bhashya reading), 'because of scripture', not 'aśruteḥ'. Source: printed verse as given on the site
+  - was: because scripture does not speak of its birth, and because the texts declare it eternal.
+  - now: because scripture says so, and because the texts declare it eternal.
+- **adhikaranasaaraavalii 352**: 'ata eva' takes up 'śruteḥ' of the sutra before (Sri Bhashya). Source: printed verse as given on the site
+  - was: For this very reason (because it is not born) the self is a knower.
+  - now: For this very reason (because scripture says so) the self is a knower.
+- **adhikaranasaaraavalii 379**: 'kirīṭa' is a crown, not a peak. Source: printed verse as given on the site
+  - was: calling it a part is explained like calling a peak a part of Meru, resting on its being of the same kind and small.
+  - now: calling it a part is explained like calling a crown and the like (made of its gold) a part of Meru, resting on its being of the same kind and small.
+- **adhikaranasaaraavalii 393**: 'viśiṣyāpi yoge': they are specified in the yoga passage, not in the 'seven pranas' text. Source: printed verse as given on the site
+  - was: and in that passage they are even named one by one;
+  - now: and in the passage on yoga they are even named one by one;
+- **adhikaranasaaraavalii 405**: 'prāṇavatā' goes with the presiding (jiva together with the deities), per Sri Bhashya on this sutra. Source: printed verse as given on the site
+  - was: But the presiding of Agni and the other deities over the senses depends on the Lord, as scripture teaches; and the senses are joined with the jiva, who has the pranas, as scripture says.
+  - now: But the presiding of Agni and the other deities over the senses, together with that of the jiva who has the pranas, is by the will of the Lord, as scripture says.
+- **adhikaranasaaraavalii 413**: 'tvā-śrutiḥ' is the -tvā gerund, which needs one agent for both verbs. Source: printed verse as given on the site
+  - was: the first-person words of the text would not fit, as the doer would be another.
+  - now: the gerund in the text ("having entered ... I will make name and form") would not fit, as the one who enters and the one who makes them would differ.
+- **adhikaranasaaraavalii 437**: 'lokaḥ saṃpūryate tair na paraḥ' = the yonder world is not filled (Chandogya 5.10.8). Source: printed verse as given on the site
+  - was: the word "all" is narrowed by the text which says that this world is filled by them, not the world beyond.
+  - now: the word "all" is narrowed by the text which says that the world yonder is not filled by them.
+- **adhikaranasaaraavalii 551**: The one shown to be different is the Purusha-vidya recited with Nyasa, not the Nyasa-vidya. Source: printed verse as given on the site
+  - was: Separating the two vidyas serves to show that the Nyasa-vidya recited in that context is indeed a different one, and that the Purusha-vidya there is not independent but serves the one whose injunction is the main thing.
+  - now: Separating the two serves to show that the Purusha-vidya recited in the context of the Nyasa-vidya is indeed a different one (from the Chandogya's), and that it is not independent but serves that vidya, whose injunction is the main thing.
+- **adhikaranasaaraavalii 576**: Sutra 3.3.35 is the prima facie view (jiva); the next verse itself places the jiva in the purvapaksha. Source: printed verse; adhikaranasaaraavalii 577 on the site (Sri Bhashya reading of the sutra)
+  - was: The Self taught in both answers as being within all, as the inner Self of the whole host of beings, is one and the same Self, so the vidya is one.
+  - now: (The opening view:) the one called "within all" in the first answer is one's own self, the jiva, which dwells within the body made up of the group of elements.
+- **adhikaranasaaraavalii 629**: The word is vāsastva-dṛṣṭiḥ (the view of water as garment), not adṛṣṭi. Source: printed verse as given on the site
+  - was: not meditating on (water as) the garment of prana;
+  - now: meditating on (water) as the garment of prana;
+- **adhikaranasaaraavalii 640**: The verse ends 'na codgīthavidyā kriyāṅgam' (nor is the Udgitha meditation an auxiliary of the rite). Source: printed verse as given on the site
+  - was: it does not speak of the knowledge of Brahman, but of the Udgitha meditation, which is an auxiliary of the rite.
+  - now: it does not speak of the knowledge of Brahman, and the Udgitha meditation it refers to is not an auxiliary of the rite.
+- **adhikaranasaaraavalii 655**: 'aśvavat': the horse needs its saddle (Sri Bhashya 3.4.26); the journey does not need a horse. Source: printed verse as given on the site
+  - was: just as a horse (is needed for a journey).
+  - now: just as a horse, though itself the means of travel, still needs its saddle and other gear.
+- **adhikaranasaaraavalii 686**: 'bhartuṃ bālasya bhāvo na tu suśakaḥ' = a child's state cannot be assumed, not 'hard to control'. Source: printed verse as given on the site
+  - was: so let him act like a child; and since a child's nature is hard to control, he may do as he pleases.
+  - now: since one cannot literally take on the state of a child, let it mean acting as a child does; so he may do as he pleases.
+- **adhikaranasaaraavalii 736**: 'ekatveneti kecit' is the answer 'some' give, not part of the question. Source: printed verse as given on the site
+  - was: how can there be a view of something else as Brahman, as if identical? But when the injunction is strong, no offence is to be feared.
+  - now: how can there be a view of something else as Brahman? Some answer: as identical with it; for when the injunction is strong, no offence is to be feared.
+- **adhikaranasaaraavalii 766**: 'bhogena tvitare ...' is the nineteenth and last sutra of 4.1. Source: standard Brahma Sutra numbering (4.1.16 as on verse 762 of the site)
+  - was: Sutra 4.1.18: But having exhausted the other karmas
+  - now: Sutra 4.1.19: But having exhausted the other karmas
+- **adhikaranasaaraavalii 880**: 'cid-rūpasyaiva ... sva-prakāraiḥ saha īkṣā' is about the self seen with its own attributes (sutra 4.4.5-7). Source: printed verse as given on the site
+  - was: likewise, by the measure of the Upaniṣads, it is of the nature of consciousness; it sees the Lord with his modes;
+  - now: though it is of the very nature of consciousness, by the authority of the Upaniṣads it is seen together with its own qualities;
+- **ahiishapuriishabhavastava 2**: 'lekharāṭ' is nominative: the Lord enters the mind (mama manaḥ gāhate), not the reverse. Source: printed verse as given on the site
+  - was: Through the strength of the Lord of the gods, my mind plunges into the Supreme.
+  - now: My Lord, the king of the gods, has by his own might entered deep into my mind.
+- **andavan-ashramam-taniyan 10**: The epithet 'ascetic whose self is Vedanta knowledge' belongs to Srivasa Ramanuja by case agreement. Source: printed verse: 'yaminaḥ ... vidyātmanaḥ' share the ablative of 'śrīvāsa rāmānujāt'; 'gurūttamena' is instrumental
+  - was: the great yogi Srutyanta Ramanuja, an ascetic whose very self is the knowledge of Vedanta. From Srivasa Ramanuja he received
+  - now: the great yogi Srutyanta Ramanuja. From Srivasa Ramanuja, an ascetic whose very self is the knowledge of Vedanta, he received
+- **aparyaaptaamrutavimshati 18**: 'ajīvayaḥ' is second person: you (the Lord addressed) revived them. Source: printed verse as given on the site
+  - was: Those ten, a blessing to the world, by themselves fully brought back to life everywhere the other thousand and more verses, which had vanished as if they were dead.
+  - now: Through them you yourself fully brought back to life everywhere the other thousand and more verses, a blessing to the world, which had vanished as if they were dead.
+- **balajivimshati 8**: 'apavāda' against a scriptural rule means an exception, not a refutation. Source: printed verse as given on the site
+  - was: Yet truly that scripture now treads the path of being proved wrong,
+  - now: Yet truly that scripture must now admit an exception,
+- **deshikamangalaashaasanakrama 35**: 'mahendrāgnāviṣṇu' is Mahendra and Agni-Vishnu, not Indra and Agni. Source: printed verse as given on the site
+  - was: Just as greatness belongs to paired deities such as Indra and Agni or Agni and Vishnu, so Sri lends
+  - now: Just as greatness and the like form part of the deity in cases such as Great Indra (Mahendra) and the pair Agni-Vishnu, so Sri lends
+- **deshikapraabodhikastuti 16**: 'jyotiḥ ... tvatto adhigantum apekṣate': the Lord awaits the worship from Desika, not the reverse. Source: printed verse as given on the site
+  - was: This supreme worship, made up of abhigamana, upadana, ijya and the other rites, waits to reach the light with the horse's face through you.
+  - now: The light with the horse's face waits to receive from you this supreme worship, made up of abhigamana, upadana, ijya and the other rites.
+- **desika-prabandham-aahaaraniyamam 11**: 'sāraṅgaḻ vāṅgiṭrellām' is what has lost its essence (the dregs), not the extracts. Source: printed verse as given on the site
+  - was: All extracts other than buttermilk that have been drawn off;
+  - now: Everything whose essence has been drawn off, except buttermilk;
+- **desika-prabandham-aahaaraniyamam 16**: 'tēṟa ular' means well dried (ular = dry), not 'that the wise know'. Source: printed verse as given on the site
+  - was: paddy and the like that the wise know:
+  - now: preparations of paddy and the like that are thoroughly dried:
+- **desika-prabandham-adhikaarasangraham 14**: 'maṟai kulaiya' is the Veda being shaken and 'śādu śanaṅgaḻ' are good people. Source: printed verse as given on the site
+  - was: So that the hiding place of the debaters' deep-rooted pride in logic collapsed, and so that the crowds of people, one by one, were humbled and trembled, the teachers of the Veda proclaimed
+  - now: When the debaters' deep-rooted pride in logic was shaking the Veda and all good people trembled, the teachers of the Veda, each in his own way, proclaimed
+- **desika-prabandham-adhikaarasangraham 26**: 'iḻaidā nilai' is the tender young stage, like a weed or thorn cut while young (cf. Kural 879). Source: printed verse as given on the site
+  - was: so that their weakened state is destroyed.
+  - now: so that such deeds are destroyed while they are still tender shoots.
+- **desika-prabandham-adhikaarasangraham 47**: 'eṇ kaṇan' (eight-eyed) is the Tamil name of four-faced Brahma. Source: printed verse as given on the site
+  - was: the eight-formed one (Shiva), the eight groups of gods,
+  - now: the eight-formed one (Shiva), the eight-eyed one (Brahma),
+- **desika-prabandham-amrutaasvaadini 7**: 'iraṇḍil', following 'ōr ezuttil', means in two letters. Source: printed verse as given on the site
+  - was: In the two words that follow we gained
+  - now: In the two syllables that follow (namah) we gained
+- **desika-prabandham-amrutaasvaadini 15**: 'karakkum' means hide or withhold, not melt. Source: printed verse as given on the site
+  - was: The acharyas, whose minds melt with tenderness, think of us
+  - now: The acharyas, though inclined to guard these teachings closely, think of us
+- **desika-prabandham-amrutaasvaadini 24**: 'kaḍal koṇḍa vaiyam aḻittavan' is the one who saved the earth taken by the sea (Varaha). Source: printed verse as given on the site
+  - was: Seek the true grace of the Lord who gave the world girdled by the wave-tossed sea as the only firm ground,
+  - now: Seek the true grace of the Lord who rescued the earth that the wave-tossed sea had swallowed, knowing it to be the only firm support,
+- **desika-prabandham-amrutaasvaadini 34**: 'valam tarum kai nāyanār vaḻai' is the Lord's conch, to which the teacher's fame is likened. Source: printed verse as given on the site
+  - was: It is because of the fame of my master of the victorious hand, Ethirajar
+  - now: It is because of the fame, white like the conch in the Lord's right hand, of my Ethirajar
+- **desika-prabandham-amrutaranjani 21**: 'tākkiyar' are the Tarkikas (logicians). Source: printed verse as given on the site
+  - was: the Shaivas and other assailants may be shattered,
+  - now: the Shaivas, the logicians and others may be shattered,
+- **desika-prabandham-amrutaranjani 24**: 'śiṟu mā maniccar śiṟu kai cciṟāṅgai' is Agastya holding the ocean in his palm; there is no squirrel in the verse. Source: printed verse as given on the site
+  - was: When the primal God without end built a bridge and dammed the surging sea, the little squirrel helped with its tiny hands. Like it, the humble yet great men who composed works in fine Tamil kept these meanings in their hearts,
+  - now: As the short yet great sage (Agastya), who composed works in fine Tamil, held in the hollow of his small hand all the water of the surging sea that the endless primal God once dammed, so the teachers held these meanings in their hearts,
+- **desika-prabandham-duvayachchurukku 6**: 'oḻiyāda' (ḷ, as this transliteration writes it) is 'not hidden', not 'never leaving' (ozi-). Source: printed verse as given on the site
+  - was: and the image form that never leaves us.
+  - now: and the image form that stands openly, never hidden from us.
+- **desika-prabandham-duvayachchurukku 8**: 'vilakkāda nannilai' is the good state of not rejecting (not obstructing). Source: printed verse as given on the site
+  - was: made us cherish the good state that must never be given up,
+  - now: made us cherish the good state of not warding off his grace,
+- **desika-prabandham-meyviradamaanmiyam 21**: 'śariyum aḻavil ... tamani neṟi śerugu' is leading them into the dhamani (brahma-nadi) at death; 'tattuvikkum' is making them leap past the tattvas. Source: printed verse as given on the site
+  - was: When his own people slip, he has the skill to set them firmly on his path. He is the master of those who sift the tattvas again and again and teach their true order.
+  - now: When the body of one of his own fails, he skilfully leads him into the subtle channel (the brahma-nadi) that is hard to know. He is their leader, who takes them leaping past the hosts of tattvas one after another in order.
+- **desika-prabandham-mummanikkovai 4**: 'mozivār mozivana mummaṟai āgum ayindai' describes the town, where speakers' words are Vedas. Source: printed verse as given on the site
+  - was: The words he speaks become the three Vedas. He came to Ayindai and stood there as a sweet ocean of nectar,
+  - now: He came to Ayindai, where whatever people speak becomes the three Vedas, and stood there as a sweet ocean of nectar,
+- **desika-prabandham-pannirunaamam 11**: The words are 'cēma marakkalam' (ship of safety). Source: printed verse as given on the site
+  - was: He has the colour of the rising sun, and he shines with four red thunderbolts that are a sure protection.
+  - now: He has the colour of the rising sun, he is our ship of safety, and he shines with four red thunderbolts.
+- **desika-prabandham-pannirunaamam 13**: 'aḻikkum' (aḷikkum) means protects; 'destroys' would be 'azikkum', and no foes are named. Source: printed verse as given on the site
+  - was: In the form of lightning he holds four mallets and destroys my foes.
+  - now: In the form of lightning he holds four mallets and protects me.
+- **desika-prabandham-paramapadasopaanam 18**: 'brahma-pura' is the body (Chandogya 8.1), as the first line's Lord of brahmapura shows. Source: printed verse as given on the site
+  - was: After they are released from the prison of Brahma's world, full of delusion,
+  - now: After they are released from the prison of the body (the "city of Brahman"), full of delusion,
+- **desika-prabandham-paramatabhangam 2**: Desika wrote the verse; the ever-risen sun with its inseparable radiance is the Lord of Ahindrapuram, not himself. Source: printed verse as given on the site
+  - was: May this sun, Vedanta Desika, who is ever risen in the town of Ahindrapuram (Tiruvahindrapuram) and is endowed with a radiance that never fails,
+  - now: May this sun, Lord Devanayaka, who is ever risen in the town of Ahindrapuram (Tiruvahindrapuram) and is never parted from his radiance (Lakshmi),
+- **desika-prabandham-paramatabhangam 4**: 'vidiyar aḍaindu toza': it is the fortunate who approach and worship. Source: printed verse as given on the site
+  - was: Our devoted teachers drew near to the fortunate who, afraid of other paths, had begun to give them up, and so that they could worship, gave them a flourishing gracious glance;
+  - now: When the fortunate who, afraid of other paths, had begun to give them up came to our devoted teachers and bowed to them, the teachers gave them a flourishing gracious glance;
+- **desika-prabandham-paramatabhangam 21**: 'mulaippāl uṇṇum mugam illā' is the faceless one who drinks; the words are not faceless. Source: printed verse as given on the site
+  - was: His words are like drinking breast milk given by a mother who has no breasts, words with no face.
+  - now: His words are like saying that a child with no face drinks the milk given by a mother with no breasts.
+- **desika-prabandham-paramatabhangam 27**: 'tinnādum' is what does not eat, like 'mannādum' in the next line. Source: printed verse as given on the site
+  - was: what eats and what is eaten are one;
+  - now: what eats and what does not eat are one;
+- **desika-prabandham-paramatabhangam 43**: The one who teaches unlearnt is the Lord who says this of the views spread by the axe-bearing Shiva. Source: printed verse as given on the site
+  - was: The god who holds the axe, able to clear away delusion so that the world may see that Madhava alone is supreme, is the one who teaches without himself having to learn. Because a harsh curse had swiftly struck those who delighted in deceit, he weighed its result, and of old he spread out separately many divergent views that leap aside and never come near the Vedic path. He himself declared that teaching them is only for deception.
+  - now: The Lord who teaches without ever having learnt has himself declared this: the many divergent views that leap aside and never come near the Vedic path were spread out of old by the axe-bearing god (Shiva), who can clear away delusion so that the world may see that Madhava alone is supreme, when he weighed the result of a harsh curse that had swiftly struck those who delighted in deceit; and to teach them serves only deception.
+- **desika-prabandham-pillaiyandaadi 18**: 'viḻakkāgi vēṅgaḍa veṟpinil vāzum' belongs to the Lord on the hill. Source: printed verse as given on the site
+  - was: O protector of Thuppul, shining as a lamp! Towards the Lord who lives on the Venkata hill,
+  - now: O protector of Thuppul! Towards the Lord who lives as a lamp on the Venkata hill,
+- **desika-prabandham-pillaiyandaadi 18**: The 'lamp' is the Lord on Venkata, not the person addressed. Source: printed verse as given on the site
+  - was: ದೀಪದಂತೆ ಪ್ರಕಾಶಿಸುವ ತೂಪ್ಪುಲ್‌ನ ರಕ್ಷಕನೇ!
+  - now: ತೂಪ್ಪುಲ್‌ನ ರಕ್ಷಕನೇ!
+- **desika-prabandham-skt-adaikkalappattu-skt 10**: The words divide as 'śubhā ravi-dhiyāṃ ... gurūṇāṃ giraḥ'; 'śubhāra vidhi' is not a word. Source: printed verse as given on the site
+  - was: I grasped well the teachings of my teachers who follow auspicious ways.
+  - now: I grasped well those auspicious words of my teachers whose minds are like the sun.
+- **desika-prabandham-prabandhasaaram 13**: 'āḍippūram mēnmēlum viḻaṅga': it is Adi Puram that is to shine. Source: printed verse as given on the site
+  - was: who came on the Puram star in Adi at Villiputtur, famed through the Veyar clan, as the pure holy daughter of Vishnuchitta, so that he might shine ever more,
+  - now: who came at Villiputtur, famed through the Veyar clan, as the pure holy daughter of Vishnuchitta, so that the day of Puram in Adi might shine ever more,
+- **desika-prabandham-skt-amrutaranjani-skt 6**: 'kalama' is paddy, not battle; the image is weeding a rice field. Source: printed verse as given on the site
+  - was: in battle He killed the arrogant demons as easily as one pulls up grass.
+  - now: He destroyed the arrogant demons as one weeds out grass from a field of paddy.
+- **desika-prabandham-skt-giitaarthasangraham-skt 24**: 'vibudha-vyāhāra' is the speech of the gods, Sanskrit. Source: printed verse as given on the site
+  - was: and, at the word of the learned, put it into Sanskrit verses.
+  - now: and put it into verses in Sanskrit, the language of the gods.
+- **desika-prabandham-skt-meyviradamaanmiyam-skt 20**: 'puṇyakoṭi' is the name of Varadaraja's vimana at Kanchi, not a heap of merit. Source: printed verse as given on the site
+  - was: together with a great store of merit and a greatness unlike any other, with a splendour like the golden mountain Meru;
+  - now: together with the Punyakoti vimana, which shines like the golden mountain Meru and has a greatness unlike any other;
+- **desika-prabandham-skt-navamanimaalai-skt 21**: 'kuberākṣī' is the Sanskrit name of the kazhal (molucca bean) seed used in the game. Source: printed verse as given on the site
+  - was: the one that delights the eye of Kubera,
+  - now: the joyful one of the game with kazhal seeds (kuberakshi),
+- **desika-prabandham-skt-charamaslokachchurukku-skt 3**: The words are 'caturāsya-astra rītiṃ' (the way of the Brahmastra), as the Tamil 'ayan attiram' says. Source: printed verse as given on the site
+  - was: and comes to know the very firm and wise way of the scriptures.
+  - now: and comes to know that this way is as strict as the weapon of four-faced Brahma (which leaves if anything else is added to it).
+- **desika-prabandham-skt-paramapadasopaanam-skt 3**: 'prārabdhaiḥ duritaiḥ' is prarabdha sin; 'coreṇa manasā' goes with seeing. Source: printed verse as given on the site
+  - was: Because of the very cruel sins we began with a thievish mind, one who is in the grip of the circle of deep darkness of ignorance looks on sound
+  - now: Because of very cruel sins that have already begun to bear fruit (prarabdha), one who is in the grip of the circle of deep darkness of ignorance looks, with a thievish mind, on sound
+- **desika-prabandham-skt-pillaiyandaadi-skt 3**: 'abhilaṣita-vasateḥ adbhutaudārya' is the generosity of Ramanuja's chosen abode, Nammalvar's feet. Source: printed verse as given on the site
+  - was: sings the wondrous generosity of Ramanuja.
+  - now: sings the wondrous generosity of those feet of Nammalvar.
+- **desika-prabandham-skt-tiruchchinnamaalai-skt 4**: 'pātur atulaḥ' is 'of the protector, peerless', not the imperative 'pātu'. Source: printed verse as given on the site
+  - was: May the peerless sound of the trumpet of the God who rules the elephant hill protect us, ending the round of births.
+  - now: Peerless is the trumpet's sound of the God who rules the elephant hill, the protector who ends the round of births.
+- **desikadivyasahasranaamaavali 52**: 'bhadrāśīḥ' for the Lord is mangalasasanam, which the devotee offers to him. Source: printed verse as given on the site
+  - was: (Tiruvahindrapuram) seeking the blessings of Lord Devanayaka.
+  - now: (Tiruvahindrapuram) to offer auspicious benedictions (mangalasasanam) to Lord Devanayaka.
+- **desikadivyasahasranaamaavali 268**: The rejected view (Brahma Sutra 3.4) is that vidya is a 'kartṛ-saṃskāra' of rites, not the reverse. Source: printed verse as given on the site
+  - was: the view that ritual action merely purifies the one who practises the vidya.
+  - now: the view that vidya merely purifies the performer of ritual action (and so is only an accessory of the rite).
+- **desikadivyasahasranaamaavali 663**: 'luptānuyāga' means with the anuyaga omitted, not a replacement for the whole worship. Source: printed verse as given on the site
+  - was: who saw the seven-limbed worship that replaces the full worship left off on Ekadashi and such days.
+  - now: who saw that on Ekadashi and such days, when the anuyaga (the meal that follows worship) is omitted, the worship has seven limbs.
+- **desikanuuttrandaadi 8**: 'maṅgaiyar kōn' is Tirumangai Alvar's title. Source: printed verse as given on the site
+  - was: whose mind leans on the two lotus feet of the Lord of the divine consorts,
+  - now: whose mind leans on the two lotus feet of Tirumangai Alvar, the chief of Mangai,
+- **desikanuuttrandaadi 9**: 'gurumā maṇi' is the radiant great gem on the Lord's chest, not 'gem among teachers'. Source: printed verse as given on the site
+  - was: O great gem among teachers! Even if the Lord with the broad, mountain-like chest,
+  - now: Even if the Lord on whose broad, mountain-like chest the great radiant gem (Kaustubha) plays,
+- **desikanuuttrandaadi 26**: 'āriyanai tōttariyā māniḍarkku': the teacher is the object of praise (accusative), so he cannot be the subject of 'becomes protection'. Source: printed verse as given on the site
+  - was: Our master, the noble teacher born at Thuppul, cherishes the lion-faced Lord whose radiant form shows the light of many moons. For people who do not even know how to praise, this teacher becomes every protection at the last.
+  - now: For people who do not know how to praise our master, the noble teacher born at Thuppul, who cherishes the lion-faced Lord whose radiant form shows the light of many moons, every safeguard proves worthless.
+- **desikanuuttrandaadi 57**: 'aṟivān' is a purpose infinitive (to know); a singular 'wise one' would not agree with 'mēvuvar'. Source: printed verse as given on the site
+  - was: But whoever they may be, the wise here come only to the king of Thuppul town,
+  - now: But whoever they may be, here, in order to gain true knowledge, they come only to the king of Thuppul town,
+- **desika-prabandham-tiruchchinnamaalai 6**: 'tiru urai āy tām poruḻ āy': Tiru is the word and He the meaning. Source: printed verse as given on the site
+  - was: who stands as the holy word and as its meaning;
+  - now: who stands as the meaning, with Tiru (Lakshmi) as the word;
+- **desikadandaka 2**: 'jagad vīndram anyendrakaṃ vā vidhātuṃ svatantre kulasya' is Vishvamitra's line (Ramayana 1.60), Desika's gotra. Source: printed verse as given on the site
+  - was: To protect us, the free Lord, who can make anyone master of the world or another Indra, sent down that bell of his own household.
+  - now: To protect us, that bell came down into the very line (Vishvamitra's) that had the power to leave the world without an Indra or to give it another Indra.
+- **desikanuuttrandaadi 68**: 'tōṭram' is birth (appearing), not defeat. Source: printed verse as given on the site
+  - was: Can there be any defeat for such people?
+  - now: Is there any further birth for such people?
+- **desikanuuttrandaadi 85**: 'bava āzi' is the ocean of births; 'āzi' here is not the discus. Source: printed verse as given on the site
+  - was: The ancient, endless karmas that surround us here: can they be shattered by the discus and the bow? Not so. They are shattered only by
+  - now: The ocean of births, hemmed in by ancient, endless karmas: can it be destroyed here with a bow? Not so. It is destroyed only by
+- **desikanuuttrandaadi 102**: 'kōdugalam' is kōtukalam (eagerness, Sanskrit kautūhala), as in Tiruppavai 8. Source: printed verse as given on the site
+  - was: the faulty assemblies of the evil-minded broke into pieces and melted like mist, did they not?
+  - now: the eager bravado of the evil-minded broke into pieces and melted like mist, did it not?
+- **desikasahasranaamam 73**: 'sūktavāk' is the Suktavaka formula of the sacrifice, not 'speech'. Source: printed verse as given on the site
+  - was: Who knew the reasoning behind the many statements of fruits, for speech and the rest, in the sayings meant for seekers of liberation;
+  - now: Who knew the reasoning about the many statements of worldly fruits in the Suktavaka formula and the like, as they bear on a seeker of liberation;
+- **desikasahasranaamam 203**: 'anya-deva-para-ācārya-tyāga' is giving up a teacher devoted to other gods. Source: printed verse as given on the site
+  - was: Who taught that surrender reaches as far as giving up other gods and other teachers;
+  - now: Who taught that single-minded devotion extends to giving up even a teacher who is devoted to other gods;
+- **desikasahasranaamam 205**: 'puṃsu vidyā nyāsavidyā śeṣa bhāva': the Purusha-vidya is accessory to Nyasa-vidya, not the reverse. Source: printed verse; adhikaranasaaraavalii 551 on the site (the Purusha-vidya serving the Nyasa-vidya)
+  - was: Who knew the way in which the discipline of surrender stands as an aid to the other meditations (vidyas) taken up by people;
+  - now: Who knew how the Purusha-vidya (the meditation of man as a sacrifice) stands as an accessory of the discipline of surrender;
+- **desikasahasranaamam 303**: 'anātma-guṇa kāmādi': desire and the rest are themselves the faults to be removed. Source: printed verse as given on the site
+  - was: Who knew the ways to give up desire and the like for the qualities of what is not the self;
+  - now: Who knew the ways to remove desire and the other faults that are the opposite of the virtues of the soul;
+- **desikasahasranaamam 333**: 'prema-tallaja' is excellent love; 'tallaja' does not describe the person as best among others. Source: printed verse as given on the site
+  - was: who is the best of those who opened out love for the Lord, in the Hamsa Sandesha.
+  - now: who, in the Hamsa Sandesha, laid open the finest kind of love of the Lord.
+- **desikasahasranaamam 335**: A work's length given as 'aśīti sahasra' is counted in granthas, not words. Source: printed verse and the usual Sanskrit convention of counting a work's length in granthas
+  - was: (Tiruvaymoli) in eighty thousand (words).
+  - now: (Tiruvaymoli) in eighty thousand granthas (units of thirty-two syllables).
+- **desikasahasranaamam 411**: 'vidhura' here is Vidura, not a widower. Source: printed verses 411-413 of the same work; Krishna eating the food of Vidura (Mahabharata, Udyoga Parva)
+  - was: who saw that even a widower and others must hold to the dharma laid down for their own class.
+  - now: who saw that even Vidura and others like him did not overstep the duties laid down for their own class.
+- **desikasahasranaamam 412**: 'vidhurānna-adana' by Yajnesha is Krishna eating Vidura's food. Source: printed verses 411-413 of the same work; Krishna eating the food of Vidura (Mahabharata, Udyoga Parva)
+  - was: Whose good words firmly established the Brahmamedha rite for a widower; who was skilled in upholding the account of Yajnesha eating food (offered) by a widower.
+  - now: Whose good words firmly established the Brahmamedha rite for Vidura; who was skilled in upholding the account of Krishna, the Lord of sacrifice, eating the food of Vidura.
+- **desikasahasranaamam 421**: 'nikṣepa-aṅgitva': self-surrender is the principal (aṅgī) and the rest its parts. Source: printed verse as given on the site
+  - was: who established that choosing the means is the principal part of the surrender of the self.
+  - now: who established that the surrender of the self is the principal act, of which choosing the Lord as the means and the rest are parts.
+- **aaraavamudanmangalaashaasanam 3**: 'Śrīvaṇ Śaṭhāri' is the title of the Ahobila jiyar, as the site renders 'vaṇśaṭhāri yatīndra' in dvaadashastotram 11. Source: dvaadashastotram verse 11 on the site
+  - was: led by Srivan Shathari (Nammalvar).
+  - now: led by Srivan Shathakopa (the first pontiff of the Ahobila Matham).
+- **baalakrishnaashtakam 7**: 'yajña-dhāma-bhāminī-vara-pradam': giver of boons to the women of the sacrificial place. Source: printed verse as given on the site
+  - was: I take refuge in Balakrishna, the lovely abode of sacrifice, who grants boons to women,
+  - now: I take refuge in Balakrishna, the lovely one who granted boons to the wives of the sacrificers at their place of sacrifice,
+- **desikasahasranaamam 176**: 'tyakta ... jīvana-yoni-yatna-prākaṭya-darśana': both doctrines are given up; prākaṭya is a Bhatta Mimamsa term. Source: printed verse as given on the site
+  - was: Who set aside the separate effort called "jivana-yoni" (the effort that sustains life) and showed how effort becomes manifest;
+  - now: Who rejected both the idea of a separate effort called "jivana-yoni" (the effort that sustains life) and the doctrine of "prakatya" (a manifestness that knowing produces in its object);
+- **desikasahasranaamam 300**: One compound 'yatīndra-grantha-surabhi-manaska-pada-śekhara': the feet are those of such people. Source: printed verse as given on the site
+  - was: Whose mind is fragrant with the works of Yatindra (Ramanuja), and who wears his feet as an ornament on the head;
+  - now: Who wears on his head, as an ornament, the feet of those whose minds are fragrant with the works of Yatindra (Ramanuja);
+- **divyadeshaashtottarashatanaamaavali 89**: Imaiyavarappan means father/lord of the devas, not of the Himalaya. Source: printed verse as given on the site
+  - was: Salutations to the "Father of the Himalaya" (Imayavarappan),
+  - now: Salutations to Imaiyavarappan, the "Father of the gods" (imaiyavar, the unwinking ones),
+- **dramidopanishatsaara 11**: 'kleśāvaha-sahita-tulyam'; Ratnavali 49 says the same of this decad (svīyais tulyaiś ca ... vyathayati). Source: dramidopanishattaatparyaratnaavali 49 on the site
+  - was: whose likeness is taken on by the devotee who bears the pain of longing for him;
+  - now: whose own things, and things resembling him, cause distress to one parted from him;
+- **dramidopanishatsaara 15**: 'vairi-ghaṭaka', 'para-vighaṭana', 'svānvita-hara', as Ratnavali 81 explains the same qualities. Source: dramidopanishattaatparyaratnaavali 81 on the site
+  - was: who unites even with foes; who draws hearts by his deeds; who drives away enemies; who removes what clings to his own;
+  - now: who can bring together things opposed to each other; who draws hearts by his deeds; who separates his own from others; who takes away all that belongs to his own;
+- **dramidopanishattaatparyaratnaavali 49**: 'pṛthivī-kṣit' means a king. Source: printed verse as given on the site
+  - was: the worlds and so on, his servants who live on earth,
+  - now: the worlds and so on, kings, his own servants,
+- **dramidopanishattaatparyaratnaavali 54**: 'śivādy-āśritāṅgam': whose body is resorted to by Shiva and others. Source: printed verse as given on the site
+  - was: After that he told of the Lord whose body is made of Shiva and the other gods who depend on him.
+  - now: After that he told of the Lord on whose body Shiva and the other gods find their refuge.
+- **dvaadashastotram 12**: 'raghvīḍ' is raghu+īṭ (lord of the Raghus) in sandhi, so the words name the jiyar Vira Raghava. Source: printed verse as given on the site
+  - was: Salutations again and again to the Yatindra who worships Viraraghava, the hero of the Raghu race.
+  - now: Salutations again and again to the Yatindra Vira Raghava (Vira Raghu-it, the heroic lord of the Raghus).
+- **garudasahasranaamam 51**: It is 'valmīkaukaḥ-bhayaṅkaraḥ' (terror of snakes); the avagraha in the print is stray. Source: printed verse as given on the site
+  - was: he dwells in an anthill, makes people fearless, and is praised by all.
+  - now: he strikes terror into the dwellers in anthills (the snakes), and is praised by all.
+- **desika-prabandham-skt-tirumantirachchurukku-skt 2**: 'rasanollāsa-āgamāḥ ekatām upetya' is about the scriptures, and 'avanam' (protection) was missed. Source: printed verse as given on the site
+  - was: Come together and find the joy that the tongue finds in this. The one Veda, as if made of a single letter, rests in the first letter "a" of the praṇava, which gives bliss; it is like a single pure, great jewel.
+  - now: The scriptures that delight the tongue come together as one: the one Veda, as if gathered into a single letter, rests in the bliss-giving first letter "a" of the praṇava, which, like a single pure, great jewel, means protection.
+- **godaashtottarashatanaamastotram 16**: 'pīna suśroṇī' is full, beautiful hips, not the waist. Source: printed verse as given on the site
+  - was: her hips are broad; her waist is full and lovely;
+  - now: her loins are broad; her hips are full and lovely;
+- **godaastava 16**: 'aham atra bhajāmi ghoṇam': the devotee adores the proud snout; the Lord does not hold it up. Source: printed verse as given on the site
+  - was: As the Lord might say: "My good fortune of old has now ripened. This lotus-like lady, the home of a fragrance without equal, my lovely beloved named Goda, is always at my side. So here I proudly hold up my snout (as Varaha)."
+  - now: Here I adore the Lord's snout (as Varaha), proud as if it were saying: "My good fortune of old has now ripened: this lotus-like lady, the home of a fragrance without equal, my lovely beloved named Goda, is always at my side."
+- **godaastotram 35**: 'līlārtha dabhraṃ gṛham' is a small play-house (Andal's ciṟṟil), not a vast one. Source: printed verse as given on the site
+  - was: is a vast house built for the Lord's play.
+  - now: is a little toy house built for the Lord's play.
+- **godaastotram 28**: 'prāhlādī' means Prahlada's, not delightful. Source: printed verse as given on the site
+  - was: Supreme devotion is known to bring delight, yet toil is seen in it.
+  - now: Prahlada's is known as the highest devotion, and hardship is seen in it.
+- **godaastotram 23**: The verse lists what torments devotees (hiṃsati), not what the world destroys. Source: printed verse as given on the site
+  - was: The world destroys all its rites and duties, and time too is cruel. Fate strikes even the gods severely,
+  - now: The world torments us, so does all our karma, and time too is cruel. Fate torments, and so do the gods, severely,
+- **godaastotram 18**: 'samādhehi' asks her to resolve the difficulty raised in the verse. Source: printed verse as given on the site
+  - was: O Goda, establish in me that very thing which nourishes this feeling beyond the world.
+  - now: O Goda, resolve for me how that too nourishes the feeling beyond the world.
+- **gopaalasahasranaamam 89**: 'gopālī-citta-hartā' is the stealer of the gopis' hearts. Source: printed verse as given on the site
+  - was: He is the protector of cows who steals the heart, the maker,
+  - now: He is the one who steals the hearts of the gopis, the maker,
+- **gopaalatrimshat 13**: 'gītāpadeśāt' is gītā + apadeśāt, 'under the guise of the Gita'. Source: printed verse as given on the site
+  - was: is known to have come again as this very Gita, through its teaching.
+  - now: is known to have come again, in the guise of the Gita.
+- **gunaratnakosham 3**: 'nirvāha' is sustaining; the verse says nothing of drawing the worlds back. Source: printed verse as given on the site
+  - was: When her playful glance opens out, the seven worlds sprout forth like leaves and are protected; when it is half closed, like a bud, they are drawn back in at the end.
+  - now: A mere bud-like fraction of her playful side glance, as it opens out, makes the seven worlds sprout like tender leaves, protects them and sustains them.
+- **gunaratnakosham 35**: 'bhagavati' is the locative 'in the Lord', parallel to 'tvayi', not a vocative. Source: printed verse as given on the site
+  - was: O Bhagavati, though you both are equal in youth and the like,
+  - now: Though you both are equal in youth and the like,
+- **gunaratnakosham 35**: 'bhagavati ... guṇān' places the manly qualities in the Lord. Source: printed verse as given on the site
+  - was: In him are placed the qualities fitting for a man,
+  - now: In the Lord (Bhagavan) are placed the qualities fitting for a man,
+- **gunaratnakosham 39**: 'madhye viṣṭara puṇḍarīkam ... niṣeduṣīm': it is she who sits in the lotus seat. Source: printed verse as given on the site
+  - was: May we see you at every moment seated like this:
+  - now: May we see you at every moment, seated in the middle of your lotus seat like this:
+- **gunaratnakosham 39**: The hand is not placed in the seat. Source: printed verse as given on the site
+  - was: your lotus hand placed in the middle of the lotus seat, granting freedom from fear;
+  - now: your lotus hand held in the gesture that grants freedom from fear;
+- **gunaratnakosham 45**: 'kaviṃ' goes with 'dhiṅ mām' (fie on me, the poet); the chest is not the poet. Source: printed verse as given on the site
+  - was: Such a garland deserves as its poet only your lover's chest, which wears it with care. Shame on me, flustered for nothing!
+  - now: Such a garland deserves only the loving care of your beloved's chest. Shame on me, a would-be poet, flustered for nothing!
+- **gunaratnakosham 56**: The letters are 'avataraṇai rataiś ca' (rataiḥ, sports of love); there is no word 'ataiḥ'. Source: printed verse as given on the site
+  - was: and their matching qualities, and with his many incarnations.
+  - now: and their matching qualities, with his many incarnations and with his sports of love.
+- **guruvaayupuriishamangalastava 11**: The word is 'saṅgha' (multitude of blessings), not 'saṅga' (company). Source: printed verse as given on the site
+  - was: who brings his devotees into good company,
+  - now: who brings a host of blessings to the devotees of his feet,
+- **guruvaayupuriishamangalastava 15**: 'śrī rāmānujayā' is 'with Ramanuja's younger sister', Goda; the verse puns on 'Rāmānuja' in each line. Source: printed verse as given on the site
+  - was: And may your consort Lakshmi, together with her sister, make her dwelling in our house.
+  - now: And may your consort Lakshmi, together with Goda (Andal, honoured as Ramanuja's younger sister), make her dwelling in our house.
+- **guruvaayupuriishamanimangalastava 9**: It is the hill that the wind brought ('ānīte ... śeṣācale'), and 'tato'pi' means even more accessible than He. Source: printed verse as given on the site
+  - was: Though long ago Guru and the Wind brought the Lord here, Srinidhi (Lord Srinivasa) stays awake on the Seshachala hill in this Kali age, granting everyone all they desire. And in this form, worshipped first by holy Guru and then by the Wind, Srinidhi is easy for all to reach, and so He showers every wish even more fully.
+  - now: On the Seshachala hill, brought here long ago by the mighty wind, Srinidhi (Lord Srinivasa) keeps watch in this Kali age, granting everyone all they desire. But Srinidhi who is worshipped here, first by holy Guru and then by the Wind, is even easier for all to reach than He, and showers every wish.
+- **hamsasandesham 2**: 'āvibhātam' means until daybreak. Source: printed verse as given on the site
+  - was: somehow endured the night, which seemed as long as an age and would not dawn.
+  - now: somehow endured, until daybreak, the night that seemed as long as an age.
+- **hamsasandesham 111**: The swan is asked to help the friend; it is not help that a friend gives. Source: printed verse as given on the site
+  - was: Have you kept this in your mind, this help that a friend without any selfish motive gives?
+  - now: Have you taken to heart this matter of helping one who is your friend without any selfish motive?
+- **hanumatpanchaashat 4**: 'mitram' here is the sun, not a friend. Source: printed verse as given on the site
+  - was: and, wanting to fetch his "friend", leapt into the sky at great speed.
+  - now: and, wanting to fetch it, leapt into the sky at great speed.
+- **hanumatpanchachaamaram 8**: 'hare' is the vocative addressed to Hanuman; the other words are locatives describing Rama. Source: printed verse as given on the site
+  - was: Set my mind on Hari, the excellent and supreme one,
+  - now: O Hari (Hanuman), set my mind on Rama, the excellent and supreme one,
+- **hanumatsahasranaamam 141**: 'śūrasena-vidārakaḥ' is the render of armies of heroes; there is no warrior Shurasena in Hanuman's story. Source: printed verse as given on the site
+  - was: of good conduct, and he tore apart the warrior Shurasena.
+  - now: of good conduct, and he tore apart armies of heroic warriors.
+- **hanuumannavaratnapadyamaalaa 7**: 'milita-sakhi-hanūṣaḥ': 'hanūṣa' is a demon. Source: printed verse as given on the site
+  - was: Joined with his friends, he longed for the building of the bridge
+  - now: Joined by the demon who became his friend (Vibhishana), he longed for the building of the bridge
+- **hayagriivapanjaram 18**: Verses 6-17 are the twelve mantras; no twelve-syllable mantra is meant. Source: verses 6-17 of the same text
+  - was: Thus, with the twelve-syllable mantra, one should bow
+  - now: Thus, with these twelve mantras (the verses above), one should bow
+- **hayagriivasahasranaamaavali 450**: The word is not a garment; the same phrase in hayagriivasahasranaamam 108 is rendered as wrath melting. Source: hayagriivasahasranaamam verse 108 on the site (same phrase)
+  - was: whose garment slips as he gazes on the face of Sri.
+  - now: whose fierce wrath melted away as he gazed on the face of Sri.
+- **hayagriivasahasranaamam 204**: 'sākṣāt kartum' means to perceive directly. Source: printed verse as given on the site
+  - was: He who makes the freed soul able to do everything directly, all at once, of its own will;
+  - now: He who enables the freed soul to perceive everything directly, all at once, by itself;
+- **hayagriivavimshati 20**: 'vāmānya-pāṇi' is the other left hand. Source: printed verse as given on the site
+  - was: the bearer of learning, held in a right hand.
+  - now: the bearer of learning, held in the other left hand.
+- **hayagriivaabhigamanam 12**: 'nikhilo bandhuḥ' is nominative ('all the kin'), not a vocative. Source: printed verse as given on the site
+  - was: O kinsman of all, be gracious to me in the same way.
+  - now: So it has been with all your kin; be gracious to me too in the same way.
+- **hayashiropaakhyaana 39**: 'svayambhuvaḥ' is genitive and goes with 'tubhyam' (you), not with 'aham'. Source: printed verse as given on the site
+  - was: I, the self-born one, was born of your grace,
+  - now: I was born of the grace of you, the self-born one,
+- **hayashiropaakhyaana 44**: 'guṇa-kalpitaḥ' is passive: furnished with qualities, not producing them. Source: printed verse as given on the site
+  - was: who brings about the qualities of primal nature.
+  - now: endowed with the foremost qualities.
+- **hayavadanaashtakam 4**: 'pāpa-bheda-cuñcu' means famed for destroying sin; 'cuñcu' is not 'graceful'. Source: printed verse as given on the site
+  - was: O destroyer of sins whose body purifies all, sprinkle me with the streams of nectar that flow down from your graceful lotus feet.
+  - now: sprinkle me with the streams of nectar that flow down from your lotus feet, all-purifying and famed for destroying sins.
+- **hayavadanakalaakalanamaalikaa 13**: 'phalgunāya uttaraṃ bhadram' is the good given to Arjuna by Govinda, with a pun on the star. Source: printed verse as given on the site
+  - was: May he give the higher good that belongs to Phalguna (the Uttara Phalguni star).
+  - now: May he give me the higher good that Phalguna (Arjuna) received; the words also hint at the Uttara Phalguni star.
+- **hetipungavastava 25**: 'parājigyiṣe' is the perfect 'you defeated', not a wish. Source: printed verse as given on the site
+  - was: For Ambarisha's sake you set out to defeat the sage Durvasas.
+  - now: For Ambarisha's sake you defeated the sage Durvasas.
+- **kodandaraamapanchaashat 8**: 'bhavatety' is 'bhavatā iti', worshipped by you (Rama), not for the world's good. Source: printed verse as given on the site
+  - was: They sang that the reason is this: he lies there, well worshipped, for the good of the world. But here I surely know you alone to be the Great One, full of compassion.
+  - now: The reason they give is this: "He lies there because he was well worshipped by you." So here I surely know you alone to be the Great One, full of compassion.
+- **kodandaraamapanchaashat 29**: 'maya-sutāt' is masculine: son, not daughter. Source: printed verse as given on the site
+  - was: Who else but the daughter of Maya feels fear at it?
+  - now: Who else but the son of Maya feels fear at it?
+- **kodandaraamasuprabhaataslokaa 9**: The verse names Nathamuni (yogīśa), Yamuna and Shaila Purna; neither Nammalvar nor Periya Nambi is there. Source: printed verse as given on the site
+  - was: The greatest of teachers, Nammalvar the lord of yogis, Nathamuni, Yamunamuni, Tirumalai Nambi, Periya Nambi,
+  - now: The greatest of teachers, Nathamuni the lord of yogis, Yamunamuni, Tirumalai Nambi (Shaila Purna),
+- **krishnajananaslokaa 11**: 'mudā āplutaḥ' is flooded with joy, not bathing. Source: the same Bhagavata verse as rendered in the site's Srimad Bhagavatam (bhagavatam-10 verse 122)
+  - was: he bathed in his mind and joyfully gave away, in his mind, ten thousand cows to the brahmins.
+  - now: and flooded with joy, he gave away, in his mind, ten thousand cows to the brahmins.
+- **krishnajananaslokaa 18**: 'vinā anuvādam' is 'nothing beyond mere words', not 'without due reflection'. Source: the same Bhagavata verse as rendered in the site's Srimad Bhagavatam (bhagavatam-10 verse 129)
+  - was: Without due reflection that opinion of his is not sound, because such a man takes up again as real what he has already set aside.
+  - now: On due examination those things are nothing more than words, so his opinion is not sound: such a man takes up as real what has rightly been set aside.
+- **krishnastuti 2**: 'ajñā' is Kunti herself ('I, ignorant'), followed by 'adhokṣajam'. Source: the same Bhagavata verse as rendered in the site's Srimad Bhagavatam (bhagavatam-01 verse 291)
+  - was: beyond the senses of the ignorant, and never changing.
+  - now: beyond the senses and never changing, while I am only an ignorant woman.
+- **krishnastuti 20**: 'sva-kṛtehita' is you who fulfil your own people's wishes. Source: the same Bhagavata verse as rendered in the site's Srimad Bhagavatam (bhagavatam-01 verse 309)
+  - was: O Lord, who have done all that you wished,
+  - now: O Lord, who have fulfilled the wishes of your own people,
+- **krishnakarnaamrutam 13**: The duals agree with 'locanābhyām' (eyes); there are no feet in the verse. Source: printed verse as given on the site
+  - was: May the youthful Lord of our life rule in our hearts, together with those two lotus feet. They are mellowed by love and are the support of his majesty. They are graceful at every step and new every day. They grow more lovely moment by moment, and they make the eyes of those who see them flow with tears.
+  - now: May the youthful Lord of our life rule in our hearts with his two brimming eyes. They are mellowed by love and are the support of his majesty. They are graceful at every turn and new every day, and they grow more lovely moment by moment.
+- **krishnakarnaamrutam 128**: 'jalaja-apatya' is the child of the lotus, Brahma himself. Source: printed verse as given on the site
+  - was: by reflecting on the words of the son of the lotus-born.
+  - now: by reflecting on the words of Brahma, the offspring of the lotus.
+- **krishnakarnaamrutam 154**: 'vartmanī sā ghoṣaṃ samupaiti': one path, and it is the path that reaches the village. Source: printed verse as given on the site
+  - was: and beyond it there are two paths. In the land near them the Yamuna, daughter of Kalinda, flows up close to the cowherd village.
+  - now: and beyond it is a path that leads to the cowherd village. In the land near it is the Yamuna, daughter of Kalinda.
+- **krishnakarnaamrutam 172**: 'ajīrṇa-dhiyā' means with the notion that it was indigestion. Source: printed verse as given on the site
+  - was: His mother, who could not grasp it, was badly frightened:
+  - now: His mother, thinking it was indigestion, was badly frightened:
+- **lakshmiigadyam 3**: 'padmaja-bhava-yuvati' is the wives of Brahma and of Bhava (Shiva); Shiva's wife was dropped. Source: printed verse as given on the site
+  - was: of maids attending on the divine women led by Sarasvati, wife of the lotus-born Brahma.
+  - now: of maids attending on the divine women led by the consorts of Brahma and Shiva.
+- **lakshmiihayavadanamantramaalikaastuti 25**: 'etaḥ śveto 'pi': many-hued even though white; 'etaḥ' was missed. Source: printed verse as given on the site
+  - was: Though he is a gleaming white that puts to shame the shape of the great shining silver mountain, he is ever embraced by the Goddess.
+  - now: Though white, with a form that puts to shame the great shining silver mountain, he is many-hued, for he is ever embraced by the Goddess.
+- **lakshmiihayavadanaratnamaalaastotram 29**: The genitive 'yatīndoḥ/yatīndroḥ mātur bhrātus' makes the cousin Ramanuja's, not Desika's. Source: printed verse as given on the site
+  - was: that great ascetic drank the nectar of the Lord's saliva which he received then. Later he obtained that image, worshipped by his maternal uncle's son of fine virtues and by those of the line of the lord of Kuruka,
+  - now: he drank the nectar of the Lord's saliva which he received then. Later he obtained that image, worshipped by those of the line of the lord of Kuruka, the virtuous son of the maternal uncle of Ramanuja, the moon among ascetics,
+- **lakshmiinaaraayanastotram 18**: 'nayati sma' is past. Source: printed verse as given on the site
+  - was: leads those sacrificers to his own city. How wonderful!
+  - now: led those sacrificers to his own city. How wonderful!
+- **lakshmiinarasimhapanchaashat 14**: 'tanavai' is a verb (let me offer), not 'form'. Source: printed verse as given on the site
+  - was: These salutations are to that excellent form of his.
+  - now: Let me offer these salutations to him.
+- **lakshmiinarasimhapanchaashat 31**: The consort is the one who said it had never been seen or heard ('jāyā te nijagāda'). Source: printed verse as given on the site
+  - was: Your most wondrous form, O Lord, had never been seen or heard of before. Your consort spoke not a word, and out of fear did not come near you.
+  - now: "Such a most wondrous form of the Lord has never been seen or heard of," said your consort, who out of fear would not come near you.
+- **lakshmiinrisimha-adaikkalappattu 8**: 'śivanda kaṇṇan' stands directly before 'kuruṭṭavuṇan' and describes the demon. Source: printed verse as given on the site
+  - was: When the blind demon kicked the pillar, adorned with the conch, the Lord with eyes red like kumkum split it and came forth.
+  - now: When the blind demon, his eyes red like kumkum, kicked the pillar, adorned with the conch, the Lord split it and came forth.
+- **lakshmicaturvimshatinaamaavali 10**: The name is 'vicitra kṣauma dhāriṇyai' in the companion stotra. Source: lakshmiichaturvimshatistotram verse 3 on the site, which has the same phrases
+  - was: who in wondrous ways tears away all agitation and distress.
+  - now: who wears wondrous garments of fine silk (the printed 'kṣobha dāriṇī' being a slip for 'kṣauma dhāriṇī').
+- **lakshmicaturvimshatinaamaavali 11**: The name is 'pṛthu śroṇyai' in the companion stotra. Source: lakshmiichaturvimshatistotram verse 3 on the site, which has the same phrases
+  - was: who makes the seasons flow on in turn and bear their fruits.
+  - now: whose hips are broad (the printed 'ṛtu śruvaṇī' being a slip for 'pṛthu śroṇī').
+- **lakshmicaturvimshatinaamaavali 12**: The companion stotra reads 'pakva bilva' (ripe bilva), not 'padma bilva'. Source: lakshmiichaturvimshatistotram verse 3 on the site, which has the same phrases
+  - was: whose bosom is full and lofty, like lotus buds and bilva fruits.
+  - now: whose bosom is full and lofty, like ripe bilva fruits.
+- **lakshmiihayavadanaprapatti 6**: 'varaṃ prāpya sureṣu gateṣu': it is the gods who got the boon and left. Source: printed verse as given on the site
+  - was: He who takes the foremost share of the sacrifice gained the boon of being worshipped for the fulfilment of desires. When the gods came to him and entreated him, he showed them his form, a body with a horse's head.
+  - now: When the gods had received the boon of being worshipped in rites performed for desired ends, and had gone, the Lord who takes the foremost share of the sacrifice, being entreated, showed his form with a horse's head.
+- **lakshmiihayagriivamangalam 9**: 'ghaṭī-yantra' is a water-wheel, describing the rosary; there is no separate vessel. Source: printed verse as given on the site
+  - was: whose hands hold a vessel of the nectar of knowledge, a rosary and the sign of wisdom (chin-mudra),
+  - now: whose hands show the sign of wisdom (chin-mudra) and hold a rosary that is like a water-wheel drawing up the nectar of knowledge,
+- **lakshmiinrisimhasahasranaamam 112**: 'vilipta' is itself a unit of time, not 'you pervade'. Source: printed verse as given on the site
+  - was: You pervade the smallest units of time, the kalas and kashthas;
+  - now: You are the smallest units of time, the kalas, kashthas and viliptas;
+- **lakshmiipanchaashat 45**: 'niścapracam' means certainly, not 'free of guile'. Source: printed verse as given on the site
+  - was: Trusting in you, Mother, I spend my days in gladness, free of guile.
+  - now: Without doubt, Mother, it is by trusting in you that I pass my days.
+- **lakshmiipanchakam 1**: 'strī-puṃjanaḥ' is women and men, not a crowd of women. Source: printed verse as given on the site
+  - was: One skilled in dance and play that stir up passion, surrounded by crowds of women, becomes a lord.
+  - now: Men and women clever in the dances and sports that stir up passion become masters.
+- **lakshmiisahasram-abhayapradaanastabaka 16**: The gods are led by Indra ('ahi-dviṭ', slayer of Ahi), not by Garuda. Source: printed verse as given on the site
+  - was: the immortals led by Garuda, the enemy of serpents,
+  - now: the immortals led by Indra, the foe of the serpent Vritra,
+- **lakshmiisahasram-abhayapradaanastabaka 17**: 'kathayan ārtaḥ' (n doubled): he was distressed, as the last line about small hardship confirms. Source: printed verse as given on the site
+  - was: of his own accord, and he came to no harm.
+  - now: of his own accord, and he suffered for it.
+- **lakshmiisahasram-abhayapradaanastabaka 25**: 'na punas tvat saṃśriteṣu' denies the whole list of blemishes, not only fear. Source: printed verse as given on the site
+  - was: But in those who take refuge in you there is no fear.
+  - now: But none of these ills is found in those who take refuge in you.
+- **lakshmiisahasram-citrastabaka 7**: 'priye bhagavataḥ' is vocative and 'hareḥ' is the hidden verb 'may you remove'. Source: printed verse as given on the site
+  - was: May the beloved of Lord Hari, who has taken away the fear of those who take refuge in her, drive away the heaps of sins that we commit day after day.
+  - now: O beloved of the Lord, You who take away the fear of those who take refuge in You, may You remove the heaps of sins that we commit day after day.
+- **lakshmiisahasram-citrastabaka 10**: Reading the syllables shows line 2 reverses line 1 and line 4 reverses line 3. Source: printed verse as given on the site
+  - was: Each line of this verse reads the same backwards.
+  - now: In this verse the second line is the first read backwards, and the fourth is the third read backwards.
+- **lakshmiisahasram-citrastabaka 11**: Reading the syllables shows line 4 reverses line 1 and line 3 reverses line 2. Source: printed verse as given on the site
+  - was: The second line is the first read backwards.
+  - now: The fourth line is the first read backwards, and the third is the second read backwards.
+- **lakshmiisahasram-citrastabaka 52**: 'pratīpa' is hostile; the words are 'nigama-pratīpa-manasā amahite'. Source: printed verse as given on the site
+  - was: O You who are honoured in the mind turned towards the Vedas.
+  - now: O You who are not worshipped by minds that go against the Vedas.
+- **lakshmiisahasram-dashaavataarastabaka 25**: 'bhāsvad-bhū' is the daughter of the Sun, whom Balarama split with his plough. Source: printed verse as given on the site
+  - was: delighting only in breaking up the bright earth,
+  - now: delighting only in cleaving the Yamuna, daughter of the Sun (as a farmer breaks up bright earth),
+- **lakshmiisahasram-dhaamavaibhavastabaka 37**: 'upasevite api' goes with the lotus resorting to moonrise; no one else welcomes it in the verse. Source: printed verse as given on the site
+  - was: Alas, O Indira, when the full moon rises, though all others welcome it,
+  - now: Alas, O Indira, even though it has resorted to the rising full moon (as to a cooling remedy),
+- **lakshmiisahasram-kshaantistabaka 17**: 'netar āgaḥ' addresses the Lord and 'mṛṣyan' is masculine, so the whole plea is what Lakshmi is to tell Vishnu. Source: printed verse as given on the site
+  - was: Whatever offence this man commits against you, never free from passion but full of it, bear with all of it and save this wretched one. O daughter of the milk ocean, say loudly into the ears of Shauri: "Truly, on reflection, who here is not an offender?"
+  - now: O daughter of the milk ocean, say loudly into the ears of Shauri: "O Lord, whatever offence this man, full of passion, commits against you, bear with all of it and save this wretched one. Truly, on reflection, who here is not an offender?"
+- **lakshmiisahasram-lakshmiisahasram 223**: Line 4 plays on harid-rajam, the lords of the quarters, not glory coming from Hari. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: the glory that comes from Hari
+  - now: and the glory of the lords of the quarters
+- **lakshmiisahasram-lakshmiisahasram 233**: himalayoditaya is one compound (born of the Himalaya); the hair is not compared to the Himalaya. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: Your hair is surely like the Himalaya: it is adorned by the noblest river in the world, it is covered as with thick moss, it is honoured for its lovely lustre, and through the river that rises from it (the Ganga, the string of white flowers), it brings to life the fish-bannered god of love.
+  - now: Your hair is surely adorned by the noblest river in the world and covered as with thick water-moss; it is honoured by a lovely lustre born of the Himalaya, and it brings to life the fish-bannered god of love.
+- **lakshmiisahasram-lakshmiisahasram 304**: Kalakantha is the peacock, not the cuckoo. Source: Amarakosha sense of kalakantha (peacock; Shiva)
+  - was: the cry of the kālakaṇṭha, the cuckoo, whose name is also Shiva's
+  - now: the cry of the dark-throated peacock (kālakaṇṭha, also a name of Shiva)
+- **lakshmiisahasram-lakshmiisahasram 329**: antahstha-ushma-uddhara is a letter-dropping pun (drop ra and sha: Panchajanya), which was missed. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: O Mother of all, this neck of yours echoes all around with the soft sounds born of love, which the tamer of Kamsa has drawn out by stirring the warmth that lies within.
+  - now: O Mother of all, this neck of yours, lovely as a conch, roars back on every side at the conch of the tamer of Kamsa: for "pāñcaśara-janya" (born of Love, the five-arrowed), once the semivowel and the sibilant within it (ra and śa) are taken out, is "Pāñcajanya".
+- **lakshmiisahasram-lakshmiisahasram 344**: mata rame is the sandhi of matar rame, "O Mother Rama". Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: O Rama, at the start of the vow of love, did Kama, lord of Rati, acting as the mother who gives them at a wedding,
+  - now: O Mother Rama, at the start of the vow of love, did Kama, lord of Rati,
+- **lakshmiisahasram-lakshmiisahasram 358**: The verse speaks of the arms being mistaken for creepers; "that enchants the Lord" is not in it. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: O my Mother, in your body, the pleasure-garden of Kama that enchants the Lord, your arms have become its creepers
+  - now: O my Mother, in your body, the pleasure-garden of Kama, your two arms are so like creepers that one takes them for creepers
+- **lakshmiisahasram-lakshmiisahasram 373**: saraya means swift; the Sarayu river is not named. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: the streams of the Sarayu and the Sarasvati fall together
+  - now: the torrents of a swift river fall into it
+- **lakshmiisahasram-lakshmiisahasram 392**: He sits upon the two lotus buds, not between them. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: son Kama sits between the pair of
+  - now: son Kama sits upon the pair of
+- **lakshmiisahasram-lakshmiisahasram 403**: The double negation says the girdle does seem a wicked one. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: Yet it is surely a mekhala (girdle), and it does not seem to me a khala, a wicked one.
+  - now: And so this mekhala (girdle) does not fail to seem to me a khala, a wicked one.
+- **lakshmiisahasram-lakshmiisahasram 413**: netra is a pun on fine cloth and eye; it is not "your eye" gazing on the waist. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: because your eye is so closely joined to it.
+  - now: because it is so closely joined to the netra, a word that means both the fine silk you wear and the eye.
+- **lakshmiisahasram-lakshmiisahasram 415**: The verse names no eyes of the Lord; netra (silk; eyes) is the pun. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: and the Lord's eyes cling to the lovely plantain-thighs near it, as Indra's eyes cling to the nymph Rambha.
+  - now: and its silk cloth (netra) clings to the lovely plantain-thighs below it, as Indra's eyes (netra) cling to the lovely-thighed nymph Rambha.
+- **lakshmiisahasram-lakshmiisahasram 429**: te is "them" (the shanks), not "you". Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: for Kama never turns his back on you
+  - now: for Kama never carries them on his back
+- **lakshmiisahasram-lakshmiisahasram 486**: aspandi means the breezes stirred, not grew still; the wonder is the rain-season kadambas appearing. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: grew still, that swarms of restless bees suddenly settled on the lotus, and that clusters like kadamba blossoms appeared, as your hair stood on end with joy. Hence the wonder.
+  - now: stirred, and that swarms of restless bees suddenly settled on the lotus. But clusters of kadamba blossoms, which belong to the rains, appeared as well, as your hair stood on end with joy: hence the wonder.
+- **lakshmiisahasram-lakshmiisahasram 451**: The nails came from the stars, not from light taken out of the sky. Source: the plural verb abhavan and the site's own meaning of the same verse (lakshmiisahasram-saundaryastabaka 227)
+  - was: Surely it took that light from the sky (kha), and from it the nails (na-kha) came to be; that is why the sky, left without its light, became "nabhas", the lightless (na-bhas).
+  - now: Surely the stars reached it and became its nails (na-kha, "no longer in the sky"); that is why the sky, left without them, became "nabhas", the starless (na-bha).
+- **lakshmiisahasram-lakshmiisahasram 623**: dana-vari-daru uttama is the best tree of the gods, not a rutting elephant. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: no fruit is gained from that great elephant, fierce with its flowing rut, which rises high only in vain.
+  - now: nothing is gained from the excellent tree of the gods (the Kalpa tree), which stands so tall in vain.
+- **lakshmiisahasram-lakshmiisahasram 647**: kalavila is kalau + ila, not "pure in the Kali age". Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: Even in this Kali age she remains pure
+  - now: In this Kali age she is Ila, the Earth herself
+- **lakshmiisahasram-lakshmiisahasram 672**: The monkey epithet belongs to the unworthy rich masters, not to Hari. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: the hells of serving unworthy masters. Plead for us with Hari, who once went about rich in monkey companions, so that
+  - now: the hells of serving unworthy masters, rich men no better than petty monkeys. Plead for us with Hari, so that
+- **lakshmiisahasram-lakshmiisahasram 751**: bahu manmahe means to esteem highly. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: We do not meditate again and again on many mantras
+  - now: We do not set great store by the many mantras
+- **lakshmiisahasram-lakshmiisahasram 767**: asya jadatmanah refers to the tongue, not the speaker. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: that is only to be expected of one as dull-minded as I am
+  - now: that is only to be expected of it, dull and senseless thing that it is
+- **lakshmiisahasram-lakshmiisahasram 996**: tava uktih is the Goddess's word to the Lord, not the devotee's cry. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: if from me there rises, in your presence before the Lord, the firm cry "Protect me!", from that alone comes liberation.
+  - now: if, for my sake, there rises from you in the Lord's presence the firm word "Protect him!", from that alone comes my liberation.
+- **lakshmiisahasram-yamakastabaka 7**: The opening word is a vocative addressed to Rama. Source: the same verse on the site (lakshmiisahasram-lakshmiisahasram 642)
+  - was: My mind delights in you; O Rama,
+  - now: O delight of the mind, O Rama,
+- **lakshmiisahasranaamaavali 485**: The eight sons of Aditi are the Adityas, not the Vasus. Source: Rig Veda 10.72.8 (Aditi has eight sons, the Adityas)
+  - was: who has eight sons, the Vasus.
+  - now: who has eight sons, the Adityas.
+- **lakshmiisahasranaamaavali 755**: The name is Aparajita; the a is hidden by sandhi. Source: the site's lakshmiisahasranaamam1 116 (tripuskara parajita: the initial a is absorbed in sandhi)
+  - was: who lets herself be won over by the love of her devotees
+  - now: who is never conquered (Aparajita)
+- **lakshmiisahasranaamam1 116**: The name is Aparajita, not Parajita (defeated). Source: the verse's own sandhi (tripuskara + aparajita)
+  - was: holy lakes. She is Parajita, she
+  - now: holy lakes. She is Aparajita, the unconquered, she
+- **lakshmiisahasranaamaavali2 249**: goshthi means an assembly, not a cattle-pen. Source: dictionary sense of goshthi (assembly)
+  - was: who is the great cattle-pen, rich in cows
+  - now: who is the great assembly
+- **lakshmiisahasranaamaavali2 231**: Not an error: reworded only so that the replacement for the later "ratha-kranta" name does not also change this line. Source: same sense (a synonym for chariot)
+  - was: ಕುದುರೆಗಳು ಎಳೆಯುವ ರಥದಲ್ಲಿ ಸಂಚರಿಸುವವಳಿಗೆ
+  - now: ಕುದುರೆಗಳು ಎಳೆಯುವ ತೇರಿನಲ್ಲಿ ಸಂಚರಿಸುವವಳಿಗೆ
+- **lakshmiisahasranaamaavali2 570**: The name describes the Earth traversed by horses (ashvakranta), not a rider. Source: the site's lakshmiisahasranaamam2 75
+  - was: Salutations to her who rides on horses.
+  - now: Salutations to her who, as the Earth, is trodden by horses.
+- **lakshmiisahasranaamaavali2 571**: The name describes the Earth traversed by chariots (rathakranta). Source: the site's lakshmiisahasranaamam2 75
+  - was: to her who rides in a chariot.
+  - now: to her who, as the Earth, is traversed by chariots.
+- **lakshmiisahasranaamaavali2 739**: lalantika is a necklace, not a forehead ornament. Source: Amarakosha sense of lalantika (a long hanging necklace)
+  - was: who wears a pendant on her brow
+  - now: who wears a long hanging necklace
+- **lakshmiisahasranaamam2 103**: lalantika is a necklace, not a forehead ornament. Source: Amarakosha sense of lalantika (a long hanging necklace)
+  - was: she is like a jewel hanging on the forehead
+  - now: she is adorned with a long hanging necklace
+- **lakshmiisahasranaamam 59**: No elephant is named; the word is about her own four teeth. Source: the verse's own word (chaturdamshtra, having four tusk-teeth: a mark of a great person)
+  - was: she rides the four-tusked elephant
+  - now: she has the four prominent teeth that mark the great
+- **lakshmiisahasranaamam1 60**: The initial a (akhandita) is absorbed in sandhi. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: she appears divided, and is auspicious
+  - now: she is undivided, and is auspicious
+- **lakshmiisahasranaamam1 175**: The context requires that the hymn bears no fruit, not that it is still revered. Source: the next verse (176: 'therefore be free of those faults')
+  - was: this hymn of my names is still worthy of reverence
+  - now: even this hymn of my names proves barren of fruit (reading "vandhyo" for the printed "vandyo")
+- **lakshminrusimhapancharatnam 1**: The master whose good is sought is the individual soul. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: If you wish to please your Lord, who is dearer than your own life,
+  - now: O mind, if you wish to please your master, the individual soul,
+- **maalolapancharatnam 1**: The text says Bhargava, not the river Bhargavi. Source: the verse's own words (bhargava tate)
+  - was: (Ahobilam), on the bank of the Bhargavi
+  - now: (Ahobilam), on the bank of the Bhargava tirtha
+- **maalolastava 8**: yogya here is practice (rehearsal), not "fit". Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: He entered within a pillar and so showed that even people like me, duller than a pillar, are fit for him to dwell within.
+  - now: So as to dwell within people like me, duller even than a pillar, he first entered a pillar, as if to practise for it.
+- **maarutishatakam 13**: The lotus and gooseberry belong to the Sun's disc, not to the heart. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: like a bee in the lotus of his heart, and he once held him as plainly as a gooseberry in his palm.
+  - now: like a bee in the lotus of the Sun's disc, and that Sun was once like a gooseberry in the hand of this monkey.
+- **maarutishatakam 17**: chakrivat means a donkey. Source: dictionary sense of chakrivat (donkey)
+  - was: the chariot with its ring of wheels
+  - now: the chariot with its team of donkeys
+- **maarutishatakam 32**: It is the mountains that stuck under his nails; no demons in hollows. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: Seeing on the battlefield the demons who had crept into the hollows of those mountains, he gripped them in his sharp claws and shook both his hands.
+  - now: Seeing that the mountains had got stuck in the hollows under his sharp nails, he shook both his hands on the battlefield.
+- **maarutishatakam 59**: The riddle is asra (blood) + pari, not astra (weapon). Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: one who wards off weapons." "A pail is only for milking milk.
+  - now: asrapari, the foe of the blood-drinking demons." "But a pari is a pail, and a pail is for milking milk, not blood.
+- **maarutishatakam 63**: The image is a snake to the enemy mice. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: armoured hero, who shatters the mountains of enemy hosts
+  - now: one, a snake to the mice that are the hosts of enemies
+- **maarutishatakam 89**: The closing wish is that the roar ruin deceit; "free from disrespect" misreads the words. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: It brought coming suffering to the elephants, and it is inauspicious for the crooked ways of deceit. May that roar be yours, free from all disrespect.
+  - now: It humbled the elephants beyond measure and filled them with dread of what was to come. May that roar bring ruin on the crooked ways of the deceitful.
+- **maarutistava 7**: The comparison is to raised water-pots, not peaks. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: crowns, rising high like fine peaks;
+  - now: crowns, like fine water-pots held high;
+- **maarutistava 8**: The image of a shade-giving tree was lost. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: rises up and makes all distress small
+  - now: rises up, a tree whose shade drives away all distress
+- **maarutistava 30**: The monkey's face is bowed, not raised. Source: the verse's own word
+  - was: noble monkey, his face lifted,
+  - now: noble monkey, his face lowered,
+- **mahaalakshmiistuti 1**: The shining with fulfilled wishes is a blessing on the praiser, not a description of the Goddess. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: praises the Lady who leads Srirangam, who shines with the fulfilment of desires by the grace of the best of teachers, so that every aim may be won.
+  - now: praises the Lady who leads Srirangam, so that every aim may be won. By the grace of the best of teachers, may he flourish with all his wishes fulfilled.
+- **mahaalakshmiistuti 59**: ikshitah is "looked upon", not "initiated". Source: the verse's own word (ikshitah)
+  - was: who was initiated by a king of good ascetics
+  - now: who was glanced upon with grace by a king of good ascetics
+- **mandasmitaraamaayanam 176**: The fire ends the rule of night. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: in this city, where night always reigns,
+  - now: in this city night no longer holds sway:
+- **mandasmitaraamaayanam 233**: He shows the sense of his own earlier verse; he is not "like a verse". Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: the enemy of Khara himself declares that he is like a verse, set between them as its two halves.
+  - now: the enemy of Khara himself reveals the meaning of the words he once spoke in a verse.
+- **mandasmitaraamaayanam 235**: The allusion is to Panini's rule for patni, not a saying about masters. Source: Panini 4.1.33 (patyur no yajnasamyoge)
+  - was: This should be weighed like the saying that rules of conduct do not bind the master.
+  - now: This should be weighed like Panini's rule for the word patni (patyur no yajñasaṃyoge), whose proper sense is the wife who shares in a sacrifice, other uses being figurative.
+- **mandasmitaraamaayanam 270**: ka here is Brahma, not forests. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: Describing it there in the forests, he held the noble goddess Sarasvati, poetry, in his own mouth.
+  - now: Describing it, he held in his own mouth the noble goddess Sarasvati, who dwells in the mouths of Brahma (ka).
+- **manjuraamaayanam 230**: Brahma is described as beloved of the goddess of wisdom. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: the weapon most dear to Brahma, the god of wisdom, the Brahmastra.
+  - now: the weapon of Brahma, the beloved of Sarasvati, goddess of wisdom: the Brahmastra.
+- **mukundamaalaa 33**: The poet says he knows nothing further about the Lord. Source: the verse's own words (tvayi ato anyat na jane)
+  - was: So I know nothing other than you.
+  - now: Beyond this I know nothing about you.
+- **muraliipanchaashat 31**: The bowing belongs to Narada's words, not to Krishna's reply. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: "Do not deceive me so." Krishna: "I bow. Where is your vina, Mahati?"
+  - now: "Do not deceive me, who bow to you, in this way." Krishna: "Where is your vina, Mahati?"
+- **muraliipanchaashat 7**: murali with long a means friend of Mura, not of Murari; the whole pun turns on this. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: so she should rightly be called Murali with a long ā, the friend of Murari. How then is she called Murali? Because that name, which is a cause of fun and play for Murari, lets itself be spoken as Murali.
+  - now: so should she be called murālī, with a long ā? But that would make her the friend (ālī) of Mura, the demon he slew. How then is she muralī? Because the name murālī would give Mura cause for glee, and so it is spoken with a short a, as muralī.
+- **naalaayirattaniyangal-vad 23**: eru engal is "our chief", not "our beauty". Source: https://divyaprabandham.koyil.org/index.php/2020/04/kanninun-chiruth-thambu-simple/
+  - was: Maran Sathagopan of bountiful Kurugur, who made the Veda into Tamil, is our beauty and our very life
+  - now: Maran Sathagopan, who made the Veda into Tamil, the chief of bountiful Kurugur, is our very life
+- **naalaayirattaniyangal-vad 38**: The thaniyan bids us learn a line and dwell in the divine land; it does not reproach. Source: https://divyaprabandham.koyil.org/index.php/2020/11/thiruviruththam-thaniyan/
+  - was: In this holy land you have not learnt even one line of the Tiruviruttam, which the lord of Kurugai spoke so that living beings might never again enter another body.
+  - now: Learn even one line of the Tiruviruttam, which the lord of Kurugai spoke so that living beings might never again enter another body, and dwell in the holy land of Vaikuntha.
+- **naalaayirattaniyangal-vad 42**: The words describe his wealth and sword, not "lord of Tiruvali and of Ali". Source: https://divyaprabandham.koyil.org/index.php/2018/04/siriya-tirumadal-thaniyan/
+  - was: lord of Tiruvali and of fragrant Ali,
+  - now: rich in the wealth of the Lord's service and bearing a fitting sword,
+- **nangainalluurhayagriivasuprabhaatam 4**: What is turned towards the Lord is the hymn. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: he has turned and set his face towards you
+  - now: he has turned this hymn to address you
+- **nangainalluurhayagriivasuprabhaatam 23**: The verse speaks of the victor over Keshi, and "surabhi" is a word in the Rik, not its opening. Source: the verse's own words and Rig Veda 4.39.6 (dadhikravno ... jishnor ashvasya vajinah ... surabhi)
+  - was: remembers the horse, the victorious steed with the flowing mane, with the Rik verse beginning "surabhi"
+  - now: remembers the Lord who is a horse, the victor over Keshi, the horse-demon, with the Rik verse that has the word "surabhi"
+- **nangainalluurhayagriivatotakastuti 3**: It is the Lord, not the poet, who dwells at Nanganallur. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: Having made my home in Ramanisupura (Nanganallur), I constantly meditate on the Lord who has a horse's face.
+  - now: I constantly meditate on the horse-faced Lord who has made his home in Ramanisupura (Nanganallur).
+- **narasimhakavacham1 9**: dhruva is a name of Om here. Source: mantra usage: dhruva is a name of the pranava
+  - was: May "dhruvam" protect my throat
+  - now: May the syllable Om (called here "dhruva") protect my throat
+- **narasimhapaasurangal 8**: The relative noun is plural. Source: the verse's own Tamil words
+  - was: the lotus feet of the one who even once said
+  - now: the lotus feet of those who even once said
+- **narasimhapaasurangal 25**: alandhitta is "measured out (and set up)", and ulam thottu is feeling the heart. Source: https://divyaprabandham.koyil.org/index.php/2025/08/periyazhwar-thirumozhi-1-6-9/
+  - was: the very pillar he had pointed to, you grew right there in the form of a lion with sharp claws, closed in on Hiranyan in fury and split open
+  - now: the pillar that he himself had measured out and set up, you grew right there in the form of a lion with sharp claws, felt for any softness in Hiranyan's heart, and split open
+- **narasimhapaasurangal 127**: The verse begins with his making the world. Source: the verse's own Tamil words
+  - was: O you who long ago swallowed this world,
+  - now: O you who of old made this world, swallowed it,
+- **narasimhapaasurangal 181**: The city delighted in is Dvaraka. Source: the verse's own Tamil words
+  - was: rejoicing that this hill would be the town's shelter, you lifted
+  - now: you took delight in Dvaraka as your city, and lifted
+- **navaniitahanumatshatakam 81**: varnita is the state of a celibate, not "praised". Source: dictionary sense of varnita (brahmacharya)
+  - was: They say that this purity of yours is praised everywhere.
+  - now: They call this the beauty of your celibacy.
+- **navaniitahanumatshatakam 19**: The words "dear to Shiva" qualify the mountain in the verse. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: He carried the great mountain of healing herbs in his hand and on his head. May that matchless lord of monkeys, dear to Shiva, the father of the elephant-faced Ganesha, protect me.
+  - now: He carried in his hand and on his head the great mountain of healing herbs, dear to Shiva, the father of the elephant-faced Ganesha. May that matchless lord of monkeys protect me.
+- **nigamaantamahaadeshikavaibhavashatakam 15**: kuberakshi is the bonduc seed used in the kazhal game, not Kubera's eyes. Source: dictionary sense of kuberakshi (bonduc nut)
+  - was: and a sweet song full of humour that brings joy to the eyes of Kubera.
+  - now: a sweet song for the joyful game of kazhal seeds (kuberakshi, the bonduc nut), and a song full of humour.
+- **nigamaantamahaadeshikavaibhavashatakam 60**: The verb is first person: the poet holds the teacher in his heart. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: Ah, he held in his heart that Lord who sets aside even the clear wrongs of a wrongdoer and only does him good.
+  - now: Ah, I hold within my heart him who does only good even to a plain wrongdoer, setting his wrongs aside.
+- **nrisimhastuti1 5**: kataka is a mountain slope here, not a bracelet. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: O Lord adorned with bracelets of shining gold, your garment, bright as lightning, gleams on your fine waist.
+  - now: Your garment, bright as lightning, gleams on your fine waist like a stretch of the finest shining gold on a mountain slope.
+- **nrisimhastuti1 11**: The two sun-stone peaks are the simile for the two fangs (dual), not the face as a sun. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: Your face, with very sharp fangs and a fearsome lolling tongue, looks like the sun gone into a shining cave of a huge mountain, whose jewelled peaks blaze with the fire you breathe out. Bearing such a face, O Narasimha
+  - now: In your mouth with its fearsome lolling tongue you bear two very sharp fangs, like two peaks of sun-stone blazing with the fire they give out, set inside the shining cave of a huge mountain. O Narasimha
+- **nuuttrettuttiruppati 24**: No "valiant king" is in the verse. Source: the verse's own Tamil words
+  - was: Sauriraja Perumal of Tirukkannapuram, the valiant king.
+  - now: Sauriraja Perumal of Tirukkannapuram.
+- **nuuttrettuttiruppati 82**: It is the earrings that are long. Source: the verse's own Tamil words
+  - was: long ears that wear fish-shaped earrings
+  - now: ears that wear long fish-shaped earrings
+- **naaraayanakavacham 15**: Rama on the peaks is Parashurama; Bharata's brother guards when away from home. Source: the site's Bhagavatam 6.8.15 (the same verse)
+  - was: On mountain peaks and when far from home, may Rama, the elder brother of Bharata, together with Lakshmana, protect us.
+  - now: On mountain peaks may Parashurama protect us, and when far from home may Rama, the elder brother of Bharata, together with Lakshmana, protect us.
+- **paadukaaraamaayanam 128**: adhigacchatam is an imperative. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: you two always hold, by your own right,
+  - now: may you two hold for ever, by your own right,
+- **paadukaasahasram-nirvedapaddhati 20**: kalusha-karane is locative and goes with kale, not with the creatures. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: At the last moment, may I not hear the dreadful cry of Yama's assembly, which swiftly summons creatures who have done sinful deeds.
+  - now: At the last moment, when the senses grow clouded, may I not hear the dreadful cry of Yama's assembly, which swiftly summons living beings.
+- **paadukaasahasram-paadukaasahasram 268**: ucitam is "fittingly"; those to be received are Brahma and the others. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: when You attend to those who deserve it, Brahma, Shiva, Sanaka and the others are kept waiting in the outer courtyard.
+  - now: You will receive with due honour Brahma, Shiva, Sanaka and the others who are waiting in the outer courtyard.
+- **paadukaasahasram-paadukaasahasram 338**: Gautami here is Ahalya. Source: the site's paadukaasahasram verses 314, 397 and 413 (the Paduka and Gautama's wife; the Padukas were not in Dandaka)
+  - was: you protected the land by the Godavari
+  - now: you saved Ahalya (Gautami), the wife of the sage Gautama
+- **paadukaasahasram-paadukaasahasram 350**: apara-prakhyateh is genitive and describes the foot, not the Paduka. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: By your boundless fame as the refuge of those who have no refuge, you are indeed the refuge even of the lotus feet of the moon of Ranga.
+  - now: You are indeed the refuge even of the lotus feet of the moon of Ranga, feet boundlessly famed as the refuge of those who have no refuge.
+- **paadukaasahasram-paadukaasahasram 827**: She attains the rank of the one day that ends the night. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: and you bring the night of ignorance to the single day, the Ekaha rite
+  - now: and you are the one day that ends the night of ignorance, so that you are the Ekaha rite too
+- **paadukaasahasram-paadukaasahasram 869**: matum uditasya is the Lord who rose to measure; the worlds were too small for him. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: the three worlds were not enough to measure his foot
+  - now: the three worlds were too small for him as he measured them
+- **paadukaasahasram-paadukaasahasram 896**: upari is the top of the Paduka, not our heads. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: which are pressed upon our heads
+  - now: which are formed on your upper side
+- **paadukaasahasram-paadukaasahasram 993**: sesha-pati is the cloth of honour, not a garland. Source: dictionary sense of pati (cloth)
+  - was: the rows of prasada garlands on the crowns
+  - now: the prasada cloths of honour on the crowns
+- **paarthasaarathisuprabhaatam 20**: ajnam is the accusative object of samprarthya: they ask for his command. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: who hold their own glory only by your command, have come here today and stand praying, wishing to please you,
+  - now: each endowed with their own glory, have come here today and stand seeking your command, wishing to please you,
+- **paasuraraamaayanam 12**: van-tamiz ma muni is the great sage of rich Tamil; no bees are mentioned. Source: the verse's own Tamil words
+  - was: by the great sage Agastya, round whose hermitage the bees hum.
+  - now: by Agastya, the great sage of rich Tamil.
+- **panchastavam 55**: upacayi is "growing", the opposite of apacayi. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: what is honoured and what wastes away
+  - now: what grows and what wastes away
+- **panchastavam 91**: The question is what is as strong as my karma. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: Which of my deeds here could be equal in strength to it?
+  - now: What else here is as strong as my own karma?
+- **panchastavam 207**: sadesha means near: the bees hover by the hair. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: His hair is like a swarm of clever bees that wander about,
+  - now: Swarms of clever bees wander close about his hair,
+- **panchastavam 267**: The construction means "you remember cutting down", not an intention to cut. Source: the verse's own construction (smarati with the future, Panini 3.2.112)
+  - was: Long ago, when you became Bhārgava (Paraśurāma), you set your mind on cutting down
+  - now: You remember how, long ago, becoming Bhārgava (Paraśurāma), you cut down
+- **panchastavam 290**: janighnam is "destroyer of birth". Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: the one who is ruled by those who take refuge in You,
+  - now: the one who ends rebirth for those who take refuge in You,
+- **panchastavam 299**: virahitan utsarya means "having driven away". Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: Without driving away even those who lack all worth, and forgiving
+  - now: Driving away those who are unfit, and forgiving
+- **paraankushapanchavimshati 18**: tasmat answers yat as an ablative of comparison: "than him". Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: would be of high glory compared with me. Therefore I am filled with sin,
+  - now: would be of high glory compared with a certain other; and I am fuller of sin even than that one,
+- **praarthanaapanchakam 2**: yatindra is vocative and vishaye means sense objects; no attachment is asked for. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: Drive out completely the impressions lodged deep in my mind, built up by sins that have no beginning, and make my attachment to Yatindra (to you) deep and firm.
+  - now: O Yatindra, drive out completely the dense craving for sense objects, built up by sins that have no beginning and lodged deep in my mind.
+- **purushottamashodashii 12**: kathayedam is kathaya idam, "tell me this". Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: Otherwise, O Achyuta, how could I, so eager in deeds of grievous sin, speak of this in this way?
+  - now: Tell me this, O Achyuta: how can this be, with one like me, so eager in deeds of grievous sin?
+- **raajagopaalasvaamiprapatti 6**: Three places are listed; Vedanta Desika is not named. Source: the verse's own compound (vedavatamsa, muni-manasa, nanda-vasa)
+  - was: in their joyful home, the heart of the sage who is the crown jewel of the Vedas (Vedanta Desika).
+  - now: through the crest of the Vedas (the Upanishads), the minds of sages and the home of Nanda.
+- **raamaanujanuuttandaadi-skt 2**: cin-madhuri is the sweetness of the self's own consciousness. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: of sense objects, however sweet to the mind, bears no fruit
+  - now: of sense objects, and even the sweetness of enjoying one's own self, bear no fruit
+- **raamaanujanuuttandaadi-skt 10**: The two things shown are dull wit and eagerness (utsaha), not lack of effort. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: it has only shown that I lack both understanding and strength of effort.
+  - now: it has only made known my lack of understanding and my rash eagerness.
+- **raamaanujanuuttandaadi-skt 102**: These are rhetorical questions: he will do none of them. Source: the site's Ramanuja Nutrandadi 98 (the Tamil original, all rhetorical questions)
+  - was: After that, he may place us in heaven, the best of joys, or make us suffer in a hell full of terror, or keep us in the beginningless round, set going by those two, merit and sin, in which many births are taken, or make us leave this path. O heart, whatever happens, do not waver.
+  - now: After that, will he place us in heaven, the best of joys, or make us suffer in a hell full of terror, or keep us in the beginningless round, set going by those two, merit and sin, in which many births are taken, or make us leave this path? He will do none of these. O heart, do not waver.
+- **raamaanujanuuttandaadi-skt 116**: charana-trana is a sandal. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: to serve the protecting feet of his gurus
+  - now: to serve the sandals of his gurus
+- **raamaanujapanchaashat 26**: It is Ramanuja, not Yamuna, who saw the folded fingers. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: he saw that three of his fingers were folded. Knowing the reason by the yogi's grace, he promised,
+  - now: three of his fingers were found folded. Ramanuja looked at them, learnt the reason by the yogi's grace, and promised,
+- **raamaanujapanchaashat 51**: Line 2 ends with the adorning of the hill Lord's arms, which was left out. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: the Lord who takes away every fault of all souls.
+  - now: and he adorned with conch and discus all the arms of the Lord of the hill (Venkatam), who takes away every fault of all souls.
+- **raghuviirastava 18**: niraikshishi is first person: "I have seen". Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: This very thing you watched for a long time in the great stones of your bridge.
+  - now: This very thing I have at last seen in the great stones of your bridge.
+- **rahasyatrayasaaraarthabodhinii 279**: The verse says etac ca ... bhajanam, "this too is a means"; there is no negation. Source: the verse's own words and verses 278 and 280 of the same text
+  - was: it is not, like bathing in the Ganga, a ready means for quenching suffering.
+  - now: yet this too, like bathing in the Ganga, is a means for quenching suffering.
+- **rahasyatrayasaaraarthabodhinii 997**: The word is ajanantah (not knowing), the a being elided after -te. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: knowing well their own defeat;
+  - now: not seeing that they are already defeated;
+- **rahasyatrayasaaraarthabodhinii 1019**: The displeasure is the cause of samsara, not a block on its ending. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: Rather, there is His displeasure (nigraha), which follows only from the root, the flood of beginningless sins, and which stands as the cause (blocking) the end of saṃsāra;
+  - now: Rather, there is His displeasure (nigraha), which is the cause of the saṃsāra that follows only from its root, the flood of beginningless sins; and so, for that saṃsāra to end,
+- **rahasyatrayasaaraarthabodhinii 1402**: The quoted line is not from the Ramayana. Source: the line is not in the site's Valmiki Ramayana (it is a well-known verse usually traced to Murari's Anargharaghava)
+  - was: all. (As the Rāmāyaṇa says,) "Even
+  - now: all. (As the well-known saying goes,) "Even
+- **rahasyatrayasaaraarthabodhinii 1648**: moktukama is the seeker of release, named beside the giver of release. Source: the verse's own words and verse 1647 (aham, tvam, then the sins)
+  - was: the giver of liberation, who wishes to set free,
+  - now: the giver of liberation and the one who longs to be freed,
+- **rahasyatrayasaaraarthabodhinii 1713**: These two lines are not among the six meanings of aham. Source: verses 1714-1715 of the same text, which give all six meanings of "aham"
+  - was: scriptures. (Then, for "aham":)
+  - now: scriptures. (And further:)
+- **rahasyatrayasaaraarthabodhinii 1739**: agatan goes with the three mantras of the next verse, not with teachers. Source: the verse's own words and verse 1740
+  - was: (the earlier teachers) who have come down in the garland of the line of good preceptors —
+  - now: and coming down through the garland of the line of good preceptors —
+- **rahasyatrayasaaraarthabodhinii 1771**: tattvanapadanam means not bringing about that state, not avoiding knowledge of truth. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: Better not to bring about the knowledge of truth in such a way,
+  - now: It is best not to let knowledge fall into that state,
+- **rangaraajastavam 97**: samavanamya is causative: the bees bend the lotuses. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: rows of bees that bend down in their joy over a lotus
+  - now: rows of bees that in their joy weigh the lotuses down
+- **rangaraajastavam 211**: The Gita and the verse count four seekers, not five. Source: the verse's own words and Bhagavad Gita 7.16 (four kinds)
+  - was: the one who wants only his own self, the seeker of knowledge,
+  - now: the seeker of knowledge who wants only his own self,
+- **rangaraajastavam 231**: The verse playfully denies compassion, forgiveness and generosity alike. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: Compassion is being unable to bear the sorrow of others, and in compassion you have no equal among all. Not so your forbearance, O moon of Ranga: since you do not even know the faults of those who bow to you, it cannot be called great, O Lord, still less greatest. Nor your generosity, since you have treated your wealth as the property of those who ask.
+  - now: Compassion is being unable to bear the sorrow of others; but you are not other than all beings, so you cannot be called compassionate. Nor can forbearance be yours, O moon of Ranga: since you do not even notice the faults of those who bow to you, you cannot be called forbearing, O Lord, much less very forbearing. Nor is there generosity in you, since you have treated your wealth as the property of those who ask.
+- **rts 95**: It is the fragrance of Brahman that enters the soul. Source: Kaushitaki Upanishad 1 (brahma-gandha enters the soul)
+  - was: who lets the soul enter into the divine fragrance and radiance of Brahman.
+  - now: who makes the divine fragrance and radiance of Brahman enter into the soul.
+- **sanksheparaamaayanam 95**: koty-ayuta is ten thousand crores. Source: the site's Valmiki Ramayana Bala Kanda 1.95 (the same verse)
+  - was: having given hundreds of millions of cows
+  - now: having given ten thousand crores of cows
+- **saulabhyachuudaamanistotram 9**: chuda-yuktam is neuter and describes the hymn, not the reciter. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: Whoever, with his tuft tied, recites this excellent hymn
+  - now: Whoever recites this excellent hymn, the 'crest-jewel',
+- **simhaachalapanchaashat 53**: pancha-shakhinah are the five celestial trees lying in their hand (pancha-shakha). Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: are truly fortunate people, held safe within the five-fingered hand of the Lord.
+  - now: are truly fortunate people, who hold the five trees of heaven within their own hands.
+- **sriimadrahasyatrayasaaram 55**: kanishthashrayam is the first place in counting, not a lowly faith. Source: the verse's own words and the counting idiom (one begins on the little finger, kanishthika)
+  - was: and who held a lowly faith in being counted the foremost of debaters,
+  - now: and who were counted first, on the little finger, when the foremost debaters were reckoned,
+- **sriimadvenkatanaathagurustotram 30**: Both phrases describe "me" as objects of vyadhat. Source: the verse's own words (Sanskrit grammar and sandhi)
+  - was: let me hear the long line of teachings and made me one who delights
+  - now: made me one whose flow of words is worth hearing, and who delights
+- **shatakoparandaadi 8**: palavum paraiyum na is the tongue that prattles much; no drums. Source: the verse's own Tamil words
+  - was: music and the many drums. It silences the tongues
+  - now: music. It silences the tongues that prattle much
+- **shatakoparandaadi 17**: adu kan en tani uyire means "that is my very life". Source: the verse's own Tamil words
+  - was: eyes. Behold that, O my one life!
+  - now: eyes. That, see, is my very life.
+- **shatakoparandaadi 35**: cuttu is a sheaf stack, not a nest. Source: the verse's own Tamil words
+  - was: where herons sleep in their nests,
+  - now: where herons sleep on the stacked sheaves,
+- **shatakoparandaadi 36**: tal-anbu is love for the feet, not "humble love". Source: the verse's own Tamil words (tal is feet; the text writes the retroflex l of tal as in ullam)
+  - was: After I gave my single, humble love to him alone,
+  - now: After I gave my undivided love to the feet of him alone,
+- **shatakoparandaadi 43**: The outcry with hands on the head is that of the complaining mother, not of the poet. Source: the verse's own Tamil words
+  - was: Shall we say it is false that he, with hands upon his head and raising a great cry, saved the world through his poems?
+  - now: Hands upon our heads, raising a great outcry, shall we say it is false that he saved the world through his poems?
+- **shatakoparandaadi 51**: The pearls and eggs belong to the description of Kurugur, not to the girl. Source: the verse's own Tamil words
+  - was: Evening has come and, against all justice, torments this girl decked with jewels and tinkling bangles, so that her slipping bangles, her pearl-like tears and her tender limbs all droop. Will our protector of Kurugur give her his golden magizham garland? In his Kurugur, when the striped conches and the swans quarrel among themselves, the right-whorled conch puts an end to their sulking.
+  - now: Evening has come. Will our protector of Kurugur give this girl, decked with jewels and tinkling bangles, his golden magizham garland? In his Kurugur the pearls of the conches and the eggs of the swans get mixed, and when the striped conches and the swans quarrel over them, the right-whorled conch settles their quarrel.
+- **shatakoparandaadi 59**: enal is "do not say", and tera takum is "it may well be trusted". Source: the verse's own Tamil words
+  - was: If I say my heart is not yet sure that he holds me as a true servant full of love and set apart for him, then make that sure:
+  - now: Do not say, "My heart is not sure that this one is a true and loving servant of mine"; you may well be sure of it:
+- **shatakoparandaadi 61**: sidaimin talaiyai orders the messenger's head broken: the girl's people refuse the king's suit. Source: the verse's own Tamil words
+  - was: A king wearing a jewelled garland sends his written order through the mouth of his messenger, and those who defy it have their heads crushed so that their fault is destroyed. The lord of Kurugai cut away our evil karma and in Tamil declared the meaning of the Veda. If you say that her longing is not by his command, then let it take, let it take our girl.
+  - now: A king wearing a jewelled garland has sent his letter by the mouth of a messenger: stuff it back into that mouth and break his head, so that the affront is wiped out! Unless it is the command of the lord of Kurugai, who cut away our evil karma and declared the meaning of the Veda in Tamil, will the king ever take, ever take our girl!
+- **shatakoparandaadi 74**: pagattai atrum sollal is a girl whose words surpass syrup. Source: the verse's own Tamil words
+  - was: This girl speaks of nothing but the true one of Kurugur.
+  - now: This girl of the true one's Kurugur has words sweeter than syrup.
+- **shatakoparandaadi 86**: iruppin kittam is iron slag, not "close at hand". Source: the verse's own Tamil words
+  - was: in their thoughts, or close at hand, even the hard-hearted melt
+  - now: or in their thoughts, even those harder than iron slag melt
+- **shatakoparandaadi 92**: kappunam is the guarded millet field itself, whose ripening is lamented. Source: the verse's own Tamil words
+  - was: Is there any remedy to stop our karma from growing? It grows and spreads like millet putting out shoot after shoot. But the lord of Kurugai guarded his field: he struck down the faulty bonds of birth with all its kin, blocked the path through the southern wasteland, cleared away every weed without fault, and took us as his own.
+  - now: Is there any remedy to stop this ripening? The millet in the guarded field of Kurugai is coming to harvest, and with its shoots our evil fate springs up. It is the town of him who struck down the faulty bonds of birth with all its kin, blocked the path through the southern wasteland, cleared away every fault like a weed, and took us as his own.
+- **shatakoparandaadi 97**: It is Shatakopa who saw the Cause; his grace is what is spoken of. Source: the verse's own Tamil words
+  - was: The sweet grace of the lord Shatakopa saw the one Cause that has become dharma, desire, flawless and precious wealth, and unceasing action. Through that grace he was free of all pride about that Cause, of the tangles of illusion, and of the twofold views that create division.
+  - now: All this is the sweet grace of the lord Shatakopa, who saw the one Cause that has become dharma, desire, flawless and precious wealth and unceasing action, and who was freed from the tangles of illusion and from the twofold views that create division, through knowing the greatness of that Cause.
+- **shatakoparandaadi 101**: nandu attiya nangai is the maiden who plays with crabs. Source: the verse's own Tamil words
+  - was: At the ghats of his Kurugur the kayal fish trouble the crabs; but can those troublesome fish do what the eyes of this lady have done, whose glances have shaken this whole land?
+  - now: At the ghats of his Kurugur is a maiden who plays with crabs. Can the kayal fish do such harm as her eyes do, whose glances have thrown this whole land into turmoil?
+- **shriiranganaayakaruushal 5**: vasikaiyin nappan is "in the middle of the gem arch", not a garland. Source: the verse's own Tamil words
+  - was: the cluster of gems in your garland gleams on your dark form like lightning in Indra's bow on a dark rain cloud that makes the forests bloom;
+  - now: in the midst of the jewelled arch you shine like a dark rain cloud, with lightning within Indra's bow, that makes the forests bloom;
+- **shriiranganaayakaruushal 10**: munbilum pinbu azagiya means the back is lovelier than the front. Source: the verse's own Tamil words
+  - was: beautiful both in front and behind,
+  - now: lovelier even from behind than from in front,
+- **shriiranganaayakaruushal 12**: pasadai is green leaves, not moss. Source: the verse's own Tamil words
+  - was: discus; its green moss shows the form
+  - now: discus; its green lotus leaves show the form
+- **shriiranganaayakaruushal 22**: nava-ttuppu is fresh coral. Source: the verse's own Tamil words
+  - was: ever fresh, with lips like a red fruit
+  - now: with lips like fresh coral and red fruit
+- **sudarshanaashtottarashatanaamaavali 15**: The text says Hara, not Hari. Source: the printed words of the verse (harantah karanodbhuta)
+  - was: Salutations to him whose form is terrifying with the wrath that arose in Hari's inner mind.
+  - now: Salutations to him whose form is terrifying with the wrath that arose in Hara's (Shiva's) inner mind.
+- **sudarshanasahasranaamam 110**: saranga is not sharnga (bow). Source: the printed words of the verse; cf. Shankara on lokasarangah in the Vishnu Sahasranama
+  - was: He who is the bow of all the worlds;
+  - now: He who, like a bee, draws out the essence of all the worlds;
+- **sudarshanasahasranaamam 139**: shakata is a cart. Source: the printed words of the verse (shakata)
+  - was: he who has the form of a wheel;
+  - now: he who has the form of a cart;
+- **sudarshanashatakam 7**: para-mahasah is the splendour of others, not darkness. Source: the printed words of the verse (ucchoshita para-mahasah)
+  - was: the shining one whose supreme light dries up all darkness.
+  - now: the shining one who dries up the splendour of all others.
+- **sudarshanashatakam 28**: The verse speaks of winged mountains. Source: the printed words of the verse (sa-garud-aga)
+  - was: it stirred the waters of the ocean into motion
+  - now: it set astir the winged mountains hiding in the ocean
+- **sudarshanashatakam 84**: candadyuti is the sun. Source: the printed words of the verse (candra-candadyuti)
+  - was: the moon rolling through the gaps between its spokes blazes fiercely
+  - now: the moon and the fierce-rayed sun roll through the gaps between its spokes
+- **sudarshanashatakam 86**: sannahya means a war elephant. Source: the printed words of the verse; Amarakosha (sannahya = war elephant)
+  - was: troops of armoured warriors sank down
+  - now: herds of war elephants sank down
+- **sudarshanashatakam 96**: saha kalam means bear for a moment. Source: the printed words of the verse (saha dahana kalam)
+  - was: Agni, be content with your share.
+  - now: Agni, wait a moment.
+- **sundararaajaashtottarashatanaamaavali 107**: The discus is the means by which the line was saved. Source: the printed words of the verse
+  - was: the beautiful Lord who protected the line of the Pandavas and holds his discus ready to be thrown.
+  - now: the beautiful Lord who protected the line of the Pandavas by sending forth his discus.
+- **tataakapaalakastava 6**: The second is a woman, not a boon. Source: the printed words of the verse (dvitiya is feminine; vara is masculine)
+  - was: The second boon's words sent him to the forest.
+  - now: The words of the second woman, Queen Kaikeyi, sent him to the forest.
+- **tirudvaarakaipaasurangal 32**: kattu eru means well guarded. Source: https://divyaprabandham.koyil.org/index.php/2025/08/periya-thirumozhi-6-8-7/
+  - was: He set fire to the Khandava forest with its tall groves heavy with honey.
+  - now: He set fire to the Khandava forest with its tall, well-guarded groves.
+- **tirunaraiyuurpaasurangal 71**: kattu eru means well guarded. Source: https://divyaprabandham.koyil.org/index.php/2025/08/periya-thirumozhi-6-8-7/ (same phrase)
+  - was: He set fire to the Kaandava forest with its long groves full of honey.
+  - now: He set fire to the Kaandava forest with its long, well-guarded groves.
+- **tirukkaatkaraipaasurangal 27**: The soul is called the chaff left over. Source: https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-6-6-engannan-kalvam/
+  - was: This is what has befallen my precious life, which the lovely-eyed Kannan consumed:
+  - now: This soul of mine is the chaff left after the lovely-eyed Kannan consumed it:
+- **tirukkaatkaraipaasurangal 30**: The line asks whether any other soul suffered so. Source: https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-6-9-aruyir-pattadhu/
+  - was: How my precious life has suffered, how my life has suffered, caught by that divine sea:
+  - now: What other soul has gone through what my soul has gone through with that divine sea:
+- **tirukkuruguurpaasurangal 29**: The service and the vision were of Shiva. Source: https://divyaprabandham.koyil.org/index.php/2017/05/thiruvaimozhi-4-10-8-pukkadimaiyinal/
+  - was: Markandeya saw the Lord by entering his service;
+  - now: Markandeya entered Shiva's service and saw him;
+- **tirumanjanakattiyam 20**: hallaka is the red water lily. Source: the printed words of the verse; Amarakosha (hallaka = red water lily)
+  - was: today the garland of red lotus flowers laid on your broad chest
+  - now: today the garland of red water lilies laid on your broad chest
+- **tirumuuzikkalampaasurangal 32**: The speaker says my, not her. Source: the printed words of the verse (Tamil en = my)
+  - was: "While her raised, adorned breasts turn pale and her two flower-like eyes brim with tears, it is not right for you to take yourself away from her."
+  - now: "While my raised, adorned breasts turn pale and my two flower-like eyes brim with tears, it is not right for you to take yourself away from me."
+- **tirunarasingattirumaale 9**: arasu is the pipal, not the banyan. Source: the printed words of the verse (arasu = pipal)
+  - was: rejoiced in clear wisdom beneath the king of trees, the banyan.
+  - now: rejoiced in clear wisdom beneath the pipal, the king of trees.
+- **tiruniirmalaipaasurangal 24**: alam is the plough. Source: https://divyaprabandham.koyil.org/ (post slug periya-thirumozhi-2-4-3)
+  - was: He took up the mighty spiral conch that lives in the ocean, and the mighty discus.
+  - now: He took up the plough he bears, the mighty spiral conch and the mighty discus.
+- **tiruppaarkadalpaasurangal 69**: The devotees regard the body as a disease and do not cherish it. Source: https://divyaprabandham.koyil.org/index.php/2018/09/nanmugan-thiruvandhadhi-79/
+  - was: will cherish even their own bodies as his fitting home, like Vaikuntha; and they themselves will soon see their Vaikuntha.
+  - now: will not cherish their own clinging bodies, which they see as a disease; they themselves will soon see their Vaikuntha.
+- **tiruppullaanipaasurangal 42**: Naanmadhiyam is the full moon (same sentence also at tiruttalaiccanganaanmadiyampaasurangal 23). Source: https://divyaprabandham.koyil.org/index.php/2019/11/periya-thirumadal-89/
+  - was: the young moon (Naanmadhiyam) of Thalaichangam with its good waters.
+  - now: the full moon (Naanmadhiyam) of Thalaichangam with its good waters.
+- **tiruttankaapaasurangal 23**: The word means dwelling in their thoughts, not an elephant. Source: https://divyaprabandham.koyil.org/index.php/2020/04/thirunedunthandakam-14/
+  - was: the elephant in the thoughts of the brahmins
+  - now: him who dwells in the thoughts of the brahmins
+- **tiruvaaymozinuuttandaadi 11**: The union is with every limb, not with surrounding things. Source: https://divyaprabandham.koyil.org/index.php/2018/12/thiruvaimozhi-nurrandhadhi-9/
+  - was: how the Lord, with great joy, comes and unites with those who know Him, in each and every thing around them,
+  - now: how the Lord, with great joy, comes and unites, limb by limb, with those who know Him,
+- **tiruvaaymozinuuttandaadi 18**: It is Maran's own lowliness that the Lord broods on. Source: https://divyaprabandham.koyil.org/index.php/2018/12/thiruvaimozhi-nurrandhadhi-16/
+  - was: After the Lord of Vaikuntha came and united with him, Maran, now flourishing, thought about the humility the Lord showed him, and saw how He melted with anxiety lest Maran should leave.
+  - now: After the Lord of Vaikuntha came and united with him, Maran, now flourishing, began to speak of his own lowliness; the Lord, brooding on it, melted with anxiety lest Maran should leave, and Maran saw this.
+- **tiruvaaymozinuuttandaadi 57**: TVM 6.5 is spoken by the friend. Source: https://divyaprabandham.koyil.org/index.php/2020/06/thiruvaimozhi-nurrandhadhi-55/
+  - was: Maran, speaking as a mother of her daughter,
+  - now: Maran, speaking as the heroine's friend to her mothers,
+- **tiruvaaymozinuuttandaadi 63**: The senses are said to reside within. Source: https://divyaprabandham.koyil.org/index.php/2020/07/thiruvaimozhi-nurrandhadhi-61/
+  - was: with the five senses that will not stay within,
+  - now: with the five senses that dwell within,
+- **tiruvaaymozinuuttandaadi 68**: The second quality is his greatness, not eagerness. Source: https://divyaprabandham.koyil.org/index.php/2020/07/thiruvaimozhi-nurrandhadhi-66/
+  - was: together with His beauty and His eagerness for us
+  - now: together with His beauty and His majesty
+- **tiruvaaymozinuuttandaadi 70**: The verse speaks of fire and other elements and beings, not good and evil. Source: https://divyaprabandham.koyil.org/index.php/2020/08/thiruvaimozhi-nurrandhadhi-68/
+  - was: the Wondrous Lord stands joined without rest to all things, good and evil, in their wonderful variety.
+  - now: the Wondrous Lord stands joined without rest to fire and the other elements and to all beings, in their wonderful variety.
+- **tiruvaaymozinuuttandaadi 78**: The wish is the Lord's, not Maran's. Source: https://divyaprabandham.koyil.org/index.php/2020/08/thiruvaimozhi-nurrandhadhi-76/
+  - was: "To end this thirst that has gone on night and day, He must come gently and unite with me": so Maran wished. Then he saw that the Lord was dwelling at Tirukkadittanam, where good people live,
+  - now: "To end this thirst of Maran that has gone on night and day, I must come gently and unite with him": with this wish the Lord was dwelling at Tirukkadittanam, where good people live. Maran saw this,
+- **tiruvaaymozinuuttandaadi 88**: The poet speaks of his own tongue. Source: https://divyaprabandham.koyil.org/index.php/2020/08/thiruvaimozhi-nurrandhadhi-86/
+  - was: How can anyone remain without saying the words of that Maran?
+  - now: How can my tongue remain without saying the words of that Maran?
+- **tiruvaaymozinuuttandaadi 100**: He was kept away in maya, not separated from it. Source: https://divyaprabandham.koyil.org/index.php/2020/09/thiruvaimozhi-nurrandhadhi-98/
+  - was: "My Lord, why did you then separate me from the hard bonds of illusion, and why do you do all this for me today?"
+  - now: "My Lord, why did you once keep me far from you in your hard-to-cross maya, and why do you show me such love today?"
+- **tiruvarangampaasurangal 103**: The word is curse, not bow. Source: https://divyaprabandham.koyil.org/index.php/2023/11/thiruchchandha-viruththam-53/
+  - was: the three-eyed Shiva, put to shame, took up his bow and rushed in
+  - now: the three-eyed Shiva, who had come under a shameful curse, rushed in
+- **tiruvarangampaasurangal 290**: The verse compares: more than these, Srirangam. Source: the printed words of the verse (comparative -inum)
+  - was: The Lord delights in Garuda, the mighty king of birds, in the brahmins, in his bed on the sweet ocean of nectar, and in the heart of the Kaveri at Srirangam.
+  - now: The Lord delights in the heart of the Kaveri at Srirangam even more than in Garuda, the mighty king of birds, in the brahmins, or in his bed on the sweet ocean of nectar.
+- **tiruvayoddhipaasurangal 23**: The brother refused the garland as unfit. Source: https://divyaprabandham.koyil.org/index.php/2026/06/periyazhwar-thirumozhi-3-9-8/
+  - was: He gave the kingdom to his younger brother who wore a garland,
+  - now: He gave the kingdom to his younger brother, who felt unfit to wear the royal garland,
+- **tiruvekkaapaasurangal 34**: It is the celestials who set foot on the ground. Source: https://divyaprabandham.koyil.org/index.php/2021/01/thiruviruththam-26/
+  - was: Here is Vehka of Kannan, who set his feet on the earth and whom the celestials worship.
+  - now: Here is Vehka of Kannan, where even the celestials set their feet on the ground and worship him.
+- **tiruvellaraipaasurangal 29**: The line is about not knowing his nature, not the future. Source: https://divyaprabandham.koyil.org/index.php/2026/02/periyazhwar-thirumozhi-2-8-7/
+  - was: Ever since you seized the demoness and drank at her breast, I cannot tell what may yet happen.
+  - now: Ever since you seized the demoness and drank at her breast, I understand nothing of how things really are.
+- **tiruvengadampaasurangal 226**: 'ayo' is the cry that scares parrots, not an exclamation. Source: https://divyaprabandham.koyil.org/index.php/2020/11/thiruviruththam-10/
+  - was: Tell me: is it your mouth, or else the red tondai fruit, which even I, of strong past deeds, and the parrot long for, that is killing me? Alas, this is hard to know.
+  - now: Tell me: what is killing me? Is it your mouth, or your cry of 'ayo' to scare off the parrots, at which even I, of strong past deeds, and the parrot tremble, or your lips like red tondai fruit? This is hard to know.
+- **tiruvidavendaipaasurangal 29**: The mother is the one named as unloved. Source: https://divyaprabandham.koyil.org/index.php/2022/02/periya-thirumozhi-2-7-7/
+  - was: She has no love for anything but you.
+  - now: She has no love even for me, her mother, only for you.
+- **ujjvalavenkatanaathastotram 3**: abja is the conch. Source: the printed words of the verse (abja = conch here)
+  - was: In his hands he holds the lotus and the glorious discus
+  - now: In his hands he holds the conch and the glorious discus
+- **vaatsyavaradadesikasuprabhaatam 8**: The text names the three words of the mantra, not the three secrets. Source: the printed words of the verse
+  - was: He knows the essence of the three secrets: the king of mantras, the Dvaya and the Charama Shloka.
+  - now: He knows the essence of the three words of the king of mantras.
+- **vaduvuurvimshati 9**: The hard heart is the speaker's own. Source: the printed words of the verse
+  - was: yet this hardness of his heart bewilders even me.
+  - now: yet here even I, hard of heart as I am, am utterly entranced by this beauty.
+- **vainateyaashtottarashatanaamastotram 13**: The name is abhayankara. Source: site's vainateyaashtottarashatanaamaavali 81 (abhayankaraya)
+  - was: and the one who strikes terror into foes.
+  - now: and the one who grants fearlessness.
+- **vaishnavakavacham 16**: The feet are the Lord's, placed on the head. Source: the printed words of the verse
+  - was: May the Lord grant the highest well-being to my feet and to my head.
+  - now: May the Lord, with his feet placed on my head, grant me the highest happiness.
+- **vanjulavalliivaasudevasuprabhaatam-all 14**: puru sanvate means gives abundantly. Source: the printed words of the verse (puru sanvate, Purusha etymology)
+  - was: He is indeed the highest for those who worship him in plenty, and here he longs for your glance.
+  - now: Among all who give abundantly he is indeed the highest, and for that he longs for your glance here.
+- **vanjulavalliivaasudevasuprabhaatam-all 22**: The hymn is yours, not hers. Source: the printed words of the verse (tvat = your)
+  - was: Though you delight in listening to the morning hymn sung for her,
+  - now: Though you delight in listening to the poem of your own good morning,
+- **vanjulavalliivaasudevasuprabhaatam-all 33**: The speaker is the one who worships. Source: the printed words of the verse
+  - was: Your Lord, who moves on the bird of stone, lets even one who is like a stone take hold of his feet.
+  - now: Your Lord moves on a bird of stone, and I, who am like a stone, worship his feet.
+- **varaahakavacham 59**: Mother of the worlds is her epithet; she obtained the sons. Source: the printed words of the verse (continues verse 58)
+  - was: and through the power of this kavacha Parvati became the mother of the worlds.
+  - now: and it was through the power of this kavacha that Parvati, mother of the worlds, obtained them.
+- **varadabhavastava 2**: Brahma and Shiva are not sons of Aditi. Source: the printed words of the verse
+  - was: the Sun, Brahma, or Shiva whose head is adorned with the moon: all of them are sons of Aditi, and they are you alone.
+  - now: the Sun, Brahma, Shiva whose head is adorned with the moon, and all the sons of Aditi: they are you alone.
+- **varadaraajashatakam 109**: The curls are darkness caught between moon-face and sun-crown. Source: the printed words of the verse
+  - was: and bright with the moonlight of his gentle smile, which takes away darkness. It bears the form of curling locks, the home of all curves, and is joined to the sun that is his crown, sparkling with the net of rays that stream from its fine gems.
+  - now: and bright with the moonlight of his gentle smile. Together with the sun that is his crown, sparkling with the net of rays that stream from its fine gems, it has squeezed between them the darkness, which has taken the form of curling locks, the home of all curves.
+- **varadaraajashatakam 94**: dhara here is the edge of the weapon. Source: the printed words of the verse (dhara = blade edge)
+  - was: If you say they are its streams, no,
+  - now: If you say they are its sharp edges, no,
+- **varadaraajastavam1 36**: It is the rays that defeat the sage's rule. Source: the printed words of the verse
+  - was: In the section on "redness" he himself showed that redness joins with everything; by that very redness spreading over your form, the sage stands defeated.
+  - now: These rays, which show that redness reaches everywhere, have defeated the sage in his own section on "redness" (the Arunadhikarana).
+- **varadaraajastavam1 90**: vipralambha here is deception, not separation. Source: the printed words of the verse (bhrama, vipralambha as faults of speakers)
+  - was: just as mistaking one thing for another and the pain of separation become graces in the words of a poet.
+  - now: just as error and deception can become merits in a speaker's words.
+- **varadaraajastotram1 11**: He is himself the God of gods. Source: the printed words of the verse
+  - was: he is the overlord of the god of gods.
+  - now: he is the God of gods, the supreme king.
+- **vasumatiishatakam 59**: Those who hold her in their hearts are 'us'. Source: the printed words of the verse (kritavatam hridi ... nah)
+  - was: With her held in the hearts of the virtuous, may all be well with us.
+  - now: May all be well with us who hold her in our hearts.
+- **vasumatiishatakam 77**: She takes a lotus vehicle while Hanuman is the mount. Source: the printed words of the verse (kamalam iyam vaham apa)
+  - was: and now, with me as her mount, it is fitting that this lotus-like Lady has found a mount free of stain.
+  - now: but now, when I am the mount, it is fitting that she takes a lotus as her own mount.
+- **vedaantadeshikasuprabhaatam1 6**: pashcat with the ablative means after the blossoming. Source: the printed words of the verse (pashcat ... vikasa-vidheh)
+  - was: longs to take his seat upon your tongue, and then, by his own radiance, to make the white lotus blossom.
+  - now: longs to take his seat upon your tongue, after first making the white lotus blossom by his own radiance.
+- **vedaantadeshikavaibhavaprakaashikaa 32**: tasya refers to Sudarshana. Source: the printed words of the verse (tasya heti)
+  - was: and also a hymn on the Lord's weapons.
+  - now: and also a hymn on Sudarshana's weapons.
+- **vedaantadesikaashtottarashatanaamaavali 66**: The ninth is a rasa, shanta. Source: the printed words of the verse (navama rasa); Desikan's Sankalpasuryodaya on shanta rasa
+  - was: Salutations to him who delights in the ninth of the nine bonds between the Lord and the soul, the Lord as enjoyer.
+  - now: Salutations to him who holds to the ninth sentiment, peace (shanta), as the one sentiment.
+- **vedaantadesikan-adaikkalappattu 8**: tambattu is a pillar; no cloth is mentioned. Source: the printed words of the verse; site's vedaantadeshikavaibhavaprakaashikaa 42
+  - was: You held back the serpents by laying down a cloth and changing the water, so that the snake-charmer came to you for refuge; you dealt with the many serpents that even the gods find hard to master.
+  - now: You scratched a pillar with your nail and drew off the water, so that the mendicant sorcerer came to you for refuge; and you gave back the serpent that even the gods find hard to master.
+- **vedaantadesikan-chandaviruttam 9**: viratti is detachment, not a vow. Source: the printed words of the verse (viratti = virakti)
+  - was: O you of rare and precious vow!
+  - now: O you of priceless detachment!
+- **venkateshaashtottarashatanaamaavali 74**: The Lord does the penance. Source: the printed words of the verse (tapasvine: the Lord is the ascetic)
+  - was: Salutations to him for whose sake Lakshmi performed penance on the bank of the lake of golden lotuses.
+  - now: Salutations to him who performed penance for Lakshmi on the bank of the lake of golden lotuses.
+- **venkateshamangalaashaasanam 8**: tattva belongs to time, not to the Lord. Source: the printed words of the verse (a-kala-tattvam)
+  - was: for the souls who gaze on him, the true reality, without rest for all time.
+  - now: for the souls who gaze on him without rest as long as time itself lasts.
+- **venkateshastuti 7**: nathe is a verb, not 'the Lord'. Source: the printed words of the verse (nathe = I implore)
+  - was: May the pair of shanks of the teacher who is a lion to poets and debaters quickly turn me back from following samsara and lead me to the highest good, to the Lord.
+  - now: I pray to the pair of shanks of the teacher who is a lion to poets and debaters to turn me back quickly from following samsara and lead me to the highest good.
+- **venkateshastuti 9**: guru is the object of 'I praise', not of 'gained'. Source: the printed words of the verse
+  - was: having studied the Vedas with their limbs, he took a fair bride and gained his guru.
+  - now: and, having studied the Vedas with their limbs, he won and married a fair bride.
+- **venkateshavijayastotram 14**: The name is Vadisadhvasakrit. Source: the printed words of the verse (vadi sadhvasa krit)
+  - was: composed by the learned poet known as Vadisadhvasa, "the terror of disputants".
+  - now: composed by the learned poet known as Vadisadhvasakrit, "the terror of disputants".
+- **vivaahavaradastava 30**: The site reverses which word is the slip. Source: the printed words of the verse (tad hastinatheti padam pramadat tad hastinada iti vadanti)
+  - was: The learned, through a slip, say the word "Hastinatha" for what should be "Hastinada". If it were not so, how could the name of the great Goddess, "awakened by the elephant's trumpeting", fit here? You tell me.
+  - now: The word is really "Hastinatha" (lord of the elephant), but the learned, through a slip, say it as "Hastinada". If it were not so, how could the title Mahadevi, great queen, fit her here? You tell me.
+- **vyomapuriinaathastuti 17**: The true name belongs to the crore of Cupids. Source: the printed words of the verse (yatharthanamnim is feminine, agreeing with marakotim)
+  - was: that a crore of Cupids has been surpassed by him, and that the name he bears is true to its meaning?
+  - now: that a crore of Cupids, defeated by him, now truly bears its name of Mara, the struck down?
+- **yaadavaabhyudayam-yaadavaabhyudayam-laghu 88**: The Veda echoed her words. Source: the printed words of the verse (adrishta-purvaparaya vaca pratishruta)
+  - was: even in words whose like she had never learnt before, surely became for her a word accepted and confirmed by all.
+  - now: was surely echoed and confirmed even by the Veda, the speech with no seen beginning or end.
+- **yaadavaabhyudayam-yaadavaabhyudayam-laghu 287**: The worlds are his food with death as relish, not the givers. Source: the printed words of the verse (mrityupasikta: Katha Upanishad 1.2.25)
+  - was: not even in the offerings to the gods and ancestors given with single-minded devotion by all the worlds, which are touched by death.
+  - now: not even from swallowing all the worlds with death as their relish, nor from the offerings to the gods and ancestors made to him alone.
+- **yaadavaabhyudayam-yaadavaabhyudayam-laghu 441**: aparaspara means unbroken succession. Source: the printed words of the verse; Panini 6.1.144 (aparaspara = continuity)
+  - was: falling slowly on each of us in turn,
+  - now: falling gently on us in unbroken succession,
+- **yaadavaabhyudayam-yaadavaabhyudayam-laghu 723**: The forest-fire epithet describes the news. Source: the printed words of the verse (the accusative epithet agrees with udantam)
+  - was: who is like a forest fire to the glory of the gods,
+  - now: news that is like a forest fire to the glory of the gods,
+- **yaadavaabhyudayam-yaadavaabhyudayam-laghu 744**: The verb is an imperative. Source: the printed words of the verse (nishamayama, imperative)
+  - was: "We always behold close beside us that youth
+  - now: "Let us always behold close beside us that youth
+- **yaadavaabhyudayam-yb-chapter04 18**: The friends are female. Source: the printed words of the verse (sakhibhih, feminine)
+  - was: His wonderful first chatter with his little friends
+  - now: His wonderful first chatter with his little girl friends
+- **yaadavaabhyudayam-yb-chapter04 64**: He honours the women, not they him. Source: the printed words of the verse (tasam sambhavitanam kara-pushkarena)
+  - was: honoured by those women with the touch of his lotus hand,
+  - now: honouring those women with the touch of his lotus hand,
+- **yaadavaabhyudayam-yb-chapter06 19**: matam tanum is a desired form, a double negative. Source: the printed words of the verse (na matam na tanum bhajate)
+  - was: This mountain never treats as small the homage of those who bow to it.
+  - now: There is no form dear to those who bow to it that this mountain does not take on.
+- **yaadavaabhyudayam-yb-chapter07 75**: akumara yuva is a youth, not a child. Source: the printed words of the verse (akumara yuva; cf. Rigveda 1.155.6)
+  - was: and he is ever young, neither a child nor a youth.
+  - now: and he is ever young, a youth and no mere child.
+- **yaadavaabhyudayam-yb-chapter12 52**: vasha is the elephant's mate. Source: the printed words of the verse (sva-vasham: vasha = cow elephant)
+  - was: and followed her beauty, which was now under its sway.
+  - now: and followed her beauty as after its own cow elephant.
+- **yaadavaabhyudayam-yb-chapter12 81**: The ablative is of comparison. Source: the printed words of the verse (prasadhanad abhyadhikam)
+  - was: yet her charm kept the same form and only grew greater because of them.
+  - now: yet her charm kept the same form and surpassed them all.
+- **yaadavaabhyudayam-yb-chapter15 123**: aparaspara means unbroken succession. Source: the printed words of the verse; Panini 6.1.144 (aparaspara = continuity)
+  - was: using many weapons and missiles as their proofs and arguments, each one met and stopped before it could strike the other.
+  - now: using as their proofs and arguments many weapons and missiles that flew in unbroken succession.
+- **yaadavaabhyudayam-yb-chapter16 94**: The women were the ones sought and afraid. Source: the printed words of the verse (cira-prarthita-bhitanam)
+  - was: The fair-browed women of heaven had long been praying for help in their fear.
+  - now: The fair-browed women of heaven had long been sought by the demons and lived in fear of them.
+- **yaadavaabhyudayam-yb-chapter17 28**: The feminine participle describes the glance. Source: the printed words of the verse (bibhrati goes with drishtih)
+  - was: this water holds for ever the sweetness of your speech and the clearness of your mind. Let your glance fall on the water of this lake and make a whole grove of blue lotuses appear in it.
+  - now: may this glance of yours, which holds for ever the sweetness of your speech and the clearness of your mind, make a whole grove of blue lotuses appear in the water of this lake.
+- **yaadavaabhyudayam-yb-chapter17 73**: sudha here is whitewash. Source: the printed words of the verse (sudha = lime plaster on a painting surface)
+  - was: whitened by the nectar of his own fame.
+  - now: whitewashed with the lime plaster of his own fame.
+- **yaadavaabhyudayam-yb-chapter17 111**: prishanti is a noun, drops. Source: the printed words of the verse (yat-prishanti = drops of which)
+  - was: which the Vedas sprinkle with praise and reach out to touch.
+  - now: of which the Vedas touch only a few drops.
+- **yaadavaabhyudayam-yb-chapter18 129**: nahusha means Yayati. Source: the printed words of the verse (nahusha = descendant of Nahusha)
+  - was: that kings like Nabhaga, Nahusha and Nala once had.
+  - now: that kings like Nabhaga, Yayati (son of Nahusha) and Nala once had.
+- **yaadavaabhyudayam-yb-chapter20 78**: The English sentence is garbled. Source: the printed words of the verse
+  - was: seeing with the fullness of true understanding that Mukunda, whose divine power is never checked and whose weapon blazes like the midday sun, began with words of 'Victory to you' and spoke.
+  - now: recognizing in the fullness of true understanding who Mukunda is, he whose divine power is never checked and whose weapon blazes like the midday sun, spoke to him, beginning with words of 'Victory to you'.
+- **yaadavaabhyudayam-yb-chapter22 26**: The three instruments are mind, speech and body. Source: the printed words of the verse (trividhani karanani)
+  - was: guard your three kinds of loyal friends as carefully as your own senses,
+  - now: guard your three kinds of loyal friends as you guard your mind, speech and body,
+- **yaamunamunistuti 3**: He was not born in Srirangam; 'in Ranganathapura' goes with what he did there. Source: the printed words of the verse; Yamunacharya was born at Viranarayanapuram (Kattumannarkoil)
+  - was: on the full moon day, in Ranganathapura. Of great merit and of world-wide fame, he made both Vedantas, Sanskrit and Tamil, flourish.
+  - now: on the full moon day. Of great merit and of world-wide fame, he made both Vedantas, Sanskrit and Tamil, flourish in Ranganathapura.
+- **yaamunamunistuti 6**: 'na vayam' names the verse; 'your subjects' is not its sense. Source: the printed words of the verse (na vayam iti kritam padyam)
+  - was: sent that arrogant man a verse he had made, saying "We are not (your subjects)".
+  - now: sent that arrogant man a verse he had composed, beginning "na vayam" ("We are not ...").
+- **yadugiriishasuprabhaatam 11**: Kalyani is the tank, not a goddess. Source: the printed words of the verse; Kalyani is the temple tank at Melukote
+  - was: O Narayana of Yadugiri, shining with the goddess Sri Kalyani,
+  - now: O Narayana of Yadugiri, the hill made bright by the holy Kalyani tank,
+- **yatipatishannavati 29**: rasayah means of the Earth. Source: the printed words of the verse (rasa = the Earth)
+  - was: the wish of Goda, born in Srivilliputtur and full of love for the Lord;
+  - now: the wish of Goda, the Earth goddess born in Srivilliputtur;
+- **yatipatishannavati 54**: The epithets are of the Lord in the sun. Source: the printed words of the verse (unnamno ravi-vasater gunan vivektuh); Chandogya Upanishad 1.6.7
+  - was: make the effort to praise this king of friends, of exalted name, the dwelling of light, the one who discerns all virtues.
+  - now: make the effort to praise this king of friends, who sets forth the virtues of the Lord named "Ut" who dwells in the sun.
+- **yatipatishannavati 86**: panyapta means held in the hand. Source: the printed words of the verse (panyapta-vamshottamau)
+  - was: both the best of their noble lines,
+  - now: both holding a fine bamboo in hand (a flute, a staff),
+- **yatiraajadandakam 4**: The word is lack of good company. Source: the printed words of the verse (sadhv-asangena)
+  - was: Through good company, do not become an object in the sight of the proud who have lost true knowledge.
+  - now: Do not, for want of good company and through loss of true knowledge, come within the sight of the proud.
+- **yatiraajavaibhavam 32**: Yadava dismissed Ramanuja. Source: the printed words of the verse (atha tam atyajat sah)
+  - was: Ramanujarya corrected him by stating the meaning that fits, and after that he left him.
+  - now: Ramanujarya corrected him by stating the meaning that fits, and after that Yadava dismissed him.
+- **yatiraajavaibhavam 66**: sva refers to the subject, Pranatartihara. Source: the printed words of the verse (sva-pitrishvasuh)
+  - was: the son of Shrishailapurna and of Yatisha's own aunt
+  - now: the son of Shrishailapurna and of his own (Pranatartihara's) paternal aunt
+- **yatiraajavaibhavam 101**: dhritva is wearing the clay. Source: the printed words of the verse (pragrihya dhritva)
+  - was: With his disciples he took the white clay. Then, keeping in mind the image of Ramapriya, he searched for it
+  - now: With his disciples he took the white clay and wore it. Then he searched for the image of Ramapriya
+- **yatiraajavaibhavam 103**: The text has no passing, only the loss of eyes. Source: the printed words of the verse (purnarya-kureshvara-netra-hanim)
+  - was: When Yatisha heard of the passing of Purnarya and of Kureshvara's loss of his eyes,
+  - now: When Yatisha heard that Purnarya and Kureshvara had lost their eyes,
+- **ramayana-aranya 1786**: The twenty-two are crores. Source: the printed words of the verse (dvavimshatir athaparah, agreeing with kotyah)
+  - was: There are ten crores of rakshasas and twenty-two more besides,
+  - now: There are ten crores of rakshasas and twenty-two crores more besides,
+- **ramayana-ayodhya 687**: He will ask about the king at their word. Source: https://www.valmikiramayan.net/utf8/ayodhya/sarga15/ayodhyaitrans15.htm (2-15-18)
+  - was: On their behalf I ask after the welfare of you long-lived ones,
+  - now: At your word, long-lived ones, I shall now ask after the welfare of the king,
+- **sudarshanasahasranaamam 119**: Same epithet as verse 139 (whose English entry also covers this verse). Source: the printed words of the verse (shakata)
+  - was: ಚಕ್ರದ ಆಕಾರವುಳ್ಳವನು; ವೈರಾಗ್ಯವುಳ್ಳವನು;
+  - now: ಬಂಡಿಯ ಆಕಾರವುಳ್ಳವನು; ವೈರಾಗ್ಯವುಳ್ಳವನು;
+- **tirumanimaadakkoyilpaasurangal 33**: Same line as tiruppullaanipaasurangal 42. Source: https://divyaprabandham.koyil.org/index.php/2019/11/periya-thirumadal-89/
+  - was: and the young moon (Naanmadiyam) of Talaichangam with its good waters.
+  - now: and the full moon (Naanmadiyam) of Talaichangam with its good waters.
+- **tiruvekkaapaasurangal 27**: Same verse as tiruttankaapaasurangal 23. Source: https://divyaprabandham.koyil.org/index.php/2020/04/thirunedunthandakam-14/
+  - was: the elephant in the minds of the brahmins
+  - now: him who dwells in the minds of the brahmins
+- **tirukkurungudipaasurangal 47**: Same verse as tiruttankaapaasurangal 23. Source: https://divyaprabandham.koyil.org/index.php/2020/04/thirunedunthandakam-14/
+  - was: ಬ್ರಾಹ್ಮಣರ ಮನಸ್ಸಿನಲ್ಲಿರುವ ಆನೆ,
+  - now: ಬ್ರಾಹ್ಮಣರ ಮನಸ್ಸಿನಲ್ಲಿ ನೆಲೆಸಿರುವವನು,
+- **venkateshasuprabhaatam-all 67**: Same verse as venkateshamangalaashaasanam 8. Source: the printed words of the verse (a-kala-tattvam)
+  - was: for the souls who gaze at his true nature without tiring for all time.
+  - now: for the souls who gaze on him without tiring as long as time itself lasts.
+- **yaadavaabhyudayam-yb-chapter09 106**: Same verse as laghu 441, whose Kannada entry covers this one. Source: the printed words of the verse; Panini 6.1.144 (aparaspara = continuity)
+  - was: falling slowly on one after another of us,
+  - now: falling gently on us in unbroken succession,
+- **yaadavaabhyudayam-yb-chapter15 10**: Same verse as laghu 723. Source: the printed words of the verse (the accusative epithet agrees with udantam)
+  - was: who is like a forest fire burning up the glory of the gods,
+  - now: news that is like a forest fire burning up the glory of the gods,
+- **yaadavaabhyudayam-yb-chapter15 89**: Same verse as laghu 744. Source: the printed words of the verse (nishamayama, imperative)
+  - was: Always near us we see Him whom the Upanishads
+  - now: Let us always behold near us Him whom the Upanishads
+- **ramayana-bala 805**: kṛtāhnikam agrees with viśvāmitram, so it is Vishvamitra who had finished the rites, not the princes. Source: Printed verse (kṛtāhnikam, accusative singular); https://www.valmikiramayan.net/utf8/baala/sarga24/balasans24.htm (1.24.1)
+  - was: having finished the daily rites, the two subduers of foes came to the river bank with Vishvamitra at their head.
+  - now: the two subduers of foes came to the river bank, placing at their head Vishvamitra, who had finished his daily rites.
+- **ramayana-bala 1325**: The Ganga is hidden in Shiva's matted hair with no way out; the printed apaśyat stands for apaśyan, 'not seeing'. Source: Verses 1323-1324 of the text; https://www.valmikiramayan.net/utf8/baala/sarga43/balasans43.htm (1.43.9-10, reads apaśyan, not seeing her)
+  - was: Bhagiratha saw her there and again took up supreme austerity;
+  - now: Not seeing her come out, Bhagiratha again took up supreme austerity;
+- **ramayana-uttara 28**: Indrajit fought and was killed by Lakshmana, not by Rama, and the verse does not say he met Rama. Source: Printed verse (diṣṭyā te rāvaṇir hataḥ); site ramayana-yuddha verse 4103 (Lakshmana cut off the head of Ravana's son)
+  - was: By good fortune Ravana's son, who met you in single combat, was slain by you.
+  - now: By your good fortune Ravana's son, who had come to single combat, has been slain.
+- **ramayana-uttara 950**: rākṣasaṃ is the one licking (singular, Vidyujjihva), not rakshasas being licked up. Source: Printed verse and verse 949 (saṃlihantaṃ ... rākṣasaṃ, both accusative singular, describing Vidyujjihva)
+  - was: who was then licking up the rakshasas with his tongue in the battle.
+  - now: a rakshasa who was then licking with his tongue in the battle.
+- **ramayana-uttara 1177**: 'enraged' and 'never turning back' both qualify the Rakshasas; the gods are not said to be enraged at their fame. Source: Printed verses 1176-1177 (kruddhānāṃ rakṣasāṃ ... anivartinām, all genitive plural)
+  - was: the gods being enraged at the fame of the Rakshasas for never turning back in battle.
+  - now: a battle that was the glory of the enraged Rakshasas, who never turned back in a fight.
+- **ramayana-uttara 2544**: 'lord of the god of gods' puts someone above the god of gods; the verse calls Brahma himself the lord of gods. Source: Printed verse (deva deveśaṃ, lord of the gods)
+  - was: They told the boon-giving Great-grandsire, lord of the god of gods,
+  - now: They told the boon-giving Great-grandsire, the supreme lord of the gods,
+- **ramayana-yuddha 5249**: Several gods speak, not a single chief. Source: Printed words of the verse: abruvaṃs tridaśa śreṣṭhāḥ (plural verb and noun); the site's own mk is plural.
+  - was: Then the chief of the gods, raising their mighty arms
+  - now: Then the chiefs of the gods, raising their mighty arms
+- **ramayana-yuddha 5254**: Rama addresses several gods, not a single chief. Source: Printed words of the verse: abravīt tridaśa śreṣṭhān (accusative plural); the site's own mk is plural.
+  - was: said to the chief of the gods:
+  - now: said to the chiefs of the gods:
+- **ramayana-yuddha 5526**: Chaitraratha is Kubera's garden, not that of the lord of the gods. Source: Printed words surādhipasyopavane yathā caitrarathe; https://www.valmikiramayan.net/utf8/yuddha/sarga125/yuddhaitrans125.htm (6-125-28: garden of Indra and the garden of Kubera, Chaitraratha)
+  - was: which were like the trees in Chaitraratha, the garden of the lord of the gods.
+  - now: which were like the trees in the garden of the lord of the gods, or in Chaitraratha, Kubera's garden.
+- **bhagavatam-04 1381**: 'Minds ripened of the taint' is garbled English. Source: Printed words bhaktyā pakva guṇā śayāḥ (the taint of the gunas in the heart cooked away); the site's own mk says the taint is gone.
+  - was: Then, your minds ripened of the taint of the gunas by unfailing devotion to me,
+  - now: Then, with the taint of the gunas in your minds burnt away by unfailing devotion to me,
+- **bhagavatam-06 850**: A space is missing between two sentences. Source: The site meaning itself.
+  - was: is gained by an ugly woman.One who is ill
+  - now: is gained by an ugly woman. One who is ill
+- **bhagavatam-09 912**: The next two verses name twelve sons besides Akrura, so Akrura is not one of the twelve. Source: The site's own verses 913-914 of this text, which name twelve sons apart from Akrura
+  - was: Shvaphalka had by Gandini twelve famous sons, headed by Akrura.
+  - now: Shvaphalka had by Gandini famous sons: Akrura, the foremost, and twelve others.
+- **bhagavatam-10 1014**: The word is asakrit (constantly), not sakrit (once). Source: Printed words of the verse: pada-sparsha-ashaya + asakrit (sandhi)
+  - was: He whom the goddess Lakshmi serves, leaving all others and giving up her own faults, in the hope of touching his feet even once
+  - now: He whom the goddess Lakshmi serves constantly, leaving all others and giving up her own faults, in the hope of touching his feet
+- **bhagavatam-10 3937**: Sahasranam goes with the 8800, giving 88 lakh. Source: Printed words of the verse: tisrah kotyah sahasranam ashtashiti-shatani (3,88,00,000)
+  - was: numbered three crores and eighty-eight hundred.
+  - now: numbered three crores and eighty-eight lakhs.
+- **bhagavatam-12 77**: Krita returns after the thousand divine years of the fourth yuga; there is no 'fourth thousand'. Source: Printed words of the verse: divyabdanam sahasrante chaturthe
+  - was: At the end of the fourth thousand of divine years
+  - now: At the end of the thousand divine years of the fourth age, Kali,
+- **bhagavatam-12 468**: Richika's son is the sage of the group, a separate member, not an epithet of Tvashta. Source: The verse's list of the month's seven (Aditya, sage, naga, apsaras, rakshasa, yaksha, gandharva)
+  - was: Tvashta, the son of Richika, Kambala,
+  - now: Tvashta, Richika's son Jamadagni, Kambala,
+- **raamacharitamaanasa-baalakaanda 546**: The words 'do not go away': Hari never stops teasing. Source: Printed words of the verse: bacana nahi jahi
+  - was: thinking that Hari's teasing words never miss their mark.
+  - now: thinking that Hari never gives up his teasing words.
+- **raamacharitamaanasa-baalakaanda 780**: Bisamaya paired with harasha means sorrow, not wonder. Source: The site's own meaning of the same pair, bisamaya harasha, at Ayodhya verse 61 (sorrow and joy)
+  - was: and you feel neither wonder nor joy in your heart.
+  - now: and you feel neither sorrow nor joy in your heart.
+- **raamacharitamaanasa-baalakaanda 926**: Bhulaba nija is 'your losing your way', a second thing not to be told. Source: Printed words of the verse: milaba hamara bhulaba nija kahahu
+  - was: "If you forget yourself and tell anyone of our meeting, then the fault will not be mine."
+  - now: "If you tell anyone of our meeting, or of how you lost your way, then the fault will not be mine."
+- **raamacharitamaanasa-baalakaanda 1509**: Kaise ... jaise makes a simile, not a question. Source: Printed words of the verse: kaise ... jaise
+  - was: How can he be foul in mind and fair in body? He is like a golden pot filled with poison.
+  - now: He is foul in mind though fair in body, like a golden pot filled with poison.
+- **raamacharitamaanasa-ayodhyaakaanda 512**: Moha is delusion, not wonder. Source: Printed words of the verse: moha mati karashi
+  - was: hearing the Lord's words, her mind was drawn into wonder.
+  - now: hearing the Lord's words, her mind had been drawn into delusion.
+- **raamacharitamaanasa-ayodhyaakaanda 749**: The line says his chest filled with grief; there is no beating. Source: Printed words of the verse: leta soca bhari chinu chinu chati
+  - was: Grieving, he beat his breast every moment,
+  - now: Grieving, he felt his breast fill with sorrow every moment,
+- **raamacharitamaanasa-ayodhyaakaanda 754**: Rau sunai is 'having announced the kingship'. Source: Printed words of the verse: rau sunai dinha bana basu
+  - was: "I, the king, pronounced exile in the forest on him, and hearing it
+  - now: "I announced that he would be king and then gave him exile in the forest, and hearing it
+- **raamacharitamaanasa-ayodhyaakaanda 1042**: The house is the house of shyness, not some house. Source: Printed words of the verse: sakuca grha
+  - was: as though out of shyness he wished to run away and hide in some house.
+  - now: as though he wished to run away and hide in the house of shyness.
+- **raamacharitamaanasa-ayodhyaakaanda 1165**: Pravana describes the oath as true and binding; no proof of strength is mentioned. Source: Printed words of the verse: sapatha pravana
+  - was: hearing his oath backed by proof of his strength,
+  - now: hearing his oath, which was sure to be made good,
+- **raamacharitamaanasa-ayodhyaakaanda 1270**: The wonder is iron floating while carrying the gourd, the reverse of the usual. Source: Printed words of the verse: loha lai lauka tira
+  - was: the boat floats even with iron on board.
+  - now: even iron has floated, carrying the gourd across on it.
+- **raamacharitamaanasa-ayodhyaakaanda 1356**: Bharata asks Rama to go back to Ayodhya, not to stay. Source: Printed words of the verse: kijia sabahi sanatha, with the alternative offered in the next line
+  - was: and give everyone a protector by staying.
+  - now: and return, so that everyone has a protector.
+- **raamacharitamaanasa-ayodhyaakaanda 1422**: Sakrita here means 'only' (at Manasa), not 'only once'. Source: Printed words of the verse: manasa sakrita marala
+  - was: while swans are found only at Manasa lake, and only once."
+  - now: while swans are found only at Manasa lake."
+- **raamacharitamaanasa-aranyakaanda 125**: Siva here is Ishvara as against the jiva, not the deity Shiva. Source: Printed words of the verse: siva set against jiva, as isa is in the first line
+  - was: who sets Maya in motion, is Shiva, the Lord.
+  - now: who sets Maya in motion, is Ishvara, the Lord.
+- **raamacharitamaanasa-aranyakaanda 280**: Aghari is a vocative addressed to Rama, not 'sinful'. Source: Printed words of the verse: aghari (agha-ari, enemy of sin)
+  - was: and among them I am slow-witted and sinful.
+  - now: and among them I am slow-witted, O destroyer of sins.
+- **raamacharitamaanasa-sundarakaanda 33**: Garuda is the listener being addressed, not the adjective 'heavy'. Source: Printed words of the verse: garuda sumeru renu sama
+  - was: and even the heavy Mount Sumeru becomes like a speck of dust,
+  - now: and, O Garuda, even Mount Sumeru becomes like a speck of dust,
+- **raamacharitamaanasa-lankaakaanda 148**: The sarcasm is that Hanuman, in Ravana's eyes, did him no harm. Source: Printed words of the verse: tehi kachu krita apakara, followed by verse 149
+  - was: and yet you did him no harm at all.
+  - now: and yet, as you see it, he did you no harm at all.
+- **raamacharitamaanasa-lankaakaanda 233**: The master of Angada and Hanuman is Rama, not the messenger just mentioned. Source: Printed words of the verse: angada hanumata anucara jake, with verses 231-234
+  - was: His followers are Angada and Hanuman, heroes bold in battle and exceedingly valiant.
+  - now: Angada and Hanuman, heroes bold in battle and exceedingly valiant, are Rama's servants.
+- **raamacharitamaanasa-lankaakaanda 553**: Khappar is a skull, not a shield, and khagga here are the birds. Source: Printed words (khapparinha khagga alujjhi); khappar is the skull-bowl, as in the site's meaning of verse 551
+  - was: Locked together, the warriors fight with shields and swords,
+  - now: Birds entangled among the skulls fight one another,
+- **raamacharitamaanasa-lankaakaanda 572**: Kampati is the ocean, which was left out. Source: The site's own verse 35 of this text, which lists kampati among the names of the ocean
+  - was: Mandodari's heart shook and trembled, and the cosmic tortoise, the earth and the mountains were afraid.
+  - now: Mandodari's heart shook, and the ocean, the cosmic tortoise, the earth and the mountains were afraid.
+- **raamacharitamaanasa-uttarakaanda 290**: Juga here is 'the pair', already given as 'two'; there are no 'ages'. Source: Printed words of the verse: jaga juga upakari
+  - was: in all the ages of the world only two do good without any motive:
+  - now: in the world only two do good without any motive:
+- **raamacharitamaanasa-uttarakaanda 536**: The phrase is the smoothness of water itself; no oil is mentioned. Source: Printed words of the verse: jala kai cikanai
+  - was: just as oil does not stay on the surface of water.
+  - now: just as the smoothness that water gives does not last.
+- **raamacharitamaanasa-uttarakaanda 814**: The medicine is devotion (815), not faith in the guru's words. Source: Printed words; verse 815 of the same text names devotion as the medicine
+  - was: faith in his words is the medicine, and the regimen is this,
+  - now: one has faith in his words, and the regimen is this,
+- **hanumaanabaahuka 4**: Pheraphara kiyo is 'made an evasion'. Source: Printed words of the verse: kiyo pheraphara so
+  - was: the Sun, thinking it a child's play, kept moving about.
+  - now: the Sun, thinking it a child's whim, made a sort of excuse to put him off.
+- **hanumaanabaahuka 12**: The line says no one is able to harm him; nothing about stopping anyone with a stroke. Source: Printed words of the verse: takai jo anartha so samartha eka ako
+  - was: whoever plots harm against him is stopped by the Mighty One with a single stroke.
+  - now: who has the power to so much as plot harm against him?
+- **hanumaanabaahuka 13**: The verse does not say the three worlds are his. Source: Printed words of the verse: loka paralokako bisoka so tiloka tahi
+  - was: He is free from grief in this world and the next, and the three worlds are his;
+  - now: In this world and the next, and in all three worlds, he is free from grief;
+- **hanumaanabaahuka 18**: The battle lion is Hanuman; the enemies are only elephants. Source: Printed words of the verse: tai rana-kehari ... ari-kunjara
+  - was: Like a dashing young lion cub, you tore apart enemies who were lions of the battlefield and elephants.
+  - now: O lion of the battlefield, like a dashing young lion cub you tore apart the elephants that were your enemies.
+- **hanumaanabaahuka 19**: It is Hanuman who does not look at (heed) Ravana's face, not the reverse. Source: Printed words of the verse: dasanana anana bha na niharo
+  - was: the ten-headed Ravana could not bear to look you in the face.
+  - now: you paid no heed even to the splendour on the face of ten-headed Ravana.
+- **hanumaanabaahuka 40**: Taraki taraka is the sudden snap of breaking, not argument (tarka). Source: Printed words of the verse: tori taraki taraka
+  - was: under delusion I broke off my pure love for King Rama with argument and doubt.
+  - now: under delusion I rashly snapped my pure love for King Rama all at once.
+- **hanumaanabaahuka 41**: Pati here is honour, not master. Source: Printed words of the verse: pati pai bharuhaigo
+  - was: this low one, having found a master, grew proud
+  - now: this low one, having gained honour, grew proud
+- **tulasi-stotram 12**: The name speaks of goddesses and gods, not of the Lord. Source: Printed words of the verse: devi-deva-manah-priya, one of the sixteen names counted in verse 13
+  - was: Devidevamanahpriya, dear to the heart of the Lord,
+  - now: Devidevamanahpriya, dear to the hearts of the goddesses and gods,
+- **thiruchchandha-viruththam.prapatti 4**: Both commentaries count 33 consonants, 16 vowels and 5 more, not 3, 36 and 15. Source: https://divyaprabandham.koyil.org/index.php/2023/10/thiruchchandha-viruththam-4/ and https://www.sadagopan.org/ebook/pdf/Thiruchanda%20Virutham.pdf
+  - was: You became the three, the thirty-six, and the five, five and five;
+  - now: You became the thirty-three consonants, the sixteen vowels and the five further letters;
+- **thiruchchandha-viruththam.prapatti 28**: Mali-man is Sumali; Malyavan was not killed. Source: https://divyaprabandham.koyil.org/index.php/2023/10/thiruchchandha-viruththam-28/
+  - was: so that the crowding demons Maali and Maalyavaan and their kind went
+  - now: so that the crowding demons Maali and Sumaali and their kind went
+- **tiruppaarkadalpaasurangal 35**: The same pasuram in this compilation: Mali-man is Sumali (its Kannada is covered by the entry above). Source: https://divyaprabandham.koyil.org/index.php/2023/10/thiruchchandha-viruththam-28/
+  - was: so that the crowding demons Mali and Malyavan went
+  - now: so that the crowding demons Mali and Sumali went
+- **irandaam-thiruvandhaadhi.prapatti 15**: The sleep is on hard ground after losing Sita, and the exclamation asks in grief whether that is fitting. Source: https://divyaprabandham.koyil.org/index.php/2017/10/irandam-thiruvandhadhi-15/
+  - was: After all this, how fitting it is that he, who rests on the cool bed of the serpent, now closes his eyes in sleep.
+  - now: And then he chose to sleep on the bare ground. Is that fitting for him who rests on the cool bed of the serpent?
+- **naanmugan-thiruvandhaadhi.prapatti 4**: Both commentaries read this as rejecting Shiva's equality with the Lord, the opposite of the site's sense. Source: https://divyaprabandham.koyil.org/index.php/2018/06/nanmugan-thiruvandhadhi-4/ and https://www.sadagopan.org/ebook/pdf/Nanmukan%20Thiruvandhadhi.pdf
+  - was: That Shiva, who hid the river Ganga in his matted hair, holds a place in one part of the body of the Lord of the celestials is also part of this teaching.
+  - now: Can it be accepted that Shiva, who hid the river Ganga in his matted hair, is an equal sharer with the Lord of the celestials? It cannot.
+- **naanmugan-thiruvandhaadhi.prapatti 24**: Suvedhan is Arjuna, and the Lord himself is the army's leader. Source: https://divyaprabandham.koyil.org/index.php/2018/07/nanmugan-thiruvandhadhi-24/ and https://www.sadagopan.org/ebook/pdf/Nanmukan%20Thiruvandhadhi.pdf
+  - was: You honoured Swethan, fierce in battle, by making him commander of the army,
+  - now: You praised Arjuna of the white horses, fierce in battle, and led his army yourself,
+- **naanmugan-thiruvandhaadhi.prapatti 29**: Magappuruvu is the wondrous form in both commentaries, not sacrifice. Source: https://divyaprabandham.koyil.org/index.php/2018/07/nanmugan-thiruvandhadhi-29/ and https://www.sadagopan.org/ebook/pdf/Nanmukan%20Thiruvandhadhi.pdf
+  - was: he is the one whose form is light, he is the one whose form is sacrifice.
+  - now: he is the one whose form is light, he is the one whose form is a marvel.
+- **naanmugan-thiruvandhaadhi.prapatti 32**: Both commentaries say time not spent on his qualities is ruin; the line does not describe him as untouched. Source: https://divyaprabandham.koyil.org/index.php/2018/07/nanmugan-thiruvandhadhi-32/ and https://www.sadagopan.org/ebook/pdf/Nanmukan%20Thiruvandhadhi.pdf
+  - was: Without wasting even a moment, go and reach the feet of the Lord of excellent qualities, who is untouched by the qualities that bring suffering.
+  - now: To spend even a moment without dwelling on his fitting qualities is sheer ruin; so reach the feet of the Lord of flawless qualities.
+- **periya-thiruvandhaadhi.prapatti 15**: The commentary says praising him, with our sorrows set aside, cannot harm his greatness. Source: https://divyaprabandham.koyil.org/index.php/2018/10/periya-thiruvandhadhi-15/
+  - was: With that before us, to tell over again the sorrows we have suffered would only lower us; let there be no such talk.
+  - now: If we set aside the sorrows we have suffered and speak of that glory, there is no question of it lessening his greatness.
+- **siriya-thirumadal.prapatti 2**: The commentary says the Azhwar means love, not wealth. Source: https://divyaprabandham.koyil.org/index.php/2020/02/siriya-thirumadal-4/
+  - was: Whoever gains the middle one among them, wealth, will also gain the other two glorious ones.
+  - now: Whoever attains the one among them that is meant here, love, will also gain the other two glorious ones.
+- **periya-thirumadal.prapatti 6**: The commentary explains padaiththanan as obtained, since the Vedas have no author. Source: https://divyaprabandham.koyil.org/index.php/2019/08/periya-thirumadal-10/
+  - was: And Brahma in turn first created the four Vedas.
+  - now: And Brahma in turn first received the four Vedas.

@@ -566,6 +566,13 @@ def with_words(x, words):
     return x.replace('<div class="blk mng men">', b + '<div class="blk mng men">').replace('blk mng men"', 'blk mng men vx"').replace('blk mng mkn"', 'blk mng mkn vx"')
 
 
+def prabandham_ids():
+    """The works of the 4,000, by the id their meanings are filed under."""
+    alias = {'tiruppallaandu': 'thiruppallaandu', 'tiruppalliyezhuchchi': 'thiruppalliyezhuchi', 'kanninun-siruththaambu': 'kanninun-siruththambu'}
+    got = re.findall(r'href="([^"]+)-(?:acharya|prapatti)(?:-\d+)?\.html"', read('naalayiram/index.html'))
+    return {alias.get(x, x) for x in got} | {'tiruppaavai', 'thiruppaavai'}
+
+
 def inner(id):
     """data/meanings/inner/ID.txt: {number: the inner meanings as the reader shows them}: ia written by AI, ip from talks. The
     extracts of a talk are shown as one text; their minutes ("at") are kept in the file only, to check them against the talk."""
@@ -593,7 +600,7 @@ def inner(id):
             assert v['va'] and v['ref'], (f, no)      # nothing written by AI without what it was checked against
             schools = {'Vadakalai' if r[0].endswith('(Vadakalai)') else 'Thenkalai' for r in v['ref']
                        if r[0].endswith(('(Vadakalai)', '(Thenkalai)', 'follows Periyavachan Pillai)'))}
-            one = schools.pop() if len(schools) == 1 else ''
+            one = schools.pop() if len(schools) == 1 and id in prabandham_ids() else ''      # said for the 4,000 only
             refs = ''.join(f'<br><a href="{e(u)}" target="_blank" rel="noopener">{e(a)} ↗</a>' for a, u in v['ref'])
             x += (f'<div class="blk ia"><p class="lbl">Inner meaning, written by AI</p><div class="in1">{both(v["ai"])}</div>'
                   f'<div class="in1"><p class="from"><b>In the light of Vishishtadvaita</b></p>{both(v["va"])}'

@@ -60,14 +60,14 @@ On the site already (`awadhi-sundarakandam-path`): link to it and add the videos
 | **1** Dr. Vidyabhushana, with the words in Kannada<br>6:34 · `t1q7Opz5urg` | **2** Puttur Narasimha Nayak<br>5:58 · `TZKKlyiinAs` | **3** Rahul Vellal<br>6:10 · `OcaEyQv1Uhg` |
 
 **Hanumana matave Hariya matavu** · Purandaradasa · Kannada  
-Sung in the Madhva tradition. Ask the owner before it goes on the page.
+Sung in the Madhva tradition. The owner said yes on January 1, 2027.
 
 | [<img src="https://i.ytimg.com/vi/fmX4z1qMpDY/mqdefault.jpg" width="200" alt="Dr. M. Balamuralikrishna">](https://www.youtube.com/watch?v=fmX4z1qMpDY) | [<img src="https://i.ytimg.com/vi/Lh7KMs5peZ0/mqdefault.jpg" width="200" alt="Mysore Ramachandrachar">](https://www.youtube.com/watch?v=Lh7KMs5peZ0) | [<img src="https://i.ytimg.com/vi/1DP6xEARn7s/mqdefault.jpg" width="200" alt="Bhajanamruta Group, Ramakrishna Ashrama">](https://www.youtube.com/watch?v=1DP6xEARn7s) |
 |---|---|---|
 | **1** Dr. M. Balamuralikrishna<br>3:49 · `fmX4z1qMpDY` | **2** Mysore Ramachandrachar<br>5:16 · `Lh7KMs5peZ0` | **3** Bhajanamruta Group, Ramakrishna Ashrama<br>4:10 · `1DP6xEARn7s` |
 
 **Eshtu sahasavantha** · Vadiraja · Kannada  
-By an acharya of the Madhva tradition, on the deeds of Hanuman. Ask the owner before it goes on the page.
+By an acharya of the Madhva tradition, on the deeds of Hanuman. The owner said yes on January 1, 2027.
 
 | [<img src="https://i.ytimg.com/vi/J52TTXUqbmQ/mqdefault.jpg" width="200" alt="Dr. Vidyabhushana">](https://www.youtube.com/watch?v=J52TTXUqbmQ) | [<img src="https://i.ytimg.com/vi/O9Y5AVY0PgQ/mqdefault.jpg" width="200" alt="Daasoham, shorter">](https://www.youtube.com/watch?v=O9Y5AVY0PgQ) | [<img src="https://i.ytimg.com/vi/XEDFYb7Bu4w/mqdefault.jpg" width="200" alt="Mysore Ramachandrachar">](https://www.youtube.com/watch?v=XEDFYb7Bu4w) |
 |---|---|---|
@@ -272,8 +272,8 @@ Bhaja mana Rama charana sukhadayi (Tulsidas), Paluke bangaramayena (Bhadrachala 
 - [x] M.S. Subbulakshmi's recording is chosen wherever there is one
 - [ ] The owner picks the videos of the other songs, and says which Sriman Narayana is meant
 - [ ] Sample: Jagadoddharana, with its words, meaning and videos, shown to the owner
-- [ ] Typing over a link, and into a blank field: a good one, a wrong one, one that may not be embedded, back to the site's video, and after the page is opened again
-- [ ] The other songs
-- [ ] The Srivaishnava chants
+- [ ] Typing over a link, and into a blank field: a good one, a wrong one, one that may not be embedded, back to the site's video, and after the page is opened again (all tried but the one that may not be embedded)
+- [ ] The other songs (words written out or linked for all but 8, for which no written source was found: Pavamana jagada prana, Eshtu sahasavantha, Mangal murati Marut nandan, Anjaneya veera Hanumantha, Rama Lakshmana Janaki, Ananta Kalyana, Sriman Narayana hari, Hari mhana; words taken only from karnatik.com or read by eye from TTD's Telugu books want proofreading)
+- [x] The Srivaishnava chants
 - [ ] Looked at in Chrome and Safari, light and dark, on a phone and a computer
 - [ ] The owner says yes to publishing

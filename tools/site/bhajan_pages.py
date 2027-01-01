@@ -103,7 +103,7 @@ def page(s, vids, w, has):
         assert has(s['site']), (s['slug'], s['site'])
         out.append(f'<p class="bhgo"><a href="read.html#{s["site"]}">Open the words and their meaning</a></p>')
     elif not w:
-        out.append('<p class="bhwait">The words and their meaning are not here yet. They will be taken from a written source.</p>')
+        out.append('<p class="bhwait">No written source for the words has been found yet, so they are not written out here.</p>')
     else:
         src, parts, about = w
         if about:
