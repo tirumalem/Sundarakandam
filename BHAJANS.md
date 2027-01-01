@@ -7,7 +7,7 @@ Songs to Hanuman, Rama, Krishna, Narayana, Srinivasa and Lakshmi, to sing at hom
 - A **Bhajans** page, on the main page under Stotras and Vedas, next to Mangalam, and found by the home search
 - For each song: the words in Kannada, Sanskrit and English letters, the refrain marked, a meaning in Kannada and English, the composer, the language and the source
 - **Videos in the page:** two or three for each song, as small cards with the singer's name and the length. A tap plays the chosen one in the page, in YouTube's own player (`youtube-nocookie.com`, as the reading page does). The choice is remembered on the device. Nothing loads from YouTube before a tap, and nothing is copied
-- **A song does not wait for a video.** Where there is none, or it was taken down, the page has the words and the meaning, and an empty place marked "Add a video"
+- **A song does not wait for a video.** Where there is none, or it was taken down, the page has the words and the meaning, and a **blank field, open and ready to type in**: "Paste a YouTube link here", with Save beside it. No button has to be pressed first. Once a link is saved, the video card stands in its place. The field is left out in print
 - **Every video link can be typed over.** See "Your own video links" below
 - The same bar at the top and the same Text options as the other pages
 - Songs the site has already are linked, not written again: Hanuman Chalisa, Sundarkand Path, Bajrang Baan, Maaruti Raaya, Nama Ramayanam, Bhaja Govindam, Govinda Damodara Stotram, Krishnashtakam, Pallandu, the mangalams
@@ -15,7 +15,8 @@ Songs to Hanuman, Rama, Krishna, Narayana, Srinivasa and Lakshmi, to sing at hom
 
 ## Your own video links
 
-- Each video card, and each empty place, has an **Edit** button. It opens a field with the present link; type or paste another over it and press Save
+- Each video card has an **Edit** button. It opens a field with the present link; type or paste another over it and press Save. Where there is no video, the blank field is there from the start
+- Clearing the field and saving takes your own link away: the site's video comes back, or the blank field where there was none
 - It takes the usual YouTube forms (`youtube.com/watch?v=`, `youtu.be/`, `/shorts/`, `/embed/`) with or without a start time. Only the 11-letter video number and the time are kept from it, and the address is built anew from them, so nothing else that is typed can get into the page
 - Anything else is not saved, and the page says so: "This is not a YouTube link"
 - A name for the card can be typed too, such as the singer. It is shown as plain text
@@ -271,7 +272,7 @@ Bhaja mana Rama charana sukhadayi (Tulsidas), Paluke bangaramayena (Bhadrachala 
 - [x] M.S. Subbulakshmi's recording is chosen wherever there is one
 - [ ] The owner picks the videos of the other songs, and says which Sriman Narayana is meant
 - [ ] Sample: Jagadoddharana, with its words, meaning and videos, shown to the owner
-- [ ] Typing over a link: a good one, a wrong one, one that may not be embedded, back to the site's video, and after the page is opened again
+- [ ] Typing over a link, and into a blank field: a good one, a wrong one, one that may not be embedded, back to the site's video, and after the page is opened again
 - [ ] The other songs
 - [ ] The Srivaishnava chants
 - [ ] Looked at in Chrome and Safari, light and dark, on a phone and a computer
