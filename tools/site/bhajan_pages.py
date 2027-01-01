@@ -7,10 +7,11 @@
       w a line of the song, in Devanagari or in Kannada letters, as the source has it
       en the meaning of the stanza in English
       kn the meaning of the stanza in Kannada
+      aen, akn   what the whole song says, in our own words: for a song whose words are not written out (no part or w then)
 The other scripts are made here from the line as the source has it."""
 import html, json, os, re
 
-GROUPS = [('hanuman', 'Hanuman'), ('rama', 'Rama'), ('krishna', 'Krishna'), ('narayana', 'Narayana, Srinivasa and Lakshmi')]
+GROUPS = [('hanuman', 'Hanuman'), ('rama', 'Rama'), ('krishna', 'Krishna'), ('narayana', 'Narayana, Srinivasa and Lakshmi'), ('chants', 'Short Srivaishnava chants')]
 e = lambda s: html.escape(s, quote=False)
 
 # Devanagari and Kannada stand at the same places in their Unicode blocks
@@ -76,7 +77,7 @@ def words(root, slug):
     f = os.path.join(root, 'data/bhajans/words', slug + '.txt')
     if not os.path.exists(f):
         return None
-    src, parts = [], []
+    src, parts, about = [], [], {}
     for n, l in enumerate(open(f, encoding='utf-8').read().splitlines(), 1):
         k, _, t = l.partition(' ')
         if not l or l[0] == '#':
@@ -87,10 +88,11 @@ def words(root, slug):
             parts.append(dict(head=t[:-4] if ref else t, ref=ref, w=[], en='', kn=''))
         elif k == 'w': parts[-1]['w'].append(t)
         elif k in ('en', 'kn'): parts[-1][k] = t
+        elif k in ('aen', 'akn'): about[k] = t
         else: raise ValueError((slug, n, l))
-    assert src and all(len(s) == 2 and s[1].startswith('http') for s in src), (slug, 'no source')
-    assert parts and all(p['w'] and p['en'] and p['kn'] for p in parts), slug
-    return src, parts
+    assert src and all(len(s) == 2 and s[1].startswith(('http', 'read.html#')) for s in src), (slug, 'no source')
+    assert (parts or len(about) == 2) and all(p['w'] and p['en'] and p['kn'] for p in parts), slug
+    return src, parts, about
 
 
 def page(s, vids, w, has):
@@ -103,7 +105,9 @@ def page(s, vids, w, has):
     elif not w:
         out.append('<p class="bhwait">The words and their meaning are not here yet. They will be taken from a written source.</p>')
     else:
-        src, parts = w
+        src, parts, about = w
+        if about:
+            out.append(f'<div class="bhs"><h4>What the song says</h4><div class="blk bme"><p>{e(about["aen"])}</p></div><div class="blk bmk" lang="kn"><p>{e(about["akn"])}</p></div></div>')
         for p in parts:
             deva = [to_sa(x) for x in p['w']]
             ps = lambda L: ''.join(f'<p>{e(x)}</p>' for x in L)
@@ -111,6 +115,6 @@ def page(s, vids, w, has):
                        f'<div class="blk korig" lang="kn">{ps(to_kn(x) for x in deva)}</div><div class="blk sdev" lang="sa">{ps(deva)}</div>'
                        f'<div class="blk eng" lang="sa-Latn">{ps(plain(x) for x in deva)}</div>'
                        f'<div class="blk bme"><p>{e(p["en"])}</p></div><div class="blk bmk" lang="kn"><p>{e(p["kn"])}</p></div></div>')
-        out.append('<p class="bhsrc">Words from ' + '; '.join(f'<a href="{html.escape(u)}" target="_blank" rel="noopener">{e(n)}</a>' for n, u in src)
+        out.append(f'<p class="bhsrc">{"Words from" if parts else "Source"} ' + '; '.join(f'<a href="{html.escape(u)}" target="_blank" rel="noopener">{e(n)}</a>' for n, u in src)
                    + '. Meaning written by AI in our own words, not checked by a scholar.</p>')
     return ''.join(out)

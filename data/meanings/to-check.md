@@ -1731,7 +1731,7 @@ One reading only. Not changed: name 34 "ṛdhyai" looks like a misprint for "ṛ
 
 ## The Divya Prabandham, inner meanings
 
-Only verses with a Thenkalai and a separate Vadakalai source are on the site. Those with one school only are in `data/meanings/inner-one-school/`, not built into the site until the owner says so. Several "Vadakalai" e-books on sadagopan.org say they follow Periyavachan Pillai (Thenkalai); they are not counted as a second view.
+Verses with one school's commentary only are on the site too, and the page says so (the owner, January 1, 2027). Several "Vadakalai" e-books on sadagopan.org say they follow Periyavachan Pillai (Thenkalai); their references say so and they are not counted as a second view.
 
 Site meanings the commentary writers reported as different (none changed):
 
