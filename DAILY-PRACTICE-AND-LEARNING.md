@@ -195,15 +195,19 @@ Known from a first look: the rites on `utsava.html` have a foot with sources; th
 
 ## Order of work
 
-- [ ] 1. The build rule for sources, and the list of what lacks one
-- [ ] 2. Ekadashi and Dvadashi
-- [ ] 3. Today's practice, and poojas by day
-- [ ] 4. Daily rules: tulasi, haircut, ashaucha, bathroom, related topics
-- [ ] 5. Adhyayana and anadhyayana
-- [ ] 6. The Alvars
-- [ ] 7. The parts of prayer
-- [ ] 8. Lessons for children: one sample, then the rest
+- [x] 1. The build rule for sources, and the list of what lacks one
+- [x] 2. Ekadashi and Dvadashi
+- [x] 3. Today's practice, and poojas by day
+- [x] 4. Daily rules: tulasi, haircut, ashaucha, bathroom, related topics
+- [x] 5. Adhyayana and anadhyayana
+- [x] 6. The Alvars
+- [x] 7. The parts of prayer
+- [x] 8. Lessons for children: one sample, then the rest
 - [ ] 9. Fill the missing references
+
+Left over on January 1, 2027:
+- 8: the lessons have no pictures yet. A parent or acharya should read them, above all 8 and 9.
+- 9: two texts (Maaruti Raaya, Dehi Mangalam) and three pages (adhyayana, aradanam-pers-short, parayana) still name no source. Only the owner knows where they came from; see `SOURCES-TO-FIND.md`.
 
 Each can go live by itself, after the owner's yes. Show a sample before each new kind of page.
 

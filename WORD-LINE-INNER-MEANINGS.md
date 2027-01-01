@@ -30,7 +30,7 @@ Each line can be its own commit, and can go live by itself when the owner says y
 Inner meanings, written by AI and checked against commentaries:
 
 - [x] Thiruppaavai
-- [ ] The other texts of Dhanur Masam, about 450 verses
+- [x] The other texts of Dhanur Masam: 213 verses done. 52 are left out, no commentary on them was found: all 19 of Srinivasa Gadyam, 7 of Saattumurai, 7 of Mangalasasanam, 13 of Goda Chatusloki and the like
 - [ ] The rest of the Divya Prabandham, about 3,500 pasurams
 - [ ] Sundara Kandam, sarga by sarga, 2,865 verses
 - [ ] Desika stotras and the other stotras
@@ -48,7 +48,7 @@ Summaries and talks:
 
 Texts without word and line meanings:
 
-- [ ] Ramcharitmanas, Hanuman Chalisa and the other Awadhi texts
+- [x] Ramcharitmanas, Hanuman Chalisa and the other Awadhi texts
 - [ ] The Vedic texts: **only after an acharya has given guidance.** Do not start them alone
 
 Checking:
