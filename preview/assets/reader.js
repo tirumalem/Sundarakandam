@@ -427,8 +427,8 @@ const anew=()=>{redraw();$('verse').innerHTML=vopts(DOCS[cur.id]);mark()};
 const CHAL='<a class="vid" href="https://www.youtube.com/watch?v=N86zFLRGHVE" target="_blank" rel="noopener">▶ Listen: Rasraj Ji Maharaj</a>';
 const dayItems=n=>dayPlan(n).flatMap(([tag,id,p,name,next])=>{
   if(!id){const [h,t,only]=STEPS[tag];return window.OFFLINE?[]:[{k:tag,name:h,head:`<h3 class="sh">${h}</h3><details class="stp" open data-src="parayana.html?only=${only}#day-${n}"><summary>${t}</summary></details>`}]}
-  const r=id==='sundarakandam'&&!next&&DOCS[id].rec,first=l=>next?l.slice(l.findIndex(x=>x.k)).slice(0,1):l;
-  return [{k:id==='sundarakandam'?'sarga-'+tag:tag,name,head:`<h3 class="sh">${name}${next?' <small>only the first verse of the next sarga, to carry on into tomorrow</small>':''}</h3>${r?`<a class="vid" href="https://www.youtube.com/watch?v=${esc(r[p-1])}" target="_blank" rel="noopener">▶ Listen to ${name.toLowerCase()}</a>`:tag==='chalisa'?CHAL:''}`},
+  const r=id==='sundarakandam'&&DOCS[id].rec,first=l=>next?l.slice(l.findIndex(x=>x.k)).slice(0,1):l;
+  return [{k:id==='sundarakandam'?'sarga-'+tag:tag,name,head:`<h3 class="sh">${name}${next?' <small>only the first verse of the next sarga, to carry on into tomorrow</small>':''}</h3>${r?`<a class="vid" href="https://www.youtube.com/watch?v=${esc(r[p-1])}" target="_blank" rel="noopener">▶ Listen to ${next?`the start of sarga ${p}`:name.toLowerCase()}</a>`:tag==='chalisa'?CHAL:''}`},
     ...(id==='sundarakandam'?sargaLine('before',p):[]),...first(items(id,p,DATA[`${id}/${p}`])).map((x,i)=>x.html===undefined?x:{...x,k:x.k?`${tag}.${x.k}`:'',src:[id,p,x.k||'~'+i],opt:(id==='sundarakandam'?tag+'.':name.replace(/ shlokas| Ramayanam|Hanuman /,'')+' ')+x.k,lab:`${name}, ${x.k?'verse '+x.k:'card '+(i+1)}`}),...(id==='sundarakandam'&&!next?sargaLine('after',p):[]),...(next&&prefs.aft==='on'?afterSarga(p):[])]});
 /* ---- Thiruppaavai, short, for each day of Margazhi: Thiruppallaandu 1 and 2, Thiruppaavai 1, the verse before, the verse of the day twice,
    the verse after, Thiruppaavai 29 and 30, the verse of the day again, and Thiruppallaandu 1 and 2 again. A verse that has its place already is not said once more.
@@ -857,15 +857,18 @@ const openMeanings=()=>{const d=DOCS[cur.id],on=k=>prefs.on.includes(k);$('disp'
 /* ---- a talk, or the recitation of a sarga (.vid), plays where it stands, in YouTube's own player ---- */
 const TUBE='https://www.youtube-nocookie.com';let tk=null; /* what is playing: verse, address, seconds */
 const shut=()=>{const p=document.querySelector('.tkp');if(p){const v=p.closest('.verse');if(v)v.style.contentVisibility='';p.remove()}document.querySelectorAll('[data-tk][aria-current],.vid[aria-current]').forEach(a=>a.removeAttribute('aria-current'));tk=null};
-const start=(a,sec)=>{shut();const u=new URL(a.href),id=u.searchParams.get('v'),v=a.closest('.verse'),own=a.dataset.tk&&TALKS[a.dataset.tk.split('/')[0]].find(t=>t[2]===id)?.[6];tk={v:v?.id,h:a.href,s:sec};
+/* to chant along, the recitation of a sarga starts at three quarters of its speed and the Hanuman Chalisa of the day at 0.95; another speed chosen in the player is kept */
+const start=(a,sec,rate)=>{shut();const u=new URL(a.href),id=u.searchParams.get('v'),v=a.closest('.verse'),own=a.dataset.tk&&TALKS[a.dataset.tk.split('/')[0]].find(t=>t[2]===id)?.[6];tk={v:v?.id,h:a.href,s:sec,slow:rate||(DOCS.sundarakandam?.rec?.includes(id)?.75:cur.id===DAY&&CHAL.includes(id)?.95:0)};
   const p=document.createElement('div');p.className='tkp';
   p.innerHTML=`<iframe title="${esc(a.textContent)}" src="${TUBE}/embed/${esc(id)}?autoplay=1&playsinline=1&enablejsapi=1&start=${Math.floor(sec)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><p>${a.dataset.tk&&!own?'<a href="https://www.youtube.com/@SriYadugiriYathirajaMutt" target="_blank" rel="noopener">Divyaprabandha Dhaaraa, Sri Yadugiri Yathiraja Mutt</a>':''}<a href="${esc(a.href)}" target="_blank" rel="noopener">Open in YouTube ↗</a><button data-shut>Close</button></p>`;
   const f=p.firstChild;f.onload=()=>f.contentWindow?.postMessage('{"event":"listening","id":1,"channel":"widget"}',TUBE);
   a.setAttribute('aria-current','true');if(!v){a.after(p);return}v.style.contentVisibility='visible';const m=a.closest('details');if(m)m.open=true;a.closest('.tk').append(p)};
-addEventListener('message',e=>{if(e.origin!==TUBE||!tk||typeof e.data!=='string')return;try{const t=JSON.parse(e.data).info?.currentTime;if(t)tk.s=t}catch{}});
+addEventListener('message',e=>{if(e.origin!==TUBE||!tk||typeof e.data!=='string'||e.source!==document.querySelector('.tkp iframe')?.contentWindow)return;try{const i=JSON.parse(e.data).info;if(i?.currentTime)tk.s=i.currentTime;if(!tk.slow||!i)return;if(i.playerState!==undefined)tk.st=i.playerState;
+  if(i.playbackRate!==undefined){if(tk.set)tk.slow=i.playbackRate;else if(i.playbackRate===tk.slow)tk.set=1}
+  if(!tk.set&&tk.st===1&&(tk.ask=(tk.ask||0)+1)<20)e.source.postMessage(JSON.stringify({event:'command',func:'setPlaybackRate',args:[tk.slow]}),TUBE)}catch{}});
 /* a change in Display draws the verses again: the talk goes on from the same second */
 const playing=()=>document.querySelector('#verses .tkp')&&{...tk};
-const resume=p=>{const a=[...(p.v?$(p.v)?.querySelectorAll('[data-tk]')||[]:document.querySelectorAll('#verses .vid'))].find(a=>a.href===p.h);if(a)start(a,p.s);else tk=null};
+const resume=p=>{const a=[...(p.v?$(p.v)?.querySelectorAll('[data-tk]')||[]:document.querySelectorAll('#verses .vid'))].find(a=>a.href===p.h);if(a)start(a,p.s,p.slow);else tk=null};
 document.addEventListener('click',e=>{const a=e.target.closest('#verses [data-tk],a.vid');
   if(a&&!a.closest('.tkp')&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&location.protocol!=='file:'){e.preventDefault();if(a.matches('.vid[aria-current]'))shut();else start(a,0)}
   else if(e.target.closest('[data-shut]'))shut()});
