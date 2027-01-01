@@ -26,7 +26,7 @@ if(now&&out){
     const groups=[...out.querySelectorAll(':scope>h2.grp')];let list=[];
     groups.forEach((g,i)=>{const name=g.firstChild.textContent,cats=g.nextElementSibling,mine=name==='Your family';if(!mine)list.push([name,i]);
       const on=inside||(mine?tab==='mine':tab==='lib'&&sec==i);g.classList.toggle('nx-off',!on);cats?.classList.toggle('nx-off',!on)});
-    if(list.length&&/^(|sec-\d+|tab-\w+)$/.test(h))kept=list;else list=kept;
+    if(!inside&&list.length&&/^(|sec-\d+|tab-\w+)$/.test(h))kept=list;else list=kept;
     document.body.dataset.tab=tab;document.body.dataset.sec=tab==='lib'&&sec!==undefined?'1':'';
     const item=(href,sign,name,here)=>`<a href="${href}"${here&&!inside?' aria-current="page"':''}><i aria-hidden="true">${sign}</i>${esc(name)}</a>`;
     const nav=item('#','⌂','Today',tab!=='mine'&&sec===undefined)+list.map(([n,i])=>item('#sec-'+i,SIGN[n]||'✦',n,tab==='lib'&&sec==i)).join('')
