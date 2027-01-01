@@ -1490,7 +1490,7 @@ def utsava_page():
     write('assets/sankalpa.js', f'/* Made by the build from parayana.html */\nconst SANK=(()=>{{\n{code}\nreturn{{deva,roman,kala:{js(said["kala"])}}}}})();\n')
     # the settings and the birthdays use the same looks, script changer and small helpers
     between = lambda a, b: page[page.index(a) + len(a):page.index(b)]
-    for name in ('settings.html', 'birthdays.html', 'sankalpam.html', 'aradanam-pers.html', 'aradanam-pers-short.html', 'space.html'):
+    for name in ('settings.html', 'birthdays.html', 'sankalpam.html', 'aradanam-pers.html', 'aradanam-pers-short.html', 'space.html', 'videos.html'):
         s = read('tools/site/' + name)
         if '<!--BODY-->' in s:
             s = s.replace('<!--BODY-->', pers(name[:-5]))
