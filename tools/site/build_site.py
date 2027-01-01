@@ -1918,6 +1918,20 @@ def epic_texts(works):
     return [[k, label, items] for k, (label, items) in colls.items() if any(i != 'sundarakandam' for i in items)]
 
 
+def experimental_view():
+    """next.html and next-read.html: the start page and the reader with next.css and next.js on top, a layout being tried out.
+    Nothing on the site links to them."""
+    for src, out in (('index.html', 'next.html'), ('read.html', 'next-read.html')):
+        page = read('tools/site/' + src)
+        for old, new in (('</head>', '<link rel="stylesheet" href="assets/next.css">\n</head>'), ('<body>', '<body class="next">'),
+                         ('</body>', '<script src="assets/next.js"></script>\n</body>')):
+            assert page.count(old) == 1, (src, old)
+            page = page.replace(old, new)
+        write(out, page)
+    for f in ('next.css', 'next.js'):
+        shutil.copy(os.path.join(HERE, f), os.path.join(OUT, 'assets', f))
+
+
 def main():
     shutil.rmtree(OUT, ignore_errors=True)
     # shared fonts, once
@@ -1946,6 +1960,7 @@ def main():
         write('parayana.html', page.replace("const REC=[],REC_ALL='';", f'const REC={js(rec)},REC_ALL={js(series)};'))
 
     utsava_page()
+    experimental_view()
 
     # the texts on the start page: file, titles, one line about each, group
     start = read('index.html')

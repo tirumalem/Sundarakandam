@@ -21,7 +21,7 @@ let d,q,frame,hint;
 const send=()=>{const on=!!q.value.trim();frame.hidden=!on;hint.hidden=on;frame.contentWindow?.postMessage({find:q.value},'*')};
 const make=()=>{d=document.createElement('dialog');d.id='find';d.setAttribute('aria-label','Search');
   d.innerHTML='<div class="fh"><input type="search" aria-label="Find a text" placeholder="Text, sarga 19.5, pāsuram 1.2.1" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button type="button">Close</button></div><p>Type the name of a text, festival or category, in any spelling. A number opens the place: “sarga 19.5” or “pāsuram 474”.</p><iframe title="Search results" hidden></iframe>';
-  document.body.append(d);q=d.querySelector('input');frame=d.querySelector('iframe');hint=d.querySelector('p');frame.onload=send;frame.src='index.html?find';
+  document.body.append(d);q=d.querySelector('input');frame=d.querySelector('iframe');hint=d.querySelector('p');frame.onload=send;frame.src=(/next(-read)?\.html$/.test(location.pathname)?'next.html':'index.html')+'?find';
   q.addEventListener('input',send);
   /* the pages have their own keys and clicks */
   for(const t of['click','change','input','submit'])d.addEventListener(t,e=>{e.stopPropagation();if(t==='click'&&(e.target===d||e.target.closest('button')))d.close()});

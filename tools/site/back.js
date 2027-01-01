@@ -16,7 +16,8 @@ return{set,now:()=>{const s=get('sk41.script');return K[s]?s:'kn'},pair:()=>[...
 /* The link at the top left goes to the page the reader came from. Its own address (the start page or a list on it) is for a page that was
    opened directly. Days, dates and sargas of one page are not pages of their own, so one tap leaves them all. */
 const BACK=(()=>{
-const key=u=>{u=new URL(u,location.href);const f=u.pathname.split('/').pop()||'index.html',h=u.hash.slice(1).split('/');
+const key=u=>{u=new URL(u,location.href);/* the experimental view (next.html, next-read.html) counts as the same pages */
+  const f=(u.pathname.split('/').pop()||'index.html').replace(/^next-read\.html$/,'read.html').replace(/^next\.html$/,'index.html'),h=u.hash.slice(1).split('/');
   return f+(f==='utsava.html'?'#'+h[0]+(h[0]==='tarpanam'?'/'+(h[1]||'darsha'):''):f==='read.html'?'#'+(h[0]||'sundarakandam'):'')};
 const first=key(location.href),nav=window.navigation&&navigation.entries&&navigation.currentEntry;let leaving=false;
 /* the last entry of this tab's history that is another page of this site; older browsers only say where the page was opened from */
