@@ -121,7 +121,7 @@ const refit=(A,B)=>{const a=A.map(syl),w=B.join(' ').split(/[\s\u00a0]+/).filter
 const OHID=new RegExp(`class="blk (?=(?:${ORT.join('|')})[ "])`,'g');
 /* the words of a line without its marks and second readings */
 const lineOf1=p=>{const c=p.cloneNode(true);c.querySelectorAll('.bm,.mk,.star,.rep,.vend,.end,.va,.uj,.vk,.hint,.sm').forEach(x=>x.remove());return c.textContent.trim()},lineOf=b=>[...b.querySelectorAll('p:not(.lbl)')].map(lineOf1);
-const duo=html=>{const [a,b]=ori();if(!a)return html.replace(OHID,'class="blk oh ');
+const duo=html=>{if(DOCS[cur.id].f==='tx')return html;/* these have no first and second original */const [a,b]=ori();if(!a)return html.replace(OHID,'class="blk oh ');
   const t=document.createElement('template');t.innerHTML=html;const bl=[...t.content.querySelectorAll('.blk')].filter(e=>ORT.some(k=>e.classList.contains(k)));if(!bl.length)return html;
   /* a taniyan has no Tamil print here: its Kannada stands in */
   const get=k=>k&&(bl.find(e=>e.classList.contains(k))||bl.find(e=>e.matches('.pkn,.korig'))),A=get(a);let B=get(b);if(!A)return html;
