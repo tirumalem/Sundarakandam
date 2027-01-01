@@ -114,7 +114,7 @@ body.next #nxAa{font-size:15px}
 body.next .verse:not(.open) :is(.inter,.braid,.trio)>.lbl,body.next .verse:not(.open) .blk:is(.dev,.kan,.simp,.iast,.tam)>.lbl{display:none}
 #nxOpt{border:0;border-top:3px solid var(--gold);border-radius:20px 20px 0 0;background:var(--bg);color:var(--ink);width:min(680px,100vw);max-width:none;max-height:86dvh;margin:auto auto 0;padding:0 16px calc(16px + env(safe-area-inset-bottom));overflow:auto;box-shadow:0 -8px 40px #0005}
 #nxOpt::backdrop{background:#0007}
-.nx-panel{display:none}
+.nx-panel,.nx-rail{display:none}
 :is(#nxOpt,.nx-panel) header{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;background:var(--bg);padding:12px 0 8px;font:600 20px var(--deva);color:var(--red);border-bottom:1px solid var(--line)}
 :is(#nxOpt,.nx-panel) h3{font:600 13px var(--ui);color:var(--soft);margin:12px 0 6px}
 :is(#nxOpt,.nx-panel) :is(section>div,footer){display:flex;flex-wrap:wrap;gap:8px}
@@ -131,25 +131,34 @@ body.next .nx-out button{min-height:44px;text-decoration:underline}
   body.next #q{grid-area:1/3;width:100%;justify-self:center;max-width:640px}
   body.next #lng{grid-area:1/4;margin:0}
   body.next #qr{grid-area:1/5}
-  body.next main{display:grid;grid-template-columns:minmax(0,1fr) 340px;grid-template-rows:auto auto 1fr;column-gap:24px;align-items:start;align-content:start;padding:16px 20px 0}
-  body.next main>*{grid-column:1;min-width:0}
-  body.next main>.nx-side{grid-column:2;grid-row:1/-1}
-  body.next.inside main{display:block;max-width:1200px}
-  body.next.inside .nx-side{display:none}
-  body.next :is(.nx-tabs,.nx-back,.nx-grid){display:none!important}
-  body.next .nx-go{padding:16px}
-  body.next .nx-quick{margin:0 0 4px}
-  /* every group open, in columns */
-  body.next:not(.inside) #out{columns:3 250px;column-gap:16px}
-  body.next:not(.inside) #out>.grp{break-after:avoid;margin:4px 0 8px}
-  body.next:not(.inside) #out>.cats{break-inside:avoid;margin:0 0 14px}
-  body.next:not(.inside) #out .cats a{padding-top:7px;padding-bottom:7px}
-  body.next:not(.inside) #out .cats span{display:none}
-  body.next .nx-side #now{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:9px;padding-top:0}
-  body.next .nx-side #now>a:first-of-type{display:none}
-  body.next .nx-side #snkt{max-height:240px;overflow:auto;border-bottom:1px solid var(--line)}
-  body.next .nx-side #used{display:block;padding-top:14px}
-  body.next .nx-side .used ul{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+  body.next main{position:relative;max-width:var(--col);padding:18px 20px 0 244px;min-height:calc(100vh - 160px)}
+  body.next .nx-rail{display:block;position:absolute;top:0;bottom:0;left:16px;width:208px;padding-top:18px}
+  body.next .nx-rail div{position:sticky;top:14px;display:flex;flex-direction:column;gap:3px;background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:16px;box-shadow:var(--shade);padding:8px}
+  body.next .nx-rail a{display:flex;align-items:center;gap:10px;min-height:44px;padding:4px 10px;border-radius:12px;text-decoration:none;color:var(--ink);font:600 14px/1.25 var(--ui)}
+  body.next .nx-rail a:hover{background:var(--bg)}
+  body.next .nx-rail i{flex:none;width:30px;height:30px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--band);color:#ffd98a;font:600 14px/1 var(--deva);font-style:normal}
+  body.next .nx-rail a[aria-current]{background:var(--band);color:#fff6ef}
+  body.next .nx-rail a[aria-current] i{background:#ffd98a;color:var(--band)}
+  body.next :is(.nx-tabs,.nx-back,.nx-lib){display:none!important}
+  body.next:not(.inside) :is(#out,#used,#now){display:none}
+  /* the day: what to read and do at the left, the panchangam at the right */
+  body.next:not(.inside):not([data-sec="1"])[data-tab]:not([data-tab=mine]) #now{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(320px,400px);grid-template-rows:auto auto auto auto 1fr;gap:12px;align-items:start;padding-top:0}
+  body.next #now>*{grid-column:1/3}
+  body.next #now>.wh{justify-content:flex-start}
+  body.next #now>.wh~p{text-align:left}
+  body.next #now>a{grid-column:span 1;align-self:stretch;min-height:104px}
+  body.next #now>a:first-of-type{grid-column:1/3;background:linear-gradient(160deg,#931520,#6d0a11);color:#fff6ef;box-shadow:inset 0 0 0 1px #f0c35a99,inset 0 0 0 4px #6d0a11,inset 0 0 0 5px #f0c35a55;border:0;min-height:130px}
+  body.next #now>a:first-of-type :is(span,small){color:#ffd98a}body.next #now>a:first-of-type b{color:#fff;font-size:22px}
+  body.next #now>.pan{grid-column:3;grid-row:1/span 12}
+  body.next #snkt{max-height:170px;overflow:auto;border-bottom:1px solid var(--line)}
+  /* one section: its pages as cards */
+  body.next:not(.inside)[data-sec="1"] #out,body.next:not(.inside)[data-tab=mine] :is(#out,#used){display:block}
+  body.next:not(.inside) #out>.grp{text-align:left;font-size:26px;margin:0 0 14px}
+  body.next:not(.inside) #out>.cats{grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;background:none;border:0;box-shadow:none;overflow:visible}
+  body.next:not(.inside) #out>.cats a{min-height:104px;padding:16px 38px 16px 18px;background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:14px;box-shadow:var(--shade)}
+  body.next:not(.inside) #out>.cats a:hover{border-color:var(--gold)}
+  body.next:not(.inside) #out>.cats b{font-size:18px}
+  body.next:not(.inside)[data-tab=mine] #used{padding-top:18px}
   /* inside a section: as many columns as fit */
   body.next.inside .list{grid-template-columns:repeat(auto-fit,minmax(340px,1fr));column-gap:0}
   body.next.inside .list li{border-right:1px solid var(--line)}

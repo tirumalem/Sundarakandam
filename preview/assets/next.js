@@ -8,25 +8,30 @@ const el=(tag,cls,html='')=>{const x=document.createElement(tag);x.className=cls
 
 const now=document.getElementById('now'),out=document.getElementById('out'),used=document.getElementById('used');
 if(now&&out){
-  /* Narrow: Library (nine tiles, and one opens its pages), Today and Mine; the tab and the open tile are in the address (#tab-today, #sec-2),
-     so that Back works. Wide: no tabs; every group is open, with the day and the frequently used in a column at the right. */
+  /* Narrow: Library (nine tiles, and one opens its pages), Today and Mine. Wide: a menu that stays at the left, and beside it only
+     what is chosen in it (the day at first). Both keep the place in the address (#tab-mine, #sec-2), so that Back works. */
   const main=out.parentElement,wide=matchMedia('(min-width:1000px)');
-  const tabs=el('nav','nx-tabs'),lib=el('div','nx-lib'),back=el('a','nx-back','← Library'),side=el('aside','nx-side');back.href='#';
-  tabs.setAttribute('aria-label','Parts of the start page');main.prepend(tabs,lib,back);
-  /* where #used and #now stand on a narrow screen */
-  const homes=[used,now].map(x=>{const mark=document.createComment('');x.before(mark);return[x,mark]});
-  const place=()=>{if(wide.matches){main.append(side);side.append(now,used)}else{for(const[x,mark]of homes)mark.after(x);side.remove()}};
+  const tabs=el('nav','nx-tabs'),lib=el('div','nx-lib'),back=el('a','nx-back','← Library'),rail=el('nav','nx-rail'),menu=el('div','');back.href='#';
+  tabs.setAttribute('aria-label','Parts of the start page');rail.setAttribute('aria-label','Sections');rail.append(menu);main.prepend(rail,tabs,lib,back);
   /* the sign in the round of each tile, by the heading of its group */
   const SIGN={'Every day':'श्री','Ramayana and Hanuman':'रा','Divya Prabandham':'தி','Stotras and Vedas':'ॐ','Puranas and Gita':'गी','Festivals and rites':'❁','Tarpanam':'त','General':'✦'};
   const esc=s=>s.replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
   const tile=(href,sign,name)=>`<a class="nx-tile" href="${href}"><i aria-hidden="true">${sign}</i><b>${esc(name)}</b></a>`;
+  /* the groups of the start page, as last seen there (the lists have headings of their own); before it has been seen, by their usual order */
+  let kept=Object.keys(SIGN).map((n,i)=>[n,i]);
   const draw=()=>{
     for(const dd of now.querySelectorAll('dl.dd')){if(dd.closest('.day'))continue;const d=el('details','day','<summary>What the day asks for</summary>');dd.before(d);d.append(dd)}
     const h=location.hash.slice(1),tab=h==='tab-today'?'today':h==='tab-mine'?'mine':'lib',sec=(/^sec-(\d+)$/.exec(h)||[])[1];
-    const groups=[...out.querySelectorAll(':scope>h2.grp')],list=[];
+    const inside=document.body.classList.contains('inside');   /* a list or search results: all of it is shown */
+    const groups=[...out.querySelectorAll(':scope>h2.grp')];let list=[];
     groups.forEach((g,i)=>{const name=g.firstChild.textContent,cats=g.nextElementSibling,mine=name==='Your family';if(!mine)list.push([name,i]);
-      const on=wide.matches||(mine?tab==='mine':tab==='lib'&&sec==i);g.classList.toggle('nx-off',!on);cats?.classList.toggle('nx-off',!on)});
+      const on=inside||(mine?tab==='mine':tab==='lib'&&sec==i);g.classList.toggle('nx-off',!on);cats?.classList.toggle('nx-off',!on)});
+    if(list.length&&/^(|sec-\d+|tab-\w+)$/.test(h))kept=list;else list=kept;
     document.body.dataset.tab=tab;document.body.dataset.sec=tab==='lib'&&sec!==undefined?'1':'';
+    const item=(href,sign,name,here)=>`<a href="${href}"${here&&!inside?' aria-current="page"':''}><i aria-hidden="true">${sign}</i>${esc(name)}</a>`;
+    const nav=item('#','⌂','Today',tab!=='mine'&&sec===undefined)+list.map(([n,i])=>item('#sec-'+i,SIGN[n]||'✦',n,tab==='lib'&&sec==i)).join('')
+      +item('#stotras/bhajans','♪','Bhajans')+item('#tab-mine','★','Mine',tab==='mine')+item('settings.html','⚙','Settings');
+    if(menu.dataset.html!==nav){menu.dataset.html=nav;menu.innerHTML=nav}
     const first=now.querySelector(':scope>a');
     const html=(first?`<a class="nx-go" href="${first.getAttribute('href')}">${first.innerHTML}</a>`:'')
       +`<div class="nx-grid">${list.map(([n,i])=>tile('#sec-'+i,SIGN[n]||'✦',n)).join('')}${tile('#stotras/bhajans','♪','Bhajans')}</div>`
@@ -39,7 +44,7 @@ if(now&&out){
   const watch=new MutationObserver(()=>{draw();watch.takeRecords()});
   for(const x of[now,out])watch.observe(x,{childList:true,subtree:true});
   addEventListener('hashchange',()=>{draw();scrollTo(0,0)});
-  wide.addEventListener('change',()=>{place();draw()});place();draw();
+  new MutationObserver(draw).observe(document.body,{attributes:true,attributeFilter:['class']});draw();
   /* lists: a title that only repeats the English name in small letters gives way to the name; no dot left over */
   const tidy=()=>{for(const b of out.querySelectorAll('.list b')){if(!b.hidden&&/^[a-z0-9 _.·-]+$/.test(b.textContent)&&b.nextElementSibling?.tagName==='STRONG')b.hidden=true;
     if(/\s*·\s*$/.test(b.textContent))b.textContent=b.textContent.replace(/\s*·\s*$/,'')}};
