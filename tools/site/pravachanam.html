@@ -55,4 +55,4 @@ const draw=()=>{at('lang').innerHTML=[['','All languages'],['Kannada','ಕನ್
 const route=()=>{const h=decodeURIComponent(location.hash.slice(1));cur=TABS.find(t=>t[0]===h||t[2].some(g=>g[1].includes(h)))||TABS[0];draw();const e=cur[0]!==h&&at(h);if(e)e.scrollIntoView();else scrollTo(0,0)};
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.t)location.hash=b.dataset.t;else if('l' in b.dataset){lang=b.dataset.l;draw()}});
 addEventListener('hashchange',route);route()}
-</script><script src="assets/bar.js"></script><script src="assets/panel.js"></script></body></html>
+</script><script src="assets/bar.js"></script><script src="assets/panel.js"></script><script src="assets/mylinks.js"></script></body></html>
