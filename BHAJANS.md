@@ -7,9 +7,22 @@ Songs to Hanuman, Rama, Krishna, Narayana, Srinivasa and Lakshmi, to sing at hom
 - A **Bhajans** page, on the main page under Stotras and Vedas, next to Mangalam, and found by the home search
 - For each song: the words in Kannada, Sanskrit and English letters, the refrain marked, a meaning in Kannada and English, the composer, the language and the source
 - **Videos in the page:** two or three for each song, as small cards with the singer's name and the length. A tap plays the chosen one in the page, in YouTube's own player (`youtube-nocookie.com`, as the reading page does). The choice is remembered on the device. Nothing loads from YouTube before a tap, and nothing is copied
+- **A song does not wait for a video.** Where there is none, or it was taken down, the page has the words and the meaning, and an empty place marked "Add a video"
+- **Every video link can be typed over.** See "Your own video links" below
 - The same bar at the top and the same Text options as the other pages
 - Songs the site has already are linked, not written again: Hanuman Chalisa, Sundarkand Path, Bajrang Baan, Maaruti Raaya, Nama Ramayanam, Bhaja Govindam, Govinda Damodara Stotram, Krishnashtakam, Pallandu, the mangalams
 - A group of short Srivaishnava chants for singing together: names of the Lord, the Azhwars and the acharyas
+
+## Your own video links
+
+- Each video card, and each empty place, has an **Edit** button. It opens a field with the present link; type or paste another over it and press Save
+- It takes the usual YouTube forms (`youtube.com/watch?v=`, `youtu.be/`, `/shorts/`, `/embed/`) with or without a start time. Only the 11-letter video number and the time are kept from it, and the address is built anew from them, so nothing else that is typed can get into the page
+- Anything else is not saved, and the page says so: "This is not a YouTube link"
+- A name for the card can be typed too, such as the singer. It is shown as plain text
+- The link is kept on that device only (localStorage), for that one reader. It is not sent anywhere and does not change the site for others. The backup in Settings, and sharing between devices, take it along with the other choices; the short profile codes do not change
+- **Back to the site's video** brings the first one back, for one card or for all
+- If a video may not be played in other pages, the card says so and opens it on YouTube
+- To change a video for everyone: one line in `data/bhajans/videos.txt` (`song | video | singer | length`), then build. The page reads its videos only from there, so none is written into the code
 
 ## Songs and videos to pick from
 
@@ -247,7 +260,7 @@ Bhaja mana Rama charana sukhadayi (Tulsidas), Paluke bangaramayena (Bhadrachala 
 
 ## Rules
 
-1. The words come from a written source, named with its link. Never from a video or its captions.
+1. Every song gets its words, with or without a video. The words come from a written source, named with its link. Never from a video or its captions.
 2. Only songs old enough to be free to copy are written out. For a newer song, or one whose author is not known, show the title, the meaning in our own words and the videos, until that is settled. This holds now for Hari mhana, Ananta kalyana gunabhirama and Anjaneya veera.
 3. Name the composer and the tradition. Many of these songs are by Haridasas and other saints outside the Srivaishnava line; Bhaja Govindam is by Shankaracharya. The Srivaishnava chants stand in a group of their own.
 4. Meanings are in our own words, marked as written by AI and not checked by a scholar.
@@ -258,6 +271,7 @@ Bhaja mana Rama charana sukhadayi (Tulsidas), Paluke bangaramayena (Bhadrachala 
 - [x] M.S. Subbulakshmi's recording is chosen wherever there is one
 - [ ] The owner picks the videos of the other songs, and says which Sriman Narayana is meant
 - [ ] Sample: Jagadoddharana, with its words, meaning and videos, shown to the owner
+- [ ] Typing over a link: a good one, a wrong one, one that may not be embedded, back to the site's video, and after the page is opened again
 - [ ] The other songs
 - [ ] The Srivaishnava chants
 - [ ] Looked at in Chrome and Safari, light and dark, on a phone and a computer
