@@ -13,11 +13,18 @@ Songs to Hanuman, Rama, Krishna, Narayana, Srinivasa and Lakshmi, to sing at hom
 
 ## Songs and videos to pick from
 
-The owner says which to keep, by number. Each was checked on December 31, 2026: it opens and may be embedded. They were matched by title and singer and **have not been listened to**. The composers come from general knowledge and the video titles; check each in a written source.
+The owner's rule: **M.S. Subbulakshmi's recording is used wherever there is one.** It stands first, marked as chosen, and plays first on the page; the others are there to pick instead. No recording of hers was found for the songs without that mark. For those the owner says which to keep, by number. Each was checked on December 31, 2026: it opens and may be embedded. They were matched by title and singer and **have not been listened to**. The composers come from general knowledge and the video titles; check each in a written source.
 
 
 ### Hanuman
 
+
+**Hanuman Chalisa** · Tulsidas · Awadhi  
+On the site already (`hanuman-chalisa`): link to it and add the video.
+
+| [<img src="https://i.ytimg.com/vi/IYur26JAAqo/mqdefault.jpg" width="200" alt="M.S. Subbulakshmi">](https://www.youtube.com/watch?v=IYur26JAAqo) |
+|---|
+| **1** ✓ **chosen** · M.S. Subbulakshmi<br>10:07 · `IYur26JAAqo` |
 
 **Veera Hanuma bahu parakrama** · Purandaradasa · Kannada
 
@@ -39,13 +46,13 @@ On the site already (`naamaraamaayana`): link to it and add the videos.
 
 | [<img src="https://i.ytimg.com/vi/gCXIUgHPdaM/mqdefault.jpg" width="200" alt="M.S. Subbulakshmi, with the words">](https://www.youtube.com/watch?v=gCXIUgHPdaM) | [<img src="https://i.ytimg.com/vi/K9icTWqssTo/mqdefault.jpg" width="200" alt="Sathyanarayan">](https://www.youtube.com/watch?v=K9icTWqssTo) | [<img src="https://i.ytimg.com/vi/SY6Wp5e-x7s/mqdefault.jpg" width="200" alt="Ashwini, Kannada channel">](https://www.youtube.com/watch?v=SY6Wp5e-x7s) |
 |---|---|---|
-| **1** M.S. Subbulakshmi, with the words<br>11:33 · `gCXIUgHPdaM` | **2** Sathyanarayan<br>11:45 · `K9icTWqssTo` | **3** Ashwini, Kannada channel<br>9:41 · `SY6Wp5e-x7s` |
+| **1** ✓ **chosen** · M.S. Subbulakshmi, with the words<br>11:33 · `gCXIUgHPdaM` | **2** Sathyanarayan<br>11:45 · `K9icTWqssTo` | **3** Ashwini, Kannada channel<br>9:41 · `SY6Wp5e-x7s` |
 
 **Pibare Rama rasam** · Sadashiva Brahmendra · Sanskrit
 
-| [<img src="https://i.ytimg.com/vi/nPwATzoCfCE/mqdefault.jpg" width="200" alt="Dr. M. Balamuralikrishna, live, with the words">](https://www.youtube.com/watch?v=nPwATzoCfCE) | [<img src="https://i.ytimg.com/vi/9ysp4Hh7tsg/mqdefault.jpg" width="200" alt="Bhakti School, a group">](https://www.youtube.com/watch?v=9ysp4Hh7tsg) | [<img src="https://i.ytimg.com/vi/F25fY3GJvco/mqdefault.jpg" width="200" alt="Dr. M. Balamuralikrishna">](https://www.youtube.com/watch?v=F25fY3GJvco) |
+| [<img src="https://i.ytimg.com/vi/tc6ROo1iXBE/mqdefault.jpg" width="200" alt="M.S. Subbulakshmi">](https://www.youtube.com/watch?v=tc6ROo1iXBE) | [<img src="https://i.ytimg.com/vi/nPwATzoCfCE/mqdefault.jpg" width="200" alt="Dr. M. Balamuralikrishna, live, with the words">](https://www.youtube.com/watch?v=nPwATzoCfCE) | [<img src="https://i.ytimg.com/vi/9ysp4Hh7tsg/mqdefault.jpg" width="200" alt="Bhakti School, a group">](https://www.youtube.com/watch?v=9ysp4Hh7tsg) |
 |---|---|---|
-| **1** Dr. M. Balamuralikrishna, live, with the words<br>7:08 · `nPwATzoCfCE` | **2** Bhakti School, a group<br>2:45 · `9ysp4Hh7tsg` | **3** Dr. M. Balamuralikrishna<br>10:23 · `F25fY3GJvco` |
+| **1** ✓ **chosen** · M.S. Subbulakshmi<br>4:24 · `tc6ROo1iXBE` | **2** Dr. M. Balamuralikrishna, live, with the words<br>7:08 · `nPwATzoCfCE` | **3** Bhakti School, a group<br>2:45 · `9ysp4Hh7tsg` |
 
 **Rama Kodanda Rama** · Tyagaraja, raga Bhairavi · Telugu
 
@@ -62,9 +69,9 @@ Written both gunabhirama and gunabdhi Rama. Settle the wording from a written so
 
 **Sri Ramachandra kripalu bhaja mana** · Tulsidas · Awadhi and Sanskrit
 
-| [<img src="https://i.ytimg.com/vi/MyNSOu-Fl-k/mqdefault.jpg" width="200" alt="Sooryagayathri">](https://www.youtube.com/watch?v=MyNSOu-Fl-k) | [<img src="https://i.ytimg.com/vi/lef0NxqgHAM/mqdefault.jpg" width="200" alt="Lata Mangeshkar">](https://www.youtube.com/watch?v=lef0NxqgHAM) | [<img src="https://i.ytimg.com/vi/FqmMkDdpLdo/mqdefault.jpg" width="200" alt="Anil Kumar Panigrahy (channel)">](https://www.youtube.com/watch?v=FqmMkDdpLdo) |
+| [<img src="https://i.ytimg.com/vi/IUwUrSZwVAQ/mqdefault.jpg" width="200" alt="M.S. Subbulakshmi">](https://www.youtube.com/watch?v=IUwUrSZwVAQ) | [<img src="https://i.ytimg.com/vi/MyNSOu-Fl-k/mqdefault.jpg" width="200" alt="Sooryagayathri">](https://www.youtube.com/watch?v=MyNSOu-Fl-k) | [<img src="https://i.ytimg.com/vi/lef0NxqgHAM/mqdefault.jpg" width="200" alt="Lata Mangeshkar">](https://www.youtube.com/watch?v=lef0NxqgHAM) |
 |---|---|---|
-| **1** Sooryagayathri<br>5:24 · `MyNSOu-Fl-k` | **2** Lata Mangeshkar<br>5:16 · `lef0NxqgHAM` | **3** Anil Kumar Panigrahy (channel)<br>5:08 · `FqmMkDdpLdo` |
+| **1** ✓ **chosen** · M.S. Subbulakshmi<br>8:21 · `IUwUrSZwVAQ` | **2** Sooryagayathri<br>5:24 · `MyNSOu-Fl-k` | **3** Lata Mangeshkar<br>5:16 · `lef0NxqgHAM` |
 
 **Rama nama payasakke** · Purandaradasa · Kannada
 
@@ -78,9 +85,9 @@ Written both gunabhirama and gunabdhi Rama. Settle the wording from a written so
 **Jagadoddharana** · Purandaradasa · Kannada  
 The sample: make this one first and show it to the owner.
 
-| [<img src="https://i.ytimg.com/vi/P-Z90NNbD6U/mqdefault.jpg" width="200" alt="Dr. Vidyabhushana, with the words in Kannada">](https://www.youtube.com/watch?v=P-Z90NNbD6U) | [<img src="https://i.ytimg.com/vi/trS7T3sSWyM/mqdefault.jpg" width="200" alt="Rahul Vellal">](https://www.youtube.com/watch?v=trS7T3sSWyM) | [<img src="https://i.ytimg.com/vi/x9JpDPnnJdU/mqdefault.jpg" width="200" alt="M.S. Subbulakshmi">](https://www.youtube.com/watch?v=x9JpDPnnJdU) |
+| [<img src="https://i.ytimg.com/vi/x9JpDPnnJdU/mqdefault.jpg" width="200" alt="M.S. Subbulakshmi">](https://www.youtube.com/watch?v=x9JpDPnnJdU) | [<img src="https://i.ytimg.com/vi/P-Z90NNbD6U/mqdefault.jpg" width="200" alt="Dr. Vidyabhushana, with the words in Kannada">](https://www.youtube.com/watch?v=P-Z90NNbD6U) | [<img src="https://i.ytimg.com/vi/trS7T3sSWyM/mqdefault.jpg" width="200" alt="Rahul Vellal">](https://www.youtube.com/watch?v=trS7T3sSWyM) |
 |---|---|---|
-| **1** Dr. Vidyabhushana, with the words in Kannada<br>7:50 · `P-Z90NNbD6U` | **2** Rahul Vellal<br>7:45 · `trS7T3sSWyM` | **3** M.S. Subbulakshmi<br>6:10 · `x9JpDPnnJdU` |
+| **1** ✓ **chosen** · M.S. Subbulakshmi<br>6:10 · `x9JpDPnnJdU` | **2** Dr. Vidyabhushana, with the words in Kannada<br>7:50 · `P-Z90NNbD6U` | **3** Rahul Vellal<br>7:45 · `trS7T3sSWyM` |
 
 **Krishna nee begane baro** · Vyasatirtha · Kannada
 
@@ -93,16 +100,16 @@ On the site already (`bhajagovindam`): link to it and add the videos.
 
 | [<img src="https://i.ytimg.com/vi/Go-mAJpH6_w/mqdefault.jpg" width="200" alt="M.S. Subbulakshmi">](https://www.youtube.com/watch?v=Go-mAJpH6_w) | [<img src="https://i.ytimg.com/vi/noYKaEjwEeE/mqdefault.jpg" width="200" alt="all the verses, guided chant">](https://www.youtube.com/watch?v=noYKaEjwEeE) | [<img src="https://i.ytimg.com/vi/QpB1GMltVf8/mqdefault.jpg" width="200" alt="Yuga Singun">](https://www.youtube.com/watch?v=QpB1GMltVf8) |
 |---|---|---|
-| **1** M.S. Subbulakshmi<br>11:00 · `Go-mAJpH6_w` | **2** all the verses, guided chant<br>32:31 · `noYKaEjwEeE` | **3** Yuga Singun<br>12:58 · `QpB1GMltVf8` |
+| **1** ✓ **chosen** · M.S. Subbulakshmi<br>11:00 · `Go-mAJpH6_w` | **2** all the verses, guided chant<br>32:31 · `noYKaEjwEeE` | **3** Yuga Singun<br>12:58 · `QpB1GMltVf8` |
 
 ### Narayana, Srinivasa and Lakshmi
 
 
 **Sriman Narayana, sripadame sharanu** · Annamacharya, raga Bowli · Telugu
 
-| [<img src="https://i.ytimg.com/vi/a7XOZK_Rvj0/mqdefault.jpg" width="200" alt="M.S. Subbulakshmi">](https://www.youtube.com/watch?v=a7XOZK_Rvj0) | [<img src="https://i.ytimg.com/vi/s2MT2Y5aYbc/mqdefault.jpg" width="200" alt="S. Aishwarya and S. Saundarya">](https://www.youtube.com/watch?v=s2MT2Y5aYbc) | [<img src="https://i.ytimg.com/vi/fbDl0HNh5Tw/mqdefault.jpg" width="200" alt="Sooryagayathri">](https://www.youtube.com/watch?v=fbDl0HNh5Tw) |
+| [<img src="https://i.ytimg.com/vi/cr63nowhN_U/mqdefault.jpg" width="200" alt="M.S. Subbulakshmi, with the words">](https://www.youtube.com/watch?v=cr63nowhN_U) | [<img src="https://i.ytimg.com/vi/s2MT2Y5aYbc/mqdefault.jpg" width="200" alt="S. Aishwarya and S. Saundarya">](https://www.youtube.com/watch?v=s2MT2Y5aYbc) | [<img src="https://i.ytimg.com/vi/fbDl0HNh5Tw/mqdefault.jpg" width="200" alt="Sooryagayathri">](https://www.youtube.com/watch?v=fbDl0HNh5Tw) |
 |---|---|---|
-| **1** M.S. Subbulakshmi<br>5:50 · `a7XOZK_Rvj0` | **2** S. Aishwarya and S. Saundarya<br>5:18 · `s2MT2Y5aYbc` | **3** Sooryagayathri<br>7:24 · `fbDl0HNh5Tw` |
+| **1** ✓ **chosen** · M.S. Subbulakshmi, with the words<br>4:38 · `cr63nowhN_U` | **2** S. Aishwarya and S. Saundarya<br>5:18 · `s2MT2Y5aYbc` | **3** Sooryagayathri<br>7:24 · `fbDl0HNh5Tw` |
 
 **Sriman Narayana Narayana Hari Hari** · Traditional dhun · Sanskrit and Hindi  
 A different song with nearly the same name. The owner says if one or both.
@@ -129,7 +136,7 @@ The owner may leave this out.
 
 | [<img src="https://i.ytimg.com/vi/zmHsP1CN_aA/mqdefault.jpg" width="200" alt="M.S. Subbulakshmi">](https://www.youtube.com/watch?v=zmHsP1CN_aA) | [<img src="https://i.ytimg.com/vi/4WhkXpC2iqg/mqdefault.jpg" width="200" alt="Sooryagayathri">](https://www.youtube.com/watch?v=4WhkXpC2iqg) | [<img src="https://i.ytimg.com/vi/C87zSHxC5Ik/mqdefault.jpg" width="200" alt="Pandit Bhimsen Joshi">](https://www.youtube.com/watch?v=C87zSHxC5Ik) |
 |---|---|---|
-| **1** M.S. Subbulakshmi<br>3:16 · `zmHsP1CN_aA` | **2** Sooryagayathri<br>6:37 · `4WhkXpC2iqg` | **3** Pandit Bhimsen Joshi<br>6:52 · `C87zSHxC5Ik` |
+| **1** ✓ **chosen** · M.S. Subbulakshmi<br>3:16 · `zmHsP1CN_aA` | **2** Sooryagayathri<br>6:37 · `4WhkXpC2iqg` | **3** Pandit Bhimsen Joshi<br>6:52 · `C87zSHxC5Ik` |
 
 **Brahmam okate** · Annamacharya · Telugu
 
@@ -157,7 +164,8 @@ Pavamana jagada prana (Vijayadasa), Bhaja mana Rama charana sukhadayi (Tulsidas)
 
 ## Steps
 
-- [ ] The owner picks the videos, and says which Sriman Narayana is meant
+- [x] M.S. Subbulakshmi's recording is chosen wherever there is one
+- [ ] The owner picks the videos of the other songs, and says which Sriman Narayana is meant
 - [ ] Sample: Jagadoddharana, with its words, meaning and videos, shown to the owner
 - [ ] The other songs
 - [ ] The Srivaishnava chants
