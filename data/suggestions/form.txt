@@ -1,0 +1,5 @@
+# The Google Form that takes the suggestions of suggestions.html. Its answers go to the keeper's own private Google Sheet.
+# The id is the long part of the form's public address (docs.google.com/forms/d/e/ID/viewform); the numbers are its entry numbers.
+#   id: ...
+#   kind: 123      name: 123      link: 123      page: 123      note: 123      (one on each line)
+# Without an id the page says that sending is not ready.

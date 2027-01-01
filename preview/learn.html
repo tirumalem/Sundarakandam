@@ -248,4 +248,4 @@ const zoom=k=>{k=Math.min(1.8,Math.max(.8,k));document.documentElement.style.set
 $('less').onclick=()=>zoom(size=Math.max(.8,size-.1));$('more').onclick=()=>zoom(size=Math.min(1.8,size+.1));
 const D=UT.today(p);for(const e of document.querySelectorAll('[data-star]')){const[m,n]=e.dataset.star.split(' '),x=UT.dates(`star ${m} ${n}`,D,p)[0];e.innerHTML=`${UT.MONTHS[m-1]}, ${UT.NE[n-1]}${x?`. Next: <b>${UT.show(x,{month:'long',day:'numeric',year:'numeric'})}</b>`:''}`}
 if(location.hash.length>1)document.getElementById(location.hash.slice(1))?.scrollIntoView()}
-</script><script src="assets/mylinks.js?v=8bf2c001"></script></body></html>
+</script><script src="assets/mylinks.js?v=e5602544"></script></body></html>

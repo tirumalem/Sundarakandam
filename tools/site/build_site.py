@@ -1468,6 +1468,38 @@ def pers(name):
     return f'<section><details><summary>All steps</summary><ul class="links">{"".join(toc)}</ul></details></section>\n{waters()}\n{body}'
 
 
+def suggestions():
+    """data/suggestions/suggestions.txt, as the page wants it. The build stops at a line it does not know, so that nothing is lost silently."""
+    out, names = [], {'kind': 'k', 'state': 's', 'date': 'd', 'page': 'p', 'note': 't', 'at': 'at'}
+    for line in read('data/suggestions/suggestions.txt').splitlines():
+        if not line.strip() or line[0] == '#':
+            continue
+        if line.startswith('== '):
+            out.append({'k': 'other', 'n': line[3:].strip(), 'p': '', 'l': [], 't': '', 's': 'new'})
+            continue
+        key, _, value = line.partition(': ')
+        assert out and value.strip() and (key == 'link' or key in names), ('suggestions.txt', line)
+        value = value.strip()
+        if key == 'link':
+            assert re.match(r'https?://', value), ('suggestions.txt: not a web address', line)
+            out[-1]['l'].append(value)
+        else:
+            assert key != 'kind' or value in ('bhajan', 'text', 'video', 'other'), ('suggestions.txt', line)
+            assert key != 'state' or value in ('new', 'yes', 'added', 'no'), ('suggestions.txt', line)
+            assert key != 'at' or re.match(r'[\w-]+\.html', value), ('suggestions.txt: at is a page of this site', line)
+            out[-1][names[key]] = value
+    return out
+
+
+def suggestion_form():
+    """data/suggestions/form.txt: the Google Form of the suggestions, or nothing."""
+    f = dict(re.split(r':\s*', x.strip(), maxsplit=1) for x in read('data/suggestions/form.txt').splitlines() if x.strip() and x[0] != '#')
+    if not f:
+        return None
+    assert set(f) == {'id', 'kind', 'name', 'link', 'page', 'note'} and re.fullmatch(r'[\w-]{20,}', f['id']) and all(f[k].isdigit() for k in f if k != 'id'), ('form.txt', f)
+    return {'id': f['id'], 'k': f['kind'], 'n': f['name'], 'l': f['link'], 'p': f['page'], 't': f['note']}
+
+
 def utsava_page():
     """utsava.html with the words and the script changer of the parayana page, so that they are written once."""
     p, page = read('tools/site/parayana.html'), read('tools/site/utsava.html')
@@ -1494,8 +1526,11 @@ def utsava_page():
     write('assets/sankalpa.js', f'/* Made by the build from parayana.html */\nconst SANK=(()=>{{\n{code}\nreturn{{deva,roman,kala:{js(said["kala"])}}}}})();\n')
     # the settings and the birthdays use the same looks, script changer and small helpers
     between = lambda a, b: page[page.index(a) + len(a):page.index(b)]
-    for name in ('settings.html', 'birthdays.html', 'sankalpam.html', 'aradanam-pers.html', 'aradanam-pers-short.html', 'space.html', 'videos.html'):
+    for name in ('settings.html', 'birthdays.html', 'sankalpam.html', 'aradanam-pers.html', 'aradanam-pers-short.html', 'space.html', 'videos.html', 'suggestions.html'):
         s = read('tools/site/' + name)
+        if name == 'suggestions.html':
+            assert s.count('const SUG=[],FORM=null;') == 1
+            s = s.replace('const SUG=[],FORM=null;', f'const SUG={js(suggestions())},FORM={js(suggestion_form())};'.replace('</', '<\\/'))
         if '<!--BODY-->' in s:
             s = s.replace('<!--BODY-->', pers(name[:-5]))
         for mark, text in (('/*STYLE*/', between('<style>', '</style>')), ('/*SCRIPT*/', f'const SAID={js({"kala": said["kala"]})};\n{code}'),

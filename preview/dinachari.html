@@ -341,4 +341,4 @@ const P=UT.practice(D,p).filter(x=>x[2]),X=UT.poojasDue(0);
 $('todo').innerHTML=`<h3>Also today, ${UT.show(D,{weekday:'long',month:'long',day:'numeric'})}</h3>${P.length||X.length?`<ul>${P.map(([k,t])=>`<li><b>${k}:</b> ${esc(t)}</li>`).join('')}${X.map(x=>`<li><b>My pooja:</b> <a href="sankalpam.html#p-${esc(x[2].id)}">${esc(UT.poojaName(x[2]))}</a></li>`).join('')}</ul>`:'<p>Nothing beyond the daily practice.</p>'}<p><a href="achara.html#today">Today's practice and the rules</a> · <a href="sankalpam.html#plan">My poojas</a></p>`;
 draw();
 if(location.hash.length>1)document.getElementById(location.hash.slice(1))?.scrollIntoView()}
-</script><script src="assets/mylinks.js?v=8bf2c001"></script></body></html>
+</script><script src="assets/mylinks.js?v=e5602544"></script></body></html>
