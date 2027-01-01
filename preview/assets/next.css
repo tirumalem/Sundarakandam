@@ -25,10 +25,12 @@ body.next .nx-tabs a{min-height:46px;display:flex;align-items:center;justify-con
 body.next .nx-tabs a[aria-current]{color:var(--red);border-color:var(--gold)}
 body.next.inside :is(.nx-tabs,.nx-lib,.nx-back){display:none}
 body.next .nx-back{display:none;min-height:44px;align-items:center;font-weight:600;text-decoration:none}
+@media(max-width:999.98px){
 body.next:not(.inside)[data-sec="1"] .nx-back{display:flex}
 body.next:not(.inside):not([data-tab=lib]) .nx-lib,body.next:not(.inside)[data-sec="1"] .nx-lib{display:none}
 body.next:not(.inside):not([data-tab=today]) #now{display:none}
 body.next:not(.inside):not([data-tab=mine]) #used{display:none}
+}
 
 /* Library: go on reading, then nine tiles */
 body.next .nx-go{display:flex;flex-direction:column;align-items:center;text-align:center;text-decoration:none;background:linear-gradient(160deg,#931520,#6d0a11);box-shadow:inset 0 0 0 1px #f0c35a99,inset 0 0 0 4px #6d0a11,inset 0 0 0 5px #f0c35a55;border-radius:14px;padding:12px 16px;margin:0 0 12px;color:#fff6ef}
@@ -106,15 +108,64 @@ body.next .sh,body.next .dh{text-align:center}
 body.next .ends{justify-content:center;border-color:var(--gold)}
 body.next .about{margin:0 auto;text-align:center}
 
-/* one button in place of the row of lists */
-body.next #tools,body.next #dispBtn,body.next #saveBtn,body.next #marksBtn{display:none!important}
-body.next #nxAa{font:700 18px var(--deva)}
+/* one button, or on a wide screen a column, in place of the row of lists */
+body.next.nx-ready :is(#tools,#dispBtn,#saveBtn,#marksBtn){display:none!important}
+body.next #nxAa{font-size:15px}
 body.next .verse:not(.open) :is(.inter,.braid,.trio)>.lbl,body.next .verse:not(.open) .blk:is(.dev,.kan,.simp,.iast,.tam)>.lbl{display:none}
 #nxOpt{border:0;border-top:3px solid var(--gold);border-radius:20px 20px 0 0;background:var(--bg);color:var(--ink);width:min(680px,100vw);max-width:none;max-height:86dvh;margin:auto auto 0;padding:0 16px calc(16px + env(safe-area-inset-bottom));overflow:auto;box-shadow:0 -8px 40px #0005}
 #nxOpt::backdrop{background:#0007}
-#nxOpt header{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;background:var(--bg);padding:12px 0 8px;font:600 20px var(--deva);color:var(--red);border-bottom:1px solid var(--line)}
-#nxOpt h3{font:600 13px var(--ui);color:var(--soft);margin:12px 0 6px}
-#nxOpt section>div,#nxOpt footer{display:flex;flex-wrap:wrap;gap:8px}
-#nxOpt footer{margin-top:16px;padding-top:12px;border-top:1px solid var(--line)}
-#nxOpt .nx-chip{min-height:42px;padding:0 15px;border-radius:21px;border:1.5px solid var(--line);background:var(--panel);font:600 15px var(--ui)}
-#nxOpt .nx-chip[aria-pressed=true]{background:var(--red);border-color:var(--red);color:var(--onred)}
+.nx-panel{display:none}
+:is(#nxOpt,.nx-panel) header{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;background:var(--bg);padding:12px 0 8px;font:600 20px var(--deva);color:var(--red);border-bottom:1px solid var(--line)}
+:is(#nxOpt,.nx-panel) h3{font:600 13px var(--ui);color:var(--soft);margin:12px 0 6px}
+:is(#nxOpt,.nx-panel) :is(section>div,footer){display:flex;flex-wrap:wrap;gap:8px}
+:is(#nxOpt,.nx-panel) footer{margin-top:16px;padding-top:12px;border-top:1px solid var(--line)}
+:is(#nxOpt,.nx-panel) .nx-chip{min-height:42px;padding:0 15px;border-radius:21px;border:1.5px solid var(--line);background:var(--panel);font:600 15px var(--ui)}
+:is(#nxOpt,.nx-panel) .nx-chip[aria-pressed=true]{background:var(--red);border-color:var(--red);color:var(--onred)}
+body.next .nx-out button{min-height:44px;text-decoration:underline}
+
+/* ---- wide screens: side by side ---- */
+@media(min-width:1000px){
+  body.next{--col:1360px}
+  body.next .top .in{grid-template-columns:40px auto minmax(200px,1fr) auto 40px;gap:0 18px;text-align:left}
+  body.next .top h1{grid-area:1/2;font-size:24px;white-space:nowrap}
+  body.next #q{grid-area:1/3;width:100%;justify-self:center;max-width:640px}
+  body.next #lng{grid-area:1/4;margin:0}
+  body.next #qr{grid-area:1/5}
+  body.next main{display:grid;grid-template-columns:minmax(0,1fr) 340px;grid-template-rows:auto auto 1fr;column-gap:24px;align-items:start;align-content:start;padding:16px 20px 0}
+  body.next main>*{grid-column:1;min-width:0}
+  body.next main>.nx-side{grid-column:2;grid-row:1/-1}
+  body.next.inside main{display:block;max-width:1200px}
+  body.next.inside .nx-side{display:none}
+  body.next :is(.nx-tabs,.nx-back,.nx-grid){display:none!important}
+  body.next .nx-go{padding:16px}
+  body.next .nx-quick{margin:0 0 4px}
+  /* every group open, in columns */
+  body.next:not(.inside) #out{columns:3 250px;column-gap:16px}
+  body.next:not(.inside) #out>.grp{break-after:avoid;margin:4px 0 8px}
+  body.next:not(.inside) #out>.cats{break-inside:avoid;margin:0 0 14px}
+  body.next:not(.inside) #out .cats a{padding-top:7px;padding-bottom:7px}
+  body.next:not(.inside) #out .cats span{display:none}
+  body.next .nx-side #now{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:9px;padding-top:0}
+  body.next .nx-side #now>a:first-of-type{display:none}
+  body.next .nx-side #snkt{max-height:240px;overflow:auto;border-bottom:1px solid var(--line)}
+  body.next .nx-side #used{display:block;padding-top:14px}
+  body.next .nx-side .used ul{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+  /* inside a section: as many columns as fit */
+  body.next.inside .list{grid-template-columns:repeat(auto-fit,minmax(340px,1fr));column-gap:0}
+  body.next.inside .list li{border-right:1px solid var(--line)}
+  body.next.inside .cats{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+}
+
+/* the reader on a wide screen: the choices stay open at the right, and the meaning stands beside the lines */
+@media(min-width:1100px){
+  body.next.nx-dock{padding-right:300px}
+  body.next.nx-dock #nxAa{display:none}
+  body.next.nx-dock .nx-panel{display:block;position:fixed;z-index:4;top:0;right:0;bottom:0;width:300px;overflow:auto;padding:0 16px 20px;background:var(--bg);border-left:3px solid var(--gold)}
+  body.next.nx-dock .nx-panel [data-nx=done]{display:none}
+  body.next.nx-dock .nx-panel .nx-chip{min-height:34px;padding:0 11px;font-size:13.5px}
+  body.next.nx-dock .nx-panel h3{margin:9px 0 5px}
+  body.next.nx-dock :is(main.in,.bar .in){max-width:1080px}
+  body.next.nx-dock.nx-mean #verses .verse>.num+div{display:flow-root}
+  body.next.nx-dock.nx-mean #verses .verse>.num+div>.blk{float:left;clear:left;width:calc(52% - 16px)}
+  body.next.nx-dock.nx-mean #verses .verse>.num+div>.blk:is(.wm,.lm,.mean,.mng,.ia,.ip){float:right;clear:right;width:calc(48% - 16px)}
+}

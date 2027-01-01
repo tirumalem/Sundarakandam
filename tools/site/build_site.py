@@ -1921,10 +1921,12 @@ def epic_texts(works):
 def experimental_view():
     """next.html and next-read.html: the start page and the reader with next.css and next.js on top, a layout being tried out.
     Nothing on the site links to them."""
+    # the two files are named with their own version, so that a browser never mixes an old one with a new one
+    v = hashlib.sha256(b''.join(open(os.path.join(HERE, f), 'rb').read() for f in ('next.css', 'next.js'))).hexdigest()[:8]
     for src, out in (('index.html', 'next.html'), ('read.html', 'next-read.html')):
         page = read('tools/site/' + src)
-        for old, new in (('</head>', '<link rel="stylesheet" href="assets/next.css">\n</head>'), ('<body>', '<body class="next">'),
-                         ('</body>', '<script src="assets/next.js"></script>\n</body>')):
+        for old, new in (('</head>', f'<link rel="stylesheet" href="assets/next.css?v={v}">\n</head>'), ('<body>', '<body class="next">'),
+                         ('</body>', f'<script src="assets/next.js?v={v}"></script>\n</body>')):
             assert page.count(old) == 1, (src, old)
             page = page.replace(old, new)
         write(out, page)
