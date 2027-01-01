@@ -260,7 +260,7 @@ body.find .top,body.find #used,body.find #now,body.find #colls,body.find .foot,b
 .aft{font-size:calc(20px*var(--fs));border-top:3px solid var(--gold);padding-top:12px}
 /* the quick choices in the bar, and the three groups of Text options */
 #tools .qk{flex:none;display:flex;flex-direction:column;justify-content:center;height:44px;padding:2px 4px 0 10px;border:1.5px solid #ffffff59;border-radius:12px;font:500 11px/1.2 var(--ui);color:#fff6efcc}#tools .qk:focus-within{border-color:var(--gold)}
-#tools .qk select{border:0;padding:0;height:24px;background:none;color:#fff6ef;font:600 15px var(--ui);max-width:7.5em;cursor:pointer}#tools .qk option{color:#1b1513;background:#fff}
+#tools .qk select{border:0;padding:0;height:24px;background:none;color:#fff6ef;font:600 15px var(--ui);max-width:7.5em;cursor:pointer}#tools .qk select[data-qs]{max-width:10.5em}#tools .qk option{color:#1b1513;background:#fff}
 #tools .sw,#tools .tbn{flex:none}
 .dp .dg{font:600 13px var(--ui);letter-spacing:.02em;color:var(--soft);margin:24px 0 8px}.dp .dg:first-of-type{margin-top:14px}
 /* up to three lines, one under the other: original and split to compare */

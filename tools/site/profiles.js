@@ -20,9 +20,10 @@ const SET=[[1,'two.0',['kan','','dev','tam','simp','iast'],3],[2,'two.1',['simp'
  [22,'low',two('line'),1],[23,'olow',two('line'),1],[24,'slow',two('verse'),1],[25,'sp',OO,1],[26,'whole',['off','on'],1],[27,'mode',['auto','light','dark'],2],
  [28,'fs',[1,.7,.8,.9,1.1,1.2,1.3,1.4,1.5,1.6,1.7,1.8],5],[29,'ok',OO,1],[30,'od',OO,1],[31,'lt',['both','kan','dev'],2],[32,'tl',OO,1],
  [33,'lk',{all:LET,usual:FIVE},40],[34,'ld',{all:LET,usual:FIVE},40],
+ [36,'len',['4','3','5','6','8'],3],
  [40,'ct-ara:split',[true,false,'word'],2],[41,'ct-ara:oe',[false,true],1],[42,'ct-ara:easy',[true,false],1],[43,'ct-ara:inst',[true,false],1],
  [44,'ct-svara',[true,false],1],[45,'ct-pause',[true,false],1],
- [46,'brs',['new','old'],1],[47,'vs',['plus','hy'],1],[48,'st',OO,1],[49,'ox',['off','3','row','two'],2],[50,'ro',OO,1],[51,'vg',['off','on'],1],[52,'hw',['under','side'],1],[53,'ch',['off','a','c'],2],[54,'jo',['off','on'],1],[55,'an',OO,1],[56,'aft',['off','on'],1],[57,'sl',['off','on'],1],[58,'qk',OO,1],[59,'l2',LN,4],[60,'l3',LN,4],[61,'vh',['h','c'],1],[62,'cut',OO,1]];
+ [46,'brs',['new','old'],1],[47,'vs',['plus','hy'],1],[48,'st',OO,1],[49,'ox',['off','3','row','two'],2],[50,'ro',OO,1],[51,'vg',['off','on'],1],[52,'hw',['under','side'],1],[53,'ch',['off','a','c','long'],2],[54,'jo',['off','on'],1],[55,'an',OO,1],[56,'aft',['off','on'],1],[57,'sl',['off','on'],1],[58,'qk',OO,1],[59,'l2',LN,4],[60,'l3',LN,4],[61,'vh',['h','c'],1],[62,'cut',OO,1]];
 /* the value of a choice as it is kept, and as a number (0 = the usual one) */
 const load=()=>({p:read('ct-prefs',{})||{},a:read('ct-ara',{})||{},s:read('ct-svara',true),w:read('ct-pause',true)});
 const value=(S,k)=>k==='ct-svara'?S.s:k==='ct-pause'?S.w:k.startsWith('ct-ara:')?S.a[k.slice(7)]:/\.\d$/.test(k)?S.p[k.slice(0,-2)]?.[+k.at(-1)]:S.p[k];
@@ -60,7 +61,7 @@ const list=()=>clean(read('ct-profs',[])),cur=()=>{const n=read('ct-prof','');re
 const LANG={kan:'ಕನ್ನಡ',dev:'देवनागरी',tam:'தமிழ்',simp:'English',iast:'IAST'};
 /* a profile in a few words */
 const say=c=>{const N=unpack(c)||{},v=i=>{const S=SET.find(x=>x[0]===i);return back(S[2],N[i]||0)},on=v(5);
-  return[v(25)==='on'&&[v(1),v(2)].filter(Boolean).map(k=>LANG[k]).join(', '),[v(3),v(4)].some(Boolean)&&'with the original',v(25)==='on'&&(v(6)==='mid'?'Middle way':v(53)!=='off'?'Full chant':'Full split'),(on.includes('me')||on.includes('mk'))&&'meaning',v(28)!==1&&`text ${Math.round(v(28)*100)}%`,{light:'light',dark:'dark'}[v(27)]].filter(Boolean).join(' · ')};
+  return[v(25)==='on'&&[v(1),v(2)].filter(Boolean).map(k=>LANG[k]).join(', '),[v(3),v(4)].some(Boolean)&&'with the original',v(25)==='on'&&(v(6)==='mid'?'Middle way':v(53)==='long'?'Long words only':v(53)!=='off'?'Full chant':'Full split'),(on.includes('me')||on.includes('mk'))&&'meaning',v(28)!==1&&`text ${Math.round(v(28)*100)}%`,{light:'light',dark:'dark'}[v(27)]].filter(Boolean).join(' · ')};
 const HOME=/^https?:$/.test(location.protocol)?location.origin+location.pathname.replace(/[^\/]*$/,'settings.html'):'https://tirumalem.github.io/Sundarakandam/preview/settings.html';
 const link=x=>`${HOME}#profile=${x.c}&n=${encodeURIComponent(x.n)}`;
 

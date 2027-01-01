@@ -1724,3 +1724,7 @@ One reading only; no second reading yet. Notes on likely misprints and older ver
 - **awadhi-sundarakandam-path, hanuman-chalisa**: No clear errors in verse meanings or misprints. Glosses marked (?): jhā̐pai (1885 @468), sakārē (@475), jama kārē (@477).
 - **hanumaanabaahuka**: me errors: v4 Sun made an excuse; v12 l6 'who could harm him?'; v13 no 'worlds are his'; v18 like lion cub; v19 he ignored Ravana's face; v40 snapped, not 'doubt'; v41 pati=honour
 - **hanumaanabajarangabaana, sankat-mochan**: 1889, 1890 pass. Sankat Mochan v6: poem and site meaning give the serpent noose to Ravana; in the Ramayana it is Indrajit's. Left as the poet says. 'mara' (Bajrang Baan v17) marked (?).
+
+## Tulasi Stotram and the Sri Suktam names, word and line meanings
+
+One reading only. Not changed: name 34 "ṛdhyai" looks like a misprint for "ṛddhyai"; name 50 "tuṣṭaye" may need to be "puṣṭaye" (the Sri Suktam reads "puṣṭiṃ"). In Tulasi Stotram, the meaning at verse 7 adds "pure", and at verse 12 leaves out the goddesses in "devī-deva-manaḥ-priyā".
