@@ -1,0 +1,36 @@
+# The songs of the Bhajans page, in the order shown. See BHAJANS.md.
+# slug | group | title in English letters | title in Kannada | composer | language | tradition | text on the site that has the words | note
+# A line that begins "hold" is not built: the owner has to be asked first.
+hanuman-chalisa | hanuman | Hanuman Chalisa | ಹನುಮಾನ್ ಚಾಲೀಸಾ | Tulsidas | Awadhi | | hanuman-chalisa |
+sundarkand-path | hanuman | Sundarkand Path | ಸುಂದರಕಾಂಡ ಪಾಠ | Tulsidas, Ramcharitmanas | Awadhi | | awadhi-sundarakandam-path |
+veera-hanuma | hanuman | Veera Hanuma bahu parakrama | ವೀರ ಹನುಮ ಬಹು ಪರಾಕ್ರಮ | Purandaradasa | Kannada | Haridasa (Madhva) tradition | |
+pavamana-jagada-prana | hanuman | Pavamana jagada prana | ಪವಮಾನ ಜಗದ ಪ್ರಾಣ | Vijayadasa | Kannada | Haridasa (Madhva) tradition | |
+hold hanumana-matave | hanuman | Hanumana matave Hariya matavu | ಹನುಮನ ಮತವೇ ಹರಿಯ ಮತವು | Purandaradasa | Kannada | Haridasa (Madhva) tradition | |
+hold eshtu-sahasavantha | hanuman | Eshtu sahasavantha | ಎಷ್ಟು ಸಾಹಸವಂತ | Vadiraja | Kannada | Madhva tradition | |
+geddeyo-hanumantha | hanuman | Geddeyo Hanumantha | ಗೆದ್ದೆಯೋ ಹನುಮಂತ | Purandaradasa | Kannada | Haridasa (Madhva) tradition | |
+anjaneya-anilaja | hanuman | Anjaneya anilaja Hanumantha | ಆಂಜನೇಯ ಅನಿಲಜ ಹನುಮಂತ | Annamacharya | Telugu | | |
+mangambudhi-hanumantha | hanuman | Mangambudhi Hanumantha | ಮಂಗಾಂಬುಧಿ ಹನುಮಂತ | Annamacharya | Telugu | | |
+pahi-rama-duta | hanuman | Pahi Rama duta | ಪಾಹಿ ರಾಮದೂತ | Tyagaraja, raga Vasantavarali | | | |
+pavanatmaja-agaccha | hanuman | Pavanatmaja agaccha | ಪವನಾತ್ಮಜಾಗಚ್ಛ | Muthuswami Dikshitar, raga Nattai | Sanskrit | | |
+mangal-murati | hanuman | Mangal murati Marut nandan | ಮಂಗಲ ಮೂರತಿ ಮಾರುತ ನಂದನ | Tulsidas, Vinaya Patrika | Braj | | |
+sankat-mochan-ashtak | hanuman | Sankat Mochan Hanuman Ashtak | ಸಂಕಟಮೋಚನ ಹನುಮಾನಾಷ್ಟಕ | Tulsidas | Hindi | | sankat-mochan |
+maaruti-raaya | hanuman | Maaruti Raaya | ಮಾರುತಿ ರಾಯಾ | Author not named | Marathi | | maaruti-raaya |
+anjaneya-veera | hanuman | Anjaneya veera Hanumantha shoora | ಆಂಜನೇಯ ವೀರ ಹನುಮಂತ ಶೂರ | Author not found yet | Names, for group singing | | |
+rama-lakshmana-janaki | hanuman | Rama Lakshmana Janaki, jai bolo Hanuman ki | ರಾಮ ಲಕ್ಷ್ಮಣ ಜಾನಕಿ | Traditional | Names, for group singing | | |
+aarti-keeje-hanuman | hanuman | Aarti keeje Hanuman lala ki | ಆರತಿ ಕೀಜೈ ಹನುಮಾನ ಲಲಾ ಕೀ | Traditional, author to check | Hindi | | |
+nama-ramayanam | rama | Nama Ramayanam | ನಾಮ ರಾಮಾಯಣಂ | Traditional | Sanskrit | | naamaraamaayana |
+pibare-rama-rasam | rama | Pibare Rama rasam | ಪಿಬರೇ ರಾಮರಸಂ | Sadashiva Brahmendra | Sanskrit | | |
+rama-kodanda-rama | rama | Rama Kodanda Rama | ರಾಮ ಕೋದಂಡ ರಾಮ | Tyagaraja, raga Bhairavi | Telugu | | |
+ananta-kalyana | rama | Ananta kalyana gunabhirama | ಅನಂತ ಕಲ್ಯಾಣ ಗುಣಾಭಿರಾಮ | Not found yet | | | |
+sri-ramachandra-kripalu | rama | Sri Ramachandra kripalu bhaja mana | ಶ್ರೀ ರಾಮಚಂದ್ರ ಕೃಪಾಲು | Tulsidas | Awadhi and Sanskrit | | |
+rama-nama-payasakke | rama | Rama nama payasakke | ರಾಮನಾಮ ಪಾಯಸಕ್ಕೆ | Purandaradasa | Kannada | Haridasa (Madhva) tradition | |
+jagadoddharana | krishna | Jagadoddharana | ಜಗದೋದ್ಧಾರನ | Purandaradasa | Kannada | Haridasa (Madhva) tradition | |
+krishna-nee-begane | krishna | Krishna nee begane baro | ಕೃಷ್ಣ ನೀ ಬೇಗನೆ ಬಾರೋ | Vyasatirtha | Kannada | Haridasa (Madhva) tradition | |
+bhaja-govindam | krishna | Bhaja Govindam | ಭಜ ಗೋವಿಂದಂ | Shankaracharya | Sanskrit | Advaita acharya | bhajagovindam |
+sriman-narayana-sripadame | narayana | Sriman Narayana, sripadame sharanu | ಶ್ರೀಮನ್ನಾರಾಯಣ ಶ್ರೀಪಾದಮೇ ಶರಣು | Annamacharya, raga Bowli | Telugu | | |
+sriman-narayana-hari | narayana | Sriman Narayana Narayana Hari Hari | ಶ್ರೀಮನ್ ನಾರಾಯಣ ನಾರಾಯಣ ಹರಿ ಹರಿ | Traditional dhun | Sanskrit and Hindi | | |
+hari-mhana | narayana | Hari mhana tumhi Govind mhana | ಹರಿ ಮ್ಹಣಾ ತುಮ್ಹೀ ಗೋವಿಂದ ಮ್ಹಣಾ | Not found yet | Marathi | | |
+hari-smarane-mado | narayana | Hari smarane mado | ಹರಿ ಸ್ಮರಣೆ ಮಾಡೊ | Purandaradasa | Kannada | Haridasa (Madhva) tradition | |
+bhagyada-lakshmi | narayana | Bhagyada Lakshmi baramma | ಭಾಗ್ಯದ ಲಕ್ಷ್ಮೀ ಬಾರಮ್ಮಾ | Purandaradasa | Kannada | Haridasa (Madhva) tradition | |
+brahmam-okate | narayana | Brahmam okate | ಬ್ರಹ್ಮಮೊಕ್ಕಟೇ | Annamacharya | Telugu | | |
+govinda-namavali | narayana | Govinda namavali, Srinivasa Govinda | ಗೋವಿಂದ ನಾಮಾವಳಿ | Traditional | Telugu and Sanskrit | | |
