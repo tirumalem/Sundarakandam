@@ -305,4 +305,4 @@ const h=$('ekadashi').querySelector('h2');h.insertAdjacentHTML('afterend',`<h3>T
 {const M=UT.meets(D,p,366);$('food').querySelector('h2').insertAdjacentHTML('afterend',`<h3>A festival and a tarpanam together, the next ones</h3>${M.length?`<table><tr><th>Day and tarpanam</th><th>Festival, and its food</th></tr>${M.map(([d,t,F])=>`<tr><td><b>${UT.show(d)}</b><br>${esc(t.split(',')[0])}</td><td>${F.map(f=>`<a href="utsava.html#${f.id}">${esc(f.name)}</a>: ${esc(f.food)}`).join('<br>')}</td></tr>`).join('')}</table>`:'<p>None in the next year.</p>'}<p class="small">For ${where}</p>`)}
 for(const x of document.querySelectorAll('h3'))if(x.textContent==='The mantra for plucking tulasi')x.id='tulasi';
 if(location.hash.length>1)document.getElementById(location.hash.slice(1))?.scrollIntoView()}
-</script></body></html>
+</script><script src="assets/mylinks.js?v=0e61afe1"></script></body></html>
